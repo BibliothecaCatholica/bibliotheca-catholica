@@ -6,7 +6,7 @@ Each **work** has an identity, author, subject, tradition, optional work date, a
 
 ## Sources checked for this release (2026-10-21)
 
-- Project Gutenberg's catalog pages and complete UTF-8 texts: 25 identified editions, 24 hosted. Catalog metadata snapshots are in `data/sources/`. Original text files, including credits and the full Gutenberg license, are in `data/texts/`. No Gutenberg generated book summaries were imported.
+- Project Gutenberg's catalog pages and complete UTF-8 texts: 25 identified editions, 22 hosted. Two (#50040, Doyle’s 1948 Rule; #18269, the 1958 Pensées with T. S. Eliot’s 1931 introduction) link out because they postdate the pre-1931 hosting rule. Catalog metadata snapshots are in `data/sources/`. Original text files, including credits and the full Gutenberg license, are in `data/texts/`. No Gutenberg generated book summaries were imported.
 - Eight individual patristic texts/collections at New Advent. Those editions remain external, with their translation and editorial credits at source.
 - Eight individual Vatican documents: the four Vatican II constitutions, *Fides et Ratio*, *Veritatis Splendor*, *Deus Caritas Est*, and *Rerum Novarum*. These link to official English texts; they are not copied or framed.
 - [C. S. Lewis College](https://www.cslewiscollege.org/c-s-lewis/) establishes Lewis's Anglican identity. [Dallas Baptist University's bibliography](https://www.dbu.edu/mitchell/c-s-lewis-resources/bibliography.html) identifies the eight works and original publication dates. These are explicitly bibliographic references, not free reading editions.

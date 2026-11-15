@@ -1,0 +1,37 @@
+{
+  "id": 1653,
+  "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+  "file": "data/sources/gutenberg-html/pg1653-images.html.gz",
+  "sha256": "9a789b8215bb406288d57cff59051dc4798eb86d9979c6d99480154fa1845b27",
+  "bytes": 407485,
+  "gzipSha256": "f3b1e1c5ad8acb34f644d7597ae527b1c38f8442c29bce2779f6f1ed9b4c4e93",
+  "gzipBytes": 137593,
+  "retrieved": "2026-11-15T22:23:31Z",
+  "retrievedLocalDate": "2026-11-15 (America/Chicago)",
+  "retrievedWith": "curl, User-Agent BibliothecaCatholica-catalog/1.0",
+  "contentType": "text/html; charset=utf-8",
+  "httpLastModified": "Fri, 30 Oct 2026 04:00:10 GMT",
+  "edition": "pg-1653 (hosted reading-room edition; data/texts/pg-1653.txt)",
+  "survey": {
+    "bodyParagraphs": 774,
+    "headings": {
+      "h1": 1,
+      "h2": 8,
+      "h3": 114,
+      "note": "Body counts after dropping the Project Gutenberg header/footer. h1 is the title; h2 covers the byline, Contents, Introductory Note, the work title, and the four books (with their subtitles). Each of the 114 chapters is an h3 'CHAPTER N' whose title is the following paragraph (25+12+59+18). The full file also has two boilerplate h2s (ebook banner and license)."
+    },
+    "italics": 28,
+    "italicsInTxt": "15 underscore spans in data/texts/pg-1653.txt, 13 of which match an HTML <i>; 15 of the HTML italics (mostly Scripture quotations) are unmarked in the TXT. Two TXT underscore spans look like broken markup and do not match an HTML italic.",
+    "verse": "Two short couplets in p.poem, with line breaks marked by <br> only.",
+    "notes": "76 paragraphs marked class='footnote': scripture references such as '(1) John viii. 12.' The same markers appear as plain text in the TXT.",
+    "blockquotes": 0,
+    "pageNumbers": 0,
+    "lineBreaks": 14,
+    "images": 0,
+    "wordAlignmentWithTxt": "63,661 words in the pinned TXT body and in the HTML body. The only word difference is pinned TXT 'lions' vs HTML 'loins' ('Gird up thy loins like a man'). Gutenberg's live TXT, fetched the same day, now has 'loins' and a header date of 29 October 2026 (the pinned TXT still says 5 May 2023). The hosted TXT was not edited."
+  },
+  "assessment": "Richer than the TXT for structure: books and chapters are marked, footnotes are classed, and 15 italics are recoverable only from the HTML. A chapter map from the TXT alone failed uniqueness, because 'CHAPTER I' (etc.) restarts in each book and the body heading is the number line only. Choosing the HTML as markup source would require Micah to accept the one-word 'lions'/'loins' mismatch, or to authorise a wording update of the pinned TXT (the live Gutenberg typo fix). Survey only; not built.",
+  "use": "Survey for a future structured-text / EPUB pass of the already-hosted Benham Imitation (pg-1653). Original bytes retained unchanged; Gutenberg license and credits included. The owner chooses the markup source.",
+  "otherFilesNoted": "The older https://www.gutenberg.org/files/1653/1653-h/1653-h.htm has the same 28 italics, 76 footnotes, 114 h3s, and 'loins'. Reference evidence only; not pinned. No no-images HTML is offered.",
+  "storage": "Original HTML bytes stored gzip-compressed (deterministic: mtime 0, no stored filename) so the repository does not publish them as untagged site pages. sha256 and bytes describe the decompressed original; gzipSha256 describes the stored file."
+}

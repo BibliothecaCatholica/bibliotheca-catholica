@@ -1,0 +1,38 @@
+{
+  "id": 65688,
+  "url": "https://www.gutenberg.org/cache/epub/65688/pg65688-images.html",
+  "file": "data/sources/gutenberg-html/pg65688-images.html.gz",
+  "sha256": "f3afac4e8ec091bbe9da79ee1c201388c6c6b3fc365b0871c365c04ae3468bb7",
+  "bytes": 657897,
+  "gzipSha256": "52fb6c60e7e81e9eae31a1c03ece5afe8cde7aa2caa0fc3519a2c44b5d41d562",
+  "gzipBytes": 235997,
+  "retrieved": "2026-11-15T22:23:32Z",
+  "retrievedLocalDate": "2026-11-15 (America/Chicago)",
+  "retrievedWith": "curl, User-Agent BibliothecaCatholica-catalog/1.0",
+  "contentType": "text/html; charset=utf-8",
+  "httpLastModified": "Sat, 26 Sep 2026 10:03:43 GMT",
+  "edition": "pg-65688 (hosted reading-room edition; data/texts/pg-65688.txt)",
+  "survey": {
+    "bodyParagraphs": 318,
+    "headings": {
+      "h1": 1,
+      "h2": 7,
+      "h3": 15,
+      "note": "Body counts after dropping the Project Gutenberg header/footer. h1 is the title. h2: Prefatory Note, Contents, Introduction (The Plan of This Book), Part I, Part II, Appendix I, Appendix II. h3: fourteen chapter titles (eight in Part I, six in Part II) plus the Conclusion. The full file also has two boilerplate h2s (ebook banner and license). Chapter titles also use class='smcap' (38 small-cap spans in the file). The hosted TXT prints those titles in all caps on the line after 'CHAPTER N', 'INTRODUCTION', 'CONCLUSION', or 'APPENDIX N'."
+    },
+    "italics": 75,
+    "italicsInTxt": "69 underscore spans in data/texts/pg-65688.txt, covering 46 unique phrases, all of which appear in the HTML. Five further HTML italics are unmarked in the TXT: 'Origin of Species', 'The Child's Garden of Verses', 'Delenda est Carthago', 'Deleta est Carthago', and 'Incipe, parve puer, risu cognoscere matrem'.",
+    "verse": "One poem (class poetry/poem) of two stanzas, with line breaks marked by <br> and indent classes (i0/i1/i3).",
+    "notes": "No footnote markup or bracketed note markers.",
+    "blockquotes": 0,
+    "pageNumbers": 314,
+    "lineBreaks": 70,
+    "images": "1 (images/cover.jpg). Site EPUBs use typographic design-C covers only; this image would not be used.",
+    "smallCaps": 38,
+    "wordAlignmentWithTxt": "Pinned TXT and Gutenberg's live TXT are byte-identical (107,713 body words; sha256 acd5ff3cb765b1a0d203cbea0afb599bde1d94c2cd2c75d0ea369d701c64d25c). After case-folding (TXT all-caps titles vs HTML small-cap title case) the words match, except eight compounds the HTML splits at a line or page break (nightmares, leadership, composed, beginning, something, represents, afterwards, reverenced). The HTML uses em dashes in places where the TXT has '--'."
+  },
+  "assessment": "The edition's own HTML is the stronger markup source: unique part/chapter/introduction/conclusion/appendix headings, a little more italic coverage than the TXT, marked verse, and only typographic differences from the pinned words. tools/draft_text_map.py can see the CHAPTER lines in the TXT but confused the contents list with Part I (54 words), missed the Introduction, Conclusion, and both Appendices, and would need a hand-fixed map because 'CHAPTER I' occurs in each part. If the HTML is chosen, Micah would also need to accept typographic equivalences (em dash, hyphenation, title case). Survey only; not built.",
+  "use": "Survey for a future structured-text / EPUB pass of the already-hosted Everlasting Man (pg-65688). Original bytes retained unchanged; Gutenberg license and credits included. The owner chooses the markup source.",
+  "otherFilesNoted": "The older https://www.gutenberg.org/files/65688/65688-h/65688-h.htm has the same 75 italics, 314 page numbers, and heading set. Reference evidence only; not pinned. No no-images HTML is offered.",
+  "storage": "Original HTML bytes stored gzip-compressed (deterministic: mtime 0, no stored filename) so the repository does not publish them as untagged site pages. sha256 and bytes describe the decompressed original; gzipSha256 describes the stored file."
+}

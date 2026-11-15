@@ -18,11 +18,12 @@ def main(p):
 
 class PartD(unittest.TestCase):
     def test_designed_editions(self):
-        # Orthodoxy pilot, batch 1 (Story of a Soul, the four Father Brown collections), and batch 2 (ten editions), November 15, 2026
+        # Orthodoxy pilot, batch 1 (Story of a Soul, the four Father Brown collections), batch 2 (ten editions), and two hosted works (Imitation of Christ, The Everlasting Man), November 15, 2026
         self.assertEqual(set(BTP.PART_D), {'orthodoxy', 'story-of-a-soul', 'innocence-father-brown', 'wisdom-father-brown',
                                            'secret-father-brown', 'incredulity-father-brown', 'heretics', 'ball-and-cross',
                                            'man-thursday', 'chesterton-francis', 'grammar-assent', 'development-doctrine',
-                                           'paradoxes-catholicism', 'life-of-teresa', 'apologia', 'virgin-saints-and-martyrs'})
+                                           'paradoxes-catholicism', 'life-of-teresa', 'apologia', 'virgin-saints-and-martyrs',
+                                           'imitation-of-christ', 'everlasting-man'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

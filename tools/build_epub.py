@@ -90,7 +90,8 @@ def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
                  xhtml(w['title'], '<section epub:type="frontmatter">' + ''.join(to_xml(reading_block(e, B[i], i)) for i in front) + '</section>'), front))
     for n, c in enumerate(S['chapters']):
         ids = c.get('before', []) + list(range(c['start'], c['end'] + 1))  # a division heading or plate printed before it
-        title = c['num'] + '. ' + TITLES.get(c['heading'], c['title'])
+        shown = TITLES.get(c['heading'], c['title'])
+        title = ((c['num'] + '. ') if c.get('num') else '') + shown
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
                 + ''.join(to_xml(reading_block(e, B[i], i)) for i in ids) + '</section>')
         docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
@@ -120,7 +121,9 @@ def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
                 '<p>Prepared by Bibliotheca Catholica from the hosted text (SHA-256 ' + e['sha256'] + '), with '
                 + ('divisions from the site\'s map of the hosted text' if S['gate'].get('mode') == 'map'
                    else 'chapter structure from Project Gutenberg\'s HTML for the same eBook, matched word for word with the hosted text')
-                + '. No words were changed.</p>'
+                + ('. One authorized wording change is recorded in the edition note.</p><p>' + E(e['note']) + '</p>'
+                   if (e.get('note') or '').startswith('Authorized wording change')
+                   else '. No words were changed.</p>')
                 + ('<p>' + E(f['note']) + ' Witness: ' + E(f['evidence']) + '.</p>' if f and f.get('sha256') == e['sha256'] else '')
                 + '<p>Published by Bibliotheca Catholica, bibliothecacatholica.com.</p></section>')
     docs.append(('colophon', 'colophon.xhtml', 'About this edition', xhtml('About this edition', colophon), []))

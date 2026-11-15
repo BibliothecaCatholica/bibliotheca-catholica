@@ -54,5 +54,24 @@
     ]
   },
   "textUrl": "https://www.gutenberg.org/cache/epub/1653/pg1653.txt",
-  "checked": "2026-10-21"
+  "checked": "2026-10-21",
+  "wordingCorrections": [
+    {
+      "date": "2026-11-15",
+      "authorized": true,
+      "work": "imitation-of-christ",
+      "edition": "pg-1653",
+      "location": "Book I, Chapter XIX",
+      "before": "Gird up thy lions like a man",
+      "after": "Gird up thy loins like a man",
+      "reason": "The hosted Project Gutenberg #1653 text had a typographical error (lions for loins). Project Gutenberg's current HTML and plain text read \"loins\" (typo fix dated 29 October 2026; live HTML and TXT confirmed 15 November 2026). The scriptural sense is \"gird up the loins\" (Job 38:3 and 40:7). Authorized one-word change; not a full proofread.",
+      "previousSha256": "7631799607b0ede62f1bd7ed2a8eb62d89524451a3c41e9ad2b5cbf4c2aa5383",
+      "sha256": "b5c824f8c66f7f095d4d32e56579b84cbf7830120d2b7924dd11799ad47925bd",
+      "evidence": [
+        "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+        "https://www.gutenberg.org/cache/epub/1653/pg1653.txt"
+      ]
+    }
+  ],
+  "hostedSha256": "b5c824f8c66f7f095d4d32e56579b84cbf7830120d2b7924dd11799ad47925bd"
 }

@@ -41,6 +41,11 @@ As of November 15, 2026, `main` at `54c17291c1` (PR #37):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-11-15, Bibliotheca EPUB (Grok): Imitation and Everlasting Man
+
+- Structure and EPUBs built from each edition's pinned Gutenberg HTML on local branch `epub/structure-hosted-works` (not pushed).
+- Authorized one-word wording change in the Imitation hosted TXT: "lions" to "loins" (Book I, Chapter XIX), recorded in the edition note, source ledger, and EPUB colophon.
+
 ### 2026-11-15, Catholic Repo (Grok): GitHub Pages turned off
 
 - GitHub Pages disabled for `bibliotheca-catholica` (Micah, Nov 15). `CNAME` kept; texts.bibliothecacatholica.com untouched. Live site checked afterward: 200 from Cloudflare. Pages can be re-enabled in repo settings if ever needed.
@@ -49,10 +54,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Ten more editions with chapter pages, openers, structure files, and EPUBs: Heretics, The Ball and the Cross, The Man Who Was Thursday, Chesterton's Saint Francis, Grammar of Assent, Development of Christian Doctrine, Paradoxes of Catholicism, Life of St. Teresa, Apologia, Virgin Saints and Martyrs.
 - Map tooling: two-block headings, division lines carried into the EPUB, slugs capped at 60 characters, no second "Chapter" label on headings that name themselves.
-
-### 2026-11-15, Claude (Claude Code): approval statements removed; Summa Design A
-
-- Approval statements removed from the repository (PR #38); Summa Design A on all 3,726 question and article pages (PR #37).
 
 ## Open items
 

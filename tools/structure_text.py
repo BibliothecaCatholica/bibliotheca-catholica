@@ -59,6 +59,37 @@ EDITIONS = {
         'italics': True,    # the HTML's <i> spans, mapped to TXT character offsets
         'classify': 'headings',  # h1 title; h4/h5 "CHAPTER N TITLE" chapters; other h4/h5 headings; no contents guess
     },
+    ('imitation-of-christ', 'pg-1653'): {
+        'html': 'data/sources/gutenberg-html/pg1653-images.json',
+        'out': 'data/structured/imitation-of-christ-pg-1653.json',
+        'allowed_txt_only': {},
+        'decision': 'The hosted edition\'s own HTML (#1653), structure only. Italics and footnote paragraphs '
+                    'come from that HTML; typographic folding covers TXT underscores. One authorized wording '
+                    'change (lions to loins in Book I, Chapter XIX) is recorded on the edition note and in '
+                    'data/sources/pg-1653.json; the displayed text comes from the updated hosted TXT.',
+        'fold': True,
+        'italics': True,
+        'table_rows': True,
+        'classify': 'books-and-chapters',
+    },
+    ('everlasting-man', 'pg-65688'): {
+        'html': 'data/sources/gutenberg-html/pg65688-images.json',
+        'out': 'data/structured/everlasting-man-pg-65688.json',
+        'allowed_txt_only': {},
+        'decision': 'The hosted edition\'s own HTML (#65688), structure only. Italics and verse line breaks '
+                    'come from that HTML. Typographic equivalences accepted 15 November 2026: title case '
+                    '(HTML small caps versus TXT all caps), mid-word page-number breaks, and em dashes for '
+                    'the TXT\'s two hyphens. Page numbers are dropped from the HTML for matching only.',
+        'fold': True,
+        'italics': True,
+        'casefold': True,
+        'ignore_pagenum': True,
+        'table_rows': True,
+        'stanza_divs': True,
+        'transcriber_divs': True,
+        'drop_trailing_colons': True,
+        'classify': 'books-and-chapters',
+    },
 }
 # Map mode (editions batch 1, November 15, 2026): structure from the edition's existing chapter or story map
 # (tools/text_pages.py, checked against the TXT by tools/build_text_pages.py), with no HTML. Only the mapped heading
@@ -94,14 +125,21 @@ def fold_accents(s):
     return ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
 
 
-def match_key(s, fold=False):
+def match_key(s, fold=False, casefold=False, drop_trailing_colons=False):
     s = norm(s)
     for a, b in TYPOGRAPHIC:
         s = s.replace(a, b)
     # Story of a Soul: the TXT marks italics with _underscores_ where the HTML uses <i>; both are dropped for matching.
     # Spaces next to "--" are ignored too: the TXT's hard wraps can put a line break before "--" where the HTML has
     # none (two places in Story of a Soul; counted in the gate report).
-    return re.sub(r'\s*--\s*', '--', re.sub(r'\s+', ' ', fold_accents(s).replace('_', ''))).strip() if fold else s
+    if fold:
+        s = re.sub(r'\s*--\s*', '--', re.sub(r'\s+', ' ', fold_accents(s).replace('_', ''))).strip()
+    if casefold:
+        s = s.casefold()
+    if drop_trailing_colons:
+        s = re.sub(r':+(?=(?:\s|$))', '', s)
+        s = re.sub(r'\s+', ' ', s).strip()
+    return s
 
 
 def txt_blocks(path):
@@ -113,22 +151,51 @@ class Body(HTMLParser):
     """Collect block-level elements (headings and paragraphs) in document order, with their text and line breaks."""
     BLOCK = {'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'pre'}
 
-    def __init__(self):
+    def __init__(self, ignore_pagenum=False, table_rows=False, stanza_divs=False, transcriber_divs=False):
         super().__init__(convert_charrefs=True)
         self.blocks, self.cur, self.marks = [], None, {'i': 0, 'em': 0, 'b': 0, 'br': 0}
+        self.ignore_pagenum, self.pagenum_depth = ignore_pagenum, 0
+        self.block_tags = set(self.BLOCK)
+        if table_rows:
+            self.block_tags.add('tr')
+        self.stanza_divs = stanza_divs
+        self.transcriber_divs = transcriber_divs
 
     def handle_starttag(self, tag, attrs):
-        if tag in self.BLOCK and self.cur is None:
-            self.cur = {'tag': tag, 'id': dict(attrs).get('id'), 'text': '', 'br': 0, 'it': [], 'open': []}
-        elif tag == 'br' and self.cur is not None:
-            self.cur['br'] += 1
-            self.cur['text'] += '\n'
+        attrs = dict(attrs)
+        cls = attrs.get('class', '')
+        if self.ignore_pagenum and (tag == 'span' and 'pagenum' in cls.split()):
+            self.pagenum_depth += 1
+            return
+        if self.stanza_divs and tag == 'div' and 'stanza' in cls.split() and self.cur is None:
+            self.cur = {'tag': tag, 'id': attrs.get('id'), 'text': '', 'br': 0, 'it': [], 'open': []}
+            return
+        if self.transcriber_divs and tag == 'div' and not cls and self.cur is None:
+            self.cur = {'tag': tag, 'id': attrs.get('id'), 'text': '', 'br': 0, 'it': [], 'open': [], 'tentative': True, 'consec_br': 0}
+            return
+        if tag in self.block_tags and self.cur is not None and self.cur.get('tentative'):
+            self.cur = None  # a wrapper div; let the inner paragraph or heading be the block
+        if tag in self.block_tags and self.cur is None:
+            self.cur = {'tag': tag, 'id': attrs.get('id'), 'text': '', 'br': 0, 'it': [], 'open': []}
+        elif self.cur is not None and self.cur['tag'] == 'tr' and tag in ('td', 'th') and self.cur['text'] and not self.cur['text'].endswith(' '):
+            self.cur['text'] += ' '
+        elif tag == 'br' and self.cur is not None and self.pagenum_depth == 0:
+            if self.cur.get('tentative'):
+                if norm(self.cur['text']):
+                    self.blocks.append({k: v for k, v in self.cur.items() if k not in ('tentative', 'consec_br', 'open')})
+                    self.cur = {'tag': 'div', 'id': None, 'text': '', 'br': 0, 'it': [], 'open': [], 'tentative': True, 'consec_br': 0}
+            else:
+                self.cur['br'] += 1
+                self.cur['text'] += '\n'
         if tag in self.marks:
             self.marks[tag] += 1
-        if tag in ('i', 'em') and self.cur is not None:
+        if tag in ('i', 'em') and self.cur is not None and self.pagenum_depth == 0:
             self.cur['open'].append(len(self.cur['text']))
 
     def handle_endtag(self, tag):
+        if self.ignore_pagenum and tag == 'span' and self.pagenum_depth:
+            self.pagenum_depth -= 1
+            return
         if tag in ('i', 'em') and self.cur is not None and self.cur['open']:
             a = self.cur['open'].pop()
             if not self.cur['open']:
@@ -138,18 +205,21 @@ class Body(HTMLParser):
             self.cur = None
 
     def handle_data(self, data):
-        if self.cur is not None:
+        if self.cur is not None and self.pagenum_depth == 0:
+            if data.strip():
+                self.cur['consec_br'] = 0
             self.cur['text'] += data
 
 
-def html_body(rec):
+def html_body(rec, spec=None):
+    spec = spec or {}
     data = gzip.decompress((ROOT / rec['file']).read_bytes())
     assert hashlib.sha256(data).hexdigest() == rec['sha256'], 'pinned HTML does not match its recorded checksum'
     doc = data.decode('utf-8')
     a, b = doc.find('*** START OF'), doc.find('*** END OF')
     assert a > 0 and b > a, 'Gutenberg markers not found in the HTML'
     doc = doc[doc.find('</', a):b]  # from the element closing the START marker line
-    p = Body()
+    p = Body(ignore_pagenum=bool(spec.get('ignore_pagenum')), table_rows=bool(spec.get('table_rows')), stanza_divs=bool(spec.get('stanza_divs')), transcriber_divs=bool(spec.get('transcriber_divs')))
     p.feed(doc)
     return [x for x in p.blocks if norm(x['text'])], p.marks
 
@@ -163,6 +233,8 @@ CHAPTER = re.compile(r'^CHAPTER (?P<num>[IVXL]+)\.? (?P<title>.+)$')
 def classify(h, k, blocks, mode=None):
     """Role of one HTML block, from its own tag and position only (no inference about verse or emphasis)."""
     t, txt = h['tag'], norm(h['text'])
+    if mode == 'books-and-chapters':
+        return classify_books_and_chapters(h)
     if mode == 'headings':  # Story of a Soul: heading levels are inconsistent (h4 and h5), so only the tag family counts
         if t == 'h1':
             return {'role': 'title'}
@@ -183,6 +255,65 @@ def classify(h, k, blocks, mode=None):
         return {'role': 'title'}
     if t in ('h4', 'h5', 'h6'):
         return {'role': 'byline'}
+    return {'role': 'paragraph'}
+
+
+CHAPTER_ONLY = re.compile(r'^CHAPTER (?P<num>[IVXL]+)\.?$', re.I)
+CHAPTER_TITLED = re.compile(r'^CHAPTER (?P<num>[IVXL]+)\.?\s+(?P<title>.+)$', re.I)
+BOOK_HEAD = re.compile(r'^THE (FIRST|SECOND|THIRD|FOURTH) BOOK\b', re.I)
+PART_HEAD = re.compile(r'^PART\s+(?P<num>[IVXL]+)\b', re.I)
+DIVISION_CH = re.compile(
+    r'^(?P<label>INTRODUCTION|CONCLUSION|APPENDIX [IV]+)\b(?P<title>.*)$', re.I)
+SMALL = {'a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'from', 'in', 'into', 'nor', 'of', 'on', 'or', 'the', 'to', 'with'}
+
+
+def display_title(s):
+    s = re.sub(r'\s+', ' ', s).strip(' .:-')
+    if s != s.upper():
+        return s
+    out = []
+    for i, w in enumerate(s.lower().split()):
+        out.append(w if i and w in SMALL else w[:1].upper() + w[1:])
+    return ' '.join(out)
+
+
+def classify_books_and_chapters(h):
+    """Imitation and Everlasting Man: roles from the HTML tag and its own wording only."""
+    t, txt = h['tag'], norm(h['text'])
+    if t == 'tr':
+        return {'role': 'contents'}
+    if t == 'div' and re.match(r"^Transcriber's Note", txt, re.I):
+        return {'role': 'heading', 'level': 1}
+    if t == 'h1':
+        return {'role': 'title'}
+    if t in ('h2', 'h3', 'h4', 'h5', 'h6'):
+        m = CHAPTER_TITLED.match(txt) or CHAPTER_ONLY.match(txt)
+        if m:
+            rec = {'role': 'chapter', 'num': m.group('num')}
+            if m.groupdict().get('title'):
+                rec['title'] = display_title(m.group('title'))
+            return rec
+        m = DIVISION_CH.match(txt)
+        if m:
+            label = re.sub(r'\s+', ' ', m.group('label')).title()
+            title = display_title(m.group('title')) if m.group('title').strip() else ''
+            if label.lower() == 'introduction':
+                rec = {'role': 'chapter', 'num': 'Introduction'}
+            elif label.lower() == 'conclusion':
+                rec = {'role': 'chapter', 'num': 'Conclusion'}
+            else:
+                bits = m.group('label').split()
+                rec = {'role': 'chapter', 'num': ' '.join(w.upper() if re.fullmatch(r'[IVXL]+', w, re.I) else w.capitalize() for w in bits)}
+            if title:
+                rec['title'] = title
+            return rec
+        if BOOK_HEAD.match(txt) or PART_HEAD.match(txt):
+            return {'role': 'heading', 'level': 1}
+        if re.match(r'^CONTENTS$', txt, re.I):
+            return {'role': 'contents'}
+        if re.match(r'^by\b', txt, re.I):
+            return {'role': 'byline'}
+        return {'role': 'heading', 'level': 1 if t == 'h2' else 2}
     return {'role': 'paragraph'}
 
 
@@ -301,31 +432,50 @@ def build(work, edition, spec, write=True):
     start = next(i for i, b in enumerate(B) if re.search(r'\*\*\* ?START OF', b))
     end = next(i for i, b in enumerate(B) if re.search(r'\*\*\* ?END OF', b))
     rec = json.loads((ROOT / spec['html']).read_text())
-    H, marks = html_body(rec)
+    H, marks = html_body(rec, spec)
 
     # Gate 2: in-order, word-for-word alignment of every HTML block to one TXT block.
     rows, cur, k, dashes, joined, split = [], start + 1, 0, 0, [], []
     fold = bool(spec.get('fold'))
-    keys = {i: match_key(B[i], fold) for i in range(start + 1, end)}
+    casefold = bool(spec.get('casefold'))
+    drop_colons = bool(spec.get('drop_trailing_colons'))
+    def mk(s):
+        return match_key(s, fold, casefold, drop_colons)
+    keys = {i: mk(B[i]) for i in range(start + 1, end)}
     while k < len(H):
         h, hit = H[k], None
-        # one HTML block, or up to three consecutive ones that the HTML splits where the TXT keeps one paragraph
-        for span in (1, 2, 3):
-            want = match_key(' '.join(x['text'] for x in H[k:k + span]), fold)
-            j = next((i for i in range(cur, end) if keys[i] == want), None)
-            if j is not None:
-                hit = (j, span, want)
+        # Prefer a match at the current TXT position, so a contents list cannot jump
+        # ahead to the same wording in the body (Imitation, Everlasting Man).
+        max_span = 80 if spec.get('table_rows') else 3
+        for span in range(1, min(max_span, len(H) - k) + 1):
+            want = mk(' '.join(x['text'] for x in H[k:k + span]))
+            if cur < end and keys[cur] == want:
+                hit = (cur, span, want)
+                break
+            if span >= 3 and not spec.get('table_rows'):
                 break
         if hit is None and fold:
-            # the TXT splits one HTML paragraph into two consecutive blocks (Story of a Soul has one such place)
-            want = match_key(h['text'], fold)
-            j = next((i for i in range(cur, end - 1) if keys[i] + ' ' + keys[i + 1] == want), None)
-            if j is not None:
-                split.append({'blocks': [j, j + 1], 'html': h['id'] or h['tag']})
-                rows.append(dict(classify(h, k, H, spec.get('classify')), block=j, html=h['id'] or h['tag'], words=len(B[j].split()), k=k, span=1, also=j + 1))
-                rows.append(dict(role='paragraph', block=j + 1, html=h['id'] or h['tag'], words=len(B[j + 1].split()), k=k, span=1, part=2))
-                cur, k = j + 2, k + 1
-                continue
+            # the TXT splits one HTML paragraph into two or three consecutive blocks
+            want = mk(h['text'])
+            for ntxt in (2, 3):
+                if cur + ntxt - 1 < end and ' '.join(keys[cur + i] for i in range(ntxt)) == want:
+                    split.append({'blocks': list(range(cur, cur + ntxt)), 'html': h['id'] or h['tag']})
+                    rows.append(dict(classify(h, k, H, spec.get('classify')), block=cur, html=h['id'] or h['tag'], words=len(B[cur].split()), k=k, span=1, also=cur + 1))
+                    for part in range(1, ntxt):
+                        rows.append(dict(role='paragraph', block=cur + part, html=h['id'] or h['tag'], words=len(B[cur + part].split()), k=k, span=1, part=part + 1))
+                    cur, k = cur + ntxt, k + 1
+                    hit = 'split'
+                    break
+        if hit == 'split':
+            continue
+        if hit is None:
+            # one HTML block, or up to three consecutive ones, matching a later TXT block
+            for span in (1, 2, 3):
+                want = mk(' '.join(x['text'] for x in H[k:k + span]))
+                j = next((i for i in range(cur, end) if keys[i] == want), None)
+                if j is not None:
+                    hit = (j, span, want)
+                    break
         if hit is None:
             problems.append('HTML block %d (%s %s) has no TXT block with the same words after %d: %r' % (k, h['tag'], h['id'], cur, norm(h['text'])[:70]))
             k += 1
@@ -351,6 +501,7 @@ def build(work, edition, spec, write=True):
     folded = sum(1 for r in rows if fold and match_key(B[r['block']]) != match_key(' '.join(x['text'] for x in H[r['k']:r['k'] + r['span']])))
     underscored = sum(1 for r in rows if fold and '_' in B[r['block']])
     dash_space = sum(1 for r in rows if fold and re.search(r'\s--|--\s', match_key(B[r['block']]).replace('_', '')) and not re.search(r'\s--|--\s', match_key(' '.join(x['text'] for x in H[r['k']:r['k'] + r['span']]))))
+    cased = sum(1 for r in rows if casefold and match_key(B[r['block']], fold) != match_key(' '.join(x['text'] for x in H[r['k']:r['k'] + r['span']]), fold))
     em, em_report = (italic_spans(rows, H, B) if spec.get('italics') else ([], None))
     if em_report and em_report['unmapped']:
         problems.append('%d HTML italic spans could not be mapped to the TXT' % em_report['unmapped'])
@@ -380,14 +531,31 @@ def build(work, edition, spec, write=True):
         for r in ch:
             m = CHAPTER.match(norm(B[r['block']]))
             r['title'] = ' '.join(w.capitalize() if n == 0 or w.lower() not in small else w.lower() for n, w in enumerate(m.group('title').split()))
-    stops = sorted(x['block'] for x in rows if x['role'] in ('chapter', 'heading')) if spec.get('classify') == 'headings' else None
+    books_mode = spec.get('classify') == 'books-and-chapters'
+    title_heads = re.compile(r'^(CHAPTER [IVXL]+\.?|INTRODUCTION|CONCLUSION|APPENDIX [IV]+)$', re.I)
+    if books_mode:
+        for r in ch:
+            b = r['block']
+            if title_heads.match(norm(B[b])) and b + 1 < end:
+                r['title'] = display_title(B[b + 1])
+                r['title_block'] = b + 1
+            elif not r.get('title'):
+                r['title'] = display_title(B[b])
+    stops = sorted(x['block'] for x in rows if x['role'] in ('chapter', 'heading')) if spec.get('classify') in ('headings', 'books-and-chapters') else None
     for n, r in enumerate(ch):
         last = (ch[n + 1]['block'] - 1) if n + 1 < len(ch) else max(x['block'] for x in rows)
         if stops:
             last = min([b - 1 for b in stops if b > r['block']] + [last])
-        body = [x for x in rows if r['block'] < x['block'] <= last and x['role'] == 'paragraph']
-        chapters.append({'num': r['num'], 'title': r['title'], 'heading': r['block'], 'start': body[0]['block'] if body else r['block'],
-                         'end': last, 'paragraphs': len(body), 'words': sum(x['words'] for x in body)})
+        title_block = r.get('title_block')
+        first_body = (title_block + 1) if title_block else (r['block'] + 1)
+        body = [x for x in rows if first_body <= x['block'] <= last and x['role'] == 'paragraph']
+        prev_end = (chapters[-1]['end'] if chapters else None)
+        before = [i for i in range((prev_end + 1) if prev_end is not None else r['block'], r['block'])]
+        entry = {'num': r['num'], 'title': r['title'], 'heading': r['block'], 'start': body[0]['block'] if body else r['block'],
+                 'end': last, 'paragraphs': len(body), 'words': sum(x['words'] for x in body)}
+        if before and books_mode:
+            entry['before'] = before
+        chapters.append(entry)
     out = {
         'note': 'Generated by tools/structure_text.py. Structure only, keyed to block indexes of the hosted TXT; '
                 'no body text is stored here (only chapter labels) and renderers take every character from the TXT. Do not edit by hand.',
@@ -404,7 +572,7 @@ def build(work, edition, spec, write=True):
         'formatting': ({'source': 'data/library.json readerFormatting (scan-verified Chapter IV pilot, unchanged)',
                         'evidence': f['evidence'], 'verse': f['verse'], 'emphasis': f.get('emphasis', [])} if f else None),
         'gate': {'htmlBlocks': len(H), 'matched': len(rows), 'txtBodyBlocks': end - start - 1, 'uncovered': [],
-                 'wordChanges': 0, 'typographic': dict({'em dash in HTML = two hyphens in TXT': dashes}, **({'accents, ligatures, or TXT underscores folded (blocks)': folded, 'TXT blocks with underscores for the HTML italics': underscored, 'line break next to two hyphens in TXT (blocks)': dash_space} if fold else {})),
+                 'wordChanges': 0, 'typographic': dict({'em dash in HTML = two hyphens in TXT': dashes}, **({'accents, ligatures, or TXT underscores folded (blocks)': folded, 'TXT blocks with underscores for the HTML italics': underscored, 'line break next to two hyphens in TXT (blocks)': dash_space} if fold else {}), **({'title case in HTML = all caps in TXT (blocks)': cased} if casefold else {}), **({'HTML page numbers omitted for matching': True} if spec.get('ignore_pagenum') else {})),
                  'joinedHtmlBlocks': joined, **({'splitTxtBlocks': split} if split else {}), 'passed': not problems},
     }
     if write and not problems:

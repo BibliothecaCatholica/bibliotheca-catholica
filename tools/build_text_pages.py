@@ -15,7 +15,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools'))
 import text_pages as TP
 from reader_formatting import structure_for
 SIZE=35  # reader section size (read() in scripts/library.js)
-SLUG=re.compile(r'^\d\d-[a-z0-9]+(?:-[a-z0-9]+)*$')
+SLUG=re.compile(r'^\d{2,3}-[a-z0-9]+(?:-[a-z0-9]+)*$')  # 2 or 3 digits (Imitation has 114 chapters)
 def split_text(raw):
     """Same as splitText() in scripts/library.js: blank-line blocks, trimmed, empties dropped."""
     return [p.strip() for p in re.split(r'\n\s*\n',raw.replace('\r','')) if p.strip()]
@@ -42,7 +42,11 @@ PART_D={
     'life-of-teresa':{'about':'Project Gutenberg #8120: the autobiography in David Lewis’s translation. Forty chapters, divided as the hosted text heads them, each titled by the first line of its summary; the prologue and the Relations stay in the reader. No words were changed.'},
     'apologia':{'about':'Project Gutenberg #19690: seven parts, divided as the hosted text heads them; the Postscriptum stays in the reader. No words were changed.'},
     'virgin-saints-and-martyrs':{'about':'Project Gutenberg #53841: Gutenberg’s title page names Thomas Y. Crowell & Co., New York, 1901; illustrations by F. Anger. Eighteen lives, divided as the hosted text heads them; each plate caption stays in the reader. No words were changed.'},
+    # Structured hosted works (November 15, 2026). Each sentence restates the edition's record and its HTML-derived map.
+    'imitation-of-christ':{'about':'Project Gutenberg #1653: the William Benham translation, in four books. The one hundred and fourteen chapters follow Gutenberg’s own HTML for the same eBook, matched with the hosted text. One authorized wording change is recorded in the edition note.'},
+    'everlasting-man':{'about':'Project Gutenberg #65688: first published by Hodder and Stoughton, London. An introduction, two parts, a conclusion, and two appendices, follow Gutenberg’s own HTML for the same eBook, matched with the hosted text; no words were changed.'},
 }
+
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""
     wc=sum(x['words'] for x in d['items'])

@@ -2,7 +2,9 @@
 
 Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
-Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGPT, and Claude), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
+Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGPT, Gemini, and Claude), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
+
+Coordination for every agent (Codex, Gemini, Claude, Grok, and others): before starting work, read `ROUTINES.md` (freezes and holds) and `PROTOCOL.md` in the private `BibliothecaCatholica/bibliotheca-ops` repository. Pick up issues there labeled `for:<agent>` (for example `for:codex` or `for:gemini`). After each task, append one line to your own `status/<agent>.md` there and close the issue with a link. Public copy for Substack, X, Bluesky, and email follows `docs/voice/micah-voice-analysis.md` in that repository.
 
 ## Rules to retain
 

@@ -4,7 +4,6 @@ Bibliotheca Catholica is a static Catholic reading room and curated resource ind
 
 Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGPT, Gemini, and Claude), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
 
-
 ## Rules to retain
 
 1. Host new texts only with owner authorization and a recorded, edition-specific basis ([hosting rule](docs/PROJECT-RULES.md), stated once in `tools/rights_rule.py`): public domain in the US by date (in 2026, first published 1930 or earlier; the line moves each January 1), or written evidence of no renewal, a defective notice, an open license, or permission. Texts may come from any source; the edition, not the website, carries the rights. Rights badges permit eligible links, not automatic hosting. Unknown rights fail closed.

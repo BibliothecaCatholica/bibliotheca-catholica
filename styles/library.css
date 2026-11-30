@@ -166,3 +166,9 @@ body.has-listen-dock footer{padding-bottom:64px}
 .credit-list li{margin:0 0 6px;scroll-margin-top:90px;overflow-wrap:anywhere}  /* long file names (portrait credits) wrap at 390px */
 .credit-list li:target,.credit-record:target{background:var(--paper-2,rgba(201,162,74,.12))}
 @media (max-width:600px){.credit-fields{grid-template-columns:1fr}.credit-fields dd{margin:0 0 6px}}
+
+/* P2 (November 29, 2026): one-click "Hosted here only" above the catalog; pressed shows a check, not a fill (one filled button per screen) */
+.lib-hosted{margin:0 0 var(--s-4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-2) var(--s-3)}
+.lib-hosted .btn[aria-pressed=true]::before{content:"\2713\00a0"}
+.lib-hosted .btn[aria-pressed=true]{border-width:2px}
+.lib-counts{margin-top:var(--s-2)}

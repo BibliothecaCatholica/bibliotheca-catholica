@@ -53,10 +53,17 @@ test('home page: one search (the header), one filled button, and a short link bu
  assert.equal(count(html,/type="search"/g),1);assert.ok(!main.includes('hero-search'));
  assert.equal(filled(main),1);
 });
-test('navigation: six or seven visible sections and no drawer; everything else is in the footer',()=>{
+// P1 (29 November 2026): the eight sections became five groups with lists; the key tools are one hover or tab away.
+test('navigation: five groups with section lists, keyboard and no-JS reachable; everything is also in the footer',()=>{
  const html=fs.readFileSync('index.html','utf8'),nav=html.slice(html.indexOf('<nav class="mainnav"'),html.indexOf('</nav>',html.indexOf('<nav class="mainnav"')));
- const items=(nav.match(/<a [^>]*data-nav="[^"]+"[^>]*>/g)||[]).filter(a=>!a.includes('nav-m'));
- assert.ok(items.length>=6&&items.length<=7,String(items.length));assert.ok(!html.includes('nav-more'));
+ const groups=nav.match(/<a class="nav-gl" href="[^"]+" data-nav="[^"]+">/g)||[];
+ assert.ok(groups.length>=5&&groups.length<=6,String(groups.length));assert.ok(!html.includes('nav-more'));
+ assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,groups.length);
+ for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/reading/advent-2026/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ assert.ok(nav.includes('href="/support/" data-support="menu"'),'the menu Support link keeps its support_click target');
+ const css=fs.readFileSync('styles/refresh.css','utf8');
+ assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
+ const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
  for(const p of ['/timeline/','/editions/','/isidore/','/scripture/','/doctors/','/rites/','/references/','/media/','/rare/','/substacks/','/projects/'])assert.ok(foot.includes('href="'+p+'"'),p);
 });

@@ -18,7 +18,7 @@ const RAW=/calibre\/get\/|isidore\.co\/CalibreLibrary\/|#book_id=/;
 function appCtx(){const ctx={ISO_NOTE:'Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.',RT,esc,hl:esc,efBadge:()=>'',efOf:()=>null,efBox:()=>'',bookAuthors:()=>'',eraLabel:x=>x,LANGN:{},AID:{},avatar:()=>'',dates:()=>'',notfound:()=>{throw new Error('nf')},
   B:{server:'https://isidore.co/calibre/',base:'https://isidore.co/CalibreLibrary/',ids:{}},document:{},out:'',window:{BCLibrary:{readHere:()=>''}}};
  ctx.render=h=>{ctx.out=h};ctx.loadBooks=cb=>cb();
- ctx.encPath=encodeURIComponent;vm.runInNewContext(['bookUrl','bookFiles','bookAppUrl','rightsOf','canHost','brow','dlUrl','bookDetail'].map(n=>fn(APP,n)).join('\n'),ctx);return ctx}
+ ctx.encPath=encodeURIComponent;vm.runInNewContext(['bookUrl','bookFiles','bookAppUrl','rightsOf','canHost','isoSubj','isoMeta','brow','dlUrl','bookDetail'].map(n=>fn(APP,n)).join('\n'),ctx);return ctx}
 function book(id){return {id:+id,t:'T'+id,a:[['A',null]],y:1900,tg:[],se:'',si:0,f:['PDF','EPUB'],fo:'A',sub:'T ('+id+')',lg:['eng'],pub:'',er:''}}
 test('global RIGHTS_DATA lookups match the shipped data file',()=>{
  const c={window:{}};vm.runInNewContext(fs.readFileSync("data/rights.js","utf8"),c);assert.equal(JSON.stringify(c.window.RIGHTS_DATA),JSON.stringify(RD))});

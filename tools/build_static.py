@@ -948,7 +948,9 @@ def main():
     study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
     if study.exists():
         footer=re.search(r'<footer class="footer">.*?</footer>',(ROOT/'index.html').read_text(),re.S).group(0)
-        study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
+        st=re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S)
+        st=re.sub(r'<!-- Google tag \(gtag\.js\) -->.*?</script>\n<script>.*?</script>\n',lambda m:GA_TAG,st,count=1,flags=re.S)  # the same host-gated tag
+        study.write_text(st)
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
     urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')

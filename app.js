@@ -2,7 +2,7 @@
 'use strict';
 var D=window.HUB_DATA; var $=function(s,r){return (r||document).querySelector(s)}; var main=$('#main');
 if(!D||!window.BCLibrary||!window.BCSearch||!window.BCSaints||!window.BCTimeline||!window.BCRights){if(window.BCBoot)window.BCBoot.fail();return}
-$('#gen').textContent=D.generated;
+/* the footer's catalog date is written by the build (tools/build_info.snapshot); the app no longer overwrites it */
 var ERA={};D.eras.forEach(function(e,i){e.i=i;ERA[e.id]=e});
 var A=D.authors.slice().sort(function(a,b){return (ERA[a.era].i-ERA[b.era].i)||((a.born||a.died||0)-(b.born||b.died||0))});
 var AID={};A.forEach(function(a){AID[a.id]=a});
@@ -310,9 +310,11 @@ function home(){
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.
    The feast comes from the same LitCal snapshot the Prayers page uses (data/study/calendar.json); the season otherwise. */
-function todayLine(el){if(!el)return;var d=new Date(),s=season(d),ds=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-  function put(feast){el.innerHTML='<span class="k">Today</span> '+esc(ds)+' · '+esc(feast||s.n)+' · <a href="/prayers/">Today’s readings and prayers</a>';el.hidden=false}
-  put('');try{fetch('/data/study/calendar.json').then(function(r){return r.json()}).then(function(data){var k=[d.getFullYear(),('0'+(d.getMonth()+1)).slice(-2),('0'+d.getDate()).slice(-2)].join('-'),ev=(data.days||{})[k];if(ev&&ev.length&&document.body.contains(el))put(ev.slice().sort(function(a,b){return b.rank-a.rank})[0].name)}).catch(function(){})}catch(e){}
+function todayLine(el){if(!el)return;var d=new Date(),s=season(d),ds=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),md=('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  /* P0 (2026-11-29): the reader's own date, then that day's highest-ranked celebration from the prebuilt calendar (2026-2027),
+     linked to its saints-calendar day page; the season until the calendar answers, or for a year it does not cover */
+  function put(feast){el.innerHTML='<span class="k">Today</span> '+esc(ds)+' · '+(feast?'<a href="/saints/calendar/'+md+'/">'+esc(feast)+'</a>':esc(s.n))+' · <a href="/prayers/">Today’s readings and prayers</a>';el.hidden=false}
+  put('');try{fetch('/data/study/calendar.json').then(function(r){return r.json()}).then(function(data){var k=d.getFullYear()+'-'+md,ev=(data.days||{})[k];if(ev&&ev.length&&document.body.contains(el))put(ev.slice().sort(function(a,b){return b.rank-a.rank})[0].name.split(', Patronal')[0])}).catch(function(){})}catch(e){}
 }
 // v21: horizontal scrollers (.hscroll) show a soft edge fade only on a side that has more to scroll.
 function hsUpdate(el){var max=el.scrollWidth-el.clientWidth;el.classList.toggle('hs-l',el.scrollLeft>2);el.classList.toggle('hs-r',max-el.scrollLeft>2)}

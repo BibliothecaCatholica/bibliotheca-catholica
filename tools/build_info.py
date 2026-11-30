@@ -10,6 +10,15 @@ def normalized_template(s):
     s=re.sub(r'(<span id="build-id">).*?(</span>)',r'\1\2',s)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]+','data/site-copy.js',s)
     return s
+def snapshot(hub,lib):
+    """The footer's catalog date: the newest of the author data's build date, the library's checked date, and every
+    edition's source-checked date (ISO strings compare as dates). Deterministic, so CI's rebuild matches."""
+    dates=[hub.get('generated') or '',lib.get('checked') or '']+[e.get('checked') or '' for w in lib.get('works',[]) for e in w.get('editions',[])]
+    return max(d for d in dates if re.fullmatch(r'\d{4}-\d{2}-\d{2}',d))
+def books_counts():
+    """Isidore Index totals from data/books.js: (books, languages)."""
+    s=(ROOT/'data/books.js').read_text();j=json.loads(s[s.index('{'):s.rindex('}')+1])
+    return len(j['books']),len({l for r in j['books'] if r[10] for l in r[10].split(',')})
 def stamp(template,snapshot):
     paths={ROOT/'app.js',ROOT/'styles.css',ROOT/'README.md'}
     for pattern in ('scripts/*.js','styles/*.css','tools/*.py','data/*.json','data/*.js'):

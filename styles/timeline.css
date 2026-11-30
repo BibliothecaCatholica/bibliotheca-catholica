@@ -25,7 +25,7 @@
 .tl-status.tl-doctor{border-color:var(--gold);color:var(--gold-ink)}
 .tl-connection{margin-left:auto;font:500 12px/1.6 var(--sans);color:var(--muted)}
 .tl-person-body{border-top:1px solid var(--line);padding:0 16px 18px;font:15px/1.7 var(--sans)}
-.tl-person-body h4{font:600 16px/1.5 var(--sans);margin:20px 0 8px;color:var(--ink)}
+.tl-person-body h3,.tl-person-body h4{font:600 16px/1.5 var(--sans);margin:20px 0 8px;color:var(--ink)}
 .tl-works{padding-left:20px;margin:0}
 .tl-works li{padding:4px 0;overflow-wrap:anywhere}
 .tl-action{display:inline-block;white-space:nowrap;font-size:12px;font-weight:600;margin-left:5px}

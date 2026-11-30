@@ -11,8 +11,8 @@
   --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
 }
 [data-theme=dark]{
-  --bg:#14161c; --bg2:#1b1e26; --card:#1f232c; --ink:#ece4d4; --ink2:#c9bfae; --muted:#a49b8c;
-  --rubric:#e37f89; --rubric2:#f08a94; --on-rubric:#14161c; --gold:#d9b45a; --gold-ink:#d9b45a; --gold2:#e9c46a; --line:#2f3440; --field:#6b6f7c; --blue:#8fb3e0;
+  --bg:#161412; --bg2:#1e1b18; --card:#24201c; --ink:#ece4d4; --ink2:#cfc5b4; --muted:#a89e8e;
+  --rubric:#e8838c; --rubric2:#f2919a; --on-rubric:#161412; --gold:#d9b45a; --gold-ink:#d9b45a; --gold2:#e9c46a; --line:#36302a; --field:#84796a; --blue:#8fb3e0;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.35);
 }
 *{box-sizing:border-box}
@@ -22,6 +22,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);fon
 a{color:var(--rubric);text-decoration-thickness:.06em;text-underline-offset:.18em}
 a:hover{color:var(--rubric2)}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:99;background:var(--card);padding:6px 10px}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* top bar */
 .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px 20px}
@@ -362,7 +363,7 @@ mark{background:color-mix(in srgb,var(--gold2) 45%,transparent);color:inherit;bo
 .dr-meta{font:500 14px var(--sans);color:var(--ink2);margin:0 0 6px}
 .rf{display:grid;gap:10px;margin-top:10px}
 .rf-w{border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--card)}
-.rf-w h4{font:600 19px var(--display);margin:0 0 6px;color:var(--ink)}
+.rf-w h3,.rf-w h4{font:600 19px var(--display);margin:0 0 6px;color:var(--ink)}
 .rf-w ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .rf-w li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 14px var(--sans)}
 .rf-w li a{color:var(--rubric);text-decoration:none;font-weight:600}
@@ -447,8 +448,8 @@ mark{background:color-mix(in srgb,var(--gold2) 45%,transparent);color:inherit;bo
 /* author Works tab (design part 2 fix): book rows, and every list link or control at least 24 px tall (WCAG 2.5.8) */
 .au-book{padding:8px 0}.au-book-t{font:600 18px/1.35 var(--serif)}.au-book-m{display:block;font-size:15px;color:var(--muted)}.au-book-l{font:14px var(--sans)}
 .au-panel li a,.saint-panel li a,.au-panel button,.au-panel summary,.au-tabs a,.au-head a,.au-panel .linklist a,.au-panel .rf-w a{display:inline-block;min-height:24px;line-height:24px}
-.au-panel h3{margin:22px 0 10px}
-.au-panel>h3:first-child,.au-panel>#au-free:first-child .rule:first-child+h3{margin-top:6px}
+.au-panel h2,.au-panel h3{font-size:22px;margin:22px 0 10px}
+.au-panel>h2:first-child,.au-panel>h3:first-child,.au-panel>#au-free:first-child .rule:first-child+h2,.au-panel>#au-free:first-child .rule:first-child+h3{margin-top:6px}
 .au-panel #au-free>.rule:first-child{display:none}
 .au-panel .linklist .ll-n{display:block;font:400 13px var(--sans);color:var(--muted);margin:2px 0 0 0}
 .au-panel .linklist a{flex-wrap:wrap}
@@ -522,10 +523,10 @@ html.app-unavailable #main>.static-prerender{min-height:0}
 /* Our newsletter at the top of /substacks/ (2026-11-09): the featured-card design, one column, a gap before the featured column */
 .featured.own-substack{grid-template-columns:1fr;margin-bottom:22px}
 
-/* Footer: reading links, project information, and policies in balanced groups. */
-.footer .footer-inner{grid-template-columns:minmax(240px, .9fr) minmax(0, 1.6fr);gap:48px;padding:40px 24px 28px}
+/* Footer: reading links, explore & tools, and project/policies in three balanced columns. */
+.footer .footer-inner{grid-template-columns:minmax(220px, .75fr) minmax(0, 2fr);gap:var(--s-7);padding:40px 24px 28px}
 .footer-description{max-width:30ch;margin:12px 0 20px;color:var(--muted);line-height:1.6}
-.footer-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.footer-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-5)}
 .footer-links{gap:10px;align-items:flex-start}
 .footer-links h2{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.3;font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;margin:0 0 8px;color:var(--muted)}
 .footer-links a{line-height:1.45;text-decoration:none}
@@ -538,8 +539,9 @@ html.app-unavailable #main>.static-prerender{min-height:0}
 .footer-about{margin-top:12px}.footer-about summary{cursor:pointer;color:var(--muted);font:13px/1.5 var(--sans)}.footer-about .small{font:12px/1.7 var(--sans);color:var(--muted);margin:8px 0 0}
 .footer-credit-line{font:12px/1.7 var(--sans);color:var(--muted);margin:0}
 details.au-credit summary{cursor:pointer}details.au-credit p{margin:4px 0 0}
-@media(max-width:900px){.footer .footer-inner{grid-template-columns:1fr;gap:32px}.footer-description{max-width:none}.footer-intro{max-width:40rem}}
-@media(max-width:520px){.footer .footer-inner{padding:28px 20px 24px}.footer-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.footer-lower{margin-inline:20px}}
+@media(max-width:960px){.footer .footer-inner{grid-template-columns:1fr;gap:var(--s-6)}.footer-description{max-width:none}.footer-intro{max-width:40rem}}
+@media(max-width:720px){.footer-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5)}}
+@media(max-width:420px){.footer .footer-inner{padding:28px 20px 24px}.footer-groups{grid-template-columns:1fr;gap:var(--s-5)}.footer-lower{margin-inline:20px}}
 
 /* Author index as a printed shelf list (design refresh, owner's pick of November 17, 2026; docs/DESIGN.md "Catalogue pages"):
    one filter bar, a jump line of eras, and names with dates in two columns per era. --field gives form fields a 3:1 edge. */

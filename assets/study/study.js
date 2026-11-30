@@ -2,15 +2,32 @@
  'use strict';
  const q=selector=>document.querySelector(selector);
  const text=(el,value)=>{el.textContent=value};
+ function copyText(t){
+  function legacy(){const ta=document.createElement('textarea');let ok=false;ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(e){}ta.remove();return ok?Promise.resolve():Promise.reject(Error('copy'))}
+  return navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).catch(legacy):legacy();
+ }
+ if((navigator.clipboard&&navigator.clipboard.writeText)||(document.queryCommandSupported&&document.queryCommandSupported('copy'))){
+  for(const li of document.querySelectorAll('.study-partner-qs li')){
+   if(li.querySelector('.sp-copy'))continue;
+   const question=li.textContent.trim(),b=document.createElement('button');
+   b.type='button';b.className='sp-copy';b.textContent='Copy';b.dataset.q=question;b.setAttribute('aria-label','Copy the question: '+question);
+   li.append(' ',b);
+  }
+  document.addEventListener('click',e=>{
+   const b=e.target.closest&&e.target.closest('.sp-copy');if(!b)return;const st=q('#sp-copy-status');
+   const reset=()=>setTimeout(()=>{b.textContent='Copy';b.classList.remove('done')},2500);
+   copyText(b.dataset.q).then(()=>{b.textContent='Copied';b.classList.add('done');if(st)text(st,'Question copied. Paste it into Magisterium AI.');reset()}).catch(()=>{b.textContent='Select the text to copy';if(st)text(st,'Could not copy. Select the question and copy it.');reset()});
+  });
+ }
  try{
-  if(window.PagefindUI)new PagefindUI({element:'#passage-search',showSubResults:false,processResult:function(result){
+  if(window.PagefindUI){new PagefindUI({element:'#passage-search',showSubResults:false,processResult:function(result){
     result.url=result.meta.reader || result.url;
     for(const section of result.sub_results || []) section.url=result.url;
     delete result.meta.reader;
     return result;
-  }});
+  }});const pfInput=q('#passage-search .pagefind-ui__search-input');if(pfInput)pfInput.setAttribute('aria-label','Search the hosted editions')}
   const lib=await fetch('/data/library.json').then(r=>r.json()),editions=[];
-  for(const work of lib.works)for(const edition of work.editions)if(edition.text){
+  for(const work of lib.works)for(const edition of work.editions)if(edition.text&&!edition.retired){
    editions.push({work,edition});q('#edition').add(new Option(work.title+' · '+edition.label,String(editions.length-1)));
   }
   const params=new URLSearchParams(location.search),chosen=editions.findIndex(x=>x.work.id===params.get('work')&&(!params.get('edition')||x.edition.id===params.get('edition')));

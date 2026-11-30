@@ -92,7 +92,11 @@ class Pages(unittest.TestCase):
         self.assertEqual(len(pairs),10)
         for dark,k,fg,bg in pairs:self.assertGreaterEqual(ratio(fg,bg),4.5,(k,dark))
         for _,k,fg,_ in [p for p in pairs if not p[0]]:self.assertGreaterEqual(ratio(fg,'#fffaf0'),4.5,k)
-        for _,k,fg,_ in [p for p in pairs if p[0]]:self.assertGreaterEqual(ratio(fg,'#1f232c'),4.5,k)
+        for _,k,fg,_ in [p for p in pairs if p[0]]:self.assertGreaterEqual(ratio(fg,'#24201c'),4.5,k)
+    def test_gutenberg_urls_use_https(self):
+        for rel in ('data/rights.json','data/open/isidore-index.json','data/open/isidore-index.csv'):
+            s=(ROOT/rel).read_text(encoding='utf-8')
+            self.assertNotRegex(s,r'http://(www\.)?gutenberg\.org',rel)
     def test_books_js_not_bloated(self):
         self.assertNotIn('rights',(ROOT/'data/books.js').read_text()[:2000])
         self.assertLess((ROOT/'data/rights.js').stat().st_size,300_000)

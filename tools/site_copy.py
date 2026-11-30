@@ -110,9 +110,9 @@ def home_paths(n,people=()):
                     '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+E(d)+'</p>'
                     +('<p class="bk">Begin with <a href="/work/'+E(w)+'/"><cite>'+E(t)+'</cite></a></p>' if w else '')+'</li>' for i,nm,d,w,t in people)
     links=''.join('<li>'+a(h,l)+' <span class="muted">'+E(d)+'</span></li>' for h,l,d in HOME_LINKS)
-    return ('<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Saints and authors</h2><ul class="people-gallery">'+gallery+'</ul></section>'
-     '<nav class="home-links" aria-label="Explore"><ul class="rows">'+links+'</ul></nav>'
-     +HOME_TODAY)
+    return (HOME_TODAY
+     +'<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Saints and authors</h2><ul class="people-gallery">'+gallery+'</ul></section>'
+     '<nav class="home-links" aria-label="Explore"><ul class="rows">'+links+'</ul></nav>')
 # The Today line (P0, November 29, 2026): this static line carries no date, so it is never stale in the HTML or for crawlers.
 # With JavaScript, todayLine() in app.js puts in the reader's own date and that day's celebration from data/study/calendar.json
 # (2026 and 2027), linked to its saints-calendar page; outside those years it names the season.

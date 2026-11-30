@@ -92,7 +92,7 @@ function otherFormats(w){var L=(IM.matches[w.id]||[]).filter(unflagged);if(!L||!
  return L.length===1?'<a href="#/isidore/book/'+Number(L[0].id)+'">Isidore Index record</a>':'<a href="#/isidore/q='+encodeURIComponent(w.title)+'">'+L.length+' records in the Isidore Index</a>'}
 function readHere(bookId){var hit=null;if(EFB[String(bookId)])return '';Object.keys(IM.matches).some(function(wid){if(IM.matches[wid].some(function(b){return b.id===bookId})){var w=C.works.find(function(x){return x.id===wid});var e=w&&w.editions.find(function(x){return x.text});if(e){hit={w:w,e:e};return true}}return false});
  if(!hit)return '';return '<div class="callout read-here"><span><b>'+esc(hit.w.title)+'</b> is in our reading room, free to read in your browser.</span><a class="btn" href="#/read/'+hit.w.id+'/'+hit.e.id+'">Read online here →</a><a href="#/work/'+hit.w.id+'">Edition details</a><span class="small muted">The reading edition may be a different translation from this file.</span></div>'}
-function authorWorks(id){var works=C.works.filter(function(w){return w.authorId===id});return works.length?'<h3>Selected works &amp; reading editions</h3>'+cards(works):''}
+function authorWorks(id){var works=C.works.filter(function(w){return w.authorId===id});return works.length?'<h2>Selected works &amp; reading editions</h2>'+cards(works):''}
 // The same words as library_counts() in tools/build_static.py; hosted = editions with a text, not retired (tools/hosted_counts.py)
 function libraryCounts(){var h=0;C.works.forEach(function(w){w.editions.forEach(function(e){if(e.text&&!e.retired)h++})});return C.works.length+' works in the catalog, with '+h+' editions to read on this site.'}
 var LF={q:'',topic:'',format:'',readable:false};
@@ -139,9 +139,9 @@ function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z�
 function editionRow(w,e,primary){
  var who=(e.contributors||[]).map(function(c){return esc(c.role)+': '+esc(c.name)}).join(' · ');
  var acts=[];
- if(e.text){if(!primary)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');acts.push(link(e.source,'Source edition'))}
+ if(e.text){if(!primary&&!e.retired)acts.push('<a href="#/read/'+w.id+'/'+e.id+'">'+esc(editionReadLabel(e))+'</a>');acts.push('<a href="#/read/'+w.id+'/'+e.id+'/find">Search this book</a>');acts.push(link(e.source,'Source edition'))}
  else acts.push(extLink(e.source,'Read full text at source',w.id));
- return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p><p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
+ return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p>'+(e.retired?'<p class="small muted">'+esc(e.retired.reason)+'</p>':'')+'<p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
 }
 function way(label,body,id){return body?'<li class="way"'+(id?' id="'+id+'"':'')+'><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>':''}
 function workAbout(w){
@@ -156,7 +156,7 @@ function workAbout(w){
  return h;
 }
 function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w){render('<h1>Work not found</h1><a href="#/library">Browse the library</a>','library');return}
- var full=w.editions.filter(function(e){return e.access==='full-text'}),refs=w.editions.filter(function(e){return e.access==='reference'});
+ var full=w.editions.filter(function(e){return e.access==='full-text'&&!e.retired}),retired=w.editions.filter(function(e){return e.retired}),refs=w.editions.filter(function(e){return e.access==='reference'});
  var hosted=full.find(function(e){return e.text}),ext=!hosted&&full[0];
  var cta=hosted?'<a class="btn" href="#/read/'+w.id+'/'+hosted.id+'">Read here</a>'+(editionReadLabel(hosted)!=='Read here'?' <span class="small muted">'+esc(editionReadLabel(hosted).replace(/^Read translation by/,'Translated by'))+'</span>':''):ext?'<a class="btn" href="'+esc(ext.source)+'" target="_blank" rel="noopener" data-open-text="'+esc(w.id)+'">Read at source ↗</a>':'';
  if(w.status==='not-yet-available')cta='<p class="small">Not yet available online.</p>';
@@ -182,7 +182,7 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  render('<a class="backlink" href="#/library">← Reading room</a><div class="page-head work-head'+(hosted?' has-cover':'')+'">'+coverImg(hosted,'work-cover',220).replace(' loading="lazy"','')+'<div class="eyebrow">'+esc(w.category)+'</div><h1>'+esc(w.title)+'</h1><p class="lede">'+(w.authorId?'<a href="#/author/'+w.authorId+'">'+esc(w.author)+'</a>':relatedBy(w))+(w.date?' <span class="muted">· '+esc(w.date)+'</span>':'')+'</p><p class="work-desc">'+esc(firstSentence(w.description))+'</p>'+relatedNote(w)+titlePage+(cta?'<p class="work-cta'+(PD?' work-choices':'')+'">'+cta+'</p>':'')+'</div>'+(PD?'<section class="about-edition"><h2>About this edition</h2><p>'+esc(PD.about)+'</p></section>':'')+workAbout(w)
   +(full.length?'':'<p class="callout">The complete book is not available in this site’s reader. Excerpts and previews show only part of a book.</p>')
   +partsList(w)+seriesList(w)
-  +(full.length?'<section class="work-editions"><h2>'+(full.length>1?'Editions':'Edition')+'</h2><ul class="rows">'+(hosted?editionRow(w,hosted,true):'')+(ext?editionRow(w,ext,false):'')+others.map(function(e){return editionRow(w,e,false)}).join('')+'</ul></section>':'')
+  +(full.length?'<section class="work-editions"><h2>'+(full.length>1?'Editions':'Edition')+'</h2><ul class="rows">'+(hosted?editionRow(w,hosted,true):'')+(ext?editionRow(w,ext,false):'')+others.map(function(e){return editionRow(w,e,false)}).join('')+'</ul>'+(retired.length?'<details class="ed-details retired-editions"><summary>Earlier retired '+(retired.length===1?'edition':'editions')+'</summary><ul class="rows">'+retired.map(function(e){return editionRow(w,e,false)}).join('')+'</ul></details>':'')+'</section>':'')
   +'<section class="other-ways"><h2>Other ways to read</h2><ul class="rows ways">'+way('Excerpt',excerpt)+way('Listen',listenRow,'way-listen')+way('Download',dlRow)+way('Buy in print',buy)+way('Find in a library',libRow)+'</ul></section>'
   +(refs.length?'<details class="work-refs"><summary>Bibliography &amp; publication references</summary>'+refs.map(function(e){return '<p>'+link(e.source,e.label)+'</p><p class="small">'+esc(e.note)+' '+esc(e.rights)+'</p>'}).join('')+'</details>':'')+((window.SITE_COPY&&window.SITE_COPY.bookAsks&&window.SITE_COPY.bookAsks[w.id])||''),'library');document.title=w.title+' · Bibliotheca Catholica';
  var jb=document.querySelector('[data-jump]');if(jb)jb.onclick=function(){var t=document.getElementById(jb.getAttribute('data-jump'));if(t){t.scrollIntoView({block:'start'});var f=t.querySelector('a,button');if(f)f.focus()}};

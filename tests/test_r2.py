@@ -82,7 +82,10 @@ class Inventory(unittest.TestCase):
         self.assertEqual(len(in_batches), len(set(in_batches)))
         review = {it['slug'] for it in MANIFEST['items'] if it.get('ownerReview')}
         self.assertTrue(review.isdisjoint(in_batches))
-        self.assertIn('ia-jameslaynezjesui00fich', review)  # Fichter waits for the owner's written approval (#164)
+        # The owner approved Batch 1 on November 29, 2026 at 111 items / 1.41 GB, Meyer and Fichter included (#164 hosted Fichter).
+        self.assertNotIn('ia-jameslaynezjesui00fich', review)
+        self.assertIn('ia-jameslaynezjesui00fich', MANIFEST['batches']['batch-1']['items'])
+        self.assertEqual(len(MANIFEST['batches']['batch-1']['items']), 111)
         for b in MANIFEST['batches'].values():
             self.assertLessEqual(b['bytes'], MANIFEST['batchTargetBytes'])
         self.assertLess(sum(b['bytes'] for b in MANIFEST['batches'].values()), MANIFEST['freeTierBytes'])

@@ -48,7 +48,8 @@ test('home page: one search (the header), one filled button, and a short link bu
  // 25 was the 12 November 2026 budget. The 21 November 2026 Ask Magisterium AI block adds three links:
  // the referral, Why we use Magisterium AI, and the disclosure Details link.
  const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>'));
- assert.ok(count(main,/<a\s/g)<=28,'links: '+count(main,/<a\s/g));
+ // 29 from 29 November 2026: the Today line is now in the static page (one link, no date) instead of an empty hidden line.
+ assert.ok(count(main,/<a\s/g)<=29,'links: '+count(main,/<a\s/g));
  assert.equal(count(html,/type="search"/g),1);assert.ok(!main.includes('hero-search'));
  assert.equal(filled(main),1);
 });

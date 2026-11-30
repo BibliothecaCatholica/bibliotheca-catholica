@@ -186,6 +186,9 @@ def years(au):
     f=lambda y:(str(-y)+' BC' if y<0 else str(y)) if isinstance(y,int) else ''
     return ' ('+f(b)+'–'+f(d)+')' if (b or d) else ''
 TAGL={'saint':'saint','theologian':'theologian','philosopher':'philosopher','convert':'convert','bishop':'bishop','mystic':'mystic','monastic':'monastic','spiritual':'spiritual writer','father':'Church Father','historian':'historian','poet':'poet','apologist':'apologist','founder':'founder','cardinal':'cardinal','novelist':'novelist','preacher':'preacher','martyr':'martyr','pope':'pope','scripture':'Scripture scholar','liturgist':'liturgist','scholar':'scholar','journalist':'journalist','scientist':'scientist','catechist':'catechist','biographer':'biographer','hagiographer':'hagiographer','canonist':'canonist','statesman':'statesman','publisher':'publisher'}
+def library_counts(n):
+    """The one count line of the reading room, the same words as libraryCounts() in scripts/library.js."""
+    return '%d works in the catalog, with %d editions to read on this site.'%(n['works'],n['hosted'])
 def portrait_ids():  # design part 2: self-hosted public-domain list thumbnails (tools/fetch_portraits.py)
     p=ROOT/'data/portraits.json'
     return sorted(json.loads(p.read_text())['portraits']) if p.exists() else []
@@ -222,6 +225,7 @@ def write_home(tpl,counts,snapshot):
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
     s=re.sub(r'data/epubs\.js\?v=[0-9a-f]*','data/epubs.js?v='+hashlib.sha256((ROOT/'data/epubs.js').read_bytes()).hexdigest()[:10],s)  # published EPUBs: content token
     s=re.sub(r'data/print-editions\.js\?v=[0-9a-f]*','data/print-editions.js?v='+hashlib.sha256((ROOT/'data/print-editions.js').read_bytes()).hexdigest()[:10],s)  # affiliate preview: content token
+    s=re.sub(r'window\.BOOKS_COUNT=\d+;window\.BOOKS_LANGS=\d+',lambda m:'window.BOOKS_COUNT=%d;window.BOOKS_LANGS=%d'%(counts['books'],counts['langs']),s,count=1)
     (ROOT/'index.html').write_text(build_info.stamp(s,snapshot))
 # --- Affiliate links (owner-approved preview 2026-11-09): data/print-editions.json from tools/build_print_editions.py
 def print_editions():return json.loads((ROOT/'data/print-editions.json').read_text())
@@ -669,6 +673,12 @@ def main():
             if hid:iso_names.setdefault(hid,{});iso_names[hid][nm]=iso_names[hid].get(nm,0)+1
     head=lambda eyebrow,h1,lede:'<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1><p class="lede">'+E(lede)+'</p></div>'
     authors=[x for x in hub['authors'] if x['id'] not in skip_auth]
+    # Counts in prose come from the data, never typed in (P0, November 29, 2026): /, /about/, /library/, and the
+    # Isidore and saints descriptions all read this one dict; hosted = editions with a text, not retired (tools/hosted_counts.py).
+    nb,nl=build_info.books_counts()
+    counts={'authors':len(authors),'saints':len(saints),'books':nb,'langs':nl,'works':len(lib['works']),'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))}
+    SECTIONS['saints']=(SECTIONS['saints'][0],'A sourced guide to %d saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'%counts['saints'])
+    SECTIONS['isidore']=(SECTIONS['isidore'][0],'A searchable index of more than %s books in the St. Isidore e-book library (isidore.co), with formats, rights badges, and links to isidore.co.'%format(nb//100*100,','))
     # Phase A item 2: authors with no hosted work get tools/author_pages.py sections instead of the Wikipedia excerpt
     import author_pages as AP
     hosted_auth={w['authorId'] for w in lib['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
@@ -886,6 +896,7 @@ def main():
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
+        if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro
         if k=='magisterium':intro=councils_page.MAGISTERIUM_LINK+intro  # the councils, first on the page (2026-11-17)
         if k=='support':intro+='<p>Support is a gift.</p>'
         out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,d))+intro+extra,[crumbs((t,k+'/'))])
@@ -909,9 +920,6 @@ def main():
         route='rites/'+k if k else 'rites'
         cr=[('Rites & Liturgy','rites/')]+([(pg['h1'] if k!='sources' else 'Sources and method',route+'/')] if k else [])
         out[route]=(pg['title']+' · Bibliotheca Catholica',pg['desc'],rites_pages.expand(pg['html'],rj),[crumbs(*cr)])
-    counts={'authors':len(authors),'saints':len(saints),'books':6633,'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))}
-    m=re.search(r'window\.BOOKS_COUNT=(\d+)',tpl)
-    if m:counts['books']=int(m.group(1))
     out['disclosure']=(site_copy.DISCLOSURE_TITLE+' · Bibliotheca Catholica',site_copy.DISCLOSURE_DESC,disclosure_html(),[crumbs((site_copy.DISCLOSURE_TITLE,'disclosure/'))])
     out['about']=('About the library · Bibliotheca Catholica','About Bibliotheca Catholica: what the free Catholic library holds, where its texts come from, the hosting rule, rights badges, editorial policy, and goals.',site_copy.about_page(counts),[crumbs(('About the library','about/'))])
     out['about/magisterium-ai']=('Why we use Magisterium AI · Bibliotheca Catholica','Why Bibliotheca Catholica links to Magisterium AI, that we are independent and not endorsed, and that answers should be checked against the sources.',crumb_html(('About the library','about/'),('Why we use Magisterium AI',''))+study_partner.why_page(),[crumbs(('About the library','about/'),('Why we use Magisterium AI','about/magisterium-ai/'))])
@@ -933,7 +941,7 @@ def main():
             d=f.parent
             while d!=ROOT and d.exists() and not any(d.iterdir()):d.rmdir();d=d.parent
     # Build the shared template first, so every entry page gets the same copy token, date, and build ID.
-    write_home(tpl,counts,hub['generated'])
+    write_home(tpl,counts,build_info.snapshot(hub,lib))
     tpl=(ROOT/'index.html').read_text()
     # Phase A item 3: a hash route that has a pre-rendered page becomes its real path (#/policy -> /policy/), so crawlers follow it.
     # Hash routes with no static page (#/read/..., #/isidore/author=...) stay, each beside a real fallback link.

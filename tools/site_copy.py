@@ -112,7 +112,12 @@ def home_paths(n,people=()):
     links=''.join('<li>'+a(h,l)+' <span class="muted">'+E(d)+'</span></li>' for h,l,d in HOME_LINKS)
     return ('<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Saints and authors</h2><ul class="people-gallery">'+gallery+'</ul></section>'
      '<nav class="home-links" aria-label="Explore"><ul class="rows">'+links+'</ul></nav>'
-     '<p class="home-today" id="home-today" hidden></p>')
+     +HOME_TODAY)
+# The Today line (P0, November 29, 2026): this static line carries no date, so it is never stale in the HTML or for crawlers.
+# With JavaScript, todayLine() in app.js puts in the reader's own date and that day's celebration from data/study/calendar.json
+# (2026 and 2027), linked to its saints-calendar page; outside those years it names the season.
+HOME_TODAY=('<p class="home-today" id="home-today"><span class="k">Today</span> '
+     '<a href="/prayers/">Today’s readings, prayers, and saints</a></p>')
 
 def acta_source():
     return ('<section class="panel"><h2>Read the Bollandist sources</h2><p>'

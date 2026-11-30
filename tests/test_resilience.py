@@ -9,7 +9,9 @@ class Resilience(unittest.TestCase):
         s=(ROOT/'index.html').read_text()
         self.assertRegex(s,r'<form[^>]+id="site-search"[^>]+action="/search/"[^>]+method="get"')
         self.assertIn('name="lookup"',s);self.assertIn('type="submit" class="search-submit"',s)
-        self.assertIn('aria-controls="suggest"',s);self.assertIn('role="alert" hidden',s)
+        self.assertIn('aria-controls="suggest"',s);self.assertIn('<section id="app-status" class="app-status" role="status" hidden data-nosnippet></section>',s)
+        # The failure notice is written by scripts/boot.js only after a real failure: no error words in crawled HTML
+        self.assertNotIn('could not start',s);self.assertIn('<div class="no-script" data-nosnippet>',s)
         self.assertLess(s.index('scripts/boot.js'),s.index('<body>'))
         self.assertIn('strict-origin-when-cross-origin',s)
         self.assertIn('Official source repository',s)
@@ -17,10 +19,11 @@ class Resilience(unittest.TestCase):
         self.assertIn('browser’s Find',directory);self.assertIn('/work/confessions/',directory);self.assertIn('/author/thomas-aquinas/',directory)
     def test_every_content_page_has_a_date_and_matching_build(self):
         info=json.loads((ROOT/'build.json').read_text());hub=json.loads((ROOT/'data/catholic-hub.json').read_text())
-        self.assertEqual(info['dataSnapshot'],hub['generated']);self.assertRegex(info['id'],r'^bc-[a-f0-9]{12}$')
+        snap=build_info.snapshot(hub,json.loads((ROOT/'data/library.json').read_text()))  # P0: the newest catalog check date
+        self.assertEqual(info['dataSnapshot'],snap);self.assertRegex(info['id'],r'^bc-[a-f0-9]{12}$')
         files=['index.html']+(ROOT/'docs/static-pages.txt').read_text().split()
         for f in files:
-            s=(ROOT/f).read_text();self.assertIn('<span id="gen">'+hub['generated']+'</span>',s,f)
+            s=(ROOT/f).read_text();self.assertIn('<span id="gen">'+snap+'</span>',s,f)
             self.assertIn('<span id="build-id">'+info['id']+'</span>',s,f)
         self.assertEqual(info['sha256']['app.js'],hashlib.sha256((ROOT/'app.js').read_bytes()).hexdigest())
         s=(ROOT/'index.html').read_text()

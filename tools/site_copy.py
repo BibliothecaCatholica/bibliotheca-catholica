@@ -118,6 +118,10 @@ def home_paths(n,people=()):
 # (2026 and 2027), linked to its saints-calendar page; outside those years it names the season.
 HOME_TODAY=('<p class="home-today" id="home-today"><span class="k">Today</span> '
      '<a href="/prayers/">Today’s readings, prayers, and saints</a></p>')
+# The /saints/ Today line (Pray audit, November 30, 2026): the same dateless pattern; scripts/saints.js has its twin
+# (SAINTS_TODAY) and app.js BCTodayLine() fills in the reader's date and that day's celebration.
+SAINTS_TODAY=('<p class="home-today" id="saints-today"><span class="k">Today</span> '
+     '<a href="/saints/calendar/">Today in the saints calendar</a> · <a href="/prayers/">Today’s readings and prayers</a></p>')
 
 def acta_source():
     return ('<section class="panel"><h2>Read the Bollandist sources</h2><p>'

@@ -2,9 +2,9 @@
 
 An adapter turns one upstream corpus into (1) audit entries, one per unit (a scope that shares one provenance
 record: a CatholicCorpus `_source.json` directory, an SCTA top-level text), and (2) passage sets in the shape of
-docs/architecture/parallel-text-schema.md. Everything else is shared here: the gate decides, `write_outputs` routes
-admitted sets to `public/` and quarantined sets (only with `include_quarantine`) to `quarantine/`, and nothing
-excluded or awaiting review is ever fetched or written.
+docs/architecture/parallel-text-schema.md. Everything else is shared here: the gate decides, `write_outputs` writes
+admitted sets to `public/`, and nothing else is ever fetched or written: link-only (non-commercial), excluded, and
+held or review units have no write path. There is no non-public build.
 
 Clients: `HubClient` reads a Hugging Face dataset over HTTPS (open bulk datasets only; it honours no other host),
 pinned to the commit SHA it resolved, so every record names the exact revision. `LocalClient` reads a directory laid
@@ -146,7 +146,7 @@ class CorpusAdapter(abc.ABC):
 
     @abc.abstractmethod
     def passage_sets(self, entry):
-        """Yield passage sets (dicts) for one admitted or quarantined unit. Fetches text."""
+        """Yield passage sets (dicts) for one admitted unit (call `require_admitted(entry)` first). Fetches text."""
 
     def known_gaps(self):
         return []
@@ -171,30 +171,37 @@ class CorpusAdapter(abc.ABC):
             'units': [e.as_dict(with_files) for e in entries],
         }
 
-    def write_outputs(self, entries, out_dir, include_quarantine=False, limit=None):
+    def write_outputs(self, entries, out_dir, limit=None):
+        """Write the passage sets of the admitted entries to `out_dir/public/`. Every other entry is skipped unfetched.
+        A set whose own provenance is not an admitted, public one stops the run."""
         out = Path(out_dir)
         written = []
         for e in entries:
-            d = e.verdict['decision']
-            if d == 'admit':
-                sub = 'public'
-            elif d == 'quarantine' and include_quarantine:
-                sub = 'quarantine'
-            else:
+            if e.verdict['decision'] != 'admit':
                 continue
             for ps in self.passage_sets(e):
                 bad = S.problems(ps)
+                prov = ps['provenance']
+                if prov.get('gate_decision') != 'admit' or prov.get('public_build') is not True:
+                    bad.append(f'gate decided this file {prov.get("gate_decision")!r}, not admit')
                 if bad:
                     raise ValueError(f'{ps["witness"]["witness_id"]}: ' + '; '.join(bad[:5]))
-                if sub == 'quarantine':
-                    ps['provenance']['public_build'] = False
-                f = out / sub / f'{ps["witness"]["witness_id"]}.json'
+                f = out / 'public' / f'{ps["witness"]["witness_id"]}.json'
                 f.parent.mkdir(parents=True, exist_ok=True)
                 f.write_text(json.dumps(ps, ensure_ascii=False, indent=1) + '\n')
                 written.append(f)
                 if limit and len(written) >= limit:
                     return written
         return written
+
+
+def require_admitted(entry):
+    """Raise unless the gate admitted this entry: no text is fetched for any other decision, and no owner hold
+    may cover it."""
+    d = entry.verdict.get('decision')
+    if d != 'admit' or entry.verdict.get('hold'):
+        raise PermissionError(f'{entry.unit}: the gate decided {d!r}; only admitted units are fetched (link-only, '
+                              f'excluded, and held units never are)')
 
 
 def print_summary(manifest, stream=None):

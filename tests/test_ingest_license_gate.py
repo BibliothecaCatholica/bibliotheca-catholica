@@ -38,15 +38,15 @@ class Tiers(unittest.TestCase):
 
     def test_real_sidecars(self):
         expect = {
-            'aquinas_opera_omnia': ('PD', 'admit'),           # 1911-1925 English Dominican translation
+            'aquinas_opera_omnia': ('needs-cutoff-review', 'review'),  # owner hold: no named pre-line source edition
             'byzantine_majority': ('PD', 'admit'),            # The Unlicense: a dedication, not a date
             'council_of_trent': ('PD', 'admit'),              # "CC0 if from EEBO-TCP" is conditional: the 1848 date decides
             'catholic_encyclopedia': ('PD', 'admit'),
             'true_devotion': ('PD', 'admit'),                 # "19th century" translation
             'sblgnt': ('CC-BY-4.0', 'admit'),
-            'rahlfs_lxx': ('CC-BY-NC-SA', 'quarantine'),
-            'corpus_corporum': ('NC-other', 'quarantine'),
-            'cc_hippocratic_per_file': ('NC-other', 'quarantine'),
+            'rahlfs_lxx': ('CC-BY-NC-SA', 'link-only'),
+            'corpus_corporum': ('NC-other', 'link-only'),
+            'cc_hippocratic_per_file': ('NC-other', 'link-only'),
             'csel_dev': ('needs-cutoff-review', 'review'),    # series continues past the line
             'anselm_latin': ('needs-cutoff-review', 'review'),  # "medieval" dates the author, not the edition
             'hymns': ('needs-cutoff-review', 'review'),       # "1000-1900+" is open-ended
@@ -134,9 +134,58 @@ class FailClosed(unittest.TestCase):
     def test_licenses_outside_the_list(self):
         self.assertEqual(gate({'license': 'CC BY-SA 4.0'}).tier, 'unverified')
         self.assertEqual(gate({'license': 'CC BY-NC 4.0'}).tier, 'NC-other')
-        self.assertEqual(gate({'license': 'CC BY-NC-SA 4.0'}).decision, 'quarantine')
+        self.assertEqual(gate({'license': 'CC BY-NC-SA 4.0'}).decision, 'link-only')
         self.assertEqual(gate({'license': ''}).tier, 'unverified')
         self.assertEqual(gate({'license': 'Freely available'}).tier, 'unverified')
+
+
+class OwnerDecisions(unittest.TestCase):
+    """The owner's rulings on the open-corpora edge cases: Aquinas Opera Omnia held, SBLGNT approved with its
+    extra-license note still flagged, and non-commercial sources link-only with no non-public build."""
+    AQ = '01_git_repos/AquinasOperaOmnia'
+
+    def test_aquinas_opera_omnia_is_held_not_admitted(self):
+        v = gate('aquinas_opera_omnia', path=self.AQ, collection='01_git_repos')
+        self.assertEqual((v.tier, v.decision, v.hold), ('needs-cutoff-review', 'review', 'aquinas-opera-omnia'))
+        self.assertFalse(v.public_build)
+        self.assertFalse(v.cutoff_verified)
+        self.assertIsNone(v.rights_basis)
+        self.assertIn('owner-hold', v.flags)
+        self.assertIn('later-year-in-rights-details', v.flags)       # the 1947 printing is still reported
+        self.assertTrue(any('named source edition' in r for r in v.reasons), v.reasons)
+
+    def test_aquinas_hold_matches_by_unit_file_or_source_url(self):
+        self.assertEqual(G.hold_for(self.AQ), 'aquinas-opera-omnia')
+        self.assertEqual(G.hold_for(f'{self.AQ}/summa/prima_pars.txt'), 'aquinas-opera-omnia')
+        self.assertEqual(G.hold_for('', SIDECARS['aquinas_opera_omnia']), 'aquinas-opera-omnia')
+        self.assertIsNone(G.hold_for('01_git_repos/AquinasOperaOmniaX'))
+        self.assertIsNone(G.hold_for('05_ccel/summa_theologiae', SIDECARS['catholic_encyclopedia']))
+        # Without the sidecar's URL, the unit path alone holds it; without a sidecar at all, it is still held.
+        bare = {k: v for k, v in SIDECARS['aquinas_opera_omnia'].items() if k not in ('source_url', 'upstream_url')}
+        self.assertEqual(gate(bare, path=self.AQ).hold, 'aquinas-opera-omnia')
+        v = G.gate(None, path=self.AQ, today=TODAY)
+        self.assertEqual((v.decision, v.hold), ('review', 'aquinas-opera-omnia'))
+
+    def test_aquinas_hold_survives_a_per_file_year_and_a_later_line(self):
+        self.assertEqual(gate('aquinas_opera_omnia', path=self.AQ, file_year=1911).decision, 'review')
+        later = RR.pd_enters(1947)                                     # even once the 1947 printing is public domain
+        self.assertEqual(G.gate(SIDECARS['aquinas_opera_omnia'], path=self.AQ, today=later).decision, 'review')
+
+    def test_sblgnt_stays_admitted_with_its_extra_license_note_flagged(self):
+        v = gate('sblgnt', path='04_direct_downloads/sblgnt')
+        self.assertEqual((v.tier, v.decision, v.rights_basis, v.hold), ('CC-BY-4.0', 'admit', 'open-license', None))
+        self.assertTrue(v.public_build)
+        self.assertTrue(v.attribution_required)
+        self.assertIn('additional-terms', v.flags)
+
+    def test_non_commercial_sources_are_link_only(self):
+        self.assertEqual(G.DECISION['CC-BY-NC-SA'], 'link-only')
+        self.assertEqual(G.DECISION['NC-other'], 'link-only')
+        self.assertNotIn('quarantine', G.DECISIONS)                  # no decision leads to a non-public build
+        for name in ('rahlfs_lxx', 'corpus_corporum', 'cc_hippocratic_per_file'):
+            v = gate(name)
+            self.assertEqual(v.decision, 'link-only', name)
+            self.assertFalse(v.public_build, name)
 
 
 if __name__ == '__main__':

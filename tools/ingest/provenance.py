@@ -8,6 +8,8 @@ import datetime
 import hashlib
 import json
 
+from ingest import license_gate as G
+
 PROVENANCE_FIELDS = (
     'source_repo', 'source_revision', 'source_path', 'source_url', 'upstream_url', 'sha256', 'bytes',
     'license_tier', 'license_claim', 'license_url', 'rights_basis', 'gate_decision', 'gate_reasons', 'public_build',
@@ -81,4 +83,7 @@ def problems(record):
         p.append('a PD record must have passed the cutoff check')
     if record.get('public_build') and record.get('gate_decision') != 'admit':
         p.append('only an admitted file may enter a public build')
+    hold = G.hold_for(record.get('source_path'), record.get('upstream'))
+    if hold and (record.get('gate_decision') == 'admit' or record.get('public_build')):
+        p.append(f'held by an owner decision ({hold}): it may not be admitted or enter a build')
     return p

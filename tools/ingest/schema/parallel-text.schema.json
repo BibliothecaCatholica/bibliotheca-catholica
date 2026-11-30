@@ -50,7 +50,7 @@
         "license_claim": {"type": ["string", "null"], "description": "The upstream license string, verbatim."},
         "license_url": {"type": ["string", "null"]},
         "rights_basis": {"enum": ["pd-date", "pd-nonrenewal", "pd-defect", "open-license", "permission", null]},
-        "gate_decision": {"enum": ["admit", "quarantine", "exclude", "review"]},
+        "gate_decision": {"enum": ["admit", "link-only", "exclude", "review"]},
         "gate_reasons": {"type": "array", "items": {"type": "string"}},
         "public_build": {"type": "boolean"},
         "attribution_required": {"type": "boolean"},

@@ -10,8 +10,8 @@ Tiers and the decision each one takes:
 
     PD                    admit       public domain: by date (year checked here) or by a named dedication (CC0, Unlicense)
     CC-BY-4.0             admit       only with the upstream attribution text, which travels with every passage
-    CC-BY-NC-SA           quarantine  non-commercial and share-alike: kept out of public builds unless explicitly flagged
-    NC-other              quarantine  other non-commercial terms (for example "non-commercial use permitted")
+    CC-BY-NC-SA           link-only   non-commercial and share-alike: never fetched or stored; the site may only link to it
+    NC-other              link-only   other non-commercial terms (for example "non-commercial use permitted"): the same
     script-only           exclude     copyrighted: no text is fetched or stored at all
     needs-cutoff-review   review      a public-domain claim the date check cannot confirm (later edition, or no year)
     unverified            review      no sidecar, an unclear or per-item license, or a license outside this list
@@ -19,6 +19,14 @@ Tiers and the decision each one takes:
 The request this was built for called the cutoff tier `needs-1931-review`. The ID here names no year because the
 line moves every January 1 (docs/PROJECT-RULES.md rule 1: never write a cutoff year into copy, asserts, or tests);
 `TIER_ALIASES` accepts the old name.
+
+Non-commercial sources are link-only by owner decision: there is no non-public build, so no flag or code path fetches,
+stores, or indexes their text, and nothing non-commercial can be mixed into the public site.
+
+Owner holds (`HOLDS`) override every sidecar: a held unit is decided `review` (halts ingestion, never admitted) until
+its hold is removed here, whatever its license, dates, or a per-file year say. `hold_for()` is checked again when a
+provenance record is validated and when search records are built, so a passage set written before a hold cannot
+enter a build either.
 """
 import datetime
 import re
@@ -33,11 +41,22 @@ TIERS = ('PD', 'CC-BY-4.0', 'CC-BY-NC-SA', 'NC-other', 'script-only', 'needs-cut
 TIER_ALIASES = {'needs-1931-review': 'needs-cutoff-review'}
 DECISION = {
     'PD': 'admit', 'CC-BY-4.0': 'admit',
-    'CC-BY-NC-SA': 'quarantine', 'NC-other': 'quarantine',
+    'CC-BY-NC-SA': 'link-only', 'NC-other': 'link-only',
     'script-only': 'exclude',
     'needs-cutoff-review': 'review', 'unverified': 'review',
 }
-DECISIONS = ('admit', 'quarantine', 'exclude', 'review')
+DECISIONS = ('admit', 'link-only', 'exclude', 'review')
+
+# Owner holds: units kept out of every build, whatever their sidecar says, until the hold is lifted by removing it
+# here. A unit matches by its path in the corpus (or a path under it) or by its sidecar's source URL.
+HOLDS = {
+    'aquinas-opera-omnia': {
+        'units': ('01_git_repos/AquinasOperaOmnia',),
+        'source_urls': ('github.com/Geremia/AquinasOperaOmnia',),
+        'reason': ('held until a verified, named source edition first published on or before the line is recorded: '
+                   'the rights note also names a 1947 printing, and the Latin comes from an unnamed digital source'),
+    },
+}
 
 # Collections excluded by policy whatever their sidecar says (copyrighted modern magisterium).
 EXCLUDED_COLLECTIONS = {'17_modern_magisterium'}
@@ -68,6 +87,7 @@ class Verdict:
     attribution_text: object = None
     license_claim: object = None
     license_url: object = None
+    hold: object = None                   # a key of HOLDS, or None
 
     @property
     def public_build(self):
@@ -143,6 +163,16 @@ def _quality_flags(sidecar, cutoff):
     return flags
 
 
+def hold_for(unit='', sidecar=None):
+    """The key of the owner hold covering this unit path (or a file path under it) or this sidecar, or None."""
+    u = str(unit or '').strip('/')
+    urls = ' '.join(str((sidecar or {}).get(k) or '') for k in ('source_url', 'upstream_url')).lower()
+    for key, h in HOLDS.items():
+        if any(u == p or u.startswith(p + '/') for p in h['units']) or any(s.lower() in urls for s in h['source_urls']):
+            return key
+    return None
+
+
 def gate(sidecar, *, path='', collection='', file_year=None, today=None):
     """Decide one file or unit. `sidecar` is the upstream record (dict) or None; `file_year` is a per-file edition
     year when the adapter knows one (it overrides the sidecar's collection-level dates)."""
@@ -158,6 +188,10 @@ def gate(sidecar, *, path='', collection='', file_year=None, today=None):
         return verdict('script-only', [f'collection policy: {collection} is copyrighted modern magisterium'],
                        license_claim=(sidecar or {}).get('license'))
     if not sidecar:
+        hold = hold_for(path)
+        if hold:
+            return verdict('needs-cutoff-review', ['no provenance sidecar', f'owner hold ({hold}): {HOLDS[hold]["reason"]}'],
+                           hold=hold, flags=['owner-hold'])
         if late_path:
             return verdict('needs-cutoff-review', ['no provenance sidecar', f'path names {late_path[0]}, after {cutoff}'])
         return verdict('unverified', ['no provenance sidecar: rights cannot be read, so the file fails closed'])
@@ -171,6 +205,11 @@ def gate(sidecar, *, path='', collection='', file_year=None, today=None):
     common = dict(flags=flags, license_claim=claim, license_url=url, attribution_required=attr_req or tier == 'CC-BY-4.0',
                   attribution_text=attr)
     reasons = [f'upstream license: {claim}']
+
+    hold = hold_for(path, sidecar)
+    if hold:
+        return verdict('needs-cutoff-review', reasons + [f'owner hold ({hold}): {HOLDS[hold]["reason"]}'], hold=hold,
+                       **{**common, 'flags': flags + ['owner-hold']})
 
     if tier == 'PD':
         if 'pd-dedication' in flags:
@@ -203,7 +242,7 @@ def gate(sidecar, *, path='', collection='', file_year=None, today=None):
         return verdict('CC-BY-4.0', reasons + ['attribution text recorded and required on every passage'],
                        rights_basis='open-license', **common)
     if tier in ('CC-BY-NC-SA', 'NC-other'):
-        return verdict(tier, reasons + ['non-commercial terms: quarantined from public builds'], **common)
+        return verdict(tier, reasons + ['non-commercial terms: link-only, never fetched or stored'], **common)
     if tier == 'script-only':
         return verdict(tier, reasons + ['copyrighted: excluded from ingestion'], **common)
     return verdict('unverified', reasons + ['license unclear or outside the allowed list'], **common)

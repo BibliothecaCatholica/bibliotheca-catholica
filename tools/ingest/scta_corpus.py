@@ -17,12 +17,13 @@ Mapping into docs/architecture/parallel-text-schema.md:
   `punctuation-stripped-upstream`): it reads, but it is not a diplomatic transcription;
 - provenance per file from the release manifest (path, size, SHA-256, verified against the fetched bytes).
 
-The dataset is CC BY-NC-SA 4.0 as a whole (its card and its manifest say so), so every unit is quarantined: written
-only with --include-quarantine, to `quarantine/`, with `public_build: false`. The data also gives no edition year for
-any text, so a public-domain reading of the underlying editions could not pass the cutoff check from this source.
+The dataset is CC BY-NC-SA 4.0 as a whole (its card and its manifest say so), so every unit is link-only: the audit
+records it, and no text is fetched or written (there is no non-public build). The mapping below runs only for an
+admitted unit, which this release has none of; it is kept, and tested, for a release under an admitted license. The
+data also gives no edition year for any text, so a public-domain reading of the underlying editions could not pass
+the cutoff check from this source.
 
     python3 tools/ingest/scta_corpus.py --audit-only
-    python3 tools/ingest/scta_corpus.py --include-quarantine --unit Almn78
 """
 import argparse
 import csv
@@ -119,6 +120,7 @@ class SCTA(A.CorpusAdapter):
         return b
 
     def passage_sets(self, entry):
+        A.require_admitted(entry)
         files = self.files_for(entry.unit)
         if 'texts' not in files or 'ancestors' not in files:
             return
@@ -175,7 +177,6 @@ def main(argv=None):
     ap.add_argument('--cache', default='.ingest/cache')
     ap.add_argument('--local', help='read the corpus from a local directory instead of the Hub')
     ap.add_argument('--unit', action='append', default=[], help='an SCTA top-level id, e.g. Almn78')
-    ap.add_argument('--include-quarantine', action='store_true', help='write the (non-commercial) units to quarantine/')
     ap.add_argument('--limit', type=int)
     args = ap.parse_args(argv)
     client = A.LocalClient(args.local, REPO, args.revision) if args.local else A.HubClient(REPO, args.revision, cache_dir=args.cache)
@@ -191,12 +192,12 @@ def main(argv=None):
     print(f'manifest: {out / "audit-manifest.json"}')
     if args.audit_only:
         return 0
-    sel = [e for e in entries if not args.unit or e.unit in args.unit]
-    if not args.include_quarantine:
-        print('every SCTA unit is quarantined (CC BY-NC-SA 4.0); pass --include-quarantine to write them to quarantine/.')
+    sel = [e for e in entries if (not args.unit or e.unit in args.unit) and e.verdict['decision'] == 'admit']
+    if not sel:
+        print('no selected SCTA unit is admitted (non-commercial terms are link-only): nothing fetched or written.')
         return 0
-    written = scta.write_outputs(sel, out, include_quarantine=True, limit=args.limit)
-    print(f'wrote {len(written)} passage set(s) under {out / "quarantine"}')
+    written = scta.write_outputs(sel, out, limit=args.limit)
+    print(f'wrote {len(written)} passage set(s) under {out / "public"}')
     return 0
 
 

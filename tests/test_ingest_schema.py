@@ -84,7 +84,8 @@ class Schema(unittest.TestCase):
             'BCP 47': lambda s: s['witness'].update(language='Latin'),
             'CC BY 4.0 needs attribution_text': lambda s: s['provenance'].update(license_tier='CC-BY-4.0', attribution_text=None),
             'must have passed the cutoff check': lambda s: s['provenance'].update(cutoff_verified=False),
-            'only an admitted file': lambda s: s['provenance'].update(gate_decision='quarantine'),
+            'only an admitted file': lambda s: s['provenance'].update(gate_decision='link-only'),
+            'held by an owner decision': lambda s: s['provenance'].update(source_path='01_git_repos/AquinasOperaOmnia/a.txt'),
             'SHA-256 of its fetched bytes': lambda s: s['provenance'].update(sha256=None),
         }
         for needle, mutate in cases.items():

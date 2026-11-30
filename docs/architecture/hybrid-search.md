@@ -2,7 +2,7 @@
 
 Status: proposal and prototype (November 30, 2026). Nothing here changes the site's search. New hosting, accounts, or services are owner decisions ([OPERATIONS](../OPERATIONS.md#owner-decisions)); this document names options and recommends an order.
 
-Inputs are passage sets in the shape of [parallel-text-schema.md](parallel-text-schema.md). Both halves read the same three things from each passage: `normalized_text` (for exact phrase), `display_text` (for embeddings and excerpts), and the filter facets: author, language, collection, and license tier. Both index only passage sets the license gate admitted; quarantined sets are indexed only in a non-public build made with `--include-quarantine`. Every result shows its set's `attribution_text`.
+Inputs are passage sets in the shape of [parallel-text-schema.md](parallel-text-schema.md). Both halves read the same three things from each passage: `normalized_text` (for exact phrase), `display_text` (for embeddings and excerpts), and the filter facets: author, language, collection, and license tier. Both index only passage sets the license gate admitted and no owner hold covers; non-commercial sources are link-only and are never indexed (there is no non-public build). Every result shows its set's `attribution_text`.
 
 ## 1. Exact phrase over normalized text
 
@@ -29,7 +29,7 @@ node tools/ingest/build_corpus_index.mjs .ingest/pagefind-records.json .ingest/p
 Open points:
 
 - **Query folding in the browser.** `bc-norm/1` is in Python. The browser needs the same folding before it calls Pagefind; `scripts/search.js` `norm()` already does the first steps. A JS port should be tested against shared vectors (`tests/fixtures/ingest/normalize-vectors.json`, which the Python tests already check).
-- **Scale.** The admitted CatholicCorpus units are about 3,200 files; Aquinas Opera Omnia and the Catholic Encyclopedia alone run to millions of words. Index size grows with distinct terms, and Pagefind loads only the chunks a query needs, but the full corpus should be measured before it ships; one index per collection is the fallback.
+- **Scale.** The admitted CatholicCorpus units are about 1,400 files (Aquinas Opera Omnia is held); the Catholic Encyclopedia alone runs to millions of words. Index size grows with distinct terms, and Pagefind loads only the chunks a query needs, but the full corpus should be measured before it ships; one index per collection is the fallback.
 - **Display.** Results carry `display_text` in `meta.excerpt` and link to `/corpus/<witness_id>/#<ref>`, a reader view that does not exist yet.
 
 ## 2. Multilingual semantic search

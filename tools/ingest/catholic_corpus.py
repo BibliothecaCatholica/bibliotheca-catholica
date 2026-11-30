@@ -12,9 +12,10 @@ sidecar anywhere above it fails closed (`unverified`).
     python3 tools/ingest/catholic_corpus.py --unit 04_direct_downloads/sblgnt --limit 3
 
 Ingestion runs the audit first and halts (exit 2) when the selection holds any unit awaiting review, unless
---skip-review is given, which ingests only the decided units. Quarantined (non-commercial) units are written only
-with --include-quarantine, to `quarantine/`, with `public_build: false`. Excluded units are never fetched. Output
-goes to --out (default .ingest/catholiccorpus, gitignored); nothing is written into data/.
+--skip-review is given, which ingests only the admitted units. Owner holds (license_gate.HOLDS, for example Aquinas
+Opera Omnia) are review units. Link-only (non-commercial) and excluded units are never fetched or written, and no
+flag changes that: there is no non-public build. Output goes to --out (default .ingest/catholiccorpus, gitignored);
+nothing is written into data/.
 """
 import argparse
 import json
@@ -202,17 +203,21 @@ class CatholicCorpus(A.CorpusAdapter):
 
     # -- ingest -------------------------------------------------------------------------------------------------
     def passage_sets(self, entry):
+        A.require_admitted(entry)
         sidecar, sc_bytes = self.load_sidecar(entry.sidecar_path) if entry.sidecar_path else (None, None)
         notice = entry.verdict.get('upstream_notice')
         if notice and sidecar:
             sidecar = {**sidecar, 'attribution_text': notice['attribution_text']}
+        verdict = G.gate(sidecar, path=entry.unit, collection=entry.collection, today=self.today)
+        if verdict.decision != 'admit':   # the entry's verdict is re-derived here, before any text is fetched
+            raise PermissionError(f'{entry.unit}: the gate decides {verdict.decision!r} ({verdict.reasons[-1]}); '
+                                  f'no text is fetched')
         for path in entry.file_paths:
             raw = self.client.fetch(path)
             text = raw.decode('utf-8', 'replace')
             metrics, qflags = A.ocr_metrics(text)
             if not text.strip():
                 continue
-            verdict = G.gate(sidecar, path=entry.unit, collection=entry.collection, today=self.today)
             prov = P.from_sidecar(sidecar, verdict, source_repo=self.client.source_repo,
                                   source_revision=self.client.revision, source_path=path, sha256=P.sha256_bytes(raw),
                                   size=len(raw), sidecar_path=entry.sidecar_path, sidecar_bytes=sc_bytes,
@@ -270,8 +275,7 @@ def main(argv=None):
     ap.add_argument('--per-file-sidecars', action='store_true', help='use per-file sidecars where they exist')
     ap.add_argument('--collection', action='append', default=[])
     ap.add_argument('--unit', action='append', default=[])
-    ap.add_argument('--include-quarantine', action='store_true', help='also write non-commercial units to quarantine/')
-    ap.add_argument('--skip-review', action='store_true', help='ingest decided units and skip those awaiting review')
+    ap.add_argument('--skip-review', action='store_true', help='ingest admitted units and skip those awaiting review or held')
     ap.add_argument('--fail-on-review', action='store_true', help='with --audit-only, exit 2 if anything awaits review')
     ap.add_argument('--limit', type=int, help='stop after this many passage sets')
     args = ap.parse_args(argv)
@@ -297,10 +301,10 @@ def main(argv=None):
         print(f'halted: {len(held)} selected unit(s) await review (rights not verified); nothing ingested:', file=sys.stderr)
         for e in held:
             print(f'  {e.verdict["tier"]:<20} {e.unit}: {e.verdict["reasons"][-1]}', file=sys.stderr)
-        print('narrow the selection (--collection, --unit), or pass --skip-review to ingest only decided units.',
+        print('narrow the selection (--collection, --unit), or pass --skip-review to ingest only admitted units.',
               file=sys.stderr)
         return 2
-    written = cc.write_outputs(sel, out, include_quarantine=args.include_quarantine, limit=args.limit)
+    written = cc.write_outputs(sel, out, limit=args.limit)
     print(f'wrote {len(written)} passage set(s) under {out}')
     return 0
 

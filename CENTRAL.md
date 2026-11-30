@@ -50,7 +50,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-11-30, Claude (Claude Code): open-corpora ingestion prototype (draft PR, branch `feat/open-corpora-ingestion-schema`)
 
 - Added `tools/ingest/` (license gate on `rights_rule.pd_last_year()`, `bc-norm/1` normalized text, `_source.json` provenance mapping, CatholicCorpus and SCTA adapters, hybrid-search prototype) and `docs/architecture/` (parallel-text schema, hybrid search). Tooling and docs only: output goes to `.ingest/` (gitignored); nothing hosted, `data/` untouched.
-- CatholicCorpus audit (47,404 files): 3,239 admit, 9,946 quarantine (Corpus Corporum non-commercial; Rahlfs CC BY-NC-SA), 54 exclude, 34,165 review (Divine Office, eBible, CSEL, and seven collections with no sidecars). SCTA is CC BY-NC-SA 4.0 throughout: quarantined. Next: owner review of the PR's edge cases; per-volume CSEL years; a JS port of `bc-norm/1` tested on `tests/fixtures/ingest/normalize-vectors.json`.
+- Decided November 30: Aquinas Opera Omnia held (review, `HOLDS` in `license_gate.py`) until a named source edition on or before the line is verified; SBLGNT admitted with its `additional-terms` flag kept; non-commercial sources link-only, with no non-public build. Audit (47,404 files): 1,443 admit, 9,946 link-only, 54 exclude, 35,961 review. Next: CSEL per-volume years from TEI headers; a JS port of `bc-norm/1` tested on `tests/fixtures/ingest/normalize-vectors.json`.
 
 ### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
 

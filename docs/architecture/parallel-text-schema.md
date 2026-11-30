@@ -16,7 +16,7 @@ work  (bible.john, augustine.confessiones)        language-independent
      └─ alignments[]      source_passage_id <-> translation_passage_id, method, confidence
 ```
 
-One file per witness keeps provenance whole: a file's bytes, checksum, and license are one unit, and a witness from a quarantined source can never be mixed into a public one.
+One file per witness keeps provenance whole: a file's bytes, checksum, and license are one unit, and only a witness the gate admitted is ever written, so a non-commercial or held source can never be mixed into a public one.
 
 ### Identifiers
 
@@ -64,7 +64,7 @@ Every passage set carries one provenance record; a passage carries its own only 
 | `sha256`, `bytes` | of the source file as fetched (an audit, which fetches no text, leaves `sha256` null) |
 | `license_tier`, `license_claim`, `license_url` | our tier; the upstream license string verbatim |
 | `rights_basis` | a key of `rights_rule.BASES` (`pd-date`, `open-license`, ...) or null |
-| `gate_decision`, `gate_reasons`, `public_build` | `admit`, `quarantine`, `exclude`, or `review`, and why; only `admit` may be `public_build: true` |
+| `gate_decision`, `gate_reasons`, `public_build` | `admit`, `link-only`, `exclude`, or `review`, and why; only `admit` may be `public_build: true` |
 | `attribution_required`, `attribution_text` | the exact string to show wherever the text appears (required for CC BY 4.0) |
 | `cutoff_year`, `cutoff_verified`, `cutoff_basis`, `first_published_year` | `rights_rule.pd_last_year()` on the day the gate ran; whether the edition year passed it, by `date` or by a `dedication` (CC0, Unlicense) |
 | `quality_flags` | e.g. `pdf-source`, `ocr-noise-suspected`, `empty-extraction`, `scta-temporary-ids`, `upstream-uses-1928-line` |
@@ -80,19 +80,21 @@ Adapters add context fields beside these (`sidecar_repo` and `sidecar_revision`,
 |---|---|---|
 | `PD` | admit | the edition year (latest year the sidecar's `publication_year` names) is on or before `rights_rule.pd_last_year()`, or the license is a named dedication (CC0, Unlicense) |
 | `CC-BY-4.0` | admit | only with an attribution text, which travels with every passage |
-| `CC-BY-NC-SA` | quarantine | written only with `--include-quarantine`, to `quarantine/`, `public_build: false` |
-| `NC-other` | quarantine | other non-commercial terms ("non-commercial use permitted", CC BY-NC) |
+| `CC-BY-NC-SA` | link-only | non-commercial: never fetched, stored, or indexed; the site may only link to the source |
+| `NC-other` | link-only | other non-commercial terms ("non-commercial use permitted", CC BY-NC): the same |
 | `script-only` | exclude | copyrighted (and the whole of `17_modern_magisterium`, whatever its sidecar says): never fetched |
 | `needs-cutoff-review` | review | a public-domain claim the date check cannot confirm: an edition year after the line, no edition year, an open-ended range ("1900+"), a year after the line in the path, or a series that runs past the line (CSEL, Sources Chretiennes, CCSL, CCCM, Leonine, Quaracchi) with only collection-level dates |
 | `unverified` | review | no sidecar, an unclear or per-item license, or a license outside this list (CC BY-SA, for instance) |
 
 The request named the cutoff tier `needs-1931-review`. Its id here names no year because the line moves every January 1 (PROJECT-RULES rule 1 asks that no cutoff year be written into copy, asserts, or tests); `TIER_ALIASES` accepts the old name. In 2026 the line is 1930: first published before 1931.
 
+Owner decisions (November 30, 2026): non-commercial sources stay link-only, and there is no non-public build, so no flag or code path fetches their text. `HOLDS` in the gate keeps a unit at `review` whatever its sidecar says; Aquinas Opera Omnia is held until a verified, named source edition first published on or before the line is recorded (its rights note also names a 1947 printing, and the Latin comes from an unnamed digital source). The hold is checked again when provenance is validated and when search records are built. SBLGNT is admitted as recorded, with its `additional-terms` flag kept.
+
 Ingestion is not hosting. `admit` makes a file eligible for the build pipeline; hosting it on the site is a separate decision under rule 1.
 
 ## Adapters
 
-[`tools/ingest/adapter.py`](../../tools/ingest/adapter.py) defines the interface: `audit()` returns one entry per unit (a scope that shares one provenance record) from listings and sidecars only, and `passage_sets(entry)` yields validated passage sets for an admitted or quarantined unit. Routing, validation, and the manifest are shared. `HubClient` reads a Hugging Face dataset pinned to the commit it resolved; `LocalClient` reads a local copy (tests, offline runs, a `git clone` of the dataset). A new corpus is one subclass that builds sidecar-shaped records and passages; the gate, schema, and outputs stay the same.
+[`tools/ingest/adapter.py`](../../tools/ingest/adapter.py) defines the interface: `audit()` returns one entry per unit (a scope that shares one provenance record) from listings and sidecars only, and `passage_sets(entry)` yields validated passage sets for an admitted unit only (any other decision raises before text is fetched). Routing, validation, and the manifest are shared. `HubClient` reads a Hugging Face dataset pinned to the commit it resolved; `LocalClient` reads a local copy (tests, offline runs, a `git clone` of the dataset). A new corpus is one subclass that builds sidecar-shaped records and passages; the gate, schema, and outputs stay the same.
 
 - [`tools/ingest/catholic_corpus.py`](../../tools/ingest/catholic_corpus.py): CatholicCorpus text layer, with sidecars from the raw corpus. Verse-per-line files (SBLGNT) get canonical `chapter.verse` refs; other files get provisional paragraphs.
 - [`tools/ingest/scta_corpus.py`](../../tools/ingest/scta_corpus.py): SCTA paragraphs keyed by SCTA id, with the ancestor chain (collection, item, block, titles) under `structure`, and every file checked against the release manifest's SHA-256.
@@ -103,10 +105,10 @@ CatholicCorpus text layer at `6d19399edce0`, sidecars from the raw corpus, line 
 
 | Decision | Files | Main units |
 |---|---:|---|
-| admit | 3,239 | Aquinas Opera Omnia (1,796), Brenton LXX (1,119), SBLGNT (109, CC BY 4.0), Byzantine Majority Text (61, Unlicense), CCEL fathers and Summa, 1913 Catholic Encyclopedia, papal encyclicals to 1922 |
-| quarantine | 9,946 | Corpus Corporum (9,942, non-commercial), Rahlfs LXX (4, CC BY-NC-SA) |
+| admit | 1,443 | Brenton LXX (1,119), SBLGNT (109, CC BY 4.0), Byzantine Majority Text (61, Unlicense), CCEL fathers and Summa, 1913 Catholic Encyclopedia, papal encyclicals to 1922 |
+| link-only | 9,946 | Corpus Corporum (9,942, non-commercial), Rahlfs LXX (4, CC BY-NC-SA) |
 | exclude | 54 | Modern Magisterium |
-| review | 34,165 | Divine Office (31,066, license "unclear"), eBible (2,059, varies per translation), CSEL (673, series runs past the line), and seven collections with no sidecar at all |
+| review | 35,961 | Divine Office (31,066, license "unclear"), eBible (2,059, varies per translation), Aquinas Opera Omnia (1,796, owner hold), CSEL (673, series runs past the line), and seven collections with no sidecar at all |
 
 Points that need a person, not code: the full list is in the draft PR. In short: two-thirds of the corpus is held because its own records are unclear or missing; the Corpus Corporum sidecars repeat a Migne boilerplate even for modern editions; the sidecars reason from a 1928 line and from life plus 70, neither of which is our rule; the SBLGNT sidecar names an additional EULA that the upstream license file at this revision does not carry; and five raw-corpus sidecars have no text-layer files. SCTA (391 texts at release 2026.10) is CC BY-NC-SA 4.0 throughout, gives no edition years, strips punctuation from its paragraph texts, has no paragraph text for 164 of its top-level texts, and uses temporary `tmp:` ids for some paragraphs.
 

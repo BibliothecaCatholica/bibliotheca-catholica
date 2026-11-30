@@ -45,11 +45,13 @@ def catholic_corpus_fixture(tmp):
           'ABBOT\nThe title given to the superior\nof a monastery.\n\nIn principio erat Verbum, et Verbum erat apud Deum.\n')
     write(text, '01_git_repos/LXX-Rahlfs-1935/genesis.txt', 'Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν.\n')
     write(text, '13_mystics/therese/story.txt', 'A text with no sidecar anywhere above it.\n')
+    write(text, '01_git_repos/AquinasOperaOmnia/summa/prima_pars.txt', 'Utrum sit necessarium. Whether it is necessary.\n')
     write(text, '17_modern_magisterium/vatican_ii/dei_verbum.txt', 'Copyrighted text that must never be fetched.\n')
     write(text, '08_liturgical_and_hymns/hymns/empty.txt', '')
     write(text, 'README.md', '# card\n')
     for unit, name in (('04_direct_downloads/sblgnt', 'sblgnt'), ('06_catholic_encyclopedia', 'catholic_encyclopedia'),
-                       ('01_git_repos/LXX-Rahlfs-1935', 'rahlfs_lxx'), ('08_liturgical_and_hymns/hymns', 'hymns')):
+                       ('01_git_repos/LXX-Rahlfs-1935', 'rahlfs_lxx'), ('08_liturgical_and_hymns/hymns', 'hymns'),
+                       ('01_git_repos/AquinasOperaOmnia', 'aquinas_opera_omnia')):
         write(raw, f'{unit}/_source.json', json.dumps(SIDECARS[name]))
     write(raw, '17_modern_magisterium/vatican_ii/dei_verbum.html.source.json', json.dumps({'license': 'Public Domain'}))
     write(raw, '04_direct_downloads/sblgnt/repo/README.md', SBL_README)
@@ -73,7 +75,8 @@ class CatholicCorpusAdapter(unittest.TestCase):
         self.assertEqual(got, {
             '04_direct_downloads/sblgnt': ('CC-BY-4.0', 'admit'),
             '06_catholic_encyclopedia': ('PD', 'admit'),
-            '01_git_repos/LXX-Rahlfs-1935': ('CC-BY-NC-SA', 'quarantine'),
+            '01_git_repos/LXX-Rahlfs-1935': ('CC-BY-NC-SA', 'link-only'),
+            '01_git_repos/AquinasOperaOmnia': ('needs-cutoff-review', 'review'),
             '13_mystics/therese': ('unverified', 'review'),
             '17_modern_magisterium/vatican_ii': ('script-only', 'exclude'),
             '08_liturgical_and_hymns/hymns': ('needs-cutoff-review', 'review'),
@@ -91,7 +94,7 @@ class CatholicCorpusAdapter(unittest.TestCase):
 
     def test_manifest_and_known_gaps(self):
         m = self.cc.manifest(list(self.entries.values()))
-        self.assertEqual(m['summary']['files_by_decision'], {'admit': 2, 'exclude': 1, 'quarantine': 1, 'review': 2})
+        self.assertEqual(m['summary']['files_by_decision'], {'admit': 2, 'exclude': 1, 'link-only': 1, 'review': 3})
         gaps = {g['kind']: g for g in m['known_gaps']}
         self.assertEqual(gaps['sidecar-without-text-layer']['items'], ['04_direct_downloads/westcott_hort'])
         self.assertEqual(gaps['collection-without-sidecars']['items'], ['13_mystics'])
@@ -111,10 +114,27 @@ class CatholicCorpusAdapter(unittest.TestCase):
             self.assertNotIn('17_modern_magisterium/vatican_ii/dei_verbum.txt', self.text.fetched)
             self.assertNotIn('13_mystics/therese/story.txt', self.text.fetched)
             self.assertNotIn('01_git_repos/LXX-Rahlfs-1935/genesis.txt', self.text.fetched)
-            q = self.cc.write_outputs(list(self.entries.values()), out, include_quarantine=True)
-            quarantined = [json.loads(f.read_text()) for f in q if f.parent.name == 'quarantine']
-            self.assertEqual(len(quarantined), 1)
-            self.assertFalse(quarantined[0]['provenance']['public_build'])
+            self.assertFalse(any('AquinasOperaOmnia' in p for p in self.text.fetched))
+            self.assertEqual(sorted(p.name for p in Path(out).iterdir()), ['public'])
+
+    def test_no_non_public_build_path(self):
+        with self.assertRaises(TypeError):                              # the old switch is gone
+            self.cc.write_outputs(list(self.entries.values()), '.', include_quarantine=True)
+        for unit in ('01_git_repos/LXX-Rahlfs-1935', '01_git_repos/AquinasOperaOmnia', '17_modern_magisterium/vatican_ii'):
+            with self.assertRaises(PermissionError, msg=unit):
+                next(self.cc.passage_sets(self.entries[unit]))
+        self.assertEqual(self.text.fetched, [])
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            CC.main(['--local-text', str(self.text.root), '--include-quarantine'])
+
+    def test_held_unit_cannot_be_written_even_with_a_forged_admit(self):
+        e = self.entries['01_git_repos/AquinasOperaOmnia']
+        forged = A.AuditEntry(**{**e.as_dict(), 'verdict': {**e.verdict, 'tier': 'PD', 'decision': 'admit', 'hold': None}})
+        with tempfile.TemporaryDirectory() as out:
+            with self.assertRaisesRegex(PermissionError, 'owner hold'):
+                self.cc.write_outputs([forged], out)
+            self.assertFalse((Path(out) / 'public').exists())
+        self.assertEqual(self.text.fetched, [])                        # re-gated before any text was fetched
 
     def test_verse_files_get_canonical_refs(self):
         ps = next(self.cc.passage_sets(self.entries['04_direct_downloads/sblgnt']))
@@ -140,14 +160,19 @@ class CatholicCorpusAdapter(unittest.TestCase):
             self.assertEqual(CC.main(args + ['--out', out, '--audit-only', '--fail-on-review']), 2)
             self.assertEqual(CC.main(args + ['--out', out, '--collection', '06_catholic_encyclopedia']), 0)
             self.assertEqual(len(list((Path(out) / 'public').glob('*.json'))), 1)
+            self.assertEqual(CC.main(args + ['--out', out, '--collection', '01_git_repos']), 2)   # the Aquinas hold
             self.assertEqual(CC.main(args + ['--out', out, '--skip-review']), 0)
             self.assertTrue((Path(out) / 'audit-manifest.json').is_file())
+            names = sorted(f.name for f in (Path(out) / 'public').glob('*.json'))
+            self.assertEqual(len(names), 2)
+            self.assertFalse(any('aquinas' in n for n in names), names)
+            self.assertFalse((Path(out) / 'quarantine').exists())
 
     def test_default_output_stays_out_of_data(self):
         self.assertIn('.ingest/', (ROOT / '.gitignore').read_text().split())
 
 
-def scta_fixture(tmp, tamper=False):
+def scta_fixture(tmp, tamper=False, license='cc-by-nc-sa-4.0'):
     root = Path(tmp) / 'scta'
     files = {
         'data/texts/Tst001.csv': 'id,text,topLevel\nTst001-a1-d1, In principio erat Verbum , Tst001\ntmp:Tst001:p2, Et Verbum erat apud Deum , Tst001\n',
@@ -162,7 +187,7 @@ def scta_fixture(tmp, tamper=False):
     }
     kinds = {'data/texts/': 'texts', 'data/ancestors/': 'ancestors', 'data/expressionTypes/': 'expressionTypes',
              'data_lemmatized/texts/': 'texts'}
-    manifest = {'name': 'scta-corpus', 'version': 'test', 'license': 'cc-by-nc-sa-4.0', 'files': {}}
+    manifest = {'name': 'scta-corpus', 'version': 'test', 'license': license, 'files': {}}
     for rel, body in files.items():
         b = body.encode()
         write(root, rel, b + (b'x' if tamper and rel == 'data/texts/Tst001.csv' else b''))
@@ -170,23 +195,33 @@ def scta_fixture(tmp, tamper=False):
         manifest['files'][rel] = {'kind': next(v for k, v in kinds.items() if rel.startswith(k)), 'toplevel': top,
                                   'size': len(b), 'sha256': hashlib.sha256(b).hexdigest()}
     write(root, 'manifest.json', json.dumps(manifest))
-    return A.LocalClient(root, SC.REPO, 'r3')
+    return Recording(root, SC.REPO, 'r3')
+
+
+# The SCTA release is CC BY-NC-SA 4.0, so it is link-only. The mapping is tested on a hypothetical CC BY 4.0 release.
+ADMITTED = 'cc-by-4.0'
 
 
 class SCTAAdapter(unittest.TestCase):
-    def test_audit_quarantines_everything(self):
+    def test_audit_makes_everything_link_only(self):
         with tempfile.TemporaryDirectory() as tmp:
-            entries = {e.unit: e for e in SC.SCTA(scta_fixture(tmp), today=TODAY).audit()}
+            client = scta_fixture(tmp)
+            scta = SC.SCTA(client, today=TODAY)
+            entries = {e.unit: e for e in scta.audit()}
             self.assertEqual(set(entries), {'Tst001', 'Empty1'})
+            with self.assertRaises(PermissionError):
+                next(scta.passage_sets(entries['Tst001']))
+            self.assertEqual(client.fetched, ['manifest.json'])          # no text was read
             for e in entries.values():
-                self.assertEqual((e.verdict['tier'], e.verdict['decision']), ('CC-BY-NC-SA', 'quarantine'))
+                self.assertEqual((e.verdict['tier'], e.verdict['decision']), ('CC-BY-NC-SA', 'link-only'))
                 self.assertIn('scta.info', e.verdict['attribution_text'])
             self.assertEqual(entries['Empty1'].notes, ['no paragraph text in this release'])
 
     def test_mapping_to_passages(self):
         with tempfile.TemporaryDirectory() as tmp:
-            scta = SC.SCTA(scta_fixture(tmp), today=TODAY)
+            scta = SC.SCTA(scta_fixture(tmp, license=ADMITTED), today=TODAY)
             e = next(x for x in scta.audit() if x.unit == 'Tst001')
+            self.assertEqual(e.verdict['decision'], 'admit')
             ps = next(scta.passage_sets(e))
             self.assertEqual(S.problems(ps), [])
             w, p = ps['witness'], ps['passages']
@@ -205,19 +240,21 @@ class SCTAAdapter(unittest.TestCase):
 
     def test_checksum_mismatch_stops_ingestion(self):
         with tempfile.TemporaryDirectory() as tmp:
-            scta = SC.SCTA(scta_fixture(tmp, tamper=True), today=TODAY)
+            scta = SC.SCTA(scta_fixture(tmp, tamper=True, license=ADMITTED), today=TODAY)
             e = next(x for x in scta.audit() if x.unit == 'Tst001')
             with self.assertRaisesRegex(ValueError, 'does not match the release manifest'):
                 next(scta.passage_sets(e))
 
-    def test_cli_writes_nothing_without_the_quarantine_flag(self):
+    def test_cli_writes_no_text_and_has_no_quarantine_switch(self):
         with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as out, \
-                contextlib.redirect_stdout(io.StringIO()):
+                contextlib.redirect_stdout(io.StringIO()) as so, contextlib.redirect_stderr(io.StringIO()):
             client = scta_fixture(tmp)
             self.assertEqual(SC.main(['--local', str(client.root), '--out', out]), 0)
-            self.assertFalse((Path(out) / 'quarantine').exists())
-            self.assertEqual(SC.main(['--local', str(client.root), '--out', out, '--include-quarantine']), 0)
-            self.assertEqual(len(list((Path(out) / 'quarantine').glob('*.json'))), 1)
+            self.assertIn('link-only', so.getvalue())
+            self.assertEqual(sorted(p.name for p in Path(out).iterdir()), ['audit-manifest.json'])
+            with self.assertRaises(SystemExit):
+                SC.main(['--local', str(client.root), '--out', out, '--include-quarantine'])
+            self.assertEqual(sorted(p.name for p in Path(out).iterdir()), ['audit-manifest.json'])
 
 
 class SearchPrototype(unittest.TestCase):
@@ -239,17 +276,28 @@ class SearchPrototype(unittest.TestCase):
 
     def test_only_admitted_sets_are_indexed(self):
         sets = json.loads(json.dumps(self.SETS))
-        sets[1]['provenance']['gate_decision'] = 'quarantine'
+        sets[1]['provenance']['gate_decision'] = 'link-only'
         recs = SP.pagefind_records(sets)
         self.assertEqual({r['meta']['passage_id'].split(':')[0] for r in recs},
                          {'example.sblgnt.john', 'example.douay-rheims.john'})
-        self.assertEqual(len(SP.pagefind_records(sets, include_quarantine=True)), 6)
+        with self.assertRaises(TypeError):                              # no switch admits non-commercial sets
+            SP.pagefind_records(sets, include_quarantine=True)
         r = recs[0]
         self.assertEqual(r['content'], self.SETS[0]['passages'][0]['normalized_text'])
         self.assertEqual(set(r['filters']), set(SP.FILTER_KEYS) - {'author'})
         emb = list(SP.embedding_records(sets))
         self.assertEqual(len(emb), 4)
         self.assertEqual(emb[0]['payload']['work_id'], 'bible.john')
+
+    def test_held_sets_are_never_indexed_even_if_marked_admit(self):
+        sets = json.loads(json.dumps(self.SETS))
+        sets[2]['provenance']['source_path'] = '01_git_repos/AquinasOperaOmnia/summa/prima_pars.txt'
+        self.assertEqual(sets[2]['provenance']['gate_decision'], 'admit')   # a set written before the hold
+        ids = {r['meta']['passage_id'].split(':')[0] for r in SP.pagefind_records(sets)}
+        self.assertNotIn(sets[2]['witness']['witness_id'], ids)
+        self.assertEqual(len(ids), 2)
+        self.assertEqual(SP.exact_phrase(sets, 'the word', {'language': 'en'}), [])
+        self.assertNotIn(sets[2]['witness']['witness_id'], {r['payload']['witness_id'] for r in SP.embedding_records(sets)})
 
 
 if __name__ == '__main__':

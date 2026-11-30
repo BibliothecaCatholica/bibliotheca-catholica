@@ -180,6 +180,11 @@ def pick_principal(md, entries, ref):
     return None
 
 
+# USCCB daily pages that return 404 (not the usual 403 bot block) for these 2026 dates, and no
+# alternate URL form could be verified (QA weekly check, 30 November 2026). The link is left out.
+USCCB_MISSING = {'05-09', '06-30', '08-01', '08-12'}
+
+
 def usccb_url(md):
     month, day = md.split('-')
     return f'https://bible.usccb.org/bible/readings/{month}{day}26.cfm'
@@ -215,8 +220,11 @@ def build():
                 'citations': cites,
                 'lectionary': lect,
                 'weekday': ref.get('weekday'),
-                'usccb': usccb_url(md),
             }
+            if md in USCCB_MISSING:
+                day['readings']['note'] = 'The USCCB page for this date was not available. See the USCCB daily readings: ' + USCCB_DAILY
+            else:
+                day['readings']['usccb'] = usccb_url(md)
         else:
             day['readings'] = {
                 'year': None,

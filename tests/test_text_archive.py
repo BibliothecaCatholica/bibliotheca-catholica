@@ -70,9 +70,10 @@ class TextArchiveTests(unittest.TestCase):
         self.assertIn("object-src 'none'", h)
         self.assertNotIn('Access-Control-Allow-Origin', h)  # Cloudflare Pages' default (*) stays: the reader fetches cross-origin
         main = (ROOT / '_headers').read_text()
-        for line in ('X-Content-Type-Options: nosniff', 'Referrer-Policy: strict-origin-when-cross-origin', 'bluetooth=()'):
+        for line in ('X-Content-Type-Options: nosniff', 'Referrer-Policy: strict-origin-when-cross-origin'):
             self.assertIn(line, main)
             self.assertIn(line, h)
+        self.assertNotIn('bluetooth=()', main)  # Chrome warns on the unrecognized feature (QA, 2026-11-30)
 
     def test_export_cannot_overwrite_the_main_website(self):
         with self.assertRaises(ValueError):

@@ -48,7 +48,7 @@ class StudyAskTests(unittest.TestCase):
             self.assertIn(SP.ask_block(route), m, path)
             self.assertIn(sample, m, path)
             self.assertIn('Questions to ask Magisterium AI', m, path)
-            self.assertIn('the question is not filled in for you', m, path)
+            self.assertIn('Copy one, then paste it into the tool.', m, path)
             self.assertIn(SP.INDEPENDENT, m, path)
             self.assertIn('href="/about/magisterium-ai/"', m, path)
             self.assertIn(MAG, m, path)

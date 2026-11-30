@@ -140,6 +140,8 @@ def one_disclosure(body):
         n[0]+=1;return m.group(0) if n[0]==1 else ''
     return DISCL_RE.sub(keep,body)
 EPUBS=json.loads((ROOT/'data/epubs.json').read_text())['epubs'] if (ROOT/'data/epubs.json').exists() else {}  # published EPUBs (tools/build_epub.py --publish)
+from r2_links import R2Links  # noqa: E402  (Round 8, Job B3: links to verified R2 uploads only)
+R2L=R2Links.load()
 COVER_OG={}  # work id -> (edition id, alt text), filled in main() for hosted works with a rendered cover
 def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
     url=SITE+(route+'/' if route else '');t=E(title);d=E(desc)
@@ -579,6 +581,8 @@ def facts_time(m):
     m=int(m/10+0.5)*10;h,r=divmod(m,60)  # half up, as Math.round in scripts/library.js
     return 'about '+((str(h)+(' hour' if h==1 else ' hours')) if h else '')+(' ' if h and r else '')+((str(r)+' minutes') if r else '')+' of reading'
 
+OWN_NUM=re.compile(r'^(?:[IVXLC]+|\d+)[.)]\s')
+
 def work_about_html(w):
     """Optional unique copy, opening excerpt, and contents for a work page. Only works
     that record about, excerpt, or contents in data/library.json receive this block."""
@@ -596,7 +600,10 @@ def work_about_html(w):
         credit=('<p class="small excerpt-credit">'+E(ex['note'])+'</p>') if ex.get('note') else ''
         parts.append('<section class="work-excerpt"><h2>From the text</h2><blockquote'+lang+'>'+body+'</blockquote>'+credit+'</section>')
     if w.get('contents'):
-        parts.append('<section class="work-contents"><h2>Contents</h2><ul>'+''.join('<li>'+E(c)+'</li>' for c in w['contents'])+'</ul></section>')
+        # QA low (#178): several catalogue lists carry their own chapter numerals ("I. ...", "1. ..."); those lists drop the
+        # bullet so each entry shows one marker. Mirrored in scripts/library.js (OWN_NUM).
+        own=' class="own-numbers"' if any(OWN_NUM.match(c) for c in w['contents']) else ''
+        parts.append('<section class="work-contents"><h2>Contents</h2><ul'+own+'>'+''.join('<li>'+E(c)+'</li>' for c in w['contents'])+'</ul></section>')
     return ''.join(parts)
 
 def part_d_html(w,pd):
@@ -606,8 +613,10 @@ def part_d_html(w,pd):
             '<h2>About this edition</h2><p>'+E(pd['about'])+'</p>')
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
+HOME_TEMPLATE=ROOT/'tools/templates/index.html'
+STUDY_TEMPLATE=ROOT/'tools/templates/study/index.html'
 def main():
-    tpl=(ROOT/'index.html').read_text();global GA_TAG;GA_TAG=ga_tag(tpl);hub=json.loads((ROOT/'data/catholic-hub.json').read_text())
+    tpl=(HOME_TEMPLATE if HOME_TEMPLATE.exists() else ROOT/'index.html').read_text();global GA_TAG;GA_TAG=ga_tag(tpl);hub=json.loads((ROOT/'data/catholic-hub.json').read_text())
     lib=json.loads((ROOT/'data/library.json').read_text());guide=jsvar('data/guide.js','GUIDE_DATA')
     for w in lib['works']:
         e=hosted_ed(w)
@@ -765,7 +774,7 @@ def main():
                    lambda w:dict({'@type':'Person','name':w['author']},**({'url':SITE+'author/'+w['authorId']+'/'} if w.get('authorId') in auth_ids else {})))
     SUMMA=summa_pages(out,lib) if (ROOT/'data/summa.json').exists() else None
     for w in lib['works']:
-        eds=''.join('<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+(' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else '')+(' · <a download href="/'+E(EPUBS[e['id']]['path'])+'">EPUB (this edition)</a>' if e['id'] in EPUBS else '')+' · '+a(e['source'],'Source',True)+'</li>' for e in w['editions'])
+        eds=''.join('<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+(' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else '')+(' · <a download href="/'+E(EPUBS[e['id']]['path'])+'">EPUB (this edition)</a>' if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>' for e in w['editions'])
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')
         hosted=any(e.get('text') for e in w['editions'])
         by=byline(w)
@@ -783,6 +792,10 @@ def main():
                 '<p>This is the Latin prologue only. No English translation published before 1931 is known, so none is hosted here. The line <i lang="la">ignoratio Scripturarum, ignoratio Christi est</i> has a stable page at '+a('/work/jerome-isaiah-prologue/ignoratio-scripturarum/','/work/jerome-isaiah-prologue/ignoratio-scripturarum/')+'.</p>'
                 +'<h2>Reading editions &amp; sources</h2>')
         out['work/'+w['id']]=(w['title']+' · Bibliotheca Catholica',md,body,[book,crumbs(('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/'))])
+    # Original-scan pages (R2, Round 8 Job B3): books not yet transcribed whose scan is uploaded and verified; none while the bucket is empty
+    for it in R2L.scan_pages():
+        sr=R2L.scan_page(it,'/work/'+it['workId']+'/' if it.get('workId') in libw else None)
+        out[sr[0]]=(sr[1],sr[2],sr[3],[crumbs(('Discover & Read','library/'),(it['title'],sr[0]+'/'))],sr[5])
     # Stable Media URL for Jerome's line (a path, not a hash fragment: the app router would swallow a fragment).
     if 'jerome-isaiah-prologue' in libw:
         jw=libw['jerome-isaiah-prologue']; je=next(x for x in jw['editions'] if x.get('text'))
@@ -926,10 +939,20 @@ def main():
     # Hash routes with no static page (#/read/..., #/isidore/author=...) stay, each beside a real fallback link.
     unhash=lambda body:re.sub(r'href="/?#/([a-z0-9/-]+?)/?"',lambda m:'href="/'+m.group(1)+'/"' if m.group(1) in out else m.group(0),body)
     for route,v in out.items():
-        t,d,body=v[:3];body=unhash(body);f=ROOT/route/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(page(tpl,route,t,d,body,jsonld=v[3] if len(v)>3 else ()))
+        t,d,body=v[:3];body=unhash(body);f=ROOT/route/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(page(tpl,route,t,d,body,noindex=len(v)>4 and v[4],jsonld=v[3] if len(v)>3 else ()))
     man.write_text(''.join(r+'/index.html\n' for r in sorted(out)))
-    # /study/ is maintained by hand (not in `out`) but is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
-    urls=[SITE]+[SITE+r+'/' for r in sorted(list(out)+(['study'] if (ROOT/'study/index.html').exists() else []))]
+    study=ROOT/'study/index.html'
+    if STUDY_TEMPLATE.exists():
+        study.parent.mkdir(parents=True,exist_ok=True)
+        study.write_text(STUDY_TEMPLATE.read_text(encoding='utf-8'),encoding='utf-8')
+    study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
+    if study.exists():
+        footer=re.search(r'<footer class="footer">.*?</footer>',(ROOT/'index.html').read_text(),re.S).group(0)
+        st=re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S)
+        st=re.sub(r'<!-- Google tag \(gtag\.js\) -->.*?</script>\n<script>.*?</script>\n',lambda m:GA_TAG,st,count=1,flags=re.S)  # the same host-gated tag
+        study.write_text(st)
+    # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
+    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
     (ROOT/'robots.txt').write_text('# Bibliotheca Catholica\nUser-agent: *\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\nSitemap: '+SITE+'sitemap.xml\n')
     (ROOT/'404.html').write_text('''<!doctype html><html lang="en"><head>
@@ -938,13 +961,6 @@ def main():
 if(p&&/^[A-Za-z0-9._~%\\/-]+$/.test(p)){location.replace('/#/'+p+location.search);return}location.replace('/#/404')})();</script></head>
 <body><p>Page not found. <a href="/">Go to Bibliotheca Catholica</a>.</p></body></html>
 ''')
-    study=ROOT/'study/index.html'
-    study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
-    if study.exists():
-        footer=re.search(r'<footer class="footer">.*?</footer>',(ROOT/'index.html').read_text(),re.S).group(0)
-        st=re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S)
-        st=re.sub(r'<!-- Google tag \(gtag\.js\) -->.*?</script>\n<script>.*?</script>\n',lambda m:GA_TAG,st,count=1,flags=re.S)  # the same host-gated tag
-        study.write_text(st)
     print(len(out),'pages;',len(urls),'sitemap URLs')
     import build_drafts;build_drafts.build()
 if __name__=='__main__':main()

@@ -103,7 +103,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   # Chesterton polish batch 8 (November 23, 2026)
                   ('all-things-considered', 'pg-11505'), ('alarms-discursions', 'pg-9656'), ('miscellany-of-men', 'pg-2015'),
                   # Chesterton polish batch 9 (November 23, 2026)
-                  ('crimes-of-england', 'pg-11554'), ('uses-of-diversity', 'pg-60057'), ('fancies-versus-fads', 'pg-60164')):
+                  ('crimes-of-england', 'pg-11554'), ('uses-of-diversity', 'pg-60057'), ('fancies-versus-fads', 'pg-60164'),
+                  # Chesterton hand map: What I Saw in America (November 23, 2026)
+                  ('what-i-saw-america', 'pg-27250')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

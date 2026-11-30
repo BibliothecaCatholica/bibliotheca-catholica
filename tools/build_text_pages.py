@@ -108,6 +108,8 @@ PART_D={
     'crimes-of-england':{'about':'Project Gutenberg #11554: first published in 1915; the file names MCMXVI (1916). Ten chapters, the first a letter to “Professor Whirlwind,” and a closing note on the word “English.”'},
     'uses-of-diversity':{'about':"Project Gutenberg #60057: first published in 1920; the transcribed copy is a Methuen & Co., London printing. Thirty-five essays, as the book's contents lists them; the publisher's catalogue at the end stays in the reader."},
     'fancies-versus-fads':{'about':"Project Gutenberg #60164: first published in 1923; the transcribed copy is a Methuen & Co., London printing. The author's introduction and thirty essays, as the book's contents lists them; a short closing passage the contents does not list stays with the last essay, and the publisher's catalogue at the end stays in the reader."},
+    # Chesterton hand map: What I Saw in America (November 23, 2026). Each sentence restates the edition's record and its map.
+    'what-i-saw-america':{'about':"Project Gutenberg #27250: first published in 1922; the transcribed copy is a Hodder and Stoughton, London printing. Nineteen chapters, as the book's contents lists them; the footnote stays with its chapter."},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

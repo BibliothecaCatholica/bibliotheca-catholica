@@ -126,8 +126,10 @@ class Layout(unittest.TestCase):
     def test_hand_fixes_are_logged(self):
         for r in RECORDS:
             for f in r.get('handFixes', []):
-                self.assertEqual(set(f), {'leaf', 'page', 'ocr', 'reading'}, r['id'])
-                self.assertNotEqual(f['ocr'], f['reading'], r['id'])
+                self.assertLessEqual({'leaf', 'page', 'ocr', 'reading'}, set(f), r['id'])
+                self.assertLessEqual(set(f), {'leaf', 'page', 'ocr', 'reading', 'heading'}, r['id'])  # `heading`: a title line (Fichter)
+                # a reading equal to the OCR is a keep mark (a heading or body line checked on the image), never empty
+                self.assertTrue(f['ocr'] != f['reading'] or f['reading'].strip(), r['id'])
 
     def test_lost_line_end_hyphen_rejoined_when_the_whole_is_common(self):
         # Samuel Johnson's scan drops every line-end hyphen: "the imagina" / "tion to riot" is one word, even though
@@ -222,6 +224,204 @@ class VerseLayout(unittest.TestCase):
         self.assertIn('longed-for', text.split('\n')[0])
 
 
+class ReadGateProcess(unittest.TestCase):
+    """Owner-approved read-gate process (November 22, 2026): a second OCR chosen per line, sample-verified foreign words,
+    back matter that may be left out, and a recorded method for every score."""
+    V = {'the': 99, 'church': 50, 'of': 99, 'in': 99, 'rome': 20, 'and': 99}
+
+    def line(self, text, top, y, x=100, x2=900):
+        return {'x': x, 'x2': x2, 'top': top, 'y': y, 'h': y - top, 'text': text, 'paraStart': False, 'para': 0}
+
+    def test_second_ocr_line_taken_only_when_it_reads_more_words(self):
+        arch = [self.line('the cxqrch of Rome', 100, 140), self.line('in the church', 160, 200), self.line('and Rome', 220, 260)]
+        tess = [self.line('the church of Rome', 102, 141), self.line('in tlie church', 161, 199), self.line('and', 221, 259)]
+        out, counts = T.choose_lines(arch, tess, self.V)
+        self.assertEqual([l['text'] for l in out], ['the church of Rome', 'in the church', 'and Rome'])
+        self.assertEqual(counts, {'tesseract': 1, 'archive.org': 2})  # a worse or shorter reading never replaces a line
+        self.assertEqual(out[0]['engine'], 'tesseract')
+
+    def test_hand_fixed_numeral_and_ornament_are_kept_and_stand_alone(self):
+        """A chapter numeral or ornament row restored by hand (Grant, November 23, 2026) is printed text: body() keeps it
+        though it has no known word near the top of the page, and it is a paragraph of its own."""
+        page = [self.line('ne ha', 700, 790, x=400, x2=600)] + [self.line('the church of Rome and the church', 1100 + 60 * i, 1140 + 60 * i)
+                                                             for i in range(6)]
+        self.assertNotIn('ne ha', [l['text'] for l in T.body([dict(l) for l in page], 3800, set(), self.V)])
+        e = {'edition': 'ed-x', 'firstLeaf': 0, 'handFixes': [{'leaf': 0, 'page': None, 'ocr': 'ne ha', 'reading': '. . 1 . .'}]}
+        raw = [(3800, [dict(l) for l in page])]
+        T.apply_hand_fixes(raw, e)
+        kept = T.body(raw[0][1], 3800, set(), self.V)
+        self.assertEqual(kept[0]['text'], '. . 1 . .')
+        self.assertTrue(T.alone('. . 1 . .') and T.alone('* * * *'))
+        self.assertFalse(T.alone('JOHN ENGLAND') or T.alone('1824 January 4.') or T.alone(''))
+
+    def test_imprint_and_text_after_an_ornament_are_not_footnotes(self):
+        body = [self.line('the church of Rome and the church of Rome', 400 + 60 * i, 440 + 60 * i) for i in range(5)]
+        imprint = [self.line('THE BRUCE PUBLISHING COMPANY', 3000, 3030), self.line('MILWAUKEE', 3060, 3090)]
+        kept, notes = T.split_notes(body + imprint, 3800)
+        self.assertEqual(notes, [])
+        orn = dict(self.line('* * * *', 760, 790), hand=True)
+        after = [self.line('in the church of Rome and', 900 + 40 * i, 925 + 40 * i) for i in range(4)]
+        kept, notes = T.split_notes(body + [orn] + after, 3800)
+        self.assertEqual(notes, [])
+
+    def test_keep_mark_holds_a_heading_and_keeps_body_text_out_of_the_notes(self):
+        """A hand fix whose reading equals the OCR is a keep mark (Furfey, November 23, 2026): the line is printed body
+        text, so body() keeps a heading the layout rules took for a running head, and no footnote starts at it."""
+        body = [self.line('the church of Rome and the church of Rome', 400 + 60 * i, 440 + 60 * i) for i in range(5)]
+        small = [self.line('in the church of Rome and', 2900 + 40 * i, 2925 + 40 * i) for i in range(3)]
+        self.assertTrue(T.split_notes(body + [dict(l) for l in small], 3800)[1])  # smaller type set apart: a note
+        e = {'edition': 'ed-x', 'firstLeaf': 0, 'handFixes': [{'leaf': 0, 'page': None, 'ocr': 'in the church of Rome and', 'reading': 'in the church of Rome and'}]}
+        raw = [(3800, body + [dict(l) for l in small[:1]])]
+        T.apply_hand_fixes(raw, e)
+        lines = raw[0][1] + [dict(l) for l in small[1:]]
+        self.assertTrue(lines[5].get('kept'))
+        self.assertEqual(T.split_notes(lines, 3800)[1], [])
+
+    def test_a_paragraph_with_more_than_eight_unread_words_counts_them_all(self):
+        """The record lists at most 8 unread words per flagged paragraph, but the score counts every one (the bug fixed
+        with this process, November 22, 2026: the old count stopped at 8). Built end to end from a one-page djvu file."""
+        import tempfile
+        bad = ['blorf', 'zinth', 'quapple', 'drevvin', 'skorl', 'mimbat', 'vrask', 'plinth', 'grozzle', 'thwamp', 'kriv', 'blenth']
+        words = ['the', 'church'] + bad[:6] + ['of', 'rome'] + bad[6:] + ['and', 'the']
+        line = lambda ws, y: '<LINE>' + ''.join('<WORD coords="%d,%d,%d,%d">%s</WORD>' % (200 + 150 * i, y + 90, 330 + 150 * i, y, w)
+                                                for i, w in enumerate(ws)) + '</LINE>'
+        xml = ('<?xml version="1.0"?><DjVuXML><BODY><OBJECT usemap="scan_0001.djvu" width="2600" height="3000"><HIDDENTEXT>'
+               '<PAGECOLUMN><REGION><PARAGRAPH>' + line(words[:8], 900) + line(words[8:], 1000) + line(['and', 'the', 'church'], 1100) +
+               '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>')
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(xml)
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            out = T.build({'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0}, d, self.V)
+        flagged, words_n, unknown = out[2], out[3], out[4]
+        self.assertEqual(len(flagged), 1)
+        self.assertEqual(len(flagged[0]['words']), 8)  # the record lists the first 8
+        self.assertEqual(flagged[0]['n'], 12)
+        self.assertEqual(unknown, 12)  # but all 12 count against the gate
+        self.assertEqual(words_n, len(words) + 3)
+
+    def test_a_heading_fix_stands_alone_in_prose(self):
+        """A mixed-case chapter title marked `heading` in its hand fix is its own paragraph; without the flag it runs on."""
+        import tempfile
+        lines = [(['Spiritual', 'Whirlwind'], 900), (['the', 'church', 'of', 'rome', 'and', 'the', 'church', 'of'], 1000),
+                 (['rome', 'and', 'the', 'church', 'of', 'rome.'], 1100)]
+        out = ''.join('<LINE>' + ''.join('<WORD coords="%d,%d,%d,%d">%s</WORD>' % (200 + 160 * i, y + 90, 340 + 160 * i, y, w)
+                                         for i, w in enumerate(ws)) + '</LINE>' for ws, y in lines)
+        xml = ('<?xml version="1.0"?><DjVuXML><BODY><OBJECT usemap="scan_0001.djvu" width="2600" height="3000"><HIDDENTEXT>'
+               '<PAGECOLUMN><REGION><PARAGRAPH>' + out + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>')
+        V = dict(self.V, spiritual=5, whirlwind=5)
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(xml)
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            e = {'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0}
+            plain = T.build(dict(e), d, V)[0]
+            marked = T.build(dict(e, handFixes=[{'leaf': 0, 'page': None, 'ocr': 'Spiritual Whirlwind', 'reading': 'Spiritual Whirlwind',
+                                                 'heading': True}]), d, V)[0]
+        self.assertTrue(any(p.startswith('Spiritual Whirlwind the church') for p in plain))
+        self.assertIn('Spiritual Whirlwind', marked)
+        self.assertTrue(any(p.startswith('the church of rome') for p in marked))
+
+    def test_blank_leaves_are_read_as_empty_and_recorded(self):
+        """A leaf checked on the image as blank (show-through only) yields no text, and the record lists it."""
+        import tempfile
+        def obj(n, words):
+            return ('<OBJECT usemap="scan_%04d.djvu" width="2600" height="3000"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH><LINE>' % n
+                    + ''.join('<WORD coords="%d,990,%d,900">%s</WORD>' % (200 + 160 * i, 340 + 160 * i, w) for i, w in enumerate(words))
+                    + '</LINE></PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT>')
+        xml = ('<?xml version="1.0"?><DjVuXML><BODY>' + obj(1, ['the', 'church', 'of', 'rome', 'and', 'the', 'church'])
+               + obj(2, ['mri', 'Wi', 'ee', 'a!', 'Lan']) + '</BODY></DjVuXML>')
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(xml)
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            e = {'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 1}
+            plain = T.build(dict(e), d, self.V)
+            blank = T.build(dict(e, blankLeaves=[1]), d, self.V)
+            with self.assertRaises(AssertionError):
+                T.build(dict(e, blankLeaves=[5]), d, self.V)
+        self.assertTrue(any('mri' in p for p in plain[0]))
+        self.assertFalse(any('mri' in p for p in blank[0]))
+        self.assertLess(blank[4], plain[4])  # fewer unread words
+        self.assertEqual(T.read_gate_record(dict(e, blankLeaves=[1]), blank[3], blank[4], blank[7])['blankLeaves'], [1])
+
+    def test_verse_leaves_keep_lines_only_on_those_leaves(self):
+        """Per-leaf verse ranges (Meyer, round 5): `verseLeaves` keeps printed lines on the leaves it names, while the
+        other leaves are prose, so a line-end hyphen in the introduction is still rejoined. Without it nothing changes."""
+        import tempfile
+        def obj(n, lines):
+            out = ''.join('<LINE>' + ''.join('<WORD coords="%d,%d,%d,%d">%s</WORD>' % (200 + 160 * i, y + 90, 340 + 160 * i, y, w)
+                                             for i, w in enumerate(ws)) + '</LINE>' for ws, y in lines)
+            return ('<OBJECT usemap="scan_%04d.djvu" width="2600" height="3000"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH>' % n
+                    + out + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT>')
+        prose = [(['the', 'church', 'of', 'rome', 'and', 'the', 'devel-'], 900), (['opment', 'of', 'the', 'church', 'and', 'rome'], 1000),
+                 (['and', 'the', 'church', 'of', 'rome', 'and', 'the'], 1100)]
+        verse = [(['the', 'church', 'of', 'rome'], 900), (['and', 'the', 'rome'], 1000), (['of', 'the', 'church'], 1100)]
+        xml = '<?xml version="1.0"?><DjVuXML><BODY>' + obj(1, prose) + obj(2, verse) + '</BODY></DjVuXML>'
+        V = dict(self.V, development=5)
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(xml)
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            e = {'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 1}
+            plain = T.build(dict(e), d, V)[0]
+            mixed = T.build(dict(e, verseLeaves=[[1, 1]]), d, V)[0]
+        self.assertTrue(any('development of the church' in p for p in plain))
+        self.assertTrue(any('development of the church' in p for p in mixed))  # the prose leaf still rejoins
+        self.assertIn('the church of rome\nand the rome\nof the church', mixed)  # the verse leaf keeps its lines
+        self.assertFalse(any('\n' in p for p in plain))
+
+    def test_tesseract_tsv_is_scaled_to_the_djvu_coordinates(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            img = Path(d) / '0001-s2.jpg'
+            img.write_bytes(b'')
+            img.with_suffix('.eng.tsv').write_text(
+                'level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n'
+                '1\t1\t0\t0\t0\t0\t0\t0\t1000\t1500\t-1\t\n'
+                '5\t1\t1\t1\t1\t1\t100\t200\t50\t20\t95\tThe\n5\t1\t1\t1\t1\t2\t160\t200\t80\t20\t95\tChurch\n')
+            lines = T.tesseract_lines(img, 'eng', 2000)
+        self.assertEqual(lines, [{'x': 200, 'x2': 480, 'top': 400, 'y': 440, 'h': 40, 'text': 'The Church'}])
+
+    def test_foreign_sample_is_reproducible_and_large_enough(self):
+        forms = ['form%d' % i for i in range(400)]
+        a = T.foreign_sample('ed-x', 'lat', forms)
+        self.assertEqual(a, T.foreign_sample('ed-x', 'lat', list(reversed(forms))))
+        self.assertEqual(len(a), 40)  # 10% of 400
+        self.assertEqual(len(T.foreign_sample('ed-x', 'lat', forms[:100])), 30)  # at least 30
+        self.assertEqual(len(T.foreign_sample('ed-x', 'lat', forms[:12])), 12)  # every form when fewer than 30
+
+    def test_foreign_words_count_only_with_a_clean_sample_or_a_full_check(self):
+        forms = ['verbum%d' % i for i in range(50)]
+        e = {'edition': 'ed-y', 'foreignWords': {'lat': {'forms': forms, 'checked': T.foreign_sample('ed-y', 'lat', forms)}}}
+        read, rec = T.foreign_read(e)
+        self.assertEqual(read, set(forms))
+        self.assertEqual(rec['lat']['result'], 'every sampled form correct')
+        e['foreignWords']['lat']['checked'] = forms[:30]  # not the drawn sample
+        with self.assertRaises(AssertionError):
+            T.foreign_read(e)
+        e['foreignWords']['lat'] = {'forms': forms, 'wrong': ['verbum3']}  # a wrong form without a full check
+        with self.assertRaises(AssertionError):
+            T.foreign_read(e)
+        e['foreignWords']['lat']['allChecked'] = True
+        read, rec = T.foreign_read(e)
+        self.assertNotIn('verbum3', read)
+        self.assertEqual(len(read), 49)
+
+    def test_only_back_matter_may_be_left_out(self):
+        e = {'edition': 'z', 'ia': 'scanid', 'lastLeaf': 220, 'omitted': [{'what': 'the index', 'leaves': [222, 226], 'pages': '205-209'}]}
+        T.check_omitted(e)
+        self.assertEqual(T.omitted_sentence(e), ' Left out of this text: the index (pages 205-209); read them in the full scan at '
+                                                'https://archive.org/details/scanid.')
+        two = dict(e, omitted=[{'what': 'the bibliography', 'leaves': [221, 221], 'pages': '181-188'}, {'what': 'the index', 'leaves': [222, 226], 'pages': '189-194'}])
+        self.assertIn('the bibliography (pages 181-188) and the index (pages 189-194); read', T.omitted_sentence(two))  # no comma for two
+        with self.assertRaises(AssertionError):
+            T.check_omitted({'edition': 'z', 'lastLeaf': 220, 'omitted': [{'what': 'chapter one', 'leaves': [30, 40], 'pages': '1-10'}]})
+
+    def test_the_method_is_recorded_with_the_score(self):
+        rg = T.read_gate_record({'firstLeaf': 6, 'lastLeaf': 221, 'verifiedWords': ['a', 'b']}, 1000, 4,
+                                {'secondOcr': {'engine': 'tesseract 5.3.4', 'langs': 'eng+lat', 'scale': 1,
+                                               'lineChoices': {'archive.org': 9, 'tesseract': 1}}, 'foreignWords': {}})
+        self.assertEqual((rg['readRate'], rg['gate'], rg['leavesScored'], rg['verifiedWords']), (0.996, 0.995, [6, 221], 2))
+        self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
+        self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
+
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:
@@ -232,6 +432,14 @@ class Records(unittest.TestCase):
             self.assertIn('Not a manual proofread.', text, r['id'])
             self.assertIn('*** START OF THE TRANSCRIPTION ***', text, r['id'])
             self.assertGreaterEqual(r['readRate'], 0.995, r['id'])  # unread words stay flagged; this is the gate
+            if 'readGate' in r:  # recorded with every score since November 22, 2026
+                self.assertEqual((r['readGate']['readRate'], r['readGate']['gate']), (r['readRate'], 0.995), r['id'])
+                self.assertEqual(r['unknownWords'], sum(f.get('n', len(f['words'])) for f in r['flagged']), r['id'])
+            for lang, d in r.get('foreignWords', {}).items():
+                if not d['wrong']:
+                    self.assertEqual(d['sample'], T.foreign_sample(r['id'], lang, d['forms']), (r['id'], lang))
+            if r.get('omitted'):
+                self.assertIn('Left out of this text:', text, r['id'])
             self.assertEqual(r['flaggedBlocks'], len(r['flagged']), r['id'])
             self.assertEqual(r['corrections'], len(r['correctionList']), r['id'])
             self.assertIn(r['rightsBasis'], ('pd-date', 'pd-nonrenewal'), r['id'])

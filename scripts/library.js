@@ -130,6 +130,17 @@ function editionRow(w,e,primary){
  return '<li class="ed-row"><p class="ed-sum"><b>'+esc(e.label)+'</b> · '+esc(e.language||'English')+(who?' · '+who:'')+(window.BCRights?window.BCRights.badge(window.BCRights.edition(e)):'')+'</p><p class="ed-acts">'+acts.join(' · ')+'</p><details class="ed-details"><summary>Source and rights details</summary>'+(e.note?'<p>'+esc(e.note)+'</p>':'')+'<p>'+esc(e.rights)+' · Source checked '+esc(e.checked)+'</p></details></li>';
 }
 function way(label,body,id){return body?'<li class="way"'+(id?' id="'+id+'"':'')+'><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>':''}
+function workAbout(w){
+ var h='';
+ if(w.about&&w.about.length)h+='<section class="work-about"><h2>About this work</h2>'+w.about.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+'</section>';
+ if(w.excerpt&&w.excerpt.text){
+  var paras=String(w.excerpt.text).trim().split(/\n\s*\n/);
+  var body=paras.filter(Boolean).map(function(p){return '<p>'+(w.excerpt.verse?esc(p).replace(/\n/g,'<br>\n'):esc(p.replace(/\s+/g,' ').trim()))+'</p>'}).join('');
+  h+='<section class="work-excerpt"><h2>From the text</h2><blockquote'+(w.excerpt.lang?' lang="'+esc(w.excerpt.lang)+'"':'')+'>'+body+'</blockquote>'+(w.excerpt.note?'<p class="small excerpt-credit">'+esc(w.excerpt.note)+'</p>':'')+'</section>';
+ }
+ if(w.contents&&w.contents.length)h+='<section class="work-contents"><h2>Contents</h2><ul'+(w.contents.some(function(c){return OWN_NUM.test(c)})?' class="own-numbers"':'')+'>'+w.contents.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul></section>';
+ return h;
+}
 function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w){render('<h1>Work not found</h1><a href="#/library">Browse the library</a>','library');return}
  var full=w.editions.filter(function(e){return e.access==='full-text'}),refs=w.editions.filter(function(e){return e.access==='reference'});
  var hosted=full.find(function(e){return e.text}),ext=!hosted&&full[0];
@@ -154,7 +165,7 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  var PD=hosted&&(window.TEXT_PAGES||{})[w.id]&&window.TEXT_PAGES[w.id].d,titlePage='';
  if(PD){cta='<a class="btn" href="#/read/'+w.id+'/'+hosted.id+'">Read</a>'+(recs.length?'<button type="button" class="choice" data-jump="way-listen">Listen</button>':'')+'<a class="choice" download href="'+esc(hosted.text)+'">Download</a>';
   titlePage='<p class="work-facts">'+[factsWords(PD.words),factsTime(PD.minutes)].filter(Boolean).map(esc).join(' · ')+'</p>'}
- render('<a class="backlink" href="#/library">← Reading room</a><div class="page-head work-head'+(hosted?' has-cover':'')+'">'+coverImg(hosted,'work-cover',220).replace(' loading="lazy"','')+'<div class="eyebrow">'+esc(w.category)+'</div><h1>'+esc(w.title)+'</h1><p class="lede">'+(w.authorId?'<a href="#/author/'+w.authorId+'">'+esc(w.author)+'</a>':relatedBy(w))+(w.date?' <span class="muted">· '+esc(w.date)+'</span>':'')+'</p><p class="work-desc">'+esc(firstSentence(w.description))+'</p>'+relatedNote(w)+titlePage+(cta?'<p class="work-cta'+(PD?' work-choices':'')+'">'+cta+'</p>':'')+'</div>'+(PD?'<section class="about-edition"><h2>About this edition</h2><p>'+esc(PD.about)+'</p></section>':'')
+ render('<a class="backlink" href="#/library">← Reading room</a><div class="page-head work-head'+(hosted?' has-cover':'')+'">'+coverImg(hosted,'work-cover',220).replace(' loading="lazy"','')+'<div class="eyebrow">'+esc(w.category)+'</div><h1>'+esc(w.title)+'</h1><p class="lede">'+(w.authorId?'<a href="#/author/'+w.authorId+'">'+esc(w.author)+'</a>':relatedBy(w))+(w.date?' <span class="muted">· '+esc(w.date)+'</span>':'')+'</p><p class="work-desc">'+esc(firstSentence(w.description))+'</p>'+relatedNote(w)+titlePage+(cta?'<p class="work-cta'+(PD?' work-choices':'')+'">'+cta+'</p>':'')+'</div>'+(PD?'<section class="about-edition"><h2>About this edition</h2><p>'+esc(PD.about)+'</p></section>':'')+workAbout(w)
   +(full.length?'':'<p class="callout">The complete book is not available in this site’s reader. Excerpts and previews show only part of a book.</p>')
   +partsList(w)+seriesList(w)
   +(full.length?'<section class="work-editions"><h2>'+(full.length>1?'Editions':'Edition')+'</h2><ul class="rows">'+(hosted?editionRow(w,hosted,true):'')+(ext?editionRow(w,ext,false):'')+others.map(function(e){return editionRow(w,e,false)}).join('')+'</ul></section>':'')
@@ -166,6 +177,7 @@ function factsWords(n){return 'about '+(Math.round(n/1000)*1000).toLocaleString(
 function factsTime(m){m=Math.round(m/10)*10;var h=Math.floor(m/60),r=m%60;return 'about '+(h?h+(h===1?' hour':' hours'):'')+(h&&r?' ':'')+(r?r+' minutes':'')+' of reading'}
 function related(render){render('<div class="page-head"><div class="eyebrow">Explore Christian literature</div><h1>Related Christian Writers</h1><p class="lede">C. S. Lewis · Anglican · apologist and novelist</p><p>Start with an excerpt or a limited edition preview, then find a complete library copy. Each book below has its own reading link. These writings are identified by their tradition alongside the Catholic collection.</p><p><a href="#/reading/related-christian">Follow the reading path →</a></p></div>'+cards(C.works.filter(function(w){return w.tradition==='Anglican'}))+((C.relatedAuthors||[]).length?'<h2>Writers with their own pages</h2><ul>'+C.relatedAuthors.map(function(r){return '<li><a href="/author/'+r.id+'/">'+esc(r.name)+' ('+r.born+'–'+r.died+')</a> '+raBadge(r)+'</li>'}).join('')+'</ul>':''),'library')}
 // Standard Ebooks texts (The Incredulity of Father Brown, 2026-11-09): same words as SE_NOTICE in tools/build_static.py
+var OWN_NUM=/^(?:[IVXLC]+|\d+)[.)]\s/;  // contents entries with their own numerals (tools/build_static.py OWN_NUM)
 var AUTO_LABEL='Automatic layout: wrapped lines are joined and _underscored_ words shown in italics for easier reading. The text is unchanged; turn on Original line breaks in the Aa menu to see the file as it is.';
 var SE_NOTICE='This text comes from the Standard Ebooks edition, which its producers dedicate to the public domain (CC0 1.0); it is not a Project Gutenberg eBook. Bibliotheca Catholica corrected it to the wording of the first printings where they differ; each correction is listed in the edition’s provenance record.';
 var EBIBLE_NOTICE='This text comes from eBible.org. It is in the public domain in the United States. eBible.org notices are retained. It is not a Project Gutenberg eBook.';

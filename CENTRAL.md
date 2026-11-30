@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated November 21, 2026 (America/Chicago). This is the single living coordination file for every contributor: the Grok bots, ChatGPT (and Codex), Claude (and Claude Code), and anyone else.
+When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated November 21, 2026 (America/Chicago). This is the single living coordination file for every contributor: the Grok bots, ChatGPT (and Codex), Gemini (and Antigravity), Claude (and Claude Code), and anyone else.
 
 ## Project and authority
 

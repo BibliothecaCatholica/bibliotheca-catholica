@@ -9,7 +9,9 @@ class Resilience(unittest.TestCase):
         s=(ROOT/'index.html').read_text()
         self.assertRegex(s,r'<form[^>]+id="site-search"[^>]+action="/search/"[^>]+method="get"')
         self.assertIn('name="lookup"',s);self.assertIn('type="submit" class="search-submit"',s)
-        self.assertIn('aria-controls="suggest"',s);self.assertIn('role="alert" hidden',s)
+        self.assertIn('aria-controls="suggest"',s);self.assertIn('<section id="app-status" class="app-status" role="status" hidden data-nosnippet></section>',s)
+        # The failure notice is written by scripts/boot.js only after a real failure: no error words in crawled HTML
+        self.assertNotIn('could not start',s);self.assertIn('<div class="no-script" data-nosnippet>',s)
         self.assertLess(s.index('scripts/boot.js'),s.index('<body>'))
         self.assertIn('strict-origin-when-cross-origin',s)
         self.assertIn('Official source repository',s)

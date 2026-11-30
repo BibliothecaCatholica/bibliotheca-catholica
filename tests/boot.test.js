@@ -10,10 +10,12 @@ function boot(){
 test('a missing core script reveals recovery without removing plain content',()=>{
  const x=boot();x.events.error({target:{tagName:'SCRIPT',src:'https://bibliothecacatholica.com/data/library.js?v=1'}});
  assert.equal(x.notice.hidden,false);assert(x.classes.has('app-unavailable'));
+ assert.match(x.notice.innerHTML,/still work/);assert.ok(!/could not start|error/i.test(x.notice.innerHTML),'quiet wording');
 });
 test('blocked analytics and successful startup do not produce a false site failure',()=>{
  const x=boot();x.events.error({target:{tagName:'SCRIPT',src:'https://www.googletagmanager.com/gtag/js?id=G-HFG445Y1LT'}});
  x.window.BCBoot.ready();x.events.DOMContentLoaded();assert.equal(x.notice.hidden,true);assert.equal(x.timers.size,0);
+ assert.equal(x.notice.innerHTML,undefined,'no notice text is written during a normal start');
 });
 test('startup timeout displays recovery and ready cancels the timeout',()=>{
  const x=boot();x.events.DOMContentLoaded();assert.equal(x.timers.size,1);[...x.timers.values()][0]();assert.equal(x.notice.hidden,false);

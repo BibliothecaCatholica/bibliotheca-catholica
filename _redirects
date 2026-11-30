@@ -1,0 +1,16 @@
+# Cloudflare Pages redirects (maintained by hand, like _headers; tests/test_redirects.py checks every line).
+# Only paths with no page of their own: each source must not exist as a built page, and each target must.
+# Exact paths only (no splats); never redirect a missing page to the home page.
+
+# Bare section prefixes (no index page): the section's own listing page.
+/author /authors/ 301
+/author/ /authors/ 301
+/work /library/ 301
+/work/ /library/ 301
+/isidore/book /isidore/ 301
+/isidore/book/ /isidore/ 301
+/isidore/folders /isidore/ 301
+/isidore/folders/ /isidore/ 301
+
+# Renamed downloads (content moved to a new edition file).
+/downloads/epub/council-of-trent-peo-trent-1848.32c0bc8877d4.epub /downloads/epub/council-of-trent-peo-trent-1848-r2.8906a081e2eb.epub 301

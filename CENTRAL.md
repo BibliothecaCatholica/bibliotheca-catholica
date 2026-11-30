@@ -47,6 +47,11 @@ As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chester
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-11-30, Claude (Claude Code): open-corpora ingestion prototype (draft PR, branch `feat/open-corpora-ingestion-schema`)
+
+- Added `tools/ingest/` (license gate on `rights_rule.pd_last_year()`, `bc-norm/1` normalized text, `_source.json` provenance mapping, CatholicCorpus and SCTA adapters, hybrid-search prototype) and `docs/architecture/` (parallel-text schema, hybrid search). Tooling and docs only: output goes to `.ingest/` (gitignored); nothing hosted, `data/` untouched.
+- CatholicCorpus audit (47,404 files): 3,239 admit, 9,946 quarantine (Corpus Corporum non-commercial; Rahlfs CC BY-NC-SA), 54 exclude, 34,165 review (Divine Office, eBible, CSEL, and seven collections with no sidecars). SCTA is CC BY-NC-SA 4.0 throughout: quarantined. Next: owner review of the PR's edge cases; per-volume CSEL years; a JS port of `bc-norm/1` tested on `tests/fixtures/ingest/normalize-vectors.json`.
+
 ### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
 
 - Merged #188, #189, and #190 to `main` (`c1ecc78682`); left draft #170 parked.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-11-29, Claude (Claude Code): UX, SEO, and navigation pass (merged as #188-#190)
 
 - Stacked branches `claude/ux-seo-ia-p0` (quiet no-JS notice with data-nosnippet; counts and footer date from data; dateless static Today line; alt guard), `-p1` (Isidore canonical subjects, off-topic titles hidden, curated sort; five nav groups), `-p2` (Curated Catalog, Hosted here only, broader shelves, grouped Recently added; Copy buttons; one home newsletter CTA). Display only: data and CC0 exports unchanged. Follow-ups: seasonal newsletter copy after Dec 24 (`HOME_NL_SEASON`, footer line); `data/study/calendar.json` ends 2027-12-31.
-
-### 2026-11-24, Claude (Claude Code): round 9 (merges, Meyer and Fichter live)
-
-- Merged #162, #166 (texts export writes no CNAME), #154, #158, #159, #163 (Meyer), #164 (Fichter), #175 (hotfix: #159's squash had put conflict markers in every page footer; `tests/test_no_conflict_markers.py` now guards it), #171, #169, #172, #173, #161. Texts re-export for Meyer and Fichter merged (texts #8); both show Read here.
-- Waiting on QA: #167 (account ID removed; no R2 upload until it passes), #168, #157 (restack had conflicts), #160, #174 (HSTS, Micah decides), #176 (switch runbook), #177 (cleanup audit); #170 held to Dec 27. Not done: the Grant, Furfey, and Cassidy `-r2` editions (findings in `docs/research/gate-damage-2026-11/`), the Teresa hand pass, Jobs G and M, the #135/#138 parity re-proof, and Reeves.
 
 ## Open items
 

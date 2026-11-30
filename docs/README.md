@@ -17,6 +17,7 @@ Start with [AGENTS](../AGENTS.md) and [CENTRAL](../CENTRAL.md). CENTRAL is the h
 | [COLLECTION-REVIEW](COLLECTION-REVIEW.md) | Dated collection assessment; not the current backlog |
 | HOSTED-TEXT-INVENTORY, HOSTED-TEXT-QUALITY, LIBRARIES-AND-ARCHIVES, AUTHOR-PAGES, PALETTE-NAVIGATION, READING-DESIGN-REFRESH | Topic references; search the inventory with grep rather than reading it whole |
 | [claude-code-chesterton-prompt](claude-code-chesterton-prompt.md) | Prompt for the full Orthodoxy flow on the unstructured editions (see HOLDS) |
+| [architecture/](architecture/) | Proposals with prototypes in `tools/ingest/`: the [parallel-text schema](architecture/parallel-text-schema.md) and license-gated open-corpora ingestion, and [hybrid search](architecture/hybrid-search.md); not hosting decisions |
 | [research/](research/) | Dated research: Chesterton and councils source tables, renewal checks, design directions, and the [design refresh screenshots](research/design-refresh-2026-11/README.md) |
 | `static-pages.txt` | Generated list of static pages; search with grep, never edit by hand |
 | [archive/](archive/) | Historical records: [implementation history](archive/IMPLEMENTATION-HISTORY.md), [October 22 project review](archive/PROJECT-REVIEW-2026-10-22.md), [October 26 quality audit](archive/QUALITY-AUDIT-2026-10-26.md), [October 21 validation snapshot](archive/VALIDATION.md); not the backlog or release verification |

@@ -1,0 +1,264 @@
+[
+ {
+  "schema": "bibliotheca/parallel-text/1",
+  "witness": {
+   "witness_id": "example.sblgnt.john",
+   "work_id": "bible.john",
+   "language": "grc",
+   "role": "source",
+   "title": "SBL Greek New Testament: John",
+   "ref_scheme": "canonical",
+   "citation_scheme": [
+    "chapter",
+    "verse"
+   ],
+   "collection": "example"
+  },
+  "provenance": {
+   "source_repo": "example",
+   "source_revision": "example-not-a-real-revision",
+   "source_path": "example/example.sblgnt.john.txt",
+   "source_url": null,
+   "upstream_url": null,
+   "sha256": "abfd77363a9e197c7099fd941f6ca5517d1ee34e63158acdc3663d740f682bfe",
+   "bytes": 198,
+   "license_tier": "CC-BY-4.0",
+   "license_claim": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "rights_basis": "open-license",
+   "gate_decision": "admit",
+   "gate_reasons": [
+    "upstream license: CC BY 4.0",
+    "attribution text recorded and required on every passage"
+   ],
+   "public_build": true,
+   "attribution_required": true,
+   "attribution_text": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License. Copyright 2010 by the Society of Biblical Literature and Logos Bible Software.",
+   "cutoff_year": 1930,
+   "cutoff_verified": false,
+   "cutoff_basis": null,
+   "first_published_year": null,
+   "quality_flags": [],
+   "ingested_at": "2026-11-30T18:00:00Z",
+   "sidecar_path": "example/_source.json",
+   "sidecar_sha256": "1e5233baf63fa691ceb65b0580748db64dd405c7e50fcfcf16dca20a1b69cfd7",
+   "upstream": {
+    "source_name": "SBL Greek New Testament (SBLGNT)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution_required": true,
+    "attribution_text": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License. Copyright 2010 by the Society of Biblical Literature and Logos Bible Software.",
+    "credit": {
+     "publication_year": "2010"
+    },
+    "format": "Unicode plain text"
+   }
+  },
+  "normalization": "bc-norm/1",
+  "passages": [
+   {
+    "passage_id": "example.sblgnt.john:1.1",
+    "ref": "1.1",
+    "seq": 1,
+    "display_text": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.",
+    "normalized_text": "εν αρχη ην ο λογοσ και ο λογοσ ην προσ τον θεον και θεοσ ην ο λογοσ",
+    "sha256": "f42e63fa66f17d29d79bce669214735f419c3e259f7eeeffb3d0158aceaed177",
+    "label": "John 1:1"
+   },
+   {
+    "passage_id": "example.sblgnt.john:1.2",
+    "ref": "1.2",
+    "seq": 2,
+    "display_text": "οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν.",
+    "normalized_text": "ουτοσ ην εν αρχη προσ τον θεον",
+    "sha256": "b86fb3d2cd8118b010c263800e8e4474a71d42bef3397d9abe4cfdeb330aee52",
+    "label": "John 1:2"
+   }
+  ],
+  "alignments": []
+ },
+ {
+  "schema": "bibliotheca/parallel-text/1",
+  "witness": {
+   "witness_id": "example.vulgate-clementine.john",
+   "work_id": "bible.john",
+   "language": "la",
+   "role": "translation",
+   "title": "Biblia Sacra Vulgatae Editionis: Ioannes",
+   "ref_scheme": "canonical",
+   "citation_scheme": [
+    "chapter",
+    "verse"
+   ],
+   "collection": "example",
+   "translation_of": "example.sblgnt.john"
+  },
+  "provenance": {
+   "source_repo": "example",
+   "source_revision": "example-not-a-real-revision",
+   "source_path": "example/example.vulgate-clementine.john.txt",
+   "source_url": null,
+   "upstream_url": null,
+   "sha256": "7197ab80dbf93982766f16fda237c5f52a5ef46eb93e019f6aaeade6450e4e58",
+   "bytes": 105,
+   "license_tier": "PD",
+   "license_claim": "Public Domain",
+   "license_url": null,
+   "rights_basis": "pd-date",
+   "gate_decision": "admit",
+   "gate_reasons": [
+    "upstream license: Public Domain",
+    "edition year 1592 is on or before 1930"
+   ],
+   "public_build": true,
+   "attribution_required": false,
+   "attribution_text": null,
+   "cutoff_year": 1930,
+   "cutoff_verified": true,
+   "cutoff_basis": "date",
+   "first_published_year": 1592,
+   "quality_flags": [],
+   "ingested_at": "2026-11-30T18:00:00Z",
+   "sidecar_path": "example/_source.json",
+   "sidecar_sha256": "75353c651886617d25d7fe30628e049ed0ea072075ac20656be86fd18393190a",
+   "upstream": {
+    "source_name": "Clementine Vulgate",
+    "license": "Public Domain",
+    "license_url": null,
+    "attribution_required": false,
+    "attribution_text": null,
+    "credit": {
+     "publication_year": "1592"
+    },
+    "format": "Plain text"
+   }
+  },
+  "normalization": "bc-norm/1",
+  "passages": [
+   {
+    "passage_id": "example.vulgate-clementine.john:1.1",
+    "ref": "1.1",
+    "seq": 1,
+    "display_text": "In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+    "normalized_text": "in principio erat uerbum et uerbum erat apud deum et deus erat uerbum",
+    "sha256": "bd51d7efd38ec1eef2e4bdac79db960a4c0abb919fe1497b8b1afc389a214f8a",
+    "label": "John 1:1"
+   },
+   {
+    "passage_id": "example.vulgate-clementine.john:1.2",
+    "ref": "1.2",
+    "seq": 2,
+    "display_text": "Hoc erat in principio apud Deum.",
+    "normalized_text": "hoc erat in principio apud deum",
+    "sha256": "cf9562d1fafda2d3eef2b8cf2f86b5e4441333f44a88f21982590f278ea41a61",
+    "label": "John 1:2"
+   }
+  ],
+  "alignments": [
+   {
+    "source_passage_id": "example.sblgnt.john:1.1",
+    "translation_passage_id": "example.vulgate-clementine.john:1.1",
+    "method": "shared-ref",
+    "confidence": 1.0
+   },
+   {
+    "source_passage_id": "example.sblgnt.john:1.2",
+    "translation_passage_id": "example.vulgate-clementine.john:1.2",
+    "method": "shared-ref",
+    "confidence": 1.0
+   }
+  ]
+ },
+ {
+  "schema": "bibliotheca/parallel-text/1",
+  "witness": {
+   "witness_id": "example.douay-rheims.john",
+   "work_id": "bible.john",
+   "language": "en",
+   "role": "translation",
+   "title": "Douay-Rheims Bible: John",
+   "ref_scheme": "canonical",
+   "citation_scheme": [
+    "chapter",
+    "verse"
+   ],
+   "collection": "example",
+   "translation_of": "example.vulgate-clementine.john"
+  },
+  "provenance": {
+   "source_repo": "example",
+   "source_revision": "example-not-a-real-revision",
+   "source_path": "example/example.douay-rheims.john.txt",
+   "source_url": null,
+   "upstream_url": null,
+   "sha256": "26fdae02616549725a2535759f3420308b1d5bd835c57ad0933408885eb5bedc",
+   "bytes": 119,
+   "license_tier": "PD",
+   "license_claim": "Public Domain",
+   "license_url": null,
+   "rights_basis": "pd-date",
+   "gate_decision": "admit",
+   "gate_reasons": [
+    "upstream license: Public Domain",
+    "edition year 1752 is on or before 1930"
+   ],
+   "public_build": true,
+   "attribution_required": false,
+   "attribution_text": null,
+   "cutoff_year": 1930,
+   "cutoff_verified": true,
+   "cutoff_basis": "date",
+   "first_published_year": 1752,
+   "quality_flags": [],
+   "ingested_at": "2026-11-30T18:00:00Z",
+   "sidecar_path": "example/_source.json",
+   "sidecar_sha256": "7c5cbeeca12364388d7350cb3b153157ee215f1466763ff5a7c4eb1bbf73c0f6",
+   "upstream": {
+    "source_name": "Douay-Rheims (Challoner revision)",
+    "license": "Public Domain",
+    "license_url": null,
+    "attribution_required": false,
+    "attribution_text": null,
+    "credit": {
+     "publication_year": "1752"
+    },
+    "format": "Plain text"
+   }
+  },
+  "normalization": "bc-norm/1",
+  "passages": [
+   {
+    "passage_id": "example.douay-rheims.john:1.1",
+    "ref": "1.1",
+    "seq": 1,
+    "display_text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+    "normalized_text": "in the beginning was the word and the word was with god and the word was god",
+    "sha256": "09c9620e89cbbf56f96c3edb0ddb8b0824a656bf92e940a83cdb527bd3426765",
+    "label": "John 1:1"
+   },
+   {
+    "passage_id": "example.douay-rheims.john:1.2",
+    "ref": "1.2",
+    "seq": 2,
+    "display_text": "The same was in the beginning with God.",
+    "normalized_text": "the same was in the beginning with god",
+    "sha256": "f20f25ca54038979da7652c54ee652608d0127f2bb1918a71493493f7d49f10e",
+    "label": "John 1:2"
+   }
+  ],
+  "alignments": [
+   {
+    "source_passage_id": "example.vulgate-clementine.john:1.1",
+    "translation_passage_id": "example.douay-rheims.john:1.1",
+    "method": "shared-ref",
+    "confidence": 1.0
+   },
+   {
+    "source_passage_id": "example.vulgate-clementine.john:1.2",
+    "translation_passage_id": "example.douay-rheims.john:1.2",
+    "method": "shared-ref",
+    "confidence": 1.0
+   }
+  ]
+ }
+]

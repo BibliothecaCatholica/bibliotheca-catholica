@@ -57,6 +57,8 @@ For a production incident, identify the last known-good deployed commit and comp
 
 ## Weekly link check
 
+**Baseline guard (local, not in CI; November 29, 2026):** `python3 tools/check_baseline.py` after a build. It fails when a sitemap URL has no built page or lacks one self-referencing canonical, a page has more or fewer than one `G-HFG445Y1LT` tag (or another GA ID), an Amazon link appears outside the generic Kindle help pages in the EPUB guide, "tax-deductible" appears in site copy (hosted texts and EPUBs excluded), or the Bookshop ID appears on an author page. Run it before handing a site PR to QA. `tests/test_check_baseline.py` covers each rule on small fixture sites.
+
 `.github/workflows/link-check.yml` runs on Sundays at 10:23 UTC (and by hand from the Actions tab). It checks internal links in every tracked page (`tools/check_internal_links.py`, offline) and the outbound links in the site's data (`tools/check_links.py`, 8 workers, 1 s between requests to one host, a 40-minute cap), then opens or updates one issue labelled `link-check`, and closes it when a run is clean. Bot-protection answers (401, 403, 429) are listed but not counted. It runs on no push or pull request and every step tolerates failure, so it never fails a build. Fix a reported link in its maintained source, never in a generated page.
 
 ## Backup and restore

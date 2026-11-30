@@ -15,7 +15,7 @@ const line=re=>{const m=re.exec(APP);assert(m,String(re));return m[0]};
 const hub=JSON.parse(fs.readFileSync('data/catholic-hub.json','utf8'));
 const R=JSON.parse(fs.readFileSync('data/books.json','utf8'));
 const ctx={AID:{},window:{}};vm.createContext(ctx);
-vm.runInContext([line(/var FOLD=\{[^\n]*\};/),line(/var OFFT=[^\n]*;/),line(/var RELT=[^\n]*;/),
+vm.runInContext([line(/var FOLD=\{[^\n]*\};/),line(/var OFFT=[^\n]*;/),line(/var RELT=[^\n]*;/),line(/var OFFN=[^\n]*;/),line(/var RELN=[^\n]*;/),
  ...['norm','isoNorm','predSub','prepBooks','offTopic','isoName','isoAuthorHref'].map(n=>fn(APP,n)),
  'var B=prepBooks(R);'].join('\n'),Object.assign(ctx,{R}));
 // the books() route: "author=<name>" searches <name> with the off-topic filter off; any other arg keeps it on

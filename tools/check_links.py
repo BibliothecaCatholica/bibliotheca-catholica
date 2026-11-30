@@ -1,6 +1,6 @@
 """Link-health check for every outbound URL in the site's data (no build step; network only).
 
-    python3 tools/check_links.py [--isidore-sample 60] [--workers 24] [--per-host-interval 1] [--out docs/link-health.json]
+    python3 tools/check_links.py [--isidore-sample 60] [--workers 24] [--per-host-interval 1] [--out .validate/link-health.json]
 
 * Extracts http(s) URLs from data/*.js, data/*.json, app.js, scripts/, and index.html.
 * isidore.co per-book/per-folder URLs (thousands) are sampled, not exhaustively crawled.
@@ -53,7 +53,7 @@ def check_timeouts(fast):
 def parse_args(argv=None):
     ap=argparse.ArgumentParser();ap.add_argument('--isidore-sample',type=int,default=None)
     ap.add_argument('--workers',type=int,default=24)
-    ap.add_argument('--out',default=str(ROOT/'docs/link-health.json'))
+    ap.add_argument('--out',default=str(ROOT/'.validate/link-health.json'))
     ap.add_argument('--fast',action='store_true')
     ap.add_argument('--max-seconds',type=float,default=None)
     ap.add_argument('--per-host-interval',type=float,default=0.0,help='seconds between requests to one host (politeness)')

@@ -40,7 +40,7 @@ All eight now have distinct, title-specific excerpts or edition previews. PBS su
 
 ## Evidence and limits
 
-`collection-audit.json` records the scope, counts, endpoint responses, redirects, and editorial dispositions. The network sweep includes the curated source destinations, Doctors, Rare & Obscure, Projects, and author reading links. Reachability does not prove that a linked edition is complete, correctly attributed, or authorized for redistribution. An automated 403, timeout, or 503 is treated as inconclusive; it is not a reason to delete an otherwise useful collection. The imported ebook files were not individually downloaded or read.
+The November 9 snapshot `collection-audit.json` (removed in the November 29, 2026 cleanup; see `git log -- docs/collection-audit.json`, and `tools/audit_collection.py` writes a fresh one to `.validate/`) recorded the scope, counts, endpoint responses, redirects, and editorial dispositions. The network sweep includes the curated source destinations, Doctors, Rare & Obscure, Projects, and author reading links. Reachability does not prove that a linked edition is complete, correctly attributed, or authorized for redistribution. An automated 403, timeout, or 503 is treated as inconclusive; it is not a reason to delete an otherwise useful collection. The imported ebook files were not individually downloaded or read.
 
 This is a catalog and access review, not a claim that every imported book received a textual, theological, or copyright review. The imported Isidore collection retains its unreviewed status. The selected reader's existing source files and their notices are unchanged.
 

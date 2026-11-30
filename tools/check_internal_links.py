@@ -1,6 +1,6 @@
 """Internal link check for the built site (offline; Round 8, Job F, November 23, 2026).
 
-    python3 tools/check_internal_links.py [--out docs/link-health-internal.json]
+    python3 tools/check_internal_links.py [--out .validate/link-health-internal.json]
 
 Reads every tracked HTML page and checks each same-site link (`href` and `src`): root-relative paths ("/work/x/"), paths
 relative to the pages' `<base href="/">`, and absolute links to bibliothecacatholica.com. A link is good when the path is a
@@ -73,7 +73,7 @@ def check(files):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--out', default=str(ROOT / 'docs/link-health-internal.json'))
+    ap.add_argument('--out', default=str(ROOT / '.validate/link-health-internal.json'))
     a = ap.parse_args(argv)
     t0 = time.time()
     pages, links, broken = check(tracked())

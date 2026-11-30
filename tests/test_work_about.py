@@ -100,10 +100,28 @@ class WorkAboutTests(unittest.TestCase):
             m = __import__("re").search(r'<section class="work-contents">.*?</section>', html, __import__("re").S)
             self.assertIsNotNone(m, w["id"])
             block = m.group(0)
-            self.assertIn("<ul>", block, w["id"])
+            self.assertRegex(block, r"<ul( class=\"own-numbers\")?>", w["id"])
             self.assertNotIn("<ol>", block, w["id"])
 
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ContentsNumerals(unittest.TestCase):
+    """QA low (#178): a contents list whose entries carry their own numerals shows no second marker."""
+
+    def test_self_numbered_lists_drop_the_bullet(self):
+        own = re.compile(r"^(?:[IVXLC]+|\d+)[.)]\s")
+        lib = json.loads((ROOT / "data/library.json").read_text())
+        css = (ROOT / "styles/library.css").read_text()
+        self.assertIn(".work-contents ul.own-numbers{list-style:none", css)
+        for w in lib["works"]:
+            if not w.get("contents"):
+                continue
+            page = (ROOT / "work" / w["id"] / "index.html").read_text()
+            numbered = any(own.match(c) for c in w["contents"])
+            marked = '<section class="work-contents"><h2>Contents</h2><ul class="own-numbers">' in page
+            self.assertEqual(numbered, marked, w["id"])
+            self.assertNotIn('<section class="work-contents"><h2>Contents</h2><ol', page, w["id"])

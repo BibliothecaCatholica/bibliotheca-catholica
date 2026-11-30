@@ -106,7 +106,7 @@ test('reading room: subject facets with counts; author index: one filter bar, no
  const i=app.indexOf('function authors('),au=app.slice(i,app.indexOf('\nfunction ',i+1));
  assert.ok(au.includes('class="au-bar"')&&au.includes('id="af-era"')&&au.includes('class="au-list"'));
  assert.ok(!au.includes('class="chip')&&!au.includes('thumb('),'no chips or portraits in the author index');
- assert.match(css,/--field:#94805c/);assert.match(css,/\[data-theme=dark\]\{[^}]*--field:#6b6f7c/);
+ assert.match(css,/--field:#94805c/);assert.match(css,/\[data-theme=dark\]\{[^}]*--field:#84796a/);
 });
 
 // Design refresh (owner's pick, November 17, 2026): masthead navigation and footer.

@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated November 21, 2026 (America/Chicago). This is the single living coordination file for every contributor: the Grok bots, ChatGPT (and Codex), Gemini (and Antigravity), Claude (and Claude Code), and anyone else.
+When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated November 30, 2026 (America/Chicago). This is the single living coordination file for every contributor: the Grok bots, ChatGPT (and Codex), Gemini (and Antigravity), Claude (and Claude Code), and anyone else.
 
 ## Project and authority
 
@@ -47,7 +47,13 @@ As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chester
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-11-29, Claude (Claude Code): UX, SEO, and navigation pass (open PRs, `needs-qa`)
+### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
+
+- Merged #188, #189, and #190 to `main` (`c1ecc78682`); left draft #170 parked.
+- Branch `claude/p3-polish-and-fixes`: warm sepia-charcoal dark theme (`styles.css`), 3-column `.footer-groups` (`Read`, `Explore & tools`, `The project`), home Today ribbon above Saints and authors with liturgical-color dot, portrait sepia unification, inner hairline matting on `.hero-art` and `.page-art`, and `/study/` token alignment, outlined secondary buttons, Pagefind `aria-label`, and Copy buttons.
+- Fixed Isidore author (`#/isidore/author=`) and off-topic tag links, hid retired editions behind a disclosure on work pages and `/study/`, corrected `keepStatic`/`setNav`/`disclosure`, fixed `h1`->`h3`/`h4` heading jumps, and upgraded Project Gutenberg `http://` source URLs to `https://` (#179).
+
+### 2026-11-29, Claude (Claude Code): UX, SEO, and navigation pass (merged as #188-#190)
 
 - Stacked branches `claude/ux-seo-ia-p0` (quiet no-JS notice with data-nosnippet; counts and footer date from data; dateless static Today line; alt guard), `-p1` (Isidore canonical subjects, off-topic titles hidden, curated sort; five nav groups), `-p2` (Curated Catalog, Hosted here only, broader shelves, grouped Recently added; Copy buttons; one home newsletter CTA). Display only: data and CC0 exports unchanged. Follow-ups: seasonal newsletter copy after Dec 24 (`HOME_NL_SEASON`, footer line); `data/study/calendar.json` ends 2027-12-31.
 
@@ -55,12 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Merged #162, #166 (texts export writes no CNAME), #154, #158, #159, #163 (Meyer), #164 (Fichter), #175 (hotfix: #159's squash had put conflict markers in every page footer; `tests/test_no_conflict_markers.py` now guards it), #171, #169, #172, #173, #161. Texts re-export for Meyer and Fichter merged (texts #8); both show Read here.
 - Waiting on QA: #167 (account ID removed; no R2 upload until it passes), #168, #157 (restack had conflicts), #160, #174 (HSTS, Micah decides), #176 (switch runbook), #177 (cleanup audit); #170 held to Dec 27. Not done: the Grant, Furfey, and Cassidy `-r2` editions (findings in `docs/research/gate-damage-2026-11/`), the Teresa hand pass, Jobs G and M, the #135/#138 parity re-proof, and Reeves.
-
-### 2026-11-23, Claude (Claude Code): round 8 (R2 prep, QA lows, link check)
-
-- No merges: no PR has a QA PASS file under `qa/` (the directory does not exist on any branch). #157 got its keep-mark test and main merged in (head `ea232c96c7`). Cloudflare checks: bindings as expected (apex and www on `bibliotheca-catholica`, `texts.` on `bibliotheca-texts`, none on the preview project, `files.` on R2); #163's preview failed because the preview project builds `bash tools/deploy_build.sh`, which exists only on the #135/#138 branches (a project setting for Business).
-- Draft PRs: #166 (texts export writes no CNAME), #167 (R2 inventory, manifest, dry-run upload tool, runbook, migration plan: 163 items, 3.03 GB, nothing uploaded), #168 (R2 site links, stacked on #167), #169 (weekly link check), #170 (GA loads only on production, held for Advent), #171 (QA lows), #172 (gate-damage proposal), #173 (Furfey 1944 labels).
-- Not done: Teresa hand pass (#165), Grant/Furfey/Cassidy `-r2` editions (findings in #172), Jobs E, G, M, leftovers. Reeves' read-gate re-run failed twice (archive.org resets).
 
 ## Open items
 

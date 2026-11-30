@@ -119,7 +119,7 @@ function bookUrl(b){return B.server+'legacy/book/'+b.id+'/CalibreLibrary'}
 function bookAppUrl(b){return B.server+'#book_id='+b.id+'&library_id=CalibreLibrary&panel=book_details'}
 function bookFiles(b){return B.base+encPath(b.fo)+'/'+encPath(b.sub)+'/'}
 function addBooksToIdx(){B.list.forEach(function(b){var ef=efOf(b.id);IDX.push({type:'Book',t:b.t,s:(ef?'Context note: '+(EFL.categories[ef.flag]||ef.flag)+' · ':'')+(b.an||'Unknown')+(b.y?' · '+b.y:'')+(b.se?' · '+b.se+(b.si?' #'+b.si:''):'')+' · Rights: '+RT.STATUSES[rightsOf(b).status].label+(canHost(b)?' · '+b.f.join(', '):''),h:'#/isidore/book/'+b.id,x:b.x,w:ef?0.75:1.5})})}
-function bookAuthors(b){if(!b.a.length)return '<span class="muted">Unknown</span>';return b.a.map(function(x){return x[1]&&AID[x[1]]?'<a class="b-au linked" href="#/author/'+x[1]+'" title="Author page on this site">'+esc(x[0])+'</a>':'<a class="b-au" href="#/books/'+encodeURIComponent(x[0])+'" data-author="'+esc(x[0])+'">'+esc(x[0])+'</a>'}).join(' <span class="amp">&amp;</span> ')}
+function bookAuthors(b){if(!b.a.length)return '<span class="muted">Unknown</span>';return b.a.map(function(x){return x[1]&&AID[x[1]]?'<a class="b-au linked" href="#/author/'+x[1]+'" title="Author page on this site">'+esc(x[0])+'</a>':'<a class="b-au" href="#/isidore/author='+encodeURIComponent(x[0])+'" data-author="'+esc(x[0])+'">'+esc(x[0])+'</a>'}).join(' <span class="amp">&amp;</span> ')}
 var EFL=window.EDITORIAL_FLAGS||{books:{},categories:{}};
 function efOf(id){return EFL.books[String(id)]||null}
 function efBadge(id){var f=efOf(id);return f?' <a class="ef-badge" href="#/policy" title="This record carries an editorial context note">Context note: '+esc(EFL.categories[f.flag]||f.flag)+'</a>':''}
@@ -164,8 +164,10 @@ var IMB=null;function isoMatched(){if(IMB)return IMB;IMB={};var M=(window.ISIDOR
 var BF={q:'',fmt:'',lang:'',era:'',tag:'',sort:'rel',linked:false,ontopic:true};
 function bfReset(){BF.q='';BF.fmt='';BF.lang='';BF.era='';BF.tag='';BF.linked=false;BF.ontopic=true;BF.sort='rel'}
 function eraLabel(id){return ERA[id]?ERA[id].label:id}
+var OFF_SUBJ={'Science & mathematics':1,'Computing & technology':1,'Health, food & home':1};
+function tagOffTopic(t){return !!(OFF_SUBJ[t]||OFFT.test(t))}
 function books(arg){
-  var qArg=false,authorArg=false;if(arg!=null&&arg!==''){var m=/^(lang|era|fmt|tag|q|author)=(.*)$/.exec(arg);bfReset();if(m&&m[1]==='author'){BF.q=m[2];BF.ontopic=false;authorArg=true}else if(m){BF[m[1]==='q'?'q':m[1]]=m[2];qArg=m[1]==='q'}else{BF.q=arg;qArg=true}}
+  var qArg=false,authorArg=false;if(arg!=null&&arg!==''){var m=/^(lang|era|fmt|tag|q|author)=(.*)$/.exec(arg);bfReset();if(m&&m[1]==='author'){BF.q=m[2];BF.ontopic=false;authorArg=true}else if(m){BF[m[1]==='q'?'q':m[1]]=m[2];qArg=m[1]==='q'}else{BF.q=arg;qArg=true};if(BF.tag&&tagOffTopic(BF.tag))BF.ontopic=false}
   var h='<div class="page-head isx-head"><div class="eyebrow">Index Isidorianus · catalog with rights badges</div><h1>The Isidore Index</h1><p class="lede">All '+(window.BOOKS_COUNT||6633).toLocaleString()+' books in the <a href="https://isidore.co/calibre" target="_blank" rel="noopener">St. Isidore e-book library</a>, catalogued and searchable by title, author, series, subject, language, format, and era. Every book has a detail page and a <a href="#/rights">rights badge</a>. Download buttons appear only for books marked public domain (US), open license, or permission granted; for the rest we link to the book’s page on isidore.co.</p>'+
    '<p class="callout">Catalog records are imported from isidore.co as supplied and have not each been reviewed; inclusion is not a recommendation. For a hand-picked starting point with texts you can read here, see <a href="#/library">Discover &amp; Read</a>. Some records carry editorial context notes: see the <a href="#/policy">Fidelity &amp; Editorial Policy</a>. '+ISO_NOTE+'</p><div class="isx-tabs"><a class="on" href="#/isidore">Books</a><a href="#/isidore/folders">Authors A–Z ('+D.isidoreCount.toLocaleString()+')</a></div></div>'+
    '<div class="toolbar isx-tools"><input type="search" id="bk-q" placeholder="Search titles, authors, series, subjects…" value="'+esc(BF.q)+'">'+
@@ -207,6 +209,7 @@ function books(arg){
       $('#bk-meta').innerHTML='<b>'+cur.length.toLocaleString()+'</b> of '+B.list.length.toLocaleString()+' books'+(f.length?' · '+esc(f.join(' · ')):'')+(BF.ontopic?' <span class="muted">(off-topic subjects hidden)</span>':'')+(BF.q?' matching “'+esc(BF.q)+'”':'');
       $('#bk-out').innerHTML=cur.length?cur.slice(0,shown).map(function(b){return brow(b,BF.q)}).join(''):'<div class="empty">No books match. Try clearing a filter.</div>';
       $('#bk-more').hidden=shown>=cur.length;$('#bk-more').textContent='Show more ('+(cur.length-shown).toLocaleString()+' remaining)'}
+    if(BF.tag&&BF.ontopic&&!base('').length){BF.ontopic=false;var ob=$('#bk-ontopic');if(ob)ob.classList.remove('on')}
     $('#bk-sort').value=BF.sort;draw(true);
     /* v18.3: an author= link is a page view, not a search: no search event, and its name is not counted unless the reader changes it */
     var lastTerm=authorArg?cleanTerm(BF.q):'';function trackQ(){var t=cleanTerm(BF.q);if(t.length<2||t===lastTerm||!$('#bk-out'))return;lastTerm=t;track('search',{search_term:t,search_scope:'Isidore Index',results_count:cur.length})}
@@ -219,8 +222,8 @@ function books(arg){
     $('#bk-ontopic').addEventListener('click',function(e){BF.ontopic=!BF.ontopic;e.currentTarget.classList.toggle('on',BF.ontopic);draw(true);fil('On-topic',BF.ontopic?'on':'off')});
     $('#bk-clear').addEventListener('click',function(){bfReset();$('#bk-q').value='';$('#bk-sort').value='rel';$('#bk-linked').classList.remove('on');$('#bk-ontopic').classList.add('on');draw(true)});
     $('#bk-more').addEventListener('click',function(){shown+=120;draw(false)});
-    $('#bk-out').addEventListener('click',function(e){var t=e.target.closest('.b-tag');if(t){BF.tag=t.dataset.tag;draw(true);fil('Tag',BF.tag);window.scrollTo({top:0,behavior:'smooth'});return}
-      var a=e.target.closest('.b-au[data-author]');if(a){e.preventDefault();BF.q=a.dataset.author;$('#bk-q').value=BF.q;draw(true);window.scrollTo({top:0,behavior:'smooth'})}});
+    $('#bk-out').addEventListener('click',function(e){var t=e.target.closest('.b-tag');if(t){BF.tag=t.dataset.tag;if(tagOffTopic(BF.tag)){BF.ontopic=false;$('#bk-ontopic').classList.remove('on')}draw(true);fil('Tag',BF.tag);window.scrollTo({top:0,behavior:'smooth'});return}
+      var a=e.target.closest('.b-au[data-author]');if(a){e.preventDefault();bfReset();BF.q=a.dataset.author;BF.ontopic=false;lastTerm=cleanTerm(BF.q);$('#bk-q').value=BF.q;$('#bk-sort').value='rel';$('#bk-linked').classList.remove('on');$('#bk-ontopic').classList.remove('on');draw(true);window.scrollTo({top:0,behavior:'smooth'})}});
   });
 }
 function dlUrl(b,f){return B.server+'get/'+encodeURIComponent(f)+'/'+b.id+'/CalibreLibrary'}
@@ -244,8 +247,8 @@ function bookDetail(id){
 function authorBooks(a){var box=$('#au-books');if(!box)return;loadBooks(function(err){box=$('#au-books');if(!box)return;if(err){box.innerHTML='';return}
   var L=(B.by[a.id]||[]).slice().sort(function(x,y){return x.tn.localeCompare(y.tn)});
   if(!L.length){box.innerHTML='';return}
-  box.innerHTML='<div class="rule"></div><h3>Books in the isidore.co library <span class="small">('+L.length+')</span></h3><div class="blist compact">'+L.slice(0,40).map(function(b){return brow(b)}).join('')+'</div>'+(L.length>40?'<p><a href="#/isidore/'+encodeURIComponent(L[0].a.filter(function(x){return x[1]===a.id})[0][0])+'">See all '+L.length+' books →</a></p>':'');
-  box.addEventListener('click',function(e){var t=e.target.closest('.b-tag');if(t){bfReset();BF.tag=t.dataset.tag;track('filter_use',{filter_name:'Tag',filter_value:BF.tag,filter_scope:'isidore'});location.hash='#/isidore'}})})}
+  box.innerHTML='<div class="rule"></div><h2>Books in the isidore.co library <span class="small">('+L.length+')</span></h2><div class="blist compact">'+L.slice(0,40).map(function(b){return brow(b)}).join('')+'</div>'+(L.length>40?'<p><a href="#/isidore/author='+encodeURIComponent(L[0].a.filter(function(x){return x[1]===a.id})[0][0])+'">See all '+L.length+' books →</a></p>':'');
+  box.addEventListener('click',function(e){var t=e.target.closest('.b-tag');if(t){bfReset();BF.tag=t.dataset.tag;if(tagOffTopic(BF.tag))BF.ontopic=false;track('filter_use',{filter_name:'Tag',filter_value:BF.tag,filter_scope:'isidore'});location.hash='#/isidore'}})})}
 
 
 /* ---------- guide data: editions, reading lists, substacks (lazy) ---------- */
@@ -341,11 +344,14 @@ function home(){
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.
    The feast comes from the same LitCal snapshot the Prayers page uses (data/study/calendar.json); the season otherwise. */
+function todayColor(top,sc){if(!top)return sc;if(/\b(Martyrs?|Apostles?|Evangelists?|Pentecost|Good Friday|Palm Sunday|Holy Cross)\b/i.test(top.name)&&top.rank>=3)return 'red';
+  if(/All Souls/i.test(top.name))return 'violet';
+  if((top.grade==='SOLEMNITY'||top.rank>=3)&&!/Sunday|Weekday|Ash Wednesday|Holy Week/i.test(top.name))return 'white';return sc}
 function todayLine(el){if(!el)return;var d=new Date(),s=season(d),ds=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),md=('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
-  /* P0 (2026-11-29): the reader's own date, then that day's highest-ranked celebration from the prebuilt calendar (2026-2027),
-     linked to its saints-calendar day page; the season until the calendar answers, or for a year it does not cover */
-  function put(feast){el.innerHTML='<span class="k">Today</span> '+esc(ds)+' · '+(feast?'<a href="/saints/calendar/'+md+'/">'+esc(feast)+'</a>':esc(s.n))+' · <a href="/prayers/">Today’s readings and prayers</a>';el.hidden=false}
-  put('');try{fetch('/data/study/calendar.json').then(function(r){return r.json()}).then(function(data){var k=d.getFullYear()+'-'+md,ev=(data.days||{})[k];if(ev&&ev.length&&document.body.contains(el))put(ev.slice().sort(function(a,b){return b.rank-a.rank})[0].name.split(', Patronal')[0])}).catch(function(){})}catch(e){}
+  /* P0/P3: the reader's own date with a liturgical-color dot, then that day's highest-ranked celebration from the prebuilt
+     calendar (2026-2027), linked to its saints-calendar day page; the season until the calendar answers, or outside 2026-2027 */
+  function put(feast,col){el.innerHTML='<span class="sw sw-'+esc(col||s.c)+'" aria-hidden="true"></span><span class="k">Today</span> '+esc(ds)+' · '+(feast?'<a href="/saints/calendar/'+md+'/">'+esc(feast)+'</a>':esc(s.n))+' · <a href="/prayers/">Today’s readings and prayers</a>';el.hidden=false}
+  put('',s.c);try{fetch('/data/study/calendar.json').then(function(r){return r.json()}).then(function(data){var k=d.getFullYear()+'-'+md,ev=(data.days||{})[k];if(ev&&ev.length&&document.body.contains(el)){var top=ev.slice().sort(function(a,b){return b.rank-a.rank})[0];put(top.name.split(', Patronal')[0],todayColor(top,s.c))}}).catch(function(){})}catch(e){}
 }
 // v21: horizontal scrollers (.hscroll) show a soft edge fade only on a side that has more to scroll.
 function hsUpdate(el){var max=el.scrollWidth-el.clientWidth;el.classList.toggle('hs-l',el.scrollLeft>2);el.classList.toggle('hs-r',max-el.scrollLeft>2)}
@@ -458,7 +464,7 @@ function auBuild(){var C=CUR_AU;if(!C||!$('#au-tabs'))return;var a=C.a;var X=((w
   C.built=true;var want=C.want;var el=$('#tab-'+want);if(!el||el.hidden){want=['works','commentaries'].filter(function(t){return !$('#tab-'+t).hidden})[0]}auShow(want)}
 function auWorks(a,X,DR){var p=$('#tp-works'),n=window.LIBRARY_DATA.works.filter(function(w){return w.authorId===a.id}).length,h=window.BCLibrary.authorWorks(a.id);
   if(DR){h+='<div id="au-free"></div>';n+=DR.works.length}
-  if(a.works.length){n+=a.works.length;h+='<h3>Works to read online (New Advent)</h3><ul class="works">'+a.works.map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.title)+'</a></li>'}).join('')+'</ul>'}
+  if(a.works.length){n+=a.works.length;h+='<h2>Works to read online (New Advent)</h2><ul class="works">'+a.works.map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.title)+'</a></li>'}).join('')+'</ul>'}
   var rd=a.links.filter(function(l){return l.kind==='read'}).map(function(l){return {k:'read',t:l.label,u:l.url}});
   if(X.ws)rd.push({k:'read',t:'Author page on Wikisource',u:X.ws});
   var more=a.links.filter(function(l){return l.kind==='search'}).map(function(l){return {k:'search',t:l.label,u:l.url}});
@@ -466,12 +472,12 @@ function auWorks(a,X,DR){var p=$('#tp-works'),n=window.LIBRARY_DATA.works.filter
   if(X.wq)more.push({k:'about',kl:'quotes',t:'Quotations on Wikiquote',u:X.wq});
   if(a.qid)more.push({k:'about',kl:'data',t:'Wikidata item '+a.qid,u:'https://www.wikidata.org/wiki/'+a.qid});
   n+=rd.length;
-  if(rd.length)h+='<h3>Read free online</h3>'+auLinkList(rd);
-  if(X.own){n+=X.own.length;h+='<h3>Writing &amp; media by '+esc(a.name)+'</h3>'+auLinkList(X.own.map(function(o){return {k:o.k==='substack'?'read':'site',kl:o.k,t:o.t,u:o.u,n:o.n}}))}
+  if(rd.length)h+='<h2>Read free online</h2>'+auLinkList(rd);
+  if(X.own){n+=X.own.length;h+='<h2>Writing &amp; media by '+esc(a.name)+'</h2>'+auLinkList(X.own.map(function(o){return {k:o.k==='substack'?'read':'site',kl:o.k,t:o.t,u:o.u,n:o.n}}))}
   var L=(B&&B.by[a.id]||[]).slice().sort(function(x,y){return x.tn.localeCompare(y.tn)});n+=L.length;
   if(L.length){
-    h+='<h3>Books in the Isidore Index <span class="small">('+L.length+')</span></h3><ul class="rows au-books" id="au-bl"></ul><div id="au-blm"></div>'}
-  if(more.length)h+='<h3>Search &amp; data</h3>'+auLinkList(more);
+    h+='<h2>Books in the Isidore Index <span class="small">('+L.length+')</span></h2><ul class="rows au-books" id="au-bl"></ul><div id="au-blm"></div>'}
+  if(more.length)h+='<h2>Search &amp; data</h2>'+auLinkList(more);
   p.innerHTML=h||'<div class="empty">No free texts are linked yet.</div>';auCount('works',n);
   if(DR)readFree(a);
   if(L.length){var lim=20;function draw(){$('#au-bl').innerHTML=L.slice(0,lim).map(auBook).join('');
@@ -485,17 +491,17 @@ function auComm(a,X,DR){var p=$('#tp-commentaries'),n=0,h='';var cm=(X.comm||[])
   var feat=cm.filter(function(c){return c.feat});cm=cm.filter(function(c){return !c.feat});
   if(feat.length){n+=feat.length;h+=feat.map(function(c){return '<a class="au-feat" href="'+esc(c.u)+'" target="_blank" rel="noopener"><span class="eyebrow">Featured column</span><b>'+esc(c.t)+' ↗</b><span>'+esc(c.n)+'</span></a>'}).join('')}
   if(a.doctor||/apostolic|ante-nicene|post-nicene|desert/.test(a.era))cm.push(WOF);
-  if(cm.length){n+=cm.length;h+='<h3>Commentary, podcasts &amp; Substacks</h3>'+auLinkList(cm.map(function(c){return {k:c.k==='substack'?'read':(c.k==='society'?'site':'about'),kl:c.k,t:c.t,u:c.u,n:c.n}}))}
-  if(X.studies){n+=X.studies.length;h+='<h3>Studies &amp; biographies by authors in our library</h3>'+auLinkList(X.studies.filter(function(s){return AID[s[0]]}).map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+', '+s[1],u:'#/author/'+s[0],int:1}}))}
+  if(cm.length){n+=cm.length;h+='<h2>Commentary, podcasts &amp; Substacks</h2>'+auLinkList(cm.map(function(c){return {k:c.k==='substack'?'read':(c.k==='society'?'site':'about'),kl:c.k,t:c.t,u:c.u,n:c.n}}))}
+  if(X.studies){n+=X.studies.length;h+='<h2>Studies &amp; biographies by authors in our library</h2>'+auLinkList(X.studies.filter(function(s){return AID[s[0]]}).map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+', '+s[1],u:'#/author/'+s[0],int:1}}))}
   var ref=[];if(X.ce)ref.push({k:'about',kl:'1913',t:'Catholic Encyclopedia article',u:X.ce,n:'The 1913 Catholic Encyclopedia at New Advent.'});
   if(X.sep)ref.push({k:'about',kl:'SEP',t:'Stanford Encyclopedia of Philosophy',u:X.sep});if(X.iep)ref.push({k:'about',kl:'IEP',t:'Internet Encyclopedia of Philosophy',u:X.iep});
   var wiki=a.links.filter(function(l){return /wikipedia\.org/.test(l.url)})[0];if(wiki)ref.push({k:'about',kl:'bio',t:'Biography on Wikipedia',u:wiki.url});
   a.links.filter(function(l){return l.kind==='about'&&!/wikipedia|cathen/.test(l.url)}).forEach(function(l){ref.push({k:'about',t:l.label,u:l.url})});
-  if(ref.length){n+=ref.length;h+='<h3>Reference articles</h3>'+auLinkList(ref)}
+  if(ref.length){n+=ref.length;h+='<h2>Reference articles</h2>'+auLinkList(ref)}
   var ab=(X.about||[]).map(function(i){return B&&B.ids[i]}).filter(Boolean);
-  if(ab.length){n+=ab.length;h+='<div class="rule"></div><h3>Books about '+esc(a.name)+' in the Isidore Index <span class="small">('+ab.length+')</span></h3><div class="blist compact">'+ab.slice(0,30).map(function(b){return brow(b)}).join('')+'</div>'}
+  if(ab.length){n+=ab.length;h+='<div class="rule"></div><h2>Books about '+esc(a.name)+' in the Isidore Index <span class="small">('+ab.length+')</span></h2><div class="blist compact">'+ab.slice(0,30).map(function(b){return brow(b)}).join('')+'</div>'}
   var mail='mailto:micahwatson@bibliothecacatholica.com?subject='+encodeURIComponent('Commentary on '+a.name);
-  h+=(n?'<div class="au-cta small-cta">':'<div class="au-cta"><h3>Commentaries coming soon.</h3>')+'<p>'+(n?'Want to write about '+esc(a.name)+'? ':'Want to write one? ')+'We are looking for writers to contribute original commentary on '+esc(a.name)+(n?'.':', from short introductions to close readings.')+'</p><a class="btn'+(n?' ghost':'')+'" href="'+mail+'">Write a commentary ✉</a></div>';
+  h+=(n?'<div class="au-cta small-cta">':'<div class="au-cta"><h2>Commentaries coming soon.</h2>')+'<p>'+(n?'Want to write about '+esc(a.name)+'? ':'Want to write one? ')+'We are looking for writers to contribute original commentary on '+esc(a.name)+(n?'.':', from short introductions to close readings.')+'</p><a class="btn'+(n?' ghost':'')+'" href="'+mail+'">Write a commentary ✉</a></div>';
   p.innerHTML=h;auCount('commentaries',n,true)}
 /* Affiliate preview (2026-11-09): authors of classic Catholic works also get "Browse TAN Books" (data/print-editions.js, the same HTML
    as their static page, with its own disclosure). */
@@ -505,19 +511,19 @@ function auBuy(a){var p=$('#tp-buy');var L=GD?GD.editions.filter(function(w){ret
   p.innerHTML='<p class="lede small">Our recommended translations and editions of '+esc(a.name)+', with verified ISBNs where we could confirm them. See the full <a href="#/editions">Editions &amp; Translations</a> guide.</p><div class="ed-list">'+L.map(edCard).join('')+'</div><p class="au-buy-more"><a class="btn ghost" href="'+esc(bookshopUrl('',a.name))+'" target="_blank" rel="noopener sponsored">More by '+esc(a.name)+' on Bookshop.org ↗</a>'+(AFF.bookshopShop?'<a class="btn ghost" href="'+esc(AFF.bookshopShop)+'" target="_blank" rel="noopener sponsored">Our Bookshop.org shop ↗</a>':'')+'</p>'+(T?T.html:discl());
   auCount('buy',L.reduce(function(n,w){return n+w.picks.length},0))}
 function auRel(a,X){var p=$('#tp-related'),n=0,h='';
-  function grp(t,ids){ids=(ids||[]).filter(function(i){return AID[i]&&i!==a.id});if(!ids.length)return;n+=ids.length;h+='<h3>'+t+'</h3><div class="related">'+auNames(ids)+'</div>'}
+  function grp(t,ids){ids=(ids||[]).filter(function(i){return AID[i]&&i!==a.id});if(!ids.length)return;n+=ids.length;h+='<h2>'+t+'</h2><div class="related">'+auNames(ids)+'</div>'}
   grp('Influenced by',X.infl);grp('Influenced',X.inflOn);grp('Teachers',X.stof);grp('Students',X.stu);
-  if(X.wroteOn){n+=X.wroteOn.length;h+='<h3>Wrote about</h3>'+auLinkList(X.wroteOn.filter(function(s){return AID[s[0]]}).map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+': '+s[1],u:'#/author/'+s[0],int:1}}))}
+  if(X.wroteOn){n+=X.wroteOn.length;h+='<h2>Wrote about</h2>'+auLinkList(X.wroteOn.filter(function(s){return AID[s[0]]}).map(function(s){return {k:'read',kl:'study',t:AID[s[0]].name+': '+s[1],u:'#/author/'+s[0],int:1}}))}
   var XB=(window.AUTHORX||{}).by||{};
   (X.order||[]).forEach(function(o){var ids=A.filter(function(b){return b.id!==a.id&&((XB[b.id]||{}).order||[]).indexOf(o)>=0}).map(function(b){return b.id});grp('Also '+o+' <span class="small">('+ids.length+')</span>',ids.slice(0,24))});
   var same=A.filter(function(b){return b.era===a.era&&b.id!==a.id}).slice(0,16).map(function(b){return b.id});grp('Also in this era: '+esc(ERA[a.era].label),same);
-  if(X.lists){n+=X.lists.length;h+='<h3>On our reading lists</h3>'+auLinkList(X.lists.map(function(l){return {k:'read',kl:'list',t:l[1],u:'#/reading/'+l[0],int:1}}))}
+  if(X.lists){n+=X.lists.length;h+='<h2>On our reading lists</h2>'+auLinkList(X.lists.map(function(l){return {k:'read',kl:'list',t:l[1],u:'#/reading/'+l[0],int:1}}))}
   var lv=$('#au-ed-l');h+='<div id="au-rp"></div>';
   p.innerHTML=h;auCount('related',n+(X.rare||[]).length+(X.proj||[]).length);
   if(X.rare)lazy('rare.js','RARE_DATA',function(R){var box=$('#au-rp');if(!box||!R)return;var M={};R.items.forEach(function(r){M[r.id]=r});var L=X.rare.map(function(i){return M[i]}).filter(Boolean);
-    box.insertAdjacentHTML('afterbegin','<h3>Rare &amp; Obscure</h3>'+auLinkList(L.map(function(r){return {k:'read',kl:'rare',t:r.t,u:'#/rare/'+encodeURIComponent(r.id),int:1,n:[r.a,r.lang].filter(Boolean).join(' · ')}})))});
+    box.insertAdjacentHTML('afterbegin','<h2>Rare &amp; Obscure</h2>'+auLinkList(L.map(function(r){return {k:'read',kl:'rare',t:r.t,u:'#/rare/'+encodeURIComponent(r.id),int:1,n:[r.a,r.lang].filter(Boolean).join(' · ')}})))});
   if(X.proj)lazy('projects.js','PROJECTS_DATA',function(R){var box=$('#au-rp');if(!box||!R)return;var M={};R.items.forEach(function(r){M[r.id]=r});var L=X.proj.map(function(i){return M[i]}).filter(Boolean);
-    box.insertAdjacentHTML('beforeend','<h3>Projects &amp; translations</h3>'+auLinkList(L.map(function(r){return {k:'site',kl:'project',t:r.n,u:r.u,n:r.d}})))})}
+    box.insertAdjacentHTML('beforeend','<h2>Projects &amp; translations</h2>'+auLinkList(L.map(function(r){return {k:'site',kl:'project',t:r.n,u:r.u,n:r.d}})))})}
 
 /* Phase B item 5: data/data.js carries slim authors only. The author page and timeline wait for data/authors-detail.js
    (merged into each author once; static author and timeline pages preload it), and search and the Isidore A-Z list
@@ -544,8 +550,8 @@ var LZIDX={HUB_ISIDORE:function(L){D.isidore=L;isoIdx(L)},
 var PDL={pd:['pd','Public domain'],orig:['pd','PD · original language'],free:['free','Free to read · not PD'],cr:['cr','Copyrighted'],unc:['unc','Rights uncertain']};
 function readFree(a){var box=$('#au-free');if(!box)return;lazy('doctors.js','DOCTORS_DATA',function(R){box=$('#au-free');if(!box||!R)return;var d=R.doctors[a.id];if(!d){box.innerHTML='';return}
   var meta='<p class="dr-meta"><b>Feast:</b> '+esc(d.feast)+' · <b>Declared a Doctor:</b> '+esc(d.decl)+' by '+esc(d.by)+'</p>'+(d.feastNote?'<p class="dr-meta">'+esc(d.feastNote)+' <a href="'+esc(d.feastSrc)+'" target="_blank" rel="noopener">Decree ↗</a></p>':'');
-  var h='<div class="rule"></div><h3>Read free: key works</h3>'+meta+'<p class="small muted">Every link goes out to the library that holds the text; Bibliotheca Catholica hosts none of them. Rights are judged by the specific edition linked (US public domain by date: first published '+(new Date().getFullYear()-96)+' or earlier).</p><div class="rf">';
-  d.works.forEach(function(w){h+='<div class="rf-w"><h4>'+esc(w.t)+'</h4>';if(!w.links.length){h+='<p class="rf-gap">'+esc(w.gap||'No free full text found yet.')+'</p></div>';return}
+  var h='<div class="rule"></div><h2>Read free: key works</h2>'+meta+'<p class="small muted">Every link goes out to the library that holds the text; Bibliotheca Catholica hosts none of them. Rights are judged by the specific edition linked (US public domain by date: first published '+(new Date().getFullYear()-96)+' or earlier).</p><div class="rf">';
+  d.works.forEach(function(w){h+='<div class="rf-w"><h3>'+esc(w.t)+'</h3>';if(!w.links.length){h+='<p class="rf-gap">'+esc(w.gap||'No free full text found yet.')+'</p></div>';return}
     if(w.gap)h+='<p class="rf-gap">'+esc(w.gap)+'</p>';
     h+='<ul>'+w.links.map(function(l){var p=PDL[l.pd]||PDL.unc;return '<li><a href="'+esc(l.u)+'" target="_blank" rel="noopener">'+esc(l.s)+' ↗</a><span class="rf-d">'+esc([l.tr,l.y].filter(Boolean).join(', '))+'</span><span class="pdb pdb-'+p[0]+'" title="'+esc(l.pds)+'">'+p[1]+'</span>'+(l.fl?'<span class="rf-fl">'+esc(l.fl)+'</span>':'')+'</li>'}).join('')+'</ul></div>'});
   box.innerHTML=h+'</div>'})}
@@ -714,13 +720,13 @@ function support(){var shop=AFF.bookshopShop||'';
    (/summa/, /summa/<part>/, /summa/<part>/q<n>/, /summa/<part>/q<n>/a<m>/, part 1, 1-2, 2-2, 3, or supp for the Supplement).
    On their own static page the pre-rendered text stays as the view; a hash link to one loads the static page. */
 function staticOnly(path){path=String(path||'').replace(/\/+$/,'');var m=/^author\/([a-z0-9-]+)$/.exec(path),L=typeof window!=='undefined'&&window.LIBRARY_DATA;if(m)return !!(L&&(L.relatedAuthors||[]).some(function(r){return r.id===m[1]}));if(/^saints\/calendar\/(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(path))return window.BC_BOOT===path&&!location.hash;if(path==='credits')return true;return path==='councils'||/^work\/[a-z0-9-]+\/(ch|story)\/\d\d-[a-z0-9-]+$/.test(path)||/^summa(\/(1|1-2|2-2|3|supp)(\/q[1-9]\d{0,2}(\/a[1-9]\d?)?)?)?$/.test(path)||path==='work/jerome-isaiah-prologue/ignoratio-scripturarum'}
-function keepStatic(path){path=path.replace(/\/+$/,'');if(!location.hash&&window.BC_BOOT===path&&main.querySelector('.static-prerender')){setNav(path==='councils'?'magisterium':'library');return}location.replace('/'+path+'/')}
+function keepStatic(path){path=path.replace(/\/+$/,'');if(!location.hash&&window.BC_BOOT===path&&main.querySelector('.static-prerender')){setNav(path==='councils'?'councils':path==='credits'?'credits':/^saints\/calendar\//.test(path)?'prayers':/^author\//.test(path)?'related':'library');return}location.replace('/'+path+'/')}
 /* /credits/ is a static page whose entries are in-page anchors (#ed-…, #portrait-…, #wiki-…), not routes: the browser scrolls to them. */
 function creditsAnchor(){return window.BC_BOOT==='credits'&&!!location.hash&&!/^#\//.test(location.hash)}
-function route(){if(creditsAnchor()&&main.querySelector('.static-prerender')){setNav('library');return}var raw=location.hash.replace(/^#\/?/,'');if(!raw&&window.BC_BOOT)raw=window.BC_BOOT;if(raw==='search'&&!location.hash){var lookup=new URLSearchParams(location.search).get('lookup');if(lookup)raw='search/'+encodeURIComponent(lookup.slice(0,300))}var queryAt=raw.indexOf('?');var query=new URLSearchParams(queryAt<0?'':raw.slice(queryAt+1));var path=queryAt<0?raw:raw.slice(0,queryAt);var h;try{h=decodeURIComponent(path)}catch(e){notfound();return}if(staticOnly(h)){keepStatic(h);return}var p=h.split('/');if(p[0]==='search'){searchScope=['curated','isidore','all'].indexOf(query.get('scope'))>=0?query.get('scope'):'all';}
+function route(){if(creditsAnchor()&&main.querySelector('.static-prerender')){setNav('credits');return}var raw=location.hash.replace(/^#\/?/,'');if(!raw&&window.BC_BOOT)raw=window.BC_BOOT;if(raw==='search'&&!location.hash){var lookup=new URLSearchParams(location.search).get('lookup');if(lookup)raw='search/'+encodeURIComponent(lookup.slice(0,300))}var queryAt=raw.indexOf('?');var query=new URLSearchParams(queryAt<0?'':raw.slice(queryAt+1));var path=queryAt<0?raw:raw.slice(0,queryAt);var h;try{h=decodeURIComponent(path)}catch(e){notfound();return}if(staticOnly(h)){keepStatic(h);return}var p=h.split('/');if(p[0]==='search'){searchScope=['curated','isidore','all'].indexOf(query.get('scope'))>=0?query.get('scope'):'all';}
   hideSug();if(p[0]!=='search')gaReset('search');
   switch(p[0]){case 'library':window.BCLibrary.library(render,p[1]);break;case 'work':window.BCLibrary.work(render,p[1]);break;case 'read':window.BCLibrary.read(render,p[1],p[2],p[3],p[4]);break;case 'related':window.BCLibrary.related(render);break;case '':home();break;case 'authors':authors();break;case 'doctors':authors({doctors:true});break;case 'author':hubNeed([hubDetail],function(){author(p[1],p[2]||'')});break;case 'timeline':hubNeed([hubDetail],function(){timeline(p[1],p[2])});break;
-   case 'scripture':case 'magisterium':case 'references':case 'media':case 'libraries':section(p[0]);break;case 'prayers':section('prayers',p[1]||'');break;case 'rare':rare(p[1]||'');break;case 'projects':projects();break;case 'isidore':if(p[1]==='folders')hubNeed([hubIsidore],isidore);else if(p[1]==='book')bookDetail(+p[2]);else books(p.slice(1).join('/'));break;case 'books':location.replace('#/isidore'+(p[1]?'/'+p.slice(1).join('/'):''));break;case 'data':openData();break;case 'support':support();break;case 'policy':policy();break;case 'guides':guidePage(p[1]||'');break;case 'disclosure':render(SC.disclosure||'<div class="empty">This page could not be loaded. <a href="/disclosure/">Open the plain version</a>.</div>','');document.title='Affiliate disclosure · Bibliotheca Catholica';break;case 'about':if(p[1]==='magisterium-ai'){render(SC.whyMagisterium||'<div class="empty">This page could not be loaded. <a href="/about/magisterium-ai/">Open the plain version</a>.</div>','about');document.title='Why we use Magisterium AI · Bibliotheca Catholica';break}render(SC.about||'<div class="empty">This page could not be loaded. <a href="/about/">Open the plain version</a>.</div>','about');break;case 'rights':case 'takedown':case 'licensing':rightsPage(p[0]);break;case 'editions':editions(p[1]||'');break;case 'reading':if(p[1]&&window.BCPlans&&window.BCPlans.has(p[1]))window.BCPlans.view(render,p[1]);else reading(p[1]||'');break;case 'substacks':substacks();break;case 'search':if(p.slice(1).join('/').trim())results(p.slice(1).join('/'));else{render('<div class="page-head"><h1>Search the library</h1><p class="lede">Enter a person, title, or topic in the search box above. You can also browse <a href="/authors/">authors</a>, <a href="/library/">reading editions</a>, or <a href="/saints/">saints</a>.</p></div>','');document.title='Search and browse · Bibliotheca Catholica'}break;case 'saints':window.BCSaints.view(render,p.slice(1));break;case 'rites':if(window.BCRites)window.BCRites.view(render,p.slice(1));else notfound();break;default:notfound()}}
+   case 'scripture':case 'magisterium':case 'references':case 'media':case 'libraries':section(p[0]);break;case 'prayers':section('prayers',p[1]||'');break;case 'rare':rare(p[1]||'');break;case 'projects':projects();break;case 'isidore':if(p[1]==='folders')hubNeed([hubIsidore],isidore);else if(p[1]==='book')bookDetail(+p[2]);else books(p.slice(1).join('/'));break;case 'books':location.replace('#/isidore'+(p[1]?'/'+p.slice(1).join('/'):''));break;case 'data':openData();break;case 'support':support();break;case 'policy':policy();break;case 'guides':guidePage(p[1]||'');break;case 'disclosure':render(SC.disclosure||'<div class="empty">This page could not be loaded. <a href="/disclosure/">Open the plain version</a>.</div>','disclosure');document.title='Affiliate disclosure · Bibliotheca Catholica';break;case 'about':if(p[1]==='magisterium-ai'){render(SC.whyMagisterium||'<div class="empty">This page could not be loaded. <a href="/about/magisterium-ai/">Open the plain version</a>.</div>','about');document.title='Why we use Magisterium AI · Bibliotheca Catholica';break}render(SC.about||'<div class="empty">This page could not be loaded. <a href="/about/">Open the plain version</a>.</div>','about');break;case 'rights':case 'takedown':case 'licensing':rightsPage(p[0]);break;case 'editions':editions(p[1]||'');break;case 'reading':if(p[1]&&window.BCPlans&&window.BCPlans.has(p[1]))window.BCPlans.view(render,p[1]);else reading(p[1]||'');break;case 'substacks':substacks();break;case 'search':if(p.slice(1).join('/').trim())results(p.slice(1).join('/'));else{render('<div class="page-head"><h1>Search the library</h1><p class="lede">Enter a person, title, or topic in the search box above. You can also browse <a href="/authors/">authors</a>, <a href="/library/">reading editions</a>, or <a href="/saints/">saints</a>.</p></div>','');document.title='Search and browse · Bibliotheca Catholica'}break;case 'saints':window.BCSaints.view(render,p.slice(1));break;case 'rites':if(window.BCRites)window.BCRites.view(render,p.slice(1));else notfound();break;default:notfound()}}
 window.addEventListener('hashchange',route);
 /* v17: header, footer, and home links are real paths (/authors/, /work/x/) so crawlers follow them to the static pages.
    On the home document they become hash routes without a reload; on static pages they load the static page. */

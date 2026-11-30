@@ -54,10 +54,10 @@ function person(row,workMap,focus){var s=row.saint,a=row.author,born=a&&a.born||
  if(s&&s.historicity)h+='<p class="small">'+esc(s.historicity.note)+' <a href="'+esc(s.historicity.source_url)+'" target="_blank" rel="noopener">Historical context ↗</a></p>';
  if(s&&s.status&&s.status.review)h+='<p class="small">Status under review: '+esc(s.status.review)+'</p>';
  h+='<p class="tl-profile"><a href="'+esc(row.profile)+'">'+(a?'All writings &amp; sources':'Saint profile &amp; sources')+' →</a>'+(s?' · <a href="#/saints">Saints &amp; Hagiography</a>':'')+'</p>';
- if(row.own.length)h+='<h4>Writings by '+esc(row.name)+'</h4><ul class="tl-works">'+row.own.map(function(w){return workItem(w,row)}).join('')+'</ul>';
- if(row.external.length)h+='<h4>'+(row.own.length?'More writings at source':'Writings at source')+'</h4><ul class="tl-works">'+row.external.slice(0,3).map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.title)+' ↗</a></li>'}).join('')+'</ul>'+(row.external.length>3?'<p class="small"><a href="'+esc(row.profile)+'">'+(row.external.length-3)+' more source links →</a></p>':'');
- if(row.collections.length)h+='<h4>Source collections</h4><ul class="tl-works">'+row.collections.map(function(l){return '<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a></li>'}).join('')+'</ul>';
- if(row.about.length)h+='<h4>Lives and biographies about '+esc(row.name)+'</h4><ul class="tl-works">'+row.about.map(function(b){var w=workMap[b.work_id];return w?workItem(w,row):'<li><a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.title)+' ↗</a></li>'}).join('')+'</ul>';
+ if(row.own.length)h+='<h3>Writings by '+esc(row.name)+'</h3><ul class="tl-works">'+row.own.map(function(w){return workItem(w,row)}).join('')+'</ul>';
+ if(row.external.length)h+='<h3>'+(row.own.length?'More writings at source':'Writings at source')+'</h3><ul class="tl-works">'+row.external.slice(0,3).map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.title)+' ↗</a></li>'}).join('')+'</ul>'+(row.external.length>3?'<p class="small"><a href="'+esc(row.profile)+'">'+(row.external.length-3)+' more source links →</a></p>':'');
+ if(row.collections.length)h+='<h3>Source collections</h3><ul class="tl-works">'+row.collections.map(function(l){return '<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a></li>'}).join('')+'</ul>';
+ if(row.about.length)h+='<h3>Lives and biographies about '+esc(row.name)+'</h3><ul class="tl-works">'+row.about.map(function(b){var w=workMap[b.work_id];return w?workItem(w,row):'<li><a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.title)+' ↗</a></li>'}).join('')+'</ul>';
  if(!writingCount&&row.about.length)h+='<p class="small muted">These are works about this person, not writings attributed to them.</p>';
  return h+'</div></details>';
 }

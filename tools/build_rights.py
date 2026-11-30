@@ -87,9 +87,10 @@ def derive(research):
     pg=hosted_pg();rec={}
     for x in rows:
         code,status,_=CODES[x['reason_code']];detail=''
-        if code=='H2' or code=='H3':detail='Source: '+x['source_identifier'] if x['source_identifier'] else ''
+        src_id=re.sub(r'^http://(www\.)?gutenberg\.org/',r'https://www.gutenberg.org/',x['source_identifier'] or '')
+        if code=='H2' or code=='H3':detail='Source: '+src_id if src_id else ''
         if x['renewal_check']:detail=('Automated renewal check: '+x['renewal_check']).rstrip('.')+'.'
-        m=re.search(r'gutenberg\.org/(?:ebooks/)?(\d+)',x['source_identifier'] or '')
+        m=re.search(r'gutenberg\.org/(?:ebooks/)?(\d+)',src_id)
         # same ebook as a hosted text, and not a modern publisher's ISBN edition that may add its own matter
         if m and m.group(1) in pg and (x['has_isbn']!='True' or re.search(r'gutenberg|public domain books',x['publisher'],re.I)):
             w,e=pg[m.group(1)];code='P1'

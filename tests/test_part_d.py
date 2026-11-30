@@ -51,6 +51,8 @@ class PartD(unittest.TestCase):
                                            'book-of-wisdom-douay-rheims', 'ecclesiasticus-douay-rheims',
                                            # Chesterton polish batch 6 (November 22, 2026)
                                            'robert-browning', 'superstition-divorce', 'the-defendant',
+                                           # Chesterton polish batch 7 (November 23, 2026)
+                                           'twelve-types', 'george-bernard-shaw', 'varied-types',
                                            # Chesterton polish batch 8 (November 23, 2026)
                                            'all-things-considered', 'alarms-discursions', 'miscellany-of-men'})
         for wid, d in TP.items():

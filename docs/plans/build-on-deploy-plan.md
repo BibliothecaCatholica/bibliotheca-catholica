@@ -51,13 +51,13 @@ Phase 1 had to exclude `dist/` (and `tools/templates/`) from the scans in `tests
 
 | Ships | Why |
 |---|---|
-| Root: `index.html`, `404.html`, `app.js`, `styles.css`, `sitemap.xml`, `robots.txt`, `build.json`, `CNAME`, `.nojekyll`, `_headers`, `google3b007babfa8923a4.html`, `.well-known/` | The site shell, crawl files, host and verification files |
+| Root: `index.html`, `404.html`, `app.js`, `styles.css`, `sitemap.xml`, `robots.txt`, `build.json`, `CNAME`, `.nojekyll`, `_headers`, `_redirects` (#183), `google3b007babfa8923a4.html`, `.well-known/` | The site shell, crawl files, host and verification files |
 | Every route directory in `docs/static-pages.txt`, plus `study/` and `drafts/` | The generated pages |
 | `assets/`, `fonts/`, `scripts/`, `styles/`, `pagefind/`, `downloads/` | Loaded by the pages (images, covers, Study bundles, search index, EPUBs) |
 | `data/`, except `data/sources/`, `data/structured/`, and `data/rites-src/` | Bundles and JSON loaded by the app; `data/texts/` (reader fallback), `data/auto-layout/`, `data/librivox/`, `data/study/`, `data/open/` (downloads), and `data/library.json` (Download catalog JSON) |
 | `docs/CATALOG.md` | The Open Data page links it as "Sources & editorial notes" (`openData()` in `app.js`) |
 
-**No longer published:** `tools/`, `tests/`, `src/`, `.github/`, `docs/` (except `CATALOG.md`), `data/sources/`, `data/structured/`, `data/rites-src/`, and the repo files (`AGENTS.md`, `CENTRAL.md`, `HOLDS.md`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSING.md`, `LICENSE`, `package.json`, `package-lock.json`, `.gitattributes`, `.gitignore`). No page or script links or fetches them. The site links `LICENSE` and `LICENSING.md` on GitHub, and the credits page links source records on texts.bibliothecacatholica.com. They stay in the repository.
+**No longer published:** `tools/`, `tests/`, `src/`, `.github/`, `docs/` (except `CATALOG.md`), `data/sources/`, `data/structured/`, `data/rites-src/`, and the repo files (`AGENTS.md`, `CLAUDE.md`, `CENTRAL.md`, `HOLDS.md`, `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSING.md`, `LICENSE`, `package.json`, `package-lock.json`, `.gitattributes`, `.gitignore`). No page or script links or fetches them. The site links `LICENSE` and `LICENSING.md` on GitHub, and the credits page links source records on texts.bibliothecacatholica.com. They stay in the repository.
 
 **Proof result (November 22, #138 at `4e482dfd97`):** a fresh clone with the 6,016 generated pages and root outputs deleted, rebuilt by `tools/deploy_build.sh`, gave `MATCH: 8442 files identical by sha256` against the committed public files.
 

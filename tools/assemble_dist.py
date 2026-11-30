@@ -61,12 +61,12 @@ REQUIRED_DIST_FILES = (
 
 # Never published: repository-only paths (assemble() fails if one reaches dist/).
 REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/PROJECT-RULES.md', 'data/sources',
-             'data/structured', 'data/rites-src', 'AGENTS.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
+             'data/structured', 'data/rites-src', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
              'SECURITY.md', 'LICENSING.md', 'LICENSE', 'package.json', 'package-lock.json', '.gitattributes', '.gitignore')
 # Root files that ship: the site shell, crawl files, and host and verification files.
 PUBLIC_ROOT_FILES = frozenset({
     'index.html', '404.html', 'app.js', 'styles.css', 'sitemap.xml', 'robots.txt', 'build.json',
-    'CNAME', '.nojekyll', '_headers', 'google3b007babfa8923a4.html',
+    'CNAME', '.nojekyll', '_headers', '_redirects', 'google3b007babfa8923a4.html',
 })
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study
 # bundles and search index, EPUBs), the app's data, the Bluesky handle, and the two routes not in the manifest.

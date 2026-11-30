@@ -69,7 +69,17 @@ function rcard(r,sect){if(r.url===TAN_REFERRAL)return '<div class="rcard"><div c
 function setNav(k){var r='/'+String(location.hash.replace(/^#\/?/,'')||window.BC_BOOT||'').split('?')[0].replace(/\/+$/,'')+'/';
   document.querySelectorAll('.mainnav a').forEach(function(a){var g=a.dataset.nav,active=!!(g&&k&&(' '+g+' ').indexOf(' '+k+' ')>=0),here=k!==''&&a.getAttribute('href')===r;if(g)a.classList.toggle('on',active);if(here&&!g)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}
 
-function render(html,k){main.innerHTML=html;oneDiscl();setNav(k);window.scrollTo(0,0);document.title=(k?($('.page-head h1')||{}).textContent||'':'')+(k?' · ':'')+'Bibliotheca Catholica'}
+/* P2 (2026-11-29): a Copy button beside each sample Magisterium AI question. Added only when the clipboard is available
+   (without JavaScript the questions are plain text to select); a <button>, not a link, so analytics.js sends nothing. */
+function copyQs(root){if(!(navigator.clipboard&&navigator.clipboard.writeText)&&!(document.queryCommandSupported&&document.queryCommandSupported('copy')))return;Array.prototype.forEach.call(root.querySelectorAll('.study-partner-qs li'),function(li){if(li.querySelector('.sp-copy'))return;var q=li.textContent.trim(),b=document.createElement('button');
+  b.type='button';b.className='sp-copy';b.textContent='Copy';b.dataset.q=q;b.setAttribute('aria-label','Copy the question: '+q);li.appendChild(document.createTextNode(' '));li.appendChild(b)})}
+function copyText(t){/* the Clipboard API, else a hidden textarea and execCommand (older browsers, embedded views) */
+  function legacy(){var ta=document.createElement('textarea'),ok=false;ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(e){}ta.remove();return ok?Promise.resolve():Promise.reject(Error('copy'))}
+  return navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).catch(legacy):legacy()}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.sp-copy');if(!b)return;var st=$('#sp-copy-status');
+  function reset(){setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},2500)}
+  copyText(b.dataset.q).then(function(){b.textContent='Copied';b.classList.add('done');if(st)st.textContent='Question copied. Paste it into Magisterium AI.';reset()}).catch(function(){b.textContent='Select the text to copy';if(st)st.textContent='Could not copy. Select the question and copy it.';reset()})});
+function render(html,k){main.innerHTML=html;oneDiscl();copyQs(main);setNav(k);window.scrollTo(0,0);document.title=(k?($('.page-head h1')||{}).textContent||'':'')+(k?' · ':'')+'Bibliotheca Catholica'}
 
 /* ---------- search index ---------- */
 var IDX=[];

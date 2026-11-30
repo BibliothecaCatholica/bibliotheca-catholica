@@ -163,11 +163,15 @@ SUBSTACK='https://bibliothecacatholica.substack.com/'
 SUBSCRIBE=SUBSTACK+'subscribe'
 NEWSLETTER_LINE='Advent with the Fathers: a short reading from the Church Fathers each day, Nov 29 to Dec 24. Free.'
 def home_newsletter():
-    """Home page (owner design decision, November 19, 2026): a Subscribe button to Substack in a new tab, no embed."""
+    """Home page (owner design decision, November 19, 2026): a Subscribe button to Substack in a new tab, no embed.
+    P2 (November 29, 2026): this is the home page's one newsletter call to action, worded for the season (HOME_NL_SEASON);
+    the footer's pitch line is hidden on the home page by CSS (styles/home.css), so the two do not sit back to back.
+    The footer line (NEWSLETTER_LINE) stays in the HTML once per page. Update both after December 24."""
     return ('<section class="newsletter-box nl-home" aria-label="Newsletter"><div class="eyebrow">The newsletter</div>'
-     '<h2>Bibliotheca Catholica by email</h2>'
+     '<h2>'+E(HOME_NL_SEASON[0])+'</h2><p>'+E(HOME_NL_SEASON[1])+'</p>'
      '<p class="nl-home-act"><a class="btn ghost" href="'+SUBSCRIBE+'" target="_blank" rel="noopener">Subscribe ↗</a></p>'
      '<p class="small nl-fine">Free, on Substack. Signing up happens on Substack under its own <a href="https://substack.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p></section>')
+HOME_NL_SEASON=('Advent with the Fathers, by email','A short reading from the Church Fathers each day of Advent, from November 29 to December 24, in the Bibliotheca Catholica newsletter.')
 def newsletter_box():
     """The Substack embed, now only on the Advent reading plan (static page and scripts/plans.js)."""
     return ('<section class="newsletter-box" aria-label="Newsletter sign-up"><div class="eyebrow">The newsletter</div>'

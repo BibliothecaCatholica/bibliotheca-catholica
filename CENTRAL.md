@@ -47,6 +47,10 @@ As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chester
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-11-29, Claude (Claude Code): UX, SEO, and navigation pass (open PRs, `needs-qa`)
+
+- Stacked branches `claude/ux-seo-ia-p0` (quiet no-JS notice with data-nosnippet; counts and footer date from data; dateless static Today line; alt guard), `-p1` (Isidore canonical subjects, off-topic titles hidden, curated sort; five nav groups), `-p2` (Curated Catalog, Hosted here only, broader shelves, grouped Recently added; Copy buttons; one home newsletter CTA). Display only: data and CC0 exports unchanged. Follow-ups: seasonal newsletter copy after Dec 24 (`HOME_NL_SEASON`, footer line); `data/study/calendar.json` ends 2027-12-31.
+
 ### 2026-11-24, Claude (Claude Code): round 9 (merges, Meyer and Fichter live)
 
 - Merged #162, #166 (texts export writes no CNAME), #154, #158, #159, #163 (Meyer), #164 (Fichter), #175 (hotfix: #159's squash had put conflict markers in every page footer; `tests/test_no_conflict_markers.py` now guards it), #171, #169, #172, #173, #161. Texts re-export for Meyer and Fichter merged (texts #8); both show Read here.
@@ -57,10 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - No merges: no PR has a QA PASS file under `qa/` (the directory does not exist on any branch). #157 got its keep-mark test and main merged in (head `ea232c96c7`). Cloudflare checks: bindings as expected (apex and www on `bibliotheca-catholica`, `texts.` on `bibliotheca-texts`, none on the preview project, `files.` on R2); #163's preview failed because the preview project builds `bash tools/deploy_build.sh`, which exists only on the #135/#138 branches (a project setting for Business).
 - Draft PRs: #166 (texts export writes no CNAME), #167 (R2 inventory, manifest, dry-run upload tool, runbook, migration plan: 163 items, 3.03 GB, nothing uploaded), #168 (R2 site links, stacked on #167), #169 (weekly link check), #170 (GA loads only on production, held for Advent), #171 (QA lows), #172 (gate-damage proposal), #173 (Furfey 1944 labels).
 - Not done: Teresa hand pass (#165), Grant/Furfey/Cassidy `-r2` editions (findings in #172), Jobs E, G, M, leftovers. Reeves' read-gate re-run failed twice (archive.org resets).
-
-### 2026-11-22, Claude (Claude Code): docs cleanup
-
-- Brought CENTRAL, AGENTS rule 8, PROJECT-RULES (Amazon exception, preserved files), LICENSING, and `.gitattributes` (`councils/`, `credits/`) in line with the code. HOLDS: the Media December-texts row is finished on main (Butler's St. Eulalia #128, Prudentius #131, Jerome #132) and was deleted. Build-on-deploy: the plan is on #135 with QA's corrections; the public-paths `dist/` PR is stacked on it.
 
 ## Open items
 

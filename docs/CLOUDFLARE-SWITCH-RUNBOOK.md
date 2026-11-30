@@ -12,7 +12,7 @@ committed repository to building on deploy (`bash tools/deploy_build.sh` into `d
    generated files, run `bash tools/deploy_build.sh`, and run `python3 tools/compare_tree.py committed.sha dist/`. It must report
    0 missing, 0 extra, 0 changed. Record the result and the commit in the PR.
 3. Check in `dist/`: `CNAME`, `.nojekyll`, `.well-known/atproto-did`, `google3b007babfa8923a4.html`, `_headers` (CSP, security headers,
-   `*.pages.dev` noindex), `robots.txt`, `sitemap.xml`, `404.html`, `build.json`, and `drafts/` (noindex, not in the sitemap).
+   `*.pages.dev` noindex), `_redirects` (once #183 merges), `robots.txt`, `sitemap.xml`, `404.html`, `build.json`, and `drafts/` (noindex, not in the sitemap).
 4. One GA4 tag per page in `dist/` (`tests/test_analytics.py` logic run against `dist/`), and the build ID in `dist/build.json` equals the
    committed `build.json` of the same commit.
 5. Merge #135 and #138 **without** removing generated files from git. Production keeps serving the committed tree until step 6.

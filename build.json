@@ -1,6 +1,6 @@
 {
   "dataSnapshot": "2026-10-21",
-  "id": "bc-9e63facfd516",
+  "id": "bc-75e11757a388",
   "note": "Content fingerprint, not a commit SHA or a claim that every record was reviewed on this date.",
   "sha256": {
     "README.md": "483f6a2bf881ed9674ff355a46f38eb2a77c701e9639e47735ae62acc41bcbb5",
@@ -87,7 +87,7 @@
     "styles/rites.css": "21296cfc8877bdfbdb549c93bf6674209ebaf09d895c8612739cb615d56aa712",
     "styles/saints.css": "8ee382330ef4fe574748aa7d33a6cbbd3c7d26dcddd4c8c86a8d86c1cf560d9c",
     "styles/timeline.css": "bcd2e6689f1e65d23f87a51f1c57c0426cd54174b6009e3bad36abe72066d4c0",
-    "tools/audit_collection.py": "6e580e4a1d41313cd132f318121973f6327ea2b2bdef8d12e6523773322ee3ea",
+    "tools/audit_collection.py": "09547ffaa304a577115fc693a1a698f1e95dc8e4df06bad3ddff8bcd7d321c4a",
     "tools/audit_hosted_texts.py": "d6b454b3304ef82faf254d78018cbed94941e6c7bb0140a507f4fe534201a9f8",
     "tools/author_pages.py": "09714ee1482f431900f80fcb74eb356c5aa608cdd29bbb7db3359edcb2bb6412",
     "tools/auto_layout.py": "7de37f34fafb42838d67bb31c4633134e5cd98553fa9cb72062ccfeb614f82df",
@@ -113,13 +113,11 @@
     "tools/build_text_archive.py": "4bc502342bc82669030f1c07128d38acee19b58440094c555f342eab7249ef41",
     "tools/build_text_pages.py": "492ee30f298ede6b426439445f33c8a25c488b303133e848c8993807ca20e3eb",
     "tools/build_v3_data.py": "4f2e17132b8fb8bf3065d95ea2edcf81199ce332dc11fa6deb6b921190c3fc0d",
-    "tools/build_v4_data.py": "5e5dc32de5cba26c4535f20b31eaf59c9b937e41682f8d36539a978f686c0a7b",
-    "tools/build_v6_data.py": "5d6ab931f1c2086eafe89f8d18e2900ec80d170f97976174302dd113fd6c5be7",
     "tools/catalog_fixes.py": "2fe8ae2f1c2b006cecca0d36faaf804cf3efe6af6968116b109aef247ecea974",
     "tools/check_author_links.py": "66fedd54256d46e200b29cd1b36217be395cf0a0a4452a9f491b6989d8406d7a",
-    "tools/check_internal_links.py": "3e3c00618ceaf1a2ac4b810856d2d095afa02074581691561cd304d0d8a80c63",
+    "tools/check_internal_links.py": "da58b32fa64f9b11a9374eb96289de167c0d2d86aefc022f6fb3973906a2b6ba",
     "tools/check_library_links.py": "c9cddcddb22a5aef83bb86cba01ce80a433c04c2c7422a6d92d0158797889771",
-    "tools/check_links.py": "ca67af29ac3f5ff945aee59b77dfaf9e19286a343b0726683fe11a5ef7103f1f",
+    "tools/check_links.py": "64543cb11a1f7be015138dfad92c7a2061733c3b5d47dd12a1a1a80e1343b31e",
     "tools/councils_page.py": "d46a61799f2bc1b07a69e472ab55fa28a77690773d9e5245d2345738db30629e",
     "tools/covers.py": "86adffcac39190c89225ff76d82a9aa98f4ead3aa25ef03faa5fc9cddf128f52",
     "tools/credits_page.py": "36de152e9c38976e18681c371a6fdc79ab8c0abad48914db3271c425bd7323fb",
@@ -130,7 +128,6 @@
     "tools/fetch_librivox.py": "42f99b23a0cfd0ed1fc8115c326ed8a9c3c6b4fdb80b909aba3883664a4bd9fe",
     "tools/fetch_portrait_credits.py": "1ddf10da733f2d08a2a25395b09c2cf492837c3000d7e0b4f0ebed4da6352d43",
     "tools/fetch_portraits.py": "82fb61dce386296b29f5826735b490c2b9dddb6bf5622096e97bf97fcbdd317b",
-    "tools/fetch_qids.py": "415f2889ac67a060058468eae27d8a9cbaebc9c465849807ffe98b44726271d9",
     "tools/fetch_wd_extra.py": "505efc72c02599191f3bfeb543d7f0f834f97355e326fb911f79266f44931147",
     "tools/guide_pages.py": "71f9d9d5541516928ccec8486b61aa389ded3c5f3fdd190690635cd8ce623d78",
     "tools/hosted_counts.py": "f86293b3b65f9be8fc43c15a93e75d437898ac4383f3f690bbe53e3fcc9227c9",
@@ -166,8 +163,7 @@
     "tools/substacks_src.py": "e02dd1b54559bbc0cf3dda1a747e820c9fc7dff30f8cbf036952f5733b2bda1a",
     "tools/text_pages.py": "9a27fb6465651fca0f5fa0b5d4f88337eb73511c32d8b433f365b8357165e0e2",
     "tools/transcribe_scan.py": "701588d165372393aa926e721f896ba0c4ca584d6e25dafc07c5516f1aafd3cf",
-    "tools/transcribe_supplement.py": "f574af64df26a17dd0c2664b9345a3537ae94b92ada43fe30b4f5279abd5f2e6",
-    "tools/verify_text_archive.py": "5255fb5783996417d8e145e70e415bb2183393303d0c9916089695766569fd53"
+    "tools/transcribe_supplement.py": "f574af64df26a17dd0c2664b9345a3537ae94b92ada43fe30b4f5279abd5f2e6"
   },
   "sourceRepository": "https://github.com/BibliothecaCatholica/bibliotheca-catholica"
 }

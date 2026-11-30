@@ -2,6 +2,17 @@
 
 Round 9, Job 7 (November 24, 2026). **Audit only: nothing is deleted, closed, or rewritten.** Micah approves items by table and number; deletion happens in a later round, only for approved items.
 
+## Outcome (November 29, 2026)
+
+Approved with a re-check. Each item was re-checked against the live PR list and current `main` before acting.
+
+- **Branches, bibliotheca-catholica (Table 1, 23 marked delete):** 22 re-checked as merged (the branch tip equals its merged PR head, and no open PR is based on it). They are cleared for deletion, but the remote deletes were not run in this session (the tool permission was refused); the owner runs them. Failed the re-check and kept: 1.45 `claude/bibliotheca-catholica-network-pass-q5unrj`, whose tip (`c27f508cae`, the build-on-deploy plan) was pushed after #107 merged and is not on `main` (the plan lives on as the #135 branch's `docs/plans/build-on-deploy-plan.md`). Delete it after #135 merges.
+- **Branches, bibliotheca-texts:** 1.T1 to 1.T5 re-checked as merged (tip equals PR head). 1.T6 (closed texts #1), 1.T7 `deep-link-gaps` (its only commit beyond `main` changes `manifest.json`'s `sourceCommit`, which every later export rewrote), and 1.T8 `deep-link-gaps-summa` (an ancestor of `main`) are leftovers. All 8 are cleared for deletion; not run in this session, for the same reason.
+- **1.13 `claude/r2-inventory`:** kept while #167 and the stacked #168 are open. Delete only after #167 is squash-merged and #168 is retargeted to `main`.
+- **Open PRs (Table 2):** #150 closed as superseded (2.16). #176 and this audit merged as docs. Others: see each PR.
+- **Files (Table 3):** 3.1 to 3.4, 3.6, and 3.7 re-grepped and removed in #185 (report defaults now write to `.validate/`). 3.5 kept. **Held:** 3.8 to 3.13 (research screenshots and EPUBs) do not move to R2 until the owner approves an R2 upload list.
+- **Protected, untouched:** open-PR branches, #135 and #138, `main`, `CNAME`, verification files, `data/advent-2026.json`, `qa/`, HOLDS, and rights evidence.
+
 Never proposed for removal: branches of open PRs, `feat/build-on-deploy-phase1`, `claude/dist-public-paths`, `main`, `CNAME`, `.well-known/atproto-did`, `google3b007babfa8923a4.html`, `data/advent-2026.json`, anything under `qa/`, HOLDS, and rights evidence.
 
 How branches were checked: `git for-each-ref` on the remote (last commit date), the PR list (open and closed), and, for merged PRs, the squash commit on `main`. A squash-merged branch is never an ancestor of `main`, so "merged" here means its PR was merged.

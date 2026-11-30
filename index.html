@@ -85,16 +85,15 @@
     </div>
   </div>
   <nav class="mainnav" id="mainnav" aria-label="Sections">
-    <div class="nav-row nav-primary">
-      <a href="/library/" data-nav="library">Reading Room</a>
-      <a href="/authors/" data-nav="authors">Authors</a>
-      <a href="/saints/" data-nav="saints">Saints</a>
-      <a href="/reading/" data-nav="reading">Reading Lists</a>
-      <a href="/magisterium/" data-nav="magisterium">Church Documents</a>
-      <a href="/prayers/" data-nav="prayers">Prayer</a>
-      <a href="/libraries/" data-nav="libraries">Libraries</a>
-      <a href="/support/" data-nav="support" class="nav-m" data-support="menu">Support the Library</a>
-    </div>
+    <!-- P1 (2026-11-29): five groups; each opens its list on hover or keyboard focus (CSS :focus-within), and the lists are
+         always shown in the phone menu and without JavaScript. data-nav lists the app sections each group covers. -->
+    <ul class="nav-row nav-primary">
+      <li class="nav-g"><a class="nav-gl" href="/library/" data-nav="library reading editions magisterium scripture summa">Read</a><ul class="nav-sub" aria-label="Read"><li><a href="/library/">Reading Room</a></li><li><a href="/reading/">Reading Lists</a></li><li><a href="/reading/advent-2026/">Advent with the Fathers</a></li><li><a href="/editions/">Editions &amp; Translations</a></li><li><a href="/magisterium/">Church Documents</a></li><li><a href="/scripture/">Scripture</a></li></ul></li>
+      <li class="nav-g"><a class="nav-gl" href="/authors/" data-nav="authors saints doctors timeline councils related">Explore</a><ul class="nav-sub" aria-label="Explore"><li><a href="/authors/">Authors</a></li><li><a href="/doctors/">Doctors of the Church</a></li><li><a href="/saints/">Saints</a></li><li><a href="/timeline/">Timeline</a></li><li><a href="/councils/">Ecumenical Councils</a></li></ul></li>
+      <li class="nav-g"><a class="nav-gl" href="/isidore/" data-nav="isidore study libraries references data rare">Index &amp; Tools</a><ul class="nav-sub" aria-label="Index and Tools"><li><a href="/isidore/">Isidore Index</a></li><li><a href="/study/">Study Desk</a></li><li><a href="/libraries/">Digital Libraries</a></li><li><a href="/references/">Reference Works</a></li><li><a href="/data/">Open Data</a></li></ul></li>
+      <li class="nav-g"><a class="nav-gl" href="/prayers/" data-nav="prayers rites">Prayer</a><ul class="nav-sub" aria-label="Prayer"><li><a href="/prayers/">Prayers &amp; Devotions</a></li><li><a href="/saints/calendar/">Saints Calendar</a></li><li><a href="/rites/">Rites &amp; Liturgy</a></li></ul></li>
+      <li class="nav-g"><a class="nav-gl" href="/about/" data-nav="about support policy media substacks projects disclosure rights licensing credits takedown">About &amp; Support</a><ul class="nav-sub" aria-label="About and Support"><li><a href="/about/">About the Library</a></li><li><a href="/support/" data-support="menu">Support the Library</a></li><li><a href="/media/">Podcasts &amp; Media</a></li><li><a href="/substacks/">Substacks</a></li><li><a href="/policy/">Fidelity &amp; Editorial Policy</a></li></ul></li>
+    </ul>
   </nav>
 </header>
 <section id="app-status" class="app-status" role="status" hidden data-nosnippet></section>
@@ -127,8 +126,8 @@
 <script defer src="scripts/timeline.js?v=20261121-page-art-2"></script>
 <script defer src="scripts/plans.js?v=20261114-notices"></script>
 <script defer src="data/site-copy.js?v=88360ff51a"></script>
-<script defer src="scripts/isidore-subjects.js?v=20261129-subjects"></script>
 <script defer src="scripts/study-links.js?v=20261109"></script>
+<script defer src="scripts/isidore-subjects.js?v=20261129-subjects"></script>
 <script defer src="app.js?v=20261121-page-art-2"></script>
 </body>
 </html>

@@ -64,7 +64,10 @@ function rcard(r,sect){if(r.url===TAN_REFERRAL)return '<div class="rcard"><div c
  var ask=sect==='magisterium'&&/^(?:[a-z0-9-]+\.)*vatican\.va$/i.test(host(r.url))&&window.SITE_COPY&&window.SITE_COPY.askButton;
  if(ask)return '<div class="rcard rcard-ask"><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+inner+'</a>'+window.SITE_COPY.askButton+'</div>';
  return '<a class="rcard" href="'+esc(r.url)+'" target="_blank" rel="noopener">'+inner+'</a>'}
-function setNav(k){document.querySelectorAll('.mainnav a').forEach(function(a){var active=a.dataset.nav===k;a.classList.toggle('on',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}
+/* P1 (2026-11-29): a group link (data-nav lists its sections) is underlined for any of its sections; aria-current marks only the
+   link to the page actually shown */
+function setNav(k){var r='/'+String(location.hash.replace(/^#\/?/,'')||window.BC_BOOT||'').split('?')[0].replace(/\/+$/,'')+'/';
+  document.querySelectorAll('.mainnav a').forEach(function(a){var g=a.dataset.nav,active=!!(g&&k&&(' '+g+' ').indexOf(' '+k+' ')>=0),here=k!==''&&a.getAttribute('href')===r;if(g)a.classList.toggle('on',active);if(here&&!g)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}
 
 function render(html,k){main.innerHTML=html;oneDiscl();setNav(k);window.scrollTo(0,0);document.title=(k?($('.page-head h1')||{}).textContent||'':'')+(k?' · ':'')+'Bibliotheca Catholica'}
 
@@ -792,5 +795,10 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&!/input|textarea
 $('#themeBtn').addEventListener('click',function(){var t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('hub-theme',t)}catch(e){}track('theme_toggle',{theme:t})});
 $('#menuBtn').addEventListener('click',function(){var open=$('#mainnav').classList.toggle('open');this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'Close menu':'Open menu')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mainnav').classList.contains('open')){$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu');$('#menuBtn').focus()}});
+/* P1 (2026-11-29): Escape closes a section list opened by hover or focus (WCAG 1.4.13) and keeps focus on its group link;
+   the list can open again once focus or the pointer leaves the group */
+document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()});
+document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
+Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
 route();gaPageView();if(window.BCBoot)window.BCBoot.ready();
 })();

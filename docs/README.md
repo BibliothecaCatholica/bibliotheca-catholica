@@ -21,7 +21,7 @@ Start with [AGENTS](../AGENTS.md) and [CENTRAL](../CENTRAL.md). CENTRAL is the h
 | `static-pages.txt` | Generated list of static pages; search with grep, never edit by hand |
 | [archive/](archive/) | Historical records: [implementation history](archive/IMPLEMENTATION-HISTORY.md), [October 22 project review](archive/PROJECT-REVIEW-2026-10-22.md), [October 26 quality audit](archive/QUALITY-AUDIT-2026-10-26.md), [October 21 validation snapshot](archive/VALIDATION.md); not the backlog or release verification |
 | [Catalog release notes](archive/CATALOG-RELEASE-NOTES.md) | Archived additions and source checks, including the corrected Summa history |
-| `link-health.*`, `source-link-check.json`, `collection-audit.json` | Dated observations; not guarantees of present availability or rights |
+| `source-link-check.json` | Dated observations; not guarantees of present availability or rights |
 | `collection-reading-access.jpg`, `design-refresh.jpg`, `reading-guides-polish.jpg`, `reading-preview.jpg`, `restored-palette.jpg` | October screenshots; visual history, not evidence of the current deployed interface |
 
 Keep a procedure in one authoritative document and link to it. Retain evidence and useful release history with a date/scope; do not keep contradictory current instructions. A generated file is not redundant merely because its source is tracked: static entry pages, browser bundles, search indexes, text-delivery fallbacks, and dependency license notices are required by the existing deployment.

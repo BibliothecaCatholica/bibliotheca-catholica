@@ -71,7 +71,7 @@ def check(pair):
     return out
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--network',action='store_true');parser.add_argument('--resume',action='store_true');parser.add_argument('--output',default='docs/collection-audit.json');args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--network',action='store_true');parser.add_argument('--resume',action='store_true');parser.add_argument('--output',default='.validate/collection-audit.json');args=parser.parse_args();(ROOT/args.output).parent.mkdir(parents=True,exist_ok=True)
     summary,urls=inventory();report={'checked':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'All selected works, edition guides, reading-list entries, author work links, curated resources, and imported book metadata. Network checks cover curated destinations, not imported download files.','summary':summary}
     if args.network:
         cached={}

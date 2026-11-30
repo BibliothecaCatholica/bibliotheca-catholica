@@ -23,8 +23,9 @@ Bibliotheca Catholica (https://bibliothecacatholica.com) is a static site. Googl
 - No `SearchAction` (search is a hash route and Google retired the sitelinks search box), no FAQ, review, or rating schema, no hidden text, no keyword stuffing.
 - Flagged titles never appear on the home page or in the sitemap; flagged book pages stay `noindex`.
 - No `lastmod` until accurate dates are available.
+- `_redirects` (maintained by hand, like `_headers`; `tests/test_redirects.py`): 301s only for paths with no page of their own (bare `/author/`, `/work/`, `/isidore/book/`, `/isidore/folders/`, and renamed downloads), each to a built page. Never redirect a missing page to the home page. A rebuilt EPUB gets a new hashed filename; add a line for the old one when it may have been linked.
 - `google3b007babfa8923a4.html`, `.well-known/atproto-did`, `404.html`'s redirect, `robots.txt` rules, `/rights/`, and `/takedown/` are not part of SEO edits.
 
 ## Owner steps outside the repo
 
-Search Console: URL inspection, then Request indexing for `/`, `/authors/`, `/author/thomas-aquinas/`, and `/work/confessions/`; confirm the sitemap shows about 766 discovered URLs (766 on 2026-11-03, after the EPUB guide; 765 on 2026-11-02; `build_static.py` prints the current count). Bing Webmaster Tools: import from Search Console. Link the site from the project's own profiles. Branded results usually take several weeks to settle.
+Search Console: URL inspection, then Request indexing for `/`, `/authors/`, `/author/thomas-aquinas/`, and `/work/confessions/`; confirm the sitemap shows about 6,000 discovered URLs (6,001 on 2026-11-29; `build_static.py` prints the current count). Bing Webmaster Tools: import from Search Console. Link the site from the project's own profiles. Branded results usually take several weeks to settle.

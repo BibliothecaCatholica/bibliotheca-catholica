@@ -583,6 +583,8 @@ def facts_time(m):
     m=int(m/10+0.5)*10;h,r=divmod(m,60)  # half up, as Math.round in scripts/library.js
     return 'about '+((str(h)+(' hour' if h==1 else ' hours')) if h else '')+(' ' if h and r else '')+((str(r)+' minutes') if r else '')+' of reading'
 
+OWN_NUM=re.compile(r'^(?:[IVXLC]+|\d+)[.)]\s')
+
 def work_about_html(w):
     """Optional unique copy, opening excerpt, and contents for a work page. Only works
     that record about, excerpt, or contents in data/library.json receive this block."""
@@ -600,7 +602,10 @@ def work_about_html(w):
         credit=('<p class="small excerpt-credit">'+E(ex['note'])+'</p>') if ex.get('note') else ''
         parts.append('<section class="work-excerpt"><h2>From the text</h2><blockquote'+lang+'>'+body+'</blockquote>'+credit+'</section>')
     if w.get('contents'):
-        parts.append('<section class="work-contents"><h2>Contents</h2><ul>'+''.join('<li>'+E(c)+'</li>' for c in w['contents'])+'</ul></section>')
+        # QA low (#178): several catalogue lists carry their own chapter numerals ("I. ...", "1. ..."); those lists drop the
+        # bullet so each entry shows one marker. Mirrored in scripts/library.js (OWN_NUM).
+        own=' class="own-numbers"' if any(OWN_NUM.match(c) for c in w['contents']) else ''
+        parts.append('<section class="work-contents"><h2>Contents</h2><ul'+own+'>'+''.join('<li>'+E(c)+'</li>' for c in w['contents'])+'</ul></section>')
     return ''.join(parts)
 
 def part_d_html(w,pd):

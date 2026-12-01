@@ -60,7 +60,7 @@ add(L,'Theology','Summa Theologiae at New Advent','https://www.newadvent.org/sum
 add(L,'Theology','Aquinas Institute: Latin and English Opera Omnia','https://aquinas.cc/','Parallel Latin–English works of St. Thomas.','aquinas,latin')
 add(L,'Theology','Corpus Thomisticum','https://www.corpusthomisticum.org/','Complete Latin works of St. Thomas with Index Thomisticus.','aquinas,latin')
 add(L,'Theology','St. Thomas Aquinas\'s Works in English (isidore.co)','https://isidore.co/aquinas/','Fr. Joseph Kenny\'s compilation of Aquinas in English, hosted by isidore.co.','aquinas')
-add(L,'Theology','Fundamentals of Catholic Dogma (Ott) at isidore.co','https://isidore.co/calibre/legacy/book/7262/CalibreLibrary','Ludwig Ott\'s classic manual of dogma: its catalogue page in the St. Isidore e-book library.','dogma')
+add(L,'Theology','Fundamentals of Catholic Dogma (Ott) at isidore.co','https://isidore.co/calibre/legacy/book/7262/CalibreLibrary','Ludwig Ott\'s classic manual of dogma: its catalog page in the St. Isidore e-book library.','dogma')
 add(L,'Church Fathers','Fathers of the Church at New Advent','https://www.newadvent.org/fathers/','Ante-Nicene and Nicene/Post-Nicene Fathers in English.','patristic')
 add(L,'Church Fathers','Early Church Fathers at CCEL (ANF/NPNF)','https://ccel.org/fathers','Schaff\'s 38-volume Ante-Nicene, Nicene and Post-Nicene Fathers.','patristic')
 add(L,'Church Fathers','Tertullian Project & Additional Fathers','https://www.tertullian.org/fathers/','Roger Pearse\'s collection of patristic texts not in Schaff.','patristic')

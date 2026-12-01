@@ -58,7 +58,7 @@ INTRO={
  'editions':'Each guide below answers one question: which edition or translation of a Catholic classic to read. Guides list the recommended translations, free editions, and print copies, with a short note on why each pick is recommended.',
  'reading':'Reading lists are curated paths through the library. Pick a list, start with its first book, and follow the links to edition guides and free texts.',
  'saints':'This guide lists every saint in the pilot collection, with feast days labeled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
- 'isidore':'The Isidore Index catalogues the St. Isidore e-book library (isidore.co). Search or filter by title, author, language, era, or format; each record shows a rights badge that decides whether it links to isidore.co’s book page or offers a download. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.',
+ 'isidore':'The Isidore Index catalogs the St. Isidore e-book library (isidore.co). Search or filter by title, author, language, era, or format; each record shows a rights badge that decides whether it links to isidore.co’s book page or offers a download. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.',
  'scripture':'Free Bibles, commentaries, and daily readings, each linking to the original site.',
  'magisterium':'The documents of the Church’s teaching office, from catechisms and councils to encyclicals and canon law, linked at vatican.va and other official sources.',
  'references':'Standard Catholic reference works, linked at their original sites.',
@@ -90,7 +90,7 @@ SECTIONS={
  'rare':('Rare & Obscure','Rare and lesser-known Catholic books and manuscripts that are freely available online.'),
  'projects':('Projects','Open Catholic software, data, and digitization projects: liturgical calendars, Bible APIs, breviaries, and more.'),
  'isidore':('The Isidore Index: e-book catalog','A searchable index of more than 6,600 books in the St. Isidore e-book library (isidore.co), with formats, rights badges, and links to isidore.co.'),
- 'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and the Isidore catalogue, free to reuse.'),
+ 'data':('Open Data','The open data behind Bibliotheca Catholica: authors, editions, Doctors’ free texts, rare works, projects, and the Isidore catalog, free to reuse.'),
  'support':('Support the Library','How to support Bibliotheca Catholica, an independent, ad-free index of Catholic sources.'),
  'editions':('Editions & Translations','Read a free edition, compare translations, or choose a print copy of the Catholic classics, with EPUB options and recommended picks.'),
  'reading':('Reading Lists','Curated Catholic reading lists: start here, apologetics, spiritual classics, fiction, philosophy, Church history, and more.'),
@@ -895,7 +895,7 @@ def main():
         extra=''
         if k in('scripture','magisterium','references','media','libraries','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
-            if k in('prayers','scripture','magisterium'):
+            if k in('prayers','scripture','magisterium','references','libraries'):
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows if r['category']==c)+'</ul>' for c in cats)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
@@ -932,6 +932,30 @@ def main():
         elif k=='doctors':
             docs=[x for x in authors if x.get('doctor')]
             extra=''.join('<h2>'+E(er['label']+' ('+er['range']+')')+'</h2><ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in docs if x.get('era')==er['id'])+'</ul>' for er in hub['eras'] if any(x.get('era')==er['id'] for x in docs))
+        elif k=='data':
+            man=json.loads((ROOT/'data/open/manifest.json').read_text())
+            n_ed=sum(len(w['editions']) for w in lib['works'])
+            extra=('<p>Documentation and schemas: '+a('/data/open/README.md','README',True)+' · '+a('/data/open/manifest.json','manifest.json',True)+' · '+a('/licensing/','Licensing')+'.</p>'
+                +'<h2>Public-domain datasets (CC0)</h2><ul>'
+                +''.join('<li><b>'+E(ds['name'])+'</b> ('+format(ds['count'],',')+' records): '+E(ds['description'])+' <a download href="/'+E(ds['json'])+'">JSON</a> · <a download href="/'+E(ds['csv'])+'">CSV</a></li>' for ds in man['datasets'])
+                +'</ul><h2>Selected reading catalog</h2><p>'+E('%d work records (%d editions, %d hosted here) with edition sources, contributor roles, access labels, and hosted-copy checksums.'%(counts['works'],n_ed,counts['hosted']))+'</p>'
+                +'<p><a download href="/data/library.json">Download catalog JSON</a></p>')
+        elif k=='rare':
+            rare_d=jsvar('data/rare.js','RARE_DATA')
+            rthemes=[th for th in rare_d['themes'] if any(r['th']==th for r in rare_d['items'])]
+            extra=''.join('<h2>'+E(th)+'</h2><ul>'+''.join('<li><b>'+E(r['t'])+'</b>'+(' ('+E(', '.join(x for x in (r.get('a'),r.get('d'),r.get('lang')) if x))+')' if any(r.get(x) for x in ('a','d','lang')) else '')+': '+E(r['w'])+(' [Non-Catholic, context only.]' if r.get('nonc') else '')+(' [Modern translation, link only.]' if r.get('notpd') else '')+(' · '+' · '.join(a(l[1],l[0],True) for l in r.get('links',[])) if r.get('links') else '')+'</li>' for r in rare_d['items'] if r['th']==th)+'</ul>' for th in rthemes)
+        elif k=='projects':
+            proj_d=jsvar('data/projects.js','PROJECTS_DATA')
+            pcl=[('translation','Translations'),('digital library','Digital libraries'),('Bible','Bible'),('liturgy app','Liturgy apps'),('dataset/API','Datasets & APIs'),('tool','Tools'),('other','Other')]
+            pai=lambda p:'AI-assisted' if p.get('ai')=='ai' else ('Human translation' if p.get('ai')=='human' and p.get('cat')=='translation' else ('AI use unclear' if p.get('ai')!='human' else ''))
+            extra=''.join('<h2>'+E(lbl)+'</h2><ul>'+''.join('<li>'+a(p['u'],p['n'],True)+((' ('+E(pai(p))+')') if pai(p) else '')+': '+E(p['d'])+((' · '+a(p['gh'],'GitHub',True)) if p.get('gh') else '')+'</li>' for p in proj_d['items'] if p.get('cat')==cid)+'</ul>' for cid,lbl in pcl if any(p.get('cat')==cid for p in proj_d['items']))
+        elif k=='isidore':
+            extra=('<h2>Browse or download</h2><ul>'
+                +'<li>'+a('/authors/','Curated Catholic authors')+' with links to their books in the Isidore Index</li>'
+                +'<li>'+a('/library/','The reading room')+': hand-picked editions you can read on this site</li>'
+                +'<li>'+a('/data/','Open Data (CC0)')+': download the normalized <code>isidore-index</code> and <code>isidore-folders</code> datasets as JSON or CSV</li>'
+                +'<li>'+a('/rights/','Rights & Permissions')+': how the five rights badges decide whether a record shows download links</li>'
+                +'</ul>')
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''

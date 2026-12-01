@@ -35,8 +35,15 @@ def epub_html():
      '<section class="panel policy">'
      '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">Reading Room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
      '<p>EPUB is a common ebook format. The EPUB files linked from this library come from the original digital libraries, such as Project Gutenberg, and are offered only for books that are in the public domain in the United States. These steps are for files without copy protection (DRM). Download the file first, then follow the steps for your device.</p>'
-     '<p class="small">Sections: Kindle, Kobo, Apple Books on Mac, iPhone, and iPad, Android phones and tablets, Calibre on a computer, and PDF.</p>'
-     '<h2 id="kindle">Kindle</h2>'
+     '<nav class="pr-jump" aria-label="On this page"><ul>'
+     '<li><button type="button" class="lic-j" data-jump="kindle">Kindle</button></li>'
+     '<li><button type="button" class="lic-j" data-jump="kobo">Kobo</button></li>'
+     '<li><button type="button" class="lic-j" data-jump="apple">Apple Books (Mac, iPhone, iPad)</button></li>'
+     '<li><button type="button" class="lic-j" data-jump="android">Android</button></li>'
+     '<li><button type="button" class="lic-j" data-jump="calibre">Calibre</button></li>'
+     '<li><button type="button" class="lic-j" data-jump="pdf">PDF</button></li>'
+     '</ul></nav>'
+     '<h2 id="kindle" tabindex="-1">Kindle</h2>'
      '<p>Amazon’s Send to Kindle service accepts EPUB files and adds them to your Kindle library, where they open on your Kindle e-reader and in the Kindle app. Choose one of these ways.</p>'
      '<h3>By email</h3>'+ol(
        'Find your Send to Kindle email address. Amazon lists it under Manage Your Content and Devices, then Preferences, then Personal Document Settings.',
@@ -59,14 +66,14 @@ def epub_html():
        'Copy the file into the Kindle’s “Documents” folder, then eject the Kindle before unplugging it.')+
      '<p class="small">On a Mac, Amazon says Kindle Scribe and Kindle models released in 2024 or later need the Send to Kindle app for Mac to move files by cable; its Tools menu has a USB File Manager.</p>'
      +src('stk','stk_email_help','stk_email','stk_ios','stk_android','kindle_usb')+
-     '<h2 id="kobo">Kobo</h2>'+ol(
+     '<h2 id="kobo" tabindex="-1">Kobo</h2>'+ol(
        'Connect your Kobo eReader to your computer with a USB cable, and tap Connect on the eReader.',
        'On your computer, open the drive named KOBOeReader.',
        'Drag the EPUB file onto the KOBOeReader drive.',
        'Eject the eReader from your computer, then unplug the cable. The Kobo shows “Importing content” and then the book appears in your library.')+
      '<p class="small">Kobo also explains how to add files from Google Drive or Dropbox. Books added this way appear only on that eReader.</p>'
      +src('kobo')+
-     '<h2 id="apple">Apple Books on Mac, iPhone, and iPad</h2>'
+     '<h2 id="apple" tabindex="-1">Apple Books on Mac, iPhone, and iPad</h2>'
      '<h3>On a Mac</h3>'+ol(
        'Open the Books app.',
        'Choose File, then Import.',
@@ -77,7 +84,7 @@ def epub_html():
        'Tap the Share button, then tap Books.')+
      '<p class="small">Apple’s iPhone guide describes these steps for PDFs you receive in Mail, Messages, or other apps; an EPUB file is opened in Books from the Share button in the same way.</p>'
      +src('apple_mac','apple_iphone')+
-     '<h2 id="android">Android phones and tablets</h2>'
+     '<h2 id="android" tabindex="-1">Android phones and tablets</h2>'
      '<h3>Google Play Books</h3>'+ol(
        'Open the downloaded EPUB from your Downloads or Files app.',
        'Choose to open it with Play Books, or upload it to Play Books.',
@@ -87,14 +94,14 @@ def epub_html():
      '<h3>Moon+ Reader</h3>'
      '<p>Moon+ Reader is an Android reading app that opens EPUB and PDF files. Install it from Google Play, then use its file browser to open the EPUB from your Downloads folder, or add the file to its bookshelf. Its Google Play listing notes that it contains ads and in-app purchases. We are not affiliated with it.</p>'
      +src('moon')+
-     '<h2 id="calibre">Calibre on a computer</h2>'
+     '<h2 id="calibre" tabindex="-1">Calibre on a computer</h2>'
      '<p>Calibre is a free ebook manager for Windows, Mac, and Linux. It can keep your EPUB files in one library, convert them, and copy them to many e-readers.</p>'+ol(
        'Click Add books and choose the EPUB file.',
        'To use the book on a reader that needs another format, select it and click Convert books.',
        'Connect your e-reader with a USB cable, select the book, and click Send to device. Eject the device in Calibre before unplugging it.')+
      '<p class="small">Calibre does not convert books with copy protection (DRM).</p>'
      +src('calibre')+
-     '<h2 id="pdf">Prefer a PDF?</h2>'
+     '<h2 id="pdf" tabindex="-1">Prefer a PDF?</h2>'
      '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some works also have a PDF edition: a work’s “Other formats” section points to the St. Isidore Library catalog in the <a href="/isidore/">Isidore Index</a>, and an Index record shows download buttons only when its rights badge allows them. You can always read a hosted text in the <a href="/library/">Reading Room</a> with no download.</p>'
      '<p class="small">These steps come from each company’s own help pages, checked on '+CHECKED+'. Menus change from time to time; if a step does not match what you see, follow the linked help page. Bibliotheca Catholica is not affiliated with Amazon, Kobo, Apple, Google, Moon+ Reader, or calibre.</p>'
      '</section></div>')

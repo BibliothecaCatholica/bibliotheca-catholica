@@ -264,7 +264,7 @@ def plan_day_html(d):
       '<blockquote class="pd-quote">'+plan_excerpt_html(d['excerpt'])+'</blockquote>'
       '<p class="pd-ref">'+au+', <cite>'+a('/work/'+d['work']+'/',d['attrWork'])+'</cite>'+E(d['attrRest'])+'</p>'
       '<p class="pd-note">'+E(d['reflection'])+'</p>'
-      '<div class="pd-foot"><a class="btn" href="/'+E(d['href'])+'" data-rights="public_domain_us" title="'+E(d['yearEvidence'])+'">Read day '+str(d['day'])+' →</a><span class="pd-print-link">bibliothecacatholica.com/'+E(d['href'])+'</span></div>'
+      '<div class="pd-foot"><a class="btn ghost" href="/'+E(d['href'])+'" data-rights="public_domain_us" title="'+E(d['yearEvidence'])+'">Read day '+str(d['day'])+' →</a><span class="pd-print-link">bibliothecacatholica.com/'+E(d['href'])+'</span></div>'
       '</li>')
 def plan_html(P):
     return (crumb_html(('Reading Lists','reading/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
@@ -846,13 +846,15 @@ def main():
         # affiliate preview (2026-11-09): a Bookshop.org link for each pick with a verified ISBN-13 (never an ebook pick), then the disclosure
         bs=lambda p:p.get('access')!='ebook' and re.fullmatch(r'97[89]\d{10}',p.get('isbn') or '')
         picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'. <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org ↗</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
-        body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+'<ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
+        free_ul=('<h2>Free online</h2><ul>'+''.join('<li>'+a(u,lbl,True)+'</li>' for lbl,u in ed['free'])+'</ul>') if ed.get('free') else ''
+        body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+free_ul+'<h2>Recommended editions</h2><ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
         body=crumb_html(('Editions & Translations','editions/'),(ed['t'],''))+body
         md=fit(['Which edition of '+ed['t']+(' by '+ed['a'] if ed.get('a') else '')+' to read:',ed.get('why','').rstrip('.')+'.'],(('Recommended translations, free texts, and print copies.','Translations, free texts, and print copies.','Translations compared.'),('Compare translations at Bibliotheca Catholica.','At Bibliotheca Catholica.')))
         out['editions/'+ed['id']]=(ed['t']+': Editions & Translations · Bibliotheca Catholica',md,body,[crumbs(('Editions & Translations','editions/'),(ed['t'],'editions/'+ed['id']+'/'))])
     for L in guide['lists']:
         items=''.join('<li>'+list_item_title(i,gid,libw)+(': '+E(i['b']) if i.get('b') else '')+'</li>' for i in L['items'])
-        body=head('Reading list',L['t'],L.get('sub',''))+'<ol>'+items+'</ol><p>'+a('/reading/','All reading lists')+'</p>'
+        start_h=('<h2>Where to begin</h2><p>'+E(L['start'])+'</p><h2>Books on this shelf</h2>') if L.get('start') else ''
+        body=head('Reading list',L['t'],L.get('sub',''))+start_h+'<ol>'+items+'</ol><p>'+a('/reading/','All reading lists')+'</p>'
         md=fit([L['t']+', a Catholic reading list:',L.get('sub','').rstrip('.')+'.'],((str(len(L['items']))+' books, with edition guides and free texts.',str(len(L['items']))+' books.'),)+DESC_EXTRA)
         out['reading/'+L['id']]=(L['t']+' · Reading Lists · Bibliotheca Catholica',md,crumb_html(('Reading Lists','reading/'),(L['t'],''))+body,[crumbs(('Reading Lists','reading/'),(L['t'],'reading/'+L['id']+'/'))])
     # v20 dated reading plans (data/reading-plans.json from tools/build_reading_plans.py); see docs/READING-GUIDES.md
@@ -885,9 +887,9 @@ def main():
         extra=''
         if k in('scripture','magisterium','references','media','libraries','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
-            if k=='prayers':  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
+            if k in('prayers','scripture','magisterium'):
                 cats=list(dict.fromkeys(r['category'] for r in rows))
-                extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
+                extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows if r['category']==c)+'</ul>' for c in cats)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
@@ -906,7 +908,9 @@ def main():
         elif k=='related':extra='<h2>Writers with their own pages</h2><ul>'+''.join('<li>'+a('/author/'+ra['id']+'/',ra['name']+' ('+str(ra['born'])+'–'+str(ra['died'])+')')+' · '+E(ra['badge']+' · '+ra['tradition'])+'</li>' for ra in lib.get('relatedAuthors',[]))+'</ul>'
         elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
         elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
-        elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
+        elif k=='editions':
+            ecats=list(dict.fromkeys(e['cat'] for e in guide['editions']))
+            extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+(' by '+E(e['a']) if e.get('a') else '')+'</li>' for e in guide['editions'] if e['cat']==c)+'</ul>' for c in ecats)
         elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)

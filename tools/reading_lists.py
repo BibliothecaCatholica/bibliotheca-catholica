@@ -14,10 +14,10 @@ dict(id='start',t='Start Here',sub='New to Catholicism, coming home, or just cur
  I('romesweethome','A Presbyterian minister and his wife follow Scripture into the Church.'),
  I('storysoul','Holiness is for everyone: the Little Way.'),
  I('devout','How to live a devout life in the world, with a job and a family.'),
- I('jesus_naz','Benedict XVI introduces you to the Person at the centre of it all.'),
+ I('jesus_naz','Benedict XVI introduces you to the Person at the center of it all.'),
  I('imitation','Short chapters for daily reading, read by saints for 600 years.')]),
 dict(id='apologetics',t='Apologetics',sub='Reasons for the hope that is in you (1 Pet 3:15)',ic='⚔',items=[
- I('handbook','Arguments for God, Christ, and the Church, compactly organised.'),
+ I('handbook','Arguments for God, Christ, and the Church, compactly organized.'),
  I('keating','The classic answer to fundamentalist objections.'),
  I('fathersknow','What the early Church actually believed, topic by topic.'),
  I('apfathers','Read the sources yourself: bishops who knew the Apostles.'),
@@ -59,8 +59,8 @@ dict(id='waugh',t='Waugh Starter',sub='For a reading group beginning Evelyn Waug
  I(None,'The darkest of the satires; the first Waugh after his 1930 conversion.','A Handful of Dust (1934)','Evelyn Waugh','9780316926058',pk='littlebrown'),
  I(None,'His newspaper satire, the funniest book he wrote.','Scoop (1938)','Evelyn Waugh','9780316926102',pk='littlebrown'),
  I('brideshead','The great Catholic novel. Read it after the comedies to feel the change.'),
- I(None,'Waugh’s favourite of his novels: St. Helena and the finding of the True Cross.','Helena (1950)','Evelyn Waugh',''),
- I(None,'The war trilogy: Guy Crouchback’s Catholic vocation amid the collapse of honour.','Sword of Honour (1952–61)','Evelyn Waugh','9780316216692',pk='littlebrown'),
+ I(None,'Waugh’s favorite of his novels: St. Helena and the finding of the True Cross.','Helena (1950)','Evelyn Waugh',''),
+ I(None,'The war trilogy: Guy Crouchback’s Catholic vocation amid the collapse of honor.','Sword of Honour (1952–61)','Evelyn Waugh','9780316216692',pk='littlebrown'),
  I(None,'Waugh’s life of the Jesuit martyr; written as thanks for his reception.','Edmund Campion (1935)','Evelyn Waugh','9781586170431',pk='ignatius')]),
 dict(id='chesterton',t='The Chesterton Shelf',sub='Start anywhere; he is never dull. Read alongside our featured Chesterton column.',ic='GKC',items=[
  I('orthodoxy','Start here: his own road to faith.'),

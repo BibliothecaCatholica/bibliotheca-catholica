@@ -98,6 +98,22 @@ class SaintOfTheDayTests(unittest.TestCase):
         self.assertIn('Any readings', souls)
         self.assertEqual(self.days['12-25']['readings']['usccb'], 'https://bible.usccb.org/bible/readings/122526.cfm')
 
+    def test_unpublished_usccb_daily_pages_are_omitted(self):
+        # These four dated USCCB URLs returned 404 (not the usual 403 bot block) on 30 November 2026.
+        # No alternate path (Day/Vigil or similar) returned 200, so the per-day link is omitted.
+        missing = ('05-09', '06-30', '08-01', '08-12')
+        for md in missing:
+            readings = self.days[md]['readings']
+            self.assertNotIn('usccb', readings, md)
+            self.assertTrue(readings.get('citations'), md)
+            self.assertIn('not available', readings.get('note', ''), md)
+            self.assertIn('https://bible.usccb.org/daily-bible-reading', readings['note'])
+        blob = json.dumps(self.data)
+        for slug in ('050926.cfm', '063026.cfm', '080126.cfm', '081226.cfm'):
+            self.assertNotIn(slug, blob)
+        self.assertIn('usccb', self.days['05-08']['readings'])
+        self.assertIn('usccb', self.days['05-10']['readings'])
+
     def test_pss_prop_stripped_from_feast_names(self):
         for md in ('03-19', '04-02'):
             name = self.days[md]['principal']['name']

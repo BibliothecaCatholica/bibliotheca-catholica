@@ -104,7 +104,20 @@ def s_date(md):m,d=md.split('-');return str(int(d))+' '+MONTHS[int(m)-1]
 def s_thumb(s):  # design part 2: the self-hosted public-domain portrait of a writer-saint, an initial otherwise
     i=s.get('author_id') if s.get('tier')==1 else None
     if i and i in PORTRAIT_SET:return '<span class="pt" style="--pt:40px" aria-hidden="true"><img src="/assets/portraits/'+E(i)+'.webp" width="40" height="40" loading="lazy" decoding="async" alt=""></span>'
-    return '<span class="pt" style="--pt:40px" aria-hidden="true"><span class="pt-i">'+E(re.sub(r'^(St\.|Pope|Bl\.)\s+','',s['name'])[:1])+'</span></span>'
+    return '<span class="pt" style="--pt:40px" aria-hidden="true"><span class="pt-i">'+E(re.sub(r'^(St\.|Pope|Bishop|Fr\.|Dr\.|Mother|Dom|Bl\.)\s+','',s['name'])[:1])+'</span></span>'  # as initial() in app.js
+def s_sort(s):
+    """Pray audit (2026-11-30): sort key of a saint's name, as sortKey() in scripts/saints.js: diacritics and punctuation
+    dropped, then leading honorifics and "Mother" (so Mother Teresa of Calcutta files under T, matching her initial)."""
+    import unicodedata
+    k=''.join(c for c in unicodedata.normalize('NFKD',s['name']) if not unicodedata.combining(c)).lower()
+    w=re.sub(r'[^a-z0-9]+',' ',re.sub(r"[’'`]",'',k)).split()
+    while len(w)>1 and w[0] in('saint','st','sts','saints','blessed','bl','bd','pope','the','mother'):w=w[1:]
+    return (' '.join(w),s['name'])
+def s_flag(s):
+    """The historicity flag's label, or '' when it repeats the status (Michael: Archangel), as flagLabel() in scripts/saints.js."""
+    f=(s.get('historicity') or {}).get('flag')
+    l=FLAGL.get(f,f) if f else ''
+    return '' if l==s_status(s) else l
 def s_status(s):return {'archangel':'Archangel','saint':'Saint','blessed':'Blessed','venerable':'Venerable'}.get(s['status']['value'],'Status not recorded')
 def s_years(s):  # mirrors years() in scripts/saints.js
     f=lambda y:str(-y)+' BC' if y<0 else str(y)
@@ -118,7 +131,7 @@ def s_facts(s):
     """One factual line built only from the spec's sourced fields (no prose copied from anywhere)."""
     t=s_status(s)+(' ('+s_years(s)+', Wikidata)' if s_years(s) else '')
     if s['feasts']['vatican_news']:t+='. Vatican News “Saint of the day”: '+s_vn(s)
-    if s.get('historicity'):t+='. '+FLAGL[s['historicity']['flag']]+': '+s['historicity']['note'].rstrip('.')
+    if s.get('historicity'):t+='. '+(s_flag(s)+': ' if s_flag(s) else '')+s['historicity']['note'].rstrip('.')
     return t+'.'
 def load_flags():
     p=ROOT/'data/editorial-flags.json'
@@ -872,7 +885,10 @@ def main():
         extra=''
         if k in('scripture','magisterium','references','media','libraries','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
-            extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
+            if k=='prayers':  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
+                cats=list(dict.fromkeys(r['category'] for r in rows))
+                extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
+            else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
         if k=='libraries':
@@ -886,12 +902,12 @@ def main():
                 sa=saints_by_author.get(au['id'])
                 extra+='<h2>'+a('/author/'+au['id']+'/',au['name'])+'</h2><p>'+E(str(au.get('century','Unplaced'))+' century · principal work')+(' · '+E(s_status(sa)) if sa else '')+'</p>'
                 if mine:extra+='<ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>'
-            extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(FLAGL[x['historicity']['flag']]) if x.get('historicity') else '')+'</li>' for x in saints if not x.get('author_id') and x['id'] not in skip_auth)+'</ul>'
+            extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in saints if not x.get('author_id') and x['id'] not in skip_auth)+'</ul>'
         elif k=='related':extra='<h2>Writers with their own pages</h2><ul>'+''.join('<li>'+a('/author/'+ra['id']+'/',ra['name']+' ('+str(ra['born'])+'–'+str(ra['died'])+')')+' · '+E(ra['badge']+' · '+ra['tradition'])+'</li>' for ra in lib.get('relatedAuthors',[]))+'</ul>'
         elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
         elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
-        elif k=='saints':extra='<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(FLAGL[x['historicity']['flag']]) if x.get('historicity') else '')+'</li>' for x in sorted(saints,key=lambda x:x['name']))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
+        elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'

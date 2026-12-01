@@ -47,10 +47,10 @@ As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chester
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-11-30, Claude (Claude Code): open-corpora ingestion prototype (draft PR, branch `feat/open-corpora-ingestion-schema`)
+### 2026-11-30, Claude (Claude Code): Pray section audit (branch `claude/pray-saints-rites-audit`)
 
-- Added `tools/ingest/` (license gate on `rights_rule.pd_last_year()`, `bc-norm/1` normalized text, `_source.json` provenance mapping, CatholicCorpus and SCTA adapters, hybrid-search prototype) and `docs/architecture/` (parallel-text schema, hybrid search). Tooling and docs only: output goes to `.ingest/` (gitignored); nothing hosted, `data/` untouched.
-- Decided November 30: Aquinas Opera Omnia held (review, `HOLDS` in `license_gate.py`) until a named source edition on or before the line is verified; SBLGNT admitted with its `additional-terms` flag kept; non-commercial sources link-only, with no non-public build. Audit (47,404 files): 1,443 admit, 9,946 link-only, 54 exclude, 35,961 review. Next: CSEL per-volume years from TEI headers; a JS port of `bc-norm/1` tested on `tests/fixtures/ingest/normalize-vectors.json`.
+- Saints: 17 "Saint X" names shortened (Anne, Joseph, Patrick, Peter); `sortKey()`/`s_sort()` file Mother Teresa under T; Michael shows Archangel once; dateless `/saints/` Today line filled by `BCTodayLine`. Calendar: under Prayer in the nav, Jump to today, a key for shaded days. Status review notes on 8 saints (values unchanged; owner to confirm, see the PR).
+- Prayers: jump bar; Hodie draws the hub's Daily links once (dropped from the directory); Regina Caeli collect; static `/prayers/` grouped by category. Rites sources page: "Colors". Tests: `tests/pray-audit.test.js`, `tests/test_pray_audit.py`.
 
 ### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
 

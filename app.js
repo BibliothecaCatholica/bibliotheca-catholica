@@ -29,7 +29,10 @@ function isoNorm(s){return norm(s).replace(/[?_]/g,'.')}
 function roman(n){var r='',m=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];m.forEach(function(p){while(n>=p[0]){r+=p[1];n-=p[0]}});return r}
 function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
 function dates(a){if(a.dshow)return a.dshow;if(a.born&&a.died){var c=a.died<1000?'c. ':'';return c+a.born+' – '+a.died}if(a.born&&!a.died)return 'b. '+a.born;if(a.died)return 'd. '+a.died;return ''}
-function initial(n){var s=n.replace(/^(St\.|Pope|Bishop|Fr\.|Dr\.|Mother|Dom|Bl\.)\s+/,'');return s.charAt(0)}
+var AU_HON=/^(Saint|St\.?|Saints|Sts\.?|Blessed|Bl\.?|Bd\.?|Venerable|Ven\.?|Pope|Bishop|Archbishop|Cardinal|Fr\.?|Father|Abbot|Dom|Fra|Mother|Brother|Br\.?|Sister|Sr\.?|Dr\.?|Msgr\.?)\s+/i;
+function stripHon(n){var s=String(n||'');while(AU_HON.test(s)){var nx=s.replace(AU_HON,'');if(!nx||nx===s)break;s=nx}return s}
+function initial(n){return stripHon(n).charAt(0)}
+function auSortKey(n){return norm(stripHon(n))}
 /* v18 portraits: shown only with a credit from the file page (tools/fetch_portrait_credits.py). The author page shows every
    credited portrait with its credit line; list thumbnails show only those that need no attribution (imgCredit.pd). */
 function portraitOk(a,full){return !!(a.img&&a.imgCredit&&(full||a.imgCredit.pd))}
@@ -368,7 +371,7 @@ function authors(opts){
   // Design refresh (owner's pick, November 17, 2026: printed shelf list): one filter bar (find, era, type, order), a jump line of
   // eras, and names with dates in two columns per era; no portraits or descriptions here (they stay on each author page).
   var one=function(o){var k=Object.keys(o).filter(function(x){return o[x]});return k.length?k[0]:''};
-  h+='<form class="au-bar" role="search" aria-label="Filter authors"><div class="au-f au-fq"><label for="af-q">Find</label><input type="search" id="af-q" placeholder="Name, work, or keyword" value="'+esc(AF.q)+'"></div>'+
+  h+='<form class="au-bar" role="search" aria-label="'+(doctorsOnly?'Filter Doctors of the Church':'Filter authors')+'"><div class="au-f au-fq"><label for="af-q">Find</label><input type="search" id="af-q" placeholder="Name, work, or keyword" value="'+esc(AF.q)+'"></div>'+
    '<div class="au-f"><label for="af-era">Era</label><select id="af-era"><option value="">All eras</option>'+D.eras.map(function(e){return '<option value="'+e.id+'">'+esc(e.label)+'</option>'}).join('')+'</select></div>'+
    (doctorsOnly?'':'<div class="au-f"><label for="af-tag">Type</label><select id="af-tag"><option value="">All types</option>'+TAGF.map(function(t){return '<option value="'+t+'">'+esc(TAGL[t])+'</option>'}).join('')+'</select></div>')+
    '<div class="au-f"><label for="af-sort">Order</label><select id="af-sort"><option value="chron">By era</option><option value="az">A to Z</option></select></div>'+
@@ -379,9 +382,9 @@ function authors(opts){
   function draw(){var q=norm(AF.q),eras=Object.keys(AF.eras).filter(function(k){return AF.eras[k]}),tags=Object.keys(AF.tags).filter(function(k){return AF.tags[k]});
     var L=A.filter(function(a){if(doctorsOnly&&!a.doctor)return false;if(eras.length&&eras.indexOf(a.era)<0)return false;if(!doctorsOnly&&tags.length&&!tags.every(function(t){return a.tags.indexOf(t)>=0}))return false;
       if(q){var x=norm(a.name+' '+a.desc+' '+a.wikiDesc+' '+a.tags.join(' ')+' '+a.works.map(function(w){return w.title}).join(' '));return q.split(/\s+/).every(function(t){return x.indexOf(t)>=0})}return true});
-    $('#af-meta').textContent=L.length+' of '+(doctorsOnly?A.filter(function(a){return a.doctor}).length:A.length)+' authors';
+    $('#af-meta').textContent=L.length+' of '+(doctorsOnly?A.filter(function(a){return a.doctor}).length:A.length)+(doctorsOnly?' Doctors of the Church':' authors');
     var out='',jump=[];
-    if(AF.sort==='az'){L=L.slice().sort(function(a,b){return a.name.localeCompare(b.name)});if(L.length)out='<section class="au-grp"><ul class="au-list">'+L.map(row).join('')+'</ul></section>'}
+    if(AF.sort==='az'){L=L.slice().sort(function(a,b){return auSortKey(a.name).localeCompare(auSortKey(b.name))||a.name.localeCompare(b.name)});if(L.length)out='<section class="au-grp"><ul class="au-list">'+L.map(row).join('')+'</ul></section>'}
     else{D.eras.forEach(function(e){var g=L.filter(function(a){return a.era===e.id});if(!g.length)return;jump.push('<button type="button" class="au-j" data-jump="'+e.id+'">'+esc(e.label)+'</button>&nbsp;<span class="au-jn">'+g.length+'</span>');
       out+='<section class="au-grp" aria-labelledby="af-e-'+e.id+'"><h2 id="af-e-'+e.id+'" tabindex="-1">'+esc(e.label)+' <span>'+esc(e.range)+' · '+g.length+'</span></h2><ul class="au-list">'+g.map(row).join('')+'</ul></section>'})}
     $('#af-jump').innerHTML=jump.length>1?jump.join(' · '):'';$('#af-jump').hidden=jump.length<2;
@@ -441,8 +444,8 @@ function author(id,tab){
   // data
   var pend=4;function step(){if(--pend===0)auBuild()}
   loadBooks(function(){step()});loadGuide(function(){step()});lazy('authorx.js','AUTHORX',function(){step()});
-  if(a.doctor)lazy('doctors.js','DOCTORS_DATA',function(){step()});else step();
-  window.BCSaints.load(function(){if(!CUR_AU||CUR_AU.id!==a.id)return;var el=$('#au-saint'),ph=window.BCSaints.authorPanel(a.id);if(el&&ph){el.innerHTML=ph;C_SAINT[a.id]=1;if(!a.doctor){var f=$('#au-feast');if(f)f.innerHTML=''}}});
+  if(a.doctor)lazy('doctors.js','DOCTORS_DATA',function(){step()},'20261130-audit');else step();
+  window.BCSaints.load(function(){if(!CUR_AU||CUR_AU.id!==a.id)return;var el=$('#au-saint'),ph=window.BCSaints.authorPanel(a.id);if(el&&ph){el.innerHTML=ph;C_SAINT[a.id]=1;var f=$('#au-feast');if(f)f.innerHTML=''}});
 }
 var C_SAINT={};
 function auSticky(){var tb=document.querySelector('.topbar');var T=$('#au-tabs');if(!tb||!T)return;T.style.top=(tb.getBoundingClientRect().height-1)+'px'}
@@ -460,7 +463,7 @@ function auCount(t,n,keep){var C=CUR_AU;C.n[t]=n;var el=$('#tab-'+t);if(!el)retu
 function auBuild(){var C=CUR_AU;if(!C||!$('#au-tabs'))return;var a=C.a;var X=((window.AUTHORX||{}).by||{})[a.id]||{};C.X=X;
   var DR=a.doctor&&window.DOCTORS_DATA?window.DOCTORS_DATA.doctors[a.id]:null;
   // feast
-  var fe=DR?[DR.feast]:(X.feast||[]);if(C_SAINT[a.id]&&!DR)fe=[];if(fe.length)$('#au-feast').innerHTML='<span class="k">Feast</span> '+esc(fe.join(' · '))+(DR?'':' <span class="small muted" title="From Wikidata; calendars differ">(Wikidata'+(fe.length>1?'; calendars differ':'')+')</span>');
+  var fe=DR?[DR.feast]:(X.feast||[]);if(C_SAINT[a.id])fe=[];if(fe.length)$('#au-feast').innerHTML='<span class="k">Feast</span> '+esc(fe.join(' · '))+(DR?'':' <span class="small muted" title="From Wikidata; calendars differ">(Wikidata'+(fe.length>1?'; calendars differ':'')+')</span>');
   if(X.ce){var k=$('#au-key');if(k&&!/cathen/.test(k.innerHTML))k.insertAdjacentHTML('beforeend','<a class="chip" href="'+esc(X.ce)+'" target="_blank" rel="noopener">Catholic Encyclopedia ↗</a>')}
   var ai=$('#au-intro');if(ai&&!a.intro)ai.textContent=auIntro(a,ERA[a.era]?ERA[a.era].label:'',(B&&B.by[a.id]||[]).filter(function(b){return !efOf(b.id)}).length,GD?GD.editions.filter(function(w){return w.aid===a.id}).length:0,a.works.filter(function(w){return w.url}).length);
   auWorks(a,X,DR);auComm(a,X,DR);auBuy(a);auRel(a,X);
@@ -551,8 +554,10 @@ var LZIDX={HUB_ISIDORE:function(L){D.isidore=L;isoIdx(L)},
   RARE_DATA:function(R){R.items.forEach(function(r){IDX.push({type:'Rare & Obscure',t:r.t,s:(r.a||'')+(r.d?' · '+r.d:'')+' · '+r.th,h:'#/rare/'+encodeURIComponent(r.id),x:norm(r.t+' '+r.o+' '+r.a+' '+r.th+' '+r.g+' '+r.w+' '+r.lang),w:1.8})})},
   PROJECTS_DATA:function(R){R.items.forEach(function(p){IDX.push({type:'Projects & Translations',t:p.n,s:p.cat+' · '+p.d,h:p.u,ext:1,x:norm(p.n+' '+p.cat+' '+p.d+' '+p.tx+' '+p.lang),w:2})})}};
 var PDL={pd:['pd','Public domain'],orig:['pd','PD · original language'],free:['free','Free to read · not PD'],cr:['cr','Copyrighted'],unc:['unc','Rights uncertain']};
+var DR_MONTHS={January:'01',February:'02',March:'03',April:'04',May:'05',June:'06',July:'07',August:'08',September:'09',October:'10',November:'11',December:'12'};
+function drFeastLink(f){var m=/^(\d{1,2})\s+([A-Za-z]+)$/.exec(String(f||'').trim());if(!m||!DR_MONTHS[m[2]])return esc(f);var md=DR_MONTHS[m[2]]+'-'+('0'+m[1]).slice(-2);return '<a href="/saints/calendar/'+md+'/">'+esc(f)+'</a>'}
 function readFree(a){var box=$('#au-free');if(!box)return;lazy('doctors.js','DOCTORS_DATA',function(R){box=$('#au-free');if(!box||!R)return;var d=R.doctors[a.id];if(!d){box.innerHTML='';return}
-  var meta='<p class="dr-meta"><b>Feast:</b> '+esc(d.feast)+' · <b>Declared a Doctor:</b> '+esc(d.decl)+' by '+esc(d.by)+'</p>'+(d.feastNote?'<p class="dr-meta">'+esc(d.feastNote)+' <a href="'+esc(d.feastSrc)+'" target="_blank" rel="noopener">Decree ↗</a></p>':'');
+  var meta='<p class="dr-meta"><b>Feast:</b> '+drFeastLink(d.feast)+' · <b>Declared a Doctor:</b> '+esc(d.decl)+' by '+esc(d.by)+'</p>'+(d.feastNote?'<p class="dr-meta">'+esc(d.feastNote)+' <a href="'+esc(d.feastSrc)+'" target="_blank" rel="noopener">Decree ↗</a></p>':'');
   var h='<div class="rule"></div><h2>Read free: key works</h2>'+meta+'<p class="small muted">Every link goes out to the library that holds the text; Bibliotheca Catholica hosts none of them. Rights are judged by the specific edition linked (US public domain by date: first published '+(new Date().getFullYear()-96)+' or earlier).</p><div class="rf">';
   d.works.forEach(function(w){h+='<div class="rf-w"><h3>'+esc(w.t)+'</h3>';if(!w.links.length){h+='<p class="rf-gap">'+esc(w.gap||'No free full text found yet.')+'</p></div>';return}
     if(w.gap)h+='<p class="rf-gap">'+esc(w.gap)+'</p>';

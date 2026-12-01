@@ -16,7 +16,7 @@ MAGISTERIUM_LINK='<p class="councils-link"><a class="btn ghost" href="/councils/
 def load():return json.loads((ROOT/'data/councils.json').read_text())
 def hosted_works(lib):
     """Work ids with at least one edition readable here."""
-    return {w['id'] for w in lib['works'] if any(e.get('text') for e in w['editions'])}
+    return {w['id'] for w in lib['works'] if any(e.get('text') and not e.get('retired') for e in w['editions'])}
 def ext(url,label):return '<a href="'+E(url)+'" target="_blank" rel="noopener">'+E(label)+' ↗</a>'
 def row(c,lib,hosted,libw):
     acts=[]
@@ -33,10 +33,11 @@ def body(lib=None):
     D=load();hosted=hosted_works(lib);libw={w['id']:w for w in lib['works']}
     import site_copy  # the section-header engraving (PR #95, option A)
     h=site_copy.with_art('councils','<div class="page-head"><div class="eyebrow">Church Documents</div><h1>'+E(TITLE)+'</h1><p class="lede">'+E(LEDE)+'</p></div>')
-    # no in-page #anchor links: app.js reads location.hash as the route
+    # no in-page #anchor links: app.js reads location.hash as the route; .lic-j buttons scroll and focus
+    h+='<nav class="pr-jump" aria-label="On this page"><ul>'+''.join('<li><button type="button" class="lic-j" data-jump="era-'+E(e['id'])+'">'+E(e['t'])+'</button></li>' for e in D['eras'])+'</ul></nav>'
     for e in D['eras']:
         rows=[c for c in D['councils'] if c['era']==e['id']]
-        h+='<section class="council-era" aria-labelledby="era-'+E(e['id'])+'"><h2 id="era-'+E(e['id'])+'">'+E(e['t'])+' <span class="council-years">'+E(e['span'])+'</span></h2><ol class="rows council-list" start="'+str(rows[0]['n'])+'">'+''.join(row(c,lib,hosted,libw) for c in rows)+'</ol></section>'
+        h+='<section class="council-era" id="era-'+E(e['id'])+'" aria-labelledby="era-h-'+E(e['id'])+'"><h2 id="era-h-'+E(e['id'])+'" tabindex="-1">'+E(e['t'])+' <span class="council-years">'+E(e['span'])+'</span></h2><ol class="rows council-list" start="'+str(rows[0]['n'])+'">'+''.join(row(c,lib,hosted,libw) for c in rows)+'</ol></section>'
     h+=('<p class="council-note small">Summaries are our own, in brief. For the authoritative text of any council, '
         '<a href="https://www.vatican.va/content/vatican/en.html" target="_blank" rel="noopener">vatican.va</a> and the scholarly editions are the sources; '
         'links marked ↗ open other sites. '

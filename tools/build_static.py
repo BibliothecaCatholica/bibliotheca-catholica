@@ -57,7 +57,7 @@ INTRO={
  'timeline':'The timeline places saints and Catholic writers by century, so you can see who wrote when and follow each name to its author page and reading editions.',
  'editions':'Each guide below answers one question: which edition or translation of a Catholic classic to read. Guides list the recommended translations, free editions, and print copies, with a short note on why each pick is recommended.',
  'reading':'Reading lists are curated paths through the library. Pick a list, start with its first book, and follow the links to edition guides and free texts.',
- 'saints':'This guide lists every saint in the pilot collection, with feast days labelled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
+ 'saints':'This guide lists every saint in the pilot collection, with feast days labeled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
  'isidore':'The Isidore Index catalogues the St. Isidore e-book library (isidore.co). Search or filter by title, author, language, era, or format; each record shows a rights badge that decides whether it links to isidore.co’s book page or offers a download. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.',
  'scripture':'Free Bibles, commentaries, and daily readings, each linking to the original site.',
  'magisterium':'The documents of the Church’s teaching office, from catechisms and councils to encyclicals and canon law, linked at vatican.va and other official sources.',
@@ -101,17 +101,25 @@ SECTIONS={
 MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December']
 FLAGL={'tradition':'Tradition and legend','tradition-with-historical-core':'Historical core, later legend','angel':'Archangel'}
 def s_date(md):m,d=md.split('-');return str(int(d))+' '+MONTHS[int(m)-1]
+AU_HON_RE=re.compile(r'^(Saint|St\.?|Saints|Sts\.?|Blessed|Bl\.?|Bd\.?|Venerable|Ven\.?|Pope|Bishop|Archbishop|Cardinal|Fr\.?|Father|Abbot|Dom|Fra|Mother|Brother|Br\.?|Sister|Sr\.?|Dr\.?|Msgr\.?)\s+',re.I)
+def strip_hon(n):
+    s=str(n or '')
+    while AU_HON_RE.match(s):
+        nx=AU_HON_RE.sub('',s,count=1)
+        if not nx or nx==s:break
+        s=nx
+    return s
 def s_thumb(s):  # design part 2: the self-hosted public-domain portrait of a writer-saint, an initial otherwise
     i=s.get('author_id') if s.get('tier')==1 else None
     if i and i in PORTRAIT_SET:return '<span class="pt" style="--pt:40px" aria-hidden="true"><img src="/assets/portraits/'+E(i)+'.webp" width="40" height="40" loading="lazy" decoding="async" alt=""></span>'
-    return '<span class="pt" style="--pt:40px" aria-hidden="true"><span class="pt-i">'+E(re.sub(r'^(St\.|Pope|Bishop|Fr\.|Dr\.|Mother|Dom|Bl\.)\s+','',s['name'])[:1])+'</span></span>'  # as initial() in app.js
+    return '<span class="pt" style="--pt:40px" aria-hidden="true"><span class="pt-i">'+E(strip_hon(s['name'])[:1])+'</span></span>'  # as initial() in app.js
 def s_sort(s):
-    """Pray audit (2026-11-30): sort key of a saint's name, as sortKey() in scripts/saints.js: diacritics and punctuation
-    dropped, then leading honorifics and "Mother" (so Mother Teresa of Calcutta files under T, matching her initial)."""
+    """Pray audit (2026-11-30): sort key of a saint's or author's name, as sortKey()/auSortKey(): diacritics and punctuation
+    dropped, then leading honorifics and religious titles (so Mother Teresa files under T and Brother Lawrence under L)."""
     import unicodedata
     k=''.join(c for c in unicodedata.normalize('NFKD',s['name']) if not unicodedata.combining(c)).lower()
     w=re.sub(r'[^a-z0-9]+',' ',re.sub(r"[’'`]",'',k)).split()
-    while len(w)>1 and w[0] in('saint','st','sts','saints','blessed','bl','bd','pope','the','mother'):w=w[1:]
+    while len(w)>1 and w[0] in('saint','st','sts','saints','blessed','bl','bd','venerable','ven','pope','bishop','archbishop','cardinal','fr','father','abbot','dom','fra','mother','brother','br','sister','sr','dr','msgr','the'):w=w[1:]
     return (' '.join(w),s['name'])
 def s_flag(s):
     """The historicity flag's label, or '' when it repeats the status (Michael: Archangel), as flagLabel() in scripts/saints.js."""
@@ -875,7 +883,7 @@ def main():
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))])
     sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
     out['saints/books']=('The hagiography shelf · Saints · Bibliotheca Catholica','Public-domain lives of the saints, with editions and rights checked: Butler, Baring-Gould, the Golden Legend, the Little Flowers of St. Francis, and more.',head('Saints & Hagiography','The hagiography shelf','Public-domain lives of the saints, each with its edition, imprint, and rights evidence.')+'<ul>'+sh+'</ul>'+site_copy.acta_source()+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('The hagiography shelf','saints/books/'))])
-    out['saints/about']=('Saints: sources and method · Bibliotheca Catholica','Where the Bibliotheca Catholica saints guide gets its facts, how feast dates are labelled by source, and what the CatholicSaints.Info links mean.',head('Saints & Hagiography','Sources & method','Every fact links its source. Feast dates are labelled by where they come from: Vatican News “Saint of the day”, the General Roman Calendar where it has been checked against the Missal, and other calendars recorded in Wikidata.')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('Sources & method','saints/about/'))])
+    out['saints/about']=('Saints: sources and method · Bibliotheca Catholica','Where the Bibliotheca Catholica saints guide gets its facts, how feast dates are labeled by source, and what the CatholicSaints.Info links mean.',head('Saints & Hagiography','Sources & method','Every fact links its source. Feast dates are labeled by where they come from: Vatican News “Saint of the day”, the General Roman Calendar where it has been checked against the Missal, and other calendars recorded in Wikidata.')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('Sources & method','saints/about/'))])
     if CAL is not None:
         CAL_N={}
         for md in SC.ALL_DAYS:
@@ -899,14 +907,21 @@ def main():
         if k=='magisterium':extra+=study_partner.panel('magisterium')  # below the free resources (rule 7, 2026-11-19)
         if k=='timeline':
             extra='<p>Authors are placed by their principal-work century; additional saints use sourced life dates. Undated and legendary figures remain outside the dated sequence. Writings by a person and biographies about them are listed separately in the interactive timeline.</p><p>'+a('/saints/','Saints & Hagiography')+' · '+a('/library/','Reading room')+'</p>'
-            for au in sorted(authors,key=lambda x:(x.get('century') or 999,x['name'])):
-                mine=[w for w in lib['works'] if w.get('authorId')==au['id']]
-                sa=saints_by_author.get(au['id'])
-                extra+='<h2>'+a('/author/'+au['id']+'/',au['name'])+'</h2><p>'+E(str(au.get('century','Unplaced'))+' century · principal work')+(' · '+E(s_status(sa)) if sa else '')+'</p>'
-                if mine:extra+='<ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>'
-            extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in saints if not x.get('author_id') and x['id'] not in skip_auth)+'</ul>'
+            by_cent={}
+            for au in authors:by_cent.setdefault(au.get('century') or 999,[]).append(au)
+            for c_num in sorted(by_cent):
+                clab='Outside the dated timeline' if c_num==999 else ORDINAL(c_num)+' century'
+                extra+='<h2>'+E(clab)+'</h2><ul>'
+                for au in sorted(by_cent[c_num],key=s_sort):
+                    mine=[w for w in lib['works'] if w.get('authorId')==au['id']]
+                    sa=saints_by_author.get(au['id'])
+                    w_txt=(' · works here: '+', '.join(a('/work/'+w['id']+'/',w['title']) for w in mine)) if mine else ''
+                    extra+='<li>'+a('/author/'+au['id']+'/',au['name']+years(au))+(' · '+E(s_status(sa)) if sa else '')+w_txt+'</li>'
+                extra+='</ul>'
+            extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted([x for x in saints if not x.get('author_id') and x['id'] not in skip_auth],key=s_sort))+'</ul>'
         elif k=='related':extra='<h2>Writers with their own pages</h2><ul>'+''.join('<li>'+a('/author/'+ra['id']+'/',ra['name']+' ('+str(ra['born'])+'–'+str(ra['died'])+')')+' · '+E(ra['badge']+' · '+ra['tradition'])+'</li>' for ra in lib.get('relatedAuthors',[]))+'</ul>'
-        elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
+        elif k=='authors':
+            extra=''.join('<h2>'+E(er['label']+' ('+er['range']+')')+'</h2><ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('era')==er['id'])+'</ul>' for er in hub['eras'] if any(x.get('era')==er['id'] for x in authors))
         elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':
             ecats=list(dict.fromkeys(e['cat'] for e in guide['editions']))
@@ -914,7 +929,9 @@ def main():
         elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
-        elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
+        elif k=='doctors':
+            docs=[x for x in authors if x.get('doctor')]
+            extra=''.join('<h2>'+E(er['label']+' ('+er['range']+')')+'</h2><ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in docs if x.get('era')==er['id'])+'</ul>' for er in hub['eras'] if any(x.get('era')==er['id'] for x in docs))
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
@@ -947,7 +964,7 @@ def main():
     out['about/magisterium-ai']=('Why we use Magisterium AI · Bibliotheca Catholica','Why Bibliotheca Catholica links to Magisterium AI, that we are independent and not endorsed, and that answers should be checked against the sources.',crumb_html(('About the library','about/'),('Why we use Magisterium AI',''))+study_partner.why_page(),[crumbs(('About the library','about/'),('Why we use Magisterium AI','about/magisterium-ai/'))])
     directory=head('Find a text','Search and browse the library','Use the search box for interactive results. Without JavaScript, browse the titles and authors below, or use your browser’s Find command.')
     directory+='<h2>Selected reading editions</h2><ul class="search-browse">'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+'</li>' for w in sorted(lib['works'],key=lambda w:w['title'].casefold()))+'</ul>'
-    directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
+    directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=s_sort))+'</ul>'
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])

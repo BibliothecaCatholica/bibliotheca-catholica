@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bibliothecacatholica.com/schema/parallel-text-1.json",
+  "title": "Bibliotheca Catholica passage set (bibliotheca/parallel-text/1)",
+  "description": "One witness (an edition or translation of a work in one language), its passages with display and normalized text, its provenance, and alignments to passages of other witnesses. Contract: docs/architecture/parallel-text-schema.md. tools/ingest/schema.py problems() is the validator the pipeline runs; tests/test_ingest_schema.py keeps the two in step.",
+  "type": "object",
+  "required": ["schema", "witness", "provenance", "normalization", "passages"],
+  "properties": {
+    "schema": {"const": "bibliotheca/parallel-text/1"},
+    "normalization": {"const": "bc-norm/1"},
+    "witness": {"$ref": "#/$defs/witness"},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "passages": {"type": "array", "items": {"$ref": "#/$defs/passage"}},
+    "alignments": {"type": "array", "items": {"$ref": "#/$defs/alignment"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "witness": {
+      "type": "object",
+      "required": ["witness_id", "work_id", "language", "role", "title", "ref_scheme"],
+      "properties": {
+        "witness_id": {"$ref": "#/$defs/id", "description": "This edition or translation; passage ids are <witness_id>:<ref>."},
+        "work_id": {"$ref": "#/$defs/id", "description": "The work, independent of language; witnesses of one work share it."},
+        "language": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "BCP 47: la, grc, en; mul for an unsplit bilingual file; und when unknown."},
+        "role": {"enum": ["source", "translation"]},
+        "translation_of": {"type": ["string", "null"], "description": "For a translation: the witness_id it was made from, or null until identified."},
+        "title": {"type": "string"},
+        "author": {"type": ["string", "null"]},
+        "collection": {"type": ["string", "null"]},
+        "ref_scheme": {"enum": ["canonical", "scta-pid", "provisional-paragraph"]},
+        "citation_scheme": {"type": "array", "items": {"type": "string"}},
+        "cts_urn": {"type": "string", "pattern": "^urn:cts:"},
+        "edition": {"type": "object"},
+        "source_ids": {"type": "object"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_repo", "source_revision", "source_path", "sha256", "license_tier", "gate_decision", "attribution_text", "cutoff_verified", "ingested_at"],
+      "properties": {
+        "source_repo": {"type": "string", "description": "hf:<owner>/<dataset>, or another named open corpus."},
+        "source_revision": {"type": "string", "description": "The commit the file was read at, never a branch name."},
+        "source_path": {"type": "string"},
+        "source_url": {"type": ["string", "null"]},
+        "upstream_url": {"type": ["string", "null"]},
+        "sha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}], "description": "Of the source file's bytes as fetched; null only in an audit."},
+        "bytes": {"type": ["integer", "null"]},
+        "license_tier": {"enum": ["PD", "CC-BY-4.0", "CC-BY-NC-SA", "NC-other", "script-only", "needs-cutoff-review", "unverified"]},
+        "license_claim": {"type": ["string", "null"], "description": "The upstream license string, verbatim."},
+        "license_url": {"type": ["string", "null"]},
+        "rights_basis": {"enum": ["pd-date", "pd-nonrenewal", "pd-defect", "open-license", "permission", null]},
+        "gate_decision": {"enum": ["admit", "link-only", "exclude", "review"]},
+        "gate_reasons": {"type": "array", "items": {"type": "string"}},
+        "public_build": {"type": "boolean"},
+        "attribution_required": {"type": "boolean"},
+        "attribution_text": {"type": ["string", "null"]},
+        "cutoff_year": {"type": "integer", "description": "rights_rule.pd_last_year() on the day the gate ran."},
+        "cutoff_verified": {"type": "boolean"},
+        "cutoff_basis": {"enum": ["date", "dedication", null]},
+        "first_published_year": {"type": ["integer", "null"]},
+        "quality_flags": {"type": "array", "items": {"type": "string"}},
+        "ingested_at": {"type": "string", "format": "date-time"},
+        "sidecar_path": {"type": ["string", "null"]},
+        "sidecar_sha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+        "upstream": {"type": ["object", "null"], "description": "The upstream sidecar, whole."}
+      },
+      "allOf": [
+        {"if": {"properties": {"license_tier": {"const": "CC-BY-4.0"}}}, "then": {"properties": {"attribution_text": {"type": "string", "minLength": 1}}}},
+        {"if": {"properties": {"license_tier": {"const": "PD"}}}, "then": {"properties": {"cutoff_verified": {"const": true}}}},
+        {"if": {"properties": {"gate_decision": {"const": "admit"}}}, "then": {"properties": {"sha256": {"$ref": "#/$defs/sha256"}}}}
+      ]
+    },
+    "passage": {
+      "type": "object",
+      "required": ["passage_id", "ref", "seq", "display_text", "normalized_text", "sha256"],
+      "properties": {
+        "passage_id": {"type": "string", "description": "<witness_id>:<ref>"},
+        "ref": {"type": "string", "pattern": "^[^\\s:]+$", "description": "Canonical (1.2.3), SCTA paragraph id, or provisional paragraph number."},
+        "seq": {"type": "integer", "minimum": 1, "description": "Reading order, strictly increasing."},
+        "display_text": {"type": "string", "description": "Cleaned diplomatic text for reading."},
+        "normalized_text": {"type": "string", "description": "normalize(display_text), bc-norm/1."},
+        "sha256": {"$ref": "#/$defs/sha256", "description": "Of display_text as UTF-8."},
+        "label": {"type": "string"},
+        "cts_urn": {"type": "string", "pattern": "^urn:cts:"},
+        "source_id": {"type": "string"},
+        "source_uri": {"type": ["string", "null"]},
+        "structure": {"type": "array", "items": {"type": "object"}},
+        "provenance": {"$ref": "#/$defs/provenance", "description": "Only where a passage's provenance differs from its set's."}
+      }
+    },
+    "alignment": {
+      "type": "object",
+      "required": ["source_passage_id", "translation_passage_id", "method", "confidence"],
+      "properties": {
+        "source_passage_id": {"type": "string"},
+        "translation_passage_id": {"type": "string"},
+        "method": {"enum": ["shared-ref", "upstream", "manual", "sentence-embedding", "length-ratio"]},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "verified_by": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

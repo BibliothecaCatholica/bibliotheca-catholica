@@ -1,0 +1,286 @@
+{
+ "_note": "Upstream _source.json sidecars from CatholicCorpus/catholiccorpus (raw corpus, main at 2026-11-30), trimmed to the fields the gate reads. Data, not claims of ours.",
+ "aquinas_opera_omnia": {
+  "source_name": "Aquinas Opera Omnia — Complete Works (Bilingual Latin-English)",
+  "source_url": "https://github.com/Geremia/AquinasOperaOmnia",
+  "upstream_url": "http://dhspriory.org/thomas/",
+  "description": "Complete works of St. Thomas Aquinas in bilingual Latin-English HTML, mirrored from the Dominican House of Studies Priory",
+  "language": "Latin, English",
+  "license": "Public Domain (English Dominican Province translations published 1911–1925; Latin originals are medieval)",
+  "license_url": null,
+  "license_details": "English translations by the Fathers of the English Dominican Province, published 1911–1925 by Burns Oates & Washbourne, London. All pre-1928 and public domain in the US. Benziger Brothers 1947 American edition is a reprint with no new copyrightable material.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "St. Thomas Aquinas (1225–1274)",
+   "translator": "Fathers of the English Dominican Province (1911–1925)",
+   "editor": null,
+   "publisher": "Burns Oates & Washbourne (London); Benziger Brothers (New York)",
+   "publication_year": "1911–1925 (English); 13th century (Latin)"
+  },
+  "format": "HTML (bilingual parallel text)"
+ },
+ "rahlfs_lxx": {
+  "source_name": "Rahlfs Septuagint (1935) — Digital Edition",
+  "source_url": "https://github.com/eliranwong/LXX-Rahlfs-1935",
+  "upstream_url": "https://github.com/eliranwong/LXX-Rahlfs-1935",
+  "description": "Digital Unicode edition of Alfred Rahlfs' 1935 Septuagint text",
+  "language": "Ancient Greek",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_details": "This digital derivative is licensed CC BY-NC-SA 4.0 (non-commercial, share-alike, attribution required). The underlying Rahlfs 1935 text may be PD in some jurisdictions (Rahlfs d. 1935), but German critical edition protection (§70 UrhG) may apply.",
+  "attribution_required": true,
+  "attribution_text": "Rahlfs Septuagint 1935 digital edition by Eliran Wong, licensed CC BY-NC-SA 4.0. https://github.com/eliranwong/LXX-Rahlfs-1935",
+  "credit": {
+   "original_author": "N/A (critical edition of Greek Old Testament manuscripts)",
+   "translator": null,
+   "editor": "Alfred Rahlfs (1865–1935)",
+   "publisher": "Württembergische Bibelanstalt, Stuttgart (1935)",
+   "publication_year": "1935 (original); digital edition date varies"
+  },
+  "format": "CSV (Unicode)"
+ },
+ "byzantine_majority": {
+  "source_name": "Robinson-Pierpont Byzantine Majority Text (2018)",
+  "source_url": "https://github.com/byztxt/byzantine-majority-text",
+  "upstream_url": "https://byzantinetext.com",
+  "description": "Robinson-Pierpont Byzantine Textform of the Greek New Testament, 2018 edition",
+  "language": "Ancient Greek",
+  "license": "The Unlicense (Public Domain)",
+  "license_url": "https://unlicense.org/",
+  "license_details": "Explicitly released to public domain by Maurice A. Robinson and William G. Pierpont: 'Anyone is permitted to copy and distribute… All rights released to everyone.'",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "N/A (compiled critical text of NT manuscripts)",
+   "translator": null,
+   "editor": "Maurice A. Robinson, William G. Pierpont",
+   "publisher": "Self-published (Chilton Book Publishing)",
+   "publication_year": "2018"
+  },
+  "format": "TEI XML (IGNTP), CSV (Unicode), CCAT Beta code, PDF"
+ },
+ "csel_dev": {
+  "source_name": "CSEL — Corpus Scriptorum Ecclesiasticorum Latinorum",
+  "source_url": "https://github.com/OpenGreekAndLatin/csel-dev",
+  "upstream_url": "https://opengreekandlatin.github.io/",
+  "description": "Pre-1928 CSEL volumes containing Latin Church Fathers texts in CTS-compliant TEI XML (EpiDoc)",
+  "language": "Latin",
+  "license": "Public Domain (pre-1928 publications)",
+  "license_url": null,
+  "license_details": "Published 1866–1928 by Austrian Academy of Sciences. Pre-1928 volumes are public domain in the US.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "Various Church Fathers",
+   "translator": null,
+   "editor": "Various (CSEL critical editors)",
+   "publisher": "Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften)",
+   "publication_year": "1866–1928"
+  },
+  "format": "TEI XML (EpiDoc, CTS-compliant)"
+ },
+ "ebible": {
+  "source_name": "BibleNLP / eBible Corpus",
+  "source_url": "https://github.com/BibleNLP/ebible",
+  "upstream_url": "https://ebible.org",
+  "description": "Multilingual parallel Bible datasets aligned at verse level with license metadata per translation",
+  "language": "Multilingual",
+  "license": "Varies per translation — see individual license metadata files in repo",
+  "license_url": null,
+  "license_details": "Each Bible translation has its own license. PD translations (Douay-Rheims, Brenton LXX, etc.) are freely usable. Others may be restricted. Always check the per-translation metadata.",
+  "attribution_required": true,
+  "attribution_text": "See individual translation license files within the repository.",
+  "credit": {
+   "original_author": "Various",
+   "translator": "Various",
+   "editor": null,
+   "publisher": "Various",
+   "publication_year": "Various"
+  },
+  "format": "USFM, plain text"
+ },
+ "corpus_corporum": {
+  "source_name": "Corpus Corporum — Repositorium operum Latinorum apud universitatem Turicensem",
+  "source_url": "https://mlat.uzh.ch",
+  "upstream_url": "https://mlat.uzh.ch",
+  "description": "Comprehensive repository of Latin texts including the complete Patrologia Latina (Migne), totaling 215M+ words of Latin across ecclesiastical, medieval, classical, and neo-Latin collections",
+  "language": "Latin (primary), Greek (secondary — ~11M words)",
+  "license": "Non-commercial use permitted; CC-BY for software components",
+  "license_url": null,
+  "license_details": "Corpus Corporum permits non-commercial use of TEI XML text data for research. The underlying Migne PL texts (published 1844–1865) are public domain. The digital TEI XML encoding represents significant scholarly work by the Zurich team.",
+  "attribution_required": true,
+  "attribution_text": "Latin texts provided by Corpus Corporum (mlat.uzh.ch), a project of Prof. Philipp Roelli at the University of Zurich.",
+  "credit": {
+   "original_author": "Various (Church Fathers, medieval Latin authors)",
+   "translator": null,
+   "editor": "Jacques-Paul Migne (Patrologia Latina, 1844–1865); various critical editors",
+   "publisher": "Migne (Paris, 1844–1865); University of Zurich (digital edition)",
+   "publication_year": "1844–1865 (Migne originals); 2010s–present (digital corpus)"
+  },
+  "format": "TEI XML, plain text"
+ },
+ "council_of_trent": {
+  "source_name": "Council of Trent — Canons and Decrees (Waterworth Translation, 1848)",
+  "source_url": "https://history.hanover.edu/texts/trent/",
+  "upstream_url": "https://history.hanover.edu/texts/trent/",
+  "description": "The complete canons and decrees of the Council of Trent (1545–1563) in the English translation by Rev. J. Waterworth (1848). This ecumenical council was pivotal in the Catholic Counter-Reformation.",
+  "language": "English",
+  "license": "Public Domain (CC0 if from EEBO-TCP)",
+  "license_url": null,
+  "license_details": "The Council of Trent (1545–1563) documents are in the public domain. The Waterworth translation (1848) is in the public domain. If sourced from EEBO-TCP/University of Michigan, CC0 license applies.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "The Council Fathers assembled by the Holy See (1545–1563)",
+   "translator": "Rev. J. Waterworth",
+   "editor": null,
+   "publisher": "Dolman (1848 edition)",
+   "publication_year": "1848"
+  },
+  "format": "Plain text, HTML"
+ },
+ "sblgnt": {
+  "source_name": "SBL Greek New Testament (SBLGNT)",
+  "source_url": "https://sblgnt.com/download/",
+  "upstream_url": "https://sblgnt.com",
+  "description": "Society of Biblical Literature Greek New Testament, edited by Michael W. Holmes",
+  "language": "Ancient Greek",
+  "license": "CC BY 4.0 with additional EULA",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_details": "CC BY 4.0 with EULA restrictions: cannot be sold standalone; use exceeding 25% of a commercial work requires permission; diglot restrictions apply. Non-commercial corpus use with attribution is permitted.",
+  "attribution_required": true,
+  "attribution_text": "The Greek New Testament: SBL Edition. Copyright 2010 by the Society of Biblical Literature and Logos Bible Software. Used under CC BY 4.0 license.",
+  "credit": {
+   "original_author": "N/A (critical edition of NT manuscripts)",
+   "translator": null,
+   "editor": "Michael W. Holmes",
+   "publisher": "Society of Biblical Literature",
+   "publication_year": "2010"
+  },
+  "format": "Unicode plain text, PDF"
+ },
+ "catholic_encyclopedia": {
+  "source_name": "The Catholic Encyclopedia (1913 Edition, 15 Volumes)",
+  "source_url": "https://www.newadvent.org/cathen/",
+  "upstream_url": "https://www.newadvent.org",
+  "description": "Complete transcription of the 1913 Catholic Encyclopedia, originally published by Robert Appleton Company / The Encyclopedia Press. Contains approximately 10,000+ articles covering doctrine, saints, liturgy, history, philosophy, and all domains of Catholic knowledge.",
+  "language": "English",
+  "license": "Public Domain (text content)",
+  "license_url": null,
+  "license_details": "The 1913 Catholic Encyclopedia was published 1907-1913 by Robert Appleton Company, New York. All original editors deceased >70 years. Text content is public domain. Kevin Knight / NewAdvent.org holds copyright on HTML formatting only — we extract raw PD text content only.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "Various contributors (Catholic scholars, theologians, historians)",
+   "translator": null,
+   "editor": "Charles G. Herbermann, Edward A. Pace, Conde B. Pallen, Thomas J. Shahan, John J. Wynne SJ",
+   "publisher": "Robert Appleton Company / The Encyclopedia Press (New York, 1907-1913)",
+   "publication_year": "1907-1913"
+  },
+  "format": "Plain text (extracted from HTML)"
+ },
+ "anselm_latin": {
+  "source_name": "Anselm of Canterbury (Latin)",
+  "source_url": "https://www.thelatinlibrary.com/anselm.html",
+  "upstream_url": "https://www.thelatinlibrary.com/anselm.html",
+  "description": "Complete Latin works of Anselm of Canterbury, including Proslogion, Monologion, and philosophical treatises",
+  "language": "Latin",
+  "license": "Public Domain",
+  "license_url": null,
+  "license_details": "Medieval Latin texts are in the public domain.",
+  "attribution_required": true,
+  "attribution_text": "Text from The Latin Library (thelatinlibrary.com).",
+  "credit": {
+   "original_author": "Anselm of Canterbury (1033-1109)",
+   "translator": null,
+   "editor": null,
+   "publisher": null,
+   "publication_year": null
+  },
+  "format": "Plain text (extracted from HTML)"
+ },
+ "divine_office": {
+  "source_name": "Divinum Officium — Traditional Latin Divine Office",
+  "source_url": "https://divinumofficium.com",
+  "upstream_url": "https://divinumofficium.com",
+  "description": "Digital reconstruction of the traditional Latin Divine Office (Breviarium Romanum)",
+  "language": "Latin (primary), English (translations)",
+  "license": "Unclear — check repo license if GitHub source found",
+  "license_url": null,
+  "license_details": "Underlying liturgical texts are ancient/public domain. The pre-1928 Breviarium Romanum editions are PD.",
+  "attribution_required": true,
+  "attribution_text": "Liturgical texts compiled by the Divinum Officium project (divinumofficium.com).",
+  "credit": {
+   "original_author": "Roman Catholic Church (liturgical tradition)",
+   "translator": "Various",
+   "editor": "Various Divinum Officium contributors",
+   "publisher": "Various historical liturgical publishers (pre-Vatican II)",
+   "publication_year": "Various"
+  },
+  "format": "Text data files (if from GitHub), HTML (if from website)"
+ },
+ "hymns": {
+  "source_name": "Latin and English Hymns (Public Domain)",
+  "source_url": "https://hymnary.org",
+  "upstream_url": "https://hymnary.org",
+  "description": "Selection of public domain hymn texts in Latin and English from various liturgical and devotional traditions",
+  "language": "Latin and English",
+  "license": "Public Domain",
+  "license_url": null,
+  "license_details": "Selected hymns are public domain. Verify publication date for each text.",
+  "attribution_required": true,
+  "attribution_text": "Hymns compiled from Hymnary.org (Calvin University) and Latin Mass Hymns wiki.",
+  "credit": {
+   "original_author": "Various medieval and early modern hymn writers",
+   "translator": "Various",
+   "editor": "Various contributors to Hymnary.org and Latin Mass Hymns wiki",
+   "publisher": null,
+   "publication_year": "Various (1000-1900+)"
+  },
+  "format": "Plain text (extracted from web sources)"
+ },
+ "true_devotion": {
+  "source_name": "True Devotion to Mary — St. Louis de Montfort",
+  "source_url": "https://montfort.org",
+  "upstream_url": "https://montfort.org",
+  "description": "The Treatise on True Devotion to the Blessed Virgin Mary by St. Louis de Montfort (1673–1716), a foundational spiritual work on Marian devotion. Translated into English by Fr. Frederick William Faber.",
+  "language": "English",
+  "license": "Public Domain",
+  "license_url": null,
+  "license_details": "Originally written in the early 18th century, this work is in the public domain. The English translation by Fr. Frederick William Faber is also in the public domain.",
+  "attribution_required": false,
+  "attribution_text": null,
+  "credit": {
+   "original_author": "St. Louis de Montfort (1673–1716)",
+   "translator": "Fr. Frederick William Faber",
+   "editor": null,
+   "publisher": "Various (including Montfort Press)",
+   "publication_year": "Original: early 1700s; English translation: 19th century"
+  },
+  "format": "Plain text, HTML"
+ },
+ "cc_hippocratic_per_file": {
+  "source_name": "De haemorrhoidibus (Corpus Hippocraticum), Adolf M. Hakkert (from Graeca miscellanea)",
+  "source_url": "https://mlat.uzh.ch/browser#/23102",
+  "upstream_url": "https://mlat.uzh.ch",
+  "description": "Latin text from the Graeca miscellanea collection in Corpus Corporum",
+  "language": "Latin",
+  "license": "Non-commercial use permitted; underlying texts are public domain",
+  "license_url": null,
+  "license_details": "Corpus Corporum permits non-commercial use of TEI XML text data for research. The underlying Migne PL texts (published 1844-1865) are public domain.",
+  "attribution_required": true,
+  "attribution_text": "Latin texts provided by Corpus Corporum (mlat.uzh.ch), a project of Prof. Philipp Roelli at the University of Zurich.",
+  "credit": {
+   "digitized_by": "Prof. Philipp Roelli and the Corpus Corporum team, University of Zurich",
+   "digitizer_url": "https://mlat.uzh.ch",
+   "original_author": "Various",
+   "translator": null,
+   "editor": "Various critical editors",
+   "publisher": "University of Zurich (digital edition)",
+   "publication_year": "2010s-present (digital corpus)",
+   "thank_you": "Downloaded from Corpus Corporum, the extraordinary Latin text repository created by Prof. Philipp Roelli at the University of Zurich."
+  },
+  "format": "TEI XML"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "normalization": "bc-norm/1",
+ "_note": "Input and expected output of tools/ingest/normalize.py; a JS port must produce the same.",
+ "vectors": [
+  [
+   "IN PRINCIPIO ERAT VERBVM",
+   "in principio erat uerbum"
+  ],
+  [
+   "in principio erat uerbum",
+   "in principio erat uerbum"
+  ],
+  [
+   "Jesus",
+   "iesus"
+  ],
+  [
+   "Iesus",
+   "iesus"
+  ],
+  [
+   "Cæsar, cœlum.",
+   "caesar coelum"
+  ],
+  [
+   "Fīlius, Spīritūs Sanctī",
+   "filius spiritus sancti"
+  ],
+  [
+   "Ἐν ἀρχῇ ἦν ὁ λόγος,",
+   "εν αρχη ην ο λογοσ"
+  ],
+  [
+   "τῷ λόγῳ",
+   "τω λογω"
+  ],
+  [
+   "ἀπʼ ἀρχῆς",
+   "απ αρχησ"
+  ],
+  [
+   "ΚΑΙ Ο ΛΟΓΟΣ",
+   "και ο λογοσ"
+  ],
+  [
+   "καὶ",
+   "και"
+  ],
+  [
+   "Ὃ ἦν ἀπʼ ἀρχῆς, ὃ ἀκηκόαμεν·",
+   "ο ην απ αρχησ ο ακηκοαμεν"
+  ],
+  [
+   "“Quid est veritas?” (Ioh. 18:38)",
+   "quid est ueritas ioh 18 38"
+  ],
+  [
+   "Straße, Łódź, Ørsted",
+   "strasse lodz orsted"
+  ],
+  [
+   "  multiple   spaces\tand\nlines ",
+   "multiple spaces and lines"
+  ],
+  [
+   "",
+   ""
+  ]
+ ]
+}

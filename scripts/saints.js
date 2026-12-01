@@ -5,13 +5,18 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='20261109-cal';
+  var VER='20261130-pray';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
      collapse other punctuation and spaces, drop leading honorifics. Exact keys only: no fuzzy matching. */
   function key(s){s=String(s==null?'':s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'`]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
     var w=s?s.split(' '):[];while(w.length>1&&HON[w[0]])w.shift();return w.join(' ')}
+  /* Pray audit (2026-11-30): the order and A–Z letter of a name. Same as key(), and a leading "Mother" is dropped too
+     (Mother Teresa of Calcutta files under T, as her initial already does); key() itself is unchanged, so alias keys stay as built.
+     Mirrored by s_sort() in tools/build_static.py. */
+  function sortKey(n){var w=key(n).split(' ');while(w.length>1&&w[0]==='mother')w.shift();return w.join(' ')}
+  function byName(a,b){return sortKey(a.name).localeCompare(sortKey(b.name))||a.name.localeCompare(b.name)}
   function lookup(D,q){var k=key(q);if(!k||!D)return null;if(D.aliases[k])return {id:D.aliases[k],key:k};if(D.collisions[k])return {collision:D.collisions[k].slice(),key:k};return null}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function fmtDate(md){var m=/^(\d\d)-(\d\d)$/.exec(md||'');return m?(+m[2])+' '+MONTHS[+m[1]-1]:''}
@@ -19,19 +24,21 @@
   function onDay(D,md){var vn=[],other=[];D.saints.forEach(function(s){var f=s.feasts||{};
       if((f.vatican_news||[]).some(function(v){return v.date===md}))vn.push(s);
       else if(((f.other_wikidata||{}).dates||[]).indexOf(md)>=0)other.push(s)});
-    var by=function(a,b){return a.name.localeCompare(b.name)};return {vn:vn.sort(by),other:other.sort(by)}}
+    return {vn:vn.sort(byName),other:other.sort(byName)}}
   function href(s){return s.tier===1&&s.author_id?'#/author/'+s.author_id:'#/saints/'+s.id}
   function statusLabel(s){var v=(s.status||{}).value;return v==='archangel'?'Archangel':v==='saint'?'Saint':v==='blessed'?'Blessed':v==='venerable'?'Venerable':'Status not recorded'}
   function years(s){var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year,d=s.died&&s.died.year;
     if(b!=null&&d!=null)return (d<1000?'c. ':'')+f(b)+' – '+f(d);if(d!=null)return 'd. '+(d<1000?'c. ':'')+f(d);if(b!=null)return 'b. '+f(b);return ''}
   var FLAGL={'tradition':'Tradition and legend','tradition-with-historical-core':'Historical core, later legend','angel':'Archangel'};
+  /* the flag's label, or '' when it only repeats the status (Michael: status Archangel, flag "angel"), so a row never reads "Archangel Archangel" */
+  function flagLabel(s){var f=(s.historicity||{}).flag;if(!f)return '';var l=FLAGL[f]||f;return l===statusLabel(s)?'':l}
   /* Full-year calendar (facts only; docs/SAINTS-CALENDAR.md). D.cal = {n:{MM-DD:count},total} (one merged list per day)
      from tools/build_saints.py when data/saints-days.json exists. No source links per entry. Day pages are static (/saints/calendar/<MM-DD>/), so day links use real paths.
      No analytics event: these are plain links. */
   function calCount(D,md){return D&&D.cal&&D.cal.n?(D.cal.n[md]||0):0}
   function dayHref(D,md){return D&&D.cal?'/saints/calendar/'+md+'/':'#/saints/calendar/'+md}
   function calLine(D,md){var n=calCount(D,md);return n?'<a href="'+dayHref(D,md)+'">'+(n>1?n+' saints, blessed, and feasts':'1 saint')+' kept on '+esc(fmtDate(md))+' →</a>':''}
-  var core={key:key,lookup:lookup,fmtDate:fmtDate,mdOf:mdOf,onDay:onDay,href:href,statusLabel:statusLabel,years:years,FLAGL:FLAGL,calCount:calCount,dayHref:dayHref,calLine:calLine};
+  var core={key:key,sortKey:sortKey,byName:byName,flagLabel:flagLabel,lookup:lookup,fmtDate:fmtDate,mdOf:mdOf,onDay:onDay,href:href,statusLabel:statusLabel,years:years,FLAGL:FLAGL,calCount:calCount,dayHref:dayHref,calLine:calLine};
 
   /* ---------- browser ---------- */
   var D=null,WAIT=[],LOADING=false;
@@ -44,7 +51,7 @@
   function hosted(w){return w&&w.editions.find(function(e){return e.text})}
   function lv(id){return ((root.LIBRIVOX||{}).work||{})[id]||[]}
   function track(name,params){try{if(root.BCAnalytics&&typeof root.BCAnalytics.track==='function')root.BCAnalytics.track(name,params)}catch(e){}}
-  function flagBadge(s){var h=s.historicity;return h&&h.flag?'<span class="saint-flag f-'+esc(h.flag)+'">'+esc(FLAGL[h.flag]||h.flag)+'</span>':''}
+  function flagBadge(s){var l=flagLabel(s);return l?'<span class="saint-flag f-'+esc(s.historicity.flag)+'">'+esc(l)+'</span>':''}
   function statusChip(s){var v=(s.status||{}).value;return '<span class="saint-status s-'+esc(v||'unknown')+'">'+esc(statusLabel(s))+'</span>'}
   function head(eyebrow,h1,lede){return '<div class="page-head"><div class="eyebrow">'+esc(eyebrow)+'</div><h1>'+esc(h1)+'</h1>'+(lede?'<p class="lede">'+lede+'</p>':'')+'</div>'}
   function crumbs(extra){return '<a class="backlink" href="#/saints">← Saints &amp; Hagiography</a> <a class="backlink" href="#/timeline/saints">Saints on the timeline →</a>'+(extra||'')}
@@ -57,12 +64,16 @@
       if(r&&r.id){location.hash=href(D.byId[r.id]);return}
       if(r&&r.collision){out.innerHTML='<p class="callout">Several saints are called “'+esc(q)+'”. Did you mean: '+r.collision.map(function(i){var s=D.byId[i];return '<a href="'+href(s)+'">'+esc(s.name)+'</a>'}).join(', ')+'?</p>';return}
       location.hash='#/search/'+encodeURIComponent(q)})}
+  /* Static and dateless (P0 pattern, tools/site_copy.py SAINTS_TODAY is its twin on the static page): never stale in the HTML. */
+  var SAINTS_TODAY='<p class="home-today" id="saints-today"><span class="k">Today</span> <a href="/saints/calendar/">Today in the saints calendar</a> · <a href="/prayers/">Today’s readings and prayers</a></p>';
   var VN_NOTE='Vatican News “Saint of the day” lists also include saints of the Roman Martyrology who are not in the General Roman Calendar, so these dates are shown as Vatican News lists them, not as the official calendar.';
 
   function landing(render){var md=mdOf(),t=onDay(D,md),n={1:0,2:0,3:0};D.saints.forEach(function(s){n[s.tier]++});
     var h=(root.withPageArt||function(k,x){return x})('saints',head('Sancti · the saints','Saints & Hagiography','A small, sourced guide to '+D.saints.length+' saints: the writers already in the library, the saints people look up most, and a few famous figures of legend. Every fact links to its source, and the old lives of the saints are on the hagiography shelf.'))+searchBox();
     // Design part 2 fix: today is one plain line, or a short list with portraits; the Vatican News caveat lives on the calendar page.
-    h+='<section class="saint-today" aria-labelledby="saint-today-h"><h2 id="saint-today-h" class="sr-only">Today</h2>'+(t.vn.length?'<p class="saint-today-l"><span class="k">Today, '+esc(fmtDate(md))+'</span> as listed by Vatican News:</p><ul class="saint-list">'+t.vn.map(srow).join('')+'</ul>':'<p class="saint-today-l"><span class="k">Today, '+esc(fmtDate(md))+'</span> No saint in this guide is listed by Vatican News.'+(calCount(D,md)?' '+calLine(D,md):' <a href="'+dayHref(D,md)+'">This day in the calendar →</a>')+'</p>')+(t.vn.length&&calCount(D,md)?'<p class="saint-today-l">'+calLine(D,md)+'</p>':'')+'</section>';
+    // Pray audit (2026-11-30): the Today line is the home page's (SAINTS_TODAY, dateless until BCTodayLine in app.js fills in the
+    // reader's date and that day's celebration from data/study/calendar.json); the Vatican News list follows it.
+    h+='<section class="saint-today" aria-labelledby="saint-today-h"><h2 id="saint-today-h" class="sr-only">Today</h2>'+SAINTS_TODAY+(t.vn.length?'<p class="saint-today-l">Saints in this guide today, as listed by Vatican News:</p><ul class="saint-list">'+t.vn.map(srow).join('')+'</ul>':'<p class="saint-today-l">No saint in this guide is listed by Vatican News today.'+(calCount(D,md)?' '+calLine(D,md):' <a href="'+dayHref(D,md)+'">This day in the calendar →</a>')+'</p>')+(t.vn.length&&calCount(D,md)?'<p class="saint-today-l">'+calLine(D,md)+'</p>':'')+'</section>';
     var tiles=[['#/timeline/saints','T','Historical timeline','Follow saints through the centuries and open their writings, biographies, and sources.',''],
       ['#/saints/calendar','◷','Calendar','The year day by day, with the date each saint is listed by Vatican News, and other calendars labelled.',''],
       ['#/saints/az','A','A–Z','Every saint in the guide by name, with other names and spellings.',D.saints.length],
@@ -71,22 +82,25 @@
       ['#/saints/legend','?','Saints of legend','Saints whose stories come mostly from tradition, and what that does and does not mean.',n[3]],
       ['#/saints/about','i','Sources & method','Where every date and status comes from, calendars explained, and our rights rules.','']];
     h+='<h2 class="saint-ways-h">Ways into the saints</h2><ul class="rows saint-ways">'+tiles.map(function(x){return '<li><a href="'+x[0]+'">'+esc(x[2])+'</a>'+(x[4]!==''?' <span class="muted">'+x[4]+'</span>':'')+'<span class="way-p">'+esc(x[3])+'</span></li>'}).join('')+'</ul>';
-    var all=D.saints.slice().sort(function(a,b){return a.name.localeCompare(b.name)});
+    var all=D.saints.slice().sort(byName);
     h+='<h2 class="saint-ways-h">All saints in the guide <span class="shelf-n">'+all.length+'</span></h2><ul class="saint-list">'+all.map(srow).join('')+'</ul>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
-    render(h,'saints');wireSearch()}
-  function az(render,letter){var L={};D.saints.forEach(function(s){var c=key(s.name).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(s)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();
-    var list=(letter&&L[letter]?L[letter]:D.saints).slice().sort(function(a,b){return a.name.localeCompare(b.name)});
+    render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
+  function az(render,letter){var L={};D.saints.forEach(function(s){var c=sortKey(s.name).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(s)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();
+    var list=(letter&&L[letter]?L[letter]:D.saints).slice().sort(byName);
     var h=crumbs()+head('Sancti · A–Z','Saints A–Z',D.saints.length+' saints, blesseds, venerables, and one archangel. Writers link to their author pages.')+
       '<nav class="az-bar" aria-label="Letters"><a href="#/saints/az"'+(!letter?' aria-current="true"':'')+'>All</a>'+ks.map(function(k){return '<a href="#/saints/az/'+k+'"'+(k===letter?' aria-current="true"':'')+'>'+k+'</a>'}).join('')+'</nav>'+
       '<ul class="saint-list">'+list.map(function(s){var al=s.aliases.filter(function(a){return key(a)!==key(s.name)}).slice(0,4);return srow(s).replace('</li>',al.length?'<span class="saint-aka">Also: '+esc(al.join(' · '))+'</span></li>':'</li>')}).join('')+'</ul>';
     render(h,'saints');document.title='Saints A–Z · Bibliotheca Catholica'}
   function calendar(render){var c={};D.saints.forEach(function(s){(s.feasts.vatican_news||[]).forEach(function(v){c[v.date]=(c[v.date]||0)+1})});var today=mdOf();
-    var h=crumbs()+head('Sancti · the calendar','Saints’ calendar',D.cal?'Every day of the year opens one list of the saints, blessed, and feasts kept on it, with short facts and a note wherever calendars disagree. Days marked in colour have a saint from our guide listed by Vatican News. '+esc(VN_NOTE):'Days on which Vatican News lists a saint from our guide. '+esc(VN_NOTE));
+    var h=crumbs()+head('Sancti · the calendar','Saints’ calendar',D.cal?'Every day of the year opens one list of the saints, blessed, and feasts kept on it, with short facts and a note wherever calendars disagree. Shaded days have a saint from our guide listed by Vatican News. '+esc(VN_NOTE):'Days on which Vatican News lists a saint from our guide. '+esc(VN_NOTE));
+    // Pray audit (2026-11-30): Jump to today (the reader's own date, an outlined secondary button) and a key for the two day marks.
+    h+='<p class="cal-jump"><a class="btn ghost" href="'+dayHref(D,today)+'">Jump to today, '+esc(fmtDate(today))+' →</a></p>';
+    h+='<p class="cal-legend small"><span class="cal-key"><span class="cal-d has" aria-hidden="true">8</span> A saint from our guide is listed by Vatican News</span> <span class="cal-key"><span class="cal-d today" aria-hidden="true">8</span> Today</span></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.saintsCalAffiliate)||'';
-    h+='<div class="cal-grid">'+MONTHS.map(function(m,i){var mm=('0'+(i+1)).slice(-2),n=new Date(2024,i+1,0).getDate(),cells='';for(var d=1;d<=n;d++){var md=mm+'-'+('0'+d).slice(-2);var k=calCount(D,md);cells+='<a class="cal-d'+(c[md]?' has':'')+(md===today?' today':'')+'" href="'+dayHref(D,md)+'" aria-label="'+d+' '+m+(c[md]?': '+c[md]+' saint'+(c[md]>1?'s':'')+' in our guide':'')+(k?(c[md]?';':':')+' '+k+' in the calendar':'')+'">'+d+'</a>'}
+    h+='<div class="cal-grid">'+MONTHS.map(function(m,i){var mm=('0'+(i+1)).slice(-2),n=new Date(2024,i+1,0).getDate(),cells='';for(var d=1;d<=n;d++){var md=mm+'-'+('0'+d).slice(-2);var k=calCount(D,md);cells+='<a class="cal-d'+(c[md]?' has':'')+(md===today?' today':'')+'" href="'+dayHref(D,md)+'"'+(md===today?' aria-current="date"':'')+' aria-label="'+d+' '+m+(md===today?', today':'')+(c[md]?': '+c[md]+' saint'+(c[md]>1?'s':'')+' in our guide':'')+(k?(c[md]?';':':')+' '+k+' in the calendar':'')+'">'+d+'</a>'}
       return '<section class="cal-m"><h2>'+m+'</h2><div class="cal-days">'+cells+'</div></section>'}).join('')+'</div>';
-    render(h,'saints');document.title='Saints’ calendar · Bibliotheca Catholica'}
+    render(h,'prayers');document.title='Saints’ calendar · Bibliotheca Catholica'}
   function day(render,md){if(!/^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(md)){location.replace('#/saints/calendar');return}
     if(D.cal&&!(root.BC_BOOT==='saints/calendar/'+md&&!location.hash)){location.replace(dayHref(D,md));return}var t=onDay(D,md),m=+md.slice(0,2),dd=+md.slice(3);
     var h=crumbs(' · <a class="backlink" href="#/saints/calendar">Calendar</a>')+head('Sancti · '+MONTHS[m-1],fmtDate(md),'');
@@ -95,10 +109,10 @@
     h+='<section><h2>General Roman Calendar</h2>'+(grcS.length?'<ul class="saint-list">'+grcS.map(function(s){var g=s.feasts.general_roman_calendar;return '<li class="saint-row"><b>'+esc(s.name)+'</b> <span class="saint-meta">'+esc(g.rank)+', “'+esc(g.title)+'”</span></li>'}).join('')+'</ul>':'<p class="muted">Not yet checked against the Roman Missal (2002) for the saints in this guide on this day.</p>')+'</section>';
     if(t.other.length)h+='<section><h2>Other calendars (Wikidata)</h2><p class="small muted">Eastern, local, and older dates recorded in Wikidata. Calendars differ, and these are unverified.</p><ul class="saint-list">'+t.other.map(srow).join('')+'</ul></section>';
     var prev=new Date(2024,m-1,dd-1),next=new Date(2024,m-1,dd+1);h+='<p class="cal-nav"><a href="#/saints/calendar/'+mdOf(prev)+'">← '+esc(fmtDate(mdOf(prev)))+'</a><a href="#/saints/calendar/'+mdOf(next)+'">'+esc(fmtDate(mdOf(next)))+' →</a></p>';
-    render(h,'saints');document.title=fmtDate(md)+': saints of the day · Bibliotheca Catholica'}
-  function writers(render){var L=D.saints.filter(function(s){return s.tier===1}).sort(function(a,b){return a.name.localeCompare(b.name)});
+    render(h,'prayers');document.title=fmtDate(md)+': saints of the day · Bibliotheca Catholica'}
+  function writers(render){var L=D.saints.filter(function(s){return s.tier===1}).sort(byName);
     render(crumbs()+head('Sancti · scriptores','Writers who are saints',L.length+' writers in the library who are saints, blesseds, or venerables, or who have a cult without formal status. Each links to the author page, which has a Saint panel with sources.')+'<ul class="saint-list">'+L.map(srow).join('')+'</ul>','saints');document.title='Writers who are saints · Bibliotheca Catholica'}
-  function legend(render){var L=D.saints.filter(function(s){return s.historicity}).sort(function(a,b){return a.name.localeCompare(b.name)});
+  function legend(render){var L=D.saints.filter(function(s){return s.historicity}).sort(byName);
     render(crumbs()+head('Sancti · legenda','Saints of legend','Some much-loved saints are known almost entirely from later legend. Being removed from the General Roman Calendar in the 1969 reform (in force from 1970), as Christopher, Barbara, and Valentine were, is not the same as being declared “not a saint”: Christopher and Barbara, for example, remain in the Roman Martyrology. Philomena is the exception here: in 1961 the Holy See removed her from all liturgical calendars.')+
       '<ul class="saint-list">'+L.map(function(s){return srow(s).replace('</li>','<span class="saint-src">'+esc(s.historicity.note)+' <a href="'+esc(s.historicity.source_url)+'" target="_blank" rel="noopener">Source ↗</a></span></li>')}).join('')+'</ul>','saints');document.title='Saints of legend · Bibliotheca Catholica'}
   function bookLink(b){var w=b.work_id&&work(b.work_id),e=hosted(w);return w?(e?'<a class="btn" href="#/read/'+w.id+'/'+e.id+'">Read here</a> <a class="chip" href="#/work/'+w.id+'">About this edition</a>':'<a class="chip" href="#/work/'+w.id+'">In the reading room</a>'):''}
@@ -150,7 +164,7 @@
   function todayLine(){if(!D)return '';var md=mdOf(),t=onDay(D,md),cl=calLine(D,md);if(!t.vn.length)return cl?'<p class="hodie-saints"><span class="k">Saints today</span> '+cl+'</p>':'';
     return '<p class="hodie-saints"><span class="k">On this feast day</span> '+t.vn.map(function(s){return '<a href="'+href(s)+'">'+esc(s.name)+'</a>'}).join(', ')+' <span class="small muted">(as listed by Vatican News)</span> · '+(cl||'<a href="'+dayHref(D,md)+'">Saints’ calendar →</a>')+'</p>'}
   function searchRows(norm){if(!D)return [];return D.saints.map(function(s){var f=(s.feasts.vatican_news||[]).map(function(v){return fmtDate(v.date)}).join(', ');
-    return {type:'Saint',t:s.name,s:statusLabel(s)+(years(s)?' · '+years(s):'')+(f?' · Vatican News: '+f:'')+(s.historicity?' · '+(FLAGL[s.historicity.flag]||''):''),h:href(s),x:norm(s.name+' '+s.aliases.join(' ')+' saint saints'),w:3.2}})}
+    return {type:'Saint',t:s.name,s:statusLabel(s)+(years(s)?' · '+years(s):'')+(f?' · Vatican News: '+f:'')+(flagLabel(s)?' · '+flagLabel(s):''),h:href(s),x:norm(s.name+' '+s.aliases.join(' ')+' saint saints'),w:3.2}})}
   function view(render,p){load(function(){if(!D){render('<div class="empty"><h2>The saints guide could not load</h2><p><a href="#/">Return home</a></p></div>','saints');return}
     var a=p[0]||'';if(!a)landing(render);else if(a==='az')az(render,p[1]);else if(a==='calendar'){if(p[1])day(render,p[1]);else calendar(render)}else if(a==='writers')writers(render);else if(a==='legend')legend(render);else if(a==='books')books(render);else if(a==='about')about(render);else profile(render,a)})}
   var api={core:core,load:load,view:view,authorPanel:authorPanel,todayLine:todayLine,searchRows:searchRows,lookup:function(q){return lookup(D,q)},get:function(id){return D&&D.byId[id]},href:href};

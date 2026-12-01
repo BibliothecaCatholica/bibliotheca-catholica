@@ -47,6 +47,11 @@ As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chester
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-11-30, Claude (Claude Code): Pray section audit (branch `claude/pray-saints-rites-audit`)
+
+- Saints: 17 "Saint X" names shortened (Anne, Joseph, Patrick, Peter); `sortKey()`/`s_sort()` file Mother Teresa under T; Michael shows Archangel once; dateless `/saints/` Today line filled by `BCTodayLine`. Calendar: under Prayer in the nav, Jump to today, a key for shaded days. Status review notes on 8 saints (values unchanged; owner to confirm, see the PR).
+- Prayers: jump bar; Hodie draws the hub's Daily links once (dropped from the directory); Regina Caeli collect; static `/prayers/` grouped by category. Rites sources page: "Colors". Tests: `tests/pray-audit.test.js`, `tests/test_pray_audit.py`.
+
 ### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
 
 - Merged #188, #189, and #190 to `main` (`c1ecc78682`); left draft #170 parked.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-11-29, Claude (Claude Code): UX, SEO, and navigation pass (merged as #188-#190)
 
 - Stacked branches `claude/ux-seo-ia-p0` (quiet no-JS notice with data-nosnippet; counts and footer date from data; dateless static Today line; alt guard), `-p1` (Isidore canonical subjects, off-topic titles hidden, curated sort; five nav groups), `-p2` (Curated Catalog, Hosted here only, broader shelves, grouped Recently added; Copy buttons; one home newsletter CTA). Display only: data and CC0 exports unchanged. Follow-ups: seasonal newsletter copy after Dec 24 (`HOME_NL_SEASON`, footer line); `data/study/calendar.json` ends 2027-12-31.
-
-### 2026-11-24, Claude (Claude Code): round 9 (merges, Meyer and Fichter live)
-
-- Merged #162, #166 (texts export writes no CNAME), #154, #158, #159, #163 (Meyer), #164 (Fichter), #175 (hotfix: #159's squash had put conflict markers in every page footer; `tests/test_no_conflict_markers.py` now guards it), #171, #169, #172, #173, #161. Texts re-export for Meyer and Fichter merged (texts #8); both show Read here.
-- Waiting on QA: #167 (account ID removed; no R2 upload until it passes), #168, #157 (restack had conflicts), #160, #174 (HSTS, Micah decides), #176 (switch runbook), #177 (cleanup audit); #170 held to Dec 27. Not done: the Grant, Furfey, and Cassidy `-r2` editions (findings in `docs/research/gate-damage-2026-11/`), the Teresa hand pass, Jobs G and M, the #135/#138 parity re-proof, and Reeves.
 
 ## Open items
 

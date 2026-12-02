@@ -19,9 +19,9 @@ from reader_formatting import reading_block, formatting_note, with_structure, wi
 from auto_layout import LABEL as AUTO_LABEL
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
-# Profiles we can verify belong to the project: the GitHub organization (this repo) and the Bluesky
-# handle bibliothecacatholica.com, which resolves to the DID in .well-known/atproto-did.
-SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bsky.app/profile/bibliothecacatholica.com']
+# Profiles we can verify belong to the project: the GitHub organization (this repo) and
+# X (@BiblioCatholica), whose profile links back to bibliothecacatholica.com (checked 2026-11-03).
+SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica']
 HOME_TITLE='Bibliotheca Catholica · a library of libraries'
 HOME_DESC='A free Catholic reading room and curated resource index. Read classic texts online, compare editions, and explore saints, Church documents, and source texts.'
 DESC_MIN,DESC_MAX=120,160

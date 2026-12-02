@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='20261130-pray';
+  var VER='20261201-ops18';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -27,7 +27,7 @@
     return {vn:vn.sort(byName),other:other.sort(byName)}}
   function href(s){return s.tier===1&&s.author_id?'#/author/'+s.author_id:'#/saints/'+s.id}
   function statusLabel(s){var v=(s.status||{}).value;return v==='archangel'?'Archangel':v==='saint'?'Saint':v==='blessed'?'Blessed':v==='venerable'?'Venerable':'Status not recorded'}
-  function years(s){var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year,d=s.died&&s.died.year;
+  function years(s){if(s.years_display)return s.years_display;var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year,d=s.died&&s.died.year;
     if(b!=null&&d!=null)return (d<1000?'c. ':'')+f(b)+' – '+f(d);if(d!=null)return 'd. '+(d<1000?'c. ':'')+f(d);if(b!=null)return 'b. '+f(b);return ''}
   var FLAGL={'tradition':'Tradition and legend','tradition-with-historical-core':'Historical core, later legend','angel':'Archangel'};
   /* the flag's label, or '' when it only repeats the status (Michael: status Archangel, flag "angel"), so a row never reads "Archangel Archangel" */
@@ -140,8 +140,9 @@
     return '<dl class="saint-feasts"><dt>Vatican News “Saint of the day”</dt><dd>'+(vn.length?vn.map(function(v){return esc(fmtDate(v.date))+': “'+esc(v.title_on_source)+'” <a href="'+esc(v.source_url)+'" target="_blank" rel="noopener">Vatican News ↗</a>'}).join('<br>'):'<span class="muted">Not found on Vatican News for the candidate dates.</span>')+'</dd>'+
       '<dt>General Roman Calendar</dt><dd>'+((f.general_roman_calendar&&f.general_roman_calendar.date)?(esc(fmtDate(f.general_roman_calendar.date))+': '+esc(f.general_roman_calendar.rank)+', “'+esc(f.general_roman_calendar.title)+'”'):'<span class="muted">Not yet checked against the Roman Missal.</span>')+'</dd>'+
       (ow.length?'<dt>Other calendars (Wikidata)</dt><dd>'+esc(ow.map(fmtDate).join(' · '))+' <a href="'+esc(f.other_wikidata.source_url)+'" target="_blank" rel="noopener">Wikidata ↗</a> <span class="small muted">calendars differ; unverified</span></dd>':'')+'</dl>'}
-  function statusLine(s){var st=s.status||{},vn=/vaticannews/.test(st.source_url||'');
-    return '<p class="saint-statusline">'+statusChip(s)+' <span class="small muted">'+(st.value==='archangel'?'An archangel, not a human saint. ':'')+(vn?'From the title on <a href="'+esc(st.source_url)+'" target="_blank" rel="noopener">Vatican News ↗</a>':'From <a href="'+esc(st.source_url)+'" target="_blank" rel="noopener">Wikidata ↗</a>; not yet checked against the Dicastery for the Causes of Saints')+'.'+(st.review?' Under review: '+esc(st.review):'')+'</span></p>'}
+  function statusLine(s){var st=s.status||{},vn=/vaticannews/.test(st.source_url||''),wd=/wikidata\.org/.test(st.source_url||'');
+    var src=vn?'From the title on <a href="'+esc(st.source_url)+'" target="_blank" rel="noopener">Vatican News ↗</a>':'From <a href="'+esc(st.source_url)+'" target="_blank" rel="noopener">'+esc(wd?'Wikidata':(st.source_label||'a cited source'))+' ↗</a>; not yet checked against the Dicastery for the Causes of Saints';
+    return '<p class="saint-statusline">'+statusChip(s)+' <span class="small muted">'+(st.value==='archangel'?'An archangel, not a human saint. ':'')+src+'.'+(st.note?' '+esc(st.note):'')+(st.review?' Under review: '+esc(st.review):'')+'</span></p>'}
   function histBox(s){var h=s.historicity;if(!h)return '';var gen=h.flag==='angel'?'':' Being removed from the General Roman Calendar is not the same as being declared “not a saint”.';
     return '<aside class="saint-hist" role="note"><b>'+esc(FLAGL[h.flag]||h.flag)+'.</b> '+esc(h.note)+gen+' <a href="'+esc(h.source_url)+'" target="_blank" rel="noopener">Source ↗</a> · <a href="#/saints/legend">About saints of legend</a></aside>'}
   function linkChips(s){var L=[];if(s.catholic_encyclopedia)L.push(ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'));
@@ -152,7 +153,7 @@
     return '<h3>Read and listen</h3><ul class="linklist">'+W.map(function(w){var e=hosted(w),a=lv(w.id);return '<li><a href="'+(e?'#/read/'+w.id+'/'+e.id:'#/work/'+w.id)+'">'+esc(w.title)+'</a> <span class="k read">Read here</span>'+(a.length?' <a class="k listen" href="'+esc(a[0].url)+'" target="_blank" rel="noopener">Listen on LibriVox ↗</a>':'')+'</li>'}).join('')+'</ul>'}
   function profile(render,id){var s=D.byId[id];if(!s){render('<div class="empty"><h2>Saint not found</h2><p><a href="#/saints/az">Browse saints A–Z</a></p></div>','saints');return}
     if(s.tier===1&&s.author_id){location.replace('#/author/'+s.author_id);return}
-    var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">(Wikidata)</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+linkChips(s)+'</header>'+
+    var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+linkChips(s)+'</header>'+
       '<section class="panel"><h2>Feast days</h2>'+feastBlock(s)+'<p class="small muted">'+esc(VN_NOTE)+' <a href="#/saints/about">How dates are labelled</a></p></section>'+
       (worksBlock(s)||livesBlock(s)?'<section class="panel">'+worksBlock(s)+livesBlock(s)+'</section>':'')+
       (s.aliases.length?'<p class="small muted saint-aka">Also known as: '+esc(s.aliases.join(' · '))+' (<a href="'+esc(s.aliases_source||s.wikidata)+'" target="_blank" rel="noopener">Wikidata ↗</a>)</p>':'')+'</article>';

@@ -120,6 +120,7 @@ def s_flag(s):
     return '' if l==s_status(s) else l
 def s_status(s):return {'archangel':'Archangel','saint':'Saint','blessed':'Blessed','venerable':'Venerable'}.get(s['status']['value'],'Status not recorded')
 def s_years(s):  # mirrors years() in scripts/saints.js
+    if s.get('years_display'):return s['years_display']
     f=lambda y:str(-y)+' BC' if y<0 else str(y)
     b=s['born']['year'] if s.get('born') else None;d=s['died']['year'] if s.get('died') else None
     c='c. ' if d is not None and d<1000 else ''
@@ -129,7 +130,8 @@ def s_years(s):  # mirrors years() in scripts/saints.js
 def s_vn(s):return ', '.join(s_date(v['date']) for v in s['feasts']['vatican_news'])
 def s_facts(s):
     """One factual line built only from the spec's sourced fields (no prose copied from anywhere)."""
-    t=s_status(s)+(' ('+s_years(s)+', Wikidata)' if s_years(s) else '')
+    t=s_status(s)+(' ('+s_years(s)+', '+s.get('years_source','Wikidata')+')' if s_years(s) else '')
+    if s['status'].get('note'):t+='. '+s['status']['note'].rstrip('.')
     if s['feasts']['vatican_news']:t+='. Vatican News “Saint of the day”: '+s_vn(s)
     if s.get('historicity'):t+='. '+(s_flag(s)+': ' if s_flag(s) else '')+s['historicity']['note'].rstrip('.')
     return t+'.'

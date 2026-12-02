@@ -28,13 +28,13 @@ class PrayAudit(unittest.TestCase):
         self.assertEqual(mi.count('Archangel'),1,mi)
         self.assertEqual(B.s_sort({'name':'Mother Teresa of Calcutta'})[0],'teresa of calcutta')
 
-    def test_status_review_notes_for_unrecorded_and_conflicting(self):
+    def test_status_notes_resolved_after_review(self):
         S={s['id']:s for s in json.loads((ROOT/'data/saints.json').read_text())['saints']}
-        for i in('gregory-of-nyssa','andrew-of-crete','epiphanius-of-salamis','macarius-of-egypt','moses-the-black','dymphna','richard-rolle','romanos-the-melodist','julian-of-norwich','joachim-of-fiore'):
-            self.assertTrue(S[i]['status'].get('review'),i)
-        # flags only: no status value was changed without the owner's review
-        for i in('gregory-of-nyssa','andrew-of-crete','epiphanius-of-salamis','macarius-of-egypt','moses-the-black','dymphna'):
-            self.assertEqual(S[i]['status']['value'],'unknown',i)
+        # ops #18 (December 1, 2026): the owner's calls resolved the flags; tests/test_ops18.py pins each value
+        for i in('gregory-of-nyssa','andrew-of-crete','epiphanius-of-salamis','macarius-of-egypt','moses-the-black','dymphna','romanos-the-melodist'):
+            self.assertEqual(S[i]['status']['value'],'saint',i)
+        for i in('richard-rolle','julian-of-norwich','joachim-of-fiore'):
+            self.assertEqual(S[i]['status']['value'],'unknown',i);self.assertTrue(S[i]['status'].get('note'),i)
 
     def test_static_prayers_grouped_by_category(self):
         m=main_of('prayers/index.html')
@@ -52,7 +52,7 @@ class PrayAudit(unittest.TestCase):
     def test_regina_caeli_collect(self):
         js=(ROOT/'data/prayers.js').read_text()
         reg=re.search(r"\{id:'regina'.*?\}",js).group(0)
-        self.assertIn('Let us pray. O God, who by the resurrection of thy Son',reg)
+        self.assertIn('Let us pray. O God, who by the resurrection of thy Son',reg)  # the traditional English; see tests/test_ops18.py
         self.assertIn('Oremus. Deus, qui per resurrectionem Filii tui',reg)
 
 if __name__=='__main__':unittest.main()

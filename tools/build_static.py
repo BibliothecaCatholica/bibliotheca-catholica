@@ -197,6 +197,7 @@ def resource_li(r, ask=False):
     btn=(' '+study_partner.ask_button()) if ask and study_partner.is_vatican_url(r.get('url') or '') else ''
     return '<li>'+a(r['url'],r['name'],True)+btn+': '+E(r.get('desc',''))+'</li>'
 def years(au):
+    if au.get('dshow'):return ' ('+au['dshow']+')'  # the curated display, as dates() in app.js
     b,d=au.get('born'),au.get('died')
     f=lambda y:(str(-y)+' BC' if y<0 else str(y)) if isinstance(y,int) else ''
     return ' ('+f(b)+'–'+f(d)+')' if (b or d) else ''

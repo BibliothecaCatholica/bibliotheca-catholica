@@ -74,6 +74,8 @@ class Ops18(unittest.TestCase):
         f=entry('08-28','Moses the Black')['f'];self.assertIn('Born: c.330',f);self.assertIn('Died: c.405',f)
         m=main_of('saints/moses-the-black/index.html') if (ROOT/'saints/moses-the-black/index.html').exists() else main_of('author/moses-the-black/index.html')
         self.assertIn('c. 330 to c. 405',m)
+        self.assertIn('<h1>Moses the Black (c. 330 to c. 405)</h1>',(ROOT/'author/moses-the-black/index.html').read_text(encoding='utf-8'))
+        self.assertIn('<h1>Gregory of Nyssa (c. 335 to c. 395)</h1>',(ROOT/'author/gregory-of-nyssa/index.html').read_text(encoding='utf-8'))
 
     def test_no_dashes_in_edited_entries(self):
         for md,sub in(('01-10','Gregory of Nyssa'),('01-19','Macarius of Egypt'),('05-30','Dymphna'),('07-04','Andrew of Crete'),('10-20','Andrew the Calybite'),('08-28','Moses the Black'),('09-29','Richard Rolle'),('05-13','Julian of Norwich'),('03-30','Joachim of Fiore')):

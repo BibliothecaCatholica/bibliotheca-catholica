@@ -89,4 +89,16 @@ class Ops18(unittest.TestCase):
         self.assertIn('didst vouchsafe to give joy to the world;',reg);self.assertNotIn('whole world',reg)
         self.assertIn('thy Son',reg);self.assertRegex(reg,r"note:'[^']*traditional wording, not the current approved translation")
 
+
+    def test_cache_tokens_bumped(self):
+        tok='20261201-ops18'
+        for p in('tools/templates/index.html','index.html'):
+            html=(ROOT/p).read_text(encoding='utf-8')
+            for src in('data/data.js','data/prayers.js','scripts/saints.js','scripts/timeline.js'):
+                self.assertIn('src="%s?v=%s"'%(src,tok),html,p+' '+src)
+        self.assertIn("var VER='20261201-ops18'",(ROOT/'scripts/saints.js').read_text(encoding='utf-8'))
+        # generated pages copy the home template tokens
+        m=main_of('prayers/index.html')
+        self.assertIn('data/prayers.js?v='+tok,(ROOT/'prayers/index.html').read_text(encoding='utf-8'))
+
 if __name__=='__main__':unittest.main()

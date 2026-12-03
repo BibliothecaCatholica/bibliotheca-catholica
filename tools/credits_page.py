@@ -152,7 +152,7 @@ def page_html(lib, hub, hero_credit):
             '<p class="lede">Where every hosted book, portrait, and excerpt comes from, and why each may be shown here.</p></div>'
             '<p>Each reading page ends with a short colophon and each author page with small credit links. They point to the full '
             'record on this page. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
-            'licences are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
+            'licenses are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
             '<a href="/takedown/">Takedown requests</a>.</p>'
             '<nav class="credits-toc" aria-label="On this page"><a href="#books">Books (' + str(len(books)) + ')</a> · <a href="#portraits">Portraits ('
             + str(len(P)) + ')</a> · <a href="#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="#images">Other images</a></nav>'
@@ -160,7 +160,7 @@ def page_html(lib, hub, hero_credit):
             + ''.join(book_record(w, e, libw) for w, e in books)
             + '<h2 id="portraits">Portraits</h2><ul class="credit-list">' + ''.join(portrait_entry(a) for a in P) + '</ul>'
             + '<h2 id="wikipedia">Wikipedia excerpts</h2><p>These excerpts are shortened from Wikipedia and shared under CC BY-SA 4.0; they are '
-            'not covered by the site’s own licences.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
+            'not covered by the site’s own licenses.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
             + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page engraving: ' + hero_credit + '</li>'
             + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs, with no third-party art.</li></ul>')

@@ -895,10 +895,8 @@ def main():
         extra=''
         if k in('scripture','magisterium','references','media','libraries','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
-            if k in('prayers','scripture','magisterium','references','libraries'):
-                cats=list(dict.fromkeys(r['category'] for r in rows))
-                extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows if r['category']==c)+'</ul>' for c in cats)
-            else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
+            cats=list(dict.fromkeys(r['category'] for r in rows))
+            extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows if r['category']==c)+'</ul>' for c in cats)
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
         if k=='libraries':
@@ -928,7 +926,22 @@ def main():
             extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+(' by '+E(e['a']) if e.get('a') else '')+'</li>' for e in guide['editions'] if e['cat']==c)+'</ul>' for c in ecats)
         elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
-        elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
+        elif k=='substacks':
+            sf=guide['featured']
+            scats=list(dict.fromkeys(s['cat'] for s in guide['substacks']))
+            extra=(guide['own']['html']
+                +'<h2>Featured column</h2><p>'+a(sf['url'],sf['author'],True)+': '+E(sf['desc'])+' · '+a('/reading/chesterton/','The Chesterton Shelf')+'</p>'
+                +''.join('<h2>'+E(c)+'</h2><ul>'+''.join('<li>'+a(s['url'],s['name'],True)+' ('+E(s['author'])+'): '+E(s['desc'])+'</li>' for s in guide['substacks'] if s['cat']==c)+'</ul>' for c in scats))
+        elif k=='support':
+            extra=('<h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p>'
+                +'<p><a class="btn sup-btn sup-pp" data-support="paypal" href="https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A" target="_blank" rel="noopener">Donate with PayPal ↗</a></p>'
+                +'<h2>Other ways to help</h2><ul>'
+                +'<li><b>Write a commentary:</b> <a href="mailto:micahwatson@bibliothecacatholica.com?subject=Commentary">micahwatson@bibliothecacatholica.com</a></li>'
+                +'<li><b>Report a broken link or an error:</b> <a href="mailto:micahwatson@bibliothecacatholica.com?subject=Correction">micahwatson@bibliothecacatholica.com</a></li>'
+                +'<li><b>Get the newsletter:</b> '+a(site_copy.SUBSCRIBE,'Subscribe free on Substack',True)+'</li>'
+                +'<li><b>Share the library</b> with a friend, a parish, or a homeschool group.</li>'
+                +'</ul>'+study_partner.support_note()
+                +'<p class="small muted">Bibliotheca Catholica is an independent project. Payments are handled by PayPal; we never see your card details.</p>')
         elif k=='doctors':
             docs=[x for x in authors if x.get('doctor')]
             extra=''.join('<h2>'+E(er['label']+' ('+er['range']+')')+'</h2><ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in docs if x.get('era')==er['id'])+'</ul>' for er in hub['eras'] if any(x.get('era')==er['id'] for x in docs))

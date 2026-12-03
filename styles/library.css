@@ -159,12 +159,12 @@ body.has-listen-dock footer{padding-bottom:64px}
 .colophon{max-width:760px;margin:8px auto 0;color:var(--muted)}
 .reader-notices .colophon{max-width:none}
 .credits-toc{margin:0 0 18px}
-.credit-record{margin:22px 0;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:90px}
+.credit-record{margin:22px 0;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:140px}
 .credit-record h3{margin:0 0 2px}
 .credit-fields{display:grid;grid-template-columns:9.5rem 1fr;gap:4px 14px;margin:8px 0 0;font-size:15px}
 .credit-fields dt{color:var(--muted)}
 .credit-fields dd{margin:0;overflow-wrap:anywhere}
-.credit-list li{margin:0 0 6px;scroll-margin-top:90px;overflow-wrap:anywhere}  /* long file names (portrait credits) wrap at 390px */
+.credit-list li{margin:0 0 6px;scroll-margin-top:140px;overflow-wrap:anywhere}  /* long file names (portrait credits) wrap at 390px */
 .credit-list li:target,.credit-record:target{background:var(--paper-2,rgba(201,162,74,.12))}
 @media (max-width:600px){.credit-fields{grid-template-columns:1fr}.credit-fields dd{margin:0 0 6px}}
 

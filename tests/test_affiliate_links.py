@@ -79,8 +79,8 @@ class AffiliateLinkTests(unittest.TestCase):
             m = main_of(html)
             if name != 'disclosure/index.html' and re.search(r'href="https://(?:bookshop\.org/a/|lddy\.no)', m):
                 self.assertEqual(m.count(DLINE), 1, name)
-                first = re.search(r'href="https://(?:bookshop\.org/a/|lddy\.no)', m).start()
-                self.assertLess(abs(m.index(DLINE) - first), 6000, name + ': the line sits beside the links')
+                dists = [abs(m.index(DLINE) - x.start()) for x in re.finditer(r'href="https://(?:bookshop\.org/a/|lddy\.no/|www\.magisterium\.com/)', m)]
+                self.assertLess(min(dists), 6000, name + ': the line sits beside the links')
             self.assertLessEqual(m.count('class="disclosure'), 1, name)
             self.assertNotIn(FTC, m if name != 'disclosure/index.html' else '', name)
             # the TAN link is only the general store link, never a claim about a title

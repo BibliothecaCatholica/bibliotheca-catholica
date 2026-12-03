@@ -188,7 +188,6 @@ yt=[('Bishop Robert Barron','https://www.youtube.com/@BishopBarron','Sermons, co
 ('Vatican News','https://www.youtube.com/@VaticanNews','Official video from the Holy See.'),
 ('Marian Fathers on Divine Mercy (Fr. Chris Alar)','https://www.youtube.com/@MarianFathers','Marian Fathers of the Immaculate Conception: Divine Mercy teaching.'),
 ('Scott Hahn at the St. Paul Center','https://www.youtube.com/@StPaulCenter','Bible teaching from Scott Hahn and the St. Paul Center.'),
-('Godsplaining','https://www.youtube.com/@godsplaining','Dominican friars of the Province of St. Joseph.'),
 ('Enlightenment, Ltd.','https://www.youtube.com/@EnlightenmentLtd','Short, beautifully made films on Catholic history: saints, medieval monks, manuscripts, and popes, from a team of filmmakers and amateur historians.'),
 ]
 for n,u,d in yt: pod('YouTube',n,u,d,'video,youtube')

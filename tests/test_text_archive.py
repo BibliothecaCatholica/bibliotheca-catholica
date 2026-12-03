@@ -74,6 +74,9 @@ class TextArchiveTests(unittest.TestCase):
             self.assertIn(line, main)
             self.assertIn(line, h)
         self.assertNotIn('bluetooth=()', main)  # Chrome warns on the unrecognized feature (QA, 2026-11-30)
+        self.assertNotIn('bluetooth=()', h)  # same for the texts host (QA, 2026-12-01)
+        perm = [l.strip() for l in h.splitlines() if l.strip().startswith('Permissions-Policy:')]
+        self.assertEqual(perm, [l.strip() for l in main.splitlines() if l.strip().startswith('Permissions-Policy:')][:1])
 
     def test_export_cannot_overwrite_the_main_website(self):
         with self.assertRaises(ValueError):

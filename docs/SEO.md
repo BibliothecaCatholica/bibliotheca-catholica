@@ -19,7 +19,7 @@ Bibliotheca Catholica (https://bibliothecacatholica.com) is a static site. Googl
 
 - One GA4 tag per page with `send_page_view: false` (unchanged).
 - Nav and footer links are real paths. `app.js` intercepts them on the root page only.
-- `sameAs`: GitHub and Bluesky only (verified). Add X, Substack, or others only after confirming the profile belongs to the project.
+- `sameAs`: GitHub and X only (verified). Add Substack or others only after confirming the profile belongs to the project.
 - No `SearchAction` (search is a hash route and Google retired the sitelinks search box), no FAQ, review, or rating schema, no hidden text, no keyword stuffing.
 - Flagged titles never appear on the home page or in the sitemap; flagged book pages stay `noindex`.
 - No `lastmod` until accurate dates are available.

@@ -69,7 +69,7 @@ PUBLIC_ROOT_FILES = frozenset({
     'CNAME', '.nojekyll', '_headers', '_redirects', 'google3b007babfa8923a4.html',
 })
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study
-# bundles and search index, EPUBs), the app's data, the Bluesky handle, and the two routes not in the manifest.
+# bundles and search index, EPUBs), the app's data, the atproto DID file, and the two routes not in the manifest.
 PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts')
 # Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com).
 BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src')

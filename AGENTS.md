@@ -2,7 +2,7 @@
 
 Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
-Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGPT, Gemini, and Claude), then only the detailed documents relevant to your task. Do not treat a dated implementation note as a current task or fresh approval.
+Read [CENTRAL.md](CENTRAL.md) next for site implementation. Organization agents also start from the README in the private `bibliotheca-ops` repository for cross-channel assignments, review, and approval scope. Keep private editorial and approval records there. Do not treat a dated implementation note as a current task or fresh approval.
 
 ## Rules to retain
 
@@ -15,7 +15,7 @@ Read [CENTRAL.md](CENTRAL.md) next (the shared handoff for the Grok bots, ChatGP
 7. Preserve the one GA4 tag, production-host gate, sanitized real-path page views, and `BCAnalytics.track`. No personal data, notes, quotations, or full outbound URLs. The existing bounded `search_term` exception applies only to the search event. Read the [analytics rules](docs/ANALYTICS.md) before analytics changes.
 8. Preserve `CNAME`, `.nojekyll`, `.well-known/atproto-did`, verification files, `_headers`, `_redirects`, `assets/og-image.png`, `data/texts/`, and `data/sources/`. `robots.txt`, `sitemap.xml`, and `404.html` are written by `tools/build_static.py`: keep them, change them only through it, and never edit them by hand. Generated files may be regenerated. Never add an unscoped noindex rule.
 9. Preserve accessible keyboard controls, source-linked uncertainty labels, and contrast in both themes. Search defaults to Everything.
-10. Respect the [owner decision boundaries](docs/OPERATIONS.md#owner-decisions), including hosting/DNS, expanded affiliate links, new analytics, and external outreach. Explicit authorization already given for the current task applies. Changes limited to presentation, docs, tests, and tooling may merge on green CI under the standing approval described there.
+10. Respect the [owner decision boundaries](docs/OPERATIONS.md#owner-decisions), including hosting/DNS, expanded affiliate links, new analytics, and external outreach. Explicit authorization already given for the current task applies. Use the standing approval described there only within its documented scope and while current holds and task-specific instructions allow it. Record independent QA against the PR head SHA when required.
 11. When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply.
 
 ## Validate and hand off

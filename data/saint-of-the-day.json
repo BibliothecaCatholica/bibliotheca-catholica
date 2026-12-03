@@ -1854,6 +1854,11 @@
         {
           "name": "Marchioness Luzi",
           "type": "unknown"
+        },
+        {
+          "name": "St. Gregory of Nyssa",
+          "type": "saint",
+          "guide": "gregory-of-nyssa"
         }
       ],
       "readings": {
@@ -2509,11 +2514,6 @@
         {
           "name": "Blessed Gabriel of Ferrara",
           "type": "blessed"
-        },
-        {
-          "name": "St. Macarius of Egypt",
-          "type": "saint",
-          "guide": "macarius-of-egypt"
         },
         {
           "name": "St. Arnold Janssen",
@@ -3231,6 +3231,11 @@
         {
           "name": "Martyrs of Carthage",
           "type": "martyr-group"
+        },
+        {
+          "name": "St. Macarius of Egypt",
+          "type": "saint",
+          "guide": "macarius-of-egypt"
         }
       ],
       "readings": {
@@ -11021,11 +11026,6 @@
           "type": "saint"
         },
         {
-          "name": "St. Gregory of Nyssa",
-          "type": "saint",
-          "guide": "gregory-of-nyssa"
-        },
-        {
           "name": "St. Catherine of Bologna",
           "type": "saint"
         },
@@ -13936,8 +13936,8 @@
           "type": "saint"
         },
         {
-          "name": "Blessed Joachim of Fiore",
-          "type": "blessed",
+          "name": "Joachim of Fiore",
+          "type": "unknown",
           "guide": "joachim-of-fiore"
         },
         {
@@ -20569,8 +20569,8 @@
           "type": "saint"
         },
         {
-          "name": "Blessed Julian of Norwich",
-          "type": "blessed",
+          "name": "Julian of Norwich",
+          "type": "unknown",
           "guide": "julian-of-norwich"
         },
         {
@@ -23242,7 +23242,8 @@
       "observances": [
         {
           "name": "St. Dymphna",
-          "type": "saint"
+          "type": "saint",
+          "guide": "dymphna"
         },
         {
           "name": "St. Ferdinand III of Castille",
@@ -43483,8 +43484,8 @@
           "type": "blessed"
         },
         {
-          "name": "Blessed Richard Rolle de Hampole",
-          "type": "blessed",
+          "name": "Richard Rolle of Hampole",
+          "type": "unknown",
           "guide": "richard-rolle"
         },
         {
@@ -46423,9 +46424,8 @@
           "type": "saint"
         },
         {
-          "name": "St. Andrew of Crete",
-          "type": "saint",
-          "guide": "andrew-of-crete"
+          "name": "St. Andrew the Calybite",
+          "type": "saint"
         },
         {
           "name": "St. Caprasius of Agen",

@@ -47,11 +47,12 @@ function workItem(w,row){var e=row.canRead(w),full=w.editions.some(function(e){r
  return '<li><a href="#/work/'+esc(w.id)+'">'+esc(w.title)+'</a> '+(e?'<a class="tl-action" href="#/read/'+esc(w.id)+'/'+esc(e.id)+'">Read here →</a>':'<span class="small muted">'+(full?'Full text at source':'Excerpt / preview')+'</span>')+'</li>'}
 function person(row,workMap,focus){var s=row.saint,a=row.author,born=a&&a.born||year(s,'born'),died=a&&a.died||year(s,'died');
  function yr(v){return v<0?-v+' BC':String(v)}
- var dates=born&&died?yr(born)+' – '+yr(died):born?'born '+yr(born):died?'died '+yr(died):'',labels=(s?'<span class="tl-status">'+esc(status(s))+'</span>':'')+(row.doctor?'<span class="tl-status tl-doctor">Doctor of the Church</span>':'');
+ var dates=a&&a.dshow?a.dshow:born&&died?yr(born)+' – '+yr(died):born?'born '+yr(born):died?'died '+yr(died):'',labels=(s?'<span class="tl-status">'+esc(status(s))+'</span>':'')+(row.doctor?'<span class="tl-status tl-doctor">Doctor of the Church</span>':'');
  var writingCount=row.own.length+row.external.length;
  var h='<details class="tl-person'+(row.doctor?' tl-is-doctor':'')+'" id="tl-person-'+esc(row.id)+'"'+(focus===row.id?' open':'')+'><summary><span class="tl-person-name">'+esc(row.name)+'</span><span class="tl-person-meta">'+labels+flag(s)+(row.readable?'<span class="tl-status">Read here</span>':'')+'<span class="tl-connection">'+(writingCount?writingCount+' writing'+(writingCount===1?'':'s'):row.about.length?row.about.length+' biograph'+(row.about.length===1?'y':'ies'):'Profile &amp; sources')+'</span></span></summary><div class="tl-person-body">';
  h+='<p class="small muted">'+(dates?'Life dates: '+esc(dates)+'. ':'')+'Placement: '+esc(row.dateBasis)+'.'+(s&&row.dateBasis==='Life dates in the saints guide'?' Dates from Wikidata; see the linked profile for sources.':'')+'</p>';
  if(s&&s.historicity)h+='<p class="small">'+esc(s.historicity.note)+' <a href="'+esc(s.historicity.source_url)+'" target="_blank" rel="noopener">Historical context ↗</a></p>';
+ if(s&&s.status&&s.status.note)h+='<p class="small">'+esc(s.status.note)+'</p>';
  if(s&&s.status&&s.status.review)h+='<p class="small">Status under review: '+esc(s.status.review)+'</p>';
  h+='<p class="tl-profile"><a href="'+esc(row.profile)+'">'+(a?'All writings &amp; sources':'Saint profile &amp; sources')+' →</a>'+(s?' · <a href="#/saints">Saints &amp; Hagiography</a>':'')+'</p>';
  if(row.own.length)h+='<h3>Writings by '+esc(row.name)+'</h3><ul class="tl-works">'+row.own.map(function(w){return workItem(w,row)}).join('')+'</ul>';

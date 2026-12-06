@@ -14,3 +14,4 @@ main{padding-top:36px}.hero.hero-c{text-align:left;padding:34px 0 28px;backgroun
 @media(max-width:720px){.hero.hero-c:after{display:none}.hero-c .stat{padding:0;border:none}}
 input::placeholder{color:var(--muted);opacity:1}
 [data-theme=dark] .btn:not(.ghost),[data-theme=dark] .mainnav a.on,[data-theme=dark] .pill.pill-support{color:var(--bg)}
+@media(max-width:720px){.brand-name{font-size:21px}.topbar-inner{padding:10px 14px;gap:10px}}

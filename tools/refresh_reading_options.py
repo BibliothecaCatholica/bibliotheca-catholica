@@ -30,11 +30,15 @@ def discover(source, provider):
             raise ValueError('Not an EPUB ZIP: '+url)
         url=response.url
     return dict(provider=provider,source=source,url=url,format='EPUB',checked=str(datetime.date.today()))
+def linkable(edition):
+    rights=edition.get('rights','')
+    return rights.startswith('Public domain') and 'Not hosted here' not in rights
 def main():
     catalog=json.loads((ROOT/'data/library.json').read_text());jobs=[]
     for w in catalog['works']:
         for e in w['editions']:
-            if 'gutenberg.org/ebooks/' in e['source']:jobs.append((w['id'],e['source'],'Project Gutenberg'))
+            # Same rule as hosting: only editions that are public domain and published before 1931.
+            if 'gutenberg.org/ebooks/' in e['source'] and linkable(e):jobs.append((w['id'],e['source'],'Project Gutenberg'))
     for wid,slug in [('orthodoxy','orthodoxy'),('everlasting-man','the-everlasting-man'),('innocence-father-brown','the-innocence-of-father-brown'),('man-thursday','the-man-who-was-thursday')]:
         jobs.append((wid,'https://standardebooks.org/ebooks/g-k-chesterton/'+slug,'Standard Ebooks'))
     def fetch(job):

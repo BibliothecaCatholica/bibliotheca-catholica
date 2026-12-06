@@ -1,5 +1,7 @@
 # Advent with the Fathers 2026 launch
 
+**Advent freeze:** `data/advent-2026.json` stays byte-identical through December 26, 2026; fixes to it wait until December 27.
+
 Runs November 29 through December 24. Preview data names November 22. Checklist created November 9; unchecked items are unverified work, not known failures. Assign a contributor and record a commit, URL, or safe evidence pointer for each completed item.
 
 - [x] Research/QA: validate all 26 dates, liturgical labels, excerpt fidelity, edition notices, and reader anchors with current builders/tests. Claude Code, November 19, 2026, at `main` `ec12305459`: `tools/build_reading_plans.py` and `tests/test_reading_plans.py` pass (dates Nov 29 to Dec 24, the four Sundays, Dec 8, the O Antiphons Dec 17 to 23, Christmas Eve; excerpts word for word against the hosted TXT; anchors inside each passage's section). Added `test_titles_subtitles_and_weekdays_agree` (title, subtitle date and weekday, weekday labels, attribution parts). By hand: the feasts on Nov 30, Dec 3, 7, 9, 12, and 14 are on their dates, and each `location` matches the heading before its anchor (Bede IV.3, Confessions V.13 to 14, Paradiso XXXIII lines 1 to 15, and so on). Each day names its edition and rights badge (26 `data-rights`); the 1.E.1 sentence belongs to reader and chapter pages, not plan excerpts (PROJECT-RULES rule 2). No data errors found. One publisher not in the hosted file: day 4's "J. M. Dent" (pg-7403 gives only "the 1905 edition", line 703).

@@ -24,6 +24,10 @@ python3 tools/build_static.py                                        # /saints/ 
 
 Every claim carries a `source_url`. Fields deliberately left out: emblems and patronages (phase 4), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
 
+## Labels
+
+Richard Rolle, Julian of Norwich, and Joachim of Fiore carry no "Saint" or "Blessed" label, since none is formally canonized or beatified: list them by name and historical role (owner, December 1, 2026; #195). Rolle's September 29 is his death date, not a feast.
+
 ## Dates
 
 Three kinds of date, always labelled:

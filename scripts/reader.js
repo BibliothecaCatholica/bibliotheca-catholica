@@ -176,6 +176,11 @@ function enhance(ctx){
  Array.prototype.forEach.call(col.querySelectorAll('.reader-pagination a'),function(a){a.setAttribute('aria-label',/Previous/.test(a.textContent)?'Previous section':'Next section');a.setAttribute('rel',/Previous/.test(a.textContent)?'prev':'next')});
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
  var tools=col.querySelector('.reader-tools');if(tools)tools.setAttribute('aria-label','Display settings');
+ // Phase B item 10: settings, the section note, contents, and find share one disclosure, closed on phones so the text starts on the first screen
+ if(tools&&!col.querySelector('.reader-opts')){var mob=window.matchMedia&&matchMedia('(max-width:760px)').matches,opts=document.createElement('details');opts.className='reader-opts';if(!mob)opts.open=true;
+  opts.innerHTML='<summary>Text size, sections, contents, and find</summary>';tools.parentNode.insertBefore(opts,tools);
+  for(var nx=opts.nextElementSibling;nx&&!nx.classList.contains('pg-notice')&&nx!==article;nx=opts.nextElementSibling)opts.appendChild(nx);
+  var pgn=col.querySelector('.pg-notice');if(mob&&pgn&&pgn.textContent.trim())article.parentNode.insertBefore(pgn,article.nextSibling)}
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Highlights
  paintAll();
@@ -335,7 +340,7 @@ function openHelp(){
 function closeHelp(){if(!UI.help||UI.help.hidden)return false;UI.help.hidden=true;if(UI.helpOpener&&document.body.contains(UI.helpOpener))UI.helpOpener.focus();return true}
 // ---------- actions ----------
 function go(delta){var n=R.page+delta;if(n<0||n>=R.total)return;location.hash=R.base+'/'+n}
-function openFind(){var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;if(i){i.focus();i.scrollIntoView({block:'center'})}}
+function openFind(){var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d){var o=d.closest('.reader-opts');if(o)o.open=true;d.open=true}if(i){i.focus();i.scrollIntoView({block:'center'})}}
 function act(a,opener){
  if(!inReader())return;
  if(a==='prev')go(-1);else if(a==='next')go(1);

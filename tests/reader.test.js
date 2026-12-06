@@ -77,3 +77,12 @@ test('print stylesheet keeps the edition line and the Gutenberg notice',()=>{
  assert.ok(!/(^|[,}\s])\.pg-notice[^{]*\{display:none/.test(print.replace(/:not\(\.pg-notice\)/g,'')));
  const js=fs.readFileSync('scripts/reader.js','utf8');assert.match(js,/PG_NOTICE='This eBook is for the use of anyone anywhere/);
 });
+test('mobile first screen: reader options share one disclosure, closed on phones, and the hero search hides on phones',()=>{
+ const r=fs.readFileSync('scripts/reader.js','utf8'),css=fs.readFileSync('styles/reader.css','utf8'),ref=fs.readFileSync('styles/refresh.css','utf8');
+ assert.match(r,/opts\.className='reader-opts';if\(!mob\)opts\.open=true/);
+ assert.match(r,/matchMedia\('\(max-width:760px\)'\)/);
+ assert.match(r,/var o=d\.closest\('\.reader-opts'\);if\(o\)o\.open=true/,'Find opens the disclosure first');
+ assert.match(css,/@media\(min-width:761px\)\{\.reader-opts>summary\{display:none\}\}/);
+ assert.match(css,/\.reader-tools,\.reader-opts,/,'print hides the disclosure');
+ assert.match(ref,/@media\(max-width:720px\)\{\.hero-c \.hero-search\{display:none\}/);
+});

@@ -31,3 +31,6 @@ input::placeholder{color:var(--muted);opacity:1}
 
 .ed-list>.ed-card:only-child{grid-column:1/-1;max-width:900px}
 .library-card .reading-actions{font:500 13px var(--sans);margin-top:14px}.library-card .reading-action{padding:9px 11px;border:1px solid var(--line);border-radius:5px;text-decoration:none}.library-finders{font:500 12px var(--sans);line-height:1.6;margin-top:14px}.library-finders a{overflow-wrap:anywhere}
+/* Phase B item 10: a shorter first screen on phones. The header already has a search box, so the hero one is hidden; the main
+   button takes the full row and the two secondary buttons share the next one. */
+@media(max-width:720px){.hero-c .hero-search{display:none}.hero-c .hero-cta{margin-top:0;gap:8px}.hero-c .hero-cta .btn{flex:1 1 100%;justify-content:center}.hero-c .hero-cta .btn.ghost{flex:1 1 calc(50% - 4px);padding-left:6px;padding-right:6px;font-size:13.5px;white-space:nowrap}.hero-c .lede{margin-bottom:18px}}

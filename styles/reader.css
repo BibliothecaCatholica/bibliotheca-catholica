@@ -126,7 +126,7 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
  @page{margin:18mm 16mm}
  html,body{background:#fff!important;color:#000!important}
  body{padding:0}
- .topbar,.footer,.skip,.reader-side,.reader-bar,.rb-actions,.rb-chip,.rb-full,.backlink,.reader-tools,.reader-pagination,details.panel,.listen-dock,.hl-toolbar,.notes-panel,.kb-help,.reader-col>.small:not(.pg-notice),.page-head .listen,#bc-live{display:none!important}
+ .topbar,.footer,.skip,.reader-side,.reader-bar,.rb-actions,.rb-chip,.rb-full,.backlink,.reader-tools,.reader-opts,.reader-pagination,details.panel,.listen-dock,.hl-toolbar,.notes-panel,.kb-help,.reader-col>.small:not(.pg-notice),.page-head .listen,#bc-live{display:none!important}
  main{max-width:none;padding:0;margin:0}
  .reader-shell{display:block}
  .reader-banner{position:static;display:block;border:0;padding:0;margin:0 0 8pt;background:none;backdrop-filter:none}
@@ -148,3 +148,15 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 @media(min-width:1100px) and (max-width:1439px){body.notes-open.in-reader .reader-shell{display:block}body.notes-open.in-reader .reader-side{display:none}}
 /* mobile: let the site header scroll away in the reader so only the one-line chip stays pinned */
 @media(max-width:760px){body.in-reader .topbar{position:relative}body.in-reader{--tb-h:0px}body.in-reader .reader-banner{top:env(safe-area-inset-top)}body.in-reader .reading-text p{scroll-margin-top:70px}}
+
+/* Phase B item 10: one disclosure for display settings, the section note, contents, and find. Open on wide screens (summary hidden),
+   closed on phones so the first paragraph of text sits on the first screen. */
+.reader-opts{margin:10px 0 14px}
+.reader-opts>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink2);font:600 14px var(--sans);cursor:pointer}
+.reader-opts[open]>summary{margin-bottom:12px}
+@media(min-width:761px){.reader-opts>summary{display:none}}
+@media(max-width:760px){
+ .reader-col .page-head .listen .small{display:none}
+ .reader-col .page-head h1{margin-bottom:4px}
+ .reader-col>.pg-notice{margin-top:18px}
+}

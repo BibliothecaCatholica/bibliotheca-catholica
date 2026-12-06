@@ -14,7 +14,405 @@
    "engine": "tesseract",
    "langs": "eng+lat+ita",
    "scale": 1
-  }
+  },
+  "verifiedWords": [
+   "Abyssus",
+   "Accia",
+   "Accia's",
+   "Acilia",
+   "Acilia's",
+   "Acilii",
+   "Acilius",
+   "Albanum",
+   "Albius",
+   "Archivium",
+   "Arenatus",
+   "Arimlustrium",
+   "Arretium",
+   "Athanaric",
+   "Aventinum",
+   "Boarium",
+   "Brazenbeard's",
+   "Calidianus",
+   "Calpurina",
+   "Camenæ",
+   "Chelone",
+   "Civitella",
+   "Civitellum",
+   "Clodia",
+   "Clodia's",
+   "Collina",
+   "Consuelo",
+   "Didia",
+   "Dirce",
+   "Domitia",
+   "Domna",
+   "Domnio",
+   "Domnio's",
+   "Donus",
+   "Enina",
+   "Euselia",
+   "Faustula",
+   "Faustula's",
+   "Faustule",
+   "Faustuli",
+   "Faustulizes",
+   "Gabii",
+   "Galle",
+   "Gallicanum",
+   "Glabrio",
+   "Glabriones",
+   "Glenconner",
+   "Hernicans",
+   "Hurdcott",
+   "Juturnæ",
+   "Lanistæ",
+   "Laurentina",
+   "Laurestina",
+   "Livia",
+   "Livius",
+   "Lollia",
+   "Lupercal",
+   "Macellum",
+   "Maltro",
+   "Marotz",
+   "Maximi",
+   "Melampa",
+   "Melilla",
+   "Memorice",
+   "Milvia",
+   "Mompsocrene",
+   "Mœsia",
+   "Oblatus",
+   "Olibanum",
+   "Paterno",
+   "Pedana",
+   "Pelasgi",
+   "Penus",
+   "Placida",
+   "Plantilla",
+   "Plotina",
+   "Pompa",
+   "Prosit",
+   "Præneste",
+   "Prænestina",
+   "Publicius",
+   "Pullinus",
+   "Redempti",
+   "Redemptor",
+   "Sceleratus",
+   "Scribonia",
+   "Suggestum",
+   "Sulpitia",
+   "Tacita",
+   "Tanaguil",
+   "Terentianus",
+   "Tibullus",
+   "Tullia",
+   "Tuscus",
+   "Vacua",
+   "Vestalia",
+   "Vestalis",
+   "Vestæ",
+   "Volscians",
+   "Winterbourne",
+   "adjura",
+   "assailable",
+   "bragged",
+   "brotherless",
+   "catenatas",
+   "catenatos",
+   "catenis",
+   "cicala",
+   "conscienceless",
+   "cratella",
+   "croupy",
+   "crumpling",
+   "feverous",
+   "fillip",
+   "flattish",
+   "footfall",
+   "fractis",
+   "gala",
+   "harelip",
+   "illicita",
+   "kittenish",
+   "malarious",
+   "marshmallow",
+   "metalled",
+   "monkeyish",
+   "morituri",
+   "mow",
+   "mumble",
+   "mumbled",
+   "pedagoga",
+   "plaustra",
+   "playtime",
+   "playwriter",
+   "podagra",
+   "podium",
+   "poof",
+   "porthyra",
+   "puling",
+   "pupæ",
+   "rancid",
+   "rancorous",
+   "salutant",
+   "sermonum",
+   "shallowish",
+   "sisterless",
+   "stola",
+   "suffibulum",
+   "tablinium",
+   "talbrium",
+   "toadied",
+   "toadies",
+   "toady",
+   "toadying",
+   "vacuous",
+   "variolæ",
+   "velarium",
+   "vittæ",
+   "weazened",
+   "whimpered",
+   "wintriness"
+  ],
+  "handFixes": [
+   {
+    "leaf": 7,
+    "page": null,
+    "ocr": "CopTUioHT, 1912, BY Benzigee Brothees",
+    "reading": "Copyright, 1912, by Benziger Brothers"
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "like FAvsTULA too, and not only FAUSTULA",
+    "reading": "like FAUSTULA too, and not only FAUSTULA"
+   },
+   {
+    "leaf": 18,
+    "page": null,
+    "ocr": "Sometimes he would do so deUberately — to go",
+    "reading": "Sometimes he would do so deliberately — to go"
+   },
+   {
+    "leaf": 22,
+    "page": null,
+    "ocr": "uncomf ortahle :",
+    "reading": "uncomfortable:"
+   },
+   {
+    "leaf": 38,
+    "page": null,
+    "ocr": "ent, too, if you Hke. But he must be educated,",
+    "reading": "ent, too, if you like. But he must be educated,"
+   },
+   {
+    "leaf": 41,
+    "page": null,
+    "ocr": "way ofi' — and himself a Christian I\"",
+    "reading": "way off — and himself a Christian!\""
+   },
+   {
+    "leaf": 42,
+    "page": null,
+    "ocr": "As they drew near to the Porta Praenestina",
+    "reading": "As they drew near to the Porta Prænestina"
+   },
+   {
+    "leaf": 45,
+    "page": null,
+    "ocr": "should never maiTy your sister — she's bound to",
+    "reading": "should never marry your sister — she's bound to"
+   },
+   {
+    "leaf": 45,
+    "page": null,
+    "ocr": "Praeneste.",
+    "reading": "Præneste."
+   },
+   {
+    "leaf": 73,
+    "page": null,
+    "ocr": "was Acihus Glabrio — ^the Acilii have been",
+    "reading": "was Acilius Glabrio — ^the Acilii have been"
+   },
+   {
+    "leaf": 108,
+    "page": null,
+    "ocr": "but big boys don't care for pupce, Faustula.'\"",
+    "reading": "but big boys don't care for pupæ, Faustula.'\""
+   },
+   {
+    "leaf": 108,
+    "page": null,
+    "ocr": "\"Of course pupce have no mouths.\"",
+    "reading": "\"Of course pupæ have no mouths.\""
+   },
+   {
+    "leaf": 113,
+    "page": null,
+    "ocr": "ThermopylEB. Mother, did you ever hear of a",
+    "reading": "Thermopylæ. Mother, did you ever hear of a"
+   },
+   {
+    "leaf": 134,
+    "page": null,
+    "ocr": "brought variolce we should have done more",
+    "reading": "brought variolæ we should have done more"
+   },
+   {
+    "leaf": 162,
+    "page": null,
+    "ocr": "No one else developed the dreadful varioloe,",
+    "reading": "No one else developed the dreadful variolæ,"
+   },
+   {
+    "leaf": 192,
+    "page": null,
+    "ocr": "tula's dowry by three hundred — ^weU say four",
+    "reading": "tula's dowry by three hundred — ^well say four"
+   },
+   {
+    "leaf": 199,
+    "page": null,
+    "ocr": "\"It wiU not,\" he remarked airily, \"occur to",
+    "reading": "\"It will not,\" he remarked airily, \"occur to"
+   },
+   {
+    "leaf": 203,
+    "page": null,
+    "ocr": "in which was the Lacus Juturnge, a square tank,",
+    "reading": "in which was the Lacus Juturnæ, a square tank,"
+   },
+   {
+    "leaf": 216,
+    "page": null,
+    "ocr": "th3.t she should be a Vestal — ^becausp her",
+    "reading": "that she should be a Vestal — because her"
+   },
+   {
+    "leaf": 217,
+    "page": null,
+    "ocr": "she had no hair: the vittce, hanging from it,",
+    "reading": "she had no hair: the vittæ, hanging from it,"
+   },
+   {
+    "leaf": 224,
+    "page": null,
+    "ocr": "\"You find the vittce inconvenient?\"",
+    "reading": "\"You find the vittæ inconvenient?\""
+   },
+   {
+    "leaf": 225,
+    "page": null,
+    "ocr": "the sufRbulum — ^there",
+    "reading": "the suffibulum — there"
+   },
+   {
+    "leaf": 239,
+    "page": null,
+    "ocr": "\"Stupid? NotataU!\"",
+    "reading": "\"Stupid? Not at all!\""
+   },
+   {
+    "leaf": 248,
+    "page": null,
+    "ocr": "Marcia in a week . . . Short! This hfe",
+    "reading": "Marcia in a week . . . Short! This life"
+   },
+   {
+    "leaf": 258,
+    "page": null,
+    "ocr": "wall of the Atrium Vestae stood up like a ghost,",
+    "reading": "wall of the Atrium Vestæ stood up like a ghost,"
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "trouble in Mcesia, and both the Acilii were sent",
+    "reading": "trouble in Mœsia, and both the Acilii were sent"
+   },
+   {
+    "leaf": 276,
+    "page": null,
+    "ocr": "important personage now — Vestahs Maxima",
+    "reading": "important personage now — Vestalis Maxima"
+   },
+   {
+    "leaf": 280,
+    "page": null,
+    "ocr": "nicer than the Atrium Vestse and the Forum.",
+    "reading": "nicer than the Atrium Vestæ and the Forum."
+   },
+   {
+    "leaf": 290,
+    "page": null,
+    "ocr": "where jEneas and his braves landed. From",
+    "reading": "where Æneas and his braves landed. From"
+   },
+   {
+    "leaf": 293,
+    "page": null,
+    "ocr": "\"This is the place where iEneas landed long",
+    "reading": "\"This is the place where Æneas landed long"
+   },
+   {
+    "leaf": 305,
+    "page": null,
+    "ocr": "Of the minutige of Christianity Fabian at",
+    "reading": "Of the minutiæ of Christianity Fabian at"
+   },
+   {
+    "leaf": 319,
+    "page": null,
+    "ocr": "Pr£ef ect, but my brother says that is aU",
+    "reading": "Præfect, but my brother says that is all"
+   },
+   {
+    "leaf": 320,
+    "page": null,
+    "ocr": "\"Of course ... I shall be, ofiicially, the",
+    "reading": "\"Of course ... I shall be, officially, the"
+   },
+   {
+    "leaf": 321,
+    "page": null,
+    "ocr": "of which the sacred enclosure of the Camenas,",
+    "reading": "of which the sacred enclosure of the Camenæ,"
+   },
+   {
+    "leaf": 359,
+    "page": null,
+    "ocr": "into two bands, each under its own Lanistse",
+    "reading": "into two bands, each under its own Lanistæ"
+   },
+   {
+    "leaf": 365,
+    "page": null,
+    "ocr": "hdc sold vice: tins first time",
+    "reading": "hâc solâ vice: this first time"
+   },
+   {
+    "leaf": 370,
+    "page": null,
+    "ocr": "\"It wiU not be hard for you and Claudia to",
+    "reading": "\"It will not be hard for you and Claudia to"
+   },
+   {
+    "leaf": 376,
+    "page": null,
+    "ocr": "now — though you have Idlled him. And he",
+    "reading": "now — though you have killed him. And he"
+   },
+   {
+    "leaf": 417,
+    "page": null,
+    "ocr": "\"It is better than the Atrium Vestse,\" she",
+    "reading": "\"It is better than the Atrium Vestæ,\" she"
+   }
+  ]
  },
  {
   "edition": "ia-faustulanad34000aysc",

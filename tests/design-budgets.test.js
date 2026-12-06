@@ -23,13 +23,23 @@ test('every work page has at most one filled button and at most six buttons',()=
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
  const h=workHtml('divine-comedy');  // an unmapped hosted work (verse, kept out of chapter maps); mapped works get the title-page work page
  assert.match(h,/<a class="btn" href="#\/read\/divine-comedy\/pg-1004">Read here<\/a>/);
- assert.ok(h.indexOf('Read here')<h.indexOf('Other ways to read'));
+ assert.ok(h.indexOf('Read here')<h.indexOf('More ways to read'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
  const e=W.LIBRARY_DATA.works.find(w=>w.id==='divine-comedy').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
  for(const way of ['Listen','Download','Buy in print','Find in a library'])assert.ok(h.includes('<h3>'+way+'</h3>'),way);
  // rule 7 (owner, November 14, 2026): the one-line disclosure appears once, beside the affiliate links, with Details
  assert.equal(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>\./g),1);
+});
+test('reading actions (owner, December 6, 2026): Read, one "More ways to read" toggle, and a closed panel with Buy in print last',()=>{
+ for(const id of ['orthodoxy','divine-comedy']){const h=workHtml(id);
+  assert.equal(count(h,/<button type="button" class="btn ghost mw-toggle" aria-expanded="false" aria-controls="more-ways-/g),1,id);
+  assert.ok(h.includes('<section class="more-ways" id="more-ways-'+id+'" aria-label="More ways to read" hidden>'),id);
+  const p=h.slice(h.indexOf('<section class="more-ways"'));
+  assert.ok(p.indexOf('<h3>Download</h3>')<p.indexOf('<h3>Buy in print</h3>')&&p.indexOf('<h3>Find in a library</h3>')<p.indexOf('<h3>Buy in print</h3>'),id);
+  assert.ok(!h.includes('Other ways to read'),id);}
+ const o=workHtml('orthodoxy');assert.ok(!/class="choice"/.test(o),'Listen and Download live in the panel, not beside Read');
+ assert.ok(o.indexOf('>EPUB ↓<')<o.indexOf('>Plain text ↓<'),'the edition EPUB comes before the plain text');
 });
 test('no bordered card inside a bordered panel on work pages',()=>{
  // rows use hairline dividers; the only bordered boxes left are context notes (.ef-box) and the

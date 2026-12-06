@@ -173,3 +173,30 @@ body.has-listen-dock footer{padding-bottom:64px}
 .lib-hosted .btn[aria-pressed=true]::before{content:"\2713\00a0"}
 .lib-hosted .btn[aria-pressed=true]{border-width:2px}
 .lib-counts{margin-top:var(--s-2)}
+/* Reading actions (owner-approved design, December 6, 2026; docs/DESIGN.md "Editions"): Read is the one filled button; "More ways to read" is the one outlined
+   secondary and opens a tinted panel (tint, no border) of compact rows: Listen, Download, Find in a library, Buy in print last. */
+.work-cta .btn{min-height:44px}
+.mw-toggle::after{content:"";width:7px;height:7px;margin-left:4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.mw-toggle[aria-expanded=true]::after{transform:translateY(1px) rotate(-135deg)}
+.more-ways{display:flow-root;margin:16px 0 0;padding:8px 24px;background:var(--bg2);border-radius:6px;max-width:640px}
+.more-ways>h2{font-size:21px;margin:8px 0 4px}
+.more-ways .ways{border-top:0;margin:0}
+.more-ways .way{grid-template-columns:132px minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--line)}
+.more-ways .way:last-child{border-bottom:0}
+.more-ways .way h3{font-size:16px;margin:0}
+.more-ways .way-body{font:16px/1.5 var(--sans)}
+.more-ways .way-body p{margin:0 0 4px}
+.more-ways .way-body .small{font-size:14px}
+.more-ways .buy-print{margin:0}
+.more-ways .buy-print>p.small:first-of-type{margin:0 0 4px}
+.more-ways .buy-list{margin:0}.more-ways .buy-list li{padding:0}
+.more-ways .buy-what{color:var(--ink2)}
+.more-ways .buy-tan{margin:0}
+.more-ways .buy-print .disclosure{margin:4px 0 0}
+@media(max-width:600px){.more-ways{padding:4px 16px}.more-ways .way{grid-template-columns:1fr;gap:4px}.work-cta .btn{flex:1 1 auto;justify-content:center}}
+.more-ways[hidden]{display:none}
+.more-ways .buy-list,.more-ways .buy-list li,.more-ways .buy-tan{display:inline}.more-ways .buy-tan::before{content:" · ";color:var(--muted)}.more-ways .buy-print .disclosure{display:block}
+.mw-d>summary{list-style:none}.mw-d>summary::-webkit-details-marker{display:none}
+.mw-d[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
+.work-cta .mw-d[open]{flex-basis:100%}
+@media print{.mw-toggle,.more-ways,.mw-d{display:none}}

@@ -1,0 +1,37 @@
+{
+ "edition": "ia-cu31924029359332-dei-filius-english",
+ "ia": "cu31924029359332",
+ "readGate": {
+  "gate": 0.995,
+  "words": 4431,
+  "unknown": 10,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 433,
+   "tesseract": 16
+  },
+  "leavesScored": [
+   208,
+   218
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-06"
+ },
+ "unreadForms": {
+  "CEcumenical": 1,
+  "deprave": 1,
+  "Suta": 1,
+  "bolorum": 1,
+  "vaLo": 1,
+  "Apostolici": 1,
+  "regiminis": 1,
+  "ythe": 1,
+  "JosErH": 1,
+  "Polten": 1
+ }
+}

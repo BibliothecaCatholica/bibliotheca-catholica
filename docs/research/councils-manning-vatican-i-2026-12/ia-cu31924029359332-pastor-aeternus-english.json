@@ -1,0 +1,33 @@
+{
+ "edition": "ia-cu31924029359332-pastor-aeternus-english",
+ "ia": "cu31924029359332",
+ "readGate": {
+  "gate": 0.995,
+  "words": 3326,
+  "unknown": 7,
+  "readRate": 0.9979,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 308,
+   "tesseract": 30
+  },
+  "leavesScored": [
+   226,
+   234
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-06"
+ },
+ "unreadForms": {
+  "CEcumenical": 2,
+  "Ballerini": 1,
+  "soliditate": 1,
+  "CBcumenical": 1,
+  "irreformable": 1,
+  "Polten": 1
+ }
+}

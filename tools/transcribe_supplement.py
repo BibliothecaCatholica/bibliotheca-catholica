@@ -205,9 +205,17 @@ def suspicious(p,V):
 def body_lines(pg,med):
     """Body lines and footnote lines of a page, running head and page number removed."""
     flat=[(k,l) for k,para in enumerate(pg['p']) for l in para]
+    # a volume's opening page prints THE "SUMMA THEOLOGICA" / THIRD PART (SUPPLEMENT) in display type above the first
+    # question; drop it and the scanning noise above it
+    top=max([l['y'] for k,l in flat if re.search(r'SUMMA\s*THEOLOGIC',l['t'],re.I) and l['h']>med*1.6]+[-1])
     body,foot=[],[];infoot=False
     for n,(k,l) in enumerate(flat):
         t=l['t'].strip()
+        if l['y']<=top or re.match(r'^THIRD\s+PART\s*\(SUPPLEMENT\)\W*$',t,re.I):continue
+        if re.match(r'^\W*THE\W*SUMMA\s+THEOLOGICA\W*(of)?$',t,re.I):continue
+        if l['y']>pg['H']*0.88 and re.match(r'^(Ul|III|HI|Hl|IIl|Il|II|UI)[.,]\s*\d+(\s+\S{1,4}){0,3}$',t):continue  # the printer's signature mark (III. 7)
+        if l['y']>pg['H']*0.88 and re.match(r'^(Ul|III|HI|Hl|IIl)[.,]\s*\d\s+\S{1,3}\s+[a-z]',t):  # a signature mark the OCR set on a text line
+            l=dict(l,t=re.sub(r'^(Ul|III|HI|Hl|IIl)[.,]\s*\d\s+\S{1,3}\s+','',t))
         if l['y']<pg['H']*0.11 and (HEAD.search(t) or NOISE.match(t)):continue
         if NOISE.match(t) and (l['y']>pg['H']*0.85 or l['y']<pg['H']*0.11):continue
         if not infoot and l['y']>pg['H']*0.55 and FOOT.match(t) and l['h']<med*0.92:infoot=True
@@ -248,6 +256,9 @@ def build(cache):
                 # line that ends a sentence, or at an article label
                 prev=cur[1][-1]['t'].strip() if cur else ''
                 newpara=cur is not None and cur[0]==k and re.search(r'[.?!:"\'”]$',prev) and (l['x']-left>med*0.9 or LABEL.match(l['t'].strip()))
+                if newpara and not LABEL.match(l['t'].strip()):
+                    so_far=' '.join(x['t'] for x in cur[1])
+                    if len(re.findall(r'[({]',so_far))>len(re.findall(r'[)}]',so_far)):newpara=False  # inside a citation: (De Prop. / Element.)
                 if cur is None or cur[0]!=k or newpara:cur=[k,[]];groups.append(cur)
                 cur[1].append(l)
             texts=[join_lines(g[1],V,notes) for g in groups]
@@ -264,6 +275,9 @@ def build(cache):
     merged=[]
     for p in allparas:
         if merged and not re.search(r'[.?!:)"\]]$',merged[-1]['t']) and re.match(r'^[a-z(]',p['t']):
+            m=merged[-1];m['t']=join_lines([{'t':m['t']},{'t':p['t']}],V,notes);m['foot']+=p['foot'];m['pages'].append(p['page']);continue
+        if merged and len(re.findall(r'[({]',merged[-1]['t']))>len(re.findall(r'[)}]',merged[-1]['t'])) and re.match(r'^[^()]{1,40}\)',p['t']):
+            # a page turn inside a citation: (De Prop. / Element.)
             m=merged[-1];m['t']=join_lines([{'t':m['t']},{'t':p['t']}],V,notes);m['foot']+=p['foot'];m['pages'].append(p['page']);continue
         if merged and re.search(r'\w-$',merged[-1]['t']) and re.match(r'^[a-z]',p['t']):
             m=merged[-1];m['t']=join_lines([{'t':m['t']},{'t':p['t']}],V,notes);m['foot']+=p['foot'];m['pages'].append(p['page']);continue
@@ -312,6 +326,8 @@ def braces(t):
     return out
 def normalize(t):
     for a,b in FIXED:t=re.sub(a,b,t)
+    if '(2)' in t:t=t.replace('(i)','(1)')
+    t=re.sub(r'(?<=[ (])Il(?=, \d)','11',t)  # Ethic. iii. Il, 12  # a numbered list: the OCR reads the printed (1) as (i)
     t=braces(t)
     m=NUM_LABEL.match(t)
     if m:
@@ -442,6 +458,7 @@ def main():
     global CACHE
     ap=argparse.ArgumentParser();ap.add_argument('--cache',required=True);ap.add_argument('--dry',action='store_true');a=ap.parse_args();CACHE=a.cache
     V,notes,merged=build(a.cache);V.seen=collections.Counter(w for p in merged for w in re.findall(r"[a-z]+",p['t']));out,flags=structure(V,notes,merged)
+    out=[re.sub(r'(?<=[ (])Il(?=, \d)','11',b) for b in out]  # Ethic. iii. Il, 12: the numeral 11 read as Il
     head=HEADER+[TITLE_BLOCK];text='\n\n'.join(head+out+[END_LINE])+'\n'
     blocks=[x.strip() for x in re.split(r'\n\s*\n',text) if x.strip()]
     assert len(blocks)==len(head)+len(out)+1,'a block contains a blank line'

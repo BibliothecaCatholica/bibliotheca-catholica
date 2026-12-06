@@ -66,11 +66,12 @@ class PublishedEpub(unittest.TestCase):
 
     def test_linked_ahead_of_external_epubs(self):
         lib = (ROOT / 'scripts/library.js').read_text()
-        a = lib.index("EPUB (this edition) ↓"); b = lib.index("opts.forEach(function(o){dl.push(")
+        a = lib.index(">EPUB ↓</a>"); b = lib.index("opts.forEach(function(o){")
         self.assertLess(a, b)
         for ed, v in M.items():
             page = (ROOT / ('work/%s/index.html' % v['work'])).read_text()
             self.assertIn('<a download href="/%s">EPUB (this edition)</a>' % v['path'], page)
+            self.assertIn('<a download href="/%s">EPUB ↓</a>' % v['path'], page)  # first in the More ways to read panel
         idx = (ROOT / 'index.html').read_text()
         tok = hashlib.sha256((ROOT / 'data/epubs.js').read_bytes()).hexdigest()[:10]
         self.assertIn('data/epubs.js?v=' + tok, idx)

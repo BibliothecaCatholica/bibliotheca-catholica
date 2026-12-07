@@ -17,7 +17,7 @@ Read [CENTRAL.md](CENTRAL.md) next for site implementation. Organization agents 
 9. Preserve accessible keyboard controls, source-linked uncertainty labels, and contrast in both themes. Search defaults to Everything.
 10. Respect the [owner decision boundaries](docs/OPERATIONS.md#owner-decisions), including hosting/DNS, expanded affiliate links, new analytics, and external outreach. Explicit authorization already given for the current task applies. Use the standing approval described there only within its documented scope and while current holds and task-specific instructions allow it. Record independent QA against the PR head SHA when required.
 11. When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply.
-12. Transcription text comes from OCR engines and, during hand passes, from readings a local vision model on Paladin proposes from page-image crops (owner decision, December 6, 2026). Every proposal is checked against the image before it is kept, and the run record names the model. A frontier or other hosted model never supplies transcription text ([read gate](docs/PROJECT-RULES.md)).
+12. Transcription text comes from OCR engines and, during hand passes, from readings a local vision model on Paladin proposes from page-image crops (owner decision, December 6, 2026). Every proposal is checked against the image before it is kept, and the run record names the model. Claude spot-checks a sample of the kept readings; it does not re-read every proposal. A frontier or other hosted model never supplies transcription text ([read gate](docs/PROJECT-RULES.md)).
 
 ## Validate and hand off
 

@@ -2,7 +2,7 @@
 
 Every hosted edition should be a finished publication, not a text file in a web page. The reference is [Orthodoxy](https://bibliothecacatholica.com/work/orthodoxy/). An edition meets the standard when it passes all ten items below. This is a checklist for finishing books. It grants no hosting permission and changes no rule in [HOSTED-EDITIONS](HOSTED-EDITIONS.md) or [PROJECT-RULES](PROJECT-RULES.md): the words never change, and structure comes only from what a source marks.
 
-Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by `python3 tools/publication_status.py`.
+Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by `python3 tools/publication/publication_status.py`.
 
 ## Checklist
 
@@ -31,6 +31,6 @@ Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by 
 1. Items 9 and 10 first: no polish on a text without a recorded basis and, for scans, a passing read.
 2. Chapter map (2), reviewed.
 3. Structure (1), then chapter pages, About note, EPUB, and print (3 to 6) from one `npm run build`.
-4. Run `python3 tools/publication_status.py` and open the work page on a phone and a desktop.
+4. Run `python3 tools/publication/publication_status.py` and open the work page on a phone and a desktop.
 
 A book whose source prints no headings cannot pass items 2, 3, and 6 as written. It stays reader-only until the owner decides how such books are handled.

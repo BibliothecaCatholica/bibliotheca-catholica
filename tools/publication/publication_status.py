@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Check every hosted edition against docs/PUBLICATION-STANDARD.md and write docs/PUBLICATION-STATUS.md.
 
-    python3 tools/publication_status.py            # write the dated snapshot
-    python3 tools/publication_status.py --print    # show the counts only; write nothing
+    python3 tools/publication/publication_status.py            # write the dated snapshot
+    python3 tools/publication/publication_status.py --print    # show the counts only; write nothing
 
 It reads the built data and work pages as they stand (run after `npm run build`). It changes nothing else. The table is
 a snapshot, not a CI gate: a new book does not fail the build for being unpolished.
@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]  # in a subfolder: tools/*.py feed the build id, and this is not a build step
 OUT = ROOT / 'docs/PUBLICATION-STATUS.md'
 READ_GATE = 0.995
 ITEMS = [('structure', 'Structured text'), ('map', 'Chapter map'), ('pages', 'Chapter pages'), ('about', 'About note'),

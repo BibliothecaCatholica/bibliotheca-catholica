@@ -49,7 +49,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-07, Claude (Claude Code): edition pipeline, phase 1 (branches `docs/publication-standard`, `fix/draft-map-scans`)
 
-- New [publication standard](docs/PUBLICATION-STANDARD.md) (ten items) and generated [status](docs/PUBLICATION-STATUS.md): 67 of 152 hosted editions pass; 85 lack the chapter map and what follows from it. `tools/publication_status.py` rewrites the table.
+- New [publication standard](docs/PUBLICATION-STANDARD.md) (ten items) and generated [status](docs/PUBLICATION-STATUS.md): 67 of 152 hosted editions pass; 85 lack the chapter map and what follows from it. `tools/publication/publication_status.py` rewrites the table.
 - `fix/draft-map-scans`: scans no longer crash the chapter drafter. Drafts are unreviewed; nothing new is hosted or mapped. Open for the owner: books with no headings, and whether to build the `add-edition` runner job.
 
 ### 2026-11-30, Claude (Claude Code): open-corpora ingestion prototype (PR #193, branch `feat/open-corpora-ingestion-schema`)

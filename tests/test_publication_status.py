@@ -1,7 +1,7 @@
-"""tools/publication_status.py: every hosted edition gets a row, and the reference edition passes every item."""
+"""tools/publication/publication_status.py: every hosted edition gets a row, and the reference edition passes every item."""
 import sys, unittest
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools' / 'publication'))
 import publication_status as P  # noqa: E402
 
 

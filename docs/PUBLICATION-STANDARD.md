@@ -23,6 +23,7 @@ Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by 
 
 - The read gate measures known words, not correctness. A wrong but real word passes it. It is a floor, not proofreading, and no edition is called "proofread" without the owner's approval.
 - Print (item 6) is checked from the source files only. No test renders a printed page.
+- The five Summa Theologiae volumes show as missing items 1 to 6. They have their own question and article pages at `/summa/` (`tools/build_summa.py`), which this checklist does not count yet.
 - A chapter map that passes the builder can still be wrong (a missed or false heading). A person reads each draft against the book before it is pasted.
 - Item 4 wording is ours: no em-dashes or en-dashes, and nothing the source record does not say.
 

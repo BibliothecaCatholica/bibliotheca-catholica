@@ -115,6 +115,10 @@ def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""
     wc=sum(x['words'] for x in d['items'])
     return dict(PART_D[wid],words=wc,minutes=round(wc/230))
+END_MARK=re.compile(r'\*\*\* ?END OF (THE |THIS )?(PROJECT GUTENBERG|HOSTED TEXT|TRANSCRIPTION)',re.I)
+def text_end(B):
+    """The block where the book ends: the source's own end marker, or the end of the file when it prints none."""
+    return next((i for i,b in enumerate(B) if END_MARK.search(b)),len(B))
 def items_for(wid,spec,B):
     """The parts of one mapped work: heading, body range, and words (also used by tools/structure_text.py map mode).
 
@@ -123,7 +127,7 @@ def items_for(wid,spec,B):
     `start_after`, for a book that prints the same heading more than once ("TO GREGORY XI" in Catherine's letters). `divisions` (optional) are exact texts of headings that stand between parts ("PART II.", a plate caption printed
     before the next chapter): they are left out of the part before them, recorded as that next part's `before` blocks,
     and kept in the reader and the EPUB."""
-    end=next(i for i,b in enumerate(B) if re.search(r'\*\*\* ?END OF (THE |THIS )?(PROJECT GUTENBERG|HOSTED TEXT)',b,re.I))
+    end=text_end(B)
     at=next(i for i,b in enumerate(B) if norm(b)==norm(spec['start_after']))
     # back matter after the last part: the first match after start_after (a contents list may print the same words earlier)
     if spec.get('end_before'):end=next(i for i in range(at+1,len(B)) if norm(B[i])==norm(spec['end_before']))

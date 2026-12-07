@@ -47,6 +47,11 @@ As of December 6, 2026: `main` at `013106ce0b` (after #195):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-07, Claude (Claude Code): edition pipeline, phase 1 (branches `docs/publication-standard`, `fix/draft-map-scans`)
+
+- New [publication standard](docs/PUBLICATION-STANDARD.md) (ten items) and generated [status](docs/PUBLICATION-STATUS.md): 67 of 152 hosted editions pass; 85 lack the chapter map and what follows from it. `tools/publication/publication_status.py` rewrites the table.
+- `fix/draft-map-scans`: scans no longer crash the chapter drafter. Drafts are unreviewed; nothing new is hosted or mapped. Open for the owner: books with no headings, and whether to build the `add-edition` runner job.
+
 ### 2026-11-30, Claude (Claude Code): open-corpora ingestion prototype (PR #193, branch `feat/open-corpora-ingestion-schema`)
 
 - Added `tools/ingest/` (license gate on `rights_rule.pd_last_year()`, `bc-norm/1` normalized text, `_source.json` provenance mapping, CatholicCorpus and SCTA adapters, hybrid-search prototype) and `docs/architecture/` (parallel-text schema, hybrid search). Tooling and docs only: output goes to `.ingest/` (gitignored); nothing hosted, `data/` untouched.
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Saints: 17 "Saint X" names shortened (Anne, Joseph, Patrick, Peter); `sortKey()`/`s_sort()` file Mother Teresa under T; Michael shows Archangel once; dateless `/saints/` Today line filled by `BCTodayLine`. Calendar: under Prayer in the nav, Jump to today, a key for shaded days. Status review notes on 8 saints (values unchanged; owner to confirm, see the PR).
 - Prayers: jump bar; Hodie draws the hub's Daily links once (dropped from the directory); Regina Caeli collect; static `/prayers/` grouped by category. Rites sources page: "Colors". Tests: `tests/pray-audit.test.js`, `tests/test_pray_audit.py`.
-
-### 2026-11-30, Gemini (Antigravity): merged #188-#190; P3 polish and code fixes
-
-- Merged #188, #189, and #190 to `main` (`c1ecc78682`); left draft #170 parked. Branch `claude/p3-polish-and-fixes`: warm sepia-charcoal dark theme (`styles.css`), 3-column `.footer-groups` (`Read`, `Explore & tools`, `The project`), home Today ribbon above Saints and authors with liturgical-color dot, portrait sepia unification, inner hairline matting on `.hero-art` and `.page-art`, and `/study/` token alignment, outlined secondary buttons, Pagefind `aria-label`, and Copy buttons.
-- Fixed Isidore author (`#/isidore/author=`) and off-topic tag links, hid retired editions behind a disclosure on work pages and `/study/`, corrected `keepStatic`/`setNav`/`disclosure`, fixed `h1`->`h3`/`h4` heading jumps, and upgraded Project Gutenberg `http://` source URLs to `https://` (#179).
 
 ## Open items
 

@@ -14,6 +14,7 @@ Start with [AGENTS](../AGENTS.md) and [CENTRAL](../CENTRAL.md). CENTRAL is the h
 | [Repository audit](REPOSITORY-AUDIT-2026-11-09.md) | Dated inventory, missing evidence, and retention decisions |
 | SAINTS, SAINTS-CALENDAR, RITES, RIGHTS, SEO, TIMELINE, READING-GUIDES | Topic-specific implementation and rules; check dates before trusting counts |
 | [HOSTED-EDITIONS](HOSTED-EDITIONS.md) | Required before any hosted-book task: the structure, gate, rendering, and EPUB pipeline, the presentation standard, and each edition's status |
+| [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md) | The ten-item checklist every hosted edition should pass, and the generated [PUBLICATION-STATUS](PUBLICATION-STATUS.md) snapshot |
 | [COLLECTION-REVIEW](COLLECTION-REVIEW.md) | Dated collection assessment; not the current backlog |
 | HOSTED-TEXT-INVENTORY, HOSTED-TEXT-QUALITY, LIBRARIES-AND-ARCHIVES, AUTHOR-PAGES, PALETTE-NAVIGATION, READING-DESIGN-REFRESH | Topic references; search the inventory with grep rather than reading it whole |
 | [claude-code-chesterton-prompt](claude-code-chesterton-prompt.md) | Prompt for the full Orthodoxy flow on the unstructured editions (see HOLDS) |

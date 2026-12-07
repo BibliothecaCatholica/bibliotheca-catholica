@@ -4,7 +4,7 @@ Read this before any task that touches a hosted book: its text, reader, chapter 
 
 ## The goal
 
-Each hosted book should read as a designed edition, not a text file in a web page: a calm title page, real chapters, a comfortable measure, verse and emphasis where the source marks them, and an EPUB of the same quality. Presentation improves; **the words never change**. Orthodoxy is the reference: compare any new work with it.
+Each hosted book should read as a designed edition, not a text file in a web page: a calm title page, real chapters, a comfortable measure, verse and emphasis where the source marks them, and an EPUB of the same quality. Presentation improves; **the words never change**. Orthodoxy is the reference: compare any new work with it. The checklist for a finished edition is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 
 ## Non-negotiables
 

@@ -195,11 +195,19 @@ def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract'):
     """For each line of the Internet Archive OCR, take the Tesseract reading of the same printed line instead when it has
     strictly fewer unread words and about the same number of words (so no words are dropped or invented); otherwise keep
     the archive.org line, which stays the default and the fallback (November 22, 2026). Lines are matched by their boxes:
-    most of the shorter line's height and some of its width must overlap. Returns (lines, counts)."""
+    most of the shorter line's height and some of its width must overlap. An engine that reads whole blocks instead
+    (Unlimited-OCR-2, whose lines carry `block`) has its blocks cut back into these lines first
+    (ocr.unlimited.postprocess.lines_along); the same word rule then decides each line. Returns (lines, counts)."""
     counts = collections.Counter()
     out = []
-    for a in arch:
+    along = None
+    if any('block' in t for t in tess):
+        from ocr.unlimited.postprocess import lines_along
+        along = lines_along(arch, tess)
+    for n, a in enumerate(arch):
         best, best_ov = None, 0.0
+        if along is not None:
+            best, best_ov, tess = along[n], 1.0, []
         for t in tess:
             vy = min(a['y'], t['y']) - max(a['top'], t['top'])
             vx = min(a['x2'], t['x2']) - max(a['x'], t['x'])
@@ -512,7 +520,7 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     """Optional third engine, off by default: Baidu's Unlimited-OCR-2 served by SGLang at `endpoint`
     (tools/ocr/unlimited/), chosen per line by the same rule as Tesseract (choose_lines). Runs only when the command line
     gives --unlimited-ocr and --unlimited-endpoint; never in validate, build, or CI. Each leaf's page image is sent as a
-    one-page request and the raw layout output is cached; a block's lines are placed evenly down its box. Like every engine,
+    one-page request and the raw layout output is cached; each block is cut back into the printed lines it covers. Like every engine,
     its readings still need page-image verification before anything is hosted."""
     from ocr.unlimited.client import UnlimitedOCRClient, UnlimitedOCRConfig
     from ocr.unlimited.postprocess import page_lines as uocr_lines, parse as uocr_parse

@@ -21,6 +21,7 @@ from __future__ import annotations
 import html
 import re
 from dataclasses import dataclass
+from difflib import SequenceMatcher
 
 PAGE_RE = re.compile(r'<\s*/?\s*PAGE\s*\d*\s*>', re.I)
 BLOCK_RE = re.compile(
@@ -31,6 +32,9 @@ BLOCK_RE = re.compile(
     r'(?:<\s*FORK\s*>)?', re.I)
 STRAY_RE = re.compile(r'<[|｜]/?[a-zA-Z_]+[|｜]>|<image>|<\s*/?\s*(?:BLOCK|FORK|MERGE)\s*>|<\s*/?\s*LEVEL\s*\d*\s*[>}]?', re.I)
 FIGURES = {'image', 'figure', 'chart', 'seal'}
+RUNNING = {'header', 'page_number'}  # running heads: a book's text drops them, so the archive.org line stays
+SUPER_RE = re.compile(r'\s*\$\s*\^\s*\{\s*([^{}$]{1,6}?)\s*\}\s*\$')
+HYPHENS = ('-', '\u00ac', '\u2010', '\u00ad')
 
 
 @dataclass
@@ -94,13 +98,15 @@ def to_markdown(raw: str) -> str:
 
 def page_lines(blocks: list[Block], obj_width: int, obj_height: int) -> list[dict]:
     """Lines for tools/transcribe_scan.py's per-line engine choice, in djvu coordinates (the same keys Tesseract lines carry:
-    x, x2, top, y, h, text). The model gives boxes per block, not per line, so a block's text lines (split on newlines) are
-    spread evenly down its box. Tables and figures are left out: per-line choice compares running text."""
+    x, x2, top, y, h, text), plus `block` (which block the line came from) and `label`. The model gives boxes per block, not
+    per line, and usually one unbroken paragraph per block; any text lines it does give are spread evenly down the box.
+    lines_along() cuts these back into the printed lines. Tables and figures are left out: per-line choice compares running
+    text. A raised footnote number, which the model writes as TeX ("$ ^{65} $"), becomes the bare number against its word."""
     out = []
-    for b in blocks:
+    for n, b in enumerate(blocks):
         if b.bbox is None or b.label in FIGURES or b.label == 'table':
             continue
-        texts = [t for t in (html.unescape(re.sub(r'<[^>]+>', ' ', l)).strip() for l in b.content.split('\n')) if t]
+        texts = [t for t in (SUPER_RE.sub(r'\1', html.unescape(re.sub(r'<[^>]+>', ' ', l))).strip() for l in b.content.split('\n')) if t]
         if not texts:
             continue
         x1, y1, x2, y2 = b.bbox
@@ -109,5 +115,78 @@ def page_lines(blocks: list[Block], obj_width: int, obj_height: int) -> list[dic
         for i, t in enumerate(texts):
             t0 = top + i * h
             out.append({'x': int(x1 * obj_width / 1000), 'x2': int(x2 * obj_width / 1000), 'top': int(t0), 'y': int(t0 + h),
-                        'h': max(1, int(h)), 'text': ' '.join(t.split())})
+                        'h': max(1, int(h)), 'text': ' '.join(t.split()), 'block': n, 'label': b.label})
+    return out
+
+
+def _key(s: str) -> str:
+    return ''.join(c.lower()[:1] for c in s if c.isalnum())
+
+
+def _cut(lines: list[str], text: str) -> list[str]:
+    """Split a block's text where the printed lines break, by aligning the letters of the two readings. A word the engine
+    joined across a line-end hyphen is cut back in two, so the pieces line up with the neighbouring lines whichever engine
+    each of those is taken from."""
+    at = [i for i, c in enumerate(text) if c.isalnum()]  # where each letter of _key(text) stands in text
+    keys = [_key(l) for l in lines]
+    ops = SequenceMatcher(None, ''.join(keys), _key(text), autojunk=False).get_opcodes()
+
+    def letter(p):
+        for tag, i1, i2, j1, j2 in ops:
+            if i1 <= p < i2:
+                return j1 + (p - i1 if tag == 'equal' else round((p - i1) * (j2 - j1) / (i2 - i1)))
+        return len(at)
+
+    edges, hyphen, p = [0], [], 0
+    for line, k in zip(lines[:-1], keys[:-1]):
+        p += len(k)
+        q = letter(p)
+        cut = at[q] if q < len(at) else len(text)
+        start = text.rfind(' ', 0, cut) + 1
+        end = text.find(' ', cut) if ' ' in text[cut:] else len(text)
+        added = False
+        if not any(c.isalnum() for c in text[start:cut]):
+            cut = start                                   # the next line starts a word (perhaps after a quotation mark)
+        elif cut < len(text) and line.rstrip().endswith(HYPHENS):
+            added = not text[:cut].endswith('-')          # inside a joined word: cut it back where the page does
+        else:
+            cut = start if cut - start < end - cut else end
+        edges.append(max(cut, edges[-1]))
+        hyphen.append(added)
+    edges.append(len(text))
+    pieces = [text[a:b].strip() for a, b in zip(edges, edges[1:])]
+    return [s + '-' if s and i < len(hyphen) and hyphen[i] else s for i, s in enumerate(pieces)]
+
+
+def lines_along(base: list[dict], read: list[dict], similar: float = 0.6) -> list[dict | None]:
+    """The block readings of page_lines() (`read`) cut into the printed lines of `base`. A printed line belongs to the block
+    whose box covers at least half its height; the block's words are then divided among its lines. Returns one entry per base
+    line: that line with the engine's words, or None where no block covers it or the words there do not resemble the line
+    (so a misplaced box can never move text from elsewhere on the page into it)."""
+    whole: dict[int, dict] = {}
+    for r in read:
+        if r.get('label') in RUNNING:
+            continue
+        w = whole.setdefault(r['block'], dict(r, text=[]))
+        w['top'], w['y'] = min(w['top'], r['top']), max(w['y'], r['y'])
+        w['text'].append(r['text'])
+    members: dict[int, list[int]] = {n: [] for n in whole}
+    for i, a in enumerate(base):
+        best, share = None, 0.5
+        for n, w in whole.items():
+            if min(a['x2'], w['x2']) <= max(a['x'], w['x']):
+                continue
+            s = (min(a['y'], w['y']) - max(a['top'], w['top'])) / max(1, a['y'] - a['top'])
+            if s >= share:
+                best, share = n, s
+        if best is not None:
+            members[best].append(i)
+    out: list[dict | None] = [None] * len(base)
+    for n, idx in members.items():
+        if not idx:
+            continue
+        pieces = _cut([base[i]['text'] for i in idx], ' '.join(' '.join(whole[n]['text']).split()))
+        for i, piece in zip(idx, pieces):
+            if piece and SequenceMatcher(None, _key(base[i]['text']), _key(piece), autojunk=False).ratio() >= similar:
+                out[i] = dict(base[i], text=piece)
     return out

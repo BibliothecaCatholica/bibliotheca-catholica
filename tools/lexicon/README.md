@@ -46,6 +46,8 @@ The output is `index.html`, numbered PNG sheets for review without a browser, an
 
 The reviewer marks each form "printed as read" or "misread; reading …" and exports the decisions. `--apply` writes them into the spec: printed forms go into `verifiedWords`, and each misread line becomes a `handFixes` entry. Each decision must carry the date it was checked.
 
+**Readings from a local model (owner decision, December 6, 2026).** A vision model running locally on Paladin may propose the reading for a form from its crops, in place of the lexicon candidate. Its proposals are candidates like any other: every one is checked against the crop before it is applied, Claude spot-checks the kept ones, and the run record names the model. A frontier or other hosted model never proposes transcription text ([read gate](../../docs/PROJECT-RULES.md)).
+
 Verifying words can change which OCR engine wins a line, so after applying:
 1. re-run the sheet;
 2. drop any hand fix whose line the tool now reads correctly;

@@ -32,6 +32,10 @@ class DraftTextMap(unittest.TestCase):
         self.assertEqual(D.which(B, 'I', 3, 0, 5), {'text': 'I', 'occurrence': 2})
         self.assertEqual(D.which(B, 'Front.', 0, -1, 5), 'Front.')
 
+    def test_a_final_line_with_nothing_after_it_is_not_a_heading(self):
+        spec, items = D.draft('moore-prayer')  # its index ends in a line that looks like a heading
+        self.assertEqual(len(spec['parts']), len(items))
+
     def test_render_is_a_works_entry(self):
         spec, _ = D.draft('orthodoxy')
         ns = {}

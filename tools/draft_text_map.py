@@ -120,7 +120,8 @@ def draft(work_id, edition=None, kind=None, start_after=None, end_before=None, r
             i += 1
     # A contents list repeats the headings with no text between them: keep only headings followed by a body
     # (the next block is not itself a heading) and drop earlier copies of a heading that recurs.
-    body = [f for k, f in enumerate(found) if (k + 1 == len(found) or found[k + 1][0] > f[0] + (2 if isinstance(f[1], tuple) else 1) + 1)]
+    body = [f for k, f in enumerate(found) if (k + 1 == len(found) or found[k + 1][0] > f[0] + (2 if isinstance(f[1], tuple) else 1) + 1)
+            and f[0] + (2 if isinstance(f[1], tuple) else 1) < end]  # a last line with nothing after it (an index entry) is no heading
     seen, keep, repeats = {}, [], 0
     for f in body:
         key = norm(' '.join(f[1]) if isinstance(f[1], tuple) else f[1])

@@ -62,8 +62,12 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertGreaterEqual(sum(1 for v in works.values() if v['bookshop']), 15)
         for wid, v in works.items():
             html = main_of(self.pages['work/%s/index.html' % wid])
-            self.assertIn(v['html'], html, wid)
-            self.assertLess(html.index('Reading editions &amp; sources'), html.index('<h2>Buy in print</h2>'), wid)
+            # owner, December 6, 2026: Buy in print is the last row of the "More ways to read" panel, after every free option
+            self.assertIn(v['html'].replace('<h2>Buy in print</h2>', ''), html, wid)
+            buy = html.index('<h3>Buy in print</h3>')
+            self.assertLess(html.index('<h3>Find in a library</h3>'), buy, wid)
+            if '>Read here</a>' in html or '>Read</a>' in html:
+                self.assertLess(html.index('class="btn" href="/#/read/'), buy, wid)
         # never on related (non-Catholic) writers' books, Magisterium documents, or reference works
         lib = json.loads((ROOT / 'data/library.json').read_text())
         rel = {w for ra in lib['relatedAuthors'] for w in ra['workIds']}

@@ -88,7 +88,8 @@ class StudyAskTests(unittest.TestCase):
             self.assertIn('Ask about this book', m, wid)
             self.assertIn(sample, unescape(m), wid)
             self.assertIn(MAG, m, wid)
-            self.assertNotIn('?q=', m, wid)
+            # the question is never filled in for the reader: no Magisterium link carries a query (library search links in More ways to read may)
+            self.assertFalse([h for h in re.findall(r'href="([^"]*magisterium[^"]*)"', m) if '?' in h], wid)
             self.assertEqual(m.count(DLINE), 1, wid)
             self.assertEqual(m.count('class="disclosure'), 1, wid)
             # questions belong on the work page, not on a chapter page

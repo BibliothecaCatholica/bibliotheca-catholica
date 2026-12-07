@@ -626,11 +626,31 @@ def work_about_html(w):
         parts.append('<section class="work-contents"><h2>Contents</h2><ul'+own+'>'+''.join('<li>'+E(c)+'</li>' for c in w['contents'])+'</ul></section>')
     return ''.join(parts)
 
-def part_d_html(w,pd):
-    """Part D title page (Orthodoxy pilot), static mirror of work() in scripts/library.js: facts line and About this edition."""
-    if not pd:return ''
-    return ('<p class="work-facts">'+E(facts_words(pd['words'])+' · '+facts_time(pd['minutes']))+'</p>'
+def part_d_html(w,pd,acts=''):
+    """Part D title page (Orthodoxy pilot), static mirror of work() in scripts/library.js: facts line, the reading actions, and About this edition."""
+    if not pd:return acts
+    return ('<p class="work-facts">'+E(facts_words(pd['words'])+' · '+facts_time(pd['minutes']))+'</p>'+acts+
             '<h2>About this edition</h2><p>'+E(pd['about'])+'</p>')
+LIBRIVOX=json.loads((ROOT/'data/librivox.json').read_text())['work'] if (ROOT/'data/librivox.json').exists() else {}
+def _way(label,body):return '<li class="way"><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>' if body else ''
+def reading_actions(w,PE,pd):
+    """Reading actions (owner-approved design, December 6, 2026; docs/DESIGN.md "Editions"): static mirror of work() in
+    scripts/library.js. One filled Read button, then one "More ways to read" disclosure (a <details>, so it works without
+    JavaScript) holding Listen, Download, Find in a library, and Buy in print last, beside its one disclosure line (rules 3 and 7)."""
+    e=next((x for x in w['editions'] if x.get('text') and not x.get('retired')),None)
+    recs=LIBRIVOX.get(w['id'],[])
+    listen=('<p>'+' · '.join('<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+' ↗</a>' for i,r in enumerate(recs))+'</p>') if recs else ''
+    dl=[]
+    if e and e['id'] in EPUBS:dl.append('<a download href="/'+E(EPUBS[e['id']]['path'])+'">EPUB ↓</a>')
+    if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text ↓</a>')
+    download=('<p>'+' · '.join(dl)+(' · '+a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
+    q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
+    library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat ↗',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library ↗',True)+'</p>'
+    buy=PE['works'][w['id']]['html'].replace('<h2>Buy in print</h2>','') if w['id'] in PE['works'] else ''
+    rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
+    if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>'
+    read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
+    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'<details class="mw-d"><summary class="btn ghost mw-toggle">More ways to read</summary><div class="more-ways">'+rows+'</div></details></div>'
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'
@@ -807,7 +827,7 @@ def main():
         hosted=any(e.get('text') and not e.get('retired') for e in w['editions'])
         by=byline(w)
         ra=RA.get(w['id']);ra_note=ra_note_html(ra,libw,True) if ra and w['id'] in ra.get('noteWorks',[]) else ''
-        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'))+'<h2>Reading editions &amp; sources</h2>'+eds+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+(PE['works'][w['id']]['html'] if w['id'] in PE['works'] else '')+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
+        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),reading_actions(w,PE,TPD.get(w['id'],{}).get('partD')))+'<h2>Reading editions &amp; sources</h2>'+eds+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
         book={'@context':'https://schema.org','@type':'Book','name':w['title'],'url':SITE+'work/'+w['id']+'/','author':{'@type':'Person','name':w['author']},'description':d,'genre':w['category']}
         if w.get('authorId') in auth_ids:book['author']['url']=SITE+'author/'+w['authorId']+'/'
         elif w['id'] in RA:book['author']['url']=SITE+'author/'+RA[w['id']]['id']+'/'

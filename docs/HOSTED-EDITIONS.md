@@ -57,7 +57,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 
 **Next (Part D, pilot on Orthodoxy, then all 64 editions where noted):**
 - **Covers (done, design C, chosen November 15):** a typographic cover for every hosted edition (title, author, the site's cross mark, in burgundy, cream, and gold), one series design with a small variation by category. It is used on the work page, the shelves, author pages, the EPUB, and as a PNG social image. No photographs or third-party art.
-- **Work page as a title page:** cover beside the title; a facts line computed from the TXT (year, word count, reading time); three choices: Read, Listen, Download; and a short "About this edition" block. Full source and rights details stay behind the existing toggle.
+- **Work page as a title page:** cover beside the title; a facts line computed from the TXT (year, word count, reading time); one "Read" button with a "More ways to read" panel (Listen, Download, Find in a library, Buy in print; see DESIGN.md "Editions"); and a short "About this edition" block. Full source and rights details stay behind the existing toggle.
 - **Chapter openers and endings** for editions with chapter structure: a large numeral, a small-caps "Chapter" label, the title, a drop cap, one ornament or rule, then a centred ornament, "End of Chapter N", and a link to the next chapter. Reading position is still saved.
 - **Text:** one paragraph style (first-line indents or spaced paragraphs, recorded in DESIGN.md), with verse, block quotations, and notes styled distinctly **only where the structure marks them**.
 - **Print and save-as-PDF** with the same design, the cover as the first page.

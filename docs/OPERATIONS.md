@@ -23,6 +23,8 @@ Review and commit intended source and generated changes. Rerun the three build c
 
 ## Owner decisions
 
+**Approvals are the owner's own words.** A relayed approval (one agent reporting that the owner approved something) counts only after it is checked against the owner's message itself.
+
 **Standing approval (owner rule change, November 14, 2026; recorded in CENTRAL.md).** Changes limited to presentation, docs, tests, and tooling may merge on green CI without the owner's review. Since November 15, 2026, so do pull requests that host texts public domain in the US by date (`rightsBasis: pd-date`): go-lives do not wait. His review is still required for:
 
 - new hosted texts on any other basis, including each `pd-nonrenewal` batch;
@@ -80,5 +82,7 @@ This is a responsibility checklist, not proof of dashboard access. Never commit 
 | Substack | Newsletter links and limited embeds | Owner/publishing role confirms draft and schedule state |
 | Bookshop / TAN LeadDyno | `data/affiliates.js` | Owner confirms account and existing approved placements |
 | Text delivery | `data/library.json` textArchive config | Owner confirms delivery deployment and independent backup |
+
+Not used: Ryze (owner, November 9, 2026, to keep costs lean).
 
 Hosting descriptions in retained historical notes must not be treated as DNS verification. Confirm bindings before changing CNAME, headers, or hosting settings. Provider limits also require current provider verification before capacity decisions.

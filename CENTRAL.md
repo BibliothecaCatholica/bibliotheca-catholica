@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated November 30, 2026 (America/Chicago). This is the shared site implementation handoff. Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
+When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated December 6, 2026 (America/Chicago). This is the shared site implementation handoff. Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
 
 ## Project and authority
 
@@ -13,10 +13,11 @@ Free Catholic reading room and curated resource index: https://bibliothecacathol
 | Owner | Editorial and operational decisions | Approves scope listed in OPERATIONS |
 | Research | Exact edition/source evidence and uncertainty | Cannot turn a lead into hosting permission |
 | Implementation | Source changes plus generated output | Must preserve rules and other branches |
-| QA | Reproducible checks tied to a commit | Reports failures; does not infer approval |
+| QA | Reproducible checks tied to a commit | Reports failures; does not infer approval; never reviews a change it wrote |
 | Business / publishing | Owner-authorized account and publication work | No account changes or outreach from a role name alone |
+| Local processing | Allow-listed, checkable jobs on the owner's machine (scan fetches, OCR and read-gate measurement, link crawls) | Results go to a branch or report; never merges, publishes, or decides rights |
 
-Any tool can perform an assigned responsibility. References to Research, QA, and Business describe responsibilities or historical reports, not verified identities or grants of access. Approvals come only from the owner and are kept outside the repository: entries record what was done and decided, never quotes or names of approvers.
+Any tool can perform an assigned responsibility. References to Research, QA, and Business describe responsibilities or historical reports, not verified identities or grants of access. The private ops roster says which agent holds each responsibility. Approvals come only from the owner and are kept outside the repository: entries record what was done and decided, never quotes or names of approvers.
 
 ## Hosting and data flow
 
@@ -26,11 +27,10 @@ Three repositories: (1) `bibliotheca-catholica` (this one) holds the catalogue, 
 
 ## Verified snapshot
 
-As of November 23, 2026: `main` after PR #139 (`69bd7366c2`), with #140 (Chesterton batch 6) included:
+As of December 6, 2026: `main` at `013106ce0b` (after #195):
 
-- 207 work records; 152 hosted editions of 147 works in `data/library.json` (228 editions in all, 4 retired); 57 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
-- 6,001 sitemap URLs (recounted November 29, 2026); 9,185 tracked files, most generated (`linguist-generated` in `.gitattributes`); build-on-deploy is planned for about December 26 (draft #135, `docs/plans/build-on-deploy-plan.md`).
-- Tests: 127 Node and 337 Python.
+- 207 work records; 152 hosted editions of 147 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
+- 6,001 sitemap URLs (recounted November 29, 2026); 9,185 tracked files, most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); the switch waits for the owner's go after December 26. Tests (November 23): 127 Node and 337 Python.
 
 ## Standing decisions
 
@@ -67,7 +67,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - Parked items, owners, and next steps: [HOLDS.md](HOLDS.md).
 - Owner: the takedown agent's name and postal address, and DMCA agent registration (the page shows only the contact email).
 - Hosted texts: further editions batches; manual proofread of Orthodoxy Chapter IV; Supplement Q1 scan review.
-- Advent launches November 29: data and local UI verified (#72); live-site checks and the publishing steps remain ([checklist](docs/ADVENT-LAUNCH.md), HOLDS row). Social readiness for Advent is owned by the Grok bot, not tracked here.
+- Advent launches November 29: data and local UI verified (#72); live-site checks and the publishing steps remain ([checklist](docs/ADVENT-LAUNCH.md), HOLDS row). Social readiness for Advent is owned by Publishing (private ops roster), not tracked here.
 - Libraries research candidates need rights and provenance review before import. The enforced CSP and security headers are live in `_headers` (#83, merged). Low-priority npm audit findings are paused. Page-audit decisions: the publish allowlist. `/study/` is indexed, canonical, and in the sitemap (November 20). CI's Study drift check names the missing `study/passages` (harmless).
 - Recover the evidence listed in the [repository audit](docs/REPOSITORY-AUDIT-2026-11-09.md); confirm backups and account responsibilities ([OPERATIONS](docs/OPERATIONS.md)).
 

@@ -1,6 +1,6 @@
 # Publication status
 
-Snapshot of 2026-12-07, written by `tools/publication_status.py` from the built site. Do not edit by hand; run the script again.
+Snapshot of 2026-12-07, written by `tools/publication/publication_status.py` from the built site. Do not edit by hand; run the script again.
 The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 
 **67 of 152 hosted editions pass every item.**

@@ -76,7 +76,7 @@ def render(data, today):
     n = len(data)
     complete = [r for r in data if all(ok for _, ok in r[2].values())]
     lines = ['# Publication status', '',
-             'Snapshot of %s, written by `tools/publication_status.py` from the built site. Do not edit by hand; run the script again.' % today,
+             'Snapshot of %s, written by `tools/publication/publication_status.py` from the built site. Do not edit by hand; run the script again.' % today,
              'The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).', '',
              '**%d of %d hosted editions pass every item.**' % (len(complete), n), '',
              '| Item | Pass | Missing |', '|---|---|---|']

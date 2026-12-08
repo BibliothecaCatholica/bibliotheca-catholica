@@ -1,0 +1,22 @@
+{
+ "about": "Register of reference sources (docs/REFERENCE-FILES.md, section 2). tools/reference/check_reference.py refuses any entry whose source is not here, has no licence, or is not approved by the owner. Only words, names and ids are taken; no prose. Each further source needs the owner's own approval and its own download approval.",
+ "sources": [
+  {
+   "id": "ce1913-wikisource",
+   "title": "The Catholic Encyclopedia (1907 to 1914), volumes 1 to 15, English Wikisource transcription",
+   "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)",
+   "api": "https://en.wikisource.org/w/api.php (Page: namespace wikitext, with revision ids and proofread quality)",
+   "licence": "Text public domain in the US (published 1907 to 1914). Wikisource's transcription is offered under CC BY-SA 4.0; only names and single words are taken, never prose.",
+   "basis": "pd-date",
+   "takes": "article headwords of persons, forenames and name variants printed in the article lead; Latin word forms from Latin italic passages. Text is taken only from pages Wikisource marks Proofread (quality 3) or Validated (quality 4); article titles, typed by Wikisource editors, cover all volumes.",
+   "domains": ["persons", "latin"],
+   "file": "pages.jsonl.gz",
+   "file_sha256": "91097799da912a4acca5cff0bb4cb7e2ed4c4c14fc1ebe0f5a81dd8bb626f01a",
+   "titles_file": "titles.jsonl.gz",
+   "titles_sha256": "47cb511d25569057259a4a4908727d6b6f32fefe970d57bec188b45c4380eb31",
+   "retrieved": "2026-12-08",
+   "kept": "on Paladin only: ~/bibliotheca/downloads/reference/ce1913-wikisource/ (13,250 pages, 39,113,425 bytes; 741 proofread or validated), plus the list of 11,629 article titles (184,298 bytes)",
+   "approved": {"by": "owner", "date": "2026-12-07", "what": "source (decision 3) and its download (decision 5)"}
+  }
+ ]
+}

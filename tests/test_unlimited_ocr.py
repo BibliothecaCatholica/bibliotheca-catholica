@@ -129,7 +129,67 @@ DJVU = """<?xml version="1.0"?><DjVuXML><BODY>
 </PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>"""
 
 
+# The shape of a real Unlimited-OCR-2 page (Huber leaf 124, December 7, 2026: its block boxes and archive.org line boxes,
+# on a 2366 x 3834 page), with words from Orthodoxy in place of that unhosted book's: one unbroken paragraph per block, a
+# word joined across each line-end hyphen, and a raised footnote number written as TeX.
+BLOCKS = ('<PAGE><BLOCK>header[172, 47, 782, 63]<FORK>ORTHODOXY\n<BLOCK>page_number[830, 47, 880, 66]<FORK>107\n'
+          '<BLOCK>text[71, 74, 884, 141]<FORK>The only possible excuse for this book is that it is an answer to a '
+          'challenge.$ ^{65} $ Even a bad shot is dignified when he accepts a duel.')
+
+
+def line(top, y, text, x=186, x2=2080):
+    return {'x': x, 'x2': x2, 'top': top, 'y': y, 'h': y - top, 'text': text}
+
+
+PRINTED = [line(192, 251, 'ORTHODOXY 107', 419, 2076),
+           line(295, 364, 'The only pxssible excuse for this book is that it is an an-'),
+           line(384, 451, 'swer to a challenge.65 Even a bad shot is dignified when he ac-'),
+           line(472, 539, 'cepts a dxel.', 187, 1291)]
+
+
+class BlocksCutIntoPrintedLines(unittest.TestCase):
+    V = {w: 99 for w in ('orthodoxy the only possible excuse for this book is that it an answer to a challenge even '
+                         'bad shot dignified when he accepts duel swer cepts ac').split()}
+
+    def read(self, raw=BLOCKS):
+        return P.page_lines(P.parse(raw)[0], 2366, 3834)
+
+    def test_tex_footnote_numbers_never_reach_a_text(self):
+        text = self.read()[-1]['text']
+        self.assertIn('challenge.65 Even', text)
+        self.assertNotIn('$', text)
+        self.assertEqual(P.page_lines(P.parse('<PAGE><BLOCK>text[0,0,9,9]<FORK>Pavia$^{6}$ said')[0], 100, 100)[0]['text'],
+                         'Pavia6 said')
+
+    def test_a_block_is_cut_where_the_page_breaks_its_lines(self):
+        got = P.lines_along(PRINTED, self.read())
+        self.assertIsNone(got[0])  # a running head and page number stay as archive.org read them
+        self.assertEqual([x['text'] for x in got[1:]], [
+            'The only possible excuse for this book is that it is an an-',   # the joined word is cut back
+            'swer to a challenge.65 Even a bad shot is dignified when he ac-',
+            'cepts a duel.'])
+        self.assertEqual([(x['top'], x['y']) for x in got[1:]], [(295, 364), (384, 451), (472, 539)])
+
+    def test_only_lines_with_fewer_unread_words_are_taken_and_no_word_is_doubled(self):
+        out, counts = T.choose_lines(PRINTED, self.read(), self.V, engine='unlimited-ocr')
+        self.assertEqual(dict(counts), {'archive.org': 2, 'unlimited-ocr': 2})
+        self.assertEqual([x.get('engine') for x in out], [None, 'unlimited-ocr', None, 'unlimited-ocr'])
+        joined = ''.join(x['text'][:-1] if x['text'].endswith('-') else x['text'] + ' ' for x in out[1:])
+        self.assertEqual(joined.split(), self.read()[-1]['text'].split())  # mixed engines still read once through
+
+    def test_a_box_over_the_wrong_lines_moves_nothing(self):
+        raw = '<PAGE><BLOCK>text[71, 74, 884, 141]<FORK>Something else entirely, printed far down this page.'
+        self.assertEqual(P.lines_along(PRINTED, self.read(raw)), [None] * 4)
+        self.assertEqual(T.choose_lines(PRINTED, self.read(raw), self.V, engine='unlimited-ocr')[0], PRINTED)
+
+
+class ParagraphClient:
+    def raw_for_images(self, images):
+        return '<PAGE><BLOCK>text[100,300,900,460]<FORK>CATHOLICS have their own the ills which remedies.'
+
+
 class FakeClient:
+
     calls = 0
 
     def raw_for_images(self, images):
@@ -178,6 +238,11 @@ class TranscribeScanEngine(unittest.TestCase):
         self.assertTrue((Path(self.tmp.name) / 'uocr' / 'scan' / '0001-s1.txt').exists())  # raw output is cached
         rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0}, out[3], out[4], out[7])
         self.assertEqual(rg['thirdOcr']['lineChoices'], {'unlimited-ocr': 1})
+    def test_an_unbroken_paragraph_is_still_chosen_line_by_line(self):
+        with mock.patch('ocr.unlimited.client.UnlimitedOCRClient', return_value=ParagraphClient()):
+            out = self.run_build(self.tmp.name, 'http://127.0.0.1:1')
+        self.assertIn('CATHOLICS have their own', out[0][0])
+        self.assertEqual(out[7]['thirdOcr']['lineChoices'], {'unlimited-ocr': 1})
 
 
 if __name__ == '__main__':

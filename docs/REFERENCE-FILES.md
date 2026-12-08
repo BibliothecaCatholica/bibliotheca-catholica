@@ -1,12 +1,12 @@
-# Reference files: design proposal (not built)
+# Reference files: design (approved, not built)
 
-Status: **proposal for the owner's review, December 7, 2026.** Nothing here is built, fetched or extracted. Changing what the read gate counts as read is a rule change ([PROJECT-RULES](PROJECT-RULES.md) rule 1, "Read gate"), so section 3 needs the owner's yes before any code changes.
+Status: **design approved by the owner, December 7, 2026** (his answers are under "Owner decisions" at the end). Nothing here is built, fetched or extracted yet. The read-gate rule in section 3 is approved; its wording goes into [PROJECT-RULES](PROJECT-RULES.md) rule 1 ("Read gate") in the pull request that builds it. Every source download still needs its own approval (decision 5).
 
 ## In short
 
 The read gate flags many correct words as unread, because its vocabulary is the English of our own hosted texts. On *Teresa*, about 90% of the unread words were real names and foreign words that both OCR engines read the same way. Today the only cure is a hand pass (or the two local vision models) book by book.
 
-This proposal adds one shared, sourced set of Catholic reference files: people, places, orders, terms, Church Latin, Scripture books, councils and documents, and feasts. Every entry says where it came from, and every source is public domain or openly licensed. The tools share them:
+This design adds one shared, sourced set of Catholic reference files: people, places, orders, terms, Church Latin, Scripture books, councils and documents, and feasts. Every entry says where it came from, and every source is public domain or openly licensed. The tools share them:
 
 - the read gate counts a word as read through the reference only under the same kind of checked sample the gate already uses for foreign words (section 3);
 - the lexicon's candidate list, the contact sheet and the vision pass use it to suggest and to flag, never to decide;
@@ -14,7 +14,7 @@ This proposal adds one shared, sourced set of Catholic reference files: people, 
 
 The files grow by batch jobs on Paladin (the job runner and local models). Claude reviews samples only.
 
-**First slice:** persons and Church Latin. Section 5 estimates what it would remove on *Teresa*, Huber and Plummer, and shows that Plummer needs Irish places as well.
+**First slice (approved):** persons and Church Latin. Section 5 estimates what it would remove on *Teresa*, Huber and Plummer, and shows that Plummer needs Irish places as well.
 
 ## What exists today (reused, not duplicated)
 
@@ -53,7 +53,7 @@ data/reference/
   build/                    generated: folded lookup tables the tools load (never edited by hand)
 ```
 
-`data/reference/` and not `tools/lexicon/`, because the lexicon is a record of what reviewers verified in our scans, while these files record what outside sources print. Keeping them apart keeps both honest: a lexicon word means "checked on our page image"; a reference word means "printed in a named source". It sits outside `data/open/`, so the CC0 grant does not cover it until the owner decides (open question 4).
+`data/reference/` and not `tools/lexicon/`, because the lexicon is a record of what reviewers verified in our scans, while these files record what outside sources print. Keeping them apart keeps both honest: a lexicon word means "checked on our page image"; a reference word means "printed in a named source". It sits outside `data/open/`, so the CC0 grant does not cover it: the files are used only inside the build (decision 4).
 
 ### Format
 
@@ -122,15 +122,15 @@ The build refuses an entry whose source is not in the register, has no licence, 
 | Source | Licence | Domains | Status |
 |---|---|---|---|
 | Wikidata (items with a *Catholic Encyclopedia* ID, P3241, or already in `saints.json` / hub authors) | CC0 | persons, places, orders, councils | proposed; the repo already takes aliases from it |
-| *Catholic Encyclopedia* (1907 to 1914), Wikisource transcription | text public domain in the US; only headwords and names taken | persons, places, orders, terms | proposed; New Advent stays link only |
+| *Catholic Encyclopedia* (1907 to 1914), Wikisource transcription | text public domain in the US; only headwords and names taken | persons, places, orders, terms | **approved** (decision 3); New Advent stays link only |
 | Douay-Rheims, Challoner revision (1899 American printing), eBible.org `dra` | public domain | scripture, terms, persons (Biblical names) | proposed; already a source for two hosted texts |
 | Clementine Vulgate (Latin text) | text public domain; the digital edition's own terms to be confirmed | latin, scripture | **licence to confirm** before use |
 | *Missale Romanum* (1920 typical edition) and *Breviarium Romanum*, from public-domain scans | public domain | latin, feasts, terms | proposed; scans go through our own read gate first, so only words read under the gate are taken |
 | *Roman Martyrology* (English, 1916) | public domain by date | persons, places, feasts | proposed; same condition (our own OCR, gated) |
 | *The Book of Saints* (Benedictines of Ramsgate, 1921) | public domain by date | persons, feasts | proposed (`docs/SAINTS-CALENDAR.md` already reserves it) |
 | Hogan, *Onomasticon Goedelicum* (1910); *Martyrology of Donegal* (1864); Stokes, *Félire Óengusso* (1905) | public domain by date | Irish persons and places | proposed; needed for Plummer and Reeves; same OCR condition |
-| GeoNames alternate names | CC BY 4.0 (credit on /credits/) | places | optional; owner's call (open question 4) |
-| Pleiades (ancient places) | CC BY 3.0 | places | optional; owner's call |
+| GeoNames alternate names | CC BY 4.0 (credit on /credits/) | places | deferred until a places slice is built (decision 3) |
+| Pleiades (ancient places) | CC BY 3.0 | places | deferred until a places slice is built (decision 3) |
 | Whitaker's *Words* dictionary | its own permissive terms, not a standard licence | latin | **not proposed** until its terms are read and approved |
 | Lewis and Short via Perseus | CC BY-SA | latin | **not proposed**: share-alike would bind the files |
 | CatholicSaints.Info, `data/saints-days.json`, New Advent text, Papal Encyclicals Online text | not open | none | **never** |
@@ -178,16 +178,16 @@ All extraction runs on Paladin through the job runner (`windows/wsl/bibliotheca-
 
 | Job | What it does | Model |
 |---|---|---|
-| `ref-fetch` | downloads one registered source (only the URL in `sources.json`) into `~/bibliotheca/downloads/reference/<source>/`, records its SHA-256; Wikidata through one committed SPARQL query file | none |
+| `ref-fetch` | downloads one registered source (only the URL in `sources.json`) into `~/bibliotheca/downloads/reference/<source>/`, records its SHA-256, and runs only after the owner approves that source's download (decision 5); Wikidata through one committed SPARQL query file | none |
 | `ref-extract` | one deterministic parser per source: Wikidata labels and aliases; Douay and Vulgate book names; Vulgate and Missal word forms; Wikisource *Catholic Encyclopedia* headwords; writes a proposed batch to `~/bibliotheca/measure/ref-<batch>/` | none |
 | `ref-sort` | where a source does not say what an entry is (an encyclopedia headword: person, place, order or term?), a local model (`gemma4-agent`) sorts it. The model only labels; the string itself must come from the source file, and the build checks it | local only |
 | `ref-gate-scan` | for scanned sources (Martyrology, Missal, Onomasticon): runs `transcribe_scan.py --measure` and keeps only words both engines agree on in lines that pass the gate | none (OCR) |
 | `ref-measure` | rescores the given books with and without the batch: words moved from unread to read per book, collisions (a reference form that is also a common misread of an English word), forms of three letters or fewer; draws the 40-entry review sheet | none |
 | `docs-branch` (exists) | commits an approved batch to a `local/ref-<batch>` branch with its run record | none |
 
-Review per batch: Claude checks a random 40 entries against the cited source and every collision `ref-measure` lists; if any of the 40 is wrong, the batch is not committed. The owner approves each new source in `sources.json`; batches from an approved source then follow rule 14 (data and tooling).
+Review per batch: Claude checks a random 40 entries against the cited source and every collision `ref-measure` lists; if any of the 40 is wrong, the batch is not committed. The owner approves each new source in `sources.json` and each source download separately; batches from an approved source then follow rule 14 (data and tooling).
 
-## 5. The first slice
+## 5. The first slice (approved: persons and Church Latin)
 
 **Persons and Church Latin.** Persons from Wikidata (items with a *Catholic Encyclopedia* ID, plus everyone already in `saints.json` and the hub), with Latin, Spanish, Italian and Irish labels and aliases; Latin forms from the Vulgate (once its licence is confirmed) and the 1920 Missal.
 
@@ -214,16 +214,18 @@ Method (December 7, 2026; nothing fetched or built):
 | Unread words allowed at the 99.5% gate | 1,272 | 291 | 883 |
 
 These are ceilings: they assume the sources hold every name and Latin word of the book. They will not. What is likely to be missing:
-- ***Teresa*:** minor sixteenth century people (Cetina, Reinoso, Brianda), and *Doña* read as "Dofia" (149 times, an OCR confusion, not a reference matter). The biggest single block is Spanish (863), which the reference does not cover; that is the open question about adding Spanish to the sampled foreign languages.
+- ***Teresa*:** minor sixteenth century people (Cetina, Reinoso, Brianda), and *Doña* read as "Dofia" (149 times, an OCR confusion, not a reference matter). The biggest single block is Spanish (863), which the reference does not cover; adding Spanish to the sampled foreign languages is a separate question for the owner, not part of this design.
 - **Huber:** the modern scholars of the bibliography (Kerval 214 times, Locatelli, Scaramuzzi, Facchinetti) are probably not in Wikidata with a *Catholic Encyclopedia* ID. Bibliographic Latin (*Typis*, *Informatio*) is not in the Vulgate or the Missal. Huber's Latin could already count through the approved foreign-word sample today; the reference would make that pass smaller.
 - **Plummer:** short forms such as *Maed*, *Coem*, *Aed* and *Rua* (about 950 together) need a look in context: they may be names printed that way, or halves of names. The place names (*Breifne*, *Rossinver*, *Drumlane*) need the Irish place sources (Hogan's *Onomasticon*), not Wikidata persons.
 
-So on its own, no slice brings any of the three books through the gate. Its value is that it removes the largest block of honest false alarms for every future book, so the vision pass and the hand pass deal with the remainder. *Teresa* already passed (99.73%, PR 214) with the vision pass. For Plummer and Reeves, persons **and Irish places** matter more than Latin (open question 2). Before a batch is committed, `ref-measure` replaces these ceilings with measured figures.
+So on its own, no slice brings any of the three books through the gate. Its value is that it removes the largest block of honest false alarms for every future book, so the vision pass and the hand pass deal with the remainder. *Teresa* already passed (99.73%, PR 214) with the vision pass. For Plummer and Reeves, persons **and Irish places** matter more than Latin; the owner chose persons and Latin first and Irish places when Plummer is next to finish (decision 2). Before a batch is committed, `ref-measure` replaces these ceilings with measured figures.
 
-## Open questions for the owner
+## Owner decisions (December 7, 2026)
 
-1. **The read gate rule (section 3).** May a word count as read when it is in a sourced reference, both OCR engines agree on it, and a 10% sample (at least 30) checked on the page images is all right? This is the foreign-word rule applied to the reference.
-2. **First slice.** Persons and Church Latin first, or persons and Irish places first (the bigger gain on Plummer and Reeves)?
-3. **Sources.** Approve the register in section 2 as a start? In particular: the Wikisource *Catholic Encyclopedia* for headwords (with New Advent staying link only), and whether to use the CC BY sources (GeoNames, Pleiades), which need a credit line.
-4. **Licence of the files.** Keep `data/reference/` outside `data/open/` (no CC0 grant) for now, or plan to publish it as open data once every source allows it?
-5. **Downloads.** Each source is a download onto Paladin (Wikidata query results, the Vulgate and Douay texts, a few Internet Archive scans). Approve them source by source, or all of the register at once?
+The owner answered the five open questions of this proposal on December 7, 2026 ("Approval all your picks"):
+
+1. **Read gate rule (section 3): approved.** A word counts as read when it is in a sourced reference entry, both OCR engines read it the same way, and a checked sample of that book's own page images (at least 10% of the distinct forms and at least 30) is all correct; if any sampled form is wrong, every form is checked by hand.
+2. **First slice: persons and Church Latin.** Irish places come later, when Plummer is next to finish.
+3. **Sources:** the Wikisource transcription of the 1913 *Catholic Encyclopedia* is approved now. GeoNames and Pleiades (sources that need a credit line) are deferred until a places slice is built. The other sources in section 2 stay proposed until the owner approves each one.
+4. **Licence:** `data/reference/` stays out of the CC0 open data (`data/open/`) for now; the files are used only inside the build.
+5. **Downloads:** the owner approves each source download separately. Nothing is downloaded or built until the first download has its own approval.

@@ -206,7 +206,7 @@ def kind(head):
         return 'pope'
     if re.search(r'\b(Saint|Saints|St\.)\b', head):
         return 'saint'
-    if re.search(r'\bBlessed\b', head):
+    if re.search(r'Blessed|Bl[.]', head):
         return 'blessed'
     return 'other'
 

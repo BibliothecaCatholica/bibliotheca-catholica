@@ -139,9 +139,9 @@ A source we only hold as a scan (Martyrology, Missal, Onomasticon) is not truste
 
 ## 3. How the tools use it
 
-### The read gate (rule change; owner's approval needed)
+### The read gate (rule change approved by the owner, December 7, 2026; not built)
 
-Today a word counts as read if it is in the hosted-text vocabulary, in the spec's `verifiedWords`, or in a sampled `foreignWords` language. Proposed fourth way, modelled on the foreign-word rule the owner approved on November 22, 2026:
+Today a word counts as read if it is in the hosted-text vocabulary, in the spec's `verifiedWords`, or in a sampled `foreignWords` language. The approved fourth way, modelled on the foreign-word rule the owner approved on November 22, 2026:
 
 1. The spec opts in: `"referenceWords": {"domains": ["persons", "latin"], "build": "<sha256 of data/reference/build>"}`. Without it, nothing changes.
 2. A token can count through the reference only if **both OCR engines read it identically at that place** (the Phase A "real word" test). A form that only one engine saw, or that the engines read differently, stays unread.

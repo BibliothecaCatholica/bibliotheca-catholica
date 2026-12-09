@@ -9,7 +9,7 @@ function load(withGtag,throwing,hostname){const calls=[];const ctx={URL,location
  vm.runInNewContext(SRC,ctx);return {A:ctx.BCAnalytics,calls,ctx}}
 test('event names are the agreed GA4 set',()=>{
  const {A}=load(false);
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
 });
 test('track is a no-op without gtag and never throws',()=>{
  const {A}=load(false);assert.equal(A.track('search',{search_term:'x'}),false);
@@ -76,7 +76,7 @@ test('v18: gaPageView sends the normalized path and location, never location.hre
 });
 test('v18: outbound_click carries only link_domain and link_kind',()=>{
  const {A,calls,ctx}=load(true);ctx.location.hash='#/work/orthodoxy';
- const a={getAttribute:k=>k==='href'?'https://ignatius.com/x':null,closest:sel=>sel==='a[href]'?a:null};
+ const a={hasAttribute:()=>false,getAttribute:k=>k==='href'?'https://ignatius.com/x':null,closest:sel=>sel==='a[href]'?a:null};
  A.onClick({target:a});
  const ev=calls.filter(c=>c[0]==='event');assert.deepEqual(ev.map(c=>c[1]),['outbound_click']);assert.deepEqual(ev[0][2],{link_domain:'ignatius.com',link_kind:'publisher'});
  assert.deepEqual(calls[0],['set',{page_title:'Bibliotheca Catholica',page_location:'https://bibliothecacatholica.com/work/orthodoxy/'}]);
@@ -111,7 +111,7 @@ test('spec 2026-11-03: link_kind adds audio, official, and source, in order of p
  assert.equal(A.linkKind('example.org',{source:true}),'source');assert.equal(A.linkKind('vatican.va',{source:true}),'official');
  assert.equal(A.linkKind('bookshop.org',{source:true}),'bookshop');assert.equal(A.linkKind('notvatican.va'),'other');assert.equal(A.linkKind('fordham.edu'),'other');
 });
-function link(href,cls,attrs){const a={getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,classList:{contains:c=>c===cls},closest:sel=>sel==='a[href]'?a:null};return a}
+function link(href,cls,attrs){const a={hasAttribute:k=>!!(attrs||{})[k],getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,classList:{contains:c=>c===cls},closest:sel=>sel==='a[href]'?a:null};return a}
 test('spec 2026-11-03: listen_open fires once per work per page view, for a work-page LibriVox Listen link and the dock',()=>{
  const {A,calls,ctx}=load(true);ctx.location.hash='#/work/imitation';
  const lv=link('https://librivox.org/imitation-of-christ/','listen-btn');
@@ -215,7 +215,7 @@ test('2026-11-09: the hash fallback is the existing landing page_view, not a new
  assert.equal(ev[0][2].page_location,'https://bibliothecacatholica.com/library/?utm_source=x&utm_medium=social');assert.equal(ev[0][2].page_path,'/library/');
  assert.deepEqual([...seen],['/#/library']);assert.equal(ctx.location.hash,'#/library');
  assert.deepEqual(calls[0],['set',{page_title:'Bibliotheca Catholica',page_location:'https://bibliothecacatholica.com/library/'}]);
- assert.equal(A.EVENTS.length,12);
+ assert.equal(A.EVENTS.length,14);  // 12 plus magisterium_affiliate_click and study_prompt_copied (owner-approved, December 9, 2026)
  const APP=fs.readFileSync('app.js','utf8');assert.match(APP,/if\(landing&&A\.stripHashUtm&&A\.stripHashUtm\(\)\)gaLast=location\.pathname\+location\.hash/);
 });
 
@@ -231,19 +231,22 @@ test('affiliate preview 2026-11-09: lddy.no (TAN Books referral) and magisterium
  const kinds=['bookshop','affiliate','publisher','substack','audio','official','source','other'];
  for(const [href,d,k] of [['https://lddy.no/1qbrw','lddy.no','affiliate'],['https://www.magisterium.com/pro/micah','magisterium.com','affiliate'],['https://bookshop.org/a/130222/9780898705522','bookshop.org','bookshop'],['https://bibliothecacatholica.substack.com/subscribe','bibliothecacatholica.substack.com','substack']]){
   const {A,calls,ctx}=load(true);ctx.location.hash='#/work/orthodoxy';
-  const a={getAttribute:x=>x==='href'?href:null,closest:sel=>sel==='a[href]'?a:null};
+  const a={hasAttribute:()=>false,getAttribute:x=>x==='href'?href:null,closest:sel=>sel==='a[href]'?a:null};
   A.onClick({target:a});
-  const ev=calls.filter(c=>c[0]==='event');assert.deepEqual(ev.map(c=>c[1]),['outbound_click']);assert.deepEqual(ev[0][2],{link_domain:d,link_kind:k});assert.ok(kinds.includes(k));
+  // a magisterium.com link also sends magisterium_affiliate_click first (owner-approved, December 9, 2026)
+  const ev=calls.filter(c=>c[0]==='event'),mag=d==='magisterium.com';assert.deepEqual(ev.map(c=>c[1]),mag?['magisterium_affiliate_click','outbound_click']:['outbound_click']);
+  if(mag)assert.deepEqual(ev[0][2],{page_path:'/work/orthodoxy/',cta_position:'inline',cta_variant:'default'});
+  assert.deepEqual(ev[ev.length-1][2],{link_domain:d,link_kind:k});assert.ok(kinds.includes(k));
  }
  // no new event names
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
 });
 
 test('2026-11-09: pages.dev hostname makes track() a no-op (no page_view, no outbound_click)',()=>{
  const {A,calls,ctx}=load(true,false,'bibliotheca-catholica.pages.dev');
  assert.equal(A.allowedHost(),false);
  assert.equal(A.track('page_view',{page_title:'t',page_location:'https://bibliothecacatholica.com/',page_path:'/'}),false);
- const a={getAttribute:x=>x==='href'?'https://bookshop.org/a/130222/9780141441146':null,closest:sel=>sel==='a[href]'?a:null};
+ const a={hasAttribute:()=>false,getAttribute:x=>x==='href'?'https://bookshop.org/a/130222/9780141441146':null,closest:sel=>sel==='a[href]'?a:null};
  A.onClick({target:a});
  assert.deepEqual(calls,[]);
 });
@@ -251,7 +254,7 @@ test('2026-11-09: production hostname still sends page_view and outbound_click',
  const {A,calls}=load(true,false,'bibliothecacatholica.com');
  assert.equal(A.allowedHost(),true);
  assert.equal(A.track('page_view',{page_title:'t',page_location:'https://bibliothecacatholica.com/',page_path:'/'}),true);
- const a={getAttribute:x=>x==='href'?'https://bookshop.org/a/130222/9780141441146':null,closest:sel=>sel==='a[href]'?a:null};
+ const a={hasAttribute:()=>false,getAttribute:x=>x==='href'?'https://bookshop.org/a/130222/9780141441146':null,closest:sel=>sel==='a[href]'?a:null};
  A.onClick({target:a});
  const ev=calls.filter(c=>c[0]==='event').map(c=>c[1]);
  assert.deepEqual(ev,['page_view','outbound_click']);
@@ -289,14 +292,14 @@ test('2026-11-09: on every static page, page_path equals the path of its <link r
  assert.ok(n>4000,'checked '+n+' static pages');
 });
 test('2026-11-19: /study/ counts only affiliate clicks, as outbound_click with link_kind affiliate',()=>{
- const link=(href,attrs)=>{const a={getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,closest:sel=>sel==='a[href]'?a:null,classList:{contains:()=>false}};return a};
+ const link=(href,attrs)=>{const a={hasAttribute:k=>!!(attrs||{})[k],getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,closest:sel=>sel==='a[href]'?a:null,classList:{contains:()=>false}};return a};
  const {A,calls,ctx}=load(true);ctx.BC_BOOT='study';ctx.BC_CLICK_KINDS=['affiliate'];ctx.location.pathname='/study/';
  A.onClick({target:link('https://www.magisterium.com/pro/micah')});
  A.onClick({target:link('https://archive.org/details/summatheologi18thom')});  // a source link: not counted on /study/
  A.onClick({target:link('https://www.biblegateway.com/passage/?search=Wis+2')});
  A.onClick({target:link('https://archive.org/x',{'data-open-text':'summa'})});
  const ev=calls.filter(c=>c[0]==='event');
- assert.deepEqual(ev,[['event','outbound_click',{link_domain:'magisterium.com',link_kind:'affiliate'}]]);
+ assert.deepEqual(ev,[['event','magisterium_affiliate_click',{page_path:'/study/',cta_position:'inline',cta_variant:'default'}],['event','outbound_click',{link_domain:'magisterium.com',link_kind:'affiliate'}]]);  // the Magisterium CTA event is the one extra, owner-approved December 9, 2026
  assert.deepEqual(calls.filter(c=>c[0]==='set')[0],['set',{page_title:'Bibliotheca Catholica',page_location:'https://bibliothecacatholica.com/study/'}]);
  // without the setting (every app page), the handler is unchanged
  const b=load(true);b.ctx.location.hash='#/libraries';b.A.onClick({target:link('https://archive.org/x')});
@@ -360,13 +363,13 @@ test('2026-11-21: a hash is a route only when it starts with #/',()=>{
  assert.doesNotMatch(pol.A.context().location,/\/privacy\//);
 });
 test('2026-11-21: /study/#cite affiliate clicks keep page location /study/, not /cite/',()=>{
- const link=(href,attrs)=>{const a={getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,closest:sel=>sel==='a[href]'?a:null,classList:{contains:()=>false}};return a};
+ const link=(href,attrs)=>{const a={hasAttribute:k=>!!(attrs||{})[k],getAttribute:k=>k==='href'?href:(attrs||{})[k]||null,closest:sel=>sel==='a[href]'?a:null,classList:{contains:()=>false}};return a};
  const {A,calls,ctx}=load(true);ctx.BC_BOOT='study';ctx.BC_CLICK_KINDS=['affiliate'];
  Object.assign(ctx.location,{pathname:'/study/',hash:'#cite'});
  ctx.document={title:'Study desk · Bibliotheca Catholica'};
  A.onClick({target:link('https://www.magisterium.com/pro/micah')});
  const ev=calls.filter(c=>c[0]==='event');
- assert.deepEqual(ev,[['event','outbound_click',{link_domain:'magisterium.com',link_kind:'affiliate'}]]);
+ assert.deepEqual(ev,[['event','magisterium_affiliate_click',{page_path:'/study/',cta_position:'inline',cta_variant:'default'}],['event','outbound_click',{link_domain:'magisterium.com',link_kind:'affiliate'}]]);  // the Magisterium CTA event is the one extra, owner-approved December 9, 2026
  assert.deepEqual(calls.filter(c=>c[0]==='set')[0],['set',{page_title:'Study desk · Bibliotheca Catholica',page_location:'https://bibliothecacatholica.com/study/'}]);
  assert.equal(A.pagePath(ctx.location.hash,ctx.BC_BOOT),'/study/');
 });

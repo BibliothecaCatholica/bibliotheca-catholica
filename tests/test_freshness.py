@@ -44,8 +44,8 @@ class Today(unittest.TestCase):
         self.assertIn('2026-11-29',cal);self.assertIn('2027-12-31',cal)
 
 class Alts(unittest.TestCase):
-    """Every non-empty alt is a whole sentence (or a "Cover of" label): nothing cut off mid-phrase."""
-    def whole(self,alt):return bool(re.search(r'[.!?)]$',alt)) or alt.startswith('Cover of ')
+    """Every non-empty alt is a whole sentence (or a "Cover of" or "Portrait of" label): nothing cut off mid-phrase."""
+    def whole(self,alt):return bool(re.search(r'[.!?)]$',alt)) or alt.startswith(('Cover of ','Portrait of '))
     def test_engraving_alts_are_complete(self):
         self.assertTrue(site_copy.HERO_IMG.rstrip().endswith('a vast rose of light ringed with angels.">'))
         for key,(_f,_c,_u,_w,_h,alt) in site_copy.PAGE_ART.items():self.assertTrue(alt.endswith('.'),key)

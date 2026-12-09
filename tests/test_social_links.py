@@ -28,7 +28,7 @@ class SocialLinks(unittest.TestCase):
         s=(ROOT/'index.html').read_text()
         orgs=[j for j in (json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)) for j in (j if isinstance(j,list) else j.get('@graph',[j]))]
         org=[o for o in orgs if o.get('@type')=='Organization']
-        self.assertEqual(len(org),1);self.assertEqual(org[0]['sameAs'],['https://github.com/BibliothecaCatholica',X])
+        self.assertEqual(len(org),1);self.assertEqual(org[0]['sameAs'],['https://github.com/BibliothecaCatholica',X,'https://bibliothecacatholica.substack.com'])  # the project's own Substack joined sameAs on December 9, 2026
         self.assertTrue(all('bsky.app' not in u and 'bluesky' not in u.lower() for u in org[0]['sameAs']))
     def test_newsletter_on_about_and_support(self):
         about=(ROOT/'about/index.html').read_text();m=about[about.find('<main'):about.find('</main>')]

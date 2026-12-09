@@ -37,12 +37,12 @@ test('warm sepia-charcoal dark palette meets WCAG AA text (4.5:1) and field (3:1
  assert.match(CSS,/\.sr-only\{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect\(0 0 0 0\);white-space:nowrap\}/);
 });
 
-test('footer uses three balanced link columns (Read, Explore & tools, The project) on home and /study/',()=>{
- assert.match(CSS,/\.footer-groups\{display:grid;grid-template-columns:repeat\(3,minmax\(0,1fr\)\);gap:var\(--s-5\)\}/);
+test('footer uses four balanced link columns (Study tools, Libraries, About, Rights & disclosure) on home and /study/',()=>{
+ assert.match(CSS,/\.footer-groups\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\);gap:var\(--s-5\)\}/);
  for(const p of ['index.html','study/index.html']){
   const html=fs.readFileSync(p,'utf8'),foot=html.slice(html.indexOf('<footer'));
   const heads=[...foot.matchAll(/<nav class="footer-links"[^>]*><h2>([^<]+)<\/h2>/g)].map(x=>x[1]);
-  assert.deepEqual(heads,['Read','Explore &amp; tools','The project'],p);
+  assert.deepEqual(heads,['Study tools','Libraries','About','Rights &amp; disclosure'],p);
   assert.ok(foot.includes('href="/magisterium/"'),p);
  }
 });
@@ -89,8 +89,8 @@ test('retired editions are folded into .retired-editions without a Read here act
 
 test('navigation mapping covers councils, credits, disclosure, saints calendar days, and author pages in keepStatic',()=>{
  const html=fs.readFileSync('index.html','utf8');
- assert.match(html,/data-nav="[^"]*\bcouncils\b[^"]*\brelated\b[^"]*">Explore<\/a>/);
- assert.match(html,/data-nav="[^"]*\bdisclosure\b[^"]*\bcredits\b[^"]*">About &amp; Support<\/a>/);
+ assert.match(html,/data-nav="[^"]*\bcouncils\b[^"]*">Read<\/a>/);assert.match(html,/data-nav="[^"]*\brelated\b[^"]*">Explore<\/a>/);
+ const foot=html.slice(html.indexOf('<footer'));for(const p of ['/disclosure/','/credits/'])assert.ok(foot.includes('href="'+p+'"'),p);  // December 9, 2026: no About group; rights links live in the footer
  const ks=fn(APP,'keepStatic');
  assert.ok(ks.includes("path==='councils'?'councils'"));
  assert.ok(ks.includes("path==='credits'?'credits'"));

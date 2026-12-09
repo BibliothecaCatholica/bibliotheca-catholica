@@ -60,7 +60,7 @@ test('the saints calendar is under Prayer in the masthead: its views set the pra
  const day=await view(['calendar','11-30'],'saints/calendar/11-30');assert.equal(day.k,'prayers');
  const land=await view([],'saints');assert.equal(land.k,'saints','/saints/ itself is listed under Explore');
  const html=fs.readFileSync('tools/templates/index.html','utf8');
- assert.match(html,/data-nav="prayers rites">Prayer<\/a><ul class="nav-sub" aria-label="Prayer"><li><a href="\/prayers\/">[^<]+<\/a><\/li><li><a href="\/saints\/calendar\/">/);
+ assert.match(html,/data-nav="prayers rites">Pray<\/a><ul class="nav-sub" aria-label="Pray"><li><a href="\/prayers\/">[^<]+<\/a><\/li><li><a href="\/saints\/calendar\/">/);
 });
 
 test('setNav underlines the Prayer group for prayers and rites (and the calendar)',()=>{

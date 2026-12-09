@@ -37,8 +37,8 @@ test('Copy buttons are buttons added by the app, with no analytics',()=>{
  const html=fs.readFileSync('index.html','utf8');assert.ok(!html.includes('class="sp-copy"'),'no Copy button in the static HTML');
  assert.ok(html.includes('<p id="sp-copy-status" class="sr-only" role="status"></p>'));
 });
-test('one newsletter call to action on the home page',()=>{
- const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>'));
- assert.equal((main.match(/newsletter-box/g)||[]).length,1);assert.ok(main.includes('Advent with the Fathers, by email'));
- assert.match(fs.readFileSync('styles/home.css','utf8'),/body:has\(\.nl-home\) \.footer \.footer-newsletter\{display:none\}/);
+test('one newsletter call to action on the home page: the footer\'s (redesign, December 9, 2026)',()=>{
+ const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>')),foot=html.slice(html.indexOf('<footer'));
+ assert.equal((main.match(/newsletter-box/g)||[]).length,0);assert.equal((foot.match(/class="footer-newsletter"/g)||[]).length,1);
+ assert.doesNotMatch(fs.readFileSync('styles/home.css','utf8'),/footer-newsletter\{display:none\}/);
 });

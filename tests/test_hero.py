@@ -33,7 +33,7 @@ class Hero(unittest.TestCase):
         lib = {w['id']: w for w in json.loads((ROOT / 'data/library.json').read_text())['works']}
         home = (ROOT / 'index.html').read_text()
         main = home[home.index('<main'):home.index('</main>')]
-        items = re.findall(r'<li><span class="pt"[^>]*><img src="/assets/portraits/([a-z-]+)\.webp".*?Begin with <a href="/work/([a-z0-9-]+)/">', main)
+        items = re.findall(r'<li><span class="arch"[^>]*><img src="/assets/home-portraits/([a-z-]+)\.webp".*?Start with <a href="/work/([a-z0-9-]+)/">', main)  # four arched frames since December 9, 2026
         self.assertEqual([i for i, _ in items], site_copy.HOME_PEOPLE)
         for person, work in items:
             w = lib[work]

@@ -339,8 +339,8 @@ function authorEditions(a){loadGuide(function(err){if(err)return;var box=$('#au-
 /* ---------- views ---------- */
 var SC=window.SITE_COPY||{};
 function home(){
-  var h=(SC.hero||'')+(window.BCReader?window.BCReader.continueRow():'')+(SC.paths||'')+(SC.home||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+(SC.homeNewsletter||'');
-  render(h+(SC.contextualCtas&&SC.contextualCtas.search_helper||''),'');document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
+  var h=(SC.hero||'')+'<div class="home-body">'+(window.BCReader?window.BCReader.continueRow():'')+(SC.paths||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+'</div>';
+  render(h,'');document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.
    The feast comes from the same LitCal snapshot the Prayers page uses (data/study/calendar.json); the season otherwise. */
@@ -812,10 +812,13 @@ sg.addEventListener('click',function(e){if(e.target.closest('a'))setTimeout(hide
 /* Design part 2 fix: below about 600 px the header search sits behind a search button, so the header is one row.
    The form, its Everything default, and the "/" shortcut are unchanged; "/" opens the form first when it is collapsed. */
 var TB=$('.topbar'),SB=$('#searchBtn');
-function searchOpen(open){if(!TB||!SB)return;TB.classList.toggle('search-open',open);SB.setAttribute('aria-expanded',String(open));SB.setAttribute('aria-label',open?'Close search':'Search');if(open)qi.focus()}
-function searchCollapsed(){return !!(SB&&getComputedStyle(SB).display!=='none')}
+var NS=$('.nav-search');
+function searchOpen(open){if(!TB||!SB)return;TB.classList.toggle('search-open',open);SB.setAttribute('aria-expanded',String(open));SB.setAttribute('aria-label',open?'Close search':'Search');if(NS)NS.setAttribute('aria-expanded',String(open));if(open)qi.focus()}
+function searchCollapsed(){var f=$('#site-search');return !!f&&getComputedStyle(f).display==='none'}
 if(SB)SB.addEventListener('click',function(){searchOpen(!TB.classList.contains('search-open'))});
-qi.addEventListener('keydown',function(e){if(e.key==='Escape'&&searchCollapsed()&&TB.classList.contains('search-open')&&!qi.value){searchOpen(false);SB.focus()}});
+/* Dec 9, 2026: the Search item in the masthead opens the same form; without scripts it follows its link to /search/ */
+if(NS)NS.addEventListener('click',function(e){e.preventDefault();var m=$('#mainnav');if(m.classList.contains('open')){m.classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}searchOpen(!TB.classList.contains('search-open'))});
+qi.addEventListener('keydown',function(e){if(e.key==='Escape'&&TB.classList.contains('search-open')&&!qi.value){searchOpen(false);var back=NS&&NS.offsetParent?NS:SB;back.focus()}});
 document.addEventListener('keydown',function(e){if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)){e.preventDefault();if(searchCollapsed())searchOpen(true);else qi.focus()}});
 $('#themeBtn').addEventListener('click',function(){var t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('hub-theme',t)}catch(e){}track('theme_toggle',{theme:t})});
 $('#menuBtn').addEventListener('click',function(){var open=$('#mainnav').classList.toggle('open');this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'Close menu':'Open menu')});

@@ -111,7 +111,7 @@ def home_dates(d):
     return E(d.replace('\u2013',' to '))
 def home_paths(n,people=()):
     """people: [(id, name, dates, work id, work title)] with self-hosted portraits; the work is the book to start with."""
-    gallery=''.join('<li><span class="arch" aria-hidden="true"><img src="/assets/portraits/'+E(i)+'.webp" width="160" height="160" loading="lazy" decoding="async" alt=""></span>'
+    gallery=''.join('<li><span class="arch" aria-hidden="true"><img src="/assets/home-portraits/'+E(i)+'.webp" width="600" height="840" loading="lazy" decoding="async" alt=""></span>'
                     '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+home_dates(d)+'</p>'
                     +('<p class="bk">Start with <a href="/work/'+E(w)+'/"><cite>'+E(t)+'</cite></a></p>' if w else '')+'</li>' for i,nm,d,w,t in people)
     return (HOME_TODAY

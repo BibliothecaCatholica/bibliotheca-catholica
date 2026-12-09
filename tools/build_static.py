@@ -222,7 +222,10 @@ def write_home(tpl,counts,snapshot):
         w=libw.get(site_copy.HOME_BEGIN.get(i,''))
         assert w and w.get('authorId')==i and any(e.get('text') for e in w['editions']),'HOME_BEGIN must name a hosted work by '+i
         return w['id'],w['title']
-    people=[(i,hubA[i]['name'],(hubA[i].get('dshow') or (str(hubA[i]['born'])+'–'+str(hubA[i]['died']) if hubA[i].get('born') and hubA[i].get('died') else '')))+begin(i) for i in site_copy.HOME_PEOPLE if i in have and i in hubA]
+    def person(i):
+        return (i,hubA[i]['name'],(hubA[i].get('dshow') or (str(hubA[i]['born'])+'–'+str(hubA[i]['died']) if hubA[i].get('born') and hubA[i].get('died') else '')))+begin(i)
+    people=[person(i) for i in site_copy.HOME_PEOPLE if i in have and i in hubA]
+    pool=[site_copy.home_person(*person(i)) for i in site_copy.HOME_POOL if i in have and i in hubA]  # app.js shows four of these by day
     paths=site_copy.home_paths(counts,people)
     home='<!-- static-home:start --><div class="static-prerender">'+hero+'<div class="home-body">'+paths+study_partner.ask_block('home')+'</div></div><!-- static-home:end -->'
     s=tpl
@@ -236,7 +239,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token

@@ -30,11 +30,6 @@ COPY={
 }
 # Suggested questions, written in our own words. Prefilled ?q= links do not work, so the questions stay on our page.
 QUESTIONS={
- 'home':(
-  'What does the Church teach about the relationship between Scripture and Tradition?',
-  'How does the Catechism explain prayer, and which passages does it cite?',
-  'Where can I start if I want to read the Church Fathers on the Incarnation?',
- ),
  'scripture':(
   'What is the Catholic sense of this passage, and which Church documents discuss it?',
   'How does Dei Verbum describe the relationship between Scripture and Tradition?',
@@ -133,7 +128,7 @@ BOOK_TITLES={
  'council-of-trent':'the Canons and Decrees of the Council of Trent',
 }
 ASK_COPY={
- 'home':'Magisterium AI answers questions about Catholic teaching with citations to Church documents. Use it as a finding aid, then read the sources themselves in this library or on vatican.va.',
+ 'home':'Magisterium AI answers questions about Catholic teaching and cites the Church documents behind each answer. Use it as a finding aid, then read the sources themselves in this library or on vatican.va.',
  'scripture':'Magisterium AI can help you find the Catholic sense of a passage and the documents that discuss it. The official lectionary text of the day is on the USCCB or Universalis, linked from Prayers. Check each citation against the biblical text and the Church documents it names.',
  'saints':'Magisterium AI can answer questions about the saints and the Church\'s calendar, with citations. Treat feast dates as a starting point and check them against Vatican News or the calendar in this guide. The calendar pages themselves stay facts-only.',
  'doctors':'Magisterium AI can help you find what a Doctor of the Church taught, and where. Then read the writer in the editions linked from this page, and check each citation against the text.',
@@ -188,6 +183,11 @@ def ask_block(route, disclosure=True, heading_id=None):
     """A compact Ask Magisterium AI block for a high-traffic section page or the home page."""
     assert route in ASK_ROUTES,route
     hid=heading_id or ('study-ask-h-'+route)
+    if route=='home':  # December 9, 2026: one short paragraph, one button, the notices directly beneath, no sample questions
+        return ('<aside class="study-partner study-ask study-home" aria-labelledby="'+E(hid)+'">'
+          '<h2 id="'+E(hid)+'">'+E(ASK_HEADING)+'</h2><p>'+E(ASK_COPY['home'])+'</p>'
+          '<p class="study-partner-act"><a class="btn ghost study-partner-link" href="'+E(partner()[1])+'" target="_blank" rel="noopener sponsored">'+E(ASK_LINK_TEXT)+'</a></p>'
+          +_note()+(disclosure_line() if disclosure else '')+'</aside>')
     qs=_questions(QUESTIONS[route])
     html=('<aside class="study-partner study-ask" aria-labelledby="'+E(hid)+'">'
           '<p class="study-partner-label">A tool we recommend</p>'

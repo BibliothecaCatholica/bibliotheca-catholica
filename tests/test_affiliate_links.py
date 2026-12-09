@@ -165,10 +165,7 @@ class AffiliateLinkTests(unittest.TestCase):
         with_embed = {n for n, h in self.pages.items() if '<iframe' in h}
         self.assertEqual(with_embed, {'reading/advent-2026/index.html'})  # the home page has a button instead (2026-11-19)
         home = main_of(self.pages['index.html'])
-        btn = re.search(r'<section class="newsletter-box nl-home".*?</section>', home, re.S).group(0)
-        self.assertIn('<a class="btn ghost" href="' + SUBSCRIBE + '" target="_blank" rel="noopener">Subscribe ↗</a>', btn)  # the hero keeps the one filled button
-        self.assertNotRegex(btn, r'data-(support|ga|track|event)|onclick')
-        self.assertIn("(SC.homeNewsletter||'')", (ROOT / 'app.js').read_text(encoding='utf-8'))
+        self.assertNotIn('newsletter-box', home)  # December 9, 2026: the footer's Subscribe link is the one sign-up
         for n in with_embed:
             f = re.search(r'<iframe [^>]*>', self.pages[n]).group(0)
             self.assertIn('src="https://bibliothecacatholica.substack.com/embed"', f)

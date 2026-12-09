@@ -55,9 +55,9 @@ class SEO(unittest.TestCase):
         words=len(' '.join(p.text).split());self.assertGreaterEqual(words,120)
         s=(ROOT/'index.html').read_text();main=s[s.index('<main'):s.index('</main>')];page=main+s[s.index('<footer'):]
         self.assertNotIn('class="loading"',main)
-        for href in('/library/','/authors/','/saints/','/reading/','/about/'):self.assertIn('href="'+href+'"',main,href)
-        for href in('/editions/','/isidore/','/policy/','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/'):self.assertIn('href="'+href+'"',page,href)
-        self.assertIn('bibliothecacatholica.com',main)
+        for href in('/library/','/authors/','/reading/'):self.assertIn('href="'+href+'"',main,href)  # December 9, 2026: Saints and About are reached through the header and footer
+        for href in('/editions/','/isidore/','/policy/','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
+        self.assertIn('href="/saints/"',s[s.index('<header'):s.index('</header>')])
     def test_home_never_features_flagged_titles(self):
         flags=json.loads((ROOT/'data/editorial-flags.json').read_text())
         s=(ROOT/'index.html').read_text()+(ROOT/'data/site-copy.js').read_text()
@@ -98,7 +98,7 @@ class SEO(unittest.TestCase):
         self.assertNotRegex(nav,r'href="#/');self.assertIn('href="/authors/"',nav)
     def test_site_copy_matches_static_home(self):
         js=(ROOT/'data/site-copy.js').read_text();c=json.loads(js[len('window.SITE_COPY='):].rstrip().rstrip(';'))
-        s=(ROOT/'index.html').read_text();self.assertIn(c['home'],s);self.assertIn('<title>'+c['homeTitle']+'</title>',s)
+        s=(ROOT/'index.html').read_text();self.assertIn(c['hero'],s);self.assertIn(c['paths'],s);self.assertIn(c['studyAsks']['home'],s);self.assertIn('<title>'+c['homeTitle']+'</title>',s)
         self.assertIn(c['about'],(ROOT/'about/index.html').read_text())
     def test_copy_rules(self):
         for f in('index.html','about/index.html','data/site-copy.js','tools/site_copy.py'):

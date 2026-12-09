@@ -63,19 +63,19 @@ test('home page: one search (the header), one filled button, and a short link bu
  assert.equal(count(html,/type="search"/g),1);assert.ok(!main.includes('hero-search'));
  assert.equal(filled(main),1);
 });
-// P1 (29 November 2026): the eight sections became five groups with lists; the key tools are one hover or tab away.
-test('navigation: five groups with section lists, keyboard and no-JS reachable; everything is also in the footer',()=>{
+// Header redesign (December 9, 2026): Read, Explore, Pray with lists, then Search and Support as plain items; everything else is in the footer.
+test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keyboard and no-JS reachable; the rest is in the footer',()=>{
  const html=fs.readFileSync('index.html','utf8'),nav=html.slice(html.indexOf('<nav class="mainnav"'),html.indexOf('</nav>',html.indexOf('<nav class="mainnav"')));
- const groups=nav.match(/<a class="nav-gl" href="[^"]+" data-nav="[^"]+">/g)||[];
- assert.ok(groups.length>=5&&groups.length<=6,String(groups.length));assert.ok(!html.includes('nav-more'));
- assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,groups.length);
- for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/reading/advent-2026/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
- assert.ok(nav.includes('href="/support/" data-support="menu"'),'the menu Support link keeps its support_click target');
+ const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
+ assert.deepEqual(labels,['Read','Explore','Pray','Search','Support']);assert.ok(!html.includes('nav-more'));
+ assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
+ for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/reading/advent-2026/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ assert.ok(nav.includes('href="/search/" data-nav="search"')&&nav.includes('href="/support/" data-nav="support" data-support="header"'),'Search and Support items; Support keeps its support_click target');
  const css=fs.readFileSync('styles/refresh.css','utf8');
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
- for(const p of ['/timeline/','/editions/','/isidore/','/scripture/','/doctors/','/rites/','/references/','/media/','/rare/','/substacks/','/projects/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/timeline/','/editions/','/isidore/','/scripture/','/doctors/','/rites/','/references/','/media/','/rare/','/substacks/','/projects/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
 });
 test('portraits: every self-hosted file matches its manifest checksum and is a public-domain credited portrait',()=>{
  const crypto=require('crypto'),m=JSON.parse(fs.readFileSync('data/portraits.json','utf8')),hub=JSON.parse(fs.readFileSync('data/catholic-hub.json','utf8'));

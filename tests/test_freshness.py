@@ -11,7 +11,6 @@ def text(path):return re.sub(r'<[^>]+>',' ',(ROOT/path).read_text())
 class Counts(unittest.TestCase):
     def test_home_about_and_library_state_the_same_hosted_count(self):
         c=hosted_counts.count()
-        self.assertIn('with %d public-domain editions to read here'%c['hosted'],text('index.html'))
         self.assertIn('holds %d classic texts you can read on this site'%c['hosted'],text('about/index.html'))
         self.assertIn('%d works in the catalog, with %d editions to read on this site.'%(c['works'],c['hosted']),text('library/index.html'))
         lib=(ROOT/'scripts/library.js').read_text()

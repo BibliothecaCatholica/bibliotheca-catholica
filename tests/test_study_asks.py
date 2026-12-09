@@ -35,9 +35,16 @@ class StudyAskTests(unittest.TestCase):
                 self.assertTrue(q.endswith('?'), q)
                 self.assertNotIn('\u2014', q)
 
+    def test_home_block_is_short_with_no_sample_questions(self):
+        # Redesign, December 9, 2026: one short paragraph, one button, the notices directly beneath, no questions
+        m = main_of(read_page('index.html')); b = SP.ask_block('home')
+        self.assertIn(b, m)
+        self.assertNotIn('study-partner-qs', b); self.assertNotIn('Questions to ask', b)
+        self.assertEqual(b.count('<a class="btn ghost study-partner-link" href="' + SP.partner()[1] + '" target="_blank" rel="noopener sponsored">'), 1)
+        self.assertLess(b.index('study-partner-link'), b.index(SP.INDEPENDENT)); self.assertLess(b.index(SP.INDEPENDENT), b.index('class="disclosure'))
+
     def test_section_ask_blocks_on_static_pages(self):
         mapping = {
-            'index.html': ('home', 'What does the Church teach about the relationship between Scripture and Tradition?'),
             'scripture/index.html': ('scripture', 'What is the Catholic sense of this passage, and which Church documents discuss it?'),
             'saints/index.html': ('saints', 'Who was St. Francis de Sales, and what did he write?'),
             'doctors/index.html': ('doctors', 'What does it mean for the Church to name someone a Doctor of the Church?'),

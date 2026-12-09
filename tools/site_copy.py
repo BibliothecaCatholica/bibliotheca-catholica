@@ -43,12 +43,6 @@ def a(href,label):return '<a href="'+E(href)+'">'+E(label)+'</a>'
 HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman']  # December 9, 2026: four saints in arched frames
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia'}
-HOME_LINKS=[('/authors/','Authors','Fathers, Doctors, theologians, poets, and novelists'),('/saints/','Saints','sourced feast days and the old lives of the saints'),('/libraries/','Libraries','the great Catholic archives and digital libraries')]
-def home_about(n):
-    """The descriptive block on the home page (static HTML and the app). n: dict of counts."""
-    return ('<section class="home-about" aria-labelledby="home-about-h"><h2 id="home-about-h">About the library</h2>'
-     '<p>Bibliotheca Catholica (bibliothecacatholica.com) is an independent, free reading room for the Catholic tradition, with '+str(n['hosted'])+' public-domain editions to read here and '+str(n['authors'])+' authors to explore. '
-     'Every hosted text keeps its source, original notices, and rights evidence.</p><p>'+a('/about/','How the library works')+'</p></section>')
 HERO_IMG=('<img class="hero-art" src="/assets/hero/dore-paradiso-31-640.webp" srcset="/assets/hero/dore-paradiso-31-360.webp 360w, /assets/hero/dore-paradiso-31-640.webp 640w" '
      'sizes="(max-width: 720px) 250px, 380px" width="640" height="710" fetchpriority="high" decoding="async" '
      'alt="Engraving: Dante and Beatrice look up at the highest heaven, a vast rose of light ringed with angels.">')
@@ -170,16 +164,6 @@ def about_page(n):
 SUBSTACK='https://bibliothecacatholica.substack.com/'
 SUBSCRIBE=SUBSTACK+'subscribe'
 NEWSLETTER_LINE='Advent with the Fathers: a short reading from the Church Fathers each day, Nov 29 to Dec 24. Free.'
-def home_newsletter():
-    """Home page (owner design decision, November 19, 2026): a Subscribe button to Substack in a new tab, no embed.
-    P2 (November 29, 2026): this is the home page's one newsletter call to action, worded for the season (HOME_NL_SEASON);
-    the footer's pitch line is hidden on the home page by CSS (styles/home.css), so the two do not sit back to back.
-    The footer line (NEWSLETTER_LINE) stays in the HTML once per page. Update both after December 24."""
-    return ('<section class="newsletter-box nl-home" aria-label="Newsletter"><div class="eyebrow">The newsletter</div>'
-     '<h2>'+E(HOME_NL_SEASON[0])+'</h2><p>'+E(HOME_NL_SEASON[1])+'</p>'
-     '<p class="nl-home-act"><a class="btn ghost" href="'+SUBSCRIBE+'" target="_blank" rel="noopener">Subscribe ↗</a></p>'
-     '<p class="small nl-fine">Free, on Substack. Signing up happens on Substack under its own <a href="https://substack.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p></section>')
-HOME_NL_SEASON=('Advent with the Fathers, by email','A short reading from the Church Fathers each day of Advent, from November 29 to December 24, in the Bibliotheca Catholica newsletter.')
 def newsletter_box():
     """The Substack embed, now only on the Advent reading plan (static page and scripts/plans.js)."""
     return ('<section class="newsletter-box" aria-label="Newsletter sign-up"><div class="eyebrow">The newsletter</div>'

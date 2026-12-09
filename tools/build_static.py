@@ -215,7 +215,6 @@ def write_home(tpl,counts,snapshot):
     """v17: the home page IS index.html.  Rewrite only its marked regions (the crawlable landing content
     inside <main> and the WebSite/Organization JSON-LD) and data/site-copy.js, so hand edits elsewhere in
     index.html survive.  Idempotent: CI reruns this and checks git diff."""
-    about=site_copy.home_about(counts)
     hero=site_copy.home_hero()
     hubA={x['id']:x for x in json.loads((ROOT/'data/catholic-hub.json').read_text())['authors']};lib=json.loads((ROOT/'data/library.json').read_text());libw={w['id']:w for w in lib['works']};have=set(portrait_ids())
     # Saints first (design refresh, November 17, 2026): each portrait carries the book to begin with, a hosted work by that person.
@@ -237,7 +236,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'home':about,'hero':hero,'paths':paths,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'homeNewsletter':site_copy.home_newsletter(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -653,7 +652,7 @@ def reading_actions(w,PE,pd):
     rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
     if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>'
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
-    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'<details class="mw-d"><summary class="btn ghost mw-toggle">More ways to read</summary><div class="more-ways">'+rows+'</div></details></div>'
+    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'<details class="mw-d"><summary class="btn ghost mw-toggle">More ways to read</summary><div class="more-ways"><h2 class="sr-only">More ways to read</h2>'+rows+'</div></details></div>'
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'

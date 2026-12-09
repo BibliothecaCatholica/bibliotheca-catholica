@@ -33,7 +33,7 @@ class Resilience(unittest.TestCase):
         title=re.search(r'<title>(.*?)</title>',s)[1]
         self.assertEqual(title,copy['homeTitle'])
         for k in ('og:title','twitter:title'):self.assertIn('content="'+title+'"',re.search(r'<meta (?:name|property)="'+k+'"[^>]+>',s)[0])
-        self.assertNotIn('master library',copy['home'].lower());self.assertNotIn('master library',copy['about'].lower())
+        self.assertNotIn('master library',copy['hero'].lower());self.assertNotIn('master library',copy['about'].lower())
     def test_source_fields_have_safe_schemes(self):
         hub=json.loads((ROOT/'data/catholic-hub.json').read_text());lib=json.loads((ROOT/'data/library.json').read_text())
         urls=[e['source'] for w in lib['works'] for e in w['editions']]

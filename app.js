@@ -828,5 +828,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mainnav
 document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()});
 document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
+/* Dec 9, 2026: on touch tablets (wide, no hover) a list cannot open by hover, so the first tap on a group opens it and a second tap follows the link */
+document.addEventListener('click',function(e){var wide=window.matchMedia&&matchMedia('(min-width:721px) and (hover:none)').matches;var l=e.target.closest&&e.target.closest('.nav-gl');
+  Array.prototype.forEach.call(document.querySelectorAll('.nav-g.nav-open'),function(g){if(!l||g!==l.parentNode)g.classList.remove('nav-open')});
+  if(!wide||!l||!l.parentNode.querySelector('.nav-sub'))return;var g=l.parentNode;if(!g.classList.contains('nav-open')){e.preventDefault();g.classList.add('nav-open')}});
 route();gaPageView();if(window.BCBoot)window.BCBoot.ready();
 })();

@@ -61,8 +61,8 @@ class TestAnalytics(unittest.TestCase):
             '  X-Robots-Tag: noindex\n'
         ))
         blocks = re.split(r'\n(?=\S)', text.strip())
-        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/*'])
-        bare = blocks[2]
+        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/fonts/*', '/assets/*', '/*'])  # cache rules sit before the bare rule, which test_security_headers reads to the end
+        bare = blocks[4]
         self.assertNotIn('X-Robots-Tag', bare)
         self.assertNotIn('noindex', bare)
 

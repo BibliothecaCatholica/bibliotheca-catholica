@@ -94,3 +94,10 @@ input::placeholder{color:var(--muted);opacity:1}
 html.js .topbar:not(.search-open) .searchwrap{display:none}
 html.js .topbar.search-open .searchwrap{display:block}
 .mainnav a.nav-search[aria-expanded=true]{color:var(--rubric);border-bottom-color:var(--rubric)}
+
+/* Target size (December 9, 2026, WCAG 2.2 2.5.8): footer and home links are at least 24 px tall; links inside a sentence keep the sentence's line. */
+.footer-links a{display:inline-flex;align-items:center;min-height:28px}
+.footer .footer-newsletter .nl-btn,.footer-about summary,.home-all a,.hero-credit a{display:inline-flex;align-items:center;min-height:28px}
+.footer-credit-line a{display:inline-block;min-height:24px;line-height:24px}
+/* Touch tablets (721 px and wider, no hover): the first tap on a group opens its list, the second follows the link (app.js, .nav-open) */
+@media(min-width:721px){.nav-g.nav-open>.nav-sub{display:block}}

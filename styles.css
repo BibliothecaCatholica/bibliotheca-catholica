@@ -1,6 +1,6 @@
 :root{
-  --bg:#f6f0e2; --bg2:#efe6d2; --card:#fffaf0; --ink:#2a2118; --ink2:#5a4b3a; --muted:#6f604b;
-  --rubric:#8b1e2d; --rubric2:#a8323f; --on-rubric:#fff8ea; --gold:#b8892d; --gold-ink:#80601a; --gold2:#d9b45a; --line:#e0d3b8; --field:#94805c; --blue:#1f3a5f;
+  --bg:#faf6ec; --bg2:#f2ead6; --card:#fffdf6; --ink:#1c1a2e; --ink2:#443f5a; --muted:#5d5871;
+  --rubric:#8b1e2d; --rubric2:#a8323f; --on-rubric:#fff8ea; --gold:#b8892d; --gold-ink:#7a5a14; --gold2:#d9b45a; --line:#e2d8bf; --field:#94805c; --blue:#1f3a5f;
   --shadow:0 1px 2px rgba(60,40,10,.06),0 6px 22px rgba(60,40,10,.07);
   --serif:"EB Garamond","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
   --display:"Cormorant Garamond","EB Garamond",Georgia,serif;
@@ -11,14 +11,14 @@
   --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
 }
 [data-theme=dark]{
-  --bg:#161412; --bg2:#1e1b18; --card:#24201c; --ink:#ece4d4; --ink2:#cfc5b4; --muted:#a89e8e;
-  --rubric:#e8838c; --rubric2:#f2919a; --on-rubric:#161412; --gold:#d9b45a; --gold-ink:#d9b45a; --gold2:#e9c46a; --line:#36302a; --field:#84796a; --blue:#8fb3e0;
+  --bg:#1c1a2e; --bg2:#25223c; --card:#2a2744; --ink:#faf6ec; --ink2:#e3dccd; --muted:#b9b3c8;
+  --rubric:#e8838c; --rubric2:#f2919a; --on-rubric:#1c1a2e; --gold:#d9b45a; --gold-ink:#f4d58a; --gold2:#e9c46a; --line:#3d3959; --field:#84796a; --blue:#8fb3e0;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.35);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.55;font-variant-numeric:oldstyle-nums;
-  background-image:radial-gradient(circle at 20% -10%,rgba(184,137,45,.10),transparent 40%),radial-gradient(circle at 110% 10%,rgba(139,30,45,.07),transparent 35%);background-attachment:fixed}
+  }
 a{color:var(--rubric);text-decoration-thickness:.06em;text-underline-offset:.18em}
 a:hover{color:var(--rubric2)}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:99;background:var(--card);padding:6px 10px}

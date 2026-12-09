@@ -106,7 +106,7 @@ def home_hero():
      +HERO_IMG+'</div><p class="hero-credit">'+HERO_CREDIT+'</p></section>')
 def home_paths(n,people=()):
     """people: [(id, name, dates, work id, work title)] with self-hosted portraits; the work is the book to begin with."""
-    gallery=''.join('<li><span class="pt" style="--pt:112px" aria-hidden="true"><img src="/assets/portraits/'+E(i)+'.webp" width="112" height="112" loading="lazy" decoding="async" alt=""></span>'
+    gallery=''.join('<li><span class="pt" style="--pt:112px"><img src="/assets/portraits/'+E(i)+'.webp" width="112" height="112" loading="lazy" decoding="async" alt="Portrait of '+E(nm)+'"></span>'
                     '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+E(d)+'</p>'
                     +('<p class="bk">Begin with <a href="/work/'+E(w)+'/"><cite>'+E(t)+'</cite></a></p>' if w else '')+'</li>' for i,nm,d,w,t in people)
     links=''.join('<li>'+a(h,l)+' <span class="muted">'+E(d)+'</span></li>' for h,l,d in HOME_LINKS)

@@ -160,13 +160,16 @@ def disclosure_line():
     """The one-line FTC disclosure (rule 7), the same markup as app.js discl() and build_print_editions."""
     m=re.search(r"\bline:\s*'([^']+)'",_affiliates());assert m
     return '<p class="disclosure small">'+E(m.group(1))+' <a href="/disclosure/">Details</a>.</p>'
-def link(text=None):
+def link(text=None, position='study_panel', variant='default'):
     name,url=partner()
-    return '<a class="study-partner-link" href="'+E(url)+'" target="_blank" rel="noopener sponsored">'+(E(text) if text else E(LINK_TEXT))+'</a>'
+    return ('<a class="study-partner-link" href="'+E(url)+'" target="_blank" rel="noopener sponsored" '
+            'data-magisterium-cta="" data-cta-position="'+E(position)+'" data-cta-variant="'+E(variant)+'">'
+            +(E(text) if text else E(LINK_TEXT))+'</a>')
 def ask_button():
     """A compact Ask control for use beside a vatican.va link. The page already carries the disclosure line."""
     _,url=partner()
     return ('<a class="study-ask-btn" href="'+E(url)+'" target="_blank" rel="noopener sponsored" '
+            'data-magisterium-cta="" data-cta-position="vatican_ask" data-cta-variant="ask_button" '
             'aria-label="Ask Magisterium AI about this document">'+E(ASK_BTN_TEXT)+'</a>')
 def is_vatican_url(url):
     return bool(re.match(r'https?://(?:[a-z0-9-]+\.)*vatican\.va(?:/|$)', (url or ''), re.I))
@@ -177,6 +180,68 @@ def _questions(items):
 def _note():
     return ('<p class="small muted study-partner-note">'+E(INDEPENDENT)+' '
             '<a href="'+E(WHY_HREF)+'">'+E(WHY_LABEL)+'</a>.</p>')
+CONTEXTUAL_CTAS={
+ 'text_inline':{
+  'heading':'Cross-reference this passage',
+  'copy':'Want to cross-reference this passage against the Catechism and Magisterial documents without AI hallucinations? Try Magisterium AI.',
+  'cta':'Try Magisterium AI ↗',
+  'position':'text_inline',
+  'variant':'primary_text_crossref',
+ },
+ 'reading_guide_box':{
+  'heading':'Study with Magisterium AI',
+  'copy':'Studying this season’s readings? Explore the Church Fathers and Magisterial commentary on these passages with Magisterium AI.',
+  'cta':'Explore with Magisterium AI ↗',
+  'position':'reading_guide_box',
+  'variant':'seasonal_reading_guide',
+ },
+ 'search_helper':{
+  'heading':'Go deeper with Magisterium AI',
+  'copy':'Looking for deeper theological synthesis across Church documents, councils, and the Catechism? Try Magisterium AI alongside your library search.',
+  'cta':'Try Magisterium AI ↗',
+  'position':'search_helper',
+  'variant':'search_synthesis_helper',
+ },
+}
+def study_prompt_text(prompt_kind, subject=None):
+    """Build a ready-to-paste Magisterium AI study prompt for deep content, author, or reading pages."""
+    s=(subject or '').strip()
+    if prompt_kind=='summa':
+        topic=s or 'this Summa Theologiae passage'
+        return 'Explain '+topic+' in light of the Catechism of the Catholic Church and relevant Ecumenical Councils, with exact citations.'
+    if prompt_kind=='author':
+        who=s or 'the Church Fathers and Catholic authors'
+        return 'Summarize the key theological contributions of '+who+' and show where their writings are cited in the Catechism or Magisterial documents.'
+    if prompt_kind=='reading':
+        guide=s or 'this reading guide'
+        return 'Provide Patristic and Magisterial commentary on the readings in '+guide+', with primary source citations.'
+    return ''
+def contextual_cta(kind, disclosure=True, prompt_kind=None, subject=None):
+    """Reusable, non-intrusive contextual Magisterium AI CTA for deep content, reading, and search pages."""
+    c=CONTEXTUAL_CTAS[kind]
+    hid='mag-cta-'+kind
+    pk=prompt_kind or ('reading' if kind=='reading_guide_box' else None)
+    prompt=study_prompt_text(pk, subject) if pk else ''
+    if prompt:
+        _,url=partner()
+        action=(
+            '<div class="study-prompt-box">'
+            '<p class="study-prompt-label">Ready-to-paste study prompt</p>'
+            '<p class="study-prompt-text">'+E(prompt)+'</p>'
+            '</div>'
+            '<div class="study-prompt-actions">'
+            '<button type="button" class="btn ghost study-prompt-copy" data-study-prompt="'+E(prompt)+'" data-cta-position="'+E(c['position'])+'">Copy Study Prompt</button>'
+            '<a class="btn study-partner-link" href="'+E(url)+'" target="_blank" rel="noopener sponsored" data-magisterium-cta="" data-cta-position="'+E(c['position'])+'" data-cta-variant="study_prompt_v1">Open in Magisterium AI ↗</a>'
+            '</div>'
+        )
+    else:
+        action='<p class="study-partner-act">'+link(c['cta'], position=c['position'], variant=c['variant'])+'</p>'
+    return ('<aside class="study-partner study-partner-contextual" aria-labelledby="'+E(hid)+'">'
+            '<p class="study-partner-label">A tool we recommend</p>'
+            '<h2 id="'+E(hid)+'">'+E(c['heading'])+'</h2>'
+            '<p>'+E(c['copy'])+'</p>'
+            +action
+            +_note()+(disclosure_line() if disclosure else '')+'</aside>')
 def panel(route):
     """The panel for one of PANEL_ROUTES: label, heading, the page's sentences, questions, one link, and the disclosure line."""
     assert route in PANEL_ROUTES,route
@@ -288,6 +353,12 @@ def placement_files():
     files={r+'/index.html' for r in PAGES}
     files.add('index.html')  # the home page
     files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
+    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'})
+    sp=ROOT/'docs/static-pages.txt'
+    if sp.exists():
+        for line in sp.read_text(encoding='utf-8').split():
+            if (line.startswith('summa/') and line.count('/')>=3) or line.startswith('author/') or (line.startswith('reading/') and line.count('/')==2 and line!='reading/advent-2026/index.html'):
+                files.add(line)
     return files
 STUDY_START='<!-- study-partner:start -->';STUDY_END='<!-- study-partner:end -->'
 def write_study(path=None):

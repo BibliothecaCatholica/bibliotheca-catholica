@@ -1,4 +1,29 @@
 # Bibliotheca Catholica
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /data/texts/
+Disallow: /drafts/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /data/texts/
+Disallow: /drafts/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /data/texts/
+Disallow: /drafts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /data/texts/
+Disallow: /drafts/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /data/texts/
+Disallow: /drafts/
+
 User-agent: *
 Allow: /
 Disallow: /data/texts/

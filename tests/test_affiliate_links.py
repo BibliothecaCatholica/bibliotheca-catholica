@@ -232,7 +232,7 @@ class AffiliateLinkTests(unittest.TestCase):
             head = html[:html.index('<main')] if '<main' in html else html
             self.assertNotIn(MAG, head, name + ': header')
             self.assertNotIn(MAG, html[html.index('<footer'):], name + ': footer')
-            if name.startswith('author/') or '/ch/' in name or '/story/' in name or re.match(r'summa/[^/]+/', name) or name.startswith('reading/advent'):
+            if '/ch/' in name or '/story/' in name or re.match(r'^summa/[^/]+/index\.html$', name) or name.startswith('reading/advent'):
                 self.assertNotIn(MAG, html, name)
         after = {'magisterium': '</ul>', 'councils': 'class="council-note', 'summa': 'class="dl-row"', 'study': 'id="scans"'}
         for r in SP.PANEL_ROUTES:

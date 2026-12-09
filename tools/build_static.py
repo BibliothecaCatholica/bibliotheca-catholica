@@ -21,7 +21,7 @@ from auto_layout import LABEL as AUTO_LABEL
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
 # Profiles we can verify belong to the project: the GitHub organization (this repo) and
 # X (@BiblioCatholica), whose profile links back to bibliothecacatholica.com (checked 2026-11-03).
-SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica']
+SAME_AS=['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com']
 HOME_TITLE='Bibliotheca Catholica · a library of libraries'
 HOME_DESC='A free Catholic reading room and curated resource index. Read classic texts online, compare editions, and explore saints, Church documents, and source texts.'
 DESC_MIN,DESC_MAX=120,160
@@ -158,10 +158,12 @@ EPUBS=json.loads((ROOT/'data/epubs.json').read_text())['epubs'] if (ROOT/'data/e
 from r2_links import R2Links  # noqa: E402  (Round 8, Job B3: links to verified R2 uploads only)
 R2L=R2Links.load()
 COVER_OG={}  # work id -> (edition id, alt text), filled in main() for hosted works with a rendered cover
+ORG_LD={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':'Bibliotheca Catholica','url':SITE,'logo':SITE+'assets/og-image.png','sameAs':['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com']}
 def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
     url=SITE+(route+'/' if route else '');t=E(title);d=E(desc)
     s=LD_RE.sub('',tpl)
-    if jsonld:s=s.replace('</head>','<!-- jsonld:start -->'+''.join(ld(x) for x in jsonld)+'<!-- jsonld:end -->\n</head>',1)
+    all_ld=[ORG_LD]+list(jsonld)
+    s=s.replace('</head>','<!-- jsonld:start -->'+''.join(ld(x) for x in all_ld)+'<!-- jsonld:end -->\n</head>',1)
     s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<base href="/">',1)
     sub=lambda pat,rep,s:re.sub(pat,lambda m:rep,s,count=1,flags=re.S)
     s=sub(r'<title>.*?</title>','<title>'+t+'</title>',s)
@@ -235,7 +237,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'home':about,'hero':hero,'paths':paths,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'homeNewsletter':site_copy.home_newsletter(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'home':about,'hero':hero,'paths':paths,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'homeNewsletter':site_copy.home_newsletter(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -272,7 +274,7 @@ def plan_day_html(d):
 def plan_html(P):
     return (crumb_html(('Reading Lists','reading/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
       '<ol class="plan-days">'+''.join(plan_day_html(d) for d in P['days'])+'</ol>'
-      '<p class="small plan-foot">Every reading opens in the on-site reader at the start of the passage. The editions are public domain in the United States ('+a('/rights/','how rights are determined')+'). '+a('/reading/','All reading lists')+'.</p>'+(site_copy.newsletter_box() if P['id']=='advent-2026' else ''))
+      '<p class="small plan-foot">Every reading opens in the on-site reader at the start of the passage. The editions are public domain in the United States ('+a('/rights/','how rights are determined')+'). '+a('/reading/','All reading lists')+'.</p>'+(site_copy.newsletter_box() if P['id']=='advent-2026' else study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=P['t'])))
 def list_item_title(i,gid,libw):
     """A reading-list entry's title: its edition guide, else its reading-room works (Phase A: the 14 entries
     that carry only `workIds` rendered as ": description"), else its own title and author. Never empty."""
@@ -336,6 +338,7 @@ def related_authors(out,lib,ra_badge):
           +'<h2>In our library</h2><ul>'+li+'</ul>'+(('<h2>Other works online</h2><ul>'+other+'</ul>') if other else '')
           +'<h2>More sources</h2><ul>'+''.join('<li>'+a(x['url'],x['label'],True)+'</li>' for x in ra['sources'])+'</ul>'
           +'<h2>At a glance</h2><p>'+E('Born '+str(ra['born'])+', died '+str(ra['died'])+'. '+ra['badge']+': '+ra['tradition']+'. Sources checked '+ra['checked']+'.')+'</p>'
+          +study_partner.contextual_cta('text_inline',prompt_kind='author',subject=ra['name'])
           +'<p>'+a('/related/','Related Christian writers')+' · '+a('/library/','Selected library')+'</p>')
         n=len(mine)
         d=fit([ra['desc']])
@@ -564,7 +567,7 @@ def summa_pages(out,lib):
               +'<h2 class="q-contents-h">'+('The article' if len(q['articles'])==1 else 'The '+str(len(q['articles']))+' articles')+'</h2>'+arts.replace('<ol class="text-parts">','<ol class="text-parts q-contents">',1)
               +'<div class="ch-end summa-end"><p>'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>, '+a('/summa/'+P['slug']+'/',P['name'])+', question '+str(q['n'])+'.</p>'
               +'<p><a href="'+E(reader(P,q['heading']))+'">Read in the reading room</a> · '+a(na(P,q),'This question at New Advent',True)+'</p></div>'
-              +NOTICE(P)+nav+DETAILS(P))
+              +NOTICE(P)+nav+study_partner.contextual_cta('text_inline',prompt_kind='summa',subject=qref(P,q)+': '+q['title'])+DETAILS(P))
         out[qpath(P,q)]=('Summa Theologiae '+qref(P,q)+': '+q['title']+' · Bibliotheca Catholica',
             fit(['Summa Theologiae, %s, question %d: %s.'%(P['name'],q['n'],q['title'].rstrip('?.')),'The question’s opening and its %d article%s, by Thomas Aquinas, free in English.'%(len(q['articles']),'' if len(q['articles'])==1 else 's')],DESC_EXTRA),
             body,[{'@context':'https://schema.org','@type':'Chapter','name':'Question '+str(q['n'])+'. '+q['title'],'url':SITE+qpath(P,q)+'/','position':q['n'],'isPartOf':{'@type':'Book','name':'Summa Theologiae, '+P['name'],'url':SITE+'summa/'+P['slug']+'/','author':ld_by},'isAccessibleForFree':True,'inLanguage':'English'},crumbs(*CQ)])
@@ -582,7 +585,7 @@ def summa_pages(out,lib):
               +'<div class="ch-end summa-end"><p class="ch-orn" aria-hidden="true">❦</p><p>End of Article '+str(x['n'])+'</p>'
               +'<p>'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>, '+a('/summa/'+P['slug']+'/',P['name'])+', '+a('/'+qpath(P,q)+'/','question '+str(q['n'])+', '+q['title'])+', article '+str(x['n'])+'. About '+str(max(1,round(x['words']/200)))+' min.</p>'
               +'<p><a href="'+E(reader(P,x['heading']))+'">Read in the reading room</a> · '+a(na(P,q,x),'This article at New Advent',True)+'</p></div>'
-              +NOTICE(P)+nav+DETAILS(P,fl))
+              +NOTICE(P)+nav+study_partner.contextual_cta('text_inline',prompt_kind='summa',subject=aref(P,q,x)+': '+x['title'])+DETAILS(P,fl))
         if (P['slug'],q['n'],x['n'])==('1',2,1):
             assert re.search(r'Q\. 3, Art\. 4',text)
             body+='<aside><h2>References in this article</h2>'+a('/summa/1/q3/a4/','I, q. 3, a. 4 · Whether essence and existence are the same in God?')+'</aside>'
@@ -783,7 +786,7 @@ def main():
         more=[a(l['url'],l['label'],True) for l in au.get('links') or [] if l.get('url') and l['url'] not in shown and not re.search(r'isidore\.co/(CalibreLibrary/|get/|calibre/get)',l['url'])]
         if au.get('qid'):more.append(a('https://www.wikidata.org/wiki/'+au['qid'],'Wikidata '+au['qid'],True))
         extra=('<h2>At a glance</h2><p>'+E(' '.join(facts))+'</p>' if facts else '')+(('<h2>More sources</h2><ul>'+''.join('<li>'+x+'</li>' for x in more)+'</ul>') if more else '')
-        body=body.replace('<p>'+a('/authors/','All authors')+'</p>',extra+'<p>'+a('/authors/','All authors')+' · '+a('/timeline/','Timeline')+(' · '+a('/doctors/','Doctors of the Church') if au.get('doctor') else '')+'</p>')
+        body=body.replace('<p>'+a('/authors/','All authors')+'</p>',extra+study_partner.contextual_cta('text_inline',prompt_kind='author',subject=au['name'])+'<p>'+a('/authors/','All authors')+' · '+a('/timeline/','Timeline')+(' · '+a('/doctors/','Doctors of the Church') if au.get('doctor') else '')+'</p>')
         body=crumb_html(('Authors','authors/'),(au['name'],''))+body
         role=desc or au.get('wikiDesc') or ''
         d=fit([au['name']+years(au)+(', '+era if era else '')+':',(role.rstrip('.')+'.') if role else 'Catholic author.'],
@@ -875,7 +878,7 @@ def main():
         out['editions/'+ed['id']]=(ed['t']+': Editions & Translations · Bibliotheca Catholica',md,body,[crumbs(('Editions & Translations','editions/'),(ed['t'],'editions/'+ed['id']+'/'))])
     for L in guide['lists']:
         items=''.join('<li>'+list_item_title(i,gid,libw)+(': '+E(i['b']) if i.get('b') else '')+'</li>' for i in L['items'])
-        body=head('Reading list',L['t'],L.get('sub',''))+'<ol>'+items+'</ol><p>'+a('/reading/','All reading lists')+'</p>'
+        body=head('Reading list',L['t'],L.get('sub',''))+'<ol>'+items+'</ol>'+study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=L['t'])+'<p>'+a('/reading/','All reading lists')+'</p>'
         md=fit([L['t']+', a Catholic reading list:',L.get('sub','').rstrip('.')+'.'],((str(len(L['items']))+' books, with edition guides and free texts.',str(len(L['items']))+' books.'),)+DESC_EXTRA)
         out['reading/'+L['id']]=(L['t']+' · Reading Lists · Bibliotheca Catholica',md,crumb_html(('Reading Lists','reading/'),(L['t'],''))+body,[crumbs(('Reading Lists','reading/'),(L['t'],'reading/'+L['id']+'/'))])
     # v20 dated reading plans (data/reading-plans.json from tools/build_reading_plans.py); see docs/READING-GUIDES.md
@@ -934,6 +937,7 @@ def main():
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
+        if k=='isidore':extra=(extra or '')+study_partner.contextual_cta('text_inline',prompt_kind='author')
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
@@ -952,7 +956,7 @@ def main():
     # Steering C (2026-11-03) help guides: same HTML as the app (data/guides.js, written by tools/build_guides.py from tools/guide_pages.py)
     gj=json.loads((ROOT/'data/guides.js').read_text().strip()[len('window.GUIDES='):-1]);sys.path.insert(0,str(ROOT/'tools'));import guide_pages
     for k,g in gj.items():
-        out['guides/'+k]=(g['title']+' · Bibliotheca Catholica',guide_pages.PAGES[k]['desc'],g['html'],[crumbs((g['title'],'guides/'+k+'/'))])
+        out['guides/'+k]=(g['title']+' · Bibliotheca Catholica',guide_pages.PAGES[k]['desc'],g['html'],list(guide_pages.PAGES[k].get('jsonld') or [])+[crumbs((g['title'],'guides/'+k+'/'))])
     # v19 Rites & Liturgy: same HTML as the app (data/rites.js, written by tools/build_rites.py from tools/rites_pages.py),
     # with the map inlined and shaded for the default layer so the pages work without JavaScript
     sys.path.insert(0,str(ROOT/'tools'));import rites_pages
@@ -967,7 +971,7 @@ def main():
     directory=head('Find a text','Search and browse the library','Use the search box for interactive results. Without JavaScript, browse the titles and authors below, or use your browser’s Find command.')
     directory+='<h2>Selected reading editions</h2><ul class="search-browse">'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+'</li>' for w in sorted(lib['works'],key=lambda w:w['title'].casefold()))+'</ul>'
     directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
-    directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'
+    directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'+study_partner.contextual_cta('search_helper')
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
     extra_pages=ROOT/'tools/static_extra.json'
@@ -1001,7 +1005,16 @@ def main():
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
     urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
-    (ROOT/'robots.txt').write_text('# Bibliotheca Catholica\nUser-agent: *\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\nSitemap: '+SITE+'sitemap.xml\n')
+    (ROOT/'robots.txt').write_text(
+        '# Bibliotheca Catholica\n'
+        'User-agent: OAI-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: Claude-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: Claude-User\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: PerplexityBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: Googlebot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: *\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'Sitemap: '+SITE+'sitemap.xml\n'
+    )
     (ROOT/'404.html').write_text('''<!doctype html><html lang="en"><head>
 '''+GA_TAG+'''<meta charset="utf-8"><title>Not found · Bibliotheca Catholica</title><meta name="robots" content="noindex">
 <script>(function(){var p=location.pathname.replace(/^\\/+|\\/+$/g,'').replace(/\\/index\\.html$/,'');

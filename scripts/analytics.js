@@ -9,7 +9,7 @@
  */
 (function(root){
 'use strict';
-var EVENTS=['page_view','search','open_text','reader_section','listen_play','listen_complete','outbound_click','filter_use','support_click','theme_toggle','saint_open','listen_open'];
+var EVENTS=['page_view','search','open_text','reader_section','listen_play','listen_complete','outbound_click','filter_use','support_click','theme_toggle','saint_open','listen_open','magisterium_affiliate_click','study_prompt_copied'];
 var MAX=100;
 function str(v){return String(v==null?'':v)}
 function cleanTerm(s){return str(s).replace(/\s+/g,' ').trim().toLowerCase().slice(0,MAX)}
@@ -114,11 +114,17 @@ function once(scope,key){var s=SEEN[scope]||(SEEN[scope]={});if(s[key])return fa
 function reset(scope){delete SEEN[scope]}
 /* BC_CLICK_KINDS: a page outside app.js may set window.BC_CLICK_KINDS (for example ['affiliate'] on /study/, owner-approved
    2026-11-19) so that only outbound_click events of those link kinds are sent there, and nothing else from this handler. */
-function onClick(e){try{var t=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!t)return;var only=root.BC_CLICK_KINDS;
+function copyPrompt(txt){if(!txt)return;if(root.navigator&&root.navigator.clipboard&&root.navigator.clipboard.writeText){root.navigator.clipboard.writeText(txt).catch(function(){})}else if(root.document){var ta=root.document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';root.document.body.appendChild(ta);ta.select();try{root.document.execCommand('copy')}catch(err){}root.document.body.removeChild(ta)}}
+function onClick(e){try{var pb=e.target&&e.target.closest?e.target.closest('.study-prompt-copy[data-study-prompt]'):null;
+  if(pb){copyPrompt(pb.getAttribute('data-study-prompt'));var orig=pb.textContent;pb.textContent='Copied!';clearTimeout(pb._t);pb._t=setTimeout(function(){pb.textContent=orig||'Copy Study Prompt'},1800);
+    var pcp=(context()&&context().path)||(root.location&&root.location.pathname)||'/';track('study_prompt_copied',{page_path:pcp,cta_position:pb.getAttribute('data-cta-position')||'inline'});return}
+  var t=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!t)return;var only=root.BC_CLICK_KINDS;
   var sup=t.closest('[data-support]');if(sup&&!only)track('support_click',{target:sup.getAttribute('data-support')});
   var href=t.getAttribute('href')||'';if(!/^https?:\/\//i.test(href))return;var d=domain(href);if(!d||d==='bibliothecacatholica.com')return;
   var ot=t.getAttribute('data-open-text');
   var kind=linkKind(d,{publisher:t.getAttribute('data-pub'),substack:!!t.closest('#ss-out'),source:!!ot});
+  if(t.hasAttribute('data-magisterium-cta')||hostIn(d,['magisterium.com'])){var cp=(context()&&context().path)||(root.location&&root.location.pathname)||'/';
+    track('magisterium_affiliate_click',{page_path:cp,cta_position:t.getAttribute('data-cta-position')||'inline',cta_variant:t.getAttribute('data-cta-variant')||'default'})}
   if(only){if(only.indexOf&&only.indexOf(kind)>=0)track('outbound_click',{link_domain:d,link_kind:kind});return}
   if(ot)track('open_text',{work_id:ot,text_source:'external',link_domain:d});
   /* listen_open (librivox): a work-page Listen link (class listen-btn) to LibriVox, once per work per page view */

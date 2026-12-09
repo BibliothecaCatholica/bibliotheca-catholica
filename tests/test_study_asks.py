@@ -40,7 +40,7 @@ class StudyAskTests(unittest.TestCase):
         m = main_of(read_page('index.html')); b = SP.ask_block('home')
         self.assertIn(b, m)
         self.assertNotIn('study-partner-qs', b); self.assertNotIn('Questions to ask', b)
-        self.assertEqual(b.count('<a class="btn ghost study-partner-link" href="' + SP.partner()[1] + '" target="_blank" rel="noopener sponsored">'), 1)
+        self.assertEqual(b.count('<a class="btn ghost study-partner-link" href="' + SP.partner()[1] + '" target="_blank" rel="noopener sponsored" data-magisterium-cta="" data-cta-position="home"'), 1)
         self.assertLess(b.index('study-partner-link'), b.index(SP.INDEPENDENT)); self.assertLess(b.index(SP.INDEPENDENT), b.index('class="disclosure'))
 
     def test_section_ask_blocks_on_static_pages(self):

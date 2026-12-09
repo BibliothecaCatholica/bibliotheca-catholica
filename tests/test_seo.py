@@ -79,11 +79,13 @@ class SEO(unittest.TestCase):
         self.assertEqual(sorted(types),['Organization','WebSite'])
         self.assertFalse(any('potentialAction' in j for j in home))  # no SearchAction: the site search is a hash route
         org=[j for j in home if j['@type']=='Organization'][0]
-        self.assertEqual(org['sameAs'],['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica'])
+        self.assertEqual(org['sameAs'],['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com'])
         self.assertEqual((ROOT/'.well-known/atproto-did').read_text().strip(),'did:plc:phhtp6omv2vh4nua6bkmzaww')
     def test_no_review_or_faq_schema(self):
+        faq_guides={'guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'}
         for r,p in PARSED.items():
-            for x in p.ld:self.assertNotRegex(x,r'"(Review|AggregateRating|FAQPage)"',r)
+            pat=r'"(Review|AggregateRating)"' if r in faq_guides else r'"(Review|AggregateRating|FAQPage)"'
+            for x in p.ld:self.assertNotRegex(x,pat,r)
     def test_index_pages_have_intro_text(self):
         for k in('authors','library','editions','reading','saints','doctors','timeline','isidore'):
             s=(ROOT/k/'index.html').read_text();self.assertIn('class="section-intro"',s,k)

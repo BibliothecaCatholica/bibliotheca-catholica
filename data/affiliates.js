@@ -23,6 +23,8 @@
  *              Optional query parameter appended to publisher links instead, e.g. 'ref=bibliotheca'
  *              (Shopify / LeadDyno style programs such as Word on Fire, Sophia, or TAN).
  */
+var MAGISTERIUM_AFFILIATE_URL = 'https://www.magisterium.com/pro/micah';
+window.MAGISTERIUM_AFFILIATE_URL = MAGISTERIUM_AFFILIATE_URL;
 window.AFFILIATES = {
   bookshopId: '130222',
   bookshopShop: 'https://bookshop.org/shop/bibliotheca-catholica', // confirmed by the owner, 2026-11-03

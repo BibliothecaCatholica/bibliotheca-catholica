@@ -67,7 +67,7 @@ function rcard(r,sect){if(r.url===TAN_REFERRAL)return '<div class="rcard"><div c
 /* P1 (2026-11-29): a group link (data-nav lists its sections) is underlined for any of its sections; aria-current marks only the
    link to the page actually shown */
 function setNav(k){var r='/'+String(location.hash.replace(/^#\/?/,'')||window.BC_BOOT||'').split('?')[0].replace(/\/+$/,'')+'/';
-  document.querySelectorAll('.mainnav a').forEach(function(a){var g=a.dataset.nav,active=!!(g&&k&&(' '+g+' ').indexOf(' '+k+' ')>=0),here=k!==''&&a.getAttribute('href')===r;if(g)a.classList.toggle('on',active);if(here&&!g)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu')}
+  document.querySelectorAll('.mainnav a').forEach(function(a){var g=a.dataset.nav,active=!!(g&&k&&(' '+g+' ').indexOf(' '+k+' ')>=0),here=k!==''&&a.getAttribute('href')===r;if(g)a.classList.toggle('on',active);if(here&&!g)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});$('#mainnav').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');$('#menuBtn').setAttribute('aria-label','Open menu');if(!/^#\/?search/.test(location.hash)&&String(location.pathname||'').indexOf('/search')!==0&&typeof searchOpen==='function')searchOpen(false)}
 
 /* P2 (2026-11-29): a Copy button beside each sample Magisterium AI question. Added only when the clipboard is available
    (without JavaScript the questions are plain text to select); a <button>, not a link, so analytics.js sends nothing. */
@@ -433,7 +433,7 @@ function author(id,tab){
   var h='<a class="backlink" href="#/authors">← All authors</a> <a class="backlink" href="#/timeline/person/'+esc(a.id)+'">Find in timeline →</a><article class="au-page"><header class="au-head"><div class="detail-head">'+avatar(a,null,1)+'<div><div class="eyebrow">'+esc(ERA[a.era].label)+(a.century&&a.era!==ord(a.century)+'-century'?' · '+ord(a.century)+' century':'')+'</div><h1>'+esc(a.name)+'</h1><div class="dates">'+esc(dates(a))+'</div><div id="au-feast" class="au-feast"></div>'+badges(a,8)+'</div></div>'+
    '<p class="summary dropcap">'+esc(a.desc)+'</p>'+(!auHosted(a.id)?'<p class="au-intro" id="au-intro">'+esc(a.intro||'')+'</p>'+auBooks(a):a.extract?'<div class="extract"><p>'+esc(a.extract)+(a.extract.length>=595?'…':'')+'</p><p class="small wiki-credit"><a href="/credits/#wiki-'+esc(a.id)+'" aria-label="Text credit: Wikipedia excerpt, CC BY-SA 4.0">Text credit</a></p></div>':'')+portraitCredit(a)+
    '<div id="au-saint"></div><div class="au-key" id="au-key">'+key.map(function(k){return '<a class="chip" href="'+esc(k[1])+'" target="_blank" rel="noopener">'+esc(k[0])+' ↗</a>'}).join('')+'</div></header>'+
-   '<nav class="au-tabs" id="au-tabs" role="tablist" aria-label="Sections">'+AUTABS.map(function(t){return '<a role="tab" href="#/author/'+a.id+'/'+t[0]+'" data-t="'+t[0]+'" id="tab-'+t[0]+'">'+t[1]+' <span class="tc">…</span></a>'}).join('')+'</nav>'+
+   '<nav class="au-tabs" id="au-tabs" role="tablist" aria-label="Sections">'+AUTABS.map(function(t){return '<a role="tab" href="#/author/'+a.id+'/'+t[0]+'" data-t="'+t[0]+'" id="tab-'+t[0]+'">'+t[1]+' <span class="tc"></span></a>'}).join('')+'</nav>'+
    AUTABS.map(function(t){return '<section class="au-panel" role="tabpanel" id="tp-'+t[0]+'" aria-labelledby="tab-'+t[0]+'" hidden></section>'}).join('')+'</article>';
   render(h,'authors');document.title=a.name+' · Bibliotheca Catholica';
   CUR_AU={id:a.id,a:a,tab:'',n:{},ready:{}};
@@ -831,6 +831,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mainnav
 document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()});
 document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
+/* Dec 10, 2026: choosing a link in a section list closes the list at once (it reopens on the next hover or focus) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.nav-sub a'),g=a&&a.closest('.nav-g');if(g)g.classList.add('nav-shut')});
 /* Dec 9, 2026: on touch tablets (wide, no hover) a list cannot open by hover, so the first tap on a group opens it and a second tap follows the link */
 document.addEventListener('click',function(e){var wide=window.matchMedia&&matchMedia('(min-width:721px) and (hover:none)').matches;var l=e.target.closest&&e.target.closest('.nav-gl');
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g.nav-open'),function(g){if(!l||g!==l.parentNode)g.classList.remove('nav-open')});

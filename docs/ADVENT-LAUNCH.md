@@ -15,3 +15,7 @@ Runs November 29 through December 24. Preview data names November 22. Checklist 
 - [ ] Owner/implementation: record recovery contact and last known-good deployment before launch; check the first published post and first daily reading after release.
 
 No external drafts were read or published by this repository documentation task.
+
+## Manualist Press Christmas Novena link (December 10, 2026)
+
+An outside link card sits on `/reading/advent-2026/` after the list footer and before the newsletter box (`novena_card()` in `tools/site_copy.py`; the app twin reads `SITE_COPY.novena`). It names Manualist Press, says the text is transcribed from the 1878 Raccolta, and says the reminder signup is on their site. It links only `https://manualistpress.com/novenas/novena-christmas/`, with no UTM tags and no Amazon, Etsy, or Ko-fi pages. No new analytics event: clicks are `outbound_click` with `link_domain` `manualistpress.com`. After December 24 the owner decides whether it comes down or turns to past tense. Substack and X posts, and the reply to Michael Kenney, are the owner's and other channels' to approve and send; nothing was posted from here.

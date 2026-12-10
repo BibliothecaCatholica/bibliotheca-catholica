@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
+
+- `styles/polish.css` (see docs/DESIGN.md "Polish pass"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
+
 ### 2026-12-10, Claude (Claude Code): agents and automation audit (branch `claude/project-thread-1rugp0`)
 
 - One model for every tool: AGENTS.md rules, this file handoff, HOLDS parked work, [OPERATIONS](docs/OPERATIONS.md#agents-and-automation) who and what can write. The "Grok Bot" was a Research-role executor (Nov 3); it has no repo, Actions, or Cloudflare footprint.
@@ -55,11 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-09, Claude (Claude Code) and Antigravity: home redesign, site-wide palette, Calm Pass (merged #217 to #221)
 
 - Home, header, footer, oxblood and ivory palette, daily saint rotation, Manualist novena card (Claude); filter rail, reader contents drawer, Calm Pass CSS, `/study/` alignment (Antigravity). Source and design notes: docs/DESIGN.md "Home"; the Manualist card is `novena_card()` in `tools/site_copy.py`, to be reviewed after December 24.
-
-### 2026-12-07, Claude (Claude Code): edition pipeline, phase 1 (branches `docs/publication-standard`, `fix/draft-map-scans`)
-
-- New [publication standard](docs/PUBLICATION-STANDARD.md) (ten items) and generated [status](docs/PUBLICATION-STATUS.md): 67 of 152 hosted editions pass; 85 lack the chapter map and what follows from it. `tools/publication/publication_status.py` rewrites the table.
-- `fix/draft-map-scans`: scans no longer crash the chapter drafter. Drafts are unreviewed; nothing new is hosted or mapped. Open for the owner: books with no headings, and whether to build the `add-edition` runner job.
 
 ## Open items
 

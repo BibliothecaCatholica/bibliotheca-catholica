@@ -104,10 +104,20 @@ def home_hero():
 def home_dates(d):
     """Our own copy writes a range as "354 to 430" (AGENTS.md rule 5); the data keeps its en-dash."""
     return E(d.replace('\u2013',' to '))
+HOME_NOVENA_UNTIL='2026-12-24'
+def home_novena():
+    """December 10, 2026 (owner): the Manualist Press Christmas Novena is featured at the front of the home page for Advent, one
+    quiet block under the hero. The words are the same as novena_card(); one link, to their page only. It hides itself after
+    HOME_NOVENA_UNTIL (app.js, in the reader's own date); to take it down for good, delete this function and its use in home_paths()."""
+    return ('<section class="home-novena" id="home-novena" data-until="'+HOME_NOVENA_UNTIL+'" aria-labelledby="home-novena-h"><p class="k">Advent</p>'
+     '<h2 id="home-novena-h">A Christmas Novena for the last nine days of Advent</h2>'
+     '<p>Manualist Press, a small Catholic publisher, transcribed this novena from the 1878 <cite>Raccolta</cite> (December 16 to 24) and offers free daily email reminders, '
+     'so you can pray all nine days. The reminder signup is on their site, so your email goes to Manualist Press, not to us.</p>'
+     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></section>')
 def home_paths(n,people=()):
     """people: [(id, name, dates, work id, work title)] with self-hosted portraits; the work is the book to start with."""
     gallery=''.join(home_person(*p) for p in people)
-    return (HOME_TODAY
+    return (home_novena()+HOME_TODAY
      +'<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Four saints to begin with</h2><ul class="people-gallery">'+gallery+'</ul>'
      '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>')
 def home_person(i,nm,d,w,t):

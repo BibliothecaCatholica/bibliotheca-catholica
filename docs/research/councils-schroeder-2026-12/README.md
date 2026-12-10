@@ -101,3 +101,24 @@ Scores with **archive.org's OCR only**, because this PC has no Tesseract (the ap
 | **8 to 18 together** | **99.21%** | 678 of 85,783 |
 
 Councils 8 to 11 already pass the 99.5% gate on archive OCR alone. Rerun with `secondOcr` (`bash tools/setup-ocr.sh` first) for the figures to quote.
+
+## Canons only with the second OCR (December 10, 2026)
+
+The same `spec-canons.json`, run on the owner's PC with `secondOcr` (Tesseract 5.5.0, `eng+lat+ita`, chosen per line; the November records say 5.3.4, so the line choices may differ slightly from older runs). `canons-second-ocr/` holds the run records. No hand fixes and no verified words.
+
+| Council | Raw score | Unread of words | Words still to read for 99.5% |
+|---|---|---|---|
+| 8. Constantinople IV | 99.83% | 5 of 2,992 | passes |
+| 9. Lateran I | 99.57% | 6 of 1,396 | passes |
+| 10. Lateran II | 99.55% | 12 of 2,639 | passes |
+| 11. Lateran III | 99.73% | 18 of 6,651 | passes |
+| 12. Lateran IV | 99.39% | 120 of 19,687 | 22 |
+| 13. Lyons I | 99.62% | 33 of 8,582 | passes |
+| 14. Lyons II | 99.57% | 42 of 9,833 | passes |
+| 15. Vienne | 99.12% | 174 of 19,815 | 75 |
+| 16. Constance | 99.51% | 5 of 1,017 | passes |
+| 17. Basel, Ferrara, and Florence | 98.90% | 33 of 3,005 | 18 |
+| 18. Lateran V | 98.44% | 158 of 10,153 | 108 |
+| **8 to 18 together** | **99.29%** | 606 of 85,770 | 223 across four councils |
+
+Seven of the eleven meet the gate raw. Four need a hand pass: Lateran IV (22 words), Vienne (75), Basel (18), and Lateran V (108). Per rule 12 that pass belongs to the local vision model on Paladin, checked against the page images. As with Manning, the score counts known words only, so misread headings and canon numerals still need a look before hosting. Nothing here is hosted, and the pd-nonrenewal hosting batch still goes to the owner first.

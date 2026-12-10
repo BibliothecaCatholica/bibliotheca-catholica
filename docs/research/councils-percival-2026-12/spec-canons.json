@@ -1,0 +1,219 @@
+[
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+  "firstLeaf": 42,
+  "lastLeaf": 86,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      42,
+      86
+     ],
+     "begin": "^(THE NICENE CREED|THE CANONS OF THE 318|CAN[O0]N [IVXLCTUY1l]{1,8}[.,]?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-constantinople-i",
+  "firstLeaf": 202,
+  "lastLeaf": 231,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      202,
+      231
+     ],
+     "begin": "^(THE HOLY CREED WHICH|CANONS OF THE ONE HUNDRED|CAN[O0]N [IVXLCTUY1l]{1,8}[.,]?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-ephesus",
+  "firstLeaf": 232,
+  "lastLeaf": 283,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      232,
+      283
+     ],
+     "begin": "^(DECREE OF THE COUNCIL AGAINST NESTORIUS|The Decree of the same holy Synod|THE CANONS OF THE TWO HUNDRED|THE DEFINITION OF THE HOLY AND ECUMENICAL SYNOD|DECREE OF THE SYNOD IN THE MATTER|CAN[O0]N [IVXLCTUY1l]{1,8}[.,]?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-chalcedon",
+  "firstLeaf": 284,
+  "lastLeaf": 337,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      284,
+      337
+     ],
+     "begin": "^(THE CONDEMNATION SENT BY|THE DEFINITION OF FAITH OF THE COUNCIL|DECREE ON THE JURISDICTION|THE DECREE WITH REGARD|DECREE WITH REGARD|THE XXX CANONS|CAN[O0]N [IVXLCTUY1l]{1,8}[.,]?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
+  "firstLeaf": 338,
+  "lastLeaf": 364,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      338,
+      364
+     ],
+     "begin": "^(THE SENTENCE OF THE SYNOD|THE CAPIT|THE ANATHEMAS AGAINST OR)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-constantinople-iii",
+  "firstLeaf": 366,
+  "lastLeaf": 395,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      366,
+      395
+     ],
+     "begin": "^(THE SENTENCE AGAINST THE MONOTHEL|THE DEFINITION OF FAITH\\.?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ },
+ {
+  "ia": "sevenecumenicalc00perc",
+  "title": "THE SEVEN ECUMENICAL COUNCILS",
+  "sourceTitle": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "firstPublished": "1900",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
+  "firstLeaf": 590,
+  "lastLeaf": 628,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      590,
+      628
+     ],
+     "begin": "^(THE DEC\\w{2,4} OF THE HOLY, GREAT|THE CANONS OF THE HOLY AND ECUMENICAL SEVENTH|CAN[O0]N [IVXLCTUY1l]{1,8}[.,]?$)",
+     "end": "^(NOTES?\\b|Notes?\\b|Ancient Epitome|EXCURSUS|EXCUBSUS|HISTORICAL|INTRODUCT|GENERAL INTRO|EXTRACTS FROM|EXTEACTS|SESSION [IVXL]+\\.?$|THE (LETTER|EPISTLE|TOME|IMPERIAL|PROSPHON|DECKETAL|DECRETAL|ANATHEMATISMS OF THE EMPEROR)|LETT[EA]R|EPITOME|CONCILIABULUM|OBSERVATION OF|ZONARAS|BALSAMON|ARISTENUS)",
+     "rescue": "^(CANON [IVXLC]+\\.?|[IVXL]{1,5}\\.)$",
+     "dropNotes": true
+    }
+   ]
+  }
+ }
+]

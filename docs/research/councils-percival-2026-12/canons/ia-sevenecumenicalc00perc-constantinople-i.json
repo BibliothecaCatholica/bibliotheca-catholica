@@ -1,0 +1,37 @@
+{
+ "edition": "ia-sevenecumenicalc00perc-constantinople-i",
+ "ia": "sevenecumenicalc00perc",
+ "readGate": {
+  "gate": 0.995,
+  "words": 1290,
+  "unknown": 11,
+  "readRate": 0.9915,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1797,
+   "tesseract": 111
+  },
+  "leavesScored": [
+   202,
+   231
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "Pontic": 2,
+  "Anomeans": 1,
+  "Eudoxians": 1,
+  "Pneumatomachi": 1,
+  "Marcellians": 1,
+  "Bnt": 1,
+  "duction": 1,
+  "Intro": 1,
+  "Aristeri": 1,
+  "Tetradites": 1
+ }
+}

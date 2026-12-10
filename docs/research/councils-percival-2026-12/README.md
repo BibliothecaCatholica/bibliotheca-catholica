@@ -45,3 +45,22 @@ Most of these can be verified on the page images (`verifiedWords`) or counted by
 ## Method and toolchain
 
 `python3 tools/transcribe_scan.py spec.json --cache DIR --measure DIR` at `main` 013106ce0b3, with `secondOcr` (Tesseract `eng+lat+ita`, page images at scale 1). Tesseract is 5.3.4, as every earlier readGate records, built from the upstream tag with Ubuntu's 4.1.0 language data (home-infrastructure `windows/wsl/bibliotheca-setup.sh`). Checked first by re-measuring the November 23 Cassidy run record at its own commit (ff27086af79): identical. The whole volume took 21 minutes.
+
+## Canons only, anchors set by hand (December 10, 2026)
+
+`spec-canons.json` uses `canonsOnly` (`tools/transcribe_scan.py`, `canon_filter`), one region per council, with `begin` and `end` headings chosen from each council's own headings in the scan; `rescue` keeps a heading at the top of a page that the running-head rule would drop. Second OCR (Tesseract 5.5.0, `eng+lat+ita`, chosen per line); `canons/` holds the run records. No hand fixes and no verified words (rule 12). English only; no notes, epitomes, commentators (Zonaras, Balsamon, Aristenus), excursuses, historical introductions, extracts from the acts, or letters.
+
+| Council | Kept (leaves) | What is kept | Words kept | Raw score | Unread | Words still to read |
+|---|---|---|---|---|---|---|
+| 1. Nicaea I | 42 to 86 | the Creed and canons 1 to 20 (the 318 Fathers' preamble included); the spurious Arabic canons (from leaf 87) are left out | 2,412 | 99.63% | 9 | passes |
+| 2. Constantinople I | 202 to 231 | the Creed and canons 1 to 7 (the synodal letter to Theodosius is left out) | 1,290 | **99.15%** | 11 | 5 |
+| 3. Ephesus | 232 to 283 | the decree against Nestorius, the canons (1 to 8), the decree on the Creed, the definition against the Messalians, the decree on Eusebius and Cyril's matter of Euprepius; Cyril's letters and anathematisms are left out | 2,203 | **98.96%** | 23 | 12 |
+| 4. Chalcedon | 284 to 337 | the condemnation of Dioscorus, the Definition of Faith, the decrees on Jerusalem and Antioch, the Bishop of Ephesus, and Nicomedia, and the 30 canons | 3,627 | 99.70% | 11 | passes |
+| 5. Constantinople II | 338 to 364 | the Sentence, the Capitula, and the anathemas against Origen; Justinian's anathematisms and Vigilius's letter are left out | 5,495 | 99.84% | 9 | passes |
+| 6. Constantinople III | 366 to 395 | the Sentence against the Monothelites and the Definition of Faith; the Prosphoneticus and the letters are left out | 1,380 | 99.64% | 5 | passes |
+| 7. Nicaea II | 590 to 628 | the decree of the Second of Nicaea and its 22 canons; the 754 conciliabulum's definition (leaves 584 to 589) is left out | 6,481 | 99.54% | 30 | passes |
+| **1 to 7 together** | | | **22,888** | **99.57%** | 98 | |
+
+Five of the seven meet the gate raw. Constantinople I (5 words) and Ephesus (12 words) do not. Per rule 12 their hand pass belongs to the local model, checked against the page images.
+
+**Judgment calls to confirm.** Which documents count as "decrees" is an editorial choice: I kept each council's own definitions, sentences, anathemas, and decrees and left out letters, Cyril's anathematisms, and Justinian's imperial anathematisms. The Constantinople III Sentence is brief in this edition (5 words kept apart from the heading; the rest is the Definition). Chalcedon's canon IV prints as "CANON IT." and the pattern accepts it. The score counts known words only, so a misread heading or numeral (or a canon the heading pattern missed) does not show in it: before hosting, check each council's canon count against the printed list (20, 7, 8, 30, 22 here) and have the local model read the headings. Percival's Greek was not measured (the scorer counts Latin-alphabet words only).

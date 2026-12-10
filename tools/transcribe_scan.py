@@ -350,6 +350,8 @@ def canon_filter(cfg):
       and the state carries across leaves, so a canon that runs over a page break stays whole;
     - `dropNotes` cuts the page's footnote block (from the first line in the page's lower 70% that starts with a note number); use it
       only where the kept text has no numbered paragraphs of its own;
+    - `rescue` (a regex, for the whole spec) names more heading lines body() must not drop as running heads (every `begin` and `end`
+      line is already rescued); they go back in their place before the region decides what to keep;
     - `label` is removed from the start of a kept line (the printer's "Text." tag before a translation);
     - a region may also give `from` (a regex): its first kept line is the first line of the first leaf matching it, so a
       leaf can begin with history before the decrees do. Lines outside every region are dropped."""
@@ -387,6 +389,8 @@ def canon_filter(cfg):
                 out = out[:cut] if cut is not None else out
             break
         return out
+    rescue = [x for r in regions for x in (r.get('rescue'), r.get('begin'), r.get('end')) if x]  # begin and end headings are rescued too
+    keep.rescue = re.compile('|'.join(f'(?:{x})' for x in rescue)) if rescue else None
     return keep
 
 
@@ -629,7 +633,10 @@ def build(e, cache, V, unlimited=None):
                 paras.append([note_text(pending.pop(0))])
         for n_page, (height, ls) in enumerate(pages):
             ls = [l for l in ls if not is_stamp(l['text'], stamps)]
+            all_ls = ls
             ls = body(ls, height, heads, V)
+            if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
+                ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
             if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
                 ls, notes = canons(first_leaf + n_page, ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:

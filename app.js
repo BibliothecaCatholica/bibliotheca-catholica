@@ -385,7 +385,8 @@ function authors(opts){
     var out='',jump=[];
     if(AF.sort==='az'){L=L.slice().sort(function(a,b){return a.name.localeCompare(b.name)});if(L.length)out='<section class="au-grp"><ul class="au-list">'+L.map(row).join('')+'</ul></section>'}
     else{D.eras.forEach(function(e){var g=L.filter(function(a){return a.era===e.id});if(!g.length)return;jump.push('<button type="button" class="au-j" data-jump="'+e.id+'">'+esc(e.label)+'</button>&nbsp;<span class="au-jn">'+g.length+'</span>');
-      out+='<section class="au-grp" aria-labelledby="af-e-'+e.id+'"><h2 id="af-e-'+e.id+'" tabindex="-1">'+esc(e.label)+' <span>'+esc(e.range)+' · '+g.length+'</span></h2><ul class="au-list">'+g.map(row).join('')+'</ul></section>'})}
+      var open=!!(q||eras.length||tags.length)||!out;  /* polish pass 9: unfiltered, the directory opens on its first era and the rest fold */
+      out+='<details class="au-grp" aria-labelledby="af-e-'+e.id+'"'+(open?' open':'')+'><summary><h2 id="af-e-'+e.id+'" tabindex="-1">'+esc(e.label)+' <span>'+esc(e.range)+' · '+g.length+'</span></h2></summary><ul class="au-list">'+g.map(row).join('')+'</ul></details>'})}
     $('#af-jump').innerHTML=jump.length>1?jump.join(' · '):'';$('#af-jump').hidden=jump.length<2;
     $('#af-out').innerHTML=out||'<div class="empty">No authors match. Try clearing a filter.</div>'}
   draw();
@@ -394,7 +395,7 @@ function authors(opts){
   $('#af-sort').addEventListener('change',function(e){AF.sort=e.target.value;draw()});
   $('#af-era').addEventListener('change',function(e){AF.eras={};if(e.target.value)AF.eras[e.target.value]=true;draw()});
   if($('#af-tag'))$('#af-tag').addEventListener('change',function(e){AF.tags={};if(e.target.value)AF.tags[e.target.value]=true;draw()});
-  $('#af-jump').addEventListener('click',function(e){var b=e.target.closest('.au-j');if(!b)return;var t=document.getElementById('af-e-'+b.dataset.jump);if(t){t.scrollIntoView({block:'start'});t.focus({preventScroll:true})}});
+  $('#af-jump').addEventListener('click',function(e){var b=e.target.closest('.au-j');if(!b)return;var t=document.getElementById('af-e-'+b.dataset.jump);if(t){var dd=t.closest('details');if(dd)dd.open=true;t.scrollIntoView({block:'start'});t.focus({preventScroll:true})}});
 }
 /* ---------- v6: tabbed author profile ---------- */
 var AUTABS=[['works','Works'],['commentaries','Commentaries'],['buy','Buy the Books'],['related','Related']];
@@ -616,14 +617,14 @@ function season(d){d=d||new Date();var y=d.getFullYear();function easter(Y){var 
 function dailyPanel(R){var d=new Date(),s=season(d);var ds=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'}),iso=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
   var L=(R||[]).filter(function(r){return r.category==='Daily'});
   function u(x){return /catholicculture\.org\/culture\/liturgicalyear\/calendar\/day\.cfm$/.test(x)?x+'?date='+iso:x}
-  return '<section class="daily" id="pr-today" aria-labelledby="pr-today-h"><div class="daily-head"><div><div class="eyebrow">Hodie · today</div><h2 id="pr-today-h" tabindex="-1">'+esc(ds)+'</h2><p class="season"><span class="sw sw-'+s.c+'" aria-hidden="true"></span>'+esc(s.n)+'</p></div></div><div id="hodie-saints"></div><ul class="rows daily-links">'+L.map(function(r){return '<li><a href="'+esc(u(r.url))+'" target="_blank" rel="noopener">'+esc(r.name)+'</a> <span class="muted">'+esc(r.desc)+'</span></li>'}).join('')+'</ul></section>'}
+  return '<section class="daily" id="pr-today" aria-labelledby="pr-today-h"><div class="daily-head"><div><div class="eyebrow">Hodie · today</div><h2 id="pr-today-h" tabindex="-1">'+esc(ds)+'</h2><p class="season"><span class="sw sw-'+s.c+'" aria-hidden="true"></span>'+esc(s.n)+'</p></div></div><div id="hodie-saints"></div>'+(function(){function li(r){return '<li><a href="'+esc(u(r.url))+'" target="_blank" rel="noopener">'+esc(r.name)+'</a> <span class="muted">'+esc(r.desc)+'</span></li>'}return '<ul class="rows daily-links">'+L.slice(0,2).map(li).join('')+'</ul>'+(L.length>2?'<details class="daily-more"><summary>More daily readings</summary><ul class="rows daily-links">'+L.slice(2).map(li).join('')+'</ul></details>':'')})()+'</section>'}
 /* Pray audit (2026-11-30): a compact jump bar (buttons that scroll and focus, like the licensing page's .lic-j, because the
    hash router would read an #anchor as a route). Labels are the groups' short names (j) in data/prayers.js. */
 function prayersJump(){if(!PR)return '';var J=PR.groups.map(function(g,i){return ['pr-g-'+i,g.j||g.t]});J.push(['pr-rosary','Rosary'],['pr-res','Resources']);
   return '<nav class="pr-jump" aria-label="On this page"><ul>'+J.map(function(x){return '<li><button type="button" class="lic-j" data-jump="'+x[0]+'">'+esc(x[1])+'</button></li>'}).join('')+'</ul></nav>'}
 function prayerText(t){return esc(t).split('\n').map(function(l){return '<p>'+l.replace(/^(V\.|R\.)/,'<b class="vr">$1</b>')+'</p>'}).join('')}
 function prayersBlock(){if(!PR)return '';var dow=new Date().getDay();var today={1:0,6:0,4:1,2:2,5:2,3:3,0:3}[dow];
-  var h='<div class="callout">'+esc(PR.note)+' Tap a prayer to open it; tap <b>Latin</b> to see the Latin text.</div><div class="pr-wrap">';
+  var h='<p class="pr-caption">'+esc(PR.note)+' Tap a prayer to open it; tap <b>Latin</b> to see the Latin text.</p><div class="pr-wrap">';
   PR.groups.forEach(function(g,gi){h+='<div class="cat-title" id="pr-g-'+gi+'"><h2 tabindex="-1">'+esc(g.t)+'</h2></div><div class="pr-list">'+g.items.map(function(p){return '<details class="prayer" id="pr-'+p.id+'"><summary>'+esc(p.t)+'</summary><div class="pr-body"><div class="pr-en">'+prayerText(p.en)+'</div>'+(p.la?'<div class="pr-la" hidden lang="la">'+prayerText(p.la)+'</div>':'')+(p.note?'<p class="pr-note">'+esc(p.note)+'</p>':'')+'<div class="pr-tools">'+(p.la?'<button class="chip pr-lat" type="button">Latin</button>':'')+'<a class="chip" href="#/prayers/'+p.id+'">Link</a></div></div></details>'}).join('')+'</div>'});
   var R=PR.rosary;h+='<div class="cat-title" id="pr-rosary"><h2 tabindex="-1">The Holy Rosary</h2></div><div class="rosary"><ol class="ro-how">'+R.how.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><div class="ro-sets">'+R.sets.map(function(s,i){return '<div class="ro-set'+(i===today?' today':'')+'"><h3>'+esc(s.t)+'</h3><div class="ro-d">'+esc(s.d)+(i===today?' · <b>today</b>':'')+'</div><ol>'+s.m.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ol></div>'}).join('')+'</div></div></div>';
   return h}

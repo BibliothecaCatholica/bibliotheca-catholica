@@ -117,3 +117,22 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .footer-lower{border-top:1px solid var(--line);margin-top:var(--s-6);padding-top:var(--s-4)}
 .footer-credit-line{max-width:70ch;margin:0 auto;text-align:center;line-height:1.6}
 }
+@media screen{
+/* PR 9: prayers and the authors directory open calm. Folds: the first era opens, the rest sit under quiet headings; extra daily links fold. */
+details.au-grp>summary{list-style:none;cursor:pointer;position:relative;padding-right:28px}
+details.au-grp>summary::-webkit-details-marker{display:none}
+details.au-grp>summary h2{margin:0}
+details.au-grp>summary::after,.daily-more>summary::after{content:"";position:absolute;right:6px;top:.8em;width:8px;height:8px;border-right:1.5px solid var(--gold-ink);border-bottom:1.5px solid var(--gold-ink);transform:rotate(45deg)}
+details.au-grp[open]>summary::after,.daily-more[open]>summary::after{transform:rotate(-135deg);top:1em}
+details.au-grp{margin-bottom:var(--s-3)}
+.daily-more{margin-top:var(--s-2)}
+.daily-more>summary{position:relative;cursor:pointer;list-style:none;padding:var(--s-2) 28px var(--s-2) 0;font:500 17px var(--serif);color:var(--rubric)}
+.daily-more>summary::-webkit-details-marker{display:none}
+.pr-caption{font:italic 15px/1.5 var(--serif);color:var(--muted);max-width:60ch;margin:var(--s-4) 0}
+.pr-caption b{font-weight:600;font-style:normal}
+/* lower-page blocks: the recommended-tool box is a quiet hairline footnote, not a panel */
+.study-partner{max-width:46rem;margin-top:var(--s-7)}
+.study-partner h2{font-size:22px}
+.study-partner-qs li{font-size:16px}
+}
+@media(prefers-reduced-motion:no-preference){.daily-more>summary::after,details.au-grp>summary::after{transition:transform .2s ease}}

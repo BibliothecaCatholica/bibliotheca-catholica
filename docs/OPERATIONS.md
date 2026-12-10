@@ -80,6 +80,20 @@ One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decis
 - **Not visible from here:** GitHub installed apps, webhooks, secrets, and deploy keys (the API refuses them to agent sessions). The owner checks them under Settings, Integrations, and Settings, Webhooks.
 - **Branch protection.** `main` needs a PR and the validate check. `enforce_admins` is off, so the owner's own merges bypass it; only the owner can turn it on (Settings, Branches).
 
+## Where each kind of file lives
+
+| Kind of file | Home | Rule |
+|---|---|---|
+| Rules, handoff, parked work | This repo: `AGENTS.md`, `CENTRAL.md`, `HOLDS.md`, `docs/` | Edit in place; one source per question (see Agents and automation) |
+| Catalogue, provenance, source records | This repo: `data/library.json`, `data/sources/`, `docs/research/` run records | Source of truth; generated bundles are rebuilt, never hand-edited |
+| Original hosted text bytes | This repo: `data/texts/` | Never altered; checksums recorded |
+| Site code and generated pages | This repo, deployed from `main` by Cloudflare Pages (project `bibliotheca-catholica`) | Change generators, then regenerate |
+| Delivered text copy | `bibliotheca-texts`, exported by `tools/build_text_archive.py`, served at texts. by its own Pages project | Never edit by hand; re-export from here |
+| Large scans, PDFs, EPUB downloads | R2 bucket `bibliotheca-files`, served at files. (empty on December 10, 2026) | Upload only an owner-approved batch with `tools/r2_upload.py`; keys are immutable |
+| Private editorial roster and approvals | Private `bibliotheca-ops` repository | Never copy into this repo |
+| OCR runs, local-model hand passes, downloaded reference sources, kids and illustrated EPUBs, the Aquinas tool | The owner's home PC (Paladin) and the separate `aquinas` repository | Only checked results come here: a run record in `docs/research/` or a `local/` branch. Raw downloads and model files stay off this repo |
+| Secrets and tokens | Provider dashboards and local environment only | Never committed; agents use the proxy or a one-time local variable |
+
 ## Accounts and service map
 
 This is a responsibility checklist, not proof of dashboard access. Never commit passwords, API tokens, billing exports, or recovery codes.

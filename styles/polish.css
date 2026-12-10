@@ -139,11 +139,11 @@ details.au-grp{margin-bottom:var(--s-3)}
 @media screen{
 /* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
 main a,.footer a,.topbar a{text-decoration:none}
-main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):not([class*=btn]):not(.rb-btn),
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season,.wrow-acts,.see-all)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):not([class*=btn]):not(.rb-btn),
 .footer-lower a,.pr-caption a{
   background:linear-gradient(color-mix(in srgb,var(--gold-ink) 55%,transparent),color-mix(in srgb,var(--gold-ink) 55%,transparent)) 0 calc(100% - .02em)/100% 1px no-repeat;
   padding-bottom:.08em;text-decoration:none}
-main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):hover,
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season,.wrow-acts,.see-all)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):hover,
 .footer-lower a:hover{background-size:100% 2px;background-image:linear-gradient(var(--gold),var(--gold))}
 main a:focus-visible{text-decoration:none}
 /* list titles and navigation links: colour only; the hover shows a hairline */

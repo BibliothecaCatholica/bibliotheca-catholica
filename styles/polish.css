@@ -55,4 +55,6 @@ main label:has(>input[type=checkbox]){font:500 16px/1.3 var(--serif);color:var(-
 .tl-overview .chip{border:0;background:none;border-radius:0;padding:4px 0;margin-right:var(--s-4);font:500 17px var(--serif);color:var(--rubric);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;box-shadow:none}
 .tl-overview .chip:hover{color:var(--bronze)}
 @media(max-width:720px){main .page-head:not(.has-art) h1{font-size:var(--t-2xl,34px);line-height:1.1}.library-desk{padding-top:var(--s-4)}.au-tabs a{padding:9px 10px}}
+/* PR 5: disclosure summaries on tool pages are serif, in the page's own scale */
+main details>summary:not([class]),.tl-overview details>summary,.tl-method>summary,.ed-details>summary,details.more>summary{font:500 17px/1.4 var(--serif);color:var(--ink2)}
 }

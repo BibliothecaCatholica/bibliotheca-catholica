@@ -23,7 +23,7 @@ main dl dt,main dl dd{font-size:17px}
 /* code never breaks the column */
 main code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;overflow-wrap:anywhere;word-break:break-word}
 /* a primary button in dark mode keeps the oxblood, not a pink fill */
-html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
+html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn):not(:is(.home-hero,.hero-cta) .btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
 /* illuminated focus for every control, quiet and only on keyboard focus */
 :is(a,button,.btn,summary):focus-visible{outline:2px solid var(--focus,var(--blue));outline-offset:3px;border-radius:3px}
 [data-theme=dark] :is(a,button,.btn,summary):focus-visible{box-shadow:0 0 0 4px rgba(244,213,138,.25)}

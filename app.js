@@ -341,9 +341,11 @@ var SC=window.SITE_COPY||{};
 // The four saints rotate by the reader's own calendar day through SC.homePool (the same markup the static page uses for its fixed four,
 // which stay as the no-JavaScript and crawler view). One step a day, so each day's four differ from the day before by one.
 function homeSaints(){var P=SC.homePool,ul=$('.people-gallery');if(!P||P.length<5||!ul)return;var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),o=[];for(var k=0;k<4;k++)o.push(P[(n+k)%P.length]);ul.innerHTML=o.join('')}
+/* The Advent novena block hides itself after its data-until date (the reader's own day); delete the block in tools/site_copy.py to remove it. */
+function homeNovena(){var e=$('#home-novena');if(!e)return;var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);if(t>e.getAttribute('data-until'))e.remove()}
 function home(){
   var h=(SC.hero||'')+'<div class="home-body">'+(window.BCReader?window.BCReader.continueRow():'')+(SC.paths||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+'</div>';
-  render(h,'');homeSaints();document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
+  render(h,'');homeNovena();homeSaints();document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.
    The feast comes from the same LitCal snapshot the Prayers page uses (data/study/calendar.json); the season otherwise. */

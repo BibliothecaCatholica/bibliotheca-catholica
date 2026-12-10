@@ -66,4 +66,25 @@ main details>summary:not([class]),.tl-overview details>summary,.tl-method>summar
 .footer .nl-line,.footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
 .footer .nl-btn,.footer-newsletter .nl-btn{font-family:var(--serif);font-weight:500}
 .rites-table th,.rites-table td,.rites-table tbody th{font-family:var(--serif);font-size:17px}
+/* PR 7: the saints landing is a calm opening */
+.saint-ways-row{font:500 18px/2 var(--serif);margin:var(--s-4) 0 var(--s-6)}
+.saint-all{margin:var(--s-4) 0 0;font:500 18px var(--serif)}
+/* the timeline opens on one century; the rest fold under their headings. Per-person tags are quiet: only Doctors carry one. */
+details.tl-century>summary{display:flex;align-items:baseline;gap:var(--s-3);cursor:pointer;list-style:none;padding:var(--s-3) 0}
+details.tl-century>summary::-webkit-details-marker{display:none}
+details.tl-century>summary h2{margin:0}
+details.tl-century>summary::after{content:"+";margin-left:auto;font:500 22px var(--serif);color:var(--gold-ink)}
+details.tl-century[open]>summary::after{content:"\2212"}
+.tl-person-meta .tl-status:not(.tl-doctor){display:none}
+}
+@media screen{
+.study-tabs .study-nav{display:flex;gap:var(--s-5);border-bottom:1px solid var(--line);padding-bottom:var(--s-2);margin-bottom:var(--s-5)}
+.study-tabs .study-nav a[aria-current]{color:var(--rubric);box-shadow:inset 0 -2px 0 var(--rubric)}
+.study-tabs main>section[hidden]{display:none}
+}
+@media screen{
+/* credits and notices recede: small italic serif, muted, still present and linked (cut 6, owner December 10, 2026) */
+.hero-credit,.page-head.has-art .art-credit,main .page-head.has-art p.art-credit,.wiki-credit,.footer-credit-line,p.disclosure.small,.disclosure,.small.non-affiliation{font:italic 14px/1.5 var(--serif);color:var(--muted);opacity:.9}
+.hero-credit{color:#e6d5c6;opacity:.8}
+.hero-credit:hover,.page-head.has-art .art-credit:hover{opacity:1}
 }

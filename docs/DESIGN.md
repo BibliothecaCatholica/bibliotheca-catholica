@@ -142,3 +142,5 @@ Owner brief: carry the home identity across every page and icon. `styles/polish.
 **Polish pass 5 (December 10, 2026):** disclosure summaries on tool pages are 17 px serif.
 
 **Polish pass 6 (December 10, 2026):** phone pass over the tool pages: no horizontal overflow on 35 checked pages (the related-writers badge now wraps); rites rows are hairline rows with serif small-caps labels; the footer newsletter line is serif.
+
+**Polish pass 7 (December 10, 2026; owner brief: the reading comes first, with less to read around it):** the saints landing is one line of ways in and four saints to begin with, then "All N saints, A to Z" (the full list lives at A to Z); the timeline opens on its first century with the rest folded, and per-person tags show only for Doctors; the Study desk shows one tool at a time with JavaScript (all sections stay on the page without it); image credits and notices are small muted italic serif, wording and links unchanged (the Magisterium affiliate line stays beside its links).

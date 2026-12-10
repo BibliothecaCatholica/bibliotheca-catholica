@@ -136,3 +136,5 @@ Owner brief: carry the home identity across every page and icon. `styles/polish.
 **Polish pass 2 (December 10, 2026):** saint list portraits are small gold-hairlined arches (the home frame) with Cormorant names and small-caps status; the saints finder and its Find button take the 6 px corner; reading-list tiles carry a small-caps count and an italic serif tag; a three-letter glyph (GKC) widens its ring into a capsule instead of overflowing it.
 
 **Polish pass 3 (December 10, 2026):** the libraries hub desk is a hairline section, not a bordered card; filter labels are serif small caps and checkbox labels serif; timeline status and connection text are serif; `.pill` links are underlined serif text. Still open: the timeline's top link pills, the reader's toolbar, and a full phone review of the tool pages.
+
+**Polish pass 4 (December 10, 2026):** the reader's toolbar, contents drawer, and section list are serif; the timeline's top link chips are underlined text; phone heads on plain pages step down to 34 px. Open: disclosure summaries still in sans on tool pages.

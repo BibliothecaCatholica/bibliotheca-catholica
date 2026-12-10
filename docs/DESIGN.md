@@ -138,3 +138,5 @@ Owner brief: carry the home identity across every page and icon. `styles/polish.
 **Polish pass 3 (December 10, 2026):** the libraries hub desk is a hairline section, not a bordered card; filter labels are serif small caps and checkbox labels serif; timeline status and connection text are serif; `.pill` links are underlined serif text. Still open: the timeline's top link pills, the reader's toolbar, and a full phone review of the tool pages.
 
 **Polish pass 4 (December 10, 2026):** the reader's toolbar, contents drawer, and section list are serif; the timeline's top link chips are underlined text; phone heads on plain pages step down to 34 px. Open: disclosure summaries still in sans on tool pages.
+
+**Polish pass 5 (December 10, 2026):** disclosure summaries on tool pages are 17 px serif.

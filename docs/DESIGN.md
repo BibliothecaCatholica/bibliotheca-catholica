@@ -121,3 +121,14 @@ Owner's "de-AI" brief: subtract before decorating. `styles/calm.css` (screen onl
 - **Header and footer:** the header keeps one hairline; the footer loses its tint and its links go to the secondary ink, every destination still present.
 - **Reader:** the numbered section tiles are a quiet list; only the current section is oxblood.
 - Not done: a collapsible reading-room filter rail and a collapsible reader contents drawer (both need markup and script changes, left for a later pass), and a restyle of the authors-directory filter bar beyond these shared rules.
+
+## Polish pass (December 10, 2026)
+
+Owner brief: carry the home identity across every page and icon. `styles/polish.css` (screen only, linked after `calm.css`, in `tools/templates/index.html` and the Study template) holds every rule, so deleting it restores the earlier look.
+
+- **Icons:** the reading-list and section glyphs are a 44 px gold-ringed circle with the glyph in gold ink (display serif, text presentation, symbol-font fallbacks), not a filled oxblood rounded tile; the ring turns oxblood on hover.
+- **Ornament:** plain page heads (no engraving) and person pages get one 44 px gold hairline under the title, the quiet counterpart of the oxblood bands.
+- **Serif for what is read:** back links, author tabs, chips, result counts, saint fact lists, and the hosts and readings rows are EB Garamond; sans stays on controls and fields.
+- **Alignment:** the author page column matches the page column; a one-line standfirst no longer takes a drop cap; `code` wraps inside the column on phones.
+- **Dark mode:** primary buttons keep the oxblood with cream text instead of a pink fill. Focus rings stay on keyboard focus only.
+- Not yet done (next PRs): saint page and author directory layout, reading-room tiles, reader chrome, tool pages.

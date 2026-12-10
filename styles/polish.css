@@ -1,0 +1,30 @@
+/* Site-wide polish (owner brief, December 10, 2026; docs/DESIGN.md "Polish pass"). One identity from the home page inward:
+   serif for everything read, a gold hairline as the one ornament, circular gold-ringed glyphs for icons, aligned columns.
+   Loaded after calm.css, screen only. Delete this file to see the earlier look. */
+@media screen{
+/* icons: a quiet gold-ringed circle (the engraving's shape) replaces the filled rounded tile; text presentation, never emoji */
+.sec-card .glyph,.plan-card .glyph{width:44px;height:44px;border-radius:50%;background:none;box-shadow:none;border:1px solid var(--gold);color:var(--gold-ink);font-family:var(--display),"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",serif;font-weight:600;font-size:22px;line-height:1;font-variant-emoji:text}
+.sec-card:hover .glyph{border-color:var(--rubric);color:var(--rubric)}
+/* plain page heads get the same signal as the bands: a short gold rule under the title */
+main .page-head:not(.has-art) h1::after,main .au-head h1::after{content:"";display:block;width:44px;height:1px;margin-top:var(--s-3);background:var(--gold)}
+.page-head .lede,.page-head>p{font-family:var(--serif)}
+/* serif for what is read: breadcrumbs, back links, tabs, notes, result counts, saint facts */
+.backlink,.crumbs,.crumbs a,.result-meta,.au-tabs a,.au-book-l,.buy-what,.chips .chip,.pr-nav a,.anchors a,.host,.ro-d,.season,.tl-status,.tl-connection,.saint dt,.saint dd,main dl dt,main dl dd,.az-bar a,.isx-tabs a{font-family:var(--serif)}
+.backlink{font-size:16px;font-variant-caps:normal;letter-spacing:0;text-transform:none}
+.au-tabs a{font-size:17px;font-weight:500}
+.au-tabs a.on{font-weight:600}
+.chips .chip,.result-meta,.host,.ro-d{font-size:16px}
+main dl dt{font-weight:600;color:var(--ink)}
+main dl dt,main dl dd{font-size:17px}
+/* align the person pages to the page column, and keep a one-line standfirst from taking a drop cap */
+.au-page{max-width:none}
+.au-head,.au-panel,.au-tabs{padding-left:0;padding-right:0}
+.au-head .summary>p:first-child:not(:only-child)::first-letter,.au-head .dropcap::first-letter{float:none;font:inherit;color:inherit;padding:0;text-shadow:none}
+/* code never breaks the column */
+main code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;overflow-wrap:anywhere;word-break:break-word}
+/* a primary button in dark mode keeps the oxblood, not a pink fill */
+html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
+/* illuminated focus for every control, quiet and only on keyboard focus */
+:is(a,button,.btn,summary):focus-visible{outline:2px solid var(--focus,var(--blue));outline-offset:3px;border-radius:3px}
+[data-theme=dark] :is(a,button,.btn,summary):focus-visible{box-shadow:0 0 0 4px rgba(244,213,138,.25)}
+}

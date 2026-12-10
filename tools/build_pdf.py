@@ -8,7 +8,7 @@ Output goes to --out (default .pdf-build/), never into the repository tree.
   python3 tools/build_pdf.py pg-130 [--out DIR]
 
 Layout: A5, EB Garamond (the site's own fonts from fonts/), cover page, title page, each chapter on a new page, page
-numbers in the foot, the source notice and licence after the text. PDF title, author, and subject are set from the
+numbers in the foot (not on the cover; needs poppler's pdfunite), the source notice and licence after the text. PDF title, author, and subject are set from the
 catalogue.
 """
 import argparse, html, json, re, sys, zipfile
@@ -77,15 +77,17 @@ def build(edition, out_dir):
         b = b.replace(' epub:type="frontmatter"', '').replace(' epub:type="backmatter"', '').replace(' epub:type="appendix"', '')
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
-    doc = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>%s</body></html>'
-           % (E(w['title']), css, ''.join(parts)))
+    head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(w['title']), css)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    htmlp = out_dir / (edition + '.html')
-    htmlp.write_text(doc, encoding='utf-8')
     import subprocess
     pdf = out_dir / ('%s-%s.pdf' % (m['work'], edition))
-    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(htmlp), str(pdf)], check=True, cwd=ROOT)
+    # The cover is its own one-page PDF with no page number; the rest is numbered from the title page.
+    (out_dir / (edition + '-cover.html')).write_text(head + parts[0] + '</body></html>', encoding='utf-8')
+    (out_dir / (edition + '.html')).write_text(head + ''.join(parts[1:]) + '</body></html>', encoding='utf-8')
+    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '-cover.html')), str(out_dir / (edition + '-cover.pdf')), 'nofooter'], check=True, cwd=ROOT)
+    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf'))], check=True, cwd=ROOT)
+    subprocess.run(['pdfunite', str(out_dir / (edition + '-cover.pdf')), str(out_dir / (edition + '-body.pdf')), str(pdf)], check=True)
     try:
         from pypdf import PdfReader, PdfWriter
         r = PdfReader(str(pdf)); wr = PdfWriter(clone_from=r)

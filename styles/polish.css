@@ -57,4 +57,13 @@ main label:has(>input[type=checkbox]){font:500 16px/1.3 var(--serif);color:var(-
 @media(max-width:720px){main .page-head:not(.has-art) h1{font-size:var(--t-2xl,34px);line-height:1.1}.library-desk{padding-top:var(--s-4)}.au-tabs a{padding:9px 10px}}
 /* PR 5: disclosure summaries on tool pages are serif, in the page's own scale */
 main details>summary:not([class]),.tl-overview details>summary,.tl-method>summary,.ed-details>summary,details.more>summary{font:500 17px/1.4 var(--serif);color:var(--ink2)}
+/* PR 6: phone pass over the tool pages. Rites rows are hairline rows (no cards), labels in serif small caps; footer newsletter line in serif; badges wrap */
+@media(max-width:720px){
+.rites-table tr{border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none;padding:var(--s-3) 0}
+.rites-table td::before{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.ef-badge,.tradition-badge{display:inline-block;max-width:100%;white-space:normal;margin-left:0}
+}
+.footer .nl-line,.footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
+.footer .nl-btn,.footer-newsletter .nl-btn{font-family:var(--serif);font-weight:500}
+.rites-table th,.rites-table td,.rites-table tbody th{font-family:var(--serif);font-size:17px}
 }

@@ -140,3 +140,5 @@ Owner brief: carry the home identity across every page and icon. `styles/polish.
 **Polish pass 4 (December 10, 2026):** the reader's toolbar, contents drawer, and section list are serif; the timeline's top link chips are underlined text; phone heads on plain pages step down to 34 px. Open: disclosure summaries still in sans on tool pages.
 
 **Polish pass 5 (December 10, 2026):** disclosure summaries on tool pages are 17 px serif.
+
+**Polish pass 6 (December 10, 2026):** phone pass over the tool pages: no horizontal overflow on 35 checked pages (the related-writers badge now wraps); rites rows are hairline rows with serif small-caps labels; the footer newsletter line is serif.

@@ -3,7 +3,7 @@
    Loaded after calm.css, screen only. Delete this file to see the earlier look. */
 @media screen{
 /* icons: a quiet gold-ringed circle (the engraving's shape) replaces the filled rounded tile; text presentation, never emoji */
-.sec-card .glyph,.plan-card .glyph{width:44px;height:44px;border-radius:50%;background:none;box-shadow:none;border:1px solid var(--gold);color:var(--gold-ink);font-family:var(--display),"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",serif;font-weight:600;font-size:22px;line-height:1;font-variant-emoji:text}
+.sec-card .glyph,.plan-card .glyph{width:fit-content;min-width:44px;align-self:flex-start;justify-self:start;height:44px;padding:0 6px;box-sizing:border-box;border-radius:22px;background:none;box-shadow:none;border:1px solid var(--gold);color:var(--gold-ink);font-family:var(--display),"Noto Sans Symbols 2","Segoe UI Symbol","Apple Symbols",serif;font-weight:600;font-size:22px;line-height:1;font-variant-emoji:text}
 .sec-card:hover .glyph{border-color:var(--rubric);color:var(--rubric)}
 /* plain page heads get the same signal as the bands: a short gold rule under the title */
 main .page-head:not(.has-art) h1::after,main .au-head h1::after{content:"";display:block;width:44px;height:1px;margin-top:var(--s-3);background:var(--gold)}
@@ -27,4 +27,16 @@ html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn){background:
 /* illuminated focus for every control, quiet and only on keyboard focus */
 :is(a,button,.btn,summary):focus-visible{outline:2px solid var(--focus,var(--blue));outline-offset:3px;border-radius:3px}
 [data-theme=dark] :is(a,button,.btn,summary):focus-visible{box-shadow:0 0 0 4px rgba(244,213,138,.25)}
+/* PR 2: saints and lists. Saint list portraits become small arches (the home page's frame), with a gold hairline */
+.saint-row .pt{width:calc(var(--pt)*.8);height:calc(var(--pt)*1.08);border-radius:calc(var(--pt)*.4) calc(var(--pt)*.4) 3px 3px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 70%,transparent);outline:0}
+.saint-row .pt img{object-position:50% 25%}
+.saint-row{padding:14px 0;gap:6px 18px}
+.saint-row-t>a{font-family:var(--display);font-size:22px;font-weight:600}
+.saint-status{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;font-size:15px;font-weight:600}
+/* finders and the Find button take the 6 px corner, not the pill */
+.saint-search .searchwrap input,.saint-search input,#site-search input{border-radius:6px}
+.saint-search .btn{border-radius:6px}
+/* reading-list tiles: counts and tags are quiet serif small text */
+.g-lists .sec-card .count{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.g-lists .sec-card .small{font-family:var(--serif);font-size:15px;font-style:italic;color:var(--muted)}
 }

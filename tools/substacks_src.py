@@ -50,6 +50,6 @@ def own_html(o=OWN):
     import html
     E=html.escape
     return ('<section class="featured own-substack" aria-label="Our newsletter"><div class="feat-l"><div class="eyebrow">Our newsletter</div>'
-      '<h2><a href="'+E(o['url'])+'" target="_blank" rel="noopener">'+E(o['name'])+'</a></h2><div class="host">'+E(o['url'].split('//')[1].rstrip('/'))+' ↗</div>'
-      '<p>'+E(o['desc'])+'</p><div class="hero-cta"><a class="btn" href="'+E(o['subscribe'])+'" target="_blank" rel="noopener">Subscribe (free) ↗</a>'
+      '<h2><a href="'+E(o['url'])+'" target="_blank" rel="noopener">'+E(o['name'])+'</a></h2><div class="host">'+E(o['url'].split('//')[1].rstrip('/'))+'</div>'
+      '<p>'+E(o['desc'])+'</p><div class="hero-cta"><a class="btn" href="'+E(o['subscribe'])+'" target="_blank" rel="noopener">Subscribe (free)</a>'
       '<a class="btn ghost" href="/reading/advent-2026/">Advent with the Fathers</a></div></div></section>')

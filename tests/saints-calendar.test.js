@@ -13,7 +13,7 @@ test('calendar helpers: counts, real-path day links, and a Hodie line only when 
  assert.equal(calCount(D,'01-21'),12);assert.equal(calCount(D,'03-03'),0);assert.equal(calCount({},'01-21'),0);
  assert.equal(dayHref(D,'01-21'),'/saints/calendar/01-21/');
  assert.equal(dayHref({},'01-21'),'#/saints/calendar/01-21','no calendar data: the old app view');
- assert.match(calLine(D,'01-21'),/href="\/saints\/calendar\/01-21\/">12 saints, blessed, and feasts kept on 21 January →/);
+ assert.match(calLine(D,'01-21'),/href="\/saints\/calendar\/01-21\/">12 saints, blessed, and feasts kept on 21 January/);
  assert.doesNotMatch(calLine(D,'01-21'),/catholicsaints/i,'no source branding');
  assert.match(calLine(D,'02-29'),/1 saint kept on 29 February/);
  assert.equal(calLine(D,'03-03'),'');

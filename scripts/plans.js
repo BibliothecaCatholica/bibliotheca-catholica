@@ -36,7 +36,7 @@ function dayHtml(d,state){var isToday=state.today===d.date,done=!!state.read[d.d
    '<blockquote class="pd-quote">'+excerptHtml(d.excerpt)+'</blockquote>'+
    '<p class="pd-ref">'+(d.authorId?'<a href="#/author/'+esc(d.authorId)+'">'+esc(d.attrAuthor)+'</a>':esc(d.attrAuthor))+', <cite><a href="#/work/'+esc(d.work)+'">'+esc(d.attrWork)+'</a></cite>'+esc(d.attrRest)+'</p>'+
    '<p class="pd-note">'+esc(d.reflection)+'</p>'+
-   '<div class="pd-foot"><a class="btn" href="'+esc(d.href)+'" data-rights="public_domain_us">Read day '+d.day+' →</a>'+
+   '<div class="pd-foot"><a class="btn" href="'+esc(d.href)+'" data-rights="public_domain_us">Read day '+d.day+'</a>'+
    '<span class="pd-print-link">bibliothecacatholica.com/'+esc(d.href)+'</span><label class="pd-check"><input type="checkbox" data-day="'+d.day+'" aria-label="Mark day '+d.day+' as read"'+(done?' checked':'')+'> Mark as read</label></div></li>'}
 function progress(plan,read){var n=plan.days.filter(function(d){return read[d.day]}).length;return n+' of '+plan.days.length+' days marked as read'}
 function view(render,id){

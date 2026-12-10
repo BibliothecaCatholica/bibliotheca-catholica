@@ -161,4 +161,4 @@ def formatting_note(edition):
     f = edition.get('readerFormatting')
     if not f:
         return ''
-    return '<p class="small text-formatting">'+html.escape(f['note'])+' <a href="'+html.escape(f['evidence'])+'" target="_blank" rel="noopener">Formatting witness ↗</a></p>'
+    return '<p class="small text-formatting">'+html.escape(f['note'])+' <a href="'+html.escape(f['evidence'])+'" target="_blank" rel="noopener">Formatting witness</a></p>'

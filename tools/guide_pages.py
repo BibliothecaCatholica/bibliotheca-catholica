@@ -27,7 +27,7 @@ SOURCES={
  'calibre':('calibre User Manual: The graphical user interface','https://manual.calibre-ebook.com/gui.html'),
 }
 def src(*keys):
-    return '<p class="small guide-source">Checked '+CHECKED+' against '+', '.join('<a href="'+E(SOURCES[k][1])+'" target="_blank" rel="noopener">'+E(SOURCES[k][0])+' ↗</a>' for k in keys)+'.</p>'
+    return '<p class="small guide-source">Checked '+CHECKED+' against '+', '.join('<a href="'+E(SOURCES[k][1])+'" target="_blank" rel="noopener">'+E(SOURCES[k][0])+'</a>' for k in keys)+'.</p>'
 def ol(*steps):return '<ol>'+''.join('<li>'+s+'</li>' for s in steps)+'</ol>'
 def epub_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides</div><h1>Read an EPUB on your device</h1>'
@@ -122,7 +122,7 @@ def magisterium_vs_chatgpt_html():
      '<tr><td>Inline document citations</td><td>Included with section and paragraph numbers</td><td>Inconsistent unless prompted; sometimes fabricated</td></tr>'
      '<tr><td>Risk of doctrinal drift</td><td>Low, grounded in official Catholic texts</td><td>Moderate to high on subtle distinctions</td></tr>'
      '<tr><td>Best role in study</td><td>Finding exact Church teachings and cross-references</td><td>Drafting outlines, summaries, or language help</td></tr>'
-     '<tr><td>Access</td><td>'+_mag_link('Try Magisterium AI Pro ↗','comparison_table','vs_chatgpt_table')+'</td><td>Free tier and paid plans</td></tr>'
+     '<tr><td>Access</td><td>'+_mag_link('Try Magisterium AI Pro','comparison_table','vs_chatgpt_table')+'</td><td>Free tier and paid plans</td></tr>'
      '</tbody></table>'
      '<h2>Can ChatGPT invent Summa Theologiae or council citations?</h2>'
      '<p>Yes, general-purpose models regularly fabricate article numbers, council canons, and exact Latin or English quotes when asked for specific references from memory. Always verify any citation against the actual text in our <a href="/summa/">Summa Theologiae</a> reader or <a href="/councils/">Ecumenical Councils</a> collection before quoting it.</p>'
@@ -152,7 +152,7 @@ def verify_quotes_html():
      '<h2>What is the fastest workflow to verify a Patristic quote?</h2>'
      '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">Reading Room</a> or <a href="/isidore/">Isidore Index</a> to confirm the wording in context.</p>'
      '<table><thead><tr><th>Step</th><th>Tool to Use</th><th>What to Check</th></tr></thead><tbody>'
-     '<tr><td>1. Locate the source</td><td>'+_mag_link('Magisterium AI ↗','comparison_table','verify_workflow_table')+'</td><td>Ask for the exact author, treatise title, book, and chapter</td></tr>'
+     '<tr><td>1. Locate the source</td><td>'+_mag_link('Magisterium AI','comparison_table','verify_workflow_table')+'</td><td>Ask for the exact author, treatise title, book, and chapter</td></tr>'
      '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica Reading Room</a></td><td>Find the hosted public-domain English edition</td></tr>'
      '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/isidore/">Isidore Index</a></td><td>Confirm the sentence appears in the original work</td></tr>'
      '<tr><td>4. Read surrounding context</td><td><a href="/authors/">Author pages</a> and <a href="/reading/advent-2026/">Advent with the Fathers</a></td><td>Verify the Father’s argument is not taken out of context</td></tr>'

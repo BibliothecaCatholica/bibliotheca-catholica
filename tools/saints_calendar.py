@@ -269,7 +269,7 @@ def day_page(md,entries,a):
         h+='</ul></section>'
     prev,nxt=neighbours(md)
     h+='<p class="small muted">'+E(PAGE_NOTE)+' '+a('/references/','Resources')+' · '+a('/saints/about/','Sources & method')+'</p>'
-    h+='<p class="cal-nav">'+a('/saints/calendar/'+prev+'/','← '+fmt_day(prev))+' '+a('/saints/calendar/'+nxt+'/',fmt_day(nxt)+' →')+'</p>'
+    h+='<p class="cal-nav">'+a('/saints/calendar/'+prev+'/',''+fmt_day(prev))+' '+a('/saints/calendar/'+nxt+'/',fmt_day(nxt)+'')+'</p>'
     h+='<p>'+a('/#/saints/calendar','The whole year')+' · '+a('/saints/','Saints & Hagiography')+'</p>'
     order={t:i for i,(t,_) in enumerate(TYPES)}
     top=[x['name'] for x in sorted(entries,key=lambda x:(0 if x.get('href') else 1,order[x['type']],key(x['name'])))][:2]

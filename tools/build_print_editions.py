@@ -41,7 +41,7 @@ def disclosure_html(text):
 
 # Design pass (owner-approved 2026-11-12, docs/DESIGN.md): text links in rows, a short heading, and the one FTC line.
 def tan_html(name,url):
-    return '<p class="buy-tan"><a class="buy-b" href="'+E(url)+'" target="_blank" rel="noopener sponsored">Browse '+E(name)+' ↗</a></p>'
+    return '<p class="buy-tan"><a class="buy-b" href="'+E(url)+'" target="_blank" rel="noopener sponsored">Browse '+E(name)+'</a></p>'
 
 def build():
     bid,tan_name,tan_url,disc=affiliates()
@@ -68,7 +68,7 @@ def build():
             h+=('<p class="small">Picks from our edition guide'+('s' if len(g)>1 else '')+' for '+', '.join('<a href="/editions/'+E(x['id'])+'/">'+E(x['t'])+'</a>' for x in g)+'.</p><ul class="buy-list">')
             for ed,p in picks:
                 h+=('<li><span class="buy-what">'+(E(p['lbl'])+': ' if p.get('lbl') else '')+E(p.get('tr') or ed['t'])+(' ('+E(p['pub'])+')' if p.get('pub') and p['pub'] not in (p.get('tr') or '') else '')+'. ISBN '+p['isbn']+'.</span> '
-                    '<a class="buy-b bs" href="https://bookshop.org/a/'+bid+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org ↗</a></li>')
+                    '<a class="buy-b bs" href="https://bookshop.org/a/'+bid+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org</a></li>')
             h+='</ul>'
         if tan:h+=tan_html(tan_name,tan_url)
         h+=D+'</section>'

@@ -48,7 +48,7 @@ test('the Catholic & related filter hides untagged off-topic titles and keeps Ca
 });
 test('the default sort is the curated order; A to Z stays in the menu; subjects use the canonical list',()=>{
  assert.match(APP,/var BF=\{[^}]*sort:'rel'/);assert.match(APP,/BF\.ontopic=true;BF\.sort='rel'\}/);
- assert.match(APP,/<option value="rel">Curated: authors with a page here first<\/option><option value="title">English first, A → Z<\/option><option value="az">Title A → Z/);
+ assert.match(APP,/<option value="rel">Curated: authors with a page here first<\/option><option value="title">English first, A Z<\/option><option value="az">Title A Z/);
  assert.match(APP,/var ct=counts\(base\('tag'\),isoSubj\)/);
  const html=fs.readFileSync('index.html','utf8');assert.ok(html.indexOf('scripts/isidore-subjects.js')<html.indexOf('src="app.js'));
 });

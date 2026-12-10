@@ -134,9 +134,9 @@ ASK_COPY={
  'doctors':'Magisterium AI can help you find what a Doctor of the Church taught, and where. Then read the writer in the editions linked from this page, and check each citation against the text.',
  'prayers':'Magisterium AI can point you to the Church\'s teaching on prayer and to the texts behind familiar devotions. Check what it cites against the prayers here and against the documents on vatican.va.',
 }
-LINK_TEXT='Try Magisterium AI Pro ↗'
-ASK_LINK_TEXT='Ask Magisterium AI ↗'
-ASK_BTN_TEXT='Ask ↗'
+LINK_TEXT='Try Magisterium AI Pro'
+ASK_LINK_TEXT='Ask Magisterium AI'
+ASK_BTN_TEXT='Ask'
 HEADING='Study with Magisterium AI'
 ASK_HEADING='Ask Magisterium AI'
 BOOK_HEADING='Ask about this book'
@@ -179,21 +179,21 @@ CONTEXTUAL_CTAS={
  'text_inline':{
   'heading':'Cross-reference this passage',
   'copy':'Want to cross-reference this passage against the Catechism and Magisterial documents without AI hallucinations? Try Magisterium AI.',
-  'cta':'Try Magisterium AI ↗',
+  'cta':'Try Magisterium AI',
   'position':'text_inline',
   'variant':'primary_text_crossref',
  },
  'reading_guide_box':{
   'heading':'Study with Magisterium AI',
   'copy':'Studying this season’s readings? Explore the Church Fathers and Magisterial commentary on these passages with Magisterium AI.',
-  'cta':'Explore with Magisterium AI ↗',
+  'cta':'Explore with Magisterium AI',
   'position':'reading_guide_box',
   'variant':'seasonal_reading_guide',
  },
  'search_helper':{
   'heading':'Go deeper with Magisterium AI',
   'copy':'Looking for deeper theological synthesis across Church documents, councils, and the Catechism? Try Magisterium AI alongside your library search.',
-  'cta':'Try Magisterium AI ↗',
+  'cta':'Try Magisterium AI',
   'position':'search_helper',
   'variant':'search_synthesis_helper',
  },
@@ -226,7 +226,7 @@ def contextual_cta(kind, disclosure=True, prompt_kind=None, subject=None):
             '</div>'
             '<div class="study-prompt-actions">'
             '<button type="button" class="btn ghost study-prompt-copy" data-study-prompt="'+E(prompt)+'" data-cta-position="'+E(c['position'])+'">Copy Study Prompt</button>'
-            '<a class="btn study-partner-link" href="'+E(url)+'" target="_blank" rel="noopener sponsored" data-magisterium-cta="" data-cta-position="'+E(c['position'])+'" data-cta-variant="study_prompt_v1">Open in Magisterium AI ↗</a>'
+            '<a class="btn study-partner-link" href="'+E(url)+'" target="_blank" rel="noopener sponsored" data-magisterium-cta="" data-cta-position="'+E(c['position'])+'" data-cta-variant="study_prompt_v1">Open in Magisterium AI</a>'
             '</div>'
         )
     else:

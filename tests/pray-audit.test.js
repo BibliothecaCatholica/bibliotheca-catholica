@@ -90,7 +90,7 @@ function prayersCtx(){const c={window:{}};vm.runInNewContext(fs.readFileSync('da
 
 test('/prayers/: Hodie draws the Daily resources once, and the directory below leaves them out',()=>{
  const {R,f}=prayersCtx();const h=f.dailyPanel(R);const daily=R.filter(r=>r.category==='Daily');
- assert.ok(daily.length>=5);for(const r of daily)assert.ok(h.includes('>'+r.name.replace(/&/g,'&amp;')+' ↗</a>'),r.name);
+ assert.ok(daily.length>=5);for(const r of daily)assert.ok(h.includes('>'+r.name.replace(/&/g,'&amp;')+'</a>'),r.name);
  assert.match(h,/catholicculture\.org\/culture\/liturgicalyear\/calendar\/day\.cfm\?date=\d{4}-\d\d-\d\d/);
  assert.match(APP,/if\(k==='prayers'\)\{h\+=prayersJump\(\)\+dailyPanel\(R\)\+prayersBlock\(\);R=R\.filter\(function\(r\)\{return r\.category!=='Daily'\}\);cats=cats\.filter/);
  assert.doesNotMatch(APP,/\['Today’s Mass readings','USCCB'/,'no second hardcoded list of daily links');

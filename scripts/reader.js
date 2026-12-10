@@ -168,7 +168,7 @@ function enhance(ctx){
   '<span class="rb-prog"><span class="rb-sec">§'+pr.section+' of '+pr.total+'</span><span class="bc-bar" role="progressbar" aria-label="Progress through this work" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'" aria-valuetext="Section '+pr.section+' of '+pr.total+', '+pr.percent+' percent"><i style="width:'+pr.percent+'%"></i></span></span></div>'+
   // Design pass (2026-11-12): one quiet toolbar. Display settings sit in the "Aa" menu (the same #reader-size,
   // #reader-spacing, and #reader-part controls, moved here below); Listen joins when the work has audio.
-  '<div class="rb-actions" role="toolbar" aria-label="Reader tools"><button type="button" class="rb-btn rb-toc" data-act="toc" aria-controls="reader-side" aria-keyshortcuts="t">Contents</button>'+
+  '<div class="rb-actions" role="toolbar" aria-label="Reader tools"><button type="button" class="rb-btn rb-toc" data-act="toc" aria-controls="reader-side" aria-expanded="true" aria-keyshortcuts="t">Contents</button>'+
   '<details class="rb-aa"><summary class="rb-btn" aria-label="Text settings: size, spacing, and section" title="Text settings">Aa</summary><div class="rb-menu rb-aa-menu"></div></details>'+
   '<button type="button" class="rb-btn" data-act="notes" aria-controls="bc-notes" aria-keyshortcuts="n">Notes <span class="rb-count">'+R.items.length+'</span></button><button type="button" class="rb-btn rb-find" data-act="find" aria-controls="reader-find-panel" aria-keyshortcuts="/">Find</button>'+
   '<details class="rb-print"><summary class="rb-btn">Print</summary><div class="rb-menu"><button type="button" data-act="print-section">This section</button><button type="button" data-act="print-work">Whole work</button></div></details><button type="button" class="rb-btn rb-help" data-act="help" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button></div>'+
@@ -187,6 +187,9 @@ function enhance(ctx){
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
  // Mobile bar, panel, sidebar
  ensureBar();refreshPanel();measure();
+ var tc=lsGet('bc-toc-collapsed',false);
+ if(wide()){document.body.classList.toggle('toc-collapsed',!!tc);setExpanded('toc',!tc)}else{setExpanded('toc',false)}
+ var rsc=side.querySelector('.rs-close');if(rsc)rsc.onclick=function(){closeToc(true)};
  side.addEventListener('click',function(ev){var a=ev.target.closest('a');if(a&&document.body.classList.contains('toc-open'))closeToc(false)});
  // Focus requests (Go to from the notes panel) and anchors
  var want=null;try{want=sessionStorage.getItem('bc-hl-focus');sessionStorage.removeItem('bc-hl-focus')}catch(err){}
@@ -198,7 +201,7 @@ function tocHTML(pr){
  var cur=R.page,hs=R.headings,base=R.base,size=R.size;
  var sec=Array.from({length:R.total},function(_,i){return '<li><a href="'+base+'/'+i+'"'+(i===cur?' aria-current="page"':'')+' aria-label="Section '+(i+1)+' of '+R.total+'">'+(i+1)+'</a></li>'}).join('');
  return '<div class="rs-head"><h2 id="rs-h">Contents</h2><button type="button" class="rs-close" aria-label="Close contents">×</button></div>'+
-  (hs.length?'<nav aria-label="Headings in this work"><ul class="rs-heads">'+hs.map(function(h){var s=Math.floor(h.index/size);return '<li'+(s===cur?' class="here"':'')+'><a href="'+base+'/'+s+'/'+h.index+'"'+(s===cur?' aria-current="location"':'')+'>'+esc(h.title)+'</a></li>'}).join('')+'</ul></nav>':'<p class="small">This source has no chapter headings to list; jump by section instead.</p>')+
+  (hs.length?'<nav aria-label="Headings in this work"><ul class="rs-heads">'+hs.map(function(h){var s=Math.floor(h.index/size);return '<li'+(s===cur?' class="here"':'')+'><a href="'+base+'/'+s+'/'+h.index+'"'+(s===cur?' aria-current="location"':'')+'>'+esc(h.title)+'</a></li>'}).join('')+'</ul></nav>':'')+
   '<nav aria-label="Reading sections"><h3 class="rs-sub">Sections</h3><ol class="rs-secs">'+sec+'</ol></nav>';
 }
 // ---------- highlight painting ----------
@@ -326,8 +329,8 @@ function importBackup(bk){
 }
 // ---------- contents sidebar / drawer ----------
 function wide(){return matchMedia('(min-width:1100px)').matches}
-function openToc(){var s=document.getElementById('reader-side');if(!s)return;if(wide()){var a=s.querySelector('[aria-current]')||s.querySelector('a');(a||s).focus();return}UI.tocOpener=document.activeElement;document.body.classList.add('toc-open');setExpanded('toc',true);s.setAttribute('role','dialog');s.setAttribute('aria-modal','true');var c=s.querySelector('.rs-close');c.onclick=function(){closeToc(true)};var cur=s.querySelector('[aria-current]');if(cur)cur.scrollIntoView({block:'center'});c.focus()}
-function closeToc(restore){var s=document.getElementById('reader-side');document.body.classList.remove('toc-open');setExpanded('toc',false);if(s){s.removeAttribute('role');s.removeAttribute('aria-modal')}if(restore&&UI.tocOpener&&document.body.contains(UI.tocOpener))UI.tocOpener.focus();UI.tocOpener=null}
+function openToc(){var s=document.getElementById('reader-side');if(!s)return;if(wide()){document.body.classList.remove('toc-collapsed');lsSet('bc-toc-collapsed',false);setExpanded('toc',true);var a=s.querySelector('[aria-current]')||s.querySelector('a');(a||s).focus();return}UI.tocOpener=document.activeElement;document.body.classList.add('toc-open');setExpanded('toc',true);s.setAttribute('role','dialog');s.setAttribute('aria-modal','true');var c=s.querySelector('.rs-close');c.onclick=function(){closeToc(true)};var cur=s.querySelector('[aria-current]');if(cur)cur.scrollIntoView({block:'center'});c.focus()}
+function closeToc(restore){var s=document.getElementById('reader-side');if(wide()){document.body.classList.add('toc-collapsed');lsSet('bc-toc-collapsed',true);setExpanded('toc',false);if(restore){var b=document.querySelector('.rb-toc');if(b)b.focus()}return}document.body.classList.remove('toc-open');setExpanded('toc',false);if(s){s.removeAttribute('role');s.removeAttribute('aria-modal')}if(restore&&UI.tocOpener&&document.body.contains(UI.tocOpener))UI.tocOpener.focus();UI.tocOpener=null}
 // ---------- help overlay ----------
 function openHelp(){
  if(!UI.help){var h=document.createElement('div');h.className='kb-help';h.id='kb-help';h.setAttribute('role','dialog');h.setAttribute('aria-modal','true');h.setAttribute('aria-labelledby','kb-h');h.hidden=true;
@@ -347,7 +350,7 @@ function act(a,opener){
  if(!inReader())return;
  if(a==='prev')go(-1);else if(a==='next')go(1);
  else if(a==='find')openFind();
- else if(a==='toc'){if(document.body.classList.contains('toc-open'))closeToc(true);else openToc()}
+ else if(a==='toc'){if(wide()){if(document.body.classList.contains('toc-collapsed'))openToc();else closeToc(true)}else{if(document.body.classList.contains('toc-open'))closeToc(true);else openToc()}}
  else if(a==='notes'){if(UI.panel&&!UI.panel.hidden)hidePanel(true);else openPanel(opener)}
  else if(a==='help')openHelp();
  else if(a==='print-section')printNow(false);
@@ -392,7 +395,7 @@ addEventListener('scroll',function(){
  document.body.classList.toggle('rbar-hidden',hide);UI.lastY=y;
 },{passive:true});
 function measure(){var t=document.querySelector('.topbar');if(t)document.documentElement.style.setProperty('--tb-h',t.offsetHeight+'px')}
-addEventListener('resize',function(){measure();if(wide()&&document.body.classList.contains('toc-open'))closeToc(false)});
+addEventListener('resize',function(){measure();if(wide()){if(document.body.classList.contains('toc-open')){document.body.classList.remove('toc-open');var s=document.getElementById('reader-side');if(s){s.removeAttribute('role');s.removeAttribute('aria-modal')}}var tc=lsGet('bc-toc-collapsed',false);document.body.classList.toggle('toc-collapsed',!!tc);setExpanded('toc',!tc)}});
 addEventListener('hashchange',function(){
  hideTool();if(document.body.classList.contains('toc-open'))closeToc(false);closeHelp();
  if(location.hash.indexOf('#/read/')!==0){document.body.classList.remove('in-reader','rbar-hidden','notes-open');if(UI.panel){UI.panel.hidden=true;UI.panelOpen=false}R=null}

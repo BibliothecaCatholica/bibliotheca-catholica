@@ -8,7 +8,7 @@ var critical=/\/(?:app\.js|data\/(?:data|library)\.js|scripts\/(?:library|search
 var NOTICE='<p>Some interactive features did not load. All plain pages, directories, and source editions still work: '
  +'<a href="/library/">reading room</a>, <a href="/authors/">authors</a>, <a href="/saints/">saints</a>, and the <a href="/search/">title and author directory</a>.</p>'
  +'<p><button id="app-reload" type="button" class="btn ghost">Reload this page</button> '
- +'<a class="small" href="https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml" target="_blank" rel="noopener">Report a site problem ↗</a></p>';
+ +'<a class="small" href="https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml" target="_blank" rel="noopener">Report a site problem</a></p>';
 function show(){
  if(!document.body)return;
  var notice=document.getElementById('app-status');if(!notice)return;

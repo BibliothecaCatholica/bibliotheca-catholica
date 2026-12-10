@@ -13,8 +13,8 @@ PATHS=[
 def desk_html():
  h='<section class="library-desk" aria-labelledby="library-desk-title"><p class="eyebrow">The great libraries</p><h2 id="library-desk-title">One question, several collections</h2><p>Start with a research path, or carry a title, author, or subject into another collection. Each source keeps its own catalog and access rules.</p><div class="library-paths">'
  for t,d,u,label in PATHS:
-  h+='<article><h3>'+E(t)+'</h3><p>'+E(d)+'</p><a href="'+E(u)+'"'+(' target="_blank" rel="noopener"' if u.startswith('https:') else '')+'>'+E(label)+' →</a></article>'
- h+='</div><div class="library-source-search"><h3>Search another collection</h3><form id="library-source-form" action="https://openlibrary.org/search" method="get" target="_blank" rel="noopener"><label for="library-source-q">Title, author, or subject</label><input id="library-source-q" name="q" type="search" maxlength="200" placeholder="For example, Bede or Lives of the Saints" required><label for="library-source">Collection</label><select id="library-source" disabled><option>Open Library</option></select><button class="btn" type="submit">Search at source ↗</button></form><p id="library-source-note" class="small" role="status">Search opens Open Library in a new tab. Your query goes to the collection you choose only when you submit.</p></div><p><a href="/study/">Search passages in our hosted editions</a> · <a href="/saints/books/">Read lives of the saints here</a></p></section>'
+  h+='<article><h3>'+E(t)+'</h3><p>'+E(d)+'</p><a href="'+E(u)+'"'+(' target="_blank" rel="noopener"' if u.startswith('https:') else '')+'>'+E(label)+'</a></article>'
+ h+='</div><div class="library-source-search"><h3>Search another collection</h3><form id="library-source-form" action="https://openlibrary.org/search" method="get" target="_blank" rel="noopener"><label for="library-source-q">Title, author, or subject</label><input id="library-source-q" name="q" type="search" maxlength="200" placeholder="For example, Bede or Lives of the Saints" required><label for="library-source">Collection</label><select id="library-source" disabled><option>Open Library</option></select><button class="btn" type="submit">Search at source</button></form><p id="library-source-note" class="small" role="status">Search opens Open Library in a new tab. Your query goes to the collection you choose only when you submit.</p></div><p><a href="/study/">Search passages in our hosted editions</a> · <a href="/saints/books/">Read lives of the saints here</a></p></section>'
  return h+magisterium_html()
 def magisterium_partner():
  from study_partner import partner  # partners.magisterium in data/affiliates.js, read in one place
@@ -26,7 +26,7 @@ def magisterium_html():
  name,url=magisterium_partner()
  return ('<section class="library-affiliate" aria-labelledby="magisterium-aff-h"><h2 id="magisterium-aff-h">'+E(name)+'</h2>'
   '<p>'+E(name)+' is a search tool for Church documents and other Catholic sources. '
-  '<a href="'+E(url)+'" target="_blank" rel="noopener sponsored">Try Magisterium AI Pro ↗</a>. '
+  '<a href="'+E(url)+'" target="_blank" rel="noopener sponsored">Try Magisterium AI Pro</a>. '
   'Readers who subscribe to Pro through this link get 25% off.</p>'+disclosure_line()+'</section>')
 if __name__=='__main__':
  (ROOT/'data/library-desk.js').write_text('window.LIBRARY_DESK='+json.dumps({'html':desk_html()},ensure_ascii=False)+';\n')

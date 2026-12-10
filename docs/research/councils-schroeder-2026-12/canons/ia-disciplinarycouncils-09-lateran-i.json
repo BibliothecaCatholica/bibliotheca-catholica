@@ -1,0 +1,27 @@
+{
+ "edition": "ia-disciplinarycouncils-09-lateran-i",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 1396,
+  "unknown": 6,
+  "readRate": 0.9957,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR",
+  "leavesScored": [
+   184,
+   201
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "porticani": 3,
+  "cation": 1,
+  "Burdinus": 1,
+  "conversi": 1
+ }
+}

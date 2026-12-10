@@ -1,0 +1,29 @@
+{
+ "edition": "ia-disciplinarycouncils-16-constance",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 1016,
+  "unknown": 6,
+  "readRate": 0.9941,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR",
+  "leavesScored": [
+   460,
+   462
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "exemptionts": 1,
+  "vacanies": 1,
+  "ctc": 1,
+  "archdiaconate": 1,
+  "generaliter": 1,
+  "canom": 1
+ }
+}

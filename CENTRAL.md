@@ -54,7 +54,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
 
-- `styles/polish.css` (see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
+- `styles/system.css` (calm, polish and library-desk layers folded into one; see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
 
 ### 2026-12-10, Claude (Claude Code): agents and automation audit (branch `claude/project-thread-1rugp0`)
 

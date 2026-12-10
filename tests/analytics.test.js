@@ -9,7 +9,7 @@ function load(withGtag,throwing,hostname){const calls=[];const ctx={URL,location
  vm.runInNewContext(SRC,ctx);return {A:ctx.BCAnalytics,calls,ctx}}
 test('event names are the agreed GA4 set',()=>{
  const {A}=load(false);
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['bundle_interest_click','filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
 });
 test('track is a no-op without gtag and never throws',()=>{
  const {A}=load(false);assert.equal(A.track('search',{search_term:'x'}),false);
@@ -239,7 +239,7 @@ test('affiliate preview 2026-11-09: lddy.no (TAN Books referral) and magisterium
   assert.deepEqual(ev[ev.length-1][2],{link_domain:d,link_kind:k});assert.ok(kinds.includes(k));
  }
  // no new event names
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['bundle_interest_click','filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
 });
 
 test('2026-11-09: pages.dev hostname makes track() a no-op (no page_view, no outbound_click)',()=>{

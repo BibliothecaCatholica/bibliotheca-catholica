@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "lent-2027-sample",
+  "title": "Lent with the Fathers (2027 Edition): Three-Day Ash Wednesday Sample",
+  "subtitle": "Ash Wednesday through Friday after Ash Wednesday (February 10 to 12, 2027)",
+  "author": "Bibliotheca Catholica",
+  "rights": "Primary-source passages: public_domain_us. Editorial introductions and study prompts: CC BY 4.0.",
+  "introMarkdown": "data/bundles/lent-2027-sample/intro.md",
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-02-10",
+      "liturgicalDay": "Ash Wednesday (February 10, 2027)",
+      "dayTitle": "Day 1: The Restless Heart Turns Back",
+      "work": "confessions",
+      "edition": "pg-3296",
+      "canonicalUrl": "https://bibliothecacatholica.com/work/confessions/",
+      "citation": "St. Augustine of Hippo, Confessions, Book I, ch. 1 (trans. E. B. Pusey, public_domain_us, Project Gutenberg #3296)",
+      "startMarker": "Great art Thou, O Lord, and greatly to be praised",
+      "endMarker": "until it repose in Thee.",
+      "editorialMarkdown": "data/bundles/lent-2027-sample/day01-ash-wednesday.md"
+    },
+    {
+      "day": 2,
+      "date": "2027-02-11",
+      "liturgicalDay": "Thursday after Ash Wednesday (February 11, 2027)",
+      "dayTitle": "Day 2: Citizens of the Heavenly City",
+      "work": "city-of-god",
+      "edition": "pg-45304",
+      "canonicalUrl": "https://bibliothecacatholica.com/work/city-of-god/",
+      "citation": "St. Augustine of Hippo, The City of God, Book V, ch. 18 (trans. Marcus Dods, public_domain_us, Project Gutenberg #45304)",
+      "startMarker": "Therefore, also, we see, in the light of that truth",
+      "endMarker": "of the heavenly city itself;",
+      "editorialMarkdown": "data/bundles/lent-2027-sample/day02-thursday.md"
+    },
+    {
+      "day": 3,
+      "date": "2027-02-12",
+      "liturgicalDay": "Friday after Ash Wednesday (February 12, 2027)",
+      "dayTitle": "Day 3: Looking Steadfastly to the Blood of Christ",
+      "work": "apostolic-fathers",
+      "edition": "pg-77576",
+      "canonicalUrl": "https://bibliothecacatholica.com/work/apostolic-fathers/",
+      "citation": "St. Clement of Rome, First Epistle to the Corinthians, ch. VII (public_domain_us, Project Gutenberg #77576)",
+      "startMarker": "These things, beloved, we write unto you, not merely to admonish you",
+      "endMarker": "repentance before the whole world.",
+      "editorialMarkdown": "data/bundles/lent-2027-sample/day03-friday.md"
+    }
+  ]
+}

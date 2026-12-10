@@ -9,7 +9,7 @@
  */
 (function(root){
 'use strict';
-var EVENTS=['page_view','search','open_text','reader_section','listen_play','listen_complete','outbound_click','filter_use','support_click','theme_toggle','saint_open','listen_open','magisterium_affiliate_click','study_prompt_copied'];
+var EVENTS=['page_view','search','open_text','reader_section','listen_play','listen_complete','outbound_click','filter_use','support_click','theme_toggle','saint_open','listen_open','magisterium_affiliate_click','study_prompt_copied','bundle_interest_click'];
 var MAX=100;
 function str(v){return String(v==null?'':v)}
 function cleanTerm(s){return str(s).replace(/\s+/g,' ').trim().toLowerCase().slice(0,MAX)}
@@ -120,6 +120,7 @@ function onClick(e){try{var pb=e.target&&e.target.closest?e.target.closest('.stu
     var pcp=(context()&&context().path)||(root.location&&root.location.pathname)||'/';track('study_prompt_copied',{page_path:pcp,cta_position:pb.getAttribute('data-cta-position')||'inline'});return}
   var t=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!t)return;var only=root.BC_CLICK_KINDS;
   var sup=t.closest('[data-support]');if(sup&&!only)track('support_click',{target:sup.getAttribute('data-support')});
+  var bun=t.closest('[data-bundle-interest]');if(bun&&!only)track('bundle_interest_click',{page_path:(context()&&context().path)||'/',bundle_id:bun.getAttribute('data-bundle-interest')||'lent-2027',cta_position:bun.getAttribute('data-cta-position')||'work_editions',cta_variant:bun.getAttribute('data-cta-variant')||'offline_study_callout'});
   var href=t.getAttribute('href')||'';if(!/^https?:\/\//i.test(href))return;var d=domain(href);if(!d||d==='bibliothecacatholica.com')return;
   var ot=t.getAttribute('data-open-text');
   var kind=linkKind(d,{publisher:t.getAttribute('data-pub'),substack:!!t.closest('#ss-out'),source:!!ot});

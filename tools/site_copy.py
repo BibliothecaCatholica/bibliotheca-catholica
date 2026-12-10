@@ -161,6 +161,17 @@ def about_page(n):
      '<h2>Help the library</h2>'
      '<p>The library is independent and has no ads. You can '+a('/support/','support the library')+', suggest a correction, or offer commentary from the Support page. To follow the project, see '+'<a href="https://x.com/BiblioCatholica" target="_blank" rel="noopener">X</a>'+' and the '+'<a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>'+' on Substack.</p></section>')
 
+BUNDLE_WAITLIST_URL='https://bibliothecacatholica.substack.com/subscribe?utm_source=bibliothecacatholica&utm_medium=site&utm_campaign=lent2027_waitlist'
+BUNDLE_WORKS=('confessions','imitation-of-christ','orthodoxy','story-of-a-soul','apologia','city-of-god','apostolic-fathers','summa-theologiae','life-of-teresa','revelations-divine-love')
+def bundle_callout(position='work_editions'):
+    return ('<aside class="callout bundle-callout" aria-label="Offline Study Editions">'
+     '<div class="eyebrow">Offline Study Editions</div>'
+     '<p><strong>Lent with the Fathers (2027 EPUB &amp; PDF, $12):</strong> read daily patristic passages offline with original study notes and verification prompts. '
+     '<a href="'+E(BUNDLE_WAITLIST_URL)+'" target="_blank" rel="noopener" '
+     'data-bundle-interest="lent-2027" data-cta-position="'+E(position)+'" data-cta-variant="offline_study_callout">'
+     'Join the Lent 2027 waitlist ↗</a></p>'
+     '</aside>')
+
 # --- Newsletter sign-up (owner-approved preview 2026-11-09). The Substack embed is third-party content, so it is
 # used only on the home page and /reading/advent-2026/ (lazy-loaded, responsive, titled); every other page has the
 # plain sign-up link in the footer (index.html). The pitch line (NEWSLETTER_LINE) appears once per page, in the footer. No analytics attributes: outbound_click classifies substack.com.

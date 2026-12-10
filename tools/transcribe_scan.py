@@ -336,6 +336,60 @@ def split_notes(lines, height):
     return lines, []
 
 
+FOOTNOTE = re.compile(r'^\d{1,3}\.?\s+(?:[A-Z(\u201c"]|cf\.?\b|ibid)')  # "20 That is", "6 Cc. 2", "7C.un.": a number, then the note
+
+
+def canon_filter(cfg):
+    """Keep only the canons and decrees of a book that sets them beside history and commentary on the same leaves
+    (Schroeder's Disciplinary Decrees, December 2026: no leaf range isolates the translated canons, and the type is
+    too close in size to tell them apart). Returns keep(leaf, lines) -> the lines to keep, in order. The spec's
+    `canonsOnly` is {"regions": [{"leaves": [first, last], "begin": regex, "end": regex, "label": regex}]}:
+    - a region without begin/end keeps every body line of its leaves (decrees printed as numbered paragraphs);
+    - with begin and/or end, the region starts off, a line matching `end` switches it off (that line is dropped), and a
+      line matching `begin` switches it on (that line is kept). Both are tried on the line's first words, `end` first,
+      and the state carries across leaves, so a canon that runs over a page break stays whole;
+    - `dropNotes` cuts the page's footnote block (from the first line in the page's lower 70% that starts with a note number); use it
+      only where the kept text has no numbered paragraphs of its own;
+    - `label` is removed from the start of a kept line (the printer's "Text." tag before a translation);
+    - a region may also give `from` (a regex): its first kept line is the first line of the first leaf matching it, so a
+      leaf can begin with history before the decrees do. Lines outside every region are dropped."""
+    regions = cfg['regions']
+    state = {}
+
+    def keep(leaf, lines, height):
+        out = []
+        for k, r in enumerate(regions):
+            a, b = r['leaves']
+            if not a <= leaf <= b:
+                continue
+            on = state.get(k, not (r.get('begin') or r.get('end') or r.get('from')))
+            begin, end = r.get('begin'), r.get('end')
+            for l in lines:
+                t = l['text'].strip()
+                if r.get('from') and not state.get((k, 'started')):
+                    if not re.search(r['from'], t):
+                        continue
+                    state[(k, 'started')] = True
+                    on = True
+                elif end and re.search(end, t):
+                    on = False
+                elif begin and re.search(begin, t):
+                    on = True
+                if on:
+                    if r.get('label'):
+                        l = {**l, 'text': re.sub(r['label'], '', l['text'], count=1)}
+                        if not l['text'].strip():
+                            continue
+                    out.append(l)
+            state[k] = on
+            if r.get('dropNotes'):  # footnotes at the foot of the page: from the first line that starts "12 Mansi" to the end
+                cut = next((i for i, l in enumerate(out) if l['y'] > 0.3 * height and FOOTNOTE.match(l['text'])), None)
+                out = out[:cut] if cut is not None else out
+            break
+        return out
+    return keep
+
+
 def alone(t):
     """A printed line with no lowercase letter and no run of capitals: a chapter numeral ('. . 3 . .') or an ornament row."""
     return bool(t.strip()) and not re.search(r'[a-z]|[A-Z]{2}', t)
@@ -564,7 +618,7 @@ def build(e, cache, V, unlimited=None):
     stamps = library_stamps(raw_pages, heads)
     paras, corrections, flagged, pending = [], [], [], []
     cur, prev_end = [], ''
-    def prose_paras(pages):
+    def prose_paras(pages, first_leaf=None):
         """Paragraphs, footnotes, and headings for a run of prose pages (the default layout)."""
         paras, pending = [], []
         cur, prev_end = [], ''
@@ -573,10 +627,13 @@ def build(e, cache, V, unlimited=None):
             paras.append(par)
             while pending:  # a page's footnotes follow the paragraph that was running on that page
                 paras.append([note_text(pending.pop(0))])
-        for height, ls in pages:
+        for n_page, (height, ls) in enumerate(pages):
             ls = [l for l in ls if not is_stamp(l['text'], stamps)]
             ls = body(ls, height, heads, V)
-            ls, notes = split_notes(ls, height)
+            if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
+                ls, notes = canons(first_leaf + n_page, ls, height), []  # split_notes would take a canon set in smaller type for notes
+            else:
+                ls, notes = split_notes(ls, height)
             if not ls:
                 pending.extend(notes)
                 continue
@@ -619,6 +676,7 @@ def build(e, cache, V, unlimited=None):
             paras.append([note_text(pending.pop(0))])
         return paras
 
+    canons = canon_filter(e['canonsOnly']) if e.get('canonsOnly') else None
     ranges = e.get('verseLeaves')  # per-leaf verse layout (Meyer, November 23, 2026): [[first, last], ...] leaves in verse
     if e.get('layout') == 'verse':
         paras = verse_paras(raw_pages, e, heads, stamps, V)
@@ -636,7 +694,7 @@ def build(e, cache, V, unlimited=None):
             kinds += [in_verse(k)] * len(run)
             k = j
     else:
-        paras = bounded(prose_paras(raw_pages), e)
+        paras = bounded(prose_paras(raw_pages, e['firstLeaf']), e)
         kinds = [False] * len(paras)
     out = []
 

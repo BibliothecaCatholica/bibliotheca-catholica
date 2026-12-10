@@ -1,0 +1,35 @@
+{
+ "edition": "ia-disciplinarycouncils-10-lateran-ii",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 2639,
+  "unknown": 12,
+  "readRate": 0.9955,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR",
+  "leavesScored": [
+   202,
+   220
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "alienatum": 1,
+  "communione": 1,
+  "cognoscat": 1,
+  "synodo": 1,
+  "absolutus": 1,
+  "sensions": 1,
+  "conversi": 1,
+  "urgente": 1,
+  "curial": 1,
+  "receptacula": 1,
+  "religiosos": 1,
+  "Pierleone": 1
+ }
+}

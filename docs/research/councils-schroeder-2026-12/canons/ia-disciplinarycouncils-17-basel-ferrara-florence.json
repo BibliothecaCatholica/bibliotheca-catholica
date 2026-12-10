@@ -1,0 +1,53 @@
+{
+ "edition": "ia-disciplinarycouncils-17-basel-ferrara-florence",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 3005,
+  "unknown": 34,
+  "readRate": 0.9887,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR",
+  "leavesScored": [
+   480,
+   486
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "concubinarius": 2,
+  "concubinarii": 2,
+  "evitanda": 2,
+  "scandala": 2,
+  "concuDinarius": 1,
+  "morecver": 1,
+  "suffragio": 1,
+  "vitandi": 1,
+  "tolerati": 1,
+  "termi": 1,
+  "appellate": 1,
+  "Mconveniences": 1,
+  "approbante": 1,
+  "ncordat": 1,
+  "osmibus": 1,
+  "fidelibus": 1,
+  "annates": 1,
+  "minuta": 1,
+  "servitia": 1,
+  "tibiae": 1,
+  "ressors": 1,
+  "consuetudinibus": 1,
+  "mumble": 1,
+  "abbreviate": 1,
+  "tha": 1,
+  "penalize": 1,
+  "agreeme": 1,
+  "nt": 1,
+  "bligation": 1,
+  "quotidianae": 1
+ }
+}

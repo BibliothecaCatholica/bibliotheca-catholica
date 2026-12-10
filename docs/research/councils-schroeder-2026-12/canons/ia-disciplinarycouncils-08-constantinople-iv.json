@@ -1,0 +1,29 @@
+{
+ "edition": "ia-disciplinarycouncils-08-constantinople-iv",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 3022,
+  "unknown": 6,
+  "readRate": 0.998,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR",
+  "leavesScored": [
+   164,
+   183
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "Conrment": 1,
+  "adorare": 1,
+  "Sunmury": 1,
+  "libelous": 1,
+  "Dioscurus": 1,
+  "ecumenial": 1
+ }
+}

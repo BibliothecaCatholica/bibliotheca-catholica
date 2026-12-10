@@ -110,6 +110,10 @@ PART_D={
     'fancies-versus-fads':{'about':"Project Gutenberg #60164: first published in 1923; the transcribed copy is a Methuen & Co., London printing. The author's introduction and thirty essays, as the book's contents lists them; a short closing passage the contents does not list stays with the last essay, and the publisher's catalogue at the end stays in the reader."},
     # Chesterton hand map: What I Saw in America (November 23, 2026). Each sentence restates the edition's record and its map.
     'what-i-saw-america':{'about':"Project Gutenberg #27250: first published in 1922; the transcribed copy is a Hodder and Stoughton, London printing. Nineteen chapters, as the book's contents lists them; the footnote stays with its chapter."},
+    # Chapter maps batch 1 (December 10, 2026). Each sentence restates the edition's record and its map.
+    'callista':{'about':'Project Gutenberg #30664: first published in 1855; the transcribed copy is a Longmans, Green and Co. new impression of 1904. Thirty-six chapters, divided as the hosted text heads them; the printer’s line and the footnotes that follow stay in the reader. No words were changed.'},
+    'barbarism-of-berlin':{'about':'Project Gutenberg #11560: first published in 1914. An introduction, “The Facts of the Case,” and four chapters, divided as the hosted text heads them. No words were changed.'},
+    'jesuit-martyrs-of-canada':{'about':'Faded Page #20240310: first published in 1925 (Toronto: Canadian Messenger); the transcription is accepted at 93.9% agreement with the scan, as its record notes. Ten chapters, divided as the hosted text heads them; the portrait captions that stand before each chapter stay in the reader. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

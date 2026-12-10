@@ -1,0 +1,45 @@
+{
+ "edition": "ia-disciplinarycouncils-11-lateran-iii",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6651,
+  "unknown": 18,
+  "readRate": 0.9973,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 914,
+   "tesseract": 2
+  },
+  "leavesScored": [
+   221,
+   242
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "ultimis": 1,
+  "Crema": 1,
+  "Struma": 1,
+  "archdeaconries": 1,
+  "appellate": 1,
+  "caritate": 1,
+  "venality": 1,
+  "pleno": 1,
+  "extremis": 1,
+  "halding": 1,
+  "angariis": 1,
+  "hreugh": 1,
+  "Gascogne": 1,
+  "Publicani": 1,
+  "Pauliciani": 1,
+  "Brabantians": 1,
+  "Aragonians": 1,
+  "heteby": 1
+ }
+}

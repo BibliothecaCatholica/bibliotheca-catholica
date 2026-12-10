@@ -100,3 +100,10 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
   .page-head.has-art .page-art img{height:200px;object-position:50% 30%}
   .page-head.has-art .art-credit{position:static;width:auto;max-width:none;text-align:left;padding:8px 16px 0}
 }
+
+/* Advent novena: one quiet featured block under the hero; the page has no other box */
+.home-novena{max-width:62ch;margin:var(--s-7) auto var(--s-5);text-align:center}
+.home-novena .k{margin:0 0 var(--s-2);font-variant-caps:all-small-caps;letter-spacing:.12em;color:var(--gold-ink)}
+.home-novena h2{margin:0 0 var(--s-3);font-size:var(--t-xl)}
+.home-novena p{margin:0 0 var(--s-3);color:var(--ink2)}
+.home-novena p:last-child{margin:var(--s-4) 0 0}

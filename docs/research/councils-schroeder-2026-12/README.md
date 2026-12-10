@@ -75,3 +75,29 @@ These low scores are mostly the scorer's vocabulary, not the OCR. The vocabulary
 ## Method and toolchain
 
 `python3 tools/transcribe_scan.py spec.json --cache DIR --measure DIR` at `main` 013106ce0b3, with `secondOcr` (Tesseract `eng+lat+ita`, scale 1). Tesseract is 5.3.4, as every earlier readGate records, built from the upstream tag with Ubuntu's 4.1.0 language data (home-infrastructure `windows/wsl/bibliotheca-setup.sh`). Checked first by re-measuring the November 23 Cassidy run record at its own commit (ff27086af79): identical.
+
+## Canons only: the option and the first scores (December 10, 2026)
+
+`tools/transcribe_scan.py` now takes `canonsOnly` in a spec (`canon_filter`, tested in `tests/test_canon_filter.py`); `spec-canons.json` holds the eleven specs and `canons/` the run records. The history, summaries, commentary, bibliographies, and footnotes are left out.
+
+- **Councils 8 to 15** print each canon as `CANON n`, `Summary.`, `Text.`, `Comment.`. The region switches on at `CANON` and `Text`, off at `Summary` and `Comment`, drops the "Text." tag, and cuts the page's footnote block. The type sizes are too close to separate them (about 51 against 55 in the OCR), so the markers decide.
+- **Councils 16 to 18** print the decrees as numbered paragraphs after the history, so each is a leaf range with a first-line anchor: Constance 460 to 462 ("Wishing to remove"), Basel 480 to 486 ("Of the following decrees"), Lateran V 494 to 516 ("From the bull Apostolici"). Lateran V's range includes its decree headings and "Satisfactory proof" glosses; the hosting pass trims them.
+
+Scores with **archive.org's OCR only**, because this PC has no Tesseract (the apt install needs a sudo password) and the second OCR was not run. They are a floor, and the hand pass is still ahead. Canons `CANON 1` to the last are all present in 8 to 15 (Lateran IV has 70 headings for 71 canons; one heading is misread, its text is kept).
+
+| Council | Raw score | Unread of words |
+|---|---|---|
+| 8. Constantinople IV | 99.80% | 6 of 3,022 |
+| 9. Lateran I | 99.57% | 6 of 1,396 |
+| 10. Lateran II | 99.55% | 12 of 2,639 |
+| 11. Lateran III | 99.73% | 18 of 6,651 |
+| 12. Lateran IV | 99.37% | 124 of 19,684 |
+| 13. Lyons I | 99.50% | 43 of 8,580 |
+| 14. Lyons II | 99.45% | 54 of 9,836 |
+| 15. Vienne | 99.04% | 191 of 19,800 |
+| 16. Constance | 99.41% | 6 of 1,016 |
+| 17. Basel, Ferrara, and Florence | 98.87% | 34 of 3,005 |
+| 18. Lateran V | 98.19% | 184 of 10,154 |
+| **8 to 18 together** | **99.21%** | 678 of 85,783 |
+
+Councils 8 to 11 already pass the 99.5% gate on archive OCR alone. Rerun with `secondOcr` (`bash tools/setup-ocr.sh` first) for the figures to quote.

@@ -21,7 +21,7 @@ def host(u):
             if 'ENG0015' in u:return 'Catechism, vatican.va'
             return l
     return re.sub(r'^https?://(www\.)?','',u).split('/')[0]
-def ext(u,label=None):return '<a href="'+E(u)+'" target="_blank" rel="noopener">'+E(label or host(u))+' ↗</a>'
+def ext(u,label=None):return '<a href="'+E(u)+'" target="_blank" rel="noopener">'+E(label or host(u))+'</a>'
 def srcs(urls):
     urls=[u for u in (urls or []) if u]
     return ' <span class="rsrc">(Source: '+', '.join(ext(u) for u in urls)+')</span>' if urls else ''
@@ -102,7 +102,7 @@ def map_tpl(D,select):
     return ('<section class="rmap" id="rmap" aria-labelledby="rmap-h" data-layer="%LAYER%" data-view="%VIEW%" data-fam="%FAM%"><h2 id="rmap-h">'+('Map' if select else 'Where it has its own jurisdiction')+'</h2>'+ctl+
             '<p class="rmap-status small" role="status" aria-live="polite">%STATUS%</p>'
             '<figure class="rmap-fig" id="rmap-fig"><div class="rmap-svg">%SVG%</div>%INSETS%<figcaption id="rmap-cap" class="rmap-info">%INFO%</figcaption></figure>'
-            '<p class="rmap-disclaimer small">'+E(DISCLAIMER)+' Made with <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth ↗</a> (public domain). <a href="/rites/sources/">Sources and method</a>.</p>'
+            '<p class="rmap-disclaimer small">'+E(DISCLAIMER)+' Made with <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain). <a href="/rites/sources/">Sources and method</a>.</p>'
             '<noscript><p class="small">Without JavaScript the map shows the default view. Each Church\'s page has its own map, and the lists above and below give every country in text.</p></noscript></section>')
 def slot(lid,select=False):return '<div class="rmap-slot" data-layer="'+E(lid)+'" data-select="'+('1' if select else '')+'"></div>'
 CANON=('<section class="panel rites-terms"><h2>Church sui iuris and rite</h2>'

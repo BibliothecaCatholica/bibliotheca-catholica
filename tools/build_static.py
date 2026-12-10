@@ -195,7 +195,7 @@ def resource_li(r, ask=False):
     # Affiliate preview: the libraries Publishers entry uses the TAN LeadDyno referral link, with the same
     # "Browse TAN Books" label, rel="noopener sponsored", as work pages (tools/build_print_editions.py).
     if r.get('url')==TAN_REFERRAL:
-        return '<li>'+E(r['name'])+': <a href="'+E(r['url'])+'" target="_blank" rel="noopener sponsored">Browse TAN Books ↗</a>: '+E(r.get('desc',''))+'</li>'
+        return '<li>'+E(r['name'])+': <a href="'+E(r['url'])+'" target="_blank" rel="noopener sponsored">Browse TAN Books</a>: '+E(r.get('desc',''))+'</li>'
     btn=(' '+study_partner.ask_button()) if ask and study_partner.is_vatican_url(r.get('url') or '') else ''
     return '<li>'+a(r['url'],r['name'],True)+btn+': '+E(r.get('desc',''))+'</li>'
 def years(au):
@@ -271,7 +271,7 @@ def plan_day_html(d):
       '<blockquote class="pd-quote">'+plan_excerpt_html(d['excerpt'])+'</blockquote>'
       '<p class="pd-ref">'+au+', <cite>'+a('/work/'+d['work']+'/',d['attrWork'])+'</cite>'+E(d['attrRest'])+'</p>'
       '<p class="pd-note">'+E(d['reflection'])+'</p>'
-      '<div class="pd-foot"><a class="btn" href="/'+E(d['href'])+'" data-rights="public_domain_us" title="'+E(d['yearEvidence'])+'">Read day '+str(d['day'])+' →</a><span class="pd-print-link">bibliothecacatholica.com/'+E(d['href'])+'</span></div>'
+      '<div class="pd-foot"><a class="btn" href="/'+E(d['href'])+'" data-rights="public_domain_us" title="'+E(d['yearEvidence'])+'">Read day '+str(d['day'])+'</a><span class="pd-print-link">bibliothecacatholica.com/'+E(d['href'])+'</span></div>'
       '</li>')
 def plan_html(P):
     return (crumb_html(('Reading Lists','reading/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
@@ -404,8 +404,8 @@ def part_pages(out,lib,by_html,author_ld):
         w=libw[wid];e=with_auto_layout(with_structure(next(x for x in w['editions'] if x['id']==d['edition'])));B=text_split(e['text']);n=len(d['items'])
         for k,x in enumerate(d['items']):
             route=part_path(wid,d,x);prev=d['items'][k-1] if k else None;nxt=d['items'][k+1] if k+1<n else None
-            nav=('<nav class="reader-pagination" aria-label="'+E(d['nouns'])+'">'+(a('/'+part_path(wid,d,prev)+'/','← '+prev['title']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if prev else '')
-                 +'<span>'+E(part_label(d,x))+(' of '+str(n) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</span>'+(a('/'+part_path(wid,d,nxt)+'/',nxt['title']+' →').replace('<a ','<a class="btn" rel="next" ',1) if nxt else '')+'</nav>')
+            nav=('<nav class="reader-pagination" aria-label="'+E(d['nouns'])+'">'+(a('/'+part_path(wid,d,prev)+'/',''+prev['title']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if prev else '')
+                 +'<span>'+E(part_label(d,x))+(' of '+str(n) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</span>'+(a('/'+part_path(wid,d,nxt)+'/',nxt['title']+'').replace('<a ','<a class="btn" rel="next" ',1) if nxt else '')+'</nav>')
             reader='/#/read/'+wid+'/'+e['id']+'/'+str(x['section'])+'/'+str(x['heading'])
             pd=d.get('partD')
             if pd:  # Part D chapter opener (Orthodoxy pilot): it replaces the page head and buttons above the text
@@ -415,7 +415,7 @@ def part_pages(out,lib,by_html,author_ld):
             else:
                 head_html=(''+'<div class="page-head"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
                        +'<p class="lede">'+by_html(w)+', <cite>'+a('/work/'+wid+'/',w['title'])+'</cite>, '+E(part_label(d,x,True))+(' of '+str(sum(1 for y in d['items'] if y['num'][:1].isdigit() or d['kind']=='ch')) if x['num'][:1].isdigit() or d['kind']=='ch' else '')+'. About '+str(max(1,round(x['words']/200)))+' min.</p></div>'
-                       +'<p class="dl-row"><a class="btn" href="'+E(reader)+'">Read in the reading room →</a> '+a('/work/'+wid+'/','Work page and editions')+'</p>')
+                       +'<p class="dl-row"><a class="btn" href="'+E(reader)+'">Read in the reading room</a> '+a('/work/'+wid+'/','Work page and editions')+'</p>')
             cont=''
             if nxt:
                 line=opening_line(B,nxt)
@@ -526,11 +526,11 @@ def summa_pages(out,lib):
         pro=''
         if P.get('prologue'):
             pro='<h2>Prologue</h2>'+''.join(para(P,B,i) for i in range(P['prologue'][0],P['prologue'][1]+1))
-        nav='<nav class="reader-pagination" aria-label="Parts">'+(a('/summa/'+S['parts'][pi-1]['slug']+'/','← '+S['parts'][pi-1]['name']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pi else '')+'<span>'+('Part '+str(pi+1)+' of 4' if P['slug']!='supp' else 'Supplement to the Third Part')+'</span>'+(a('/summa/'+S['parts'][pi+1]['slug']+'/',S['parts'][pi+1]['name']+' →').replace('<a ','<a class="btn" rel="next" ',1) if pi<len(S['parts'])-1 else '')+'</nav>'
+        nav='<nav class="reader-pagination" aria-label="Parts">'+(a('/summa/'+S['parts'][pi-1]['slug']+'/',''+S['parts'][pi-1]['name']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pi else '')+'<span>'+('Part '+str(pi+1)+' of 4' if P['slug']!='supp' else 'Supplement to the Third Part')+'</span>'+(a('/summa/'+S['parts'][pi+1]['slug']+'/',S['parts'][pi+1]['name']+'').replace('<a ','<a class="btn" rel="next" ',1) if pi<len(S['parts'])-1 else '')+'</nav>'
         na_=sum(len(q['articles']) for q in P['questions'])
         body=(crumb_html(*C,('Summa','summa/'),(P['name'],''))+'<div class="page-head"><div class="eyebrow">Summa Theologiae · '+E(P['token'])+'</div><h1>'+E(P['name'])+' <span class="small">('+E(P['latin'])+')</span></h1>'
               +'<p class="lede">'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>. '+str(len(P['questions']))+' questions, '+str(na_)+' articles.</p></div>'
-              +'<p class="dl-row"><a class="btn" href="'+E(reader(P,P['start']))+'">Read in the reading room →</a> '+a('/work/'+w['id']+'/','Work page and editions')+'</p>'
+              +'<p class="dl-row"><a class="btn" href="'+E(reader(P,P['start']))+'">Read in the reading room</a> '+a('/work/'+w['id']+'/','Work page and editions')+'</p>'
               +(ABOUT_SUPP+'<p class="small">'+str(len(P['ocrFlags']))+' passages in the Supplement are marked “OCR uncertain” where the scan could not be read with confidence; each links to its scan page.</p>' if P['slug']=='supp' else '')
               +nav+pro+'<h2>Questions</h2><ol class="text-parts">'+''.join(li)+'</ol>'+('<p class="small">Aquinas left the Third Part unfinished here, at question 90, where the Gutenberg files end. The '+a('/summa/supp/','Supplement')+' completes it.</p>' if P['slug']=='3' else '')+NOTICE(P)+nav+DETAILS(P))
         body=body.replace('<ol class="text-parts"></ol>','')
@@ -559,8 +559,8 @@ def summa_pages(out,lib):
         B=blocks(P['edition']);CQ=C+[('Summa','summa/'),(P['name'],'summa/'+P['slug']+'/'),('Question '+str(q['n']),qpath(P,q)+'/')]
         pv=qflat[k-1] if k else None;nx=qflat[k+1] if k+1<len(qflat) else None
         lab=lambda PQ:PQ[0]['token']+', q. '+str(PQ[1]['n'])
-        nav=('<nav class="reader-pagination" aria-label="Questions">'+(a('/'+qpath(*pv)+'/','← '+lab(pv)).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pv else '')
-             +'<span>'+E(P['token'])+', question '+str(q['n'])+' of '+str(len(P['questions']))+'</span>'+(a('/'+qpath(*nx)+'/',lab(nx)+' →').replace('<a ','<a class="btn" rel="next" ',1) if nx else '')+'</nav>')
+        nav=('<nav class="reader-pagination" aria-label="Questions">'+(a('/'+qpath(*pv)+'/',''+lab(pv)).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pv else '')
+             +'<span>'+E(P['token'])+', question '+str(q['n'])+' of '+str(len(P['questions']))+'</span>'+(a('/'+qpath(*nx)+'/',lab(nx)+'').replace('<a ','<a class="btn" rel="next" ',1) if nx else '')+'</nav>')
         pro=''.join(para(P,B,i) for i in range(q['prologue'][0],q['prologue'][1]+1))
         arts='<ol class="text-parts">'+''.join('<li>'+a('/'+apath(P,q,x)+'/',x['title'])+'</li>' for x in q['articles'])+'</ol>'
         body=(crumb_html(*C,('Summa','summa/'),(P['name'],'summa/'+P['slug']+'/'),('Question '+str(q['n']),''))
@@ -577,8 +577,8 @@ def summa_pages(out,lib):
         B=blocks(P['edition'])
         pv=flat[k-1] if k else None;nx=flat[k+1] if k+1<len(flat) else None
         lab=lambda T:T[0]['token']+', q. '+str(T[1]['n'])+', a. '+str(T[2]['n'])
-        nav=('<nav class="reader-pagination" aria-label="Articles">'+(a('/'+apath(*pv)+'/','← '+lab(pv)).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pv else '')
-             +'<span>Article '+str(x['n'])+' of '+str(len(q['articles']))+'</span>'+(a('/'+apath(*nx)+'/',lab(nx)+' →').replace('<a ','<a class="btn" rel="next" ',1) if nx else '')+'</nav>')
+        nav=('<nav class="reader-pagination" aria-label="Articles">'+(a('/'+apath(*pv)+'/',''+lab(pv)).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pv else '')
+             +'<span>Article '+str(x['n'])+' of '+str(len(q['articles']))+'</span>'+(a('/'+apath(*nx)+'/',lab(nx)+'').replace('<a ','<a class="btn" rel="next" ',1) if nx else '')+'</nav>')
         text=''.join(para(P,B,i) for i in range(x['start'],x['end']+1));nf=flagged(P,x['heading'],x['end'])
         fl=('<p class="small ocr-count">'+('One passage' if nf==1 else str(nf)+' passages')+' on this page '+('is' if nf==1 else 'are')+' marked “OCR uncertain”; check '+('it' if nf==1 else 'them')+' against the scan.</p>') if nf else ''
         body=(crumb_html(*C,('Summa','summa/'),(P['name'],'summa/'+P['slug']+'/'),('Question '+str(q['n']),qpath(P,q)+'/'),('Article '+str(x['n']),''))
@@ -644,13 +644,13 @@ def reading_actions(w,PE,pd):
     JavaScript) holding Listen, Download, Find in a library, and Buy in print last, beside its one disclosure line (rules 3 and 7)."""
     e=next((x for x in w['editions'] if x.get('text') and not x.get('retired')),None)
     recs=LIBRIVOX.get(w['id'],[])
-    listen=('<p>'+' · '.join('<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+' ↗</a>' for i,r in enumerate(recs))+'</p>') if recs else ''
+    listen=('<p>'+' · '.join('<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+'</a>' for i,r in enumerate(recs))+'</p>') if recs else ''
     dl=[]
     if e and e['id'] in EPUBS:dl.append('<a download href="/'+E(EPUBS[e['id']]['path'])+'">EPUB ↓</a>')
     if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text ↓</a>')
     download=('<p>'+' · '.join(dl)+(' · '+a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
-    library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat ↗',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library ↗',True)+'</p>'
+    library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library',True)+'</p>'
     buy=PE['works'][w['id']]['html'].replace('<h2>Buy in print</h2>','') if w['id'] in PE['works'] else ''
     rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
     if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>'
@@ -873,7 +873,7 @@ def main():
     for ed in guide['editions']:
         # affiliate preview (2026-11-09): a Bookshop.org link for each pick with a verified ISBN-13 (never an ebook pick), then the disclosure
         bs=lambda p:p.get('access')!='ebook' and re.fullmatch(r'97[89]\d{10}',p.get('isbn') or '')
-        picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'. <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org ↗</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
+        picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'. <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
         body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+'<ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
         body=crumb_html(('Editions & Translations','editions/'),(ed['t'],''))+body
         md=fit(['Which edition of '+ed['t']+(' by '+ed['a'] if ed.get('a') else '')+' to read:',ed.get('why','').rstrip('.')+'.'],(('Recommended translations, free texts, and print copies.','Translations, free texts, and print copies.','Translations compared.'),('Compare translations at Bibliotheca Catholica.','At Bibliotheca Catholica.')))

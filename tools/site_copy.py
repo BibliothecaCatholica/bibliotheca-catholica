@@ -126,11 +126,11 @@ SAINTS_TODAY=('<p class="home-today" id="saints-today"><span class="k">Today</sp
 
 def acta_source():
     return ('<section class="panel"><h2>Read the Bollandist sources</h2><p>'
-     '<a href="https://actasanctorum.org/index-saints.html" target="_blank" rel="noopener">Acta Sanctorum: index of saints ↗</a>'
+     '<a href="https://actasanctorum.org/index-saints.html" target="_blank" rel="noopener">Acta Sanctorum: index of saints</a>'
      ' offers Wilson Pruitt’s AI-assisted English translation alongside source references. The publisher reports coverage of the published series through November 10, not a complete modern liturgical calendar. '
      'Historical feast dates and hagiographic narratives need their own context.</p><p>'
-     '<a href="https://actasanctorum.org/about.html" target="_blank" rel="noopener">Translation method and known defects ↗</a> · '
-     '<a href="https://actasanctorum.org/rights.html" target="_blank" rel="noopener">Translation license: CC BY-NC 4.0 ↗</a>'
+     '<a href="https://actasanctorum.org/about.html" target="_blank" rel="noopener">Translation method and known defects</a> · '
+     '<a href="https://actasanctorum.org/rights.html" target="_blank" rel="noopener">Translation license: CC BY-NC 4.0</a>'
      '</p><p class="small muted">Read at source. This modern translation is separate from the public-domain editions on this shelf; its fidelity has not been independently reviewed here.</p></section>')
 def about_page(n):
     return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'

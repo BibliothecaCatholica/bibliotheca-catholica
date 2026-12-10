@@ -89,7 +89,7 @@ class AffiliateLinkTests(unittest.TestCase):
             self.assertNotIn(FTC, m if name != 'disclosure/index.html' else '', name)
             # the TAN link is only the general store link, never a claim about a title
             for t in re.findall(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>([^<]*)</a>', m):
-                self.assertEqual(t, 'Browse TAN Books ↗', name)
+                self.assertEqual(t, 'Browse TAN Books', name)
 
     def test_exactly_one_disclosure_line_per_page(self):
         # rule 7: every page with an affiliate link has the one-line disclosure exactly once; pages without one have none
@@ -130,7 +130,7 @@ class AffiliateLinkTests(unittest.TestCase):
         m = main_of(self.pages['libraries/index.html'])
         self.assertIn('TAN Books', m)
         texts = re.findall(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>([^<]*)</a>', m)
-        self.assertEqual(texts, ['Browse TAN Books ↗'])
+        self.assertEqual(texts, ['Browse TAN Books'])
         self.assertIn('rel="noopener sponsored"', re.search(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>', m).group(0))
         self.assertIn(DLINE, m)
         self.assertNotIn('https://tanbooks.com/', m)
@@ -203,7 +203,7 @@ class AffiliateLinkTests(unittest.TestCase):
         a = re.search(r'<a [^>]*href="' + re.escape(MAG) + r'"[^>]*>', m).group(0)
         self.assertIn('rel="noopener sponsored"', a)
         self.assertIn('target="_blank"', a)
-        self.assertIn('Try Magisterium AI Pro ↗', m)
+        self.assertIn('Try Magisterium AI Pro', m)
         self.assertNotIn(MAG_LINE, m)  # one disclosure line per page (rule 7); the fuller statement is on /disclosure/
         self.assertIn('Readers who subscribe to Pro through this link get 25% off', m)
         sec = re.search(r'<section class="library-affiliate".*?</section>', m, re.S).group(0)
@@ -242,7 +242,7 @@ class AffiliateLinkTests(unittest.TestCase):
             panel = re.search(r'<aside class="study-partner".*?</aside>', m, re.S).group(0)
             self.assertEqual(panel.count(MAG), 1, r)  # the panel itself still has one referral link
             self.assertIn('<h2 id="study-partner-h">Study with Magisterium AI</h2>', panel)
-            self.assertEqual(re.findall(r'<a [^>]*href="' + re.escape(MAG) + r'"[^>]*>([^<]*)</a>', panel), ['Try Magisterium AI Pro ↗'], r)
+            self.assertEqual(re.findall(r'<a [^>]*href="' + re.escape(MAG) + r'"[^>]*>([^<]*)</a>', panel), ['Try Magisterium AI Pro'], r)
             a = re.search(r'<a [^>]*href="' + re.escape(MAG) + r'"[^>]*>', panel).group(0)
             self.assertIn('rel="noopener sponsored"', a); self.assertIn('target="_blank"', a)
             self.assertNotRegex(a, r'data-(support|ga|track|event)', r)

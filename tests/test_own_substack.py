@@ -30,7 +30,7 @@ class OwnSubstackTests(unittest.TestCase):
         html = (ROOT / 'substacks/index.html').read_text(encoding='utf-8')
         main = html[html.index('<main'):html.index('</main>')]
         self.assertIn('<div class="eyebrow">Our newsletter</div>', main)
-        self.assertIn('<a class="btn" href="' + SUB + '" target="_blank" rel="noopener">Subscribe (free) ↗</a>', main)
+        self.assertIn('<a class="btn" href="' + SUB + '" target="_blank" rel="noopener">Subscribe (free)</a>', main)
         self.assertIn('href="' + URL + '"', main)
         self.assertNotIn('<iframe', html)
         self.assertLess(main.index('Our newsletter'), main.index('<h1>') + 2000)  # right under the heading and intro

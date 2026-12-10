@@ -86,7 +86,7 @@ nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}nav a{padding:8px 12
 nav .primary{background:var(--accent);color:var(--card);border-color:var(--accent);text-decoration:none}details{margin-top:20px}summary{cursor:pointer}.hash{overflow-wrap:anywhere;font:12px/1.7 monospace}
 footer{border-top:1px solid var(--line);padding:24px 0;margin-top:32px}[hidden]{display:none}
 @media(prefers-color-scheme:dark){:root{--bg:#14161c;--card:#1f232c;--ink:#ece4d4;--accent:#e0707b;--line:#44414a}}
-</style></head><body><main><header><a href="https://bibliothecacatholica.com/">← Bibliotheca Catholica</a>
+</style></head><body><main><header><a href="https://bibliothecacatholica.com/">Bibliotheca Catholica</a>
 <p class="eyebrow">The text collection</p><h1>Keep a classic close.</h1>
 <p>Complete reading copies from the library’s selected collection. Read with the library’s display controls, or download an original text with its source credits and notices intact.</p>
 <p class="meta">__COUNT__ editions · __SIZE__ MB of text · <a href="manifest.json">Collection manifest</a></p></header>

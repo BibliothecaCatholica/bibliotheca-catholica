@@ -167,6 +167,16 @@ def about_page(n):
 SUBSTACK='https://bibliothecacatholica.substack.com/'
 SUBSCRIBE=SUBSTACK+'subscribe'
 NEWSLETTER_LINE='Advent with the Fathers: a short reading from the Church Fathers each day, Nov 29 to Dec 24. Free.'
+NOVENA_URL='https://manualistpress.com/novenas/novena-christmas/'
+def novena_card():
+    """December 10, 2026: an outside link to Manualist Press's Christmas Novena on the Advent 2026 plan (plan in the owner's
+    uploads, 'Implementation plan: sharing Manualist Press's Christmas Novena'). We link out; we do not host or copy their page.
+    Name them, say where the text comes from in their words, say the email reminders and the signup are theirs, and link only
+    this page (no UTM tags, no Amazon, Etsy, or Ko-fi). The owner decides whether it comes down after December 24."""
+    return ('<aside class="novena-card" aria-labelledby="novena-h"><h2 id="novena-h">A Christmas Novena for the last nine days of Advent</h2>'
+     '<p>Manualist Press, a small Catholic publisher, transcribed this novena from the 1878 <cite>Raccolta</cite> (December 16 to 24) and offers free daily email reminders, '
+     'so you can pray all nine days. The reminder signup is on their site, so your email goes to Manualist Press, not to us.</p>'
+     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></aside>')
 def newsletter_box():
     """The Substack embed, now only on the Advent reading plan (static page and scripts/plans.js)."""
     return ('<section class="newsletter-box" aria-label="Newsletter sign-up"><div class="eyebrow">The newsletter</div>'

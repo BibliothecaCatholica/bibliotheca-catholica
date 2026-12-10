@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-10, Claude (Claude Code): chapter maps batch 1 (branch `claude/project-thread-fuc3mz`)
+
+- Callista (36 chapters), The Barbarism of Berlin (introduction and 4), The Jesuit Martyrs of Canada (10; portrait captions are `divisions`). Hand-checked maps in `tools/text_pages.py`, map-mode structure, chapter pages, EPUBs. No words changed; no CSS. Next: three per PR from the 82 left in HOLDS (Advent editions after December 24).
+
 ### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
 
 - `styles/polish.css` (see docs/DESIGN.md "Polish pass"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
@@ -55,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - One model for every tool: AGENTS.md rules, this file handoff, HOLDS parked work, [OPERATIONS](docs/OPERATIONS.md#agents-and-automation) who and what can write. The "Grok Bot" was a Research-role executor (Nov 3); it has no repo, Actions, or Cloudflare footprint.
 - Open for the owner: `enforce_admins` on main (a GitHub setting), the undocumented `bibliotheca-catholica-preview` Pages project, eight dead workflow listings, branch cleanup (separate thread). Details in the PR.
-
-### 2026-12-09, Claude (Claude Code) and Antigravity: home redesign, site-wide palette, Calm Pass (merged #217 to #221)
-
-- Home, header, footer, oxblood and ivory palette, daily saint rotation, Manualist novena card (Claude); filter rail, reader contents drawer, Calm Pass CSS, `/study/` alignment (Antigravity). Source and design notes: docs/DESIGN.md "Home"; the Manualist card is `novena_card()` in `tools/site_copy.py`, to be reviewed after December 24.
 
 ## Open items
 

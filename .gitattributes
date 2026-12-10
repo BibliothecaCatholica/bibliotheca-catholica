@@ -76,3 +76,6 @@ data/auto-layout/*.json linguist-generated=true
 downloads/epub/** linguist-generated=true
 data/epubs.json linguist-generated=true
 data/epubs.js linguist-generated=true
+
+# Shell scripts run under WSL and CI: keep LF endings even in a Windows checkout.
+*.sh text eol=lf

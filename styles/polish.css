@@ -23,7 +23,7 @@ main dl dt,main dl dd{font-size:17px}
 /* code never breaks the column */
 main code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;overflow-wrap:anywhere;word-break:break-word}
 /* a primary button in dark mode keeps the oxblood, not a pink fill */
-html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
+html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn):not(:is(.home-hero,.hero-cta) .btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
 /* illuminated focus for every control, quiet and only on keyboard focus */
 :is(a,button,.btn,summary):focus-visible{outline:2px solid var(--focus,var(--blue));outline-offset:3px;border-radius:3px}
 [data-theme=dark] :is(a,button,.btn,summary):focus-visible{box-shadow:0 0 0 4px rgba(244,213,138,.25)}
@@ -87,4 +87,33 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .hero-credit,.page-head.has-art .art-credit,main .page-head.has-art p.art-credit,.wiki-credit,.footer-credit-line,.small.non-affiliation{font:italic 14px/1.5 var(--serif);color:var(--muted);opacity:.9}
 .hero-credit{color:#e6d5c6;opacity:.8}
 .hero-credit:hover,.page-head.has-art .art-credit:hover{opacity:1}
+}
+@media screen{
+/* PR 8: the saints gallery, larger arched portraits that draw the eye; the timeline's disclosure marker is a gold chevron; a quieter footer */
+.saint-gallery{list-style:none;margin:var(--s-5) auto 0;max-width:960px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-6) var(--s-5)}
+.sg-arch{display:block;aspect-ratio:5/7;overflow:hidden;border-radius:999px 999px 6px 6px;box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 75%,transparent),0 14px 36px -18px rgba(86,24,38,.55)}
+.sg-arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .6s ease}
+.sg-arch:hover img{transform:scale(1.03)}
+.sg-n{margin:var(--s-3) 0 0;font:600 24px/1.2 var(--display);text-align:center}
+.sg-n a{text-decoration:none;color:var(--ink)}
+.sg-d{margin:2px 0 0;font:italic 16px var(--serif);color:var(--muted);text-align:center}
+@media(max-width:720px){.saint-gallery{grid-template-columns:repeat(2,1fr);gap:var(--s-5) var(--s-3)}.sg-n{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.sg-arch img{transition:none}}
+.saint-all{text-align:center}
+/* timeline: the browser triangle becomes a small gold chevron at the card's right edge */
+.tl-person>summary{list-style:none;position:relative;padding-right:28px}
+.tl-person>summary::-webkit-details-marker{display:none}
+.tl-person>summary::before{content:none}
+.tl-person>summary::after{content:"";position:absolute;right:6px;top:.9em;width:8px;height:8px;border-right:1.5px solid var(--gold-ink);border-bottom:1.5px solid var(--gold-ink);transform:rotate(45deg);transition:transform .2s ease}
+.tl-person[open]>summary::after{transform:rotate(-135deg);top:1.1em}
+@media(prefers-reduced-motion:reduce){.tl-person>summary::after{transition:none}}
+/* footer: a quiet colophon with a gold hairline, serif headings, two-column long lists, a smaller credit line */
+.footer{border-top:0;position:relative;margin-top:var(--s-8,64px);padding-top:var(--s-6)}
+.footer::before{content:"";display:block;width:44px;height:1px;background:var(--gold);margin:0 auto var(--s-6)}
+.footer-links{font-family:var(--serif);font-size:16px}
+.footer-groups h2,.footer-title{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.1em;font-size:15px;font-weight:600;color:var(--gold-ink)}
+.footer-links:first-child{column-count:2;column-gap:var(--s-5)}
+.footer-links:first-child h2{column-span:all}
+.footer-lower{border-top:1px solid var(--line);margin-top:var(--s-6);padding-top:var(--s-4)}
+.footer-credit-line{max-width:70ch;margin:0 auto;text-align:center;line-height:1.6}
 }

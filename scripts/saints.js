@@ -83,8 +83,9 @@
       ['#/saints/about','i','Sources & method','Where every date and status comes from, calendars explained, and our rights rules.','']];
     /* Polish pass 7 (December 10, 2026): one line of ways in (no captions) and four saints to begin with; the full list is A to Z. */
     h+='<p class="saint-ways-row" aria-label="Ways into the saints">'+tiles.map(function(x){return '<a href="'+x[0]+'">'+esc(x[2])+'</a>'}).join(' · ')+'</p>';
-    var begin=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman'].map(function(i){return D.byId[i]}).filter(Boolean);
-    h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-list saint-begin">'+begin.map(srow).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
+    /* Polish pass 8: the saints with large public-domain portraits (assets/home-portraits, 600 px or more) are the featured gallery. */
+    var begin=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman','bede-the-venerable','catherine-of-siena'].map(function(i){return D.byId[i]}).filter(Boolean);
+    h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-gallery">'+begin.map(function(s){return '<li><a class="sg-arch" href="'+href(s)+'"><img src="/assets/home-portraits/'+s.id+'.webp" width="600" height="840" loading="lazy" decoding="async" alt=""></a><p class="sg-n"><a href="'+href(s)+'">'+esc(s.name)+'</a></p><p class="sg-d">'+esc(years(s))+'</p></li>'}).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
     render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
   function az(render,letter){var L={};D.saints.forEach(function(s){var c=sortKey(s.name).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(s)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();

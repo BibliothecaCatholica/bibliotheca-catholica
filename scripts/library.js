@@ -34,8 +34,8 @@ function cards(works){return works.length?'<ul class="rows wrows">'+works.map(wr
 // category (work pages, open data); an old #/library/<category> link opens the shelf that now holds it.
 var SHELF_OF={'Fiction':'Literature','Essays':'Literature','Monastic life':'Spiritual life','Theology':'Philosophy & Theology','Philosophy':'Philosophy & Theology','Education':'Philosophy & Theology','Scripture':'Scripture & Liturgy','Liturgy':'Scripture & Liturgy'};
 function shelfOf(w){return SHELF_OF[w.category]||w.category}
-// Unfiltered, each shelf shows six works and a link that opens that subject; any filter shows every match.
-function shelves(works,brief){var cats=[];works.forEach(function(w){if(cats.indexOf(shelfOf(w))<0)cats.push(shelfOf(w))});return cats.map(function(c){var L=works.filter(function(w){return shelfOf(w)===c}),more=brief&&L.length>6;return '<section class="shelf"><h2>'+esc(c)+' <span class="shelf-n">'+L.length+'</span></h2>'+cards(more?L.slice(0,6):L)+(more?'<p class="see-all"><a href="#/library/'+encodeURIComponent(c)+'">See all '+L.length+' in '+esc(c)+'</a></p>':'')+'</section>'}).join('')}
+// Unfiltered, each shelf shows four works and a link that opens that subject; any filter shows every match.
+function shelves(works,brief){var cats=[];works.forEach(function(w){if(cats.indexOf(shelfOf(w))<0)cats.push(shelfOf(w))});return cats.map(function(c){var L=works.filter(function(w){return shelfOf(w)===c}),more=brief&&L.length>4;return '<section class="shelf"><h2>'+esc(c)+' <span class="shelf-n">'+L.length+'</span></h2>'+cards(more?L.slice(0,4):L)+(more?'<p class="see-all"><a href="#/library/'+encodeURIComponent(c)+'">See all '+L.length+' in '+esc(c)+'</a></p>':'')+'</section>'}).join('')}
 var IM=window.ISIDORE_MATCHES||{matches:{}};
 
 var RO=window.READING_OPTIONS||{options:{}};

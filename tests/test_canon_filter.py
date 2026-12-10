@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
-from transcribe_scan import canon_filter  # noqa: E402
+from transcribe_scan import bounded, canon_filter  # noqa: E402
 
 
 def lines(*texts, y0=100):
@@ -40,6 +40,19 @@ class CanonFilterTest(unittest.TestCase):
         self.assertEqual([l['text'] for l in out], ['Wishing to remove', 'we revoke'])
         self.assertEqual([l['text'] for l in keep(6, lines('more decree'), 1000)], ['more decree'])
         self.assertEqual(keep(7, lines('outside'), 1000), [])
+
+
+class BoundedTest(unittest.TestCase):
+    PARAS = [['front', 'matter'], ['DOGMATIC CONSTITUTION'], ['body'], ['the end.'], ['back matter']]
+
+    def test_start_only_runs_to_the_last_paragraph(self):
+        self.assertEqual(bounded(self.PARAS, {'startsWith': 'DOGMATIC'}), self.PARAS[1:])
+
+    def test_start_and_end(self):
+        self.assertEqual(bounded(self.PARAS, {'startsWith': 'DOGMATIC', 'endsWith': 'the end.'}), self.PARAS[1:4])
+
+    def test_neither_keeps_everything(self):
+        self.assertEqual(bounded(self.PARAS, {}), self.PARAS)
 
 
 if __name__ == '__main__':

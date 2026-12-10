@@ -488,12 +488,13 @@ def verse_paras(raw_pages, e, heads, stamps, V):
 def bounded(paras, e):
     """One article cut from shared pages (an encyclopedia entry, November 20, 2026): with `startsWith` and `endsWith` in
     the spec, keep the paragraphs from the first one that starts with the one through the first later one that ends
-    with the other. Matching ignores runs of spaces; both must be found, or nothing is kept."""
+    with the other. Either may be left out (December 10, 2026): no `startsWith` starts at the first paragraph, no `endsWith`
+    runs to the last. Matching ignores runs of spaces; each one given must be found, or nothing is kept."""
     if not (e.get('startsWith') or e.get('endsWith')):
         return paras
     n = lambda t: re.sub(r'\s+', ' ', t).strip()
-    a = next(i for i, p in enumerate(paras) if n(' '.join(p)).startswith(n(e['startsWith'])))
-    b = next(i for i, p in enumerate(paras) if i >= a and n(' '.join(p)).endswith(n(e['endsWith'])))
+    a = next(i for i, p in enumerate(paras) if n(' '.join(p)).startswith(n(e['startsWith']))) if e.get('startsWith') else 0
+    b = next(i for i, p in enumerate(paras) if i >= a and n(' '.join(p)).endswith(n(e['endsWith']))) if e.get('endsWith') else len(paras) - 1
     return paras[a:b + 1]
 
 

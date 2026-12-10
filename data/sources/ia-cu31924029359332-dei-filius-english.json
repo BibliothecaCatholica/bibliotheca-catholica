@@ -1,0 +1,167 @@
+{
+  "id": "ia-cu31924029359332-dei-filius-english",
+  "kind": "ocr-transcription",
+  "title": "The Vatican Council and Its Definitions (Appendix IV: Text of the Constitutions)",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1870; the scanned printing is of 1870.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cu31924029359332",
+      "url": "https://archive.org/details/cu31924029359332",
+      "year": 1870,
+      "publisher": "London : Longmans, Green, and Co.",
+      "ocr": "cu31924029359332_djvu.xml",
+      "ocrSha256": "10391cd5f992930d47b56e63c7802b05282b858830763f5f797b35ac8ad52662",
+      "leaves": [
+        207,
+        218
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 460,
+          "tesseract": 28
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (28 of 488 lines).",
+  "words": 4499,
+  "unknownWords": 11,
+  "readRate": 0.9976,
+  "flaggedBlocks": 7,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "tbe",
+        "CEcumenical"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Suta",
+        "bolorum,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "vaLo."
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Apostolici",
+        "regiminis,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "ythe"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "JosErH,",
+        "Polten,"
+      ]
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rationahsm",
+      "reading": "rationalism"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "nntil",
+      "reading": "until"
+    },
+    {
+      "ocr": "angehcal",
+      "reading": "angelical"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "Latiu",
+      "reading": "Latin"
+    },
+    {
+      "ocr": "Furtber",
+      "reading": "Further"
+    },
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "shaU",
+      "reading": "shall"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "flourisli",
+      "reading": "flourish"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    }
+  ],
+  "text": "data/texts/ia-cu31924029359332-dei-filius-english.txt",
+  "sha256": "cbbef12088ea524307827bed16096ea65eaffcd2fa1538bcf8b880399515632d",
+  "checked": "2026-12-10",
+  "readGate": {
+    "gate": 0.995,
+    "words": 4499,
+    "unknown": 11,
+    "readRate": 0.9976,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 460,
+      "tesseract": 28
+    },
+    "leavesScored": [
+      207,
+      218
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-10"
+  }
+}

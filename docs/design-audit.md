@@ -7,10 +7,10 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | # | Page type | Route / static path | Problems found | Fix | DL | DD | PL | PD |
 |---|-----------|---------------------|----------------|-----|----|----|----|----|
 | 1 | Home | `/`, `#/` | Proof page for the system | Keep the Oxblood home as the reference | ○ | ○ | ○ | ○ |
-| 2 | Isidore Index, books | `#/isidore`, `/isidore/` | Two long paragraphs before search; solid and dotted underlines on names; four badge colors; up to four links per row | Short lede, search first, Refine fold, one quiet notice, one Details link, formats as text | ✓ | ○ | ○ | ○ |
+| 2 | Isidore Index, books | `#/isidore`, `/isidore/` | Two long paragraphs before search; solid and dotted underlines on names; four badge colors; up to four links per row | Short lede, search first, Refine fold, one quiet notice, Details plus one source link, formats as text | ✓ | ✓ | ✓ | ✓ |
 | 3 | Isidore Index, authors A to Z | `#/isidore/folders` | Same long intro and callout | Same head as row 2 | ○ | ○ | ○ | ○ |
 | 4 | Isidore book detail | `#/isidore/book/:id` | Callout, rights line, many buttons | One primary action, rights facts kept | ○ | ○ | ○ | ○ |
-| 5 | Reading room | `#/library`, `/library/` | Not yet reviewed | Proof page | ○ | ○ | ○ | ○ |
+| 5 | Reading room | `#/library`, `/library/` | 12,000px page; radio-list facets; bordered toggles; underlined row links. Done: one action per row, text toggles, no row underlines. Open: shelf length, facet panel | Proof page | ○ | ○ | ○ | ○ |
 | 6 | Reader | `#/read/:work/:ed` | Toolbar, contents panel | Calm toolbar, tokens only | ○ | ○ | ○ | ○ |
 | 7 | Work detail | `#/work/:id`, `/work/*` (1,473 static) | Many format links | One primary action | ○ | ○ | ○ | ○ |
 | 8 | Related reading | `#/related`, `/related/` | Badge overflow fixed in pass 8 | Review | ○ | ○ | ○ | ○ |

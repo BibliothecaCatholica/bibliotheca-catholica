@@ -132,3 +132,5 @@ Owner brief: carry the home identity across every page and icon. `styles/polish.
 - **Alignment:** the author page column matches the page column; a one-line standfirst no longer takes a drop cap; `code` wraps inside the column on phones.
 - **Dark mode:** primary buttons keep the oxblood with cream text instead of a pink fill. Focus rings stay on keyboard focus only.
 - Not yet done (next PRs): saint page and author directory layout, reading-room tiles, reader chrome, tool pages.
+
+**Polish pass 2 (December 10, 2026):** saint list portraits are small gold-hairlined arches (the home frame) with Cormorant names and small-caps status; the saints finder and its Find button take the 6 px corner; reading-list tiles carry a small-caps count and an italic serif tag; a three-letter glyph (GKC) widens its ring into a capsule instead of overflowing it.

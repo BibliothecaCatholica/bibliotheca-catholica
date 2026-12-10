@@ -69,6 +69,17 @@ Independent backup is not verified by this audit. Git history and a second deliv
 
 Owner must select a separate storage destination and schedule. A proposed minimum is a Git bundle of all refs for each repository, current source/provenance/text files, and an export of required host settings without secrets. Record commit IDs, SHA-256 manifests, destination, retention, and backup date privately. Restore to a fresh directory, verify hashes, run the build/test procedure, and compare the exported text archive manifest. Record the restore-test outcome here with a safe evidence pointer. No backup service or schedule has been provisioned by this documentation change.
 
+## Agents and automation
+
+One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decisions, and status: [CENTRAL](../CENTRAL.md). Parked work: [HOLDS](../HOLDS.md). Who may write, and what runs on its own: this section. Cross-channel assignments and approvals live in the private `bibliotheca-ops` repository. Do not copy rules into another file: a tool that needs its own filename gets a one-line pointer to AGENTS.md, as `CLAUDE.md` does.
+
+- **Identity.** Claude, Codex, Antigravity (Gemini), and the owner all push through the owner's GitHub login, so commit authors and PR owners do not show which tool did the work. Name the tool and the responsibility on the first line of the PR body and in the CENTRAL entry, and keep each tool to its own branch prefix (`claude/`, `codex/`, `antigravity/`; `local/` for jobs on the owner's PC). Never push to another agent's branch.
+- **Research executors** (the "Grok Bot executor" named in `data/modern-authors.json`, November 3, 2026, and any like it) produce files the owner or an implementer copies in. They have no repository, Actions, or Cloudflare access, and a file they wrote is a lead, not evidence.
+- **In the repository (checked December 10, 2026).** Three workflows: `validate.yml` (every push and PR, read-only), `epub-pilot.yml` (every PR, read-only), and `link-check.yml` (Sundays, may open and close the one `link-check` issue). Dependabot (weekly, grouped; never merges itself). Nothing else commits, comments, or opens PRs except the Cloudflare Pages bot, which comments a preview URL on each PR.
+- **Cloudflare (read-only check, December 10, 2026).** Pages `bibliotheca-catholica` (GitHub `main`, serves the site), Pages `bibliotheca-texts` (its own repository, serves texts.), R2 bucket `bibliotheca-files` (empty; files. points at it), no Workers. One account member, with two-factor sign-in. Pages `bibliotheca-catholica-preview` is bound to this repository with a production branch that no longer exists; it is undocumented and the owner should confirm it can go.
+- **Not visible from here:** GitHub installed apps, webhooks, secrets, and deploy keys (the API refuses them to agent sessions). The owner checks them under Settings, Integrations, and Settings, Webhooks.
+- **Branch protection.** `main` needs a PR and the validate check. `enforce_admins` is off, so the owner's own merges bypass it; only the owner can turn it on (Settings, Branches).
+
 ## Accounts and service map
 
 This is a responsibility checklist, not proof of dashboard access. Never commit passwords, API tokens, billing exports, or recovery codes.
@@ -81,6 +92,7 @@ This is a responsibility checklist, not proof of dashboard access. Never commit 
 | GA4 / Search Console | Existing tag and root verification file | Owner confirms admin access and enhanced-measurement settings |
 | Substack | Newsletter links and limited embeds | Owner/publishing role confirms draft and schedule state |
 | Bookshop / TAN LeadDyno | `data/affiliates.js` | Owner confirms account and existing approved placements |
+| Cloudflare R2 | bucket `bibliotheca-files`, `tools/r2_upload.py`, [R2-RUNBOOK](R2-RUNBOOK.md) | Created November 23, 2026; empty on December 10; uploads wait for an approved batch |
 | Text delivery | `data/library.json` textArchive config | Owner confirms delivery deployment and independent backup |
 
 Not used: Ryze (owner, November 9, 2026, to keep costs lean).

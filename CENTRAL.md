@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply. Updated December 6, 2026 (America/Chicago). This is the shared site implementation handoff. Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
+Updated December 10, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
 
 ## Project and authority
 
@@ -17,20 +17,20 @@ Free Catholic reading room and curated resource index: https://bibliothecacathol
 | Business / publishing | Owner-authorized account and publication work | No account changes or outreach from a role name alone |
 | Local processing | Allow-listed, checkable jobs on the owner's machine (scan fetches, OCR and read-gate measurement, link crawls) | Results go to a branch or report; never merges, publishes, or decides rights |
 
-Any tool can perform an assigned responsibility. References to Research, QA, and Business describe responsibilities or historical reports, not verified identities or grants of access. The private ops roster says which agent holds each responsibility. Approvals come only from the owner and are kept outside the repository: entries record what was done and decided, never quotes or names of approvers.
+Any tool can perform an assigned responsibility; roles are not identities or access grants. Who commits, which automation exists, and how agents label their work: [OPERATIONS](docs/OPERATIONS.md#agents-and-automation). Approvals come only from the owner and are kept outside the repository: entries record what was done and decided, never quotes or names of approvers.
 
 ## Hosting and data flow
 
-GitHub `main` is the source of truth. Cloudflare Pages deploys it automatically to https://bibliothecacatholica.com (every PR gets a preview check); confirm a deploy by comparing the live `/build.json` `id` with `git show origin/main:build.json`. The `CNAME` file stays. texts.bibliothecacatholica.com is served from `bibliotheca-texts`. DNS and the Cloudflare zone belong to Business. GitHub Pages for this repo was turned off on November 15, 2026, so Cloudflare is the only host. The texts repo is served by the `bibliotheca-texts` Cloudflare Pages project (custom domain set there, so the export writes no `CNAME`).
+GitHub `main` is the source of truth. Cloudflare Pages deploys it automatically to https://bibliothecacatholica.com (every PR gets a preview check); confirm a deploy by comparing the live `/build.json` `id` with `git show origin/main:build.json`. The `CNAME` file stays. texts.bibliothecacatholica.com is served from `bibliotheca-texts`. DNS and the Cloudflare zone belong to Business. GitHub Pages for this repo was turned off on November 15, 2026, so Cloudflare is the only host (Pages project `bibliotheca-catholica`, GitHub-connected to `main`; account checked December 10, 2026). The texts repo is served by the `bibliotheca-texts` Cloudflare Pages project (custom domain set there, so the export writes no `CNAME`).
 
 Three repositories: (1) `bibliotheca-catholica` (this one) holds the catalogue, provenance, and the original TXT files in `data/texts/`. (2) `bibliotheca-texts` is a delivery copy exported from here by `tools/build_text_archive.py` (texts, `manifest.json`, `provenance/`) and served by Cloudflare Pages at texts.bibliothecacatholica.com; the reader fetches `textArchive.baseUrl` first and falls back to the local copy. Never edit texts there by hand. (3) `aquinas` (new, November 14 and 15) is a separate local study tool: SQLite search over Summa I and I-II (Project Gutenberg 17611 and 17897) plus an experimental LFM3-1.7B model, the "Aquinas Neuron", released as GitHub prereleases for Ollama. It has no website or domain and does not feed this site; the site's `/summa/` pages are built here by `tools/build_summa.py`.
 
 ## Verified snapshot
 
-As of December 6, 2026: `main` at `013106ce0b` (after #195):
+As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 - 207 work records; 152 hosted editions of 147 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
-- 6,001 sitemap URLs (recounted November 29, 2026); 9,185 tracked files, most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); the switch waits for the owner's go after December 26. Tests (November 23): 127 Node and 337 Python.
+- 6,251 sitemap URLs (recounted December 10, 2026); 9,185 tracked files (November 29), most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); the switch waits for the owner's go after December 26. Tests (November 23): 127 Node and 337 Python.
 
 ## Standing decisions
 
@@ -47,14 +47,14 @@ As of December 6, 2026: `main` at `013106ce0b` (after #195):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-09, Antigravity: editorial polish & Calm Pass unification (branch `feat/editorial-polish`)
+### 2026-12-10, Claude (Claude Code): agents and automation audit (branch `claude/project-thread-1rugp0`)
 
-- Collapsible reading-room filter rail (`scripts/library.js`), collapsible desktop reader contents drawer (`scripts/reader.js`), unified Calm Pass CSS (`styles/calm.css`, `library.css`, `reader.css`), `/study/` alignment (`assets/study/study.css`, 4-col footer), tucked `.pg-front` into Colophon, tamed underlines, and purged UI arrows across templates/scripts/tools (5 UI-copy tests updated).
-- Checks: `build_study.py`, `build_static.py` (6,249 pages), `hosted_counts.py --check`, 60/60 Python unit tests (57/57 after `study.css` `main button` fix), and desktop/mobile light+dark browser QA passed. Next: open PR from `feat/editorial-polish` and run full CI (`npm run validate`, `design-budgets.test.js`, `epub`).
+- One model for every tool: AGENTS.md rules, this file handoff, HOLDS parked work, [OPERATIONS](docs/OPERATIONS.md#agents-and-automation) who and what can write. The "Grok Bot" was a Research-role executor (Nov 3); it has no repo, Actions, or Cloudflare footprint.
+- Open for the owner: `enforce_admins` on main (a GitHub setting), the undocumented `bibliotheca-catholica-preview` Pages project, eight dead workflow listings, branch cleanup (separate thread). Details in the PR.
 
-### 2026-12-09, Claude (Claude Code): home, header, and footer redesign (branch `claude/beautiful-albattani-nxqyo8`)
+### 2026-12-09, Claude (Claude Code) and Antigravity: home redesign, site-wide palette, Calm Pass (merged #217 to #221)
 
-- Owner's brief: gradient hero with the Doré circle, ivory body, four arched saints, one Magisterium AI block, header Read/Explore/Pray/Search/Support, four-column footer. Source: `tools/templates/index.html`, `site_copy.py`, `study_partner.py`, `styles/home.css`, `app.js`; docs/DESIGN.md "Home". Not merged: screenshots go to the owner first.
+- Home, header, footer, oxblood and ivory palette, daily saint rotation, Manualist novena card (Claude); filter rail, reader contents drawer, Calm Pass CSS, `/study/` alignment (Antigravity). Source and design notes: docs/DESIGN.md "Home"; the Manualist card is `novena_card()` in `tools/site_copy.py`, to be reviewed after December 24.
 
 ### 2026-12-07, Claude (Claude Code): edition pipeline, phase 1 (branches `docs/publication-standard`, `fix/draft-map-scans`)
 

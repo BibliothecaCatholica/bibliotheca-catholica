@@ -109,3 +109,15 @@ The home identity carries across the site (owner brief, December 10, 2026); ever
 - **Thumbnails:** reading-room cover images show only once loaded and disappear if they fail (`ld` and `gone` classes from `scripts/library.js`), so no row carries an empty box.
 - **`/study/`:** its masthead is the shared header spliced in at build (`<!-- site-header -->` in `tools/templates/study/index.html`, `tools/build_static.py`), run by `scripts/chrome.js` because the page does not load `app.js`; Explore is underlined for it.
 - **Navigation fixes:** choosing a link in a section list closes the list at once; the Search item's underline clears when you leave the search page (`setNav` in `app.js`, mirrored in `chrome.js`).
+
+## Calm pass (December 10, 2026)
+
+Owner's "de-AI" brief: subtract before decorating. `styles/calm.css` (screen only, linked last) holds every rule, so deleting that file restores the earlier look.
+
+- **Boxes, shadows, and stripes become hairlines:** panels, the support card, resource cards, prayer rows, Advent days, the novena card, and notes use a top hairline and space, not borders or shadows. The left-stripe callouts and quote rules are gone; quotes are italic.
+- **Pills become text:** author reference links, saint status and flag tags, rights badges, tab counts, and filter chips are plain tracked text or underlined links separated by middots; a current filter is oxblood with an underline.
+- **One eyebrow per page head:** eyebrows inside sections are hidden; the page head keeps its one kicker.
+- **Type:** headings balance and tighten (-0.015em), body keeps kerning, ligatures, and old-style figures, dates and counts use tabular lining figures, and the main column runs at 1.68 line height. Links hue-shift from oxblood toward bronze (gold in dark mode) on hover.
+- **Header and footer:** the header keeps one hairline; the footer loses its tint and its links go to the secondary ink, every destination still present.
+- **Reader:** the numbered section tiles are a quiet list; only the current section is oxblood.
+- Not done: a collapsible reading-room filter rail and a collapsible reader contents drawer (both need markup and script changes, left for a later pass), and a restyle of the authors-directory filter bar beyond these shared rules.

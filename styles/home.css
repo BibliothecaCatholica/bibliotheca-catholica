@@ -1,9 +1,6 @@
 /* Home redesign (owner brief, December 9, 2026; docs/DESIGN.md "Home"): a burgundy gradient hero with Doré's Empyrean in a gold-lit
-   circle, an ivory body, four saints in arched frames, and one Magisterium AI block. The palette is scoped to the page that holds
-   the hero, so the shared header and footer match it here and every other page keeps the site palette. Dark mode inverts it:
+   circle, an ivory body, four saints in arched frames, and one Magisterium AI block. The ivory and ink palette is now site-wide (:root in styles.css, owner, December 9, 2026). Dark mode inverts it:
    the ink (#1c1a2e) becomes the page and the ivory (#faf6ec) the text. */
-body:has(.home-hero){--bg:#faf6ec;--bg2:#f2ead6;--card:#fffdf6;--ink:#1c1a2e;--ink2:#443f5a;--muted:#5d5871;--line:#e2d8bf;--gold-ink:#7a5a14;background-image:none}
-[data-theme=dark] body:has(.home-hero){--bg:#1c1a2e;--bg2:#25223c;--card:#2a2744;--ink:#faf6ec;--ink2:#e3dccd;--muted:#b9b3c8;--line:#3d3959;--gold-ink:#f4d58a}
 main:has(.home-hero){max-width:none;margin:0;padding:0}
 .home-hero{position:relative;color:#faf6ec;background:linear-gradient(165deg,#2a0a12 0%,#561826 62%,#8a3a30 100%);padding:var(--s-8) var(--s-5) var(--s-5);overflow:hidden}
 .hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"text orb";align-items:center;gap:var(--s-7)}

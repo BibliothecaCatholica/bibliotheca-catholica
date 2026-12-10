@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets/home-portraits'
 MANIFEST = ROOT / 'data/home-portraits.json'
 SMALL = ROOT / 'data/portraits.json'
-IDS = ['augustine-of-hippo', 'thomas-aquinas', 'teresa-of-avila', 'john-henry-newman']
+IDS = ['augustine-of-hippo', 'thomas-aquinas', 'teresa-of-avila', 'john-henry-newman',   # the four shown without JavaScript
+       'catherine-of-siena', 'bede-the-venerable']   # the daily rotation pool (tried and dropped because the original is under 600 px wide, so it would need upscaling: Therese of Lisieux 565, Ignatius of Loyola 249, Jerome 450)
 WIDTH, HEIGHT, QUALITY = 600, 840, 80      # 3x the 200 CSS px frame
 FETCH_WIDTH = 1200                          # rendering fetched from Commons, always at least WIDTH
 UA = 'BibliothecaCatholicaPortraits/1.0 (one-time static build step)'
@@ -52,12 +53,12 @@ def crop(im, top_bias):
     return im.crop(box).resize((WIDTH, HEIGHT), 3)
 
 
-def build():
+def build(only=None):
     from PIL import Image
     small = json.loads(SMALL.read_text())['portraits']
     OUT.mkdir(parents=True, exist_ok=True)
-    rows = {}
-    for i in IDS:
+    rows = json.loads(MANIFEST.read_text())['portraits'] if only and MANIFEST.exists() else {}
+    for i in (only or IDS):
         page = small[i]['page']
         title = urllib.parse.unquote(page.rsplit('/File:', 1)[1])
         ii = info(title); time.sleep(3)
@@ -89,5 +90,5 @@ def check():
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('--check', action='store_true')
-    sys.exit(check() if ap.parse_args().check else (build() or 0))
+    ap = argparse.ArgumentParser(); ap.add_argument('--check', action='store_true'); ap.add_argument('--only', nargs='*', help='fetch just these ids and keep the other manifest rows')
+    sys.exit(check() if ap.parse_args().check else (build(ap.parse_args().only) or 0))

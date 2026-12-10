@@ -338,9 +338,12 @@ function authorEditions(a){loadGuide(function(err){if(err)return;var box=$('#au-
 
 /* ---------- views ---------- */
 var SC=window.SITE_COPY||{};
+// The four saints rotate by the reader's own calendar day through SC.homePool (the same markup the static page uses for its fixed four,
+// which stay as the no-JavaScript and crawler view). One step a day, so each day's four differ from the day before by one.
+function homeSaints(){var P=SC.homePool,ul=$('.people-gallery');if(!P||P.length<5||!ul)return;var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),o=[];for(var k=0;k<4;k++)o.push(P[(n+k)%P.length]);ul.innerHTML=o.join('')}
 function home(){
   var h=(SC.hero||'')+'<div class="home-body">'+(window.BCReader?window.BCReader.continueRow():'')+(SC.paths||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+'</div>';
-  render(h,'');document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
+  render(h,'');homeSaints();document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.
    The feast comes from the same LitCal snapshot the Prayers page uses (data/study/calendar.json); the season otherwise. */
@@ -828,5 +831,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mainnav
 document.addEventListener('keydown',function(e){if(e.key!=='Escape'||$('#mainnav').classList.contains('open'))return;var g=e.target.closest&&e.target.closest('.nav-g');if(!g)return;g.classList.add('nav-shut');var l=g.querySelector('.nav-gl');if(l&&l!==e.target)l.focus()});
 document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
+/* Dec 9, 2026: on touch tablets (wide, no hover) a list cannot open by hover, so the first tap on a group opens it and a second tap follows the link */
+document.addEventListener('click',function(e){var wide=window.matchMedia&&matchMedia('(min-width:721px) and (hover:none)').matches;var l=e.target.closest&&e.target.closest('.nav-gl');
+  Array.prototype.forEach.call(document.querySelectorAll('.nav-g.nav-open'),function(g){if(!l||g!==l.parentNode)g.classList.remove('nav-open')});
+  if(!wide||!l||!l.parentNode.querySelector('.nav-sub'))return;var g=l.parentNode;if(!g.classList.contains('nav-open')){e.preventDefault();g.classList.add('nav-open')}});
 route();gaPageView();if(window.BCBoot)window.BCBoot.ready();
 })();

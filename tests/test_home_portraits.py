@@ -1,4 +1,4 @@
-"""The home page's four arched portraits (December 9, 2026): large public-domain renderings of the same artwork as the list
+"""The home page's arched portraits (four fixed, six in the rotation pool) (December 9, 2026): large public-domain renderings of the same artwork as the list
 thumbnails, with a checksum and credit per file in data/home-portraits.json (tools/fetch_home_portraits.py)."""
 import hashlib, json, pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -16,7 +16,7 @@ class HomePortraits(unittest.TestCase):
         self.small = json.loads((ROOT / 'data/portraits.json').read_text())['portraits']
 
     def test_one_file_per_home_person_matching_its_manifest(self):
-        self.assertEqual(sorted(self.m), sorted(site_copy.HOME_PEOPLE))
+        self.assertEqual(sorted(self.m), sorted(site_copy.HOME_POOL))
         self.assertEqual(sorted(p.name for p in (ROOT / 'assets/home-portraits').iterdir()), sorted(i + '.webp' for i in self.m))
         for i, r in self.m.items():
             data = (ROOT / r['file']).read_bytes()
@@ -35,8 +35,22 @@ class HomePortraits(unittest.TestCase):
 
     def test_home_uses_the_large_files(self):
         home = (ROOT / 'index.html').read_text()
-        for i in self.m:
+        for i in site_copy.HOME_PEOPLE:  # the fixed four every no-JavaScript visitor and crawler sees
             self.assertIn('/assets/home-portraits/%s.webp" width="600" height="840"' % i, home)
+
+    def test_daily_rotation_pool(self):
+        # December 9, 2026: with JavaScript four of the pool show, one step a day (homeSaints in app.js); the pool is in site-copy.js
+        self.assertEqual(site_copy.HOME_POOL[:4], site_copy.HOME_PEOPLE)
+        self.assertGreaterEqual(len(site_copy.HOME_POOL), 5)
+        self.assertEqual(sorted(site_copy.HOME_BEGIN), sorted(site_copy.HOME_POOL))
+        js = (ROOT / 'data/site-copy.js').read_text()
+        pool = json.loads(js[len('window.SITE_COPY='):].rstrip(';\n'))['homePool']
+        self.assertEqual(len(pool), len(site_copy.HOME_POOL))
+        for i in site_copy.HOME_POOL:
+            self.assertTrue(any('/assets/home-portraits/%s.webp' % i in li for li in pool), i)
+        app = (ROOT / 'app.js').read_text()
+        self.assertIn('function homeSaints()', app)
+        self.assertIn('homeSaints();', app[app.index('function home()'):])
 
 
 if __name__ == '__main__':

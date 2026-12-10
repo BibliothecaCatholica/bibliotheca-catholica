@@ -1,0 +1,45 @@
+{
+ "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
+ "ia": "sevenecumenicalc00perc",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6481,
+  "unknown": 30,
+  "readRate": 0.9954,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2408,
+   "tesseract": 124
+  },
+  "leavesScored": [
+   590,
+   628
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "hegumenos": 11,
+  "ceconomus": 2,
+  "ceconomi": 2,
+  "Oossart": 1,
+  "TLuNTEKHY": 1,
+  "arpecav": 1,
+  "ovaia": 1,
+  "axpotns": 1,
+  "twv": 1,
+  "paramonarius": 1,
+  "Episcopium": 1,
+  "Meizoteroi": 1,
+  "Eeonomi": 1,
+  "oeconomus": 1,
+  "t'Sra": 1,
+  "Hegumenos": 1,
+  "Chorepiscopi": 1,
+  "uho": 1
+ }
+}

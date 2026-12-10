@@ -101,3 +101,44 @@ html.js .topbar.search-open .searchwrap{display:block}
 .footer-credit-line a{display:inline-block;min-height:24px;line-height:24px}
 /* Touch tablets (721 px and wider, no hover): the first tap on a group opens its list, the second follows the link (app.js, .nav-open) */
 @media(min-width:721px){.nav-g.nav-open>.nav-sub{display:block}}
+
+/* Site-wide extension of the home identity (owner brief, December 10, 2026; docs/DESIGN.md "Inner pages"): oxblood bands where a section
+   has an engraving, arched author portraits, quiet tracked tags, one gold illumination for focus, and hairline parchment surfaces. */
+:root{--oxblood:linear-gradient(165deg,#2a0a12 0%,#561826 62%,#8a3a30 100%);--illum:#f4d58a;--glow:0 0 0 3px rgba(244,213,138,.42)}
+main .page-head.has-art{background:var(--oxblood);color:#faf6ec;min-height:280px;padding:40px calc(min(34%,360px) + 72px) 40px 48px;margin-bottom:48px;display:flex;flex-direction:column;justify-content:center}
+main .page-head.has-art .eyebrow{color:var(--illum)}
+main .page-head.has-art h1{color:#faf6ec}
+main .page-head.has-art .lede,main .page-head.has-art p{color:#efe3d0}
+main .page-head.has-art .lede{font-style:italic}
+main .page-head.has-art a{color:var(--illum)}
+main .page-head.has-art .page-art{top:50%;bottom:auto;right:48px;width:min(34%,264px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(244,213,138,.65),0 0 44px rgba(244,213,138,.22)}
+main .page-head.has-art .page-art img{outline:0;filter:sepia(.25) saturate(.8) contrast(1.05) brightness(1)}
+[data-theme=dark] main .page-head.has-art .page-art img{filter:sepia(.25) saturate(.75) contrast(1.06) brightness(.92)}
+@media(max-width:720px){
+  main .page-head.has-art{min-height:0;padding:28px 20px;margin-bottom:16px;align-items:flex-start}
+  main .page-head.has-art .page-art{position:static;transform:none;order:-1;width:112px;margin:0 0 16px}
+  main .page-head.has-art .page-art img{height:100%}
+}
+@media(prefers-reduced-motion:no-preference){main .page-head.has-art .page-art{transition:box-shadow 1.2s ease}}
+/* author portrait: the home's tall arch, a gold hairline, the initial as the fallback */
+.detail-head .avatar{width:110px;height:154px;border-radius:999px 999px 10px 10px;box-shadow:inset 0 0 0 1px var(--line),0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent)}
+@media(max-width:720px){.detail-head .avatar{width:76px;height:106px}}
+/* tags: tracked small caps, not chips */
+.badge{background:none!important;padding:0;border-radius:0;font:600 11px var(--sans);letter-spacing:.14em;color:var(--muted)}
+.badge.saint{color:var(--rubric)}.badge.doctor{color:var(--gold-ink)}
+.badges{gap:4px 14px}
+.badge+.badge{position:relative}.badge+.badge::before{content:"";position:absolute;left:-8px;top:50%;width:2px;height:2px;border-radius:50%;background:currentColor;opacity:.5}
+/* tab counts appear only once they are known (no "..." flash) */
+.au-tabs .tc:empty{display:none}
+/* gold illumination: focus rings only */
+input:focus-visible,select:focus-visible,textarea:focus-visible,.searchwrap:focus-within{outline:2px solid color-mix(in srgb,var(--illum) 80%,transparent);outline-offset:1px;box-shadow:var(--glow);border-color:var(--gold)}
+@media(prefers-reduced-motion:no-preference){input,select,textarea,.searchwrap{transition:box-shadow .25s ease,border-color .25s ease}}
+/* hairline parchment surfaces; one calm callout */
+.callout{background:color-mix(in srgb,var(--bg2) 55%,var(--bg));border:0;border-left:2px solid var(--rubric);border-radius:0 var(--r) var(--r) 0;padding:10px 16px;box-shadow:none}
+.sup-card{box-shadow:none;border-radius:var(--r);background:color-mix(in srgb,var(--bg2) 45%,var(--card))}
+.sup-btn.sup-pp,.sup-btn.sup-pp:hover{background:var(--illum);border-color:var(--illum);color:#1c1a2e}
+/* cover thumbnails show only once loaded, and vanish if they fail (no empty boxes) */
+.js .wrow-cover:not(.ld),.js .list-cover:not(.ld){visibility:hidden}.wrow-cover.ld,.list-cover.ld{visibility:visible}
+.wrow-cover.gone,.list-cover.gone{display:none}
+@media(prefers-reduced-motion:no-preference){.wrow-cover.ld,.list-cover.ld{animation:cover-in .3s ease}@keyframes cover-in{from{opacity:0}to{opacity:1}}}
+main .page-head.has-art p.art-credit{color:var(--muted)}main .page-head.has-art .art-credit a{color:var(--rubric)}

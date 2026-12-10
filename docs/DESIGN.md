@@ -96,3 +96,16 @@ Designed editions (Part D; the Orthodoxy pilot, November 15, 2026) read as books
 ## Accessibility
 
 Visible focus on every control, keyboard access, and contrast of at least 4.5:1 for text in both themes. Fixed image dimensions so nothing jumps while loading.
+
+## Inner pages (December 10, 2026)
+
+The home identity carries across the site (owner brief, December 10, 2026); every rule below is in `styles/refresh.css` (the late override file) or the shared templates.
+
+- **Section bands:** a page head with an engraving (`.page-head.has-art`: reading room, prayers, saints, timeline, authors, reading lists) is a compact oxblood band (`--oxblood`, the home gradient), gold eyebrow, Cormorant title, one italic line, and the engraving as a gold-ringed circle; on phones the circle sits above the text. The "Image credits" link stays under the band in muted ink.
+- **Author portraits:** the tall arch (110 by 154 px, 76 by 106 on phones) with a gold hairline; list avatars stay small circles. The initial is the fallback.
+- **Tags:** `.badge` is tracked small caps separated by dots, not a chip. Author tab counts are empty until known (`.tc:empty` is hidden), so no "..." flash.
+- **Illumination:** one gold glow (`--illum`, `--glow`) on keyboard focus of inputs, selects, and the header search, and the slow glow on the home hero; none of it animates under `prefers-reduced-motion`. Reading surfaces stay plain.
+- **Surfaces:** hairline parchment cards (`.sup-card`), one calm callout (thin oxblood rule, light tint), and the PayPal button in the same gold as the home button with dark ink.
+- **Thumbnails:** reading-room cover images show only once loaded and disappear if they fail (`ld` and `gone` classes from `scripts/library.js`), so no row carries an empty box.
+- **`/study/`:** its masthead is the shared header spliced in at build (`<!-- site-header -->` in `tools/templates/study/index.html`, `tools/build_static.py`), run by `scripts/chrome.js` because the page does not load `app.js`; Explore is underlined for it.
+- **Navigation fixes:** choosing a link in a section list closes the list at once; the Search item's underline clears when you leave the search page (`setNav` in `app.js`, mirrored in `chrome.js`).

@@ -1002,7 +1002,10 @@ def main():
         study.write_text(STUDY_TEMPLATE.read_text(encoding='utf-8'),encoding='utf-8')
     study_partner.write_study(study)  # the panel between the study-partner markers (rule 7)
     if study.exists():
-        footer=re.search(r'<footer class="footer">.*?</footer>',(ROOT/'index.html').read_text(),re.S).group(0)
+        home=(ROOT/'index.html').read_text()
+        header='<a class="skip" href="#main">Skip to content</a>'+re.search(r'<header class="topbar">.*?</header>',home,re.S).group(0)  # the shared masthead, so /study/ matches every page (December 10, 2026; scripts/chrome.js runs it without app.js)
+        study.write_text(re.sub(r'<!-- site-header:start -->.*?<!-- site-header:end -->',lambda m:'<!-- site-header:start -->'+header+'<!-- site-header:end -->',study.read_text(),flags=re.S))
+        footer=re.search(r'<footer class="footer">.*?</footer>',home,re.S).group(0)
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
     urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out

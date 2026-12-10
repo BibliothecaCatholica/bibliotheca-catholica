@@ -202,3 +202,10 @@ body.has-listen-dock footer{padding-bottom:64px}
 .mw-d[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
 .work-cta .mw-d[open]{flex-basis:100%}
 @media print{.mw-toggle,.more-ways,.mw-d{display:none}}
+
+/* reading room: filter toggles read as quiet small-caps text, rows carry one action */
+.lib-hosted .btn,.lib-hosted .btn.ghost{border:0;background:none;padding:10px 0;min-height:44px;border-radius:0;font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.lib-hosted .btn[aria-pressed=true]{border:0;color:var(--rubric);box-shadow:inset 0 -1px 0 var(--gold)}.lib-hosted .btn[aria-pressed=true]::before{content:none}
+.wrow-acts a{text-decoration:none}.wrow-acts a:hover,.wrow-acts a:focus-visible{text-decoration:underline}
+.wrow-acts{font:italic 16px var(--serif)}
+.lib-res section.shelf+section.shelf,.recent-added+section.shelf{margin-top:var(--s-7)}.see-all{margin:var(--s-3) 0 0;font:italic 16px var(--serif)}.see-all a{text-decoration:none}

@@ -63,8 +63,9 @@ main details>summary:not([class]),.tl-overview details>summary,.tl-method>summar
 .rites-table td::before{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
 .ef-badge,.tradition-badge{display:inline-block;max-width:100%;white-space:normal;margin-left:0}
 }
-.footer .nl-line,.footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
-.footer .nl-btn,.footer-newsletter .nl-btn{font-family:var(--serif);font-weight:500}
+.footer .footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
+.footer .footer-newsletter .nl-btn{font-family:var(--serif);font-size:16px;font-weight:500}
+.footer-about summary,.footer-about .small{font-family:var(--serif);font-size:15px;font-style:italic}
 .rites-table th,.rites-table td,.rites-table tbody th{font-family:var(--serif);font-size:17px}
 /* PR 7: the saints landing is a calm opening */
 .saint-ways-row{font:500 18px/2 var(--serif);margin:var(--s-4) 0 var(--s-6)}
@@ -139,11 +140,11 @@ details.au-grp{margin-bottom:var(--s-3)}
 @media screen{
 /* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
 main a,.footer a,.topbar a{text-decoration:none}
-main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):not([class*=btn]):not(.rb-btn),
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season,.wrow-acts,.see-all)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):not([class*=btn]):not(.rb-btn),
 .footer-lower a,.pr-caption a{
   background:linear-gradient(color-mix(in srgb,var(--gold-ink) 55%,transparent),color-mix(in srgb,var(--gold-ink) 55%,transparent)) 0 calc(100% - .02em)/100% 1px no-repeat;
   padding-bottom:.08em;text-decoration:none}
-main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):hover,
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season,.wrow-acts,.see-all)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):hover,
 .footer-lower a:hover{background-size:100% 2px;background-image:linear-gradient(var(--gold),var(--gold))}
 main a:focus-visible{text-decoration:none}
 /* list titles and navigation links: colour only; the hover shows a hairline */

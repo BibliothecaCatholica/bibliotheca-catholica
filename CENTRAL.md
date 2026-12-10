@@ -47,13 +47,14 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-10, Claude (Claude Code): chapter maps batch 1 (branch `claude/project-thread-fuc3mz`)
+### 2026-12-10, Claude (Claude Code): full design sweep (PR 234, branch `claude/design-sweep-1`)
 
-- Callista (36 chapters), The Barbarism of Berlin (introduction and 4), The Jesuit Martyrs of Canada (10; portrait captions are `divisions`). Hand-checked maps in `tools/text_pages.py`, map-mode structure, chapter pages, EPUBs. No words changed; no CSS. Next: three per PR from the 82 left in HOLDS (Advent editions after December 24).
+- docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
+- Not yet done: one token stylesheet replacing the layered files, and the remaining ledger rows. PRs 233 and 234 wait on the owner's merge OK.
 
 ### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
 
-- `styles/polish.css` (see docs/DESIGN.md "Polish pass"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
+- `styles/polish.css` (see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
 
 ### 2026-12-10, Claude (Claude Code): agents and automation audit (branch `claude/project-thread-1rugp0`)
 

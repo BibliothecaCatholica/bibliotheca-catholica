@@ -117,3 +117,46 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .footer-lower{border-top:1px solid var(--line);margin-top:var(--s-6);padding-top:var(--s-4)}
 .footer-credit-line{max-width:70ch;margin:0 auto;text-align:center;line-height:1.6}
 }
+@media screen{
+/* PR 9: prayers and the authors directory open calm. Folds: the first era opens, the rest sit under quiet headings; extra daily links fold. */
+details.au-grp>summary{list-style:none;cursor:pointer;position:relative;padding-right:28px}
+details.au-grp>summary::-webkit-details-marker{display:none}
+details.au-grp>summary h2{margin:0}
+details.au-grp>summary::after,.daily-more>summary::after{content:"";position:absolute;right:6px;top:.8em;width:8px;height:8px;border-right:1.5px solid var(--gold-ink);border-bottom:1.5px solid var(--gold-ink);transform:rotate(45deg)}
+details.au-grp[open]>summary::after,.daily-more[open]>summary::after{transform:rotate(-135deg);top:1em}
+details.au-grp{margin-bottom:var(--s-3)}
+.daily-more{margin-top:var(--s-2)}
+.daily-more>summary{position:relative;cursor:pointer;list-style:none;padding:var(--s-2) 28px var(--s-2) 0;font:500 17px var(--serif);color:var(--rubric)}
+.daily-more>summary::-webkit-details-marker{display:none}
+.pr-caption{font:italic 15px/1.5 var(--serif);color:var(--muted);max-width:60ch;margin:var(--s-4) 0}
+.pr-caption b{font-weight:600;font-style:normal}
+/* lower-page blocks: the recommended-tool box is a quiet hairline footnote, not a panel */
+.study-partner{max-width:46rem;margin-top:var(--s-7)}
+.study-partner h2{font-size:22px}
+.study-partner-qs li{font-size:16px}
+}
+@media(prefers-reduced-motion:no-preference){.daily-more>summary::after,details.au-grp>summary::after{transition:transform .2s ease}}
+@media screen{
+/* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
+main a,.footer a,.topbar a{text-decoration:none}
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):not([class*=btn]):not(.rb-btn),
+.footer-lower a,.pr-caption a{
+  background:linear-gradient(color-mix(in srgb,var(--gold-ink) 55%,transparent),color-mix(in srgb,var(--gold-ink) 55%,transparent)) 0 calc(100% - .02em)/100% 1px no-repeat;
+  padding-bottom:.08em;text-decoration:none}
+main :is(p,dd,blockquote,figcaption,.lede,.callout,.small):not(:is(.home-today,.saint-today,.saint-ways-row,.saint-all,.pr-nav,.anchors,.au-jump,.crumbs,.result-meta,.tl-overview,.cal-jump,.daily-links,.season)) a:not(.btn):not(.chip):not(.pill):not(.hero-link):not(.sec-card):hover,
+.footer-lower a:hover{background-size:100% 2px;background-image:linear-gradient(var(--gold),var(--gold))}
+main a:focus-visible{text-decoration:none}
+/* list titles and navigation links: colour only; the hover shows a hairline */
+main a:hover{text-decoration:none}
+.wrow-t:hover,.au-list a:hover,.saint-row-t>a:hover,.text-parts a:hover,.footer-links a:hover,.tl-overview .chip:hover,.daily-links a:hover{text-decoration:none;box-shadow:0 1px 0 0 var(--gold)}
+/* link groups that were underlined: chips, pills, section jumps, filters, tabs */
+.tl-overview .chip,main .pill,.chips .chip,.pr-nav a,.anchors a,.az-bar a,.isx-tabs a,.au-key a.chip,.saint-links a.chip,.refs a.chip,.related a,.free a,.au-j,.daily-more>summary{text-decoration:none}
+.chips .chip.on,.chips .chip[aria-current],.az-bar a[aria-current],.isx-tabs a.on{text-decoration:none;box-shadow:inset 0 -1px 0 var(--gold)}
+.au-jump a,.au-jump button{text-decoration:none}
+.au-j{background:none;border:0;padding:0;color:var(--rubric);font:inherit;cursor:pointer}
+.au-j:hover{box-shadow:0 1px 0 0 var(--gold)}
+.reading-text a,.edition-designed a{text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
+}
+@media screen{.hero-link,.buy-b{text-decoration:none}.hero-link{box-shadow:0 1px 0 0 color-mix(in srgb,#f4d58a 60%,transparent)}.hero-link:hover{box-shadow:0 2px 0 0 #f4d58a}.buy-b:hover{box-shadow:0 1px 0 0 var(--gold)}}
+@media screen{.home-today a,.saint-today a,.saint-ways-row a,.saint-all a,.cal-jump a,.au-jump a,.result-meta a,.crumbs a{text-decoration:none}.home-today a:hover,.saint-today a:hover,.saint-ways-row a:hover,.saint-all a:hover{box-shadow:0 1px 0 0 var(--gold)}}
+@media screen{.lic-j,.pr-jump button,#hodie-saints a,.daily-head a,.season a{text-decoration:none;background:none}.lic-j:hover,.pr-jump button:hover,#hodie-saints a:hover{box-shadow:0 1px 0 0 var(--gold)}.lic-j[aria-current],.lic-j.on{box-shadow:inset 0 -1px 0 var(--gold)}}

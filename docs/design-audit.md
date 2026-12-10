@@ -1,0 +1,58 @@
+# Design audit ledger
+
+One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
+
+Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
+
+| # | Page type | Route / static path | Problems found | Fix | DL | DD | PL | PD |
+|---|-----------|---------------------|----------------|-----|----|----|----|----|
+| 1 | Home | `/`, `#/` | Proof page for the system | Keep the Oxblood home as the reference | ○ | ○ | ○ | ○ |
+| 2 | Isidore Index, books | `#/isidore`, `/isidore/` | Two long paragraphs before search; solid and dotted underlines on names; four badge colors; up to four links per row | Short lede, search first, Refine fold, one quiet notice, one Details link, formats as text | ✓ | ○ | ○ | ○ |
+| 3 | Isidore Index, authors A to Z | `#/isidore/folders` | Same long intro and callout | Same head as row 2 | ○ | ○ | ○ | ○ |
+| 4 | Isidore book detail | `#/isidore/book/:id` | Callout, rights line, many buttons | One primary action, rights facts kept | ○ | ○ | ○ | ○ |
+| 5 | Reading room | `#/library`, `/library/` | Not yet reviewed | Proof page | ○ | ○ | ○ | ○ |
+| 6 | Reader | `#/read/:work/:ed` | Toolbar, contents panel | Calm toolbar, tokens only | ○ | ○ | ○ | ○ |
+| 7 | Work detail | `#/work/:id`, `/work/*` (1,473 static) | Many format links | One primary action | ○ | ○ | ○ | ○ |
+| 8 | Related reading | `#/related`, `/related/` | Badge overflow fixed in pass 8 | Review | ○ | ○ | ○ | ○ |
+| 9 | Authors directory | `#/authors`, `/authors/` | Era groups folded in pass 10 (PR 233) | Review against system | ○ | ○ | ○ | ○ |
+| 10 | Doctors of the Church | `#/doctors`, `/doctors/` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 11 | Author page and tabs | `#/author/:id/:tab`, `/author/*` (480) | Tabs, badges, buy rows | One row style | ○ | ○ | ○ | ○ |
+| 12 | Saints landing | `#/saints`, `/saints/` | Gallery of six (pass 6) | Review | ○ | ○ | ○ | ○ |
+| 13 | Saints A to Z and search | `#/saints/az` | Dense list | Review | ○ | ○ | ○ | ○ |
+| 14 | Saint page | `#/saints/:id`, `/saints/*` (416) | Dense detail, flags | Review | ○ | ○ | ○ | ○ |
+| 15 | Timeline | `#/timeline`, `/timeline/` | Century folds (pass 5) | Review | ○ | ○ | ○ | ○ |
+| 16 | Timeline person | `#/timeline/person/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 17 | Prayers | `#/prayers`, `/prayers/` | Daily links folded (PR 233) | Review | ○ | ○ | ○ | ○ |
+| 18 | Single prayer | `#/prayers/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 19 | Rites | `#/rites`, `/rites/*` (33) | Tables | Review | ○ | ○ | ○ | ○ |
+| 20 | Editions guide list | `#/editions`, `/editions/` | Cards | Review | ○ | ○ | ○ | ○ |
+| 21 | Edition guide | `#/editions/:id`, `/editions/*` (70) | Card, buy rows, notices | Review | ○ | ○ | ○ | ○ |
+| 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Review | ○ | ○ | ○ | ○ |
+| 23 | Reading list | `#/reading/:id`, `/reading/*` (15) | Rows, buy details | Review | ○ | ○ | ○ | ○ |
+| 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Review | ○ | ○ | ○ | ○ |
+| 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Review | ○ | ○ | ○ | ○ |
+| 26 | Magisterium | `#/magisterium`, `/magisterium/` | Affiliate notice beside links | Review | ○ | ○ | ○ | ○ |
+| 27 | References | `#/references` | Section hub | Review | ○ | ○ | ○ | ○ |
+| 28 | Media | `#/media` | Section hub | Review | ○ | ○ | ○ | ○ |
+| 29 | Libraries | `#/libraries` | Callout | Review | ○ | ○ | ○ | ○ |
+| 30 | Rare and obscure | `#/rare`, `/rare/` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 31 | Projects | `#/projects` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 32 | Councils | `/councils/` | Static | Review | ○ | ○ | ○ | ○ |
+| 33 | Summa | `/summa/*` (3,732) | Generated pages | Review | ○ | ○ | ○ | ○ |
+| 34 | Substacks | `#/substacks` | Feature banner | Review | ○ | ○ | ○ | ○ |
+| 35 | Guides | `#/guides/:id`, `/guides/*` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 36 | Search results | `#/search/:q` | Result meta, scope | Review | ○ | ○ | ○ | ○ |
+| 37 | Search empty | `#/search` | Short | Review | ○ | ○ | ○ | ○ |
+| 38 | Search menu and dropdown | header search | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 39 | Study desk | `/study/` | Tabs (pass 6) | Review | ○ | ○ | ○ | ○ |
+| 40 | Support | `#/support`, `/support/` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 41 | About, Why Magisterium AI | `#/about`, `/about/` | Prose | Review | ○ | ○ | ○ | ○ |
+| 42 | Rights, takedown, licensing, policy | `#/rights`, `/takedown/`, `/licensing/`, `#/policy` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |
+| 43 | Disclosure, credits, data | `#/disclosure`, `/credits/`, `#/data` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |
+| 44 | Header, nav menu, mobile menu | all pages | Not reviewed | One header | ○ | ○ | ○ | ○ |
+| 45 | Footer | all pages | Colophon (pass 6) | One footer | ○ | ○ | ○ | ○ |
+| 46 | 404 and error states | `notfound()`, `/404.html` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 47 | Empty and loading states | lists, filters | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 48 | Print | `@media print` | Not reviewed | Review | n/a | n/a | n/a | n/a |
+
+Totals are kept in the PR description. Row 48 is checked with print emulation instead of the four views.

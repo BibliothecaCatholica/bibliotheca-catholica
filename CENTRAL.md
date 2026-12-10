@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-10, Claude (Claude Code): chapter maps batches 1 and 2 (#239, branch `claude/project-thread-fuc3mz`)
+
+- Callista, Barbarism of Berlin, Jesuit Martyrs (merged), then Footsteps at the Lock, Fabiola (56 chapters, part titles are divisions), Appetite of Tyranny. Maps in `tools/text_pages.py`; no words or CSS changed. 79 left in HOLDS; 26 are IA scan transcriptions that `build_text_pages.build()` refuses (owner decision needed). Advent editions after December 24.
+
 ### 2026-12-10, Claude (Claude Code): full design sweep (PR 234, branch `claude/design-sweep-1`)
 
 - docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
@@ -55,11 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
 
 - `styles/polish.css` (see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
-
-### 2026-12-10, Claude (Claude Code): agents and automation audit (branch `claude/project-thread-1rugp0`)
-
-- One model for every tool: AGENTS.md rules, this file handoff, HOLDS parked work, [OPERATIONS](docs/OPERATIONS.md#agents-and-automation) who and what can write. The "Grok Bot" was a Research-role executor (Nov 3); it has no repo, Actions, or Cloudflare footprint.
-- Open for the owner: `enforce_admins` on main (a GitHub setting), the undocumented `bibliotheca-catholica-preview` Pages project, eight dead workflow listings, branch cleanup (separate thread). Details in the PR.
 
 ## Open items
 

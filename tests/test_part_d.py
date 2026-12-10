@@ -60,7 +60,9 @@ class PartD(unittest.TestCase):
                                            # Chesterton hand map: What I Saw in America (November 23, 2026)
                                            'what-i-saw-america',
                                            # Chapter maps batch 1 (December 10, 2026)
-                                           'callista', 'barbarism-of-berlin', 'jesuit-martyrs-of-canada'})
+                                           'callista', 'barbarism-of-berlin', 'jesuit-martyrs-of-canada',
+                                           # Chapter maps batch 2 (December 10, 2026)
+                                           'footsteps-at-the-lock', 'fabiola', 'appetite-of-tyranny'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

@@ -83,8 +83,8 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .study-tabs main>section[hidden]{display:none}
 }
 @media screen{
-/* credits and notices recede: small italic serif, muted, still present and linked (cut 6, owner December 10, 2026) */
-.hero-credit,.page-head.has-art .art-credit,main .page-head.has-art p.art-credit,.wiki-credit,.footer-credit-line,p.disclosure.small,.disclosure,.small.non-affiliation{font:italic 14px/1.5 var(--serif);color:var(--muted);opacity:.9}
+/* image credits and the non-affiliation line recede (the affiliate line keeps its one documented size): small italic serif, muted, still present and linked (cut 6, owner December 10, 2026) */
+.hero-credit,.page-head.has-art .art-credit,main .page-head.has-art p.art-credit,.wiki-credit,.footer-credit-line,.small.non-affiliation{font:italic 14px/1.5 var(--serif);color:var(--muted);opacity:.9}
 .hero-credit{color:#e6d5c6;opacity:.8}
 .hero-credit:hover,.page-head.has-art .art-credit:hover{opacity:1}
 }

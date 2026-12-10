@@ -94,8 +94,10 @@ class Ops18(unittest.TestCase):
         tok='20261201-ops18'
         for p in('tools/templates/index.html','index.html'):
             html=(ROOT/p).read_text(encoding='utf-8')
-            for src in('data/data.js','data/prayers.js','scripts/saints.js','scripts/timeline.js'):
+            for src in('data/data.js','data/prayers.js'):
                 self.assertIn('src="%s?v=%s"'%(src,tok),html,p+' '+src)
+            for src in('scripts/saints.js','scripts/timeline.js'):  # bumped in the December 10, 2026 polish pass 7
+                self.assertIn('src="%s?v=20261210-calm7"'%src,html,p+' '+src)
         self.assertIn("var VER='20261201-ops18'",(ROOT/'scripts/saints.js').read_text(encoding='utf-8'))
         # generated pages copy the home template tokens
         m=main_of('prayers/index.html')

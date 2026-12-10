@@ -18,3 +18,16 @@
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.nav-sub a'),g=a&&a.closest('.nav-g');if(g)g.classList.add('nav-shut')});
   var k=window.BC_BOOT;if(k)Array.prototype.forEach.call(document.querySelectorAll('.nav-gl[data-nav]'),function(a){if((' '+a.getAttribute('data-nav')+' ').indexOf(' '+k+' ')>=0)a.classList.add('on')});
 })();
+/* Study desk (polish pass 7, December 10, 2026): with JavaScript, one tool shows at a time under the tool menu; without it, every section stays on the page. */
+(function(){
+  var nav=document.querySelector('.study-nav');if(!nav||window.BC_BOOT!=='study')return;
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]')),secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))}).filter(Boolean);
+  if(!secs.length)return;
+  document.documentElement.classList.add('study-tabs');
+  function show(id){if(!document.getElementById(id)||secs.indexOf(document.getElementById(id))<0)id=secs[0].id;
+    secs.forEach(function(s){s.hidden=s.id!==id});
+    links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+  nav.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();var id=a.getAttribute('href').slice(1);show(id);if(history.replaceState)history.replaceState(null,'','#'+id)});
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1))});
+  show(location.hash.slice(1));
+})();

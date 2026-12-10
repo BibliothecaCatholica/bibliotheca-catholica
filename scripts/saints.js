@@ -81,9 +81,10 @@
       ['#/saints/books','❦','The hagiography shelf','Butler, Baring-Gould, the Golden Legend, the Roman Martyrology (1897), and more, all public domain.',D.shelf.length],
       ['#/saints/legend','?','Saints of legend','Saints whose stories come mostly from tradition, and what that does and does not mean.',n[3]],
       ['#/saints/about','i','Sources & method','Where every date and status comes from, calendars explained, and our rights rules.','']];
-    h+='<h2 class="saint-ways-h">Ways into the saints</h2><ul class="rows saint-ways">'+tiles.map(function(x){return '<li><a href="'+x[0]+'">'+esc(x[2])+'</a>'+(x[4]!==''?' <span class="muted">'+x[4]+'</span>':'')+'<span class="way-p">'+esc(x[3])+'</span></li>'}).join('')+'</ul>';
-    var all=D.saints.slice().sort(byName);
-    h+='<h2 class="saint-ways-h">All saints in the guide <span class="shelf-n">'+all.length+'</span></h2><ul class="saint-list">'+all.map(srow).join('')+'</ul>';
+    /* Polish pass 7 (December 10, 2026): one line of ways in (no captions) and four saints to begin with; the full list is A to Z. */
+    h+='<p class="saint-ways-row" aria-label="Ways into the saints">'+tiles.map(function(x){return '<a href="'+x[0]+'">'+esc(x[2])+'</a>'}).join(' · ')+'</p>';
+    var begin=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry-newman'].map(function(i){return D.byId[i]}).filter(Boolean);
+    h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-list saint-begin">'+begin.map(srow).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
     render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
   function az(render,letter){var L={};D.saints.forEach(function(s){var c=sortKey(s.name).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(s)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();

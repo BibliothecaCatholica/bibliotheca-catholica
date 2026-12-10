@@ -6,7 +6,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 
 | # | Page type | Route / static path | Problems found | Fix | DL | DD | PL | PD |
 |---|-----------|---------------------|----------------|-----|----|----|----|----|
-| 1 | Home | `/`, `#/` | Proof page for the system | Keep the Oxblood home as the reference | ○ | ○ | ○ | ○ |
+| 1 | Home | `/`, `#/` | Footer newsletter and colophon lines were sans through a specificity clash | Keep the Oxblood home as the reference; footer text in serif | ✓ | ✓ | ✓ | ✓ |
 | 2 | Isidore Index, books | `#/isidore`, `/isidore/` | Two long paragraphs before search; solid and dotted underlines on names; four badge colors; up to four links per row | Short lede, search first, Refine fold, one quiet notice, Details plus one source link, formats as text | ✓ | ✓ | ✓ | ✓ |
 | 3 | Isidore Index, authors A to Z | `#/isidore/folders` | Same long intro and callout | Same head as row 2 | ○ | ○ | ○ | ○ |
 | 4 | Isidore book detail | `#/isidore/book/:id` | Callout, rights line, many buttons | One primary action, rights facts kept | ○ | ○ | ○ | ○ |
@@ -35,8 +35,8 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 27 | References | `#/references` | Section hub | Review | ○ | ○ | ○ | ○ |
 | 28 | Media | `#/media` | Section hub | Review | ○ | ○ | ○ | ○ |
 | 29 | Libraries | `#/libraries` | Callout | Review | ○ | ○ | ○ | ○ |
-| 30 | Rare and obscure | `#/rare`, `/rare/` | Not reviewed | Review | ○ | ○ | ○ | ○ |
-| 31 | Projects | `#/projects` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 30 | Rare and obscure | `#/rare`, `/rare/` | Boxed cards; sans metadata | Cards became hairline rows (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
+| 31 | Projects | `#/projects` | Boxed cards; sans metadata | Cards became hairline rows, serif metadata (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
 | 32 | Councils | `/councils/` | Static | Review | ○ | ○ | ○ | ○ |
 | 33 | Summa | `/summa/*` (3,732) | Generated pages | Review | ○ | ○ | ○ | ○ |
 | 34 | Substacks | `#/substacks` | Feature banner | Review | ○ | ○ | ○ | ○ |
@@ -45,7 +45,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 37 | Search empty | `#/search` | Short | Review | ○ | ○ | ○ | ○ |
 | 38 | Search menu and dropdown | header search | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 39 | Study desk | `/study/` | Tabs (pass 6) | Review | ○ | ○ | ○ | ○ |
-| 40 | Support | `#/support`, `/support/` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 40 | Support | `#/support`, `/support/` | Envelope glyphs, cross icon, bullets, filler line | Glyphs and filler removed, hairline rows (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
 | 41 | About, Why Magisterium AI | `#/about`, `/about/` | Prose | Review | ○ | ○ | ○ | ○ |
 | 42 | Rights, takedown, licensing, policy | `#/rights`, `/takedown/`, `/licensing/`, `#/policy` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |
 | 43 | Disclosure, credits, data | `#/disclosure`, `/credits/`, `#/data` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |

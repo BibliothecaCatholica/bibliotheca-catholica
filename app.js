@@ -715,14 +715,13 @@ function notfound(){render('<div class="empty"><h2>Not found</h2><p><a href="#/"
 var SUPPORT={paypal:'https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A'};
 function support(){var shop=AFF.bookshopShop||'';
   var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
-   '<p>Support is a gift.</p>'+
    '<div class="sup-grid">'+
-   '<div class="sup-card"><div class="sup-ico" aria-hidden="true">✠</div><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="'+SUPPORT.paypal+'" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'+
+   '<div class="sup-card"><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="'+SUPPORT.paypal+'" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'+
    '</div>'+
    '<h2 class="sup-h">Other ways to help</h2><ul class="sup-list">'+
    (shop?'<li><b>Buy books through our <a data-support="bookshop_shop" href="'+esc(shop)+'" target="_blank" rel="noopener sponsored">Bookshop.org shop</a>.</b> It supports independent bookstores, and the library earns a small commission at no extra cost to you.</li>':'')+
-   '<li><b>Write a commentary.</b> We welcome original, human-written commentary on the authors in the library. <a data-support="commentary_email" href="mailto:micahwatson@bibliothecacatholica.com?subject=Commentary">Get in touch ✉</a></li>'+
-   '<li><b>Report a broken link or an error.</b> <a data-support="correction_email" href="mailto:micahwatson@bibliothecacatholica.com?subject=Correction">Tell us ✉</a>, and we will fix it.</li>'+
+   '<li><b>Write a commentary.</b> We welcome original, human-written commentary on the authors in the library. <a data-support="commentary_email" href="mailto:micahwatson@bibliothecacatholica.com?subject=Commentary">Get in touch</a></li>'+
+   '<li><b>Report a broken link or an error.</b> <a data-support="correction_email" href="mailto:micahwatson@bibliothecacatholica.com?subject=Correction">Tell us</a>, and we will fix it.</li>'+
    '<li><b>Get the newsletter.</b> <a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a> to hear about new texts and features by email.</li>'+
    '<li><b>Share the library</b> with a friend, a parish, or a homeschool group.</li></ul>'+
    (SC.supportTools||'')+

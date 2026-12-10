@@ -63,8 +63,9 @@ main details>summary:not([class]),.tl-overview details>summary,.tl-method>summar
 .rites-table td::before{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
 .ef-badge,.tradition-badge{display:inline-block;max-width:100%;white-space:normal;margin-left:0}
 }
-.footer .nl-line,.footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
-.footer .nl-btn,.footer-newsletter .nl-btn{font-family:var(--serif);font-weight:500}
+.footer .footer-newsletter .nl-line{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2)}
+.footer .footer-newsletter .nl-btn{font-family:var(--serif);font-size:16px;font-weight:500}
+.footer-about summary,.footer-about .small{font-family:var(--serif);font-size:15px;font-style:italic}
 .rites-table th,.rites-table td,.rites-table tbody th{font-family:var(--serif);font-size:17px}
 /* PR 7: the saints landing is a calm opening */
 .saint-ways-row{font:500 18px/2 var(--serif);margin:var(--s-4) 0 var(--s-6)}

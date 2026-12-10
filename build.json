@@ -1,6 +1,6 @@
 {
   "dataSnapshot": "2026-11-23",
-  "id": "bc-4c733668ce7b",
+  "id": "bc-fe39405efcb6",
   "note": "Content fingerprint, not a commit SHA or a claim that every record was reviewed on this date.",
   "sha256": {
     "README.md": "9b0030a05522b66cee1915be7f6a9e541e9c0b35aaf618a6235b59867092be1f",
@@ -41,7 +41,7 @@
     "data/print-editions.js": "a8b0d58065c5f7320bc1efea4ac62ab5bb3453548fb69bccc6feea02264c4315",
     "data/print-editions.json": "095052631b56c563371ae83ea174414edcecba2ebdbb90cdf7e2a31849873974",
     "data/projects.js": "49085b0f630bc010d0d6e04ab8c2fa8087e83ceea7e4e554e0f1e3538b49595a",
-    "data/r2-manifest.json": "c125b1b76690bd76295776748cd43f794bdee0948f48b55ec21b26b362676cc0",
+    "data/r2-manifest.json": "9e42a5655b41fc44763d259b3e72cc8b356db8dde2d5ba88719975e5e7c05678",
     "data/r2-sources.json": "0404f8eeba1780ba1957172f2aa3cd85005c8f093a3ef6c56a8191896094c909",
     "data/rare.js": "5a5e80203afa50211671aacab326f1a7e86bc6212b6489140050419527a3536f",
     "data/reading-options.js": "b708d4879dcc916091a27a8ecdc676a1162c4991ee2c7a403dec03f4aa04195e",
@@ -109,6 +109,7 @@
     "tools/build_isidore_names.py": "2dc193eaddb873b549c82dfb631821e22dab7067c6f635298473bde2611dd97c",
     "tools/build_library.py": "fe509dd2bcecc92f79577a9643bd3d1776db03b95528cb4a2c378e492299cf52",
     "tools/build_open_data.py": "088c32974d22822836c7483dc26b9937920221ebcb792cacc41d73bb1b1d30b0",
+    "tools/build_pdf.py": "3f01620579ed22e328fd4e793dfd270fffb9e954048187fb7083dfc2e21a8dfc",
     "tools/build_print_editions.py": "7848346c9127bf5420b7f63c53e19da541c3a20793c45dc0232d2abcd0d68db1",
     "tools/build_reading_plans.py": "cf1f57b546ba691e5391540f040e8928bfe4f6d2bb7a69edb2d2afcd50418728",
     "tools/build_rights.py": "14063d93dc5670dac13b981063be14988aebcddde24cefe649fd7b14293a9fbc",

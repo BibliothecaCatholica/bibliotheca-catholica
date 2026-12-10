@@ -90,7 +90,7 @@ details.tl-century[open]>summary::after{content:"\2212"}
 }
 @media screen{
 /* PR 8: the saints gallery, larger arched portraits that draw the eye; the timeline's disclosure marker is a gold chevron; a quieter footer */
-.saint-gallery{list-style:none;margin:var(--s-5) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-6) var(--s-5)}
+.saint-gallery{list-style:none;margin:var(--s-5) auto 0;max-width:960px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-6) var(--s-5)}
 .sg-arch{display:block;aspect-ratio:5/7;overflow:hidden;border-radius:999px 999px 6px 6px;box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 75%,transparent),0 14px 36px -18px rgba(86,24,38,.55)}
 .sg-arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .6s ease}
 .sg-arch:hover img{transform:scale(1.03)}

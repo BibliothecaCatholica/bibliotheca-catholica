@@ -45,3 +45,20 @@ Most of these can be verified on the page images (`verifiedWords`) or counted by
 ## Method and toolchain
 
 `python3 tools/transcribe_scan.py spec.json --cache DIR --measure DIR` at `main` 013106ce0b3, with `secondOcr` (Tesseract `eng+lat+ita`, page images at scale 1). Tesseract is 5.3.4, as every earlier readGate records, built from the upstream tag with Ubuntu's 4.1.0 language data (home-infrastructure `windows/wsl/bibliotheca-setup.sh`). Checked first by re-measuring the November 23 Cassidy run record at its own commit (ff27086af79): identical. The whole volume took 21 minutes.
+
+## Canons only: first marker run (December 10, 2026), incomplete
+
+`spec-canons.json` uses `canonsOnly` (see `tools/transcribe_scan.py`, `canon_filter`) with one region per council: it switches on at `CANON n.`, the creeds, definitions, decrees, anathemas, and capitula headings, and off at `NOTES`, `Ancient Epitome`, `EXCURSUS`, `HISTORICAL`, `INTRODUCTORY`, `EXTRACTS FROM THE ACTS`, `SESSION`, and the letters. Second OCR (Tesseract 5.5.0, `eng+lat+ita`); `canons/` holds the run records. No hand fixes.
+
+| Council | Raw score | Unread of words | Words still to read |
+|---|---|---|---|
+| 1. Nicaea I | 99.64% | 6 of 1,689 | passes |
+| 2. Constantinople I | 98.30% | 11 of 647 | 8 |
+| 3. Ephesus | 98.89% | 29 of 2,617 | 16 |
+| 4. Chalcedon | 99.79% | 6 of 2,884 | passes |
+| 5. Constantinople II | 99.76% | 1 of 413 | passes |
+| 6. Constantinople III | 100.00% | 0 of 5 | passes |
+| 7. Nicaea II | 99.55% | 31 of 6,816 | passes |
+| **1 to 7 together** | **99.44%** | 84 of 15,071 | |
+
+**These word counts are too small to be the whole canons and decrees.** Constantinople III keeps 5 words, Constantinople II 413, and Chalcedon 2,884 (its definition alone is longer). The headings in this book differ from council to council (Chalcedon's definition, Constantinople III's definition and prosphoneticus, Constantinople II's anathemas, Ephesus's decree against Nestorius), and several start in a different way from the markers. Before any hosting spec, each council's regions need anchors set by hand from its own headings: the markers keep what they match and silently drop the rest. Use the scores above as a floor for what was kept, not for the hosted unit. Per rule 12 the hand pass is the local model's.

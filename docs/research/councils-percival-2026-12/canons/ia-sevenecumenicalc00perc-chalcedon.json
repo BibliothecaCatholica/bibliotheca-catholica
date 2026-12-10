@@ -1,0 +1,33 @@
+{
+ "edition": "ia-sevenecumenicalc00perc-chalcedon",
+ "ia": "sevenecumenicalc00perc",
+ "readGate": {
+  "gate": 0.995,
+  "words": 2884,
+  "unknown": 6,
+  "readRate": 0.9979,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 4445,
+   "tesseract": 198
+  },
+  "leavesScored": [
+   284,
+   337
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-10"
+ },
+ "unreadForms": {
+  "prosmonarius": 1,
+  "marfcyry": 1,
+  "Trpecrfieia": 1,
+  "Pontic": 1,
+  "Paschasinns": 1,
+  "Paschasinus": 1
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "edition": "ia-interiorcastleor00tere",
+ "ia": "interiorcastleor00tere",
+ "readGate": {
+  "gate": 0.995,
+  "words": 84017,
+  "unknown": 70,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 9276,
+   "tesseract": 509
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 67
+   }
+  },
+  "leavesScored": [
+   6,
+   305
+  ],
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     306,
+     312
+    ],
+    "pages": "301-307"
+   }
+  ],
+  "handFixes": 437,
+  "verifiedWords": 152,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "schol": 4,
+  "recollectionis": 2,
+  "Introduxit": 2,
+  "plateas": 2,
+  "iri": 1,
+  "LettersYo": 1,
+  "iof": 1,
+  "Bcguiar": 1,
+  "Tnterior": 1,
+  "Litograjia": 1,
+  "rn": 1,
+  "Deliciae": 1,
+  "peccavit": 1,
+  "csecus": 1,
+  "custodierit": 1,
+  "Constiiut": 1,
+  "cupiebat": 1,
+  "implere": 1,
+  "tachment": 1,
+  "obstrud": 1,
+  "tem": 1,
+  "despiciat": 1,
+  "quietis": 1,
+  "SoUloquia": 1,
+  "Sfl": 1,
+  "commu": 1,
+  "nicate": 1,
+  "quaeram": 1,
+  "lacrymatus": 1,
+  "M'ay": 1,
+  "U'lfey": 1,
+  "belongingto": 1,
+  "akingora": 1,
+  "quasram": 1,
+  "Lasti": 1,
+  "peteiit": 1,
+  "accepisti": 1,
+  "verdadero": 1,
+  "justicia": 1,
+  "alguna": 1,
+  "salir": 1,
+  "sobre": 1,
+  "presteza": 1,
+  "uncon": 1,
+  "trollable": 1,
+  "superna": 1,
+  "Jesh": 1,
+  "Jio": 1,
+  "pues": 1,
+  "Goodwhich": 1,
+  "muchTime": 1,
+  "Ufe": 1,
+  "Exd": 1,
+  "maypossibly": 1,
+  "Tt": 1,
+  "everincreasing": 1,
+  "entregue": 1,
+  "mys": 1,
+  "teries": 1,
+  "fhaniber": 1,
+  "I'hls": 1,
+  "confesdm": 1,
+  "squame": 1,
+  "adhaeret": 1
+ }
+}

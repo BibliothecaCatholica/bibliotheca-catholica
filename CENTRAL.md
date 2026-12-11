@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-11, Claude (Claude Code): hosted library: EPUBs and PDFs from R2 (merged #244, #247; PR 253 open)
+
+- 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.
+- Owner-supplied painted covers are allowed (owner, December 11): `assets/cover-art/`, PDFs and EPUBs only. Open: PDF notice (PR 253), 54 scan PDFs (archive.org hosts, `r2_upload --kind pdf`), more cover art.
+
 ### 2026-12-11, Claude (Claude Code): Latin beside English, Wisdom pilot (draft PR, branch `claude/project-thread-6xzs6m`)
 
 - `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
@@ -56,11 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Data only: `rightsBasis: pd-date` on 13 older hosted Chesterton editions (the Incredulity IA link stays link only); a first-publication year added to four notes that lacked one (Everlasting Man 1925, Innocence 1911, Thursday 1908, Francis 1923, from `chesterton-hostable-2026-11-15.csv`). The owner reviews it: it is a recorded rights fact.
 - `tools/audit_footnotes.py` lists footnote and page-number debris candidates in our own transcriptions; read-only. Next: the home PC checks them on the page images (home-lab brief, task C3).
-
-### 2026-12-10, Claude (Claude Code): full design sweep (PR 234, branch `claude/design-sweep-1`)
-
-- docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
-- Not yet done: one token stylesheet replacing the layered files, and the remaining ledger rows. PRs 233 and 234 wait on the owner's merge OK.
 
 ## Open items
 

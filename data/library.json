@@ -6693,6 +6693,54 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "on-the-priesthood",
+      "title": "On the Priesthood",
+      "author": "John Chrysostom",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "John Chrysostom, in dialogue with his friend Basil, explains why he fled ordination and what the priestly office demands: its dignity, the care of souls, the preacher's duty and the dangers of the office.",
+      "about": [
+        "On the Priesthood (De sacerdotio) was written by John Chrysostom, then a deacon at Antioch, in the late 380s. It is cast as a conversation with his friend Basil, whom he is said to have tricked into being ordained while escaping it himself. In six books he defends the deception and then sets out the greatness of the priestly office, the qualities it needs, the work of ruling and judging souls, and the preacher's task. This transcription follows the English translation made from the Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866).",
+        "Cowper's introduction, with his note on the earlier English versions, and the chapter summaries before each book are kept in the text. The translator added references to Scripture in the margin but no commentary; the few notes are kept as [Note: ...] paragraphs."
+      ],
+      "excerpt": {
+        "editionId": "ia-OnThePriesthood",
+        "note": "From the opening of the first book, in the hosted text.",
+        "text": "I had many friends, both genuine and true, who understood and strictly observed the laws of friendship"
+      },
+      "contents": [
+        "Translator's introduction",
+        "Book I: Chrysostom and Basil",
+        "Book II: the defence of the deception",
+        "Book III: the dignity and burden of the priesthood",
+        "Books IV to VI: the work of the priest, preaching, and the dangers of the office"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "390",
+      "editions": [
+        {
+          "id": "ia-OnThePriesthood",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)",
+          "source": "https://archive.org/details/OnThePriesthood",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Cowper, B. Harris (Benjamin Harris)"
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
+          "text": "data/texts/ia-OnThePriesthood.txt",
+          "sha256": "c0dd54fe09a9d99b3793331ccd82820045c0c4e5ce494440634e450b454aa86a"
+        }
+      ]
     }
   ],
   "series": [

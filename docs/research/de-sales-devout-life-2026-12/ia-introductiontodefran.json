@@ -1,0 +1,60 @@
+{
+ "edition": "ia-introductiontodefran",
+ "ia": "introductiontodefran",
+ "readGate": {
+  "gate": 0.995,
+  "words": 95942,
+  "unknown": 27,
+  "readRate": 0.9997,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 11787,
+   "tesseract": 382
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 123
+   }
+  },
+  "leavesScored": [
+   6,
+   394
+  ],
+  "omitted": [],
+  "handFixes": 157,
+  "verifiedWords": 61,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "Puatet": 1,
+  "fsi": 1,
+  "xvin": 1,
+  "xxn": 1,
+  "xxvin": 1,
+  "xxxn": 1,
+  "dryne": 1,
+  "devo": 1,
+  "Amedseus": 1,
+  "eter": 1,
+  "tation": 1,
+  "tf": 1,
+  "Phiiothea": 1,
+  "Yilaret": 1,
+  "cuse": 1,
+  "hav": 1,
+  "deiflcai": 1,
+  "Castrel,1": 1,
+  "wproxis": 1,
+  "admoni": 1,
+  "tual": 1,
+  "Eietta": 1,
+  "frain": 1,
+  "tempta": 1,
+  "aftec": 1,
+  "sincethouhastbeensodeartoinysweetJesus": 1,
+  "vation": 1
+ }
+}

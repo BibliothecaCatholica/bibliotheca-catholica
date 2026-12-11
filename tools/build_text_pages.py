@@ -114,6 +114,10 @@ PART_D={
     'callista':{'about':'Project Gutenberg #30664: first published in 1855; the transcribed copy is a Longmans, Green and Co. new impression of 1904. Thirty-six chapters, divided as the hosted text heads them; the printer’s line and the footnotes that follow stay in the reader. No words were changed.'},
     'barbarism-of-berlin':{'about':'Project Gutenberg #11560: first published in 1914. An introduction, “The Facts of the Case,” and four chapters, divided as the hosted text heads them. No words were changed.'},
     'jesuit-martyrs-of-canada':{'about':'Faded Page #20240310: first published in 1925 (Toronto: Canadian Messenger); the transcription is accepted at 93.9% agreement with the scan, as its record notes. Ten chapters, divided as the hosted text heads them; the portrait captions that stand before each chapter stay in the reader. No words were changed.'},
+    # Chapter maps batch 2 (December 10, 2026).
+    'footsteps-at-the-lock':{'about':'Faded Page #20090501: first published in 1928 (London: Methuen). Twenty-five chapters, divided as the hosted text heads them; the transcriber’s notes at the end stay in the reader. No words were changed.'},
+    'fabiola':{'about':'Project Gutenberg #62254: first published in 1854; the transcribed copy is the illustrated edition (Benziger Brothers, 1886). Fifty-six chapters in three parts, divided as the hosted text heads them; the prefaces stay in the reader. No words were changed.'},
+    'appetite-of-tyranny':{'about':'Project Gutenberg #11605: first published in 1915. The introduction and four chapters, divided as the hosted text heads them; the “Letters to an Old Garibaldian” print no heading of their own and stay with the last chapter. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

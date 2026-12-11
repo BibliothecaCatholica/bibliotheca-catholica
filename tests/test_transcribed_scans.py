@@ -188,6 +188,14 @@ class Layout(unittest.TestCase):
 
 
 
+
+class RejoinVerified(unittest.TestCase):
+    def test_a_verified_name_joins_across_a_line_end(self):
+        V = {'the': 9, 'child': 9}
+        self.assertEqual(T.join_lines(['the child of Clo-', 'dia loved'], V), 'the child of Clo-dia loved')
+        VJ = {**V, 'clodia': 1}
+        self.assertEqual(T.join_lines(['the child of Clo-', 'dia loved'], VJ), 'the child of Clodia loved')
+
 class VerseLayout(unittest.TestCase):
     def test_verse_keeps_lines_and_breaks_stanzas_on_a_wide_gap(self):
         L = lambda t, y, x=100: {'x': x, 'y': y, 'h': 20, 'text': t, 'paraStart': False, 'para': 0}

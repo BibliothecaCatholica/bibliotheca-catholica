@@ -10,6 +10,7 @@ tested tool for a single-scan book"). It does the same things and nothing more:
   * fixes a short, fixed list of OCR confusions only when exactly one repair is a known word and the OCR form is not, and
     records every change;
   * flags (never rewrites) any paragraph that still has a word it could not read; it never supplies a missing word;
+  * with the spec key `rejoinVerified` a word in `verifiedWords` also counts as known when a hyphen at a line end is resolved ("Clo-" / "dia" joins to Clodia); off by default so no pinned text changes;
   * counts a word in the spec's `verifiedWords` as read: a name or foreign word a person checked against the page image
     of the same scan (listed in the provenance record; November 20, 2026);
   * applies the spec's `handFixes`, if any, before all of the above: each is {leaf, page, ocr, reading}, a misread checked
@@ -721,12 +722,15 @@ def build(e, cache, V, unlimited=None):
             toks.append(f)
         return ' '.join(toks)
 
+    # opt-in (spec key rejoinVerified): a name the person checked against the page counts as known when a hyphen at a
+    # line end is resolved, so "Clo-" / "dia" joins to Clodia (December 11, 2026)
+    VJ = {**V, **{re.sub(r"[^a-zæœ]", "", w.lower()): 1 for w in verified}} if e.get("rejoinVerified") else V
     for p, verse in zip(paras, kinds):
         bad = []
         if verse:
             out.append('\n'.join(score_line(line, bad) for line in p))
         else:
-            text = join_lines(p, V)
+            text = join_lines(p, VJ)
             text = re.sub(r'\s+([,;:.!?])', r'\1', re.sub(r'\s+', ' ', text))
             text, nj = re.subn(r'(?<=[A-Za-z]) j(?= [a-z])', ';', text)  # a semicolon the OCR read as a lone "j"
             corrections.extend({'ocr': 'j', 'reading': ';'} for _ in range(nj))

@@ -1058,10 +1058,10 @@
    "source": {
     "kind": "epub",
     "id": "pg-11605",
-    "url": "https://bibliothecacatholica.com/downloads/epub/appetite-of-tyranny-pg-11605.2a6f878d9ab7.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/appetite-of-tyranny-pg-11605.8b2755b7575e.epub"
    },
    "fringe": false,
-   "slug": "appetite-of-tyranny-pg-11605.2a6f878d9ab7",
+   "slug": "appetite-of-tyranny-pg-11605.8b2755b7575e",
    "title": "The Appetite of Tyranny",
    "author": "G. K. Chesterton",
    "year": 1915,
@@ -1074,14 +1074,14 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/appetite-of-tyranny-pg-11605.2a6f878d9ab7.epub",
-     "bytes": 143438,
-     "sha256": "2a6f878d9ab7798d0df64b79f3899f1cf4f9f7cad4bd7b4b7f554f85869d6d88",
+     "key": "epub/appetite-of-tyranny-pg-11605.8b2755b7575e.epub",
+     "bytes": 161323,
+     "sha256": "8b2755b7575ea265550a1bd822ebaf4f6acaa7470e8c29e2170bc9d744b1ac98",
      "sourceUrl": null,
-     "localPath": "downloads/epub/appetite-of-tyranny-pg-11605.2a6f878d9ab7.epub",
+     "localPath": "downloads/epub/appetite-of-tyranny-pg-11605.8b2755b7575e.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/appetite-of-tyranny-pg-11605.2a6f878d9ab7.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/appetite-of-tyranny-pg-11605.8b2755b7575e.epub",
      "upload": null
     }
    ],
@@ -1159,7 +1159,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 27,
+   "priority": 28,
    "batch": "batch-1"
   },
   {
@@ -1483,7 +1483,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 36,
+   "priority": 37,
    "batch": "batch-1"
   },
   {
@@ -1519,7 +1519,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 37,
+   "priority": 38,
    "batch": "batch-1"
   },
   {
@@ -2311,7 +2311,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 59,
+   "priority": 60,
    "batch": "batch-1"
   },
   {
@@ -2383,7 +2383,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 61,
+   "priority": 62,
    "batch": "batch-1"
   },
   {
@@ -2419,7 +2419,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 62,
+   "priority": 63,
    "batch": "batch-1"
   },
   {
@@ -2455,7 +2455,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 63,
+   "priority": 64,
    "batch": "batch-1"
   },
   {
@@ -2491,7 +2491,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 64,
+   "priority": 65,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "fp-20090501",
+    "url": "https://bibliothecacatholica.com/downloads/epub/footsteps-at-the-lock-fp-20090501.3d27fafa88ce.epub"
+   },
+   "fringe": false,
+   "slug": "footsteps-at-the-lock-fp-20090501.3d27fafa88ce",
+   "title": "The Footsteps at the Lock",
+   "author": "Ronald A. Knox",
+   "year": 1928,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition fp-20090501 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "footsteps-at-the-lock",
+   "editionId": "fp-20090501",
+   "hostedEditionId": "fp-20090501",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/footsteps-at-the-lock-fp-20090501.3d27fafa88ce.epub",
+     "bytes": 437474,
+     "sha256": "3d27fafa88ce872b0f3e07a4bd9b7d6486360157bd2c0a1c49a54e99b034bcac",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/footsteps-at-the-lock-fp-20090501.3d27fafa88ce.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/footsteps-at-the-lock-fp-20090501.3d27fafa88ce.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 66,
    "batch": "batch-1"
   },
   {
@@ -3067,7 +3103,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 80,
+   "priority": 82,
    "batch": "batch-1"
   },
   {
@@ -3283,7 +3319,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 86,
+   "priority": 88,
    "batch": "batch-1"
   },
   {
@@ -3319,7 +3355,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 87,
+   "priority": 89,
    "batch": "batch-1"
   },
   {
@@ -3355,7 +3391,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 88,
+   "priority": 90,
    "batch": "batch-1"
   },
   {
@@ -3398,10 +3434,10 @@
    "source": {
     "kind": "epub",
     "id": "pg-62254",
-    "url": "https://bibliothecacatholica.com/downloads/epub/fabiola-pg-62254.68df84d81ad6.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/fabiola-pg-62254.34e2b7bdee0d.epub"
    },
    "fringe": false,
-   "slug": "fabiola-pg-62254.68df84d81ad6",
+   "slug": "fabiola-pg-62254.34e2b7bdee0d",
    "title": "Fabiola; or, The Church of the Catacombs",
    "author": "Nicholas Wiseman",
    "year": null,
@@ -3414,14 +3450,14 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/fabiola-pg-62254.68df84d81ad6.epub",
-     "bytes": 919602,
-     "sha256": "68df84d81ad6074fa31c8731b9dc0cac133671a7271697e3dab3bb43b95d36e3",
+     "key": "epub/fabiola-pg-62254.34e2b7bdee0d.epub",
+     "bytes": 939755,
+     "sha256": "34e2b7bdee0d7fdbf351ba1883a9128653dd6f3c50706cedeef8415c2c044933",
      "sourceUrl": null,
-     "localPath": "downloads/epub/fabiola-pg-62254.68df84d81ad6.epub",
+     "localPath": "downloads/epub/fabiola-pg-62254.34e2b7bdee0d.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254.68df84d81ad6.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254.34e2b7bdee0d.epub",
      "upload": null
     }
    ],
@@ -7115,6 +7151,7 @@
     "ia-catholicencyclop0011vari-p3b3",
     "book-of-wisdom-douay-rheims-ebible-dra-wisdom.90f60a8ee313",
     "barbarism-of-berlin-pg-11560.8670a9a0b9ea",
+    "appetite-of-tyranny-pg-11605.8b2755b7575e",
     "ballad-white-horse-pg-1719.f9925108a195",
     "trees-of-pride-pg-1721.5e177750cbf5",
     "superstition-divorce-pg-62680.bd1f6d6b56ac",
@@ -7154,6 +7191,7 @@
     "whats-wrong-world-pg-1717.11baf9db76cf",
     "heretics-pg-470.250cb58488ed",
     "secret-father-brown-pg-70175.e86bcd744499",
+    "footsteps-at-the-lock-fp-20090501.3d27fafa88ce",
     "charles-dickens-critical-study-pg-68682.b47752a69b35",
     "virgin-saints-and-martyrs-pg-53841.77b0c0d9a54d",
     "incredulity-father-brown-se-incredulity-father-brown.4da2801f598c",
@@ -7179,6 +7217,7 @@
     "apologia-pg-19690.117fbb4c90bb",
     "grammar-assent-pg-34022.770ecc14d49f",
     "development-doctrine-pg-35110.c1bdfe2c51f9",
+    "fabiola-pg-62254.34e2b7bdee0d",
     "idea-university-pg-24526.acf066c700e7",
     "apostolic-fathers-pg-77576.1f7e30bd3d8d",
     "betrothed-pg-35155.1358201de1ff",
@@ -7215,7 +7254,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1413664382
+   "bytes": 1415202934
   },
   "batch-2": {
    "items": [

@@ -30,13 +30,13 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Review | ○ | ○ | ○ | ○ |
 | 23 | Reading list | `#/reading/:id`, `/reading/*` (15) | Rows, buy details | Review | ○ | ○ | ○ | ○ |
 | 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Review | ○ | ○ | ○ | ○ |
-| 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Review | ○ | ○ | ○ | ○ |
-| 26 | Magisterium | `#/magisterium`, `/magisterium/` | Affiliate notice beside links | Review | ○ | ○ | ○ | ○ |
+| 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Already hairline rows and serif; no change needed | ✓ | ✓ | ✓ | ✓ |
+| 26 | Magisterium | `#/magisterium`, `/magisterium/` | Affiliate notice beside links | Councils entry is a text link, one primary button, "Ask" links small serif (affiliate links and notice unchanged) | ✓ | ✓ | ✓ | ✓ |
 | 27 | References | `#/references` | Section hub | Review | ○ | ○ | ○ | ○ |
-| 28 | Media | `#/media` | Section hub | Review | ○ | ○ | ○ | ○ |
-| 29 | Libraries | `#/libraries` | Callout | Review | ○ | ○ | ○ | ○ |
-| 30 | Rare and obscure | `#/rare`, `/rare/` | Boxed cards; sans metadata | Cards became hairline rows (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
-| 31 | Projects | `#/projects` | Boxed cards; sans metadata | Cards became hairline rows, serif metadata (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
+| 28 | Media | `#/media` | Section hub | Already hairline rows and serif; no change needed beyond the shared layer | ✓ | ✓ | ✓ | ✓ |
+| 29 | Libraries | `#/libraries` | Callout | Filler intro sentence removed; search labels serif small caps | ✓ | ✓ | ✓ | ✓ |
+| 30 | Rare and obscure | `#/rare`, `/rare/` | Boxed cards; sans metadata | Boxed cards became hairline rows; badges tracked muted text | ✓ | ✓ | ✓ | ✓ |
+| 31 | Projects | `#/projects` | Boxed cards; sans metadata | Boxed cards became hairline rows, serif metadata, one muted badge color | ✓ | ✓ | ✓ | ✓ |
 | 32 | Councils | `/councils/` | Static | Review | ○ | ○ | ○ | ○ |
 | 33 | Summa | `/summa/*` (3,732) | Generated pages | Review | ○ | ○ | ○ | ○ |
 | 34 | Substacks | `#/substacks` | Feature banner | Review | ○ | ○ | ○ | ○ |
@@ -45,7 +45,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 37 | Search empty | `#/search` | Short | Review | ○ | ○ | ○ | ○ |
 | 38 | Search menu and dropdown | header search | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 39 | Study desk | `/study/` | Tabs (pass 6) | Review | ○ | ○ | ○ | ○ |
-| 40 | Support | `#/support`, `/support/` | Envelope glyphs, cross icon, bullets, filler line | Glyphs and filler removed, hairline rows (desktop light checked; other views open) | ○ | ○ | ○ | ○ |
+| 40 | Support | `#/support`, `/support/` | Envelope glyphs, cross icon, bullets, filler line | Envelope glyphs, cross icon, bullets and filler line removed; hairline rows | ✓ | ✓ | ✓ | ✓ |
 | 41 | About, Why Magisterium AI | `#/about`, `/about/` | Prose | Review | ○ | ○ | ○ | ○ |
 | 42 | Rights, takedown, licensing, policy | `#/rights`, `/takedown/`, `/licensing/`, `#/policy` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |
 | 43 | Disclosure, credits, data | `#/disclosure`, `/credits/`, `#/data` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |

@@ -261,7 +261,7 @@ function read(render,id,editionId,part,anchor){
  var layout=fetch('/data/auto-layout/'+encodeURIComponent(e.id)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
  // Parallel text (Latin beside English): data/parallel/<edition>.json from tools/parallel_text.py, bound to the TXT checksum.
  var parl=fetch('/data/parallel/'+encodeURIComponent(e.id)+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null});
- Promise.all([fetchReadingText(e),layout,parl]).then(function(got){var raw=got[0],lay=got[1],PAR=got[2];if(lay&&lay.sha256===e.sha256)e=Object.assign({},e,{autoLayout:lay});if(!(PAR&&PAR.sha256===e.sha256&&PAR.latin&&PAR.pairs))PAR=null;
+ Promise.all([fetchReadingText(e),layout,parl]).then(function(got){var raw=got[0],lay=got[1],PAR=got[2];if(lay&&lay.sha256===e.sha256)e=Object.assign({},e,{autoLayout:lay});if(!(PAR&&PAR.v===2&&PAR.sha256===e.sha256&&PAR.latin&&PAR.pairs))PAR=null;
   if(location.hash!==requestedHash)return;
   var blocks=splitText(raw),size=35,total=Math.ceil(blocks.length/size),saved=null;
   var startAt=blocks.findIndex(function(p){return /\*\*\* ?START OF (THE |THIS )?PROJECT GUTENBERG/i.test(p)});
@@ -289,7 +289,7 @@ function read(render,id,editionId,part,anchor){
   if(PAR)(function(){var box=document.getElementById('reader-latin'),art=document.getElementById('reading-text'),latin=null,key2='bc:reader-latin';if(!box||!art)return;
    // Each paired English block keeps its own <p id="reading-p-N"> and text; the Latin verse is added as a sibling after it.
    function paint(){art.classList.toggle('parallel',box.checked);art.querySelectorAll('.la-line').forEach(function(n){n.remove()});art.querySelectorAll('.la-has').forEach(function(n){n.classList.remove('la-has')});if(!box.checked||!latin)return;
-    PAR.pairs.forEach(function(pr){var en=document.getElementById('reading-p-'+pr[0]),la=latin[pr[1]];if(!en||la==null)return;en.classList.add('la-has');var p=document.createElement('p');p.className='la-line';p.lang='la';p.textContent=la;en.insertAdjacentElement('afterend',p)})}
+    PAR.pairs.forEach(function(g){var ens=g[0],las=g[1],en=document.getElementById('reading-p-'+ens[ens.length-1]);if(!en||!las.length||las.some(function(i){return latin[i]==null}))return;en.classList.add('la-has');var p=document.createElement('p');p.className='la-line';p.lang='la';p.innerHTML=las.map(function(i){return (PAR.heads&&PAR.heads[i]?'<span class="la-head">'+esc(PAR.heads[i])+'</span>':'')+'<span class="la-sec">'+esc(latin[i]).replace(/_([^_]+)_/g,'<em>$1</em>')+'</span>'}).join('');en.insertAdjacentElement('afterend',p)})}
    function load(){if(latin)return Promise.resolve();return fetch(PAR.latin.path).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){latin=splitText(t)})}
    function apply(){try{localStorage.setItem(key2,box.checked?'1':'0')}catch(err){}if(box.checked)load().then(paint).catch(function(){box.checked=false;paint()});else paint()}
    try{box.checked=localStorage.getItem(key2)==='1'}catch(err){}box.onchange=apply;if(box.checked)apply()})();

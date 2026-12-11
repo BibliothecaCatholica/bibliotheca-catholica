@@ -109,7 +109,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   # Chapter maps batch 1 (December 10, 2026)
                   ('callista', 'pg-30664'), ('barbarism-of-berlin', 'pg-11560'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
                   # Chapter maps batch 2 (December 10, 2026)
-                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605')):
+                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605'),
+                  # Chapter maps batch 3 (December 10, 2026)
+                  ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

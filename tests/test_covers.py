@@ -43,6 +43,14 @@ class Covers(unittest.TestCase):
         self.assertIn('FEBRUARY', txt('pg-45604'))
         self.assertIn('THÉRÈSE OF LISIEUX', txt('pg-16772'))
 
+    def test_painted_covers_come_from_their_masters(self):
+        art = ROOT / 'data/cover-art'
+        masters = sorted(p.stem for p in art.glob('*.png'))
+        self.assertEqual(masters, sorted(k for k, r in M['covers'].items() if 'art' in r))
+        self.assertEqual(masters, ['pg-130', 'pg-1695', 'pg-204'])  # Orthodoxy, The Man Who Was Thursday, Father Brown
+        for ed in masters:
+            self.assertEqual(hashlib.sha256((art / (ed + '.png')).read_bytes()).hexdigest(), M['covers'][ed]['art'], ed)
+
     def test_covers_are_used(self):
         work = (ROOT / 'work/orthodoxy/index.html').read_text()
         self.assertIn('<img class="work-cover" src="/assets/covers/pg-130.webp"', work)

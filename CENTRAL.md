@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-11, Claude (Claude Code): painted covers (branch `claude/intelligent-mccarthy-pm92oh`)
+
+- Painted covers for Orthodoxy (pg-130), The Man Who Was Thursday (pg-1695), Innocence of Father Brown (pg-204): masters in `data/cover-art/`, built by `tools/covers.py --build`; design C stays for every other edition.
+- pg-130 is a stand-in: the owner's first Orthodoxy image said "LEXHAM CLASSICS" and was relabeled by hand. Replace `data/cover-art/pg-130.png` with the corrected art and rebuild.
+
 ### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
 
 - Data only: `rightsBasis: pd-date` on 13 older hosted Chesterton editions (the Incredulity IA link stays link only); a first-publication year added to four notes that lacked one (Everlasting Man 1925, Innocence 1911, Thursday 1908, Francis 1923, from `chesterton-hostable-2026-11-15.csv`). The owner reviews it: it is a recorded rights fact.
@@ -56,10 +61,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
 - Not yet done: one token stylesheet replacing the layered files, and the remaining ledger rows. PRs 233 and 234 wait on the owner's merge OK.
-
-### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
-
-- `styles/system.css` (calm, polish and library-desk layers folded into one; see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
 
 ## Open items
 

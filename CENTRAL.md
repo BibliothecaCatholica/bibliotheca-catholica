@@ -50,15 +50,14 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (draft PR 254, branch `claude/project-thread-6xzs6m`)
 
 - `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (marginal summaries, notes, footnotes, appendices) stays in the pinned original only. The pairing file format is v2 (groups of block lists). Needs the owner's review as a new hosted Latin text; the 11 review groups (Book I Terence quotations and a few others) need a hand pass.
+### 2026-12-11, Claude (Claude Code): hosted library: EPUBs and PDFs from R2 (merged #244, #247; PR 253 open)
+
+- 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.
+- Owner-supplied painted covers are allowed (owner, December 11): `assets/cover-art/`, PDFs and EPUBs only. Open: PDF notice (PR 253), 54 scan PDFs (archive.org hosts, `r2_upload --kind pdf`), more cover art.
 
 ### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 4 (#239, #246, #252, branch `claude/project-thread-fuc3mz`)
 
 - 14 editions mapped; batch 4 is Loss and Gain, Lord of the World, Come Rack, The Coward, whose untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Maps only; no words or CSS. 73 left in HOLDS; 26 are IA scan transcriptions the builder refuses (owner decision). Advent editions after December 24.
-
-### 2026-12-11, Claude (Claude Code): Latin beside English, Wisdom pilot (draft PR, branch `claude/project-thread-6xzs6m`)
-
-- `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
-- Reader: "Show the Latin" toggle in Aa for Wisdom only. Needs the owner's review as a new hosted Latin text; Ecclesiasticus needs a versification map (29:35).
 
 ## Open items
 

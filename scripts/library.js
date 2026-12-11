@@ -178,7 +178,7 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  var opts=RO.options[w.id]||[];
  var dl=[],elsewhere=[];
  // Published EPUB of this edition (tools/build_epub.py --publish, data/epubs.js) first, then the plain text.
- var ep=hosted&&(window.EPUBS||{})[hosted.id];if(ep)dl.push('<a download href="/'+esc(ep.path)+'">EPUB ↓</a>');
+ var ep=hosted&&(window.EPUBS||{})[hosted.id];if(ep)dl.push('<a download href="'+esc(ep.url||'/'+ep.path)+'">EPUB ↓</a>');if(ep&&ep.pdf)dl.push('<a download href="'+esc(ep.pdf.url)+'">PDF ↓</a>');
  if(hosted)dl.push('<a download href="'+esc(hosted.text)+'">Plain text ↓</a>');
  opts.forEach(function(o){(ep?elsewhere:dl).push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(ep?esc(o.provider):(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider))+'</a>')});
  var iso=otherFormats(w);

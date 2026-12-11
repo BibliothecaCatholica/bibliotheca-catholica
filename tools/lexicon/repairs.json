@@ -1,5 +1,5 @@
 {
- "count": 376,
+ "count": 377,
  "repairs": [
   {
    "ocr": "3\\4addox",
@@ -1019,6 +1019,17 @@
     {
      "edition": "ia-cathencyc-1907-advent",
      "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json",
+     "kind": "hand fix"
+    }
+   ]
+  },
+  {
+   "ocr": "ed^om",
+   "reading": "edom",
+   "from": [
+    {
+     "edition": "ia-thewayofperfecti00tereuoft",
+     "record": "docs/research/teresa-way-of-perfection-2026-12/spec.json",
      "kind": "hand fix"
     }
    ]
@@ -4042,6 +4053,11 @@
     {
      "edition": "ia-cu31924013588847",
      "record": "docs/research/faustula-ayscough-2026-12/spec.json",
+     "kind": "hand fix"
+    },
+    {
+     "edition": "ia-thewayofperfecti00tereuoft",
+     "record": "docs/research/teresa-way-of-perfection-2026-12/spec.json",
      "kind": "hand fix"
     }
    ]

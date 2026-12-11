@@ -1,6 +1,6 @@
 {
  "language": "german",
- "count": 19,
+ "count": 27,
  "words": {
   "Allgemeine": [
    {
@@ -8,10 +8,30 @@
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
    }
   ],
+  "alten": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
   "Beitrag": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
+   }
+  ],
+  "Bischofs": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "brennender": [
@@ -28,8 +48,22 @@
   ],
   "Concilien": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
+  "Encykl": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
    }
   ],
   "Festschrift": [
@@ -56,10 +90,40 @@
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
+  "Ketzerhist": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
+   }
+  ],
   "Kirchenlex": [
    {
     "edition": "ia-cathencyc-1907-advent",
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
+   }
+  ],
+  "kirchenver": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Kirchenversammlungen": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Kor": [
@@ -78,6 +142,16 @@
    {
     "edition": "ia-moldersofmedieva00cass",
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "Patriarchalkirchen": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Philologie": [
@@ -114,6 +188,16 @@
    {
     "edition": "ia-moldersofmedieva00cass",
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "Zins": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ]
  }

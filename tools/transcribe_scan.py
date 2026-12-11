@@ -425,9 +425,27 @@ def is_stamp(text, stamps):
     return all_caps(text) and len(n) >= 8 and any(difflib.SequenceMatcher(None, n, s).ratio() >= 0.85 for s in stamps)
 
 
+def leaf_ranges(e):
+    """The leaves scored, as [first, last] runs: `leafRanges` for a text made of several separate sections of one scan
+    (December 11, 2026: a council's section from each of several places in one volume), else the one run."""
+    return e.get('leafRanges') or [[e['firstLeaf'], e['lastLeaf']]]
+
+
+def leaf_pos(e, leaf):
+    """Index of a leaf in the pages the tool holds (the runs of leaf_ranges laid end to end)."""
+    if not e.get('leafRanges'):
+        return leaf - e['firstLeaf']
+    pos = 0
+    for a, b in leaf_ranges(e):
+        if a <= leaf <= b:
+            return pos + leaf - a
+        pos += b - a + 1
+    raise AssertionError((e['edition'], 'leaf outside the scored leaves', leaf))
+
+
 def apply_hand_fixes(raw_pages, e):
     for f in e.get('handFixes', []):
-        lines = raw_pages[f['leaf'] - e['firstLeaf']][1]
+        lines = raw_pages[leaf_pos(e, f['leaf'])][1]
         hits = [l for l in lines if l['text'] == f['ocr']] or [l for l in lines if f['ocr'] in l['text']]
         assert len(hits) == 1 and hits[0]['text'].count(f['ocr']) == 1, (e['edition'], f, len(hits))
         if f['reading'] == '':
@@ -605,11 +623,13 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
 def build(e, cache, V, unlimited=None):
     xml, meta = fetch(e['ia'], cache)
     root = ET.fromstring(xml)
-    objs = root.findall('.//OBJECT')[e['firstLeaf']:e['lastLeaf'] + 1]
+    allobjs = root.findall('.//OBJECT')
+    objs = [o for a, b in leaf_ranges(e) for o in allobjs[a:b + 1]]
     raw_pages = [(int(o.get('height') or 3000), page_lines(o)) for o in objs]
     for leaf in e.get('blankLeaves', []):  # checked on the page image: no print, only show-through or a tissue guard
-        assert e['firstLeaf'] <= leaf <= e['lastLeaf'], (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
-        raw_pages[leaf - e['firstLeaf']] = (raw_pages[leaf - e['firstLeaf']][0], [])
+        assert any(x <= leaf <= y for x, y in leaf_ranges(e)), (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
+        k = leaf_pos(e, leaf)
+        raw_pages[k] = (raw_pages[k][0], [])
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign
     info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
@@ -749,6 +769,7 @@ def read_gate_record(e, words, unknown, info):
             **({'lineChoices': so['lineChoices']} if so else {}),
             **({'thirdOcr': info['thirdOcr']} if info.get('thirdOcr') else {}),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
+            **({'leafRanges': e['leafRanges']} if e.get('leafRanges') else {}),
             'omitted': e.get('omitted', []),
             **({'blankLeaves': e['blankLeaves']} if e.get('blankLeaves') else {}),
             'handFixes': len(e.get('handFixes', [])), 'verifiedWords': len(e.get('verifiedWords', [])),
@@ -836,7 +857,8 @@ def main(spec, cache, measure=None, unlimited=None):
                'rightsBasis': basis, **({'nonRenewal': e['nonRenewal']} if basis == 'pd-nonrenewal' else {}),
                'volumes': [{'identifier': e['ia'], 'url': f"https://archive.org/details/{e['ia']}", 'year': year,
                             'publisher': publisher, 'ocr': f"{e['ia']}_djvu.xml",
-                            'ocrSha256': hashlib.sha256(xml).hexdigest(), 'leaves': [e['firstLeaf'], e['lastLeaf']]}],
+                            'ocrSha256': hashlib.sha256(xml).hexdigest(), 'leaves': [e['firstLeaf'], e['lastLeaf']],
+                            **({'leafRanges': e['leafRanges']} if e.get('leafRanges') else {})}],
                'method': ('tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, '
                          'verse lines and stanza breaks kept as printed, words not rejoined across line breaks, unique '
                          'known-word OCR repairs recorded, unread words flagged and kept as printed.'

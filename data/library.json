@@ -2253,19 +2253,24 @@
       ]
     },
     {
-      "id": "nicaea-ii-percival",
-      "title": "The Second Council of Nicaea (787), with Percival's Notes",
-      "author": "Council of Nicaea II",
+      "id": "seven-ecumenical-councils",
+      "title": "The Seven Ecumenical Councils",
+      "author": "Henry R. Percival",
       "category": "Magisterium",
       "tradition": "Catholic",
-      "description": "The Seventh Ecumenical Council, which upheld the veneration of holy images: Henry R. Percival's introduction, extracts from the acts, the canons, his notes, and the excursuses (1900).",
+      "description": "Henry R. Percival's 1900 translation of the acts and canons of the ecumenical councils of the undivided Church, with his introductions, notes, and excursuses; this edition holds the councils that have passed the read gate so far.",
       "reviewStatus": "source-checked",
-      "date": "787",
+      "date": "1900",
+      "contents": [
+        "The First Council of Nicaea (325)",
+        "The Second Council of Constantinople (553)",
+        "The Second Council of Nicaea (787)"
+      ],
       "added": "2026-12-11",
       "editions": [
         {
-          "id": "ia-sevenecumenicalc00perc-nicaea-ii",
-          "label": "Percival's translation and notes, transcription of the Internet Archive scan (Oxford: James Parker and Company; New York: The Christian Literature Company, 1900)",
+          "id": "ia-sevenecumenicalc00perc",
+          "label": "Percival's translations and notes, transcription of the Internet Archive scan (Oxford: James Parker and Company; New York: The Christian Literature Company, 1900)",
           "source": "https://archive.org/details/sevenecumenicalc00perc",
           "language": "English",
           "contributors": [
@@ -2277,11 +2282,11 @@
           "checked": "2026-12-11",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "First published in 1900 as part of The Seven Ecumenical Councils of the Undivided Church (A Select Library of Nicene and Post-Nicene Fathers, Second Series, vol. 14), edited by Henry R. Percival. This is the whole section on the Second Council of Nicaea: Percival's introduction, the extracts from the acts, the canons with his notes, and the excursuses. Transcribed by Bibliotheca Catholica from the University of Illinois scan: running heads and page numbers removed, footnotes placed after their paragraphs, 33 OCR confusions repaired, 109 names and words checked against the page images (proposed by two local vision models and kept only where both models and both OCR engines agreed; a sample of 40 was checked against the images by hand), and 58 paragraphs that keep a word the OCR could not read (99.82% of words read, counting the Latin alphabet only). The Greek in Percival's notes is not yet checked against the page images and is not counted in that figure. A second OCR (Tesseract) and a third (Unlimited-OCR-2, read from its saved output) supplied lines where they read more words. Not a manual proofread.",
+          "note": "First published in 1900 as The Seven Ecumenical Councils of the Undivided Church (A Select Library of Nicene and Post-Nicene Fathers, Second Series, vol. 14), edited by Henry R. Percival. This edition holds the sections that pass the read gate so far, each whole with Percival's introduction, extracts from the acts, canons, notes, and excursuses: the First Council of Nicaea (99.64% of words read), the Second Council of Constantinople (99.73%), and the Second Council of Nicaea (99.82%); the other councils will be added as they pass. Transcribed by Bibliotheca Catholica from the University of Illinois scan: running heads and page numbers removed, footnotes placed after their paragraphs, 72 OCR confusions repaired, 333 names and words checked against the page images (proposed by two local vision models and kept only where both models and both OCR engines agreed; a random 40 from each section, all of the second, were checked against the images by hand), and 149 paragraphs that keep a word the OCR could not read (99.75% of words read in all, counting the Latin alphabet only). The Greek in Percival's notes is not yet checked against the page images and is not counted in that figure. A second OCR (Tesseract) and a third (Unlimited-OCR-2, read from its saved output) supplied lines where they read more words. Not a manual proofread.",
           "rightsBasis": "pd-date",
           "sourceTitle": "The Seven Ecumenical Councils",
-          "text": "data/texts/ia-sevenecumenicalc00perc-nicaea-ii.txt",
-          "sha256": "cb8757882324d7a98b361eb0b779c25d783f56e18a120e1cdf12b4aa6f6c8b4b"
+          "text": "data/texts/ia-sevenecumenicalc00perc.txt",
+          "sha256": "e7c4bc8d46b7fb24237c11da4ea6d6904e927b66cb9875abdb879ac510064d15"
         }
       ]
     },

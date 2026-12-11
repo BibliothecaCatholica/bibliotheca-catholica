@@ -1,6 +1,6 @@
 {
  "language": "greek",
- "count": 26,
+ "count": 43,
  "words": {
   "Amartigenia": [
    {
@@ -10,14 +10,22 @@
   ],
   "ambon": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "Antimensia": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "Apoth": [
@@ -30,6 +38,16 @@
    {
     "edition": "ia-butler-1842-eulalia",
     "record": "docs/research/butler-eulalia-1842-2026-11/spec.json"
+   }
+  ],
+  "Bema": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Cathem": [
@@ -52,14 +70,46 @@
   ],
   "Chartophylax": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "coropheus": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
+  "Didache": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Elenchus": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Enchiridion": [
@@ -70,32 +120,72 @@
   ],
   "Euchologion": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
+  "Eustolion": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Hegumenoi": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "Hegumenos": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "hegumenos": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "hegumenus": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
+  "homoiousios": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "homoousios": [
@@ -104,10 +194,28 @@
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
+  "Homousios": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
   "homousios": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
    }
   ],
   "Kappa": [
@@ -116,10 +224,54 @@
     "record": "docs/research/nonrenewal-grant-john-england-2026-11/spec.json"
    }
   ],
+  "Macrostich": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
   "Meizoteroi": [
    {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
     "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-nicaea-ii.json"
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
+  "Naos": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Narthex": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "narthex": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "PERISTEPHANON": [
@@ -134,6 +286,26 @@
     "record": "docs/research/nonrenewal-grant-john-england-2026-11/spec.json"
    }
   ],
+  "phiala": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Prothesis": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
   "Psych": [
    {
     "edition": "ia-butler-1842-eulalia",
@@ -146,10 +318,60 @@
     "record": "docs/research/butler-eulalia-1842-2026-11/spec.json"
    }
   ],
+  "Scholion": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
   "Stromata": [
    {
     "edition": "ia-moldersofmedieva00cass",
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "Synodicon": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Synousios": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "synousios": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Syodicon": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "στεφάνων": [

@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-11, Claude (Claude Code): hosted library: EPUBs and PDFs from R2 (merged #244, #247; PR 253 open)
+
+- 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.
+- Owner-supplied painted covers are allowed (owner, December 11): `assets/cover-art/`, PDFs and EPUBs only. Open: PDF notice (PR 253), 54 scan PDFs (archive.org hosts, `r2_upload --kind pdf`), more cover art.
+
 ### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 4 (#239, #246, #252, branch `claude/project-thread-fuc3mz`)
 
 - 14 editions mapped; batch 4 is Loss and Gain, Lord of the World, Come Rack, The Coward, whose untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Maps only; no words or CSS. 73 left in HOLDS; 26 are IA scan transcriptions the builder refuses (owner decision). Advent editions after December 24.
@@ -55,11 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
 - Reader: "Show the Latin" toggle in Aa for Wisdom only. Needs the owner's review as a new hosted Latin text; Ecclesiasticus needs a versification map (29:35).
-
-### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
-
-- Data only: `rightsBasis: pd-date` on 13 older hosted Chesterton editions (the Incredulity IA link stays link only); a first-publication year added to four notes that lacked one (Everlasting Man 1925, Innocence 1911, Thursday 1908, Francis 1923, from `chesterton-hostable-2026-11-15.csv`). The owner reviews it: it is a recorded rights fact.
-- `tools/audit_footnotes.py` lists footnote and page-number debris candidates in our own transcriptions; read-only. Next: the home PC checks them on the page images (home-lab brief, task C3).
 
 ## Open items
 

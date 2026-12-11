@@ -35,7 +35,7 @@ class PublishedEpub(unittest.TestCase):
             self.assertEqual(len(data), v['size'], ed)
             self.assertEqual(v['path'], 'downloads/epub/%s-%s.%s.epub' % (v['work'], ed, v['sha256'][:12]))
         js = (ROOT / 'data/epubs.js').read_text()
-        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {'path': v['path'], 'size': v['size']} for k, v in M.items()})
+        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {x: v[x] for x in ('path', 'size', 'url', 'pdf') if x in v} for k, v in M.items()})
         self.assertIn('python3 tools/build_epub.py --publish', (ROOT / 'package.json').read_text())
 
     def test_notice_and_full_licence_inside(self):
@@ -64,14 +64,26 @@ class PublishedEpub(unittest.TestCase):
                 self.assertIn('CC0', text, ed)
             self.assertNotIn('review copy', text.lower(), ed)  # the pilot's review-copy marker (the phrase "not published" occurs in Newman's text)
 
+    def test_typeset_pdfs_are_recorded_for_the_current_epub(self):
+        P = json.loads((ROOT / 'data/pdfs.json').read_text())['pdfs']
+        base = json.loads((ROOT / 'data/r2-manifest.json').read_text())['publicBase']
+        for ed, p in P.items():
+            self.assertIn(ed, M)
+            self.assertEqual(p['epubSha256'], M[ed]['sha256'], ed + ': the EPUB changed; rebuild its PDF (tools/publish_pdfs.py)')
+            self.assertEqual(p['key'], 'pdf/%s-%s.%s.pdf' % (M[ed]['work'], ed, p['sha256'][:12]))
+            self.assertEqual(p['url'], base + '/' + p['key'])
+            self.assertEqual(M[ed]['pdf'], {'url': p['url'], 'size': p['size']})
+            page = (ROOT / ('work/%s/index.html' % M[ed]['work'])).read_text()
+            self.assertIn('<a download href="%s">PDF (this edition)</a>' % p['url'], page)
+
     def test_linked_ahead_of_external_epubs(self):
         lib = (ROOT / 'scripts/library.js').read_text()
         a = lib.index(">EPUB ↓</a>"); b = lib.index("opts.forEach(function(o){")
         self.assertLess(a, b)
         for ed, v in M.items():
             page = (ROOT / ('work/%s/index.html' % v['work'])).read_text()
-            self.assertIn('<a download href="/%s">EPUB (this edition)</a>' % v['path'], page)
-            self.assertIn('<a download href="/%s">EPUB ↓</a>' % v['path'], page)  # first in the More ways to read panel
+            self.assertIn('<a download href="%s">EPUB (this edition)</a>' % (v.get('url') or '/' + v['path']), page)
+            self.assertIn('<a download href="%s">EPUB ↓</a>' % (v.get('url') or '/' + v['path']), page)  # first in the More ways to read panel
         idx = (ROOT / 'index.html').read_text()
         tok = hashlib.sha256((ROOT / 'data/epubs.js').read_bytes()).hexdigest()[:10]
         self.assertIn('data/epubs.js?v=' + tok, idx)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Typographic covers for hosted editions (Part D, "Beautiful editions"): title, author, and the site's cross mark,
-in burgundy, cream, and gold, one series design with a small variation by category. No photographs or third-party art.
+in burgundy, cream, and gold, one series design with a small variation by category. Typographic by default; a painted cover supplied by the owner is allowed when listed in data/owner-cover-art.json (owner decision, December 10, 2026).
 
 Three candidate designs were drawn; design C, "Banded", is the one in use. `--build` writes the C cover of every
 hosted edition: assets/covers/<edition>.svg (deterministic, checked by tests/test_covers.py), and, rendered in a

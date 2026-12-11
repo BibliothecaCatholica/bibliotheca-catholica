@@ -447,6 +447,163 @@ class ReadGateProcess(unittest.TestCase):
         self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
         self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
 
+class Scripts(unittest.TestCase):
+    """Greek and Hebrew count toward the read gate (owner decision, December 11, 2026)."""
+    V = {'the': 99, 'church': 50, 'of': 99, 'in': 99, 'rome': 20, 'and': 99, 'book': 9, 'called': 9,
+         'καὶ': 500, 'ὁ': 300, T.norm_word('λόγος'): 40}  # the vocabulary's keys are norm_word() forms
+
+    @staticmethod
+    def djvu(words):
+        line = '<LINE>' + ''.join('<WORD coords="%d,990,%d,900">%s</WORD>' % (200 + 160 * i, 340 + 160 * i, w) for i, w in enumerate(words)) + '</LINE>'
+        return ('<?xml version="1.0"?><DjVuXML><BODY><OBJECT usemap="scan_0001.djvu" width="2600" height="3000"><HIDDENTEXT><PAGECOLUMN>'
+                '<REGION><PARAGRAPH>' + line + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>')
+
+    def build(self, words, **spec):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(self.djvu(words), encoding='utf-8')
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            return T.build(dict({'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0}, **spec), d, self.V)
+
+    def test_words_of_each_script_are_found(self):
+        grc = T.SCRIPTS['grc'].findall('the book περὶ στεφάνων, ἀγάπητή (συνεισάκτος) and τῷ Θεῷ')
+        self.assertEqual(grc, ['περὶ', 'στεφάνων', 'ἀγάπητή', 'συνεισάκτος', 'τῷ', 'Θεῷ'])  # polytonic: breathings, iota subscript
+        heb = T.SCRIPTS['heb'].findall('in בְּרֵאשִׁית בָּרָא אֱלֹהִים and יהוה־אל')
+        self.assertEqual(heb, ['בְּרֵאשִׁית', 'בָּרָא', 'אֱלֹהִים', 'יהוה', 'אל'])  # points stay in the word; the maqaf ends one
+        self.assertEqual(T.SCRIPT_ANY.findall('the church of Rome, and Ériu'), [])  # no Latin-alphabet word is taken
+
+    def test_a_word_is_read_when_checked_on_the_image_or_known_to_the_hosted_texts(self):
+        read = T.read_set({'verifiedWords': ['στεφάνων', 'Ériu'], 'handFixes': [{'reading': 'his book περὶ στεφάνων, or'}]})
+        self.assertTrue(T.script_read('περὶ', self.V, read))        # a hand fix's reading was checked on the image
+        self.assertTrue(T.script_read('στεφάνων', self.V, read))    # verifiedWords
+        self.assertTrue(T.script_read('Λόγος', self.V, read))       # the hosted texts know λόγος (case folded)
+        self.assertTrue(T.script_read('λόγος', {'λόγοσ': 1}, set()))  # a final sigma is the same letter
+        import unicodedata
+        self.assertTrue(T.script_read(unicodedata.normalize('NFD', 'στεφάνων'), self.V, read))  # decomposed accents are composed first
+        self.assertFalse(T.script_read('ἀγάπη', self.V, read))      # unchecked and unknown: unread
+        self.assertNotIn('Ériu', read)                               # only Greek and Hebrew go in the script set
+
+    def test_a_pure_greek_line_is_print_not_noise(self):
+        L = lambda t, y: {'x': 100, 'y': y, 'h': 30, 'text': t, 'paraStart': False, 'para': 0}
+        page = [L('the church of rome', 400), L('καὶ ὁ λόγος', 500), L('•*v', 600), L('בראשית ברא', 700)]
+        self.assertEqual([l['text'] for l in T.body(page, 2600, set(), self.V)], ['the church of rome', 'καὶ ὁ λόγος', 'בראשית ברא'])
+
+    def test_unread_greek_and_hebrew_count_against_the_gate(self):
+        words = ['the', 'church', 'of', 'rome', 'and', 'the', 'book', 'called', 'ἀγάπη', 'καὶ', 'בְּרֵאשִׁית']
+        out, corrections, flagged, n_words, unknown, meta, xml, info = self.build(words)
+        self.assertEqual((n_words, unknown), (11, 2))  # the two unchecked words; καὶ is a word of the hosted texts
+        self.assertEqual(sorted(w for f in flagged for w in f['words']), sorted(['ἀγάπη', 'בְּרֵאשִׁית']))
+        self.assertEqual({k: (v['words'], v.get('unread')) for k, v in info['scripts'].items()}, {'latin': (8, None), 'grc': (2, 1), 'heb': (1, 1)})
+        rates = T.script_rates(info['scripts'], unknown)
+        self.assertEqual((rates['latin']['words'], rates['latin']['unread'], rates['latin']['readRate']), (8, 0, 1.0))
+        self.assertEqual((rates['grc']['readRate'], rates['heb']['readRate']), (0.5, 0.0))
+
+    def test_greek_and_hebrew_checked_on_the_image_count_as_read(self):
+        words = ['the', 'church', 'of', 'rome', 'and', 'the', 'book', 'called', 'ἀγάπη', 'בְּרֵאשִׁית']
+        by_word = self.build(words, verifiedWords=['ἀγάπη'])
+        self.assertEqual(by_word[4], 1)                       # only the Hebrew word is still unread
+        by_fix = self.build(words, handFixes=[{'leaf': 0, 'page': None, 'ocr': 'ἀγάπη', 'reading': 'ἀγάπη'},
+                                             {'leaf': 0, 'page': None, 'ocr': 'בְּרֵאשִׁית', 'reading': 'בְּרֵאשִׁית'}])
+        self.assertEqual(by_fix[4], 0)
+        forms = ['ἀγάπη', 'בְּרֵאשִׁית']
+        by_sample = self.build(words, foreignWords={'grc': {'forms': ['ἀγάπη'], 'checked': T.foreign_sample('ia-scan', 'grc', ['ἀγάπη'])},
+                                                    'heb': {'forms': ['בְּרֵאשִׁית'], 'checked': T.foreign_sample('ia-scan', 'heb', ['בְּרֵאשִׁית'])}})
+        self.assertEqual(by_sample[4], 0)
+        self.assertEqual(sorted(by_sample[7]['foreignWords']), ['grc', 'heb'])
+
+    def test_second_ocr_line_with_unchecked_greek_is_not_preferred_for_reading_it(self):
+        self.assertEqual(T.unread('the church ἀγάπη', self.V), 1)
+        self.assertEqual(T.unread('the church ἀγάπη', self.V, frozenset({'ἀγάπη'})), 0)
+        self.assertEqual(T.unread('the church καὶ', self.V), 0)
+
+    def test_the_gate_holds_each_script_to_the_gate_unless_the_owner_chooses_overall(self):
+        # 100,000 Latin words all read, 200 Greek words all unread: 99.8% overall, 0% Greek
+        rep = {'latin': {'words': 100000, 'unread': 0}, 'grc': {'words': 200, 'unread': 200}}
+        rates = T.script_rates(rep, 200)
+        overall = round(1 - 200 / 100200, 4)
+        self.assertEqual((overall, rates['grc']['readRate']), (0.998, 0.0))
+        self.assertEqual(T.gate_passes(overall, rates, mode='overall'), (True, []))
+        self.assertEqual(T.gate_passes(overall, rates, mode='each'), (False, ['grc']))
+        self.assertEqual(T.SCRIPT_GATE, 'each')  # the recommended default; the owner decides
+
+    def test_the_record_carries_the_per_script_breakdown(self):
+        out, corrections, flagged, n_words, unknown, meta, xml, info = self.build(['the', 'church', 'ἀγάπη'], verifiedWords=['ἀγάπη'])
+        rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0}, n_words, unknown, info)
+        self.assertEqual({k: (v['words'], v['unread'], v['readRate']) for k, v in rg['scripts'].items()},
+                         {'latin': (2, 0, 1.0), 'grc': (1, 0, 1.0)})
+        self.assertEqual((rg['scriptGate'], rg['readRate']), ('each', 1.0))
+
+    def test_foreign_words_accept_greek_and_hebrew_script_as_languages(self):
+        for lang, forms in (('grc', ['λόγος%d' % i for i in range(40)]), ('heb', ['דבר%d' % i for i in range(40)])):
+            e = {'edition': 'ed-z', 'foreignWords': {lang: {'forms': forms, 'checked': T.foreign_sample('ed-z', lang, forms)}}}
+            self.assertEqual(T.foreign_read(e)[0], set(forms))
+
+
+HOSTED_V = T.vocabulary()
+# Hosted works that score under 99.5% once accented words are counted (scorer version 2); their hosted status is the owner's decision.
+BELOW_GATE_V2 = {'ia-mysteryofiniquit00furf'}
+
+
+class Languages(unittest.TestCase):
+    """Accents, language guesses, and per-language word lists (scorer version 2, December 11, 2026)."""
+    V = {'the': 99, 'church': 50, 'of': 99, 'in': 99, 'rome': 20, 'and': 99, 'said': 9, 'was': 50}
+
+    def test_accented_words_are_whole_words_and_count_as_unread(self):
+        self.assertEqual(T.WORD.findall("the Maréchal said rémischen und Ériu, naïve"), ['the', 'Maréchal', 'said', 'rémischen', 'und', 'Ériu', 'naïve'])
+        self.assertEqual(T.repair('Maréchal,', self.V)[1], 'unknown')       # version 1 never looked at it
+        self.assertEqual(T.repair('Maréchal,', dict(self.V, maréchal=3))[1], None)  # a word of the proofread texts is read
+        self.assertEqual(T.unread('the Maréchal said', self.V), 1)
+        self.assertEqual(T.unread('the Maréchal said', self.V, frozenset({'Maréchal'})), 0)
+
+    def test_language_of_each_word_follows_its_neighbours(self):
+        got = dict(read_languages_detect('le roi de France est venu dans la ville avec les évêques'))
+        self.assertEqual({got[w] for w in ('roi', 'France', 'ville', 'évêques')}, {'fr'})
+        de = {l for w, l in read_languages_detect('Der Mensch ist nicht allein und die Kirche hat das Recht') if w in ('Mensch', 'Kirche')}
+        self.assertEqual(de, {'de'})
+        it = {l for w, l in read_languages_detect('La Chiesa è una e non è del mondo, ma per il mondo') if w == 'Chiesa'}
+        self.assertEqual(it, {'it'})
+        self.assertEqual({l for w, l in read_languages_detect('the church of Rome said that it was not the council') }, {'en'})
+        self.assertEqual({l for w, l in read_languages_detect('Dixit Dominus quod non est ergo sed per omnia') if w == 'Dominus'}, {'la'})
+        self.assertIn('es', {l for w, l in read_languages_detect('El niño está en la casa del señor, y no hay más para los que son') if w == 'niño'})
+
+    def test_language_lists_make_a_word_read_only_in_a_passage_of_that_language(self):
+        import tempfile
+        old = (dict(T.LANG_WORDS), dict(T.LANG_CHECK), list(T.LANG_SOURCES))
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                (Path(d) / 'fr-test.txt').write_text('évêques\nvilles\n', encoding='utf-8')
+                (Path(d) / 'grc-test.txt').write_text('ϑεός\n', encoding='utf-8')
+                V = dict(self.V)
+                T.LANG_WORDS.clear()
+                used = T.load_lang_vocab(d, V)
+            self.assertEqual(used, ['fr-test.txt', 'grc-test.txt'])
+            self.assertTrue(T.read_in_language('Évêques', 'fr'))
+            self.assertFalse(T.read_in_language('évêques', 'en'))   # the same word in an English passage is still unread
+            self.assertFalse(T.read_in_language('évêques', 'de'))
+            self.assertTrue(T.script_read('θεός', V, set()))        # ϑ is θ: the list and the OCR agree after normalising
+        finally:
+            T.LANG_WORDS.clear(); T.LANG_WORDS.update(old[0]); T.LANG_CHECK.clear(); T.LANG_CHECK.update(old[1]); T.LANG_SOURCES[:] = old[2]
+
+    def test_greek_variants_and_hebrew_marks_are_normalised(self):
+        self.assertEqual(T.norm_word('φωτισϑῇ'), T.norm_word('φωτισθῇ'))        # ϑ for θ
+        self.assertEqual(T.norm_word('ἀνακαλεῖσϑαι'), T.norm_word('ἀνακαλεῖσθαι'))
+        self.assertEqual(T.norm_word('\u03ac'), T.norm_word('\u1f71'))          # tonos and oxia are one letter
+        V = T.add_script_forms({T.norm_word('בְּרֵאשִׁית'): 1})
+        self.assertTrue(T.script_read('בראשית', V, set()))                     # an unpointed reading finds the pointed word
+        self.assertFalse(T.script_read('בְּרֵאשִׁית\u0591'.replace('ר', 'ד'), V, set()))
+        self.assertTrue(T.script_read('בְּרֵאשִׁית\u0591', V, set()))           # cantillation is dropped
+
+    def test_the_record_has_the_language_table_and_scorer_version(self):
+        info = {'languages': {'fr': {'words': 40, 'unread': 2, 'readByList': 5, 'forms': {}}, 'en': {'words': 960, 'unread': 3, 'readByList': 0, 'forms': {}}}}
+        rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 1}, 1000, 5, info)
+        self.assertEqual((rg['scorerVersion'], rg['languages']['fr']['readRate'], rg['languages']['en']['words']), (2, 0.95, 960))
+
+
+def read_languages_detect(text):
+    import read_languages
+    return read_languages.detect_text(text)
+
+
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:
@@ -466,6 +623,11 @@ class Records(unittest.TestCase):
             if r.get('omitted'):
                 self.assertIn('Left out of this text:', text, r['id'])
             self.assertEqual(r['flaggedBlocks'], len(r['flagged']), r['id'])
+            rs = T.rescore_record(r, HOSTED_V)  # Greek and Hebrew counted: each script, and the whole text, reaches the gate
+            if r['id'] in BELOW_GATE_V2:  # the owner decides these (docs/research/greek-hebrew-gate-2026-12/); the list must stay true
+                self.assertFalse(rs['passes'], (r['id'], 'now passes: remove it from BELOW_GATE_V2'))
+            else:
+                self.assertTrue(rs['passes'], (r['id'], rs['failing'], rs['scripts']))
             self.assertEqual(r['corrections'], len(r['correctionList']), r['id'])
             self.assertIn(r['rightsBasis'], ('pd-date', 'pd-nonrenewal'), r['id'])
             if r['rightsBasis'] == 'pd-nonrenewal':

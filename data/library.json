@@ -6693,6 +6693,63 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "interior-castle",
+      "title": "The Interior Castle; or, The Mansions",
+      "author": "Teresa of Ávila",
+      "authorId": "teresa-of-avila",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Teresa of Jesus, writing for her Discalced Carmelite sisters, pictures the soul as a castle of seven mansions and follows the life of prayer from the first doors to the interior chamber where the soul is united to God.",
+      "about": [
+        "The Interior Castle was written by Teresa of Jesus in 1577 for the sisters of her reformed Carmel and was first printed in 1588. This transcription is the third English edition published by Thomas Baker in London in 1921: the translation made from the autograph by the Benedictines of Stanbrook, revised and annotated, with an introduction, by Prior Benedict Zimmerman, O.C.D. It carries the Nihil Obstat and Imprimatur of 1921 and the editor's additional notes.",
+        "Teresa takes the figure of a castle made of a single diamond or clear crystal, with many rooms, and describes seven groups of mansions through which the soul goes inward, from the beginnings of prayer to spiritual marriage. The editor's introduction, the summaries printed at the head of each chapter, and the footnotes are kept in the text; the index at the back of the book is not."
+      ],
+      "excerpt": {
+        "editionId": "ia-interiorcastleor00tere",
+        "note": "The first sentence of the Preface, from the hosted text.",
+        "text": "RARELY has obedience laid upon me so difficult a task as this of writing about prayer;"
+      },
+      "contents": [
+        "Introduction by the reviser",
+        "Preface",
+        "The First Mansions",
+        "The Second Mansions",
+        "The Third Mansions",
+        "The Fourth Mansions",
+        "The Fifth Mansions",
+        "The Sixth Mansions",
+        "The Seventh Mansions"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "1588",
+      "editions": [
+        {
+          "id": "ia-interiorcastleor00tere",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1921, third edition)",
+          "source": "https://archive.org/details/interiorcastleor00tere",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "The Benedictines of Stanbrook"
+            },
+            {
+              "role": "reviser and annotator",
+              "name": "Zimmerman, Benedict (Prior), O.C.D."
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook and revised and annotated by Prior Benedict Zimmerman, O.C.D., who also wrote the introduction (third edition, with additional notes). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1921): running heads and page numbers removed, 437 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 218 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 152 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 509 lines and a third (Unlimited-OCR-2) that supplied 67 lines where each read more words. 83,982 words, 99.92% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The index (leaves 306 to 312, pages 301 to 307) is left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The interior castle; or, The mansions",
+          "text": "data/texts/ia-interiorcastleor00tere.txt",
+          "sha256": "3bd58e5914a92ef6f93792b368972148f0d09b296d3afd8507a17c8bb17aed11"
+        }
+      ]
     }
   ],
   "series": [

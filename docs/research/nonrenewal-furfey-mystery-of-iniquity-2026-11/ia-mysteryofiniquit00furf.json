@@ -1,0 +1,106 @@
+{
+ "edition": "ia-mysteryofiniquit00furf",
+ "ia": "mysteryofiniquit00furf",
+ "readGate": {
+  "gate": 0.995,
+  "words": 58909,
+  "unknown": 54,
+  "readRate": 0.9991,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6989,
+   "tesseract": 25
+  },
+  "leavesScored": [
+   4,
+   193
+  ],
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     194,
+     195
+    ],
+    "pages": "191-192"
+   }
+  ],
+  "handFixes": 72,
+  "verifiedWords": 289,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "ee": 2,
+  "interconfessional": 2,
+  "delectabile": 1,
+  "trafficking": 1,
+  "zAovovos": 1,
+  "rrovovor": 1,
+  "wAovo1ww": 1,
+  "mow": 1,
+  "hasses": 1,
+  "inap": 1,
+  "propriate": 1,
+  "vorces": 1,
+  "ployed": 1,
+  "Tf": 1,
+  "zs": 1,
+  "aw": 1,
+  "eee": 1,
+  "wa": 1,
+  "nazionalismo": 1,
+  "egoistico": 1,
+  "naztonalismo": 1,
+  "dv0pozos": 1,
+  "pvornpioy": 1,
+  "collectivity": 1,
+  "VApocalypse": 1,
+  "demeritorius": 1,
+  "gregis": 1,
+  "enciclica": 1,
+  "Bougoiiin": 1,
+  "permitti": 1,
+  "Lusseau": 1,
+  "lomb": 1,
+  "Eco": 1,
+  "nomic": 1,
+  "Tal": 1,
+  "mudische": 1,
+  "Archdologie": 1,
+  "tachment": 1,
+  "tradi": 1,
+  "Gesellschaftswissenschaft": 1,
+  "cristiana": 1,
+  "vocant": 1,
+  "subduci": 1,
+  "Sollemnia": 1,
+  "iubilaria": 1,
+  "douze": 1,
+  "trecentesimi": 1,
+  "Venerabiles": 1,
+  "etl": 1,
+  "christianae": 1,
+  "Desclee": 1,
+  "Garr": 1
+ },
+ "localModelReadings": {
+  "date": "2026-12-11",
+  "models": [
+   {
+    "name": "lfm3-vision",
+    "ollamaDigest": "2a9ed66a40a9"
+   },
+   {
+    "name": "local-uncensored",
+    "ollamaDigest": "518c2f4606e9",
+    "about": "Qwen 3.5 9B, vision, no tools"
+   }
+  ],
+  "where": "Ollama on the owner's PC (Paladin), run by the bibliotheca-jobs runner on 2026-12-10",
+  "wordsAccepted": 284,
+  "rule": "both OCR engines and both models read the word identically (accents included) at every occurrence; not a piece of a split word",
+  "spotCheck": "40 accepted words drawn at random (seed ia-mysteryofiniquit00furf:vision-spot-2), checked by Claude on the page crops: 40 right"
+ }
+}

@@ -49,7 +49,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-11, Claude (Claude Code): painted covers (branch `claude/intelligent-mccarthy-pm92oh`)
 
-- Painted covers for Orthodoxy (pg-130), The Man Who Was Thursday (pg-1695), Innocence of Father Brown (pg-204): masters in `data/cover-art/`, built by `tools/covers.py --build`; design C stays for every other edition.
+- Painted covers for Orthodoxy (pg-130), Thursday (pg-1695), Father Brown (pg-204), Everlasting Man (pg-65688): masters in `data/cover-art/`, built by `tools/covers.py --build`; design C stays for every other edition.
 - pg-130 is a stand-in: the owner's first Orthodoxy image said "LEXHAM CLASSICS" and was relabeled by hand. Replace `data/cover-art/pg-130.png` with the corrected art and rebuild.
 
 ### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)

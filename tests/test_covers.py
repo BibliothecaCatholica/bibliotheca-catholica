@@ -47,7 +47,7 @@ class Covers(unittest.TestCase):
         art = ROOT / 'data/cover-art'
         masters = sorted(p.stem for p in art.glob('*.png'))
         self.assertEqual(masters, sorted(k for k, r in M['covers'].items() if 'art' in r))
-        self.assertEqual(masters, ['pg-130', 'pg-1695', 'pg-204'])  # Orthodoxy, The Man Who Was Thursday, Father Brown
+        self.assertEqual(masters, ['pg-130', 'pg-1695', 'pg-204', 'pg-65688'])  # Orthodoxy, Thursday, Father Brown, Everlasting Man
         for ed in masters:
             self.assertEqual(hashlib.sha256((art / (ed + '.png')).read_bytes()).hexdigest(), M['covers'][ed]['art'], ed)
 

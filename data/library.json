@@ -6693,6 +6693,59 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "anselm-proslogium-monologium-cur-deus-homo",
+      "title": "Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo",
+      "author": "Anselm of Canterbury",
+      "authorId": "anselm-of-canterbury",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "Anselm of Canterbury reasons from faith toward understanding: the Monologium argues from the goods of creation to a supreme good, the Proslogium offers one argument that God is that than which nothing greater can be thought, Gaunilo answers on behalf of the fool, and Cur Deus Homo asks why God became man.",
+      "about": [
+        "This volume gathers Anselm's best-known works in the English of Sidney Norton Deane (Chicago: Open Court, 1903): the Proslogium, the Monologium, the appendix In Behalf of the Fool by Gaunilo, a monk of Marmoutiers, who answered the Proslogium, and the Cur Deus Homo. The translator's introduction and bibliography are placed before them, with reprints of what leading philosophers and writers have said about the ontological argument. The Proslogium and Monologium were written in the 1070s and the Cur Deus Homo in the 1090s.",
+        "The Monologium reasons from the goods of the world to a supreme good and the nature of that good. The Proslogium, here placed first, begins from the prayer to seek God and gives the argument from the idea of a being than which nothing greater can be conceived. Gaunilo's reply and the Cur Deus Homo, a dialogue in which Boso questions Anselm on the reason for the Incarnation and the satisfaction made by Christ, follow."
+      ],
+      "excerpt": {
+        "editionId": "ia-stanselmeproslog00anseuoft",
+        "note": "The opening of the Proslogium, from the hosted text.",
+        "text": "UP now, slight man! flee, for a little while, thy occupations;"
+      },
+      "contents": [
+        "Introduction, bibliography and reprints on the ontological argument",
+        "Proslogium",
+        "Monologium",
+        "Appendix: In Behalf of the Fool, by Gaunilo",
+        "Cur Deus Homo"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "1078",
+      "editions": [
+        {
+          "id": "ia-stanselmeproslog00anseuoft",
+          "label": "Transcription of the Internet Archive scan (Chicago: Open Court Publishing Co., 1903)",
+          "source": "https://archive.org/details/stanselmeproslog00anseuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Deane, Sidney Norton"
+            },
+            {
+              "role": "appendix author",
+              "name": "Gaunilo of Marmoutiers"
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the Latin by Sidney Norton Deane, with an introduction, bibliography and reprints of opinions on the ontological argument (Chicago: Open Court Publishing Co., 1903). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Open Court Publishing Co. (Chicago), 1903): running heads and page numbers removed, 48 hand fixes against the page images (stray marks and ornament debris from the OCR), 14 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 81 lines and a third (Unlimited-OCR-2) that supplied 651 lines where each read more words. 95,692 words, 99.92% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. The first paragraph begins with a drop capital that the OCR read as debris (\"rT^HE\"), and a few lines on the struck-through pages (leaves 48, 49, 80, 81, 82) are garbled. Not a manual proofread. The transcription covers leaves 6 to 329 of the scan. A few pages of the scan carry pencil and ink strikes through the lines (leaves 48 and 49, and 80 to 82 especially), and the OCR read those lines as strings of symbols and letters; they are left as the OCR gave them and the page image is the authority.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Anselme: Proslogium; Monologium; an appendix In behalf of the fool by Gaunilon; and Cur Deus homo",
+          "text": "data/texts/ia-stanselmeproslog00anseuoft.txt",
+          "sha256": "793ab262692c244eeffbda23725feb66671739e0ce94bf16557fd10306c5246e"
+        }
+      ]
     }
   ],
   "series": [

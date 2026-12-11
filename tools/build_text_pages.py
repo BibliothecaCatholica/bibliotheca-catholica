@@ -126,6 +126,11 @@ PART_D={
     'lord-world':{'about':'Project Gutenberg #14021: the file is dated Cambridge, 1907. A prologue and nineteen chapters in three books. The book numbers its chapters but does not title them, so each page is labelled by book and chapter number; no titles were added. No words were changed.'},
     'come-rack':{'about':'Project Gutenberg #15992: the author’s preface is dated 1912. Thirty-six chapters in four parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. The preface stays in the reader. No words were changed.'},
     'the-coward':{'about':'Faded Page #20170322: first published in 1912 (St. Louis: B. Herder). Twenty-six chapters in three parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. No words were changed.'},
+    'cassidy-molders-of-the-medieval-mind':{'about':'Internet Archive scan transcription of the 1944 Herder printing (public domain, copyright not renewed). Six chapters, each headed as the book prints it. The introduction, bibliography, and index stay in the reader. No words were changed.'},
+    'fichter-james-laynez':{'about':'Internet Archive scan transcription of the 1944 Herder printing (public domain, copyright not renewed). Twenty chapters and the appendixes, each headed as the book prints it. The appendix headed IV holds the letter on advice to a military leader, and the book prints no heading numbered V. The preface stays in the reader. No words were changed.'},
+    'walsh-high-points-medieval-culture':{'about':'Internet Archive scan transcription of the 1937 Bruce printing (public domain, copyright not renewed), the corrected edition. Eighteen chapters, each headed as the book prints it. The general editor\'s preface stays in the reader. No words were changed.'},
+    'furfey-mystery-of-iniquity':{'about':'Internet Archive scan transcription of the 1944 Bruce printing (public domain, copyright not renewed). Twelve chapters, each headed as the book prints it. The footnotes, which the book prints together at the end, and the index stay in the reader. No words were changed.'},
+    'outline-of-sanity':{'about':'Internet Archive scan transcription of the 1927 Dodd, Mead printing (first published 1926; public domain). Six chapters. The scan prints the chapter numerals only in the contents, so each page takes its numeral from the contents list; the titles are the book\'s own. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""
@@ -182,7 +187,8 @@ def build():
         assert e.get('text') and e.get('sha256'),(wid,'not a hosted edition')
         src=json.loads((ROOT/('data/sources/'+e['id']+'.json')).read_text())
         # Gutenberg editions, or (2026-11-09, The Incredulity of Father Brown) a public-domain text with a provenance record
-        assert 'gutenberg.org' in e['source'] or src.get('kind')=='public-domain-text',(wid,'chapter pages need a Gutenberg or provenance-checked edition')
+        # 2026-12-11 (owner decision): hosted scan transcriptions that passed the 99.5% read gate (kind ocr-transcription) get chapter pages too
+        assert 'gutenberg.org' in e['source'] or src.get('kind') in ('public-domain-text','ocr-transcription'),(wid,'chapter pages need a Gutenberg or provenance-checked edition')
         assert not w.get('authorId') or w['authorId'] not in flags.get('hubAuthors',[]),wid
         raw=(ROOT/e['text']).read_bytes();assert hashlib.sha256(raw).hexdigest()==e['sha256'],(wid,'text changed')
         B=split_text(raw.decode('utf-8'))

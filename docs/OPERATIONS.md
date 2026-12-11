@@ -25,7 +25,7 @@ Review and commit intended source and generated changes. Rerun the three build c
 
 **Approvals are the owner's own words.** A relayed approval (one agent reporting that the owner approved something) counts only after it is checked against the owner's message itself.
 
-**Standing approval (owner rule change, November 14, 2026; recorded in CENTRAL.md).** Changes limited to presentation, docs, tests, and tooling may merge on green CI without the owner's review. Since November 15, 2026, so do pull requests that host texts public domain in the US by date (`rightsBasis: pd-date`): go-lives do not wait. His review is still required for:
+**Standing approval (owner rule change, November 14, 2026; recorded in CENTRAL.md).** Changes limited to presentation, docs, tests, and tooling may merge on green CI without the owner's review, except changes that alter how a page looks or is laid out (type, colour, spacing, art, navigation, the home page; anything that edits docs/DESIGN.md or a design test budget), which wait for his review (owner decision, December 11, 2026). Bug, accessibility, and performance fixes that leave the design as it is still merge on green. Since November 15, 2026, so do pull requests that host texts public domain in the US by date (`rightsBasis: pd-date`): go-lives do not wait. His review is still required for:
 
 - new hosted texts on any other basis, including each `pd-nonrenewal` batch;
 - changes to the rights rule (`tools/rights_rule.py`, PROJECT-RULES rule 1);

@@ -26,7 +26,7 @@ GA_ID = 'G-HFG445Y1LT'
 GA_TAG = 'googletagmanager.com/gtag/js?id=' + GA_ID
 NO_TAG = {'google3b007babfa8923a4.html'}  # Search Console verification file
 IGNORE = ('node_modules/', 'dist/', '.validate/', 'epub-review/', 'tools/', 'tests/', 'docs/', 'src/', '.github/',
-          'data/texts/', 'data/sources/', 'data/structured/', 'pagefind/', 'downloads/')
+          'data/texts/', 'data/parallel/texts/', 'data/sources/', 'data/structured/', 'pagefind/', 'downloads/')
 EPUB_GUIDE = {'guides/epub-on-your-device/index.html', 'data/guides.js'}
 KINDLE_HELP = re.compile(r'^https://www\.amazon\.com/(gp/help/customer/display\.html\?nodeId=\w+|sendtokindle(/\w+)?)$')
 AMAZON = re.compile(r'''(?:https?:)?//(?:[\w-]+\.)*(?:amazon\.[a-z.]{2,6}|amzn\.(?:to|com|eu)|a\.co)(?:/[^\s"'<>\\)]*)?''', re.I)

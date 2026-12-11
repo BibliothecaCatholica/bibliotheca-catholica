@@ -47,10 +47,9 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-11, Claude (Claude Code): Latin beside English, Wisdom pilot (draft PR, branch `claude/project-thread-6xzs6m`)
+### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (draft PR, branch `claude/project-thread-6xzs6m`)
 
-- `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
-- Reader: "Show the Latin" toggle in Aa for Wisdom only. Needs the owner's review as a new hosted Latin text; Ecclesiasticus needs a versification map (29:35).
+- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (marginal summaries, notes, footnotes, appendices) stays in the pinned original only. The pairing file format is v2 (groups of block lists). Needs the owner's review as a new hosted Latin text; the 11 review groups (Book I Terence quotations and a few others) need a hand pass.
 
 ### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
 
@@ -61,6 +60,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
 - Not yet done: one token stylesheet replacing the layered files, and the remaining ledger rows. PRs 233 and 234 wait on the owner's merge OK.
+
 
 ## Open items
 

@@ -59,7 +59,8 @@ test('home page: one search (the header), one filled button, and a short link bu
  // the referral, Why we use Magisterium AI, and the disclosure Details link.
  const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>'));
  // 29 from 29 November 2026: the Today line is now in the static page (one link, no date) instead of an empty hidden line.
- assert.ok(count(main,/<a\s/g)<=29,'links: '+count(main,/<a\s/g));
+ // 36 from 11 December 2026: the owner asked for the homepage rules to be loosened for the redesign (docs/DESIGN.md: the owner may change any design rule); one search and one filled button still hold.
+ assert.ok(count(main,/<a\s/g)<=36,'links: '+count(main,/<a\s/g));
  assert.equal(count(html,/type="search"/g),1);assert.ok(!main.includes('hero-search'));
  assert.equal(filled(main),1);
 });

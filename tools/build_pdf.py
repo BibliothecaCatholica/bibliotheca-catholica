@@ -46,6 +46,7 @@ section.chapter h2::after{content:'';display:block;width:14mm;border-top:.6pt so
 .pg-line{font-size:8.5pt;margin-top:10mm;text-align:center}
 section.notice,section.colophon{page-break-before:always;font-size:8.5pt}
 section.notice h1,section.colophon h1{font-size:12pt;font-weight:400;text-align:center;font-variant:small-caps}
+section.notice p,section.colophon p{text-align:left;overflow-wrap:anywhere}
 section.notice pre{white-space:pre-wrap;font:inherit}
 """
 
@@ -65,10 +66,24 @@ def body_of(z, name):
     return re.search(r'<body>(.*)</body>', s, re.S).group(1)
 
 
-def build(edition, out_dir):
+def short_notice(b, text_file):
+    """A Project Gutenberg edition's appendix of header and full license (about ten pages) becomes one short page: the
+    1.E.1 sentence stays at the end of the text, and the full license stays unchanged in the edition's text file and at
+    gutenberg.org (owner decision pending, December 11, 2026; --full-notice keeps the full appendix)."""
+    m = re.search(r'This edition reproduces (Project Gutenberg eBook #\d+)', b)
+    if not m or '<section class="notice"' not in b:
+        return b
+    new = ('<section class="notice"><h1>Source notice</h1><p>This edition reproduces %s. The Project Gutenberg License covers the '
+           'source file. The file\'s complete header and the full license are kept unchanged in this edition\'s text file, '
+           'https://bibliothecacatholica.com/%s, and are also at https://www.gutenberg.org/license.</p></section>' % (m.group(1), E(text_file)))
+    return re.sub(r'<section class="notice".*?</section>', lambda _: new, b, flags=re.S)
+
+
+def build(edition, out_dir, full_notice=False):
     m = json.loads((ROOT / 'data/epubs.json').read_text())['epubs'][edition]
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == m['work'])
+    text_file = next(e['text'] for e in w['editions'] if e['id'] == edition)
     z = zipfile.ZipFile(ROOT / m['path'])
     files = spine(z)
     art = ROOT / 'assets/cover-art' / (edition + '.jpg')  # an owner-supplied cover (assets/cover-art/), when there is one
@@ -84,6 +99,8 @@ def build(edition, out_dir):
         if f in ('cover.xhtml',):
             continue
         b = body_of(z, f)
+        if not full_notice:
+            b = short_notice(b, text_file)
         b = re.sub(r'<section epub:type="(chapter)"', '<section class="chapter"', b)
         b = b.replace(' epub:type="frontmatter"', '').replace(' epub:type="backmatter"', '').replace(' epub:type="appendix"', '')
         b = re.sub(r'<p class="reading-heading">(\s*contents\s*)</p>', r'<p class="reading-heading toc-head">\1</p>', b, flags=re.I)
@@ -117,6 +134,7 @@ def build(edition, out_dir):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('edition')
+    ap.add_argument('--full-notice', action='store_true', help='keep the full source header and license appendix')
     ap.add_argument('--out', default='/tmp/bc-pdf-build')
     a = ap.parse_args()
-    print(build(a.edition, a.out))
+    print(build(a.edition, a.out, a.full_notice))

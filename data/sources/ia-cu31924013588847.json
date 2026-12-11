@@ -1,0 +1,3276 @@
+{
+  "id": "ia-cu31924013588847",
+  "kind": "ocr-transcription",
+  "title": "Faustula",
+  "author": "John Ayscough",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cu31924013588847",
+      "url": "https://archive.org/details/cu31924013588847",
+      "year": 1912,
+      "publisher": "New York, Cincinnati [etc.] Benziger brothers",
+      "ocr": "cu31924013588847_djvu.xml",
+      "ocrSha256": "5a9307ff2f12e7209b80ad9a6596a77e51b802d1d5bc05cb78def6abcc672c18",
+      "leaves": [
+        4,
+        437
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11394,
+          "tesseract": 602
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 399 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 178 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (602 of 11996 lines).",
+  "words": 86548,
+  "unknownWords": 0,
+  "readRate": 1.0,
+  "flaggedBlocks": 0,
+  "flagged": [],
+  "corrections": 159,
+  "correctionList": [
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "pohte",
+      "reading": "polite"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "amiabihty",
+      "reading": "amiability"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "unfortimate",
+      "reading": "unfortunate"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "rehgion",
+      "reading": "religion"
+    },
+    {
+      "ocr": "hkely",
+      "reading": "likely"
+    },
+    {
+      "ocr": "dishked",
+      "reading": "disliked"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hecomes",
+      "reading": "becomes"
+    },
+    {
+      "ocr": "resemhle",
+      "reading": "resemble"
+    },
+    {
+      "ocr": "obhvious",
+      "reading": "oblivious"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "coimted",
+      "reading": "counted"
+    },
+    {
+      "ocr": "smihng",
+      "reading": "smiling"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "imphed",
+      "reading": "implied"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hstener",
+      "reading": "listener"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "himg",
+      "reading": "hung"
+    },
+    {
+      "ocr": "dehght",
+      "reading": "delight"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tmdoubtedly",
+      "reading": "undoubtedly"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hkely",
+      "reading": "likely"
+    },
+    {
+      "ocr": "bhnd",
+      "reading": "blind"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "Vitahs",
+      "reading": "Vitalis"
+    },
+    {
+      "ocr": "ahke",
+      "reading": "alike"
+    },
+    {
+      "ocr": "hghtly",
+      "reading": "lightly"
+    },
+    {
+      "ocr": "yoimger",
+      "reading": "younger"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "hstened",
+      "reading": "listened"
+    },
+    {
+      "ocr": "foohsh",
+      "reading": "foolish"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "rehef",
+      "reading": "relief"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Commimion",
+      "reading": "Communion"
+    },
+    {
+      "ocr": "hfted",
+      "reading": "lifted"
+    },
+    {
+      "ocr": "hohday",
+      "reading": "holiday"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "inchnation",
+      "reading": "inclination"
+    },
+    {
+      "ocr": "intelhgence",
+      "reading": "intelligence"
+    },
+    {
+      "ocr": "starthng",
+      "reading": "startling"
+    },
+    {
+      "ocr": "onel",
+      "reading": "oriel"
+    },
+    {
+      "ocr": "hves",
+      "reading": "lives"
+    },
+    {
+      "ocr": "htter",
+      "reading": "litter"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hstening",
+      "reading": "listening"
+    },
+    {
+      "ocr": "ahve",
+      "reading": "alive"
+    },
+    {
+      "ocr": "hghtly",
+      "reading": "lightly"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "pohtics",
+      "reading": "politics"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "imlike",
+      "reading": "unlike"
+    },
+    {
+      "ocr": "htter",
+      "reading": "litter"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "tiirned",
+      "reading": "turned"
+    },
+    {
+      "ocr": "Cahgula",
+      "reading": "Caligula"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "basihca",
+      "reading": "basilica"
+    },
+    {
+      "ocr": "Fahian",
+      "reading": "Fabian"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "bhndness",
+      "reading": "blindness"
+    },
+    {
+      "ocr": "ruhng",
+      "reading": "ruling"
+    },
+    {
+      "ocr": "Juhan",
+      "reading": "Julian"
+    },
+    {
+      "ocr": "Juhan's",
+      "reading": "Julian's"
+    },
+    {
+      "ocr": "mihtary",
+      "reading": "military"
+    },
+    {
+      "ocr": "Juhan",
+      "reading": "Julian"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "Aurehan",
+      "reading": "Aurelian"
+    },
+    {
+      "ocr": "commimicating",
+      "reading": "communicating"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "Juhan",
+      "reading": "Julian"
+    },
+    {
+      "ocr": "ahve",
+      "reading": "alive"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "pohcy",
+      "reading": "policy"
+    },
+    {
+      "ocr": "Gahlean",
+      "reading": "Galilean"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "pubhc",
+      "reading": "public"
+    },
+    {
+      "ocr": "famihes",
+      "reading": "families"
+    },
+    {
+      "ocr": "Cohseum",
+      "reading": "Coliseum"
+    },
+    {
+      "ocr": "ahve",
+      "reading": "alive"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "shght",
+      "reading": "slight"
+    },
+    {
+      "ocr": "instinetive",
+      "reading": "instinctive"
+    },
+    {
+      "ocr": "sunht",
+      "reading": "sunlit"
+    },
+    {
+      "ocr": "woiinded",
+      "reading": "wounded"
+    },
+    {
+      "ocr": "rehgious",
+      "reading": "religious"
+    },
+    {
+      "ocr": "hmbs",
+      "reading": "limbs"
+    },
+    {
+      "ocr": "ahve",
+      "reading": "alive"
+    },
+    {
+      "ocr": "ahen",
+      "reading": "alien"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "dehberately",
+      "reading": "deliberately"
+    },
+    {
+      "ocr": "rememher",
+      "reading": "remember"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "hving",
+      "reading": "living"
+    },
+    {
+      "ocr": "girhsh",
+      "reading": "girlish"
+    },
+    {
+      "ocr": "jugghng",
+      "reading": "juggling"
+    },
+    {
+      "ocr": "obhged",
+      "reading": "obliged"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "imobserved",
+      "reading": "unobserved"
+    },
+    {
+      "ocr": "childhke",
+      "reading": "childlike"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Faus",
+      "reading": "Fans"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "beheved",
+      "reading": "believed"
+    },
+    {
+      "ocr": "chmb",
+      "reading": "climb"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "troubhng",
+      "reading": "troubling"
+    },
+    {
+      "ocr": "trembhng",
+      "reading": "trembling"
+    },
+    {
+      "ocr": "Fahian",
+      "reading": "Fabian"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "hved",
+      "reading": "lived"
+    }
+  ],
+  "text": "data/texts/ia-cu31924013588847.txt",
+  "sha256": "f09c5c9f042724d53b13bb33ca281bc3b4307b810e661b2ac698a46216e03297",
+  "checked": "2026-12-11",
+  "handFixes": [
+    {
+      "leaf": 4,
+      "page": null,
+      "ocr": "FJ^USTULA",
+      "reading": "FAUSTULA"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "PUBLISKERS OF BENZIGER'S MAGAZINE",
+      "reading": "PUBLISHERS OF BENZIGER'S MAGAZINE"
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": ">' -rwrm-n^nnrw, \"",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "CopTUioHT, 1912, BY Benzigee Brothees",
+      "reading": "Copyright, 1912, by Benziger Brothers"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "like FAvsTULA too, and not only FAUSTULA",
+      "reading": "like FAUSTULA too, and not only FAUSTULA"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "THE LADY GLENCONNEB,",
+      "reading": "THE LADY GLENCONNER,"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "hook, which you have never read, because you",
+      "reading": "book, which you have never read, because you"
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Faustula is not even an English hook, and",
+      "reading": "Faustula is not even an English book, and"
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "love^ he must. Her wrongs are bitter to him.",
+      "reading": "love he must. Her wrongs are bitter to him."
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "CHAPTER I",
+      "reading": "CHAPTER I"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "shepherd who foster- fathered Romulus: and",
+      "reading": "shepherd who foster-fathered Romulus: and"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "a girl instead of Sabina — ^who would have",
+      "reading": "a girl instead of Sabina — who would have"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "I left her: that was why I hurried off — ^it",
+      "reading": "I left her: that was why I hurried off — it"
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "slaves about the door, and he was quite indiff er-",
+      "reading": "slaves about the door, and he was quite indiffer-"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "Sometimes he would do so deUberately — to go",
+      "reading": "Sometimes he would do so deliberately — to go"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "mark admiringly — ^if she happened to be in a",
+      "reading": "mark admiringly — if she happened to be in a"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "The water feU into the tank in the middle",
+      "reading": "The water fell into the tank in the middle"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "piUars, were old but only of tolerable artistic",
+      "reading": "pillars, were old but only of tolerable artistic"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "uncomf ortahle :",
+      "reading": "uncomfortable:"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "on the point of arrival — ^Yes? I hope Accia is",
+      "reading": "on the point of arrival — Yes? I hope Accia is"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "CHAPTER II",
+      "reading": "CHAPTER II"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "SABiNA was almost out of date ; a woman who",
+      "reading": "SABINA was almost out of date ; a woman who"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "(for at thirty Accia really was a girl stiU, and",
+      "reading": "(for at thirty Accia really was a girl still, and"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "husband whom she reaUy liked in her fashion.",
+      "reading": "husband whom she really liked in her fashion."
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "fact even in his inmost mind — ^it was not his",
+      "reading": "fact even in his inmost mind — it was not his"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "humour — ^that he should have taken the trou-",
+      "reading": "humour — that he should have taken the trou-"
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "and she was reaUy stupid though able to make",
+      "reading": "and she was really stupid though able to make"
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "quietly, turning to the door, stiU pressing to her",
+      "reading": "quietly, turning to the door, still pressing to her"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "CHAPTER III",
+      "reading": "CHAPTER III"
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "to a castle among the Sabine HiUs, did not",
+      "reading": "to a castle among the Sabine Hills, did not"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "rather big for a very small baby — ^which he had",
+      "reading": "rather big for a very small baby — which he had"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "\"Oh, Flavia is aU right. She is provided",
+      "reading": "\"Oh, Flavia is all right. She is provided"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "more imposing — ^poor Accia was never impos-",
+      "reading": "more imposing — poor Accia was never impos-"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "descending wiUingness to take charge of Flavia",
+      "reading": "descending willingness to take charge of Flavia"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "ent, too, if you Hke. But he must be educated,",
+      "reading": "ent, too, if you like. But he must be educated,"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "lend them — ^polite people never call loans",
+      "reading": "lend them — polite people never call loans"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "ently — ^when he is old enough. As for Faus-",
+      "reading": "ently — when he is old enough. As for Faus-"
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "way ofi' — and himself a Christian I\"",
+      "reading": "way off — and himself a Christian!\""
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "wooden booths there — ^it was rather a weakness",
+      "reading": "wooden booths there — it was rather a weakness"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "As they drew near to the Porta Praenestina",
+      "reading": "As they drew near to the Porta Prænestina"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "should never maiTy your sister — she's bound to",
+      "reading": "should never marry your sister — she's bound to"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "Praeneste.",
+      "reading": "Præneste."
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "\"There is Gabii — ^where our foster-uncles",
+      "reading": "\"There is Gabii — where our foster-uncles"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "\"you can see it stiU. I don't care much for",
+      "reading": "\"you can see it still. I don't care much for"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "good deal more about Vulcan . . . smeUing",
+      "reading": "good deal more about Vulcan . . . smelling"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "the robbers — ^there aren't any, and, if there",
+      "reading": "the robbers — there aren't any, and, if there"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "liked people who were weU-off ) .",
+      "reading": "liked people who were well-off ) ."
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "because he was a felloW-poet. Horace always",
+      "reading": "because he was a fellow-poet. Horace always"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "place Gallicanum, in honour of Ovinius GaUi-",
+      "reading": "place Gallicanum, in honour of Ovinius Galli-"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "aU her interests were centred. She was really",
+      "reading": "all her interests were centred. She was really"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "the greatest power on earth — ^believed before",
+      "reading": "the greatest power on earth — believed before"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "poor at once — ^that was folly. What would",
+      "reading": "poor at once — that was folly. What would"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "set of discontented idle slaves, or city rifF-",
+      "reading": "set of discontented idle slaves, or city riff-"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "CHAPTER V",
+      "reading": "CHAPTER V"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "and was wiUing to learn to be important. Of",
+      "reading": "and was willing to learn to be important. Of"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "mother he inherited a jealous disposition — ^long",
+      "reading": "mother he inherited a jealous disposition — long"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "CHAPTER VI",
+      "reading": "CHAPTER VI"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "A 8 was said at the beginning of the last",
+      "reading": "As was said at the beginning of the last"
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "much of his dignity, and detested aU manner",
+      "reading": "much of his dignity, and detested all manner"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "hgent boy. Perhaps you mistook his reserve",
+      "reading": "ligent boy. Perhaps you mistook his reserve"
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "aU gracefully, and made a rather awkward",
+      "reading": "all gracefully, and made a rather awkward"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "His father was not at aU annoyed.",
+      "reading": "His father was not at all annoyed."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "CHAPTER VII",
+      "reading": "CHAPTER VII"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "was Acihus Glabrio — ^the Acilii have been",
+      "reading": "was Acilius Glabrio — the Acilii have been"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "among the hiUs, but was hidden by an inter-",
+      "reading": "among the hills, but was hidden by an inter-"
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "had made his lakes and his viUa,",
+      "reading": "had made his lakes and his villa,"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "aU their people were Christians I suppose the",
+      "reading": "all their people were Christians I suppose the"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "\"What sacrilege I\"",
+      "reading": "\"What sacrilege!\""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "between aU this and the prosperous, well-kept",
+      "reading": "between all this and the prosperous, well-kept"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "Her featin-es were good, and extremely re-",
+      "reading": "Her features were good, and extremely re-"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "neighbour. I have heard of you — ^you are the",
+      "reading": "neighbour. I have heard of you — you are the"
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "not been specially dehghted by her brother's",
+      "reading": "not been specially delighted by her brother's"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "tiUa.\"",
+      "reading": "tilla.\""
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "cumulations of objects of art usual in the viUa",
+      "reading": "cumulations of objects of art usual in the villa"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "CHAPTER VIII",
+      "reading": "CHAPTER VIII"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "was on the verge of the precipice that feU from",
+      "reading": "was on the verge of the precipice that fell from"
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "taU and thick hedge of myrtle on the inner",
+      "reading": "tall and thick hedge of myrtle on the inner"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "\"It is not dear at aU,\" said Faustulus. \"It",
+      "reading": "\"It is not dear at all,\" said Faustulus. \"It"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "DomitiUa looked at it and at him.",
+      "reading": "Domitilla looked at it and at him."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "eighteen kisses and no oyster-sheUs,\" she ob-",
+      "reading": "eighteen kisses and no oyster-shells,\" she ob-"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "\"I win give you my eighteen and the oyster",
+      "reading": "\"I will give you my eighteen and the oyster"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "DomitiUa looked at the box again, and",
+      "reading": "Domitilla looked at the box again, and"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "*Well, I will give you eighteen kisses and",
+      "reading": "“Well, I will give you eighteen kisses and"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "Sabina did not much approve of aU this : and",
+      "reading": "Sabina did not much approve of all this : and"
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "winded and prosy, and it serv'^es you right: I did",
+      "reading": "winded and prosy, and it serves you right: I did"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "well-treated, well-fed, and weU-clothed; they",
+      "reading": "well-treated, well-fed, and well-clothed; they"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "CHAPTER IX",
+      "reading": "CHAPTER IX"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "he had amused himself the evening he-",
+      "reading": "he had amused himself the evening be-"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "fore, hy playing with his daughter, petting her",
+      "reading": "fore, by playing with his daughter, petting her"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "to behave. She had been shghtly oj[f ended",
+      "reading": "to behave. She had been slightly offended"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "reaUy just ideas on the subject: for the young",
+      "reading": "really just ideas on the subject: for the young"
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "tula had not actually suif ered from all the dis-",
+      "reading": "tula had not actually suffered from all the dis-"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "an excellent husband, almost incomparable as ^",
+      "reading": "an excellent husband, almost incomparable as "
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "CHAPTER X",
+      "reading": "CHAPTER X"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "that it was full of affectionate confid^ce. ,",
+      "reading": "that it was full of affectionate confidence."
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "but big boys don't care for pupce, Faustula.'\"",
+      "reading": "but big boys don't care for pupæ, Faustula.'\""
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "\"Of course pupce have no mouths.\"",
+      "reading": "\"Of course pupæ have no mouths.\""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "Sabine hiUs, on a spur of which it himg: one",
+      "reading": "Sabine hills, on a spur of which it himg: one"
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "patches of vineyard, and ohve-brakes that clung",
+      "reading": "patches of vineyard, and olive-brakes that clung"
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "them: so the two widows were left to them»",
+      "reading": "them: so the two widows were left to them"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "about Melania's viUa had been invented by her-",
+      "reading": "about Melania's villa had been invented by her-"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "— ^it generally means bad weather.\"",
+      "reading": "— it generally means bad weather.\""
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "you wouldn't let us — ^the Most Excellent Sa-",
+      "reading": "you wouldn't let us — the Most Excellent Sa-"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "ThermopylEB. Mother, did you ever hear of a",
+      "reading": "Thermopylæ. Mother, did you ever hear of a"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "Comelius Scipio, and conquered Antiochus at",
+      "reading": "Cornelius Scipio, and conquered Antiochus at"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "to talk too much of his family. But at aU",
+      "reading": "to talk too much of his family. But at all"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "would be stiU less pretty for either of you boys",
+      "reading": "would be still less pretty for either of you boys"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "CHAPTER XI",
+      "reading": "CHAPTER XI"
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "days, when aU chance of their developing vari-",
+      "reading": "days, when all chance of their developing vari-"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "fuUy.",
+      "reading": "fully."
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "\"I mean,\" she added, \"it is nothing at aU.",
+      "reading": "\"I mean,\" she added, \"it is nothing at all."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "no patience with the sort of foUy Faustulus",
+      "reading": "no patience with the sort of folly Faustulus"
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "be disagreeable to have to fall ia. Would he",
+      "reading": "be disagreeable to have to fall in. Would he"
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "same he did not at aU want to catch small-pox",
+      "reading": "same he did not at all want to catch small-pox"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "CHAPTER XII",
+      "reading": "CHAPTER XII"
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "sure, would a,gree with him that it was absurd",
+      "reading": "sure, would agree with him that it was absurd"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "This shghtly puzzled Tatius, who had an idea",
+      "reading": "This slightly puzzled Tatius, who had an idea"
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "public — ^her public, that is her family; and she",
+      "reading": "public — her public, that is her family; and she"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "\"DomitiUa has gone to sleep.\"",
+      "reading": "\"Domitilla has gone to sleep.\""
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "hgion, but she would not allow herself to let",
+      "reading": "ligion, but she would not allow herself to let"
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "heve her by taking the care of the children off",
+      "reading": "lieve her by taking the care of the children off"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "*]et Domitilla have her own way too much.\"",
+      "reading": "let Domitilla have her own way too much.\""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "creeping up her half -averted face. She did",
+      "reading": "creeping up her half-averted face. She did"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "of Acilia’s dress and pinching it up like the ©",
+      "reading": "of Acilia’s dress and pinching it up like the"
+    },
+    {
+      "leaf": 133,
+      "page": null,
+      "ocr": "\"If I were you I should hate us and aU",
+      "reading": "\"If I were you I should hate us and all"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "brought variolce we should have done more",
+      "reading": "brought variolæ we should have done more"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "\"Z hate them,\" Faustula added deliberately.",
+      "reading": "\"I hate them,\" Faustula added deliberately."
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "things were sold — ^that was how my grand-",
+      "reading": "things were sold — that was how my grand-"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "coolly. \"He would hate being cruel — ^he was",
+      "reading": "coolly. \"He would hate being cruel — he was"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "and yet not easy at aU if she might not speak",
+      "reading": "and yet not easy at all if she might not speak"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "freely and fuUy from the stand-point of her",
+      "reading": "freely and fully from the stand-point of her"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "than justice: Faustula, like aU noble children,",
+      "reading": "than justice: Faustula, like all noble children,"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "they should be punished aU the same.\"",
+      "reading": "they should be punished all the same.\""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "it. The gods do queer things — ^^Clodia has told",
+      "reading": "it. The gods do queer things — Clodia has told"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "powerful than aU the others?\"",
+      "reading": "powerful than all the others?\""
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "antly and went back to DomitiUa.",
+      "reading": "antly and went back to Domitilla."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "CHAPTER XIII",
+      "reading": "CHAPTER XIII"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "at 'all displease its object, who was perfectly",
+      "reading": "at all displease its object, who was perfectly"
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "any means an iU-tempered child \"",
+      "reading": "any means an ill-tempered child \""
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "' again— Tullia, the daughter of Comelius Tul-",
+      "reading": "again— Tullia, the daughter of Cornelius Tul-"
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "hus: she is very handsome but not rich, and",
+      "reading": "lius: she is very handsome but not rich, and"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "*An hour afterwards he was in the garden",
+      "reading": "“An hour afterwards he was in the garden"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "AU the more it behooved him to make up to",
+      "reading": "All the more it behooved him to make up to"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "body was bent shghtly forward, her arms were",
+      "reading": "body was bent slightly forward, her arms were"
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "* It must not be imagined that Fabian stood",
+      "reading": "It must not be imagined that Fabian stood"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "CHAPTER XIV",
+      "reading": "CHAPTER XIV"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "her, how he did not know — ^would she tell him?",
+      "reading": "her, how he did not know — would she tell him?"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "— ^No, she never iold him. Neither did she tell",
+      "reading": "— No, she never iold him. Neither did she tell"
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "*T do not suppose they will want to go away.",
+      "reading": "I do not suppose they will want to go away."
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "will be a gift — ^your gift. One cannot give",
+      "reading": "will be a gift — your gift. One cannot give"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "stay where they were and be employed as f reed-",
+      "reading": "stay where they were and be employed as freed-"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "siUy cowardice of the selfish boy, but took care",
+      "reading": "silly cowardice of the selfish boy, but took care"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "CHAPTER XV",
+      "reading": "CHAPTER XV"
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "it. On the other hand he reaUy was in love",
+      "reading": "it. On the other hand he really was in love"
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "Her sad story had cured her of aU that: and",
+      "reading": "Her sad story had cured her of all that: and"
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "ples or Rome, and their significance is not difii-",
+      "reading": "ples or Rome, and their significance is not diffi-"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "No one else developed the dreadful varioloe,",
+      "reading": "No one else developed the dreadful variolæ,"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "Faustulus : when Melania cam6 over to suggest",
+      "reading": "Faustulus : when Melania came over to suggest"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "brother teUing her of his approaching mar-",
+      "reading": "brother telling her of his approaching mar-"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "at aU while she was ill: for weeks she had been",
+      "reading": "at all while she was ill: for weeks she had been"
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "the shghtly supercihous superiority and pat-",
+      "reading": "the slightly supercilious superiority and pat-"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "CHAPTER XVI",
+      "reading": "CHAPTER XVI"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "It did not occur to him that she could reaUy",
+      "reading": "It did not occur to him that she could really"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "case I have the money — ^more money than you",
+      "reading": "case I have the money — more money than you"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Once freed, he v/ould have enough to buy her",
+      "reading": "Once freed, he would have enough to buy her"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "much more of Clodia's perverse foUy than of",
+      "reading": "much more of Clodia's perverse folly than of"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "something to say of them aU.",
+      "reading": "something to say of them all."
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "Clodia again soon. He stiU wanted to see her",
+      "reading": "Clodia again soon. He still wanted to see her"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "— ^he could not keep away from her.",
+      "reading": "— he could not keep away from her."
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "little room she stiU occupied next to that which",
+      "reading": "little room she still occupied next to that which"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "from Olibanum to the ViUa Acilia.",
+      "reading": "from Olibanum to the Villa Acilia."
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "that in aU the world there was' no one for Me-",
+      "reading": "that in all the world there was' no one for Me-"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "As soon^as Melania saw Clodia she felt sure",
+      "reading": "As soon as Melania saw Clodia she felt sure"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "foimded by my success. She is too vain of",
+      "reading": "founded by my success. She is too vain of"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "happy. With aU the trouble that grew with",
+      "reading": "happy. With all the trouble that grew with"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "CHAPTER XVII",
+      "reading": "CHAPTER XVII"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "bing more guests than he could meetly enter-",
+      "reading": "ding more guests than he could meetly enter-"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "aU the risks herself, and hesitated before prom-",
+      "reading": "all the risks herself, and hesitated before prom-"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "iUness gathered strength she felt from hour to",
+      "reading": "illness gathered strength she felt from hour to"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "END OF FIEST PART",
+      "reading": "END OF FIRST PART"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "CHAPTER XVIII",
+      "reading": "CHAPTER XVIII"
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "StiU she was not unkind or harsh to the little",
+      "reading": "Still she was not unkind or harsh to the little"
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "adding to her capital — ^his capital.",
+      "reading": "adding to her capital — his capital."
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "tula's dowry by three hundred — ^weU say four",
+      "reading": "tula's dowry by three hundred — well say four"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "\"Please — ^please, do not trouble about my",
+      "reading": "\"Please — please, do not trouble about my"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "CHAPTER XIX",
+      "reading": "CHAPTER XIX"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "marriages.\" \"^^",
+      "reading": "marriages.\""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "In one thing at aU events the aunt and niece",
+      "reading": "In one thing at all events the aunt and niece"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "\"It wiU not,\" he remarked airily, \"occur to",
+      "reading": "\"It will not,\" he remarked airily, \"occur to"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "aess in the matter.",
+      "reading": "ness in the matter."
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "she had her on a visit — ^it lasted ten years.\"",
+      "reading": "she had her on a visit — it lasted ten years.\""
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "in which was the Lacus Juturnge, a square tank,",
+      "reading": "in which was the Lacus Juturnæ, a square tank,"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "CHAPTER XX",
+      "reading": "CHAPTER XX"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "RegUlus. Equestrian statues of the demi-gods",
+      "reading": "Regillus. Equestrian statues of the demi-gods"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "most under the chfF of the Palatine; turning",
+      "reading": "most under the cliff of the Palatine; turning"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "stiU to have a good look at it. It had suddenly",
+      "reading": "still to have a good look at it. It had suddenly"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "\"It's aU very well,\" he said sullenly, \"to be",
+      "reading": "\"It's all very well,\" he said sullenly, \"to be"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "on a little and were now quite *near the entrance",
+      "reading": "on a little and were now quite near the entrance"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "CHAPTER XXI",
+      "reading": "CHAPTER XXI"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "S05",
+      "reading": ""
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "nobody for years to come — ^what years they",
+      "reading": "nobody for years to come — what years they"
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "Maxima is dangerously ill — ^you know she is a",
+      "reading": "Maxima is dangerously ill — you know she is a"
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "\"And now it is only April. Six months 1",
+      "reading": "\"And now it is only April. Six months!"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "CHAPTER XXII",
+      "reading": "CHAPTER XXII"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "there was a vacancy, which Faustula duly fiUed.",
+      "reading": "there was a vacancy, which Faustula duly filled."
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "There was reaUy no difficulty about it. Rich",
+      "reading": "There was really no difficulty about it. Rich"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "long ago — ^remained in the Atrium^ and were",
+      "reading": "long ago — remained in the Atrium, and were"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "and her own hare-hp.",
+      "reading": "and her own hare-lip."
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "th3.t she should be a Vestal — ^becausp her",
+      "reading": "that she should be a Vestal — because her"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "she had no hair: the vittce, hanging from it,",
+      "reading": "she had no hair: the vittæ, hanging from it,"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "phne though not tyrannical; holding herself",
+      "reading": "pline though not tyrannical; holding herself"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "selfish. As they had difi^erent characters, it",
+      "reading": "selfish. As they had different characters, it"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "dia, but her face had a singular nobihty and",
+      "reading": "dia, but her face had a singular nobility and"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "CHAPTER XXIII",
+      "reading": "CHAPTER XXIII"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "21T",
+      "reading": ""
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "| first impressions of the Vestals",
+      "reading": "first impressions of the Vestals"
+    },
+    {
+      "leaf": 222,
+      "page": null,
+      "ocr": "way to too much inteUigence, or too much an-",
+      "reading": "way to too much intelligence, or too much an-"
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "\"You find the vittce inconvenient?\"",
+      "reading": "\"You find the vittæ inconvenient?\""
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "the sufRbulum — ^there",
+      "reading": "the suffibulum — there"
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "CHAPTER XXIV",
+      "reading": "CHAPTER XXIV"
+    },
+    {
+      "leaf": 229,
+      "page": null,
+      "ocr": "_Atrium Vesta and each Vestal had at least",
+      "reading": "Atrium Vestæ and each Vestal had at least"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "ing, \"Is that aU?\"",
+      "reading": "ing, \"Is that all?\""
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "\"Yes. I am aU alone.\"",
+      "reading": "\"Yes. I am all alone.\""
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "\"What are you doing here aU by yourself?\"",
+      "reading": "\"What are you doing here all by yourself?\""
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "any footfall at aU, Volumina appeared, just",
+      "reading": "any footfall at all, Volumina appeared, just"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "not severely, but with her chiU moderate com-",
+      "reading": "not severely, but with her chill moderate com-"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "\"What did she do?\" she ask^d.",
+      "reading": "\"What did she do?\" she asked."
+    },
+    {
+      "leaf": 236,
+      "page": null,
+      "ocr": "I say I shaU do I do. Here is Plotina. She",
+      "reading": "I say I shall do I do. Here is Plotina. She"
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "CHAPTER XXV",
+      "reading": "CHAPTER XXV"
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "well in the matter. At aU events he had mar-",
+      "reading": "well in the matter. At all events he had mar-"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "\"Stupid? NotataU!\"",
+      "reading": "\"Stupid? Not at all!\""
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "\"WiUing?\"",
+      "reading": "\"Willing?\""
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "made quite satisfactory progress. If «her",
+      "reading": "made quite satisfactory progress. If her"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "to get on very well together if aU we read is",
+      "reading": "to get on very well together if all we read is"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "why I am here : or you can guess why — ^because",
+      "reading": "why I am here : or you can guess why — because"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "Plotina become a Vestal? — ^because she was",
+      "reading": "Plotina become a Vestal? — because she was"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "but she has a club-foot — ^that does not matter",
+      "reading": "but she has a club-foot — that does not matter"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "delicacy made her reahze that to poor Faus-",
+      "reading": "delicacy made her realize that to poor Faus-"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "CHAPTER XXVI",
+      "reading": "CHAPTER XXVI"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "mine — ^indeed I have no genius. Your nature,",
+      "reading": "mine — indeed I have no genius. Your nature,"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "consent to injustice anywhere — any where 1",
+      "reading": "consent to injustice anywhere — anywhere!"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "Marcia in a week . . . Short! This hfe",
+      "reading": "Marcia in a week . . . Short! This life"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "shriU scream it would not have sounded half",
+      "reading": "shrill scream it would not have sounded half"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "bonia, malignant like Li via; no one in a week",
+      "reading": "bonia, malignant like Livia; no one in a week"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "short 1 No one would see me die in that live",
+      "reading": "short! No one would see me die in that live"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "They were aU good to me.\"",
+      "reading": "They were all good to me.\""
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "*Many of them, I know, are very good.\"",
+      "reading": "“Many of them, I know, are very good.\""
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "CHAPTER XXVII",
+      "reading": "CHAPTER XXVII"
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "him with a sort of personal dread and chiU, as",
+      "reading": "him with a sort of personal dread and chill, as"
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "Just beyond the Arch of Titus he stood stiU",
+      "reading": "Just beyond the Arch of Titus he stood still"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "wall of the Atrium Vestae stood up like a ghost,",
+      "reading": "wall of the Atrium Vestæ stood up like a ghost,"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "He heard the hoUow, echoing noise they made",
+      "reading": "He heard the hollow, echoing noise they made"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": "horse, puUed up and cried out in a pleased",
+      "reading": "horse, pulled up and cried out in a pleased"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "The taU blind wall of the Atrium, ghostly",
+      "reading": "The tall blind wall of the Atrium, ghostly"
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "trouble in Mcesia, and both the Acilii were sent",
+      "reading": "trouble in Mœsia, and both the Acilii were sent"
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "CHAPTER XXVIII",
+      "reading": "CHAPTER XXVIII"
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "tifid, but handsome, and some people won-",
+      "reading": "tiful, but handsome, and some people won-"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "It was stiU early in the afternoon, and bril-",
+      "reading": "It was still early in the afternoon, and bril-"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "of the piUars. Of course it was as yet un-",
+      "reading": "of the pillars. Of course it was as yet un-"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "hantly light ; the small group in the middle of",
+      "reading": "liantly light ; the small group in the middle of"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "hghted.",
+      "reading": "lighted."
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "CHAPTER XXIX",
+      "reading": "CHAPTER XXIX"
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "important personage now — Vestahs Maxima",
+      "reading": "important personage now — Vestalis Maxima"
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "too thin — ^you must get plump again. Slim-",
+      "reading": "too thin — you must get plump again. Slim-"
+    },
+    {
+      "leaf": 277,
+      "page": null,
+      "ocr": "that the sea breezes should do aU that was re-",
+      "reading": "that the sea breezes should do all that was re-"
+    },
+    {
+      "leaf": 280,
+      "page": null,
+      "ocr": "nicer than the Atrium Vestse and the Forum.",
+      "reading": "nicer than the Atrium Vestæ and the Forum."
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "Salvias — ^where the church is now. There is",
+      "reading": "Salvias — where the church is now. There is"
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "still the piUar to which they bound him, and",
+      "reading": "still the pillar to which they bound him, and"
+    },
+    {
+      "leaf": 284,
+      "page": null,
+      "ocr": "and enjoy himself — ^he hadn't much time.\"",
+      "reading": "and enjoy himself — he hadn't much time.\""
+    },
+    {
+      "leaf": 284,
+      "page": null,
+      "ocr": "keep him. I would only tell him to fly off*",
+      "reading": "keep him. I would only tell him to fly off"
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "CHAPTER XXX",
+      "reading": "CHAPTER XXX"
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "starry pinkish-white blossoms — ^the flowers of",
+      "reading": "starry pinkish-white blossoms — the flowers of"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "where jEneas and his braves landed. From",
+      "reading": "where Æneas and his braves landed. From"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "weird, loud croaking of the miUions of frogs",
+      "reading": "weird, loud croaking of the millions of frogs"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "her, and Faustula's heedless steps carried her",
+      "reading": "ber, and Faustula's heedless steps carried her"
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "She watched it aU, and was grateful to it",
+      "reading": "She watched it all, and was grateful to it"
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "\"This is the place where iEneas landed long",
+      "reading": "\"This is the place where Æneas landed long"
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "larly happy — ^I saw you a moment before you",
+      "reading": "larly happy — I saw you a moment before you"
+    },
+    {
+      "leaf": 293,
+      "page": null,
+      "ocr": "moimted and led his horse up to where she was,",
+      "reading": "mounted and led his horse up to where she was,"
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "CHAPTER XXXI",
+      "reading": "CHAPTER XXXI"
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "to the viUa Claudia was still out, and when",
+      "reading": "to the villa Claudia was still out, and when"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "aU to have roomy wooden houses.\"",
+      "reading": "all to have roomy wooden houses.\""
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "CHAPTER XXXII",
+      "reading": "CHAPTER XXXII"
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "alone, from the ViUa: and it must not be sup-",
+      "reading": "alone, from the Villa: and it must not be sup-"
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "aU, that they said. People do not carry on",
+      "reading": "all, that they said. People do not carry on"
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "place quite near them. StiU, she did, on many",
+      "reading": "place quite near them. Still, she did, on many"
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "would have been dangerous even if fuUy and",
+      "reading": "would have been dangerous even if fully and"
+    },
+    {
+      "leaf": 305,
+      "page": null,
+      "ocr": "Of the minutige of Christianity Fabian at",
+      "reading": "Of the minutiæ of Christianity Fabian at"
+    },
+    {
+      "leaf": 305,
+      "page": null,
+      "ocr": "after aU, she would have known that the god",
+      "reading": "after all, she would have known that the god"
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "proof of it — ^that when Death had served his",
+      "reading": "proof of it — that when Death had served his"
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "yielding itself to the obedience of Love — ^there",
+      "reading": "yielding itself to the obedience of Love — there"
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "plete man, the Second Adam (^me step by",
+      "reading": "plete man, the Second Adam came step by"
+    },
+    {
+      "leaf": 309,
+      "page": null,
+      "ocr": "CHAPTER XXXIII",
+      "reading": "CHAPTER XXXIII"
+    },
+    {
+      "leaf": 309,
+      "page": null,
+      "ocr": "tina, the former shovs^ed unmistakeable signs",
+      "reading": "tina, the former showed unmistakeable signs"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "sort had aU kinds of reasons for liking to be",
+      "reading": "sort had all kinds of reasons for liking to be"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "and afterwards he married his cousin — ^not",
+      "reading": "and afterwards he married his cousin — not"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "\"We were dehghted to come here,\" Faus-",
+      "reading": "\"We were delighted to come here,\" Faus-"
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "out with nursing — ^anyone would say you were",
+      "reading": "out with nursing — anyone would say you were"
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "He thought my fears quite ridiculous — ^he was",
+      "reading": "He thought my fears quite ridiculous — he was"
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "1 let him see that I chose to be anxious, and",
+      "reading": "I let him see that I chose to be anxious, and"
+    },
+    {
+      "leaf": 313,
+      "page": null,
+      "ocr": "tahs Maxima had gossip to hear that became",
+      "reading": "talis Maxima had gossip to hear that became"
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "to be disloyal — ^to right him, they cry aloud, is",
+      "reading": "to be disloyal — to right him, they cry aloud, is"
+    },
+    {
+      "leaf": 318,
+      "page": null,
+      "ocr": "ter much — ^he is finished. Our Emperor will",
+      "reading": "ter much — he is finished. Our Emperor will"
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "Pr£ef ect, but my brother says that is aU",
+      "reading": "Præfect, but my brother says that is all"
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "the Circus of Nero should be restored — ^you",
+      "reading": "the Circus of Nero should be restored — you"
+    },
+    {
+      "leaf": 320,
+      "page": null,
+      "ocr": "\"Of course ... I shall be, ofiicially, the",
+      "reading": "\"Of course ... I shall be, officially, the"
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "of which the sacred enclosure of the Camenas,",
+      "reading": "of which the sacred enclosure of the Camenæ,"
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "CHAPTER XXXIV",
+      "reading": "CHAPTER XXXIV"
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "Vestals were not supposed to walk ia the city,",
+      "reading": "Vestals were not supposed to walk in the city,"
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "Egeria hy the Porta Capena: but for a long",
+      "reading": "Egeria by the Porta Capena: but for a long"
+    },
+    {
+      "leaf": 325,
+      "page": null,
+      "ocr": "cannot see yet what you ought to do — ^what",
+      "reading": "cannot see yet what you ought to do — what"
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "gius still at work. »",
+      "reading": "gius still at work."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "do to risk too much: but at last a slave feU",
+      "reading": "do to risk too much: but at last a slave fell"
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "CHAPTER XXXV",
+      "reading": "CHAPTER XXXV"
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "would pursue a policy of chiU toleration.",
+      "reading": "would pursue a policy of chill toleration."
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "Those who held either opinion were not aU",
+      "reading": "Those who held either opinion were not all"
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "shipper of aU the ancient gods: others pro-",
+      "reading": "shipper of all the ancient gods: others pro-"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "much alike in mind — ^but she is years older",
+      "reading": "much alike in mind — but she is years older"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "away all their goods to the poor — ^instead of",
+      "reading": "away all their goods to the poor — instead of"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "stinate foUy of Christians.",
+      "reading": "stinate folly of Christians."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "— ^it is just as I foretold. When their ten",
+      "reading": "— it is just as I foretold. When their ten"
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "went on praying to their own god^ — and, when",
+      "reading": "went on praying to their own god — and, when"
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "preposterous story — ^that Terentianus led his",
+      "reading": "preposterous story — that Terentianus led his"
+    },
+    {
+      "leaf": 337,
+      "page": null,
+      "ocr": "CHAPTER XXXVI",
+      "reading": "CHAPTER XXXVI"
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "spirits for this great spectacle — ^it will amuse",
+      "reading": "spirits for this great spectacle — it will amuse"
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "would be remarked — ^we are so few, and so",
+      "reading": "would be remarked — we are so few, and so"
+    },
+    {
+      "leaf": 344,
+      "page": null,
+      "ocr": "CHAPTER XXXVII",
+      "reading": "CHAPTER XXXVII"
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "CHAPTER XXXVIII",
+      "reading": "CHAPTER XXXVIII"
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "of aU those close-packed scores of thousands.",
+      "reading": "of all those close-packed scores of thousands."
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "dimn to the colonnade at the top where the un-",
+      "reading": "dium to the colonnade at the top where the un-"
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "elassed spectators stood wedged together.",
+      "reading": "classed spectators stood wedged together."
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "had been kiUed. An immense number of",
+      "reading": "had been killed. An immense number of"
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "They were aU young, vigorous and stalwart;",
+      "reading": "They were all young, vigorous and stalwart;"
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "must meet him. And Faustula in aU her short",
+      "reading": "must meet him. And Faustula in all her short"
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "into two bands, each under its own Lanistse",
+      "reading": "into two bands, each under its own Lanistæ"
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "dying, and ia the arena hung a thick cloud of",
+      "reading": "dying, and in the arena hung a thick cloud of"
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "sena's, a herald stood out in the arena and made",
+      "reading": "æna's, a herald stood out in the arena and made"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "CHAPTER XXXIX",
+      "reading": "CHAPTER XXXIX"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "passed from mouth to mouth — ^more than what",
+      "reading": "passed from mouth to mouth — more than what"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "he said, and aU knew in a few moments that a",
+      "reading": "he said, and all knew in a few moments that a"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "3S9",
+      "reading": ""
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "— ^Acilius Glabrio, a patrician and an officer of",
+      "reading": "— Acilius Glabrio, a patrician and an officer of"
+    },
+    {
+      "leaf": 365,
+      "page": null,
+      "ocr": "hdc sold vice: tins first time",
+      "reading": "hâc solâ vice: this first time"
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "and saw them aU, row upon row, of devilish",
+      "reading": "and saw them all, row upon row, of devilish"
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "CHAPTER XL",
+      "reading": "CHAPTER XL"
+    },
+    {
+      "leaf": 369,
+      "page": null,
+      "ocr": "On the man whom they had kiUed had been",
+      "reading": "On the man whom they had killed had been"
+    },
+    {
+      "leaf": 369,
+      "page": null,
+      "ocr": "had told me. In aU but baptism you are a",
+      "reading": "had told me. In all but baptism you are a"
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "\"It wiU not be hard for you and Claudia to",
+      "reading": "\"It will not be hard for you and Claudia to"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "midst of all those cruel eyes — ^that would have",
+      "reading": "midst of all those cruel eyes — that would have"
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "Would she be a martyr stiU? Would God",
+      "reading": "Would she be a martyr still? Would God"
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "Christian; and of that crime she was whoUy",
+      "reading": "Christian; and of that crime she was wholly"
+    },
+    {
+      "leaf": 373,
+      "page": null,
+      "ocr": "such you had it — ^not I. To me he never",
+      "reading": "such you had it — not I. To me he never"
+    },
+    {
+      "leaf": 373,
+      "page": null,
+      "ocr": "\"A witness — ^your guessing the name is use-",
+      "reading": "\"A witness — your guessing the name is use-"
+    },
+    {
+      "leaf": 375,
+      "page": null,
+      "ocr": "mate — ^the Vestal Claudia \"",
+      "reading": "mate — the Vestal Claudia \""
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "now — though you have Idlled him. And he",
+      "reading": "now — though you have killed him. And he"
+    },
+    {
+      "leaf": 377,
+      "page": null,
+      "ocr": "Christ — ^what if we were to beseech the clem-",
+      "reading": "Christ — what if we were to beseech the clem-"
+    },
+    {
+      "leaf": 379,
+      "page": null,
+      "ocr": "CHAPTER XLI",
+      "reading": "CHAPTER XLI"
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "hind in her room. It was aU of it saved since",
+      "reading": "hind in her room. It was all of it saved since"
+    },
+    {
+      "leaf": 383,
+      "page": null,
+      "ocr": "one of the old days at Civitella — ^the day on",
+      "reading": "one of the old days at Civitella — the day on"
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "she sat up in her chains conning aU the loveli-",
+      "reading": "she sat up in her chains conning all the loveli-"
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": "There was no word — ^the battle of speech dies",
+      "reading": "There was no word — the battle of speech dies"
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": "would not look at aU. He was worse than",
+      "reading": "would not look at all. He was worse than"
+    },
+    {
+      "leaf": 387,
+      "page": null,
+      "ocr": "cuse herself because she was not guilty — ^but",
+      "reading": "cuse herself because she was not guilty — but"
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "CHAPTER XLII",
+      "reading": "CHAPTER XLII"
+    },
+    {
+      "leaf": 393,
+      "page": null,
+      "ocr": "me. We only met once many years ago — ^I",
+      "reading": "me. We only met once many years ago — I"
+    },
+    {
+      "leaf": 394,
+      "page": null,
+      "ocr": "with Augustus himself — ^but before you can get",
+      "reading": "with Augustus himself — but before you can get"
+    },
+    {
+      "leaf": 395,
+      "page": null,
+      "ocr": "than ever, and aU it expressed was love and ten-",
+      "reading": "than ever, and all it expressed was love and ten-"
+    },
+    {
+      "leaf": 395,
+      "page": null,
+      "ocr": "himself that for the first time in aU his life he",
+      "reading": "himself that for the first time in all his life he"
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "CHAPTER XLIII",
+      "reading": "CHAPTER XLIII"
+    },
+    {
+      "leaf": 398,
+      "page": null,
+      "ocr": "return no more to Rome — ^that would be as",
+      "reading": "return no more to Rome — that would be as"
+    },
+    {
+      "leaf": 402,
+      "page": null,
+      "ocr": "bers and perils of shipwreck — ^would you press",
+      "reading": "bers and perils of shipwreck — would you press"
+    },
+    {
+      "leaf": 404,
+      "page": null,
+      "ocr": "It was on that night that Maltro killed hun.",
+      "reading": "It was on that night that Maltro killed him."
+    },
+    {
+      "leaf": 405,
+      "page": null,
+      "ocr": "CHAPTER XLIV",
+      "reading": "CHAPTER XLIV"
+    },
+    {
+      "leaf": 405,
+      "page": null,
+      "ocr": "chUd the man had ever had. During the",
+      "reading": "child the man had ever had. During the"
+    },
+    {
+      "leaf": 406,
+      "page": null,
+      "ocr": "want? aSAc^s naught to look at. Let one look",
+      "reading": "want? She's naught to look at. Let one look"
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "fuUy.",
+      "reading": "fully."
+    },
+    {
+      "leaf": 407,
+      "page": null,
+      "ocr": "In aU her life she had been httle given to",
+      "reading": "In all her life she had been httle given to"
+    },
+    {
+      "leaf": 413,
+      "page": null,
+      "ocr": "CHAPTER XLV",
+      "reading": "CHAPTER XLV"
+    },
+    {
+      "leaf": 415,
+      "page": null,
+      "ocr": "like that of a mere child, and aU her noble se-",
+      "reading": "like that of a mere child, and all her noble se-"
+    },
+    {
+      "leaf": 415,
+      "page": null,
+      "ocr": "tears — ^when a blind girl in the crowd bewailed",
+      "reading": "tears — when a blind girl in the crowd bewailed"
+    },
+    {
+      "leaf": 417,
+      "page": null,
+      "ocr": "\"It is better than the Atrium Vestse,\" she",
+      "reading": "\"It is better than the Atrium Vestæ,\" she"
+    },
+    {
+      "leaf": 417,
+      "page": null,
+      "ocr": "and the hght was on them aU. She had seen",
+      "reading": "and the hght was on them all. She had seen"
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "CHAPTER XL VI",
+      "reading": "CHAPTER XLVI"
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "reaUy crowded into a few hours ; it began long",
+      "reading": "really crowded into a few hours ; it began long"
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "before its outward circumstance — ^that yours",
+      "reading": "before its outward circumstance — that yours"
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "passed the sentence; not God, Even heathen",
+      "reading": "passed the sentence; not God. Even heathen"
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "added to death? Mind you of this — ^in the",
+      "reading": "added to death? Mind you of this — in the"
+    },
+    {
+      "leaf": 426,
+      "page": null,
+      "ocr": "of the blade up and down the rock-waU of her",
+      "reading": "of the blade up and down the rock-wall of her"
+    },
+    {
+      "leaf": 427,
+      "page": null,
+      "ocr": "\"Courage is neither here nor there — ^but obe-",
+      "reading": "\"Courage is neither here nor there — but obe-"
+    },
+    {
+      "leaf": 427,
+      "page": null,
+      "ocr": "first. But aU the time her throbbing heart",
+      "reading": "first. But all the time her throbbing heart"
+    },
+    {
+      "leaf": 427,
+      "page": null,
+      "ocr": "self they feU with her, and her lamp went out.",
+      "reading": "self they fell with her, and her lamp went out."
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "CHAPTER XL VII",
+      "reading": "CHAPTER XLVII"
+    },
+    {
+      "leaf": 430,
+      "page": null,
+      "ocr": "about aU.",
+      "reading": "about all."
+    },
+    {
+      "leaf": 431,
+      "page": null,
+      "ocr": "repented aU his faults.",
+      "reading": "repented all his faults."
+    },
+    {
+      "leaf": 434,
+      "page": null,
+      "ocr": "And Domnio pointed behind the rock-weU",
+      "reading": "And Domnio pointed behind the rock-well"
+    },
+    {
+      "leaf": 435,
+      "page": null,
+      "ocr": "ter in His White disguise, aU in the chapel",
+      "reading": "ter in His White disguise, all in the chapel"
+    },
+    {
+      "leaf": 437,
+      "page": null,
+      "ocr": "who had brought aU the might of his imperial",
+      "reading": "who had brought all the might of his imperial"
+    },
+    {
+      "leaf": 437,
+      "page": null,
+      "ocr": "PBIHTED BT BEITZIOEB BBOTHBBB, NEW YOBE.",
+      "reading": ""
+    }
+  ],
+  "verifiedWords": [
+    "Abyssus",
+    "Accia",
+    "Accia's",
+    "Acilia",
+    "Acilia's",
+    "Acilii",
+    "Acilius",
+    "Albanum",
+    "Albius",
+    "Archivium",
+    "Arenatus",
+    "Arimlustrium",
+    "Arretium",
+    "Athanaric",
+    "Aventinum",
+    "Boarium",
+    "Brazenbeard's",
+    "Calidianus",
+    "Calpurina",
+    "Camenæ",
+    "Chelone",
+    "Civitella",
+    "Civitellum",
+    "Clodia",
+    "Clodia's",
+    "Collina",
+    "Consuelo",
+    "Didia",
+    "Dirce",
+    "Domitia",
+    "Domitilla",
+    "Domna",
+    "Domnio",
+    "Domnio's",
+    "Donus",
+    "Economa",
+    "Enina",
+    "Euselia",
+    "Faustula",
+    "Faustula's",
+    "Faustule",
+    "Faustuli",
+    "Faustulizes",
+    "Gabii",
+    "Galle",
+    "Gallicanum",
+    "Gallicanus",
+    "Glabrio",
+    "Glabriones",
+    "Glenconner",
+    "Hernicans",
+    "Hurdcott",
+    "Juturnæ",
+    "Lanistæ",
+    "Laurentina",
+    "Laurestina",
+    "Livia",
+    "Livius",
+    "Lollia",
+    "Lupercal",
+    "Macellum",
+    "Maltro",
+    "Marotz",
+    "Maximi",
+    "Melampa",
+    "Melilla",
+    "Memorice",
+    "Milvia",
+    "Minucia",
+    "Mirmillones",
+    "Mompsocrene",
+    "Mœsia",
+    "Oblatus",
+    "Olibanum",
+    "Pandataria",
+    "Paterno",
+    "Pedana",
+    "Pelasgi",
+    "Penus",
+    "Piscine",
+    "Placida",
+    "Plantilla",
+    "Plotina",
+    "Pompa",
+    "Prosit",
+    "Præneste",
+    "Prænestina",
+    "Publicius",
+    "Pullinus",
+    "Redempti",
+    "Redemptor",
+    "Regillus",
+    "Sceleratus",
+    "Scribonia",
+    "Secutores",
+    "Suggestum",
+    "Sulpitia",
+    "Tacita",
+    "Tanaguil",
+    "Terentianus",
+    "Tibullus",
+    "Tullia",
+    "Tuscus",
+    "Vacua",
+    "Vallerano",
+    "Vestalia",
+    "Vestalis",
+    "Vestæ",
+    "Volscians",
+    "Winterbourne",
+    "absorbent",
+    "adjura",
+    "assailable",
+    "bragged",
+    "brotherless",
+    "catenatas",
+    "catenatos",
+    "catenis",
+    "cicala",
+    "conscienceless",
+    "cratella",
+    "croupy",
+    "crumpling",
+    "feverous",
+    "fillip",
+    "flattish",
+    "footfall",
+    "fractis",
+    "gala",
+    "genesta",
+    "good-nature",
+    "good-natured",
+    "harelip",
+    "hyæna's",
+    "illicita",
+    "kittenish",
+    "malarious",
+    "marshmallow",
+    "metalled",
+    "monkeyish",
+    "morituri",
+    "mow",
+    "mumble",
+    "mumbled",
+    "pedagoga",
+    "plaustra",
+    "playtime",
+    "playwriter",
+    "podagra",
+    "podium",
+    "poof",
+    "porthyra",
+    "puling",
+    "pupæ",
+    "rancid",
+    "rancorous",
+    "riffraff",
+    "salutant",
+    "sermonum",
+    "shallowish",
+    "sisterless",
+    "stola",
+    "subjectus",
+    "suffibulum",
+    "tablinium",
+    "talbrium",
+    "toadied",
+    "toadies",
+    "toady",
+    "toadying",
+    "unclassed",
+    "vacuous",
+    "variolæ",
+    "velarium",
+    "vittæ",
+    "weazened",
+    "whimpered",
+    "wintriness"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 86548,
+    "unknown": 0,
+    "readRate": 1.0,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11394,
+      "tesseract": 602
+    },
+    "leavesScored": [
+      4,
+      437
+    ],
+    "omitted": [],
+    "handFixes": 399,
+    "verifiedWords": 178,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  }
+}

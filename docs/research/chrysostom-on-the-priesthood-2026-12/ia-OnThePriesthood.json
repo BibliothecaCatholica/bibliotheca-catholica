@@ -1,0 +1,42 @@
+{
+ "edition": "ia-OnThePriesthood",
+ "ia": "OnThePriesthood",
+ "readGate": {
+  "gate": 0.995,
+  "words": 45027,
+  "unknown": 17,
+  "readRate": 0.9996,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6118,
+   "tesseract": 52
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 30
+   }
+  },
+  "leavesScored": [
+   9,
+   246
+  ],
+  "omitted": [],
+  "handFixes": 106,
+  "verifiedWords": 22,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "yy": 9,
+  "Digitized": 1,
+  "Bonce": 1,
+  "sensum": 1,
+  "dili": 1,
+  "ambas": 1,
+  "sador": 1,
+  "xa": 1,
+  "gression": 1
+ }
+}

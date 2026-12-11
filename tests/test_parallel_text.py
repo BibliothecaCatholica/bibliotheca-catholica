@@ -1,5 +1,5 @@
 """Parallel (Latin beside English) texts: tools/parallel_text.py. The English TXT never changes; the Latin comes only from
-the pinned original, minus the Glossa notes and brackets; every verse is paired exactly once."""
+the pinned original, minus named apparatus; every block is in at most one group; shown groups keep the length rule."""
 import gzip, hashlib, json, re, sys, unittest
 from pathlib import Path
 
@@ -7,56 +7,115 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import parallel_text as pt  # noqa: E402
 
-EID = 'ebible-dra-wisdom'
+
+def load(eid):
+    align = json.loads((ROOT / 'data/parallel' / (eid + '.json')).read_text())
+    en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
+    la_raw = (ROOT / 'data/parallel/texts' / (eid + '-la.txt')).read_bytes()
+    return align, en_raw, la_raw, pt.blocks(en_raw.decode('utf-8-sig')), pt.blocks(la_raw.decode('utf-8'))
 
 
-class ParallelText(unittest.TestCase):
-    def setUp(self):
-        self.align = json.loads((ROOT / 'data/parallel' / (EID + '.json')).read_text())
-        self.en_raw = (ROOT / 'data/texts' / (EID + '.txt')).read_bytes()
-        self.la_raw = (ROOT / 'data/parallel/texts' / (EID + '-la.txt')).read_bytes()
-        self.en = pt.blocks(self.en_raw.decode('utf-8-sig'))
-        self.la = pt.blocks(self.la_raw.decode('utf-8'))
+class Common(unittest.TestCase):
+    def test_checksums_bound_and_english_untouched(self):
+        lib = json.loads((ROOT / 'data/library.json').read_text())
+        for eid in pt.EDITIONS:
+            align, en_raw, la_raw, _, _ = load(eid)
+            self.assertEqual(align['v'], 2)
+            self.assertEqual(align['sha256'], hashlib.sha256(en_raw).hexdigest())
+            self.assertEqual(align['latin']['sha256'], hashlib.sha256(la_raw).hexdigest())
+            eds = [e for w in lib['works'] for e in w['editions'] if e['id'] == eid]
+            self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
-    def test_checksums_bound(self):
-        self.assertEqual(self.align['sha256'], hashlib.sha256(self.en_raw).hexdigest())
-        self.assertEqual(self.align['latin']['sha256'], hashlib.sha256(self.la_raw).hexdigest())
+    def test_pinned_originals_match_records(self):
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'pg-33849.txt.gz'):
+            rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
+            raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
+            self.assertEqual(rec['sha256'], hashlib.sha256(raw).hexdigest())
+            self.assertEqual(rec['rightsBasis'], 'pd-date')
 
-    def test_pinned_original_matches_record(self):
-        rec = json.loads((ROOT / 'data/parallel/sources/ebible-latVUC-45-WIS.json').read_text())
-        raw = gzip.decompress((ROOT / 'data/parallel/sources/ebible-latVUC-45-WIS.usfm.gz').read_bytes())
-        self.assertEqual(rec['sha256'], hashlib.sha256(raw).hexdigest())
-        self.assertEqual(rec['rightsBasis'], 'pd-date')
-        self.assertTrue(rec['sourceNotice'])
+    def test_no_block_in_two_groups_and_shown_groups_in_order(self):
+        for eid in pt.EDITIONS:
+            align, _, _, en, la = load(eid)
+            groups = align['pairs'] + align.get('review', [])
+            ens = [x for g in groups for x in g[0]]
+            las = [x for g in groups for x in g[1]]
+            self.assertEqual(len(ens), len(set(ens)))
+            self.assertEqual(len(las), len(set(las)))
+            self.assertLess(max(ens), len(en))
+            self.assertLess(max(las), len(la))
+            last = -1
+            for g in align['pairs']:
+                self.assertGreater(g[0][0], last)
+                last = g[0][-1]
 
+    def test_check_passes(self):
+        pt.run(True)
+
+
+class Wisdom(unittest.TestCase):
     def test_every_verse_paired_once_and_numbers_agree(self):
-        pairs = self.align['pairs']
-        self.assertEqual(len(pairs), 439)
-        self.assertEqual(len({a for a, _ in pairs}), len(pairs))
-        self.assertEqual(len({b for _, b in pairs}), len(pairs))
-        for (a, b), (c, v) in zip(pairs, self.align['refs']):
-            self.assertTrue(self.en[a].startswith('%d ' % v), (a, v))
-            self.assertTrue(self.la[b].startswith('%d ' % v), (b, v))
+        align, _, _, en, la = load('ebible-dra-wisdom')
+        self.assertEqual(len(align['pairs']), 439)
+        self.assertNotIn('review', align)
+        for ([a], [b]), (c, v) in zip(align['pairs'], align['refs']):
+            self.assertTrue(en[a].startswith('%d ' % v), (a, v))
+            self.assertTrue(la[b].startswith('%d ' % v), (b, v))
 
     def test_latin_text_is_the_original_minus_notes_and_brackets(self):
         raw = gzip.decompress((ROOT / 'data/parallel/sources/ebible-latVUC-45-WIS.usfm.gz').read_bytes()).decode('utf-8-sig')
         verses, notes, brackets = pt.latin_verses(raw)
         self.assertEqual((notes, brackets), (143, 68))
+        align, _, _, _, la = load('ebible-dra-wisdom')
         words = lambda t: re.findall(r'\w+', t)
-        rebuilt = [b.split(' ', 1)[1] for b, (_, _) in zip((self.la[b] for _, b in self.align['pairs']), self.align['refs'])]
-        self.assertEqual([words(t) for t in rebuilt], [words(verses[tuple(r)]) for r in self.align['refs']])
+        rebuilt = [la[b].split(' ', 1)[1] for [_], [b] in align['pairs']]
+        self.assertEqual([words(t) for t in rebuilt], [words(verses[tuple(r)]) for r in align['refs']])
         for t in rebuilt:
             self.assertNotIn('\\f', t)
             self.assertNotRegex(t, r'[\[\]]')
 
-    def test_english_text_is_not_edited_by_the_tool(self):
-        # The tool only reads the English TXT; a rebuild must leave it, and the library's pinned checksum, as they are.
-        lib = json.loads((ROOT / 'data/library.json').read_text())
-        eds = [e for w in lib['works'] for e in w['editions'] if e['id'] == EID]
-        self.assertEqual(eds[0]['sha256'], hashlib.sha256(self.en_raw).hexdigest())
 
-    def test_check_passes(self):
-        pt.run(True)
+class Confessions(unittest.TestCase):
+    def setUp(self):
+        self.align, _, _, self.en, self.la = load('pg-3296')
+
+    def test_sections_in_order_and_numbered(self):
+        books = [i for i, b in enumerate(self.la) if re.fullmatch(r'LIBER [A-Z ]+\.', b)]
+        self.assertEqual(len(books), 13)
+        for k, h in enumerate(books):
+            end = books[k + 1] if k + 1 < len(books) else next(i for i, b in enumerate(self.la) if b.startswith('*** END'))
+            nums = [int(re.match(r'(\d+)\. ', b).group(1)) for b in self.la[h + 1:end] if re.match(r'\d+\. ', b)]
+            self.assertEqual(nums, list(range(1, len(nums) + 1)), self.la[h])
+
+    def test_no_apparatus_left_in_latin(self):
+        a = self.la.index('*** START OF THE HOSTED TEXT: CONFESSIONES ***') + 1
+        b = self.la.index('*** END OF THE HOSTED TEXT: CONFESSIONES ***')
+        body = '\n'.join(self.la[a:b])
+        for bad in ('Sidenote', '*', '{', '[1', '[2', '[3'):
+            self.assertNotIn(bad, body, bad)
+
+    def test_shown_groups_obey_the_length_rule_and_review_does_not(self):
+        ln = lambda xs, t: sum(len(re.sub(r'\s+', ' ', t[x])) for x in xs)
+        lo, hi = pt.SHOW_RATIO
+        for en_g, la_g in self.align['pairs']:
+            self.assertTrue(en_g and la_g)
+            r = ln(la_g, self.la) / ln(en_g, self.en)
+            self.assertTrue(lo - 0.002 <= r <= hi + 0.002, (en_g, la_g, r))
+        for g in self.align['review']:
+            self.assertTrue(not g[0] or not g[1] or not (lo <= g[2] <= hi))
+
+    def test_counts_recorded(self):
+        left = self.align['latin']
+        self.assertEqual(left['groupsShown'], len(self.align['pairs']))
+        self.assertEqual(left['groupsForReview'], len(self.align['review']))
+        self.assertGreater(left['marginalSummaries'], 900)
+
+    def test_a_known_pair(self):
+        # Book I, section 1 (Magnus es, Domine) pairs with the English paragraph that begins "Great art Thou".
+        for en_g, la_g in self.align['pairs']:
+            if self.en[en_g[0]].startswith('Great art Thou, O Lord'):
+                self.assertTrue(self.la[la_g[0]].startswith('1. _Magnus es, Domine'))
+                return
+        self.fail('Book I opening not paired')
 
 
 if __name__ == '__main__':

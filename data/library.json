@@ -6693,6 +6693,55 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "irenaeus-against-heresies",
+      "title": "Against Heresies",
+      "author": "Irenaeus of Lyons",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Irenaeus, bishop of Lyons, exposes and refutes the Gnostic systems, above all the Valentinian, and sets against them the faith handed down in the Church from the apostles, in five books.",
+      "about": [
+        "Irenaeus of Lyons wrote his five books Against Heresies (more fully, the Discovery and Refutation of Knowledge Falsely So Called) in the 180s. The first book sets out the Valentinian system of the Pleroma and its Aeons, the second overthrows it by reason, and the third, fourth and fifth establish the apostolic faith from the Scriptures and the tradition of the Church. This transcription is the English translation by the Rev. John Keble, published at Oxford by James Parker and Co. in 1872, with the fragments of Irenaeus's other works and the notes.",
+        "The translator's notes and the variant readings, printed in the margins and at the foot of the pages, are kept in the text; the subject and scripture indexes are not."
+      ],
+      "excerpt": {
+        "editionId": "ia-fivebooksofsiren42iren",
+        "note": "From the second book, in the hosted text.",
+        "text": "But if there is any thing without Him, then He is not the Fulness of all, nor doth He contain all."
+      },
+      "contents": [
+        "Book I: the system of Valentinus and the other heretics",
+        "Book II: the refutation by reason",
+        "Book III: the apostolic tradition",
+        "Book IV: the unity of the Old and New Testaments",
+        "Book V: the resurrection of the body",
+        "Fragments of the other works"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "180",
+      "editions": [
+        {
+          "id": "ia-fivebooksofsiren42iren",
+          "label": "Transcription of the Internet Archive scan (Oxford and London: James Parker and Co., 1872)",
+          "source": "https://archive.org/details/fivebooksofsiren42iren",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Keble, John"
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated by the Rev. John Keble, with the fragments that remain of Irenaeus's other works (Oxford and London: James Parker and Co., 1872). Transcribed by Bibliotheca Catholica from the Internet Archive scan (James Parker and Co. (Oxford and London), 1872): running heads and page numbers removed, 2458 hand fixes against the page images (stray marks and ornament debris from the OCR), 64 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 2320 lines and a third (Unlimited-OCR-2) that supplied 601 lines where each read more words. 221,721 words, 99.53% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. The Greek quotations and some margin notes were read badly by the OCR (strings of Latin letters and symbols) and are left as it gave them; the margin notes and the main text sometimes run together in one line. A caret that the OCR put for an apostrophe was read as one (Christ's, Lord's) and one that stood for the ligature of the Aeons as AE, after checking a sample on the page images; the page image is the authority. Not a manual proofread. The subject and scripture indexes (leaves 578 to 605, pages 567 to 594) are left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Five books of S. Irenaeus, bishop of Lyons, against heresies",
+          "text": "data/texts/ia-fivebooksofsiren42iren.txt",
+          "sha256": "dd556949678eea409f8f9ace05f9ca3fa96d6d02dd76ee6aa1dcc8ecde202534"
+        }
+      ]
     }
   ],
   "series": [

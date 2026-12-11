@@ -207,6 +207,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | fp-20200364 | The Queen of Seven Swords | 3% | · | · | yes | · |
 | ia-resurrectionofro0000gilb-r2 | The Resurrection of Rome | 0% | · | · | yes | · |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
+| ia-sevenecumenicalc00perc-nicaea-ii | The Second Council of Nicaea (787), with Percival's Notes | 0% | · | · | yes | · |
 | pg-70175 | The Secret of Father Brown | 99% | map | yes | yes | yes |
 | pg-64882 | The Servile State | 96% | · | · | yes | · |
 | pg-62680 | The Superstition of Divorce | 92% | map | yes | yes | yes |

@@ -46,7 +46,7 @@ are 0-based page indexes of the djvu.xml, chosen by looking at the scan (front m
 publisher's advertisements out). Output per entry: data/texts/<edition>.txt and data/sources/<edition>.json
 (kind `ocr-transcription`, validated by tools/build_library.py and tests/test_transcribed_scans.py).
 """
-import argparse, collections, difflib, glob, hashlib, html, json, math, random, re, statistics, subprocess, sys, time, urllib.request
+import argparse, collections, difflib, glob, hashlib, html, json, math, random, re, statistics, subprocess, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -89,9 +89,16 @@ def fetch(ia, cache):
     if not p.exists():
         meta = json.loads(get(f'https://archive.org/metadata/{ia}'))
         assert not meta['metadata'].get('access-restricted-item'), f'{ia}: lending-only scan'
-        p.write_bytes(get(f"https://{meta['server']}{meta['dir']}/{ia}_djvu.xml"))
+        # Digital Library of India items name their files after a catalog number and title, not the identifier
+        # ("531861-The Footsteps At The Lock_djvu.xml"): the stem is read from the item's own file list.
+        stem = ia
+        if not any(f['name'] == f'{ia}_djvu.xml' for f in meta.get('files', [])):
+            stems = [f['name'][:-len('_djvu.xml')] for f in meta.get('files', []) if f['name'].endswith('_djvu.xml')]
+            assert len(stems) == 1 and any(f['name'] == f'{stems[0]}_jp2.zip' for f in meta['files']), f'{ia}: no single djvu.xml and jp2.zip'
+            stem = stems[0]
+        p.write_bytes(get(f"https://{meta['server']}{meta['dir']}/{urllib.parse.quote(stem)}_djvu.xml"))
         (Path(cache) / f'{ia}.meta.json').write_text(json.dumps(meta['metadata']))
-        (Path(cache) / f'{ia}.where.json').write_text(json.dumps({'server': meta['server'], 'dir': meta['dir']}))
+        (Path(cache) / f'{ia}.where.json').write_text(json.dumps({'server': meta['server'], 'dir': meta['dir'], **({'stem': stem} if stem != ia else {})}))
     return p.read_bytes(), json.loads((Path(cache) / f'{ia}.meta.json').read_text())
 
 
@@ -150,8 +157,10 @@ def page_image(ia, obj, cache, scale=1):
     out = Path(cache) / 'img' / ia / f'{n}-s{scale}.jpg'
     if not out.exists():
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_bytes(get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{ia}_jp2.zip"
-                            f"&file={ia}_jp2/{ia}_{n}.jp2&id={ia}&scale={scale}&rotate=0"))
+        st = where.get('stem', ia)
+        q = urllib.parse.quote
+        out.write_bytes(get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{q(st)}_jp2.zip"
+                            f"&file={q(st)}_jp2/{q(st)}_{n}.jp2&id={ia}&scale={scale}&rotate=0"))
     return out
 
 

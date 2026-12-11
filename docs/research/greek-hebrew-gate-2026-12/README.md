@@ -100,7 +100,12 @@ For the other scans the Greek exposure is unknown from the CPU: only Furfey (11 
 
 Take the Greek from OCR-2 or Tesseract `grc` for the note lines, list the distinct forms, draw the `foreignWords` `grc` sample with `--sample`, check it on the page images, and record any wrong form. The score reports Greek separately in `readGate.scripts.grc`; run with `--lang-vocab` to let SBLGNT, LXX and the other lists read the common words first.
 
-## Order of work
+## Second PR: the four committed lists (owner decision, December 11, 2026)
 
-1. This PR: counting, language guess, reporting, optional list hooks, tests, rules, this analysis. No list or dictionary is a dependency.
-2. After approval: commit the four committable word lists (with `manifest.json` and attribution), wire the Greek second-OCR pass behind the engine guard, and re-score.
+`tools/lang/` holds `grc-sblgnt.txt`, `grc-lxx-swete.txt`, `heb-wlc.txt` and `la-vulgate.txt` (about 181,000 forms, 2.9 MB), with `SOURCES.md` (source, commit, licence and attribution of each) and `manifest.json`. `vocabulary()` loads them, so CI and every local run use them; Perseus, First1K and the Hunspell dictionaries are not committed and enter only through `--lang-vocab` and `--hunspell`. `tools` is repo-only (not deployed). Tests check that exactly these four files exist, each is in `SOURCES.md` and the manifest, and every word is in the comparison form.
+
+**Effect on hosted books: none.** Re-scoring the 26 hosted records with the lists gives the same figures as without them (the lists find Greek and Hebrew words only where a scan has Scripture Greek or Hebrew, and the hosted texts have none unchecked). Their value is for the next books: Percival's Greek (54% of the Greek OCR-2 read is found in SBLGNT, LXX and the hosted texts together), Hebrew citations and Latin Scripture.
+
+**Furfey and PR #257.** #257 adds verified words to the Furfey spec and run record under `docs/research/`; it does not change the hosted `data/sources/ia-mysteryofiniquit00furf.json` or its text. So merging #257 first leaves `BELOW_GATE_V2` true: hosted Furfey is still 99.49% under this scorer (checked by merging the branches). None of the 18 accented unread forms in the hosted text (Ouvriére, Probléme, Schóningh, yvxwós and others, mostly accent misreads) is in #257's verified words, because it verified the page readings, not these OCR forms. Whether a new `-r2` Furfey edition built from #257's spec passes under this scorer has to be measured; the likely answer is yes, since those forms are exactly the misreads a page check corrects, but it is not measured here. When an `-r2` edition passes, remove Furfey from `BELOW_GATE_V2` in the same PR as its hosting.
+
+Note: `tools/lexicon` (the verified-readings lexicon) is separate and unchanged by this PR.

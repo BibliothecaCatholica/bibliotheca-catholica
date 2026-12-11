@@ -6693,6 +6693,56 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "dark-night-of-the-soul",
+      "title": "The Dark Night of the Soul",
+      "author": "John of the Cross",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "John of the Cross comments on his own poem of the soul's journey in a dark night: first the night of sense, in which beginners are purified of their imperfections, and then the night of the spirit, in which God prepares the soul for union.",
+      "about": [
+        "The Dark Night of the Soul is John of the Cross's treatise on the stanzas he wrote after his escape from captivity in 1578. It was first printed in Spanish in 1618. This transcription is the 1908 London edition from Thomas Baker in the series of his works: David Lewis's translation, with corrections and an introductory essay by Benedict Zimmerman, O.C.D., bearing the Imprimatur of Westminster dated 2 March 1908.",
+        "The treatise has two books. The first, Of the Night of Sense, describes the imperfections of beginners and the signs by which the soul is led into the dark night; the second, Of the Night of the Spirit, follows the deeper purification that leads to union with God. The introduction, the footnotes and the Latin and Greek quotations that the scan prints are kept; the index at the back is not."
+      ],
+      "excerpt": {
+        "editionId": "ia-darknightofsoul00sain",
+        "note": "The opening line of the poem the treatise comments on, from the hosted text.",
+        "text": "In a dark night, With anxious love inflamed, O, happy lot!"
+      },
+      "contents": [
+        "Introduction",
+        "Book I: Of the Night of Sense",
+        "Book II: Of the Night of the Spirit"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "1618",
+      "editions": [
+        {
+          "id": "ia-darknightofsoul00sain",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1908)",
+          "source": "https://archive.org/details/darknightofsoul00sain",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lewis, David"
+            },
+            {
+              "role": "corrections and introductory essay",
+              "name": "Zimmerman, Benedict, O.C.D."
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated by David Lewis, with corrections and an introductory essay by Benedict Zimmerman, O.C.D. (London: Thomas Baker, 1908). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1908): running heads and page numbers removed, 46 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 0 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 34 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 58 lines and a third (Unlimited-OCR-2) that supplied 14 lines where each read more words. 47,865 words, 99.95% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The index (leaves 210 to 214, pages 185 to 187) is left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dark night of the soul",
+          "text": "data/texts/ia-darknightofsoul00sain.txt",
+          "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a"
+        }
+      ]
     }
   ],
   "series": [

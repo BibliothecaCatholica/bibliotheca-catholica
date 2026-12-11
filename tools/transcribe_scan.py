@@ -48,13 +48,14 @@ are 0-based page indexes of the djvu.xml, chosen by looking at the scan (front m
 publisher's advertisements out). Output per entry: data/texts/<edition>.txt and data/sources/<edition>.json
 (kind `ocr-transcription`, validated by tools/build_library.py and tests/test_transcribed_scans.py).
 """
-import argparse, collections, difflib, glob, hashlib, html, json, math, random, re, statistics, subprocess, sys, time, unicodedata, urllib.request
+import argparse, collections, difflib, glob, hashlib, html, json, math, os, random, re, statistics, subprocess, sys, time, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from rights_rule import nonrenewal_problems, pd_by_date  # noqa: E402
+import read_languages  # noqa: E402
 
 UA = {'User-Agent': 'BibliothecaCatholica-catalog/1.0 (+https://bibliothecacatholica.com)'}
 END = '*** END OF THE TRANSCRIPTION ***'
@@ -65,7 +66,12 @@ CONFUSIONS = [('rn', 'm'), ('m', 'rn'), ('tm', 'un'), ('iu', 'ur'), ('ni', 'm'),
               ('im', 'un'), ('iin', 'un'), ('U', 'll'), ('fii', 'fu'), ('iy', 'ry'), ('ai', 'a'), ('aQ', 'an'), ('Gr', 'G'),
               ('ri', 'n'), ('n', 'ri'), ('l', 'i'), ('i', 'l'),
               ('z', 'æ'), ('u', 'h'), ('U', 'H'), ('W', 'Wh')]
-WORD = re.compile(r"[A-Za-zæœÆŒ][A-Za-zæœÆŒ']*")
+# A word of the Latin alphabet, accents and all (scorer version 2, December 11, 2026). Version 1 matched ASCII letters only, so
+# "rémischen" was two fragments and "Maréchal" never counted as unread (docs/research/gate-damage-2026-11/README.md).
+LETTERS = "A-Za-zæœÆŒ\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF"
+WORD = re.compile(f"[{LETTERS}][{LETTERS}']*")
+WORD_V1 = re.compile(r"[A-Za-zæœÆŒ][A-Za-zæœÆŒ']*")
+SCORER_VERSION = 2
 # Other scripts the read gate counts (owner decision, December 11, 2026; docs/PROJECT-RULES.md rule 1). A word is a run of letters
 # of one script with its combining marks: Greek (monotonic and polytonic: accents, breathings, iota subscript) and Hebrew
 # (consonants with points and cantillation; the maqaf joins words in print, so it ends one here). To count another script (Syriac,
@@ -83,9 +89,17 @@ SUFFIXES = ('s', 'es', 'ed', 'd', 'ing', 'ly', 'er', 'ers', 'ness', 'ism', 'ist'
 PREFIXES = ('un', 're', 'in', 'non', 'over', 'pre', 'mis', 'dis', 'counter')
 
 
+GREEK_FORMS = str.maketrans({'ϑ': 'θ', 'ϐ': 'β', 'ϰ': 'κ', 'ϕ': 'φ', 'ϱ': 'ρ', 'ϖ': 'π', 'ς': 'σ', 'ϲ': 'σ', 'Ϲ': 'Σ', 'ʼ': '’'})
+HEBREW_CANTILLATION = re.compile('[\u0591-\u05AF\u05BD\u05BF\u05C0\u05C3\u05C6]')
+HEBREW_POINTS = re.compile('[\u0591-\u05C7]')
+
+
 def norm_word(w):
-    """A Greek or Hebrew word as compared: composed (NFC), lower case, one sigma. Accents and points are kept: a wrong accent is a misreading."""
-    return unicodedata.normalize('NFC', w).lower().replace('ς', 'σ')
+    """A Greek or Hebrew word as compared: composed (NFC, which also turns oxia into tonos), lower case, one sigma, the
+    variant letters OCR gives (ϑ ϐ ϰ ϕ ϱ ϖ for θ β κ φ ρ π), and no Hebrew cantillation. Accents, breathings and vowel points are
+    kept: a wrong accent is a misreading."""
+    w = unicodedata.normalize('NFC', w).lower().translate(GREEK_FORMS)
+    return unicodedata.normalize('NFC', HEBREW_CANTILLATION.sub('', w))
 
 
 def script_of(w):
@@ -96,7 +110,10 @@ def script_read(w, V, read):
     """A Greek or Hebrew word is read when a person checked it on the page image (it is in `read`: verifiedWords, a hand
     fix's reading, a sample-verified foreignWords language) or it is a word of the proofread hosted texts (V)."""
     n = norm_word(w)
-    return w in read or n in read or n in V
+    if w in read or n in read or n in V:
+        return True
+    bare = HEBREW_POINTS.sub('', n)  # an unpointed Hebrew word is read if the vocabulary has it pointed or unpointed
+    return bare == n and bool(SCRIPTS['heb'].fullmatch(n)) and ('heb-bare:' + n) in V
 
 
 def read_set(e):
@@ -116,7 +133,70 @@ def vocabulary():
         t = Path(f).read_text(encoding='utf-8', errors='replace')
         c.update(w.lower() for w in WORD.findall(t))
         c.update(norm_word(w) for w in SCRIPT_ANY.findall(t))  # Greek and Hebrew of proofread texts (never collides with a Latin key)
-    return dict(c)
+    return add_script_forms(dict(c))
+
+
+def add_script_forms(V):
+    """Hebrew words are also kept without their points ('heb-bare:'), so an unpointed OCR reading finds a pointed word."""
+    for w in [w for w in V if SCRIPTS['heb'].fullmatch(w) and HEBREW_POINTS.search(w)]:
+        V.setdefault('heb-bare:' + HEBREW_POINTS.sub('', w), 1)
+    return V
+
+
+# Optional word lists by language, kept outside the repository's CI path: LANG_WORDS[lang] is a set of folded words and
+# LANG_CHECK[lang] a list of functions (a Hunspell dictionary). Empty unless --lang-vocab is given, so the scorer runs
+# unchanged in CI. A word found here in a passage detected as that language counts as read (docs/research/greek-hebrew-gate-2026-12/).
+LANG_WORDS = {}
+LANG_CHECK = {}
+LANG_SOURCES = []
+
+
+def fold_word(w):
+    return unicodedata.normalize('NFC', w).lower().strip("'’")
+
+
+def load_lang_vocab(path, V):
+    """Read DIR/<lang>-<source>.txt (one word per line; lang is grc, heb, la, fr, de, it, es, pt or en). Greek and Hebrew go into V
+    (the script vocabulary); the others into LANG_WORDS. Returns the file names used, which the score records."""
+    used = []
+    for f in sorted(Path(path).glob('*.txt')):
+        lang = f.name.split('-')[0]
+        words = [x.strip() for x in f.read_text(encoding='utf-8').splitlines() if x.strip()]
+        if lang in ('grc', 'heb'):
+            for w in words:
+                V.setdefault(norm_word(w), 1)
+        elif lang in read_languages.LANGS:
+            LANG_WORDS.setdefault(lang, set()).update(fold_word(w) for w in words)
+        else:
+            continue
+        used.append(f.name)
+    add_script_forms(V)
+    LANG_SOURCES[:] = used
+    return used
+
+
+HUNSPELL = {'fr': 'fr_FR/dictionaries/fr', 'de': 'de/de_DE_frami', 'it': 'it_IT/it_IT', 'es': 'es/es_ES', 'pt': 'pt_PT/pt_PT'}
+
+
+def load_hunspell(root):
+    """Hunspell dictionaries (LibreOffice's, MPL/LGPL/GPL: read in place on the owner's PC, never copied into the repository or CI),
+    through `spylls` (pure Python). Needs the optional package; returns the languages loaded."""
+    from spylls.hunspell import Dictionary
+    got = []
+    for lang, rel in HUNSPELL.items():
+        if (Path(root) / (rel + '.dic')).exists():
+            LANG_CHECK[lang] = [Dictionary.from_files(str(Path(root) / rel)).lookup]
+            got.append(lang)
+    LANG_SOURCES.extend(f'hunspell-{x}' for x in got)
+    return got
+
+
+def read_in_language(core, lang):
+    """A word of a passage detected as `lang` that the language's word list or dictionary has."""
+    if lang == 'en' or (lang not in LANG_WORDS and lang not in LANG_CHECK):
+        return False
+    w = fold_word(core)
+    return w in LANG_WORDS.get(lang, ()) or any(chk(core) or chk(w) for chk in LANG_CHECK.get(lang, ()))
 
 
 def get(url):
@@ -149,7 +229,7 @@ def known(w, V, depth=1):
 
 def repair(tok, V):
     """Return (fixed token, changed?) for one whitespace token; only a unique known repair is accepted."""
-    m = re.match(r"^([^A-Za-zæœÆŒ]*)([A-Za-zæœÆŒ][A-Za-zæœÆŒ0-9'*]*?)([^A-Za-zæœÆŒ]*)$", tok)
+    m = re.match(f"^([^{LETTERS}]*)([{LETTERS}][{LETTERS}0-9'*]*?)([^{LETTERS}]*)$", tok)
     if not m:
         return tok, None
     pre, core, post = m.groups()
@@ -561,7 +641,7 @@ def join_lines(p, V):
     return text
 
 
-LANGS = ('lat', 'ita', 'fra', 'deu', 'grc-translit', 'grc', 'heb')  # grc and heb: forms in Greek and Hebrew script
+LANGS = ('lat', 'ita', 'fra', 'deu', 'spa', 'por', 'grc-translit', 'grc', 'heb')  # grc and heb: forms in Greek and Hebrew script
 
 
 def foreign_sample(edition, lang, forms):
@@ -654,7 +734,8 @@ def build(e, cache, V, unlimited=None):
     verified = set(e.get('verifiedWords', [])) | foreign | read_set(e)  # a hand fix's Greek or Hebrew reading was checked on the image
     verified |= {norm_word(w) for w in verified if SCRIPT_ANY.search(w)}
     info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
-            'unread': collections.Counter()}
+            'unread': collections.Counter(),
+            'languages': collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0, 'forms': collections.Counter()})}
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
     apply_hand_fixes(raw_pages, e)
@@ -748,8 +829,13 @@ def build(e, cache, V, unlimited=None):
 
     def score_line(line, bad):
         toks = []
-        for t in line.split(' '):
+        parts = line.split(' ')
+        langs = read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts])  # the language of each word, by its neighbours
+        for t, lang in zip(parts, langs):
             stem = re.sub(r"^[^\w]+|[^\w]+$", '', t)
+            nwords = len(WORD.findall(t))
+            L = info['languages'][lang]
+            L['words'] += nwords
             if stem in verified:
                 toks.append(t)
                 continue  # checked against the page image: do not auto-repair (vilia must not become villa)
@@ -757,12 +843,20 @@ def build(e, cache, V, unlimited=None):
                 if not script_read(w, V, verified):
                     bad.append(w)
                     info['unread'][w] += 1
+            m = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}0-9'*]*?)[^{LETTERS}]*$", t)
+            if m and not known(m.group(1), V) and read_in_language(m.group(1), lang):
+                L['readByList'] += 1
+                toks.append(t)
+                continue  # a word of this passage's language list
             f, ch = repair(t, V)
             if isinstance(ch, tuple):
                 corrections.append({'ocr': ch[0], 'reading': ch[1]})
             elif ch == 'unknown':
                 bad.append(t)
-                info['unread'][re.sub(r"^[^\w]+|[^\w]+$", '', t)] += 1
+                form = re.sub(r"^[^\w]+|[^\w]+$", '', t)
+                info['unread'][form] += 1
+                L['unread'] += 1
+                L['forms'][form] += 1
             toks.append(f)
         return ' '.join(toks)
 
@@ -812,6 +906,16 @@ def script_rates(rep, unknown):
     return rep
 
 
+def language_rates(langs):
+    """Per-language words, unread words and rate (a guess by read_languages.assign, reported and never gated)."""
+    out = {}
+    for k, d in sorted(langs.items(), key=lambda x: -x[1]['words']):
+        if d['words']:
+            out[k] = {'name': read_languages.NAMES.get(k, k), 'words': d['words'], 'unread': d['unread'], 'readByList': d['readByList'],
+                      'readRate': round(1 - d['unread'] / max(1, d['words']), 4)}
+    return out
+
+
 def gate_passes(readRate, scripts, gate=0.995, mode=None):
     """The read gate (rule 1): the whole text reaches the gate and, in 'each' mode, so does every script in it (a Greek word
     wrong in a hundred must not hide in a 100,000-word book). Returns (passes, why-not list)."""
@@ -832,7 +936,9 @@ def read_gate_record(e, words, unknown, info):
             **({'lineChoices': so['lineChoices']} if so else {}),
             **({'thirdOcr': info['thirdOcr']} if info.get('thirdOcr') else {}),
             **({'scripts': script_rates(info['scripts'], unknown)} if info.get('scripts') else {}),
-            'scriptGate': SCRIPT_GATE,
+            'scriptGate': SCRIPT_GATE, 'scorerVersion': SCORER_VERSION,
+            **({'languages': language_rates(info['languages'])} if info.get('languages') else {}),
+            **({'languageLists': list(LANG_SOURCES)} if LANG_SOURCES else {}),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
             'omitted': e.get('omitted', []),
             **({'blankLeaves': e['blankLeaves']} if e.get('blankLeaves') else {}),
@@ -843,27 +949,54 @@ def read_gate_record(e, words, unknown, info):
 
 
 def rescore_record(rec, V, text=None):
-    """Score a hosted record's text again with Greek and Hebrew counted (what a source record would say had the scorer counted them
-    from the start). Reads the hosted text between the START marker and the end; reads only what a person checked on the page image
-    (verifiedWords, a hand fix's reading, a clean foreignWords grc or heb sample) or the hosted texts' own vocabulary. Needs no OCR, no
-    network, no GPU. Returns {words, unknown, readRate, scripts, passes, failing} with the record's own Latin figures as the base."""
+    """Score a hosted record's text again under scorer version 2: Greek and Hebrew words counted, accented words counted, and a
+    per-language breakdown. Reads the hosted text between the START marker and the end; a word counts as read only if a person
+    checked it on the page image (verifiedWords, a clean foreignWords sample, a hand fix's Greek or Hebrew reading), the hosted
+    texts' vocabulary has it, or an optional language list (load_lang_vocab) has it for its passage's language. Needs no OCR,
+    network or GPU. The record's own figures are the base; the new ones are added: `accentUnread` (words with an accented
+    letter the version-1 scorer never checked), the Greek and Hebrew words, and the per-language table."""
     if text is None:
         text = (ROOT / rec['text']).read_text(encoding='utf-8')
     body_text = text.split('*** START OF THE TRANSCRIPTION ***', 1)[-1].split(END, 1)[0]
     read = read_set(rec)
-    for lang in ('grc', 'heb'):
-        d = (rec.get('foreignWords') or {}).get(lang)
-        if d:
-            read |= {x for w in d['forms'] if w not in d.get('wrong', []) for x in (w, norm_word(w))}
-    rep = script_report(body_text.split('\n\n'), V, read)
+    verified = set(rec.get('verifiedWords', []))
+    for lang, d in (rec.get('foreignWords') or {}).items():
+        ok = {w for w in d['forms'] if w not in d.get('wrong', [])}
+        verified |= ok
+        if lang in ('grc', 'heb'):
+            read |= {x for w in ok for x in (w, norm_word(w))}
+    paras = body_text.split('\n\n')
+    rep = script_report(paras, V, read)
+    langs = collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0})
+    accent = collections.Counter()
+    forms = collections.Counter()  # (language, form) of every unread Latin-alphabet word
+    latin_words = 0
+    for p in paras:
+        parts = p.split(' ')
+        for t, lang in zip(parts, read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts])):
+            n = len(WORD.findall(SCRIPT_ANY.sub(' ', t)))
+            latin_words += n
+            langs[lang]['words'] += n
+            if re.sub(r"^[^\w]+|[^\w]+$", '', t) in verified or repair(t, V)[1] != 'unknown':
+                continue
+            m = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}0-9'*]*?)[^{LETTERS}]*$", t)
+            if m and read_in_language(m.group(1), lang):
+                langs[lang]['readByList'] += 1
+                continue
+            langs[lang]['unread'] += 1
+            forms[(lang, re.sub(r"^[^\w]+|[^\w]+$", '', t))] += 1
+            if re.search(r"[^\x00-\x7f]", m.group(1) if m else ''):
+                accent[re.sub(r"^[^\w]+|[^\w]+$", '', t)] += 1
     extra_words = sum(d['words'] for k, d in rep.items() if k != 'latin')
     extra_unread = sum(d.get('unread', 0) for k, d in rep.items() if k != 'latin')
-    words, unknown = rec['words'] + extra_words, rec['unknownWords'] + extra_unread
-    scripts = script_rates({**rep, 'latin': {'words': rec['words']}}, rec['unknownWords'])
+    words = latin_words + extra_words
+    unknown = rec['unknownWords'] + sum(accent.values()) + extra_unread
+    scripts = script_rates({**rep, 'latin': {'words': latin_words}}, unknown - extra_unread)
     rate = round(1 - unknown / max(1, words), 4)
     ok, failing = gate_passes(rate, scripts)
     return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts,
-            'passes': ok, 'failing': failing}
+            'accentUnread': sum(accent.values()), 'accentForms': dict(accent.most_common(12)),
+            'languages': language_rates(langs), 'unreadForms': forms, 'passes': ok, 'failing': failing}
 
 
 def check_omitted(e):
@@ -883,8 +1016,12 @@ def omitted_sentence(e):
     return f" Left out of this text: {listed}; read them in the full scan at https://archive.org/details/{e['ia']}."
 
 
-def main(spec, cache, measure=None, unlimited=None):
+def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=None):
     V = vocabulary()
+    if lang_vocab:
+        load_lang_vocab(lang_vocab, V)
+    if hunspell:
+        load_hunspell(hunspell)
     for e in json.loads(Path(spec).read_text()):
         check_omitted(e)
         out_path = ROOT / f"data/texts/{e['edition']}.txt"
@@ -998,6 +1135,8 @@ if __name__ == '__main__':
     ap.add_argument('--cache', default='/tmp/transcribe-scan-cache')
     ap.add_argument('--measure', metavar='DIR', help='score only: write DIR/<edition>.json (method and unread forms); host nothing')
     ap.add_argument('--rescore', action='store_true', help='score every hosted scan edition again with Greek and Hebrew counted (CPU only; changes nothing)')
+    ap.add_argument('--lang-vocab', metavar='DIR', default=os.environ.get('BIB_LANG_VOCAB'), help='optional word lists DIR/<lang>-<source>.txt (see tools/build_lang_vocab.py); the scorer runs without them')
+    ap.add_argument('--hunspell', metavar='DIR', default=os.environ.get('BIB_HUNSPELL'), help='optional: the LibreOffice dictionaries folder (needs spylls); read in place, never copied')
     ap.add_argument('--sample', action='store_true', help="print each foreignWords language's sample to check on the images")
     ap.add_argument('--unlimited-ocr', action='store_true', help='also try Unlimited-OCR-2 per line (optional; needs --unlimited-endpoint)')
     ap.add_argument('--unlimited-endpoint', metavar='URL', help='a running SGLang server for Unlimited-OCR-2, e.g. http://127.0.0.1:10000')
@@ -1007,17 +1146,22 @@ if __name__ == '__main__':
     Path(a.cache).mkdir(parents=True, exist_ok=True)
     if a.rescore:
         V = vocabulary()
+        if a.lang_vocab:
+            load_lang_vocab(a.lang_vocab, V)
+        if a.hunspell:
+            load_hunspell(a.hunspell)
         for p in sorted((ROOT / 'data/sources').glob('*.json')):
             r = json.loads(p.read_text(encoding='utf-8'))
             if r.get('words') and r.get('text') and ('readGate' in r or r.get('kind') == 'ocr-transcription'):
                 rs = rescore_record(r, V)
                 gr = {k: v for k, v in rs['scripts'].items() if k != 'latin'}
                 print(json.dumps({'id': r['id'], 'recorded': rs['recordedRate'], 'rescored': rs['readRate'], 'passes': rs['passes'],
-                                  'failing': rs['failing'], 'scripts': {k: [v['words'], v['unread'], v['readRate']] for k, v in gr.items()}},
-                                 ensure_ascii=False))
+                                  'failing': rs['failing'], 'accentUnread': rs['accentUnread'], 'accentForms': rs['accentForms'],
+                                  'scripts': {k: [v['words'], v['unread'], v['readRate']] for k, v in gr.items()},
+                                  'languages': {k: [v['words'], v['unread']] for k, v in rs['languages'].items()}}, ensure_ascii=False))
     elif a.sample:
         for e in json.loads(Path(a.spec).read_text()):
             for lang, d in (e.get('foreignWords') or {}).items():
                 print(e['edition'], lang, json.dumps(foreign_sample(e['edition'], lang, d['forms']), ensure_ascii=False))
     else:
-        main(a.spec, a.cache, a.measure, a.unlimited_endpoint if a.unlimited_ocr else None)
+        main(a.spec, a.cache, a.measure, a.unlimited_endpoint if a.unlimited_ocr else None, a.lang_vocab, a.hunspell)

@@ -10,40 +10,97 @@ Owner decision: the 99.5% read gate must cover Greek, Hebrew and other scriptura
 - Second-OCR line choice (`unread()`) counts unchecked Greek and Hebrew as unread, so an engine is not preferred for producing Greek it did not get checked.
 - `python3 tools/transcribe_scan.py x --rescore` scores every hosted scan record again (CPU, no network); output in `rescore-hosted.jsonl`. `tests/test_transcribed_scans.py` now fails if any hosted record fails the new gate.
 
-## Design choice for the owner: overall or each script
+## Design choice for the owner: what the gate applies to
 
-Recommended: **each script on its own, and the whole text** (`SCRIPT_GATE = 'each'`, the default in this PR). Why: Greek is a tiny share of a book. A 100,000-word book with 200 Greek words, all misread, scores 99.80% overall and passes while every Greek word is wrong. With `each`, a script in the text must itself reach 99.5%; for a handful of Greek words that means every one is checked on the page image, which is minutes of work and is what the hand pass already does (Butler's *Eulalia* and Meyer have 2 Greek words each, all checked). Switch: set `SCRIPT_GATE = 'overall'`; nothing else changes.
+Recommended: **the whole text, and each script in it on its own** (`SCRIPT_GATE = 'each'`, the default in this PR); switch to `'overall'` with one constant. Why: Greek is a tiny share of a book. 200 Greek words, all misread, in a 100,000-word book score 99.80% overall and pass.
 
-## How a Greek or Hebrew word counts as read
+**Languages are reported, not gated.** French, German, Italian, Spanish, Portuguese and Latin use the Latin alphabet, so their words are already in the overall rate. The per-language table in `readGate.languages` rests on a guess from stopwords and spelling (`tools/read_languages.py`), which is wrong at the edges (a Latin name in an English page may be called Italian), so a gate on it would fail books for the guesser's mistakes. The gate stays on things that can be checked without a guess: the text, and its scripts.
 
-1. In `verifiedWords`, or in the reading of a `handFixes` entry (both are checked on the page image of the same scan).
-2. A `foreignWords` language `grc` or `heb` with the existing 10% sample rule (min 30).
-3. It occurs in the proofread hosted texts (the scorer's vocabulary now includes their Greek and Hebrew words, compared as NFC, lower case, one sigma, accents and points kept). Today that vocabulary is small: about 350 Greek tokens (Gutenberg texts) and no Hebrew.
+## What the counting does (scorer version 2)
 
-**Proposals, nothing fetched, each needing the owner's approval:** a larger Greek vocabulary from the Greek New Testament and Septuagint (for example the SBLGNT, or Rahlfs' LXX text from a public-domain edition) and a Hebrew vocabulary from the Westminster Leningrad Codex. They would let common biblical words count as read without a page check, but any source and any download is the owner's decision; rights and edition of each must be checked first. Until then every Greek and Hebrew word is checked on the image.
+- **Scripts.** Greek (monotonic and polytonic) and Hebrew (pointed or not) are words. A line of Greek or Hebrew is print, not noise. Syriac and Coptic are not added: none is in any hosted text (all 157 files checked) or measured held text; one row in `SCRIPTS` adds either.
+- **Accents.** Version 1 matched ASCII letters only, so "rémischen" was two fragments and "Maréchal" was never unread (the gap `docs/research/gate-damage-2026-11/` found). Now a Latin-alphabet word keeps é è ê ë à â ç î ï ô û ù œ ä ö ü ß ñ ã õ á í ó ú inside it. An accented word is read only if the proofread hosted texts use it, a person checked it on the image, or an approved list for its passage's language has it. German (ä ö ü ß), French (é è ç and the circumflexes), Italian (à è ì ò ù), Spanish (ñ, á é í ó ú) and Portuguese (ã õ ç) need this care; OCR often turns è into é and ò into ó, so a word list matters more than a sound-alike check.
+- **Normalising.** Greek is compared as NFC (oxia becomes tonos), lower case, one sigma, with the OCR's variant letters ϑ ϐ ϰ ϕ ϱ ϖ mapped to θ β κ φ ρ π; Hebrew without cantillation (an unpointed reading finds a pointed word). Accents and vowel points are kept: a wrong accent is a misreading. This applies to the word lists too.
+- **Languages.** `tools/read_languages.py` gives each word the language whose stopwords and spelling cues are densest within 4 words either side (en, fr, de, it, es, pt, la; at least 3 hits and more than English, else English). Dependency-free, same result in CI and locally. `lingua` is used only locally.
+- **Lists.** `--lang-vocab DIR` (Greek, Hebrew, Latin and per-language lists) and `--hunspell DIR` (LibreOffice dictionaries through `spylls`) are optional; without them the scorer and CI behave as before. A list word counts as read only in a passage detected as its language, so a French word in an English page is still unread. A record names the lists used (`readGate.languageLists`).
+- **Foreign-word samples** accept `spa`, `por`, `grc` and `heb` besides `lat`, `ita`, `fra`, `deu`.
+- **Guard for engines that invent Greek.** A Tesseract `eng+grc` run reads English small capitals as Greek ("EPITOME" as ΕἸΡΙΤΟΜῈ). Any Greek an engine proposes counts as unread until checked or found in a list, and the second-OCR line choice does not prefer a line only because it reads as Greek (`unread()` counts it). The rule for a later PR that adds the Greek pass: take a Greek reading only where the eng-only run left junk at that spot or an in-repo guess (`read_languages`) and the list lookup agree; here the junk test is the existing archive.org word being unread.
+
+## One table: sources, packs, licences, what each unlocks
+
+Everything is already on the PC in `~/bibliotheca/downloads/lang/` (owner approved December 11; nothing fetched by this PR). "Committable" means a word list made from it may be committed to the site repository with attribution; the others stay outside it (CC BY-SA lists carry a share-alike obligation the owner must approve; Hunspell dictionaries are MPL/LGPL/GPL and are read in place). Coverage counts come from `coverage.json` here.
+
+| Item | Licence | Size | Unlocks | Measured here | Repo |
+|---|---|---|---|---|---|
+| Tesseract `eng` `lat` `fra` `deu` `ita` (installed) | Apache-2.0 | 4.0, 3.1, 1.1, 1.5, 2.6 MB | the second OCR already in use | in use | n/a |
+| Tesseract `grc` | Apache-2.0 | 7.1 MB | polytonic Greek OCR | the peer's trial read 109 Greek tokens on 40 Percival pages; false positives on small capitals | n/a (local data) |
+| Tesseract `ell`, `heb` | Apache-2.0 | 7.2, 5.2 MB | modern Greek (not needed); Hebrew OCR | no Hebrew in any measured text | n/a |
+| Tesseract `spa` `por` `frk` `syr` `gle` `enm` `frm` `ita_old` `spa_old` `nld` | Apache-2.0 | 15 to 23 MB each (`syr` 2.2, `gle` 4.5) | Spanish, Portuguese, Fraktur German, Syriac, Irish, Middle English, Middle French, old Italian and Spanish OCR | only `gle` and `frk` have a known use (Irish editions, Fraktur German citations); none of the others appears in a hosted or measured text | n/a |
+| SBLGNT (`sblgnt`) | text CC BY 4.0 | 23,906 forms | Greek New Testament words | with the hosted texts: 120 of 1,044 OCR-2 Greek tokens read; with this list 445 alone | yes, with attribution |
+| Swete's LXX (`lxx-swete`) | MIT; text public domain | 56,941 forms | Septuagint words | 419 alone; SBLGNT + LXX + hosted texts: 568 of 1,044 (54%) | yes |
+| WLC Hebrew Bible (`morphhb`) | WLC public domain; tags CC BY 4.0 | 53,941 forms | Hebrew words, pointed and bare | no Hebrew in any text to test on | yes, with attribution |
+| Clementine Vulgate (`vulgate`) | text public domain (repository unlicensed: text only) | 46,406 forms | Latin of Scripture and the liturgy | held: 10,908 unread forms match (upper bound); hosted: 5 | yes |
+| Perseus Greek (`perseus-greek`) | CC BY-SA 4.0 | 512,773 forms | classical and patristic Greek | adds 181 more tokens beyond SBLGNT + LXX (749 of 1,044, 72%) | **no** (share-alike) |
+| First1K Greek (`first1k-greek`) | CC BY-SA 4.0 | 974,838 forms | Church Fathers' Greek | adds 97 more (846 of 1,044, 81%) | **no** (share-alike) |
+| Perseus Latin (`perseus-latin`) | CC BY-SA 4.0 | 351,181 forms | classical Latin | held 25,829 (upper bound); hosted 10 | **no** (share-alike) |
+| LibreOffice Hunspell `fr` `de` `it` `es` `pt` | MPL / LGPL / GPL, per dictionary | 180 MB repository | real French, German, Italian, Spanish, Portuguese words with all their endings | hosted: 0 of 4,198 unread; held (upper bound): fr 1,683, de 982, it 3,761, es 2,429, pt 2,031 | **no** (never copied) |
+| `he_IL`, `el_GR` Hunspell | per dictionary | in the same 180 MB | modern Hebrew and Greek | not used: no modern text | **no** |
+| `wordfreq` | code Apache-2.0, data CC BY-SA 4.0 | in the 382 MB venv | none needed | not used | no |
+| `lingua-language-detector` | Apache-2.0 | in the venv | check of the stopword language guess (local) | not run in this PR | no |
+| `spylls` | MPL-2.0 | in the venv | reads Hunspell dictionaries | used for the figures above | no |
+
+What the numbers say. The lists add **almost nothing to the hosted books**: of 4,198 unread words in the 26 hosted editions only 15 (all Latin) are found in any list; the rest are names, OCR garbage and Latin-alphabet junk that no dictionary has. Their real use is **held books** (43 editions, 61,335 unread forms; 29,236 match some list as an upper bound, mostly Latin from the big classical corpus, so the true gain is smaller and needs passage context), and **Greek**: with the lists, 81% of the Greek OCR-2 read is found; the other 19% includes real misreads (πειρονδῶς, ἀπψυχείσας), which is the check working. A list is a vocabulary check, not a page check: a misread that happens to be a real word still passes, so the sample rule (`foreignWords`) stays for languages.
+
+Recommended keep: SBLGNT, Swete's LXX, WLC and the Vulgate word lists (all committable; about 180,000 forms, about 3 MB as text files) as the repository's script vocabulary; keep the CC BY-SA Greek and Latin lists and the Hunspell dictionaries local, as optional `--lang-vocab` and `--hunspell` inputs. The second PR would commit the four lists with attribution and add the builder run to the docs.
+
+## Impact on hosted works (CPU re-score, scorer version 2)
+
+Columns: recorded rate, rate with accented words and Greek or Hebrew counted, words with an accent that version 1 never checked, Greek, and the unread/total words in each non-English language the guess found (at least 5 words). Hosted status is unchanged.
+
+| Edition | Recorded | Version 2 | Accented unread | Greek | Other languages (words/unread) | Passes |
+|---|---|---|---|---|---|---|
+| `ia-butler-1842-eulalia` | 100.00% | 100.00% | 0 | Greek 2 words, 0 unread |  | yes |
+| `ia-cathencyc-1907-advent` | 100.00% | 99.93% | 1 |  |  | yes |
+| `ia-cathencyc-1911-o-antiphons` | 100.00% | 99.87% | 1 |  |  | yes |
+| `ia-doweagree0000gkch` | 99.99% | 99.99% | 0 |  |  | yes |
+| `ia-generallyspeakin00ches-r2` | 99.61% | 99.61% | 0 |  |  | yes |
+| `ia-generallyspeakin00ches` | 99.61% | 99.61% | 0 |  |  | yes |
+| `ia-gkcasmcbeingcoll0000gkch` | 99.54% | 99.52% | 10 |  |  | yes |
+| `ia-highpointsofmedi00wals-r2` | 99.64% | 99.63% | 13 |  | fr 18/2, la 12/0 | yes |
+| `ia-highpointsofmedi00wals` | 99.64% | 99.63% | 13 |  | fr 18/2, la 12/0 | yes |
+| `ia-jameslaynezjesui00fich` | 99.57% | 99.55% | 26 |  | es 105/40, fr 34/6, de 9/2, la 8/0 | yes |
+| `ia-johnenglandameri00gran` | 99.66% | 99.58% | 46 |  |  | yes |
+| `ia-moldersofmedieva00cass` | 99.59% | 99.57% | 7 |  | fr 36/5, de 7/2 | yes |
+| `ia-mysteryofiniquit00furf` | 99.52% | 99.49% | 18 |  | fr 23/5, de 8/3, it 7/2, la 7/1 | **no** |
+| `ia-outlineofsanity0000ches` | 99.89% | 99.89% | 0 |  |  | yes |
+| `ia-prayer00moor` | 99.67% | 99.66% | 6 |  | fr 11/1, la 7/0 | yes |
+| `ia-resurrectionofro0000gilb-r2` | 99.67% | 99.67% | 1 |  |  | yes |
+| `ia-resurrectionofro0000gilb` | 99.67% | 99.67% | 1 |  |  | yes |
+| `ia-rightswrongsinin00haas` | 99.62% | 99.62% | 1 |  |  | yes |
+| `ia-robertlouisstev00nicogoog` | 99.94% | 99.94% | 0 |  |  | yes |
+| `ia-samueljohnson00chesuoft` | 99.61% | 99.61% | 0 |  | fr 7/0 | yes |
+| `ia-selectancientiri00meye` | 99.98% | 99.91% | 12 | Greek 2 words, 0 unread | de 26/0, fr 7/1, es 5/0 | yes |
+| `ia-simplicitytolsto00chesuoft` | 99.86% | 99.86% | 0 |  |  | yes |
+| `ia-superstitionsofs0000unse-q9f6` | 99.90% | 99.88% | 3 |  | la 94/12 | yes |
+| `ia-thackeray-1890-eulalia` | 100.00% | 100.00% | 0 |  |  | yes |
+| `ia-thingwhyiamcatho00ches-0-r2` | 99.74% | 99.74% | 4 |  | fr 5/1 | yes |
+| `ia-thingwhyiamcatho00ches-0` | 99.74% | 99.74% | 4 |  | fr 5/1 | yes |
+
+**Only one book changes status: Furfey, *The Mystery of Iniquity*, 99.52% to 99.49%.** Its accented unread words are zévytes, yvxwós (Greek read as accented Latin letters), Kraków, Ouvriére and others. Everything else stays at or above 99.5%; the closest are `ia-gkcasmcbeingcoll0000gkch` (99.52%) and Fichter (99.55%). `tests/test_transcribed_scans.py` lists Furfey in `BELOW_GATE_V2`; the list must stay true. The earlier proposal for note marks, symbols and glued digits (`gate-damage-2026-11`) is separate and still the owner's to decide.
+
+For the other scans the Greek exposure is unknown from the CPU: only Furfey (11 Greek words, leaves 90, 91, 176, 184, 187, 189) and the councils have OCR-2 output. The full sweep is a GPU job for the runner.
 
 ## OCR engines
 
-- **Archive.org's OCR does not output Greek at all**: Percival's whole djvu.xml has 0 Greek letters; Greek comes out as Latin letters and symbols (hosted Furfey, leaf 176: "yvxwós dv0pozos" for ψυχικὸς ἄνθρωπος).
-- **Tesseract here has `deu eng fra ita lat osd` only** (WSL). Greek needs `grc` (and `ell`), Hebrew `heb`: a download of the tessdata files (a few MB each, from the Tesseract project's tessdata repository). **Proposed, not fetched.**
-- **OCR-2 (Unlimited-OCR-2) reads polytonic Greek.** Its cached outputs (already run, no GPU needed to look): Percival 142 of 286 cached pages, 1,006 Greek words (e.g. γεννηθέντα, ὁμοούσιον, ἀγένητος); Furfey 11 words on 6 pages; Reeves 21; Schroeder 6; no Hebrew anywhere. Spot check against the page image: Furfey leaf 176 reads "ψυχικὸς ἄνθρωπος", matching the print. OCR-2's Greek still counts as unread until a person checks it; its accuracy over a whole page is not measured here. I did not start the OCR-2 server or queue a job: the cached outputs answer the question. A full Greek accuracy measure on Percival's notes is a job for the runner when the GPU is free.
+- Archive.org's OCR outputs no Greek letters (Percival's djvu has 0). Tesseract here has `deu eng fra ita lat osd`; the downloaded packs add `grc`, `heb` and the rest above.
+- OCR-2 reads polytonic Greek (cached: Percival 142 pages, 1,044 Greek tokens over all cached books; Furfey 11 words, leaf 176 checked against the image). The peer's Tesseract `eng+grc` trial read 109 Greek tokens on 40 Percival pages.
+- Whichever engine reads Greek, its Greek counts as unread until checked or found in a list.
 
-## Impact on hosted works (CPU re-score)
+## Method for the councils-hosting session
 
-`rescore-hosted.jsonl` covers all 26 hosted scan records with a text and a score. **None drops below the gate on the text as hosted.** Reason: the hosted text contains Greek script in only two editions (Butler's *Eulalia*, 2 words; Meyer, 2 words), and every one was checked by hand (hand fixes or verified words): both stay at 100.00% and 99.98%. Counting the script changes no hosted score.
+Take the Greek from OCR-2 or Tesseract `grc` for the note lines, list the distinct forms, draw the `foreignWords` `grc` sample with `--sample`, check it on the page images, and record any wrong form. The score reports Greek separately in `readGate.scripts.grc`; run with `--lang-vocab` to let SBLGNT, LXX and the other lists read the common words first.
 
-The real exposure is not visible in the hosted text: archive.org's OCR turns Greek into Latin-looking junk, which the gate scored as Latin words. Where OCR-2's cache exists I compared:
+## Order of work
 
-| Hosted work | Greek words per OCR-2 | Effect |
-|---|---|---|
-| Furfey, *The Mystery of Iniquity* (99.52%, 282 of 58,909 unread; allowed 294) | 11 on leaves 90, 91, 176, 184, 187, 189 | The hosted text prints them as junk ("zAovovos", "rrovovor", "zévytes", "yvxwós dv0pozos"). Some are flagged, some (zévytes, yvxwós) were counted as read. With the Greek correct but unchecked the overall rate is 99.50% to 99.51%, on the edge; under `each` the Greek script is at 0% until the 11 words are checked. **The hosted Furfey text prints wrong Greek today.** |
-| Fichter, Grant, Cassidy | 0 | no change |
-| Walsh *Teresa*, Huber (not hosted) | 0 | no change |
-
-For the other hosted scans (Chesterton, Gilbert, Haas, Moore, Walsh *High Points*, and the rest) no OCR-2 output is cached, so whether their scans carry Greek is **unknown from the CPU alone**. Proposal: have the runner OCR-2 those scans (GPU, after Kraken) and count Greek and Hebrew in the result; that is the only reliable detector. Percival and Schroeder are not hosted; the councils scope (English canons, no notes) leaves Percival's Greek out of the text, but if notes are ever hosted, 1,006 Greek words need checking.
-
-Decisions the owner has: `each` or `overall`; whether the hosted Furfey Greek is corrected and verified (11 words), or the text is held; approval of the OCR-2 sweep of the other hosted scans; and approval of any Greek or Hebrew vocabulary source and of the `grc`/`heb` tessdata download. Hosted status is unchanged by this PR.
-
-## Method for the councils-hosting session (Percival's notes)
-
-Use `foreignWords` `grc` for Greek in script: take OCR-2's Greek for the note lines (archive.org's has none), list the distinct forms, draw the sample with `--sample`, check it on the page images, and record any wrong form; or put checked words in `verifiedWords`. The score then reports Greek separately in `readGate.scripts.grc`.
+1. This PR: counting, language guess, reporting, optional list hooks, tests, rules, this analysis. No list or dictionary is a dependency.
+2. After approval: commit the four committable word lists (with `manifest.json` and attribution), wire the Greek second-OCR pass behind the engine guard, and re-score.

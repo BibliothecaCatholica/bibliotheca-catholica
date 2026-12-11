@@ -1,6 +1,7 @@
 """Upload one approved batch of `data/r2-manifest.json` to the R2 bucket `bibliotheca-files`. Dry run by default.
 
     python3 tools/r2_upload.py --batch batch-1             # dry run: what would be uploaded, and the projected size
+    python3 tools/r2_upload.py --batch batch-1 --kind epub  # only the EPUBs of the batch (add --apply)
     python3 tools/r2_upload.py --batch batch-1 --apply     # upload, verify each object's SHA-256, record it
     python3 tools/r2_upload.py --delete pdf/ia-x.pdf --apply   # roll back one object and clear its record
     python3 tools/r2_upload.py --usage                     # the bucket's current size and object count
@@ -125,19 +126,21 @@ def batch_files(manifest, batch):
     return [(it, f) for it in items for f in it['files']]
 
 
-def plan(manifest, batch):
+def plan(manifest, batch, kind=None):
     """[(item, file, action)] where action is 'upload' or 'skip' (already recorded)."""
     out = []
     for it, f in batch_files(manifest, batch):
+        if kind and f['kind'] != kind:
+            continue
         check_key(f['key'])
         done = f.get('upload') and f['upload'].get('verified') and (not f.get('sha256') or f['upload']['sha256'] == f['sha256'])
         out.append((it, f, 'skip' if done else 'upload'))
     return out
 
 
-def apply(manifest, batch, client, download=None, today=None, log=print):
+def apply(manifest, batch, client, download=None, today=None, log=print, kind=None):
     uploaded = 0
-    for it, f, action in plan(manifest, batch):
+    for it, f, action in plan(manifest, batch, kind):
         if action == 'skip':
             log(f'skip    {f["key"]} (recorded {f["upload"]["at"]})')
             continue
@@ -196,6 +199,7 @@ def client_from_env(manifest, lookup=account_from_api):
 def main(argv=None, client=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--batch', help='the manifest batch to upload (required for an upload)')
+    ap.add_argument('--kind', choices=('epub', 'pdf', 'scan'), help='only this kind of file in the batch (for example --kind epub: the files we hold, no downloads)')
     ap.add_argument('--apply', action='store_true', help='really upload (or delete); without it, a dry run')
     ap.add_argument('--delete', metavar='KEY', help='delete one object (roll back) and clear its upload record')
     ap.add_argument('--usage', action='store_true', help='print the bucket size and object count (read only)')
@@ -216,7 +220,7 @@ def main(argv=None, client=None):
             return 0
         if not a.batch:
             ap.error('--batch is required (an upload is always one named, owner-approved batch)')
-        steps = plan(manifest, a.batch)
+        steps = plan(manifest, a.batch, a.kind)
         todo = [(it, f) for it, f, act in steps if act == 'upload']
         stored = sum(f['upload']['bytes'] for it in manifest['items'] for f in it['files'] if f.get('upload'))
         add = sum(f['bytes'] or 0 for _, f in todo)
@@ -229,7 +233,7 @@ def main(argv=None, client=None):
             return 0
         if stored + add > manifest['freeTierBytes']:
             raise Failed(f'{a.batch} would take R2 past the free tier ({(stored + add) / 1e9:.2f} GB); stop and ask the owner')
-        n = apply(manifest, a.batch, client or client_from_env(manifest))
+        n = apply(manifest, a.batch, client or client_from_env(manifest), kind=a.kind)
         print(f'{a.batch}: {n / 1e9:.2f} GB uploaded and verified; data/r2-manifest.json records each object. Commit it.')
         return 0
     except Failed as e:

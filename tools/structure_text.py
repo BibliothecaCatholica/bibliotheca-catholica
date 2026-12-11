@@ -116,7 +116,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   ('loss-and-gain', 'pg-24574'), ('lord-world', 'pg-14021'), ('come-rack', 'pg-15992'), ('the-coward', 'fp-20170322'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
-                  ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2')):
+                  ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
+                  ('furfey-mystery-of-iniquity', 'ia-mysteryofiniquit00furf'), ('outline-of-sanity', 'ia-outlineofsanity0000ches')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

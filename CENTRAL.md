@@ -57,7 +57,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 5 (#239, #246, #252, #255, branch `claude/project-thread-fuc3mz`)
 
-- 17 editions mapped; batch 4 untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Owner decision December 11: gated scan transcriptions get chapter pages; the builder now accepts `ocr-transcription`. Batch 5: Cassidy, Fichter, Walsh High Points. Scan books whose OCR lost the headings (The Thing) stay reader-only. Maps only; no words or CSS. Advent editions after December 24.
+- 19 editions mapped; batch 4 untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Owner decision December 11: gated scan transcriptions get chapter pages; the builder now accepts `ocr-transcription`. Batch 5: Cassidy, Fichter, Walsh High Points, Furfey, Outline of Sanity. Scan books whose OCR lost the headings (The Thing, Resurrection of Rome, Generally Speaking, Haas, Moore, Grant) stay reader-only; list in HOLDS. Maps only; no words or CSS. Advent editions after December 24.
 
 ## Open items
 

@@ -133,7 +133,10 @@ def vocabulary():
         t = Path(f).read_text(encoding='utf-8', errors='replace')
         c.update(w.lower() for w in WORD.findall(t))
         c.update(norm_word(w) for w in SCRIPT_ANY.findall(t))  # Greek and Hebrew of proofread texts (never collides with a Latin key)
-    return add_script_forms(dict(c))
+    V = add_script_forms(dict(c))
+    if COMMITTED_LISTS.is_dir():  # the repository's own word lists (tools/lang/SOURCES.md): the only lists CI uses
+        load_lang_vocab(COMMITTED_LISTS, V)
+    return V
 
 
 def add_script_forms(V):
@@ -146,6 +149,7 @@ def add_script_forms(V):
 # Optional word lists by language, kept outside the repository's CI path: LANG_WORDS[lang] is a set of folded words and
 # LANG_CHECK[lang] a list of functions (a Hunspell dictionary). Empty unless --lang-vocab is given, so the scorer runs
 # unchanged in CI. A word found here in a passage detected as that language counts as read (docs/research/greek-hebrew-gate-2026-12/).
+COMMITTED_LISTS = ROOT / 'tools/lang'
 LANG_WORDS = {}
 LANG_CHECK = {}
 LANG_SOURCES = []
@@ -171,7 +175,7 @@ def load_lang_vocab(path, V):
             continue
         used.append(f.name)
     add_script_forms(V)
-    LANG_SOURCES[:] = used
+    LANG_SOURCES.extend(u for u in used if u not in LANG_SOURCES)
     return used
 
 

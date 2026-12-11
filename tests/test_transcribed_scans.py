@@ -599,6 +599,42 @@ class Languages(unittest.TestCase):
         self.assertEqual((rg['scorerVersion'], rg['languages']['fr']['readRate'], rg['languages']['en']['words']), (2, 0.95, 960))
 
 
+class CommittedLists(unittest.TestCase):
+    """The four word lists in tools/lang (owner decision, December 11, 2026) are the only lists CI uses."""
+    LANG = ROOT / 'tools/lang'
+
+    def test_every_list_is_in_the_sources_file_and_the_manifest(self):
+        man = json.loads((self.LANG / 'manifest.json').read_text(encoding='utf-8'))
+        sources = (self.LANG / 'SOURCES.md').read_text(encoding='utf-8')
+        files = sorted(p.name for p in self.LANG.glob('*.txt'))
+        self.assertEqual(files, ['grc-lxx-swete.txt', 'grc-sblgnt.txt', 'heb-wlc.txt', 'la-vulgate.txt'])  # no share-alike or Hunspell list
+        for f in files:
+            self.assertIn(f, sources)
+            words = (self.LANG / f).read_text(encoding='utf-8').split('\n')[:-1]
+            name = f.split('-', 1)[1][:-4]
+            self.assertEqual((len(words), man[name]['committable']), (man[name]['words'], True), f)
+            self.assertEqual(words, sorted(set(words)), f)
+        for needle in ('CC BY 4.0', 'MIT', 'public domain', 'sblgnt.com'):
+            self.assertIn(needle, sources)
+
+    def test_lists_are_in_the_comparison_form(self):
+        for f, rx in (('grc-sblgnt.txt', T.SCRIPTS['grc']), ('grc-lxx-swete.txt', T.SCRIPTS['grc']), ('heb-wlc.txt', T.SCRIPTS['heb'])):
+            for w in (self.LANG / f).read_text(encoding='utf-8').split('\n')[:-1]:
+                self.assertEqual(w, T.norm_word(w), (f, w))
+                self.assertTrue(rx.fullmatch(w), (f, w))
+
+    def test_the_vocabulary_reads_scripture_words_from_the_lists_only(self):
+        V = HOSTED_V
+        self.assertTrue(T.script_read('λόγος', V, set()))              # John 1:1, in SBLGNT
+        self.assertTrue(T.script_read('ἀρχῇ', V, set()) or T.script_read('ἀρχή', V, set()))
+        self.assertTrue(T.script_read('בְּרֵאשִׁית', V, set()))           # Genesis 1:1, in the WLC
+        self.assertTrue(T.script_read('בראשית', V, set()))             # unpointed reading of the same word
+        self.assertFalse(T.script_read('πειρονδῶς', V, set()))          # an OCR misread no list has
+        self.assertIn('vulgate', ' '.join(T.LANG_SOURCES))
+        self.assertTrue(T.read_in_language('Dominus', 'la'))
+        self.assertFalse(T.read_in_language('Dominus', 'fr'))           # only in a passage of that language
+
+
 def read_languages_detect(text):
     import read_languages
     return read_languages.detect_text(text)

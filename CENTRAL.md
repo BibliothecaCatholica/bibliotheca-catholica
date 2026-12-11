@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-10, Claude (Claude Code): chapter maps batches 1 to 3 (#239, #246, branch `claude/project-thread-fuc3mz`)
+
+- Callista, Barbarism of Berlin, Jesuit Martyrs, Footsteps at the Lock, Fabiola, Appetite of Tyranny (merged); then The World's Debt and Utopia of Usurers. Maps only; no words or CSS changed. 77 left in HOLDS: 26 are IA scan transcriptions the builder refuses, and about 5 novels have untitled chapters; both need an owner decision. Advent editions after December 24.
+
 ### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
 
 - Data only: `rightsBasis: pd-date` on 13 older hosted Chesterton editions (the Incredulity IA link stays link only); a first-publication year added to four notes that lacked one (Everlasting Man 1925, Innocence 1911, Thursday 1908, Francis 1923, from `chesterton-hostable-2026-11-15.csv`). The owner reviews it: it is a recorded rights fact.
@@ -56,10 +60,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - docs/DESIGN.md is now one system description (underline only in running prose); docs/design-audit.md is the ledger, one row per page type: resume at the first `○` row. Isidore Index and reading-room rows reworked.
 - Not yet done: one token stylesheet replacing the layered files, and the remaining ledger rows. PRs 233 and 234 wait on the owner's merge OK.
-
-### 2026-12-10, Claude (Claude Code): site polish PR 1 (branch `claude/project-thread-roupn7`)
-
-- `styles/system.css` (calm, polish and library-desk layers folded into one; see docs/DESIGN.md "Links, buttons, and rows"): gold-ringed icons, gold rule on plain heads, serif for read text, author column alignment, dark primary button. CSS only; Advent data untouched. Next: saint and author pages, reading room, reader.
 
 ## Open items
 

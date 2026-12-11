@@ -118,6 +118,9 @@ PART_D={
     'footsteps-at-the-lock':{'about':'Faded Page #20090501: first published in 1928 (London: Methuen). Twenty-five chapters, divided as the hosted text heads them; the transcriber’s notes at the end stay in the reader. No words were changed.'},
     'fabiola':{'about':'Project Gutenberg #62254: first published in 1854; the transcribed copy is the illustrated edition (Benziger Brothers, 1886). Fifty-six chapters in three parts, divided as the hosted text heads them; the prefaces stay in the reader. No words were changed.'},
     'appetite-of-tyranny':{'about':'Project Gutenberg #11605: first published in 1915. The introduction and four chapters, divided as the hosted text heads them; the “Letters to an Old Garibaldian” print no heading of their own and stay with the last chapter. No words were changed.'},
+    # Chapter maps batch 3 (December 10, 2026).
+    'walsh-worlds-debt-catholic-church':{'about':'Project Gutenberg Australia #1100451: first published in 1924 (Boston: The Stratford Company). Fifteen chapters, divided as the hosted text heads them; the preface and the notes at the end stay in the reader. No words were changed.'},
+    'utopia-usurers':{'about':'Project Gutenberg #2134: first published in 1917. “A Song of Swords,” the nine essays of “Utopia of Usurers” as the book numbers them, and eighteen further essays, numbered here in the order the contents lists them. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

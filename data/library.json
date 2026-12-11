@@ -6693,6 +6693,47 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "ayscough-faustula",
+      "title": "Faustula",
+      "author": "John Ayscough",
+      "category": "Fiction",
+      "tradition": "Catholic tradition",
+      "description": "John Ayscough's 1912 novel of Rome in the fourth century, in three parts, about Faustula, the daughter of a Roman gentleman, and the pagan and Christian households that shape her.",
+      "about": [
+        "Faustula, by John Ayscough, was first published in 1912 by Benziger Brothers (New York, Cincinnati and Chicago). It is public domain in the United States as a work first published in 1912. This is a transcription of the Cornell University Library copy at the Internet Archive.",
+        "The author dedicates the book to the Lady Glenconner of Wilsford Manor on Salisbury Plain, and tells her that it is no English book: its story belongs to a time more than fifteen hundred years before he wrote, in Rome. The novel has forty-seven chapters in three parts, with chapter numbers and no chapter titles. It opens in October on the Aventine, with the Roman gentleman Faustulus walking home from the baths, and it ends with the Vestals and the Christians of the city in the years around the death of the emperor Julian."
+      ],
+      "excerpt": {
+        "editionId": "ia-cu31924013588847",
+        "note": "The opening of the first chapter, from the hosted 1912 text.",
+        "text": "THE October sun was within half an hour of its setting when Faustulus came out of the Decian Baths, on the Aventine, and began his leisurely saunter homewards."
+      },
+      "contents": [
+        "First Part (Chapters I to XVII)",
+        "Second Part (Chapters XVIII to XXVIII)",
+        "Third Part (Chapters XXIX to XLVII)"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "1912",
+      "editions": [
+        {
+          "id": "ia-cu31924013588847",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1912)",
+          "source": "https://archive.org/details/cu31924013588847",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1912 (New York, Cincinnati and Chicago: Benziger Brothers); the scan is the Cornell University Library copy of that printing. Transcribed by Bibliotheca Catholica from the scan: running heads and page numbers removed, the 47 chapter headings kept (each chapter heading was a first line the OCR treated as a running head), 399 hand fixes against the page images (stray marks the OCR left in the dashes and quotations, l and ll misread as U, misreadings of names and common words, and a few lines of debris dropped), 179 names and words checked against the images (Roman and Latin names, kept as printed), and a second OCR (Tesseract) that supplied lines where it read more words (602 lines). All 86,548 words are known words or checked names (100.00% of words read), but the read gate is a floor and not proofreading: a wrong word that is a real word passes it. A few chapter openings lose their first words, which the printer set as a large capital or in small capitals and the OCR did not read (the openings of chapters XXII, XXIII and XXXIV). Not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Faustula",
+          "text": "data/texts/ia-cu31924013588847.txt",
+          "sha256": "f09c5c9f042724d53b13bb33ca281bc3b4307b810e661b2ac698a46216e03297"
+        }
+      ]
     }
   ],
   "series": [

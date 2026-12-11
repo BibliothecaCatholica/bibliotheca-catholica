@@ -26,11 +26,11 @@ class Covers(unittest.TestCase):
             svg = (ROOT / 'assets/covers' / (ed + '.svg')).read_text()
             self.assertEqual(svg, C.edition_cover(w, e, shared) + '\n', ed)  # the source is current
             self.assertEqual(hashlib.sha256(svg.encode()).hexdigest(), row['svg'], ed)
-            for kind, f in (('webp', ed + '.webp'), ('og', ed + '-og.jpg')):
+            for kind, f in (('webp', ed + '.webp'), ('og', ed + '-og.jpg'), ('epub', ed + '-epub.jpg')):
                 self.assertEqual(hashlib.sha256((ROOT / 'assets/covers' / f).read_bytes()).hexdigest(), row[kind], ed + ' ' + kind)
             self.assertEqual(row['work'], w['id'])
         self.assertEqual(sorted(p.name for p in (ROOT / 'assets/covers').iterdir()),
-                         sorted(n for ed in M['covers'] for n in (ed + '.svg', ed + '.webp', ed + '-og.jpg')))
+                         sorted(n for ed in M['covers'] for n in (ed + '.svg', ed + '.webp', ed + '-og.jpg', ed + '-epub.jpg')))
 
     def test_covers_are_typographic_and_tell_volumes_apart(self):
         for ed in M['covers']:

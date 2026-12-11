@@ -64,6 +64,25 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+RELATORS = (('translator', 'trl'), ('editor', 'edt'), ('illustrator', 'ill'), ('adapter', 'adp'))
+
+
+def extra_metadata(w, e):
+    """Descriptive metadata from the catalogue (never from the text): the edition's contributors with MARC roles where
+    the role is a plain one, the catalogue category as the subject, and the work's description."""
+    out = []
+    for n, c in enumerate(e.get('contributors') or []):
+        out.append('<dc:contributor id="c%d">%s</dc:contributor>' % (n + 1, E(c['name'])))
+        rel = next((code for word, code in RELATORS if c.get('role', '').startswith(word)), None)
+        if rel:
+            out.append('<meta refines="#c%d" property="role" scheme="marc:relators">%s</meta>' % (n + 1, rel))
+    if w.get('category'):
+        out.append('<dc:subject>' + E(w['category']) + '</dc:subject>')
+    if w.get('description'):
+        out.append('<dc:description>' + E(w['description']) + '</dc:description>')
+    return ''.join(out)
+
+
 def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == work)
@@ -80,8 +99,8 @@ def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
 
     docs = []  # (id, file, title, xhtml, blocks it carries)
     # The edition cover (design C; tools/covers.py), first in the book.
-    cover = (ROOT / 'assets/covers' / (edition + '.webp')).read_bytes()
-    docs.append(('cover', 'cover.xhtml', 'Cover', xhtml('Cover', '<section epub:type="cover" class="cover"><img src="cover.webp" alt="Cover of '
+    cover = (ROOT / 'assets/covers' / (edition + '-epub.jpg')).read_bytes()  # JPEG: a core EPUB media type, unlike WebP
+    docs.append(('cover', 'cover.xhtml', 'Cover', xhtml('Cover', '<section epub:type="cover" class="cover"><img src="cover.jpg" alt="Cover of '
                  + E(w['title']) + ' by ' + E(w['author']) + '"/></section>'), []))
     first_ch = S['chapters'][0]['heading']
     moved = (S.get('presentation') or {}).get('front', [])  # step 2b: e.g. the proofreader's credit, with the notices
@@ -142,11 +161,11 @@ def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
            '<dc:identifier id="uid">' + uid + '</dc:identifier><dc:title>' + E(w['title']) + '</dc:title>'
            '<dc:creator>' + E(w['author']) + '</dc:creator><dc:language>en</dc:language>'
            '<dc:source>' + E(e['source']) + '</dc:source><dc:rights>' + E(e['rights']) + '</dc:rights>'
-           '<dc:publisher>Bibliotheca Catholica</dc:publisher>'
+           '<dc:publisher>Bibliotheca Catholica</dc:publisher>' + extra_metadata(w, e) +
            '<meta property="dcterms:modified">2026-11-14T00:00:00Z</meta></metadata><manifest>'
            '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>'
            '<item id="css" href="style.css" media-type="text/css"/>'
-           '<item id="cover-image" href="cover.webp" media-type="image/webp" properties="cover-image"/>'
+           '<item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'
            + ''.join('<item id="%s" href="%s" media-type="application/xhtml+xml"/>' % (did, fn) for did, fn, t, d, i in docs)
            + '</manifest><spine>' + ''.join('<itemref idref="%s"/>' % did for did, fn, t, d, i in docs) + '</spine></package>\n')
     ET.fromstring(opf.encode('utf-8'))
@@ -165,7 +184,7 @@ def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
         put('OEBPS/content.opf', opf)
         put('OEBPS/nav.xhtml', navdoc)
         put('OEBPS/style.css', CSS)
-        put('OEBPS/cover.webp', cover, store=True)
+        put('OEBPS/cover.jpg', cover, store=True)
         for did, fn, t, doc, ids in docs:
             put('OEBPS/' + fn, doc)
     data = buf.getvalue()

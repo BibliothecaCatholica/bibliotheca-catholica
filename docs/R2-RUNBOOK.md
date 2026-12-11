@@ -73,3 +73,9 @@ CLOUDFLARE_API_TOKEN=proxy-injected python3 tools/r2_upload.py --usage
 prints the object count and stored size against the 10 GB free tier (read only). The Cloudflare dashboard shows the same under
 R2, `bibliotheca-files`, Metrics. Class A (writes) and Class B (reads) operations also have monthly free allowances; one batch
 uses about two operations per file.
+
+## EPUBs and typeset PDFs
+
+- `python3 tools/r2_upload.py --batch batch-1 --kind epub --apply` uploads only the EPUBs of a batch (files we hold, no downloads); `--kind pdf` is the scan PDFs, which download from archive.org (each redirect host must be in the environment's allowed hosts).
+- `python3 tools/publish_pdfs.py <edition>... --apply` builds a typeset PDF from the published EPUB (`tools/build_pdf.py`), uploads it to `pdf/<work>-<edition>.<sha256[:12]>.pdf`, verifies it, and records it in `data/pdfs.json`. `--rebuild` replaces a recorded one. The build then adds `url` (EPUB) and `pdf` to `data/epubs.json`, and work pages link them; a PDF whose EPUB changed drops out until rebuilt.
+- Output goes to `/tmp/bc-pdf-build`, never inside the repository (the HTML tests scan the tree).

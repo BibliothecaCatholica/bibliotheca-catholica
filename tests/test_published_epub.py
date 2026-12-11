@@ -53,7 +53,13 @@ class PublishedEpub(unittest.TestCase):
                 # notes, verbatim, in the notice appendix (tools/build_epub.py copies the blocks before the first chapter)
                 # (the first block may sit in the appendix and the rest in the front matter, so each block is checked)
                 rec = json.loads((ROOT / 'data/sources' / (ed + '.json')).read_text())
-                for block in rec['sourceNotice'][:600].split('\n\n')[:-1]:
+                if rec.get('kind') == 'ocr-transcription':  # a scan transcription (chapter maps batch 5, December 11, 2026): the
+                    # notice is the header of our own transcription, the blocks before its START marker, kept verbatim
+                    raw = (ROOT / 'data/texts' / (ed + '.txt')).read_text(encoding='utf-8')
+                    notice = raw.split('*** START OF THE TRANSCRIPTION ***')[0].strip()
+                else:
+                    notice = rec['sourceNotice'][:600]
+                for block in notice.split('\n\n')[:-1]:
                     if ' '.join(block.split()) in heads(ed):
                         continue  # a source with no header of its own (eBible, November 21, 2026): its notice is the
                         # text's opening, where a mapped chapter heading is shown as the chapter's title instead

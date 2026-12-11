@@ -639,7 +639,7 @@ window.withPageArt=function(k,h){var A=window.SITE_COPY&&window.SITE_COPY.pageAr
 function section(k,focus){
   var s=SECTIONS[k];var R=D.resources.filter(function(r){return r.section===k});var cats=[];R.forEach(function(r){if(cats.indexOf(r.category)<0)cats.push(r.category)});
   var h=window.withPageArt(k,'<div class="page-head"><div class="eyebrow">'+esc(s.e)+'</div><h1>'+esc(s.t)+'</h1><p class="lede">'+esc(s.d)+'</p></div>');
-  if(k==='magisterium')h+='<p class="councils-link"><a class="btn ghost" href="/councils/">The 21 Ecumenical Councils</a> <span class="small">From Nicaea to Vatican II, in order, with what each one settled.</span></p>';
+  if(k==='magisterium')h+='<p class="councils-link"><a href="/councils/">The 21 Ecumenical Councils</a> <span class="small">From Nicaea to Vatican II, in order, with what each one settled.</span></p>';
   if(k==='magisterium')h+='<p><a class="btn" href="#/library/Magisterium">Read individual Church documents</a></p>';
   if(k==='magisterium')h+='<div class="callout">For the authoritative text of any papal or curial document, <a href="https://www.vatican.va/content/vatican/en.html" target="_blank" rel="noopener">vatican.va</a> is always the primary source; the other links here are convenient mirrors and finding aids.</div>';
   if(k==='prayers'){h+=prayersJump()+dailyPanel(R)+prayersBlock();R=R.filter(function(r){return r.category!=='Daily'});cats=cats.filter(function(c){return c!=='Daily'});}

@@ -2,7 +2,7 @@
 
 Read AGENTS.md and this file at session start. Read detailed references only for the task at hand. Update this file in place at handoff. Cap (owner rule change, November 14, 2026): handoff entries of at most 5 lines, the 3 newest only, and under 80 lines in all (`tests/test_central.py`). No separate dated report files for handoffs. No secrets, reader notes, or private account records here.
 
-Updated December 10, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
+Updated December 11, 2026 (America/Chicago). This is the shared site implementation handoff; the rules are in AGENTS.md (including what to do when an instruction file and the code disagree). Organization agents use the private `bibliotheca-ops` README for cross-channel routing, editorial coordination, and approval records.
 
 ## Project and authority
 
@@ -47,9 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-10, Claude (Claude Code): chapter maps batches 1 to 3 (#239, #246, branch `claude/project-thread-fuc3mz`)
+### 2026-12-11, Claude (Claude Code): Latin beside English, Wisdom pilot (draft PR, branch `claude/project-thread-6xzs6m`)
 
-- Callista, Barbarism of Berlin, Jesuit Martyrs, Footsteps at the Lock, Fabiola, Appetite of Tyranny (merged); then The World's Debt and Utopia of Usurers. Maps only; no words or CSS changed. 77 left in HOLDS: 26 are IA scan transcriptions the builder refuses, and about 5 novels have untitled chapters; both need an owner decision. Advent editions after December 24.
+- `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
+- Reader: "Show the Latin" toggle in Aa for Wisdom only. Needs the owner's review as a new hosted Latin text; Ecclesiasticus needs a versification map (29:35).
 
 ### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
 

@@ -1,0 +1,680 @@
+{
+  "id": "ia-sevenecumenicalc00perc-nicaea-ii",
+  "kind": "ocr-transcription",
+  "title": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sevenecumenicalc00perc",
+      "url": "https://archive.org/details/sevenecumenicalc00perc",
+      "year": 1900,
+      "publisher": "New York :, Oxford : Scribners, Parker",
+      "ocr": "sevenecumenicalc00perc_djvu.xml",
+      "ocrSha256": "2628eaae96b458541a1d5f5d498bf6cc04033a8256593f814bd2c3855a6b029d",
+      "leaves": [
+        562,
+        628
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4459,
+          "tesseract": 195
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 109 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (195 of 4654 lines).",
+  "words": 42565,
+  "unknownWords": 76,
+  "readRate": 0.9982,
+  "flaggedBlocks": 58,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "Ieene."
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "Hadkian."
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Elenclius."
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "(Ecumeniques,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "acknowledgeth,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Bhehns;"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "“latry”"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Xinpzvw,",
+        "SoviWw,"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "abadh",
+        "abadh,",
+        "(abadh)",
+        "(abadh)"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Mendham"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "stan"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "(efiaraico'iirj)"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Mendham"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "{olKovojxiav)"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Catho-;"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Cubuclesius)"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Mendham"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Mendham"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "WOl'CiS",
+        "YPfyopwp",
+        "Gela"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "pseudosyllogus,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Mendham"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Blachernae,"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "thisfol-"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Sylseum,"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Blachernse"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "foreswear"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Gemistius"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "TLuNTEKHY"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Symbolici"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Qusestio"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Qusestio"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Qutestio"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "ive"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "loccdis)"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "ceconomus,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "(Eeonomi"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "ceconomi",
+        "oeconomus,",
+        "ceconomus",
+        "ceconomi"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "ceconomi"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "(Eeononius,"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Quajst,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Qusest."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Bev."
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "preeficiendorum"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "exxiij."
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Bev.'",
+        "Bev."
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "Bev."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "ct"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Godprotected",
+        "stigmatise"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "¢épw",
+        "Kupco",
+        "TrpoaitvpS),",
+        "(irpocricvvricrLv)",
+        "Kvvriaov)"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "irvcvpiari",
+        "\\arpela<;)?",
+        "(eVt"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "(avfifiacrikeiKov"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Xlth.,"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Pontificalis),"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Vlth."
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Praslatorum"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Fortnn."
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "l'at.",
+        "Bellar-"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Csesarini"
+      ]
+    }
+  ],
+  "corrections": 33,
+  "correctionList": [
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "cirea",
+      "reading": "circa"
+    },
+    {
+      "ocr": "xxij",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "Aneyra",
+      "reading": "Ancyra"
+    },
+    {
+      "ocr": "Aneyra",
+      "reading": "Ancyra"
+    },
+    {
+      "ocr": "hishop",
+      "reading": "bishop"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "memoiy",
+      "reading": "memory"
+    },
+    {
+      "ocr": "arjd",
+      "reading": "arid"
+    },
+    {
+      "ocr": "wbich",
+      "reading": "which"
+    },
+    {
+      "ocr": "biddiug",
+      "reading": "bidding"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "besecch",
+      "reading": "beseech"
+    },
+    {
+      "ocr": "helongs",
+      "reading": "belongs"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "Wliom",
+      "reading": "Whom"
+    },
+    {
+      "ocr": "xxxviij",
+      "reading": "xxxviii"
+    },
+    {
+      "ocr": "Wlienever",
+      "reading": "Whenever"
+    },
+    {
+      "ocr": "Paut",
+      "reading": "Pant"
+    },
+    {
+      "ocr": "sliall",
+      "reading": "shall"
+    },
+    {
+      "ocr": "xxvj",
+      "reading": "xxvi"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "writteu",
+      "reading": "written"
+    },
+    {
+      "ocr": "Wlioever",
+      "reading": "Whoever"
+    },
+    {
+      "ocr": "eontributed",
+      "reading": "contributed"
+    },
+    {
+      "ocr": "xxviij",
+      "reading": "xxviii"
+    },
+    {
+      "ocr": "xlij",
+      "reading": "xlii"
+    },
+    {
+      "ocr": "xliij",
+      "reading": "xliii"
+    },
+    {
+      "ocr": "lxij",
+      "reading": "lxii"
+    },
+    {
+      "ocr": "xvij",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "xxvij",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "xvij",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "xlvij",
+      "reading": "xlvii"
+    }
+  ],
+  "text": "data/texts/ia-sevenecumenicalc00perc-nicaea-ii.txt",
+  "sha256": "cb8757882324d7a98b361eb0b779c25d783f56e18a120e1cdf12b4aa6f6c8b4b",
+  "checked": "2026-12-11",
+  "verifiedWords": [
+    "Abbati",
+    "Allemanic",
+    "Angelbert",
+    "Annotat",
+    "Antimensia",
+    "Archpresbyter",
+    "Aristenus",
+    "Balsamon",
+    "Bertinus",
+    "Bibliothetius",
+    "Binius",
+    "Binius's",
+    "Buckley's",
+    "Calcuth",
+    "Carolingian",
+    "Cartophylaceum",
+    "Chalkoprateia",
+    "Chartophylax",
+    "Chorepiscopi",
+    "Chrysopolis",
+    "Conciliabulum",
+    "Concilien",
+    "Conrade",
+    "Consecrat",
+    "Contractus",
+    "Dispt",
+    "Divalis",
+    "Dominatio",
+    "Ducatus",
+    "Ecclesiastici",
+    "Ephesius",
+    "Episcopia",
+    "Episcopium",
+    "Espen",
+    "Euchologion",
+    "Fronton",
+    "Gehenna",
+    "Genebrardus",
+    "Hegumenoi",
+    "Hegumenos",
+    "Hermanus",
+    "Heth",
+    "Hieria",
+    "Hovedon",
+    "Hoverden",
+    "IVth",
+    "Interpretatio",
+    "Jewdaizing",
+    "Kimmel",
+    "Lachanodraco",
+    "Lannoy",
+    "Leontina",
+    "Mansi",
+    "Mansur",
+    "Meizoteroi",
+    "Michaud",
+    "Pastillas",
+    "Pletho",
+    "Politian",
+    "Quinisext",
+    "Regino",
+    "Roisselet",
+    "Sacrosant",
+    "Sacrosyllabus",
+    "Synodicum",
+    "Xth",
+    "abbatum",
+    "adorandis",
+    "adorare",
+    "adorat",
+    "adoratio",
+    "ambon",
+    "amenity",
+    "apocrisarius",
+    "bronzesmith's",
+    "cclxx",
+    "chiefship",
+    "conciliabulum",
+    "consentientibus",
+    "contraria",
+    "contrario",
+    "contribulum",
+    "coropheus",
+    "corrigerentur",
+    "dumtaxat",
+    "ecumenicity",
+    "fabricator",
+    "hegumenos",
+    "hegumenus",
+    "homousios",
+    "iconolatry",
+    "iij",
+    "ij",
+    "impositio",
+    "innovate",
+    "jussio",
+    "latries",
+    "laurata",
+    "laywomen",
+    "noscatur",
+    "paramonarius",
+    "shachah",
+    "superlaudable",
+    "superstitiose",
+    "tricaccabus",
+    "vij",
+    "vj",
+    "xvj",
+    "xxj"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 42565,
+    "unknown": 76,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4459,
+      "tesseract": 195
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 67
+      }
+    },
+    "leavesScored": [
+      562,
+      628
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 109,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  }
+}

@@ -30,3 +30,14 @@ The two Digital Library of India items name their files `<catalog number>-<title
 
 Hand pass to the 99.5% gate on CPU: ask-local (gemma4-agent) for suggestions, the vision pair for doubtful words, crop
 check as review; no frontier text. One run record per title goes here.
+
+## Added 2026-12-11 (owner approved): three more texts
+
+| Hosted edition | Scan | New edition id | Leaves (0-based) | Notes |
+|---|---|---|---|---|
+| peo-trent-1848-r2 | cu31924029369760 (Burns and Oates issue of Waterworth's translation) | ia-cu31924029369760-trent | 274-562 | Bull of Indiction to the Confirmation. Historical essays (leaves 18-270) and the list of prelates and index (563-599) left out. English only; the scan's 1848 page numbers print at the head of each page. Printing year to be read from the title page by the vision pair. |
+| ccel-npnf102-doctrine | selectlibraryofn0002unse (Christian Literature Co., Buffalo, 1887) | ia-selectlibraryofn0002unse-doctrine | 532-616 | On Christian Doctrine only (the City of God is not included); printed pp. about 515-597. Copyright page 1887 seen at leaf 5. |
+| cc-pl24-1845-isaiah-prologue | IA `PatrologiaLatina`, "Patrologia Latina Vol. 24.pdf" (62 MB), PDF pages 13-15 | not queued | - | The tool has no PDF path, and fetching the 62 MB file needs the owner's OK. Needs a small page-render step, then three reads (Tesseract lat, OCR-2, Kraken tuned-05) compared. |
+
+Jobs were queued in the order: Trent, On Christian Doctrine, Jesuit Martyrs, Queen of Seven Swords, The Coward, Footsteps,
+Essays (queue files `a1-` to `a7-`, which the runner takes in name order, ahead of the older `gpu-b` jobs).

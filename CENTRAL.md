@@ -47,9 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-10, Claude (Claude Code): chapter maps batches 1 and 2 (#239, branch `claude/project-thread-fuc3mz`)
+### 2026-12-10, Claude (Claude Code): Chesterton rights basis and footnote audit (branch `claude/project-thread-ogurk6`)
 
-- Callista, Barbarism of Berlin, Jesuit Martyrs (merged), then Footsteps at the Lock, Fabiola (56 chapters, part titles are divisions), Appetite of Tyranny. Maps in `tools/text_pages.py`; no words or CSS changed. 79 left in HOLDS; 26 are IA scan transcriptions that `build_text_pages.build()` refuses (owner decision needed). Advent editions after December 24.
+- Data only: `rightsBasis: pd-date` on 13 older hosted Chesterton editions (the Incredulity IA link stays link only); a first-publication year added to four notes that lacked one (Everlasting Man 1925, Innocence 1911, Thursday 1908, Francis 1923, from `chesterton-hostable-2026-11-15.csv`). The owner reviews it: it is a recorded rights fact.
+- `tools/audit_footnotes.py` lists footnote and page-number debris candidates in our own transcriptions; read-only. Next: the home PC checks them on the page images (home-lab brief, task C3).
 
 ### 2026-12-10, Claude (Claude Code): full design sweep (PR 234, branch `claude/design-sweep-1`)
 

@@ -121,6 +121,11 @@ PART_D={
     # Chapter maps batch 3 (December 10, 2026).
     'walsh-worlds-debt-catholic-church':{'about':'Project Gutenberg Australia #1100451: first published in 1924 (Boston: The Stratford Company). Fifteen chapters, divided as the hosted text heads them; the preface and the notes at the end stay in the reader. No words were changed.'},
     'utopia-usurers':{'about':'Project Gutenberg #2134: first published in 1917. “A Song of Swords,” the nine essays of “Utopia of Usurers” as the book numbers them, and eighteen further essays, numbered here in the order the contents lists them. No words were changed.'},
+    # Chapter maps batch 4 (December 11, 2026).
+    'loss-and-gain':{'about':'Project Gutenberg #24574: first published anonymously in 1848; the transcribed copy is the eighth edition (Burns and Oates, London, 1881). Fifty chapters in three parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. The prefaces stay in the reader. No words were changed.'},
+    'lord-world':{'about':'Project Gutenberg #14021: the file is dated Cambridge, 1907. A prologue and nineteen chapters in three books. The book numbers its chapters but does not title them, so each page is labelled by book and chapter number; no titles were added. No words were changed.'},
+    'come-rack':{'about':'Project Gutenberg #15992: the author’s preface is dated 1912. Thirty-six chapters in four parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. The preface stays in the reader. No words were changed.'},
+    'the-coward':{'about':'Faded Page #20170322: first published in 1912 (St. Louis: B. Herder). Twenty-six chapters in three parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

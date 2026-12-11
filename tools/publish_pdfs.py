@@ -32,6 +32,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('editions', nargs='+')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--rebuild', action='store_true', help='make a new PDF even where one is recorded for this EPUB (a changed PDF layout or notice)')
     ap.add_argument('--out', default='/tmp/bc-pdf-build')
     a = ap.parse_args()
     manifest = json.loads((ROOT / 'data/r2-manifest.json').read_text())
@@ -40,7 +41,7 @@ def main():
     client = r2_upload.client_from_env(manifest) if a.apply else None
     for ed in a.editions:
         e = epubs[ed]
-        if rec['pdfs'].get(ed, {}).get('epubSha256') == e['sha256']:
+        if not a.rebuild and rec['pdfs'].get(ed, {}).get('epubSha256') == e['sha256']:
             print('skip   %s (recorded for this EPUB)' % ed)
             continue
         pdf = build_pdf.build(ed, a.out)

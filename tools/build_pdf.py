@@ -18,15 +18,18 @@ ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
 CSS = """
 @page{size:148mm 210mm;margin:20mm 17mm 22mm}
-@page :first{margin:0}
 @font-face{font-family:'EB Garamond';font-style:normal;src:url(FONTS/ebgaramond-normal-latin.woff2) format('woff2');font-weight:400 800}
 @font-face{font-family:'EB Garamond';font-style:italic;src:url(FONTS/ebgaramond-italic-latin.woff2) format('woff2');font-weight:400 800}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;src:url(FONTS/cormorantgaramond-normal-latin.woff2) format('woff2');font-weight:300 700}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;src:url(FONTS/cormorantgaramond-italic-latin.woff2) format('woff2');font-weight:300 700}
 html{font:10.5pt/1.5 'EB Garamond',Georgia,serif;color:#1d1a17}
 body{margin:0}
 p{margin:0 0 .6em;text-align:justify;hyphens:auto;orphans:2;widows:2}
-.cover{page-break-after:always;height:210mm;width:148mm;margin:0;padding:0}
-.cover img{display:block;width:148mm;height:210mm;object-fit:cover}
+.cover{height:210mm;width:148mm;margin:0;padding:0}
+.cover svg{display:block;width:148mm;height:210mm}
+.reading-heading.toc-head{break-before:page}
 .titlepage{page-break-after:always;text-align:center;padding-top:55mm}
+.titlepage p{text-align:center}
 .titlepage h1{font-weight:400;font-size:25pt;line-height:1.2;margin:0 0 .5em;color:#8b1e2d}
 .titlepage .by{font-variant:small-caps;letter-spacing:.08em;font-size:12pt}
 .titlepage .cross{color:#b08d3c;font-size:16pt;margin:14mm 0}
@@ -64,9 +67,8 @@ def build(edition, out_dir):
     w = next(x for x in lib['works'] if x['id'] == m['work'])
     z = zipfile.ZipFile(ROOT / m['path'])
     files = spine(z)
-    import base64
-    cover = base64.b64encode(z.read('OEBPS/cover.jpg')).decode()
-    parts = ['<section class="cover"><img src="data:image/jpeg;base64,%s" alt=""/></section>' % cover,
+    svg = (ROOT / 'assets/covers' / (edition + '.svg')).read_text(encoding='utf-8')  # vector source: sharp at any size
+    parts = ['<section class="cover">' + svg + '</section>',
              '<section class="titlepage"><h1>%s</h1><p class="by">%s</p><p class="cross">&#10013;</p>'
              '<p class="pub">Bibliotheca Catholica<br/>bibliothecacatholica.com</p></section>' % (E(w['title']), E(w['author']))]
     for f in files:
@@ -75,6 +77,7 @@ def build(edition, out_dir):
         b = body_of(z, f)
         b = re.sub(r'<section epub:type="(chapter)"', '<section class="chapter"', b)
         b = b.replace(' epub:type="frontmatter"', '').replace(' epub:type="backmatter"', '').replace(' epub:type="appendix"', '')
+        b = re.sub(r'<p class="reading-heading">(\s*contents\s*)</p>', r'<p class="reading-heading toc-head">\1</p>', b, flags=re.I)
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
     head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(w['title']), css)
@@ -83,7 +86,8 @@ def build(edition, out_dir):
     import subprocess
     pdf = out_dir / ('%s-%s.pdf' % (m['work'], edition))
     # The cover is its own one-page PDF with no page number; the rest is numbered from the title page.
-    (out_dir / (edition + '-cover.html')).write_text(head + parts[0] + '</body></html>', encoding='utf-8')
+    cover_css = css + '@page{margin:0}html,body{margin:0}'
+    (out_dir / (edition + '-cover.html')).write_text(head.replace(css, cover_css) + parts[0] + '</body></html>', encoding='utf-8')
     (out_dir / (edition + '.html')).write_text(head + ''.join(parts[1:]) + '</body></html>', encoding='utf-8')
     subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '-cover.html')), str(out_dir / (edition + '-cover.pdf')), 'nofooter'], check=True, cwd=ROOT)
     subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf'))], check=True, cwd=ROOT)

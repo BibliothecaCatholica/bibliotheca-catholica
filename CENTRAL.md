@@ -29,7 +29,7 @@ Three repositories: (1) `bibliotheca-catholica` (this one) holds the catalogue, 
 
 As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
-- 207 work records; 152 hosted editions of 147 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
+- 215 work records; 160 hosted editions of 155 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
 - 6,251 sitemap URLs (recounted December 10, 2026); 9,185 tracked files (November 29), most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); the switch waits for the owner's go after December 26. Tests (November 23): 127 Node and 337 Python.
 
 ## Standing decisions

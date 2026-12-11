@@ -797,7 +797,7 @@ def main(spec, cache, measure=None, unlimited=None):
             assert not nonrenewal_problems(e.get('nonRenewal')), (e['edition'], nonrenewal_problems(e.get('nonRenewal')))
             assert e['nonRenewal']['scan'] == e['ia'], e['edition']
         paras, corrections, flagged, words, unknown, meta, xml, info = build(e, cache, V, unlimited)
-        meta_year = int(re.search(r'\d{4}', str(meta.get('date') or e['year'])).group())
+        meta_year = int((re.search(r'\d{4}', str(meta.get('date') or '')) or re.search(r'\d{4}', str(e['year']))).group())  # a catalogue date such as "[190-?]" has no year: use the spec's
         year = int(e['year'])
         publisher = e.get('publisher') or meta.get('publisher')
         if basis == 'pd-date':

@@ -1,0 +1,67 @@
+{
+ "edition": "ia-darknightofsoul00sain",
+ "ia": "darknightofsoul00sain",
+ "readGate": {
+  "gate": 0.995,
+  "words": 47865,
+  "unknown": 26,
+  "readRate": 0.9995,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 58
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 14
+   }
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 46,
+  "verifiedWords": 34,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "Ixxvi": 2,
+  "WeSTMOX": 1,
+  "Lyrasis": 1,
+  "Sloan": 1,
+  "XXlll": 1,
+  "Cb": 1,
+  "sveetness": 1,
+  "fJO": 1,
+  "delu'ions": 1,
+  "Metaphy": 1,
+  "LaTep": 1,
+  "hjxjxara": 1,
+  "Trpus": 1,
+  "e'x": 1,
+  "VfP": 1,
+  "Vvexijs": 1,
+  "TPds": 1,
+  "pavepwrara": 1,
+  "Ixxxvii": 1,
+  "Ixviii": 1,
+  "beforet": 1,
+  "magio": 1,
+  "distinguere": 1,
+  "Ixxxiii": 1,
+  "iii'ht": 1
+ }
+}

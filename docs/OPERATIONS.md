@@ -21,11 +21,21 @@ node --check data/site-copy.js
 
 Review and commit intended source and generated changes. Rerun the three build commands after committing, then `git diff --exit-code` and `git status --short` to detect tracked drift and untracked output. A clean diff before committing is not expected. CI is authoritative for required checks; do not skip a failure because a change is documentation-only. Network link checks are optional and do not prove textual fidelity or rights.
 
+## Batching hosting PRs
+
+Every merge to `main` rewrites `build.json`, the footer build ID on every page, and the Pagefind index, so each open hosting PR conflicts with the one merged before it. Until generated output leaves git (docs/plans/build-on-deploy-plan.md), combine books instead of merging them one by one:
+
+```sh
+tools/batch_hosting.sh claude/batch-N claude/host-a claude/host-b claude/host-c
+```
+
+It starts from `origin/main`, merges each branch, resolves only generated-file conflicts (taking the batch side, since the rebuild rewrites them), runs the build, static, and study steps once, commits the output, and checks for drift. It pushes nothing. It stops at any conflict in a source file. Expect these when books are added side by side: `data/library.json`, `data/covers.json`, and the shared `tools/lexicon/` word lists. Resolve them by keeping both sides, then rerun for the remaining branches. Open one PR for the batch and close the single-book PRs it replaces. Tested December 11, 2026: the first merge of three branches resolved its generated conflicts without help and stopped on `data/library.json` for the second.
+
 ## Owner decisions
 
 **Approvals are the owner's own words.** A relayed approval (one agent reporting that the owner approved something) counts only after it is checked against the owner's message itself.
 
-**Standing approval (owner rule change, November 14, 2026; recorded in CENTRAL.md).** Changes limited to presentation, docs, tests, and tooling may merge on green CI without the owner's review. Since November 15, 2026, so do pull requests that host texts public domain in the US by date (`rightsBasis: pd-date`): go-lives do not wait. His review is still required for:
+**Standing approval (owner rule change, November 14, 2026; recorded in CENTRAL.md).** Changes limited to presentation, docs, tests, and tooling may merge on green CI without the owner's review, except changes that alter how a page looks or is laid out (type, colour, spacing, art, navigation, the home page; anything that edits docs/DESIGN.md or a design test budget), which wait for his review (owner decision, December 11, 2026). Bug, accessibility, and performance fixes that leave the design as it is still merge on green. Since November 15, 2026, so do pull requests that host texts public domain in the US by date (`rightsBasis: pd-date`): go-lives do not wait. His review is still required for:
 
 - new hosted texts on any other basis, including each `pd-nonrenewal` batch;
 - changes to the rights rule (`tools/rights_rule.py`, PROJECT-RULES rule 1);

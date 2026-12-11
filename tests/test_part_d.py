@@ -64,7 +64,12 @@ class PartD(unittest.TestCase):
                                            # Chapter maps batch 2 (December 10, 2026)
                                            'footsteps-at-the-lock', 'fabiola', 'appetite-of-tyranny',
                                            # Chapter maps batch 3 (December 10, 2026)
-                                           'walsh-worlds-debt-catholic-church', 'utopia-usurers'})
+                                           'walsh-worlds-debt-catholic-church', 'utopia-usurers',
+                                           # Chapter maps batch 4 (December 11, 2026)
+                                           'loss-and-gain', 'lord-world', 'come-rack', 'the-coward',
+                                           # Chapter maps batch 5 (December 11, 2026)
+                                           'cassidy-molders-of-the-medieval-mind', 'fichter-james-laynez', 'walsh-high-points-medieval-culture',
+                                           'furfey-mystery-of-iniquity', 'outline-of-sanity'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

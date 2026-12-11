@@ -6693,6 +6693,54 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "catechism-of-the-council-of-trent",
+      "title": "The Catechism of the Council of Trent",
+      "author": "Catholic Church",
+      "category": "Magisterium",
+      "tradition": "Catholic tradition",
+      "description": "Composed by decree of the Council of Trent and published by order of Pope Pius V, the Roman Catechism explains the Creed, the Sacraments, the Commandments and the Lord's Prayer for the use of parish priests.",
+      "about": [
+        "The Roman Catechism was composed after the Council of Trent, which asked for a catechism to teach the faithful, and was published by command of Pope Pius V in 1566. It is written chiefly for parish priests, to help them explain the faith to their people. This transcription follows the English translation by the Rev. J. Donovan, professor at the Royal College, Maynooth, as printed at Baltimore by Lucas Brothers; the Internet Archive catalogue dates it 1829.",
+        "The book has four parts: the twelve articles of the Creed; the Sacraments (Baptism, Confirmation, the Eucharist, Penance, Extreme Unction, Orders and Matrimony); the Decalogue; and the Lord's Prayer. The translator's preface and the very many footnotes of authorities are kept in the text; the Latin Praxis Catechismi and the general index at the back of the book are not."
+      ],
+      "excerpt": {
+        "editionId": "ia-thecatechismofth00donouoft",
+        "note": "From the translator's preface, in the hosted text.",
+        "text": "was composed by decree of the Council of Trent; and the same venerable authority commands all Bishops"
+      },
+      "contents": [
+        "Decree and translator's preface",
+        "Part I: The twelve articles of the Creed",
+        "Part II: The Sacraments",
+        "Part III: The Decalogue",
+        "Part IV: The Lord's Prayer"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "1566",
+      "editions": [
+        {
+          "id": "ia-thecatechismofth00donouoft",
+          "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829)",
+          "source": "https://archive.org/details/thecatechismofth00donouoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Donovan, J., professor at the Royal College, Maynooth"
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by the Rev. J. Donovan, professor at the Royal College, Maynooth (Baltimore: Lucas Brothers). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Lucas Brothers (Baltimore), the Internet Archive catalogue gives 1829): running heads and page numbers removed, 316 hand fixes against the page images (stray marks and ornament debris from the OCR), 23 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 765 lines and a third (Unlimited-OCR-2) that supplied 1558 lines where each read more words. 203,871 words, 99.54% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. The printed footnotes, which are many and full of abbreviated Latin authorities, are kept as [Note: ...] paragraphs and are the least certain part of the text. Not a manual proofread. The Latin Praxis Catechismi (leaves 394 to 405, pages 389 to 400) and the general index (leaves 406 to 418, pages 401 to 413) are left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The catechism of the Council of Trent",
+          "text": "data/texts/ia-thecatechismofth00donouoft.txt",
+          "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08"
+        }
+      ]
     }
   ],
   "series": [

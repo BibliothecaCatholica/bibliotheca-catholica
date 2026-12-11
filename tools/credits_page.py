@@ -20,6 +20,7 @@ import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+OWNER_ART = json.loads((ROOT / 'data/owner-cover-art.json').read_text())['editions']
 CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 PROVENANCE = 'https://texts.bibliothecacatholica.com/provenance/'
 URL = '/credits/'
@@ -163,4 +164,5 @@ def page_html(lib, hub, hero_credit):
             'not covered by the site’s own licences.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
             + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page engraving: ' + hero_credit + '</li>'
             + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
-            + '<li>Book covers are Bibliotheca Catholica’s own typographic designs, with no third-party art.</li></ul>')
+            + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'
+            + ''.join('<li id="cover-' + k + '">Cover of ' + k + ': ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')

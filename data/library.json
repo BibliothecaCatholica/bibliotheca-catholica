@@ -6693,6 +6693,59 @@
           "sha256": "237cb57dba1fdbff6b6dcd4849598f6ef9aaaf18b1e0c1ca43c1c217ee156228"
         }
       ]
+    },
+    {
+      "id": "dialogues-of-saint-gregory",
+      "title": "The Dialogues of Saint Gregory",
+      "author": "Gregory the Great",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Pope Gregory the Great tells his deacon Peter the lives and miracles of the saints of Italy, above all Saint Benedict in the second book, and ends with the state of souls after death; in the old English of the early seventeenth-century translation.",
+      "about": [
+        "The Dialogues of Pope Gregory the Great, written in 593 and 594, are four books of conversations between Gregory and his deacon Peter on the lives and miracles of the holy men of Italy, with a long life of Saint Benedict in the second book and a book on the eternity of souls and the life to come. This transcription is the 1911 edition published by Philip Lee Warner in London, which reprints the English translation made by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner, and illustrated with reproductions of Italian paintings.",
+        "The old spelling and wording of the translation are kept (for example strooken, musick, affirmeth). The editor's introduction, the list of illustrations, the editorial notes and the table of chapters are in the text; the index is not."
+      ],
+      "excerpt": {
+        "editionId": "ia-dialoguesofsaint00greg",
+        "note": "Gregory speaks to Peter in the prologue, in the hosted text.",
+        "text": "I see myself so carried away amain with the boisterous blasts of this troublesome world, that I cannot now scarce behold the port from whence I did first hoist sail"
+      },
+      "contents": [
+        "Introduction by Edmund G. Gardner",
+        "Book I: the lives and miracles of the saints of Italy",
+        "Book II: the life and miracles of Saint Benedict",
+        "Book III: more saints of Italy",
+        "Book IV: the eternity of the soul",
+        "Editorial notes"
+      ],
+      "reviewStatus": "source-checked",
+      "date": "593",
+      "editions": [
+        {
+          "id": "ia-dialoguesofsaint00greg",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911)",
+          "source": "https://archive.org/details/dialoguesofsaint00greg",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "P. W. (early seventeenth-century English version)"
+            },
+            {
+              "role": "editor",
+              "name": "Gardner, Edmund G."
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
+          "text": "data/texts/ia-dialoguesofsaint00greg.txt",
+          "sha256": "4e0e1f12b9d829ed6820f74ad0ff9e1fd0175a9f9c4ec617c00049d96ebd1c7b"
+        }
+      ]
     }
   ],
   "series": [

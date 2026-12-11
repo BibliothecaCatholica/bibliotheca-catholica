@@ -255,3 +255,10 @@ main a:hover{text-decoration:none}
 @media screen{.hero-link,.buy-b{text-decoration:none}.hero-link{box-shadow:0 1px 0 0 color-mix(in srgb,#f4d58a 60%,transparent)}.hero-link:hover{box-shadow:0 2px 0 0 #f4d58a}.buy-b:hover{box-shadow:0 1px 0 0 var(--gold)}}
 @media screen{.home-today a,.saint-today a,.saint-ways-row a,.saint-all a,.cal-jump a,.au-jump a,.result-meta a,.crumbs a{text-decoration:none}.home-today a:hover,.saint-today a:hover,.saint-ways-row a:hover,.saint-all a:hover{box-shadow:0 1px 0 0 var(--gold)}}
 @media screen{.lic-j,.pr-jump button,#hodie-saints a,.daily-head a,.season a{text-decoration:none;background:none}.lic-j:hover,.pr-jump button:hover,#hodie-saints a:hover{box-shadow:0 1px 0 0 var(--gold)}.lic-j[aria-current],.lic-j.on{box-shadow:inset 0 -1px 0 var(--gold)}}
+
+/* Magisterium: one primary button; the councils entry is a quiet text link; "Ask" links are small serif text */
+.councils-link>a:first-child{font:500 19px var(--serif)}
+.rcard-ask .study-ask-btn{font:italic 16px var(--serif);letter-spacing:0;text-transform:none}
+
+/* libraries hub: the search labels are serif small caps like every other label */
+.library-source-search label{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}

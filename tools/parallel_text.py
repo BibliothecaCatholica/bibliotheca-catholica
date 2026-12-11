@@ -178,6 +178,11 @@ def align(E, L):
     return out[::-1]
 
 
+HMARK = '\u0001'
+# a Scripture reference such as "Ps. 67, 7." or "1 Pet. 5, 5." that follows a chapter summary
+REF = re.compile(r'\s(?:\d\s)?[A-Z][a-zæ]{1,7}\.?\s\d+(?:[,;.]|\s|$)')
+
+
 def clean_confessions(raw_text):
     """The Latin books of the Du Bois and Pusey text, without marginal summaries, page and note marks, and appendices.
 
@@ -191,7 +196,18 @@ def clean_confessions(raw_text):
     title_at = t.rfind('S. AUR. AUGUSTINI', 0, a)
     counts = {'marginalSummaries': 0, 'pageMarks': 0, 'noteMarks': 0, 'variantStars': 0, 'rules': 0}
     body = t[title_at:stop]
-    body, counts['marginalSummaries'] = re.subn(r'\[Sidenote:.*?\]', ' ', body, flags=re.S)
+    heads = []
+
+    def side(m):
+        txt = re.sub(r'\s+', ' ', m.group(1)).strip()
+        if re.match(r'[IVXL]+\. ', txt):  # a chapter summary (the others are Scripture references)
+            num, rest = txt.split('. ', 1)
+            cut = REF.search(rest)
+            rest = (rest[:cut.start()] if cut else rest).strip().rstrip('.')
+            heads.append('%s. %s' % (num, rest))
+            return ' %s%d%s ' % (HMARK, len(heads) - 1, HMARK)
+        return ' '
+    body, counts['marginalSummaries'] = re.subn(r'\[Sidenote:(.*?)\]', side, body, flags=re.S)
     body, counts['pageMarks'] = re.subn(r'\{\d+\}', '', body)
     body, counts['noteMarks'] = re.subn(r'\[\d+\]', '', body)
     body, counts['rules'] = re.subn(r'(?m)^\s*\*(?:\s+\*)+\s*$', '', body)
@@ -202,18 +218,23 @@ def clean_confessions(raw_text):
     books = []
     for head, text in zip(rest[0::2], rest[1::2]):
         paras = [re.sub(r'\s+', ' ', p).strip() for p in re.split(r'\n\s*\n', text) if p.strip()]
-        books.append((head, paras))
+        merged = []
+        for p in paras:  # a chapter summary stands in its own paragraph; it belongs with the one after it
+            if merged and re.fullmatch(r'(?:%s\d+%s\s*)+' % (HMARK, HMARK), merged[-1]):
+                p = merged.pop() + ' ' + p
+            merged.append(p)
+        books.append((head, merged))
     title = re.sub(r'\s+', ' ', pre).strip()
     header = t[:start.end()]
     tail = t[end.start():]
-    return header, title, books, tail, counts
+    return header, title, books, tail, counts, heads
 
 
 def split_sections(paras):
     """Argument paragraph(s) and the numbered sections 1, 2, 3 ... of one book (numbers must run on without a gap)."""
     out, intro, nxt = [], [], 1
     for p in paras:
-        m = re.match(r'(\d+)\. ', p)
+        m = re.match(r'(?:%s\d+%s\s*)*(\d+)\. ' % (HMARK, HMARK), p)
         if m and int(m.group(1)) == nxt:
             out.append(p)
             nxt += 1
@@ -229,21 +250,29 @@ def build_section(eid, cfg, en_raw):
     rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
     if rec['sha256'] != sha(src):
         raise SystemExit('%s: pinned original does not match its record' % eid)
-    header, title, books, tail, counts = clean_confessions(src.decode('utf-8-sig'))
+    header, title, books, tail, counts, hl = clean_confessions(src.decode('utf-8-sig'))
     note = ('Reading text of the Latin Confessiones, prepared by Bibliotheca Catholica from the Project Gutenberg eBook #33849 '
             '(Du Bois and Pusey, Oxford, 1838). Left out of this reading text, and kept in the pinned original '
-            '(data/parallel/sources/pg-33849.txt.gz): the marginal summaries and Scripture references, the page and note marks, '
+            '(data/parallel/sources/pg-33849.txt.gz): the Scripture references in the margins, the page and note marks, '
             'the textual and patristic footnotes, the front matter, and the appendices after Book XIII. No words of the Latin '
-            'books were changed.')
+            'books were changed. The marginal chapter summaries are carried as chapter headings in the alignment file '
+            '(data/parallel/pg-3296.json).')
     lines = [header.rstrip(), '', note, '', '*** START OF THE HOSTED TEXT: CONFESSIONES ***', '', title, '']
     la_sections = []  # per book: indexes into the final block list, filled below
     plan = []
     for head, paras in books:
         intro, secs = split_sections(paras)
+        if any(HMARK in p for p in intro):
+            raise SystemExit('Latin Confessions: a chapter summary sits in the argument of %s' % head)
+        found = []
+        for i, p in enumerate(secs):
+            ids = [int(x) for x in re.findall(HMARK + r'(\d+)' + HMARK, p)]
+            found.append(ids)
+            secs[i] = re.sub(r'\s+', ' ', re.sub(HMARK + r'\d+' + HMARK, '', p)).strip()
         lines += [head, '']
         for p in intro:
             lines += [p, '']
-        plan.append((head, len(intro), secs))
+        plan.append((head, len(intro), secs, found))
         for p in secs:
             lines += [p, '']
     lines += ['*** END OF THE HOSTED TEXT: CONFESSIONES ***', '', tail.split('\n', 1)[1] if '\n' in tail else '']
@@ -252,11 +281,17 @@ def build_section(eid, cfg, en_raw):
     pos = {}
     cursor = lb.index('*** START OF THE HOSTED TEXT: CONFESSIONES ***') + 2
     book_secs = []
-    for head, nintro, secs in plan:
+    heads_out = {}
+    for head, nintro, secs, found in plan:
         if lb[cursor] != head:
             raise SystemExit('Latin block order lost at %s' % head)
         cursor += 1 + nintro
         book_secs.append(list(range(cursor, cursor + len(secs))))
+        for k, ids in enumerate(found):
+            if len(ids) > 1:
+                raise SystemExit('Latin Confessions: two chapter summaries on one section in %s' % head)
+            if ids:
+                heads_out[str(book_secs[-1][k])] = hl[ids[0]]
         cursor += len(secs)
         for k, p in enumerate(secs):
             if lb[book_secs[-1][k]] != p:
@@ -269,7 +304,7 @@ def build_section(eid, cfg, en_raw):
     if len(heads) != len(plan) + 1:
         raise SystemExit('English books and Latin books differ in number')
     groups, review, shown_n = [], [], 0
-    for k, (head, nintro, secs) in enumerate(plan):
+    for k, (head, nintro, secs, found) in enumerate(plan):
         eidx = list(range(heads[k] + 1, heads[k + 1]))
         el = [len(re.sub(r'\s+', ' ', eb[i])) for i in eidx]
         ll = [len(s) for s in secs]
@@ -281,7 +316,9 @@ def build_section(eid, cfg, en_raw):
             ok = bool(en_g) and bool(la_g) and ratio is not None and SHOW_RATIO[0] <= ratio <= SHOW_RATIO[1]
             (groups if ok else review).append([en_g, la_g] if ok else [en_g, la_g, ratio])
             shown_n += ok
-    left = dict(counts, groupsShown=len(groups), groupsForReview=len(review))
+    if len(heads_out) != len(hl):
+        raise SystemExit('Latin Confessions: a chapter summary was lost')
+    left = dict(counts, groupsShown=len(groups), groupsForReview=len(review), heads=heads_out)
     return txt, rec, groups, review, None, left
 
 
@@ -319,6 +356,10 @@ def run(check):
                            'record': '/data/parallel/sources/%s.json' % rec['id']}, **left),
             'pairs': groups,
         }
+        heads = left.pop('heads', None)
+        out['latin'].pop('heads', None)
+        if heads:
+            out['heads'] = heads
         if review:
             out['review'] = review
         if refs:

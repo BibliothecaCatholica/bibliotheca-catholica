@@ -1,0 +1,4461 @@
+{
+  "id": "ia-bub_gb_OccCAAAAQAAJ",
+  "kind": "ocr-transcription",
+  "title": "A treatise on the true devotion to the blessed virgin, tr. by F.W. Faber",
+  "author": "Louis-Marie Grignion de Montfort",
+  "rights": "Public domain in the USA. First published 1843; the scanned printing is of 1863.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "bub_gb_OccCAAAAQAAJ",
+      "url": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
+      "year": 1863,
+      "publisher": "Burns & Lambert",
+      "ocr": "bub_gb_OccCAAAAQAAJ_djvu.xml",
+      "ocrSha256": "fddf06b9581bc3c4bb4dd561bc153c5b7890b67270a38c4f78ce57536b616b38",
+      "leaves": [
+        4,
+        209
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4693,
+          "tesseract": 1769
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 394 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 111 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (1769 of 6462 lines).",
+  "words": 48864,
+  "unknownWords": 194,
+  "readRate": 0.996,
+  "flaggedBlocks": 71,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Pbbfags",
+        "Fbbxoh",
+        "£DJxunr...."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "ofhces"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Ftactices."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "mestic"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Clorivi-"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "uUelUgerej"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "cidi"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "firuitfiil"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "isnot",
+        "maysayihat"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "hcereditarej"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Quoa",
+        "pariurio",
+        "callsthedeath",
+        "ofthejuat"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "CEcolampadius"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "cwitatenij"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "hisidiaheris"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "sagitte"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "exspectavL"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "NonprcBmnuxt"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "quserite"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "oonsummatus"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "accijnenSy"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Bonaventore,",
+        "subjeots",
+        "immambficiufUuryet"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "dejects."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "seoond,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Peccavi",
+        "fiJae,"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "ianidUgoL"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "aquissimum",
+        "ipsoa"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "tmitj"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "oth",
+        "fado",
+        "-eept"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "gratie,"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "gratisB"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "throuh",
+        "graiioB",
+        "fiuasiL"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "jAerartida",
+        "Tbeatin"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "magm",
+        "voleiitiy"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "greaisr",
+        "Kbythispraor"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Akpractioe:",
+        "Maryholdsyonup,",
+        "efluant;",
+        "nenoceant;",
+        "FHHrnn"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "aneoram",
+        "Migarmu.",
+        "FiddU",
+        "permaneti",
+        "diligOj"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Digi"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "possidemy",
+        "eahoe"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Digitized",
+        "iqakitualit",
+        "treai",
+        "iyeslr",
+        "aotonly",
+        "ibrearditfidfor",
+        "itspleasmras,",
+        "aggrandisuig"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "dioitia"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Guerio,",
+        "JMiiare",
+        "9imt",
+        "Aln'oha",
+        "qm"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "McUedicti",
+        "amnea",
+        "decli'",
+        "nant"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "dilesA",
+        "auUm",
+        "liabui;",
+        "hereditare."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "gloritAuniwr;",
+        "mperexaltaium"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "impleminij",
+        "indniaminij",
+        "eariarimiy",
+        "Gome,",
+        "rqpeats",
+        "bimini",
+        "Jngwn",
+        "fcuAet"
+      ],
+      "n": 12
+    },
+    {
+      "block": 296,
+      "words": [
+        "detinetj"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "conso-.",
+        "tiiat"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "moidd"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "p7xe8idiimu"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Proliibentur",
+        "italice",
+        "catenates",
+        "exprimentia.",
+        "libelli",
+        "prescribentur.",
+        "Confraternitates",
+        "catennlas"
+      ],
+      "n": 18
+    },
+    {
+      "block": 325,
+      "words": [
+        "damnantur",
+        "extinguantur.",
+        "Societatibus",
+        "ritum",
+        "mancipatum",
+        "ejusmodi",
+        "pertiuens",
+        "adhibent,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 329,
+      "words": [
+        "projiciamus",
+        "l7ijice",
+        "compedes",
+        "subjke",
+        "hunierum",
+        "abjicias",
+        "alligatwra",
+        "mhdisj"
+      ],
+      "n": 9
+    },
+    {
+      "block": 331,
+      "words": [
+        "Tronsou,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Qhrist,",
+        "venio,",
+        "vohmtatem",
+        "gratie.",
+        "solummodh",
+        "magnijicus"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Capistran,",
+        "Fruitoflife."
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "securè",
+        "facias,",
+        "probabile",
+        "propinquum",
+        "oetenm",
+        "acediarij"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "metet."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Benzonius,",
+        "brachio",
+        "dispersit",
+        "superhos",
+        "sni."
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "aguntur"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "exsultet"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "denl,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "commovebitur.",
+        "Accipio",
+        "tmm"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "ancilta"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "'Tmui",
+        "dimittam",
+        "introducam"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Ilcec",
+        "meamaodma",
+        "jiduda",
+        "lioec"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "adoremus,",
+        "respicias,",
+        "videant",
+        "aquitates",
+        "iniquo",
+        "doloso",
+        "erue",
+        "tet"
+      ],
+      "n": 10
+    },
+    {
+      "block": 372,
+      "words": [
+        "Tinity,"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "oonductest,",
+        "nourishest",
+        "proteotest,"
+      ]
+    }
+  ],
+  "corrections": 344,
+  "correctionList": [
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "aseetical",
+      "reading": "ascetical"
+    },
+    {
+      "ocr": "Saiut",
+      "reading": "Saint"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Bome",
+      "reading": "Borne"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiiry",
+      "reading": "fury"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "wonderfiil",
+      "reading": "wonderful"
+    },
+    {
+      "ocr": "honouriug",
+      "reading": "honouring"
+    },
+    {
+      "ocr": "deatli",
+      "reading": "death"
+    },
+    {
+      "ocr": "Monsieiir",
+      "reading": "Monsieur"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "faithfiil",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "sanctuaiy",
+      "reading": "sanctuary"
+    },
+    {
+      "ocr": "Slie",
+      "reading": "She"
+    },
+    {
+      "ocr": "fiilly",
+      "reading": "fully"
+    },
+    {
+      "ocr": "chiirch",
+      "reading": "church"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "foimd",
+      "reading": "found"
+    },
+    {
+      "ocr": "nnderstand",
+      "reading": "understand"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "eontinued",
+      "reading": "continued"
+    },
+    {
+      "ocr": "inasmnch",
+      "reading": "inasmuch"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "commimicated",
+      "reading": "communicated"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "Bonaventnre",
+      "reading": "Bonaventure"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "cliild",
+      "reading": "child"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "wonld",
+      "reading": "would"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "vohis",
+      "reading": "vobis"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "imknown",
+      "reading": "unknown"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "scliisms",
+      "reading": "schisms"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "estabhshed",
+      "reading": "established"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Grospel",
+      "reading": "Gospel"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "mnst",
+      "reading": "must"
+    },
+    {
+      "ocr": "tuiim",
+      "reading": "tuum"
+    },
+    {
+      "ocr": "mnch",
+      "reading": "much"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Esan",
+      "reading": "Esau"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "Neitlier",
+      "reading": "Neither"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "fiirther",
+      "reading": "further"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "Tliee",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "Tliee",
+      "reading": "Thee"
+    },
+    {
+      "ocr": "lieretics",
+      "reading": "heretics"
+    },
+    {
+      "ocr": "tliousand",
+      "reading": "thousand"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "zternum",
+      "reading": "æternum"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "straiglit",
+      "reading": "straight"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "wliatever",
+      "reading": "whatever"
+    },
+    {
+      "ocr": "wben",
+      "reading": "when"
+    },
+    {
+      "ocr": "qnit",
+      "reading": "quit"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "wliat",
+      "reading": "what"
+    },
+    {
+      "ocr": "ecee",
+      "reading": "ecce"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "devotiou",
+      "reading": "devotion"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "renounee",
+      "reading": "renounce"
+    },
+    {
+      "ocr": "imderstood",
+      "reading": "understood"
+    },
+    {
+      "ocr": "facihty",
+      "reading": "facility"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "imworthiness",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "aceount",
+      "reading": "account"
+    },
+    {
+      "ocr": "eame",
+      "reading": "came"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "liow",
+      "reading": "how"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Medjator",
+      "reading": "Mediator"
+    },
+    {
+      "ocr": "briug",
+      "reading": "bring"
+    },
+    {
+      "ocr": "Becanse",
+      "reading": "Because"
+    },
+    {
+      "ocr": "bave",
+      "reading": "have"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "humilify",
+      "reading": "humility"
+    },
+    {
+      "ocr": "snfficient",
+      "reading": "sufficient"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "be*cause",
+      "reading": "because"
+    },
+    {
+      "ocr": "mirade",
+      "reading": "miracle"
+    },
+    {
+      "ocr": "diabohcal",
+      "reading": "diabolical"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "chents",
+      "reading": "clients"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "witliout",
+      "reading": "without"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "ehange",
+      "reading": "change"
+    },
+    {
+      "ocr": "elients",
+      "reading": "clients"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "eheered",
+      "reading": "cheered"
+    },
+    {
+      "ocr": "particiilarly",
+      "reading": "particularly"
+    },
+    {
+      "ocr": "profoimd",
+      "reading": "profound"
+    },
+    {
+      "ocr": "publie",
+      "reading": "public"
+    },
+    {
+      "ocr": "abont",
+      "reading": "about"
+    },
+    {
+      "ocr": "elient",
+      "reading": "client"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "contraiy",
+      "reading": "contrary"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "iiar",
+      "reading": "liar"
+    },
+    {
+      "ocr": "famiharly",
+      "reading": "familiarly"
+    },
+    {
+      "ocr": "hohly",
+      "reading": "holily"
+    },
+    {
+      "ocr": "eqnal",
+      "reading": "equal"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "eonforms",
+      "reading": "conforms"
+    },
+    {
+      "ocr": "fhough",
+      "reading": "though"
+    },
+    {
+      "ocr": "gratefiil",
+      "reading": "grateful"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Christiau",
+      "reading": "Christian"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "whetlier",
+      "reading": "whether"
+    },
+    {
+      "ocr": "fresli",
+      "reading": "fresh"
+    },
+    {
+      "ocr": "Marj",
+      "reading": "Mari"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "eonsecrate",
+      "reading": "consecrate"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliough",
+      "reading": "though"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tmion",
+      "reading": "union"
+    },
+    {
+      "ocr": "quibns",
+      "reading": "quibus"
+    },
+    {
+      "ocr": "approaeh",
+      "reading": "approach"
+    },
+    {
+      "ocr": "imworthy",
+      "reading": "unworthy"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "confidenee",
+      "reading": "confidence"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "vietory",
+      "reading": "victory"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "aninia",
+      "reading": "anima"
+    },
+    {
+      "ocr": "Dominurn",
+      "reading": "Dominum"
+    },
+    {
+      "ocr": "Motlier",
+      "reading": "Mother"
+    },
+    {
+      "ocr": "Hini",
+      "reading": "Him"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "althongh",
+      "reading": "although"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "tranqnilly",
+      "reading": "tranquilly"
+    },
+    {
+      "ocr": "perliaps",
+      "reading": "perhaps"
+    },
+    {
+      "ocr": "jnst",
+      "reading": "just"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "imite",
+      "reading": "unite"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "throngh",
+      "reading": "through"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "hbel",
+      "reading": "libel"
+    },
+    {
+      "ocr": "refiited",
+      "reading": "refuted"
+    },
+    {
+      "ocr": "foimded",
+      "reading": "founded"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "necessify",
+      "reading": "necessity"
+    },
+    {
+      "ocr": "voeation",
+      "reading": "vocation"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "anirno",
+      "reading": "animo"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "hberty",
+      "reading": "liberty"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eonversion",
+      "reading": "conversion"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "faitliful",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "motlier",
+      "reading": "mother"
+    },
+    {
+      "ocr": "experienee",
+      "reading": "experience"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "fidelify",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "pimishing",
+      "reading": "punishing"
+    },
+    {
+      "ocr": "haire",
+      "reading": "hare"
+    },
+    {
+      "ocr": "worid",
+      "reading": "world"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eannot",
+      "reading": "cannot"
+    },
+    {
+      "ocr": "ilie",
+      "reading": "ille"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "eritical",
+      "reading": "critical"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "hberal",
+      "reading": "liberal"
+    },
+    {
+      "ocr": "wbat",
+      "reading": "what"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "eurseth",
+      "reading": "curseth"
+    },
+    {
+      "ocr": "contraiy",
+      "reading": "contrary"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "bate",
+      "reading": "hate"
+    },
+    {
+      "ocr": "eare",
+      "reading": "care"
+    },
+    {
+      "ocr": "easa",
+      "reading": "casa"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "fatlier",
+      "reading": "father"
+    },
+    {
+      "ocr": "Tliey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "pnre",
+      "reading": "pure"
+    },
+    {
+      "ocr": "mueh",
+      "reading": "much"
+    },
+    {
+      "ocr": "Motber",
+      "reading": "Mother"
+    },
+    {
+      "ocr": "fiilness",
+      "reading": "fulness"
+    },
+    {
+      "ocr": "imhappy",
+      "reading": "unhappy"
+    },
+    {
+      "ocr": "coutent",
+      "reading": "content"
+    },
+    {
+      "ocr": "tliose",
+      "reading": "those"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "fhem",
+      "reading": "them"
+    },
+    {
+      "ocr": "npon",
+      "reading": "upon"
+    },
+    {
+      "ocr": "fidehty",
+      "reading": "fidelity"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "suceour",
+      "reading": "succour"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "sueh",
+      "reading": "such"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "wliite",
+      "reading": "white"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "imderstands",
+      "reading": "understands"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "Peceatores",
+      "reading": "Peccatores"
+    },
+    {
+      "ocr": "imder",
+      "reading": "under"
+    },
+    {
+      "ocr": "fiattened",
+      "reading": "flattened"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "liimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "beeause",
+      "reading": "because"
+    },
+    {
+      "ocr": "exxx",
+      "reading": "cxxx"
+    },
+    {
+      "ocr": "hatf",
+      "reading": "hatt"
+    },
+    {
+      "ocr": "abont",
+      "reading": "about"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "imtil",
+      "reading": "until"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "pnre",
+      "reading": "pure"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "altogetlier",
+      "reading": "altogether"
+    },
+    {
+      "ocr": "tiius",
+      "reading": "tuus"
+    },
+    {
+      "ocr": "aninia",
+      "reading": "anima"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "tbemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tliought",
+      "reading": "thought"
+    },
+    {
+      "ocr": "tliese",
+      "reading": "these"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "Tliere",
+      "reading": "There"
+    },
+    {
+      "ocr": "cliain",
+      "reading": "chain"
+    },
+    {
+      "ocr": "patu",
+      "reading": "path"
+    },
+    {
+      "ocr": "cbildren",
+      "reading": "children"
+    },
+    {
+      "ocr": "Tliirdly",
+      "reading": "Thirdly"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "odonr",
+      "reading": "odour"
+    },
+    {
+      "ocr": "tbink",
+      "reading": "think"
+    },
+    {
+      "ocr": "sult",
+      "reading": "suit"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlirone",
+      "reading": "throne"
+    },
+    {
+      "ocr": "Fatlier",
+      "reading": "Father"
+    },
+    {
+      "ocr": "Rosaiy",
+      "reading": "Rosary"
+    },
+    {
+      "ocr": "relisli",
+      "reading": "relish"
+    },
+    {
+      "ocr": "humihty",
+      "reading": "humility"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "nrgently",
+      "reading": "urgently"
+    },
+    {
+      "ocr": "otlier",
+      "reading": "other"
+    },
+    {
+      "ocr": "Praetices",
+      "reading": "Practices"
+    },
+    {
+      "ocr": "stmt",
+      "reading": "sunt"
+    },
+    {
+      "ocr": "conrageous",
+      "reading": "courageous"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "nnion",
+      "reading": "union"
+    },
+    {
+      "ocr": "sanie",
+      "reading": "same"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hnmility",
+      "reading": "humility"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "nnto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "ejns",
+      "reading": "ejus"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "tast",
+      "reading": "fast"
+    },
+    {
+      "ocr": "fhanks",
+      "reading": "thanks"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "terior",
+      "reading": "tenor"
+    }
+  ],
+  "text": "data/texts/ia-bub_gb_OccCAAAAQAAJ.txt",
+  "sha256": "1e7193dedbfd6f41c03f8fee9d9cba287f5dcbe3b483343825c3484ca2325e94",
+  "checked": "2026-12-11",
+  "handFixes": [
+    {
+      "leaf": 4,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 6,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Digitized by Gopgl<",
+      "reading": ""
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "inexplicable. He wrote some spiritual treatises^",
+      "reading": "inexplicable. He wrote some spiritual treatises"
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "•",
+      "reading": ""
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "women, — ^which have been quite extraordinarily",
+      "reading": "women, — which have been quite extraordinarily"
+    },
+    {
+      "leaf": 10,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "AU those who are likely to read this book",
+      "reading": "All those who are likely to read this book"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "to our Blessed Lady; but^ remember, nothing",
+      "reading": "to our Blessed Lady; but remember, nothing"
+    },
+    {
+      "leaf": 12,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "these wants and blights^ these evils and omis-",
+      "reading": "these wants and blights these evils and omis-"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 16,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "uUelUgerej quia y>irUiud^^ The man",
+      "reading": "uUelUgerej quia y>irUiud The man"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "and His holy Mother* • • • In conclusion, let us",
+      "reading": "and His holy Mother* In conclusion, let us"
+    },
+    {
+      "leaf": 18,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "tise was not at that time recognised^ as was the",
+      "reading": "tise was not at that time recognised as was the"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "read a few pages/' says the priest, I took it^",
+      "reading": "read a few pages/' says the priest, I took it"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "and the Church cidi her alma Mater ^ — Mother",
+      "reading": "and the Church cidi her alma Mater — Mother"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "has she herself been compeUed to say it, in spite",
+      "reading": "has she herself been compelled to say it, in spite"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "they offer to her miUions and millions of times",
+      "reading": "they offer to her millions and millions of times"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "und^ her protection 1 What numbers there are",
+      "reading": "und her protection 1 What numbers there are"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "exalted, honoured, loved, and served Ma^ as we",
+      "reading": "exalted, honoured, loved, and served Ma as we"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "oU the outward glory, which heaven and earth",
+      "reading": "oil the outward glory, which heaven and earth"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "heard, nor man's heart comprehended,\" the bean^",
+      "reading": "heard, nor man's heart comprehended,\" the bean"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "sighs the patriarchs may have sent forth, — ^what-",
+      "reading": "sighs the patriarchs may have sent forth, — what-"
+    },
+    {
+      "leaf": 27,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "O admirable and incomprehensible depend-^",
+      "reading": "O admirable and incomprehensible depend-"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Person — ^is become firuitfiil by Mary, whom He",
+      "reading": "Person — is become firuitfiil by Mary, whom He"
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "He has made an assemblage of all His graces^",
+      "reading": "He has made an assemblage of all His graces"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "by her profound humility her whole life long^",
+      "reading": "by her profound humility her whole life long"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "who exalts the humble^ that heaven, earth, and",
+      "reading": "who exalts the humble that heaven, earth, and"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "Dwell in Jacob,\" — ^that is to say, Make your",
+      "reading": "Dwell in Jacob,\" — that is to say, Make your"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 35,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "— ^it is certain that Jesns Christ is, for each man",
+      "reading": "— it is certain that Jesns Christ is, for each man"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "Christus in vohis^ — I am in labour again with",
+      "reading": "Christus in vohis — I am in labour again with"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "where they are guarded, nourished, brought up^",
+      "reading": "where they are guarded, nourished, brought up"
+    },
+    {
+      "leaf": 37,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "which is properly the day of tlieir birth^ as the",
+      "reading": "which is properly the day of tlieir birth as the"
+    },
+    {
+      "leaf": 38,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 41,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "Virgin,\" says St John Damascene, ^< is an arm",
+      "reading": "Virgin,\" says St John Damascene, is an arm"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "Ghost^ without a very great union with the moat",
+      "reading": "Ghost without a very great union with the moat"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "speakable Shadow ; and ^e has so augmented,",
+      "reading": "speakable Shadow ; and e has so augmented,"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "that by her Jesus Christ may be known, loved^",
+      "reading": "that by her Jesus Christ may be known, loved"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "in heaven by glor}'-, He wishes to be glorified",
+      "reading": "in heaven by glory-, He wishes to be glorified"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "^ and gk>ry of the Most Holy Trinity, that Mary",
+      "reading": "and gk>ry of the Most Holy Trinity, that Mary"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "tuiim^ et tu hisidiaheris calcaneo ejus (Gen. iii.",
+      "reading": "tuiim et tu hisidiaheris calcaneo ejus (Gen. iii."
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "God has not only set an enmity but enmities^",
+      "reading": "God has not only set an enmity but enmities"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "and dissipate his diabolical counsels^ and will",
+      "reading": "and dissipate his diabolical counsels and will"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "snares against her heel ; that is to say^ her hum-",
+      "reading": "snares against her heel ; that is to say her hum-"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "be little and poor in the world's esteem^ and",
+      "reading": "be little and poor in the world's esteem and"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "bers of the body. But in return £>r this^ they",
+      "reading": "bers of the body. But in return £>r this they"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "• sent on the part of the Most High.",
+      "reading": "sent on the part of the Most High."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "tongues, to pray, to sigh, and to wait, — exsj)ec^",
+      "reading": "tongues, to pray, to sigh, and to wait, — exsj)ec"
+    },
+    {
+      "leaf": 55,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "delusive. Jesus Christ is the alpha and omega^",
+      "reading": "delusive. Jesus Christ is the alpha and omega"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "us ; our only Lord, on whom we ought to de^",
+      "reading": "us ; our only Lord, on whom we ought to de"
+    },
+    {
+      "leaf": 56,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "After that, my sweet Master^ is it not an",
+      "reading": "After that, my sweet Master is it not an"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "offends His holy Mother/' To*^ obtain of Thy",
+      "reading": "offends His holy Mother/' To* obtain of Thy"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "print of a note : |",
+      "reading": "print of a note :"
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "Digitized by GOOgle",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "good works belong to Him alone : Creati m ope^",
+      "reading": "good works belong to Him alone : Creati m ope"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "ity, namely, simple service and slavery, — ^what",
+      "reading": "ity, namely, simple service and slavery, — what"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "the first sense : Domini est terra et plenitudo ejus^",
+      "reading": "the first sense : Domini est terra et plenitudo ejus"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "^ans are often called in tlie Holy Scriptures",
+      "reading": "ans are often called in tlie Holy Scriptures"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "the catechism of the Holy Council of Trent^ in",
+      "reading": "the catechism of the Holy Council of Trent in"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "as mercenary scr\\^ants, but as loving slaves,",
+      "reading": "as mercenary scr\\ants, but as loving slaves,"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "of His life, of His death, of His glor}^, and of",
+      "reading": "of His life, of His death, of His glory, and of"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "•",
+      "reading": ""
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "iUam.",
+      "reading": "illam."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "St Bonaventore, — ^has she not as many subjeots",
+      "reading": "St Bonaventore, — has she not as many subjeots"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "sence^ and will not unite Himself to us.",
+      "reading": "sence and will not unite Himself to us."
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "incline us to this necessary and useful death^",
+      "reading": "incline us to this necessary and useful death"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "incapacity. He has had pity upon us ; and^ in",
+      "reading": "incapacity. He has had pity upon us ; and in"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "humility. It is to fail in respect towards God^",
+      "reading": "humility. It is to fail in respect towards God"
+    },
+    {
+      "leaf": 75,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "our pure nature, ^he is not the sun, who, by",
+      "reading": "our pure nature, he is not the sun, who, by"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "Blessed Lady, and yet has been repeUed.",
+      "reading": "Blessed Lady, and yet has been repelled."
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 78,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "coffers strong enough, to keep the precious trea^",
+      "reading": "coffers strong enough, to keep the precious trea"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "leaning only on the grace of God, that the most _",
+      "reading": "leaning only on the grace of God, that the most"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "b\",, then, ,^ flr,t of aU U.",
+      "reading": "b\",, then, flr,t of all U."
+    },
+    {
+      "leaf": 81,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 82,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "of our Lady against these false scrupulous d^",
+      "reading": "of our Lady against these false scrupulous d"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "to do any thing fer her, and then^ a little after-",
+      "reading": "to do any thing fer her, and then a little after-"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 91,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "temporal) corporal^ or spiritual ; but exclusively",
+      "reading": "temporal) corporal or spiritual ; but exclusively"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "cause she does him good^ or because he hopes",
+      "reading": "cause she does him good or because he hopes"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "her as faithfully in his disgusts and drynesses^",
+      "reading": "her as faithfully in his disgusts and drynesses"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "which are about to come I Qui legit ^ ianidUgoL",
+      "reading": "which are about to come I Qui legit ianidUgoL"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "ives, His Scourging, His Crowning with Thorns^",
+      "reading": "ives, His Scourging, His Crowning with Thorns"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 101,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "nioate His merits, — ^but we give her them to",
+      "reading": "nioate His merits, — but we give her them to"
+    },
+    {
+      "leaf": 102,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "tian^ before his Baptism, was the slave of the",
+      "reading": "tian before his Baptism, was the slave of the"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "in his Baptism^ by his own mouth or by his",
+      "reading": "in his Baptism by his own mouth or by his"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "by the mouth of another, namely, by our god^",
+      "reading": "by the mouth of another, namely, by our god"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "Whence can come this universal disobedience^",
+      "reading": "Whence can come this universal disobedience"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "deemer and Lord. These are its words : \" Fa^",
+      "reading": "deemer and Lord. These are its words : \" Fa"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "sciat aquissimum ease • • • nos ipsoa non seem ae",
+      "reading": "sciat aquissimum ease nos ipsoa non seem ae"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "petumn addicere et consecrare'^ (Cat. Cone Trid.",
+      "reading": "petumn addicere et consecrare' (Cat. Cone Trid."
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "their Baptism^ and persuading them to renew",
+      "reading": "their Baptism and persuading them to renew"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "authors both ancient and modern^ speak of this",
+      "reading": "authors both ancient and modern speak of this"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "us into a state of incapacity for succouring the •",
+      "reading": "us into a state of incapacity for succouring the"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "tmitj said St. Bernard, — He has bou^t the",
+      "reading": "tmitj said St. Bernard, — He has bout the"
+    },
+    {
+      "leaf": 108,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "ther, and to save^men; and y^ He found no",
+      "reading": "ther, and to save^men; and y He found no"
+    },
+    {
+      "leaf": 109,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "ten, or fifteen years of His life, like oth^ dul-",
+      "reading": "ten, or fifteen years of His life, like oth dul-"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "cUa sunt ei^ fado semper. Oh I how highly we",
+      "reading": "cUa sunt ei fado semper. Oh I how highly we"
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "^' Omnia dona, virtutes gratisB ipsius Spi-",
+      "reading": "Omnia dona, virtutes gratisB ipsius Spi-"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "return to its Author by the same canal throu^^h",
+      "reading": "return to its Author by the same canal throuh"
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "graiioB gratia redeat^ quo fiuasiL *",
+      "reading": "graiioB gratia redeat quo fiuasiL *"
+    },
+    {
+      "leaf": 112,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "in the abyss of her graces, ^e adorns him",
+      "reading": "in the abyss of her graces, e adorns him"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "^^^^^^^^^^^^^^^^^^^^^^ ▼ ^V^W^^WI^BV •",
+      "reading": "▼ ^V^W^^WI^BV"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "genitrix Maria^ et incorrupta Mater Dei et",
+      "reading": "genitrix Maria et incorrupta Mater Dei et"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "^d fruitful hands, those same hands, which have",
+      "reading": "d fruitful hands, those same hands, which have"
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "them with h^ own merits and virtues. It is as",
+      "reading": "them with h own merits and virtues. It is as"
+    },
+    {
+      "leaf": 116,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 119,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "with more facility, more merit, and more glor}\\",
+      "reading": "with more facility, more merit, and more glory\\"
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "18 a road which w^e do not stray from, and be-",
+      "reading": "18 a road which we do not stray from, and be-"
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "the secret of that philosophar's-stone, — Qui ho^",
+      "reading": "the secret of that philosophar's-stone, — Qui ho"
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 123,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "gels and Saints be there themselves to escort^",
+      "reading": "gels and Saints be there themselves to escort"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "cavalier^ Vautier de Birbac, who, about the year",
+      "reading": "cavalier Vautier de Birbac, who, about the year"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "Mariana^ in which he treats, with as much piety",
+      "reading": "Mariana in which he treats, with as much piety"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "different kingdoms, who embraced this devotion^ -",
+      "reading": "different kingdoms, who embraced this devotion -"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "to examine this devotion^ did so with great",
+      "reading": "to examine this devotion did so with great"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 127,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "in tile seventeenth centui7.^F. W. F.",
+      "reading": "in tile seventeenth centui7.F. W. F."
+    },
+    {
+      "leaf": 128,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "Be persuaded^ then, that the more you look",
+      "reading": "Be persuaded then, that the more you look"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "will communicate to us for this effect, — ^for, as",
+      "reading": "will communicate to us for this effect, — for, as"
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "heartedness, — corde magm et anirno voleiitiy^",
+      "reading": "heartedness, — corde magm et anirno voleiitiy"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "tivity in which we put ourselves, (1) takes aU",
+      "reading": "tivity in which we put ourselves, (1) takes all"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "tender and filial love. >",
+      "reading": "tender and filial love."
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "be employed at our Lady's will^ either for the",
+      "reading": "be employed at our Lady's will either for the"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "than to create heaven and earth, because we g}^",
+      "reading": "than to create heaven and earth, because we g}"
+    },
+    {
+      "leaf": 134,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "^wn will, and with a disinterested charity, tliat",
+      "reading": "wn will, and with a disinterested charity, tliat"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Joy at his judgment ! What glor}'' in his eternity !",
+      "reading": "Joy at his judgment ! What glory' in his eternity !"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "and acquiring new .^\"aces, often lose the little",
+      "reading": "and acquiring new .\"aces, often lose the little"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "fact that man is at once so corrupt, so feeble^",
+      "reading": "fact that man is at once so corrupt, so feeble"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "of ^larding the treasure of his graces, of his",
+      "reading": "of larding the treasure of his graces, of his"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Virgin, who is faitliful ; we tal^e her for the uni*",
+      "reading": "Virgin, who is faitliful ; we tale her for the uni*"
+    },
+    {
+      "leaf": 136,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "former times^ in order to encourage us to adopt",
+      "reading": "former times in order to encourage us to adopt"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "non solum in plenitudine sanctorum detinetur^ sed",
+      "reading": "non solum in plenitudine sanctorum detinetur sed"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "imttdamonesj nenoceant; detinet FHHrnn^ nepecca--",
+      "reading": "imttdamonesj nenoceant; detinet FHHrnn nepecca--"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "her to a fii-m anchor, w^hich holds them fast, and",
+      "reading": "her to a fii-m anchor, which holds them fast, and"
+    },
+    {
+      "leaf": 137,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "lenoe of the storms of ibis worM wiD not^ make",
+      "reading": "lenoe of the storms of ibis worM wiD not make"
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "which drowns so great a portion of the worid^",
+      "reading": "which drowns so great a portion of the worid"
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "^a secret unknown to almost all Christians, even",
+      "reading": "a secret unknown to almost all Christians, even"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "treasures, all your graces, all your virtues, ^le",
+      "reading": "treasures, all your graces, all your virtues, le"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "God gives to those whom it is His will to save.^^",
+      "reading": "God gives to those whom it is His will to save."
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "vu^ eahoe fieri (Joan. Damasc.). ' :",
+      "reading": "vu eahoe fieri (Joan. Damasc.). ' :"
+    },
+    {
+      "leaf": 142,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "hmeuj the mother of the two brothers^ who lewd",
+      "reading": "hmeuj the mother of the two brothers who lewd"
+    },
+    {
+      "leaf": 143,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "dostries^ and by the good counsels which she",
+      "reading": "dostries and by the good counsels which she"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "good graces, and ibat, in fine, they acre berts^<^",
+      "reading": "good graces, and ibat, in fine, they acre berts<"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "• of the earth. They laugh, they drink, they eat,",
+      "reading": "of the earth. They laugh, they drink, they eat,"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "they counterwork them, they abuse them, th^",
+      "reading": "they counterwork them, they abuse them, th"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 148,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "1. They are sedentary^ and home •^keepers,",
+      "reading": "1. They are sedentary and home •keepers,"
+    },
+    {
+      "leaf": 149,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "entire and perfect subjection to their Mother^",
+      "reading": "entire and perfect subjection to their Mother"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "probates do. Gloria et dioitia in domo ^my^",
+      "reading": "probates do. Gloria et dioitia in domo my"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "the turtle-dove a nest for her little ones. Oh^",
+      "reading": "the turtle-dove a nest for her little ones. Oh"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "dweUing ! It is in this house of the predestinate",
+      "reading": "dwelling ! It is in this house of the predestinate"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "avoid, like Jacob, every thing which can dia^*",
+      "reading": "avoid, like Jacob, every thing which can dia*"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "135 •",
+      "reading": "135"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "manner, all those who, to the end of time, shaU",
+      "reading": "manner, all those who, to the end of time, shall"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "and shall be honoured by the wonders of Go4^",
+      "reading": "and shall be honoured by the wonders of Go4"
+    },
+    {
+      "leaf": 152,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "JMiiare in 9imt Aln'oha qm^ am",
+      "reading": "JMiiare in 9imt Aln'oha qm am"
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "say^ they imitate her. It is in this point that",
+      "reading": "say they imitate her. It is in this point that"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "ordinarily present myself, that I myself ma^",
+      "reading": "ordinarily present myself, that I myself ma"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "fhem, — Jacob dilesA^ Emu auUm odio liabui;",
+      "reading": "fhem, — Jacob dilesA Emu auUm odio liabui;"
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "meis^ — \" My son, follow my counsels,\" Among",
+      "reading": "meis — \" My son, follow my counsels,\" Among"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "the two kids ; tliat is to say^ their body and soul^",
+      "reading": "the two kids ; tliat is to say their body and soul"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "gives these counsels^ it is by the ministry of the",
+      "reading": "gives these counsels it is by the ministry of the"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "(1) She dothes us in the dean, new, pre^",
+      "reading": "(1) She dothes us in the dean, new, pre"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "keeps in her house, — ^that is to say, whom she lias",
+      "reading": "keeps in her house, — that is to say, whom she lias"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 159,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 160,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "it indniaminij eariarimiy — ^Gome, she rqpeats to",
+      "reading": "it indniaminij eariarimiy — Gome, she rqpeats to"
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "home at the bosom of Mary, — Ad ubera porta^",
+      "reading": "home at the bosom of Mary, — Ad ubera porta"
+    },
+    {
+      "leaf": 161,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "chastises them. Can a child obedient to Maij^",
+      "reading": "chastises them. Can a child obedient to Maij"
+    },
+    {
+      "leaf": 162,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 163,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 167,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "gloriosa^ super omnia benedict a ^ ponam te ut siff-",
+      "reading": "gloriosa super omnia benedict a ponam te ut siff-"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "above all creates! things! I w^ill put you as a",
+      "reading": "above all creates! things! I will put you as a"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "in amma mea^-^^^ Lord, my heart and my eyes",
+      "reading": "in amma mea- Lord, my heart and my eyes"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "^treasure of God, where He has been pleased to",
+      "reading": "treasure of God, where He has been pleased to"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "^ Saint who said she was the treasure of the Lord.",
+      "reading": "Saint who said she was the treasure of the Lord."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "- ■ 5. The soul of our Blessed Lady will com«",
+      "reading": "- 5. The soul of our Blessed Lady will com«"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "win that happy time, that age of Mary, comet^",
+      "reading": "win that happy time, that age of Mary, comet"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "blow awkwardly given^ which has spoiled the",
+      "reading": "blow awkwardly given which has spoiled the"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "yon^ own intentions and operations, although",
+      "reading": "yon own intentions and operations, although"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "S0D SO pnre^ that she gives more glory to God by",
+      "reading": "S0D SO pnre that she gives more glory to God by"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "put together. It was thus that, during her m>^",
+      "reading": "put together. It was thus that, during her m>"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "and only puts its trust, and takes its pleasure^",
+      "reading": "and only puts its trust, and takes its pleasure"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "• — should employ three weeks in filling them*",
+      "reading": "— should employ three weeks in filling them*"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "say daily the Ave maris steUa^ and the litany of",
+      "reading": "say daily the Ave maris stella and the litany of"
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "th^ should read and meditate what we have",
+      "reading": "th should read and meditate what we have"
+    },
+    {
+      "leaf": 177,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "tbemselves to Jesus Christ, in the quality <^",
+      "reading": "tbemselves to Jesus Christ, in the quality"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "their past unfaithfulness to the vows of ^mt^",
+      "reading": "their past unfaithfulness to the vows of mt"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "Baptism, or in testimony of their dependence^",
+      "reading": "Baptism, or in testimony of their dependence"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "laudare te^ Virgo sacrata^ da mihi virtutem contra",
+      "reading": "laudare te Virgo sacrata da mihi virtutem contra"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "and precious, though of iron^ than all the golden",
+      "reading": "and precious, though of iron than all the golden"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "they unchain us, and preserv^e us from the in-",
+      "reading": "they unchain us, and preserve us from the in-"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "by compulsion and constraint^ like gaUey-slaves,",
+      "reading": "by compulsion and constraint like gaUey-slaves,"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 182,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "tuum; subjke hunierum tuum et porta illam^ et ne",
+      "reading": "tuum; subjke hunierum tuum et porta illam et ne"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "fUius alligatwra mhdisj — His chains are chains of",
+      "reading": "filius alligatwra mhdisj — His chains are chains of"
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "as many have done be&re, say ^the slave of",
+      "reading": "as many have done be&re, say the slave of"
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "Man / ^ the slavery of the holy Virgin ; hat I",
+      "reading": "Man / the slavery of the holy Virgin ; hat I"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "tbink it is better to say ^ the slave of Jesus la",
+      "reading": "tbink it is better to say the slave of Jesus la"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "an ecclesiastic who consulted him on the sul^^t.",
+      "reading": "an ecclesiastic who consulted him on the sult."
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "The foUowing were the reasons :",
+      "reading": "The following were the reasons :"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "f^>eaking sets forth still more the intimate union",
+      "reading": "f>eaking sets forth still more the intimate union"
+    },
+    {
+      "leaf": 187,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "the secrets of God, has, in concert with Mary^",
+      "reading": "the secrets of God, has, in concert with Mary"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "tery is an abridgment of all mysteries^ and",
+      "reading": "tery is an abridgment of all mysteries and"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Magnificentia Dei^ — as if God were only mag-",
+      "reading": "Magnificentia Dei — as if God were only mag-"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 189,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Know, my son, and make all others know^",
+      "reading": "Know, my son, and make all others know"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Heretics still learn and say the Our Father^",
+      "reading": "Heretics still learn and say the Our Father"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "is their horror. They would rather wear a ser^",
+      "reading": "is their horror. They would rather wear a ser"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "can make to Ma^, because it is the compliment",
+      "reading": "can make to Ma, because it is the compliment"
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "suo^ dispersit superhos merit e cord is sni.",
+      "reading": "suo dispersit superhos merit e cord is sni."
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "Qui spiritu Dei aguntur^ it stmt filii DeL Those",
+      "reading": "Qui spiritu Dei aguntur it stmt filii DeL Those"
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "• spirit of Mary be in each of us to rejoice in God,\"",
+      "reading": "spirit of Mary be in each of us to rejoice in God,\""
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "terrestrial paradise of the new Adam^ and that",
+      "reading": "terrestrial paradise of the new Adam and that"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "beauties, rarities, and inexplicable sweetnesses^",
+      "reading": "beauties, rarities, and inexplicable sweetnesses"
+    },
+    {
+      "leaf": 197,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "is cast into it is changed, by excessive heat^",
+      "reading": "is cast into it is changed, by excessive heat"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "God* AU these different epithets and panegyrics",
+      "reading": "God* All these different epithets and panegyrics"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "those who dwell in Mary's spirit shaU fall into",
+      "reading": "those who dwell in Mary's spirit shall fall into"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "outraged or destroyed. Deus in medio ejns^ non",
+      "reading": "outraged or destroyed. Deus in medio ejns non"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "m mea omnia^ pi^cAe mUd cor tmm^ 0 Maria !",
+      "reading": "m mea omnia pi^cAe mild cor tmm 0 Maria !"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "maid,— Ecce ancilta Domini^ — who acts for us,",
+      "reading": "maid,— Ecce ancilta Domini — who acts for us,"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "lodge with her. 'Tmui eum^ nec dimittam donee",
+      "reading": "lodge with her. 'Tmui eum nec dimittam donee"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "tion ; Surge J Domine^ in requiem tu^aniy tu et area",
+      "reading": "tion ; Surge J Domine in requiem tu^aniy tu et area"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "witli St. Bcmai^d, Ilcec meamaodma jiduda^ lioec",
+      "reading": "witli St. Bcmai^d, Ilcec meamaodma jiduda lioec"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "receive Him lovingly, will place Him honour^",
+      "reading": "receive Him lovingly, will place Him honour"
+    },
+    {
+      "leaf": 204,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "th^, remembering your sins, you shall add,",
+      "reading": "th, remembering your sins, you shall add,"
+    },
+    {
+      "leaf": 205,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "^ sweetest and most Adorable Jesus I True God",
+      "reading": "sweetest and most Adorable Jesus I True God"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Li the presence of ail the heav^y court I",
+      "reading": "Li the presence of ail the heavy court I"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "Digitized by Google",
+      "reading": ""
+    }
+  ],
+  "verifiedWords": [
+    "Accepi",
+    "Amboise",
+    "Baptismate",
+    "Bathsebee",
+    "Birbac",
+    "Blain",
+    "Congreganists",
+    "Couronne",
+    "Creati",
+    "Esclavage",
+    "Excellentiorem",
+    "Grignon",
+    "Laborastis",
+    "Langeac",
+    "Mancipia",
+    "Noverim",
+    "Odilon",
+    "Olier",
+    "Phalacius",
+    "Traham",
+    "Vautier",
+    "ablactatus",
+    "abrenuntiare",
+    "absconditis",
+    "addicere",
+    "adjutor",
+    "administrantur",
+    "aggrandise",
+    "alveo",
+    "amaritudinibus",
+    "ardeat",
+    "armatus",
+    "bail",
+    "benedictam",
+    "cadens",
+    "calcaneo",
+    "capiat",
+    "chisellings",
+    "circuibunt",
+    "cogitatione",
+    "cohortabitur",
+    "collaudare",
+    "concalescat",
+    "confection",
+    "confraternitatibus",
+    "consiliis",
+    "conveniens",
+    "credideris",
+    "cupio",
+    "currite",
+    "debiles",
+    "delectetur",
+    "demonstro",
+    "desideria",
+    "devotum",
+    "dilecta",
+    "diunt",
+    "dominabitur",
+    "effluite",
+    "elati",
+    "elevatum",
+    "exaltatum",
+    "exaltavi",
+    "excrescat",
+    "exterminator",
+    "ferveat",
+    "finium",
+    "flagret",
+    "fugam",
+    "impium",
+    "incalescite",
+    "inveniar",
+    "laudi",
+    "legit",
+    "luctari",
+    "magnificet",
+    "mancipio",
+    "mancipiorum",
+    "mandatis",
+    "mansuros",
+    "morior",
+    "mumble",
+    "numismata",
+    "offensam",
+    "offerendum",
+    "omittere",
+    "optimus",
+    "pacifica",
+    "pergitis",
+    "pinguedine",
+    "pompis",
+    "posuerit",
+    "properate",
+    "pulcherrimus",
+    "redeat",
+    "repleatur",
+    "repletur",
+    "sacrata",
+    "schiavi",
+    "sentiebam",
+    "simplicitas",
+    "solidest",
+    "thesaurizat",
+    "trickeries",
+    "trusteeship",
+    "veniendi",
+    "vertam",
+    "vesperam",
+    "videam",
+    "vovent",
+    "vovimus"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 48864,
+    "unknown": 194,
+    "readRate": 0.996,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4693,
+      "tesseract": 1769
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 100
+      }
+    },
+    "leavesScored": [
+      4,
+      209
+    ],
+    "omitted": [],
+    "handFixes": 394,
+    "verifiedWords": 111,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  }
+}

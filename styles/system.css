@@ -259,3 +259,6 @@ main a:hover{text-decoration:none}
 /* Magisterium: one primary button; the councils entry is a quiet text link; "Ask" links are small serif text */
 .councils-link>a:first-child{font:500 19px var(--serif)}
 .rcard-ask .study-ask-btn{font:italic 16px var(--serif);letter-spacing:0;text-transform:none}
+
+/* libraries hub: the search labels are serif small caps like every other label */
+.library-source-search label{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}

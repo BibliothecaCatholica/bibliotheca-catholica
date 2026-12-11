@@ -27,6 +27,7 @@ body{margin:0}
 p{margin:0 0 .6em;text-align:justify;hyphens:auto;orphans:2;widows:2}
 .cover{height:210mm;width:148mm;margin:0;padding:0}
 .cover svg{display:block;width:148mm;height:210mm}
+.cover img.art{display:block;width:148mm;height:210mm;object-fit:cover}
 .reading-heading.toc-head{break-before:page}
 .titlepage{page-break-after:always;text-align:center;padding-top:55mm}
 .titlepage p{text-align:center}
@@ -67,7 +68,12 @@ def build(edition, out_dir):
     w = next(x for x in lib['works'] if x['id'] == m['work'])
     z = zipfile.ZipFile(ROOT / m['path'])
     files = spine(z)
-    svg = (ROOT / 'assets/covers' / (edition + '.svg')).read_text(encoding='utf-8')  # vector source: sharp at any size
+    art = ROOT / 'assets/cover-art' / (edition + '.jpg')  # an owner-supplied cover (assets/cover-art/), when there is one
+    if art.exists():
+        import base64
+        svg = '<img class="art" src="data:image/jpeg;base64,%s" alt=""/>' % base64.b64encode(art.read_bytes()).decode()
+    else:  # the series cover's vector source: sharp at any size
+        svg = (ROOT / 'assets/covers' / (edition + '.svg')).read_text(encoding='utf-8')
     parts = ['<section class="cover">' + svg + '</section>',
              '<section class="titlepage"><h1>%s</h1><p class="by">%s</p><p class="cross">&#10013;</p>'
              '<p class="pub">Bibliotheca Catholica<br/>bibliothecacatholica.com</p></section>' % (E(w['title']), E(w['author']))]

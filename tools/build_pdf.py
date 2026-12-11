@@ -3,7 +3,7 @@
 exactly the words of the hosted TXT (the EPUB build already proves that) and the same cover, chapters, and notices.
 
 Not part of `npm run build` (headless Chromium is slow and PDF bytes are not byte-stable across Chromium versions).
-Output goes to --out (default .pdf-build/), never into the repository tree.
+Output goes to --out (default /tmp/bc-pdf-build): never inside the repository, where the HTML tests would scan it.
 
   python3 tools/build_pdf.py pg-130 [--out DIR]
 
@@ -50,6 +50,9 @@ section.notice pre{white-space:pre-wrap;font:inherit}
 """
 
 
+VERSE = {'pg-1719', 'pg-1004', 'pg-22403', 'pg-48927', 'pg-7165'}  # the five verse works tools/auto_layout.py leaves unflowed: keep the file's line breaks
+
+
 def spine(z):
     opf = z.read('OEBPS/content.opf').decode()
     ids = re.findall(r'<itemref idref="([^"]+)"', opf)
@@ -86,6 +89,8 @@ def build(edition, out_dir):
         b = re.sub(r'<p class="reading-heading">(\s*contents\s*)</p>', r'<p class="reading-heading toc-head">\1</p>', b, flags=re.I)
         parts.append(b)
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
+    if edition in VERSE:
+        css += 'p{white-space:pre-line;text-align:left;hyphens:manual}'
     head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(w['title']), css)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -112,6 +117,6 @@ def build(edition, out_dir):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('edition')
-    ap.add_argument('--out', default=str(ROOT / '.pdf-build'))
+    ap.add_argument('--out', default='/tmp/bc-pdf-build')
     a = ap.parse_args()
     print(build(a.edition, a.out))

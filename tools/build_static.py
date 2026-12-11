@@ -395,7 +395,7 @@ def colophon_html(w,e,pd):
           ('Length',E(facts_words(pd['words'])+' · '+facts_time(pd['minutes']))+'.') if pd else None,
           ('Checked',E(long_date(e['checked']))+'.') if e.get('checked') else None,
           ('Text file',E(e['text'].split('/')[-1])+', SHA-256 <code class="sha">'+E(e['sha256'])+'</code>.') if e.get('sha256') else None,
-          ('Other formats',(('<a download href="'+E(epub_href(ep))+'">EPUB</a> · ') if ep else '')+a('/work/'+w['id']+'/','The work page')+'.'),
+          ('Other formats',(('<a download href="'+E(epub_href(ep))+'">EPUB</a> · ') if ep else '')+(('<a download href="'+E(ep['pdf']['url'])+'">PDF</a> · ') if ep and ep.get('pdf') else '')+a('/work/'+w['id']+'/','The work page')+'.'),
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
@@ -648,6 +648,7 @@ def reading_actions(w,PE,pd):
     listen=('<p>'+' · '.join('<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+'</a>' for i,r in enumerate(recs))+'</p>') if recs else ''
     dl=[]
     if e and e['id'] in EPUBS:dl.append('<a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB ↓</a>')
+    if e and e['id'] in EPUBS and EPUBS[e['id']].get('pdf'):dl.append('<a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF ↓</a>')
     if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text ↓</a>')
     download=('<p>'+' · '.join(dl)+(' · '+a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
@@ -826,7 +827,7 @@ def main():
                    lambda w:dict({'@type':'Person','name':w['author']},**({'url':SITE+'author/'+w['authorId']+'/'} if w.get('authorId') in auth_ids else {})))
     SUMMA=summa_pages(out,lib) if (ROOT/'data/summa.json').exists() else None
     for w in lib['works']:
-        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>' if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>'
+        ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>'
         live_eds=[e for e in w['editions'] if not e.get('retired')];ret_eds=[e for e in w['editions'] if e.get('retired')]
         eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier retired '+('edition' if len(ret_eds)==1 else 'editions')+'</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')

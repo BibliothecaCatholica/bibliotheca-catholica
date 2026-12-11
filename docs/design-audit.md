@@ -25,14 +25,14 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 17 | Prayers | `#/prayers`, `/prayers/` | Daily links folded (PR 233) | Review | ○ | ○ | ○ | ○ |
 | 18 | Single prayer | `#/prayers/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 19 | Rites | `#/rites`, `/rites/*` (33) | Tables | Review | ○ | ○ | ○ | ○ |
-| 20 | Editions guide list | `#/editions`, `/editions/` | Cards | Review | ○ | ○ | ○ | ○ |
-| 21 | Edition guide | `#/editions/:id`, `/editions/*` (70) | Card, buy rows, notices | Review | ○ | ○ | ○ | ○ |
+| 20 | Editions guide list | `#/editions`, `/editions/` | Cards | Edition notes and pick boxes became hairline rows; badge and author line in serif | ✓ | ✓ | ✓ | ✓ |
+| 21 | Edition guide | `#/editions/:id`, `/editions/*` (70) | Card, buy rows, notices | Same layer: bordered download button and green chips became text links; hosted-edition actions in serif; boxed picks became hairline rows; phone checked | ✓ | ✓ | ✓ | ✓ |
 | 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Review | ○ | ○ | ○ | ○ |
 | 23 | Reading list | `#/reading/:id`, `/reading/*` (15) | Rows, buy details | Review | ○ | ○ | ○ | ○ |
 | 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Review | ○ | ○ | ○ | ○ |
 | 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Already hairline rows and serif; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 26 | Magisterium | `#/magisterium`, `/magisterium/` | Affiliate notice beside links | Councils entry is a text link, one primary button, "Ask" links small serif (affiliate links and notice unchanged) | ✓ | ✓ | ✓ | ✓ |
-| 27 | References | `#/references` | Section hub | Review | ○ | ○ | ○ | ○ |
+| 27 | References | `#/references` | Section hub | Reference cards: serif hosts, hidden favicon gap removed, hairline rows | ✓ | ✓ | ✓ | ✓ |
 | 28 | Media | `#/media` | Section hub | Already hairline rows and serif; no change needed beyond the shared layer | ✓ | ✓ | ✓ | ✓ |
 | 29 | Libraries | `#/libraries` | Callout | Filler intro sentence removed; search labels serif small caps | ✓ | ✓ | ✓ | ✓ |
 | 30 | Rare and obscure | `#/rare`, `/rare/` | Boxed cards; sans metadata | Boxed cards became hairline rows; badges tracked muted text | ✓ | ✓ | ✓ | ✓ |

@@ -47,9 +47,9 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
-### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (draft PR 254, branch `claude/project-thread-6xzs6m`)
+### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (merged #254; chapter headings in branch `claude/latin-confessions-headings`)
 
-- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (marginal summaries, notes, footnotes, appendices) stays in the pinned original only. The pairing file format is v2 (groups of block lists). Needs the owner's review as a new hosted Latin text; the 11 review groups (Book I Terence quotations and a few others) need a hand pass.
+- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (Scripture references, notes, footnotes, appendices) stays in the pinned original only; the 278 marginal chapter summaries show as small headings in the Latin column (`heads` in the alignment file, owner decision December 11). The pairing file format is v2 (groups of block lists). The 11 review groups (Book I Terence quotations and a few others) need a hand pass.
 ### 2026-12-11, Claude (Claude Code): hosted library: EPUBs and PDFs from R2 (merged #244, #247; PR 253 open)
 
 - 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.

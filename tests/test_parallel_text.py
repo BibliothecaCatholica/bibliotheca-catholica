@@ -109,6 +109,17 @@ class Confessions(unittest.TestCase):
         self.assertEqual(left['groupsForReview'], len(self.align['review']))
         self.assertGreater(left['marginalSummaries'], 900)
 
+    def test_chapter_headings(self):
+        heads = self.align['heads']
+        self.assertEqual(len(heads), 278)
+        for k, h in heads.items():
+            self.assertRegex(self.la[int(k)], r'^\d+\. ')  # each heading sits on a numbered section
+            self.assertRegex(h, r'^[IVXL]+\. \S')
+            self.assertNotRegex(h, r'\b(?:Ps|Jac|Pet|Rom)\. \d')  # Scripture references stay out
+            self.assertNotIn(h, self.la[int(k)])
+        self.assertEqual(heads[str(next(int(k) for k in heads))], 'I. Deum vult laudare ab ipso excitatus')
+        self.assertIn('VIII. Evodii conversio', heads.values())
+
     def test_a_known_pair(self):
         # Book I, section 1 (Magnus es, Domine) pairs with the English paragraph that begins "Great art Thou".
         for en_g, la_g in self.align['pairs']:

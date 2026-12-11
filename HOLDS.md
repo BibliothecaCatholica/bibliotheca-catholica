@@ -17,7 +17,7 @@ When a hold is released or finished, delete its row in the same commit as the wo
 | Bookshop gift-list URL | Business | Business | 2026-11-15 | Add the link. |
 | @MindofTheChurch DM | Publishing | their follow-back | 2026-11-15 | Send the DM. |
 | TAN BIBLIO15 promo code | Business | TAN's reply | 2026-11-15 | Confirm the code. |
-| Cloudflare R2 storage (bucket `bibliotheca-files` exists and is empty, December 10) | Business | the owner's approval of a first batch | 2026-11-15 | Upload per docs/R2-RUNBOOK.md. |
+| Cloudflare R2 storage (bucket `bibliotheca-files` exists and is empty, December 10) | Business | EPUB metadata and cover PR (#244, merged), then the smaller first batch (paired scans plus EPUBs; owner approved December 10, 2026) | 2026-11-15 | Upload the EPUBs from the cloud per docs/R2-RUNBOOK.md; scan PDFs need the home PC. |
 | Audit leftovers: the five missing evidence files are held outside the repository: see Open items in CENTRAL.md. (November 21: branch protection set on main; merged branches deleted; PR #17 closed.) | Owner | the owner | 2026-11-21 | Decide where the evidence files live. |
 | 42 Substack review-cycle drafts in the Drive folder | Publishing | the owner's go | 2026-11-15 | Paste them as drafts. |
 | Gloria in Profundis (1927): Faded Page text 20140832 is reachable, but no dated scan exists to collate against (November 21: no 1927 Ariel scan found; two 1927 Cecil Palmer Collected Poems scans do not include the poem) | Implementation | a dated scan | 2026-11-16 | Find a scan, then import. |

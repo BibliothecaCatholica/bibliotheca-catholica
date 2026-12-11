@@ -1,6 +1,6 @@
 {
   "dataSnapshot": "2026-11-23",
-  "id": "bc-e45d23aa6665",
+  "id": "bc-bf6771d8de7e",
   "note": "Content fingerprint, not a commit SHA or a claim that every record was reviewed on this date.",
   "sha256": {
     "README.md": "9b0030a05522b66cee1915be7f6a9e541e9c0b35aaf618a6235b59867092be1f",
@@ -35,6 +35,7 @@
     "data/librivox.json": "2b2a8e92a23d1bb7610fc202a05b17a8bca70a9be4098bb3043df08d5a0a5b63",
     "data/modern-authors.json": "a4c24c17593d33ee2ea7033cab89fd8f1d2591f4c049aca722d27f0515145a15",
     "data/open.js": "66d056afd070b5e4a8b4075e1c0e0c7e4d5c64ea56092634bcc361167bed67f8",
+    "data/owner-cover-art.json": "caebd622359ac50af25f585282007df7998cefb5048b2cb4e06f11d34c89999f",
     "data/portrait-credits.json": "c79c3d35fc538b5db5f5c97c89e855c7f30cfc4b39105d94f902ad298756007d",
     "data/portraits.json": "326aa8a7393090daa0e10ac8818e3e44a1d711a9febc3942753c9fdf7825b1b4",
     "data/prayers.js": "04b75bd8361faaaa2fd36e02990d4c42a93b68fe7d1d91c3c3d4a16be07a54f8",
@@ -129,8 +130,8 @@
     "tools/check_links.py": "d97a32ba42abaf5da5f4482036d21237a54c6bb5ae31157d1446db474c8b80f4",
     "tools/compare_tree.py": "69a5a635a73ca947b511ea65c7fa039cda63f144365d6916a0e58ca8aa0ddbf3",
     "tools/councils_page.py": "1082d210a85d52d1cf4ff8d77cc88be06f383385bc4f7e4d98958574a9a14d1a",
-    "tools/covers.py": "78ff6ca54cecee13a1ff2d7f1afd3b3b882bc2bab831dba60bfe5119b8f1d8e2",
-    "tools/credits_page.py": "36de152e9c38976e18681c371a6fdc79ab8c0abad48914db3271c425bd7323fb",
+    "tools/covers.py": "2c04896c5dd3b3b4013373bb5f33792a425328cd60e602be890bab66f90c6311",
+    "tools/credits_page.py": "ecb654c0f6810400490942e2f24acd7d2c95efede391517f6f8ef6ac199a6345",
     "tools/draft_text_map.py": "dec5ffacec4e4b5a9a8f58b3f726a004baaf39aaad02d90bc6fad5077c4962f2",
     "tools/edition_status.py": "2632a0df321a2f3ffdb0f217ce80d9896ccddc114b4cba50a6f7b4b94269d346",
     "tools/editions_data.py": "a5706f88af8b256d56deabfa2fee5515649e8c8dd019098d02d0ee7a39d18af6",

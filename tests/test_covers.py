@@ -9,6 +9,7 @@ import covers as C  # noqa: E402
 
 M = json.loads((ROOT / 'data/covers.json').read_text())
 LIB = json.loads((ROOT / 'data/library.json').read_text())
+OWNER_ART = json.loads((ROOT / 'data/owner-cover-art.json').read_text())['editions']
 
 
 class Covers(unittest.TestCase):
@@ -35,7 +36,8 @@ class Covers(unittest.TestCase):
     def test_covers_are_typographic_and_tell_volumes_apart(self):
         for ed in M['covers']:
             svg = (ROOT / 'assets/covers' / (ed + '.svg')).read_text()
-            self.assertNotIn('<image', svg)  # no photographs or third-party art
+            if ed not in OWNER_ART:  # art is allowed only where the owner supplied it (data/owner-cover-art.json)
+                self.assertNotIn('<image', svg)
             self.assertIn('#8b1e2d', svg)
         txt = lambda ed: ' '.join(re.findall(r'>([^<]+)</text>', (ROOT / 'assets/covers' / (ed + '.svg')).read_text()))
         self.assertIn('VOLUME II', txt('pg-45305'))

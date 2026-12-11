@@ -55,9 +55,9 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.
 - Owner-supplied painted covers are allowed (owner, December 11): `assets/cover-art/`, PDFs and EPUBs only. Open: PDF notice (PR 253), 54 scan PDFs (archive.org hosts, `r2_upload --kind pdf`), more cover art.
 
-### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 4 (#239, #246, #252, branch `claude/project-thread-fuc3mz`)
+### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 5 (#239, #246, #252, #255, branch `claude/project-thread-fuc3mz`)
 
-- 14 editions mapped; batch 4 is Loss and Gain, Lord of the World, Come Rack, The Coward, whose untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Maps only; no words or CSS. 73 left in HOLDS; 26 are IA scan transcriptions the builder refuses (owner decision). Advent editions after December 24.
+- 17 editions mapped; batch 4 untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Owner decision December 11: gated scan transcriptions get chapter pages; the builder now accepts `ocr-transcription`. Batch 5: Cassidy, Fichter, Walsh High Points. Scan books whose OCR lost the headings (The Thing) stay reader-only. Maps only; no words or CSS. Advent editions after December 24.
 
 ## Open items
 

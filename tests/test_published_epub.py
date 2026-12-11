@@ -35,7 +35,7 @@ class PublishedEpub(unittest.TestCase):
             self.assertEqual(len(data), v['size'], ed)
             self.assertEqual(v['path'], 'downloads/epub/%s-%s.%s.epub' % (v['work'], ed, v['sha256'][:12]))
         js = (ROOT / 'data/epubs.js').read_text()
-        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {'path': v['path'], 'size': v['size']} for k, v in M.items()})
+        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {x: v[x] for x in ('path', 'size', 'url') if x in v} for k, v in M.items()})
         self.assertIn('python3 tools/build_epub.py --publish', (ROOT / 'package.json').read_text())
 
     def test_notice_and_full_licence_inside(self):
@@ -70,8 +70,8 @@ class PublishedEpub(unittest.TestCase):
         self.assertLess(a, b)
         for ed, v in M.items():
             page = (ROOT / ('work/%s/index.html' % v['work'])).read_text()
-            self.assertIn('<a download href="/%s">EPUB (this edition)</a>' % v['path'], page)
-            self.assertIn('<a download href="/%s">EPUB ↓</a>' % v['path'], page)  # first in the More ways to read panel
+            self.assertIn('<a download href="%s">EPUB (this edition)</a>' % (v.get('url') or '/' + v['path']), page)
+            self.assertIn('<a download href="%s">EPUB ↓</a>' % (v.get('url') or '/' + v['path']), page)  # first in the More ways to read panel
         idx = (ROOT / 'index.html').read_text()
         tok = hashlib.sha256((ROOT / 'data/epubs.js').read_bytes()).hexdigest()[:10]
         self.assertIn('data/epubs.js?v=' + tok, idx)

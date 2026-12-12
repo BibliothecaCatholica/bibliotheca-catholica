@@ -124,3 +124,30 @@ The same check found no missing passage in the other five.
 The 85.49% is the tool's read rate (share of words the library vocabulary knows), a different measure from the recall column,
 so it cannot be set beside the other three. On the same measure OCR-2 is the best reader, ahead of Kraken base. A vision pass
 is queued (`vision-pl24-isaiah-prologue-test-20261212-0924`), which starts from the tool's text with OCR-2's lines.
+
+## Trent (Waterworth 1848): run record, 2026-12-12
+
+Job `gpu-h3-cu31924029369760-trent` (rerun) finished at 09:34. Rebuilt on the CPU from the cached OCR-2 pages, English only,
+leaves 274-562. Numbers in `records/compare-ia-cu31924029369760-trent.json`.
+
+**The scan is missing a printed page, so this text cannot replace `peo-trent-1848-r2` as it stands.** Image 0544 (between
+printed pp. 269 and 271) is a placeholder that says "Missing Page"; printed page 270, in Session XXV on Reformation, is not in
+`cu31924029369760`. The new text lacks 319 words there (the hosted text has them). That page needs another scan of the same
+printing. The word gate (99.84%) cannot see this.
+
+| Measure | Result |
+|---|---|
+| Gate read rate | 99.84% |
+| Unread words / flagged paragraphs | 151 / 90 (the residual list, in the record) |
+| Agreement with hosted, from the Bull of Indiction on | 97.84% (96.66% counting the hosted front matter) |
+| Hosted words found anywhere in the new text (4-word runs) | 98.23% |
+| Completeness: OCR-2 body-text words that are in the output | 99.62% of 92,085; the one run left over is margin citations |
+
+So, unlike Footsteps, the tool did not drop text that OCR-2 read on the pages that exist.
+
+Other differences to deal with in the hand pass:
+- The page-foot footnotes and margin citations are in the new text (as runs beginning "note ..."); the hosted text omits them.
+- **The hosted text includes Waterworth's Preface (printed pp. v-viii, scan leaves 10-13). The spec's leaf range starts at
+  the Bull (leaf 274), so the preface is not in the new text.** Adding it needs `leafRanges` (in the tool change on PR #261,
+  not yet on main).
+- The hosted file's transcriber notes are Hanover's and are not meant to carry over.

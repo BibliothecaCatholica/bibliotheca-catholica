@@ -2,7 +2,7 @@
 
 One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
 
-**Resume point (December 11, 2026):** 9 of 48 rows are done in all four views. The next session starts at the first row marked `○ ○ ○ ○`, which is: Isidore Index, authors A to Z (`#/isidore/folders`). Editions (row 21) is partly done: the phone view and the hosted-edition actions are open. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
+**Resume point (December 11, 2026):** 10 of 48 rows are done in all four views (authors A to Z finished December 12). The next session starts at the first row marked `○ ○ ○ ○`. Editions (row 21) is partly done: the phone view and the hosted-edition actions are open. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
 
 Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
 
@@ -10,7 +10,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 |---|-----------|---------------------|----------------|-----|----|----|----|----|
 | 1 | Home | `/`, `#/` | Footer newsletter and colophon lines were sans through a specificity clash | Keep the Oxblood home as the reference; footer text in serif | ✓ | ✓ | ✓ | ✓ |
 | 2 | Isidore Index, books | `#/isidore`, `/isidore/` | Two long paragraphs before search; solid and dotted underlines on names; four badge colors; up to four links per row | Short lede, search first, Refine fold, one quiet notice, Details plus one source link, formats as text | ✓ | ✓ | ✓ | ✓ |
-| 3 | Isidore Index, authors A to Z | `#/isidore/folders` | Same long intro and callout | Same head as row 2 | ○ | ○ | ○ | ○ |
+| 3 | Isidore Index, authors A to Z | `#/isidore/folders` | Same long intro and callout | Same head as row 2 | ✓ | ✓ | ✓ | ✓ |
 | 4 | Isidore book detail | `#/isidore/book/:id` | Callout, rights line, many buttons | One primary action, rights facts kept | ○ | ○ | ○ | ○ |
 | 5 | Reading room | `#/library`, `/library/` | 12,000px page; radio-list facets; bordered toggles; underlined row links. Done: one action per row, text toggles, no row underlines. Open: shelf length, facet panel | Proof page | ○ | ○ | ○ | ○ |
 | 6 | Reader | `#/read/:work/:ed` | Toolbar, contents panel | Calm toolbar, tokens only | ○ | ○ | ○ | ○ |

@@ -41,3 +41,28 @@ check as review; no frontier text. One run record per title goes here.
 
 Jobs were queued in the order: Trent, On Christian Doctrine, Jesuit Martyrs, Queen of Seven Swords, The Coward, Footsteps,
 Essays (queue files `a1-` to `a7-`, which the runner takes in name order, ahead of the older `gpu-b` jobs).
+
+## Isaiah prologue (cc-pl24-1845-isaiah-prologue): Latin OCR comparison, 2026-12-11
+
+Source: `Patrologia Latina Vol. 24.pdf` (archive.org item PatrologiaLatina, 62 MB, kept outside the repo at
+`Documents\Bibliotheca\pl24-source\` and in `~/bibliotheca/cache/pl24/`; never committed). PDF pages 13 to 15 (columns 17-22) were
+rendered with Windows' built-in PDF engine (the scan is JBIG2) to 3000 px, then 2200 px JPEGs. The three pages hold the
+prologue plus the editor's footnotes and the end of the preceding preface.
+
+Scored against the hosted collated text (the 965 words after the START marker; the hosted text leaves out the footnotes),
+normalised (lowercase, ae/oe ligatures expanded, j to i, v to u, accents and punctuation dropped). "Bag-of-words recall" is the share
+of the hosted words found anywhere in the reader's output (order does not matter, so two-column reading order cannot hurt it).
+Line-end hyphen splits are not rejoined, so every reader is a little low.
+
+| Reader | Where | Bag-of-words recall |
+|---|---|---|
+| Tesseract lat (5.3.4, psm 3) | CPU | 82.5% |
+| Kraken tuned-05 (English-trained, fine-tuned) | CPU | 81.4% |
+| Kraken base `catmus-print-fondue-large` | CPU | 87.6% |
+| OCR-2 | GPU job `gpu-a8-pl24-isaiah` | queued, not run yet |
+
+None reaches the 99.5% gate on its own. The hosted text was collated word for word against this scan, so it is the reference,
+and the page needs a hand pass whichever reader is used. Kraken base is ahead of Tesseract lat here, and the English-tuned model
+does not beat the base model for Latin. The OCR-2 job uses a synthetic cache item (`pl24-isaiah-prologue`: the three page images
+plus a djvu-style text layer built from Tesseract lat), so its measure line will compare against Tesseract; the OCR-2 page text
+in `~/bibliotheca/cache/uocr/pl24-isaiah-prologue/` is what gets scored here.

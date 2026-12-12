@@ -1,0 +1,124 @@
+{
+ "edition": "ia-coward00bens-0",
+ "hosted": "fp-20170322",
+ "readGate": {
+  "gate": 0.995,
+  "words": 100318,
+  "unknown": 7,
+  "readRate": 0.9999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 13186,
+   "tesseract": 40
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 3
+   }
+  },
+  "leavesScored": [
+   4,
+   479
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 100318,
+ "unknownWords": 7,
+ "hostedWords": 99054,
+ "scanWords": 98776,
+ "matched": 98560,
+ "agreementOfHosted": 99.5,
+ "agreementOfScan": 99.78,
+ "flagged": [
+  {
+   "block": 5,
+   "words": [
+    "ft"
+   ]
+  },
+  {
+   "block": 404,
+   "words": [
+    "indentify"
+   ]
+  },
+  {
+   "block": 672,
+   "words": [
+    "orwarts!"
+   ]
+  },
+  {
+   "block": 874,
+   "words": [
+    "glasscase"
+   ]
+  },
+  {
+   "block": 1167,
+   "words": [
+    "Poppsea"
+   ]
+  },
+  {
+   "block": 2004,
+   "words": [
+    "shubbery"
+   ]
+  },
+  {
+   "block": 2010,
+   "words": [
+    "nounced"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "delete",
+   "hostedWords": 157,
+   "scanWords": 0,
+   "hostedAt": 0,
+   "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 16,
+   "scanWords": 0,
+   "hostedAt": 3678,
+   "hosted": "1 i note with regret that this privilege has recently been abolished by the present headmaster",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 3894,
+   "hosted": "",
+   "scan": "1 i note with regret that this privilege has recently been abolished by the present headmaster"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 21,
+   "scanWords": 0,
+   "hostedAt": 22352,
+   "hosted": "chapter vi i i dont see that its anything to do with you said val coolly as a matter of fact",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 38,
+   "scanWords": 0,
+   "hostedAt": 99016,
+   "hosted": "transcriber notes misspelled words and printer errors have been corrected where multiple spellings occur majority use has been employed punctuation has been maintained except where obvious printer errors occur the",
+   "scan": ""
+  }
+ ]
+}

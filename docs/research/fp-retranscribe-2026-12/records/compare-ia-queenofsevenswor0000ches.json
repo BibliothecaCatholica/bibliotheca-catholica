@@ -1,0 +1,104 @@
+{
+ "edition": "ia-queenofsevenswor0000ches",
+ "hosted": "fp-20200364",
+ "readGate": {
+  "gate": 0.995,
+  "words": 6930,
+  "unknown": 1,
+  "readRate": 0.9999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1147,
+   "tesseract": 4
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 0
+   }
+  },
+  "leavesScored": [
+   4,
+   53
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 6930,
+ "unknownWords": 1,
+ "hostedWords": 7049,
+ "scanWords": 6917,
+ "matched": 6816,
+ "agreementOfHosted": 96.69,
+ "agreementOfScan": 98.54,
+ "flagged": [
+  {
+   "block": 22,
+   "words": [
+    "jg"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "delete",
+   "hostedWords": 118,
+   "scanWords": 0,
+   "hostedAt": 0,
+   "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 37,
+   "scanWords": 0,
+   "hostedAt": 123,
+   "hosted": "date of first publication 1926 author g k chesterton 1874 1936 date first posted mar 29 2020 date last updated mar 29 2020 faded page ebook 20200364 this ebook was",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 169,
+   "hosted": "",
+   "scan": "sheed ward london new york mcmxxxiii made and printed in great britain for"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 15,
+   "scanWords": 6,
+   "hostedAt": 178,
+   "hosted": "published december 1926 printed in great britain by burleigh ltd at the burleigh press bristol",
+   "scan": "and 63 fifth avenue new york"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 42,
+   "scanWords": 0,
+   "hostedAt": 5341,
+   "hosted": "it will be obvious that the seven champions of christendom who are here used as types of the different nations are only the imaginary paladins of the old boyish romance",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 43,
+   "hostedAt": 5524,
+   "hosted": "",
+   "scan": "note it will be obvious that the seven champions of christendom who are here used as types of the different nations are only the imaginary paladins of the old boyish"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 12,
+   "scanWords": 0,
+   "hostedAt": 7037,
+   "hosted": "the end of the queen of seven swords by g k chesterton",
+   "scan": ""
+  }
+ ]
+}

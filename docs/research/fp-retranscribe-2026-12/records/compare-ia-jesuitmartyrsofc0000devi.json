@@ -1,0 +1,779 @@
+{
+ "edition": "ia-jesuitmartyrsofc0000devi",
+ "hosted": "fp-20240310",
+ "readGate": {
+  "gate": 0.995,
+  "words": 58406,
+  "unknown": 59,
+  "readRate": 0.999,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 7177,
+   "tesseract": 230
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 80
+   }
+  },
+  "leavesScored": [
+   6,
+   272
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 58406,
+ "unknownWords": 59,
+ "hostedWords": 59099,
+ "scanWords": 58917,
+ "matched": 56684,
+ "agreementOfHosted": 95.91,
+ "agreementOfScan": 96.21,
+ "flagged": [
+  {
+   "block": 9,
+   "words": [
+    "Digitized"
+   ]
+  },
+  {
+   "block": 10,
+   "words": [
+    "Deberque."
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "Liegeois,"
+   ]
+  },
+  {
+   "block": 51,
+   "words": [
+    "invad,"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "dela"
+   ]
+  },
+  {
+   "block": 87,
+   "words": [
+    "atCaughnawaga"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "thesacrifices"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "urgingtheintervention"
+   ]
+  },
+  {
+   "block": 107,
+   "words": [
+    "afteran"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "sionaries",
+    "tawasaga",
+    "notone"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "stre",
+    "ngth."
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "nour"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Ashbeds,",
+    "abun¬"
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "notwhat"
+   ]
+  },
+  {
+   "block": 145,
+   "words": [
+    "thatdutyfrom"
+   ]
+  },
+  {
+   "block": 151,
+   "words": [
+    "membersofthe"
+   ]
+  },
+  {
+   "block": 154,
+   "words": [
+    "Lalement,"
+   ]
+  },
+  {
+   "block": 169,
+   "words": [
+    "Atlast",
+    "afterhis",
+    "ahundred"
+   ]
+  },
+  {
+   "block": 171,
+   "words": [
+    "Lalement"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "Cahiague,2"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Lalement"
+   ]
+  },
+  {
+   "block": 192,
+   "words": [
+    "Teonaostaye"
+   ]
+  },
+  {
+   "block": 195,
+   "words": [
+    "Moveover,"
+   ]
+  },
+  {
+   "block": 198,
+   "words": [
+    "perillous"
+   ]
+  },
+  {
+   "block": 210,
+   "words": [
+    "withFathers",
+    "Chastellainand"
+   ]
+  },
+  {
+   "block": 217,
+   "words": [
+    "Gama-"
+   ]
+  },
+  {
+   "block": 225,
+   "words": [
+    "localitie"
+   ]
+  },
+  {
+   "block": 237,
+   "words": [
+    "Taenaostaye"
+   ]
+  },
+  {
+   "block": 260,
+   "words": [
+    "Chastellain"
+   ]
+  },
+  {
+   "block": 277,
+   "words": [
+    "establishedthemselves",
+    "Isiar-"
+   ]
+  },
+  {
+   "block": 337,
+   "words": [
+    "Chastellain"
+   ]
+  },
+  {
+   "block": 362,
+   "words": [
+    "openedin"
+   ]
+  },
+  {
+   "block": 365,
+   "words": [
+    "authoritiesat",
+    "Quebecthe"
+   ]
+  },
+  {
+   "block": 371,
+   "words": [
+    "teen"
+   ]
+  },
+  {
+   "block": 419,
+   "words": [
+    "andbring",
+    "backsupplies"
+   ]
+  },
+  {
+   "block": 437,
+   "words": [
+    "spentin",
+    "thisfashion"
+   ]
+  },
+  {
+   "block": 445,
+   "words": [
+    "venera-"
+   ]
+  },
+  {
+   "block": 446,
+   "words": [
+    "ble"
+   ]
+  },
+  {
+   "block": 457,
+   "words": [
+    "medecine",
+    "medecine,"
+   ]
+  },
+  {
+   "block": 467,
+   "words": [
+    "mu",
+    "til"
+   ]
+  },
+  {
+   "block": 473,
+   "words": [
+    "Tionontoguen,"
+   ]
+  },
+  {
+   "block": 476,
+   "words": [
+    "Theee"
+   ]
+  },
+  {
+   "block": 478,
+   "words": [
+    "Mokawk"
+   ]
+  },
+  {
+   "block": 479,
+   "words": [
+    "Jeande"
+   ]
+  },
+  {
+   "block": 500,
+   "words": [
+    "tianity"
+   ]
+  },
+  {
+   "block": 508,
+   "words": [
+    "Rreve"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "delete",
+   "hostedWords": 185,
+   "scanWords": 0,
+   "hostedAt": 0,
+   "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 18,
+   "hostedAt": 320,
+   "hosted": "illustration",
+   "scan": "digitized by the internet archive in 2019 with funding from kahle austin foundation https archive org details jesuitmartyrsofcoooodevi"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 3040,
+   "hosted": "",
+   "scan": "note 1 de rochemonteix les jesuites et la nouvelle france au 17e siecle i p 182"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 51,
+   "hostedAt": 3464,
+   "hosted": "",
+   "scan": "note 1 buell sir william johnson new york 1893 p 83 note 2 oeuvres de champlain quebec 1870 book ii chap xi pp 193 96 note 3 the settlement of"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 90,
+   "hostedAt": 3593,
+   "hosted": "",
+   "scan": "note hundred of those and use them with great skill and boldness jesuit relations xxiv p 271 note 1 blessed isaac jogues wrote during his captivity i escaped to a"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 35,
+   "hostedAt": 4362,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit xxvi pp 33 and seqq note 2 letters from france which he was carrying to his brethren in huronia cf jesuit relations xxvi p"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 74,
+   "hostedAt": 4648,
+   "hosted": "",
+   "scan": "note 1 history of the united slates book ii p 793 note 2 jesuit delations clev edit xxxix p 75 note 3 the matter was not very difficult wrote bressani"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 38,
+   "hostedAt": 4961,
+   "hosted": "",
+   "scan": "note 1 an iroquois will remain for two or three days without food behind a stump fifty paces from your house in order to slay the first who shall fall"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 6390,
+   "hosted": "",
+   "scan": "note 1 de rocue vionteix les jesuites et la nouvelle france au iv siecle ii p 402"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 336,
+   "scanWords": 0,
+   "hostedAt": 7502,
+   "hosted": "1 de rochemonteix les jesuites et la nouvelle france au 17 e siecle i p 182 2 buell sir william johnson new york 1893 p 83 3 oeuvres de champlain",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 9582,
+   "hosted": "",
+   "scan": "note 1 situated on penetang bay cf jones old huronia diagr iii pp 36 46 47 59 colored sketch p 22 b"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 23,
+   "hostedAt": 11070,
+   "hosted": "",
+   "scan": "note 1 situated in the immediate neighbourhood of todds point lot 6 cone xx xxi tiny township cf old huronia pp 28 31"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 83,
+   "hostedAt": 11351,
+   "hosted": "",
+   "scan": "note 1 known also as st joseph ii situated on the flanagan farm west half of lot 7 cone iv medonte township old huronia cf p 19 and fig 1"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 23,
+   "hostedAt": 11982,
+   "hosted": "",
+   "scan": "note 1 now known as the old fort three miles from midland ont on the canadian national railway the foundations are still visible"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 52,
+   "hostedAt": 12094,
+   "hosted": "",
+   "scan": "note 1 identified in 1903 on the campbell farm east of lot 4 cone vii township of tay situated about a mile from fort st ignace on the canadian pacific"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 76,
+   "hostedAt": 12260,
+   "hosted": "",
+   "scan": "note 1 situated on the newton farm west half of lot 1 1 cone vi tay ashbeds kitchen refuse potsherds etc have been found there in abun dance a cairn"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 265,
+   "scanWords": 0,
+   "hostedAt": 13550,
+   "hosted": "1 situated on penetang bay cf jones old huronia diagr iii pp 36 46 47 59 colored sketch p 22 b 2 situated in the immediate neighbourhood of todds point",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 14,
+   "hostedAt": 14215,
+   "hosted": "",
+   "scan": "l tlie jesuits of the restored society did not return to canada until 1842"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 17898,
+   "hosted": "",
+   "scan": "1 situated on the east half of lot 12 conc viii medonte township"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 28,
+   "hostedAt": 18357,
+   "hosted": "",
+   "scan": "note 1 the sites of these huron villages have been located cf jones old huronia p 263 note 2 east half of lot 20 cone x oro township"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 21,
+   "hostedAt": 19900,
+   "hosted": "8",
+   "scan": "1 note 1 news travelled slowly in those days the third father was antoine daniel slain the previous summer at teanaostaye"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 16,
+   "scanWords": 3,
+   "hostedAt": 20016,
+   "hosted": "the jesuits of the restored society did not return to canada until 1842 2 sagard histoire",
+   "scan": "chronique del ordre"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 50,
+   "scanWords": 2,
+   "hostedAt": 20033,
+   "hosted": "canada tross edit p 177 3 situated on the east half of lot 12 conc viii medonte township 4 the sites of these huron villages have been located cf jones",
+   "scan": "car mel"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 28,
+   "scanWords": 2,
+   "hostedAt": 20085,
+   "hosted": "7 news travelled slowly in those days the third father was antoine daniel slain the previous summer at teanaostaye 8 chronique de lordre du carmel tom iv 9",
+   "scan": "note 2"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 21995,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol vi p 8 note 2 ibid vol vi p 83"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 22493,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol viii p 296 note 2 ibid yo ix p 273"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 19,
+   "hostedAt": 23661,
+   "hosted": "",
+   "scan": "note 1 father ambrose davost replaced him and taught both the french and the hurons from 1637 till 164"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 47,
+   "hostedAt": 25616,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol xxxix p 241 note 2 the victim to the heroism of charity the name of jesus on has lips wrote bancroft hist u"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 111,
+   "scanWords": 0,
+   "hostedAt": 26327,
+   "hosted": "1 jesuit relations clev edit vol vi p 85 2 ibid vol vi p 83 3 jesuit relations clev edit vol viii p 296 4 ibid vol ix p 273",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 27654,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol xxxv p 121 note 2 ibid viii p 217"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 38,
+   "hostedAt": 28233,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol ix p 277 note 2 this was an algonquin reserve in the seventeenth century the name petite nation is still preserved note 3"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 17,
+   "hostedAt": 29088,
+   "hosted": "",
+   "scan": "note 1 lot 6 cone xx xxi tiny township g f jones old huronia pp 28 31"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 24,
+   "hostedAt": 29444,
+   "hosted": "",
+   "scan": "1 garniers letters p 26 note 1 carayon premiere mission des jesuites au canada paris 1864 p 161 note 2 garniers letters p 38"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 36,
+   "hostedAt": 31046,
+   "hosted": "",
+   "scan": "note 1 a third mission st matthew was founded among the petuns or tobacco tribe in february 1649 and placed in charge of blessed noel chabanel wlio was to shed"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 24,
+   "hostedAt": 31461,
+   "hosted": "",
+   "scan": "note 1 the account of blessed charles garniers death is found in the relation of 1650 clev edit vol xxxv p 111 and seqq"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 233,
+   "scanWords": 0,
+   "hostedAt": 32517,
+   "hosted": "1 jesuit relations clev edit vol xxxv p 119 2 jesuit relations clev edit vol xxxv p 145 3 jesuit relations clev edit vol xxxv p 121 4 ibid vol",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 35,
+   "scanWords": 0,
+   "hostedAt": 38977,
+   "hosted": "1 jesuit relations clev edit vol xxxv p 157 2 the aulneau letters pp 22 23 3 jesuit relations clev edit vol xxiii p 287 4 jesuit relations clev edit",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 28,
+   "hostedAt": 41134,
+   "hosted": "2",
+   "scan": "1 note 1 ossernenon on the south bank of the mohawk river a jesuit mis sion was established in the neighbourhood in 1 gg7 and lasted for seven"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 59,
+   "hostedAt": 41440,
+   "hosted": "",
+   "scan": "note teen years the exact site of this famous village has been identified in recent years as that of auriesville montgomery co new york where a shrine has been erected"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 16,
+   "hostedAt": 41965,
+   "hosted": "",
+   "scan": "note 1 bancroft history of the united states book ii p 792 jesuit relations xxxix 209"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 40,
+   "hostedAt": 42107,
+   "hosted": "alter",
+   "scan": "note 1 at the solicitation of the queen regent of france an order was sent to all the commandants of new belgium to secure the deliverance of the captive from"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 34,
+   "hostedAt": 42533,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit xxxi p 99 note 2 the pathetic details of father jogues arrival at rennes are given in the relation for 1647 clev edit xxxi"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 101,
+   "hostedAt": 43794,
+   "hosted": "",
+   "scan": "note 1 the algonquins seeing that a father was embarking gave him warning not to speak of the faith at the very first for there is nothing said they so"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 308,
+   "scanWords": 0,
+   "hostedAt": 45253,
+   "hosted": "1 bancroft history of the united states ii p 790 2 ossernenon on the south bank of the mohawk river a jesuit mission was established in the neighbourhood in 1667",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 22,
+   "hostedAt": 46602,
+   "hosted": "sillery",
+   "scan": "silleiy note 1 the jesuit missions by thomas guthrie marquis chronicles of canada series toronto glasgow brook and co 1916 p 14"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 47548,
+   "hosted": "",
+   "scan": "note 1 history of the united states vol ii p 788 own"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 103,
+   "scanWords": 0,
+   "hostedAt": 51402,
+   "hosted": "1 jesuit relations clev edit vol xxviii p 117 2 the jesuit missions by thomas guthrie marquis chronicles of canada series toronto glasgow brook and co 1916 p 14 3",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 33,
+   "hostedAt": 52939,
+   "hosted": "",
+   "scan": "1 jesuit relations clev edit xxi pp 293 and 318 note 1 jesuit relations clev edit vol xix p 196 robert le coq was killed by the iroquois at three"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 35,
+   "hostedAt": 53149,
+   "hosted": "mutilated",
+   "scan": "note 1 jesuits relations clev edit xxxiii p 75 note 2 history of the united states book ii chap 20 note 3 jesuit relations clev edit vol xxxix p 237"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 37,
+   "hostedAt": 53744,
+   "hosted": "",
+   "scan": "note 1 a name given to it by blessed isaac jogues relations xxix p 49 afterwards changed to lake george in honour of the king of england note 2 jesuit"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 108,
+   "scanWords": 0,
+   "hostedAt": 54696,
+   "hosted": "1 jesuit relations clev edit vol xix p 196 robert le coq was killed by the iroquois at three rivers in 1650 2 jesuit relations clev edit vol xxi pp",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 15,
+   "hostedAt": 55531,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit xxxiv p 139 note 2 ibid xxxi p 119"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 64,
+   "hostedAt": 56261,
+   "hosted": "",
+   "scan": "note 1 jesuit relations clev edit vol xxix p 45 xxxi pp 55 58 note 2 ibid clev edit xxxix 87 but they particularly hate the sign of the holy"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 13,
+   "hostedAt": 57168,
+   "hosted": "",
+   "scan": "note 1 jesuit relations xxxix p 139 note 2 ibid xxxix p 129"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 122,
+   "scanWords": 0,
+   "hostedAt": 58913,
+   "hosted": "1 jesuit relations clev edit vol xxxiv p 139 2 ibid vol xxxi p 119 3 jesuit relations clev edit vol xxxix p 141 4 jesuit relations clev edit vol",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 43,
+   "scanWords": 0,
+   "hostedAt": 59056,
+   "hosted": "transcriber notes misspelled words and printer errors have been corrected where multiple spellings occur majority use has been employed punctuation has been maintained except where obvious printer errors occur the",
+   "scan": ""
+  }
+ ]
+}

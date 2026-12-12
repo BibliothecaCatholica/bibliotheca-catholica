@@ -1,0 +1,539 @@
+{
+ "edition": "ia-dli-ernet-476361-essays",
+ "hosted": "fp-20241220",
+ "readGate": {
+  "gate": 0.995,
+  "words": 118857,
+  "unknown": 35,
+  "readRate": 0.9997,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 12792,
+   "tesseract": 292
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 75
+   }
+  },
+  "leavesScored": [
+   2,
+   329
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-12"
+ },
+ "words": 118857,
+ "unknownWords": 35,
+ "hostedWords": 120871,
+ "scanWords": 120465,
+ "matched": 118869,
+ "agreementOfHosted": 98.34,
+ "agreementOfScan": 98.68,
+ "flagged": [
+  {
+   "block": 19,
+   "words": [
+    "Aldine"
+   ]
+  },
+  {
+   "block": 76,
+   "words": [
+    "paedagogic"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "ameng"
+   ]
+  },
+  {
+   "block": 144,
+   "words": [
+    "Sdmmtliche"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "paedagogic"
+   ]
+  },
+  {
+   "block": 175,
+   "words": [
+    "Encycl."
+   ]
+  },
+  {
+   "block": 177,
+   "words": [
+    "Bessuet"
+   ]
+  },
+  {
+   "block": 206,
+   "words": [
+    "ao."
+   ]
+  },
+  {
+   "block": 208,
+   "words": [
+    "cnce"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "manysidedly",
+    "manysidedly"
+   ]
+  },
+  {
+   "block": 234,
+   "words": [
+    "fulbess,\""
+   ]
+  },
+  {
+   "block": 254,
+   "words": [
+    "iij^^"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "hjypor"
+   ]
+  },
+  {
+   "block": 281,
+   "words": [
+    "Ceisumf"
+   ]
+  },
+  {
+   "block": 291,
+   "words": [
+    "Gcspels"
+   ]
+  },
+  {
+   "block": 300,
+   "words": [
+    "onesided"
+   ]
+  },
+  {
+   "block": 317,
+   "words": [
+    "superordination"
+   ]
+  },
+  {
+   "block": 335,
+   "words": [
+    "proponderance"
+   ]
+  },
+  {
+   "block": 336,
+   "words": [
+    "superworldly"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "manysided,"
+   ]
+  },
+  {
+   "block": 480,
+   "words": [
+    "wellnigh"
+   ]
+  },
+  {
+   "block": 515,
+   "words": [
+    "transsubjective"
+   ]
+  },
+  {
+   "block": 525,
+   "words": [
+    "Rea"
+   ]
+  },
+  {
+   "block": 569,
+   "words": [
+    "Transsubjective"
+   ]
+  },
+  {
+   "block": 596,
+   "words": [
+    "Transsubjective",
+    "Wcllhauscn,"
+   ]
+  },
+  {
+   "block": 597,
+   "words": [
+    "AbstraetTime,"
+   ]
+  },
+  {
+   "block": 599,
+   "words": [
+    "Wettc,",
+    "jectivc",
+    "ctics"
+   ]
+  },
+  {
+   "block": 670,
+   "words": [
+    "mpartiality,"
+   ]
+  },
+  {
+   "block": 729,
+   "words": [
+    "plexes,",
+    "Ethi("
+   ]
+  },
+  {
+   "block": 802,
+   "words": [
+    "transsubjective"
+   ]
+  }
+ ],
+ "largeDifferences": [
+  {
+   "op": "delete",
+   "hostedWords": 118,
+   "scanWords": 0,
+   "hostedAt": 0,
+   "hosted": "a distributed proofreaders canada ebook this ebook is made available at no cost and with very few restrictions these restrictions apply only if 1 you make a change in the",
+   "scan": ""
+  },
+  {
+   "op": "delete",
+   "hostedWords": 52,
+   "scanWords": 0,
+   "hostedAt": 126,
+   "hosted": "date of first publication 1921 author baron friedrich von hugel 1852 1925 date first posted 22nd december 2024 date last updated 22nd december 2024 faded page ebook 20241220 this ebook",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 30,
+   "hostedAt": 185,
+   "hosted": "",
+   "scan": "second series uniform with this volume the mystical element of religion a vols the reality of god and religion and agnosticism essays addresses on the philosophy 0 religion first series"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 3,
+   "scanWords": 54,
+   "hostedAt": 208,
+   "hosted": "all rights reserved",
+   "scan": "inc this book is copyright it may not be reproduced whole or in part by any method without written permission application should be made to the publishers j m dent"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 4686,
+   "hosted": "",
+   "scan": "ind2x page 3 20 67 98 119 144 195 227 242 254"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 19,
+   "hostedAt": 5011,
+   "hosted": "unanswerableness 4",
+   "scan": "unanswer a paper read before the secretaries of the british branches of the christian student movement march 1920 ableness"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 20,
+   "scanWords": 0,
+   "hostedAt": 11144,
+   "hosted": "1 a paper read before the secretaries of the british branches of the christian student movement march 1920 20 2",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 28,
+   "hostedAt": 11562,
+   "hosted": "",
+   "scan": "note 1 first published in an italian translation in the caenobium of lugano 1909 here reprinted from the expanded original published in the quest april and july 1918"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 71,
+   "hostedAt": 14773,
+   "hosted": "30",
+   "scan": "the book first appeared in 1841 the text quoted by me is from the edition of 1849 as carefully reprinted by quenzel in reclams universal bibliothek 1904 i give it"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 12,
+   "hostedAt": 22565,
+   "hosted": "50",
+   "scan": "rev p n waggett in darwinism and modern science 1909 p 490"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 12,
+   "hostedAt": 24089,
+   "hosted": "prerequisites 54",
+   "scan": "pre requisites 1 sammtliche werke vol v pp 388 389 392 394"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 22,
+   "hostedAt": 25280,
+   "hosted": "57 givenness",
+   "scan": "see mr clement c j webbs excellent exposition in problems in the relations between god and man 1911 pp 28 ff givcnncss"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 22,
+   "hostedAt": 26785,
+   "hosted": "61",
+   "scan": "sec as to this second point the admirable discriminations of j n farquhar in the crown of hinduism 1915 pp 26 33"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 217,
+   "scanWords": 0,
+   "hostedAt": 29088,
+   "hosted": "2 first published in an italian translation in the coenobium of lugano 1909 here reprinted from the expanded original published in the quest april and july 1918 3 the book",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 25,
+   "hostedAt": 29608,
+   "hosted": "68",
+   "scan": "an address to the summer school meeting at woodbroke birmingham 1916 reprinted from progress and history edited by f s marvin oxford university press 1916"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 17,
+   "hostedAt": 30287,
+   "hosted": "70",
+   "scan": "a critical account of the philosophy of lotze 1895 p 104 aliotta op cit pp 89 187"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 26,
+   "hostedAt": 30674,
+   "hosted": "",
+   "scan": "note 1 encycl brit psychology 11th ed p 577 ed 1898 p 90 note discours sur la methode 1637 iv partie aliotta op cit p 408"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 34665,
+   "hosted": "",
+   "scan": "note ed mangey vol i pp 44 49 ibid pp 308 427 ibid pp 80 179 ibid pp 213 121 502 691"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 254,
+   "scanWords": 0,
+   "hostedAt": 40835,
+   "hosted": "97 ii 1 r h charles a critical history of the doctrine of a future life london a c black 1899 2 ernest t scott the fourth gospel edinburgh t",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 42,
+   "hostedAt": 41365,
+   "hosted": "99",
+   "scan": "written to v n on the death after a long illness of her little daughter ot eighteen months in answer to the question how such suffering could be permitted by"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 44,
+   "scanWords": 0,
+   "hostedAt": 48469,
+   "hosted": "35 written to v n on the death after a long illness of her little daughter of eighteen months in answer to the question how such suffering could be permitted",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 12,
+   "hostedAt": 49009,
+   "hosted": "",
+   "scan": "note an address delivered before the birmingham clerical society anglican october 1919"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 14,
+   "scanWords": 0,
+   "hostedAt": 57963,
+   "hosted": "36 an address delivered before the birmingham clerical society anglican october 1919 144 6",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 15,
+   "hostedAt": 59030,
+   "hosted": "147",
+   "scan": "note 1 two papers reprinted from the constructive quarterly of new york march december 1914"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 14,
+   "scanWords": 6,
+   "hostedAt": 77283,
+   "hosted": "37 two papers reprinted from the constructive quarterly of new york march december 1914",
+   "scan": "what do we mean by heavens"
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 21,
+   "hostedAt": 77618,
+   "hosted": "196",
+   "scan": "an address delivered to the religious thought society of london in february 1917 reprinted from the church quarterly review april 1917"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 22,
+   "hostedAt": 84832,
+   "hosted": "",
+   "scan": "note see h j holtzmann lehrbuch der neutestamentlichen theologie edition 1911 vol u pp 392 95 what do we mean by heavens"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 39,
+   "scanWords": 0,
+   "hostedAt": 89169,
+   "hosted": "38 an address delivered to the religious thought society of london in february 1917 reprinted from the church quarterly review april 1917 39 see h j holtzmann lehrbuch der neutestamentlichen",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 2,
+   "scanWords": 25,
+   "hostedAt": 89503,
+   "hosted": "228 i",
+   "scan": "an address to a gathering of young men at liddon house london in may 1913 reprinted from the liddon house occasional paper for july 1913"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 28,
+   "scanWords": 0,
+   "hostedAt": 94495,
+   "hosted": "40 an address to a gathering of young men at liddon house london in may 1913 reprinted from the liddon home occasional paper for july 1913 242 9",
+   "scan": ""
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 26,
+   "hostedAt": 94974,
+   "hosted": "",
+   "scan": "note an article written by invitation for the then approaching fourth centenary of the protestant reformation reprinted from the homiletic review of new york september 1917"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 28,
+   "scanWords": 0,
+   "hostedAt": 98679,
+   "hosted": "41 an article written by invitation for the then approaching fourth centenary of the protestant reformation reprinted from the homiletic review of new york september 1917 254 10",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 21,
+   "hostedAt": 99154,
+   "hosted": "i",
+   "scan": "note an address delivered in london to the executive committee of the british branches of the christian student movement october 1916"
+  },
+  {
+   "op": "insert",
+   "hostedWords": 0,
+   "scanWords": 34,
+   "hostedAt": 107269,
+   "hosted": "",
+   "scan": "note henry jones a critical account of the philosophy of lotze 1895 pp io2 i8 f w maitland collected papers 1911 vol ii p 363 rudolf sohm wesen and ursprung"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 57,
+   "scanWords": 0,
+   "hostedAt": 107854,
+   "hosted": "42 an address delivered in london to the executive committee of the british branches of the christian student movement october 1918 43 henry jones a critical account of the philosophy",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 1,
+   "scanWords": 21,
+   "hostedAt": 108216,
+   "hosted": "279",
+   "scan": "an address delivered to junior members of the university of oxford in may 1920 reprinted from the modern churchman june 1920"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 24,
+   "scanWords": 0,
+   "hostedAt": 115786,
+   "hosted": "44 an address delivered to junior members of the university of oxford in may 1920 reprinted from the modern churchman june 1920 299 index",
+   "scan": ""
+  },
+  {
+   "op": "replace",
+   "hostedWords": 51,
+   "scanWords": 1,
+   "hostedAt": 117818,
+   "hosted": "55 56 wellhausen julius on moses 73 on elijah 74 on the prophets as storm birds 74 wernle paul die synoptische frage 1899 263 wette w m l de 151",
+   "scan": "ctics"
+  },
+  {
+   "op": "delete",
+   "hostedWords": 52,
+   "scanWords": 0,
+   "hostedAt": 120819,
+   "hosted": "the temple press letchworth england transcribers notes the footnotes have been renumbered sequentially throughout the entire book changes were made to hyphenation to achieve consistency with the most common forms",
+   "scan": ""
+  }
+ ]
+}

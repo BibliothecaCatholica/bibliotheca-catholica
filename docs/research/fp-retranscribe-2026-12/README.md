@@ -77,3 +77,50 @@ credited to the 1933 printing; the rights basis stays `pd-date`, from the 1926 f
 Still to do, after the OCR-2 job `a4-queen` lands: compare the scan with the hosted fp-20200364 text, and list in the
 residuals anything the 1933 printing adds or changes (a preface, a revised poem) so the owner can see it. This has not been
 checked yet; no difference between the two printings is known.
+
+## Run records, 2026-12-12: six of the seven passed the word gate; one of them is not complete
+
+OCR-2 jobs ran overnight. The tool's read rate (the word gate) is below, then a comparison of the new text with the hosted
+one. The new text was rebuilt on the CPU from the cached OCR (same specs, OCR-2 pages read from the cache), without any
+hand fix yet. Per-book numbers, the unread-word paragraphs ("flagged", the residual list) and every difference of 12 words or
+more are in `records/compare-*.json`; passages of 20 words or more that the new text lacks are in `records/missing-*.json`.
+
+*Agreement* is the share of the hosted words matched in order. *Found* is the share of hosted words covered by some run of 4
+words that also appears in the new text (order-independent, so moved footnotes do not count as lost). Front matter and Faded
+Page notices are included in the hosted count, so neither figure reaches 100%.
+
+| Book | Gate rate | Unread words / flagged paragraphs | Agreement | Found | What differs |
+|---|---|---|---|---|---|
+| Queen of Seven Swords (1933) | 99.99% | 1 / 1 | 96.69% | 97.11% | Front matter only (title page reads MCMXXXIII and a Sheed & Ward printers' line) and one footnote placed differently. **No added or changed poem or preface found.** |
+| On Christian Doctrine | 99.81% | 136 / 70 | 99.22% (see note) | 99.28% | The new text also carries the NPNF page footnotes and each book's argument summary (about 5,500 words the hosted body does not have). |
+| Jesuit Martyrs | 99.90% | 59 / 46 | 95.91% | 98.54% | Footnotes are placed at the page foot as `[Note: ...]`, the hosted text moves them to the chapter ends. |
+| The Coward | 99.99% | 7 / 7 | 99.50% | 99.54% | Transcriber's notes and Faded Page front matter. One 21-word block at a chapter opening does not match in order; check it in the hand pass. |
+| Footsteps at the Lock | 99.84% | 105 / 63 | 94.66% | 94.89% | **Not complete: about 1,400 words are missing (see below).** |
+| Essays and Addresses | 99.97% | 35 / 30 | 98.34% | 98.85% | No missing passage of 20 words or more. |
+
+**Christian Doctrine note.** The first comparison said 79.23%. The cause was not the page range (leaves 532-616 are the
+work's own half-title to the end of Book IV). The hosted CCEL file carries, after Book IV, the City of God index of subjects and
+texts and numbered footnote blocks; cut before "THE CITY OF GOD. INDEX OF SUBJECTS" and with those note blocks and numbers
+removed, agreement is 99.22%.
+
+**Footsteps: the word gate passed a text with holes.** Archive.org's OCR layer for `dli.ernet.531861` misses regions of 29
+pages (mostly odd image numbers 0047-0089; list in `records/missing-pages-footsteps.json`), and the tool only reads the lines
+that layer found. OCR-2 did read the missing text (1,309 of about 1,412 missing words were found on its cached pages), so it can
+be recovered, but the tool needs to take OCR-2 lines that have no archive.org line, or the pages need a second layout source.
+The gate only scores the words that are present, so 99.84% says nothing about completeness. **Do not host this one as it is.**
+The same check found no missing passage in the other five.
+
+**Trent** failed on a runner-side edit, was requeued (`a1-trent`) and is not in this table.
+
+## Isaiah prologue: OCR-2 added
+
+| Reader | Bag-of-words recall | Tool read rate |
+|---|---|---|
+| OCR-2 (job `gpu-a8-pl24-isaiah`) | **91.6%** | 85.49% |
+| Kraken base | 87.6% | - |
+| Tesseract lat | 82.5% | - |
+| Kraken tuned-05 | 81.4% | - |
+
+The 85.49% is the tool's read rate (share of words the library vocabulary knows), a different measure from the recall column,
+so it cannot be set beside the other three. On the same measure OCR-2 is the best reader, ahead of Kraken base. A vision pass
+is queued (`vision-pl24-isaiah-prologue-test-20261212-0924`), which starts from the tool's text with OCR-2's lines.

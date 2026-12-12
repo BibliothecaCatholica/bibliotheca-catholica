@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import transcribe_scan as T  # noqa: E402
-from rights_rule import nonrenewal_problems, pd_by_date  # noqa: E402
+from rights_rule import nonrenewal_problems, pd_by_date, pd_last_year  # noqa: E402
 
 V = {'god': 9000, 'grad': 3, 'universal': 1340, 'unconscious': 80, 'found': 5000, 'born': 900, 'well': 8000, 'our': 20000,
      'burns': 40, 'class': 300}
@@ -455,6 +455,34 @@ class ReadGateProcess(unittest.TestCase):
         self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
         self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
 
+class LaterPrinting(unittest.TestCase):
+    """A later printing of a work first published early enough (owner's choice of the 1933 Queen of Seven Swords)."""
+    def entry(self, **kw):
+        return {'edition': 'ed-x', 'year': pd_last_year() + 3, 'firstPublished': str(pd_last_year() - 4),
+                'note': 'no added matter', **kw}
+
+    def test_first_publication_year_carries_a_later_printing(self):
+        self.assertEqual(T.later_printing(self.entry()), pd_last_year() - 4)
+        self.assertEqual(T.later_printing(self.entry(firstPublished=f'{pd_last_year()} (London: Sheed and Ward)')), pd_last_year())
+        self.assertIsNone(T.later_printing(self.entry(year=pd_last_year(), firstPublished='unknown', note=None)))
+
+    def test_fails_closed(self):
+        ok = pd_last_year() - 4
+        for bad in (None, '', str(pd_last_year() + 1), f'{ok}-{pd_last_year() + 2}', f'{ok}; revised {pd_last_year() + 2}',
+                    f'{ok} (revised {pd_last_year() + 2})', f'c. {ok}'):
+            with self.assertRaises(AssertionError, msg=bad):
+                T.later_printing(self.entry(firstPublished=bad))
+        with self.assertRaises(AssertionError):
+            T.later_printing(self.entry(note=''))
+
+    def test_scan_behind_the_text_passes_only_on_the_record(self):
+        import build_library as BL
+        scan = {'year': pd_last_year() + 3}
+        self.assertFalse(BL.scan_ok({}, {}, scan))
+        self.assertTrue(BL.scan_ok({}, {'firstPublicationYear': pd_last_year()}, scan))
+        self.assertFalse(BL.scan_ok({}, {'firstPublicationYear': pd_last_year() + 1}, scan))
+
+
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:
@@ -480,7 +508,8 @@ class Records(unittest.TestCase):
                 self.assertEqual(nonrenewal_problems(r.get('nonRenewal')), [], r['id'])
             for v in r['volumes']:
                 if r['rightsBasis'] == 'pd-date':
-                    self.assertTrue(pd_by_date(v['year']), r['id'])
+                    first = r.get('firstPublicationYear')  # set only for a later printing
+                    self.assertTrue(pd_by_date(v['year']) or (first and pd_by_date(first) and first <= v['year']), r['id'])
                 else:  # the scan is the very printing the evidence names
                     self.assertEqual((v['identifier'], v['year']), (r['nonRenewal']['scan'], r['nonRenewal']['firstPublicationYear']))
                 self.assertEqual(v['url'], 'https://archive.org/details/' + v['identifier'])

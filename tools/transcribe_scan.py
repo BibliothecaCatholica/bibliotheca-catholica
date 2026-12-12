@@ -743,6 +743,23 @@ def build(e, cache, V, unlimited=None):
     return out, corrections, flagged, words, unknown, meta, xml, info
 
 
+def later_printing(e):
+    """For a pd-date edition: None when the printing year itself is public domain by date. For a later printing, the
+    first-publication year that makes it so (Queen of Seven Swords: 1933 printing, first published 1926; December 12,
+    2026), taken only from a `firstPublished` that is a bare year, or a year and a parenthesis with no digits; anything
+    else fails closed. Only the work's own text is covered: what the later printing added (a new preface, notes) is not,
+    so the spec's `note` must say it was checked as absent or left out."""
+    year = int(e['year'])
+    if pd_by_date(year):
+        return None
+    m = re.fullmatch(r'(\d{4})(?: \([^()\d]*\))?', str(e.get('firstPublished') or ''))
+    first = int(m.group(1)) if m else None
+    assert first is not None and first <= year and pd_by_date(first), \
+        (e['edition'], f'a {year} printing is pd-date only if firstPublished is a plain first-publication year that is public domain')
+    assert e.get('note'), (e['edition'], 'a later printing needs a note: say that what it added is absent or left out')
+    return first
+
+
 def read_gate_record(e, words, unknown, info):
     """How the score was made, printed and saved with it so it can be reproduced (owner, November 22, 2026)."""
     so = info.get('secondOcr')
@@ -794,8 +811,9 @@ def main(spec, cache, measure=None, unlimited=None):
             continue
         assert not out_path.exists(), f"{e['edition']}: already hosted; a pinned text never changes"
         basis = e.get('rightsBasis', 'pd-date')
+        later = None
         if basis == 'pd-date':
-            assert pd_by_date(e['year']), e['edition']
+            later = later_printing(e)
         else:  # pd-nonrenewal: the evidence must pass, and the scan must be the printing it names
             assert basis == 'pd-nonrenewal', basis
             assert not nonrenewal_problems(e.get('nonRenewal')), (e['edition'], nonrenewal_problems(e.get('nonRenewal')))
@@ -805,7 +823,6 @@ def main(spec, cache, measure=None, unlimited=None):
         year = int(e['year'])
         publisher = e.get('publisher') or meta.get('publisher')
         if basis == 'pd-date':
-            assert pd_by_date(year), (e['ia'], year)
             if meta_year != year:
                 assert e.get('note'), (e['edition'], 'IA catalog date differs from the printed year; record it in note')
         else:
@@ -838,6 +855,7 @@ def main(spec, cache, measure=None, unlimited=None):
                           if basis == 'pd-date' else f"Public domain in the USA. First published in the United States in "
                           f"{year} and not renewed; the evidence is in nonRenewal."),
                'rightsBasis': basis, **({'nonRenewal': e['nonRenewal']} if basis == 'pd-nonrenewal' else {}),
+               **({'firstPublicationYear': later} if later else {}),
                'volumes': [{'identifier': e['ia'], 'url': f"https://archive.org/details/{e['ia']}", 'year': year,
                             'publisher': publisher, 'ocr': f"{e['ia']}_djvu.xml",
                             'ocrSha256': hashlib.sha256(xml).hexdigest(), 'leaves': [e['firstLeaf'], e['lastLeaf']]}],

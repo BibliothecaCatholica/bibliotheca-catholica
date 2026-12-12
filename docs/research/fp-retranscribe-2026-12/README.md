@@ -204,3 +204,29 @@ The completeness warning did **not** fire: output 66,993 words against 66,426 re
 text can pass it and still lack a few sentences. 98.81% of OCR-2's text-block words are in the output.
 
 **Not ready to host yet:** those gaps need a hand pass, or a further tool change.
+
+## Trent from C. Dolman's 1848 printing (the base text), 2026-12-12
+
+**Use this one for `-r2`.** archive.org `TheCanonsAndDecrees`: the title page reads "London: C. Dolman, 61, New Bond Street.
+MDCCCXLVIII." Page 270 is there and no page is a "Missing Page" placeholder. Its canons (djvu leaves 271-559) match the Burns
+and Oates scan leaf for leaf, with one more leaf for p. 270. It is a different setting of type, with small differences of
+punctuation and footnote marks. Spec `spec-h3-trent-dolman.json`; job `a0-trent-dolman` (19 min, peak 13.4 GiB); rebuilt on
+the CPU from the cached OCR-2 pages. Numbers in `records/compare-ia-thecanonsanddecrees-trent-dolman.json`. The Burns and
+Oates text above, with its supplied p. 270, is kept as the cross-check witness.
+
+| Measure | Result |
+|---|---|
+| Gate read rate | 99.78% |
+| Words | 95,020 |
+| Unread words / flagged paragraphs | 209 / 140 (the residual list, in the record) |
+| Agreement with hosted `peo-trent-1848-r2`, from the Bull on | 98.63% (97.43% counting the hosted front matter) |
+| Hosted words found anywhere (4-word runs) | 98.93%; no missing passage of 20+ words |
+| Completeness: OCR-2 body-text words in the output | 98.91% of 93,480; the one run left over is margin citations |
+| Against the Burns and Oates witness | 96.86% in order; 97.93% of the witness is found here. What differs is p. 270 (absent there) and margin-note clumps |
+
+**Must be fixed before hosting:**
+- **The scan's "Digitized by Google" stamp is in the text** (about 69 places, some garbled), inside running sentences. The tool
+  has no rule for it; it needs a tool change or hand fixes, checked against the page. It also raises the unread and flagged counts.
+- Page-foot footnotes and margin citations are in the text (runs beginning "note ..."), as in the other Trent build.
+- The Preface (pp. v-viii) is not included: waiting for `leafRanges` from the tool change on PR #261.
+- Then the hand pass over the flagged paragraphs.

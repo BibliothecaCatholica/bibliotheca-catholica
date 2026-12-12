@@ -19,11 +19,11 @@ node --check data/site-copy.js
 
 `npm run validate` (`tools/validate.sh`) runs the same steps plus `tools/hosted_counts.py --check`, writes each step's output to `.validate/<step>.log` (ignored), and prints one line per step; `npm run validate -- --drift` rebuilds and fails on any tracked change or untracked file. The commands above stay authoritative.
 
-Review and commit intended source and generated changes. Rerun the three build commands after committing, then `git diff --exit-code` and `git status --short` to detect tracked drift and untracked output. A clean diff before committing is not expected. CI is authoritative for required checks; do not skip a failure because a change is documentation-only. Network link checks are optional and do not prove textual fidelity or rights.
+Review and commit intended source changes and the committed data bundles; generated pages and the search index are build output (ignored by git, built by Cloudflare with `bash tools/deploy_build.sh` into `dist/`), so a clean diff after the build is expected and a tracked generated page fails CI. Rerun the three build commands after committing, then `git diff --exit-code` and `git status --short` to detect tracked drift and untracked output. A clean diff before committing is not expected. CI is authoritative for required checks; do not skip a failure because a change is documentation-only. Network link checks are optional and do not prove textual fidelity or rights.
 
 ## Batching hosting PRs
 
-Every merge to `main` rewrites `build.json`, the footer build ID on every page, and the Pagefind index, so each open hosting PR conflicts with the one merged before it. Until generated output leaves git (docs/plans/build-on-deploy-plan.md), combine books instead of merging them one by one:
+Before the build-on-deploy switch, every merge to `main` rewrote `build.json`, every page footer, and the Pagefind index, so open hosting PRs conflicted. Source files still conflict when books are added side by side (`data/library.json`, `data/covers.json`, the shared lexicon lists), so combine books instead of merging them one by one:
 
 ```sh
 tools/batch_hosting.sh claude/batch-N claude/host-a claude/host-b claude/host-c

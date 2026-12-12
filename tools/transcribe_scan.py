@@ -39,7 +39,9 @@ Read-gate process (owner approval, November 22, 2026; docs/PROJECT-RULES.md rule
     python3 tools/transcribe_scan.py SPEC.json [--cache DIR] [--measure DIR | --sample]
 
 SPEC is a list of {edition, ia, title, sourceTitle, author, year, firstPublished, firstLeaf, lastLeaf, note?, startsWith?,
-endsWith?, layout?, verseLeaves?, publisher?, keepOcr2Only?} (keepOcr2Only, off by default and used only with
+endsWith?, layout?, verseLeaves?, publisher?, keepOcr2Only?,
+dropScanStamps?} (dropScanStamps, off by default: "Digitized by Google" and its misreadings are removed, never other words;
+keepOcr2Only, off by default and used only with
 --unlimited-ocr: where the archive.org OCR skipped text, OCR-2's whole block for that part of the page replaces its
 lines, in page order, and is scored like any other line) (startsWith/endsWith cut one article from shared pages: see bounded(); layout 'verse'
 keeps printed line and stanza breaks and does not rejoin words across line ends; verseLeaves [[first, last], ...] does that
@@ -600,6 +602,8 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             raw_path.write_text(raw, encoding='utf-8')
         pages = uocr_parse(raw)
         lines = uocr_lines(pages[0] if pages else [], int(o.get('width')), int(o.get('height') or 3000))
+        if e.get('dropScanStamps'):
+            lines = drop_scan_stamps(lines)
         height, ls = raw_pages[i]
         inserts = []
         if leaf not in e.get('blankLeaves', []):
@@ -660,6 +664,48 @@ def completeness(e, words, report, out=()):
               f"(spec key keepOcr2Only keeps lines that only OCR-2 has).", file=sys.stderr)
 
 
+# The Google logo as OCR reads it: "L^ooQle", "kjOOQle", "wooqIc", "CjOO^Ic", or the word itself
+LOGO = r'(?:[oO0]{2}[\^gqGQ]{1,2}[lI]?[ecCE]|[Gg][oOaA0]{2}g[lI][ec]|OOQ)'
+
+
+def strip_scan_stamp(text):
+    """The line without a scanner's "Digitized by Google" stamp ('' when the line was only the stamp), or unchanged.
+    Only the stamp's own words are ever cut from a line with other text."""
+    words = [w for w in text.split() if re.search('[A-Za-z]', w)]
+    alone = ''.join(words)
+    if words and len(words) <= 2 and (re.fullmatch(r'\W*\w{0,3}\W?' + LOGO + r'\w{0,3}\W*', alone)
+                                      or difflib.SequenceMatcher(None, re.sub('[^a-z]', '', alone.lower()), 'google').ratio() >= 0.8):
+        return ''  # the stamp set as two lines: the logo on its own
+    for m in re.finditer(r'([A-Za-z0-9!|]{7,11})[^A-Za-z0-9]{0,3}by(?![a-z])', text):
+        word = m.group(1).lower()
+        logo = re.compile(r'[^A-Za-z0-9]{0,3}(?:[A-Za-z]{1,3}[ .^]{1,2})?(?:\S{0,4}?' + LOGO + r'\S{0,3}|Google\S{0,2})').match(text, m.end())
+        # without the logo after it, the word must end as "digitized" does: "dignified by" is body text
+        if difflib.SequenceMatcher(None, word, 'digitized').ratio() < 0.75 or not (logo or re.search('[zs2][ec]d$', word)):
+            continue
+        before, after = text[:m.start()], text[logo.end() if logo else m.end():]
+        if not re.search('[A-Za-z0-9]', before):
+            before = ''
+            if len(re.sub('[^A-Za-z0-9]', '', after)) <= (2 if logo else 8):  # nothing left but a logo read as noise
+                return ''
+        return ' '.join((before + ' ' + after).split())
+    return text
+
+
+def drop_scan_stamps(lines, found=None):
+    """strip_scan_stamp() over a page's lines; `found` collects what was dropped and cut."""
+    out = []
+    for l in lines:
+        text = strip_scan_stamp(l['text'])
+        if text != l['text']:
+            if found is not None:
+                found['cut' if text else 'dropped'].append(l['text'])
+            if not text:
+                continue
+            l = dict(l, text=text)
+        out.append(l)
+    return out
+
+
 def build(e, cache, V, unlimited=None):
     xml, meta = fetch(e['ia'], cache)
     root = ET.fromstring(xml)
@@ -668,12 +714,18 @@ def build(e, cache, V, unlimited=None):
     for leaf in e.get('blankLeaves', []):  # checked on the page image: no print, only show-through or a tissue guard
         assert e['firstLeaf'] <= leaf <= e['lastLeaf'], (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
         raw_pages[leaf - e['firstLeaf']] = (raw_pages[leaf - e['firstLeaf']][0], [])
+    stamps_found = {'dropped': [], 'cut': []}
+    if e.get('dropScanStamps'):  # before and after the other engines: they read the stamp too
+        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign
     info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
             'unread': collections.Counter()}
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
+    if e.get('dropScanStamps'):
+        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
+        info['scanStamps'] = {'linesDropped': len(stamps_found['dropped']), 'cutFromLines': stamps_found['cut']}
     apply_hand_fixes(raw_pages, e)
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
     heads = {h for h, n in firsts.items() if n >= 3 and h}
@@ -812,6 +864,7 @@ def read_gate_record(e, words, unknown, info):
             **({'lineChoices': so['lineChoices']} if so else {}),
             **({'thirdOcr': info['thirdOcr']} if info.get('thirdOcr') else {}),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
+            **({'scanStamps': info['scanStamps']} if info.get('scanStamps') else {}),
             'omitted': e.get('omitted', []),
             **({'blankLeaves': e['blankLeaves']} if e.get('blankLeaves') else {}),
             'handFixes': len(e.get('handFixes', [])), 'verifiedWords': len(e.get('verifiedWords', [])),
@@ -927,6 +980,10 @@ def main(spec, cache, measure=None, unlimited=None):
                               f"images and its reading taken for a line only where it read more words "
                               f"({info['secondOcr']['lineChoices'].get('tesseract', 0)} of "
                               f"{sum(info['secondOcr']['lineChoices'].values())} lines).")
+        stamped = info.get('scanStamps')
+        if stamped:
+            rec['method'] += (f" The scanner's \"Digitized by Google\" stamp was dropped on {stamped['linesDropped']} lines and cut "
+                              f"from {len(stamped['cutFromLines'])} lines that had other text (dropScanStamps).")
         kept = (info.get('thirdOcr') or {}).get('keptOnly')
         if kept and kept['blocks']:
             rec['method'] += (f" Where the Internet Archive OCR skipped text, {kept['blocks']} blocks were taken whole from "

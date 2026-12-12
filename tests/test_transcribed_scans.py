@@ -455,6 +455,32 @@ class ReadGateProcess(unittest.TestCase):
         self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
         self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
 
+class ScanStamps(unittest.TestCase):
+    """Spec key dropScanStamps: Google's stamp as the OCR of TheCanonsAndDecrees reads it (December 12, 2026)."""
+    def test_a_line_that_is_only_a_stamp_goes(self):
+        for t in ('Digitized  by  L^ooQle', 'Digitized by kjOOQle', 'Digitized  by', 'Google', '• Digitized by v.  ooQle',
+                  'Digitized by.VjOOQlC', 'Digitized  by  LjO  le', 'Digitized by CjOO^Ic', "Digitized'by  Gaogle", 'L^ooQle',
+                  'Digitized by vjOOQ 1C', 'DigitizecT by Google', 'igitizfed by ^ooQle'):
+            self.assertEqual(T.strip_scan_stamp(t), '', t)
+
+    def test_only_the_stamp_is_cut_from_a_line_with_other_text(self):
+        self.assertEqual(T.strip_scan_stamp('the Council of Trent. Digitized by CjOOQle'), 'the Council of Trent.')
+        self.assertEqual(T.strip_scan_stamp('Digitized by Google of God.'), 'of God.')
+        self.assertEqual(T.strip_scan_stamp('the faithful Digitized by Google and the rest'), 'the faithful and the rest')
+
+    def test_body_text_is_untouched(self):
+        for t in ('by good works you may make sure', 'Zuingle, if not taught to innovate', 'not a single bishop',
+                  'the good book', 'He soon took the books to Goa.', 'digested by the Fathers', 'dignified by them', 'disguised by night',
+                  'despised by the world', 'desired by all'):
+            self.assertEqual(T.strip_scan_stamp(t), t)
+
+    def test_pages_keep_their_other_lines_and_log_what_went(self):
+        found = {'dropped': [], 'cut': []}
+        lines = [{'text': 'of the Church.'}, {'text': 'Digitized by L^ooQle'}, {'text': 'Amen. Digitized by Google'}]
+        self.assertEqual([l['text'] for l in T.drop_scan_stamps(lines, found)], ['of the Church.', 'Amen.'])
+        self.assertEqual((len(found['dropped']), len(found['cut'])), (1, 1))
+
+
 class KeepOcr2Only(unittest.TestCase):
     """Text the archive.org OCR skipped on a page (Footsteps at the Lock, December 12, 2026): spec key keepOcr2Only takes
     the engine's whole block there; a report-only warning compares word counts."""

@@ -587,7 +587,7 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, take_blocks, page_lines as uocr_lines, parse as uocr_parse
     client = client or UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
     counts = collections.Counter()
-    kept, total, short = collections.Counter(), 0, []
+    kept, total, short, leaf_text = collections.Counter(), 0, [], []
     for i, o in enumerate(objs):
         leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
@@ -605,6 +605,7 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
         if leaf not in e.get('blankLeaves', []):
             there = sum(len(WORD.findall(l['text'])) for l in lines if l.get('label') not in RUNNING)
             total += there
+            leaf_text.append((leaf, words_key(' '.join(l['text'] for l in lines if l.get('label') not in RUNNING))))
             if e.get('keepOcr2Only'):
                 missing = blocks_missing_text(ls, lines)
                 stay, inserts = take_blocks(ls, lines, missing)
@@ -625,19 +626,37 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
         counts['unlimited-ocr'] += c.get('unlimited-ocr', 0)
     return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
             **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
-            'completeness': {'ocr2Words': total, 'shortLeaves': short}}
+            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leafText': leaf_text}}
 
 
-def completeness(e, words, report):
+def words_key(text):
+    return [k for k in (re.sub(r'[^a-z0-9]', '', w.lower()) for w in text.split()) if k]
+
+
+def lost_words(leaf_words, output_key, window=30):
+    """The most words of any stretch of `window` words of a leaf that the output does not have (a word counts as present
+    when it stands in the output with its neighbours, three in a row)."""
+    there = [False] * len(leaf_words)
+    for i in range(len(leaf_words) - 2):
+        if ''.join(leaf_words[i:i + 3]) in output_key:
+            there[i:i + 3] = [True] * 3
+    return max((there[i:i + window].count(False) for i in range(max(1, len(there) - window + 1))), default=0)
+
+
+def completeness(e, words, report, out=()):
     """Report only, never part of the gate: how the output's word count compares with what OCR-2 read on the scored pages.
     Text cut on purpose (startsWith, endsWith, canonsOnly) makes the comparison meaningless, so none is made then."""
+    leaves = report.pop('leafText', [])
     if any(e.get(k) for k in ('startsWith', 'endsWith', 'canonsOnly')) or not report['ocr2Words']:
         return
     ratio = round(words / report['ocr2Words'], 4)
-    report.update(outputWords=words, ratio=ratio)
-    if ratio < 0.97 or report['shortLeaves']:
+    key = ''.join(words_key(' '.join(out)))
+    lost = [leaf for leaf, text in leaves if lost_words(text, key) >= 20]  # a passage gone, however full the rest is
+    report.update(outputWords=words, ratio=ratio, leavesMissingRuns=lost)
+    if ratio < 0.97 or report['shortLeaves'] or lost:
         print(f"WARNING {e['edition']}: the output has {words} words, OCR-2 read {report['ocr2Words']} ({ratio:.1%}); "
-              f"leaves with much less text than OCR-2: {report['shortLeaves'] or 'none'}. Check them against the scan "
+              f"leaves with much less text than OCR-2: {report['shortLeaves'] or 'none'}; leaves with 20 or more words of "
+              f"OCR-2's text missing from the output: {lost or 'none'}. Check them against the scan "
               f"(spec key keepOcr2Only keeps lines that only OCR-2 has).", file=sys.stderr)
 
 
@@ -778,7 +797,7 @@ def build(e, cache, V, unlimited=None):
             flagged.append({'block': len(out) - 1, 'words': bad[:8], **({'n': len(bad)} if len(bad) > 8 else {})})
     words = sum(len(WORD.findall(p)) for p in out)
     if info.get('thirdOcr'):
-        completeness(e, words, info['thirdOcr']['completeness'])
+        completeness(e, words, info['thirdOcr']['completeness'], out)
     unknown = sum(f.get('n', len(f['words'])) for f in flagged)
     return out, corrections, flagged, words, unknown, meta, xml, info
 

@@ -175,3 +175,32 @@ archive.org dates them 1848. A source note for `-r2` should name the Burns and O
 archive.org, is catalogued as Dolman; it was not needed.)
 
 **Preface (pp. v-viii):** waiting for `leafRanges` from the tool change on PR #261; nothing cherry-picked.
+
+## Footsteps at the Lock: rebuilt with keepOcr2Only, 2026-12-12
+
+**The tool came from branch `fix/keep-ocr2-only-lines` (head `595d368b9fc`), not from main. Rerun this on main after that
+change merges.** Same spec plus `"keepOcr2Only": true`, run on the CPU from the cached OCR-2 pages. Numbers in
+`records/keeponly-ia-dli-ernet-531861-footsteps.json`.
+
+| Measure | Before (main) | With keepOcr2Only |
+|---|---|---|
+| Gate read rate | 99.84% | 99.96% |
+| Unread words / flagged paragraphs | 105 / 63 | 27 / 23 |
+| Words in the text | 65,265 | 66,993 |
+| Agreement with hosted | 94.66% | 98.18% |
+| Hosted words found anywhere (4-word runs) | 94.89% | 98.27% |
+| Missing passages of 20+ words (hosted side) | 43 (1,412 words) | 5 (189 words) |
+
+The tool kept 116 OCR-2 blocks, replacing 643 archive.org lines (a net 1,747 words). Of the five passages left, four are Faded
+Page notes, the list of other books and the printing history. One is real text.
+
+**Still missing, although OCR-2 read it** (checked: not in the output):
+- image 0081: "apollos really so irrevocable they record moments and moments are always irrevocable"
+- image 0083: the block beginning "at the junction i found the thing lying half hidden in the grass ... so naturally it
+  occurred to me that the films might be yours"
+- image 0107: "... leyland that gives him an hour to hurry along the tow path do what he came to do and get back" (21 words in the hosted text)
+
+The completeness warning did **not** fire: output 66,993 words against 66,426 read by OCR-2 (ratio 1.0085), no short leaf. So a
+text can pass it and still lack a few sentences. 98.81% of OCR-2's text-block words are in the output.
+
+**Not ready to host yet:** those gaps need a hand pass, or a further tool change.

@@ -66,3 +66,14 @@ and the page needs a hand pass whichever reader is used. Kraken base is ahead of
 does not beat the base model for Latin. The OCR-2 job uses a synthetic cache item (`pl24-isaiah-prologue`: the three page images
 plus a djvu-style text layer built from Tesseract lat), so its measure line will compare against Tesseract; the OCR-2 page text
 in `~/bibliotheca/cache/uocr/pl24-isaiah-prologue/` is what gets scored here.
+
+## The Queen of Seven Swords: printing decision (owner, 2026-12-11: "Yes, credit 1933")
+
+The scan `queenofsevenswor0000ches` is the **1933 printing (MCMXXXIII)** by Sheed & Ward, London and New York (title page leaf 6,
+read by both vision models and confirmed on the image). The work was **first published in 1926**. The re-transcription is
+credited to the 1933 printing; the rights basis stays `pd-date`, from the 1926 first publication. The spec now has
+`year` 1933 and `firstPublished` "1926".
+
+Still to do, after the OCR-2 job `a4-queen` lands: compare the scan with the hosted fp-20200364 text, and list in the
+residuals anything the 1933 printing adds or changes (a preface, a revised poem) so the owner can see it. This has not been
+checked yet; no difference between the two printings is known.

@@ -151,3 +151,27 @@ Other differences to deal with in the hand pass:
   the Bull (leaf 274), so the preface is not in the new text.** Adding it needs `leafRanges` (in the tool change on PR #261,
   not yet on main).
 - The hosted file's transcriber notes are Hanover's and are not meant to carry over.
+
+### Trent: page 270 supplied from a second scan, 2026-12-12
+
+**Supplied leaf: printed page 270, from archive.org `thecanonsanddecr00unknuoft`** (University of Toronto copy), djvu leaf 537,
+image 0538. It goes between images 0542 (p. 269) and 0543 (p. 271) of `cu31924029369760`, in place of the "Missing Page"
+image 0544 (the placeholder sits after p. 271 in the file order; it stands for p. 270).
+
+Same printing, checked on the CPU:
+- Both title pages read "London: Burns and Oates, Ld. New York: Catholic Publication Society Company", no year.
+- Pages 268, 269, 271 and 272 match leaf for leaf in the archive.org layers (word ratio 0.98-1.00, same line counts except
+  where one scan has noise lines).
+- Tesseract on both images: pp. 269 and 271 match at 0.98 and 1.00; pp. 268 and 272 at 0.84 and 0.93 with extra noise lines
+  on one side. The sense runs on from p. 269 to p. 270 to p. 271.
+
+The page was read by OCR-2 (job `gpu-h3-trent-p270`, about 1 minute, peak 13.2 GiB; spec `spec-h3-trent-p270.json`). Its text,
+unedited, is in `records/supplied-leaf-trent-p270-ocr2.txt`. Its 319 body words match the hosted text's missing passage word
+for word, and it agrees with the page image. The "Missing Page" gap can be filled by putting this leaf in; the page text is
+not yet spliced into any built edition, and the tool has no supplied-leaf option.
+
+**Printing note for the record:** both scans are the later Burns and Oates, Ld. issue, not C. Dolman's of 1848, although
+archive.org dates them 1848. A source note for `-r2` should name the Burns and Oates printing. (`TheCanonsAndDecrees`, also on
+archive.org, is catalogued as Dolman; it was not needed.)
+
+**Preface (pp. v-viii):** waiting for `leafRanges` from the tool change on PR #261; nothing cherry-picked.

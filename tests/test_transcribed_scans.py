@@ -1,5 +1,5 @@
 """tools/transcribe_scan.py: the general single-scan transcription tool (November 16, 2026), and every record it made."""
-import hashlib, json, sys, unittest
+import hashlib, json, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -454,6 +454,77 @@ class ReadGateProcess(unittest.TestCase):
         self.assertEqual((rg['readRate'], rg['gate'], rg['leavesScored'], rg['verifiedWords']), (0.996, 0.995, [6, 221], 2))
         self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
         self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
+
+class KeepOcr2Only(unittest.TestCase):
+    """Text the archive.org OCR skipped on a page (Footsteps at the Lock, December 12, 2026): spec key keepOcr2Only takes
+    the engine's whole block there; a report-only warning compares word counts."""
+    FIRST = 'He piloted the canoe to the right bank and left her there.'
+    SKIPPED = 'Here he was greeted by a vociferous dog fortunately tied to a barrel.'
+
+    def line(self, text, top, **kw):
+        return {'x': 100, 'x2': 900, 'top': top, 'y': top + 40, 'h': 40, 'text': text, 'paraStart': False, **kw}
+
+    def page(self):
+        base = [self.line('THE DOG', 40), self.line(self.FIRST, 100), self.line('Here he was', 160),
+                self.line('The end of the page is here.', 600)]
+        read = [self.line(self.FIRST + ' ' + self.SKIPPED, 95, block=1, label='text'),
+                self.line('The end of the page is here.', 598, block=2, label='text')]
+        read[0]['y'] = 280
+        return base, read
+
+    def test_only_the_block_with_missing_text_is_swapped(self):
+        from ocr.unlimited.postprocess import blocks_missing_text, take_blocks
+        base, read = self.page()
+        self.assertEqual(blocks_missing_text(base, read), {1})
+        stay, inserts = take_blocks(base, read, {1})
+        self.assertEqual([l['text'] for l in stay], ['THE DOG', 'The end of the page is here.'])
+        self.assertEqual([(at, [l['text'] for l in ls]) for at, ls in inserts], [(1, [self.FIRST + ' ' + self.SKIPPED])])
+        self.assertEqual(inserts[0][1][0]['h'], 40)  # the type size of the lines it replaces
+
+    def test_a_garbled_or_complete_page_is_left_alone(self):
+        from ocr.unlimited.postprocess import blocks_missing_text
+        read = [self.line(self.FIRST, 100, block=1, label='text')]
+        self.assertEqual(blocks_missing_text([self.line(self.FIRST, 100)], read), set())
+        garbled = 'Hc pi1oted tbe caooe tc tho nght barik aud 1eft hcr tbere.'
+        self.assertEqual(blocks_missing_text([self.line(garbled, 100)], read), set())
+
+    def run_third(self, extra):
+        import tempfile
+        from unittest import mock
+        base, _ = self.page()
+        e = {'edition': 'ed-x', 'ia': 'x', 'firstLeaf': 3, **extra}
+        raw = ('<PAGE><BLOCK>text[100,95,900,280]<FORK>' + self.FIRST + ' ' + self.SKIPPED +
+               '<BLOCK>text[100,598,900,640]<FORK>The end of the page is here.')
+        V = {w: 50 for w in
+             re.findall(r'[a-z]+', (self.FIRST + self.SKIPPED + ' the end of the page is here dog').lower())}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'uocr' / 'x').mkdir(parents=True)
+            (Path(d) / 'uocr' / 'x' / 'p.txt').write_text(raw, encoding='utf-8')
+            pages = [(1000, base)]
+            with mock.patch.object(T, 'page_image', return_value=Path('p.png')):
+                rec = T.third_ocr(e, [{'width': '1000', 'height': '1000'}], pages, d, V, set(), None, client=object())
+        return rec, [l['text'] for l in pages[0][1]]
+
+    def test_off_by_default_keeps_the_archive_lines_and_reports_the_short_page(self):
+        rec, texts = self.run_third({})
+        self.assertNotIn('keptOnly', rec)
+        self.assertNotIn(self.SKIPPED, ' '.join(texts))
+        self.assertEqual(len(texts), 4)
+
+    def test_on_keeps_the_skipped_text_in_page_order(self):
+        rec, texts = self.run_third({'keepOcr2Only': True})
+        self.assertEqual(texts, ['THE DOG', self.FIRST + ' ' + self.SKIPPED, 'The end of the page is here.'])
+        self.assertEqual(rec['keptOnly']['blocks'], 1)
+
+    def test_completeness_warns_under_97_percent_and_never_gates(self):
+        import contextlib, io
+        for words, warns in ((96, True), (99, False)):
+            report, err = {'ocr2Words': 100, 'shortLeaves': []}, io.StringIO()
+            with contextlib.redirect_stderr(err):
+                T.completeness({'edition': 'ed-x'}, words, report)
+            self.assertEqual(('WARNING' in err.getvalue()), warns, words)
+            self.assertEqual(report['ratio'], words / 100)
+
 
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):

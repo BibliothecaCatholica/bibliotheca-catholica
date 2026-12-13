@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-13, Claude (Claude Code): chapter maps batch 6 (branch `claude/project-thread-fuc3mz`)
+
+- Sabatier's Life of St. Francis (20 chapters) and The Life and Legends of St. Francis (5 books). Gated scan transcriptions get chapter pages (owner, Dec 11). Next by hand: Legends of the Madonna, Sacred and Legendary Art, von Hügel, newer scan editions. Maps only; no words or CSS.
+
 ### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, first three councils (#261)
 
 - One work, `ia-sevenecumenicalc00perc`: Nicaea I, Constantinople II, Nicaea II with notes. All 546 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
@@ -55,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-12, Claude (Claude Code): "Bibliotheca Catholica edition" credit, first batch (draft PR)
 
 - `editionCredit` in `data/library.json` for the 37 live own-transcription editions plus the Standard Ebooks one; shown first in the colophon at the end of each book (reader and static pages). EPUB and PDF colophons wait for the batched rebuild (they re-hash EPUBs and PDFs). Gutenberg-derived texts need a named printing first: brief `home-lab/our-editions-brief-2026-12-11.md`. Needs the owner's review (display change).
-
-### 2026-12-13, Claude (Claude Code): chapter maps batch 6 (branch `claude/project-thread-fuc3mz`)
-
-- Sabatier's Life of St. Francis (20 chapters) and The Life and Legends of St. Francis (5 books). Gated scan transcriptions get chapter pages (owner, Dec 11). Next by hand: Legends of the Madonna, Sacred and Legendary Art, von Hügel, newer scan editions. Maps only; no words or CSS.
 
 ## Open items
 

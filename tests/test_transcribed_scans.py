@@ -667,6 +667,65 @@ class ScanStamps(unittest.TestCase):
         self.assertEqual((len(found['dropped']), len(found['cut'])), (1, 1))
 
 
+class PageFootAndBlockEdges(unittest.TestCase):
+    """Two losses found on real pages (December 12, 2026)."""
+    def line(self, x, x2, top, y, text, **kw):
+        return {'x': x, 'x2': x2, 'top': top, 'y': y, 'h': y - top, 'text': text, 'paraStart': False, **kw}
+
+    def test_trent_leaf_282_the_footnote_stays_when_the_stamp_under_it_is_dropped(self):
+        import tempfile
+        page = [(206, 253, 135, 168, '12'), (683, 882, 140, 167, 'SESSION I.'),
+                (200, 1351, 223, 266, 'with rash daring go contrary thereunto. But if any one shall'),
+                (205, 1350, 1636, 1677, 'the increase and exaltation of the Christian faith and religion ;'),
+                (205, 1352, 1685, 1728, 'for the extirpation of heresies ; for the peace and union of the'),
+                (206, 1352, 1733, 1777, 'Church ; for the reformation of the Clergy and Christian people ;'),
+                (205, 1351, 1783, 1825, 'for the depression and extinction of the enemies of the Chris-'),
+                (286, 1352, 1832, 1875, 'tian name, to decree and declare that the sacred and general'),
+                (207, 992, 1881, 1924, 'council of Trent do begin, and hath begun ?'),
+                (253, 821, 1932, 1974, 'They answered : It pleaseth us.'),
+                (695, 872, 2051, 2083, '(0 May 22d.'),
+                (942, 1291, 2476, 2518, 'Digitized by CjOOQle')]
+        xml = ''.join('<LINE><WORD coords="%d,%d,%d,%d">%s</WORD></LINE>' % (x, y, x2, top, t) for x, x2, top, y, t in page)
+        out = {}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(
+                '<?xml version="1.0"?><DjVuXML><BODY><OBJECT width="1600" height="2575"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH>'
+                + xml + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>', encoding='utf-8')
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            for on in (False, True):
+                e = {'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0, **({'dropScanStamps': True} if on else {})}
+                built = T.build(e, d, T.vocabulary())
+                out[on] = ' '.join(built[0])
+        self.assertIn('May 22d.', out[False])
+        self.assertIn('May 22d.', out[True])
+        self.assertNotIn('Digitized', out[True])
+        self.assertEqual(built[7]['scanStamps']['linesDropped'], 1)
+
+    def page51(self):
+        """Footsteps page image 51: a garbled archive.org line that reaches just over half into the block above."""
+        base = [self.line(71, 832, 297, 354, "L;^SrL!n:^lug^l uppose. when .t passed"),
+                self.line(71, 832, 360, 435, 'xS, yoVs^e. slr. we dont take nruch stock of'),
+                self.line(73, 834, 421, 471, 'boats as they come through, not in the oidinary')]
+        read = [self.line(66, 830, 297, 399, "'Looked sound enough, I suppose, when it passed through the lock?'", block=3, label='text'),
+                self.line(68, 835, 375, 513, "'Well, you see, sir, we don't take much stock of boats as they come through, not in the "
+                          "ordinary way.", block=4, label='text')]
+        return base, read
+
+    def test_a_line_only_reaching_into_a_swapped_block_is_kept(self):
+        from ocr.unlimited.postprocess import take_blocks
+        base, read = self.page51()
+        stay, _ = take_blocks(base, read, {3})
+        self.assertEqual([l['text'] for l in stay], [base[1]['text'], base[2]['text']])
+
+    def test_words_in_neither_reading_are_reported(self):
+        from ocr.unlimited.postprocess import lost_runs
+        base, read = self.page51()
+        whole = [self.line(66, 830, 297, 399, read[0]['text']), base[2]]  # the line between them is gone
+        self.assertEqual(len(lost_runs(whole, read)), 1)
+        self.assertIn('take much stock', lost_runs(whole, read)[0])
+        self.assertEqual(lost_runs(read, read), [])
+
+
 class KeepOcr2Only(unittest.TestCase):
     """Text the archive.org OCR skipped on a page (Footsteps at the Lock, December 12, 2026): spec key keepOcr2Only takes
     the engine's whole block there; a report-only warning compares word counts."""

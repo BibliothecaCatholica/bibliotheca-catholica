@@ -17,7 +17,7 @@ Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by 
 | 7 | Cover | The series cover (design C) | Listed in `data/covers.json` | `tools/covers.py` | `tests/test_covers.py` |
 | 8 | Reading actions | One Read button, then "More ways to read" (Listen, Download, Find in a library, Buy in print) | The work page carries the panel and a link that reads this edition (a work with two hosted editions has one panel) | `reading_actions()` in `tools/build_static.py`, `work()` in `scripts/library.js` | `tests/design-budgets.test.js` |
 | 9 | Rights badge | The basis for hosting, with evidence and the date checked | The edition resolves to a hostable badge, never "Link only" | `data/library.json`, `scripts/rights.js` | `tests/rights.test.js`, `tools/rights_rule.py`, `tests/test_rights_rule.py` |
-| 10 | Read gate | Text read from a scan is at least 99.5% known words | `readRate` in `data/sources/<edition>.json` is 0.995 or higher. Proofread e-texts (Project Gutenberg, Standard Ebooks) do not need it | `tools/transcribe_scan.py` | `tests/test_transcribed_scans.py`, `tests/test_imported_texts.py`, `tests/test_import_pdf_print.py` |
+| 10 | Read gate | Text read from a scan is at least 99.5% known words | `readRate` in `data/sources/<edition>.json` is 0.995 or higher. Proofread e-texts (Project Gutenberg, Standard Ebooks) do not need it to be hosted, but only an edition read from a scan that passes it is credited "transcribed from" its printing ([PROJECT-RULES](PROJECT-RULES.md) rule 16) | `tools/transcribe_scan.py` | `tests/test_transcribed_scans.py`, `tests/test_imported_texts.py`, `tests/test_import_pdf_print.py` |
 
 ## Limits of the proofs
 

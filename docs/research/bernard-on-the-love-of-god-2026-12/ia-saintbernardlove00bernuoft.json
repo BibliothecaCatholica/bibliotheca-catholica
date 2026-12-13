@@ -1,0 +1,69 @@
+{
+ "edition": "ia-saintbernardlove00bernuoft",
+ "ia": "saintbernardlove00bernuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 47335,
+  "unknown": 38,
+  "readRate": 0.9992,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5630,
+   "tesseract": 17
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 131
+   }
+  },
+  "leavesScored": [
+   6,
+   233
+  ],
+  "omitted": [],
+  "handFixes": 10,
+  "verifiedWords": 16,
+  "foreignWords": {},
+  "measured": "2026-12-11"
+ },
+ "unreadForms": {
+  "Hortu": 3,
+  "Satriour": 1,
+  "aconr": 1,
+  "anfc": 1,
+  "iSlooUg": 1,
+  "Stoeat": 1,
+  "9SIe00eti": 1,
+  "rotonitt8": 1,
+  "33le00eu": 1,
+  "33Ie00eti": 1,
+  "80cen0ion": 1,
+  "33le00e": 1,
+  "tfje": 1,
+  "93le00en": 1,
+  "Slijsitation": 1,
+  "aconp": 1,
+  "93IootJ": 1,
+  "toeat": 1,
+  "33Ie00eH": 1,
+  "Wiessen": 1,
+  "33Ie00eu": 1,
+  "HatJg": 1,
+  "eaisitatiort": 1,
+  "93irti": 1,
+  "33le00en": 1,
+  "STrotoning": 1,
+  "93Ie00eti": 1,
+  "iLoru": 1,
+  "oujc": 1,
+  "iLortJ": 1,
+  "Ee0urrcction": 1,
+  "33Ie00eB": 1,
+  "2)e0cent": 1,
+  "cif": 1,
+  "33Ie00etJ": 1,
+  "ftirein": 1
+ }
+}

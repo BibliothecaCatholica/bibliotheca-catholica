@@ -305,3 +305,12 @@ main a:hover{text-decoration:none}
 #tl-reset:hover,#tl-reset:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
 .tl-toolbar label{font-family:var(--serif)}
 }
+
+/* Rows 9 and 10 (design sweep batch 6): author filters and the Magisterium question list are serif like the rest of the page. */
+@media screen{
+.study-partner-qs li{font-family:var(--serif);font-size:17px}
+.study-partner-qs .sp-copy{font:italic 16px var(--serif);text-decoration:none;color:var(--rubric)}
+.study-partner-qs .sp-copy:hover,.study-partner-qs .sp-copy:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.study-partner-qs li{font-family:var(--serif)}
+.au-bar input,.au-bar select{font-family:var(--serif);font-size:17px}
+}

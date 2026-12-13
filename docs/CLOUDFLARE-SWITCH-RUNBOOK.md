@@ -1,5 +1,8 @@
 # Cloudflare build-on-deploy switch runbook
 
+**Status: done December 13, 2026, on Micah's go (he lifted the December 27 gate).** The Pages project `bibliotheca-catholica` now has build command `bash tools/deploy_build.sh`, output `dist`, and `NODE_VERSION=22` and `PYTHON_VERSION=3.12` for production and preview (old values: all empty, so rollback is clearing the build command and output directory, then reverting #280). A deploy of `main` before the removal gave a live `/build.json` id equal to the committed one (`bc-a4fc27a04ab2`) and 6,644 sitemap URLs. #280 then removed the generated pages and `pagefind/` from git. The steps below are kept as the record and the rollback guide.
+
+
 Round 8 and 9, Job E (November 23, 2026). The steps to switch the production Pages project `bibliotheca-catholica` from serving the
 committed repository to building on deploy (`bash tools/deploy_build.sh` into `dist/`, from #135 and #138). **Not before December 27,
 2026, and only on Micah's go.** Business makes every Cloudflare setting change; the repository side is two PRs. Plan and parity proof:

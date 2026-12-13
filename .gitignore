@@ -10,3 +10,17 @@ epub-review/
 dist/
 .r2-cache/
 .ingest/
+
+# Built on deploy (tools/deploy_build.sh): never commit these. docs/plans/build-on-deploy-plan.md
+/index.html
+/study/index.html
+/404.html
+/sitemap.xml
+/robots.txt
+/build.json
+/docs/static-pages.txt
+/pagefind/
+**/index.html
+!/tools/**
+!/tests/**
+!/src/**

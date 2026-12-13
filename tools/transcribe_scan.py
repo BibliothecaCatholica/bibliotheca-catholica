@@ -895,7 +895,8 @@ def build(e, cache, V, unlimited=None):
     apply_hand_fixes(raw_pages, e)
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
     heads = {h for h, n in firsts.items() if n >= 3 and h}
-    stamps = library_stamps(raw_pages, heads)
+    # keepRepeatedCapitals: a volume of several works repeats its own headings ("CANON III."), which are not a library's stamp
+    stamps = set() if e.get('keepRepeatedCapitals') else library_stamps(raw_pages, heads)
     paras, corrections, flagged, pending = [], [], [], []
     cur, prev_end = [], ''
     def prose_paras(pages, first_leaf=None):

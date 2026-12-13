@@ -1,0 +1,233 @@
+{
+ "edition": "ia-dli-ernet-531861-footsteps",
+ "tool": "origin/main 03af3644b1",
+ "keepOcr2Only": true,
+ "readRate": 0.9996,
+ "words": 67084,
+ "unknownWords": 29,
+ "flagged": [
+  {
+   "block": 7,
+   "words": [
+    "Secwd",
+    "Editiw",
+    "igjJ"
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "F8a3"
+   ]
+  },
+  {
+   "block": 53,
+   "words": [
+    "however'trite;"
+   ]
+  },
+  {
+   "block": 67,
+   "words": [
+    "mudlarking"
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "outdared"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "©rearedwhether"
+   ]
+  },
+  {
+   "block": 119,
+   "words": [
+    "unstaled"
+   ]
+  },
+  {
+   "block": 142,
+   "words": [
+    "waterloped"
+   ]
+  },
+  {
+   "block": 169,
+   "words": [
+    "languour,"
+   ]
+  },
+  {
+   "block": 172,
+   "words": [
+    "EyANDS"
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "lossie",
+    "sne"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "waterlogged"
+   ]
+  },
+  {
+   "block": 284,
+   "words": [
+    "saia."
+   ]
+  },
+  {
+   "block": 286,
+   "words": [
+    "wth"
+   ]
+  },
+  {
+   "block": 295,
+   "words": [
+    "BurtcU?"
+   ]
+  },
+  {
+   "block": 437,
+   "words": [
+    "ft"
+   ]
+  },
+  {
+   "block": 453,
+   "words": [
+    "orplianed"
+   ]
+  },
+  {
+   "block": 454,
+   "words": [
+    "grandnephew,"
+   ]
+  },
+  {
+   "block": 477,
+   "words": [
+    "mudlarking"
+   ]
+  },
+  {
+   "block": 502,
+   "words": [
+    "arkable"
+   ]
+  },
+  {
+   "block": 538,
+   "words": [
+    "Nigil"
+   ]
+  },
+  {
+   "block": 579,
+   "words": [
+    "tJ"
+   ]
+  },
+  {
+   "block": 675,
+   "words": [
+    "^\"Bredfn",
+    "wii'ctmpelled"
+   ]
+  },
+  {
+   "block": 709,
+   "words": [
+    "WTong"
+   ]
+  },
+  {
+   "block": 754,
+   "words": [
+    "ny"
+   ]
+  }
+ ],
+ "agreementHosted": 98.31,
+ "foundHosted": 98.39,
+ "missingPassages": [
+  {
+   "words": 62,
+   "text": "active as early as 1930 however we have been unable to determine taylors life dates which means that we cannot confirm that the frontispiece is in the canadian public domain"
+  },
+  {
+   "words": 27,
+   "text": "the same author the three taps memories of the future sanctions a frivolity the viaduct murder other eyes than ours a book of acrostics on getting there the footsteps at"
+  },
+  {
+   "words": 38,
+   "text": "it has been reprinted four times fifth edition 1950 catalogue number 2124 u printed and bound in england by hazell watson and viney ltd aylesbury and london contents chapter page"
+  },
+  {
+   "words": 41,
+   "text": "context seems to suggest this should be canoe 2 page 72 corrected typo friend to friends in sentence most of its friend and all of its enemies 3 page 94"
+  }
+ ],
+ "completeness": {
+  "ocr2Words": 66418,
+  "shortLeaves": [],
+  "leavesLostText": [],
+  "outputWords": 67084,
+  "ratio": 1.01,
+  "leavesMissingRuns": []
+ },
+ "thirdOcr": {
+  "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+  "lineChoices": {
+   "unlimited-ocr": 11
+  },
+  "keptOnly": {
+   "blocks": 117,
+   "linesReplaced": 645,
+   "wordsAdded": 1787
+  },
+  "completeness": {
+   "ocr2Words": 66418,
+   "shortLeaves": [],
+   "leavesLostText": [],
+   "outputWords": 67084,
+   "ratio": 1.01,
+   "leavesMissingRuns": []
+  }
+ },
+ "scanStamps": null,
+ "stampCount": 0,
+ "handFixes": [
+  {
+   "leaf": 51,
+   "page": "45",
+   "ocr": "‘\"“xS, yoV\"s^e.'slr. we don't take nruch stock of",
+   "reading": "'Well, you see, sir, we don't take much stock of"
+  },
+  {
+   "leaf": 201,
+   "page": "195",
+   "ocr": "mom-V photographed in the",
+   "reading": "'Oh, the footsteps were photographed in the"
+  },
+  {
+   "leaf": 201,
+   "page": "195",
+   "ocr": "cast a Otherwise the steps would",
+   "reading": "morning right enough. Otherwise the steps would"
+  }
+ ]
+}

@@ -300,3 +300,25 @@ caveat that the tool refused a 1933 year. Numbers in `records/main-ia-queenofsev
 | Words | 6,930 |
 | Agreement with hosted / hosted words found | 96.69% / 97.11% (the difference is front matter and one footnote's place) |
 | Completeness warning | none (ratio 0.9988) |
+
+## Trent and Footsteps rerun on main after #285, 2026-12-13
+
+Tool: `origin/main` at `03af3644b1` (merge of #285). CPU, cached OCR-2 pages. Numbers in `records/main285-*.json`. These
+replace the earlier runs of both books.
+
+| Measure | Trent (Dolman), `dropScanStamps` | Footsteps, `keepOcr2Only` + 3 hand fixes |
+|---|---|---|
+| Gate read rate | 99.82% | 99.96% |
+| Words | 94,907 | 67,084 |
+| Unread words / flagged paragraphs | 174 / 114 | 29 / 25 |
+| Agreement with hosted / hosted words found | 98.64% / 98.94% | 98.31% / 98.39% |
+| Missing passages of 20+ words | 0 | only Faded Page notes, book list and printing history |
+| Scan stamps left | 0 (321 stamp lines dropped) | none in this scan |
+
+- **Trent's page-foot notes are back.** Compared with the same build without `dropScanStamps`, the flag now removes only the
+  stamp words, apart from five "Note" markers the tool itself adds; no printed footnote word is lost.
+- **Trent, new completeness warning on leaves 310 and 311.** On image 0311 the chapter heading "CHAPTER XIV. / On the fallen,
+  and their restoration." is missing from the text (OCR-2 has it). Nothing of 6 words or more was found missing on leaf 310.
+  For the `-r2` hand pass; not fixed here.
+- **Footsteps hand fix changed.** The tool no longer removes the line on image 0051, so the earlier fix that inserted it now
+  doubled it. It now replaces archive.org's garbled line with the same agreed reading. No completeness warning.

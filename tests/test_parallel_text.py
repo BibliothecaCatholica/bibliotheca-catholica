@@ -27,7 +27,7 @@ class Common(unittest.TestCase):
             self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
     def test_pinned_originals_match_records(self):
-        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'pg-33849.txt.gz'):
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz'):
             rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
             raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
             self.assertEqual(rec['sha256'], hashlib.sha256(raw).hexdigest())
@@ -72,6 +72,42 @@ class Wisdom(unittest.TestCase):
         for t in rebuilt:
             self.assertNotIn('\\f', t)
             self.assertNotRegex(t, r'[\[\]]')
+
+
+class Ecclesiasticus(unittest.TestCase):
+    def test_every_english_verse_paired_with_its_latin(self):
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        self.assertEqual(len(align['pairs']), 1591)
+        self.assertNotIn('review', align)
+        used = []
+        for (e, l), (c, v) in zip(align['pairs'], align['refs']):
+            self.assertEqual(len(e), 1)
+            self.assertTrue(en[e[0]].startswith('%d ' % v))
+            used += l
+            if c != 29 or v < 16:
+                self.assertEqual(len(l), 1)
+                self.assertTrue(la[l[0]].startswith('%d ' % v), (c, v))
+        self.assertEqual(len(used), len(set(used)))
+        self.assertEqual(len(used), 1592)  # every Latin verse, once
+
+    def test_chapter_29_versification_map(self):
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+        e, l = got[(29, 16)]
+        self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['16', '17'])
+        for v in (17, 33, 34):
+            e, l = got[(29, v)]
+            self.assertTrue(la[l[0]].startswith('%d ' % (v + 1)))
+        self.assertIn('lender', en[got[(29, 34)][0][0]])
+        self.assertIn('fœneratoris', la[got[(29, 34)][1][0]])
+
+    def test_prologue_stands_unpaired_before_chapter_one(self):
+        align, _, _, _, la = load('ebible-dra-ecclesiasticus')
+        paired = {i for _, l in align['pairs'] for i in l}
+        pro = [i for i, b in enumerate(la) if b.startswith('Prologus')]
+        self.assertEqual(len(pro), 1)
+        self.assertNotIn(pro[0], paired)
+        self.assertTrue(la[pro[0] + 1].startswith('ECCLESIASTICI 1'))
 
 
 class Confessions(unittest.TestCase):

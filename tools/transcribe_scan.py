@@ -39,7 +39,11 @@ Read-gate process (owner approval, November 22, 2026; docs/PROJECT-RULES.md rule
     python3 tools/transcribe_scan.py SPEC.json [--cache DIR] [--measure DIR | --sample]
 
 SPEC is a list of {edition, ia, title, sourceTitle, author, year, firstPublished, firstLeaf, lastLeaf, note?, startsWith?,
-endsWith?, layout?, verseLeaves?, publisher?} (startsWith/endsWith cut one article from shared pages: see bounded(); layout 'verse'
+endsWith?, layout?, verseLeaves?, publisher?, keepOcr2Only?,
+dropScanStamps?} (dropScanStamps, off by default: "Digitized by Google" and its misreadings are removed, never other words;
+keepOcr2Only, off by default and used only with
+--unlimited-ocr: where the archive.org OCR skipped text, OCR-2's whole block for that part of the page replaces its
+lines, in page order, and is scored like any other line) (startsWith/endsWith cut one article from shared pages: see bounded(); layout 'verse'
 keeps printed line and stanza breaks and does not rejoin words across line ends; verseLeaves [[first, last], ...] does that
 only on those leaves, so a book of poems with a prose introduction and notes keeps its rejoins there; publisher and year override a
 mislabeled Internet Archive catalog entry when the printed title page is recorded in note); leaves
@@ -582,10 +586,12 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     one-page request and the raw layout output is cached; each block is cut back into the printed lines it covers. Like every engine,
     its readings still need page-image verification before anything is hosted."""
     from ocr.unlimited.client import UnlimitedOCRClient, UnlimitedOCRConfig
-    from ocr.unlimited.postprocess import page_lines as uocr_lines, parse as uocr_parse
+    from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, take_blocks, page_lines as uocr_lines, parse as uocr_parse
     client = client or UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
     counts = collections.Counter()
+    kept, total, short, leaf_text = collections.Counter(), 0, [], []
     for i, o in enumerate(objs):
+        leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
         raw_path = Path(cache) / 'uocr' / e['ia'] / (img.stem + '.txt')
         if raw_path.exists():
@@ -596,11 +602,108 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             raw_path.write_text(raw, encoding='utf-8')
         pages = uocr_parse(raw)
         lines = uocr_lines(pages[0] if pages else [], int(o.get('width')), int(o.get('height') or 3000))
+        if e.get('dropScanStamps'):
+            lines = drop_scan_stamps(lines)
         height, ls = raw_pages[i]
+        inserts = []
+        if leaf not in e.get('blankLeaves', []):
+            there = sum(len(WORD.findall(l['text'])) for l in lines if l.get('label') not in RUNNING)
+            total += there
+            leaf_text.append((leaf, words_key(' '.join(l['text'] for l in lines if l.get('label') not in RUNNING))))
+            if e.get('keepOcr2Only'):
+                missing = blocks_missing_text(ls, lines)
+                stay, inserts = take_blocks(ls, lines, missing)
+                if inserts:
+                    kept['blocks'] += len(missing)
+                    kept['linesReplaced'] += len(ls) - len(stay)
+                    kept['wordsAdded'] += (sum(len(WORD.findall(l['text'])) for _, new in inserts for l in new)
+                                           - sum(len(WORD.findall(l['text'])) for l in ls) + sum(len(WORD.findall(l['text'])) for l in stay))
+                    ls, lines = stay, [l for l in lines if l['block'] not in missing]
         chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr')
+        for at, new in reversed(inserts):  # from the end, so earlier positions stay right
+            chosen[at:at] = new
+        if leaf not in e.get('blankLeaves', []):
+            have = sum(len(WORD.findall(l['text'])) for l in chosen)
+            if there - have >= 20 and have < 0.9 * there:
+                short.append(leaf)
         raw_pages[i] = (height, chosen)
         counts['unlimited-ocr'] += c.get('unlimited-ocr', 0)
-    return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts)}
+    return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
+            **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
+            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leafText': leaf_text}}
+
+
+def words_key(text):
+    return [k for k in (re.sub(r'[^a-z0-9]', '', w.lower()) for w in text.split()) if k]
+
+
+def lost_words(leaf_words, output_key, window=30):
+    """The most words of any stretch of `window` words of a leaf that the output does not have (a word counts as present
+    when it stands in the output with its neighbours, three in a row)."""
+    there = [False] * len(leaf_words)
+    for i in range(len(leaf_words) - 2):
+        if ''.join(leaf_words[i:i + 3]) in output_key:
+            there[i:i + 3] = [True] * 3
+    return max((there[i:i + window].count(False) for i in range(max(1, len(there) - window + 1))), default=0)
+
+
+def completeness(e, words, report, out=()):
+    """Report only, never part of the gate: how the output's word count compares with what OCR-2 read on the scored pages.
+    Text cut on purpose (startsWith, endsWith, canonsOnly) makes the comparison meaningless, so none is made then."""
+    leaves = report.pop('leafText', [])
+    if any(e.get(k) for k in ('startsWith', 'endsWith', 'canonsOnly')) or not report['ocr2Words']:
+        return
+    ratio = round(words / report['ocr2Words'], 4)
+    key = ''.join(words_key(' '.join(out)))
+    lost = [leaf for leaf, text in leaves if lost_words(text, key) >= 20]  # a passage gone, however full the rest is
+    report.update(outputWords=words, ratio=ratio, leavesMissingRuns=lost)
+    if ratio < 0.97 or report['shortLeaves'] or lost:
+        print(f"WARNING {e['edition']}: the output has {words} words, OCR-2 read {report['ocr2Words']} ({ratio:.1%}); "
+              f"leaves with much less text than OCR-2: {report['shortLeaves'] or 'none'}; leaves with 20 or more words of "
+              f"OCR-2's text missing from the output: {lost or 'none'}. Check them against the scan "
+              f"(spec key keepOcr2Only keeps lines that only OCR-2 has).", file=sys.stderr)
+
+
+# The Google logo as OCR reads it: "L^ooQle", "kjOOQle", "wooqIc", "CjOO^Ic", or the word itself
+LOGO = r'(?:[oO0]{2}[\^gqGQ]{1,2}[lI]?[ecCE]|[Gg][oOaA0]{2}g[lI][ec]|OOQ)'
+
+
+def strip_scan_stamp(text):
+    """The line without a scanner's "Digitized by Google" stamp ('' when the line was only the stamp), or unchanged.
+    Only the stamp's own words are ever cut from a line with other text."""
+    words = [w for w in text.split() if re.search('[A-Za-z]', w)]
+    alone = ''.join(words)
+    if words and len(words) <= 2 and (re.fullmatch(r'\W*\w{0,3}\W?' + LOGO + r'\w{0,3}\W*', alone)
+                                      or difflib.SequenceMatcher(None, re.sub('[^a-z]', '', alone.lower()), 'google').ratio() >= 0.8):
+        return ''  # the stamp set as two lines: the logo on its own
+    for m in re.finditer(r'([A-Za-z0-9!|]{7,11})[^A-Za-z0-9]{0,3}by(?![a-z])', text):
+        word = m.group(1).lower()
+        logo = re.compile(r'[^A-Za-z0-9]{0,3}(?:[A-Za-z]{1,3}[ .^]{1,2})?(?:\S{0,4}?' + LOGO + r'\S{0,3}|Google\S{0,2})').match(text, m.end())
+        # without the logo after it, the word must end as "digitized" does: "dignified by" is body text
+        if difflib.SequenceMatcher(None, word, 'digitized').ratio() < 0.75 or not (logo or re.search('[zs2][ec]d$', word)):
+            continue
+        before, after = text[:m.start()], text[logo.end() if logo else m.end():]
+        if not re.search('[A-Za-z0-9]', before):
+            before = ''
+            if len(re.sub('[^A-Za-z0-9]', '', after)) <= (2 if logo else 8):  # nothing left but a logo read as noise
+                return ''
+        return ' '.join((before + ' ' + after).split())
+    return text
+
+
+def drop_scan_stamps(lines, found=None):
+    """strip_scan_stamp() over a page's lines; `found` collects what was dropped and cut."""
+    out = []
+    for l in lines:
+        text = strip_scan_stamp(l['text'])
+        if text != l['text']:
+            if found is not None:
+                found['cut' if text else 'dropped'].append(l['text'])
+            if not text:
+                continue
+            l = dict(l, text=text)
+        out.append(l)
+    return out
 
 
 def build(e, cache, V, unlimited=None):
@@ -611,12 +714,18 @@ def build(e, cache, V, unlimited=None):
     for leaf in e.get('blankLeaves', []):  # checked on the page image: no print, only show-through or a tissue guard
         assert e['firstLeaf'] <= leaf <= e['lastLeaf'], (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
         raw_pages[leaf - e['firstLeaf']] = (raw_pages[leaf - e['firstLeaf']][0], [])
+    stamps_found = {'dropped': [], 'cut': []}
+    if e.get('dropScanStamps'):  # before and after the other engines: they read the stamp too
+        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign
     info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
             'unread': collections.Counter()}
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
+    if e.get('dropScanStamps'):
+        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
+        info['scanStamps'] = {'linesDropped': len(stamps_found['dropped']), 'cutFromLines': stamps_found['cut']}
     apply_hand_fixes(raw_pages, e)
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
     heads = {h for h, n in firsts.items() if n >= 3 and h}
@@ -739,6 +848,8 @@ def build(e, cache, V, unlimited=None):
         if bad:  # the first 8 unread words are listed; n counts them all (a cap here once hid unread words)
             flagged.append({'block': len(out) - 1, 'words': bad[:8], **({'n': len(bad)} if len(bad) > 8 else {})})
     words = sum(len(WORD.findall(p)) for p in out)
+    if info.get('thirdOcr'):
+        completeness(e, words, info['thirdOcr']['completeness'], out)
     unknown = sum(f.get('n', len(f['words'])) for f in flagged)
     return out, corrections, flagged, words, unknown, meta, xml, info
 
@@ -753,6 +864,7 @@ def read_gate_record(e, words, unknown, info):
             **({'lineChoices': so['lineChoices']} if so else {}),
             **({'thirdOcr': info['thirdOcr']} if info.get('thirdOcr') else {}),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
+            **({'scanStamps': info['scanStamps']} if info.get('scanStamps') else {}),
             'omitted': e.get('omitted', []),
             **({'blankLeaves': e['blankLeaves']} if e.get('blankLeaves') else {}),
             'handFixes': len(e.get('handFixes', [])), 'verifiedWords': len(e.get('verifiedWords', [])),
@@ -868,6 +980,15 @@ def main(spec, cache, measure=None, unlimited=None):
                               f"images and its reading taken for a line only where it read more words "
                               f"({info['secondOcr']['lineChoices'].get('tesseract', 0)} of "
                               f"{sum(info['secondOcr']['lineChoices'].values())} lines).")
+        stamped = info.get('scanStamps')
+        if stamped:
+            rec['method'] += (f" The scanner's \"Digitized by Google\" stamp was dropped on {stamped['linesDropped']} lines and cut "
+                              f"from {len(stamped['cutFromLines'])} lines that had other text (dropScanStamps).")
+        kept = (info.get('thirdOcr') or {}).get('keptOnly')
+        if kept and kept['blocks']:
+            rec['method'] += (f" Where the Internet Archive OCR skipped text, {kept['blocks']} blocks were taken whole from "
+                              f"Unlimited-OCR-2's reading of the same page images, adding {kept['wordsAdded']} words "
+                              f"(keepOcr2Only).")
         if info.get('foreignWords'):
             rec['foreignWords'] = info['foreignWords']
             rec['method'] += (" Foreign words were counted as read by language after a random sample of their forms was checked "

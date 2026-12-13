@@ -2,7 +2,7 @@
 
 Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
-Read [CENTRAL.md](CENTRAL.md) next for site implementation. Organization agents also start from the README in the private `bibliotheca-ops` repository for cross-channel assignments, review, and approval scope. Keep private editorial and approval records there. Do not treat a dated implementation note as a current task or fresh approval.
+Read [CENTRAL.md](CENTRAL.md) next for site implementation. Cross-channel assignments, review, and approval scope are kept privately outside this repository, and so are private editorial and approval records. Do not treat a dated implementation note as a current task or fresh approval.
 
 ## Rules to retain
 

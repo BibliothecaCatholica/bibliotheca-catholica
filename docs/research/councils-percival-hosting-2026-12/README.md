@@ -41,6 +41,10 @@ Words that Unlimited-OCR-2 missed entirely (left as junk letters) were found by 
 
 The archive.org OCR had no lines at all for two passages, so the December 11 text omitted them: most of footnote 2 on printed page 524 (the Meyrick book), and the italic rubric on page 542 ("refutation, and Gregory, the bishop of Neocæsarea, the Definition of the Mock Council"). Both are restored from the Unlimited-OCR-2 reading, checked on the image. The builder's remaining "run of words" warnings on leaves 339 and 563 are OCR-2 inventions on blank space ("The quick brown fox...").
 
+## Lost headings restored (December 13, after hosting)
+
+The builder had dropped 26 lines at the tops of pages as running heads, among them "The Nicene Creed", Canons V, VI, XVI, XVIII, and XIX, and the heading of the Seventh Council's canons. All are restored as `handFixes` with `heading`, checked on the page images, and misread headings are corrected (for example "EXCUKSUS", "THE IMPEEIAL SACRA"). The text is now 97,698 words, 197 unread (99.80%); per council 99.76%, 99.78%, 99.84%. The December 13 table above is the measurement before this.
+
 ## Known limits
 
 Reading order is wrong in places where the archive.org OCR mixes the two columns, mostly in footnotes: a clause can sit out of order or a paragraph split at a page or column break. About 200 words (0.2%) remain misread.

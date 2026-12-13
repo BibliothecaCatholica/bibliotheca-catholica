@@ -296,3 +296,12 @@ main a:hover{text-decoration:none}
 .free a:hover{box-shadow:0 1px 0 0 var(--gold);color:var(--bronze)}
 .guide-paths,.small.guide-paths a,.ed-card .small{font-family:var(--serif);font-size:16px}
 }
+
+/* Rows 15 and 17 (design sweep batch 5): jump links and the timeline reset are quiet serif text, not underlined or boxed. */
+@media screen{
+.pr-jump .lic-j{font:500 18px/1.3 var(--serif);text-decoration:none;color:var(--rubric)}
+.pr-jump .lic-j:hover,.pr-jump .lic-j:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+#tl-reset{border:0;background:none;min-height:44px;padding:0 var(--s-2);font:500 17px var(--serif);color:var(--rubric);box-shadow:none}
+#tl-reset:hover,#tl-reset:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.tl-toolbar label{font-family:var(--serif)}
+}

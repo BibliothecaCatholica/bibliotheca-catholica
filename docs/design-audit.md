@@ -2,7 +2,7 @@
 
 One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
 
-**Resume point (December 13, 2026):** 13 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, and References were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
+**Resume point (December 13, 2026):** 15 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, References, Timeline, and Prayers were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
 
 Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
 
@@ -22,9 +22,9 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 12 | Saints landing | `#/saints`, `/saints/` | Gallery of six (pass 6) | Review | ○ | ○ | ○ | ○ |
 | 13 | Saints A to Z and search | `#/saints/az` | Dense list | Review | ○ | ○ | ○ | ○ |
 | 14 | Saint page | `#/saints/:id`, `/saints/*` (416) | Dense detail, flags | Review | ○ | ○ | ○ | ○ |
-| 15 | Timeline | `#/timeline`, `/timeline/` | Century folds (pass 5) | Review | ○ | ○ | ○ | ○ |
+| 15 | Timeline | `#/timeline`, `/timeline/` | Century folds (pass 5) | Already hairline rows and serif; century folds kept; jump links and Reset are quiet serif text | ✓ | ✓ | ✓ | ✓ |
 | 16 | Timeline person | `#/timeline/person/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
-| 17 | Prayers | `#/prayers`, `/prayers/` | Daily links folded (PR 233) | Review | ○ | ○ | ○ | ○ |
+| 17 | Prayers | `#/prayers`, `/prayers/` | Daily links folded (PR 233) | Already hairline rows and serif; century folds kept; jump links and Reset are quiet serif text | ✓ | ✓ | ✓ | ✓ |
 | 18 | Single prayer | `#/prayers/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 19 | Rites | `#/rites`, `/rites/*` (33) | Tables | Review | ○ | ○ | ○ | ○ |
 | 20 | Editions guide list | `#/editions`, `/editions/` | Cards | Edition notes and pick boxes became hairline rows; badge and author line in serif | ✓ | ✓ | ✓ | ✓ |

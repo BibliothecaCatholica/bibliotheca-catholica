@@ -1,10 +1,10 @@
 """tools/transcribe_scan.py: the general single-scan transcription tool (November 16, 2026), and every record it made."""
-import hashlib, json, sys, unittest
+import hashlib, json, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import transcribe_scan as T  # noqa: E402
-from rights_rule import nonrenewal_problems, pd_by_date  # noqa: E402
+from rights_rule import nonrenewal_problems, pd_by_date, pd_last_year  # noqa: E402
 
 V = {'god': 9000, 'grad': 3, 'universal': 1340, 'unconscious': 80, 'found': 5000, 'born': 900, 'well': 8000, 'our': 20000,
      'burns': 40, 'class': 300}
@@ -187,6 +187,14 @@ class Layout(unittest.TestCase):
                 self.assertIn('verifiedWords', r['method'], r['id'])
 
 
+
+
+class RejoinVerified(unittest.TestCase):
+    def test_a_verified_name_joins_across_a_line_end(self):
+        V = {'the': 9, 'child': 9}
+        self.assertEqual(T.join_lines(['the child of Clo-', 'dia loved'], V), 'the child of Clo-dia loved')
+        VJ = {**V, 'clodia': 1}
+        self.assertEqual(T.join_lines(['the child of Clo-', 'dia loved'], VJ), 'the child of Clodia loved')
 
 class VerseLayout(unittest.TestCase):
     def test_verse_keeps_lines_and_breaks_stanzas_on_a_wide_gap(self):
@@ -447,6 +455,389 @@ class ReadGateProcess(unittest.TestCase):
         self.assertIn('tesseract 5.3.4 (eng+lat', rg['engine'])
         self.assertEqual(rg['lineChoices'], {'archive.org': 9, 'tesseract': 1})
 
+class LaterPrinting(unittest.TestCase):
+    """A later printing of a work first published early enough (owner's choice of the 1933 Queen of Seven Swords)."""
+    def entry(self, **kw):
+        return {'edition': 'ed-x', 'year': pd_last_year() + 3, 'firstPublished': str(pd_last_year() - 4),
+                'note': 'no added matter', **kw}
+
+    def test_first_publication_year_carries_a_later_printing(self):
+        self.assertEqual(T.later_printing(self.entry()), pd_last_year() - 4)
+        self.assertEqual(T.later_printing(self.entry(firstPublished=f'{pd_last_year()} (London: Sheed and Ward)')), pd_last_year())
+        self.assertIsNone(T.later_printing(self.entry(year=pd_last_year(), firstPublished='unknown', note=None)))
+
+    def test_fails_closed(self):
+        ok = pd_last_year() - 4
+        for bad in (None, '', str(pd_last_year() + 1), f'{ok}-{pd_last_year() + 2}', f'{ok}; revised {pd_last_year() + 2}',
+                    f'{ok} (revised {pd_last_year() + 2})', f'c. {ok}'):
+            with self.assertRaises(AssertionError, msg=bad):
+                T.later_printing(self.entry(firstPublished=bad))
+        with self.assertRaises(AssertionError):
+            T.later_printing(self.entry(note=''))
+
+    def test_scan_behind_the_text_passes_only_on_the_record(self):
+        import build_library as BL
+        scan = {'year': pd_last_year() + 3}
+        self.assertFalse(BL.scan_ok({}, {}, scan))
+        self.assertTrue(BL.scan_ok({}, {'firstPublicationYear': pd_last_year()}, scan))
+        self.assertFalse(BL.scan_ok({}, {'firstPublicationYear': pd_last_year() + 1}, scan))
+
+
+class Scripts(unittest.TestCase):
+    """Greek and Hebrew count toward the read gate (owner decision, December 11, 2026)."""
+    V = {'the': 99, 'church': 50, 'of': 99, 'in': 99, 'rome': 20, 'and': 99, 'book': 9, 'called': 9,
+         'καὶ': 500, 'ὁ': 300, T.norm_word('λόγος'): 40}  # the vocabulary's keys are norm_word() forms
+
+    @staticmethod
+    def djvu(words):
+        line = '<LINE>' + ''.join('<WORD coords="%d,990,%d,900">%s</WORD>' % (200 + 160 * i, 340 + 160 * i, w) for i, w in enumerate(words)) + '</LINE>'
+        return ('<?xml version="1.0"?><DjVuXML><BODY><OBJECT usemap="scan_0001.djvu" width="2600" height="3000"><HIDDENTEXT><PAGECOLUMN>'
+                '<REGION><PARAGRAPH>' + line + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>')
+
+    def build(self, words, **spec):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(self.djvu(words), encoding='utf-8')
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            return T.build(dict({'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0}, **spec), d, self.V)
+
+    def test_words_of_each_script_are_found(self):
+        grc = T.SCRIPTS['grc'].findall('the book περὶ στεφάνων, ἀγάπητή (συνεισάκτος) and τῷ Θεῷ')
+        self.assertEqual(grc, ['περὶ', 'στεφάνων', 'ἀγάπητή', 'συνεισάκτος', 'τῷ', 'Θεῷ'])  # polytonic: breathings, iota subscript
+        heb = T.SCRIPTS['heb'].findall('in בְּרֵאשִׁית בָּרָא אֱלֹהִים and יהוה־אל')
+        self.assertEqual(heb, ['בְּרֵאשִׁית', 'בָּרָא', 'אֱלֹהִים', 'יהוה', 'אל'])  # points stay in the word; the maqaf ends one
+        self.assertEqual(T.SCRIPT_ANY.findall('the church of Rome, and Ériu'), [])  # no Latin-alphabet word is taken
+
+    def test_a_word_is_read_when_checked_on_the_image_or_known_to_the_hosted_texts(self):
+        read = T.read_set({'verifiedWords': ['στεφάνων', 'Ériu'], 'handFixes': [{'reading': 'his book περὶ στεφάνων, or'}]})
+        self.assertTrue(T.script_read('περὶ', self.V, read))        # a hand fix's reading was checked on the image
+        self.assertTrue(T.script_read('στεφάνων', self.V, read))    # verifiedWords
+        self.assertTrue(T.script_read('Λόγος', self.V, read))       # the hosted texts know λόγος (case folded)
+        self.assertTrue(T.script_read('λόγος', {'λόγοσ': 1}, set()))  # a final sigma is the same letter
+        import unicodedata
+        self.assertTrue(T.script_read(unicodedata.normalize('NFD', 'στεφάνων'), self.V, read))  # decomposed accents are composed first
+        self.assertFalse(T.script_read('ἀγάπη', self.V, read))      # unchecked and unknown: unread
+        self.assertNotIn('Ériu', read)                               # only Greek and Hebrew go in the script set
+
+    def test_a_pure_greek_line_is_print_not_noise(self):
+        L = lambda t, y: {'x': 100, 'y': y, 'h': 30, 'text': t, 'paraStart': False, 'para': 0}
+        page = [L('the church of rome', 400), L('καὶ ὁ λόγος', 500), L('•*v', 600), L('בראשית ברא', 700)]
+        self.assertEqual([l['text'] for l in T.body(page, 2600, set(), self.V)], ['the church of rome', 'καὶ ὁ λόγος', 'בראשית ברא'])
+
+    def test_unread_greek_and_hebrew_count_against_the_gate(self):
+        words = ['the', 'church', 'of', 'rome', 'and', 'the', 'book', 'called', 'ἀγάπη', 'καὶ', 'בְּרֵאשִׁית']
+        out, corrections, flagged, n_words, unknown, meta, xml, info = self.build(words)
+        self.assertEqual((n_words, unknown), (11, 2))  # the two unchecked words; καὶ is a word of the hosted texts
+        self.assertEqual(sorted(w for f in flagged for w in f['words']), sorted(['ἀγάπη', 'בְּרֵאשִׁית']))
+        self.assertEqual({k: (v['words'], v.get('unread')) for k, v in info['scripts'].items()}, {'latin': (8, None), 'grc': (2, 1), 'heb': (1, 1)})
+        rates = T.script_rates(info['scripts'], unknown)
+        self.assertEqual((rates['latin']['words'], rates['latin']['unread'], rates['latin']['readRate']), (8, 0, 1.0))
+        self.assertEqual((rates['grc']['readRate'], rates['heb']['readRate']), (0.5, 0.0))
+
+    def test_greek_and_hebrew_checked_on_the_image_count_as_read(self):
+        words = ['the', 'church', 'of', 'rome', 'and', 'the', 'book', 'called', 'ἀγάπη', 'בְּרֵאשִׁית']
+        by_word = self.build(words, verifiedWords=['ἀγάπη'])
+        self.assertEqual(by_word[4], 1)                       # only the Hebrew word is still unread
+        by_fix = self.build(words, handFixes=[{'leaf': 0, 'page': None, 'ocr': 'ἀγάπη', 'reading': 'ἀγάπη'},
+                                             {'leaf': 0, 'page': None, 'ocr': 'בְּרֵאשִׁית', 'reading': 'בְּרֵאשִׁית'}])
+        self.assertEqual(by_fix[4], 0)
+        forms = ['ἀγάπη', 'בְּרֵאשִׁית']
+        by_sample = self.build(words, foreignWords={'grc': {'forms': ['ἀγάπη'], 'checked': T.foreign_sample('ia-scan', 'grc', ['ἀγάπη'])},
+                                                    'heb': {'forms': ['בְּרֵאשִׁית'], 'checked': T.foreign_sample('ia-scan', 'heb', ['בְּרֵאשִׁית'])}})
+        self.assertEqual(by_sample[4], 0)
+        self.assertEqual(sorted(by_sample[7]['foreignWords']), ['grc', 'heb'])
+
+    def test_second_ocr_line_with_unchecked_greek_is_not_preferred_for_reading_it(self):
+        self.assertEqual(T.unread('the church ἀγάπη', self.V), 1)
+        self.assertEqual(T.unread('the church ἀγάπη', self.V, frozenset({'ἀγάπη'})), 0)
+        self.assertEqual(T.unread('the church καὶ', self.V), 0)
+
+    def test_the_gate_holds_each_script_to_the_gate_unless_the_owner_chooses_overall(self):
+        # 100,000 Latin words all read, 200 Greek words all unread: 99.8% overall, 0% Greek
+        rep = {'latin': {'words': 100000, 'unread': 0}, 'grc': {'words': 200, 'unread': 200}}
+        rates = T.script_rates(rep, 200)
+        overall = round(1 - 200 / 100200, 4)
+        self.assertEqual((overall, rates['grc']['readRate']), (0.998, 0.0))
+        self.assertEqual(T.gate_passes(overall, rates, mode='overall'), (True, []))
+        self.assertEqual(T.gate_passes(overall, rates, mode='each'), (False, ['grc']))
+        self.assertEqual(T.SCRIPT_GATE, 'each')  # the recommended default; the owner decides
+
+    def test_the_record_carries_the_per_script_breakdown(self):
+        out, corrections, flagged, n_words, unknown, meta, xml, info = self.build(['the', 'church', 'ἀγάπη'], verifiedWords=['ἀγάπη'])
+        rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0}, n_words, unknown, info)
+        self.assertEqual({k: (v['words'], v['unread'], v['readRate']) for k, v in rg['scripts'].items()},
+                         {'latin': (2, 0, 1.0), 'grc': (1, 0, 1.0)})
+        self.assertEqual((rg['scriptGate'], rg['readRate']), ('each', 1.0))
+
+    def test_foreign_words_accept_greek_and_hebrew_script_as_languages(self):
+        for lang, forms in (('grc', ['λόγος%d' % i for i in range(40)]), ('heb', ['דבר%d' % i for i in range(40)])):
+            e = {'edition': 'ed-z', 'foreignWords': {lang: {'forms': forms, 'checked': T.foreign_sample('ed-z', lang, forms)}}}
+            self.assertEqual(T.foreign_read(e)[0], set(forms))
+
+
+HOSTED_V = T.vocabulary()
+# Hosted works that fail the gate under scorer version 2; their hosted status is the owner's decision. Furfey: accented words
+# take the whole text under 99.5%. The other three (hosted in batch-03) pass as a whole and fail on unchecked Greek alone.
+BELOW_GATE_V2 = {'ia-mysteryofiniquit00furf', 'ia-dialoguesofsaint00greg', 'ia-fivebooksofsiren42iren', 'ia-OnThePriesthood'}
+
+
+class Languages(unittest.TestCase):
+    """Accents, language guesses, and per-language word lists (scorer version 2, December 11, 2026)."""
+    V = {'the': 99, 'church': 50, 'of': 99, 'in': 99, 'rome': 20, 'and': 99, 'said': 9, 'was': 50}
+
+    def test_accented_words_are_whole_words_and_count_as_unread(self):
+        self.assertEqual(T.WORD.findall("the Maréchal said rémischen und Ériu, naïve"), ['the', 'Maréchal', 'said', 'rémischen', 'und', 'Ériu', 'naïve'])
+        self.assertEqual(T.repair('Maréchal,', self.V)[1], 'unknown')       # version 1 never looked at it
+        self.assertEqual(T.repair('Maréchal,', dict(self.V, maréchal=3))[1], None)  # a word of the proofread texts is read
+        self.assertEqual(T.unread('the Maréchal said', self.V), 1)
+        self.assertEqual(T.unread('the Maréchal said', self.V, frozenset({'Maréchal'})), 0)
+
+    def test_language_of_each_word_follows_its_neighbours(self):
+        got = dict(read_languages_detect('le roi de France est venu dans la ville avec les évêques'))
+        self.assertEqual({got[w] for w in ('roi', 'France', 'ville', 'évêques')}, {'fr'})
+        de = {l for w, l in read_languages_detect('Der Mensch ist nicht allein und die Kirche hat das Recht') if w in ('Mensch', 'Kirche')}
+        self.assertEqual(de, {'de'})
+        it = {l for w, l in read_languages_detect('La Chiesa è una e non è del mondo, ma per il mondo') if w == 'Chiesa'}
+        self.assertEqual(it, {'it'})
+        self.assertEqual({l for w, l in read_languages_detect('the church of Rome said that it was not the council') }, {'en'})
+        self.assertEqual({l for w, l in read_languages_detect('Dixit Dominus quod non est ergo sed per omnia') if w == 'Dominus'}, {'la'})
+        self.assertIn('es', {l for w, l in read_languages_detect('El niño está en la casa del señor, y no hay más para los que son') if w == 'niño'})
+
+    def test_language_lists_make_a_word_read_only_in_a_passage_of_that_language(self):
+        import tempfile
+        old = (dict(T.LANG_WORDS), dict(T.LANG_CHECK), list(T.LANG_SOURCES))
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                (Path(d) / 'fr-test.txt').write_text('évêques\nvilles\n', encoding='utf-8')
+                (Path(d) / 'grc-test.txt').write_text('ϑεός\n', encoding='utf-8')
+                V = dict(self.V)
+                T.LANG_WORDS.clear()
+                used = T.load_lang_vocab(d, V)
+            self.assertEqual(used, ['fr-test.txt', 'grc-test.txt'])
+            self.assertTrue(T.read_in_language('Évêques', 'fr'))
+            self.assertFalse(T.read_in_language('évêques', 'en'))   # the same word in an English passage is still unread
+            self.assertFalse(T.read_in_language('évêques', 'de'))
+            self.assertTrue(T.script_read('θεός', V, set()))        # ϑ is θ: the list and the OCR agree after normalising
+        finally:
+            T.LANG_WORDS.clear(); T.LANG_WORDS.update(old[0]); T.LANG_CHECK.clear(); T.LANG_CHECK.update(old[1]); T.LANG_SOURCES[:] = old[2]
+
+    def test_greek_variants_and_hebrew_marks_are_normalised(self):
+        self.assertEqual(T.norm_word('φωτισϑῇ'), T.norm_word('φωτισθῇ'))        # ϑ for θ
+        self.assertEqual(T.norm_word('ἀνακαλεῖσϑαι'), T.norm_word('ἀνακαλεῖσθαι'))
+        self.assertEqual(T.norm_word('\u03ac'), T.norm_word('\u1f71'))          # tonos and oxia are one letter
+        V = T.add_script_forms({T.norm_word('בְּרֵאשִׁית'): 1})
+        self.assertTrue(T.script_read('בראשית', V, set()))                     # an unpointed reading finds the pointed word
+        self.assertFalse(T.script_read('בְּרֵאשִׁית\u0591'.replace('ר', 'ד'), V, set()))
+        self.assertTrue(T.script_read('בְּרֵאשִׁית\u0591', V, set()))           # cantillation is dropped
+
+    def test_the_record_has_the_language_table_and_scorer_version(self):
+        info = {'languages': {'fr': {'words': 40, 'unread': 2, 'readByList': 5, 'forms': {}}, 'en': {'words': 960, 'unread': 3, 'readByList': 0, 'forms': {}}}}
+        rg = T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 1}, 1000, 5, info)
+        self.assertEqual((rg['scorerVersion'], rg['languages']['fr']['readRate'], rg['languages']['en']['words']), (2, 0.95, 960))
+
+
+def read_languages_detect(text):
+    import read_languages
+    return read_languages.detect_text(text)
+
+
+class ScanStamps(unittest.TestCase):
+    """Spec key dropScanStamps: Google's stamp as the OCR of TheCanonsAndDecrees reads it (December 12, 2026)."""
+    def test_a_line_that_is_only_a_stamp_goes(self):
+        for t in ('Digitized  by  L^ooQle', 'Digitized by kjOOQle', 'Digitized  by', 'Google', '• Digitized by v.  ooQle',
+                  'Digitized by.VjOOQlC', 'Digitized  by  LjO  le', 'Digitized by CjOO^Ic', "Digitized'by  Gaogle", 'L^ooQle',
+                  'Digitized by vjOOQ 1C', 'DigitizecT by Google', 'igitizfed by ^ooQle'):
+            self.assertEqual(T.strip_scan_stamp(t), '', t)
+
+    def test_only_the_stamp_is_cut_from_a_line_with_other_text(self):
+        self.assertEqual(T.strip_scan_stamp('the Council of Trent. Digitized by CjOOQle'), 'the Council of Trent.')
+        self.assertEqual(T.strip_scan_stamp('Digitized by Google of God.'), 'of God.')
+        self.assertEqual(T.strip_scan_stamp('the faithful Digitized by Google and the rest'), 'the faithful and the rest')
+
+    def test_body_text_is_untouched(self):
+        for t in ('by good works you may make sure', 'Zuingle, if not taught to innovate', 'not a single bishop',
+                  'the good book', 'He soon took the books to Goa.', 'digested by the Fathers', 'dignified by them', 'disguised by night',
+                  'despised by the world', 'desired by all'):
+            self.assertEqual(T.strip_scan_stamp(t), t)
+
+    def test_pages_keep_their_other_lines_and_log_what_went(self):
+        found = {'dropped': [], 'cut': []}
+        lines = [{'text': 'of the Church.'}, {'text': 'Digitized by L^ooQle'}, {'text': 'Amen. Digitized by Google'}]
+        self.assertEqual([l['text'] for l in T.drop_scan_stamps(lines, found)], ['of the Church.', 'Amen.'])
+        self.assertEqual((len(found['dropped']), len(found['cut'])), (1, 1))
+
+
+class PageFootAndBlockEdges(unittest.TestCase):
+    """Two losses found on real pages (December 12, 2026)."""
+    def line(self, x, x2, top, y, text, **kw):
+        return {'x': x, 'x2': x2, 'top': top, 'y': y, 'h': y - top, 'text': text, 'paraStart': False, **kw}
+
+    def test_trent_leaf_282_the_footnote_stays_when_the_stamp_under_it_is_dropped(self):
+        import tempfile
+        page = [(206, 253, 135, 168, '12'), (683, 882, 140, 167, 'SESSION I.'),
+                (200, 1351, 223, 266, 'with rash daring go contrary thereunto. But if any one shall'),
+                (205, 1350, 1636, 1677, 'the increase and exaltation of the Christian faith and religion ;'),
+                (205, 1352, 1685, 1728, 'for the extirpation of heresies ; for the peace and union of the'),
+                (206, 1352, 1733, 1777, 'Church ; for the reformation of the Clergy and Christian people ;'),
+                (205, 1351, 1783, 1825, 'for the depression and extinction of the enemies of the Chris-'),
+                (286, 1352, 1832, 1875, 'tian name, to decree and declare that the sacred and general'),
+                (207, 992, 1881, 1924, 'council of Trent do begin, and hath begun ?'),
+                (253, 821, 1932, 1974, 'They answered : It pleaseth us.'),
+                (695, 872, 2051, 2083, '(0 May 22d.'),
+                (942, 1291, 2476, 2518, 'Digitized by CjOOQle')]
+        xml = ''.join('<LINE><WORD coords="%d,%d,%d,%d">%s</WORD></LINE>' % (x, y, x2, top, t) for x, x2, top, y, t in page)
+        out = {}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'scan_djvu.xml').write_text(
+                '<?xml version="1.0"?><DjVuXML><BODY><OBJECT width="1600" height="2575"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH>'
+                + xml + '</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT></BODY></DjVuXML>', encoding='utf-8')
+            (Path(d) / 'scan.meta.json').write_text('{}')
+            for on in (False, True):
+                e = {'edition': 'ia-scan', 'ia': 'scan', 'firstLeaf': 0, 'lastLeaf': 0, **({'dropScanStamps': True} if on else {})}
+                built = T.build(e, d, T.vocabulary())
+                out[on] = ' '.join(built[0])
+        self.assertIn('May 22d.', out[False])
+        self.assertIn('May 22d.', out[True])
+        self.assertNotIn('Digitized', out[True])
+        self.assertEqual(built[7]['scanStamps']['linesDropped'], 1)
+
+    def page51(self):
+        """Footsteps page image 51: a garbled archive.org line that reaches just over half into the block above."""
+        base = [self.line(71, 832, 297, 354, "L;^SrL!n:^lug^l uppose. when .t passed"),
+                self.line(71, 832, 360, 435, 'xS, yoVs^e. slr. we dont take nruch stock of'),
+                self.line(73, 834, 421, 471, 'boats as they come through, not in the oidinary')]
+        read = [self.line(66, 830, 297, 399, "'Looked sound enough, I suppose, when it passed through the lock?'", block=3, label='text'),
+                self.line(68, 835, 375, 513, "'Well, you see, sir, we don't take much stock of boats as they come through, not in the "
+                          "ordinary way.", block=4, label='text')]
+        return base, read
+
+    def test_a_line_only_reaching_into_a_swapped_block_is_kept(self):
+        from ocr.unlimited.postprocess import take_blocks
+        base, read = self.page51()
+        stay, _ = take_blocks(base, read, {3})
+        self.assertEqual([l['text'] for l in stay], [base[1]['text'], base[2]['text']])
+
+    def test_words_in_neither_reading_are_reported(self):
+        from ocr.unlimited.postprocess import lost_runs
+        base, read = self.page51()
+        whole = [self.line(66, 830, 297, 399, read[0]['text']), base[2]]  # the line between them is gone
+        self.assertEqual(len(lost_runs(whole, read)), 1)
+        self.assertIn('take much stock', lost_runs(whole, read)[0])
+        self.assertEqual(lost_runs(read, read), [])
+
+
+class KeepOcr2Only(unittest.TestCase):
+    """Text the archive.org OCR skipped on a page (Footsteps at the Lock, December 12, 2026): spec key keepOcr2Only takes
+    the engine's whole block there; a report-only warning compares word counts."""
+    FIRST = 'He piloted the canoe to the right bank and left her there.'
+    SKIPPED = 'Here he was greeted by a vociferous dog fortunately tied to a barrel.'
+
+    def line(self, text, top, **kw):
+        return {'x': 100, 'x2': 900, 'top': top, 'y': top + 40, 'h': 40, 'text': text, 'paraStart': False, **kw}
+
+    def page(self):
+        base = [self.line('THE DOG', 40), self.line(self.FIRST, 100), self.line('Here he was', 160),
+                self.line('The end of the page is here.', 600)]
+        read = [self.line(self.FIRST + ' ' + self.SKIPPED, 95, block=1, label='text'),
+                self.line('The end of the page is here.', 598, block=2, label='text')]
+        read[0]['y'] = 280
+        return base, read
+
+    def test_only_the_block_with_missing_text_is_swapped(self):
+        from ocr.unlimited.postprocess import blocks_missing_text, take_blocks
+        base, read = self.page()
+        self.assertEqual(blocks_missing_text(base, read), {1})
+        stay, inserts = take_blocks(base, read, {1})
+        self.assertEqual([l['text'] for l in stay], ['THE DOG', 'The end of the page is here.'])
+        self.assertEqual([(at, ' '.join(l['text'] for l in ls)) for at, ls in inserts], [(1, self.FIRST + ' ' + self.SKIPPED)])
+        self.assertEqual(inserts[0][1][0]['h'], 40)  # the type size of the lines it replaces
+
+    def test_a_garbled_or_complete_page_is_left_alone(self):
+        from ocr.unlimited.postprocess import blocks_missing_text
+        read = [self.line(self.FIRST, 100, block=1, label='text')]
+        self.assertEqual(blocks_missing_text([self.line(self.FIRST, 100)], read), set())
+        garbled = 'Hc pi1oted tbe caooe tc tho nght barik aud 1eft hcr tbere.'
+        self.assertEqual(blocks_missing_text([self.line(garbled, 100)], read), set())
+
+    def test_footsteps_leaf_81_the_top_paragraph_survives_the_running_head_cleanup(self):
+        """Page image 81 of dli.ernet.531861: archive.org skips the paragraph under the head. Swapped in as one tall line
+        it was dropped by body() as if it were a running head."""
+        from ocr.unlimited.postprocess import blocks_missing_text, take_blocks
+        top = "Apollo's really. So irrevocable. They record moments, and moments are always irrevocable.'"
+        next_ = ("Miles repressed a strong tendency to scream. But he did not want to hasten over the interview, which "
+                 "might prove important, and he tried to look as if the subject were new to him.")
+        base = [self.line('A COMMON-ROOM DINNER', 50, x=300, x2=700), self.line('75', 45, x=800, x2=850)]
+        words = next_.split()
+        base += [self.line(' '.join(words[i:i + 6]), 400 + 40 * n) for n, i in enumerate(range(0, len(words), 6))]
+        read = [{**self.line(top, 105, label='text', block=2), 'y': 215},
+                {**self.line(next_, 390, label='text', block=3), 'y': 400 + 40 * len(range(0, len(words), 6))}]
+        blocks = blocks_missing_text(base, read)
+        self.assertIn(2, blocks)
+        stay, inserts = take_blocks(base, read, blocks)
+        for at, new in reversed(inserts):
+            stay[at:at] = new
+        self.assertIn(top, ' '.join(l['text'] for l in T.body(stay, 1550, set())))
+
+    def test_lines_cut_to_pieces_count_as_missing(self):
+        """Page image 83: archive.org keeps pieces of each line, which match often enough to hide any long run."""
+        from ocr.unlimited.postprocess import blocks_missing_text
+        text = ('at the junction I found the thing, lying half hidden in the grass. I had read in the papers, of course, '
+                'that you took the train at Shipcote Station after you had left your cousin.')
+        pieces = ['.He thing,', 'in the grass. Shipcote Station after', 'that you took the train occurred', 'you had left your cousin.']
+        base = [self.line(t, 110 + 50 * n) for n, t in enumerate(pieces)]
+        read = [{**self.line(text, 100, label='text', block=2), 'y': 320}]
+        self.assertEqual(blocks_missing_text(base, read), {2})
+
+    def test_a_lost_passage_is_reported_though_the_word_totals_look_full(self):
+        import contextlib, io
+        passage = ' '.join(f'word{n}' for n in range(40))
+        rest = ' '.join(f'other{n}' for n in range(2000))
+        report, err = {'ocr2Words': 2040, 'shortLeaves': [], 'leafText': [(81, T.words_key(passage))]}, io.StringIO()
+        with contextlib.redirect_stderr(err):
+            T.completeness({'edition': 'ed-x'}, 2030, report, [rest])
+        self.assertEqual(report['leavesMissingRuns'], [81])
+        self.assertIn('81', err.getvalue())
+        self.assertNotIn('leafText', report)
+
+    def run_third(self, extra):
+        import tempfile
+        from unittest import mock
+        base, _ = self.page()
+        e = {'edition': 'ed-x', 'ia': 'x', 'firstLeaf': 3, **extra}
+        raw = ('<PAGE><BLOCK>text[100,95,900,280]<FORK>' + self.FIRST + ' ' + self.SKIPPED +
+               '<BLOCK>text[100,598,900,640]<FORK>The end of the page is here.')
+        V = {w: 50 for w in
+             re.findall(r'[a-z]+', (self.FIRST + self.SKIPPED + ' the end of the page is here dog').lower())}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'uocr' / 'x').mkdir(parents=True)
+            (Path(d) / 'uocr' / 'x' / 'p.txt').write_text(raw, encoding='utf-8')
+            pages = [(1000, base)]
+            with mock.patch.object(T, 'page_image', return_value=Path('p.png')):
+                rec = T.third_ocr(e, [{'width': '1000', 'height': '1000'}], pages, d, V, set(), None, client=object())
+        return rec, [l['text'] for l in pages[0][1]]
+
+    def test_off_by_default_keeps_the_archive_lines_and_reports_the_short_page(self):
+        rec, texts = self.run_third({})
+        self.assertNotIn('keptOnly', rec)
+        self.assertNotIn(self.SKIPPED, ' '.join(texts))
+        self.assertEqual(len(texts), 4)
+
+    def test_on_keeps_the_skipped_text_in_page_order(self):
+        rec, texts = self.run_third({'keepOcr2Only': True})
+        self.assertEqual((texts[0], texts[-1]), ('THE DOG', 'The end of the page is here.'))
+        self.assertEqual(' '.join(texts[1:-1]), self.FIRST + ' ' + self.SKIPPED)
+        self.assertEqual(rec['keptOnly']['blocks'], 1)
+
+    def test_completeness_warns_under_97_percent_and_never_gates(self):
+        import contextlib, io
+        for words, warns in ((96, True), (99, False)):
+            report, err = {'ocr2Words': 100, 'shortLeaves': []}, io.StringIO()
+            with contextlib.redirect_stderr(err):
+                T.completeness({'edition': 'ed-x'}, words, report)
+            self.assertEqual(('WARNING' in err.getvalue()), warns, words)
+            self.assertEqual(report['ratio'], words / 100)
+
+
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:
@@ -466,13 +857,19 @@ class Records(unittest.TestCase):
             if r.get('omitted'):
                 self.assertIn('Left out of this text:', text, r['id'])
             self.assertEqual(r['flaggedBlocks'], len(r['flagged']), r['id'])
+            rs = T.rescore_record(r, HOSTED_V)  # Greek and Hebrew counted: each script, and the whole text, reaches the gate
+            if r['id'] in BELOW_GATE_V2:  # the owner decides these (docs/research/greek-hebrew-gate-2026-12/); the list must stay true
+                self.assertFalse(rs['passes'], (r['id'], 'now passes: remove it from BELOW_GATE_V2'))
+            else:
+                self.assertTrue(rs['passes'], (r['id'], rs['failing'], rs['scripts']))
             self.assertEqual(r['corrections'], len(r['correctionList']), r['id'])
             self.assertIn(r['rightsBasis'], ('pd-date', 'pd-nonrenewal'), r['id'])
             if r['rightsBasis'] == 'pd-nonrenewal':
                 self.assertEqual(nonrenewal_problems(r.get('nonRenewal')), [], r['id'])
             for v in r['volumes']:
                 if r['rightsBasis'] == 'pd-date':
-                    self.assertTrue(pd_by_date(v['year']), r['id'])
+                    first = r.get('firstPublicationYear')  # set only for a later printing
+                    self.assertTrue(pd_by_date(v['year']) or (first and pd_by_date(first) and first <= v['year']), r['id'])
                 else:  # the scan is the very printing the evidence names
                     self.assertEqual((v['identifier'], v['year']), (r['nonRenewal']['scan'], r['nonRenewal']['firstPublicationYear']))
                 self.assertEqual(v['url'], 'https://archive.org/details/' + v['identifier'])

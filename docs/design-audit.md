@@ -2,6 +2,8 @@
 
 One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
 
+**Resume point (December 11, 2026):** 9 of 48 rows are done in all four views. The next session starts at the first row marked `○ ○ ○ ○`, which is: Isidore Index, authors A to Z (`#/isidore/folders`). Editions (row 21) is partly done: the phone view and the hosted-edition actions are open. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
+
 Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
 
 | # | Page type | Route / static path | Problems found | Fix | DL | DD | PL | PD |

@@ -190,3 +190,128 @@ def lines_along(base: list[dict], read: list[dict], similar: float = 0.6) -> lis
             if piece and SequenceMatcher(None, _key(base[i]['text']), _key(piece), autojunk=False).ratio() >= similar:
                 out[i] = dict(base[i], text=piece)
     return out
+
+
+def _owners(base: list[dict], read: list[dict]) -> list:
+    """For each base line, the block whose box covers most of it, if that is more than half: a line that only reaches into
+    a box stays with its neighbour (Footsteps page image 51, December 12, 2026)."""
+    boxes: dict = {}
+    for r in read:
+        b = boxes.setdefault(r['block'], [r['x'], r['top'], r['x2'], r['y']])
+        b[1], b[3] = min(b[1], r['top']), max(b[3], r['y'])
+    out = []
+    for a in base:
+        area = max(1, (a['x2'] - a['x']) * (a['y'] - a['top']))
+        best, share = None, 0.5
+        for n, (x1, y1, x2, y2) in boxes.items():
+            s = max(0, min(a['x2'], x2) - max(a['x'], x1)) * max(0, min(a['y'], y2) - max(a['top'], y1)) / area
+            if s > share:
+                best, share = n, s
+        out.append(best)
+    return out
+
+
+def _count(lines: list[dict]) -> int:
+    """Words of two or more letters or digits: the specks an OCR reads as words are not counted."""
+    return sum(len(_key(w)) > 1 for line in lines for w in line['text'].split())
+
+
+def blocks_missing_text(base: list[dict], read: list[dict], min_words: int = 5) -> set[int]:
+    """The blocks of the engine's reading that hold text the base OCR has no line for (archive.org sometimes skips a page's
+    lines, or keeps only pieces of them). Two signs, either is enough. The lines under a block's box have far fewer words
+    than the block (at least 8 and a fifth fewer): pieces of lines. Or, with the two readings of the whole page aligned
+    letter by letter, a run of at least `min_words` words has no counterpart, unless the base has about as many letters at
+    that spot (a garbled line, not a missing one) or holds the same letters elsewhere on the page (a different reading
+    order)."""
+    words = [(w, r['block']) for r in read if r.get('label') not in RUNNING for w in r['text'].split()]
+    if not words:
+        return set()
+    out = set()
+    owner = _owners(base, read)
+    for n in {b for _, b in words}:
+        mine = [r for r in read if r['block'] == n]
+        short = _count(mine) - _count([a for a, o in zip(base, owner) if o == n])
+        if short >= 8 and short * 5 >= _count(mine):
+            out.add(n)
+    for i, j in _runs(base, [w for w, _ in words], min_words):
+        out.update(b for _, b in words[i:j])
+    return out
+
+
+def lost_runs(chosen: list[dict], read: list[dict], min_words: int = 6) -> list[str]:
+    """Report only: runs of words the engine read that the page's chosen lines have no counterpart for, whichever
+    reading each line came from."""
+    words = [w for r in read if r.get('label') not in RUNNING for w in r['text'].split()]
+    return [' '.join(words[i:j]) for i, j in _runs(chosen, words, min_words)]
+
+
+def _runs(base: list[dict], words: list[str], min_words: int):
+    """(start, end) of each run of at least `min_words` of `words` with no counterpart in the base lines."""
+    if not words:
+        return
+    page = ''.join(_key(a['text']) for a in base)
+    keys = [_key(w) for w in words]
+    match: list[int | None] = [None] * sum(map(len, keys))
+    for tag, i1, i2, j1, j2 in SequenceMatcher(None, page, ''.join(keys), autojunk=False).get_opcodes():
+        if tag == 'equal':
+            match[j1:j2] = range(i1, i2)
+    hits, p = [], 0
+    for k in keys:
+        hits.append([m for m in match[p:p + len(k)] if m is not None])
+        p += len(k)
+    found = [bool(k) and len(h) * 2 > len(k) for k, h in zip(keys, hits)]
+    for i, k in enumerate(keys):  # a lone short word matched by chance inside a missing passage does not end it
+        if found[i] and len(k) <= 3 and 0 < i < len(keys) - 1 and not found[i - 1] and not found[i + 1]:
+            found[i] = False
+    grams = {page[i:i + 5] for i in range(len(page) - 4)}
+    i = 0
+    while i < len(words):
+        if found[i]:
+            i += 1
+            continue
+        j = i
+        while j < len(words) and not found[j]:
+            j += 1
+        key = ''.join(keys[i:j])
+        before = next((hits[k][-1] for k in range(i - 1, -1, -1) if found[k]), -1)
+        after = next((hits[k][0] for k in range(j, len(words)) if found[k]), len(page))
+        there = max(0, after - before - 1)  # base letters between the matched words around the run
+        own = [key[k:k + 5] for k in range(len(key) - 4)]
+        if j - i >= min_words and own and there * 2 < len(key) and sum(g in grams for g in own) * 2 < len(own):
+            yield i, j
+        i = j
+
+
+def take_blocks(base: list[dict], read: list[dict], blocks: set[int]) -> tuple[list[dict], list[tuple[int, list[dict]]]]:
+    """Swap whole blocks of the engine's reading in for the base lines that lie mostly inside their boxes. Returns (the base lines that stay,
+    inserts): each insert is (how many of the staying lines come before it, the block's lines), in page order. A block keeps
+    the type size of the lines it replaces and starts a paragraph, as the engine set it. Its text is cut into lines at the
+    page's own line spacing: one tall line would look set apart from the page, and be dropped as a running head."""
+    if not blocks:
+        return base, []
+    margin = sorted(a['x'] for a in base)[len(base) // 2] if base else None
+    gone: set[int] = set()
+    found = []
+    owner = _owners(base, read)
+    steps = sorted(b['y'] - a['y'] for a, b in zip(base, base[1:]) if b['y'] > a['y'])
+    for n in sorted(blocks):
+        own = [r for r in read if r['block'] == n]
+        top = min(r['top'] for r in own)
+        under = [i for i, o in enumerate(owner) if o == n]
+        gone.update(under)
+        start = under[0] if under else sum((a['top'] + a['y']) / 2 < top for a in base)
+        like = [base[i] for i in under] or base
+        h = sorted(a['h'] for a in like)[len(like) // 2] if like else own[0]['h']
+        step = steps[len(steps) // 2] if steps else h
+        lines = []
+        for r in own:
+            words = r['text'].split()
+            rows = max(1, min(len(words), round((r['y'] - r['top']) / max(1, step))))
+            for k in range(rows):
+                y = r['top'] + round((k + 1) * (r['y'] - r['top']) / rows)
+                lines.append(dict(r, x=r['x'] if margin is None else margin, top=y - h, y=y, h=h, paraStart=k == 0,
+                                  text=' '.join(words[len(words) * k // rows:len(words) * (k + 1) // rows]),
+                                  engine='unlimited-ocr-only'))
+        found.append((start, lines))
+    stay = [a for i, a in enumerate(base) if i not in gone]
+    return stay, [(sum(i not in gone for i in range(start)), lines) for start, lines in sorted(found, key=lambda f: f[0])]

@@ -47,7 +47,7 @@ def basis_line(e):
 
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
-    return ('<p class="small colophon">' + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
+    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
             + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>.</p>')
 
 

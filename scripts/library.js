@@ -249,7 +249,7 @@ function sourceNotice(e,end){var src=e.source||'';var t=/gutenberg\.net\.au/.tes
 // checked date, and a link to the full record on /credits/. Same words as colophon() in tools/credits_page.py.
 var BASIS={'pd-date':'Public domain in the USA by date of publication.','pd-nonrenewal':'Public domain in the USA: first published in the United States, and its copyright was not renewed.'};
 function colophon(e){var b=BASIS[e.rightsBasis]||(String(e.rights||'Rights not recorded.').split('. ')[0].replace(/\.$/,'')+'.');
- return '<p class="small colophon">'+esc(b)+' Source: <a href="'+esc(e.source)+'" target="_blank" rel="noopener">'+esc(e.label)+'</a>. Checked '+esc(e.checked)+'. <a href="/credits/#ed-'+esc(e.id)+'">Full record in Sources and credits</a>.</p>'}
+ return '<p class="small colophon">'+(e.editionCredit?esc(e.editionCredit)+'. ':'')+esc(b)+' Source: <a href="'+esc(e.source)+'" target="_blank" rel="noopener">'+esc(e.label)+'</a>. Checked '+esc(e.checked)+'. <a href="/credits/#ed-'+esc(e.id)+'">Full record in Sources and credits</a>.</p>'}
 function formattingNote(e){var f=e.readerFormatting;return f?'<p class="small text-formatting">'+esc(f.note)+' <a href="'+esc(f.evidence)+'" target="_blank" rel="noopener">Formatting witness</a></p>':''}
 function splitText(raw){return raw.replace(/\r/g,'').split(/\n\s*\n/).map(function(p){return p.trim()}).filter(Boolean)}
 function read(render,id,editionId,part,anchor){

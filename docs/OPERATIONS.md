@@ -19,7 +19,17 @@ node --check data/site-copy.js
 
 `npm run validate` (`tools/validate.sh`) runs the same steps plus `tools/hosted_counts.py --check`, writes each step's output to `.validate/<step>.log` (ignored), and prints one line per step; `npm run validate -- --drift` rebuilds and fails on any tracked change or untracked file. The commands above stay authoritative.
 
-Review and commit intended source and generated changes. Rerun the three build commands after committing, then `git diff --exit-code` and `git status --short` to detect tracked drift and untracked output. A clean diff before committing is not expected. CI is authoritative for required checks; do not skip a failure because a change is documentation-only. Network link checks are optional and do not prove textual fidelity or rights.
+Review and commit intended source changes and the committed data bundles; generated pages and the search index are build output (ignored by git, built by Cloudflare with `bash tools/deploy_build.sh` into `dist/`), so a clean diff after the build is expected and a tracked generated page fails CI. Rerun the three build commands after committing, then `git diff --exit-code` and `git status --short` to detect tracked drift and untracked output. A clean diff before committing is not expected. CI is authoritative for required checks; do not skip a failure because a change is documentation-only. Network link checks are optional and do not prove textual fidelity or rights.
+
+## Batching hosting PRs
+
+Before the build-on-deploy switch, every merge to `main` rewrote `build.json`, every page footer, and the Pagefind index, so open hosting PRs conflicted. Source files still conflict when books are added side by side (`data/library.json`, `data/covers.json`, the shared lexicon lists), so combine books instead of merging them one by one:
+
+```sh
+tools/batch_hosting.sh claude/batch-N claude/host-a claude/host-b claude/host-c
+```
+
+It starts from `origin/main`, merges each branch, resolves only generated-file conflicts (taking the batch side, since the rebuild rewrites them), runs the build, static, and study steps once, commits the output, and checks for drift. It pushes nothing. It stops at any conflict in a source file. Expect these when books are added side by side: `data/library.json`, `data/covers.json`, and the shared `tools/lexicon/` word lists. Resolve them by keeping both sides, then rerun for the remaining branches. Open one PR for the batch and close the single-book PRs it replaces. Tested December 11, 2026: the first merge of three branches resolved its generated conflicts without help and stopped on `data/library.json` for the second.
 
 ## Owner decisions
 

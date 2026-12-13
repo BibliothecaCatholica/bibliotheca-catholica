@@ -1,5 +1,20 @@
 # Fichter, James Laynez, Jesuit: hand pass and hosting, November 23, 2026
 
+## Local-model words added, December 11, 2026
+
+**99.94%** (68 of 110,708 unread; the gate allows 553), up from 99.57% (473 unread). This book was already hosted; the change only records more printed words as read.
+
+- **What changed:** 363 words added to `verifiedWords` (413 accepted; the rest were already there). No hand fixes, and no change to the scorer or the gate. The text on the site is unchanged.
+- **How they were read (rule 12):** two vision models on the owner's PC, `lfm3-vision` and `local-uncensored` (Qwen 3.5 9B, no tools), each transcribed the printed line from a crop of the scan's own page image, without seeing the OCR. A word was accepted only if archive.org's OCR, Tesseract and both models read it identically, accents included, at every occurrence, and it was not a piece of a split word. Digests are in the run record (`localModelReadings`). The job ran on the bibliotheca-jobs runner on December 10 and proposed the words; nothing was applied until the spot-check.
+- **Spot-check:** 40 accepted words drawn at random were checked by Claude on the page crops: all 40 right. This is a sample, not a reading of all 413.
+- **Model choice:** see `docs/research/vision-model-comparison-2026-12/`.
+- **Language lists:** the new words are filed in `tools/lexicon/sources/languages.json` (a new `italian` list was added). The filing was done by `gemma4-agent` and was not checked word by word, apart from a few corrections by hand (Latin words it called Spanish, Italian or French; Dutch words are filed under `german`). It has no part in the score.
+
+
+---
+
+## Earlier: hand pass and hosting, November 23, 2026
+
 Round 7, Job F. The spec is `spec.json`, the method record with every remaining unread form is `ia-jameslaynezjesui00fich.json`, and the provenance record is `data/sources/ia-jameslaynezjesui00fich.json`.
 
 - **Scan and rights:** `jameslaynezjesui00fich`, St. Louis: B. Herder Book Co., 1944. The basis is pd-nonrenewal, with the evidence recorded in `nonRenewal` (Stanford and NYPL show no renewal; HathiTrust pdus; US publication at least simultaneous with London).

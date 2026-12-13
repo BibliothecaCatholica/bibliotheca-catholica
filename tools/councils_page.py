@@ -12,7 +12,7 @@ TITLE='The Ecumenical Councils'
 DESC='The twenty-one ecumenical councils of the Catholic Church, from Nicaea in 325 to Vatican II, with what each one settled and where to read its texts.'
 LEDE='All twenty-one ecumenical councils of the Catholic Church, from Nicaea to the Second Vatican Council, in order, with what each settled and where to read it.'
 # The link at the top of /magisterium/ (static page and app.js section(); tests/test_councils.py keeps them in step)
-MAGISTERIUM_LINK='<p class="councils-link"><a class="btn ghost" href="/councils/">The 21 Ecumenical Councils</a> <span class="small">From Nicaea to Vatican II, in order, with what each one settled.</span></p>'
+MAGISTERIUM_LINK='<p class="councils-link"><a href="/councils/">The 21 Ecumenical Councils</a> <span class="small">From Nicaea to Vatican II, in order, with what each one settled.</span></p>'
 def load():return json.loads((ROOT/'data/councils.json').read_text())
 def hosted_works(lib):
     """Work ids with at least one edition readable here."""

@@ -1,6 +1,6 @@
 {
  "language": "german",
- "count": 27,
+ "count": 39,
  "words": {
   "Allgemeine": [
    {
@@ -8,14 +8,16 @@
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
    }
   ],
-  "alten": [
+  "altkirchlichen": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "Arbeit": [
    {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
   "Beitrag": [
@@ -24,14 +26,10 @@
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
-  "Bischofs": [
+  "Boek": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
-   {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
   "brennender": [
@@ -40,30 +38,22 @@
     "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
+  "byzantinischen": [
+   {
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
   "celtische": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
-  "Concilien": [
+  "Drukkerij": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
-   {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
-   }
-  ],
-  "Encykl": [
-   {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
-   {
-    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
   "Festschrift": [
@@ -84,20 +74,28 @@
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
+  "Het": [
+   {
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
   "Irische": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
-  "Ketzerhist": [
+  "Katechumenklassen": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "katholische": [
    {
-    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
+    "edition": "ia-jameslaynezjesui00fich",
+    "record": "docs/research/nonrenewal-fichter-james-laynez-2026-11/spec.json"
    }
   ],
   "Kirchenlex": [
@@ -106,24 +104,10 @@
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
    }
   ],
-  "kirchenver": [
+  "Kommentar": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
-   {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
-   }
-  ],
-  "Kirchenversammlungen": [
-   {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
-   {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
   "Kor": [
@@ -132,10 +116,22 @@
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
+  "Laienkelches": [
+   {
+    "edition": "ia-jameslaynezjesui00fich",
+    "record": "docs/research/nonrenewal-fichter-james-laynez-2026-11/spec.json"
+   }
+  ],
   "Lexikographie": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
+   }
+  ],
+  "Literatur": [
+   {
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
   "Methode": [
@@ -144,20 +140,34 @@
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
-  "Patriarchalkirchen": [
+  "Midrasch": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "Neuen": [
    {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "Nuntiaturberichte": [
+   {
+    "edition": "ia-jameslaynezjesui00fich",
+    "record": "docs/research/nonrenewal-fichter-james-laynez-2026-11/spec.json"
    }
   ],
   "Philologie": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
+   }
+  ],
+  "Quartalschrift": [
+   {
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
   "Realencyklopædie": [
@@ -178,10 +188,34 @@
     "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ],
+  "sozialen": [
+   {
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "Soziologie": [
+   {
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
   "Texte": [
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
+   }
+  ],
+  "Theologische": [
+   {
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
+   }
+  ],
+  "Verlagsbuchhandlung": [
+   {
+    "edition": "ia-moldersofmedieva00cass",
+    "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
   "Verlagshandlung": [
@@ -190,14 +224,16 @@
     "record": "docs/research/nonrenewal-cassidy-molders-2026-11/spec.json"
    }
   ],
-  "Zins": [
+  "verstehende": [
    {
-    "edition": "ia-sevenecumenicalc00perc",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
-   },
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "zum": [
    {
-    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
-    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+    "edition": "ia-mysteryofiniquit00furf",
+    "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
    }
   ]
  }

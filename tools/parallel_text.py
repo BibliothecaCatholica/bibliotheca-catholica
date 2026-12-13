@@ -1,42 +1,56 @@
 #!/usr/bin/env python3
-"""Parallel (side-by-side) texts: a hosted English edition paired block by block with its Latin original.
+"""Parallel (side-by-side) texts: a hosted English edition paired with its Latin original.
 
 The English TXT in data/texts/ is never touched. For each paired edition this tool:
 
   * keeps the Latin source's original bytes (gzip, deterministic) in data/parallel/sources/ with a record (URL, retrieval
-    date, SHA-256 of the file and of the archive it came from, rights, the exact notice, and what was left out);
+    date, SHA-256, rights, the exact notice);
   * writes the Latin reading text, data/parallel/texts/<edition>-la.txt, in the same shape as the English TXT (header,
-    START and END markers, one block per verse), with these two things, and only these, left out of the verses: the Glossa
-    Ordinaria footnotes (\\f ... \\f*) and the square brackets that mark the passages those notes comment on. Both stay in
-    the pinned original; the counts are in the record;
-  * writes the alignment file, data/parallel/<edition>.json: the English TXT's checksum, the Latin TXT's checksum and
-    path, and pairs [english block, latin block] by (chapter, verse). It holds no body text.
+    START and END markers, one block per verse or section). Only editorial apparatus is left out of it, and each kind is
+    named and counted in the alignment file; all of it stays in the pinned original;
+  * writes the alignment file, data/parallel/<edition>.json: the English TXT's checksum, the Latin TXT's checksum and path,
+    and groups [[english blocks], [latin blocks]]. It holds no body text.
 
-`--check` (part of `npm run build`) fails if a checksum differs, the Latin TXT is not exactly what the pinned original
-yields, a verse is unpaired or paired twice, or the English verse numbers and the Latin ones differ. Where a book numbers
-its verses differently in the two traditions (Ecclesiasticus 29 is one example) a pair needs an explicit entry in the
-edition's VMAP, with a stated reason; none is guessed.
+Two kinds of pairing:
+
+  verse    chapter and verse numbers pair the two texts exactly (Wisdom). Any difference in numbering needs an explicit entry
+           in the edition's VMAP with a reason; none is guessed.
+  section  the Latin's numbered sections are aligned to the English paragraphs by length (Gale and Church, 1993: both
+           texts keep a steady ratio of lengths when they are the same passage; here Latin is 0.87 of the English, sd 0.05
+           in the pairs that are certain). Groups that fit are shown; every other group is listed under "review" and is
+           not shown, for a hand pass. The ratio check is evidence of a match, not proof.
+
+`--check` (part of `npm run build`) fails if a checksum differs, the Latin TXT or the alignment is not exactly what the
+pinned original and the English TXT yield, a block is in no group or two groups, or a shown group breaks its rule.
 
   python3 tools/parallel_text.py          # build
   python3 tools/parallel_text.py --check  # verify only
 """
-import gzip, hashlib, json, re, sys
+import gzip, hashlib, json, math, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PAR = ROOT / 'data/parallel'
 
+# Length model for section alignment (measured on the 230 one-to-one pairs of the Confessions that are certain).
+C_RATIO, S2 = 0.87, 2.9
+SHOW_RATIO = (0.75, 1.0)  # a group is shown only when its Latin/English length ratio falls here
+PEN = {(1, 1): 0.1, (2, 1): 2.4, (1, 2): 2.4, (2, 2): 4.5, (1, 0): 5, (0, 1): 5, (3, 1): 6, (1, 3): 6, (3, 2): 7, (2, 3): 7}
+
 EDITIONS = {
     'ebible-dra-wisdom': {
-        'work': 'book-of-wisdom-douay-rheims',
-        'usfm': 'sources/ebible-latVUC-45-WIS.usfm.gz',
-        'en_heading': r'^Wisdom of Solomon (\d+)$',
-        'la_title': 'LIBER SAPIENTIÆ SOLOMONIS',
-        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
-        'la_chapter': 'SAPIENTIÆ SOLOMONIS',
+        'kind': 'verse', 'work': 'book-of-wisdom-douay-rheims', 'usfm': 'sources/ebible-latVUC-45-WIS.usfm.gz',
+        'en_heading': r'^Wisdom of Solomon (\d+)$', 'la_title': 'LIBER SAPIENTIÆ SOLOMONIS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org', 'la_chapter': 'SAPIENTIÆ SOLOMONIS',
         'vmap': {},  # (chapter, english verse) -> (chapter, latin verse), each with a reason; none needed for Wisdom
     },
+    'pg-3296': {
+        'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
+        'la_label': 'Du Bois and Pusey, Oxford, 1838',
+    },
 }
+
+
 def sha(b):
     return hashlib.sha256(b).hexdigest()
 
@@ -45,6 +59,8 @@ def blocks(raw):
     """Same as splitText() in scripts/library.js: blank-line blocks, trimmed, empties dropped."""
     return [p.strip() for p in re.split(r'\n\s*\n', raw.replace('\r', '')) if p.strip()]
 
+
+# ---------------------------------------------------------------- verse pairing (Wisdom)
 
 def latin_verses(usfm):
     """(chapter, verse) -> text, plus counts of what was left out."""
@@ -67,7 +83,6 @@ def latin_verses(usfm):
 
 
 def english_verses(raw, heading_re):
-    """(chapter, verse) -> block index in the English TXT."""
     chapter, out = None, {}
     for i, b in enumerate(blocks(raw)):
         h = re.match(heading_re, b)
@@ -83,12 +98,18 @@ def english_verses(raw, heading_re):
     return out
 
 
-def build_latin_txt(eid, cfg, verses, rec):
+def build_verse(eid, cfg, en_raw):
+    usfm = gzip.decompress((PAR / cfg['usfm']).read_bytes())
+    rec = json.loads((PAR / cfg['usfm'].replace('.usfm.gz', '.json')).read_text())
+    if rec['sha256'] != sha(usfm):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    verses, notes, brackets = latin_verses(usfm.decode('utf-8-sig'))
+    en = english_verses(en_raw.decode('utf-8-sig'), cfg['en_heading'])
     lines = [cfg['la_title'], '',
              'Latin original of the Douay-Rheims book (Clementine Vulgate)', '',
-             'Source: %s (%s), reproduced below with its own notices. Glossa Ordinaria footnotes and the brackets around the passages '
-             'they comment on are left out of the reading text; both remain in the pinned original (data/parallel/sources/). '
-             'No words were changed. %s' % (rec['sourceName'], rec['sourcePage'], rec['sourceNotice']), '',
+             'Source: %s (%s), reproduced below with its own notices. Glossa Ordinaria footnotes and the brackets around the '
+             'passages they comment on are left out of the reading text; both remain in the pinned original '
+             '(data/parallel/sources/). No words were changed. %s' % (rec['sourceName'], rec['sourcePage'], rec['sourceNotice']), '',
              '*** START OF THE HOSTED TEXT: %s ***' % cfg['la_title'], cfg['la_title'], '']
     cur = None
     for (c, v), t in sorted(verses.items()):
@@ -97,68 +118,265 @@ def build_latin_txt(eid, cfg, verses, rec):
             lines += ['%s %d' % (cfg['la_chapter'], c), '']
         lines += ['%d %s' % (v, t), '']
     lines += ['*** END OF THE HOSTED TEXT: %s ***' % cfg['la_title'], '']
-    return '\n'.join(lines)
-
-
-def pairs_for(cfg, en, la):
-    vmap = cfg['vmap']
-    pairs, used = [], set()
+    txt = '\n'.join(lines)
+    order = [i for i, b in enumerate(blocks(txt)) if re.match(r'\d+ \S', b)]
+    if len(order) != len(verses):
+        raise SystemExit('%s: Latin verse blocks do not match the verse count' % eid)
+    idx = dict(zip(sorted(verses), order))
+    vmap, used, groups, refs = cfg['vmap'], set(), [], []
     for key, eb in sorted(en.items()):
         lkey = vmap.get(key, key)
-        if lkey not in la:
+        if lkey not in idx:
             raise SystemExit('No Latin verse for English %d:%d' % key)
         if lkey in used:
             raise SystemExit('Latin verse used twice: %d:%d' % lkey)
         used.add(lkey)
-        pairs.append([eb, la[lkey], key[0], key[1]])
-    extra = set(la) - used
-    if extra:
-        raise SystemExit('Latin verses with no English pair: %s' % sorted(extra)[:10])
-    return pairs
+        groups.append([[eb], [idx[lkey]]])
+        refs.append(list(key))
+    if set(idx) - used:
+        raise SystemExit('Latin verses with no English pair: %s' % sorted(set(idx) - used)[:10])
+    left = {'glossaNotesLeftOut': notes, 'bracketsLeftOut': brackets}
+    return txt, rec, groups, [], refs, left
+
+
+# ---------------------------------------------------------------- section pairing (Confessions)
+
+def cost(le, ll):
+    if le == 0 and ll == 0:
+        return 0.0
+    d = (ll - le * C_RATIO) / math.sqrt(max(le, ll / C_RATIO, 1) * S2)
+    return d * d / 2
+
+
+def align(E, L):
+    """Monotone alignment of two lists of lengths; returns [(english indexes, latin indexes)]."""
+    n, m, INF = len(E), len(L), 1e18
+    pe, pl = [0], [0]
+    for x in E:
+        pe.append(pe[-1] + x)
+    for x in L:
+        pl.append(pl[-1] + x)
+    D = [[INF] * (m + 1) for _ in range(n + 1)]
+    B = [[None] * (m + 1) for _ in range(n + 1)]
+    D[0][0] = 0.0
+    for i in range(n + 1):
+        for j in range(m + 1):
+            if D[i][j] >= INF:
+                continue
+            for (a, b), pen in PEN.items():
+                ni, nj = i + a, j + b
+                if ni > n or nj > m:
+                    continue
+                c = D[i][j] + cost(pe[ni] - pe[i], pl[nj] - pl[j]) + pen
+                if c < D[ni][nj]:
+                    D[ni][nj], B[ni][nj] = c, (i, j)
+    out, i, j = [], n, m
+    while (i, j) != (0, 0):
+        pi, pj = B[i][j]
+        out.append((list(range(pi, i)), list(range(pj, j))))
+        i, j = pi, pj
+    return out[::-1]
+
+
+HMARK = '\u0001'
+# a Scripture reference such as "Ps. 67, 7." or "1 Pet. 5, 5." that follows a chapter summary
+REF = re.compile(r'\s(?:\d\s)?[A-Z][a-zæ]{1,7}\.?\s\d+(?:[,;.]|\s|$)')
+
+
+def clean_confessions(raw_text):
+    """The Latin books of the Du Bois and Pusey text, without marginal summaries, page and note marks, and appendices.
+
+    Returns (header lines, [(heading, [paragraph strings])], tail text, counts)."""
+    t = raw_text.replace('\r', '')
+    start = re.search(r'\*\*\* ?START OF THE PROJECT GUTENBERG EBOOK[^\n]*\*\*\*', t)
+    end = re.search(r'\*\*\* ?END OF THE PROJECT GUTENBERG EBOOK[^\n]*\*\*\*', t)
+    firsts = [m.start() for m in re.finditer(r'LIBER PRIMUS\.', t)]
+    a = firsts[1]  # the first is the table of contents
+    stop = t.index('sic aperietur. Amen.') + len('sic aperietur. Amen.')
+    title_at = t.rfind('S. AUR. AUGUSTINI', 0, a)
+    counts = {'marginalSummaries': 0, 'pageMarks': 0, 'noteMarks': 0, 'variantStars': 0, 'rules': 0}
+    body = t[title_at:stop]
+    heads = []
+
+    def side(m):
+        txt = re.sub(r'\s+', ' ', m.group(1)).strip()
+        if re.match(r'[IVXL]+\. ', txt):  # a chapter summary (the others are Scripture references)
+            num, rest = txt.split('. ', 1)
+            cut = REF.search(rest)
+            rest = (rest[:cut.start()] if cut else rest).strip().rstrip('.')
+            heads.append('%s. %s' % (num, rest))
+            return ' %s%d%s ' % (HMARK, len(heads) - 1, HMARK)
+        return ' '
+    body, counts['marginalSummaries'] = re.subn(r'\[Sidenote:(.*?)\]', side, body, flags=re.S)
+    body, counts['pageMarks'] = re.subn(r'\{\d+\}', '', body)
+    body, counts['noteMarks'] = re.subn(r'\[\d+\]', '', body)
+    body, counts['rules'] = re.subn(r'(?m)^\s*\*(?:\s+\*)+\s*$', '', body)
+    body, counts['variantStars'] = re.subn(r'\*', '', body)
+    if 'Sidenote' in body or re.search(r'\*', body):
+        raise SystemExit('Latin Confessions: apparatus left in the text')
+    pre, *rest = re.split(r'(?m)^(LIBER [A-Z ]+\.)$', body)
+    books = []
+    for head, text in zip(rest[0::2], rest[1::2]):
+        paras = [re.sub(r'\s+', ' ', p).strip() for p in re.split(r'\n\s*\n', text) if p.strip()]
+        merged = []
+        for p in paras:  # a chapter summary stands in its own paragraph; it belongs with the one after it
+            if merged and re.fullmatch(r'(?:%s\d+%s\s*)+' % (HMARK, HMARK), merged[-1]):
+                p = merged.pop() + ' ' + p
+            merged.append(p)
+        books.append((head, merged))
+    title = re.sub(r'\s+', ' ', pre).strip()
+    header = t[:start.end()]
+    tail = t[end.start():]
+    return header, title, books, tail, counts, heads
+
+
+def split_sections(paras):
+    """Argument paragraph(s) and the numbered sections 1, 2, 3 ... of one book (numbers must run on without a gap)."""
+    out, intro, nxt = [], [], 1
+    for p in paras:
+        m = re.match(r'(?:%s\d+%s\s*)*(\d+)\. ' % (HMARK, HMARK), p)
+        if m and int(m.group(1)) == nxt:
+            out.append(p)
+            nxt += 1
+        elif out:
+            out[-1] += ' ' + p  # a later paragraph of the same section
+        else:
+            intro.append(p)
+    return intro, out
+
+
+def build_section(eid, cfg, en_raw):
+    src = gzip.decompress((PAR / cfg['source']).read_bytes())
+    rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
+    if rec['sha256'] != sha(src):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    header, title, books, tail, counts, hl = clean_confessions(src.decode('utf-8-sig'))
+    note = ('Reading text of the Latin Confessiones, prepared by Bibliotheca Catholica from the Project Gutenberg eBook #33849 '
+            '(Du Bois and Pusey, Oxford, 1838). Left out of this reading text, and kept in the pinned original '
+            '(data/parallel/sources/pg-33849.txt.gz): the Scripture references in the margins, the page and note marks, '
+            'the textual and patristic footnotes, the front matter, and the appendices after Book XIII. No words of the Latin '
+            'books were changed. The marginal chapter summaries are carried as chapter headings in the alignment file '
+            '(data/parallel/pg-3296.json).')
+    lines = [header.rstrip(), '', note, '', '*** START OF THE HOSTED TEXT: CONFESSIONES ***', '', title, '']
+    la_sections = []  # per book: indexes into the final block list, filled below
+    plan = []
+    for head, paras in books:
+        intro, secs = split_sections(paras)
+        if any(HMARK in p for p in intro):
+            raise SystemExit('Latin Confessions: a chapter summary sits in the argument of %s' % head)
+        found = []
+        for i, p in enumerate(secs):
+            ids = [int(x) for x in re.findall(HMARK + r'(\d+)' + HMARK, p)]
+            found.append(ids)
+            secs[i] = re.sub(r'\s+', ' ', re.sub(HMARK + r'\d+' + HMARK, '', p)).strip()
+        lines += [head, '']
+        for p in intro:
+            lines += [p, '']
+        plan.append((head, len(intro), secs, found))
+        for p in secs:
+            lines += [p, '']
+    lines += ['*** END OF THE HOSTED TEXT: CONFESSIONES ***', '', tail.split('\n', 1)[1] if '\n' in tail else '']
+    txt = '\n'.join(lines)
+    lb = blocks(txt)
+    pos = {}
+    cursor = lb.index('*** START OF THE HOSTED TEXT: CONFESSIONES ***') + 2
+    book_secs = []
+    heads_out = {}
+    for head, nintro, secs, found in plan:
+        if lb[cursor] != head:
+            raise SystemExit('Latin block order lost at %s' % head)
+        cursor += 1 + nintro
+        book_secs.append(list(range(cursor, cursor + len(secs))))
+        for k, ids in enumerate(found):
+            if len(ids) > 1:
+                raise SystemExit('Latin Confessions: two chapter summaries on one section in %s' % head)
+            if ids:
+                heads_out[str(book_secs[-1][k])] = hl[ids[0]]
+        cursor += len(secs)
+        for k, p in enumerate(secs):
+            if lb[book_secs[-1][k]] != p:
+                raise SystemExit('Latin section mismatch in %s' % head)
+    # English paragraphs of each book
+    eb = blocks(en_raw.decode('utf-8-sig'))
+    heads = [i for i, b in enumerate(eb) if re.fullmatch(r'BOOK [IVX]+', b)]
+    stop = next(i for i, b in enumerate(eb) if b.startswith('*** END'))
+    heads.append(stop)
+    if len(heads) != len(plan) + 1:
+        raise SystemExit('English books and Latin books differ in number')
+    groups, review, shown_n = [], [], 0
+    for k, (head, nintro, secs, found) in enumerate(plan):
+        eidx = list(range(heads[k] + 1, heads[k + 1]))
+        el = [len(re.sub(r'\s+', ' ', eb[i])) for i in eidx]
+        ll = [len(s) for s in secs]
+        for ea, la in align(el, ll):
+            en_g = [eidx[x] for x in ea]
+            la_g = [book_secs[k][y] for y in la]
+            le, lt = sum(el[x] for x in ea), sum(ll[y] for y in la)
+            ratio = round(lt / le, 3) if le else None
+            ok = bool(en_g) and bool(la_g) and ratio is not None and SHOW_RATIO[0] <= ratio <= SHOW_RATIO[1]
+            (groups if ok else review).append([en_g, la_g] if ok else [en_g, la_g, ratio])
+            shown_n += ok
+    if len(heads_out) != len(hl):
+        raise SystemExit('Latin Confessions: a chapter summary was lost')
+    left = dict(counts, groupsShown=len(groups), groupsForReview=len(review), heads=heads_out)
+    return txt, rec, groups, review, None, left
+
+
+BUILDERS = {'verse': build_verse, 'section': build_section}
+
+
+def check_groups(eid, en_raw, txt, groups, review):
+    """Every English block of a paired range and every Latin section is in at most one group; shown groups are ordered."""
+    seen_en, seen_la = set(), set()
+    for g in groups + review:
+        for x in g[0]:
+            if x in seen_en:
+                raise SystemExit('%s: English block %d in two groups' % (eid, x))
+            seen_en.add(x)
+        for y in g[1]:
+            if y in seen_la:
+                raise SystemExit('%s: Latin block %d in two groups' % (eid, y))
+            seen_la.add(y)
+    en_n, la_n = len(blocks(en_raw.decode('utf-8-sig'))), len(blocks(txt))
+    if max(seen_en, default=0) >= en_n or max(seen_la, default=0) >= la_n:
+        raise SystemExit('%s: a group points past the end of a text' % eid)
 
 
 def run(check):
     bad = []
     for eid, cfg in EDITIONS.items():
         en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
-        usfm_gz = (PAR / cfg['usfm']).read_bytes()
-        usfm = gzip.decompress(usfm_gz)
-        recp = PAR / cfg['usfm'].replace('.usfm.gz', '.json')
-        rec = json.loads(recp.read_text())
-        if rec['sha256'] != sha(usfm):
-            bad.append('%s: pinned original does not match its record' % eid)
-            continue
-        verses, notes, brackets = latin_verses(usfm.decode('utf-8-sig'))
-        en = english_verses(en_raw.decode('utf-8-sig'), cfg['en_heading'])
-        txt = build_latin_txt(eid, cfg, verses, rec)
+        txt, rec, groups, review, refs, left = BUILDERS[cfg['kind']](eid, cfg, en_raw)
+        check_groups(eid, en_raw, txt, groups, review)
         txt_b = txt.encode('utf-8')
-        lp = PAR / 'texts' / (eid + '-la.txt')
-        order = [i for i, b in enumerate(blocks(txt)) if re.match(r'\d+ \S', b)]
-        if len(order) != len(verses):
-            bad.append('%s: Latin verse blocks do not match the verse count' % eid)
-            continue
-        idx = dict(zip(sorted(verses), order))
-        pairs = pairs_for(cfg, en, idx)
         out = {
-            'v': 1, 'edition': eid, 'work': cfg['work'], 'sha256': sha(en_raw),
-            'latin': {'path': '/data/parallel/texts/%s-la.txt' % eid, 'sha256': sha(txt_b), 'label': cfg['la_label'],
-                      'lang': 'la', 'source': rec['source'], 'rights': rec['rights'], 'rightsBasis': rec['rightsBasis'],
-                      'record': '/data/parallel/sources/' + recp.name, 'glossaNotesLeftOut': notes, 'bracketsLeftOut': brackets},
-            'pairs': [[a, b] for a, b, _, _ in pairs],
-            'refs': [[c, v] for _, _, c, v in pairs],
+            'v': 2, 'edition': eid, 'work': cfg['work'], 'kind': cfg['kind'], 'sha256': sha(en_raw),
+            'latin': dict({'path': '/data/parallel/texts/%s-la.txt' % eid, 'sha256': sha(txt_b), 'label': cfg['la_label'],
+                           'lang': 'la', 'source': rec['source'], 'rights': rec['rights'], 'rightsBasis': rec['rightsBasis'],
+                           'record': '/data/parallel/sources/%s.json' % rec['id']}, **left),
+            'pairs': groups,
         }
+        heads = left.pop('heads', None)
+        out['latin'].pop('heads', None)
+        if heads:
+            out['heads'] = heads
+        if review:
+            out['review'] = review
+        if refs:
+            out['refs'] = refs
         out_s = json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n'
-        ap = PAR / (eid + '.json')
+        lp, ap = PAR / 'texts' / (eid + '-la.txt'), PAR / (eid + '.json')
         if check:
             if not lp.exists() or lp.read_bytes() != txt_b:
                 bad.append('%s: Latin TXT is not what the pinned original yields (run tools/parallel_text.py)' % eid)
             if not ap.exists() or ap.read_text() != out_s:
-                bad.append('%s: alignment file is out of date (English TXT or Latin TXT changed)' % eid)
+                bad.append('%s: alignment file is out of date (run tools/parallel_text.py)' % eid)
         else:
             lp.parent.mkdir(parents=True, exist_ok=True)
             lp.write_bytes(txt_b)
             ap.write_text(out_s)
-            print('%s: %d verses paired; %d Glossa notes and %d brackets left out of the Latin text' % (eid, len(pairs), notes, brackets))
+            print('%s: %d groups shown, %d for review; left out of the Latin text: %s' % (
+                eid, len(groups), len(review), {k: v for k, v in left.items() if not k.startswith('groups')}))
     if bad:
         print('\n'.join(bad))
         sys.exit(1)

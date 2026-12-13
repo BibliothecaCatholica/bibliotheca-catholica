@@ -185,7 +185,8 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 
 /* Parallel text: the Latin verse follows its English block (tools/parallel_text.py); side by side where there is room. */
 .rt-latin{display:flex;align-items:center;gap:8px}
-.reading-text .la-line{font-style:italic;color:var(--muted,inherit);margin-top:-.4em}
+.reading-text .la-line{color:var(--muted,inherit);margin-top:-.4em;font-feature-settings:"locl" 0;font-language-override:normal}
+.reading-text .la-line .la-head{display:block;font-size:.78em;letter-spacing:.04em;font-style:italic;margin:.9em 0 .25em}.reading-text .la-line .la-head:first-child{margin-top:0}.reading-text .la-line .la-sec{display:block}.reading-text .la-line .la-sec+.la-sec{margin-top:.6em}
 @media (min-width:60em){
  .reading-text.parallel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2.5em}
  .reading-text.parallel>*{grid-column:1/-1}

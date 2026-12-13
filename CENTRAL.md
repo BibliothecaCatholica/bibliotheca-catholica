@@ -29,8 +29,8 @@ Three repositories: (1) `bibliotheca-catholica` (this one) holds the catalogue, 
 
 As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
-- 208 work records; 153 hosted editions of 148 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
-- 6,251 sitemap URLs (recounted December 10, 2026); 9,185 tracked files (November 29), most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); the switch waits for the owner's go after December 26. Tests (November 23): 127 Node and 337 Python.
+- 221 work records; 166 hosted editions of 161 works in `data/library.json` (230 editions in all, 5 retired); 67 structured editions with openers and EPUBs (`python3 tools/hosted_counts.py`).
+- 6,251 sitemap URLs (recounted December 10, 2026); 9,185 tracked files (November 29), most generated (`linguist-generated` in `.gitattributes`); build-on-deploy: Phase 1 merged (#135) and the switch runbook merged (#176, `docs/CLOUDFLARE-SWITCH-RUNBOOK.md`); PR prepared December 12 (generated pages, `pagefind/`, `sitemap.xml`, `build.json` leave git; ignored, built by `tools/deploy_build.sh`). Production is unchanged until the owner sets the Cloudflare build command after December 26; merging this PR before then would deploy an empty site, so it merges only at the switch. Tests (November 23): 127 Node and 337 Python.
 
 ## Standing decisions
 
@@ -47,19 +47,17 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-12, Claude (Claude Code): "Bibliotheca Catholica edition" credit, first batch (draft PR)
+
+- `editionCredit` in `data/library.json` for the 37 live own-transcription editions plus the Standard Ebooks one; shown first in the colophon at the end of each book (reader and static pages). EPUB and PDF colophons wait for the batched rebuild (they re-hash EPUBs and PDFs). Gutenberg-derived texts need a named printing first: brief `home-lab/our-editions-brief-2026-12-11.md`. Needs the owner's review (display change).
+
+### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (merged #254; chapter headings in branch `claude/latin-confessions-headings`)
+
+- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (Scripture references, notes, footnotes, appendices) stays in the pinned original only; the 278 marginal chapter summaries show as small headings in the Latin column (`heads` in the alignment file, owner decision December 11). The pairing file format is v2 (groups of block lists). The 11 review groups (Book I Terence quotations and a few others) need a hand pass.
 ### 2026-12-11, Claude (Claude Code): hosted library: EPUBs and PDFs from R2 (merged #244, #247; PR 253 open)
 
 - 73 EPUBs and 51 Chesterton and Newman PDFs are in R2 (files.bibliothecacatholica.com) and linked from work pages (`url`, `pdf` in `data/epubs.json`). Tools: `build_pdf.py`, `publish_pdfs.py` (record: `data/pdfs.json`), `r2_upload.py --kind`; docs/R2-RUNBOOK.md. A tools/ change alters `build.json`: regenerate before pushing.
 - Owner-supplied painted covers are allowed (owner, December 11): `assets/cover-art/`, PDFs and EPUBs only. Open: PDF notice (PR 253), 54 scan PDFs (archive.org hosts, `r2_upload --kind pdf`), more cover art.
-
-### 2026-12-11, Claude (Claude Code): chapter maps batches 1 to 4 (#239, #246, #252, branch `claude/project-thread-fuc3mz`)
-
-- 14 editions mapped; batch 4 is Loss and Gain, Lord of the World, Come Rack, The Coward, whose untitled chapters show as "Part I" over "Chapter III" (judgment call, easy to change). Maps only; no words or CSS. 73 left in HOLDS; 26 are IA scan transcriptions the builder refuses (owner decision). Advent editions after December 24.
-
-### 2026-12-11, Claude (Claude Code): Latin beside English, Wisdom pilot (draft PR, branch `claude/project-thread-6xzs6m`)
-
-- `tools/parallel_text.py` pairs a hosted English edition with its Latin original by verse (`data/parallel/`); `--check` runs in `npm run build`. The English TXT is untouched; the Latin is the pinned eBible Clementine Vulgate minus Glossa notes and brackets (both kept in the pinned original).
-- Reader: "Show the Latin" toggle in Aa for Wisdom only. Needs the owner's review as a new hosted Latin text; Ecclesiasticus needs a versification map (29:35).
 
 ## Open items
 

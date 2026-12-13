@@ -42,7 +42,7 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 269 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 701 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (414 of 10704 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 269 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 699 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (414 of 10704 lines).",
   "words": 97590,
   "unknownWords": 199,
   "readRate": 0.998,
@@ -2264,8 +2264,8 @@
     {
       "leaf": 360,
       "page": null,
-      "ocr": "immaterial ψύσις",
-      "reading": "immaterial φύσις"
+      "ocr": "immaterial 'tyvais,",
+      "reading": "immaterial φύσις,"
     },
     {
       "leaf": 361,
@@ -3208,7 +3208,6 @@
     "δῶρα",
     "εἰ",
     "εἰδώλων",
-    "εἰκόναςῚ",
     "εἰκόνων",
     "εἰκών",
     "εἰρενικαὶ",
@@ -3429,7 +3428,6 @@
     "ψυχικὴν",
     "ψυχικὸν",
     "ψυχὴ",
-    "ψύσις",
     "ἀγάπην",
     "ἀγένητον",
     "ἀγένητος",
@@ -3531,7 +3529,7 @@
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 202
+        "unlimited-ocr": 201
       },
       "completeness": {
         "ocr2Words": 97555,
@@ -3618,7 +3616,7 @@
     ],
     "omitted": [],
     "handFixes": 269,
-    "verifiedWords": 701,
+    "verifiedWords": 699,
     "foreignWords": {},
     "measured": "2026-12-13"
   }

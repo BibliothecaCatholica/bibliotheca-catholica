@@ -230,3 +230,29 @@ Oates text above, with its supplied p. 270, is kept as the cross-check witness.
 - Page-foot footnotes and margin citations are in the text (runs beginning "note ..."), as in the other Trent build.
 - The Preface (pp. v-viii) is not included: waiting for `leafRanges` from the tool change on PR #261.
 - Then the hand pass over the flagged paragraphs.
+
+## Footsteps and Trent (Dolman) rerun on main, 2026-12-12
+
+**Tool: `origin/main` at `8ec6ccb73a` (merge of #283).** These numbers replace the branch-tool Footsteps run and the earlier
+Dolman run above. CPU, cached OCR-2 pages. Numbers in `records/main-*.json`.
+
+| Measure | Footsteps, `keepOcr2Only` | Trent (Dolman), `dropScanStamps` |
+|---|---|---|
+| Gate read rate | 99.96% | 99.83% (was 99.78%) |
+| Words | 67,068 | 94,779 (was 95,020) |
+| Unread words / flagged paragraphs | 28 / 24 | 157 / 100 (was 209 / 140) |
+| Agreement with hosted | 98.29% | 98.63% from the Bull on |
+| Hosted words found anywhere | 98.36% | 98.93% |
+| Missing passages of 20+ words | 4 (168 words), all Faded Page notes or front matter | 0 |
+| Completeness warning | none (ratio 1.0097, no short leaf, no missing run) | none (ratio 0.9945, no short leaf, no missing run) |
+| Scan stamps left in the text | 0 (none in this scan) | 0 (321 stamp lines dropped) |
+
+- **Footsteps:** the gaps on images 0081, 0083 and 0107 are filled. **Two short passages that OCR-2 read are still absent:**
+  image 0051, "Well, you see, sir, we don't take much stock of boats ..." and image 0201, "Oh, the footsteps were photographed
+  in the morning right enough." Both are under the warning's 20-word limit. Fix them in the hand pass.
+- **Trent: `dropScanStamps` also changes which page-foot notes survive.** Compared with the same build without the flag, about
+  160 words of foot notes and glosses are gone besides the stamps (for example "(a) Insigne, excellent", "Alere, to feed",
+  "Note, November 14th"). None of them is in the hosted body, and agreement with it is unchanged. The likely cause, not
+  checked in the code, is that once the stamp is gone the note is the bottom line of the page and is dropped as a page-number
+  line. Decide whether `-r2` should carry the foot notes; if it should, the tool needs another change.
+- Still open for Trent: the Preface (`leafRanges`, #261) and the hand pass.

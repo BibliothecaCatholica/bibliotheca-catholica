@@ -1,0 +1,30 @@
+{
+ "edition": "ia-queenofsevenswor0000ches",
+ "tool": "origin/main e03f2366e6",
+ "readRate": 0.9999,
+ "words": 6930,
+ "unknownWords": 1,
+ "flagged": [
+  {
+   "block": 22,
+   "words": [
+    "jg"
+   ]
+  }
+ ],
+ "agreementHosted": 96.69,
+ "foundHosted": 97.11,
+ "completeness": {
+  "ocr2Words": 6938,
+  "shortLeaves": [],
+  "outputWords": 6930,
+  "ratio": 0.9988,
+  "leavesMissingRuns": []
+ },
+ "sourceRecord": {
+  "rights": "Public domain in the USA. First published 1926; the scanned printing is of 1933.",
+  "rightsBasis": "pd-date",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (4 of 1151 lines).",
+  "note": "This printing is Sheed & Ward, London and New York, 1933 (MCMXXXIII); the work was first published in 1926. The 1933 printing adds no new text: compared with the hosted text of the earlier printing, the only differences are front matter and the placing of one footnote."
+ }
+}

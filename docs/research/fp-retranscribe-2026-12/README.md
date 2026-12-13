@@ -286,3 +286,17 @@ starts there is not restored (hand pass).
 | Agreement with hosted / hosted words found | 98.31% / 98.39% |
 | Missing passages of 20+ words | only Faded Page header, notes, book list and printing history |
 | Completeness warning | none |
+
+## Queen of Seven Swords rerun on main, 2026-12-12
+
+Tool: `origin/main` at `e03f2366e6` (merge of #284, `pd-date` through `firstPublished`). CPU, cached OCR-2 pages. **The tool
+accepts the spec** with `year` 1933, `firstPublished` "1926" and a note that the 1933 printing adds no new text. The source
+record reads: "Public domain in the USA. First published 1926; the scanned printing is of 1933." This replaces the earlier
+caveat that the tool refused a 1933 year. Numbers in `records/main-ia-queenofsevenswor0000ches.json`.
+
+| Measure | Result |
+|---|---|
+| Gate read rate | 99.99% (1 unread word, 1 flagged paragraph) |
+| Words | 6,930 |
+| Agreement with hosted / hosted words found | 96.69% / 97.11% (the difference is front matter and one footnote's place) |
+| Completeness warning | none (ratio 0.9988) |

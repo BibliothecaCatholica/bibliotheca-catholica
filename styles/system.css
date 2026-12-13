@@ -262,3 +262,37 @@ main a:hover{text-decoration:none}
 
 /* libraries hub: the search labels are serif small caps like every other label */
 .library-source-search label{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+
+/* Rows 20, 21, 27 (design sweep batch 4): references and the editions guide. Hairline rows, serif for what is read, no boxed picks, no filled chips or bordered buttons. */
+@media screen{
+.rcard{padding:var(--s-4) 0;gap:2px}
+.rcard h3{font-size:21px}
+.rcard .host{font:italic 15px var(--serif);color:var(--muted)}
+.rcard img.fav[style*="hidden"]{display:none}
+.rcard:hover h3{color:var(--rubric)}
+.ed-card.flash{border-color:var(--gold);box-shadow:none;border-top:2px solid var(--gold)}
+.ed-au{font:italic 17px var(--serif);color:var(--ink2)}
+.pd-badge{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none;background:none;color:var(--gold-ink)}
+.ed-why{font-size:18px}
+[data-theme=dark] .pd-badge{color:var(--gold-ink)}
+.edition-note{border:0;border-top:1px solid var(--line);padding:var(--s-2) 0 0;font:italic 16px/1.55 var(--serif);color:var(--muted)}
+.ed-alt{font-size:17px}
+.picks{gap:0}
+.pick,.pick.top{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:var(--s-3) 0}
+.pick.top .pick-lbl{color:var(--rubric)}
+.pick-lbl{color:var(--gold-ink)}
+.pick-tr{font:600 19px/1.3 var(--display)}
+.pick-meta{font:italic 16px var(--serif);color:var(--muted)}
+.pick p{font-size:17px}
+.buy-b{font:500 17px var(--serif)}
+.guide-copy .small,.guide-copy .reading-actions,.guide-copy .reading-actions a:not(.btn){font-family:var(--serif)}
+.guide-copy .small{font-size:16px;font-style:italic;color:var(--muted)}
+.guide-copy .reading-actions{font-size:17px;align-items:center}
+.guide-copy .reading-action,.free .reading-action{border:0;border-radius:0;padding:0;color:var(--rubric);font:500 17px var(--serif)}
+.guide-copy .reading-action:hover,.free .reading-action:hover{box-shadow:0 1px 0 0 var(--gold);color:var(--bronze)}
+.guide-copy .reading-actions a:not(.btn):not(.reading-action){color:var(--rubric);font-size:17px}.guide-copy .reading-actions{gap:8px 18px}
+.free{gap:4px 18px}
+.free a{font:500 18px var(--serif);color:var(--rubric)}
+.free a:hover{box-shadow:0 1px 0 0 var(--gold);color:var(--bronze)}
+.guide-paths,.small.guide-paths a,.ed-card .small{font-family:var(--serif);font-size:16px}
+}

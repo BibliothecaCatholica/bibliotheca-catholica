@@ -172,9 +172,9 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .century:before{content:"";position:absolute;left:-28px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--gold)}
 /* isidore */
 .letters{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
-.letters a{font:600 13px var(--sans);width:32px;height:32px;display:grid;place-items:center;border-radius:8px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.letters a{font:500 17px var(--serif);width:28px;height:28px;display:grid;place-items:center;text-decoration:none;color:var(--muted)}
 .letters a:hover{border-color:var(--rubric);color:var(--rubric)}
-.iso-list{columns:3 260px;column-gap:24px;font-family:var(--sans);font-size:14px}
+.iso-list{columns:3 260px;column-gap:32px;font-family:var(--serif);font-size:17px}
 .iso-list a{display:block;padding:3px 0;color:var(--ink);text-decoration:none;break-inside:avoid}
 .iso-list a:hover{color:var(--rubric)}
 .iso-list h3{font-size:24px;color:var(--rubric);margin:14px 0 4px;break-after:avoid}

@@ -56,9 +56,9 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `editionCredit` in `data/library.json` for the 37 live own-transcription editions plus the Standard Ebooks one; shown first in the colophon at the end of each book (reader and static pages). EPUB and PDF colophons wait for the batched rebuild (they re-hash EPUBs and PDFs). Gutenberg-derived texts need a named printing first: brief `home-lab/our-editions-brief-2026-12-11.md`. Needs the owner's review (display change).
 
-### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (merged #254; chapter headings in branch `claude/latin-confessions-headings`)
+### 2026-12-13, Claude (Claude Code): chapter maps batch 6 (branch `claude/project-thread-fuc3mz`)
 
-- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (Scripture references, notes, footnotes, appendices) stays in the pinned original only; the 278 marginal chapter summaries show as small headings in the Latin column (`heads` in the alignment file, owner decision December 11). The pairing file format is v2 (groups of block lists). The 11 review groups (Book I Terence quotations and a few others) need a hand pass.
+- Sabatier's Life of St. Francis (20 chapters) and The Life and Legends of St. Francis (5 books). Gated scan transcriptions get chapter pages (owner, Dec 11). Next by hand: Legends of the Madonna, Sacred and Legendary Art, von Hügel, newer scan editions. Maps only; no words or CSS.
 
 ## Open items
 

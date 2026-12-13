@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-13, Claude (Claude Code): Latin beside English, Ecclesiasticus (branch `claude/latin-pilots`)
+
+- Ecclesiasticus (ebible-dra-ecclesiasticus) is paired by verse with the pinned Clementine Vulgate (eBible latVUC 46-SIR). Versification map: the Latin splits Sirach 29:16 in two, so Latin 29:17 to 33 run one verse ahead and English 29:34 is Latin 29:35 (`vmap` in `tools/parallel_text.py`, now lists of Latin verses). The Vulgate prologue stands first in the Latin text, unpaired. Owner call (December 13): decide, do not wait.
+
 ### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, first three councils (#261)
 
 - One work, `ia-sevenecumenicalc00perc`: Nicaea I, Constantinople II, Nicaea II with notes. All 546 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
@@ -55,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-12, Claude (Claude Code): "Bibliotheca Catholica edition" credit, first batch (draft PR)
 
 - `editionCredit` in `data/library.json` for the 37 live own-transcription editions plus the Standard Ebooks one; shown first in the colophon at the end of each book (reader and static pages). EPUB and PDF colophons wait for the batched rebuild (they re-hash EPUBs and PDFs). Gutenberg-derived texts need a named printing first: brief `home-lab/our-editions-brief-2026-12-11.md`. Needs the owner's review (display change).
-
-### 2026-12-11, Claude (Claude Code): Latin beside English, Confessions (merged #254; chapter headings in branch `claude/latin-confessions-headings`)
-
-- `tools/parallel_text.py` now also pairs the Confessions (pg-3296) with the Latin of Du Bois and Pusey (PG #33849, 1838) by length alignment: 427 groups shown, 11 held for review in the alignment file. Latin apparatus (Scripture references, notes, footnotes, appendices) stays in the pinned original only; the 278 marginal chapter summaries show as small headings in the Latin column (`heads` in the alignment file, owner decision December 11). The pairing file format is v2 (groups of block lists). The 11 review groups (Book I Terence quotations and a few others) need a hand pass.
 
 ## Open items
 

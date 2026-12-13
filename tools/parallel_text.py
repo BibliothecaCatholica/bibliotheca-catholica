@@ -42,7 +42,16 @@ EDITIONS = {
         'kind': 'verse', 'work': 'book-of-wisdom-douay-rheims', 'usfm': 'sources/ebible-latVUC-45-WIS.usfm.gz',
         'en_heading': r'^Wisdom of Solomon (\d+)$', 'la_title': 'LIBER SAPIENTIÆ SOLOMONIS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org', 'la_chapter': 'SAPIENTIÆ SOLOMONIS',
-        'vmap': {},  # (chapter, english verse) -> (chapter, latin verse), each with a reason; none needed for Wisdom
+        'vmap': {},  # (chapter, english verse) -> [(chapter, latin verse), ...]; none needed for Wisdom
+    },
+    'ebible-dra-ecclesiasticus': {
+        'kind': 'verse', 'work': 'ecclesiasticus-douay-rheims', 'usfm': 'sources/ebible-latVUC-46-SIR.usfm.gz',
+        'en_heading': r'^Sirach (\d+)$', 'la_title': 'LIBER ECCLESIASTICI', 'la_chapter': 'ECCLESIASTICI',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'prologue_marker': 'Omnis sapientia a Domino Deo est',
+        # Sirach 29: the Clementine text divides English verse 16 into two verses (16, 17), so its verses run one ahead
+        # of the Douay-Rheims from 17 through 33, and English 34 is Latin 35.
+        'vmap': dict([((29, 16), [(29, 16), (29, 17)])] + [((29, n), [(29, n + 1)]) for n in range(17, 35)]),
     },
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
@@ -76,6 +85,7 @@ def latin_verses(usfm):
         text = m.group(2)
         text, n = re.subn(r'\\f .*?\\f\*', '', text)
         notes += n
+        text = re.sub(r'\\it\*?\s*', '', text)  # italic marks (the title word "Prologus")
         brackets += text.count('[') + text.count(']')
         text = re.sub(r'[\[\]]', '', text)
         out[(chapter, int(m.group(1)))] = re.sub(r'\s+', ' ', text).strip()
@@ -104,13 +114,22 @@ def build_verse(eid, cfg, en_raw):
     if rec['sha256'] != sha(usfm):
         raise SystemExit('%s: pinned original does not match its record' % eid)
     verses, notes, brackets = latin_verses(usfm.decode('utf-8-sig'))
+    prologue = None
+    if cfg.get('prologue_marker'):  # the Vulgate prologue is run into verse 1; it has no English pair
+        t = verses[(1, 1)]
+        at = t.index(cfg['prologue_marker'])
+        prologue, verses[(1, 1)] = t[:at].strip(), t[at:].strip()
     en = english_verses(en_raw.decode('utf-8-sig'), cfg['en_heading'])
     lines = [cfg['la_title'], '',
              'Latin original of the Douay-Rheims book (Clementine Vulgate)', '',
              'Source: %s (%s), reproduced below with its own notices. Glossa Ordinaria footnotes and the brackets around the '
              'passages they comment on are left out of the reading text; both remain in the pinned original '
-             '(data/parallel/sources/). No words were changed. %s' % (rec['sourceName'], rec['sourcePage'], rec['sourceNotice']), '',
+             '(data/parallel/sources/). No words were changed.%s %s' % (rec['sourceName'], rec['sourcePage'],
+                                                       ' The Vulgate prologue, which has no English pair, stands first and is not paired.' if cfg.get('prologue_marker') else '',
+                                                       rec['sourceNotice']), '',
              '*** START OF THE HOSTED TEXT: %s ***' % cfg['la_title'], cfg['la_title'], '']
+    if prologue:
+        lines += [prologue, '']
     cur = None
     for (c, v), t in sorted(verses.items()):
         if c != cur:
@@ -125,13 +144,14 @@ def build_verse(eid, cfg, en_raw):
     idx = dict(zip(sorted(verses), order))
     vmap, used, groups, refs = cfg['vmap'], set(), [], []
     for key, eb in sorted(en.items()):
-        lkey = vmap.get(key, key)
-        if lkey not in idx:
-            raise SystemExit('No Latin verse for English %d:%d' % key)
-        if lkey in used:
-            raise SystemExit('Latin verse used twice: %d:%d' % lkey)
-        used.add(lkey)
-        groups.append([[eb], [idx[lkey]]])
+        lkeys = [tuple(k) for k in vmap.get(key, [key])]
+        for lkey in lkeys:
+            if lkey not in idx:
+                raise SystemExit('No Latin verse for English %d:%d' % key)
+            if lkey in used:
+                raise SystemExit('Latin verse used twice: %d:%d' % lkey)
+            used.add(lkey)
+        groups.append([[eb], [idx[k] for k in lkeys]])
         refs.append(list(key))
     if set(idx) - used:
         raise SystemExit('Latin verses with no English pair: %s' % sorted(set(idx) - used)[:10])

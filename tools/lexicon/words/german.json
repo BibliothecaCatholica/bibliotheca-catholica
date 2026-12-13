@@ -1,11 +1,21 @@
 {
  "language": "german",
- "count": 39,
+ "count": 48,
  "words": {
   "Allgemeine": [
    {
     "edition": "ia-cathencyc-1907-advent",
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
+   }
+  ],
+  "alten": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "altkirchlichen": [
@@ -24,6 +34,16 @@
    {
     "edition": "ia-selectancientiri00meye",
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
+   }
+  ],
+  "Bischofs": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Boek": [
@@ -50,10 +70,30 @@
     "record": "docs/research/irish-meyer-selections-2026-11/spec.json"
    }
   ],
+  "Concilien": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-ii",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-ii.json"
+   }
+  ],
   "Drukkerij": [
    {
     "edition": "ia-mysteryofiniquit00furf",
     "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "Encykl": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
    }
   ],
   "Festschrift": [
@@ -98,10 +138,40 @@
     "record": "docs/research/nonrenewal-fichter-james-laynez-2026-11/spec.json"
    }
   ],
+  "Ketzerhist": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-constantinople-ii",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-constantinople-ii.json"
+   }
+  ],
   "Kirchenlex": [
    {
     "edition": "ia-cathencyc-1907-advent",
     "record": "docs/research/catholic-encyclopedia-advent-2026-11/spec.json"
+   }
+  ],
+  "kirchenver": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
+   }
+  ],
+  "Kirchenversammlungen": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Kommentar": [
@@ -156,6 +226,16 @@
    {
     "edition": "ia-jameslaynezjesui00fich",
     "record": "docs/research/nonrenewal-fichter-james-laynez-2026-11/spec.json"
+   }
+  ],
+  "Patriarchalkirchen": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "Philologie": [
@@ -228,6 +308,16 @@
    {
     "edition": "ia-mysteryofiniquit00furf",
     "record": "docs/research/nonrenewal-furfey-mystery-of-iniquity-2026-11/spec.json"
+   }
+  ],
+  "Zins": [
+   {
+    "edition": "ia-sevenecumenicalc00perc",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-host.json"
+   },
+   {
+    "edition": "ia-sevenecumenicalc00perc-nicaea-i",
+    "record": "docs/research/councils-percival-hosting-2026-12/spec-measure-nicaea-i.json"
    }
   ],
   "zum": [

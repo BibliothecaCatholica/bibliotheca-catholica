@@ -1,5 +1,5 @@
 """tools/transcribe_scan.py: the general single-scan transcription tool (November 16, 2026), and every record it made."""
-import hashlib, json, sys, unittest
+import hashlib, json, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -548,8 +548,9 @@ class Scripts(unittest.TestCase):
 
 
 HOSTED_V = T.vocabulary()
-# Hosted works that score under 99.5% once accented words are counted (scorer version 2); their hosted status is the owner's decision.
-BELOW_GATE_V2 = {'ia-mysteryofiniquit00furf'}
+# Hosted works that fail the gate under scorer version 2; their hosted status is the owner's decision. Furfey: accented words
+# take the whole text under 99.5%. The other three (hosted in batch-03) pass as a whole and fail on unchecked Greek alone.
+BELOW_GATE_V2 = {'ia-mysteryofiniquit00furf', 'ia-dialoguesofsaint00greg', 'ia-fivebooksofsiren42iren', 'ia-OnThePriesthood'}
 
 
 class Languages(unittest.TestCase):
@@ -610,6 +611,144 @@ class Languages(unittest.TestCase):
 def read_languages_detect(text):
     import read_languages
     return read_languages.detect_text(text)
+
+
+class ScanStamps(unittest.TestCase):
+    """Spec key dropScanStamps: Google's stamp as the OCR of TheCanonsAndDecrees reads it (December 12, 2026)."""
+    def test_a_line_that_is_only_a_stamp_goes(self):
+        for t in ('Digitized  by  L^ooQle', 'Digitized by kjOOQle', 'Digitized  by', 'Google', '• Digitized by v.  ooQle',
+                  'Digitized by.VjOOQlC', 'Digitized  by  LjO  le', 'Digitized by CjOO^Ic', "Digitized'by  Gaogle", 'L^ooQle',
+                  'Digitized by vjOOQ 1C', 'DigitizecT by Google', 'igitizfed by ^ooQle'):
+            self.assertEqual(T.strip_scan_stamp(t), '', t)
+
+    def test_only_the_stamp_is_cut_from_a_line_with_other_text(self):
+        self.assertEqual(T.strip_scan_stamp('the Council of Trent. Digitized by CjOOQle'), 'the Council of Trent.')
+        self.assertEqual(T.strip_scan_stamp('Digitized by Google of God.'), 'of God.')
+        self.assertEqual(T.strip_scan_stamp('the faithful Digitized by Google and the rest'), 'the faithful and the rest')
+
+    def test_body_text_is_untouched(self):
+        for t in ('by good works you may make sure', 'Zuingle, if not taught to innovate', 'not a single bishop',
+                  'the good book', 'He soon took the books to Goa.', 'digested by the Fathers', 'dignified by them', 'disguised by night',
+                  'despised by the world', 'desired by all'):
+            self.assertEqual(T.strip_scan_stamp(t), t)
+
+    def test_pages_keep_their_other_lines_and_log_what_went(self):
+        found = {'dropped': [], 'cut': []}
+        lines = [{'text': 'of the Church.'}, {'text': 'Digitized by L^ooQle'}, {'text': 'Amen. Digitized by Google'}]
+        self.assertEqual([l['text'] for l in T.drop_scan_stamps(lines, found)], ['of the Church.', 'Amen.'])
+        self.assertEqual((len(found['dropped']), len(found['cut'])), (1, 1))
+
+
+class KeepOcr2Only(unittest.TestCase):
+    """Text the archive.org OCR skipped on a page (Footsteps at the Lock, December 12, 2026): spec key keepOcr2Only takes
+    the engine's whole block there; a report-only warning compares word counts."""
+    FIRST = 'He piloted the canoe to the right bank and left her there.'
+    SKIPPED = 'Here he was greeted by a vociferous dog fortunately tied to a barrel.'
+
+    def line(self, text, top, **kw):
+        return {'x': 100, 'x2': 900, 'top': top, 'y': top + 40, 'h': 40, 'text': text, 'paraStart': False, **kw}
+
+    def page(self):
+        base = [self.line('THE DOG', 40), self.line(self.FIRST, 100), self.line('Here he was', 160),
+                self.line('The end of the page is here.', 600)]
+        read = [self.line(self.FIRST + ' ' + self.SKIPPED, 95, block=1, label='text'),
+                self.line('The end of the page is here.', 598, block=2, label='text')]
+        read[0]['y'] = 280
+        return base, read
+
+    def test_only_the_block_with_missing_text_is_swapped(self):
+        from ocr.unlimited.postprocess import blocks_missing_text, take_blocks
+        base, read = self.page()
+        self.assertEqual(blocks_missing_text(base, read), {1})
+        stay, inserts = take_blocks(base, read, {1})
+        self.assertEqual([l['text'] for l in stay], ['THE DOG', 'The end of the page is here.'])
+        self.assertEqual([(at, ' '.join(l['text'] for l in ls)) for at, ls in inserts], [(1, self.FIRST + ' ' + self.SKIPPED)])
+        self.assertEqual(inserts[0][1][0]['h'], 40)  # the type size of the lines it replaces
+
+    def test_a_garbled_or_complete_page_is_left_alone(self):
+        from ocr.unlimited.postprocess import blocks_missing_text
+        read = [self.line(self.FIRST, 100, block=1, label='text')]
+        self.assertEqual(blocks_missing_text([self.line(self.FIRST, 100)], read), set())
+        garbled = 'Hc pi1oted tbe caooe tc tho nght barik aud 1eft hcr tbere.'
+        self.assertEqual(blocks_missing_text([self.line(garbled, 100)], read), set())
+
+    def test_footsteps_leaf_81_the_top_paragraph_survives_the_running_head_cleanup(self):
+        """Page image 81 of dli.ernet.531861: archive.org skips the paragraph under the head. Swapped in as one tall line
+        it was dropped by body() as if it were a running head."""
+        from ocr.unlimited.postprocess import blocks_missing_text, take_blocks
+        top = "Apollo's really. So irrevocable. They record moments, and moments are always irrevocable.'"
+        next_ = ("Miles repressed a strong tendency to scream. But he did not want to hasten over the interview, which "
+                 "might prove important, and he tried to look as if the subject were new to him.")
+        base = [self.line('A COMMON-ROOM DINNER', 50, x=300, x2=700), self.line('75', 45, x=800, x2=850)]
+        words = next_.split()
+        base += [self.line(' '.join(words[i:i + 6]), 400 + 40 * n) for n, i in enumerate(range(0, len(words), 6))]
+        read = [{**self.line(top, 105, label='text', block=2), 'y': 215},
+                {**self.line(next_, 390, label='text', block=3), 'y': 400 + 40 * len(range(0, len(words), 6))}]
+        blocks = blocks_missing_text(base, read)
+        self.assertIn(2, blocks)
+        stay, inserts = take_blocks(base, read, blocks)
+        for at, new in reversed(inserts):
+            stay[at:at] = new
+        self.assertIn(top, ' '.join(l['text'] for l in T.body(stay, 1550, set())))
+
+    def test_lines_cut_to_pieces_count_as_missing(self):
+        """Page image 83: archive.org keeps pieces of each line, which match often enough to hide any long run."""
+        from ocr.unlimited.postprocess import blocks_missing_text
+        text = ('at the junction I found the thing, lying half hidden in the grass. I had read in the papers, of course, '
+                'that you took the train at Shipcote Station after you had left your cousin.')
+        pieces = ['.He thing,', 'in the grass. Shipcote Station after', 'that you took the train occurred', 'you had left your cousin.']
+        base = [self.line(t, 110 + 50 * n) for n, t in enumerate(pieces)]
+        read = [{**self.line(text, 100, label='text', block=2), 'y': 320}]
+        self.assertEqual(blocks_missing_text(base, read), {2})
+
+    def test_a_lost_passage_is_reported_though_the_word_totals_look_full(self):
+        import contextlib, io
+        passage = ' '.join(f'word{n}' for n in range(40))
+        rest = ' '.join(f'other{n}' for n in range(2000))
+        report, err = {'ocr2Words': 2040, 'shortLeaves': [], 'leafText': [(81, T.words_key(passage))]}, io.StringIO()
+        with contextlib.redirect_stderr(err):
+            T.completeness({'edition': 'ed-x'}, 2030, report, [rest])
+        self.assertEqual(report['leavesMissingRuns'], [81])
+        self.assertIn('81', err.getvalue())
+        self.assertNotIn('leafText', report)
+
+    def run_third(self, extra):
+        import tempfile
+        from unittest import mock
+        base, _ = self.page()
+        e = {'edition': 'ed-x', 'ia': 'x', 'firstLeaf': 3, **extra}
+        raw = ('<PAGE><BLOCK>text[100,95,900,280]<FORK>' + self.FIRST + ' ' + self.SKIPPED +
+               '<BLOCK>text[100,598,900,640]<FORK>The end of the page is here.')
+        V = {w: 50 for w in
+             re.findall(r'[a-z]+', (self.FIRST + self.SKIPPED + ' the end of the page is here dog').lower())}
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'uocr' / 'x').mkdir(parents=True)
+            (Path(d) / 'uocr' / 'x' / 'p.txt').write_text(raw, encoding='utf-8')
+            pages = [(1000, base)]
+            with mock.patch.object(T, 'page_image', return_value=Path('p.png')):
+                rec = T.third_ocr(e, [{'width': '1000', 'height': '1000'}], pages, d, V, set(), None, client=object())
+        return rec, [l['text'] for l in pages[0][1]]
+
+    def test_off_by_default_keeps_the_archive_lines_and_reports_the_short_page(self):
+        rec, texts = self.run_third({})
+        self.assertNotIn('keptOnly', rec)
+        self.assertNotIn(self.SKIPPED, ' '.join(texts))
+        self.assertEqual(len(texts), 4)
+
+    def test_on_keeps_the_skipped_text_in_page_order(self):
+        rec, texts = self.run_third({'keepOcr2Only': True})
+        self.assertEqual((texts[0], texts[-1]), ('THE DOG', 'The end of the page is here.'))
+        self.assertEqual(' '.join(texts[1:-1]), self.FIRST + ' ' + self.SKIPPED)
+        self.assertEqual(rec['keptOnly']['blocks'], 1)
+
+    def test_completeness_warns_under_97_percent_and_never_gates(self):
+        import contextlib, io
+        for words, warns in ((96, True), (99, False)):
+            report, err = {'ocr2Words': 100, 'shortLeaves': []}, io.StringIO()
+            with contextlib.redirect_stderr(err):
+                T.completeness({'edition': 'ed-x'}, words, report)
+            self.assertEqual(('WARNING' in err.getvalue()), warns, words)
+            self.assertEqual(report['ratio'], words / 100)
 
 
 class Records(unittest.TestCase):

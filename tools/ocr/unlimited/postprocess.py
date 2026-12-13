@@ -190,3 +190,98 @@ def lines_along(base: list[dict], read: list[dict], similar: float = 0.6) -> lis
             if piece and SequenceMatcher(None, _key(base[i]['text']), _key(piece), autojunk=False).ratio() >= similar:
                 out[i] = dict(base[i], text=piece)
     return out
+
+
+def _under(base: list[dict], own: list[dict], skip=frozenset()) -> list[int]:
+    """The base lines that lie under one block's box."""
+    top, bot = min(r['top'] for r in own), max(r['y'] for r in own)
+    return [i for i, a in enumerate(base) if i not in skip and top <= (a['top'] + a['y']) / 2 <= bot
+            and min(a['x2'], own[0]['x2']) > max(a['x'], own[0]['x'])]
+
+
+def _count(lines: list[dict]) -> int:
+    """Words of two or more letters or digits: the specks an OCR reads as words are not counted."""
+    return sum(len(_key(w)) > 1 for line in lines for w in line['text'].split())
+
+
+def blocks_missing_text(base: list[dict], read: list[dict], min_words: int = 5) -> set[int]:
+    """The blocks of the engine's reading that hold text the base OCR has no line for (archive.org sometimes skips a page's
+    lines, or keeps only pieces of them). Two signs, either is enough. The lines under a block's box have far fewer words
+    than the block (at least 8 and a fifth fewer): pieces of lines. Or, with the two readings of the whole page aligned
+    letter by letter, a run of at least `min_words` words has no counterpart, unless the base has about as many letters at
+    that spot (a garbled line, not a missing one) or holds the same letters elsewhere on the page (a different reading
+    order)."""
+    words = [(w, r['block']) for r in read if r.get('label') not in RUNNING for w in r['text'].split()]
+    if not words:
+        return set()
+    page = ''.join(_key(a['text']) for a in base)
+    keys = [_key(w) for w, _ in words]
+    match: list[int | None] = [None] * sum(map(len, keys))
+    for tag, i1, i2, j1, j2 in SequenceMatcher(None, page, ''.join(keys), autojunk=False).get_opcodes():
+        if tag == 'equal':
+            match[j1:j2] = range(i1, i2)
+    hits, p = [], 0
+    for k in keys:
+        hits.append([m for m in match[p:p + len(k)] if m is not None])
+        p += len(k)
+    found = [bool(k) and len(h) * 2 > len(k) for k, h in zip(keys, hits)]
+    for i, k in enumerate(keys):  # a lone short word matched by chance inside a missing passage does not end it
+        if found[i] and len(k) <= 3 and 0 < i < len(keys) - 1 and not found[i - 1] and not found[i + 1]:
+            found[i] = False
+    grams = {page[i:i + 5] for i in range(len(page) - 4)}
+    out, i = set(), 0
+    for n in {b for _, b in words}:
+        own = [r for r in read if r['block'] == n]
+        short = _count(own) - _count([base[k] for k in _under(base, own)])
+        if short >= 8 and short * 5 >= _count(own):
+            out.add(n)
+    while i < len(words):
+        if found[i]:
+            i += 1
+            continue
+        j = i
+        while j < len(words) and not found[j]:
+            j += 1
+        key = ''.join(keys[i:j])
+        before = next((hits[k][-1] for k in range(i - 1, -1, -1) if found[k]), -1)
+        after = next((hits[k][0] for k in range(j, len(words)) if found[k]), len(page))
+        there = max(0, after - before - 1)  # base letters between the matched words around the run
+        own = [key[k:k + 5] for k in range(len(key) - 4)]
+        if j - i >= min_words and own and there * 2 < len(key) and sum(g in grams for g in own) * 2 < len(own):
+            out.update(b for _, b in words[i:j])
+        i = j
+    return out
+
+
+def take_blocks(base: list[dict], read: list[dict], blocks: set[int]) -> tuple[list[dict], list[tuple[int, list[dict]]]]:
+    """Swap whole blocks of the engine's reading in for the base lines under their boxes. Returns (the base lines that stay,
+    inserts): each insert is (how many of the staying lines come before it, the block's lines), in page order. A block keeps
+    the type size of the lines it replaces and starts a paragraph, as the engine set it. Its text is cut into lines at the
+    page's own line spacing: one tall line would look set apart from the page, and be dropped as a running head."""
+    if not blocks:
+        return base, []
+    margin = sorted(a['x'] for a in base)[len(base) // 2] if base else None
+    gone: set[int] = set()
+    found = []
+    steps = sorted(b['y'] - a['y'] for a, b in zip(base, base[1:]) if b['y'] > a['y'])
+    for n in sorted(blocks):
+        own = [r for r in read if r['block'] == n]
+        top = min(r['top'] for r in own)
+        under = _under(base, own, gone)
+        gone.update(under)
+        start = under[0] if under else sum((a['top'] + a['y']) / 2 < top for a in base)
+        like = [base[i] for i in under] or base
+        h = sorted(a['h'] for a in like)[len(like) // 2] if like else own[0]['h']
+        step = steps[len(steps) // 2] if steps else h
+        lines = []
+        for r in own:
+            words = r['text'].split()
+            rows = max(1, min(len(words), round((r['y'] - r['top']) / max(1, step))))
+            for k in range(rows):
+                y = r['top'] + round((k + 1) * (r['y'] - r['top']) / rows)
+                lines.append(dict(r, x=r['x'] if margin is None else margin, top=y - h, y=y, h=h, paraStart=k == 0,
+                                  text=' '.join(words[len(words) * k // rows:len(words) * (k + 1) // rows]),
+                                  engine='unlimited-ocr-only'))
+        found.append((start, lines))
+    stay = [a for i, a in enumerate(base) if i not in gone]
+    return stay, [(sum(i not in gone for i in range(start)), lines) for start, lines in sorted(found, key=lambda f: f[0])]

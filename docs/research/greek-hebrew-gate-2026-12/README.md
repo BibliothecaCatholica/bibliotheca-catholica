@@ -104,3 +104,15 @@ Take the Greek from OCR-2 or Tesseract `grc` for the note lines, list the distin
 
 1. This PR: counting, language guess, reporting, optional list hooks, tests, rules, this analysis. No list or dictionary is a dependency.
 2. After approval: commit the four committable word lists (with `manifest.json` and attribution), wire the Greek second-OCR pass behind the engine guard, and re-score.
+
+## Added December 12: books hosted after this was first measured
+
+Re-scored after merging `main`. These pass as a whole and fail the per-script rule on Greek nobody has checked on the page image:
+
+| Book | Overall | Greek words | Unread |
+|---|---|---|---|
+| `ia-dialoguesofsaint00greg` (Gregory, Dialogues) | 99.57% | 1 | 1 |
+| `ia-OnThePriesthood` (Chrysostom) | 99.96% | 1 | 1 |
+| `ia-fivebooksofsiren42iren` (Irenaeus) | 99.51% | 16 | 13 |
+
+Hosted status is unchanged; the owner decides. Checking those 15 words against the page images would bring all three back over the gate.

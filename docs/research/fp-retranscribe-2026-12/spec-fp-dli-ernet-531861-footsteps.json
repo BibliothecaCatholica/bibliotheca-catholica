@@ -14,6 +14,27 @@
   },
   "edition": "ia-dli-ernet-531861-footsteps",
   "firstLeaf": 1,
-  "lastLeaf": 254
+  "lastLeaf": 254,
+  "keepOcr2Only": true,
+  "handFixes": [
+   {
+    "leaf": 51,
+    "page": "45",
+    "ocr": "passed through the lock?'",
+    "reading": "passed through the lock?'\n'Well, you see, sir, we don't take much stock of"
+   },
+   {
+    "leaf": 201,
+    "page": "195",
+    "ocr": "mom-V photographed in the",
+    "reading": "'Oh, the footsteps were photographed in the"
+   },
+   {
+    "leaf": 201,
+    "page": "195",
+    "ocr": "cast a Otherwise the steps would",
+    "reading": "morning right enough. Otherwise the steps would"
+   }
+  ]
  }
 ]

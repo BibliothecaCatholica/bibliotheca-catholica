@@ -256,3 +256,33 @@ Dolman run above. CPU, cached OCR-2 pages. Numbers in `records/main-*.json`.
   checked in the code, is that once the stamp is gone the note is the bottom line of the page and is dropped as a page-number
   line. Decide whether `-r2` should carry the foot notes; if it should, the tool needs another change.
 - Still open for Trent: the Preface (`leafRanges`, #261) and the hand pass.
+
+## Footsteps: three hand fixes, 2026-12-12
+
+Tool: `origin/main` at `8ec6ccb73a`, `keepOcr2Only` on, plus three `handFixes` (now in `spec-fp-dli-ernet-531861-footsteps.json`).
+Numbers in `records/handfix-ia-dli-ernet-531861-footsteps.json`.
+
+**Readings.** Job `a1-vision-footsteps-passages` (vision-readings, peak 8.0 GiB) read one crop per printed line with
+`lfm3-vision` and `local-uncensored`, neither shown any text. It was queued with a hand-made forms file listing just these
+three lines (`forms_dir`); its own "0 words accepted" means nothing, as it only scores unread words.
+
+| Image / printed page | Kept reading (OCR-2's) | Model agreement |
+|---|---|---|
+| 0051 / 45 | 'Well, you see, sir, we don't take much stock of | both, every word |
+| 0201 / 195 | 'Oh, the footsteps were photographed in the | both, every word; `local-uncensored` then ran on into the next line with wrong words, ignored |
+| 0201 / 195 | morning right enough. Otherwise the steps would | both, every word |
+
+Quote marks follow OCR-2's straight form; the models differ from it only in the shape of the quote and apostrophe.
+
+**Image 0051 was a tool bug, not a bad scan.** archive.org had that line (garbled). `keepOcr2Only` swapped in the OCR-2 block
+above ("Looked sound enough ... through the lock?"), whose box overlaps the next line, and removed it; the block holding the
+removed line was not flagged as missing. The fix re-inserts the line after "through the lock?'". The new paragraph the page
+starts there is not restored (hand pass).
+
+| After the fixes | |
+|---|---|
+| Gate read rate | 99.96% (28 unread words, 24 flagged paragraphs) |
+| Words | 67,081 |
+| Agreement with hosted / hosted words found | 98.31% / 98.39% |
+| Missing passages of 20+ words | only Faded Page header, notes, book list and printing history |
+| Completeness warning | none |

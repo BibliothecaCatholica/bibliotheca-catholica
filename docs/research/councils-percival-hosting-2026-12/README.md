@@ -6,14 +6,14 @@ Owner decisions (December 11, 2026): host each council's whole section with Perc
 
 One edition, `ia-sevenecumenicalc00perc`, made from three separate runs of leaves of the scan (`leafRanges` in `spec-host.json`, a tool option added for this: `transcribe_scan.py` lays the runs end to end and every council keeps its own title page):
 
-| Council | Leaves | Read rate (OCR-2 lines, 333-word list applied) |
-|---|---|---|
-| First Council of Nicaea | 42 to 97 | 99.64% (139 of 38,485 unread) |
-| Second Council of Constantinople | 338 to 364 | 99.73% (45 of 16,642) |
-| Second Council of Nicaea | 562 to 628 | 99.82% (76 of 42,565) |
-| Whole edition | | **99.75%** (249 of 97,708) |
+| Council | Leaves | Read rate (December 13, Greek counted) | Greek words |
+|---|---|---|---|
+| First Council of Nicaea | 42 to 97 | 99.76% (93 of 38,413 unread) | 379, all read |
+| Second Council of Constantinople | 338 to 364 | 99.78% (37 of 16,619) | 41, all read |
+| Second Council of Nicaea | 562 to 628 | 99.84% (69 of 42,542) | 126, all read |
+| Whole edition | | **99.80%** (199 of 97,590) | **546, all read** |
 
-Per-council scores: `spec-measure-<council>.json`. All were re-measured on CPU from the cached OCR-2 pages: `python3 tools/transcribe_scan.py SPEC --cache DIR --unlimited-ocr --unlimited-endpoint http://127.0.0.1:9 [--measure DIR]`. The endpoint is a dead address on purpose: every leaf's Unlimited-OCR-2 output was already cached, so no OCR server runs and nothing is fetched.
+The `spec-measure-<council>.json` files are the December 11 measurement, made before the gate counted Greek. To reproduce the current numbers: `python3 tools/transcribe_scan.py SPEC --cache DIR --unlimited-ocr --unlimited-endpoint http://127.0.0.1:9 [--measure DIR]`. The endpoint is a dead address on purpose: every leaf's Unlimited-OCR-2 output was already cached, so no OCR server runs and nothing is fetched.
 
 ## The verified words
 
@@ -25,10 +25,26 @@ Each list comes from a two-model pass on the owner's PC (lfm3-vision digest 2a9e
 - Constantinople I and Chalcedon: below the gate after the pass (99.474% and 99.487% projected).
 - Constantinople III: 99.55% raw, but the Tesseract text of leaf 378 is garbled; an OCR-2 job for it is queued.
 
-## Greek
+## Greek (December 13, 2026)
 
-**The Greek in Percival's notes is not checked.** The scorer counted Latin letters only. The text carries OCR-2 Greek (181 Greek tokens) and Latin-letter junk where earlier OCRs failed on Greek. The read-gate change that counts Greek and Hebrew (#260) has not landed. This PR stays a draft and must not be merged until it has and the Greek is verified.
+The December 11 text kept only part of the printed Greek: the line rule preferred Latin-letter junk to unchecked Greek. All Greek in the three councils is now in the text and counted by the gate (546 words).
+
+**Who checked.** Claude checked the words against crops of this scan's page images. No person has proofread them. The words come from the engines (Unlimited-OCR-2; Tesseract `grc`, tessdata 4.1.0; the local pair lfm3-vision and local-uncensored for three disputed forms), and `spec-host.json` records them as `handFixes` and `verifiedWords`.
+
+**Marks set from the page image where no engine read them exactly:** ὂν, οὗτος, ἁμάρτημα, ἁμαρτήματα, and a few words put together from halves split across two lines. Treat these accents and breathings as the least certain.
+
+**Printed forms kept as printed**, including misprints: ὀυσία, προςφέρειν, προςκύνεσις, ἑνώςεως, χρόνον.
+
+Words that Unlimited-OCR-2 missed entirely (left as junk letters) were found by scanning the unread words and the Latin tokens beside Greek. That search is not proof that none remain.
+
+## Dropped passages found and restored (December 13)
+
+The archive.org OCR had no lines at all for two passages, so the December 11 text omitted them: most of footnote 2 on printed page 524 (the Meyrick book), and the italic rubric on page 542 ("refutation, and Gregory, the bishop of Neocæsarea, the Definition of the Mock Council"). Both are restored from the Unlimited-OCR-2 reading, checked on the image. The builder's remaining "run of words" warnings on leaves 339 and 563 are OCR-2 inventions on blank space ("The quick brown fox...").
+
+## Known limits
+
+Reading order is wrong in places where the archive.org OCR mixes the two columns, mostly in footnotes: a clause can sit out of order or a paragraph split at a page or column break. About 200 words (0.2%) remain misread.
 
 ## Not yet done
 
-Chapter map, structure, About note, EPUB (items 1 to 6 of the publication standard); /councils/ links each hosted council to the work page, with section anchors to come with the chapter map.
+Chapter map, structure, About note (items 1 to 6 of the publication standard); /councils/ links each hosted council to the work page, with section anchors to come with the chapter map.

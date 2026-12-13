@@ -2255,6 +2255,44 @@
       ]
     },
     {
+      "id": "seven-ecumenical-councils",
+      "title": "The Seven Ecumenical Councils",
+      "author": "Henry R. Percival",
+      "category": "Magisterium",
+      "tradition": "Catholic",
+      "description": "Henry R. Percival's 1900 translation of the acts and canons of the ecumenical councils of the undivided Church, with his introductions, notes, and excursuses; this edition holds the councils that have passed the read gate so far.",
+      "reviewStatus": "source-checked",
+      "date": "1900",
+      "contents": [
+        "The First Council of Nicaea (325)",
+        "The Second Council of Constantinople (553)",
+        "The Second Council of Nicaea (787)"
+      ],
+      "added": "2026-12-11",
+      "editions": [
+        {
+          "id": "ia-sevenecumenicalc00perc",
+          "label": "Percival's translations and notes, transcription of the Internet Archive scan (Oxford: James Parker and Company; New York: The Christian Literature Company, 1900)",
+          "source": "https://archive.org/details/sevenecumenicalc00perc",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Percival, Henry R."
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1900 as The Seven Ecumenical Councils of the Undivided Church (A Select Library of Nicene and Post-Nicene Fathers, Second Series, vol. 14), edited by Henry R. Percival. This edition holds the sections that pass the read gate so far, each whole with Percival's introduction, extracts from the acts, canons, notes, and excursuses: the First Council of Nicaea (99.76% of words read), the Second Council of Constantinople (99.78%), and the Second Council of Nicaea (99.84%); the other councils will be added as they pass. Transcribed by Bibliotheca Catholica from the University of Illinois scan: running heads and page numbers removed, footnotes placed after their paragraphs, 71 OCR confusions repaired, 269 lines corrected against the page images, and 132 paragraphs that keep a word the OCR could not read (99.80% of words read in all). The Greek in Percival's notes was checked against the page images by an AI model, not proofread by a person; accents and breathings may still be wrong in places. Where the page sets two columns, a few clauses can sit out of order. A second OCR (Tesseract) and a third (Unlimited-OCR-2, read from its saved output) supplied lines where they read more words. Not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Seven Ecumenical Councils",
+          "text": "data/texts/ia-sevenecumenicalc00perc.txt",
+          "sha256": "57a7d350135531498fb4cdc209f9aca17a42cee1b935c7ed08953fd27bf7ba37"
+        }
+      ]
+    },
+    {
       "id": "catholic-encyclopedia-advent",
       "title": "Advent (The Catholic Encyclopedia, 1907)",
       "author": "Francis Mershman",
@@ -2705,9 +2743,9 @@
       "authorId": "alban-butler",
       "category": "Biography",
       "tradition": "Catholic tradition",
-      "description": "The life of St. Eulalia of Merida, virgin and martyr, for 10 December, from Alban Butler's Lives of the Fathers, Martyrs, and Other Principal Saints. This is the life only, from volume XII of the Derby edition of 1842, not the whole volume.",
+      "description": "The life of St. Eulalia of Merida, virgin and martyr, for 10 December, from Alban Butler's Lives of the Fathers, Martyrs, and Other Principal Saints. This is the life only, from volume XII of the Derby printing of 1846, not the whole volume.",
       "about": [
-        "This is the life of St. Eulalia of Merida, virgin and martyr, for 10 December, taken from Alban Butler's Lives of the Fathers, Martyrs, and Other Principal Saints. It is the life only, from volume XII of the Derby edition of 1842, printed pages 229-237 of the Internet Archive scan, including Butler's notes and the short notice of St. Eulalia of Barcelona printed at the end of this life. It is not the whole volume.",
+        "This is the life of St. Eulalia of Merida, virgin and martyr, for 10 December, taken from Alban Butler's Lives of the Fathers, Martyrs, and Other Principal Saints. It is the life only, from volume XII of the Derby printing of 1846, printed pages 229-237 of the Internet Archive scan, including Butler's notes and the short notice of St. Eulalia of Barcelona printed at the end of this life. It is not the whole volume.",
         "Butler opens by pointing to Prudentius, who \"has celebrated the triumph of this holy virgin,\" a native of Merida, once the capital of Lusitania in Spain. He records the tradition of her martyrdom, the church later raised over her relics, and Prudentius's witness that pilgrims came to venerate her bones. Her relics, he writes, are kept with great veneration at Oviedo, where she is honored as patroness, and her name stands in the Roman Martyrology on 10 December. A note discusses the lessons of the Church of Oviedo and the acts that say she was only twelve years old, and that another holy virgin, named Julia, suffered with her. As printed in this edition, the life is followed by a brief mention of another St. Eulalia, virgin and martyr, at Barcelona, for whom Butler says we have no authentic acts. Prudentius's hymn on the same martyr is also in this library, as a ten-stanza selection."
       ],
       "excerpt": {
@@ -2717,11 +2755,11 @@
       },
       "reviewStatus": "source-checked",
       "added": "2026-11-21",
-      "date": "1756–1759 (this life from the Derby edition of 1842, vol. XII)",
+      "date": "1756–1759 (this life from the Derby printing of 1846, vol. XII)",
       "editions": [
         {
           "id": "ia-butler-1842-eulalia",
-          "label": "Transcription of the Internet Archive scan (Derby: Printed by Richardson and Son, 1842), vol. XII, pp. 229-237",
+          "label": "Transcription of the Internet Archive scan (Derby: Thomas Richardson and Son, 1846), vol. XII, pp. 229-237",
           "source": "https://archive.org/details/livesoffathersma12butl",
           "language": "English",
           "contributors": [],
@@ -2729,11 +2767,11 @@
           "access": "full-text",
           "rightsBasis": "pd-date",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "First published in 1756-1759; this life is from the Derby edition of 1842, volume XII, printed pages 229-237 of the Internet Archive item livesoffathersma12butl. Transcribed by Bibliotheca Catholica from that scan: the life of St. Eulalia of Merida only, including Butler's notes and the short notice of St. Eulalia of Barcelona as printed at the end of this life; running heads and page numbers removed, 201 misreadings corrected by hand against the page images, and names and Latin words checked against them (100% of words read). Not a manual proofread. Note blocks are split at page turns, a limitation of the transcription tool; the notes are complete and in the order of the scan.",
-          "sourceTitle": "The Life of St. Eulalia of Merida (Butler's Lives, December 10, Derby 1842)",
+          "note": "First published in 1756-1759; this life is from the Derby printing of 1846, volume XII, printed pages 229-237 of the Internet Archive item livesoffathersma12butl. Transcribed by Bibliotheca Catholica from that scan: the life of St. Eulalia of Merida only, including Butler's notes and the short notice of St. Eulalia of Barcelona as printed at the end of this life; running heads and page numbers removed, 201 misreadings corrected by hand against the page images, and names and Latin words checked against them (100% of words read). Not a manual proofread. Note blocks are split at page turns, a limitation of the transcription tool; the notes are complete and in the order of the scan.",
+          "sourceTitle": "The Life of St. Eulalia of Merida (Butler's Lives, December 10, Derby 1846)",
           "text": "data/texts/ia-butler-1842-eulalia.txt",
-          "sha256": "46c201668ad1902a6a4c12839e2f58512a802403ceded3c63b975595673c491e",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Derby: Printed by Richardson and Son, 1842), vol. XII, pp. 229-237"
+          "sha256": "29b3aced5091a881e2b0c2ce46b8e142ddea39a1112f899712e0cdfd3402ecc7",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Derby: Thomas Richardson and Son, 1846), vol. XII, pp. 229-237"
         }
       ]
     },

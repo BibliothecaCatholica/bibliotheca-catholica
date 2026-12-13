@@ -43,6 +43,22 @@ class Repair(unittest.TestCase):
         self.assertEqual([l['text'] for l in T.body(noise, 2600, set())], ['real words here'])
 
 
+class LeafRanges(unittest.TestCase):
+    def test_runs_are_laid_end_to_end(self):
+        e = {'edition': 'x', 'firstLeaf': 10, 'lastLeaf': 40, 'leafRanges': [[10, 12], [30, 31], [40, 40]]}
+        self.assertEqual([T.leaf_pos(e, k) for k in (10, 12, 30, 31, 40)], [0, 2, 3, 4, 5])
+        with self.assertRaises(AssertionError):
+            T.leaf_pos(e, 20)
+        self.assertEqual(T.leaf_pos({'edition': 'x', 'firstLeaf': 5}, 7), 2)
+
+    def test_hand_fix_follows_the_run(self):
+        e = {'edition': 'x', 'firstLeaf': 1, 'lastLeaf': 9, 'leafRanges': [[1, 1], [9, 9]],
+             'handFixes': [{'leaf': 9, 'ocr': 'teh', 'reading': 'the'}]}
+        pages = [(100, [{'text': 'a'}]), (100, [{'text': 'teh'}])]
+        T.apply_hand_fixes(pages, e)
+        self.assertEqual(pages[1][1][0]['text'], 'the')
+
+
 class Layout(unittest.TestCase):
     L = staticmethod(lambda t, y, h=50: {'x': 100, 'y': y, 'h': h, 'text': t, 'paraStart': False, 'para': 0})
 

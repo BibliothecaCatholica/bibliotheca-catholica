@@ -121,3 +121,5 @@ Re-scored after merging `main`. These pass as a whole and fail the per-script ru
 | `ia-fivebooksofsiren42iren` (Irenaeus) | 99.51% | 16 | 13 |
 
 Hosted status is unchanged; the owner decides. Checking those 15 words against the page images would bring all three back over the gate.
+
+Re-scored with the four committed lists on December 13, 2026: `ia-OnThePriesthood` (Chrysostom) now passes the gate, so it is removed from `BELOW_GATE_V2`. Its status as hosted is unchanged. Gregory and Irenaeus stay on the list.

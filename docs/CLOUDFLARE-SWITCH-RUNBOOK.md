@@ -1,9 +1,43 @@
 # Cloudflare build-on-deploy switch runbook
 
-Round 8 and 9, Job E (November 23, 2026). The steps to switch the production Pages project `bibliotheca-catholica` from serving the
-committed repository to building on deploy (`bash tools/deploy_build.sh` into `dist/`, from #135 and #138). **Not before December 27,
-2026, and only on Micah's go.** Business makes every Cloudflare setting change; the repository side is two PRs. Plan and parity proof:
-`docs/plans/build-on-deploy-plan.md` (on #135 and #138; not yet on `main`).
+Round 8 and 9, Job E (November 23, 2026); readiness updated December 13, 2026. The steps to switch the production Pages project
+`bibliotheca-catholica` from serving the committed repository to building on deploy (`bash tools/deploy_build.sh` into `dist/`, from
+#135 and #138, both now on `main`). **Only on Micah's go.** The runbook first said not before December 27, 2026, to keep the Advent
+run safe; on December 13 Micah asked to make the switch that day if it can be done, so the date is his to lift. Micah (or Business)
+makes every Cloudflare setting change; nothing in this runbook touches DNS, the domain registrar, or R2. Plan and parity proof:
+`docs/plans/build-on-deploy-plan.md`.
+
+## Readiness record (December 13, 2026)
+
+Repository steps 1 to 5 below are done on `main` `03af3644b1` (merge of #285):
+
+- #135 and #138 are merged; `tools/deploy_build.sh`, `tools/assemble_dist.py`, and `tools/compare_tree.py` are on `main`.
+- Parity proof (step 2): 6,692 generated files deleted (the plan section 6 set), `bash tools/deploy_build.sh` ran in 2 minutes 3 seconds,
+  and `compare_tree.py` reported `MATCH: 9530 files identical by sha256` (0 missing, 0 extra, 0 changed). `git status` was clean afterwards.
+- The same build ran again with networking off after `npm ci` and with a bare Python (no third-party packages): same 9,530-file match.
+  The build needs only `npm ci` from the network and the Python standard library.
+- Step 3: every listed file is in `dist/`; `_headers` has the `*.pages.dev` noindex rules, the CSP, and `Permissions-Policy`; `drafts/`
+  (43 entries) is noindex, disallowed in `robots.txt`, and absent from the sitemap.
+- Step 4: each of the 6,688 HTML pages has exactly one GA4 tag; `dist/build.json` id `bc-a4fc27a04ab2` equals the committed id;
+  6,644 sitemap URLs in `dist/` and in the committed sitemap. No repository-only paths are in `dist/`.
+- Run with Node 22.23.5 and Python 3.13.18. CI uses Python 3.12; the result was byte-identical, but set `PYTHON_VERSION=3.12` as step 6
+  says. The repository has no `.node-version` or `.python-version` file, so the environment variables are what pin the versions.
+- Not checked from the readiness session: the live site (`/build.json` id and response headers), which that session could not reach.
+  Check it first (step A below).
+- Any PR merged after `03af3644b1` that changes `tools/`, `src/`, `scripts/`, `styles/`, or `data/` is covered by CI's drift check, which
+  rebuilds the same files, so the proof still holds for it.
+
+## Cutover checklist for Micah (about 30 minutes)
+
+A. Before touching Cloudflare, open `https://bibliothecacatholica.com/build.json` and note the `id`. If it equals the `id` in `build.json`
+   on `main`, production is current and the comparison after the switch is clean.
+B. Cloudflare dashboard, Workers & Pages, `bibliotheca-catholica`, Deployments: note the current production deployment (date and
+   commit). That is the rollback target.
+C. Settings, Builds: do step 6 below and write down the old values (both empty).
+D. Deployments: retry the latest `main` deployment (step 7) and watch the build log finish (about 2 minutes).
+E. Run the checks after the switch (below). If any fails and the cause isn't plain, roll back (one step, below) and tell Claude what
+   the log or page showed.
+F. Leave #280 (the removal PR) unmerged until two clean weeks have passed.
 
 ## Before the switch (repository)
 

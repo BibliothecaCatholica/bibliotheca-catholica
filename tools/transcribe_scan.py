@@ -590,6 +590,8 @@ def verse_paras(raw_pages, e, heads, stamps, V):
     for height, ls in raw_pages:
         ls = [l for l in ls if not is_stamp(l['text'], stamps)]
         ls = body(ls, height, heads, keep_roman=True)  # no vocabulary: a Latin heading would look unread and be dropped as a rule
+        if e.get('dropScanStamps'):
+            ls = drop_scan_stamps(ls)
         ls = explode_newlines(ls)
         if not ls:
             continue
@@ -706,10 +708,10 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     one-page request and the raw layout output is cached; each block is cut back into the printed lines it covers. Like every engine,
     its readings still need page-image verification before anything is hosted."""
     from ocr.unlimited.client import UnlimitedOCRClient, UnlimitedOCRConfig
-    from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, take_blocks, page_lines as uocr_lines, parse as uocr_parse
+    from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, lost_runs, take_blocks, page_lines as uocr_lines, parse as uocr_parse
     client = client or UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
     counts = collections.Counter()
-    kept, total, short, leaf_text = collections.Counter(), 0, [], []
+    kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
     for i, o in enumerate(objs):
         leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
@@ -725,7 +727,7 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
         if e.get('dropScanStamps'):
             lines = drop_scan_stamps(lines)
         height, ls = raw_pages[i]
-        inserts = []
+        inserts, read_all = [], lines
         if leaf not in e.get('blankLeaves', []):
             there = sum(count_words(l['text']) for l in lines if l.get('label') not in RUNNING)
             total += there
@@ -746,11 +748,13 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             have = sum(count_words(l['text']) for l in chosen)
             if there - have >= 20 and have < 0.9 * there:
                 short.append(leaf)
+            if lost_runs(chosen, read_all):
+                lost_text.append(leaf)
         raw_pages[i] = (height, chosen)
         counts['unlimited-ocr'] += c.get('unlimited-ocr', 0)
     return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
             **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
-            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leafText': leaf_text}}
+            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leavesLostText': lost_text, 'leafText': leaf_text}}
 
 
 def count_words(text):
@@ -782,10 +786,11 @@ def completeness(e, words, report, out=()):
     key = ''.join(words_key(' '.join(out)))
     lost = [leaf for leaf, text in leaves if lost_words(text, key) >= 20]  # a passage gone, however full the rest is
     report.update(outputWords=words, ratio=ratio, leavesMissingRuns=lost)
-    if ratio < 0.97 or report['shortLeaves'] or lost:
+    if ratio < 0.97 or report['shortLeaves'] or lost or report.get('leavesLostText'):
         print(f"WARNING {e['edition']}: the output has {words} words, OCR-2 read {report['ocr2Words']} ({ratio:.1%}); "
               f"leaves with much less text than OCR-2: {report['shortLeaves'] or 'none'}; leaves with 20 or more words of "
-              f"OCR-2's text missing from the output: {lost or 'none'}. Check them against the scan "
+              f"OCR-2's text missing from the output: {lost or 'none'}; leaves where OCR-2 read a run of words that the chosen "
+              f"lines do not have: {report.get('leavesLostText') or 'none'}. Check them against the scan "
               f"(spec key keepOcr2Only keeps lines that only OCR-2 has).", file=sys.stderr)
 
 
@@ -840,8 +845,6 @@ def build(e, cache, V, unlimited=None):
         assert e['firstLeaf'] <= leaf <= e['lastLeaf'], (e['edition'], 'blankLeaves must lie inside the scored range', leaf)
         raw_pages[leaf - e['firstLeaf']] = (raw_pages[leaf - e['firstLeaf']][0], [])
     stamps_found = {'dropped': [], 'cut': []}
-    if e.get('dropScanStamps'):  # before and after the other engines: they read the stamp too
-        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign | read_set(e)  # a hand fix's Greek or Hebrew reading was checked on the image
     verified |= {norm_word(w) for w in verified if SCRIPT_ANY.search(w)}
@@ -851,7 +854,10 @@ def build(e, cache, V, unlimited=None):
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
     if e.get('dropScanStamps'):
-        raw_pages = [(h, drop_scan_stamps(ls, stamps_found)) for h, ls in raw_pages]
+        # only counted here: they are taken out after body() has judged the page foot, or a footnote's short last line
+        # becomes the bottom line and goes as a running foot (Trent, Dolman 1848, December 12, 2026)
+        for _, ls in raw_pages:
+            drop_scan_stamps(ls, stamps_found)
         info['scanStamps'] = {'linesDropped': len(stamps_found['dropped']), 'cutFromLines': stamps_found['cut']}
     apply_hand_fixes(raw_pages, e)
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
@@ -874,6 +880,8 @@ def build(e, cache, V, unlimited=None):
             ls = body(ls, height, heads, V)
             if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
                 ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
+            if e.get('dropScanStamps'):
+                ls = drop_scan_stamps(ls)
             if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
                 ls, notes = canons(first_leaf + n_page, ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:
@@ -933,7 +941,7 @@ def build(e, cache, V, unlimited=None):
             j = k
             while j < len(raw_pages) and in_verse(j) == in_verse(k):
                 j += 1
-            run = verse_paras(raw_pages[k:j], {}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
+            run = verse_paras(raw_pages[k:j], {'dropScanStamps': e.get('dropScanStamps')}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
             paras += run
             kinds += [in_verse(k)] * len(run)
             k = j

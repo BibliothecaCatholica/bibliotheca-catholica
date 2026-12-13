@@ -24,6 +24,13 @@ Leaves are 0-based archive.org leaves.
 | ia-robertlouisstev00nicogoog | London: Hodder and Stoughton, 1902 (source record) | **New York: James Pott & Company, 1906, "First Impression April, 1906"** (both models and the OCR agree). The library entry already says Pott 1906; the source record `volumes[0].publisher/year` is wrong | title leaf 9, imprint leaf 10 |
 | ia-gkcasmcbeingcoll0000gkch | publisher None, 1929 | "First Published in 1929 ... Printed in Great Britain" (leaf 9). **No publisher is named on the pages read**, so the record's empty publisher cannot be filled from the scan; Methuen is not confirmed | leaf 8, 9 |
 
+### Decided December 13, 2026 (the printed title page wins)
+
+- **Butler, St. Eulalia:** changed to Derby: Thomas Richardson and Son, 1846 (vol. XII title page, image seen) in the library entry, source record, spec, and the text header.
+- **Furfey:** no change needed; the label and note already say second printing, 1945.
+- **Stevenson booklet:** source record changed to New York: James Pott & Company, 1906.
+- **G.K.C. as M.C.:** the check above was wrong. The title page (leaf 8, image seen) prints "Methuen & Co. Ltd., 36 Essex Street W.C., London", so the Methuen credit stands; the source record publisher is filled in. The text header still says "publisher not recorded" (not regenerated).
+
 ## Confirmed (both models agree with the record; image seen where marked)
 
 | Edition | Publisher, place, year on the scan |

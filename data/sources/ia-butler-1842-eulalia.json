@@ -1,16 +1,16 @@
 {
   "id": "ia-butler-1842-eulalia",
   "kind": "ocr-transcription",
-  "title": "The Life of St. Eulalia of Merida (Butler's Lives, December 10, Derby 1842)",
+  "title": "The Life of St. Eulalia of Merida (Butler's Lives, December 10, Derby 1846)",
   "author": "Alban Butler",
-  "rights": "Public domain in the USA. First published 1756-1759; this life from the Derby edition of 1842 (Derby: Printed by Richardson and Son), vol. XII, pp. 229-237; the scanned printing is of 1842.",
+  "rights": "Public domain in the USA. First published 1756-1759; this life from the Derby printing of 1846 (Derby: Thomas Richardson and Son), vol. XII, pp. 229-237; the scanned printing is of 1846.",
   "rightsBasis": "pd-date",
   "volumes": [
     {
       "identifier": "livesoffathersma12butl",
       "url": "https://archive.org/details/livesoffathersma12butl",
-      "year": 1842,
-      "publisher": "Derby : Printed by Richardson and Son",
+      "year": 1846,
+      "publisher": "Derby : Thomas Richardson and Son",
       "ocr": "livesoffathersma12butl_djvu.xml",
       "ocrSha256": "485ef3bf7f018f853da460ada049af2d94e95ee0b888a6dfce160f4843674a48",
       "leaves": [
@@ -28,7 +28,7 @@
   "corrections": 0,
   "correctionList": [],
   "text": "data/texts/ia-butler-1842-eulalia.txt",
-  "sha256": "46c201668ad1902a6a4c12839e2f58512a802403ceded3c63b975595673c491e",
+  "sha256": "29b3aced5091a881e2b0c2ce46b8e142ddea39a1112f899712e0cdfd3402ecc7",
   "checked": "2026-11-21",
   "handFixes": [
     {
@@ -1315,5 +1315,5 @@
     "Isocrates",
     "Georgias"
   ],
-  "note": "One life cut from volume XII of the Derby 1842 printing (startsWith/endsWith in the spec); the preceding life of St. Melchiades and the following life of St. Damasus are left out. The short notice of St. Eulalia of Barcelona is kept as printed at the end of this life."
+  "note": "One life cut from volume XII of the Derby 1846 printing (startsWith/endsWith in the spec); the preceding life of St. Melchiades and the following life of St. Damasus are left out. The short notice of St. Eulalia of Barcelona is kept as printed at the end of this life."
 }

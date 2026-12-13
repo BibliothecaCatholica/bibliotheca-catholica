@@ -11,11 +11,13 @@ HOSTED_RIGHTS = ('Public domain in the USA.', 'Open license', 'Permission grante
 
 def scan_ok(edition, source, scan):
     """A scan behind a hosted text: public domain by date for pd-date; for pd-nonrenewal, the very printing the
-    evidence names (same identifier and first-publication year), never merely an old printing."""
+    evidence names (same identifier and first-publication year), never merely an old printing. A later printing under
+    pd-date passes only on the source record's own firstPublicationYear."""
     if edition.get('rightsBasis') == 'pd-nonrenewal':
         nr = source.get('nonRenewal') or {}
         return scan.get('identifier') == nr.get('scan') and scan.get('year') == nr.get('firstPublicationYear')
-    return pd_by_date(scan.get('year'))
+    first = source.get('firstPublicationYear')
+    return pd_by_date(scan.get('year')) or bool(first and pd_by_date(first) and first <= int(scan.get('year') or 0))
 
 ROOT = Path(__file__).resolve().parents[1]
 

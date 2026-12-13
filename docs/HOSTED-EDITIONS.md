@@ -221,6 +221,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
 | pg-70175 | The Secret of Father Brown | 99% | map | yes | yes | yes |
 | pg-64882 | The Servile State | 96% | · | · | yes | · |
+| ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | 0% | · | · | yes | · |
 | pg-62680 | The Superstition of Divorce | 92% | map | yes | yes | yes |
 | ia-superstitionsofs0000unse-q9f6 | The Superstitions of the Sceptic | 0% | · | · | yes | · |
 | pga-0900731 | The Sword of Wood | 86% | · | · | yes | · |

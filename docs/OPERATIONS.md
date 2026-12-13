@@ -81,7 +81,7 @@ Owner must select a separate storage destination and schedule. A proposed minimu
 
 ## Agents and automation
 
-One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decisions, and status: [CENTRAL](../CENTRAL.md). Parked work: [HOLDS](../HOLDS.md). Who may write, and what runs on its own: this section. Cross-channel assignments and approvals live in the private `bibliotheca-ops` repository. Do not copy rules into another file: a tool that needs its own filename gets a one-line pointer to AGENTS.md, as `CLAUDE.md` does.
+One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decisions, and status: [CENTRAL](../CENTRAL.md). Parked work: [HOLDS](../HOLDS.md). Who may write, and what runs on its own: this section. Cross-channel assignments and approvals are kept privately, outside this repository. Do not copy rules into another file: a tool that needs its own filename gets a one-line pointer to AGENTS.md, as `CLAUDE.md` does.
 
 - **Identity.** Claude, Codex, Antigravity (Gemini), and the owner all push through the owner's GitHub login, so commit authors and PR owners do not show which tool did the work. Name the tool and the responsibility on the first line of the PR body and in the CENTRAL entry, and keep each tool to its own branch prefix (`claude/`, `codex/`, `antigravity/`; `local/` for jobs on the owner's PC). Never push to another agent's branch.
 - **Research executors** (the "Grok Bot executor" named in `data/modern-authors.json`, November 3, 2026, and any like it) produce files the owner or an implementer copies in. They have no repository, Actions, or Cloudflare access, and a file they wrote is a lead, not evidence.
@@ -100,7 +100,7 @@ One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decis
 | Site code and generated pages | This repo, deployed from `main` by Cloudflare Pages (project `bibliotheca-catholica`) | Change generators, then regenerate |
 | Delivered text copy | `bibliotheca-texts`, exported by `tools/build_text_archive.py`, served at texts. by its own Pages project | Never edit by hand; re-export from here |
 | Large scans, PDFs, EPUB downloads | R2 bucket `bibliotheca-files`, served at files. (empty on December 10, 2026) | Upload only an owner-approved batch with `tools/r2_upload.py`; keys are immutable |
-| Private editorial roster and approvals | Private `bibliotheca-ops` repository | Never copy into this repo |
+| Private editorial roster and approvals | Private, outside this repository | Never copy into this repo |
 | OCR runs, local-model hand passes, downloaded reference sources, kids and illustrated EPUBs, the Aquinas tool | The owner's home PC (Paladin) and the separate `aquinas` repository | Only checked results come here: a run record in `docs/research/` or a `local/` branch. Raw downloads and model files stay off this repo |
 | Secrets and tokens | Provider dashboards and local environment only | Never committed; agents use the proxy or a one-time local variable |
 

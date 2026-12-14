@@ -5,12 +5,12 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-sevenecumenicalc00perc.txt",
-  "sha256": "6703b066a2bc9ece83bd155b7814aafd677296f7b436808e4a7a48b1ba03b615",
-  "blocks": 2899,
+  "sha256": "944218323f7cf2d5da7c42e8db136aa45856d4a09f23cb8d5c3f61fc55bbf971",
+  "blocks": 3039,
   "bodyStart": 5,
-  "bodyEnd": 2897
+  "bodyEnd": 3037
  },
- "source": "chapter map (tools/text_pages.py), 59 sections",
+ "source": "chapter map (tools/text_pages.py), 64 sections",
  "blocks": [
   {
    "block": 26,
@@ -281,87 +281,115 @@
    "role": "heading"
   },
   {
-   "block": 2324,
+   "block": 2277,
    "role": "chapter"
   },
   {
    "block": 2325,
+   "role": "chapter"
+  },
+  {
+   "block": 2365,
+   "role": "chapter"
+  },
+  {
+   "block": 2386,
+   "role": "chapter"
+  },
+  {
+   "block": 2387,
    "role": "heading"
   },
   {
-   "block": 2345,
+   "block": 2393,
    "role": "chapter"
   },
   {
-   "block": 2428,
-   "role": "chapter"
-  },
-  {
-   "block": 2473,
-   "role": "chapter"
-  },
-  {
-   "block": 2474,
+   "block": 2394,
    "role": "heading"
   },
   {
-   "block": 2475,
+   "block": 2464,
+   "role": "chapter"
+  },
+  {
+   "block": 2465,
    "role": "heading"
   },
   {
-   "block": 2492,
+   "block": 2485,
    "role": "chapter"
   },
   {
-   "block": 2493,
+   "block": 2568,
+   "role": "chapter"
+  },
+  {
+   "block": 2613,
+   "role": "chapter"
+  },
+  {
+   "block": 2614,
    "role": "heading"
   },
   {
-   "block": 2507,
-   "role": "chapter"
-  },
-  {
-   "block": 2508,
+   "block": 2615,
    "role": "heading"
   },
   {
-   "block": 2539,
+   "block": 2632,
    "role": "chapter"
   },
   {
-   "block": 2540,
+   "block": 2633,
    "role": "heading"
   },
   {
-   "block": 2783,
+   "block": 2647,
    "role": "chapter"
   },
   {
-   "block": 2794,
-   "role": "chapter"
-  },
-  {
-   "block": 2795,
+   "block": 2648,
    "role": "heading"
   },
   {
-   "block": 2801,
+   "block": 2679,
    "role": "chapter"
   },
   {
-   "block": 2813,
+   "block": 2680,
+   "role": "heading"
+  },
+  {
+   "block": 2923,
    "role": "chapter"
   },
   {
-   "block": 2863,
+   "block": 2934,
    "role": "chapter"
   },
   {
-   "block": 2888,
+   "block": 2935,
+   "role": "heading"
+  },
+  {
+   "block": 2941,
    "role": "chapter"
   },
   {
-   "block": 2889,
+   "block": 2953,
+   "role": "chapter"
+  },
+  {
+   "block": 3003,
+   "role": "chapter"
+  },
+  {
+   "block": 3028,
+   "role": "chapter"
+  },
+  {
+   "block": 3029,
    "role": "heading"
   }
  ],
@@ -728,114 +756,154 @@
   },
   {
    "num": "46",
-   "title": "Second Nicaea: Introduction",
+   "title": "Third Constantinople: Introduction",
    "heading": 2253,
    "start": 2255,
-   "end": 2323,
-   "words": 4149
+   "end": 2276,
+   "words": 594
   },
   {
    "num": "47",
-   "title": "Second Nicaea: The Letters Before the Council",
-   "heading": 2324,
-   "start": 2326,
-   "end": 2344,
-   "words": 2612
+   "title": "Third Constantinople: Session I and the Letters",
+   "heading": 2277,
+   "start": 2278,
+   "end": 2324,
+   "words": 10810
   },
   {
    "num": "48",
-   "title": "Second Nicaea: Sessions I to IV",
-   "heading": 2345,
-   "start": 2346,
-   "end": 2427,
-   "words": 6454
+   "title": "Third Constantinople: Sessions VIII to XVI",
+   "heading": 2325,
+   "start": 2326,
+   "end": 2364,
+   "words": 4996
   },
   {
    "num": "49",
-   "title": "Second Nicaea: Session VI and the Definition of 754",
-   "heading": 2428,
-   "start": 2429,
-   "end": 2472,
-   "words": 2962
+   "title": "Third Constantinople: The Condemnation of Honorius",
+   "heading": 2365,
+   "start": 2366,
+   "end": 2385,
+   "words": 1164
   },
   {
    "num": "50",
-   "title": "Second Nicaea: The Council of 754",
-   "heading": 2473,
-   "start": 2476,
-   "end": 2491,
-   "words": 1514
+   "title": "Third Constantinople: The Imperial Edict",
+   "heading": 2386,
+   "start": 2388,
+   "end": 2392,
+   "words": 308
   },
   {
    "num": "51",
-   "title": "Second Nicaea: The Decree",
-   "heading": 2492,
-   "start": 2494,
-   "end": 2506,
-   "words": 1681
+   "title": "Second Nicaea: Introduction",
+   "heading": 2393,
+   "start": 2395,
+   "end": 2463,
+   "words": 4149
   },
   {
    "num": "52",
-   "title": "Second Nicaea: Present Teaching on Images",
-   "heading": 2507,
-   "start": 2509,
-   "end": 2538,
-   "words": 2562
+   "title": "Second Nicaea: The Letters Before the Council",
+   "heading": 2464,
+   "start": 2466,
+   "end": 2484,
+   "words": 2612
   },
   {
    "num": "53",
-   "title": "Second Nicaea: The Canons",
-   "heading": 2539,
-   "start": 2541,
-   "end": 2782,
-   "words": 10230
+   "title": "Second Nicaea: Sessions I to IV",
+   "heading": 2485,
+   "start": 2486,
+   "end": 2567,
+   "words": 6454
   },
   {
    "num": "54",
-   "title": "Second Nicaea: The Letter to the Emperor and Empress",
-   "heading": 2783,
-   "start": 2784,
-   "end": 2793,
-   "words": 2562
+   "title": "Second Nicaea: Session VI and the Definition of 754",
+   "heading": 2568,
+   "start": 2569,
+   "end": 2612,
+   "words": 2962
   },
   {
    "num": "55",
-   "title": "Second Nicaea: The Letters of Gregory II",
-   "heading": 2794,
-   "start": 2796,
-   "end": 2800,
-   "words": 501
+   "title": "Second Nicaea: The Council of 754",
+   "heading": 2613,
+   "start": 2616,
+   "end": 2631,
+   "words": 1514
   },
   {
    "num": "56",
-   "title": "Second Nicaea: The Reception of the Council",
-   "heading": 2801,
-   "start": 2802,
-   "end": 2812,
-   "words": 1197
+   "title": "Second Nicaea: The Decree",
+   "heading": 2632,
+   "start": 2634,
+   "end": 2646,
+   "words": 1681
   },
   {
    "num": "57",
-   "title": "Second Nicaea: The Caroline Books",
-   "heading": 2813,
-   "start": 2814,
-   "end": 2862,
-   "words": 3927
+   "title": "Second Nicaea: Present Teaching on Images",
+   "heading": 2647,
+   "start": 2649,
+   "end": 2678,
+   "words": 2562
   },
   {
    "num": "58",
-   "title": "Second Nicaea: Frankfort and Paris",
-   "heading": 2863,
-   "start": 2864,
-   "end": 2887,
-   "words": 1890
+   "title": "Second Nicaea: The Canons",
+   "heading": 2679,
+   "start": 2681,
+   "end": 2922,
+   "words": 10230
   },
   {
    "num": "59",
+   "title": "Second Nicaea: The Letter to the Emperor and Empress",
+   "heading": 2923,
+   "start": 2924,
+   "end": 2933,
+   "words": 2562
+  },
+  {
+   "num": "60",
+   "title": "Second Nicaea: The Letters of Gregory II",
+   "heading": 2934,
+   "start": 2936,
+   "end": 2940,
+   "words": 501
+  },
+  {
+   "num": "61",
+   "title": "Second Nicaea: The Reception of the Council",
+   "heading": 2941,
+   "start": 2942,
+   "end": 2952,
+   "words": 1197
+  },
+  {
+   "num": "62",
+   "title": "Second Nicaea: The Caroline Books",
+   "heading": 2953,
+   "start": 2954,
+   "end": 3002,
+   "words": 3927
+  },
+  {
+   "num": "63",
+   "title": "Second Nicaea: Frankfort and Paris",
+   "heading": 3003,
+   "start": 3004,
+   "end": 3027,
+   "words": 1890
+  },
+  {
+   "num": "64",
    "title": "Second Nicaea: The So-Called Eighth Council",
-   "heading": 2888,
-   "start": 2890,
-   "end": 2897,
+   "heading": 3028,
+   "start": 3030,
+   "end": 3037,
    "words": 616
   }
  ],
@@ -843,7 +911,7 @@
  "formatting": null,
  "gate": {
   "mode": "map",
-  "headings": 59,
+  "headings": 64,
   "wordChanges": 0,
   "passed": true
  }

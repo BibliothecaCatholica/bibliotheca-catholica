@@ -135,6 +135,9 @@ PART_D={
     # Chapter maps batch 6 (December 13, 2026).
     'sabatier-francis':{'about':'Project Gutenberg #18787: Sabatier\'s French original appeared in 1894; the transcribed copy is Louise Seymour Houghton\'s English translation (Hodder and Stoughton, London, 1919). Twenty chapters of the life, each headed as the book prints it. The chapter printed a second time as XVII is shown as XVIII, after the order of the book\'s own contents. The preface and introduction, and the critical study of the sources that follows the life, stay in the reader. No words were changed.'},
     'life-legends-francis':{'about':'Project Gutenberg #6367: Hilarion Duerk\'s revised Jubilee Edition of the Life and Legends of St. Francis of Assisi, first written in French by Chalippe in 1727. Five books, each headed as the book prints it. The prefatory matter stays in the reader. No words were changed.'},
+    # Chapter maps batch 7 (December 14, 2026).
+    'legends-of-the-madonna':{'about':'Project Gutenberg #12047: first published in 1852; the transcribed copy is the corrected and enlarged edition (Houghton, Mifflin and Company, Boston, 1881). Ten sections: the four chapters of the introduction, then the devotional subjects in two parts and the historical subjects in four parts, each headed as the book prints it and labelled by its part. The prefaces stay in the reader. No words were changed.'},
+    'von-hugel-essays-addresses':{'about':'Faded Page #20241220: first published in 1921 (London: J. M. Dent). Three parts, the three groups of papers the book prints: religion in general and theism; the teaching of Jesus and Christianity in general; and the Church and Catholicism. Each paper stays inside its part, in the order the book prints. No words were changed.'},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

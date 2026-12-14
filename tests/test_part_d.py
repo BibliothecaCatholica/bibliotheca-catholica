@@ -72,7 +72,9 @@ class PartD(unittest.TestCase):
                                            'cassidy-molders-of-the-medieval-mind', 'fichter-james-laynez', 'walsh-high-points-medieval-culture',
                                            'furfey-mystery-of-iniquity', 'outline-of-sanity',
                                            # Chapter maps batch 6 (December 13, 2026)
-                                           'sabatier-francis', 'life-legends-francis'})
+                                           'sabatier-francis', 'life-legends-francis',
+                                           # Chapter maps batch 7 (December 14, 2026)
+                                           'legends-of-the-madonna', 'von-hugel-essays-addresses'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

@@ -85,20 +85,20 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-2015 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | pg-20897 | A Short History of England | 97% | map | yes | yes | yes |
 | ia-bub_gb_OccCAAAAQAAJ | A Treatise on the True Devotion to the Blessed Virgin | 0% | · | · | yes | · |
-| pg-52057 | Abandonment; or, Absolute Surrender to Divine Providence | 79% | map | yes | yes | yes |
+| pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 79% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | · | · | yes | · |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | · | · | yes | · |
 | pg-9656 | Alarms and Discursions | 96% | map | yes | yes | yes |
 | pg-11505 | All Things Considered | 98% | map | yes | yes | yes |
-| pg-34022 | An Essay in Aid of a Grammar of Assent | 96% | map | yes | yes | yes |
+| pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 96% | map | yes | yes | yes |
 | pg-35110 | An Essay on the Development of Christian Doctrine | 94% | map | yes | yes | yes |
-| pg-19690 | Apologia pro vita sua | 99% | map | yes | yes | yes |
+| pg-19690-r2 | Apologia pro vita sua | 99% | map | yes | yes | yes |
 | pg-22362 | Appreciations and Criticisms of the Works of Charles Dickens | 91% | · | · | yes | · |
 | pga-0500731 | C | 96% | · | · | yes | · |
-| pg-30664 | Callista: A Tale of the Third Century | 96% | map | yes | yes | yes |
+| pg-30664-r2 | Callista: A Tale of the Third Century | 96% | map | yes | yes | yes |
 | pg-61760 | Charles Dickens (Bookman Booklets) | 73% | · | · | yes | · |
 | pg-68682 | Charles Dickens: A Critical Study | 98% | map | yes | yes | yes |
-| pg-15992 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
+| pg-15992-r2 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
 | cc-pl24-1845-isaiah-prologue | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
 | pg-1004 | Divine Comedy | excluded (verse) | · | · | yes | · |
@@ -108,7 +108,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-ecclesiasticus | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | fp-20241220 | Essays and Addresses on the Philosophy of Religion (First Series) | 90% | · | · | yes | · |
 | pg-25308 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
-| pg-8442 | Europe and the Faith | 98% | map | yes | yes | yes |
+| pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
 | pg-62254 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
 | pg-60164 | Fancies Versus Fads | 92% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | · | · | yes | · |
@@ -118,7 +118,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-generallyspeakin00ches-r2 | Generally Speaking | 0% | · | · | yes | · |
 | pg-19535 | George Bernard Shaw | 79% | map | yes | yes | yes |
 | pg-14706 | Greybeards at Play | 0% | · | · | yes | · |
-| pg-470 | Heretics | 97% | map | yes | yes | yes |
+| pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
 | ia-introductiontodefran | Introduction to the Devout Life | 0% | · | · | yes | · |
 | pg-61758 | Irish Impressions | 92% | map | yes | yes | yes |
@@ -129,8 +129,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-18787 | Life of St. Francis of Assisi | 65% | map | yes | yes | yes |
 | pg-62048 | London | 55% | · | · | yes | · |
 | pg-25795 | Lord Kitchener | 96% | · | · | yes | · |
-| pg-14021 | Lord of the World | 99% | map | yes | yes | yes |
-| pg-24574 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
+| pg-14021-r2 | Lord of the World | 99% | map | yes | yes | yes |
+| pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
 | pg-19094 | Magic: A Fantastic Comedy | 83% | · | · | yes | · |
 | pg-1718 | Manalive | 97% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
@@ -140,7 +140,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-saintbernardlove00bernuoft | On the Love of God | 0% | · | · | yes | · |
 | ia-OnThePriesthood | On the Priesthood | 0% | · | · | yes | · |
 | pg-130 | Orthodoxy | 84% | HTML | yes | yes | yes |
-| pg-16309 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
+| pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
 | pg-31184 | Poems | 0% | · | · | yes | · |
 | pg-22403 | Poems of Gerard Manley Hopkins | excluded (verse) | · | · | yes | · |
 | ia-prayer00moor | Prayer | 0% | · | · | yes | · |
@@ -151,7 +151,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pga-0900631 | Robert Louis Stevenson | 96% | map | yes | yes | yes |
 | ia-robertlouisstev00nicogoog | Robert Louis Stevenson (Bookman Booklet) | 0% | · | · | yes | · |
 | pg-69581 | Sacred and Legendary Art | 86% | · | · | yes | · |
-| pg-7403 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
+| pg-7403-r2 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
 | pg-63084 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | · | · | yes | · |
 | ia-selectancientiri00meye | Selections from Ancient Irish Poetry | 0% | · | · | yes | · |
@@ -169,38 +169,38 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-62086 | Thackeray (Bookman Booklets) | 82% | · | · | yes | · |
 | pg-11605 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-ascentofmountcar00johnuoft | The Ascent of Mount Carmel | 0% | · | · | yes | · |
-| pg-5265 | The Ball and the Cross | 98% | map | yes | yes | yes |
+| pg-5265-r2 | The Ball and the Cross | 98% | map | yes | yes | yes |
 | pg-32167 | The Ballad of St. Barbara and Other Verses | 0% | · | · | yes | · |
-| pg-1719 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
+| pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
 | pg-11560 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
-| pg-35155 | The Betrothed | 100% | map | yes | yes | yes |
+| pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
 | ebible-dra-wisdom | The Book of Wisdom (Douay-Rheims) | 0% | map | yes | yes | yes |
 | peo-trent-1848-r2 | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
 | ia-thecatechismofth00donouoft | The Catechism of the Council of Trent | 0% | · | · | yes | · |
-| pg-76305 | The Catholic Church and Conversion | 83% | map | yes | yes | yes |
+| pg-76305-r2 | The Catholic Church and Conversion | 84% | map | yes | yes | yes |
 | pg-78085 | The Catholic Church and History | 96% | · | · | yes | · |
 | pg-45304 | The City of God | 64% | · | · | yes | · |
 | pg-45305 | The City of God | 50% | · | · | yes | · |
 | pg-1696 | The Club of Queer Trades | 99% | map | yes | yes | yes |
-| pg-14328 | The Consolation of Philosophy | 63% | map | yes | yes | yes |
+| pg-14328-r2 | The Consolation of Philosophy | 64% | map | yes | yes | yes |
 | fp-20170322 | The Coward | 99% | map | yes | yes | yes |
 | pg-11554 | The Crimes of England | 87% | map | yes | yes | yes |
 | ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | · | · | yes | · |
 | pg-12245 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialoguesofsaint00greg | The Dialogues of Saint Gregory | 0% | · | · | yes | · |
 | pg-48927 | The Dream of Gerontius | excluded (verse) | · | · | yes | · |
-| pg-65688 | The Everlasting Man | 98% | map | yes | yes | yes |
+| pg-65688-r2 | The Everlasting Man | 98% | map | yes | yes | yes |
 | pg-59239 | The Flying Inn | 92% | map | yes | yes | yes |
 | fp-20090501 | The Footsteps at the Lock | 96% | map | yes | yes | yes |
 | pg-72411 | The Glories of Mary | 97% | map | yes | yes | yes |
-| pg-24526 | The Idea of a University | 93% | map | yes | yes | yes |
+| pg-24526-r2 | The Idea of a University | 93% | map | yes | yes | yes |
 | pg-1653 | The Imitation of Christ | 98% | · | · | yes | · |
 | se-incredulity-father-brown | The Incredulity of Father Brown | 0% | map | yes | yes | yes |
-| pg-204 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
+| pg-204-r2 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | 0% | · | · | yes | · |
 | fp-20240310 | The Jesuit Martyrs of Canada | 94% | map | yes | yes | yes |
 | pg-7165 | The Legends of Saint Patrick | excluded (verse) | · | · | yes | · |
-| pg-6367 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
+| pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
 | pg-8120 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | · | · | yes | · |
 | pg-45604 | The Lives of the Saints: February | 75% | · | · | yes | · |
@@ -209,7 +209,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-49604 | The Lives of the Saints: July | 53% | · | · | yes | · |
 | pg-48395 | The Lives of the Saints: March | 81% | · | · | yes | · |
 | pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
-| pg-1695 | The Man Who Was Thursday | 97% | map | yes | yes | yes |
+| pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
 | pg-18482 | The Most Ancient Lives of Saint Patrick | 84% | · | · | yes | · |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
 | pg-20058 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |
@@ -219,7 +219,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | fp-20200364 | The Queen of Seven Swords | 3% | · | · | yes | · |
 | ia-resurrectionofro0000gilb-r2 | The Resurrection of Rome | 0% | · | · | yes | · |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
-| pg-70175 | The Secret of Father Brown | 99% | map | yes | yes | yes |
+| pg-70175-r2 | The Secret of Father Brown | 99% | map | yes | yes | yes |
 | pg-64882 | The Servile State | 96% | · | · | yes | · |
 | ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | 0% | map | yes | yes | yes |
 | pg-62680 | The Superstition of Divorce | 92% | map | yes | yes | yes |
@@ -232,7 +232,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-18639 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft | The Way of Perfection | 0% | · | · | yes | · |
 | pg-12037 | The Wild Knight and Other Poems | 3% | · | · | yes | · |
-| pg-223 | The Wisdom of Father Brown | 98% | map | yes | yes | yes |
+| pg-223-r2 | The Wisdom of Father Brown | 98% | map | yes | yes | yes |
 | pga-1100451 | The World's Debt to the Catholic Church | 94% | map | yes | yes | yes |
 | pg-77576 | The Writings of the Apostolic Fathers | 53% | map | yes | yes | yes |
 | pg-71159 | Thomas Carlyle (Bookman Booklets) | 93% | · | · | yes | · |
@@ -240,9 +240,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-12491 | Twelve Types | 91% | map | yes | yes | yes |
 | pg-2134 | Utopia of Usurers and Other Essays | 85% | map | yes | yes | yes |
 | pg-14203 | Varied Types | 91% | map | yes | yes | yes |
-| pg-53841 | Virgin Saints and Martyrs | 97% | map | yes | yes | yes |
+| pg-53841-r2 | Virgin Saints and Martyrs | 97% | map | yes | yes | yes |
 | pg-27250 | What I Saw in America | 97% | map | yes | yes | yes |
-| pg-1717 | What's Wrong with the World | 92% | map | yes | yes | yes |
+| pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |
 | pg-67639 | William Blake | 71% | · | · | yes | · |
 | pga-0900441 | William Cobbett | 97% | map | yes | yes | yes |
 | pg-35115 | Wine, Water, and Song | 6% | · | · | yes | · |

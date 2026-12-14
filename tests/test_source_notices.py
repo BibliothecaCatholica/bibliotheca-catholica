@@ -60,6 +60,7 @@ class SourceNotices(unittest.TestCase):
             ('PEO_NOTICE', N.PEO_NOTICE),
             ('PGA_NOTICE', N.PGA_NOTICE),
             ('GENERIC_NOTICE', N.GENERIC_NOTICE),
+            ('BC_NOTICE', N.BC_NOTICE),
             ('MLAT_NOTICE', N.MLAT_NOTICE),
             ('SE_NOTICE', N.SE_NOTICE),
         ):

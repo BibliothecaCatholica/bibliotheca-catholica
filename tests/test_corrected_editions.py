@@ -19,8 +19,9 @@ class CorrectedEditions(unittest.TestCase):
             new = next(x for x in w['editions'] if x['id'] == e['retired']['replacedBy'])
             self.assertEqual(w['editions'][0]['id'], new['id'])  # the reading pages use the correction
             self.assertIn('retired', e['label'])
-            self.assertIn('Corrected edition', new['note'])
-            self.assertIn('Corrected edition', (ROOT / new['text']).read_text(encoding='utf-8')[:3000])
+            for field, text in (('note', new['note']), ('text', (ROOT / new['text']).read_text(encoding='utf-8')[:3000])):
+                # a correction says so; our own edition of an imported text (December 14, 2026) says that instead
+                self.assertTrue('Corrected edition' in text or 'Bibliotheca Catholica edition' in text, (new['id'], field))
 
     def test_retired_editions_are_left_out_of_the_public_count(self):
         sys.path.insert(0, str(ROOT / 'tools'))

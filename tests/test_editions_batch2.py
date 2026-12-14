@@ -48,7 +48,7 @@ class Batch2(unittest.TestCase):
         self.assertNotIn('PART II.', [B[i] for i in range(TP['development-doctrine']['items'][3]['start'], TP['development-doctrine']['items'][3]['end'] + 1)])
         doc = epub_doc('pg-35110', 'ch05.xhtml')
         self.assertLess(doc.index('DOCTRINAL DEVELOPMENTS'), doc.index('CORRUPTIONS.'))
-        plate = epub_doc('pg-53841', 'ch02.xhtml')
+        plate = epub_doc('pg-53841-r2', 'ch02.xhtml')
         self.assertIn('[Illustration: S. CÆCILIA.]', plate)
 
     def test_named_headings_get_no_second_label(self):

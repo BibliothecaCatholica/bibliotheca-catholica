@@ -63,29 +63,29 @@ EDITIONS = {
 # Map mode (editions batch 1, November 15, 2026): structure from the edition's existing chapter or story map
 # (tools/text_pages.py, checked against the TXT by tools/build_text_pages.py), with no HTML. Only the mapped heading
 # blocks get a role; nothing else is inferred.
-for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 'pg-223'), ('secret-father-brown', 'pg-70175'),
+for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown', 'pg-223-r2'), ('secret-father-brown', 'pg-70175-r2'),
                   ('incredulity-father-brown', 'se-incredulity-father-brown'),
                   # editions batch 2 (November 15, 2026)
-                  ('heretics', 'pg-470'), ('ball-and-cross', 'pg-5265'), ('man-thursday', 'pg-1695'),
-                  ('chesterton-francis', 'pg-63084'), ('grammar-assent', 'pg-34022'), ('development-doctrine', 'pg-35110'),
-                  ('paradoxes-catholicism', 'pg-16309'), ('life-of-teresa', 'pg-8120'), ('apologia', 'pg-19690'),
-                  ('virgin-saints-and-martyrs', 'pg-53841'),
+                  ('heretics', 'pg-470-r2'), ('ball-and-cross', 'pg-5265-r2'), ('man-thursday', 'pg-1695-r2'),
+                  ('chesterton-francis', 'pg-63084'), ('grammar-assent', 'pg-34022-r2'), ('development-doctrine', 'pg-35110'),
+                  ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120'), ('apologia', 'pg-19690-r2'),
+                  ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
-                  ('catholic-church-conversion', 'pg-76305'), ('ballad-white-horse', 'pg-1719'), ('whats-wrong-world', 'pg-1717'),
+                  ('catholic-church-conversion', 'pg-76305-r2'), ('ballad-white-horse', 'pg-1719-r2'), ('whats-wrong-world', 'pg-1717-r2'),
                   ('manalive', 'pg-1718'), ('club-queer-trades', 'pg-1696'), ('short-history-england', 'pg-20897'),
                   ('man-who-knew-too-much', 'pg-1720'), ('flying-inn', 'pg-59239'), ('trees-of-pride', 'pg-1721'),
                   # Orthodoxy flow batch 1 (November 19, 2026)
-                  ('confessions', 'pg-3296'), ('betrothed', 'pg-35155'), ('revelations-divine-love', 'pg-52958'),
+                  ('confessions', 'pg-3296'), ('betrothed', 'pg-35155-r2'), ('revelations-divine-love', 'pg-52958'),
                   # Orthodoxy flow batch 2 (November 19, 2026)
-                  ('bede-ecclesiastical-history', 'pg-38326'), ('consolation-philosophy', 'pg-14328'), ('abandonment', 'pg-52057'),
+                  ('bede-ecclesiastical-history', 'pg-38326'), ('consolation-philosophy', 'pg-14328-r2'), ('abandonment', 'pg-52057-r2'),
                   # Orthodoxy flow batch 3 (November 20, 2026)
-                  ('catherine-letters', 'pg-7403'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442'),
+                  ('catherine-letters', 'pg-7403-r2'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442-r2'),
                   # Orthodoxy flow batch 4 (November 20, 2026)
-                  ('idea-university', 'pg-24526'), ('aquinas-prayer-contemplative', 'pg-22295'), ('glories-of-mary', 'pg-72411'),
+                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295'), ('glories-of-mary', 'pg-72411'),
                   # Councils Part 3 (November 20, 2026)
                   ('council-of-trent', 'peo-trent-1848-r2'),
                   # Chesterton polish batch 1 (November 21, 2026)
-                  ('everlasting-man', 'pg-65688'), ('tremendous-trifles', 'pg-8092'), ('new-jerusalem', 'pg-13468'),
+                  ('everlasting-man', 'pg-65688-r2'), ('tremendous-trifles', 'pg-8092'), ('new-jerusalem', 'pg-13468'),
                   # Chesterton polish batch 2 (November 21, 2026)
                   ('charles-dickens-critical-study', 'pg-68682'), ('poet-and-lunatics', 'pga-0900711'), ('return-don-quixote', 'pga-0900401'),
                   # Chesterton polish batch 3 (November 21, 2026)
@@ -107,13 +107,13 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
                   ('what-i-saw-america', 'pg-27250'),
                   # Chapter maps batch 1 (December 10, 2026)
-                  ('callista', 'pg-30664'), ('barbarism-of-berlin', 'pg-11560'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
+                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
                   # Chapter maps batch 2 (December 10, 2026)
                   ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605'),
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134'),
                   # Chapter maps batch 4 (December 11, 2026)
-                  ('loss-and-gain', 'pg-24574'), ('lord-world', 'pg-14021'), ('come-rack', 'pg-15992'), ('the-coward', 'fp-20170322'),
+                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
@@ -121,7 +121,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   # Percival, the first three councils (December 13, 2026)
                   ('seven-ecumenical-councils', 'ia-sevenecumenicalc00perc'),
                   # Chapter maps batch 6 (December 13, 2026)
-                  ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367')):
+                  ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

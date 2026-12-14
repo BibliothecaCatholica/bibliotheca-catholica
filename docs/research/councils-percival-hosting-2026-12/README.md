@@ -60,6 +60,12 @@ Claude did the checking on the page images; no person has proofread it.
 - **Greek.** Every Greek word Unlimited-OCR-2 read on these leaves was checked against its line on the page; where Tesseract read it differently the image decided. Printed misprints are kept as printed.
 - **Canon headings.** The builder was dropping headings such as "CANON III." as library stamps (the same short capital line on three or more pages), which a volume of several councils does by nature. The spec now sets `keepRepeatedCapitals`. A few headings at the tops of pages, and Chalcedon's Canon I (swept into a footnote), are restored with `handFixes`.
 
+## Third Constantinople added (December 13): all seven
+
+Leaves 366 to 395, after the Unlimited-OCR-2 run on the owner's PC: **99.56%**, all Greek read. Whole edition: **99.74%** (540 of 204,342 unread; 1,067 Greek words, all read).
+
+Claude checked the Greek on these leaves on the page images; no person has proofread it. Printed forms are kept, including the misprints λεγσμένῳ (leaf 367) and οἰκονομκῆς (leaf 387).
+
 ## Known limits
 
 Reading order is wrong in places where the archive.org OCR mixes the two columns, mostly in footnotes: a clause can sit out of order or a paragraph split at a page or column break. About 200 words (0.2%) remain misread.

@@ -6,7 +6,7 @@ library holds or can source, with its rights basis and a priority rank for uploa
 
 ## Totals
 
-- **193 items, 3.05 GB** in all, against the **10 GB** free tier (30%). Held in git now: 48.6 MB.
+- **193 items, 3.05 GB** in all, against the **10 GB** free tier (30%). Held in git now: 48.7 MB.
 - Waiting on the owner's review of a non-renewal scan: 3 items, 0.12 GB.
 - Excluded (no clean basis or no public file): 3.
 - The page images behind these scans (JP2) come to 73.81 GB: too large for the free tier, so the site serves the scan PDF and
@@ -138,8 +138,8 @@ Batch 1 is what pairs with or was built from hosted texts; batch 2, near-gate bo
 | 110 | The Betrothed, Alessandro Manzoni (`pg-35155`) | pre-1931 | pd-date | hosted | `epub/betrothed-pg-35155.1358201de1ff.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 111 | Ecclesiastical History of the English People, Bede the Venerable (`pg-38326`) | pre-1931 | pd-date | hosted | `epub/bede-ecclesiastical-history-pg-38326.a2044078a35f.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 112 | The Life of Saint Teresa of Jesus, Teresa of Ávila (`pg-8120`) | pre-1931 | pd-date | hosted | `epub/life-of-teresa-pg-8120.4173291b1880.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 113 | The Seven Ecumenical Councils, Henry R. Percival (`ia-sevenecumenicalc00perc`) | 1900 | pd-date | hosted | `epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 114 | The Glories of Mary, Alphonsus Liguori (`pg-72411`) | pre-1931 | pd-date | hosted | `epub/glories-of-mary-pg-72411.290cfb9b54bc.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 113 | The Glories of Mary, Alphonsus Liguori (`pg-72411`) | pre-1931 | pd-date | hosted | `epub/glories-of-mary-pg-72411.290cfb9b54bc.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 114 | The Seven Ecumenical Councils, Henry R. Percival (`ia-sevenecumenicalc00perc`) | 1900 | pd-date | hosted | `epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 115 | C, Maurice Baring (`pga-0500731`) | 1924 | pd-date | hosted | `pdf/pga-0500731.pdf` | 2.8 MB | batch-1 | the source PDF a hosted text was imported from; kept in git as provenance, mirrored here |
 | 116 | The Queen of Seven Swords, G. K. Chesterton ([queenofsevenswor0000ches](https://archive.org/details/queenofsevenswor0000ches)) | 1926 | pd-date | hosted | `pdf/ia-queenofsevenswor0000ches.pdf` | 2.5 MB | batch-1 | the dated printing a hosted text was checked against |
 | 117 | The Imitation of Christ, Thomas à Kempis ([imitationchrist07thomgoog](https://archive.org/details/imitationchrist07thomgoog)) | 1877 | pd-date | hosted | `pdf/ia-imitationchrist07thomgoog.pdf` | 9.3 MB | batch-1 | the dated printing a hosted text was checked against |

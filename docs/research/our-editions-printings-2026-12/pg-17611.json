@@ -1,0 +1,43 @@
+{
+ "edition": "pg-17611",
+ "title": "Summa Theologiae",
+ "checked": "2026-12-13",
+ "status": "below 95%",
+ "agreement": 0.9465,
+ "agreementHyphensJoined": 0.953,
+ "sourceWords": 502413,
+ "titlePageLeaf": "n8",
+ "titlePageReadBy": "Claude, from the page image",
+ "scans": [
+  {
+   "identifier": "summatheologi01thom",
+   "url": "https://archive.org/details/summatheologi01thom",
+   "ocrSha256": "96551f554e164c5d0666993b17b75c347805db2091a86782f78d56da42216812"
+  },
+  {
+   "identifier": "summatheologicao0002thom",
+   "url": "https://archive.org/details/summatheologicao0002thom",
+   "ocrSha256": "bc8b97486c636a64fb9c17a99f836e267daaf681cbfc903061c2bebc55165394"
+  },
+  {
+   "identifier": "summatheologicao0003thom",
+   "url": "https://archive.org/details/summatheologicao0003thom",
+   "ocrSha256": "fc91e2c4c443baf31c58b4ca932152304acc8458942c41f196e6a85f449abe48"
+  },
+  {
+   "identifier": "summatheologicao0004thom",
+   "url": "https://archive.org/details/summatheologicao0004thom",
+   "ocrSha256": "51e52fdb89c3760a59d5584026b1ad63e13b97f7db277ecdc846b9cb43aea1bb"
+  },
+  {
+   "identifier": "summatheologicao0005thom",
+   "url": "https://archive.org/details/summatheologicao0005thom",
+   "ocrSha256": "8d9b69531160ab200392e29491803bb7c7385eb6b1a4d51449d3e699a5075380"
+  }
+ ],
+ "editionEvidence": {
+  "printing": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1922. Part I, five volumes: volume 1 is R. & T. Washbourne 1911, volumes 2 to 5 are Burns Oates & Washbourne 1921 and 1922.",
+  "checked": "2026-12-13"
+ },
+ "agreementLabelsRemovedHyphensJoined": 0.9582
+}

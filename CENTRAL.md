@@ -54,7 +54,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - Sabatier and Life and Legends of St. Francis (#304); Legends of the Madonna (10 sections) and von Hügel (3 parts; the papers could be split later). Next by hand: Sacred and Legendary Art, newer scan editions. Maps only; no words or CSS.
 
-### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, all seven (#261, #302, #305, and this one)
+### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, all seven (#261, #302, #305, #309; #309 confirmed live December 13, and texts delivery updated by bibliotheca-texts #16)
 
 - One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,067 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
 - Open: a human proofread of the Greek.

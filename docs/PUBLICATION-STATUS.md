@@ -7,12 +7,12 @@ The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 
 | Item | Pass | Missing |
 |---|---|---|
-| Structured text | 85 | 81 |
-| Chapter map | 85 | 81 |
+| Structured text | 87 | 79 |
+| Chapter map | 87 | 79 |
 | Chapter pages | 85 | 81 |
-| About note | 85 | 81 |
-| EPUB | 85 | 81 |
-| Print edition | 85 | 81 |
+| About note | 87 | 79 |
+| EPUB | 87 | 79 |
+| Print edition | 87 | 79 |
 | Cover | 166 | 0 |
 | Reading actions | 166 | 0 |
 | Rights badge | 166 | 0 |
@@ -66,7 +66,7 @@ The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 | ia-johnenglandameri00gran | John England, American Christopher | · | · | · | · | · | · | yes | yes | yes | 99.66% | 6 |
 | pg-12047 | Legends of the Madonna | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
 | pg-62045 | Leo Tolstoy (Bookman Booklets) | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
-| pg-18787 | Life of St. Francis of Assisi | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
+| pg-18787 | Life of St. Francis of Assisi | map | yes | · | yes | yes | yes | yes | yes | yes | n/a | 1 |
 | pg-62048 | London | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
 | pg-25795 | Lord Kitchener | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
 | pg-14021 | Lord of the World | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
@@ -140,7 +140,7 @@ The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | · | · | · | work only | · | · | yes | yes | yes | 99.92% | 6 |
 | fp-20240310 | The Jesuit Martyrs of Canada | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
 | pg-7165 | The Legends of Saint Patrick | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
-| pg-6367 | The Life and Legends of Saint Francis of Assisi | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
+| pg-6367 | The Life and Legends of Saint Francis of Assisi | map | yes | · | yes | yes | yes | yes | yes | yes | n/a | 1 |
 | pg-8120 | The Life of Saint Teresa of Jesus | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | · | · | · | work only | · | · | yes | yes | yes | 100.00% | 6 |
 | pg-45604 | The Lives of the Saints: February | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |

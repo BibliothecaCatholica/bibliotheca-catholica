@@ -119,7 +119,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204'), ('wisdom-father-brown', 
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
                   ('furfey-mystery-of-iniquity', 'ia-mysteryofiniquit00furf'), ('outline-of-sanity', 'ia-outlineofsanity0000ches'),
                   # Percival, the first three councils (December 13, 2026)
-                  ('seven-ecumenical-councils', 'ia-sevenecumenicalc00perc')):
+                  ('seven-ecumenical-councils', 'ia-sevenecumenicalc00perc'),
+                  # Chapter maps batch 6 (December 13, 2026)
+                  ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

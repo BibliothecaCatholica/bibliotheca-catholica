@@ -19,7 +19,7 @@ The `spec-measure-<council>.json` files are the December 11 measurement, made be
 
 Each list comes from a two-model pass on the owner's PC (lfm3-vision digest 2a9ed66a40a9, local-uncensored digest 518c2f4606e9): a word is accepted only where archive.org OCR, Tesseract, and both models read it the same way at every occurrence. Spot-checks against the line crops, as the rule requires (40 random words per section; Constantinople II has only 37, all checked): Nicaea II 40 of 40 right, Nicaea I 40 of 40, Constantinople II 37 of 37. The one word of Nicaea I the model list reads as "impiego" (Italian) was left out because the lexicon has no Italian list yet.
 
-## Not hosted
+## Not hosted (as of December 11; see the sections below)
 
 - Ephesus: its spot sheet had one wrong word ("mocanons", the second half of "Nomocanons", accepted as a whole word), so by the rule none of its accepted words are applied. It needs a re-run of the pass.
 - Constantinople I and Chalcedon: below the gate after the pass (99.474% and 99.487% projected).
@@ -44,6 +44,21 @@ The archive.org OCR had no lines at all for two passages, so the December 11 tex
 ## Lost headings restored (December 13, after hosting)
 
 The builder had dropped 26 lines at the tops of pages as running heads, among them "The Nicene Creed", Canons V, VI, XVI, XVIII, and XIX, and the heading of the Seventh Council's canons. All are restored as `handFixes` with `heading`, checked on the page images, and misread headings are corrected (for example "EXCUKSUS", "THE IMPEEIAL SACRA"). The text is now 97,698 words, 197 unread (99.80%); per council 99.76%, 99.78%, 99.84%. The December 13 table above is the measurement before this.
+
+## Constantinople I, Ephesus, and Chalcedon added (December 13)
+
+| Council | Leaves | Read rate (Greek counted) | Greek words |
+|---|---|---|---|
+| First Council of Constantinople | 202 to 231 | 99.56% | 98, all read |
+| Council of Ephesus | 232 to 283 | 99.74% | 180, all read |
+| Council of Chalcedon | 284 to 337 | 99.66% | 191, all read |
+| Whole edition, six councils | | **99.74%** (486 of 186,477 unread) | **1,021, all read** |
+
+Claude did the checking on the page images; no person has proofread it.
+
+- **Verified words.** The words the December 10 two-model pass accepted for these three councils were each checked again on a crop of the page, not sampled, so Ephesus's failed spot sheet ("mocanons") no longer matters: that word was left out. Six accepted words that could not be located on a crop were also left out.
+- **Greek.** Every Greek word Unlimited-OCR-2 read on these leaves was checked against its line on the page; where Tesseract read it differently the image decided. Printed misprints are kept as printed.
+- **Canon headings.** The builder was dropping headings such as "CANON III." as library stamps (the same short capital line on three or more pages), which a volume of several councils does by nature. The spec now sets `keepRepeatedCapitals`. A few headings at the tops of pages, and Chalcedon's Canon I (swept into a footnote), are restored with `handFixes`.
 
 ## Known limits
 

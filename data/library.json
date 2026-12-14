@@ -2260,11 +2260,14 @@
       "author": "Henry R. Percival",
       "category": "Magisterium",
       "tradition": "Catholic",
-      "description": "Henry R. Percival's 1900 translation of the acts and canons of the ecumenical councils of the undivided Church, with his introductions, notes, and excursuses; this edition holds the councils that have passed the read gate so far.",
+      "description": "Henry R. Percival's 1900 translation of the acts and canons of the ecumenical councils of the undivided Church, with his introductions, notes, and excursuses; this edition holds six of the seven; the Third Council of Constantinople is not yet included.",
       "reviewStatus": "source-checked",
       "date": "1900",
       "contents": [
         "The First Council of Nicaea (325)",
+        "The First Council of Constantinople (381)",
+        "The Council of Ephesus (431)",
+        "The Council of Chalcedon (451)",
         "The Second Council of Constantinople (553)",
         "The Second Council of Nicaea (787)"
       ],
@@ -2284,11 +2287,11 @@
           "checked": "2026-12-11",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "First published in 1900 as The Seven Ecumenical Councils of the Undivided Church (A Select Library of Nicene and Post-Nicene Fathers, Second Series, vol. 14), edited by Henry R. Percival. This edition holds the sections that pass the read gate so far, each whole with Percival's introduction, extracts from the acts, canons, notes, and excursuses: the First Council of Nicaea (99.76% of words read), the Second Council of Constantinople (99.78%), and the Second Council of Nicaea (99.84%); the other councils will be added as they pass. Transcribed by Bibliotheca Catholica from the University of Illinois scan: running heads and page numbers removed, footnotes placed after their paragraphs, 71 OCR confusions repaired, 307 lines corrected against the page images, and 130 paragraphs that keep a word the OCR could not read (99.80% of words read in all). The Greek in Percival's notes was checked against the page images by an AI model, not proofread by a person; accents and breathings may still be wrong in places. Where the page sets two columns, a few clauses can sit out of order. A second OCR (Tesseract) and a third (Unlimited-OCR-2, read from its saved output) supplied lines where they read more words. Not a manual proofread.",
+          "note": "First published in 1900 as The Seven Ecumenical Councils of the Undivided Church (A Select Library of Nicene and Post-Nicene Fathers, Second Series, vol. 14), edited by Henry R. Percival. This edition holds six of the seven councils, each whole with Percival's introduction, extracts from the acts, canons, notes, and excursuses: the First Council of Nicaea (99.76% of words read), the First Council of Constantinople (99.56%), the Council of Ephesus (99.74%), the Council of Chalcedon (99.66%), the Second Council of Constantinople (99.78%), and the Second Council of Nicaea (99.84%); the Third Council of Constantinople will be added when it passes. Transcribed by Bibliotheca Catholica from the University of Illinois scan: running heads and page numbers removed, footnotes placed after their paragraphs, 195 OCR confusions repaired, 559 lines corrected against the page images, and 284 paragraphs that keep a word the OCR could not read (99.74% of words read in all). The Greek in Percival's notes was checked against the page images by an AI model, not proofread by a person; accents and breathings may still be wrong in places. Where the page sets two columns, a few clauses can sit out of order. A second OCR (Tesseract) and a third (Unlimited-OCR-2, read from its saved output) supplied lines where they read more words. Not a manual proofread.",
           "rightsBasis": "pd-date",
           "sourceTitle": "The Seven Ecumenical Councils",
           "text": "data/texts/ia-sevenecumenicalc00perc.txt",
-          "sha256": "441192634c1b99d2071bca4c3d60e83c0e2b115d780fd80ed4e2ea2f38896ff1"
+          "sha256": "6703b066a2bc9ece83bd155b7814aafd677296f7b436808e4a7a48b1ba03b615"
         }
       ]
     },

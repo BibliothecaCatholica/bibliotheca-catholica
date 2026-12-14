@@ -161,7 +161,7 @@ The checklist is [PUBLICATION-STANDARD](PUBLICATION-STANDARD.md).
 | pga-0900401 | The Return of Don Quixote | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
 | pg-70175 | The Secret of Father Brown | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
 | pg-64882 | The Servile State | · | · | · | · | · | · | yes | yes | yes | n/a | 6 |
-| ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | map | yes | yes | yes | yes | yes | yes | yes | yes | 99.80% | 0 |
+| ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | map | yes | yes | yes | yes | yes | yes | yes | yes | 99.74% | 0 |
 | pg-62680 | The Superstition of Divorce | map | yes | yes | yes | yes | yes | yes | yes | yes | n/a | 0 |
 | ia-superstitionsofs0000unse-q9f6 | The Superstitions of the Sceptic | · | · | · | · | · | · | yes | yes | yes | 99.90% | 6 |
 | pga-0900731 | The Sword of Wood | · | · | · | · | · | · | yes | yes | yes | 99.75% | 6 |

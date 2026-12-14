@@ -32315,17 +32315,17 @@
   },
   "seven-ecumenical-councils": {
    "partD": {
-    "about": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900; public domain). Three councils so far: First Nicaea, Second Constantinople, and Second Nicaea, with Percival’s notes and excursuses; the others follow as they pass the read gate. The section titles are this site’s own. The Greek in the notes was checked against the page images by an AI model, not proofread by a person.",
-    "words": 98412,
-    "minutes": 428
+    "about": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900; public domain). Six councils: First Nicaea, First Constantinople, Ephesus, Chalcedon, Second Constantinople, and Second Nicaea, with Percival’s notes and excursuses; the Third Council of Constantinople follows when it passes the read gate. The section titles are this site’s own. The Greek in the notes was checked against the page images by an AI model, not proofread by a person.",
+    "words": 188090,
+    "minutes": 818
    },
    "edition": "ia-sevenecumenicalc00perc",
    "kind": "ch",
-   "editionLine": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900), with his notes: the councils that have passed the read gate so far.",
+   "editionLine": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900), with his notes: six of the seven councils; the Third Council of Constantinople is not yet included.",
    "noun": "Section",
    "nouns": "Sections",
-   "sha256": "441192634c1b99d2071bca4c3d60e83c0e2b115d780fd80ed4e2ea2f38896ff1",
-   "blocks": 1478,
+   "sha256": "6703b066a2bc9ece83bd155b7814aafd677296f7b436808e4a7a48b1ba03b615",
+   "blocks": 2899,
    "items": [
     {
      "slug": "01-first-nicaea-historical-introduction",
@@ -32502,270 +32502,562 @@
      "firstWords": "(Hefele: Hist, of the Councils, Vol. I., pp. 328 et seqq.)"
     },
     {
-     "slug": "16-second-constantinople-introduction",
+     "slug": "16-first-constantinople-introduction",
      "num": "16",
-     "title": "Second Constantinople: Introduction",
+     "title": "First Constantinople: Introduction",
      "heading": 651,
      "start": 653,
-     "end": 682,
+     "end": 677,
      "section": 18,
-     "words": 1864,
-     "firstWords": "A.D. 553.",
+     "words": 1113,
+     "firstWords": "A.D. 381.",
      "titleBlocks": [
       652
      ]
     },
     {
-     "slug": "17-second-constantinople-sessions-i-and-vii",
+     "slug": "17-first-constantinople-the-creed-of-the-150-fathers",
      "num": "17",
-     "title": "Second Constantinople: Sessions I and VII",
-     "heading": 683,
-     "start": 684,
+     "title": "First Constantinople: The Creed of the 150 Fathers",
+     "heading": 678,
+     "start": 681,
      "end": 706,
      "section": 19,
+     "words": 1819,
+     "firstWords": "(Found in all the Collections in the Acts of the Council of",
+     "titleBlocks": [
+      679,
+      680
+     ]
+    },
+    {
+     "slug": "18-first-constantinople-the-words-and-the-son",
+     "num": "18",
+     "title": "First Constantinople: The Words “And the Son”",
+     "heading": 707,
+     "start": 709,
+     "end": 757,
+     "section": 20,
+     "words": 3353,
+     "firstWords": "The introduction into the Nicene Creed of the words \" and the",
+     "titleBlocks": [
+      708
+     ]
+    },
+    {
+     "slug": "19-first-constantinople-the-letter-to-theodosius",
+     "num": "19",
+     "title": "First Constantinople: The Letter to Theodosius",
+     "heading": 758,
+     "start": 761,
+     "end": 764,
+     "section": 21,
+     "words": 351,
+     "firstWords": "(Found in Labbe, Concilia, Tom. II., 945.)",
+     "titleBlocks": [
+      759,
+      760
+     ]
+    },
+    {
+     "slug": "20-first-constantinople-the-canons-and-canon-i",
+     "num": "20",
+     "title": "First Constantinople: The Canons and Canon I",
+     "heading": 765,
+     "start": 766,
+     "end": 782,
+     "section": 21,
+     "words": 874,
+     "firstWords": "(Hefele, History of the Councils, Vol. II., p. 351.)"
+    },
+    {
+     "slug": "21-first-constantinople-heresies-condemned-canons-ii-to-vii",
+     "num": "21",
+     "title": "First Constantinople: Heresies Condemned, Canons II to VII",
+     "heading": 783,
+     "start": 784,
+     "end": 916,
+     "section": 22,
+     "words": 9827,
+     "firstWords": "In treating of these heresies I shall invert the order of the"
+    },
+    {
+     "slug": "22-first-constantinople-authority-and-synodical-letter",
+     "num": "22",
+     "title": "First Constantinople: Authority and Synodical Letter",
+     "heading": 917,
+     "start": 918,
+     "end": 934,
+     "section": 26,
+     "words": 2657,
+     "firstWords": "(Hefele, History of the Councils, Vol. IL, pp. 370, et seqq.)"
+    },
+    {
+     "slug": "23-ephesus-introduction",
+     "num": "23",
+     "title": "Ephesus: Introduction",
+     "heading": 935,
+     "start": 937,
+     "end": 981,
+     "section": 26,
+     "words": 3170,
+     "firstWords": "A.D. 431",
+     "titleBlocks": [
+      936
+     ]
+    },
+    {
+     "slug": "24-ephesus-cyrils-letters-to-nestorius",
+     "num": "24",
+     "title": "Ephesus: Cyril’s Letters to Nestorius",
+     "heading": 982,
+     "start": 983,
+     "end": 1035,
+     "section": 28,
+     "words": 6703,
+     "firstWords": "SESSION I."
+    },
+    {
+     "slug": "25-ephesus-the-twelve-anathematisms",
+     "num": "25",
+     "title": "Ephesus: The Twelve Anathematisms",
+     "heading": 1036,
+     "start": 1038,
+     "end": 1051,
+     "section": 29,
+     "words": 530,
+     "firstWords": "{Found in St. Cyril's Opera. Migne, Pat. Grrsec, Tom. LXXVIL, Col. 110;",
+     "titleBlocks": [
+      1037
+     ]
+    },
+    {
+     "slug": "26-ephesus-the-word-theotokos",
+     "num": "26",
+     "title": "Ephesus: The Word Theotokos",
+     "heading": 1052,
+     "start": 1053,
+     "end": 1172,
+     "section": 30,
+     "words": 5963,
+     "firstWords": "There have been some who have tried to reduce all the great"
+    },
+    {
+     "slug": "27-ephesus-miracles-and-the-sentence-against-nestorius",
+     "num": "27",
+     "title": "Ephesus: Miracles and the Sentence Against Nestorius",
+     "heading": 1173,
+     "start": 1174,
+     "end": 1275,
+     "section": 33,
+     "words": 6357,
+     "firstWords": "In view of the fact that many are now presenting as if"
+    },
+    {
+     "slug": "28-ephesus-the-canons",
+     "num": "28",
+     "title": "Ephesus: The Canons",
+     "heading": 1276,
+     "start": 1278,
+     "end": 1329,
+     "section": 36,
+     "words": 2616,
+     "firstWords": "(Critical Annotations on the text will be found in Dr. Routh’s Scriptorum",
+     "titleBlocks": [
+      1277
+     ]
+    },
+    {
+     "slug": "29-ephesus-pelagianism-and-canons-v-to-viii",
+     "num": "29",
+     "title": "Ephesus: Pelagianism and Canons V to VIII",
+     "heading": 1330,
+     "start": 1331,
+     "end": 1407,
+     "section": 38,
+     "words": 4335,
+     "firstWords": "The only point which is material to the main object of this"
+    },
+    {
+     "slug": "30-ephesus-letters-and-later-decrees",
+     "num": "30",
+     "title": "Ephesus: Letters and Later Decrees",
+     "heading": 1408,
+     "start": 1411,
+     "end": 1467,
+     "section": 40,
+     "words": 4582,
+     "firstWords": "(Labbe and Cossart, Concilia, Tome III., col. 806.)",
+     "titleBlocks": [
+      1409,
+      1410
+     ]
+    },
+    {
+     "slug": "31-chalcedon-introduction",
+     "num": "31",
+     "title": "Chalcedon: Introduction",
+     "heading": 1468,
+     "start": 1470,
+     "end": 1507,
+     "section": 41,
+     "words": 1894,
+     "firstWords": "A.D. 451.",
+     "titleBlocks": [
+      1469
+     ]
+    },
+    {
+     "slug": "32-chalcedon-the-first-sessions",
+     "num": "32",
+     "title": "Chalcedon: The First Sessions",
+     "heading": 1508,
+     "start": 1509,
+     "end": 1578,
+     "section": 43,
+     "words": 4574,
+     "firstWords": "SESSION I."
+    },
+    {
+     "slug": "33-chalcedon-the-tome-of-leo",
+     "num": "33",
+     "title": "Chalcedon: The Tome of Leo",
+     "heading": 1579,
+     "start": 1580,
+     "end": 1595,
+     "section": 45,
+     "words": 4856,
+     "firstWords": "(Labbe and Cossart, Concilia, Tom. IV., col. 343; also Migne, Pat. Lot.,"
+    },
+    {
+     "slug": "34-chalcedon-the-condemnation-of-dioscorus",
+     "num": "34",
+     "title": "Chalcedon: The Condemnation of Dioscorus",
+     "heading": 1596,
+     "start": 1598,
+     "end": 1618,
+     "section": 45,
+     "words": 942,
+     "firstWords": "(Labbe and Cossart, Concilia, Tom. IV., col. 459.)",
+     "titleBlocks": [
+      1597
+     ]
+    },
+    {
+     "slug": "35-chalcedon-the-definition-of-faith",
+     "num": "35",
+     "title": "Chalcedon: The Definition of Faith",
+     "heading": 1619,
+     "start": 1620,
+     "end": 1656,
+     "section": 46,
+     "words": 2872,
+     "firstWords": "(Labbe and Cossart, Concilia, Tom. IV., col. 562.)"
+    },
+    {
+     "slug": "36-chalcedon-jerusalem-ephesus-and-nicomedia",
+     "num": "36",
+     "title": "Chalcedon: Jerusalem, Ephesus and Nicomedia",
+     "heading": 1657,
+     "start": 1659,
+     "end": 1682,
+     "section": 47,
+     "words": 968,
+     "firstWords": "SESSION VII.",
+     "titleBlocks": [
+      1658
+     ]
+    },
+    {
+     "slug": "37-chalcedon-the-canons",
+     "num": "37",
+     "title": "Chalcedon: The Canons",
+     "heading": 1683,
+     "start": 1685,
+     "end": 1988,
+     "section": 48,
+     "words": 14636,
+     "firstWords": "CANON I.",
+     "titleBlocks": [
+      1684
+     ]
+    },
+    {
+     "slug": "38-chalcedon-the-later-history-of-canon-xxviii",
+     "num": "38",
+     "title": "Chalcedon: The Later History of Canon XXVIII",
+     "heading": 1989,
+     "start": 1990,
+     "end": 2071,
+     "section": 56,
+     "words": 4686,
+     "firstWords": "Among the bishops who gave their answers at the last session to"
+    },
+    {
+     "slug": "39-second-constantinople-introduction",
+     "num": "39",
+     "title": "Second Constantinople: Introduction",
+     "heading": 2072,
+     "start": 2074,
+     "end": 2103,
+     "section": 59,
+     "words": 1864,
+     "firstWords": "A.D. 553.",
+     "titleBlocks": [
+      2073
+     ]
+    },
+    {
+     "slug": "40-second-constantinople-sessions-i-and-vii",
+     "num": "40",
+     "title": "Second Constantinople: Sessions I and VII",
+     "heading": 2104,
+     "start": 2105,
+     "end": 2127,
+     "section": 60,
      "words": 2591,
      "firstWords": "(Labbe and Cossart, Concilia, Tom. V., col. 419.)"
     },
     {
-     "slug": "18-second-constantinople-the-sentence-and-capitula",
-     "num": "18",
+     "slug": "41-second-constantinople-the-sentence-and-capitula",
+     "num": "41",
      "title": "Second Constantinople: The Sentence and Capitula",
-     "heading": 707,
-     "start": 708,
-     "end": 761,
-     "section": 20,
+     "heading": 2128,
+     "start": 2129,
+     "end": 2182,
+     "section": 60,
      "words": 7161,
      "firstWords": "(From the Acts. Collation VIII., L. and C, Cone, Tom. V., col."
     },
     {
-     "slug": "19-second-constantinople-the-anathemas-against-origen",
-     "num": "19",
+     "slug": "42-second-constantinople-the-anathemas-against-origen",
+     "num": "42",
      "title": "Second Constantinople: The Anathemas Against Origen",
-     "heading": 762,
-     "start": 763,
-     "end": 801,
-     "section": 21,
+     "heading": 2183,
+     "start": 2184,
+     "end": 2222,
+     "section": 62,
      "words": 2438,
      "firstWords": "That Origen was condemned by name in the Eleventh Canon of this"
     },
     {
-     "slug": "20-second-constantinople-justinians-anathematisms",
-     "num": "20",
+     "slug": "43-second-constantinople-justinians-anathematisms",
+     "num": "43",
      "title": "Second Constantinople: Justinian’s Anathematisms",
-     "heading": 802,
-     "start": 803,
-     "end": 806,
-     "section": 22,
+     "heading": 2223,
+     "start": 2224,
+     "end": 2227,
+     "section": 63,
      "words": 442,
      "firstWords": "(Labbe and Cossart, Concilia, Tom. v., col. G77.)"
     },
     {
-     "slug": "21-second-constantinople-pope-vigilius-confirms-the-council",
-     "num": "21",
+     "slug": "44-second-constantinople-pope-vigilius-confirms-the-council",
+     "num": "44",
      "title": "Second Constantinople: Pope Vigilius Confirms the Council",
-     "heading": 807,
-     "start": 809,
-     "end": 826,
-     "section": 23,
+     "heading": 2228,
+     "start": 2230,
+     "end": 2247,
+     "section": 63,
      "words": 1860,
      "firstWords": "HISTORICAL NOTE.",
      "titleBlocks": [
-      808
+      2229
      ]
     },
     {
-     "slug": "22-second-constantinople-after-the-council",
-     "num": "22",
+     "slug": "45-second-constantinople-after-the-council",
+     "num": "45",
      "title": "Second Constantinople: After the Council",
-     "heading": 827,
-     "start": 828,
-     "end": 831,
-     "section": 23,
+     "heading": 2248,
+     "start": 2249,
+     "end": 2252,
+     "section": 64,
      "words": 361,
      "firstWords": "Pope Vigilius died on his way home, but not until, as we"
     },
     {
-     "slug": "23-second-nicaea-introduction",
-     "num": "23",
+     "slug": "46-second-nicaea-introduction",
+     "num": "46",
      "title": "Second Nicaea: Introduction",
-     "heading": 832,
-     "start": 834,
-     "end": 902,
-     "section": 23,
+     "heading": 2253,
+     "start": 2255,
+     "end": 2323,
+     "section": 64,
      "words": 4149,
      "firstWords": "A.D. 787.",
      "titleBlocks": [
-      833
+      2254
      ]
     },
     {
-     "slug": "24-second-nicaea-the-letters-before-the-council",
-     "num": "24",
+     "slug": "47-second-nicaea-the-letters-before-the-council",
+     "num": "47",
      "title": "Second Nicaea: The Letters Before the Council",
-     "heading": 903,
-     "start": 905,
-     "end": 923,
-     "section": 25,
+     "heading": 2324,
+     "start": 2326,
+     "end": 2344,
+     "section": 66,
      "words": 2612,
      "firstWords": "{Found in Labbe and Cossart, Concilia, Tom. VII., col. 33.)",
      "titleBlocks": [
-      904
+      2325
      ]
     },
     {
-     "slug": "25-second-nicaea-sessions-i-to-iv",
-     "num": "25",
+     "slug": "48-second-nicaea-sessions-i-to-iv",
+     "num": "48",
      "title": "Second Nicaea: Sessions I to IV",
-     "heading": 924,
-     "start": 925,
-     "end": 1006,
-     "section": 26,
+     "heading": 2345,
+     "start": 2346,
+     "end": 2427,
+     "section": 67,
      "words": 6454,
      "firstWords": "(Labbe and Cossart [Certain bishops who had been led astray by the"
     },
     {
-     "slug": "26-second-nicaea-session-vi-and-the-definition-of-754",
-     "num": "26",
+     "slug": "49-second-nicaea-session-vi-and-the-definition-of-754",
+     "num": "49",
      "title": "Second Nicaea: Session VI and the Definition of 754",
-     "heading": 1007,
-     "start": 1008,
-     "end": 1051,
-     "section": 28,
+     "heading": 2428,
+     "start": 2429,
+     "end": 2472,
+     "section": 69,
      "words": 2962,
      "firstWords": "(Labbe and Cossart, Concilia, Tom. VII., col. 389.)"
     },
     {
-     "slug": "27-second-nicaea-the-council-of-754",
-     "num": "27",
+     "slug": "50-second-nicaea-the-council-of-754",
+     "num": "50",
      "title": "Second Nicaea: The Council of 754",
-     "heading": 1052,
-     "start": 1055,
-     "end": 1070,
-     "section": 30,
+     "heading": 2473,
+     "start": 2476,
+     "end": 2491,
+     "section": 70,
      "words": 1514,
      "firstWords": "A.D. 754.",
      "titleBlocks": [
-      1053,
-      1054
+      2474,
+      2475
      ]
     },
     {
-     "slug": "28-second-nicaea-the-decree",
-     "num": "28",
+     "slug": "51-second-nicaea-the-decree",
+     "num": "51",
      "title": "Second Nicaea: The Decree",
-     "heading": 1071,
-     "start": 1073,
-     "end": 1085,
-     "section": 30,
+     "heading": 2492,
+     "start": 2494,
+     "end": 2506,
+     "section": 71,
      "words": 1681,
      "firstWords": "(Found in Labbe and Cossart, Concilia. Tom. VII., col. 552.)",
      "titleBlocks": [
-      1072
+      2493
      ]
     },
     {
-     "slug": "29-second-nicaea-present-teaching-on-images",
-     "num": "29",
+     "slug": "52-second-nicaea-present-teaching-on-images",
+     "num": "52",
      "title": "Second Nicaea: Present Teaching on Images",
-     "heading": 1086,
-     "start": 1088,
-     "end": 1117,
-     "section": 31,
+     "heading": 2507,
+     "start": 2509,
+     "end": 2538,
+     "section": 71,
      "words": 2562,
      "firstWords": "To set forth the present teaching of the Latin Church upon the",
      "titleBlocks": [
-      1087
+      2508
      ]
     },
     {
-     "slug": "30-second-nicaea-the-canons",
-     "num": "30",
+     "slug": "53-second-nicaea-the-canons",
+     "num": "53",
      "title": "Second Nicaea: The Canons",
-     "heading": 1118,
-     "start": 1120,
-     "end": 1361,
-     "section": 31,
+     "heading": 2539,
+     "start": 2541,
+     "end": 2782,
+     "section": 72,
      "words": 10230,
      "firstWords": "CANON I.",
      "titleBlocks": [
-      1119
+      2540
      ]
     },
     {
-     "slug": "31-second-nicaea-the-letter-to-the-emperor-and-empress",
-     "num": "31",
+     "slug": "54-second-nicaea-the-letter-to-the-emperor-and-empress",
+     "num": "54",
      "title": "Second Nicaea: The Letter to the Emperor and Empress",
-     "heading": 1362,
-     "start": 1363,
-     "end": 1372,
-     "section": 38,
+     "heading": 2783,
+     "start": 2784,
+     "end": 2793,
+     "section": 79,
      "words": 2562,
      "firstWords": "(Labbe and Cossart, Concilia, Tom. VIL., col. 577.)"
     },
     {
-     "slug": "32-second-nicaea-the-letters-of-gregory-ii",
-     "num": "32",
+     "slug": "55-second-nicaea-the-letters-of-gregory-ii",
+     "num": "55",
      "title": "Second Nicaea: The Letters of Gregory II",
-     "heading": 1373,
-     "start": 1375,
-     "end": 1379,
-     "section": 39,
+     "heading": 2794,
+     "start": 2796,
+     "end": 2800,
+     "section": 79,
      "words": 501,
      "firstWords": "(J. B. Bury, Appendix 14 to Vol. V. of his edition of",
      "titleBlocks": [
-      1374
+      2795
      ]
     },
     {
-     "slug": "33-second-nicaea-the-reception-of-the-council",
-     "num": "33",
+     "slug": "56-second-nicaea-the-reception-of-the-council",
+     "num": "56",
      "title": "Second Nicaea: The Reception of the Council",
-     "heading": 1380,
-     "start": 1381,
-     "end": 1391,
-     "section": 39,
+     "heading": 2801,
+     "start": 2802,
+     "end": 2812,
+     "section": 80,
      "words": 1197,
      "firstWords": "The reception of the Seventh Council in the East was practically universal."
     },
     {
-     "slug": "34-second-nicaea-the-caroline-books",
-     "num": "34",
+     "slug": "57-second-nicaea-the-caroline-books",
+     "num": "57",
      "title": "Second Nicaea: The Caroline Books",
-     "heading": 1392,
-     "start": 1393,
-     "end": 1441,
-     "section": 39,
+     "heading": 2813,
+     "start": 2814,
+     "end": 2862,
+     "section": 80,
      "words": 3927,
      "firstWords": "I. Authorship of the Caroline Books."
     },
     {
-     "slug": "35-second-nicaea-frankfort-and-paris",
-     "num": "35",
+     "slug": "58-second-nicaea-frankfort-and-paris",
+     "num": "58",
      "title": "Second Nicaea: Frankfort and Paris",
-     "heading": 1442,
-     "start": 1443,
-     "end": 1466,
-     "section": 41,
+     "heading": 2863,
+     "start": 2864,
+     "end": 2887,
+     "section": 81,
      "words": 1890,
      "firstWords": "It has been commonly represented that the Council of Frankfort, which was"
     },
     {
-     "slug": "36-second-nicaea-the-so-called-eighth-council",
-     "num": "36",
+     "slug": "59-second-nicaea-the-so-called-eighth-council",
+     "num": "59",
      "title": "Second Nicaea: The So-Called Eighth Council",
-     "heading": 1467,
-     "start": 1469,
-     "end": 1476,
-     "section": 41,
+     "heading": 2888,
+     "start": 2890,
+     "end": 2897,
+     "section": 82,
      "words": 616,
      "firstWords": "Whatever may be the final verdict of history with regard to the",
      "titleBlocks": [
-      1468
+      2889
      ]
     }
    ],
    "structure": {
-    "sha256": "441192634c1b99d2071bca4c3d60e83c0e2b115d780fd80ed4e2ea2f38896ff1",
+    "sha256": "6703b066a2bc9ece83bd155b7814aafd677296f7b436808e4a7a48b1ba03b615",
     "source": "data/structured/seven-ecumenical-councils-ia-sevenecumenicalc00perc.json",
     "roles": [
      [
@@ -32849,123 +33141,275 @@
       "heading"
      ],
      [
-      683,
+      678,
       "chapter"
+     ],
+     [
+      679,
+      "heading"
+     ],
+     [
+      680,
+      "heading"
      ],
      [
       707,
       "chapter"
      ],
      [
-      762,
-      "chapter"
-     ],
-     [
-      802,
-      "chapter"
-     ],
-     [
-      807,
-      "chapter"
-     ],
-     [
-      808,
+      708,
       "heading"
      ],
      [
-      827,
+      758,
       "chapter"
      ],
      [
-      832,
-      "chapter"
-     ],
-     [
-      833,
+      759,
       "heading"
      ],
      [
-      903,
-      "chapter"
-     ],
-     [
-      904,
+      760,
       "heading"
      ],
      [
-      924,
+      765,
       "chapter"
      ],
      [
-      1007,
+      783,
       "chapter"
+     ],
+     [
+      917,
+      "chapter"
+     ],
+     [
+      935,
+      "chapter"
+     ],
+     [
+      936,
+      "heading"
+     ],
+     [
+      982,
+      "chapter"
+     ],
+     [
+      1036,
+      "chapter"
+     ],
+     [
+      1037,
+      "heading"
      ],
      [
       1052,
       "chapter"
      ],
      [
-      1053,
+      1173,
+      "chapter"
+     ],
+     [
+      1276,
+      "chapter"
+     ],
+     [
+      1277,
       "heading"
      ],
      [
-      1054,
+      1330,
+      "chapter"
+     ],
+     [
+      1408,
+      "chapter"
+     ],
+     [
+      1409,
       "heading"
      ],
      [
-      1071,
-      "chapter"
-     ],
-     [
-      1072,
+      1410,
       "heading"
-     ],
-     [
-      1086,
-      "chapter"
-     ],
-     [
-      1087,
-      "heading"
-     ],
-     [
-      1118,
-      "chapter"
-     ],
-     [
-      1119,
-      "heading"
-     ],
-     [
-      1362,
-      "chapter"
-     ],
-     [
-      1373,
-      "chapter"
-     ],
-     [
-      1374,
-      "heading"
-     ],
-     [
-      1380,
-      "chapter"
-     ],
-     [
-      1392,
-      "chapter"
-     ],
-     [
-      1442,
-      "chapter"
-     ],
-     [
-      1467,
-      "chapter"
      ],
      [
       1468,
+      "chapter"
+     ],
+     [
+      1469,
+      "heading"
+     ],
+     [
+      1508,
+      "chapter"
+     ],
+     [
+      1579,
+      "chapter"
+     ],
+     [
+      1596,
+      "chapter"
+     ],
+     [
+      1597,
+      "heading"
+     ],
+     [
+      1619,
+      "chapter"
+     ],
+     [
+      1657,
+      "chapter"
+     ],
+     [
+      1658,
+      "heading"
+     ],
+     [
+      1683,
+      "chapter"
+     ],
+     [
+      1684,
+      "heading"
+     ],
+     [
+      1989,
+      "chapter"
+     ],
+     [
+      2072,
+      "chapter"
+     ],
+     [
+      2073,
+      "heading"
+     ],
+     [
+      2104,
+      "chapter"
+     ],
+     [
+      2128,
+      "chapter"
+     ],
+     [
+      2183,
+      "chapter"
+     ],
+     [
+      2223,
+      "chapter"
+     ],
+     [
+      2228,
+      "chapter"
+     ],
+     [
+      2229,
+      "heading"
+     ],
+     [
+      2248,
+      "chapter"
+     ],
+     [
+      2253,
+      "chapter"
+     ],
+     [
+      2254,
+      "heading"
+     ],
+     [
+      2324,
+      "chapter"
+     ],
+     [
+      2325,
+      "heading"
+     ],
+     [
+      2345,
+      "chapter"
+     ],
+     [
+      2428,
+      "chapter"
+     ],
+     [
+      2473,
+      "chapter"
+     ],
+     [
+      2474,
+      "heading"
+     ],
+     [
+      2475,
+      "heading"
+     ],
+     [
+      2492,
+      "chapter"
+     ],
+     [
+      2493,
+      "heading"
+     ],
+     [
+      2507,
+      "chapter"
+     ],
+     [
+      2508,
+      "heading"
+     ],
+     [
+      2539,
+      "chapter"
+     ],
+     [
+      2540,
+      "heading"
+     ],
+     [
+      2783,
+      "chapter"
+     ],
+     [
+      2794,
+      "chapter"
+     ],
+     [
+      2795,
+      "heading"
+     ],
+     [
+      2801,
+      "chapter"
+     ],
+     [
+      2813,
+      "chapter"
+     ],
+     [
+      2863,
+      "chapter"
+     ],
+     [
+      2888,
+      "chapter"
+     ],
+     [
+      2889,
       "heading"
      ]
     ],

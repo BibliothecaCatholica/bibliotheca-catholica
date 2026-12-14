@@ -8,6 +8,14 @@
 - **Model test:** on 159 lines from four scans checked by eye, right / wrong / declined: `lfm3-vision` 154 / 3 / 2, `gemma4:12b` 149 / 9 / 1.
 - **Language lists:** the new words are filed in `tools/lexicon/sources/languages.json`. The filing was done by `gemma4:12b` and was not checked word by word; it has no part in the score.
 
+## Blocked: printed page 1 is not in the scan (December 13, 2026)
+
+**Not hosted, and not to be hosted from this scan.** `saintteresaofavi00wals` goes from the half title straight to printed page 2, which opens mid-sentence, so the first page of Chapter I is missing. The Internet Archive's page list and OCR both show this. A complete scan of the 1943 printing, or a photograph of page 1 from a copy, is needed; no words may be taken from another edition.
+
+Also measured: with the cached Unlimited-OCR-2 reading, 99.59% before any hand work, and 99.77% with the accent and n-tilde fixes saved in `accent-fixes.json`.
+
+Still to do once page 1 is found: the drop-capital first letter of each chapter opening, the Chapter VI opening line, the title page debris, the garbled table of contents, running heads left in the text, and the rest of the page-continuity check (two extra unnumbered leaves before printed pages 147, 307 and 467 look like plates; confirm).
+
 ## Before hosting
 
 - The 696 unread words include real misreads, above all ñ read as "fi" (Dofia for Doña). These need hand fixes.

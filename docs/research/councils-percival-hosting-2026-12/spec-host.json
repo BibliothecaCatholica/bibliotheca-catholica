@@ -38,6 +38,10 @@
     364
    ],
    [
+    366,
+    395
+   ],
+   [
     562,
     628
    ]
@@ -649,12 +653,14 @@
    "Ρώμης",
    "Σωτῆρος",
    "Τοῦ",
+   "Τρόυλλῳ",
    "Τὸ",
    "Υἱοῦ",
    "Χριστοτόκον",
    "Χριστὸν",
    "αληθίνον",
    "αρχεῖα",
+   "αἱρέσεως",
    "αἴτιον",
    "αἵματος",
    "αἷμα",
@@ -667,6 +673,7 @@
    "βαθμοῦ",
    "βαπτιζόμενοι",
    "βασιλεῖ",
+   "βεβαιωτὴν",
    "βεβαιῶσαι",
    "βενεφικίοις",
    "βιασάμενος",
@@ -701,6 +708,7 @@
    "δευτέρα",
    "δημιουργός",
    "δι",
+   "διάθεσιν",
    "διάκονος",
    "διακονισσῶν",
    "διακόνισσαι",
@@ -712,6 +720,7 @@
    "δουλείας",
    "δουλεύω",
    "δουλικῶς",
+   "δυνάμει",
    "δυσγενῶν",
    "δύο",
    "δὲ",
@@ -734,11 +743,14 @@
    "εὐχαριστίας",
    "εὐχαριστηθεῖσα",
    "εὐχαῖς",
+   "ζώνη",
    "ηθὲν",
    "θέντα",
    "θεάνδρωτος",
+   "θείου",
    "θείως",
    "θεμέλιος",
+   "θεολογίας",
    "θεοφόρος",
    "θεσμοῦ",
    "θεωρίᾳ",
@@ -763,6 +775,7 @@
    "κανόσι",
    "κανών",
    "κανὼν",
+   "κατ",
    "κατάστασιν",
    "κατα",
    "καταγώγια",
@@ -800,8 +813,10 @@
    "λατρεύειν",
    "λατρεύσεις",
    "λατρεύω",
+   "λεγσμένῳ",
    "λογικὴ",
    "λόγον",
+   "λόγῳ",
    "λῃστρικὴ",
    "μένον",
    "μέρος",
@@ -823,6 +838,7 @@
    "μονογένης",
    "μονογο",
    "μονογονοῦς",
+   "μορφὴ",
    "μου",
    "μόνος",
    "μόνῃ",
@@ -845,6 +861,7 @@
    "οἰκονομίαν",
    "οἰκονομεῖν",
    "οἰκονομικὴν",
+   "οἰκονομκῆς",
    "οἰκουμενική",
    "οἱ",
    "οὐ",
@@ -853,15 +870,18 @@
    "οὐσία",
    "οὐσίαν",
    "οὐσίας",
+   "οὕτω",
    "οὗτος",
    "π",
    "πάθος",
    "πάλαι",
    "πάλιν",
+   "πάντα",
    "πάντων",
    "πάπας",
    "πίστιν",
    "παθήματα",
+   "παλατίου",
    "παράγω",
    "παρέδωκε",
    "παραγωγή",
@@ -935,6 +955,7 @@
    "προχειρίζειν",
    "προϊόντος",
    "πρωτεῖα",
+   "πρόεδρον",
    "πρόσωπον",
    "πρότερον",
    "πρώτην",
@@ -952,10 +973,12 @@
    "σάρξ",
    "σαρκικῶς",
    "σαρκοφόρος",
+   "σεκρέτω",
    "σκυνέω",
    "σκύνησις",
    "σου",
    "στοιχεῖ",
+   "στοιχοῦσι",
    "στρατεία",
    "στρατείαν",
    "στρατείας",
@@ -969,6 +992,7 @@
    "συμβασιλεύων",
    "συνάπτω",
    "συνάφεια",
+   "συναιρέτην",
    "συναιτοῦντες",
    "συναφείας",
    "συνείσακτος",
@@ -989,6 +1013,7 @@
    "σύγκλητος",
    "σύμβολον",
    "σύμφωνον",
+   "σύνδρομον",
    "σύνοδος",
    "σώματος",
    "σῶμά",
@@ -1012,6 +1037,7 @@
    "τον",
    "τοσούτον",
    "τούτεστι",
+   "τούτοις",
    "τοὺς",
    "τοῖς",
    "τοῦ",
@@ -1046,6 +1072,7 @@
    "φιλονεικίαν",
    "φυσικήν",
    "φυσικὴν",
+   "φυσικῶς",
    "φωνάς",
    "φωναί",
    "φωνᾶς",
@@ -1101,7 +1128,9 @@
    "ἀναγνώστέον",
    "ἀναγνώστας",
    "ἀναληφθέντα",
+   "ἀναστροφῆς",
    "ἀναφορὰν",
+   "ἀναφορᾶς",
    "ἀνθρωποτόκον",
    "ἀνθρωπόθεος",
    "ἀντιμένσια",
@@ -1110,6 +1139,7 @@
    "ἀποδέχεσθαι",
    "ἀποκατάστασις",
    "ἀποστολικῆς",
+   "ἀπρόσκοπος",
    "ἀπψυγείσας",
    "ἀπό",
    "ἀργύριον",
@@ -1150,6 +1180,7 @@
    "ἐκφῆναι",
    "ἐλάτρευσεν",
    "ἐματαιώθη",
+   "ἐμὴν",
    "ἐν",
    "ἐνανθρώπησις",
    "ἐναργῶς",
@@ -1230,9 +1261,11 @@
    "ὁμόβιος",
    "ὁμόφυλος",
    "ὂν",
+   "ὅλης",
    "ὅλως",
    "ὅρον",
    "ὅρος",
+   "ὅρῳ",
    "ὅτε",
    "ὑμῖν",
    "ὑπερφυὴς",
@@ -4040,6 +4073,114 @@
     "page": null,
     "ocr": "as being the persona (a's irpoa-m-ov) of God the",
     "reading": "as being the persona (εἰς πρόσωπον) of God the"
+   },
+   {
+    "leaf": 367,
+    "page": null,
+    "ocr": "imperial palace; which, the Acts tell us, was called Trullo (ἐν τῷ σκερέτω τοῦ θείου παλατίου,",
+    "reading": "imperial palace; which, the Acts tell us, was called Trullo (ἐν τῳ σεκρέτω τοῦ θείου παλατίου,"
+   },
+   {
+    "leaf": 367,
+    "page": null,
+    "ocr": "TQ ovra Aeyop.évo 'ToóvAXo).",
+    "reading": "τῳ οὕτω λεγσμένῳ Τρόυλλῳ)."
+   },
+   {
+    "leaf": 368,
+    "page": null,
+    "ocr": "suggestion (ava<f>op&s, suggestione) as well as",
+    "reading": "suggestion (ἀναφορᾶς, suggestione) as well as"
+   },
+   {
+    "leaf": 374,
+    "page": null,
+    "ocr": "> Meo aftectu : icar' e^v SiaSea-u-.",
+    "reading": "> Meo affectu : κατ’ ἐμὴν διάθεσιν."
+   },
+   {
+    "leaf": 377,
+    "page": null,
+    "ocr": "^uo-(Kois) ; for what things the Father doeth",
+    "reading": "φυσικῶς) ; for what things the Father doeth"
+   },
+   {
+    "leaf": 377,
+    "page": null,
+    "ocr": "(d7r/Doo-K07ros) of the natures which are joined",
+    "reading": "(ἀπρόσκοπος) of the natures which are joined"
+   },
+   {
+    "leaf": 383,
+    "page": null,
+    "ocr": "(el cTovyodor TH Svvapet) of the suggestions",
+    "reading": "(εἰ στοιχοῦσι τῇ δυνάμει) of the suggestions"
+   },
+   {
+    "leaf": 386,
+    "page": null,
+    "ocr": "asserts as follows : \" For each form (iiopfyrj)",
+    "reading": "asserts as follows : \" For each form (μορφὴ)"
+   },
+   {
+    "leaf": 386,
+    "page": null,
+    "ocr": "ure (opa> Te real Xo7<w), so also his human will,",
+    "reading": "ure (ὅρῳ τε καὶ λόγῳ), so also his human will,"
+   },
+   {
+    "leaf": 387,
+    "page": null,
+    "ocr": "the whole of his economic conversation (81",
+    "reading": "the whole of his economic conversation (δι’"
+   },
+   {
+    "leaf": 387,
+    "page": null,
+    "ocr": "0A/J75 avrov t»}9 oiKovofiKrj'i ava<TTpo<f>r}<;), and",
+    "reading": "ὅλης αὐτοῦ τῆς οἰκονομκῆς ἀναστροφῆς), and"
+   },
+   {
+    "leaf": 388,
+    "page": null,
+    "ocr": "them Honorius, who was the ruler (πρόεδρον)",
+    "reading": "them Honorius, who was the ruler (πρόεδρον)"
+   },
+   {
+    "leaf": 389,
+    "page": null,
+    "ocr": "word (SeoXoybas). For the ancient city of",
+    "reading": "word (θεολογίας). For the ancient city of"
+   },
+   {
+    "leaf": 390,
+    "page": null,
+    "ocr": "Secretum of the imperial (θεῖον, sacri)",
+    "reading": "Secretum of the imperial (θείου, sacri)"
+   },
+   {
+    "leaf": 394,
+    "page": null,
+    "ocr": "thing, and confirmed the heresy (τὸν κατὰ",
+    "reading": "thing, and confirmed the heresy (τὸν κατὰ πάντα"
+   },
+   {
+    "leaf": 394,
+    "page": null,
+    "ocr": "Ta TOUTOIs Guvaipérny kai oUrdpopov Kat BeBawrjv",
+    "reading": "τούτοις συναιρέτην καὶ σύνδρομον καὶ βεβαιωτὴν"
+   },
+   {
+    "leaf": 394,
+    "page": null,
+    "ocr": "rys atpe(rem) further, Cyrus, etc, and ordained",
+    "reading": "τῆς αἱρέσεως) further, Cyrus, etc, and ordained"
+   },
+   {
+    "leaf": 394,
+    "page": null,
+    "ocr": "girdle \\m>n)\\ if a private person, banished",
+    "reading": "girdle (ζώνη); if a private person, banished"
    },
    {
     "leaf": 562,

@@ -54,10 +54,10 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `editionCredit` for 39 Gutenberg editions whose words agree with a dated scan (95% or better, year read from the page image; run record `docs/research/our-editions-printings-2026-12/`). Wording: "prepared from Project Gutenberg #N and checked against the printing (...)". Bytes and the PG licence are unchanged. 18 not found and 5 undated printings stay uncredited; stripping Gutenberg references (new -r2 editions) is the next batch.
 
-### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, six of seven (#261, #302, and this one)
+### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, all seven (#261, #302, #305, and this one)
 
-- One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,021 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
-- Open: Constantinople III (leaf 378 needs an OCR-2 run); a human proofread of the Greek.
+- One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,067 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
+- Open: a human proofread of the Greek.
 
 ## Open items
 

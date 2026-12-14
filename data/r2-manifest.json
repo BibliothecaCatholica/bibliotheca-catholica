@@ -4172,7 +4172,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/confessions-pg-3296.92288532c43d.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-11",
+      "batch": "batch-1",
+      "bytes": 669280,
+      "sha256": "92288532c43d0d38bba1c55d33093ea9104f5fc5c402acfb61d7dced0461ceeb",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -4855,48 +4861,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "ia-sevenecumenicalc00perc",
-    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c.epub"
-   },
-   "fringe": false,
-   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c",
-   "title": "The Seven Ecumenical Councils",
-   "author": "Henry R. Percival",
-   "year": 1900,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-sevenecumenicalc00perc (data/library.json)",
-   "readGate": "hosted",
-   "workId": "seven-ecumenical-councils",
-   "editionId": "ia-sevenecumenicalc00perc",
-   "hostedEditionId": "ia-sevenecumenicalc00perc",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c.epub",
-     "bytes": 1195204,
-     "sha256": "60eae1c6618c5f3859f50e8418af6b625897cf356e42b7dbe4dcfeaeda9038e7",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c.epub",
-     "upload": {
-      "at": "2026-12-14",
-      "batch": "batch-1",
-      "bytes": 1195204,
-      "sha256": "60eae1c6618c5f3859f50e8418af6b625897cf356e42b7dbe4dcfeaeda9038e7",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 113,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "pg-72411",
     "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411.290cfb9b54bc.epub"
    },
@@ -4927,6 +4891,48 @@
       "batch": "batch-1",
       "bytes": 1276485,
       "sha256": "290cfb9b54bc50250a125f0c6fb8ad640be71f9375e16444ff7abd03cd72e19f",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 113,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-sevenecumenicalc00perc",
+    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub"
+   },
+   "fringe": false,
+   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07",
+   "title": "The Seven Ecumenical Councils",
+   "author": "Henry R. Percival",
+   "year": 1900,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-sevenecumenicalc00perc (data/library.json)",
+   "readGate": "hosted",
+   "workId": "seven-ecumenical-councils",
+   "editionId": "ia-sevenecumenicalc00perc",
+   "hostedEditionId": "ia-sevenecumenicalc00perc",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
+     "bytes": 1303603,
+     "sha256": "495792ef9a07ac6062633f7ba192ee7a898545723440d96d9f0ffebe51a0b3cc",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
+     "upload": {
+      "at": "2026-12-14",
+      "batch": "batch-1",
+      "bytes": 1303603,
+      "sha256": "495792ef9a07ac6062633f7ba192ee7a898545723440d96d9f0ffebe51a0b3cc",
       "verified": true
      }
     }
@@ -8582,8 +8588,8 @@
     "betrothed-pg-35155-r2.82b215c4a291",
     "bede-ecclesiastical-history-pg-38326.a2044078a35f",
     "life-of-teresa-pg-8120.4173291b1880",
-    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.60eae1c6618c",
     "glories-of-mary-pg-72411.290cfb9b54bc",
+    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07",
     "pga-0500731",
     "ia-queenofsevenswor0000ches",
     "ia-imitationchrist07thomgoog",
@@ -8614,7 +8620,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1505956725
+   "bytes": 1506065124
   },
   "batch-2": {
    "items": [

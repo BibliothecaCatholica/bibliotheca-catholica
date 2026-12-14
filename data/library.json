@@ -297,8 +297,32 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-52057-r2",
+          "label": "Bibliotheca Catholica edition (New York: Benziger Brothers, 1887)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-52057-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "McMahon, Ella"
+            },
+            {
+              "role": "editor",
+              "name": "Ramière, Henri, 1821-1884"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Ella McMahon translation. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Abandonment; or, Absolute Surrender to Divine Providence",
+          "access": "full-text",
+          "text": "data/texts/pg-52057-r2.txt",
+          "sha256": "c75040a3abc94d7be89bcc29b0206fe82b99b0d95325a1bdcb59fedadc1564f1",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Benziger Brothers, 1887)"
+        },
+        {
           "id": "pg-52057",
-          "label": "Project Gutenberg #52057",
+          "label": "Project Gutenberg #52057 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/52057",
           "language": "English",
           "contributors": [
@@ -319,7 +343,11 @@
           "access": "full-text",
           "text": "data/texts/pg-52057.txt",
           "sha256": "6c157eaaae913f11e814d61bc78c303f44644c535456acfdb0fadfa30f5c2b23",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #52057 and checked against the printing (New York: Benziger Brothers, 1887)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-52057-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -384,8 +412,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-19690-r2",
+          "label": "Bibliotheca Catholica edition (London; Edinburgh; Glasgow; New York; Toronto; Melbourne; Bombay: Henry Frowde, Oxford University Press, 1913)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-19690-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Apologia pro vita sua",
+          "access": "full-text",
+          "text": "data/texts/pg-19690-r2.txt",
+          "sha256": "94dd6e37cc92bd286db3b21ff2abc561400a511b4305a93b1180920274f3cbf7",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; Edinburgh; Glasgow; New York; Toronto; Melbourne; Bombay: Henry Frowde, Oxford University Press, 1913)"
+        },
+        {
           "id": "pg-19690",
-          "label": "Project Gutenberg #19690",
+          "label": "Project Gutenberg #19690 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/19690",
           "language": "English",
           "contributors": [],
@@ -397,7 +440,11 @@
           "access": "full-text",
           "text": "data/texts/pg-19690.txt",
           "sha256": "d8a2fc8705c87c8add062db52d44c040943edde25ea14e8ee9d92037b60cf09f",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #19690 and checked against the printing (London; Edinburgh; Glasgow; New York; Toronto; Melbourne; Bombay: Henry Frowde, Oxford University Press, 1913)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-19690-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -412,8 +459,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-34022-r2",
+          "label": "Bibliotheca Catholica edition (London: Burns, Oates & Co., 1874)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-34022-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "An Essay in Aid of a Grammar of Assent",
+          "access": "full-text",
+          "text": "data/texts/pg-34022-r2.txt",
+          "sha256": "d08352c383696aab4b222e1b05fbfc64a3759b24a1c16ec2c5a51a3d79690251",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Burns, Oates & Co., 1874)"
+        },
+        {
           "id": "pg-34022",
-          "label": "Project Gutenberg #34022",
+          "label": "Project Gutenberg #34022 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/34022",
           "language": "English",
           "contributors": [],
@@ -425,7 +487,11 @@
           "access": "full-text",
           "text": "data/texts/pg-34022.txt",
           "sha256": "73b8afc2096161cb1b45cc78cde11f459a29826674d8d4d1f3e5bb7a433ce241",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #34022 and checked against the printing (London: Burns, Oates & Co., 1874)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-34022-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -467,8 +533,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-24526-r2",
+          "label": "Bibliotheca Catholica edition (London; New York; Bombay: Longmans, Green and Co., 1905)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-24526-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Idea of a University Defined and Illustrated In Nine Discourses Delivered to the Catholics of Dublin",
+          "access": "full-text",
+          "text": "data/texts/pg-24526-r2.txt",
+          "sha256": "e78dc47822b556451842d7afec2440877b9117fca9371803b7fa63e9fa41366b",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York; Bombay: Longmans, Green and Co., 1905)"
+        },
+        {
           "id": "pg-24526",
-          "label": "Project Gutenberg #24526",
+          "label": "Project Gutenberg #24526 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/24526",
           "language": "English",
           "contributors": [],
@@ -480,7 +561,11 @@
           "access": "full-text",
           "text": "data/texts/pg-24526.txt",
           "sha256": "811ebda414dcefd9664c6b845d60aa773a9f91f7a74e3adb678c47041dc02bcd",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #24526 and checked against the printing (London; New York; Bombay: Longmans, Green and Co., 1905)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-24526-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -559,8 +644,24 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-65688-r2",
+          "label": "Bibliotheca Catholica edition (London: Hodder and Stoughton Limited, 1928)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-65688-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1925. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Everlasting Man",
+          "access": "full-text",
+          "text": "data/texts/pg-65688-r2.txt",
+          "sha256": "9ac6dd6913b6cb4e998921c4b56df1f654d427abecc21fd9028d1a4687109c6b",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Hodder and Stoughton Limited, 1928)"
+        },
+        {
           "id": "pg-65688",
-          "label": "Project Gutenberg #65688",
+          "label": "Project Gutenberg #65688 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/65688",
           "language": "English",
           "contributors": [],
@@ -573,7 +674,11 @@
           "text": "data/texts/pg-65688.txt",
           "sha256": "acd5ff3cb765b1a0d203cbea0afb599bde1d94c2cd2c75d0ea369d701c64d25c",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #65688 and checked against the printing (London: Hodder and Stoughton Limited, 1928)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-65688-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -588,8 +693,24 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-204-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1911)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-204-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1911. This is the first Father Brown collection, not the complete stories. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The innocence of Father Brown",
+          "access": "full-text",
+          "text": "data/texts/pg-204-r2.txt",
+          "sha256": "1a328e962c5e3637a565b30453a53183c8a7b5d78debe4eb703f628223ea4b21",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1911)"
+        },
+        {
           "id": "pg-204",
-          "label": "Project Gutenberg #204",
+          "label": "Project Gutenberg #204 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/204",
           "language": "English",
           "contributors": [],
@@ -602,7 +723,11 @@
           "text": "data/texts/pg-204.txt",
           "sha256": "77ef9c0c42a6800c5436d8adf3c7d55fab99039bc4c902b3e4d2daae328c120f",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #204 and checked against the printing (New York: John Lane Company, 1911)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-204-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -617,8 +742,24 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-1695-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1910)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1695-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1908. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Man Who Was Thursday: A Nightmare",
+          "access": "full-text",
+          "text": "data/texts/pg-1695-r2.txt",
+          "sha256": "d46e8c74860f625f249e05d8e90c2b69fda177e3b76a3a43b3da3df9ac3cb81c",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1910)"
+        },
+        {
           "id": "pg-1695",
-          "label": "Project Gutenberg #1695",
+          "label": "Project Gutenberg #1695 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1695",
           "language": "English",
           "contributors": [],
@@ -631,7 +772,11 @@
           "text": "data/texts/pg-1695.txt",
           "sha256": "16fde29acf764ba5742fd5db8833f424b6b89c0f6e282d518f6c626006faf6e1",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #1695 and checked against the printing (New York: Dodd, Mead and Company, 1910)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-1695-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -674,8 +819,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-8442-r2",
+          "label": "Bibliotheca Catholica edition (New York: The Paulist Press, 1921)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-8442-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "This volume does not contain The Path to Rome. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Europe and the Faith \"Sine auctoritate nulla vita\"",
+          "access": "full-text",
+          "text": "data/texts/pg-8442-r2.txt",
+          "sha256": "b19157b18c59301ecd6d6e395a19b5960ab3fc740aa28cc70524a2aad56ca8f3",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: The Paulist Press, 1921)"
+        },
+        {
           "id": "pg-8442",
-          "label": "Project Gutenberg #8442",
+          "label": "Project Gutenberg #8442 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/8442",
           "language": "English",
           "contributors": [],
@@ -687,7 +847,11 @@
           "access": "full-text",
           "text": "data/texts/pg-8442.txt",
           "sha256": "c3f1d47684156b7dd45fee731eff572c81266d851906eaa0c668c30aefc1d01f",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #8442 and checked against the printing (New York: The Paulist Press, 1921)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-8442-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -735,8 +899,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-35155-r2",
+          "label": "Bibliotheca Catholica edition (London: Richard Bentley, 1834)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-35155-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Betrothed From the Italian of Alessandro Manzoni",
+          "access": "full-text",
+          "text": "data/texts/pg-35155-r2.txt",
+          "sha256": "c984742ac34ebacbc57c276a3d76129a292832f4aef00fdcaa8489e531f28eef",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Richard Bentley, 1834)"
+        },
+        {
           "id": "pg-35155",
-          "label": "Project Gutenberg #35155",
+          "label": "Project Gutenberg #35155 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/35155",
           "language": "English",
           "contributors": [],
@@ -748,7 +927,11 @@
           "access": "full-text",
           "text": "data/texts/pg-35155.txt",
           "sha256": "8294b2a37ed541d3a2935d524e5b1aa89ee57270388c3aec29afeff04cc1440c",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #35155 and checked against the printing (London: Richard Bentley, 1834)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-35155-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -763,8 +946,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-14021-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1908)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14021-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Lord of the World",
+          "access": "full-text",
+          "text": "data/texts/pg-14021-r2.txt",
+          "sha256": "2f597f5b288424dc7f1bc1f55994bf15b882b4bc16cb6dbfccfc65b9fcdaf24e",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1908)"
+        },
+        {
           "id": "pg-14021",
-          "label": "Project Gutenberg #14021",
+          "label": "Project Gutenberg #14021 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14021",
           "language": "English",
           "contributors": [],
@@ -776,7 +974,11 @@
           "access": "full-text",
           "text": "data/texts/pg-14021.txt",
           "sha256": "ce5924e44c9d50a3a4857ab9436ae7085c50b3b97885abd6f277d67e6171cc82",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #14021 and checked against the printing (New York: Dodd, Mead and Company, 1908)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-14021-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -791,8 +993,23 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-15992-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1912)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-15992-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Come Rack! Come Rope!",
+          "access": "full-text",
+          "text": "data/texts/pg-15992-r2.txt",
+          "sha256": "c4e38b0d70840845adc6e74b7950056119bb4cffd7024312f6e645ac4728a4b1",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1912)"
+        },
+        {
           "id": "pg-15992",
-          "label": "Project Gutenberg #15992",
+          "label": "Project Gutenberg #15992 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/15992",
           "language": "English",
           "contributors": [],
@@ -804,7 +1021,11 @@
           "access": "full-text",
           "text": "data/texts/pg-15992.txt",
           "sha256": "9f4ef8e78e743f6e52a35bdf8cd41d9e72caf32e328a80f565d67e4c7f4d9352",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #15992 and checked against the printing (New York: Dodd, Mead and Company, 1912)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-15992-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -853,8 +1074,24 @@
       "date": "1905",
       "editions": [
         {
+          "id": "pg-470-r2",
+          "label": "Bibliotheca Catholica edition (London; New York: John Lane, The Bodley Head; John Lane Company, 1919)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-470-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1905 (John Lane). Gutenberg's transcription states it follows the twelfth edition, John Lane Company, New York, 1919. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Heretics",
+          "access": "full-text",
+          "text": "data/texts/pg-470-r2.txt",
+          "sha256": "8e9490e7b5e2fcbced026055a2407eefec51256dcc4be269c751b9b8b5f6fa95",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York: John Lane, The Bodley Head; John Lane Company, 1919)"
+        },
+        {
           "id": "pg-470",
-          "label": "Project Gutenberg #470",
+          "label": "Project Gutenberg #470 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/470",
           "language": "English",
           "contributors": [],
@@ -867,7 +1104,11 @@
           "text": "data/texts/pg-470.txt",
           "sha256": "291fb27d68c0cfca7523032a42d57a743e62a6e58faf9cc728f78ef748703829",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #470 and checked against the printing (London; New York: John Lane, The Bodley Head; John Lane Company, 1919)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-470-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -884,8 +1125,24 @@
       "date": "1910",
       "editions": [
         {
+          "id": "pg-1717-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1910)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1717-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1910 (London: Cassell; New York: Dodd, Mead). Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "What's Wrong with the World",
+          "access": "full-text",
+          "text": "data/texts/pg-1717-r2.txt",
+          "sha256": "238fd2f877c9082638172a07acd6157ca785ad7fffeecae2bcb69c3ed24d817b",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1910)"
+        },
+        {
           "id": "pg-1717",
-          "label": "Project Gutenberg #1717",
+          "label": "Project Gutenberg #1717 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1717",
           "language": "English",
           "contributors": [],
@@ -898,7 +1155,11 @@
           "text": "data/texts/pg-1717.txt",
           "sha256": "3fca1be002cd168dfbc50369202a53ed89e34a88d6de3c44032e15319d5d5bd4",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #1717 and checked against the printing (New York: Dodd, Mead and Company, 1910)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-1717-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -915,8 +1176,24 @@
       "date": "1909",
       "editions": [
         {
+          "id": "pg-5265-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1909)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-5265-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1909 (New York: John Lane; London: Wells Gardner, Darton, 1910). Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Ball and the Cross",
+          "access": "full-text",
+          "text": "data/texts/pg-5265-r2.txt",
+          "sha256": "70b1a551350884cb45b317efb24b9df0746f56eb13288b607956e15a9f66abde",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1909)"
+        },
+        {
           "id": "pg-5265",
-          "label": "Project Gutenberg #5265",
+          "label": "Project Gutenberg #5265 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/5265",
           "language": "English",
           "contributors": [],
@@ -929,7 +1206,11 @@
           "text": "data/texts/pg-5265.txt",
           "sha256": "26feb9fae70f1813484af8ad103c3349b49328f59ca2575fc313848c5ef69623",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #5265 and checked against the printing (New York: John Lane Company, 1909)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-5265-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -946,8 +1227,24 @@
       "date": "1914",
       "editions": [
         {
+          "id": "pg-223-r2",
+          "label": "Bibliotheca Catholica edition (London; New York; Toronto; Melbourne: Cassell and Company, 1914)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-223-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1914 (London: Cassell). Twelve stories; this is the second collection, not the complete Father Brown. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The wisdom of Father Brown",
+          "access": "full-text",
+          "text": "data/texts/pg-223-r2.txt",
+          "sha256": "260d5025538ad82a77ba2074abf1023267eb192ac953e3b88b4ae2ebccb30766",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York; Toronto; Melbourne: Cassell and Company, 1914)"
+        },
+        {
           "id": "pg-223",
-          "label": "Project Gutenberg #223",
+          "label": "Project Gutenberg #223 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/223",
           "language": "English",
           "contributors": [],
@@ -960,7 +1257,11 @@
           "text": "data/texts/pg-223.txt",
           "sha256": "86a5d9c201d8e4d4504d21676cc7b5dd94fca600dad21562a88bdebbe03500d6",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #223 and checked against the printing (London; New York; Toronto; Melbourne: Cassell and Company, 1914)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-223-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1018,8 +1319,24 @@
       "date": "1927",
       "editions": [
         {
+          "id": "pg-70175-r2",
+          "label": "Bibliotheca Catholica edition (London; Toronto; Melbourne; Sydney: Cassell and Company, Ltd., 1929)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-70175-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1927 (London: Cassell and Company; the title page reads “First Published in 1927”). Eight stories between an opening and a closing frame story. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The secret of Father Brown",
+          "access": "full-text",
+          "text": "data/texts/pg-70175-r2.txt",
+          "sha256": "35643ba3ef8476fd79ed97c6c00cc60341a7280c64d3e678fb964ee28b44b30a",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; Toronto; Melbourne; Sydney: Cassell and Company, Ltd., 1929)"
+        },
+        {
           "id": "pg-70175",
-          "label": "Project Gutenberg #70175",
+          "label": "Project Gutenberg #70175 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/70175",
           "language": "English",
           "contributors": [],
@@ -1032,7 +1349,11 @@
           "text": "data/texts/pg-70175.txt",
           "sha256": "4b38b49ea7d940aded60d38f97ef8cec77c8fd9c533eb7158d21782722cba875",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #70175 and checked against the printing (London; Toronto; Melbourne; Sydney: Cassell and Company, Ltd., 1929)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-70175-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1049,8 +1370,24 @@
       "date": "1911",
       "editions": [
         {
+          "id": "pg-1719-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1911)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1719-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1911 (London: Methuen). Includes Chesterton's prefatory note. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Ballad of the White Horse",
+          "access": "full-text",
+          "text": "data/texts/pg-1719-r2.txt",
+          "sha256": "ecb9feb17622a11de75d54f9ffaf91219bdae4254fbc7d30aa8198958c72612b",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1911)"
+        },
+        {
           "id": "pg-1719",
-          "label": "Project Gutenberg #1719",
+          "label": "Project Gutenberg #1719 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1719",
           "language": "English",
           "contributors": [],
@@ -1063,7 +1400,11 @@
           "text": "data/texts/pg-1719.txt",
           "sha256": "854d65ace137b7273a44d4ba17839935a65b66bc660288466f3347ba3f28f444",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #1719 and checked against the printing (New York: John Lane Company, 1911)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-1719-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1080,8 +1421,29 @@
       "date": "1926",
       "editions": [
         {
+          "id": "pg-76305-r2",
+          "label": "Bibliotheca Catholica edition (New York: The Macmillan Company, 1927)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-76305-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "series editor",
+              "name": "Hilaire Belloc"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Calvert Series. The transcribed copy is the Macmillan, New York printing of 1927; the title page records copyright 1926 and first publication November 1926, with the 1926 Nihil Obstat and Imprimatur. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Catholic Church and conversion",
+          "access": "full-text",
+          "text": "data/texts/pg-76305-r2.txt",
+          "sha256": "f54a310c7c0de9cf00bdc970c890e1361638e3d62c4bfd3b5073ff4b253f9588",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: The Macmillan Company, 1927)"
+        },
+        {
           "id": "pg-76305",
-          "label": "Project Gutenberg #76305",
+          "label": "Project Gutenberg #76305 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/76305",
           "language": "English",
           "contributors": [
@@ -1099,7 +1461,11 @@
           "text": "data/texts/pg-76305.txt",
           "sha256": "04d66187865db8c5f48d75f1898057d970f16a257df83ec772fc78724467bc0e",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #76305 and checked against the printing (New York: The Macmillan Company, 1927)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-76305-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1175,8 +1541,23 @@
       "date": "1848",
       "editions": [
         {
+          "id": "pg-24574-r2",
+          "label": "Bibliotheca Catholica edition (London: Longmans, Green and Co., 1893)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-24574-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published anonymously in 1848. The transcribed copy is the eighth edition, Burns and Oates, London, 1881, with Newman's dedication to Charles W. Russell. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Loss and gain : The story of a convert",
+          "access": "full-text",
+          "text": "data/texts/pg-24574-r2.txt",
+          "sha256": "cdca57caf2fdac3c5f160f69a63da7131eb03c76d28ae4aaafee546ac20f4e65",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Longmans, Green and Co., 1893)"
+        },
+        {
           "id": "pg-24574",
-          "label": "Project Gutenberg #24574",
+          "label": "Project Gutenberg #24574 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/24574",
           "language": "English",
           "contributors": [],
@@ -1188,7 +1569,11 @@
           "access": "full-text",
           "text": "data/texts/pg-24574.txt",
           "sha256": "99a55617b7f059657213e28457aa330c2ae853c1502d4c4f066dd9e4b4f499cd",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #24574 and checked against the printing (London: Longmans, Green and Co., 1893)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-24574-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1205,8 +1590,23 @@
       "date": "1855",
       "editions": [
         {
+          "id": "pg-30664-r2",
+          "label": "Bibliotheca Catholica edition (London; New York; Bombay: Longmans, Green and Co., 1898)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-30664-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1855. The transcribed copy is a Longmans, Green and Co. new impression of 1904, with Newman's 1855 advertisement and later postscripts. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Callista : a Tale of the Third Century",
+          "access": "full-text",
+          "text": "data/texts/pg-30664-r2.txt",
+          "sha256": "aa9b6f9fe5bc35f1b7873e8d2dfcff10207e4c8ccf8aff21c1d60b1c4b89cb36",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York; Bombay: Longmans, Green and Co., 1898)"
+        },
+        {
           "id": "pg-30664",
-          "label": "Project Gutenberg #30664",
+          "label": "Project Gutenberg #30664 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/30664",
           "language": "English",
           "contributors": [],
@@ -1218,7 +1618,11 @@
           "access": "full-text",
           "text": "data/texts/pg-30664.txt",
           "sha256": "96d32b87eefb00923d948e2bd536736ae4002defab0ba3d3d32507cdd786343e",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #30664 and checked against the printing (London; New York; Bombay: Longmans, Green and Co., 1898)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-30664-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1528,8 +1932,29 @@
       "added": "2026-10-22",
       "editions": [
         {
+          "id": "pg-7403-r2",
+          "label": "Bibliotheca Catholica edition (London; New York: J. M. Dent & Sons; E. P. Dutton & Co., 1911)",
+          "translationYear": 1905,
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-7403-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator and editor",
+              "name": "Vida D. Scudder"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Selected letters, not the complete correspondence. Scudder's translation was first published in 1905 (London: J. M. Dent; New York: E. P. Dutton); the Gutenberg transcription omits the title-page date. Her Dialogue is not yet in the reading room. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Letters of Catherine Benincasa",
+          "access": "full-text",
+          "text": "data/texts/pg-7403-r2.txt",
+          "sha256": "bb28f286faeb4255ce5cfa346674684eee1296cd39ee9803c8dc905937967efd",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York: J. M. Dent & Sons; E. P. Dutton & Co., 1911)"
+        },
+        {
           "id": "pg-7403",
-          "label": "Project Gutenberg #7403",
+          "label": "Project Gutenberg #7403 (retired; replaced by our own edition)",
           "translationYear": 1905,
           "source": "https://www.gutenberg.org/ebooks/7403",
           "language": "English",
@@ -1547,7 +1972,11 @@
           "access": "full-text",
           "text": "data/texts/pg-7403.txt",
           "sha256": "d207bb39366ef31ebf1c08078ef048c5af45d0fce8a7c28aa499d9c169645a87",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #7403 and checked against the printing (London; New York: J. M. Dent & Sons; E. P. Dutton & Co., 1911)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-7403-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1563,8 +1992,28 @@
       "added": "2026-10-22",
       "editions": [
         {
+          "id": "pg-14328-r2",
+          "label": "Bibliotheca Catholica edition (London: Elliot Stock, 1897)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14328-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "H. R. James"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Translated into English prose and verse by H. R. James, London: Elliot Stock, 1897. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Consolation of Philosophy",
+          "access": "full-text",
+          "text": "data/texts/pg-14328-r2.txt",
+          "sha256": "6bf6c14aed768f87f1d2905573083e6920e706be474fc3e2ba3216fd99ba912e",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Elliot Stock, 1897)"
+        },
+        {
           "id": "pg-14328",
-          "label": "Project Gutenberg #14328",
+          "label": "Project Gutenberg #14328 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14328",
           "language": "English",
           "contributors": [
@@ -1581,7 +2030,11 @@
           "access": "full-text",
           "text": "data/texts/pg-14328.txt",
           "sha256": "82257f260aeb9f1f2d197ceb18aec1180c7a831fe6437a642f6ba5b32f44cdbd",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #14328 and checked against the printing (London: Elliot Stock, 1897)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-14328-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1667,8 +2120,23 @@
       "date": "1913",
       "editions": [
         {
+          "id": "pg-16309-r2",
+          "label": "Bibliotheca Catholica edition (New York; London; Bombay; Calcutta: Longmans, Green and Co., 1913)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-16309-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Preached in England, New York (Lent 1912), and Rome (Lent 1913); published 1913 (London: Longmans, Green). The preface is dated Easter 1913. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Paradoxes of Catholicism",
+          "access": "full-text",
+          "text": "data/texts/pg-16309-r2.txt",
+          "sha256": "33aaa7823180fe9d21661e18094c1cef67bcc62542db95e1d2112737ef214d82",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York; London; Bombay; Calcutta: Longmans, Green and Co., 1913)"
+        },
+        {
           "id": "pg-16309",
-          "label": "Project Gutenberg #16309",
+          "label": "Project Gutenberg #16309 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/16309",
           "language": "English",
           "contributors": [],
@@ -1680,7 +2148,11 @@
           "access": "full-text",
           "text": "data/texts/pg-16309.txt",
           "sha256": "981dd3afc08ab950db53c0bcb5f4ec2b3de7a6ad3e8cdc9dfc75a73774c1f131",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #16309 and checked against the printing (New York; London; Bombay; Calcutta: Longmans, Green and Co., 1913)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-16309-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3064,8 +3536,28 @@
       "date": "1901",
       "editions": [
         {
+          "id": "pg-53841-r2",
+          "label": "Bibliotheca Catholica edition (New York: Thomas Y. Crowell, 1901)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-53841-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "illustrator",
+              "name": "Anger, F."
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Gutenberg's title page: Thomas Y. Crowell & Co., New York, 1901. Baring-Gould was an Anglican priest. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Virgin Saints and Martyrs",
+          "access": "full-text",
+          "text": "data/texts/pg-53841-r2.txt",
+          "sha256": "cc3569ad3a509ea2c2a8793f542674115435c4d167f3e4f1084628d1576dc0ad",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Thomas Y. Crowell, 1901)"
+        },
+        {
           "id": "pg-53841",
-          "label": "Project Gutenberg #53841",
+          "label": "Project Gutenberg #53841 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/53841",
           "language": "English",
           "contributors": [
@@ -3082,7 +3574,11 @@
           "access": "full-text",
           "text": "data/texts/pg-53841.txt",
           "sha256": "b54ebe1bc39d5ec3094aeb22724f41e67631c6b6a027df46fb89f826be116aa9",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #53841 and checked against the printing (New York: Thomas Y. Crowell, 1901)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-53841-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3261,8 +3757,28 @@
       "date": "1727 (this edition 1917)",
       "editions": [
         {
+          "id": "pg-6367-r2",
+          "label": "Bibliotheca Catholica edition (New York: P. J. Kenedy & Sons, 1918)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-6367-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Duerk, Hilarion, 1883-1954"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Chalippe's French life appeared in 1727; an Oratorian English translation followed in 1852. Gutenberg's text is Hilarion Duerk's revised Jubilee Edition, with the imprimatur of Fr. Samuel Macke, O.F.M., St. Louis, September 1, 1917. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Life and Legends of Saint Francis of Assisi",
+          "access": "full-text",
+          "text": "data/texts/pg-6367-r2.txt",
+          "sha256": "b24a9834845edf1c683bac896c6b62874ca46d07961bae8cb10a983d692b2ea2",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: P. J. Kenedy & Sons, 1918)"
+        },
+        {
           "id": "pg-6367",
-          "label": "Project Gutenberg #6367",
+          "label": "Project Gutenberg #6367 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/6367",
           "language": "English",
           "contributors": [
@@ -3279,7 +3795,11 @@
           "access": "full-text",
           "text": "data/texts/pg-6367.txt",
           "sha256": "8e26cea04bdbeb34c97c42d40c3e3da00891161594a91a5a47083b40a678daf7",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #6367 and checked against the printing (New York: P. J. Kenedy & Sons, 1918)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-6367-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

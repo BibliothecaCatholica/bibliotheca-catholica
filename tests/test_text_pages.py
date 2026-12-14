@@ -101,7 +101,7 @@ class TextPages(unittest.TestCase):
         self.assertRegex(R('index.html'),r'<script defer src="data/text-pages\.js\?v=[0-9a-f]{10}"></script>')
     def test_father_brown_story_pages(self):
         self.assertEqual({k:(TP[k]['edition'],len(TP[k]['items'])) for k in TP if 'father-brown' in k},
-                         {'innocence-father-brown':('pg-204',12),'wisdom-father-brown':('pg-223',12),'incredulity-father-brown':('se-incredulity-father-brown',8),'secret-father-brown':('pg-70175',10)})
+                         {'innocence-father-brown':('pg-204-r2',12),'wisdom-father-brown':('pg-223-r2',12),'incredulity-father-brown':('se-incredulity-father-brown',8),'secret-father-brown':('pg-70175-r2',10)})
         self.assertEqual(TP['innocence-father-brown']['items'][0]['slug'],'01-the-blue-cross')
         self.assertEqual(TP['wisdom-father-brown']['items'][-1]['slug'],'12-the-fairy-tale-of-father-brown')
         sec=TP['secret-father-brown']['items'];self.assertEqual((sec[0]['slug'],sec[-1]['slug']),('00-the-secret-of-father-brown','09-the-secret-of-flambeau'))
@@ -111,7 +111,7 @@ class TextPages(unittest.TestCase):
             d=TP[wid];self.assertEqual(d['kind'],'story')
             for a,b in zip(d['items'],d['items'][1:]):self.assertLessEqual(b['heading']-a['end'],2)  # at most a bare numeral between stories
     def test_secret_is_hosted_with_pre_1931_evidence(self):
-        w=LIB['secret-father-brown'];e=w['editions'][0];self.assertEqual(e['id'],'pg-70175')
+        w=LIB['secret-father-brown'];e=w['editions'][0];self.assertEqual(e['id'],'pg-70175-r2')
         raw=(ROOT/e['text']).read_bytes();self.assertEqual(hashlib.sha256(raw).hexdigest(),e['sha256'])
         self.assertIn(b'First Published in 1927',raw);self.assertIn('1927',e['note']);self.assertEqual(w['date'],'1927')
         src=json.loads(R('data/sources/pg-70175.json'));self.assertEqual(src['metadata']['Copyright'],['Public domain in the USA.'])

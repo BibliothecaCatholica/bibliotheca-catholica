@@ -45,7 +45,7 @@ class PublishedEpub(unittest.TestCase):
             self.assertEqual(z.namelist()[0], 'mimetype')
             self.assertTrue(all(i.compress_type == zipfile.ZIP_STORED for i in z.infolist()), ed)
             text = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', b''.join(z.read(n) for n in z.namelist() if n.endswith('.xhtml')).decode())).split())
-            if ed.startswith('pg-'):
+            if ed.startswith('pg-') and json.loads((ROOT / 'data/sources' / (ed + '.json')).read_text()).get('kind') != 'public-domain-text':
                 self.assertIn(sentence, text, ed)  # the 1.E.1 sentence, verbatim, at the end of the text
                 self.assertIn('START: FULL LICENSE', text, ed)
                 self.assertIn('1.E.1. The following sentence', text, ed)

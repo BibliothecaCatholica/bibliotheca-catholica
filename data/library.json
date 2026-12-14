@@ -232,8 +232,28 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-70790-r2",
+          "label": "Bibliotheca Catholica edition (St. Louis: B. Herder, 1916)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-70790-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "adapter",
+              "name": "Charles Coppens"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Adapted by Charles Coppens for an eight-day retreat and six triduums. This is not an unabridged critical edition of Ignatius’s original text. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The spiritual exercises of St. Ignatius :  adapted to an eight days retreat and six triduums in preparation for the semi-annual renovation of the vows, all for the use of Jesuits only",
+          "access": "full-text",
+          "text": "data/texts/pg-70790-r2.txt",
+          "sha256": "dc8cbbe36ae032be4d32893d7f4f983b646e3fff7a0a67059c95a0d3e441a0f6",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (St. Louis: B. Herder, 1916)"
+        },
+        {
           "id": "pg-70790",
-          "label": "Project Gutenberg #70790",
+          "label": "Project Gutenberg #70790 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/70790",
           "language": "English",
           "contributors": [
@@ -250,7 +270,11 @@
           "access": "full-text",
           "text": "data/texts/pg-70790.txt",
           "sha256": "035b4c18298791c0af9e73365165344dca46986afc0a2cd565e5a18043688687",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #70790 and checked against the printing (St. Louis: B. Herder, 1916)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-70790-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -866,8 +890,28 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-1004-r2",
+          "label": "Bibliotheca Catholica edition (Boston: Ticknor and Fields, 1867)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1004-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Longfellow, Henry Wadsworth, 1807-1882"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Complete Longfellow translation. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Divine Comedy, Longfellow's Translation, Complete",
+          "access": "full-text",
+          "text": "data/texts/pg-1004-r2.txt",
+          "sha256": "2b35317e5fb80dedc01c4b7d8b841306cd6d008d86221b154cd8a8ee7833b2ee",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (Boston: Ticknor and Fields, 1867)"
+        },
+        {
           "id": "pg-1004",
-          "label": "Project Gutenberg #1004",
+          "label": "Project Gutenberg #1004 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1004",
           "language": "English",
           "contributors": [
@@ -884,7 +928,11 @@
           "access": "full-text",
           "text": "data/texts/pg-1004.txt",
           "sha256": "c233a7ef9444890cb7f16071ff54d997307a3c60dcd6506cfd415bae2430eac2",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #1004 and checked against the printing (Boston: Ticknor and Fields, 1867)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-1004-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1511,8 +1559,23 @@
       "date": "1926",
       "editions": [
         {
+          "id": "pg-78085-r2",
+          "label": "Bibliotheca Catholica edition (New York: The Macmillan Company, 1926)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-78085-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Calvert Series. Macmillan, New York; the title page records copyright 1926, first publication November 1926, and reprints in 1927. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Catholic Church and history",
+          "access": "full-text",
+          "text": "data/texts/pg-78085-r2.txt",
+          "sha256": "b1d68a1620d3afd29d84de476fd0e07496fb5edddb3d146ad35b964e1c1bc21d",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: The Macmillan Company, 1926)"
+        },
+        {
           "id": "pg-78085",
-          "label": "Project Gutenberg #78085",
+          "label": "Project Gutenberg #78085 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/78085",
           "language": "English",
           "contributors": [],
@@ -1524,7 +1587,11 @@
           "access": "full-text",
           "text": "data/texts/pg-78085.txt",
           "sha256": "3a4ce454324345216b61fb375e41bfd75191f928b56b68557aa42675a6119e4c",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #78085 and checked against the printing (New York: The Macmillan Company, 1926)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-78085-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1824,8 +1891,37 @@
       "added": "2026-10-22",
       "editions": [
         {
+          "id": "pg-45304-r2",
+          "label": "Bibliotheca Catholica edition (Edinburgh: T. & T. Clark, 1913)",
+          "translationYear": 1871,
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-45304-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator and editor",
+              "name": "Marcus Dods"
+            },
+            {
+              "role": "translator (Books IV, XVII, XVIII)",
+              "name": "George Wilson"
+            },
+            {
+              "role": "translator (Books V–VIII)",
+              "name": "J. J. Smith"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "Volume I (Books I–XIII) of the Edinburgh T. & T. Clark translation, 1871. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The City of God, Volume I",
+          "access": "full-text",
+          "text": "data/texts/pg-45304-r2.txt",
+          "sha256": "b2a9719643be8f95040f7e31350a0ee88c4869da768abc66529073d2e40863a6",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (Edinburgh: T. & T. Clark, 1913)"
+        },
+        {
           "id": "pg-45304",
-          "label": "Project Gutenberg #45304 · Volume I",
+          "label": "Project Gutenberg #45304 · Volume I (retired; replaced by our own edition)",
           "translationYear": 1871,
           "source": "https://www.gutenberg.org/ebooks/45304",
           "language": "English",
@@ -1851,7 +1947,11 @@
           "access": "full-text",
           "text": "data/texts/pg-45304.txt",
           "sha256": "3bbc1ec72bb2629fb8f787f786c39e05571ce7bedadcdfd8963b348068a70391",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #45304 and checked against the printing (Edinburgh: T. & T. Clark, 1913)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-45304-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "pg-45305",
@@ -3379,8 +3479,23 @@
       "date": "1872–1877 (this edition 1897)",
       "editions": [
         {
+          "id": "pg-46947-r2",
+          "label": "Bibliotheca Catholica edition (London: John C. Nimmo, 1897)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-46947-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1872–1877. Gutenberg's title page: “New Edition in 16 Volumes,” vol. 1 (January), John C. Nimmo, London, MDCCCXCVII (1897). Baring-Gould was an Anglican priest. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Lives of the Saints, Volume 01 (of 16): January",
+          "access": "full-text",
+          "text": "data/texts/pg-46947-r2.txt",
+          "sha256": "40f9bf29fb1dfdd0053a005403525b7bbc280b5fe314680741afff23eeeb9fdc",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897)"
+        },
+        {
           "id": "pg-46947",
-          "label": "Project Gutenberg #46947",
+          "label": "Project Gutenberg #46947 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/46947",
           "language": "English",
           "contributors": [],
@@ -3392,7 +3507,11 @@
           "access": "full-text",
           "text": "data/texts/pg-46947.txt",
           "sha256": "2b536f5b99e5078766aad0ce7080e6eee1257e5e4bfdd56d80296feada8be26f",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #46947 and checked against the printing (London: John C. Nimmo, 1897)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-46947-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3409,8 +3528,23 @@
       "date": "1872–1877 (this edition 1897)",
       "editions": [
         {
+          "id": "pg-45604-r2",
+          "label": "Bibliotheca Catholica edition (London: John C. Nimmo, 1897)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-45604-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1872–1877. Gutenberg's title page: “New Edition in 16 Volumes,” vol. 2 (February), John C. Nimmo, London, MDCCCXCVII (1897). Baring-Gould was an Anglican priest. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Lives of the Saints, Volume 02 (of 16): February",
+          "access": "full-text",
+          "text": "data/texts/pg-45604-r2.txt",
+          "sha256": "7ed578a924af5d8c7077377a7e1deead987d83504d6f0da9ddc6fbdeb7ad79d7",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897)"
+        },
+        {
           "id": "pg-45604",
-          "label": "Project Gutenberg #45604",
+          "label": "Project Gutenberg #45604 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/45604",
           "language": "English",
           "contributors": [],
@@ -3422,7 +3556,11 @@
           "access": "full-text",
           "text": "data/texts/pg-45604.txt",
           "sha256": "a9764942247dbca66e2e0e8192d9950c75a2d075eea441da364f7c6cc1ace883",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #45604 and checked against the printing (London: John C. Nimmo, 1897)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-45604-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3439,8 +3577,23 @@
       "date": "1872–1877 (this edition 1897)",
       "editions": [
         {
+          "id": "pg-48395-r2",
+          "label": "Bibliotheca Catholica edition (London: John C. Nimmo, 1897)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-48395-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1872–1877. Gutenberg's title page: “New Edition in 16 Volumes,” vol. 3 (March), John C. Nimmo, London, MDCCCXCVII (1897). Baring-Gould was an Anglican priest. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Lives of the Saints, Volume 03 (of 16): March",
+          "access": "full-text",
+          "text": "data/texts/pg-48395-r2.txt",
+          "sha256": "3f5e758adea293fb4f685c8843249d6cb6ea0409cce78d245cb2f599f6180d76",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: John C. Nimmo, 1897)"
+        },
+        {
           "id": "pg-48395",
-          "label": "Project Gutenberg #48395",
+          "label": "Project Gutenberg #48395 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/48395",
           "language": "English",
           "contributors": [],
@@ -3452,7 +3605,11 @@
           "access": "full-text",
           "text": "data/texts/pg-48395.txt",
           "sha256": "74726e4461b64679287857627fc526ed5a9287d3e3f45042698266a9540612d6",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #48395 and checked against the printing (London: John C. Nimmo, 1897)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-48395-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3689,8 +3846,28 @@
       "date": "1898 (this edition 1906)",
       "editions": [
         {
+          "id": "pg-22112-r2",
+          "label": "Bibliotheca Catholica edition (London; New York: J. M. Dent; E. P. Dutton, 1907)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-22112-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "illustrator",
+              "name": "Robinson, T. H. (Thomas Heath), 1869-1954"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1898. Gutenberg's text is the J. M. Dent edition, London, first edition March 1906, reprinted May 1906. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "A Child's Book of Saints",
+          "access": "full-text",
+          "text": "data/texts/pg-22112-r2.txt",
+          "sha256": "d6135bb807fa968b37467abdc909c67d068410437d861c954ffc77485673db69",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; New York: J. M. Dent; E. P. Dutton, 1907)"
+        },
+        {
           "id": "pg-22112",
-          "label": "Project Gutenberg #22112",
+          "label": "Project Gutenberg #22112 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/22112",
           "language": "English",
           "contributors": [
@@ -3707,7 +3884,11 @@
           "access": "full-text",
           "text": "data/texts/pg-22112.txt",
           "sha256": "a8c80fffb73152fd7b1a882610eddb79f732ff409e411e55c3c40d68a3c199b7",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #22112 and checked against the printing (London; New York: J. M. Dent; E. P. Dutton, 1907)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-22112-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3916,8 +4097,28 @@
       "date": "1872 (this edition 1892)",
       "editions": [
         {
+          "id": "pg-7165-r2",
+          "label": "Bibliotheca Catholica edition (London; Paris; New York; Melbourne: Cassell & Company, Limited, 1889)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-7165-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "author of introduction",
+              "name": "Morley, Henry, 1822-1894"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1872. Gutenberg's text is the Cassell's National Library edition, with an introduction by Henry Morley, Cassell & Co., London, Paris, and Melbourne, 1892. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Legends of Saint Patrick",
+          "access": "full-text",
+          "text": "data/texts/pg-7165-r2.txt",
+          "sha256": "5b311139c6477ef543902eb019d02a3367432c203cb0734a00ef2bf5cc5a8bc3",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; Paris; New York; Melbourne: Cassell & Company, Limited, 1889)"
+        },
+        {
           "id": "pg-7165",
-          "label": "Project Gutenberg #7165",
+          "label": "Project Gutenberg #7165 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/7165",
           "language": "English",
           "contributors": [
@@ -3934,7 +4135,11 @@
           "access": "full-text",
           "text": "data/texts/pg-7165.txt",
           "sha256": "7afec0631c8cbb0d8766902a32bfb3d5a58cc72daac74715ac1de342131f4b1d",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #7165 and checked against the printing (London; Paris; New York; Melbourne: Cassell & Company, Limited, 1889)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-7165-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -6123,8 +6328,24 @@
       "date": "1914",
       "editions": [
         {
+          "id": "pg-70690-r2",
+          "label": "Bibliotheca Catholica edition (London: Chapman & Hall, Ltd., 1914)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-70690-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-14",
+          "note": "First published 1914. The title page names Chapman and Hall, London, 1914. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Trial of John Jasper, lay precentor of Cloisterham Cathedral in the County of Kent, for the murder of Edwin Drood, engineer",
+          "access": "full-text",
+          "text": "data/texts/pg-70690-r2.txt",
+          "sha256": "31d126fc73a3b0db297f8886d2a753e44982cc93f5aa05274dff55d9f545472a",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Chapman & Hall, Ltd., 1914)"
+        },
+        {
           "id": "pg-70690",
-          "label": "Project Gutenberg #70690",
+          "label": "Project Gutenberg #70690 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/70690",
           "language": "English",
           "contributors": [],
@@ -6137,7 +6358,11 @@
           "text": "data/texts/pg-70690.txt",
           "sha256": "6441899100c347d07b46384e98201affe52769505358f17d0b6f385b086549ee",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #70690 and checked against the printing (London: Chapman & Hall, Ltd., 1914)"
+          "retired": {
+            "date": "2026-12-14",
+            "replacedBy": "pg-70690-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

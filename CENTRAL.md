@@ -47,17 +47,16 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
+
+- Same tool on 10 editions with no structure, EPUB or PDF (pg-70790, 1004, 78085, 45304, 46947, 45604, 48395, 22112, 7165, 70690), so no redirects or R2 work. Left: Summa Part I (pg-17611, wired into Summa tooling and tests), Orthodoxy (scan-bound formatting), pg-18482 (body names Gutenberg), the Confessions.
+
 ### 2026-12-14, Claude (Claude Code): our own editions of 25 Gutenberg texts (branch `claude/strip-gutenberg-editions`)
 
 - `tools/strip_gutenberg.py` makes `pg-N-r2`: our preamble, the original body (a credit or closing line naming Gutenberg is dropped and logged), no Gutenberg header or licence, a new notice kind (`BC_NOTICE`), the printing from the home-PC run record. The old edition is retired and kept. EPUBs (R2 and `/downloads`), covers, redirects and 13 PDFs rebuilt. Not done: the 13 HTML-mode and scan-formatted Gutenberg editions (Orthodoxy, Summa, Newman volumes), the Confessions (its Latin pairing is built from the Gutenberg text), and 18 with no named printing.
 ### 2026-12-14, Claude (Claude Code): Gutenberg editions credited to a named printing (branch `claude/our-editions-pg-credit`)
 
 - `editionCredit` for 39 Gutenberg editions whose words agree with a dated scan (95% or better, year read from the page image; run record `docs/research/our-editions-printings-2026-12/`). Wording: "prepared from Project Gutenberg #N and checked against the printing (...)". Bytes and the PG licence are unchanged. 18 not found and 5 undated printings stay uncredited; stripping Gutenberg references (new -r2 editions) is the next batch.
-
-### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, all seven (#261, #302, #305, and this one)
-
-- One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,067 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
-- Open: a human proofread of the Greek.
 
 ## Open items
 

@@ -22,7 +22,7 @@ test('every work page has at most one filled button and at most six buttons',()=
 });
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
  const h=workHtml('divine-comedy');  // an unmapped hosted work (verse, kept out of chapter maps); mapped works get the title-page work page
- assert.match(h,/<a class="btn" href="#\/read\/divine-comedy\/pg-1004">Read here<\/a>/);
+ assert.match(h,/<a class="btn" href="#\/read\/divine-comedy\/pg-1004-r2">Read here<\/a>/);
  assert.ok(h.indexOf('Read here')<h.indexOf('More ways to read'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
  const e=W.LIBRARY_DATA.works.find(w=>w.id==='divine-comedy').editions[0];

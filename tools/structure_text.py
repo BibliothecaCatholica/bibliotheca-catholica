@@ -121,7 +121,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Percival, the first three councils (December 13, 2026)
                   ('seven-ecumenical-councils', 'ia-sevenecumenicalc00perc'),
                   # Chapter maps batch 6 (December 13, 2026)
-                  ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2')):
+                  ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
+                  # Chapter maps batch 7 (December 14, 2026)
+                  ('legends-of-the-madonna', 'pg-12047'), ('von-hugel-essays-addresses', 'fp-20241220')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

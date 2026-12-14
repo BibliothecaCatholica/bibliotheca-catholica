@@ -81,7 +81,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | Edition | Work | Automatic layout | Structure file | Chapter openers | Cover | EPUB |
 |---|---|---|---|---|---|---|
 | pg-45811 | A Chesterton Calendar | 83% | · | · | yes | · |
-| pg-22112 | A Child's Book of Saints | 97% | · | · | yes | · |
+| pg-22112-r2 | A Child's Book of Saints | 97% | · | · | yes | · |
 | pg-2015 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | pg-20897 | A Short History of England | 97% | map | yes | yes | yes |
 | ia-bub_gb_OccCAAAAQAAJ | A Treatise on the True Devotion to the Blessed Virgin | 0% | · | · | yes | · |
@@ -101,7 +101,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-15992-r2 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
 | cc-pl24-1845-isaiah-prologue | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
-| pg-1004 | Divine Comedy | excluded (verse) | · | · | yes | · |
+| pg-1004-r2 | Divine Comedy | excluded (verse) | · | · | yes | · |
 | pg-62467 | Divorce versus Democracy | 76% | · | · | yes | · |
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | · | · | yes | · |
 | pg-38326 | Ecclesiastical History of the English People | 44% | map | yes | yes | yes |
@@ -156,7 +156,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | · | · | yes | · |
 | ia-selectancientiri00meye | Selections from Ancient Irish Poetry | 0% | · | · | yes | · |
 | ia-simplicitytolsto00chesuoft | Simplicity and Tolstoy | 0% | · | · | yes | · |
-| pg-70790 | Spiritual Exercises: adapted retreat edition | 91% | · | · | yes | · |
+| pg-70790-r2 | Spiritual Exercises: adapted retreat edition | 91% | · | · | yes | · |
 | ia-thackeray-1890-eulalia | St. Eulalia (Peristephanon III) | excluded (verse) | · | · | yes | · |
 | pg-16772 | Story of a Soul | 92% | HTML | yes | yes | yes |
 | pg-17611 | Summa Theologiae | 93% | · | · | yes | · |
@@ -178,8 +178,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | peo-trent-1848-r2 | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
 | ia-thecatechismofth00donouoft | The Catechism of the Council of Trent | 0% | · | · | yes | · |
 | pg-76305-r2 | The Catholic Church and Conversion | 84% | map | yes | yes | yes |
-| pg-78085 | The Catholic Church and History | 96% | · | · | yes | · |
-| pg-45304 | The City of God | 64% | · | · | yes | · |
+| pg-78085-r2 | The Catholic Church and History | 96% | · | · | yes | · |
+| pg-45304-r2 | The City of God | 64% | · | · | yes | · |
 | pg-45305 | The City of God | 50% | · | · | yes | · |
 | pg-1696 | The Club of Queer Trades | 99% | map | yes | yes | yes |
 | pg-14328-r2 | The Consolation of Philosophy | 64% | map | yes | yes | yes |
@@ -199,15 +199,15 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-204-r2 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | 0% | · | · | yes | · |
 | fp-20240310 | The Jesuit Martyrs of Canada | 94% | map | yes | yes | yes |
-| pg-7165 | The Legends of Saint Patrick | excluded (verse) | · | · | yes | · |
+| pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | · | · | yes | · |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
 | pg-8120 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | · | · | yes | · |
-| pg-45604 | The Lives of the Saints: February | 75% | · | · | yes | · |
-| pg-46947 | The Lives of the Saints: January | 77% | · | · | yes | · |
+| pg-45604-r2 | The Lives of the Saints: February | 75% | · | · | yes | · |
+| pg-46947-r2 | The Lives of the Saints: January | 77% | · | · | yes | · |
 | pg-20450 | The Lives of the Saints: January, February, and March | 76% | · | · | yes | · |
 | pg-49604 | The Lives of the Saints: July | 53% | · | · | yes | · |
-| pg-48395 | The Lives of the Saints: March | 81% | · | · | yes | · |
+| pg-48395-r2 | The Lives of the Saints: March | 81% | · | · | yes | · |
 | pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
 | pg-18482 | The Most Ancient Lives of Saint Patrick | 84% | · | · | yes | · |
@@ -227,7 +227,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pga-0900731 | The Sword of Wood | 86% | · | · | yes | · |
 | ia-thingwhyiamcatho00ches-0-r2 | The Thing | 0% | · | · | yes | · |
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
-| pg-70690 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | · | · | yes | · |
+| pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | · | · | yes | · |
 | pg-60057 | The Uses of Diversity | 90% | map | yes | yes | yes |
 | pg-18639 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft | The Way of Perfection | 0% | · | · | yes | · |

@@ -77,6 +77,18 @@
     "short line": 17
    }
   },
+  "pg-70790-r2": {
+   "work": "Spiritual Exercises: adapted retreat edition",
+   "multiLineBlocks": 872,
+   "reflowed": 790,
+   "kept": 82,
+   "share": 0.906,
+   "emphasisSpans": 626,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 82
+   }
+  },
   "pg-70790": {
    "work": "Spiritual Exercises: adapted retreat edition",
    "multiLineBlocks": 872,
@@ -597,6 +609,18 @@
     "short line": 18
    }
   },
+  "pg-78085-r2": {
+   "work": "The Catholic Church and History",
+   "multiLineBlocks": 223,
+   "reflowed": 214,
+   "kept": 9,
+   "share": 0.96,
+   "emphasisSpans": 77,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 9
+   }
+  },
   "pg-78085": {
    "work": "The Catholic Church and History",
    "multiLineBlocks": 224,
@@ -745,6 +769,18 @@
     "all-capitals line": 10,
     "indented line": 304,
     "short line": 40
+   }
+  },
+  "pg-45304-r2": {
+   "work": "The City of God",
+   "multiLineBlocks": 1073,
+   "reflowed": 681,
+   "kept": 392,
+   "share": 0.635,
+   "emphasisSpans": 868,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 392
    }
   },
   "pg-45304": {
@@ -1010,6 +1046,19 @@
     "all-capitals line": 1
    }
   },
+  "pg-46947-r2": {
+   "work": "The Lives of the Saints: January",
+   "multiLineBlocks": 1294,
+   "reflowed": 1000,
+   "kept": 294,
+   "share": 0.773,
+   "emphasisSpans": 475,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 4,
+    "indented line": 290
+   }
+  },
   "pg-46947": {
    "work": "The Lives of the Saints: January",
    "multiLineBlocks": 1295,
@@ -1023,6 +1072,19 @@
     "indented line": 291
    }
   },
+  "pg-45604-r2": {
+   "work": "The Lives of the Saints: February",
+   "multiLineBlocks": 1043,
+   "reflowed": 778,
+   "kept": 265,
+   "share": 0.746,
+   "emphasisSpans": 453,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 5,
+    "indented line": 260
+   }
+  },
   "pg-45604": {
    "work": "The Lives of the Saints: February",
    "multiLineBlocks": 1043,
@@ -1034,6 +1096,20 @@
    "keptBecause": {
     "all-capitals line": 5,
     "indented line": 260
+   }
+  },
+  "pg-48395-r2": {
+   "work": "The Lives of the Saints: March",
+   "multiLineBlocks": 1329,
+   "reflowed": 1078,
+   "kept": 251,
+   "share": 0.811,
+   "emphasisSpans": 435,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 2,
+    "indented line": 247,
+    "short line": 2
    }
   },
   "pg-48395": {
@@ -1099,6 +1175,19 @@
    "keptBecause": {
     "all-capitals line": 16,
     "indented line": 120
+   }
+  },
+  "pg-22112-r2": {
+   "work": "A Child's Book of Saints",
+   "multiLineBlocks": 794,
+   "reflowed": 773,
+   "kept": 21,
+   "share": 0.974,
+   "emphasisSpans": 55,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1,
+    "indented line": 20
    }
   },
   "pg-22112": {
@@ -1905,6 +1994,19 @@
     "short line": 3
    }
   },
+  "pg-70690-r2": {
+   "work": "The Trial of John Jasper for the Murder of Edwin Drood",
+   "multiLineBlocks": 731,
+   "reflowed": 710,
+   "kept": 21,
+   "share": 0.971,
+   "emphasisSpans": 41,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 19,
+    "short line": 2
+   }
+  },
   "pg-70690": {
    "work": "The Trial of John Jasper for the Murder of Edwin Drood",
    "multiLineBlocks": 732,
@@ -2407,6 +2509,7 @@
   }
  },
  "excluded": {
+  "pg-1004-r2": "Divine Comedy (verse)",
   "pg-1004": "Divine Comedy (verse)",
   "pg-22403": "Poems of Gerard Manley Hopkins (verse)",
   "pg-1719-r2": "The Ballad of the White Horse (verse)",
@@ -2414,60 +2517,81 @@
   "pg-48927": "The Dream of Gerontius (verse)",
   "cc-pl24-1845-isaiah-prologue": "Jerome, Isaiah prologue (Latin collation)",
   "ia-thackeray-1890-eulalia": "Prudentius, Peristephanon III (verse)",
+  "pg-7165-r2": "The Legends of Saint Patrick (verse)",
   "pg-7165": "The Legends of Saint Patrick (verse)"
  },
  "spotCheck": [
   {
-   "edition": "pg-18755",
-   "block": 2718
+   "edition": "fp-20170322",
+   "block": 420
+  },
+  {
+   "edition": "fp-20170322",
+   "block": 1307
+  },
+  {
+   "edition": "pg-1695",
+   "block": 850
+  },
+  {
+   "edition": "pg-1718",
+   "block": 181
   },
   {
    "edition": "pg-18755",
-   "block": 4400
+   "block": 1349
   },
   {
    "edition": "pg-18755",
-   "block": 5779
+   "block": 3003
+  },
+  {
+   "edition": "pg-18755",
+   "block": 4408
+  },
+  {
+   "edition": "pg-19690",
+   "block": 924
   },
   {
    "edition": "pg-19950",
-   "block": 2011
+   "block": 635
   },
   {
    "edition": "pg-19950",
-   "block": 4206
+   "block": 2891
   },
   {
    "edition": "pg-19950",
-   "block": 5628
+   "block": 4301
   },
   {
-   "edition": "pg-34022",
-   "block": 89
+   "edition": "pg-2015",
+   "block": 381
   },
   {
-   "edition": "pg-35155",
-   "block": 329
+   "edition": "pg-20450",
+   "block": 410
   },
   {
-   "edition": "pg-46947",
-   "block": 707
+   "edition": "pg-35155-r2",
+   "block": 1814
   },
   {
    "edition": "pg-5265",
-   "block": 612
+   "block": 352
   },
   {
-   "edition": "pg-5265",
-   "block": 1329
+   "edition": "pg-5265-r2",
+   "block": 1104
   },
   {
-   "edition": "pg-69185",
-   "block": 543
+   "edition": "pg-59239",
+   "block": 1235
   },
   {
-   "edition": "pg-72411",
-   "block": 251
+   "edition": "pg-7403",
+   "block": 210
   },
   {
    "edition": "pg-8120",
@@ -2476,26 +2600,6 @@
   {
    "edition": "pg-8120",
    "block": 1895
-  },
-  {
-   "edition": "pg-8442-r2",
-   "block": 367
-  },
-  {
-   "edition": "pg-9656",
-   "block": 371
-  },
-  {
-   "edition": "pga-0500731",
-   "block": 1502
-  },
-  {
-   "edition": "pga-0500731",
-   "block": 2233
-  },
-  {
-   "edition": "pga-0900711",
-   "block": 612
   }
  ]
 }

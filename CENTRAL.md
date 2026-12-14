@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-14, Claude (Claude Code): Gutenberg editions credited to a named printing (branch `claude/our-editions-pg-credit`)
+
+- `editionCredit` for 39 Gutenberg editions whose words agree with a dated scan (95% or better, year read from the page image; run record `docs/research/our-editions-printings-2026-12/`). Wording: "prepared from Project Gutenberg #N and checked against the printing (...)". Bytes and the PG licence are unchanged. 18 not found and 5 undated printings stay uncredited; stripping Gutenberg references (new -r2 editions) is the next batch.
+
 ### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, six of seven (#261, #302, and this one)
 
 - One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,021 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
@@ -55,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-13, Claude (Claude Code): chapter maps batch 6 (branch `claude/project-thread-fuc3mz`)
 
 - Sabatier's Life of St. Francis (20 chapters) and The Life and Legends of St. Francis (5 books). Gated scan transcriptions get chapter pages (owner, Dec 11). Next by hand: Legends of the Madonna, Sacred and Legendary Art, von Hügel, newer scan editions. Maps only; no words or CSS.
-
-### 2026-12-13, Claude (Claude Code): Latin beside English, Ecclesiasticus (branch `claude/latin-pilots`)
-
-- Ecclesiasticus (ebible-dra-ecclesiasticus) is paired by verse with the pinned Clementine Vulgate (eBible latVUC 46-SIR). Versification map: the Latin splits Sirach 29:16 in two, so Latin 29:17 to 33 run one verse ahead and English 29:34 is Latin 29:35 (`vmap` in `tools/parallel_text.py`, now lists of Latin verses). The Vulgate prologue stands first in the Latin text, unpaired. Owner call (December 13): decide, do not wait.
 
 ## Open items
 

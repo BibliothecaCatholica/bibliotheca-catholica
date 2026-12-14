@@ -52,7 +52,7 @@ The builder had dropped 26 lines at the tops of pages as running heads, among th
 | First Council of Constantinople | 202 to 231 | 99.56% | 98, all read |
 | Council of Ephesus | 232 to 283 | 99.74% | 180, all read |
 | Council of Chalcedon | 284 to 337 | 99.66% | 191, all read |
-| Whole edition, six councils | | **99.74%** (489 of 186,482 unread) | **1,015, all read** |
+| Whole edition, six councils | | **99.74%** (486 of 186,477 unread) | **1,021, all read** |
 
 Claude did the checking on the page images; no person has proofread it.
 

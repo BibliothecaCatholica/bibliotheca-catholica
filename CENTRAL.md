@@ -49,7 +49,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, six of seven (#261, #302, and this one)
 
-- One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,015 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
+- One work, `ia-sevenecumenicalc00perc`, chapter map, About note, EPUB. All 1,021 Greek words read; checked on page images by Claude, not a person. Run record: docs/research/councils-percival-hosting-2026-12/.
 - Open: Constantinople III (leaf 378 needs an OCR-2 run); a human proofread of the Greek.
 
 ### 2026-12-13, Claude (Claude Code): Latin beside English, Ecclesiasticus (branch `claude/latin-pilots`)

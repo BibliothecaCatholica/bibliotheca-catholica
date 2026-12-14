@@ -49,7 +49,7 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 ### 2026-12-13, Claude (Claude Code): named printings for Gutenberg editions (branch `local/our-editions-printings`, record only)
 
-- 38 editions have a dated printing at 95% or better; 5 match but print no year; Summa Part I is just under; 20 not found. No dated scan for either PG Australia title.
+- 38 editions have a dated printing at 95% or better; 5 match but print no year; Summa Part I is just under; 18 not found. No dated scan for either PG Australia title.
 - Open: the `-r2` editions for the accepted ones. Table: docs/research/our-editions-printings-2026-12/.
 
 ### 2026-12-13, Claude (Claude Code): Percival's Seven Councils, six of seven (#261, #302, and this one)

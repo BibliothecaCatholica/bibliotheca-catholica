@@ -4,6 +4,8 @@ This is a run record. It changes no hosted text and decides no rights question. 
 
 ## Result
 
+Counts cover the 66 Gutenberg editions and the two PG Australia titles; 18 of the Gutenberg editions and both PG Australia titles are "not found".
+
 | Status | Editions |
 | --- | --- |
 | accepted | 38 |

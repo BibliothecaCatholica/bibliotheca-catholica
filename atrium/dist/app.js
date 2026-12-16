@@ -1,106 +1,415 @@
+// Atrium: the library app. Hash routes (see docs/CONTRACT.md):
+//   #/  #/library  #/collections  #/collection/<code>  #/authors  #/person/<id>  #/works  #/work/<id>
+//   #/read/<editionId>[/<section>]  #/desk  #/search/<q>  #/passage/<id>  #/tradition/<id>  #/app/<id>
+//   #/hall  #/dashboard  #/credits  #/assessment
+// Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
+import { D, esc, enc, fold, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
+import { citation, findEdition, notesMarkdown, renderReader } from './app/reader.js';
 
-const $=s=>document.querySelector(s),main=$('#main'),search=$('#search')
-const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const icon=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" stroke-linecap="round" d="${d}"/></svg>`
-const book=icon('M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20')
-const git='https://jcalepos146.github.io/',bc='https://bibliothecacatholica.com/'
-const apps=[
-['Eodem Sensu','Dogmatic theology','Trace Catholic doctrine through the councils, creeds and papal definitions collected in Denzinger’s Enchiridion.',git+'denzinger/'],
-['Lectionarium','Liturgy & prayer','Explore rites and calendars, then open a guide to Mass or the daily office in your tradition.',git+'LECTIONARIUM/'],
-['The Rule of Faith and Grace','Jacques-Bénigne Bossuet','Read Bossuet on grace, the Eucharist and authority in his History of the Variations.',git+'Bossuet-Rule-of-Faith-and-Grace/'],
-['Bibliotheca Catholica','Doctors & authors','Meet the Doctors of the Church and explore their works, translations and source editions.',bc+'doctors/'],
-['Theology Quiz','Personal assessment','Compare your answers with historical theological schools and explore your doctrine profile across twelve axes.',git+'Definitive-Catholic-Theology-Quiz/']]
-const db=new Map(),all=[],saved=JSON.parse(localStorage.shelf||'[]'),recent=JSON.parse(localStorage.recent||'[]')
-let slide=0,mode=0,limit=30,list=[],revision,books
-function add(id,i,title,sub,detail='',url='',extra={}){let a={id,i,title,sub,detail,url,...extra};all.push(a);db.set(id,a);return a}
-function track(id){if(!db.has(id))return;let k=recent.indexOf(id);if(k>=0)recent.splice(k,1);recent.unshift(id);recent.length=Math.min(60,recent.length);localStorage.recent=JSON.stringify(recent)}
-const save=id=>`<button class="save ${saved.includes(id)?'yes':''}" data-save="${esc(id)}" aria-pressed="${saved.includes(id)}" aria-label="${saved.includes(id)?'Unsave':'Save'} ${esc(db.get(id).title)}">${icon('M6 3H18V21L12 16L6 21Z')}</button>`
-const art=i=>`<div class="art ${i===4?'q':''}" style="--i:${i};--y:${['-88%','-12%','-15%','-12%','0%'][i]}"><img alt="" src="${i===4?'quiz':'art'}.webp"></div>`
-const row=a=>`<div class="row"><a href="#${a.id}"><strong>${esc(a.title)}</strong><span class="small">${esc(a.sub)}</span></a>${save(a.id)}</div>`
-const ext=(url,name)=>`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a>`
-const tab=(id,label)=>`<button class="tab ${mode===id?'on':''}" data-tab="${id}">${label}</button>`
-const page=id=>`<a class="trail" href="#${id}">${id==='home'?'Discover':esc(db.get(id).title)}</a>`
-function hero(){
- let i=[0,3,2][slide],a=apps[i],pics=['hero.webp','art.webp','art.webp']
- return `<section class="hero" style="--pic:url(${pics[slide]});--pos:${['center 44%','right 20%','66.66% 14%'][slide]};--size:${slide?'400% auto':'cover'}"><div class="copy"><div class="tag">${book} Featured collection</div><h1>${a[0]}</h1><p>${a[2]}</p><div class="buttons"><a class="btn primary" href="#app${i}">${book} Explore collection</a>${save('app'+i)}</div></div><div class="controls"><button aria-label="Previous feature" data-slide="${(slide+2)%3}">${icon('M15 5L8 12L15 19')}</button>${[0,1,2].map(n=>`<button class="dot ${n===slide?'active':''}" aria-label="Feature ${n+1}" data-slide="${n}"></button>`).join('')}<button aria-label="Next feature" data-slide="${(slide+1)%3}">${icon('M9 5L16 12L9 19')}</button></div></section>`
+const main = document.getElementById('main');
+const q = document.getElementById('q');
+let hall = null;
+
+const SOURCE = { bc: 'Bibliotheca Catholica', denz: 'Eodem Sensu', lect: 'Lectionarium', fig: 'Figueiredo Bible', bossuet: 'Rule of Faith and Grace', prdl: 'PRDL', quiz: 'Theology Quiz' };
+const KIND = { treatise: 'Treatise', 'conciliar-decree': 'Conciliar text', 'papal-document': 'Papal document', scripture: 'Scripture', liturgy: 'Liturgy', commentary: 'Commentary', 'reading-list': 'Study topic' };
+const BASIS = { 'pd-date': 'Public domain in the US by date', 'pd-nonrenewal': 'Public domain in the US (copyright not renewed)', permission: 'Published with the translator\'s permission', 'open-licence': 'Open licence', 'link-only': 'Linked, not hosted' };
+
+// ---------------------------------------------------------------- small pieces
+const mark = id => `<button class="mark ${mine.bookmarks().includes(id) ? 'on' : ''}" data-mark="${esc(id)}" aria-pressed="${mine.bookmarks().includes(id)}" title="Keep in My Library">${mine.bookmarks().includes(id) ? 'Kept' : 'Keep'}</button>`;
+const years = p => p.born || p.died ? `${p.born ?? '?'} to ${p.died ?? '?'}` : (p.dates || '');
+function workRow(w) {
+  return `<li class="rec"><a href="#/work/${enc(w.id)}"><span class="t">${esc(w.title)}</span>
+    <span class="m">${esc(w.author || '')}${w.year ? ' · ' + w.year : ''} · ${esc(SOURCE[w.source] || w.source)}${w.hosted.length ? ' · <b class="gilt">Read here</b>' : ''}</span></a>${mark(w.id)}</li>`;
 }
-function home(){
- return hero()+`<div class="line"><h2>Collections</h2><button id="view" class="small">${localStorage.compact==='1'?'Grid view':'List view'}</button></div><div class="grid ${localStorage.compact==='1'?'compact':''}">${apps.map(([title,sub],i)=>`<div class="card"><a href="#app${i}">${art(i)}<div class="desc"><h3>${title}</h3><span class="small">${sub}</span></div></a>${save('app'+i)}</div>`).join('')}</div><div class="line"><h2>${recent.length?'Continue exploring':'Suggested reading'}</h2>${recent.length?'<a class="link" href="#history">All history</a>':''}</div>`+(recent.length?recent.slice(0,4):['w-confessions','d-1839','a-thomas-aquinas',all.find(x=>x.i===2&&x.parts).id]).map(x=>db.get(x)).filter(Boolean).map(row).join('')
+function personRow(p) {
+  const n = worksOfPerson(p.id).length;
+  return `<li class="rec"><a href="#/person/${enc(p.id)}"><span class="t">${esc(p.name)}</span>
+    <span class="m">${esc(years(p))}${p.era ? ' · ' + esc(p.era) : ''}${p.doctor ? ' · Doctor of the Church' : ''} · ${n} ${n === 1 ? 'work' : 'works'}</span></a>${mark(p.id)}</li>`;
 }
-function rows(){return list.slice(0,limit).map(row).join('')+(list.length>limit?'<button class="btn more" id="more">Show more</button>':'')}
-function results(items,empty='No matching items. Try a different search.'){list=items;return `<div id="rows">${items.length?rows():`<p class="empty">${empty}</p>`}</div>`}
-function app(a){
- let i=a.i,subset=all.filter(x=>x.i===i&&!x.app),tabs='',lead=''
- if(i===3){tabs=['Doctors','All authors','Works','PRDL'].map((t,n)=>tab(n,t)).join('');subset=subset.filter(x=>mode===0?x.author?.doctor:mode===1?x.author:mode===2?x.work:x.prdl);lead=`<div class="line"><h2>Read in Atrium</h2><a class="link" href="#prdl">Reformation studies</a></div>${row(db.get('w-confessions'))}`}
- if(i===0){lead=`<div class="tabs">${['sources/','dogmatica/','research/','#continuity'].map((p,n)=>ext(a.url+p,['Source Library','Dogmatica','Research Atlas','Continuity'][n])).join('')}</div>`}
- if(i===1){let fam=[...new Set(subset.map(x=>x.family))];tabs=['All',...fam].map((t,n)=>tab(n,esc(t))).join('');if(mode)subset=subset.filter(x=>x.family===fam[mode-1])}
- return `${page('home')}<div class="tag">${esc(a.sub)}</div><h1>${a.title}</h1><p class="sub">${a.detail}</p><div class="buttons">${i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':i===1?ext(a.url+'#/sanctuary','Pray today'):''}${ext(a.url,'Original site')}${save(a.id)}</div>${lead}<div class="tabs">${tabs}</div><h2>${subset.length.toLocaleString()} ${['entries','traditions','sections',['Doctors of the Church','authors','works','PRDL authors'][mode],'assessment questions'][i]}</h2>${results(subset)}`
+function more(list, render, n = 60) {
+  const id = 'm' + Math.random().toString(36).slice(2, 8);
+  const button = (rest, at) => rest > 0 ? `<li class="more"><button class="btn" data-more="${id}" data-at="${at}">Show ${Math.min(200, rest)} more of ${rest}</button></li>` : '';
+  setTimeout(() => {
+    const ul = document.getElementById(id);
+    if (!ul) return;
+    ul.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-more]');
+      if (!b) return;
+      const at = Number(b.dataset.at);
+      b.parentElement.outerHTML = list.slice(at, at + 200).map(render).join('') + button(list.length - at - 200, at + 200);
+    });
+  });
+  return `<ul class="recs" id="${id}">${list.slice(0, n).map(render).join('')}${button(list.length - n, n)}</ul>`;
 }
-function detail(a){
- let out=`${page('app'+a.i)}<div class="tag">${esc(a.sub)}</div><h1>${esc(a.title)}</h1><p class="sub">${esc(a.detail)}</p><div class="buttons">${save(a.id)}${a.url?ext(a.url,a.prdl?'View PRDL bibliography':['Read entry','Open tradition','Original section','Author page','Original quiz'][a.i]):''}${a.i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':''}</div>`
- if(a.prdl){
- out+='<p class="empty">Suggested study topic. Groupings are editorial. PRDL links to editions at other libraries.</p>'
- if(a.prdl.editions.length)out+='<h2>Selected editions</h2>'+a.prdl.editions.map(e=>`<div class="row"><a href="${esc(e.source)}" target="_blank" rel="noopener"><strong>${esc(e.title)}</strong><small>${esc(e.label)}</small></a></div>`).join('')
- }
- if(a.author){let w=all.filter(o=>o.work&&o.work.authorId===a.author.id);out+=`<div class="line"><h2>Works in this catalog</h2></div>`+results(w,'See the author page for additional sources.')}
- if(a.work){
- let author=db.get('a-'+a.work.authorId)
- if(author)out+=`<div class="tabs">${page(author.id)}</div>`
- if(a.work.id==='confessions')out+=`<div class="line"><h2>Read in Atrium</h2></div>${books.map(row).join('')}<a class="link" href="pg-3296.txt">Complete edition and source notices</a>`
- out+='<div class="line"><h2>Source editions</h2></div>'+a.work.editions.map(e=>`<div class="row"><a href="${esc(e.source)}" target="_blank" rel="noopener"><strong>${esc(e.label)} · ${esc(e.language)}</strong><span class="small">${esc(e.editionCredit||e.sourceTitle)} ${esc(e.rights)}</span></a></div>`).join('')
- }
- if(a.parts){
- let seq=a.book?books:all.filter(x=>x.i===2&&x.parts),n=seq.indexOf(a)
- out+=`<article>${a.parts.map(p=>`<p>${esc(p)}</p>`).join('')}</article><div class="buttons">${n?`<a class="btn" href="#${seq[n-1].id}">Previous</a>`:''}${n+1<seq.length?`<a class="btn" href="#${seq[n+1].id}">Next ${a.book?'book':'section'}</a>`:''}${a.book?'<a class="link" href="#w-confessions">Edition & notices</a>':''}</div>`
- }
- if(a.options)out+=a.options.map(o=>`<div class="row">${esc(o[0])}</div>`).join('')
- return out
+function page(title, html, crumbs = '') {
+  main.innerHTML = `${crumbs ? `<p class="trail">${crumbs}</p>` : ''}${html}`;
+  document.title = (title ? title + ' · ' : '') + 'Atrium';
 }
-function render(){
- let id=location.hash.slice(1)||'home',a=db.get(id),q=search.value.trim().toLowerCase(),out=''
- document.querySelectorAll('nav a').forEach(n=>n.classList.toggle('on',!q&&n.hash==='#'+(['saved','history'].includes(id)?id:'home')))
- if(q){
- let hits=all.filter(x=>x.index.includes(q)).sort((x,y)=>Number(y.title.toLowerCase().includes(q))-Number(x.title.toLowerCase().includes(q)))
- let tabs=['All',...apps.map(x=>x[0])].map((t,i)=>tab(i,t)).join('')
- if(mode)hits=hits.filter(x=>x.i===mode-1)
- out=`<h1>Search results</h1><div class="tabs">${tabs}</div><p class="sub">${hits.length.toLocaleString()} matches for “${esc(search.value)}”</p>`+results(hits)
- }else if(id==='prdl'){out=page('app3')+'<h1>Reformation studies</h1><p class="sub">A selective guide to authors in the Post-Reformation Digital Library. Reading groups describe debates, not judgments of orthodoxy.</p>'+results(all.filter(x=>x.prdl))}else if(id==='saved'||id==='history'){
- let lib=id==='saved';out=`<h1>${lib?'My Library':'History'}</h1><p class="sub">${lib?'Bookmarked collections and passages on this device.':'Recently opened on this device.'}</p>${!lib&&recent.length?'<button class="link" id="clear">Clear history</button>':''}`+results((lib?saved:recent).map(k=>db.get(k)).filter(Boolean),lib?'Select the bookmark beside any item to keep it here.':'Open a collection to begin.')
- }else if(id==='credits')out=`${page('home')}<h1>Sources & editions</h1><p class="sub">Atrium is an independent interface. Catalogs are snapshots. The original projects remain the reference for updates.</p>${apps.map((x,i)=>`<div class="row"><a href="${x[3]}">${x[0]}</a>${ext('https://github.com/jcalepos146/'+['denzinger','LECTIONARIUM','Bossuet-Rule-of-Faith-and-Grace','bibliotheca-catholica','Definitive-Catholic-Theology-Quiz'][i],'Repository')}</div>`).join('')}<article>Author and work metadata from <a class="link" href="${bc}licensing/">Bibliotheca Catholica</a> (CC0 1.0), revision ${revision.slice(0,10)}. The Confessions, translated by E. B. Pusey, retains its <a class="link" href="pg-3296.txt">Project Gutenberg #3296 notices</a>. Public domain in the US. Check local terms elsewhere. Other editions retain their respective rights. Collection illustrations are AI-generated.</article>`
- else if(id==='assessment')out=page('app4')+'<iframe title="Theology assessment" src="quiz.html"></iframe>'
- else if(a)out=a.app?app(a):detail(a)
- else out=home()
- main.innerHTML=(!q&&(!a&&['','home'].includes(id)))?out:'<div class="page">'+out+'</div>'
- document.title=(q?'Search':a?.title||main.querySelector('h1')?.textContent||'Library')+' · Atrium'
+const crumb = (href, label) => `<a href="${href}">${esc(label)}</a>`;
+function navOn(name) { document.querySelectorAll('.nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.nav === name)); }
+
+// ---------------------------------------------------------------- views
+function viewHome() {
+  navOn('discover');
+  const prog = Object.entries(mine.progress()).sort((a, b) => b[1].at - a[1].at).slice(0, 4);
+  const readable = D.cat.works.filter(w => w.hosted.length);
+  const pick = (code, n) => (D.byCollection.get(code) || []).slice(0, n);
+  const recent = D.cat.works.filter(w => w.source === 'denz' && w.id.startsWith('denz:work/')).sort((a, b) => a.year - b.year).slice(0, 8);
+  page('', `
+    <section class="front">
+      <p class="eyebrow">A research library of Christian theology</p>
+      <h1 class="display">Atrium</h1>
+      <p class="lede">${D.cat.works.length.toLocaleString('en')} works and ${D.cat.persons.filter(p => !p.sameAs).length.toLocaleString('en')} authors from six independent projects, with ${readable.length} texts you can read here, checked against their checksums, and ${D.passages.length.toLocaleString('en')} citable passages. Catholic theology is the centre; other traditions speak in their own sources and terms.</p>
+      <form class="bigsearch" id="bigsearch" role="search"><input type="search" id="bq" placeholder="Search works, authors, Denzinger numbers, books of the Bible" aria-label="Search the library"><button class="btn primary">Search</button></form>
+    </section>
+    ${prog.length ? `<section><h2 class="rule">Continue reading</h2><ul class="recs">${prog.map(([ed, p]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${p.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${p.section + 1} of ${p.of}</span></a></li>` : ''; }).join('')}</ul></section>` : ''}
+    <section><h2 class="rule">Applications</h2><ul class="apps">${D.cat.apps.map(a => `<li><a href="#/app/${enc(a.id)}"><b>${esc(a.name)}</b><span>${esc(a.sub)}</span></a></li>`).join('')}<li><a href="#/hall"><b>Grand Reading Hall</b><span>The library in three dimensions</span></a></li></ul></section>
+    <section><h2 class="rule">Collections</h2><ol class="alpha">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count}</span></a></li>`).join('')}</ol>
+      <p class="small">Works are placed by named rules (an author's era, a named school, a project's own category) and the placements are not yet reviewed by hand. Each work's page says which rule placed it.</p></section>
+    <section class="two">
+      <div><h2 class="rule">Gallicanism and conciliarism</h2>${more(pick('R', 200), workRow, 8)}</div>
+      <div><h2 class="rule">Jansenism and Port-Royal</h2>${more(pick('Q', 200), workRow, 8)}</div>
+    </section>
+    <section><h2 class="rule">Recently added</h2>${more(recent, workRow, 8)}<p class="small">English translations of conciliar and Gallican theologians, from Eodem Sensu.</p></section>
+    <section><h2 class="rule">Read here</h2>${more(readable.slice().sort((a, b) => fold(a.title) < fold(b.title) ? -1 : 1), workRow, 12)}</section>`);
+  document.getElementById('bigsearch').addEventListener('submit', ev => { ev.preventDefault(); const v = document.getElementById('bq').value.trim(); if (v) location.hash = '#/search/' + enc(v); });
 }
-function route(){limit=30;mode=0;search.value='';track(location.hash.slice(1));render();window.scrollTo(0,0)}
-function init([[entries,trad,sections],lib,txt,qs,prdl]){
- revision=lib.revision
- apps.forEach(([name,sub,d,u],i)=>add('app'+i,i,name,sub,d,u,{app:true}))
- lib.authors.sort((a,b)=>a.name.localeCompare(b.name)).forEach(a=>add('a-'+a.id,3,a.name,(a.doctor?'Doctor of the Church · ':'')+a.era_label,a.summary,a.page_url,{author:a}))
- lib.works.forEach(w=>add('w-'+w.id,3,w.title,w.author,w.description,'',{work:w}))
- books=txt.split(/^(?=BOOK [IVX]+\s*$)/m).slice(1).map((s,i)=>add('book'+i,3,'Confessions · '+s.split('\n')[0].trim(),'Augustine of Hippo · E. B. Pusey','Project Gutenberg #3296','',{}))
- txt.split(/^(?=BOOK [IVX]+\s*$)/m).slice(1).forEach((s,i)=>Object.assign(books[i],{book:true,parts:s.split('*** END OF THE PROJECT')[0].split('\n').slice(1).join('\n').trim().split(/\r?\n\s*\r?\n/)}))
- sections.forEach(([id,no,title,parts])=>add(id,2,title,'Bossuet · '+id.split('-')[1].toUpperCase()+' · § '+no,'',apps[2][3]+'#'+id,{parts}))
- trad.forEach(([id,t,d,c,f])=>add('t-'+id,1,t,'Lectionarium · '+f,[d,c].filter(Boolean).join(' '),apps[1][3]+'#/t/'+id,{family:f}))
- qs.forEach(([id,q,options])=>add('q'+id,4,q,'Theology Quiz · Question preview','Answer in the assessment to include your response in a profile.','',{options}))
- prdl.forEach(x=>add('prdl-'+x.id,3,x.name,'PRDL · '+x.dates+' · '+x.group+(x.downloads?' · '+x.downloads+' editions':''),x.topic,x.url,{prdl:x}))
- entries.forEach(([id,t])=>add('d-'+id,0,t||'Denzinger '+id,'Denzinger · '+id,'',apps[0][3]+'n/'+encodeURIComponent(id)+'/'))
- all.forEach(a=>a.index=[a.title,a.sub,a.detail,...(a.prdl?.editions||[]).map(e=>e.title),...(a.parts||[])].join(' ').toLowerCase())
- window.onhashchange=route
- search.oninput=()=>{limit=30;mode=0;render();window.scrollTo(0,0)}
- document.onkeydown=e=>{if(e.key==='/'&&e.target!==search){e.preventDefault();search.focus()}if(e.key==='Escape'&&search.value)route()}
- document.onclick=e=>{
- let t=e.target.closest('button,a');if(!t)return
- if(t.tagName==='A'){if(t.getAttribute('href')===location.hash&&search.value)route();return}
- let {save:id,tab,slide:s}=t.dataset
- if(id){let j=saved.indexOf(id);if(j<0)saved.unshift(id);else saved.splice(j,1);localStorage.shelf=JSON.stringify(saved);if(location.hash==='#saved'&&!search.value)render();else document.querySelectorAll('[data-save]').forEach(b=>{if(b.dataset.save===id)b.outerHTML=save(id)})}
- if(s!=null){slide=+s;$('.hero').outerHTML=hero()}
- if(tab!=null){mode=+tab;limit=30;render()}
- if(t.id==='more'){limit+=30;$('#rows').innerHTML=rows()}
- if(t.id==='view'){localStorage.compact=localStorage.compact==='1'?'0':'1';render()}
- if(t.id==='clear'){recent.length=0;localStorage.removeItem('recent');render()}
- }
- route()
+
+function viewCollections() {
+  navOn('collections');
+  page('Collections', `<h1 class="title">Collections</h1><p class="lede">Twenty-six intellectual collections. They overlap: a work can stand in several. Heterodox and controverted authors are included for historical study; inclusion is not endorsement.</p>
+    <ol class="alpha big">${D.cat.collections.map(c => `<li class="${c.count ? '' : 'empty'}"><a href="#/collection/${c.code}"><span class="code">${c.code}</span><span class="t">${esc(c.title)}</span><span class="n">${c.count} ${c.count === 1 ? 'work' : 'works'}</span></a></li>`).join('')}</ol>`);
 }
-Promise.all(['catalog.json','library.json','pg-3296.txt','questions.json','authors-prdl.json'].map(async p=>{let r=await fetch(p);if(!r.ok)throw Error(p);return p.endsWith('txt')?r.text():r.json()})).then(init).catch(err=>{console.error(err);main.textContent='Could not open this library. Reload to try again.'})
+
+function viewCollection(code) {
+  navOn('collections');
+  const c = D.cat.collections.find(x => x.code === code);
+  if (!c) return notFound();
+  const works = (D.byCollection.get(code) || []).slice().sort((a, b) => (a.year || 9999) - (b.year || 9999) || fold(a.title).localeCompare(fold(b.title)));
+  const rules = [...new Set(works.map(w => w.placement[code]))];
+  page(c.title, `<h1 class="title"><span class="code big">${c.code}</span> ${esc(c.title)}</h1>
+    <p class="lede">${works.length} ${works.length === 1 ? 'work' : 'works'}. Placed by: ${rules.map(esc).join(', ') || 'no rule yet'}. Not yet reviewed by hand.</p>
+    ${works.length ? more(works, workRow) : '<p class="empty">No work in the catalog is placed here yet. The backlog lists the sources this collection needs.</p>'}`, crumb('#/collections', 'Collections'));
+}
+
+function viewAuthors() {
+  navOn('authors');
+  const saved = store.get('authorFilter', '');
+  page('Authors', `<h1 class="title">Authors</h1><p class="lede">${D.cat.persons.filter(p => !p.sameAs).length} authors after reconciliation across the projects. Names are given as each source gives them; an author's tradition is described in that source's words.</p>
+    <div class="filter"><input type="search" id="af" value="${esc(saved)}" placeholder="Filter by name, era or tradition" aria-label="Filter authors"><label><input type="checkbox" id="ad"> Doctors of the Church</label><span class="count" id="ac" role="status"></span></div><div id="al"></div>`);
+  const f = document.getElementById('af'), d = document.getElementById('ad');
+  const draw = () => {
+    store.set('authorFilter', f.value);
+    const words = fold(f.value).split(/\s+/).filter(Boolean);
+    const list = D.cat.persons.filter(p => !p.sameAs && (!d.checked || p.doctor) && words.every(w => fold([p.name, p.era, p.tradition].join(' ')).includes(w)));
+    document.getElementById('al').innerHTML = more(list, personRow, 80);
+    document.getElementById('ac').textContent = list.length + ' shown';
+  };
+  f.addEventListener('input', draw); d.addEventListener('change', draw); draw();
+}
+
+function viewPerson(id) {
+  navOn('authors');
+  const group = personGroup(id);
+  const p = group.find(x => !x.sameAs) || D.persons.get(id);
+  if (!p) return notFound();
+  mine.visit(p.id);
+  const works = worksOfPerson(p.id);
+  const links = group.flatMap(x => Object.entries(x.links || {}).map(([k, u]) => [k, u, x.source]));
+  page(p.name, `<h1 class="title">${esc(p.name)}</h1>
+    <p class="byline">${esc(years(p))}${p.era ? ' · ' + esc(p.era) : ''}${p.doctor ? ' · Doctor of the Church' : ''} ${mark(p.id)}</p>
+    ${p.summary ? `<p class="lede">${esc(p.summary)}</p>` : ''}
+    <dl class="facts">
+      <dt>Records</dt><dd>${group.map(x => `${esc(SOURCE[x.source] || x.source)} <code>${esc(x.id)}</code>`).join('<br>')}</dd>
+      ${p.tradition ? `<dt>Tradition</dt><dd>${esc(p.tradition)} <span class="small">(as the source describes it)</span></dd>` : ''}
+      ${links.length ? `<dt>Elsewhere</dt><dd>${links.map(([k, u]) => `<a href="${esc(u)}" rel="noopener">${esc(k.replace(/_url$/, '').replace(/_/g, ' '))}</a>`).join(' · ')}</dd>` : ''}
+    </dl>
+    <h2 class="rule">Works in the catalog</h2>${works.length ? more(works, workRow) : '<p class="empty">No work by this author is catalogued yet.</p>'}`, crumb('#/authors', 'Authors'));
+}
+
+function viewWorks() {
+  navOn('works');
+  const st = store.get('workFilter', { q: '', src: '', kind: '', read: false });
+  page('Works', `<h1 class="title">Works</h1><p class="lede">Intellectual works, kept apart from their editions, translations and files. A conciliar or papal text is marked as such; its authority is a fact about the text, not a judgment on any reading of it.</p>
+    <div class="filter"><input type="search" id="wf" value="${esc(st.q)}" placeholder="Filter by title, author or subject" aria-label="Filter works">
+      <select id="ws" aria-label="Project"><option value="">All projects</option>${Object.entries(SOURCE).filter(([k]) => D.cat.works.some(w => w.source === k)).map(([k, v]) => `<option value="${k}" ${st.src === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>
+      <select id="wk" aria-label="Kind"><option value="">All kinds</option>${Object.entries(KIND).map(([k, v]) => `<option value="${k}" ${st.kind === k ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>
+      <label><input type="checkbox" id="wr" ${st.read ? 'checked' : ''}> Readable here</label><span class="count" id="wc" role="status"></span></div><div id="wl"></div>`);
+  const els = ['wf', 'ws', 'wk', 'wr'].map(i => document.getElementById(i));
+  const draw = () => {
+    const s = { q: els[0].value, src: els[1].value, kind: els[2].value, read: els[3].checked };
+    store.set('workFilter', s);
+    const words = fold(s.q).split(/\s+/).filter(Boolean);
+    const list = D.cat.works.filter(w => (!s.src || w.source === s.src) && (!s.kind || w.kind === s.kind) && (!s.read || w.hosted.length) && words.every(x => w._index.includes(x)));
+    document.getElementById('wl').innerHTML = more(list, workRow, 80);
+    document.getElementById('wc').textContent = list.length + ' shown';
+  };
+  els.forEach(e => e.addEventListener(e.tagName === 'INPUT' && e.type === 'search' ? 'input' : 'change', draw)); draw();
+}
+
+function viewWork(id) {
+  navOn('works');
+  const w = D.works.get(id);
+  if (!w) return notFound();
+  mine.visit(w.id);
+  const people = w.personIds.map(pid => D.persons.get(pid)).filter(p => p && !p.sameAs);
+  const sameAuthor = people.length ? worksOfPerson(people[0].id).filter(x => x.id !== w.id).slice(0, 12) : [];
+  const same = (w.sameAs || []).map(x => D.works.get(x)).filter(Boolean);
+  const entries = (w.entryIds || []).map(e => D.passageById.get('denz:entry/' + e)).filter(Boolean);
+  const cases = (w.cases || []).map(c => D.cat.cases.find(x => x.id === c)).filter(Boolean);
+  const not = '<span class="small">not recorded</span>';
+  const ed = e => `<li class="edition"><div><b>${esc(e.label)}</b>${e.language ? ' · ' + esc(e.language) : ''}${e.translator ? ' · translated by ' + esc(e.translator) : ''}${e.machine ? ' <span class="badge warn">machine translation</span>' : ''}
+      <p class="small">${esc(BASIS[e.rights.basis] || e.rights.basis)}. ${esc(e.rights.statement)} <span class="small">(rights decided by ${esc(SOURCE[e.rights.decidedBy] || e.rights.decidedBy)})</span></p>
+      ${e.credit ? `<p class="small">${esc(e.credit)}</p>` : ''}${e.text ? `<p class="small">File SHA-256 <code>${esc(e.text.sha256.slice(0, 16))}…</code></p>` : ''}</div>
+      <div class="acts">${e.text ? `<a class="btn primary" href="#/read/${enc(e.id)}">Read</a><a class="btn" href="${esc(e.text.url)}" rel="noopener" download>Download text</a>` : ''}${e.source ? `<a class="btn" href="${esc(e.source)}" rel="noopener">Source</a>` : ''}</div></li>`;
+  page(w.title, `<p class="eyebrow">${esc(KIND[w.kind] || w.kind)}${w.authority !== 'none' ? ' · ' + esc(w.authority) + ' text' : ''}</p>
+    <h1 class="title">${esc(w.title)}</h1>
+    <p class="byline">${people.length ? people.map(p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`).join(', ') : esc(w.author || '')}${w.year ? ' · ' + w.year : ''} ${mark(w.id)}</p>
+    ${w.description ? `<p class="lede">${esc(w.description)}</p>` : ''}
+    <dl class="facts">
+      <dt>Project</dt><dd>${esc(SOURCE[w.source] || w.source)} <code>${esc(w.id)}</code>${Object.entries(w.links || {}).map(([k, u]) => ` · <a href="${esc(u)}" rel="noopener">open in ${esc(SOURCE[k] || k)}</a>`).join('')}</dd>
+      <dt>Date</dt><dd>${w.year || not}</dd>
+      <dt>Period</dt><dd>${esc(people[0]?.era || '') || not}</dd>
+      <dt>Tradition</dt><dd>${esc(w.tradition || people[0]?.tradition || '') || not}</dd>
+      <dt>Subject</dt><dd>${esc(w.category || '') || not}</dd>
+      <dt>Collections</dt><dd>${w.collections.length ? w.collections.map(c => `<a href="#/collection/${c}">${c}. ${esc(D.cat.collections.find(x => x.code === c).title)}</a> <span class="small">(rule: ${esc(w.placement[c])}, unreviewed)</span>`).join('<br>') : not}</dd>
+      <dt>Original language</dt><dd>${not}</dd><dt>OCR quality</dt><dd>${not}</dd>
+      ${w.fullTexts && w.fullTexts.length ? `<dt>Complete texts</dt><dd>${w.fullTexts.map(esc).join(', ')} in the Source Library</dd>` : ''}
+    </dl>
+    <h2 class="rule">Editions and translations</h2>${w.editions.length ? `<ul class="editions">${w.editions.map(ed).join('')}</ul>` : '<p class="empty">No edition is recorded for this work yet.</p>'}
+    ${entries.length ? `<h2 class="rule">Denzinger passages</h2><ul class="recs">${entries.map(p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0].split('/')[1])}</span></a></li>`).join('')}</ul>` : ''}
+    ${cases.length ? `<h2 class="rule">Continuity research</h2><ul class="recs">${cases.map(c => `<li class="rec"><a href="${esc(c.url)}" rel="noopener"><span class="t">${esc(c.id)}. ${esc(c.title)}</span><span class="m">${c.sealed ? 'sealed research' : esc((c.verdict || '').replace(/_/g, ' '))}</span></a></li>`).join('')}</ul>` : ''}
+    ${same.length ? `<h2 class="rule">The same text in another project</h2><ul class="recs">${same.map(workRow).join('')}</ul>` : ''}
+    ${sameAuthor.length ? `<h2 class="rule">More by this author</h2><ul class="recs">${sameAuthor.map(workRow).join('')}</ul>` : ''}
+    <p class="small">Works responding to this one, and works it cites, are not recorded yet: the knowledge graph is phase V of the plan.</p>
+    <h2 class="rule">Add to a reading list</h2>${listPicker(w.id)}`, crumb('#/works', 'Works'));
+  bindLists();
+}
+
+function listPicker(id) {
+  const lists = mine.lists();
+  return `<div class="filter"><select id="lp" aria-label="Reading list">${lists.map(l => `<option value="${esc(l.id)}">${esc(l.name)}${l.items.includes(id) ? ' (has it)' : ''}</option>`).join('')}<option value="">New list…</option></select><button class="btn" id="la" data-id="${esc(id)}">Add</button></div>`;
+}
+function bindLists() {
+  const b = document.getElementById('la');
+  if (!b) return;
+  b.addEventListener('click', () => {
+    const sel = document.getElementById('lp').value;
+    const lists = mine.lists();
+    let l = lists.find(x => x.id === sel);
+    if (!l) { const name = prompt('Name of the new reading list'); if (!name) return; l = { id: 'l' + Date.now().toString(36), name, items: [] }; lists.push(l); }
+    if (!l.items.includes(b.dataset.id)) l.items.push(b.dataset.id);
+    mine.saveLists(lists);
+    b.textContent = 'Added to ' + l.name;
+  });
+}
+
+function viewLibrary(tab) {
+  navOn('library');
+  tab = tab || 'kept';
+  const tabs = [['kept', 'Kept'], ['progress', 'Reading progress'], ['notes', 'Notes'], ['lists', 'Reading lists'], ['history', 'History']];
+  let body = '';
+  const rec = id => D.works.get(id) ? workRow(D.works.get(id)) : D.persons.get(id) ? personRow(D.persons.get(id)) : D.passageById.get(id) ? `<li class="rec"><a href="#/passage/${enc(id)}"><span class="t">${esc(D.passageById.get(id)[1])}</span><span class="m">${esc(id)}</span></a>${mark(id)}</li>` : '';
+  if (tab === 'kept') body = mine.bookmarks().length ? `<ul class="recs">${mine.bookmarks().map(rec).join('')}</ul>` : '<p class="empty">Choose Keep beside any work, author or passage to keep it here. Bookmarks from the earlier Atrium were carried over.</p>';
+  if (tab === 'progress') {
+    const p = Object.entries(mine.progress()).sort((a, b) => b[1].at - a[1].at);
+    body = p.length ? `<ul class="recs">${p.map(([ed, x]) => { const f = findEdition(ed); return f ? `<li class="rec"><a href="#/read/${enc(ed)}/${x.section}"><span class="t">${esc(f.work.title)}</span><span class="m">${esc(f.edition.label)} · section ${x.section + 1} of ${x.of} · ${new Date(x.at).toLocaleDateString()}</span></a></li>` : ''; }).join('')}</ul>` : '<p class="empty">Nothing read yet on this device.</p>';
+  }
+  if (tab === 'notes') {
+    const n = mine.notes();
+    body = n.length ? `<p><button class="btn" id="exportmd">Export notes as Markdown</button></p><ul class="notes">${n.map(x => { const f = findEdition(x.edition); return `<li class="note"><blockquote>${esc(x.quote)}</blockquote>${x.note ? `<p>${esc(x.note)}</p>` : ''}<p class="small">${f ? `<a href="#/read/${enc(x.edition)}/${x.section}">${esc(f.work.title)}, section ${x.section + 1}</a>` : esc(x.edition)} · ${new Date(x.at).toLocaleDateString()}</p></li>`; }).join('')}</ul>` : '<p class="empty">Select words in any text you are reading and choose Note.</p>';
+  }
+  if (tab === 'lists') {
+    const L = mine.lists();
+    body = L.length ? L.map(l => `<h3>${esc(l.name)} <button class="link" data-dl="${esc(l.id)}">Delete list</button></h3><ul class="recs">${l.items.map(rec).join('')}</ul>`).join('') : '<p class="empty">Add works to a reading list from their pages.</p>';
+  }
+  if (tab === 'history') {
+    const h = mine.history();
+    body = h.length ? `<p><button class="link" id="clearh">Clear history</button></p><ul class="recs">${h.map(x => rec(x.id)).join('')}</ul>` : '<p class="empty">Nothing opened yet on this device.</p>';
+  }
+  page('My Library', `<h1 class="title">My Library</h1><p class="lede">Kept on this device only. Nothing is sent anywhere.</p>
+    <nav class="tabs">${tabs.map(([k, v]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/library/${k}">${v}</a>`).join('')}</nav>${body}`);
+  const ex = document.getElementById('exportmd');
+  if (ex) ex.addEventListener('click', () => download('atrium-notes.md', notesMarkdown(), 'text/markdown'));
+  const ch = document.getElementById('clearh');
+  if (ch) ch.addEventListener('click', () => { store.set('history', []); viewLibrary('history'); });
+  document.querySelectorAll('[data-dl]').forEach(b => b.addEventListener('click', () => { mine.saveLists(mine.lists().filter(l => l.id !== b.dataset.dl)); viewLibrary('lists'); }));
+}
+
+function download(name, text, type) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+async function viewRead(edId, section) {
+  navOn('works');
+  const f = findEdition(edId);
+  document.title = (f ? f.work.title : 'Reader') + ' · Atrium';
+  main.innerHTML = '<div id="reader"></div>';
+  await renderReader(document.getElementById('reader'), edId, section);
+}
+
+async function viewDesk() {
+  navOn('desk');
+  const hosted = D.cat.works.flatMap(w => w.hosted.map(e => [e.id, w.title + ' · ' + e.label])).sort((a, b) => fold(a[1]).localeCompare(fold(b[1])));
+  const d = mine.desk();
+  const opts = sel => `<option value="">Choose a text…</option>` + hosted.map(([id, t]) => `<option value="${esc(id)}" ${sel === id ? 'selected' : ''}>${esc(t)}</option>`).join('');
+  page('Research Desk', `<h1 class="title">Research Desk</h1><p class="lede">Two texts side by side, each keeping its own place. The desk is saved on this device and reopens as you left it.</p>
+    <div class="desk"><section><select id="dl" aria-label="Left text">${opts(d.left)}</select><div id="pl"></div></section>
+    <section><select id="dr" aria-label="Right text">${opts(d.right)}</select><div id="pr"></div></section></div>`);
+  const open = async (side, id, sec) => {
+    const el = document.getElementById(side === 'left' ? 'pl' : 'pr');
+    if (!id) { el.innerHTML = '<p class="empty">Choose a text above.</p>'; return; }
+    await renderReader(el, id, sec, { compact: true, base: '#/desk/' + side + '/' });
+  };
+  for (const side of ['left', 'right']) {
+    document.getElementById(side === 'left' ? 'dl' : 'dr').addEventListener('change', ev => { const x = mine.desk(); x[side] = ev.target.value || null; mine.saveDesk(x); open(side, x[side]); });
+  }
+  const pos = deskPos;
+  await Promise.all([open('left', d.left, pos.left), open('right', d.right, pos.right)]);
+}
+const deskPos = { left: undefined, right: undefined };
+
+function viewSearch(qs) {
+  const r = search(qs);
+  q.value = qs;
+  page('Search', `<h1 class="title">Search</h1><p class="lede">${r.works.length} works, ${r.persons.length} authors and ${r.passages.length} passages for “${esc(qs)}”. Searching inside the texts themselves is in the reader for now; full-text search across all texts is phase III of the plan.</p>
+    ${r.works.length ? `<h2 class="rule">Works</h2>${more(r.works, workRow, 20)}` : ''}
+    ${r.persons.length ? `<h2 class="rule">Authors</h2>${more(r.persons, personRow, 20)}` : ''}
+    ${r.passages.length ? `<h2 class="rule">Passages</h2>${more(r.passages, p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0])}${p[3] ? ' · ' + esc(p[3]) : ''}</span></a>${mark(p[0])}</li>`, 30)}` : ''}
+    ${!r.works.length && !r.persons.length && !r.passages.length ? '<p class="empty">Nothing matches. Try fewer words.</p>' : ''}`);
+}
+
+function viewPassage(id) {
+  const p = D.passageById.get(id);
+  if (!p) return notFound();
+  mine.visit(id);
+  const [, title, src, extra] = p;
+  const local = id.split('/').slice(1).join('/');
+  const url = src === 'denz' ? `https://jcalepos146.github.io/denzinger/n/${enc(local)}/`
+    : src === 'fig' ? `https://jcalepos146.github.io/The-Figueiredo-Modernized-Polygot-Bible/#${enc(local)}-1`
+    : `https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/#${enc(local)}`;
+  page(title, `<p class="eyebrow">${esc(SOURCE[src])} passage</p><h1 class="title">${esc(title)}</h1>
+    <p class="byline"><code>${esc(id)}</code>${extra ? ' · ' + esc(extra) : ''} ${mark(id)}</p>
+    <p class="lede">This passage is read in ${esc(SOURCE[src])}, which holds its text, translation and provenance.</p>
+    <p><a class="btn primary" href="${url}" rel="noopener">Open in ${esc(SOURCE[src])}</a></p>`);
+}
+
+function viewTradition(id) {
+  const t = D.traditions.get(id);
+  if (!t) return notFound();
+  const kids = D.cat.traditions.filter(x => x.parent === id);
+  page(t.name, `<p class="eyebrow">Liturgical tradition · ${esc(t.family || '')}</p><h1 class="title">${esc(t.name)}</h1>
+    ${t.selfDescription ? `<p class="lede">${esc(t.selfDescription)} <span class="small">(the tradition's own description, as Lectionarium records it)</span></p>` : ''}
+    ${t.parent && D.traditions.get(t.parent) ? `<p>Within <a href="#/tradition/${enc(t.parent)}">${esc(D.traditions.get(t.parent).name)}</a></p>` : ''}
+    ${kids.length ? `<h2 class="rule">Within this tradition</h2><ul class="recs">${kids.map(k => `<li class="rec"><a href="#/tradition/${enc(k.id)}"><span class="t">${esc(k.name)}</span></a></li>`).join('')}</ul>` : ''}
+    <p><a class="btn primary" href="${esc(t.url)}" rel="noopener">Pray or read in Lectionarium</a></p>`);
+}
+
+function viewApp(id) {
+  const a = D.cat.apps.find(x => x.id === id);
+  if (!a) return notFound();
+  const n = { 'app:denzinger': `${D.inventory ? '' : ''}${D.passages.filter(p => p[2] === 'denz').length.toLocaleString('en')} Denzinger passages and ${D.cat.works.filter(w => w.source === 'denz').length} documents and works are in this catalog.`,
+    'app:lectionarium': `${D.cat.traditions.length} liturgical traditions are in this catalog.`, 'app:figueiredo': 'The Douay-Rheims Bible with Challoner\'s notes and Figueiredo\'s commentary.',
+    'app:bibliotheca': `${D.cat.works.filter(w => w.source === 'bc').length} works and their editions are in this catalog.`, 'app:bossuet': `${D.passages.filter(p => p[2] === 'bossuet').length} reading sections are in this catalog.`, 'app:quiz': '' }[id] || '';
+  page(a.name, `<p class="eyebrow">Application</p><h1 class="title">${esc(a.name)}</h1><p class="lede">${esc(a.sub)}. ${esc(n)}</p>
+    <p><a class="btn primary" href="${esc(a.url)}" rel="noopener">Open ${esc(a.name)}</a>${id === 'app:quiz' ? ' <a class="btn" href="#/assessment">Open the assessment here</a>' : ''}</p>
+    <p class="small">Each application is maintained in its own repository and keeps its own rules, sources and notices.</p>`);
+}
+
+async function viewHall() {
+  navOn('hall');
+  page('Grand Reading Hall', `<div id="hall" class="hall" role="application" aria-label="Grand Reading Hall"><p class="loading">Opening the hall…</p></div>
+    <p class="small">The hall is optional. Everything in it is also in the ordinary library. <a href="#/">Return to the library</a>.</p>`);
+  try {
+    const mod = await import('./hall/hall.js');
+    const prefs = { quality: store.get('quality', 'medium'), reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, sound: false };
+    hall = await mod.mount(document.getElementById('hall'), {
+      catalog: D.cat, prefs,
+      openWork: id => { location.hash = '#/work/' + enc(id); },
+      openReader: id => { location.hash = '#/read/' + enc(id); },
+    });
+  } catch (e) {
+    document.getElementById('hall').innerHTML = `<p class="empty">The 3D hall is being built on its own branch and is not in this build yet. Everything it will show is in the <a href="#/collections">collections</a>.</p>`;
+  }
+}
+
+async function viewDashboard() {
+  navOn('dashboard');
+  const s = await loadStatus(), inv = D.inventory;
+  const order = ['planned', 'designed', 'implemented', 'tested', 'verified'];
+  page('Progress', `<h1 class="title">Progress</h1><p class="lede">Measured from the catalog build of ${esc(s.built)}. A feature is tested only when its named test passes, and verified only when someone other than its author has checked it.</p>
+    <h2 class="rule">The catalog</h2><dl class="facts metrics">${Object.entries(s.metrics).map(([k, v]) => `<dt>${esc(k.replace(/([A-Z])/g, ' $1').toLowerCase())}</dt><dd>${Number(v).toLocaleString('en')}</dd>`).join('')}</dl>
+    <h2 class="rule">Rights basis of editions</h2><dl class="facts">${Object.entries(s.rights).map(([k, v]) => `<dt>${esc(BASIS[k] || k)}</dt><dd>${v}</dd>`).join('')}</dl>
+    <h2 class="rule">By source</h2><table class="grid"><thead><tr><th>Source</th><th>Figures</th></tr></thead><tbody>${Object.entries(inv.sources).map(([k, v]) => `<tr><td>${esc(SOURCE[k] || k)}</td><td>${Object.entries(v).map(([a, b]) => `${esc(a.replace(/([A-Z])/g, ' $1').toLowerCase())}: ${esc(b)}`).join(' · ')}</td></tr>`).join('')}</tbody></table>
+    <h2 class="rule">Reconciliation</h2><p>${inv.duplicates.persons.length} authors appear in more than one project and were linked; ${inv.duplicates.works.length} works are catalogued twice (linked as the same text, both records kept). ${inv.problems.length} data problems found.</p>
+    <h2 class="rule">Features</h2><table class="grid"><thead><tr><th>Phase</th><th>Feature</th><th>Status</th><th>Owner</th><th>Accepted when</th></tr></thead><tbody>
+    ${s.features.features.slice().sort((a, b) => a.phase.localeCompare(b.phase)).map(f => `<tr><td>${esc(f.phase)}</td><td>${esc(f.name)}</td><td><span class="st st-${order.indexOf(f.status)}">${esc(f.status)}</span></td><td>${esc(f.owner)}</td><td class="small">${esc(f.acceptance)}${f.test ? ` <code>${esc(f.test)}</code>` : ''}</td></tr>`).join('')}</tbody></table>
+    <p class="small">Not yet measured: broken links, storage per collection, accessibility coverage, performance benchmarks, verified citations. They are on the backlog with the tools that will measure them.</p>`);
+}
+
+function viewCredits() {
+  page('Sources and credits', `<h1 class="title">Sources and credits</h1><p class="lede">Atrium is an interface over independent projects. Each keeps its own rules, rights decisions and notices; Atrium carries them and decides none of them.</p>
+    <table class="grid"><thead><tr><th>Project</th><th>Revision</th><th>Terms of the metadata</th></tr></thead><tbody>${D.cat.sources.map(s => `<tr><td><a href="${esc(s.repository)}" rel="noopener">${esc(s.name)}</a></td><td><code>${esc((s.revision || 'snapshot').slice(0, 10))}</code></td><td>${esc(s.licence)}</td></tr>`).join('')}</tbody></table>
+    <p class="small">Hosted texts load from Bibliotheca Catholica's text archive with their own notices, which govern. Author and work metadata from Bibliotheca Catholica is CC0 1.0. The earlier Atrium's collection illustrations were AI-generated and are no longer shown.</p>`);
+}
+
+function notFound() { page('Not found', '<h1 class="title">Not found</h1><p>That record is not in the catalog. <a href="#/">Return to the library</a>.</p>'); }
+
+// ---------------------------------------------------------------- routing
+async function route() {
+  if (hall) { try { hall.unmount(); } catch (_) {} hall = null; }
+  document.querySelectorAll('.notepop').forEach(x => x.remove());
+  const raw = location.hash.replace(/^#/, '');
+  if (raw && !raw.startsWith('/')) {        // a prototype address
+    const to = raw === 'home' ? '#/' : raw === 'saved' ? '#/library/kept' : raw === 'history' ? '#/library/history' : raw === 'credits' ? '#/credits' : raw === 'assessment' ? '#/assessment' : resolveLegacy(raw);
+    if (to) { location.replace(to); return; }
+  }
+  const parts = raw.replace(/^\//, '').split('/');
+  const [kind, ...rest] = parts;
+  const a = decodeURIComponent(rest[0] || ''), b = rest[1];
+  window.scrollTo(0, 0);
+  try {
+    if (!kind) viewHome();
+    else if (kind === 'collections') viewCollections();
+    else if (kind === 'collection') viewCollection(a);
+    else if (kind === 'authors') viewAuthors();
+    else if (kind === 'person') viewPerson(a);
+    else if (kind === 'works') viewWorks();
+    else if (kind === 'work') viewWork(a);
+    else if (kind === 'read') await viewRead(a, b);
+    else if (kind === 'desk') { if (a === 'left' || a === 'right') deskPos[a] = b; await viewDesk(); }
+    else if (kind === 'library') viewLibrary(a);
+    else if (kind === 'search') viewSearch(rest.map(decodeURIComponent).join('/'));
+    else if (kind === 'passage') viewPassage(a);
+    else if (kind === 'tradition') viewTradition(a);
+    else if (kind === 'app') viewApp(a);
+    else if (kind === 'hall') await viewHall();
+    else if (kind === 'dashboard') await viewDashboard();
+    else if (kind === 'credits') viewCredits();
+    else if (kind === 'assessment') page('Assessment', '<iframe class="quiz" title="Theology assessment" src="quiz.html"></iframe>', crumb('#/app/app%3Aquiz', 'Theology Quiz'));
+    else notFound();
+  } catch (e) {
+    page('Error', `<h1 class="title">Something went wrong</h1><p>${esc(e.message)}</p>`);
+  }
+  main.focus({ preventScroll: true });
+}
+
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-mark]');
+  if (!b) return;
+  const on = mine.toggleBookmark(b.dataset.mark);
+  document.querySelectorAll(`[data-mark="${CSS.escape(b.dataset.mark)}"]`).forEach(x => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.textContent = on ? 'Kept' : 'Keep'; });
+});
+document.getElementById('find').addEventListener('submit', ev => { ev.preventDefault(); const v = q.value.trim(); if (v) location.hash = '#/search/' + enc(v); });
+document.addEventListener('keydown', ev => { if (ev.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { ev.preventDefault(); q.focus(); } });
+document.getElementById('theme').addEventListener('click', () => {
+  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = t; store.set('theme', t);
+});
+const t0 = store.get('theme', null);
+if (t0) document.documentElement.dataset.theme = t0;
+window.addEventListener('hashchange', route);
+load().then(route).catch(e => { main.innerHTML = `<p class="empty">The catalog did not load: ${esc(e.message)}</p>`; });

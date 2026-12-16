@@ -31,13 +31,17 @@ function rows(){return list.slice(0,limit).map(row).join('')+(list.length>limit?
 function results(items,empty='No matching items. Try a different search.'){list=items;return `<div id="rows">${items.length?rows():`<p class="empty">${empty}</p>`}</div>`}
 function app(a){
  let i=a.i,subset=all.filter(x=>x.i===i&&!x.app),tabs='',lead=''
- if(i===3){tabs=['Doctors','All authors','Works'].map((t,n)=>tab(n,t)).join('');subset=subset.filter(x=>mode===0?x.author?.doctor:mode===1?x.author:x.work);lead=`<div class="line"><h2>Read in Atrium</h2></div>${row(db.get('w-confessions'))}`}
+ if(i===3){tabs=['Doctors','All authors','Works','PRDL'].map((t,n)=>tab(n,t)).join('');subset=subset.filter(x=>mode===0?x.author?.doctor:mode===1?x.author:mode===2?x.work:x.prdl);lead=`<div class="line"><h2>Read in Atrium</h2><a class="link" href="#prdl">Reformation studies</a></div>${row(db.get('w-confessions'))}`}
  if(i===0){lead=`<div class="tabs">${['sources/','dogmatica/','research/','#continuity'].map((p,n)=>ext(a.url+p,['Source Library','Dogmatica','Research Atlas','Continuity'][n])).join('')}</div>`}
  if(i===1){let fam=[...new Set(subset.map(x=>x.family))];tabs=['All',...fam].map((t,n)=>tab(n,esc(t))).join('');if(mode)subset=subset.filter(x=>x.family===fam[mode-1])}
- return `${page('home')}<div class="tag">${esc(a.sub)}</div><h1>${a.title}</h1><p class="sub">${a.detail}</p><div class="buttons">${i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':i===1?ext(a.url+'#/sanctuary','Pray today'):''}${ext(a.url,'Original site')}${save(a.id)}</div>${lead}<div class="tabs">${tabs}</div><h2>${subset.length.toLocaleString()} ${['entries','traditions','sections',['Doctors of the Church','authors','works'][mode],'assessment questions'][i]}</h2>${results(subset)}`
+ return `${page('home')}<div class="tag">${esc(a.sub)}</div><h1>${a.title}</h1><p class="sub">${a.detail}</p><div class="buttons">${i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':i===1?ext(a.url+'#/sanctuary','Pray today'):''}${ext(a.url,'Original site')}${save(a.id)}</div>${lead}<div class="tabs">${tabs}</div><h2>${subset.length.toLocaleString()} ${['entries','traditions','sections',['Doctors of the Church','authors','works','PRDL authors'][mode],'assessment questions'][i]}</h2>${results(subset)}`
 }
 function detail(a){
- let out=`${page('app'+a.i)}<div class="tag">${esc(a.sub)}</div><h1>${esc(a.title)}</h1><p class="sub">${esc(a.detail)}</p><div class="buttons">${save(a.id)}${a.url?ext(a.url,['Read entry','Open tradition','Original section','Author page','Original quiz'][a.i]):''}${a.i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':''}</div>`
+ let out=`${page('app'+a.i)}<div class="tag">${esc(a.sub)}</div><h1>${esc(a.title)}</h1><p class="sub">${esc(a.detail)}</p><div class="buttons">${save(a.id)}${a.url?ext(a.url,a.prdl?'View PRDL bibliography':['Read entry','Open tradition','Original section','Author page','Original quiz'][a.i]):''}${a.i===4?'<a class="btn primary" href="#assessment">Open assessment</a>':''}</div>`
+ if(a.prdl){
+ out+='<p class="empty">Suggested study topic. Groupings are editorial. PRDL links to editions at other libraries.</p>'
+ if(a.prdl.editions.length)out+='<h2>Selected editions</h2>'+a.prdl.editions.map(e=>`<div class="row"><a href="${esc(e.source)}" target="_blank" rel="noopener"><strong>${esc(e.title)}</strong><small>${esc(e.label)}</small></a></div>`).join('')
+ }
  if(a.author){let w=all.filter(o=>o.work&&o.work.authorId===a.author.id);out+=`<div class="line"><h2>Works in this catalog</h2></div>`+results(w,'See the author page for additional sources.')}
  if(a.work){
  let author=db.get('a-'+a.work.authorId)
@@ -60,7 +64,7 @@ function render(){
  let tabs=['All',...apps.map(x=>x[0])].map((t,i)=>tab(i,t)).join('')
  if(mode)hits=hits.filter(x=>x.i===mode-1)
  out=`<h1>Search results</h1><div class="tabs">${tabs}</div><p class="sub">${hits.length.toLocaleString()} matches for “${esc(search.value)}”</p>`+results(hits)
- }else if(id==='saved'||id==='history'){
+ }else if(id==='prdl'){out=page('app3')+'<h1>Reformation studies</h1><p class="sub">A selective guide to authors in the Post-Reformation Digital Library. Reading groups describe debates, not judgments of orthodoxy.</p>'+results(all.filter(x=>x.prdl))}else if(id==='saved'||id==='history'){
  let lib=id==='saved';out=`<h1>${lib?'My Library':'History'}</h1><p class="sub">${lib?'Bookmarked collections and passages on this device.':'Recently opened on this device.'}</p>${!lib&&recent.length?'<button class="link" id="clear">Clear history</button>':''}`+results((lib?saved:recent).map(k=>db.get(k)).filter(Boolean),lib?'Select the bookmark beside any item to keep it here.':'Open a collection to begin.')
  }else if(id==='credits')out=`${page('home')}<h1>Sources & editions</h1><p class="sub">Atrium is an independent interface. Catalogs are snapshots. The original projects remain the reference for updates.</p>${apps.map((x,i)=>`<div class="row"><a href="${x[3]}">${x[0]}</a>${ext('https://github.com/jcalepos146/'+['denzinger','LECTIONARIUM','Bossuet-Rule-of-Faith-and-Grace','bibliotheca-catholica','Definitive-Catholic-Theology-Quiz'][i],'Repository')}</div>`).join('')}<article>Author and work metadata from <a class="link" href="${bc}licensing/">Bibliotheca Catholica</a> (CC0 1.0), revision ${revision.slice(0,10)}. The Confessions, translated by E. B. Pusey, retains its <a class="link" href="pg-3296.txt">Project Gutenberg #3296 notices</a>. Public domain in the US. Check local terms elsewhere. Other editions retain their respective rights. Collection illustrations are AI-generated.</article>`
  else if(id==='assessment')out=page('app4')+'<iframe title="Theology assessment" src="quiz.html"></iframe>'
@@ -70,7 +74,7 @@ function render(){
  document.title=(q?'Search':a?.title||main.querySelector('h1')?.textContent||'Library')+' · Atrium'
 }
 function route(){limit=30;mode=0;search.value='';track(location.hash.slice(1));render();window.scrollTo(0,0)}
-function init([[entries,trad,sections],lib,txt,qs]){
+function init([[entries,trad,sections],lib,txt,qs,prdl]){
  revision=lib.revision
  apps.forEach(([name,sub,d,u],i)=>add('app'+i,i,name,sub,d,u,{app:true}))
  lib.authors.sort((a,b)=>a.name.localeCompare(b.name)).forEach(a=>add('a-'+a.id,3,a.name,(a.doctor?'Doctor of the Church · ':'')+a.era_label,a.summary,a.page_url,{author:a}))
@@ -80,8 +84,9 @@ function init([[entries,trad,sections],lib,txt,qs]){
  sections.forEach(([id,no,title,parts])=>add(id,2,title,'Bossuet · '+id.split('-')[1].toUpperCase()+' · § '+no,'',apps[2][3]+'#'+id,{parts}))
  trad.forEach(([id,t,d,c,f])=>add('t-'+id,1,t,'Lectionarium · '+f,[d,c].filter(Boolean).join(' '),apps[1][3]+'#/t/'+id,{family:f}))
  qs.forEach(([id,q,options])=>add('q'+id,4,q,'Theology Quiz · Question preview','Answer in the assessment to include your response in a profile.','',{options}))
+ prdl.forEach(x=>add('prdl-'+x.id,3,x.name,'PRDL · '+x.dates+' · '+x.group+(x.downloads?' · '+x.downloads+' editions':''),x.topic,x.url,{prdl:x}))
  entries.forEach(([id,t])=>add('d-'+id,0,t||'Denzinger '+id,'Denzinger · '+id,'',apps[0][3]+'n/'+encodeURIComponent(id)+'/'))
- all.forEach(a=>a.index=[a.title,a.sub,a.detail,...(a.parts||[])].join(' ').toLowerCase())
+ all.forEach(a=>a.index=[a.title,a.sub,a.detail,...(a.prdl?.editions||[]).map(e=>e.title),...(a.parts||[])].join(' ').toLowerCase())
  window.onhashchange=route
  search.oninput=()=>{limit=30;mode=0;render();window.scrollTo(0,0)}
  document.onkeydown=e=>{if(e.key==='/'&&e.target!==search){e.preventDefault();search.focus()}if(e.key==='Escape'&&search.value)route()}
@@ -98,4 +103,4 @@ function init([[entries,trad,sections],lib,txt,qs]){
  }
  route()
 }
-Promise.all(['catalog.json','library.json','pg-3296.txt','questions.json'].map(async p=>{let r=await fetch(p);if(!r.ok)throw Error(p);return p.endsWith('txt')?r.text():r.json()})).then(init).catch(err=>{console.error(err);main.textContent='Could not open this library. Reload to try again.'})
+Promise.all(['catalog.json','library.json','pg-3296.txt','questions.json','authors-prdl.json'].map(async p=>{let r=await fetch(p);if(!r.ok)throw Error(p);return p.endsWith('txt')?r.text():r.json()})).then(init).catch(err=>{console.error(err);main.textContent='Could not open this library. Reload to try again.'})

@@ -68,7 +68,7 @@
    "id": "hall",
    "phase": "VI",
    "name": "3D Grand Reading Hall proof of concept",
-   "status": "planned",
+   "status": "tested",
    "owner": "gpt",
    "acceptance": "shelves built from catalog collections with instanced books; selecting a book opens its record; keyboard, touch, reduced motion and a quality setting work; nothing 3D loads outside #/hall",
    "test": "tests/hall.smoke.cjs"

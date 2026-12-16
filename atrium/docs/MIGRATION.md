@@ -2,6 +2,8 @@
 
 Designed for the app owner. No storage migration runs in the hall. At 9492442 [inventory](../dist/data/inventory.json) and [status](../dist/data/status.json) count 581 person records, 565 after reconciliation, 521 works, 588 editions, and 3,871 passages. Keep every source ID intact, including aliases. A merged display name cannot recover the original key.
 
+At d3a3e5f the app already redirects recognized hashes with location.replace and imports mapped shelf and recent values once into bookmarks and history. Original keys remain. The snapshot, journal, history recovery, and rollback flow below are proposed improvements.
+
 ## Addresses
 
 Use the 4,868 exact keys in [legacy.json](../dist/data/legacy.json). Preserve the raw hash in history state. Strip one leading #, bypass modern slash routes, try the exact key, then try one guarded decode. Use own properties only. Do not derive an ID from the spelling of a key.
@@ -15,7 +17,7 @@ Use the 4,868 exact keys in [legacy.json](../dist/data/legacy.json). Preserve th
 | #prdl-1 | prdl:topic/1 | Resolve as a topic |
 | #book12 | read/bc:edition/pg-3296/12 | Keep position 12 with the edition |
 
-Use [contract routes](CONTRACT.md) only. Encode each complete identifier once. For a read target split the final locator from the right, validate the edition and hosting, and pass the locator separately to the reader on #/read/<editionId>. Preserve zero for book0. Do not silently substitute a different edition. If a destination lacks a handler, keep the old address and offer the prototype. Keep malformed, removed, or unknown targets visible with a recovery link. Never evaluate mapped strings as URLs.
+Use the [contract](CONTRACT.md) for hall callbacks and the app router for other record types. Encode each complete identifier once. For a read target split the final locator from the right, validate the edition and hosting, and use the app route #/read/<editionId>/<section>. Preserve zero for book0. Do not silently substitute a different edition. If a destination lacks a handler, keep the old address and offer the prototype. Keep malformed, removed, or unknown targets visible with a recovery link. Never evaluate mapped strings as URLs.
 
 Push a modern history entry only after successful resolution. Back must restore the original hash without immediately redirecting it again. Retain the prototype at its existing address until all destinations pass. Disable the resolver to roll back.
 

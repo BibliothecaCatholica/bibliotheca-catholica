@@ -20,7 +20,7 @@ hall.js maps ray hits by instance index to the same array as the selector. The n
 
 Run `node tests/hall.smoke.cjs` with Playwright, Chromium, and Python 3. The test starts a loopback Python server. Optional CHROMIUM_PATH selects the browser, SOFTWARE_GL=1 selects SwiftShader, and HALL_SHOTS selects an existing screenshot directory.
 
-Chromium 143.0.7499.0, headless Linux, ANGLE SwiftShader, 1100 by 760 CSS pixels, device scale 1. Holding W at medium for 10.033 seconds gave 111 animation frame intervals, mean 90.39 ms, 95th percentile 166.8 ms, and 11.06 fps. This measures browser frame cadence while walking, including case changes. The 60 fps target (16.67 ms) remains unproven on laptop graphics. Repeat on hardware without SOFTWARE_GL before claiming it.
+Chromium 143.0.7499.0, headless Linux, ANGLE SwiftShader, 1100 by 760 CSS pixels, device scale 1. Holding W at medium for 10.050 seconds gave 116 animation frame intervals, mean 86.64 ms, 95th percentile 133.4 ms, and 11.54 fps. This measures browser frame cadence while walking, including case changes. The 60 fps target (16.67 ms) remains unproven on laptop graphics. Repeat on hardware without SOFTWARE_GL before claiming it.
 
 | Quality and inspected capture | Pixel ratio cap | Shadows | Decoration |
 | --- | ---: | --- | --- |
@@ -28,7 +28,7 @@ Chromium 143.0.7499.0, headless Linux, ANGLE SwiftShader, 1100 by 760 CSS pixels
 | [Medium](../dist/hall/qa/medium.jpg) | 1.25 | Basic 1024 | Lamps and books |
 | [High](../dist/hall/qa/high.jpg) | 2 | Soft PCF 2048 | Additional vault detail and book shadows |
 
-Raw hall.js, room.js, and hall.css total 21,070 bytes. With dev.html the total is 21,844 bytes. Three.js, the app's existing catalog and tokens, and unloaded QA images are excluded. The smoke test passed at all three levels with no console errors. It checks drawing buffers, case counts against the catalog, mouse and touch selection in B, keyboard selection in A, rights and callback IDs, unloading on travel to X, repeated teardown, and context loss. Revisit those fixtures if memberships change. App routing and physical touch devices remain separate checks.
+Raw hall.js, room.js, and hall.css total 21,079 bytes. With dev.html the total is 21,853 bytes. Three.js, the app's existing catalog and tokens, and unloaded QA images are excluded. The smoke test passed at all three levels with no console errors. It checks drawing buffers, case counts against the catalog, mouse and touch selection in B, keyboard selection in A, rights and callback IDs, unloading on travel to X, repeated teardown, and context loss. Revisit those fixtures if memberships change. A separate Playwright check with the d3a3e5f app files served from memory observed no hall or vendor requests on home, rendered a 1072 by 612 canvas on #/hall, opened the Ecclesiasticus record, and confirmed context loss on exit. Physical touch devices and live reader delivery remain separate checks.
 
 ## Asset register
 

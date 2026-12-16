@@ -24,7 +24,7 @@ export async function mount(container,api) {
     <dialog aria-label="Book details"></dialog>`;
   const sheet=document.createElement('link');
   sheet.rel='stylesheet';sheet.href=new URL('./hall.css',import.meta.url).href;
-  root.append(sheet);container.append(root);
+  root.append(sheet);container.replaceChildren(root);
   const [collections,books]=root.querySelectorAll('select');
   const panel=root.querySelector('dialog'),inspect=root.querySelector('button');
   const scene=new T.Scene(),camera=new T.PerspectiveCamera(65,1,.055,95);

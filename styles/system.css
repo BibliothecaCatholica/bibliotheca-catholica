@@ -330,3 +330,16 @@ main a:hover{text-decoration:none}
 .featured .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
 .featured .btn.ghost:hover,.featured .btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
 }
+
+/* Rows 7 and 11 (design sweep batch 8): the work page keeps one filled button; link-list kinds are tracked small caps text, not tinted chips. */
+@media screen{
+.mw-toggle.btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
+.mw-toggle.btn.ghost:hover,.mw-toggle.btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;border-radius:0;color:var(--gold-ink);text-align:left;margin-right:var(--s-3)}
+.linklist,.linklist li{font-family:var(--serif)}
+}
+
+/* Row 14 (design sweep batch 8): the saint status line reads in serif. */
+@media screen{
+.saint-statusline,.saint-statusline .small{font-family:var(--serif);font-size:17px}
+}

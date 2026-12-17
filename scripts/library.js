@@ -176,6 +176,8 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  // Reading actions (owner-approved design, December 6, 2026): short labels; the full LibriVox title stays in the tooltip.
  var listenRow=recs.length?'<p>'+recs.map(function(r,i){return '<a target="_blank" rel="noopener" href="'+esc(r.url)+'" title="'+esc(r.title)+(r.time?' · '+esc(r.time):'')+'">'+(i?'Reading '+(i+1):'LibriVox recording')+(r.lang&&r.lang!=='English'?' ('+esc(r.lang)+')':'')+'</a>'}).join(' · ')+'</p>'+(recs.some(function(r){return r.tracks})&&hosted?'<p class="small muted">Or press Listen in the reader to hear the chapters as you read.</p>':''):'';
  var opts=RO.options[w.id]||[];
+ // Our own editions (source on our credits page) are not Gutenberg texts, so they do not point to Gutenberg's copy.
+ if(hosted&&/bibliothecacatholica\.com\/credits/.test(hosted.source||''))opts=opts.filter(function(o){return !/gutenberg\.org/.test(o.url||'')});
  var dl=[],elsewhere=[];
  // Published EPUB of this edition (tools/build_epub.py --publish, data/epubs.js) first, then the plain text.
  var ep=hosted&&(window.EPUBS||{})[hosted.id];if(ep)dl.push('<a download href="'+esc(ep.url||'/'+ep.path)+'">EPUB ↓</a>');if(ep&&ep.pdf)dl.push('<a download href="'+esc(ep.pdf.url)+'">PDF ↓</a>');

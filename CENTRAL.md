@@ -56,9 +56,9 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - `pg-1653-r2` (Imitation), `pg-17897-r2`, `pg-18755-r2`, `pg-19950-r2` (Summa I-II, II-II, III), `pg-63084-r2` (St Francis); run records from `local/our-editions-printings` merged. Percival's Councils has an `editionCredit`. EPUBs and the St Francis PDF are on R2, old names redirect.
 - Still on Gutenberg: the Confessions (`pg-3296`; its Latin side needs its own printing). The Summa lists all four `-r2` editions first, then the retired ones.
 
-### 2026-12-17, Claude (Claude Code): Orthodoxy own edition (branch `claude/strip-orthodoxy`)
+### 2026-12-17, Claude (Claude Code): chapter maps batch 9 (branch `claude/project-thread-fuc3mz`)
 
-- `pg-130-r2`: the tool now shifts scan-verified `readerFormatting` by the block offset and proves the formatted blocks are unchanged; structure spec, tests, EPUB (R2), redirect and PDF follow. Block numbers moved by -4 (preamble and no PG header). Still on Gutenberg: the Confessions (Latin pairing).
+- Maps for the adapted Spiritual Exercises (preparation, eight days, Triduums A to F) and Sacred and Legendary Art vol. 1 (38 sections, the book's own headings). Next: Sacred and Legendary Art vol. 2 (scan), saints' lives; OCR-dependent books stay in HOLDS.
 
 ## Open items
 

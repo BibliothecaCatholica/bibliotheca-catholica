@@ -9,7 +9,8 @@ function extLink(url,label,wid){return '<a target="_blank" rel="noopener" data-o
 function textUrl(e){return C.textArchive&&C.textArchive.enabled?C.textArchive.baseUrl+encodeURIComponent(e.text.split('/').pop()):e.text}
 function fetchReadingText(e){
  var primary=textUrl(e),controller=new AbortController(),timer=setTimeout(function(){controller.abort()},8000);
- return fetch(primary,{signal:controller.signal}).then(function(r){if(!r.ok)throw Error('Text unavailable');return r.text()}).catch(function(err){if(primary===e.text)throw err;return fetch(e.text).then(function(r){if(!r.ok)throw Error('Text unavailable');return r.text()})}).finally(function(){clearTimeout(timer)});
+ /* The archive host answers a file it lacks with its HTML index page and status 200, so only a text/plain answer counts as the text */
+ return fetch(primary,{signal:controller.signal}).then(function(r){var ct=r.headers&&r.headers.get?String(r.headers.get('content-type')||''):'';if(!r.ok||(primary!==e.text&&!/^text\/plain\b/i.test(ct)))throw Error('Text unavailable');return r.text()}).catch(function(err){if(primary===e.text)throw err;return fetch(e.text).then(function(r){if(!r.ok)throw Error('Text unavailable');return r.text()})}).finally(function(){clearTimeout(timer)});
 }
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function link(url,label){return '<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>'}

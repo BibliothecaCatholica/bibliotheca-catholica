@@ -20,6 +20,10 @@ Two kinds of pairing:
            in the pairs that are certain). Groups that fit are shown; every other group is listed under "review" and is
            not shown, for a hand pass. The ratio check is evidence of a match, not proof.
 
+  units    the Consolation of Philosophy: its prose sections and metres (Prosa and Metrum) run in the same order in the Latin
+           and in the English, so the Nth Latin unit of a book is the Nth English unit. Verse units are one group each (James's
+           verse runs longer than the Latin, so no length rule applies to them); prose units are cut into paragraph groups by the same length rule when every group fits, otherwise they stay whole.
+
 `--check` (part of `npm run build`) fails if a checksum differs, the Latin TXT or the alignment is not exactly what the
 pinned original and the English TXT yield, a block is in no group or two groups, or a shown group breaks its rule.
 
@@ -52,6 +56,10 @@ EDITIONS = {
         # Sirach 29: the Clementine text divides English verse 16 into two verses (16, 17), so its verses run one ahead
         # of the Douay-Rheims from 17 through 33, and English 34 is Latin 35.
         'vmap': dict([((29, 16), [(29, 16), (29, 17)])] + [((29, n), [(29, n + 1)]) for n in range(17, 35)]),
+    },
+    'pg-14328-r2': {
+        'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
+        'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
     },
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
@@ -342,7 +350,165 @@ def build_section(eid, cfg, en_raw):
     return txt, rec, groups, review, None, left
 
 
-BUILDERS = {'verse': build_verse, 'section': build_section}
+# ---------------------------------------------------------------- unit pairing (Consolation of Philosophy)
+
+UNIT_HEAD = re.compile(r'(?:INCIPIT )?LIBER ([IVX]+)\.?$')
+ROMAN = re.compile(r'[IVXL]+\.$')
+EN_UNIT = re.compile(r'(SONG )?([IVXL]+)\.?(?:\[\w+\])?$')
+UNIT_RATIO = (0.6, 1.25)  # a group is shown only when its Latin/English length ratio falls here
+
+
+def clean_boethius(raw_text):
+    """The Latin of the five books, from the Loeb text (Latin pages with English translations facing).
+
+    The English pages (indented), the textual footnotes ([85] ...), the line numbers and the front and back matter are left
+    out. Returns (header, books, counts); books = [[(heading numeral or None, [[line, ...] per Latin block])] per unit]."""
+    t = raw_text.replace('\r', '')
+    start = re.search(r'\*\*\* ?START OF THE PROJECT GUTENBERG EBOOK[^\n]*\*\*\*', t)
+    a = t.index('PHILOSOPHIAE CONSOLATIONIS\n\nLIBER I.')
+    stop = t.index('SYMMACHI VERSVS')
+    blocks_ = [b.strip('\n') for b in re.split(r'\n\s*\n', t[a:stop]) if b.strip()]
+    counts = {'englishBlocks': 0, 'textualFootnotes': 0, 'lineNumbers': 0, 'footnoteMarks': 0}
+    books, state = [], {'run': None, 'head': None, 'pending': None}
+
+    def kind(blks):
+        """'verse' when the lines are short (metres), 'prose' when they run to the page width, None when a single line."""
+        ls = [len(x.strip()) for b in blks for x in b.split('\n')[:-1]]
+        return None if not ls else 'verse' if sum(ls) / len(ls) < 56 else 'prose'
+
+    def close():
+        if state['run']:
+            prev = books[-1][-1] if books[-1] else None
+            # Latin of one unit may be set in more than one stretch, with English between; a stretch with no heading and of the
+            # same kind as the unit before it continues that unit. A new unit alternates (prose, metre) and so changes kind.
+            if state['head'] is None and prev and kind(state['run']) in (None, kind(prev[1])):
+                prev[1].extend(state['run'])
+            else:
+                books[-1].append((state['head'], state['run']))
+        state['run'], state['head'] = None, None
+
+    for b in blocks_:
+        if b[0] == ' ':  # an English block: the facing translation, its notes and headings
+            counts['englishBlocks'] += 1
+            close()
+            state['pending'] = None
+            continue
+        if UNIT_HEAD.match(b):
+            close()
+            books.append([])
+            state['pending'] = None
+            continue
+        if re.match(r'(PHILOSOPHIAE CONSOLATIONIS|LIBER \w+ EXPLICIT|ANICII|V\.C\. ET)', b):
+            close()
+            continue
+        if ROMAN.match(b):  # a heading: of the Latin that follows, or, set flush left, of an English block that follows
+            close()
+            state['pending'] = b[:-1]
+            continue
+        if re.match(r'\[\d+\]', b):
+            counts['textualFootnotes'] += 1
+            continue
+        if state['run'] is None:
+            state['run'], state['head'], state['pending'] = [], state['pending'], None
+        state['run'].append(b)
+    close()
+    out = []
+    for bk in books:
+        units = []
+        for h, bl in bk:
+            cleaned = []
+            for b in bl:
+                lines = []
+                for ln in b.split('\n'):
+                    ln, n = re.subn(r'\s{3,}\d+\s*$', '', ln)
+                    counts['lineNumbers'] += n
+                    ln, n = re.subn(r'\[\d+\]', '', ln)
+                    counts['footnoteMarks'] += n
+                    lines.append(ln.strip())
+                cleaned.append(lines)
+            units.append((h, cleaned))
+        out.append(units)
+    return t[:start.end()], out, counts
+
+
+def build_units(eid, cfg, en_raw):
+    src = gzip.decompress((PAR / cfg['source']).read_bytes())
+    rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
+    if rec['sha256'] != sha(src):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    header, books, counts = clean_boethius(src.decode('utf-8-sig'))
+    eb = blocks(en_raw.decode('utf-8-sig'))
+    # English units: a heading block (SONG n. or n.) opens each; of each pair of "BOOK n." blocks the second opens the body.
+    pairs = [i for i, b in enumerate(eb) if re.fullmatch(r'BOOK [IVX]+\.', b)]
+    if len(pairs) != 10 or len(books) != 5:
+        raise SystemExit('Consolation: books differ in number (%d English, %d Latin)' % (len(pairs) // 2, len(books)))
+    # each book has a summary page (its first "BOOK n.", with the book's argument) and then its body (the second)
+    book_at = pairs[1::2]
+    book_end = pairs[2::2] + [next(i for i, b in enumerate(eb) if b == 'EPILOGUE.')]
+    en_units = []
+    for k in range(5):
+        heads = [i for i in range(book_at[k] + 1, book_end[k]) if len(eb[i]) < 14 and EN_UNIT.match(eb[i])]
+        heads.append(book_end[k])
+        en_units.append([(EN_UNIT.match(eb[heads[j]]).group(1) is not None, EN_UNIT.match(eb[heads[j]]).group(2),
+                          list(range(heads[j] + 1, heads[j + 1]))) for j in range(len(heads) - 1)])
+    note = ('Reading text of the Latin Consolatio Philosophiae, prepared by Bibliotheca Catholica from the Project Gutenberg '
+            "eBook #13316 (The Theological Tractates and The Consolation of Philosophy, Loeb Classical Library, text of "
+            "H. F. Stewart and E. K. Rand, London: William Heinemann, and New York: G. P. Putnam's Sons, 1918). Left out of this "
+            'reading text, and kept in the pinned original (data/parallel/sources/pg-13316.txt.gz): the facing English translation, '
+            'the textual footnotes, the line numbers, the introduction, the Tractates, the index and the other front and back matter. '
+            'Footnote marks were removed; no words were changed. Greek words stand as Project Gutenberg transcribes them.')
+    lines = [header.rstrip(), '', note, '', '*** START OF THE HOSTED TEXT: PHILOSOPHIAE CONSOLATIO ***', '',
+             'ANICII MANLII SEVERINI BOETHII PHILOSOPHIAE CONSOLATIONIS', '']
+    plan = []  # (is verse, English block indexes, number of Latin blocks, their texts)
+    for k in range(5):
+        eu, lu = en_units[k], books[k]
+        if len(eu) != len(lu):
+            raise SystemExit('Consolation book %d: %d English units, %d Latin' % (k + 1, len(eu), len(lu)))
+        lines += ['LIBER %s' % ['I', 'II', 'III', 'IV', 'V'][k], '']
+        for (is_song, num, eidx), (h, lbl) in zip(eu, lu):
+            if h is not None and h != num:
+                raise SystemExit('Consolation book %d: Latin heading %s against English %s' % (k + 1, h, num))
+            texts = ['\n'.join(b) if is_song else re.sub(r'\s+', ' ', ' '.join(b)) for b in lbl]
+            lines += ['%s %s' % ('Metrum' if is_song else 'Prosa', num), '']
+            for tx in texts:
+                lines += [tx, '']
+            plan.append((is_song, eidx, texts))
+    lines += ['*** END OF THE HOSTED TEXT: PHILOSOPHIAE CONSOLATIO ***', '']
+    txt = '\n'.join(lines)
+    lb = blocks(txt)
+    groups, review = [], []
+    cursor = lb.index('ANICII MANLII SEVERINI BOETHII PHILOSOPHIAE CONSOLATIONIS') + 1
+    elen = lambda x: len(re.sub(r'\s+', ' ', eb[x]))
+    for is_song, eidx, texts in plan:
+        if lb[cursor].startswith('LIBER'):
+            cursor += 1
+        cursor += 1  # the unit heading
+        la = list(range(cursor, cursor + len(texts)))
+        if any(lb[y] != tx for y, tx in zip(la, texts)):
+            raise SystemExit('Consolation: Latin block mismatch')
+        cursor += len(texts)
+        # a song's title line and the translator's footnotes (FOOTNOTES:, [O] ...) stay unpaired
+        body_e = [i for i in eidx if not (len(eb[i]) < 60 and re.fullmatch(r"[A-Z ,.:'\-]+", eb[i])) and not re.match(r'\[[A-Z]\] ', eb[i])]
+        if not body_e:
+            raise SystemExit('Consolation: a unit has no English text')
+        cand = [[body_e, la]]
+        if not is_song and len(body_e) > 1 and len(la) > 1:
+            alt = [[[body_e[x] for x in ea], [la[y] for y in lab]] for ea, lab in align([elen(i) for i in body_e], [len(lb[y]) for y in la])]
+            if all(g[0] and g[1] and UNIT_RATIO[0] <= sum(len(lb[y]) for y in g[1]) / sum(elen(x) for x in g[0]) <= UNIT_RATIO[1] for g in alt):
+                cand = alt
+        for g in cand:
+            ratio = round(sum(len(lb[y]) for y in g[1]) / sum(elen(x) for x in g[0]), 3)
+            # a metre is paired by its place in the book (the heading numerals agree); James renders the verse more freely
+            # and at greater length than the Latin, so the length rule is applied to prose only
+            if is_song or UNIT_RATIO[0] <= ratio <= UNIT_RATIO[1]:
+                groups.append(g)
+            else:
+                review.append(g + [ratio])
+    left = dict(counts, groupsShown=len(groups), groupsForReview=len(review), units=len(plan))
+    return txt, rec, groups, review, None, left
+
+
+BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units}
 
 
 def check_groups(eid, en_raw, txt, groups, review):

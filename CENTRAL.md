@@ -47,6 +47,11 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Claude (Claude Code): five more own editions, Percival credit (branch `claude/project-thread-qjw1wb`)
+
+- `pg-1653-r2` (Imitation), `pg-17897-r2`, `pg-18755-r2`, `pg-19950-r2` (Summa I-II, II-II, III), `pg-63084-r2` (St Francis); run records from `local/our-editions-printings` merged. Percival's Councils has an `editionCredit`. EPUBs and the St Francis PDF are on R2, old names redirect.
+- Still on Gutenberg: the Confessions (`pg-3296`; its Latin side needs its own printing). The Summa lists all four `-r2` editions first, then the retired ones.
+
 ### 2026-12-17, Claude (Claude Code): Orthodoxy own edition (branch `claude/strip-orthodoxy`)
 
 - `pg-130-r2`: the tool now shifts scan-verified `readerFormatting` by the block offset and proves the formatted blocks are unchanged; structure spec, tests, EPUB (R2), redirect and PDF follow. Block numbers moved by -4 (preamble and no PG header). Still on Gutenberg: the Confessions (Latin pairing).
@@ -54,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 ### 2026-12-17, Claude (Claude Code): Summa Part I own edition (branch `claude/strip-summa-1`)
 
 - `pg-17611-r2` (95.3% with hyphens rejoined; the import test takes the better of the two scores). `build_summa.py` and the Summa tests follow the new id; Part I's source line links the edition record. The pinned About note still says "from the Project Gutenberg e-text" (owner wording). Parts II and III still Gutenberg.
-
-### 2026-12-17, Claude (Claude Code): chapter maps batch 8 (branch `claude/project-thread-fuc3mz`)
-
-- Faustula, Catechism of Trent (4 parts), Irenaeus (Books II to V), Bernard, Ascent of Mount Carmel, Dark Night. Garbled OCR headings (True Devotion, Interior Castle, Way of Perfection, Gregory, Anselm, Devout Life) wait for a home-PC hand pass. Maps only.
 
 ## Open items
 

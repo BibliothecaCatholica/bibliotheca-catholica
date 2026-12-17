@@ -152,7 +152,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-robertlouisstev00nicogoog | Robert Louis Stevenson (Bookman Booklet) | 0% | · | · | yes | · |
 | pg-69581 | Sacred and Legendary Art | 86% | · | · | yes | · |
 | pg-7403-r2 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
-| pg-63084 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
+| pg-63084-r2 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | · | · | yes | · |
 | ia-selectancientiri00meye | Selections from Ancient Irish Poetry | 0% | · | · | yes | · |
 | ia-simplicitytolsto00chesuoft | Simplicity and Tolstoy | 0% | · | · | yes | · |
@@ -160,9 +160,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-thackeray-1890-eulalia | St. Eulalia (Peristephanon III) | excluded (verse) | · | · | yes | · |
 | pg-16772 | Story of a Soul | 92% | HTML | yes | yes | yes |
 | pg-17611-r2 | Summa Theologiae | 93% | · | · | yes | · |
-| pg-17897 | Summa Theologiae | 94% | · | · | yes | · |
-| pg-18755 | Summa Theologiae | 94% | · | · | yes | · |
-| pg-19950 | Summa Theologiae | 94% | · | · | yes | · |
+| pg-17897-r2 | Summa Theologiae | 94% | · | · | yes | · |
+| pg-18755-r2 | Summa Theologiae | 94% | · | · | yes | · |
+| pg-19950-r2 | Summa Theologiae | 94% | · | · | yes | · |
 | ia-summa-supplement | Summa Theologiae | 0% | · | · | yes | · |
 | pg-69185 | Tales of the Long Bow | 97% | map | yes | yes | yes |
 | pg-61764 | Tennyson (Bookman Booklets) | 82% | · | · | yes | · |
@@ -194,7 +194,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | fp-20090501 | The Footsteps at the Lock | 96% | map | yes | yes | yes |
 | pg-72411 | The Glories of Mary | 97% | map | yes | yes | yes |
 | pg-24526-r2 | The Idea of a University | 93% | map | yes | yes | yes |
-| pg-1653 | The Imitation of Christ | 98% | · | · | yes | · |
+| pg-1653-r2 | The Imitation of Christ | 98% | · | · | yes | · |
 | se-incredulity-father-brown | The Incredulity of Father Brown | 0% | map | yes | yes | yes |
 | pg-204-r2 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | 0% | · | · | yes | · |

@@ -10,14 +10,14 @@ def main(p):s=R(p);return s[s.find('<main'):s.find('</main>')]
 def blocks(path):return [p.strip() for p in re.split(r'\n\s*\n',R(path).replace('\r','')) if p.strip()]
 class Summa(unittest.TestCase):
     def test_editions_are_the_four_gutenberg_volumes_and_the_supplement(self):
-        self.assertEqual([e['id'] for e in W['editions']],['pg-17611-r2','pg-17611','pg-17897','pg-18755','pg-19950','ia-summa-supplement'])
-        for e in W['editions'][:5]:
-            self.assertEqual(e['source'],'https://bibliothecacatholica.com/credits/#ed-pg-17611-r2' if e['id']=='pg-17611-r2' else 'https://www.gutenberg.org/ebooks/'+e['id'][3:])
+        self.assertEqual([e['id'] for e in W['editions']],['pg-17611-r2','pg-17897-r2','pg-18755-r2','pg-19950-r2','pg-17611','pg-17897','pg-18755','pg-19950','ia-summa-supplement'])
+        for e in W['editions'][:8]:
+            self.assertEqual(e['source'],'https://bibliothecacatholica.com/credits/#ed-'+e['id'] if e['id'].endswith('-r2') else 'https://www.gutenberg.org/ebooks/'+e['id'][3:])
             self.assertEqual(hashlib.sha256((ROOT/e['text']).read_bytes()).hexdigest(),e['sha256'])
             self.assertIn('sample check',e['note']);self.assertIn('no 1947 introduction, synopsis, or index',e['note'])
             self.assertEqual('provenance note only' in e['note'],'Complete American Edition' in e['sourceTitle'],e['id'])
             raw=R(e['text']);self.assertNotIn('1947',raw);self.assertNotIn('Complete American Edition',raw)
-        self.assertNotIn('newadvent',json.dumps(W['editions'][:5]));self.assertNotIn('newadvent.org',json.dumps(W));self.assertNotIn('corpusthomisticum',json.dumps(W))
+        self.assertNotIn('newadvent',json.dumps(W['editions'][:8]));self.assertNotIn('newadvent.org',json.dumps(W));self.assertNotIn('corpusthomisticum',json.dumps(W))
     def test_standard_totals(self):
         got={P['slug']:(len(P['questions']),sum(len(q['articles']) for q in P['questions'])) for P in S['parts']}
         self.assertEqual(got,{'1':(119,584),'1-2':(114,619),'2-2':(189,917),'3':(90,549),'supp':(99,446)})
@@ -77,7 +77,7 @@ class Summa(unittest.TestCase):
         p=main('summa/1-2/index.html');self.assertIn('<h2>Prologue</h2>',p);self.assertIn('<h3>Treatise on Law</h3>',p);self.assertIn('href="/summa/1-2/q90/"',p)
         i=main('summa/index.html')
         for P in S['parts']:self.assertIn('href="/summa/%s/"'%P['slug'],i)
-        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][4]['note']);self.assertIn('corpusthomisticum.org',i);self.assertIn('newadvent.org/summa/',i)
+        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][3]['note']);self.assertIn('corpusthomisticum.org',i);self.assertIn('newadvent.org/summa/',i)
         self.assertIn('href="/summa/"',main('work/summa-theologiae/index.html'))
     def test_app_keeps_summa_static(self):
         app=R('app.js');self.assertRegex(app,r'function staticOnly\(path\)\{.*summa')

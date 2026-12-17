@@ -1837,6 +1837,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-63084-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub"
+   },
+   "fringe": false,
+   "slug": "chesterton-francis-pg-63084-r2.8d36b9f5561d",
+   "title": "Saint Francis of Assisi",
+   "author": "G. K. Chesterton",
+   "year": 1923,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-63084-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "chesterton-francis",
+   "editionId": "pg-63084-r2",
+   "hostedEditionId": "pg-63084-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
+     "bytes": 288553,
+     "sha256": "8d36b9f5561d92f5a71182823b3fbbd7d8bd50f35c7d2718b96885ea439ce4ca",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 288553,
+      "sha256": "8d36b9f5561d92f5a71182823b3fbbd7d8bd50f35c7d2718b96885ea439ce4ca",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 41,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-14203",
     "url": "https://bibliothecacatholica.com/downloads/epub/varied-types-pg-14203.6af61e8799fb.epub"
    },
@@ -1873,7 +1915,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 41,
+   "priority": 42,
    "batch": "batch-1"
   },
   {
@@ -1915,7 +1957,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 42,
+   "priority": 43,
    "batch": "batch-1"
   },
   {
@@ -1957,7 +1999,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 43,
+   "priority": 44,
    "batch": "batch-1"
   },
   {
@@ -1999,7 +2041,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 44,
+   "priority": 45,
    "batch": "batch-1"
   },
   {
@@ -2041,7 +2083,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 45,
+   "priority": 46,
    "batch": "batch-1"
   },
   {
@@ -2072,12 +2114,18 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 305099,
+      "sha256": "fb92f44b3a22d13e68a4ac2beb43ef3fffc79992274cd237fdd471c092f998fb",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 46,
+   "priority": 47,
    "batch": "batch-1"
   },
   {
@@ -2119,48 +2167,6 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 47,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-63084",
-    "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-francis-pg-63084.5110f07b4234.epub"
-   },
-   "fringe": false,
-   "slug": "chesterton-francis-pg-63084.5110f07b4234",
-   "title": "Saint Francis of Assisi",
-   "author": "G. K. Chesterton",
-   "year": 1923,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-63084 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "chesterton-francis",
-   "editionId": "pg-63084",
-   "hostedEditionId": "pg-63084",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/chesterton-francis-pg-63084.5110f07b4234.epub",
-     "bytes": 308216,
-     "sha256": "5110f07b4234da92b408fd21b901da932e3ef8dc87275657bef7ed5693bcc72e",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/chesterton-francis-pg-63084.5110f07b4234.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/chesterton-francis-pg-63084.5110f07b4234.epub",
-     "upload": {
-      "at": "2026-12-11",
-      "batch": "batch-1",
-      "bytes": 308216,
-      "sha256": "5110f07b4234da92b408fd21b901da932e3ef8dc87275657bef7ed5693bcc72e",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
    "priority": 48,
    "batch": "batch-1"
   },
@@ -2192,7 +2198,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 313075,
+      "sha256": "8701f197673faac0aa0128e92e767cca1d015cfa16e05cba14b87973a460bc53",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -3740,7 +3752,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 560152,
+      "sha256": "7b3ec44d2618981d38be10de0428086f5cce4e5d447ee1c93822ad3b6aea94cb",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -4322,7 +4340,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 691237,
+      "sha256": "78d329027170baebf4ceb746d1d372685b72b62c3601e0a61fe36608749f2af5",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -5114,7 +5138,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 1258947,
+      "sha256": "2765acb0c4931fcb796c9438deb9a6a5480fdca1544f940575934a75a0e06886",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -5150,7 +5180,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 1265124,
+      "sha256": "ed9fec4c771c9cbc6f456b99ce7edbd93fda7e042311ef974732a48bc952da56",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -5204,10 +5240,10 @@
    "source": {
     "kind": "epub",
     "id": "ia-sevenecumenicalc00perc",
-    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub"
    },
    "fringe": false,
-   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07",
+   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99",
    "title": "The Seven Ecumenical Councils",
    "author": "Henry R. Percival",
    "year": 1900,
@@ -5220,19 +5256,19 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
-     "bytes": 1303603,
-     "sha256": "495792ef9a07ac6062633f7ba192ee7a898545723440d96d9f0ffebe51a0b3cc",
+     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
+     "bytes": 1303751,
+     "sha256": "3343118fdb990d6830b7058fe094a25be70ab11d561efe86b0055c38881594d3",
      "sourceUrl": null,
-     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
+     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
      "upload": {
-      "at": "2026-12-14",
+      "at": "2026-12-17",
       "batch": "batch-1",
-      "bytes": 1303603,
-      "sha256": "495792ef9a07ac6062633f7ba192ee7a898545723440d96d9f0ffebe51a0b3cc",
+      "bytes": 1303751,
+      "sha256": "3343118fdb990d6830b7058fe094a25be70ab11d561efe86b0055c38881594d3",
       "verified": true
      }
     }
@@ -8816,6 +8852,7 @@
     "utopia-usurers-pg-2134.2910ab71cdb7",
     "abandonment-pg-52057-r2.5bc15ae6ba53",
     "robert-louis-stevenson-1927-pga-0900631.4e8c721db0fb",
+    "chesterton-francis-pg-63084-r2.8d36b9f5561d",
     "varied-types-pg-14203.6af61e8799fb",
     "irish-impressions-pg-61758.d2a25b7708b7",
     "william-cobbett-pga-0900441.177643dc3e9b",
@@ -8823,7 +8860,6 @@
     "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8",
     "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22",
     "victorian-age-literature-pg-18639.7fc5363412a6",
-    "chesterton-francis-pg-63084.5110f07b4234",
     "dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f",
     "club-queer-trades-pg-1696.f995ea32e2e0",
     "eugenics-other-evils-pg-25308.be193f165ff7",
@@ -8897,7 +8933,7 @@
     "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493",
     "irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c",
     "glories-of-mary-pg-72411.290cfb9b54bc",
-    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.495792ef9a07",
+    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99",
     "pga-0500731",
     "ia-queenofsevenswor0000ches",
     "ia-imitationchrist07thomgoog",
@@ -8928,7 +8964,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1512030494
+   "bytes": 1512010979
   },
   "batch-2": {
    "items": [

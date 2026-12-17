@@ -35,7 +35,7 @@ TAILS = []  # (removed closing paragraph, the last words of the text that now en
 
 def short_printing(p):
     """'New York: John Lane Company, 1911.' from the run record's longer note."""
-    m = re.match(r'^(.+?, \d{4})\.', p)
+    m = re.match(r'^(.+?, \d{4}(?: to \d{4})?)(?:[.\s(]|$)', p)
     return m.group(1) if m else p.rstrip('.')
 
 

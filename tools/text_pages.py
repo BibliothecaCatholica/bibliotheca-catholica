@@ -187,7 +187,7 @@ WORKS = {
    ('14-the-six-philosophers', 'XIV', 'The Six Philosophers', 'CHAPTER XIV.\nTHE SIX PHILOSOPHERS', 'Across green fields, and breaking through blooming hedges, toiled', 'disguises did not disguise, but reveal.'),
    ('15-the-accuser', 'XV', 'The Accuser', 'CHAPTER XV.\nTHE ACCUSER', 'As Syme strode along the corridor he saw the', 'great unconscious gravity of a girl.'),
   ]),
- 'chesterton-francis': dict(edition='pg-63084', kind='ch', noun='Chapter', nouns='Chapters',
+ 'chesterton-francis': dict(edition='pg-63084-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='_Contents_',
   end_before="HODDER AND STOUGHTON'S\n PEOPLE'S LIBRARY",
   parts=[

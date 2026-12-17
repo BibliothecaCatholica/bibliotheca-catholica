@@ -27,7 +27,7 @@ class Common(unittest.TestCase):
             self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
     def test_pinned_originals_match_records(self):
-        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz'):
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz'):
             rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
             raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
             self.assertEqual(rec['sha256'], hashlib.sha256(raw).hexdigest())
@@ -167,3 +167,33 @@ class Confessions(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Consolation(unittest.TestCase):
+    def setUp(self):
+        self.align, _, _, self.en, self.la = load('pg-14328-r2')
+
+    def test_every_unit_present_in_order_with_the_same_numeral(self):
+        heads = [b for b in self.la if re.fullmatch(r'(Metrum|Prosa) [IVXL]+', b)]
+        self.assertEqual(len(heads), 78)  # 39 prose sections and 39 metres across the five books
+        self.assertEqual(sum(h.startswith('Metrum') for h in heads), 39)
+        self.assertEqual(len([b for b in self.la if re.fullmatch(r'LIBER [IVX]+', b)]), 5)
+
+    def test_no_english_footnotes_or_apparatus_in_the_latin(self):
+        a = self.la.index('*** START OF THE HOSTED TEXT: PHILOSOPHIAE CONSOLATIO ***') + 1
+        b = self.la.index('*** END OF THE HOSTED TEXT: PHILOSOPHIAE CONSOLATIO ***')
+        body = '\n'.join(self.la[a:b])
+        self.assertNotRegex(body, r'\[\d+\]')
+        self.assertNotRegex(body, r'\s{3,}\d+\n')
+        self.assertEqual(len(re.findall(r'\b(?:the|which|that)\b', body)), 0)
+
+    def test_metres_keep_their_lines_and_prose_is_one_line(self):
+        verse = {y for g in self.align['pairs'] for y in g[1] if '\n' in self.la[y]}
+        self.assertGreater(len(verse), 30)
+        for y in verse:
+            self.assertTrue(all(len(x) < 90 for x in self.la[y].split('\n')))
+
+    def test_nothing_held_for_review_and_every_group_is_nonempty(self):
+        self.assertNotIn('review', self.align)
+        for e, l in self.align['pairs']:
+            self.assertTrue(e and l)

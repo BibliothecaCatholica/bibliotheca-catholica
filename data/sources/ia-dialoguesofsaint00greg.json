@@ -1956,7 +1956,8 @@
     "reporteth",
     "strook",
     "strooken",
-    "worts"
+    "worts",
+    "Γαλάτων"
   ],
   "readGate": {
     "gate": 0.995,
@@ -1990,9 +1991,67 @@
       }
     ],
     "handFixes": 59,
-    "verifiedWords": 74,
+    "verifiedWords": 75,
     "foreignWords": {},
-    "measured": "2026-12-11"
+    "measured": "2026-12-16",
+    "scorerVersion": 2,
+    "scriptGate": "each",
+    "scripts": {
+      "latin": {
+        "words": 100794,
+        "unread": 428,
+        "readRate": 0.9958
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 100685,
+        "unread": 401,
+        "readByList": 0,
+        "readRate": 0.996
+      },
+      "it": {
+        "name": "Italian",
+        "words": 69,
+        "unread": 21,
+        "readByList": 0,
+        "readRate": 0.6957
+      },
+      "de": {
+        "name": "German",
+        "words": 25,
+        "unread": 8,
+        "readByList": 0,
+        "readRate": 0.68
+      },
+      "fr": {
+        "name": "French",
+        "words": 10,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ]
   },
   "omitted": [
     {

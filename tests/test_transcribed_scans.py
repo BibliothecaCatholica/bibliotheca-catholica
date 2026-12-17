@@ -594,7 +594,7 @@ class Scripts(unittest.TestCase):
 HOSTED_V = T.vocabulary()
 # Hosted works that fail the gate under scorer version 2; their hosted status is the owner's decision. Furfey: accented words
 # take the whole text under 99.5%. The other three (hosted in batch-03) pass as a whole and fail on unchecked Greek alone.
-BELOW_GATE_V2 = {'ia-mysteryofiniquit00furf', 'ia-dialoguesofsaint00greg', 'ia-fivebooksofsiren42iren'}
+BELOW_GATE_V2 = {'ia-fivebooksofsiren42iren'}
 
 
 class Languages(unittest.TestCase):

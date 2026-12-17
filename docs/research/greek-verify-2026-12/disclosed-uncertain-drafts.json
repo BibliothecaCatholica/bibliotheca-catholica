@@ -1,0 +1,102 @@
+{
+  "note": "Drafts for the -r2 specs, for the owner to review; nothing is built. Rule: docs/PROJECT-RULES.md, \"Disclosed uncertain\" (branch feat/gate-disclosed-uncertain). Each entry is a `disclosedUncertain` record entry (word, leaf, footnote, readings) and the editor’s note to print right after the word. Readings are copied exactly from the two local vision models (lfm3-vision first, then local-uncensored), token by token; no reading of my own. The scorer accepts an entry only if its note is printed once in the edition text.",
+  "ia-fivebooksofsiren42iren-r2": [
+    {
+      "word": "Αβήρπος",
+      "leaf": 62,
+      "footnote": "d1",
+      "readings": [
+        "Aρρητος",
+        "Aῤῥήτος"
+      ],
+      "readers": {
+        "OCR-2": "Αβήρπος"
+      },
+      "note": "[Editor’s note d1: Greek uncertain in the scan; the readings differ: Aρρητος / Aῤῥήτος.]"
+    },
+    {
+      "word": "χρειστὸς",
+      "leaf": 62,
+      "footnote": "d2",
+      "readings": [
+        "χρειστός",
+        "χρειστòs"
+      ],
+      "readers": {
+        "OCR-2": "χρειστὸς"
+      },
+      "note": "[Editor’s note d2: Greek uncertain in the scan; the readings differ: χρειστός / χρειστòs.]"
+    },
+    {
+      "word": "εὐαγγελῶν",
+      "leaf": 248,
+      "footnote": "d3",
+      "readings": [
+        "εὐαγηελίων",
+        "εὐαγγελίων"
+      ],
+      "readers": {
+        "OCR-2": "εὐαγγελῶν"
+      },
+      "note": "[Editor’s note d3: Greek uncertain in the scan; the readings differ: εὐαγηελίων / εὐαγγελίων.]"
+    }
+  ],
+  "ia-mysteryofiniquit00furf-r2": [
+    {
+      "word": "yvxwós",
+      "leaf": 175,
+      "footnote": "d1",
+      "readings": [
+        "ψυχικδς",
+        "ψυχικὸς"
+      ],
+      "readers": {},
+      "note": "[Editor’s note d1: Greek uncertain in the scan; the readings differ: ψυχικδς / ψυχικὸς.]"
+    },
+    {
+      "word": "dv0pozos",
+      "leaf": 175,
+      "footnote": "d2",
+      "readings": [
+        "άνθρωπος",
+        "ἄνθρωπος"
+      ],
+      "readers": {},
+      "note": "[Editor’s note d2: Greek uncertain in the scan; the readings differ: άνθρωπος / ἄνθρωπος.]"
+    },
+    {
+      "word": "zoAírevua",
+      "leaf": 183,
+      "footnote": "d3",
+      "readings": [
+        "πολίτημε",
+        "πολίτευμα"
+      ],
+      "readers": {},
+      "note": "[Editor’s note d3: Greek uncertain in the scan; the readings differ: πολίτημε / πολίτευμα.]"
+    },
+    {
+      "word": "rrovovor",
+      "leaf": 89,
+      "footnote": "d4",
+      "readings": [
+        "πλονύσιον",
+        "πλοῦσιοι"
+      ],
+      "readers": {},
+      "note": "[Editor’s note d4: Greek uncertain in the scan; the readings differ: πλονύσιον / πλοῦσιοι.]"
+    },
+    {
+      "word": "wAovo1ww",
+      "leaf": 90,
+      "footnote": "d5",
+      "readings": [
+        "πλονσιον",
+        "πλούσιοι"
+      ],
+      "readers": {},
+      "note": "[Editor’s note d5: Greek uncertain in the scan; the readings differ: πλονσιον / πλούσιοι.]"
+    }
+  ],
+  "furfeyNote": "Furfey’s spec must rebuild first. These five tokens are the Greek words the two models did not agree on; the three they did agree on (pvornpioy, zAovovos, zévytes) are proposed handFixes in proposed-handfixes.json."
+}

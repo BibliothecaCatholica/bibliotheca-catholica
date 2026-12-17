@@ -1,0 +1,40 @@
+{
+  "note": "Proposed handFixes for the -r2 editions. A word is listed only where lfm3-vision and local-uncensored read the same letters and accents. Each entry replaces the OCR word on that page with the reading. The owner reviews every correction before an -r2 is built.",
+  "proposed": {
+    "ia-fivebooksofsiren42iren": [],
+    "ia-mysteryofiniquit00furf": [
+      {
+        "leaf": 183,
+        "page": 180,
+        "ocr": "pvornpioy",
+        "reading": "μυστήριον"
+      },
+      {
+        "leaf": 89,
+        "page": 86,
+        "ocr": "zAovovos",
+        "reading": "πλούσιος"
+      },
+      {
+        "leaf": 89,
+        "page": 86,
+        "ocr": "zévytes",
+        "reading": "πένητες"
+      }
+    ]
+  },
+  "flaggedForOwner": {
+    "ia-fivebooksofsiren42iren": [
+      "Αβήρπος (page 62, OCR)",
+      "σειγὴ (page 62)",
+      "χρειστὸς (page 62)",
+      "εὐαγγελῶν (page 248)"
+    ],
+    "ia-mysteryofiniquit00furf": [
+      "yvxwós dv0pozos (leaf 175)",
+      "zoAírevua (leaf 183)",
+      "rrovovor (leaf 89)",
+      "wAovo1ww (leaf 90)"
+    ]
+  }
+}

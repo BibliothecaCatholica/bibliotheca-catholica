@@ -51,13 +51,13 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `pg-130-r2`: the tool now shifts scan-verified `readerFormatting` by the block offset and proves the formatted blocks are unchanged; structure spec, tests, EPUB (R2), redirect and PDF follow. Block numbers moved by -4 (preamble and no PG header). Still on Gutenberg: the Confessions (Latin pairing).
 
+### 2026-12-17, Claude (Claude Code): Summa Part I own edition (branch `claude/strip-summa-1`)
+
+- `pg-17611-r2` (95.3% with hyphens rejoined; the import test takes the better of the two scores). `build_summa.py` and the Summa tests follow the new id; Part I's source line links the edition record. The pinned About note still says "from the Project Gutenberg e-text" (owner wording). Parts II and III still Gutenberg.
+
 ### 2026-12-17, Claude (Claude Code): pg-18482 own edition, Gutenberg links off our editions (branch `claude/strip-gutenberg-18482`)
 
 - `strip_gutenberg.py` also drops a leading "E-text prepared by" credit and the "Note: Project Gutenberg also has an HTML version" paragraph. Still on Gutenberg: Summa I (Summa tooling), Orthodoxy (scan-bound formatting), the Confessions (Latin pairing).
-
-### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
-
-- Same tool on 10 editions with no structure, EPUB or PDF (pg-70790, 1004, 78085, 45304, 46947, 45604, 48395, 22112, 7165, 70690), so no redirects or R2 work. Left: Summa Part I (pg-17611, wired into Summa tooling and tests), Orthodoxy (scan-bound formatting), pg-18482 (body names Gutenberg), the Confessions.
 
 ## Open items
 

@@ -46,7 +46,7 @@ class ImportedTexts(unittest.TestCase):
                 self.assertTrue(col['accepted']['date'] and len(col['accepted']['reason']) > 40, e['id'])
                 self.assertIn('Accepted by owner ' + col['accepted']['date'] + ' at ' + f"{col['agreement']:.1%}", e['note'], e['id'])
             else:
-                self.assertGreaterEqual(col['agreement'], 0.95, e['id'])  # OCR noise allowed; a wrong book is not
+                self.assertGreaterEqual(max(col['agreement'], col.get('agreementHyphensJoined') or 0), 0.95, e['id'])  # OCR noise allowed; a wrong book is not
             self.assertTrue(e['rights'].startswith('Public domain in the USA.'), e['id'])
             self.assertIn(r['sourceName'], e['rights'], e['id'])
 

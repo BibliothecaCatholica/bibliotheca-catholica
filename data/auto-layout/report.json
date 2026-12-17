@@ -699,6 +699,21 @@
     "indented line": 32
    }
   },
+  "pg-17611-r2": {
+   "work": "Summa Theologiae",
+   "multiLineBlocks": 6149,
+   "reflowed": 5733,
+   "kept": 416,
+   "share": 0.932,
+   "emphasisSpans": 1589,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 131,
+    "indented line": 6,
+    "run of spaces": 1,
+    "short line": 278
+   }
+  },
   "pg-17611": {
    "work": "Summa Theologiae",
    "multiLineBlocks": 6150,
@@ -2550,32 +2565,40 @@
  },
  "spotCheck": [
   {
-   "edition": "fp-20170322",
-   "block": 211
-  },
-  {
-   "edition": "pg-11505",
-   "block": 210
-  },
-  {
    "edition": "pg-13468",
-   "block": 171
+   "block": 56
   },
   {
    "edition": "pg-1695",
    "block": 581
   },
   {
-   "edition": "pg-18755",
-   "block": 1063
+   "edition": "pg-17897",
+   "block": 3146
+  },
+  {
+   "edition": "pg-17897",
+   "block": 4553
   },
   {
    "edition": "pg-18755",
-   "block": 2703
+   "block": 4668
   },
   {
    "edition": "pg-18755",
-   "block": 4122
+   "block": 6941
+  },
+  {
+   "edition": "pg-18755",
+   "block": 8425
+  },
+  {
+   "edition": "pg-18787",
+   "block": 2740
+  },
+  {
+   "edition": "pg-19094",
+   "block": 92
   },
   {
    "edition": "pg-19690",
@@ -2583,23 +2606,15 @@
   },
   {
    "edition": "pg-19950",
-   "block": 352
-  },
-  {
-   "edition": "pg-19950",
-   "block": 2620
-  },
-  {
-   "edition": "pg-19950",
-   "block": 4039
-  },
-  {
-   "edition": "pg-20450",
-   "block": 25
+   "block": 4801
   },
   {
    "edition": "pg-35155-r2",
    "block": 1568
+  },
+  {
+   "edition": "pg-45305",
+   "block": 1655
   },
   {
    "edition": "pg-5265",
@@ -2610,12 +2625,12 @@
    "block": 855
   },
   {
-   "edition": "pg-59239",
-   "block": 400
+   "edition": "pg-60164",
+   "block": 127
   },
   {
-   "edition": "pg-7403-r2",
-   "block": 634
+   "edition": "pg-62254",
+   "block": 328
   },
   {
    "edition": "pg-8120",
@@ -2626,8 +2641,8 @@
    "block": 1895
   },
   {
-   "edition": "pga-0300781",
-   "block": 939
+   "edition": "pga-1100451",
+   "block": 357
   }
  ]
 }

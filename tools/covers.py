@@ -142,7 +142,7 @@ def sheet():
 
 CHOSEN = 'C'
 # Editions of one work that need telling apart on the cover (from each edition's label in data/library.json).
-VOLUMES = {'pg-17611': 'First Part', 'pg-17897': 'First Part of the Second Part', 'pg-18755': 'Second Part of the Second Part',
+VOLUMES = {'pg-17611': 'First Part', 'pg-17611-r2': 'First Part', 'pg-17897': 'First Part of the Second Part', 'pg-18755': 'Second Part of the Second Part',
            'pg-19950': 'Third Part', 'ia-summa-supplement': 'Supplement', 'pg-45304': 'Volume I', 'pg-45305': 'Volume II'}
 OUT = ROOT / 'assets/covers'
 

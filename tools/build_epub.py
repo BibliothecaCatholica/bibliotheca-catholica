@@ -83,7 +83,7 @@ def extra_metadata(w, e):
     return ''.join(out)
 
 
-def build(work='orthodoxy', edition='pg-130', out_dir=ROOT / '.epub-build'):
+def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == work)
     e = with_structure(next(x for x in w['editions'] if x['id'] == edition))

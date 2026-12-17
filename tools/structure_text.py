@@ -31,9 +31,9 @@ from reader_formatting import validate_formatting  # noqa: E402
 
 # One entry per pilot edition. Only Orthodoxy is built; the registry shape is for later editions.
 EDITIONS = {
-    ('orthodoxy', 'pg-130'): {
+    ('orthodoxy', 'pg-130-r2'): {
         'html': 'data/sources/gutenberg-html/pg130-images.json',
-        'out': 'data/structured/orthodoxy-pg-130.json',
+        'out': 'data/structured/orthodoxy-pg-130-r2.json',
         # TXT blocks inside the markers that the HTML body does not carry, with the reason.
         'allowed_txt_only': {},
         # Step 2b, per-edition presentation overrides. No characters change: a role override
@@ -42,8 +42,8 @@ EDITIONS = {
         'presentation': {
             'decision': 'Step 2b: centre the "by" line as a byline and move the '
                         'proofreader\'s credit line into the collapsed front matter; no characters change; the same in the EPUB.',
-            'roles': {11: ('by', 'byline')},
-            'front': {9: 'This etext was proofread by Martin Ward'},
+            'roles': {7: ('by', 'byline')},
+            'front': {5: 'This etext was proofread by Martin Ward'},
         },
     },
     ('story-of-a-soul', 'pg-16772'): {

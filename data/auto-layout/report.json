@@ -228,6 +228,20 @@
     "short line": 19
    }
   },
+  "pg-130-r2": {
+   "work": "Orthodoxy",
+   "multiLineBlocks": 241,
+   "reflowed": 205,
+   "kept": 36,
+   "share": 0.851,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 1,
+    "run of spaces": 1,
+    "scan-verified formatting": 34
+   }
+  },
   "pg-130": {
    "work": "Orthodoxy",
    "multiLineBlocks": 241,
@@ -2537,23 +2551,31 @@
  "spotCheck": [
   {
    "edition": "fp-20170322",
-   "block": 543
+   "block": 211
+  },
+  {
+   "edition": "pg-11505",
+   "block": 210
+  },
+  {
+   "edition": "pg-13468",
+   "block": 171
   },
   {
    "edition": "pg-1695",
-   "block": 850
+   "block": 581
   },
   {
    "edition": "pg-18755",
-   "block": 1349
+   "block": 1063
   },
   {
    "edition": "pg-18755",
-   "block": 3003
+   "block": 2703
   },
   {
    "edition": "pg-18755",
-   "block": 4408
+   "block": 4122
   },
   {
    "edition": "pg-19690",
@@ -2561,43 +2583,39 @@
   },
   {
    "edition": "pg-19950",
-   "block": 635
-  },
-  {
-   "edition": "pg-19950",
-   "block": 2891
-  },
-  {
-   "edition": "pg-19950",
-   "block": 4301
-  },
-  {
-   "edition": "pg-20450",
-   "block": 410
-  },
-  {
-   "edition": "pg-27250",
-   "block": 164
-  },
-  {
-   "edition": "pg-35155-r2",
-   "block": 1814
-  },
-  {
-   "edition": "pg-5265",
    "block": 352
   },
   {
+   "edition": "pg-19950",
+   "block": 2620
+  },
+  {
+   "edition": "pg-19950",
+   "block": 4039
+  },
+  {
+   "edition": "pg-20450",
+   "block": 25
+  },
+  {
+   "edition": "pg-35155-r2",
+   "block": 1568
+  },
+  {
+   "edition": "pg-5265",
+   "block": 59
+  },
+  {
    "edition": "pg-5265-r2",
-   "block": 1104
+   "block": 855
   },
   {
    "edition": "pg-59239",
-   "block": 648
+   "block": 400
   },
   {
-   "edition": "pg-7403",
-   "block": 210
+   "edition": "pg-7403-r2",
+   "block": 634
   },
   {
    "edition": "pg-8120",
@@ -2608,12 +2626,8 @@
    "block": 1895
   },
   {
-   "edition": "pg-9656",
-   "block": 214
-  },
-  {
-   "edition": "pga-0900441",
-   "block": 59
+   "edition": "pga-0300781",
+   "block": 939
   }
  ]
 }

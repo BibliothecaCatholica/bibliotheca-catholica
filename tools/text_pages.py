@@ -17,7 +17,7 @@ flagged title.
 # first words of the first paragraph, last words of the last paragraph). Matching ignores case and
 # runs of whitespace; Gutenberg _italic_ underscores count as text.
 WORKS = {
- 'orthodoxy': dict(edition='pg-130', kind='ch', noun='Chapter', nouns='Chapters',
+ 'orthodoxy': dict(edition='pg-130-r2', kind='ch', noun='Chapter', nouns='Chapters',
   # Research mapped these boundaries on Gutenberg #130, the hosted edition since 2026-11-09 (the 1908 text as printed by
   # the John Lane Company, New York, with the Preface). Opening and closing words are Research's, checked by the builder.
   start_after='ORTHODOXY',

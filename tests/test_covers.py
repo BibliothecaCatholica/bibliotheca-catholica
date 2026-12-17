@@ -47,11 +47,11 @@ class Covers(unittest.TestCase):
 
     def test_covers_are_used(self):
         work = (ROOT / 'work/orthodoxy/index.html').read_text()
-        self.assertIn('<img class="work-cover" src="/assets/covers/pg-130.webp"', work)
+        self.assertIn('<img class="work-cover" src="/assets/covers/pg-130-r2.webp"', work)
         self.assertIn('alt="" aria-hidden="true"', work)
-        self.assertIn('<meta property="og:image" content="https://bibliothecacatholica.com/assets/covers/pg-130-og.jpg">', work)
+        self.assertIn('<meta property="og:image" content="https://bibliothecacatholica.com/assets/covers/pg-130-r2-og.jpg">', work)
         ch = (ROOT / 'work/orthodoxy/ch/04-the-ethics-of-elfland/index.html').read_text()
-        self.assertIn('assets/covers/pg-130-og.jpg', ch)
+        self.assertIn('assets/covers/pg-130-r2-og.jpg', ch)
         home = (ROOT / 'index.html').read_text()
         self.assertIn('assets/og-image.png', home)  # the site image stays for every other page
         self.assertIn('list-cover', (ROOT / 'author/g-k-chesterton/index.html').read_text())

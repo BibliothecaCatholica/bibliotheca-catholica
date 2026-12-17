@@ -136,7 +136,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | · | · | yes | · |
 | ccel-npnf102-doctrine | On Christian Doctrine | 0% | · | · | yes | · |
-| pg-22295 | On Prayer and the Contemplative Life | 60% | map | yes | yes | yes |
+| pg-22295-r2 | On Prayer and the Contemplative Life | 59% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft | On the Love of God | 0% | map | yes | yes | yes |
 | ia-OnThePriesthood | On the Priesthood | 0% | · | · | yes | · |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |

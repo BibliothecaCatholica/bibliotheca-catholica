@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Claude (Claude Code): On Prayer own edition (branch `claude/strip-pg-22295`)
+
+- `pg-22295-r2` from the 96.63% OCR-2 record (R. & T. Washbourne, 1914). EPUB on R2, old names redirect; no PDF was published for the old edition, so none now.
+
 ### 2026-12-17, Claude (Claude Code): search inside the texts, paragraph links and citations (branch `feat/text-search-citations`)
 
 - `/search-texts/` searches every hosted edition in the browser from `data/search/` (`tools/build_text_search.py`, in `npm run build`, generated and git-ignored, skipped when no hosted TXT changed). Snippets come from the hosted TXT; results link to `reading-p-N`. Chapter pages now carry those anchors; `scripts/cite.js` adds Copy link and Copy citation per paragraph. Design change: waits for the owner.
@@ -55,10 +59,6 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `pg-1653-r2` (Imitation), `pg-17897-r2`, `pg-18755-r2`, `pg-19950-r2` (Summa I-II, II-II, III), `pg-63084-r2` (St Francis); run records from `local/our-editions-printings` merged. Percival's Councils has an `editionCredit`. EPUBs and the St Francis PDF are on R2, old names redirect.
 - Still on Gutenberg: the Confessions (`pg-3296`; its Latin side needs its own printing). The Summa lists all four `-r2` editions first, then the retired ones.
-
-### 2026-12-17, Claude (Claude Code): Orthodoxy own edition (branch `claude/strip-orthodoxy`)
-
-- `pg-130-r2`: the tool now shifts scan-verified `readerFormatting` by the block offset and proves the formatted blocks are unchanged; structure spec, tests, EPUB (R2), redirect and PDF follow. Block numbers moved by -4 (preamble and no PG header). Still on Gutenberg: the Confessions (Latin pairing).
 
 ## Open items
 

@@ -857,6 +857,20 @@
     "all-capitals line": 99
    }
   },
+  "pg-22295-r2": {
+   "work": "On Prayer and the Contemplative Life",
+   "multiLineBlocks": 872,
+   "reflowed": 518,
+   "kept": 354,
+   "share": 0.594,
+   "emphasisSpans": 1140,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 10,
+    "indented line": 304,
+    "short line": 40
+   }
+  },
   "pg-22295": {
    "work": "On Prayer and the Contemplative Life",
    "multiLineBlocks": 873,
@@ -2637,19 +2651,23 @@
  "spotCheck": [
   {
    "edition": "pg-12047",
-   "block": 941
+   "block": 276
+  },
+  {
+   "edition": "pg-16309",
+   "block": 13
   },
   {
    "edition": "pg-1695-r2",
    "block": 860
   },
   {
-   "edition": "pg-17611",
-   "block": 2150
+   "edition": "pg-1696",
+   "block": 533
   },
   {
-   "edition": "pg-18639",
-   "block": 44
+   "edition": "pg-17611",
+   "block": 2150
   },
   {
    "edition": "pg-18755-r2",
@@ -2668,14 +2686,6 @@
    "block": 11043
   },
   {
-   "edition": "pg-19094",
-   "block": 104
-  },
-  {
-   "edition": "pg-20450",
-   "block": 410
-  },
-  {
    "edition": "pg-223-r2",
    "block": 408
   },
@@ -2684,8 +2694,12 @@
    "block": 450
   },
   {
-   "edition": "pg-48395",
+   "edition": "pg-38326",
    "block": 617
+  },
+  {
+   "edition": "pg-48395-r2",
+   "block": 1504
   },
   {
    "edition": "pg-52057-r2",
@@ -2697,23 +2711,23 @@
   },
   {
    "edition": "pg-53841",
-   "block": 779
+   "block": 178
   },
   {
-   "edition": "pg-59239",
-   "block": 139
+   "edition": "pg-60164",
+   "block": 174
   },
   {
    "edition": "pg-70690",
-   "block": 1677
+   "block": 371
   },
   {
-   "edition": "pg-7403-r2",
-   "block": 418
+   "edition": "pg-9656",
+   "block": 210
   },
   {
    "edition": "pga-0500731",
-   "block": 2535
+   "block": 1802
   }
  ]
 }

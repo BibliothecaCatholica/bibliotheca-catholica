@@ -26,11 +26,11 @@ jobs:
           curl -sSfL -o "$RUNNER_TEMP/epubcheck.zip" https://github.com/w3c/epubcheck/releases/download/v5.1.0/epubcheck-5.1.0.zip
           echo "74a59af8602bf59b1d04266a450d9cdcb5986e36d825adc403cde0d95e88c9e8  $RUNNER_TEMP/epubcheck.zip" | sha256sum -c -
           unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
-          java -jar "$RUNNER_TEMP/epubcheck-5.1.0/epubcheck.jar" epub-review/orthodoxy-pg-130.epub
+          java -jar "$RUNNER_TEMP/epubcheck-5.1.0/epubcheck.jar" epub-review/orthodoxy-pg-130-r2.epub
           for f in downloads/epub/*.epub; do java -jar "$RUNNER_TEMP/epubcheck-5.1.0/epubcheck.jar" "$f"; done  # the published EPUBs
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: orthodoxy-pg-130-epub-review
+          name: orthodoxy-pg-130-r2-epub-review
           path: epub-review/
           retention-days: 30
           if-no-files-found: error

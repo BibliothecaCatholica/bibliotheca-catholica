@@ -132,8 +132,29 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-1653-r2",
+          "label": "Bibliotheca Catholica edition (New York: P. F. Collier & Son Company, 1909)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1653-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Benham, William, 1831-1910"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "Benham's translation first appeared in 1874: the dedication to the Rev. Craufurd Tait in the London printing (R. Clay, Sons, and Taylor) is dated \"Margate, Second Sunday in Lent, 1874\" (Internet Archive scan imitationchrist01unkngoog, the Oxford copy). The Tauchnitz reprint of 1877 (imitationchrist07thomgoog) and John C. Nimmo's illustrated edition of 1886 (imitationofchris00benhrich) are later. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Imitation of Christ",
+          "access": "full-text",
+          "text": "data/texts/pg-1653-r2.txt",
+          "sha256": "75e81455c88daba760014ac48de37ec644f456105a5910754357d47ba51e1628",
+          "translationYear": 1874,
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: P. F. Collier & Son Company, 1909)"
+        },
+        {
           "id": "pg-1653",
-          "label": "Project Gutenberg #1653",
+          "label": "Project Gutenberg #1653 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1653",
           "language": "English",
           "contributors": [
@@ -150,7 +171,12 @@
           "access": "full-text",
           "text": "data/texts/pg-1653.txt",
           "sha256": "7631799607b0ede62f1bd7ed2a8eb62d89524451a3c41e9ad2b5cbf4c2aa5383",
-          "translationYear": 1874
+          "translationYear": 1874,
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-1653-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -869,8 +895,24 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-63084-r2",
+          "label": "Bibliotheca Catholica edition (London; Toronto: Hodder and Stoughton Ltd., 1923)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-63084-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "First published 1923. This volume does not contain Chesterton’s Saint Thomas Aquinas. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "St. Francis of Assisi",
+          "access": "full-text",
+          "text": "data/texts/pg-63084-r2.txt",
+          "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London; Toronto: Hodder and Stoughton Ltd., 1923; catalogued 1923, People's Library edition)"
+        },
+        {
           "id": "pg-63084",
-          "label": "Project Gutenberg #63084",
+          "label": "Project Gutenberg #63084 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/63084",
           "language": "English",
           "contributors": [],
@@ -882,7 +924,12 @@
           "access": "full-text",
           "text": "data/texts/pg-63084.txt",
           "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-63084-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -1814,6 +1861,66 @@
           "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. & T. Washbourne; Burns Oates & Washbourne, 1922)"
         },
         {
+          "id": "pg-17897-r2",
+          "label": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, 1915)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-17897-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Fathers of the English Dominican Province"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "The First Part of the Second Part of the Summa in the English Dominican translation (first printed 1911 to 1925; second and revised edition from 1920). A sample check on 2026-11-09 against pre-1931 printings at the Internet Archive (first printings of 1915 and 1916 and the second and revised edition of the 1920s) found that the article text matches, with no 1947 introduction, synopsis, or index. The phrase “From the Complete American Edition” in Gutenberg's catalog title is a provenance note only. Question and article numbers were added by the transcriber. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Summa Theologica, Part I-II (Pars Prima Secundae) From the Complete American Edition",
+          "access": "full-text",
+          "text": "data/texts/pg-17897-r2.txt",
+          "sha256": "fed5d02c06c85742321e21c556843c74493ca3833603a2750f40ce5cad6bc06d",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Burns Oates & Washbourne, 1915)"
+        },
+        {
+          "id": "pg-18755-r2",
+          "label": "Bibliotheca Catholica edition (London: Burns Oates & Washbourne, 1920 to 1929)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-18755-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Fathers of the English Dominican Province"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "The Second Part of the Second Part of the Summa in the English Dominican translation (first printed 1911 to 1925; second and revised edition from 1920). A sample check on 2026-11-09 against pre-1931 printings at the Internet Archive (first printings of 1915 and 1916 and the second and revised edition of the 1920s) found that the article text matches, with no 1947 introduction, synopsis, or index. Question and article numbers were added by the transcriber. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Summa Theologica, Part II-II (Secunda Secundae) Translated by Fathers of the English Dominican Province",
+          "access": "full-text",
+          "text": "data/texts/pg-18755-r2.txt",
+          "sha256": "417737f1568ebdd4987aefa1d0f8b3a173b8b38e6df5d7d15bd28b1680956668",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Burns Oates & Washbourne, 1920 to 1929)"
+        },
+        {
+          "id": "pg-19950-r2",
+          "label": "Bibliotheca Catholica edition (London: R. & T. Washbourne; Burns Oates & Washbourne, 1914 to 1923)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-19950-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Fathers of the English Dominican Province"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "The Third Part of the Summa in the English Dominican translation (first printed 1911 to 1925; second and revised edition from 1920). A sample check on 2026-11-09 against pre-1931 printings at the Internet Archive (first printings of 1915 and 1916 and the second and revised edition of the 1920s) found that the article text matches, with no 1947 introduction, synopsis, or index. The phrase “From the Complete American Edition” in Gutenberg's catalog title is a provenance note only. Question and article numbers were added by the transcriber. The Gutenberg text ends at question 90 of the Third Part, where Aquinas stopped writing; the Supplement is a separate edition here, transcribed from 1917 to 1922 printings of the same translation. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Summa Theologica, Part III (Tertia Pars) From the Complete American Edition",
+          "access": "full-text",
+          "text": "data/texts/pg-19950-r2.txt",
+          "sha256": "0ce6d6285bac461f4999dab30bfc40e51cb343b58019c91a61fe43932817288b",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. & T. Washbourne; Burns Oates & Washbourne, 1914 to 1923)"
+        },
+        {
           "id": "pg-17611",
           "label": "Project Gutenberg #17611, First Part (Prima Pars) (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/17611",
@@ -1840,7 +1947,7 @@
         },
         {
           "id": "pg-17897",
-          "label": "Project Gutenberg #17897, First Part of the Second Part (Prima Secundae)",
+          "label": "Project Gutenberg #17897, First Part of the Second Part (Prima Secundae) (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/17897",
           "language": "English",
           "contributors": [
@@ -1856,11 +1963,16 @@
           "digitalRelease": "Mar 1, 2006",
           "access": "full-text",
           "text": "data/texts/pg-17897.txt",
-          "sha256": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0"
+          "sha256": "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0",
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-17897-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "pg-18755",
-          "label": "Project Gutenberg #18755, Second Part of the Second Part (Secunda Secundae)",
+          "label": "Project Gutenberg #18755, Second Part of the Second Part (Secunda Secundae) (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/18755",
           "language": "English",
           "contributors": [
@@ -1876,11 +1988,16 @@
           "digitalRelease": "Jul 4, 2006",
           "access": "full-text",
           "text": "data/texts/pg-18755.txt",
-          "sha256": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f"
+          "sha256": "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f",
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-18755-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "pg-19950",
-          "label": "Project Gutenberg #19950, Third Part (Tertia Pars)",
+          "label": "Project Gutenberg #19950, Third Part (Tertia Pars) (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/19950",
           "language": "English",
           "contributors": [
@@ -1896,7 +2013,12 @@
           "digitalRelease": "Nov 28, 2006",
           "access": "full-text",
           "text": "data/texts/pg-19950.txt",
-          "sha256": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5"
+          "sha256": "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5",
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-19950-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-summa-supplement",
@@ -2972,7 +3094,8 @@
           "rightsBasis": "pd-date",
           "sourceTitle": "The Seven Ecumenical Councils",
           "text": "data/texts/ia-sevenecumenicalc00perc.txt",
-          "sha256": "944218323f7cf2d5da7c42e8db136aa45856d4a09f23cb8d5c3f61fc55bbf971"
+          "sha256": "944218323f7cf2d5da7c42e8db136aa45856d4a09f23cb8d5c3f61fc55bbf971",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: Scribners; Oxford: Parker, 1900)"
         }
       ]
     },

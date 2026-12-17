@@ -67,7 +67,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('incredulity-father-brown', 'se-incredulity-father-brown'),
                   # editions batch 2 (November 15, 2026)
                   ('heretics', 'pg-470-r2'), ('ball-and-cross', 'pg-5265-r2'), ('man-thursday', 'pg-1695-r2'),
-                  ('chesterton-francis', 'pg-63084'), ('grammar-assent', 'pg-34022-r2'), ('development-doctrine', 'pg-35110'),
+                  ('chesterton-francis', 'pg-63084-r2'), ('grammar-assent', 'pg-34022-r2'), ('development-doctrine', 'pg-35110'),
                   ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120'), ('apologia', 'pg-19690-r2'),
                   ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
@@ -123,7 +123,11 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
-                  ('legends-of-the-madonna', 'pg-12047'), ('von-hugel-essays-addresses', 'fp-20241220')):
+                  ('legends-of-the-madonna', 'pg-12047'), ('von-hugel-essays-addresses', 'fp-20241220'),
+                  # Chapter maps batch 8 (December 17, 2026)
+                  ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
+                  ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
+                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

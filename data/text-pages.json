@@ -2435,21 +2435,21 @@
     "words": 43819,
     "minutes": 191
    },
-   "edition": "pg-63084",
+   "edition": "pg-63084-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Chapter",
    "nouns": "Chapters",
-   "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
-   "blocks": 247,
+   "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+   "blocks": 191,
    "items": [
     {
      "slug": "01-the-problem-of-st-francis",
      "num": "I",
      "title": "The Problem of St. Francis",
-     "heading": 28,
-     "start": 29,
-     "end": 35,
+     "heading": 23,
+     "start": 24,
+     "end": 30,
      "section": 0,
      "words": 2753,
      "firstWords": "A sketch of St. Francis of Assisi in modern English may be"
@@ -2458,10 +2458,10 @@
      "slug": "02-the-world-st-francis-found",
      "num": "II",
      "title": "The World St. Francis Found",
-     "heading": 36,
-     "start": 37,
-     "end": 56,
-     "section": 1,
+     "heading": 31,
+     "start": 32,
+     "end": 51,
+     "section": 0,
      "words": 5374,
      "firstWords": "The modern innovation which has substituted journalism for history, or for that"
     },
@@ -2469,9 +2469,9 @@
      "slug": "03-francis-the-fighter",
      "num": "III",
      "title": "Francis the Fighter",
-     "heading": 57,
-     "start": 58,
-     "end": 71,
+     "heading": 52,
+     "start": 53,
+     "end": 66,
      "section": 1,
      "words": 4426,
      "firstWords": "According to one tale, which if not true would be none the"
@@ -2480,10 +2480,10 @@
      "slug": "04-francis-the-builder",
      "num": "IV",
      "title": "Francis the Builder",
-     "heading": 72,
-     "start": 73,
-     "end": 87,
-     "section": 2,
+     "heading": 67,
+     "start": 68,
+     "end": 82,
+     "section": 1,
      "words": 3870,
      "firstWords": "We have now reached the great break in the life of Francis"
     },
@@ -2491,9 +2491,9 @@
      "slug": "05-le-jongleur-de-dieu",
      "num": "V",
      "title": "Le Jongleur de Dieu",
-     "heading": 88,
-     "start": 89,
-     "end": 104,
+     "heading": 83,
+     "start": 84,
+     "end": 99,
      "section": 2,
      "words": 4971,
      "firstWords": "Many signs and symbols might be used to give a hint of"
@@ -2502,10 +2502,10 @@
      "slug": "06-the-little-poor-man",
      "num": "VI",
      "title": "The Little Poor Man",
-     "heading": 105,
-     "start": 106,
-     "end": 119,
-     "section": 3,
+     "heading": 100,
+     "start": 101,
+     "end": 114,
+     "section": 2,
      "words": 4870,
      "firstWords": "From that cavern, that was a furnace of glowing gratitude and humility,"
     },
@@ -2513,9 +2513,9 @@
      "slug": "07-the-three-orders",
      "num": "VII",
      "title": "The Three Orders",
-     "heading": 120,
-     "start": 121,
-     "end": 134,
+     "heading": 115,
+     "start": 116,
+     "end": 129,
      "section": 3,
      "words": 5012,
      "firstWords": "There is undoubtedly a sense in which two is company and three"
@@ -2524,9 +2524,9 @@
      "slug": "08-the-mirror-of-christ",
      "num": "VIII",
      "title": "The Mirror of Christ",
-     "heading": 135,
-     "start": 136,
-     "end": 148,
+     "heading": 130,
+     "start": 131,
+     "end": 143,
      "section": 3,
      "words": 4767,
      "firstWords": "No man who has been given the freedom of the Faith is"
@@ -2535,9 +2535,9 @@
      "slug": "09-miracles-and-death",
      "num": "IX",
      "title": "Miracles and Death",
-     "heading": 149,
-     "start": 150,
-     "end": 165,
+     "heading": 144,
+     "start": 145,
+     "end": 160,
      "section": 4,
      "words": 4494,
      "firstWords": "The tremendous story of the Stigmata of St. Francis, which was the"
@@ -2546,56 +2546,56 @@
      "slug": "10-the-testament-of-st-francis",
      "num": "X",
      "title": "The Testament of St. Francis",
-     "heading": 166,
-     "start": 167,
-     "end": 176,
+     "heading": 161,
+     "start": 162,
+     "end": 171,
      "section": 4,
      "words": 3282,
      "firstWords": "In one sense doubtless it is a sad irony that St. Francis,"
     }
    ],
    "structure": {
-    "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
-    "source": "data/structured/chesterton-francis-pg-63084.json",
+    "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+    "source": "data/structured/chesterton-francis-pg-63084-r2.json",
     "roles": [
      [
-      28,
+      23,
       "chapter"
      ],
      [
-      36,
+      31,
       "chapter"
      ],
      [
-      57,
+      52,
       "chapter"
      ],
      [
-      72,
+      67,
       "chapter"
      ],
      [
-      88,
+      83,
       "chapter"
      ],
      [
-      105,
+      100,
       "chapter"
      ],
      [
-      120,
+      115,
       "chapter"
      ],
      [
-      135,
+      130,
       "chapter"
      ],
      [
-      149,
+      144,
       "chapter"
      ],
      [
-      166,
+      161,
       "chapter"
      ]
     ],
@@ -34410,6 +34410,1582 @@
      ],
      [
       585,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "ayscough-faustula": {
+   "partD": {
+    "about": "Internet Archive scan transcription of the 1912 Benziger printing (public domain). Forty-seven chapters in three parts. The book numbers its chapters but does not title them, so each page is labelled by part and chapter number; no titles were added. The part divisions stay in the reader. No words were changed.",
+    "words": 85770,
+    "minutes": 373
+   },
+   "edition": "ia-cu31924013588847",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "f09c5c9f042724d53b13bb33ca281bc3b4307b810e661b2ac698a46216e03297",
+   "blocks": 2095,
+   "items": [
+    {
+     "slug": "01-first-part-chapter-i",
+     "num": "First Part",
+     "title": "Chapter I",
+     "heading": 18,
+     "start": 19,
+     "end": 65,
+     "section": 0,
+     "words": 2496,
+     "firstWords": "THE October sun was within half an hour of its setting when"
+    },
+    {
+     "slug": "02-first-part-chapter-ii",
+     "num": "First Part",
+     "title": "Chapter II",
+     "heading": 66,
+     "start": 67,
+     "end": 109,
+     "section": 1,
+     "words": 2328,
+     "firstWords": "SABINA was almost out of date; a woman who should have lived"
+    },
+    {
+     "slug": "03-first-part-chapter-iii",
+     "num": "First Part",
+     "title": "Chapter III",
+     "heading": 110,
+     "start": 111,
+     "end": 154,
+     "section": 3,
+     "words": 1339,
+     "firstWords": "FAUSTULUS had borne no selfish grudge against Accia for dying except for"
+    },
+    {
+     "slug": "04-first-part-chapter-iv",
+     "num": "First Part",
+     "title": "Chapter IV",
+     "heading": 155,
+     "start": 156,
+     "end": 186,
+     "section": 4,
+     "words": 2492,
+     "firstWords": "ON the day following Sabina left Rome, and, duly attended, began, almost"
+    },
+    {
+     "slug": "05-first-part-chapter-v",
+     "num": "First Part",
+     "title": "Chapter V",
+     "heading": 187,
+     "start": 188,
+     "end": 200,
+     "section": 5,
+     "words": 1474,
+     "firstWords": "FAUSTULA was six years old when she first, saw her father: by"
+    },
+    {
+     "slug": "06-first-part-chapter-vi",
+     "num": "First Part",
+     "title": "Chapter VI",
+     "heading": 201,
+     "start": 202,
+     "end": 266,
+     "section": 5,
+     "words": 2142,
+     "firstWords": "As was said at the beginning of the last chapter Faustula never"
+    },
+    {
+     "slug": "07-first-part-chapter-vii",
+     "num": "First Part",
+     "title": "Chapter VII",
+     "heading": 267,
+     "start": 268,
+     "end": 320,
+     "section": 7,
+     "words": 1969,
+     "firstWords": "FAUSTULus could not very well go back to Rome on the next"
+    },
+    {
+     "slug": "08-first-part-chapter-viii",
+     "num": "First Part",
+     "title": "Chapter VIII",
+     "heading": 321,
+     "start": 322,
+     "end": 423,
+     "section": 9,
+     "words": 2503,
+     "firstWords": "THE garden itself was worth seeing, too."
+    },
+    {
+     "slug": "09-first-part-chapter-ix",
+     "num": "First Part",
+     "title": "Chapter IX",
+     "heading": 424,
+     "start": 425,
+     "end": 458,
+     "section": 12,
+     "words": 2659,
+     "firstWords": "THAT evening Faustulus amused himself, as he had amused himself the evening"
+    },
+    {
+     "slug": "10-first-part-chapter-x",
+     "num": "First Part",
+     "title": "Chapter X",
+     "heading": 459,
+     "start": 460,
+     "end": 524,
+     "section": 13,
+     "words": 1607,
+     "firstWords": "WHEN Sabina led her guest out into the garden they found Fabian"
+    },
+    {
+     "slug": "11-first-part-chapter-xi",
+     "num": "First Part",
+     "title": "Chapter XI",
+     "heading": 525,
+     "start": 526,
+     "end": 559,
+     "section": 15,
+     "words": 1240,
+     "firstWords": "WHEN Sabina took her brother to visit Melania, and when Melania returned"
+    },
+    {
+     "slug": "12-first-part-chapter-xii",
+     "num": "First Part",
+     "title": "Chapter XII",
+     "heading": 560,
+     "start": 561,
+     "end": 661,
+     "section": 16,
+     "words": 3026,
+     "firstWords": "FAUSTULA and Tatius had to stay about six weeks with Melania and"
+    },
+    {
+     "slug": "13-first-part-chapter-xiii",
+     "num": "First Part",
+     "title": "Chapter XIII",
+     "heading": 662,
+     "start": 663,
+     "end": 710,
+     "section": 18,
+     "words": 2445,
+     "firstWords": "IT will be seen that Faustula by no means inflicted herself on"
+    },
+    {
+     "slug": "14-first-part-chapter-xiv",
+     "num": "First Part",
+     "title": "Chapter XIV",
+     "heading": 711,
+     "start": 712,
+     "end": 767,
+     "section": 20,
+     "words": 1660,
+     "firstWords": "OF what she had meant to do he never asked her, nor"
+    },
+    {
+     "slug": "15-first-part-chapter-xv",
+     "num": "First Part",
+     "title": "Chapter XV",
+     "heading": 768,
+     "start": 769,
+     "end": 785,
+     "section": 21,
+     "words": 1746,
+     "firstWords": "THE reader may be told at once, what was never known to"
+    },
+    {
+     "slug": "16-first-part-chapter-xvi",
+     "num": "First Part",
+     "title": "Chapter XVI",
+     "heading": 786,
+     "start": 787,
+     "end": 826,
+     "section": 22,
+     "words": 2175,
+     "firstWords": "ALTRO would have obeyed Didia’s summons in any case, but he went"
+    },
+    {
+     "slug": "17-first-part-chapter-xvii",
+     "num": "First Part",
+     "title": "Chapter XVII",
+     "heading": 827,
+     "start": 828,
+     "end": 885,
+     "section": 23,
+     "words": 2197,
+     "firstWords": "THAT Clodia was dying, Melania understood about the same time she knew"
+    },
+    {
+     "slug": "18-second-part-chapter-xviii",
+     "num": "Second Part",
+     "title": "Chapter XVIII",
+     "heading": 887,
+     "start": 888,
+     "end": 923,
+     "section": 25,
+     "words": 1531,
+     "firstWords": "IN the year 350 occurred the death of the Emperor Constans, who",
+     "before": [
+      886
+     ]
+    },
+    {
+     "slug": "19-second-part-chapter-xix",
+     "num": "Second Part",
+     "title": "Chapter XIX",
+     "heading": 924,
+     "start": 925,
+     "end": 966,
+     "section": 26,
+     "words": 1423,
+     "firstWords": "FOR a few months now Faustula had to live in her father’s"
+    },
+    {
+     "slug": "20-second-part-chapter-xx",
+     "num": "Second Part",
+     "title": "Chapter XX",
+     "heading": 967,
+     "start": 968,
+     "end": 1000,
+     "section": 27,
+     "words": 1001,
+     "firstWords": "As Tatius walked away from his father's house he smiled complacently: he"
+    },
+    {
+     "slug": "21-second-part-chapter-xxi",
+     "num": "Second Part",
+     "title": "Chapter XXI",
+     "heading": 1001,
+     "start": 1002,
+     "end": 1022,
+     "section": 28,
+     "words": 1023,
+     "firstWords": "As Faustulus strolled home alone he was thinking of the suggestion his"
+    },
+    {
+     "slug": "22-second-part-chapter-xxii",
+     "num": "Second Part",
+     "title": "Chapter XXII",
+     "heading": 1023,
+     "start": 1024,
+     "end": 1040,
+     "section": 29,
+     "words": 1407,
+     "firstWords": "HE Vestalis Maxima justified Tullia’s good opinion of her and died with"
+    },
+    {
+     "slug": "23-second-part-chapter-xxiii",
+     "num": "Second Part",
+     "title": "Chapter XXIII",
+     "heading": 1041,
+     "start": 1042,
+     "end": 1079,
+     "section": 29,
+     "words": 1781,
+     "firstWords": "first impressions of the Vestals as a group were formed during supper"
+    },
+    {
+     "slug": "24-second-part-chapter-xxiv",
+     "num": "Second Part",
+     "title": "Chapter XXIV",
+     "heading": 1080,
+     "start": 1081,
+     "end": 1134,
+     "section": 30,
+     "words": 1466,
+     "firstWords": "THERE were a great number of rooms in the Atrium Vestæ and"
+    },
+    {
+     "slug": "25-second-part-chapter-xxv",
+     "num": "Second Part",
+     "title": "Chapter XXV",
+     "heading": 1135,
+     "start": 1136,
+     "end": 1195,
+     "section": 32,
+     "words": 1774,
+     "firstWords": "PLOTINA enjoyed having some thing young and pretty to make much of,"
+    },
+    {
+     "slug": "26-second-part-chapter-xxvi",
+     "num": "Second Part",
+     "title": "Chapter XXVI",
+     "heading": 1196,
+     "start": 1197,
+     "end": 1234,
+     "section": 34,
+     "words": 1575,
+     "firstWords": "FAUSTULA did not hurry her, but sat very still: her head leant"
+    },
+    {
+     "slug": "27-second-part-chapter-xxvii",
+     "num": "Second Part",
+     "title": "Chapter XXVII",
+     "heading": 1235,
+     "start": 1236,
+     "end": 1283,
+     "section": 35,
+     "words": 2063,
+     "firstWords": "THIS was on a night of winter, with a still cold air,"
+    },
+    {
+     "slug": "28-second-part-chapter-xxviii",
+     "num": "Second Part",
+     "title": "Chapter XXVIII",
+     "heading": 1284,
+     "start": 1285,
+     "end": 1334,
+     "section": 36,
+     "words": 1808,
+     "firstWords": "FABIAN never saw Faustula as a Vestal till more than four years"
+    },
+    {
+     "slug": "29-third-part-chapter-xxix",
+     "num": "Third Part",
+     "title": "Chapter XXIX",
+     "heading": 1336,
+     "start": 1337,
+     "end": 1387,
+     "section": 38,
+     "words": 2371,
+     "firstWords": "IN the year following the meeting between Fabian and Faustula, described in",
+     "before": [
+      1335
+     ]
+    },
+    {
+     "slug": "30-third-part-chapter-xxx",
+     "num": "Third Part",
+     "title": "Chapter XXX",
+     "heading": 1388,
+     "start": 1389,
+     "end": 1439,
+     "section": 39,
+     "words": 2235,
+     "firstWords": "THE estate of the Vestals upon which Claudia and Faustula had come"
+    },
+    {
+     "slug": "31-third-part-chapter-xxxi",
+     "num": "Third Part",
+     "title": "Chapter XXXI",
+     "heading": 1440,
+     "start": 1441,
+     "end": 1462,
+     "section": 41,
+     "words": 1262,
+     "firstWords": "FAUSTULA did not tell Claudia of her meeting with Fabian. When she"
+    },
+    {
+     "slug": "32-third-part-chapter-xxxii",
+     "num": "Third Part",
+     "title": "Chapter XXXII",
+     "heading": 1463,
+     "start": 1464,
+     "end": 1481,
+     "section": 41,
+     "words": 1293,
+     "firstWords": "FABIAN and Faustula sometimes met when Dirce was not there to see:"
+    },
+    {
+     "slug": "33-third-part-chapter-xxxiii",
+     "num": "Third Part",
+     "title": "Chapter XXXIII",
+     "heading": 1482,
+     "start": 1483,
+     "end": 1518,
+     "section": 42,
+     "words": 2625,
+     "firstWords": "TWELVE days after Claudia and Faustula arrived at the Villa of the"
+    },
+    {
+     "slug": "34-third-part-chapter-xxxiv",
+     "num": "Third Part",
+     "title": "Chapter XXXIV",
+     "heading": 1519,
+     "start": 1520,
+     "end": 1543,
+     "section": 43,
+     "words": 1755,
+     "firstWords": "s the Atrium Veste was in the crowded Forum, it could have"
+    },
+    {
+     "slug": "35-third-part-chapter-xxxv",
+     "num": "Third Part",
+     "title": "Chapter XXXV",
+     "heading": 1544,
+     "start": 1545,
+     "end": 1563,
+     "section": 44,
+     "words": 1571,
+     "firstWords": "THE meeting, described above, between Faustula and Sergius, happened nearly three months"
+    },
+    {
+     "slug": "36-third-part-chapter-xxxvi",
+     "num": "Third Part",
+     "title": "Chapter XXXVI",
+     "heading": 1564,
+     "start": 1565,
+     "end": 1595,
+     "section": 44,
+     "words": 1341,
+     "firstWords": "THUS, roughly and briefly, we have tried to give some slight hints"
+    },
+    {
+     "slug": "37-third-part-chapter-xxxvii",
+     "num": "Third Part",
+     "title": "Chapter XXXVII",
+     "heading": 1596,
+     "start": 1597,
+     "end": 1636,
+     "section": 45,
+     "words": 2141,
+     "firstWords": "THE next day was that of the great games in the Coliseum."
+    },
+    {
+     "slug": "38-third-part-chapter-xxxviii",
+     "num": "Third Part",
+     "title": "Chapter XXXVIII",
+     "heading": 1637,
+     "start": 1638,
+     "end": 1660,
+     "section": 46,
+     "words": 1480,
+     "firstWords": "WHEN the Vestals took their places on the Imperial Suggestum the amphitheatre"
+    },
+    {
+     "slug": "39-third-part-chapter-xxxix",
+     "num": "Third Part",
+     "title": "Chapter XXXIX",
+     "heading": 1661,
+     "start": 1662,
+     "end": 1684,
+     "section": 47,
+     "words": 1148,
+     "firstWords": "IF Apronianus planned this, he had planned it well. He chose a"
+    },
+    {
+     "slug": "40-third-part-chapter-xl",
+     "num": "Third Part",
+     "title": "Chapter XL",
+     "heading": 1685,
+     "start": 1686,
+     "end": 1756,
+     "section": 48,
+     "words": 2272,
+     "firstWords": "IT was not till the amphitheatre was empty that Faustula left it,"
+    },
+    {
+     "slug": "41-third-part-chapter-xli",
+     "num": "Third Part",
+     "title": "Chapter XLI",
+     "heading": 1757,
+     "start": 1758,
+     "end": 1803,
+     "section": 50,
+     "words": 2151,
+     "firstWords": "FOR a very long time Faustula was in prison. After many weary"
+    },
+    {
+     "slug": "42-third-part-chapter-xlii",
+     "num": "Third Part",
+     "title": "Chapter XLII",
+     "heading": 1804,
+     "start": 1805,
+     "end": 1833,
+     "section": 51,
+     "words": 1432,
+     "firstWords": "WHEN they had told her that the day was not yet fixed"
+    },
+    {
+     "slug": "43-third-part-chapter-xliii",
+     "num": "Third Part",
+     "title": "Chapter XLIII",
+     "heading": 1834,
+     "start": 1835,
+     "end": 1870,
+     "section": 52,
+     "words": 1764,
+     "firstWords": "FAUSTULUS set forth on his long and toilsome journey with only one"
+    },
+    {
+     "slug": "44-third-part-chapter-xliv",
+     "num": "Third Part",
+     "title": "Chapter XLIV",
+     "heading": 1871,
+     "start": 1872,
+     "end": 1935,
+     "section": 53,
+     "words": 1446,
+     "firstWords": "MALTRO did not go back to Rome. He had got much more"
+    },
+    {
+     "slug": "45-third-part-chapter-xlv",
+     "num": "Third Part",
+     "title": "Chapter XLV",
+     "heading": 1936,
+     "start": 1937,
+     "end": 1982,
+     "section": 55,
+     "words": 1907,
+     "firstWords": "WHEN Faustula was taken from her prison next day into the staring"
+    },
+    {
+     "slug": "46-third-part-chapter-xlvi",
+     "num": "Third Part",
+     "title": "Chapter XLVI",
+     "heading": 1983,
+     "start": 1984,
+     "end": 2022,
+     "section": 56,
+     "words": 1633,
+     "firstWords": "THERE came other temptations to Faustula, but they did not again embody"
+    },
+    {
+     "slug": "47-third-part-chapter-xlvii",
+     "num": "Third Part",
+     "title": "Chapter XLVII",
+     "heading": 2023,
+     "start": 2024,
+     "end": 2093,
+     "section": 57,
+     "words": 1593,
+     "firstWords": "FAUSTULus came no more to Rome, for Faustulus was dead, his body"
+    }
+   ],
+   "structure": {
+    "sha256": "f09c5c9f042724d53b13bb33ca281bc3b4307b810e661b2ac698a46216e03297",
+    "source": "data/structured/ayscough-faustula-ia-cu31924013588847.json",
+    "roles": [
+     [
+      18,
+      "chapter"
+     ],
+     [
+      66,
+      "chapter"
+     ],
+     [
+      110,
+      "chapter"
+     ],
+     [
+      155,
+      "chapter"
+     ],
+     [
+      187,
+      "chapter"
+     ],
+     [
+      201,
+      "chapter"
+     ],
+     [
+      267,
+      "chapter"
+     ],
+     [
+      321,
+      "chapter"
+     ],
+     [
+      424,
+      "chapter"
+     ],
+     [
+      459,
+      "chapter"
+     ],
+     [
+      525,
+      "chapter"
+     ],
+     [
+      560,
+      "chapter"
+     ],
+     [
+      662,
+      "chapter"
+     ],
+     [
+      711,
+      "chapter"
+     ],
+     [
+      768,
+      "chapter"
+     ],
+     [
+      786,
+      "chapter"
+     ],
+     [
+      827,
+      "chapter"
+     ],
+     [
+      886,
+      "heading"
+     ],
+     [
+      887,
+      "chapter"
+     ],
+     [
+      924,
+      "chapter"
+     ],
+     [
+      967,
+      "chapter"
+     ],
+     [
+      1001,
+      "chapter"
+     ],
+     [
+      1023,
+      "chapter"
+     ],
+     [
+      1041,
+      "chapter"
+     ],
+     [
+      1080,
+      "chapter"
+     ],
+     [
+      1135,
+      "chapter"
+     ],
+     [
+      1196,
+      "chapter"
+     ],
+     [
+      1235,
+      "chapter"
+     ],
+     [
+      1284,
+      "chapter"
+     ],
+     [
+      1335,
+      "heading"
+     ],
+     [
+      1336,
+      "chapter"
+     ],
+     [
+      1388,
+      "chapter"
+     ],
+     [
+      1440,
+      "chapter"
+     ],
+     [
+      1463,
+      "chapter"
+     ],
+     [
+      1482,
+      "chapter"
+     ],
+     [
+      1519,
+      "chapter"
+     ],
+     [
+      1544,
+      "chapter"
+     ],
+     [
+      1564,
+      "chapter"
+     ],
+     [
+      1596,
+      "chapter"
+     ],
+     [
+      1637,
+      "chapter"
+     ],
+     [
+      1661,
+      "chapter"
+     ],
+     [
+      1685,
+      "chapter"
+     ],
+     [
+      1757,
+      "chapter"
+     ],
+     [
+      1804,
+      "chapter"
+     ],
+     [
+      1834,
+      "chapter"
+     ],
+     [
+      1871,
+      "chapter"
+     ],
+     [
+      1936,
+      "chapter"
+     ],
+     [
+      1983,
+      "chapter"
+     ],
+     [
+      2023,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "catechism-of-the-council-of-trent": {
+   "partD": {
+    "about": "Internet Archive scan transcription of the Donovan translation (Baltimore: Lucas Brothers). Four parts, each headed as the book prints it: the Creed, the Sacraments, the Decalogue, and Prayer. The articles, chapters, and questions inside each part stay in the reader. No words were changed.",
+    "words": 204284,
+    "minutes": 888
+   },
+   "edition": "ia-thecatechismofth00donouoft",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
+   "blocks": 2369,
+   "items": [
+    {
+     "slug": "01-on-the-twelve-articles-of-the-creed",
+     "num": "I",
+     "title": "On the Twelve Articles of the Creed",
+     "heading": 84,
+     "start": 86,
+     "end": 533,
+     "section": 2,
+     "words": 43313,
+     "firstWords": "ARTICLE I.",
+     "titleBlocks": [
+      85
+     ]
+    },
+    {
+     "slug": "02-on-the-sacraments",
+     "num": "II",
+     "title": "On the Sacraments",
+     "heading": 536,
+     "start": 538,
+     "end": 1408,
+     "section": 15,
+     "words": 77618,
+     "firstWords": "IF the exposition of every part of the doctrines of Christianity A",
+     "titleBlocks": [
+      537
+     ],
+     "before": [
+      534,
+      535
+     ]
+    },
+    {
+     "slug": "03-on-the-decalogue",
+     "num": "III",
+     "title": "On the Decalogue",
+     "heading": 1411,
+     "start": 1413,
+     "end": 1933,
+     "section": 40,
+     "words": 43771,
+     "firstWords": "THAT the Decalogue is an epitome of the entire law of God",
+     "titleBlocks": [
+      1412
+     ],
+     "before": [
+      1409,
+      1410
+     ]
+    },
+    {
+     "slug": "04-on-prayer",
+     "num": "IV",
+     "title": "On Prayer",
+     "heading": 1936,
+     "start": 1938,
+     "end": 2367,
+     "section": 55,
+     "words": 39582,
+     "firstWords": "AMONGST the duties of the pastoral office, it is one of the",
+     "titleBlocks": [
+      1937
+     ],
+     "before": [
+      1934,
+      1935
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
+    "source": "data/structured/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.json",
+    "roles": [
+     [
+      84,
+      "chapter"
+     ],
+     [
+      85,
+      "heading"
+     ],
+     [
+      534,
+      "heading"
+     ],
+     [
+      535,
+      "heading"
+     ],
+     [
+      536,
+      "chapter"
+     ],
+     [
+      537,
+      "heading"
+     ],
+     [
+      1409,
+      "heading"
+     ],
+     [
+      1410,
+      "heading"
+     ],
+     [
+      1411,
+      "chapter"
+     ],
+     [
+      1412,
+      "heading"
+     ],
+     [
+      1934,
+      "heading"
+     ],
+     [
+      1935,
+      "heading"
+     ],
+     [
+      1936,
+      "chapter"
+     ],
+     [
+      1937,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "irenaeus-against-heresies": {
+   "partD": {
+    "about": "Internet Archive scan transcription of John Keble's translation (Oxford and London: James Parker and Co., 1872). Books II to V, each headed as the book prints it. The first book and the introductory matter stay in the reader, and so do the fragments printed at the end. No words were changed.",
+    "words": 187247,
+    "minutes": 814
+   },
+   "edition": "ia-fivebooksofsiren42iren",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Book",
+   "nouns": "Books",
+   "sha256": "dd556949678eea409f8f9ace05f9ca3fa96d6d02dd76ee6aa1dcc8ecde202534",
+   "blocks": 1882,
+   "items": [
+    {
+     "slug": "01-book-ii",
+     "num": "II",
+     "title": "Book II",
+     "heading": 341,
+     "start": 343,
+     "end": 633,
+     "section": 9,
+     "words": 44577,
+     "firstWords": "As to the first Book which precedes this, detecting the § 1.",
+     "titleBlocks": [
+      342
+     ]
+    },
+    {
+     "slug": "02-book-iii",
+     "num": "III",
+     "title": "Book III",
+     "heading": 634,
+     "start": 636,
+     "end": 968,
+     "section": 18,
+     "words": 41386,
+     "firstWords": "As thou, dearest friend, hadst enjoined us to bring for- Recapi-ward the",
+     "titleBlocks": [
+      635
+     ]
+    },
+    {
+     "slug": "03-book-iv",
+     "num": "IV",
+     "title": "Book IV",
+     "heading": 969,
+     "start": 971,
+     "end": 1440,
+     "section": 27,
+     "words": 55017,
+     "firstWords": "§ 1. In sending out to thee, dearly -beloved, this fourth Book",
+     "titleBlocks": [
+      970
+     ]
+    },
+    {
+     "slug": "04-book-v",
+     "num": "V",
+     "title": "Book V",
+     "heading": 1441,
+     "start": 1443,
+     "end": 1880,
+     "section": 41,
+     "words": 46267,
+     "firstWords": "Recapi- In the four Books which before this I have set forth",
+     "titleBlocks": [
+      1442
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "dd556949678eea409f8f9ace05f9ca3fa96d6d02dd76ee6aa1dcc8ecde202534",
+    "source": "data/structured/irenaeus-against-heresies-ia-fivebooksofsiren42iren.json",
+    "roles": [
+     [
+      341,
+      "chapter"
+     ],
+     [
+      342,
+      "heading"
+     ],
+     [
+      634,
+      "chapter"
+     ],
+     [
+      635,
+      "heading"
+     ],
+     [
+      969,
+      "chapter"
+     ],
+     [
+      970,
+      "heading"
+     ],
+     [
+      1441,
+      "chapter"
+     ],
+     [
+      1442,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "bernard-on-the-love-of-god": {
+   "partD": {
+    "about": "Internet Archive scan transcription of the Patmore translation (London: Burns and Oates, 1884, second edition). The eleven chapters of the treatise, then the fragments and the three rosaries printed after it, each headed as the book prints it. The prefatory note stays in the reader. No words were changed.",
+    "words": 47193,
+    "minutes": 205
+   },
+   "edition": "ia-saintbernardlove00bernuoft",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b",
+   "blocks": 399,
+   "items": [
+    {
+     "slug": "01-why-we-ought-to-love-god-and-how-we-ought-to-love-him",
+     "num": "I",
+     "title": "Why We Ought to Love God, and How We Ought to Love Him",
+     "heading": 43,
+     "start": 46,
+     "end": 49,
+     "section": 1,
+     "words": 488,
+     "firstWords": "You wish me to explain for what reason and in what measure",
+     "titleBlocks": [
+      44,
+      45
+     ]
+    },
+    {
+     "slug": "02-that-god-has-a-right-to-the-love-of-man-because-of-his",
+     "num": "II",
+     "title": "That God Has a Right to the Love of Man because of His Gifts to Soul and Body",
+     "heading": 50,
+     "start": 55,
+     "end": 58,
+     "section": 1,
+     "words": 1337,
+     "firstWords": "THOSE who have acknowledged what I have said must surely own our",
+     "titleBlocks": [
+      51,
+      52,
+      53,
+      54
+     ]
+    },
+    {
+     "slug": "03-what-motives-christians-have-more-than-infidels-to-love",
+     "num": "III",
+     "title": "What Motives Christians Have, More than Infidels, to Love God",
+     "heading": 59,
+     "start": 62,
+     "end": 65,
+     "section": 1,
+     "words": 1171,
+     "firstWords": "BELIEVERS know well the need they have of Jesus crucified; but, whilst",
+     "titleBlocks": [
+      60,
+      61
+     ]
+    },
+    {
+     "slug": "04-for-whom-there-is-comfort-in-the-thought-of-god-and-who",
+     "num": "IV",
+     "title": "For Whom There Is Comfort in the Thought of God; and Who Are Fittest to Feel Love for Him",
+     "heading": 66,
+     "start": 70,
+     "end": 71,
+     "section": 1,
+     "words": 1249,
+     "firstWords": "IT is well to consider who they are that feel comforted by",
+     "titleBlocks": [
+      67,
+      68,
+      69
+     ]
+    },
+    {
+     "slug": "05-of-the-obligation-to-love-god-especially-for-christians",
+     "num": "V",
+     "title": "Of the Obligation to Love God, Especially for Christians",
+     "heading": 72,
+     "start": 75,
+     "end": 78,
+     "section": 2,
+     "words": 855,
+     "firstWords": "ALL that has been said proves most clearly the duty of loving",
+     "titleBlocks": [
+      73,
+      74
+     ]
+    },
+    {
+     "slug": "06-a-summary-of-what-has-hitherto-been-said",
+     "num": "VI",
+     "title": "A Summary of What Has Hitherto Been Said",
+     "heading": 79,
+     "start": 81,
+     "end": 81,
+     "section": 2,
+     "words": 308,
+     "firstWords": "CONFESS that God deserves to be greatly loved, or rather that He",
+     "titleBlocks": [
+      80
+     ]
+    },
+    {
+     "slug": "07-the-rewards-and-advantage-of-the-love-of-god",
+     "num": "VII",
+     "title": "The Rewards and Advantage of the Love of God",
+     "heading": 82,
+     "start": 86,
+     "end": 92,
+     "section": 2,
+     "words": 1818,
+     "firstWords": "LET us see what benefit accrues to us from loving God. Though",
+     "titleBlocks": [
+      83,
+      84,
+      85
+     ]
+    },
+    {
+     "slug": "08-we-begin-by-the-love-of-self-this-being-for-us-the-firs",
+     "num": "VIII",
+     "title": "We Begin by the Love of Self, This Being for Us the First Degree of Love",
+     "heading": 93,
+     "start": 96,
+     "end": 98,
+     "section": 2,
+     "words": 767,
+     "firstWords": "LOVE is one of the four natural affections that all the world",
+     "titleBlocks": [
+      94,
+      95
+     ]
+    },
+    {
+     "slug": "09-of-the-second-and-third-degrees-of-love",
+     "num": "IX",
+     "title": "Of the Second and Third Degrees of Love",
+     "heading": 99,
+     "start": 101,
+     "end": 101,
+     "section": 2,
+     "words": 449,
+     "firstWords": "FIRST, then, man has some love for God for his own sake,",
+     "titleBlocks": [
+      100
+     ]
+    },
+    {
+     "slug": "10-the-fourth-degree-of-love-is-to-love-self-only-for-god",
+     "num": "X",
+     "title": "The Fourth Degree of Love Is to Love Self Only for God",
+     "heading": 102,
+     "start": 105,
+     "end": 108,
+     "section": 2,
+     "words": 881,
+     "firstWords": "HAPPY is he who can rise to the fourth degree of love,",
+     "titleBlocks": [
+      103,
+      104
+     ]
+    },
+    {
+     "slug": "11-the-saints-will-have-perfect-love-only-after-the-genera",
+     "num": "XI",
+     "title": "The Saints Will Have Perfect Love Only after the General Resurrection",
+     "heading": 109,
+     "start": 112,
+     "end": 114,
+     "section": 3,
+     "words": 1352,
+     "firstWords": "WHAT may we then believe of souls already freed from the burden",
+     "titleBlocks": [
+      110,
+      111
+     ]
+    },
+    {
+     "slug": "12-fragments-from-a-fragment-by-st-bernard",
+     "num": "Fragments",
+     "title": "Fragments from a Fragment by St. Bernard",
+     "heading": 115,
+     "start": 118,
+     "end": 224,
+     "section": 3,
+     "words": 24277,
+     "firstWords": "HIS LAST WORK",
+     "titleBlocks": [
+      116,
+      117
+     ]
+    },
+    {
+     "slug": "13-three-rosaries-of-our-lady",
+     "num": "Three Rosaries",
+     "title": "Three Rosaries of Our Lady",
+     "heading": 225,
+     "start": 228,
+     "end": 397,
+     "section": 6,
+     "words": 12241,
+     "firstWords": "BY",
+     "titleBlocks": [
+      226,
+      227
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b",
+    "source": "data/structured/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.json",
+    "roles": [
+     [
+      43,
+      "chapter"
+     ],
+     [
+      44,
+      "heading"
+     ],
+     [
+      45,
+      "heading"
+     ],
+     [
+      50,
+      "chapter"
+     ],
+     [
+      51,
+      "heading"
+     ],
+     [
+      52,
+      "heading"
+     ],
+     [
+      53,
+      "heading"
+     ],
+     [
+      54,
+      "heading"
+     ],
+     [
+      59,
+      "chapter"
+     ],
+     [
+      60,
+      "heading"
+     ],
+     [
+      61,
+      "heading"
+     ],
+     [
+      66,
+      "chapter"
+     ],
+     [
+      67,
+      "heading"
+     ],
+     [
+      68,
+      "heading"
+     ],
+     [
+      69,
+      "heading"
+     ],
+     [
+      72,
+      "chapter"
+     ],
+     [
+      73,
+      "heading"
+     ],
+     [
+      74,
+      "heading"
+     ],
+     [
+      79,
+      "chapter"
+     ],
+     [
+      80,
+      "heading"
+     ],
+     [
+      82,
+      "chapter"
+     ],
+     [
+      83,
+      "heading"
+     ],
+     [
+      84,
+      "heading"
+     ],
+     [
+      85,
+      "heading"
+     ],
+     [
+      93,
+      "chapter"
+     ],
+     [
+      94,
+      "heading"
+     ],
+     [
+      95,
+      "heading"
+     ],
+     [
+      99,
+      "chapter"
+     ],
+     [
+      100,
+      "heading"
+     ],
+     [
+      102,
+      "chapter"
+     ],
+     [
+      103,
+      "heading"
+     ],
+     [
+      104,
+      "heading"
+     ],
+     [
+      109,
+      "chapter"
+     ],
+     [
+      110,
+      "heading"
+     ],
+     [
+      111,
+      "heading"
+     ],
+     [
+      115,
+      "chapter"
+     ],
+     [
+      116,
+      "heading"
+     ],
+     [
+      117,
+      "heading"
+     ],
+     [
+      225,
+      "chapter"
+     ],
+     [
+      226,
+      "heading"
+     ],
+     [
+      227,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "ascent-of-mount-carmel": {
+   "partD": {
+    "about": "Internet Archive scan transcription of David Lewis's translation (London: Thomas Baker, fourth impression, 1922). The three books, each headed as the book prints it. The prefatory essay, argument, and prologue stay in the reader. No words were changed.",
+    "words": 104725,
+    "minutes": 455
+   },
+   "edition": "ia-ascentofmountcar00johnuoft",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Book",
+   "nouns": "Books",
+   "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
+   "blocks": 1227,
+   "items": [
+    {
+     "slug": "01-the-nature-of-the-dark-night-and-the-necessity-of-passi",
+     "num": "I",
+     "title": "The Nature of the Dark Night and the Necessity of Passing through It",
+     "heading": 163,
+     "start": 169,
+     "end": 345,
+     "section": 4,
+     "words": 15239,
+     "firstWords": "Two kinds of this night, corresponding with the division of the soul",
+     "titleBlocks": [
+      164,
+      165,
+      166,
+      167,
+      168
+     ]
+    },
+    {
+     "slug": "02-proximate-means-of-union-faith-the-second-night-of-the",
+     "num": "II",
+     "title": "Proximate Means of Union, Faith: the Second Night of the Spirit",
+     "heading": 346,
+     "start": 349,
+     "end": 814,
+     "section": 9,
+     "words": 51167,
+     "firstWords": "STANZA II.",
+     "titleBlocks": [
+      347,
+      348
+     ]
+    },
+    {
+     "slug": "03-the-purgation-and-active-night-of-the-memory-and-the-wi",
+     "num": "III",
+     "title": "The Purgation and Active Night of the Memory and the Will",
+     "heading": 815,
+     "start": 818,
+     "end": 1225,
+     "section": 23,
+     "words": 38319,
+     "firstWords": "Sey",
+     "titleBlocks": [
+      816,
+      817
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
+    "source": "data/structured/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.json",
+    "roles": [
+     [
+      163,
+      "chapter"
+     ],
+     [
+      164,
+      "heading"
+     ],
+     [
+      165,
+      "heading"
+     ],
+     [
+      166,
+      "heading"
+     ],
+     [
+      167,
+      "heading"
+     ],
+     [
+      168,
+      "heading"
+     ],
+     [
+      346,
+      "chapter"
+     ],
+     [
+      347,
+      "heading"
+     ],
+     [
+      348,
+      "heading"
+     ],
+     [
+      815,
+      "chapter"
+     ],
+     [
+      816,
+      "heading"
+     ],
+     [
+      817,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "dark-night-of-the-soul": {
+   "partD": {
+    "about": "Internet Archive scan transcription of David Lewis's translation (London: Thomas Baker, 1908). The two books, each headed as the book prints it. The introductory essay stays in the reader. No words were changed.",
+    "words": 44830,
+    "minutes": 195
+   },
+   "edition": "ia-darknightofsoul00sain",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Book",
+   "nouns": "Books",
+   "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
+   "blocks": 616,
+   "items": [
+    {
+     "slug": "01-of-the-night-of-sense",
+     "num": "I",
+     "title": "Of the Night of Sense",
+     "heading": 99,
+     "start": 101,
+     "end": 273,
+     "section": 2,
+     "words": 15670,
+     "firstWords": "In a dark night, With anxious love inflamed, O, happy lot!",
+     "titleBlocks": [
+      100
+     ]
+    },
+    {
+     "slug": "02-of-the-night-of-the-spirit",
+     "num": "II",
+     "title": "Of the Night of the Spirit",
+     "heading": 274,
+     "start": 276,
+     "end": 613,
+     "section": 7,
+     "words": 29160,
+     "firstWords": "The Second Night; that of the spirit. When it begins.",
+     "titleBlocks": [
+      275
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
+    "source": "data/structured/dark-night-of-the-soul-ia-darknightofsoul00sain.json",
+    "roles": [
+     [
+      99,
+      "chapter"
+     ],
+     [
+      100,
+      "heading"
+     ],
+     [
+      274,
+      "chapter"
+     ],
+     [
+      275,
       "heading"
      ]
     ],

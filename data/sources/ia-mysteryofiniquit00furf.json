@@ -51,50 +51,14 @@
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 72 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 73 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (24 of 7014 lines).",
   "words": 58909,
-  "unknownWords": 282,
-  "readRate": 0.9952,
-  "flaggedBlocks": 145,
+  "unknownWords": 65,
+  "readRate": 0.9989,
+  "flaggedBlocks": 40,
   "flagged": [
-    {
-      "block": 60,
-      "words": [
-        "identifiable."
-      ]
-    },
-    {
-      "block": 66,
-      "words": [
-        "seeps"
-      ]
-    },
-    {
-      "block": 80,
-      "words": [
-        "squad."
-      ]
-    },
     {
       "block": 105,
       "words": [
         "delectabile"
-      ]
-    },
-    {
-      "block": 120,
-      "words": [
-        "underemphasizes"
-      ]
-    },
-    {
-      "block": 127,
-      "words": [
-        "fraternized"
-      ]
-    },
-    {
-      "block": 134,
-      "words": [
-        "keymen"
       ]
     },
     {
@@ -104,91 +68,15 @@
       ]
     },
     {
-      "block": 153,
-      "words": [
-        "ticklish",
-        "sidestep"
-      ]
-    },
-    {
-      "block": 157,
-      "words": [
-        "Pacelli,"
-      ]
-    },
-    {
-      "block": 158,
-      "words": [
-        "antagonize"
-      ]
-    },
-    {
-      "block": 167,
-      "words": [
-        "Behavioristic"
-      ]
-    },
-    {
-      "block": 171,
-      "words": [
-        "uncial."
-      ]
-    },
-    {
-      "block": 172,
-      "words": [
-        "poolrooms"
-      ]
-    },
-    {
-      "block": 173,
-      "words": [
-        "uncials."
-      ]
-    },
-    {
       "block": 177,
       "words": [
         "connubii."
       ]
     },
     {
-      "block": 181,
-      "words": [
-        "taxonomy"
-      ]
-    },
-    {
       "block": 188,
-      "words": [
-        "interchangeably",
-        "sociologia",
-        "(socialem",
-        "oeconomicam",
-        "disciplinam).",
-        "Husslein",
-        "(\"Tratado",
-        "Sociologia"
-      ],
-      "n": 9
-    },
-    {
-      "block": 189,
-      "words": [
-        "quegli"
-      ]
-    },
-    {
-      "block": 191,
-      "words": [
-        "underemphasizing"
-      ]
-    },
-    {
-      "block": 199,
-      "words": [
-        "impermanence"
-      ]
+      "words": [],
+      "n": 1
     },
     {
       "block": 201,
@@ -200,22 +88,7 @@
     {
       "block": 202,
       "words": [
-        "wAovo1ww",
-        "rentiers,",
-        "interregional"
-      ]
-    },
-    {
-      "block": 221,
-      "words": [
-        "enrollment",
-        "scrimp"
-      ]
-    },
-    {
-      "block": 228,
-      "words": [
-        "utebatur,"
+        "wAovo1ww"
       ]
     },
     {
@@ -225,82 +98,9 @@
       ]
     },
     {
-      "block": 243,
-      "words": [
-        "Chalmers"
-      ]
-    },
-    {
-      "block": 244,
-      "words": [
-        "professionalized."
-      ]
-    },
-    {
-      "block": 246,
-      "words": [
-        "secularization"
-      ]
-    },
-    {
-      "block": 247,
-      "words": [
-        "psychiatrist",
-        "Addams"
-      ]
-    },
-    {
-      "block": 253,
-      "words": [
-        "supervisor."
-      ]
-    },
-    {
-      "block": 264,
-      "words": [
-        "assortment"
-      ]
-    },
-    {
-      "block": 272,
-      "words": [
-        "antireligious"
-      ]
-    },
-    {
-      "block": 274,
-      "words": [
-        "propagandiste",
-        "“Mieke,”"
-      ]
-    },
-    {
-      "block": 279,
-      "words": [
-        "interclass"
-      ]
-    },
-    {
-      "block": 285,
-      "words": [
-        "Catholicize"
-      ]
-    },
-    {
-      "block": 295,
-      "words": [
-        "checkup"
-      ]
-    },
-    {
       "block": 297,
       "words": [
-        "Neumann",
-        "hasses",
-        "extramarital",
-        "contraceptive",
-        "contraceptives.*®",
-        "Taussig,"
+        "hasses"
       ]
     },
     {
@@ -323,59 +123,9 @@
       ]
     },
     {
-      "block": 305,
-      "words": [
-        "defeminization.",
-        "(contro",
-        "stessa",
-        "umane).*'"
-      ]
-    },
-    {
-      "block": 310,
-      "words": [
-        "onanism.’**®"
-      ]
-    },
-    {
-      "block": 311,
-      "words": [
-        "meritorous"
-      ]
-    },
-    {
       "block": 318,
       "words": [
         "“Tf"
-      ]
-    },
-    {
-      "block": 321,
-      "words": [
-        "Sargon",
-        "Cutha,",
-        "Avah,",
-        "Emath,",
-        "intermarried",
-        "crossbreeds"
-      ]
-    },
-    {
-      "block": 322,
-      "words": [
-        "seminarian"
-      ]
-    },
-    {
-      "block": 325,
-      "words": [
-        "Ala.,"
-      ]
-    },
-    {
-      "block": 326,
-      "words": [
-        "underprivileged"
       ]
     },
     {
@@ -385,22 +135,10 @@
       ]
     },
     {
-      "block": 332,
-      "words": [
-        "Interracial"
-      ]
-    },
-    {
       "block": 339,
       "words": [
         "aw",
         "eee"
-      ]
-    },
-    {
-      "block": 343,
-      "words": [
-        "demoralize"
       ]
     },
     {
@@ -414,56 +152,9 @@
     {
       "block": 346,
       "words": [
-        "(immoderatus",
         "nazionalismo",
-        "esagerato",
         "egoistico",
-        "duro",
         "naztonalismo).\""
-      ]
-    },
-    {
-      "block": 356,
-      "words": [
-        "Sanford"
-      ]
-    },
-    {
-      "block": 361,
-      "words": [
-        "(vehemens",
-        "suspicio)",
-        "Vermeersch)"
-      ]
-    },
-    {
-      "block": 366,
-      "words": [
-        "Casablanca"
-      ]
-    },
-    {
-      "block": 368,
-      "words": [
-        "Libby,"
-      ]
-    },
-    {
-      "block": 380,
-      "words": [
-        "Thessalonian"
-      ]
-    },
-    {
-      "block": 382,
-      "words": [
-        "antisupernatural"
-      ]
-    },
-    {
-      "block": 385,
-      "words": [
-        "divinized."
       ]
     },
     {
@@ -473,103 +164,15 @@
       ]
     },
     {
-      "block": 389,
-      "words": [
-        "wholeheartedly"
-      ]
-    },
-    {
-      "block": 392,
-      "words": [
-        "halfhearted"
-      ]
-    },
-    {
-      "block": 399,
-      "words": [
-        "outdistance"
-      ]
-    },
-    {
-      "block": 401,
-      "words": [
-        "Roberta"
-      ]
-    },
-    {
-      "block": 412,
-      "words": [
-        "Merrill,"
-      ]
-    },
-    {
-      "block": 413,
-      "words": [
-        "Jennette"
-      ]
-    },
-    {
-      "block": 414,
-      "words": [
-        "Gruener,"
-      ]
-    },
-    {
-      "block": 418,
-      "words": [
-        "Symbolorum"
-      ]
-    },
-    {
       "block": 421,
       "words": [
         "pvornpioy"
       ]
     },
     {
-      "block": 422,
-      "words": [
-        "infinitate",
-        "divinae"
-      ]
-    },
-    {
       "block": 426,
       "words": [
-        "Ermoni,",
-        "catholique,",
         "collectivity"
-      ]
-    },
-    {
-      "block": 427,
-      "words": [
-        "Buzy,",
-        "Pirot,"
-      ]
-    },
-    {
-      "block": 430,
-      "words": [
-        "Thessalonicenses"
-      ]
-    },
-    {
-      "block": 431,
-      "words": [
-        "Lethielleux,"
-      ]
-    },
-    {
-      "block": 432,
-      "words": [
-        "Costello"
-      ]
-    },
-    {
-      "block": 436,
-      "words": [
-        "Allo,"
       ]
     },
     {
@@ -579,41 +182,21 @@
       ]
     },
     {
-      "block": 443,
-      "words": [
-        "Homilia"
-      ]
-    },
-    {
-      "block": 450,
-      "words": [
-        "Gasparri,",
-        "Chesnelong"
-      ]
-    },
-    {
       "block": 451,
       "words": [
-        "meritorius",
         "demeritorius.”"
       ]
     },
     {
       "block": 454,
       "words": [
-        "Pascendi",
         "gregis,"
       ]
     },
     {
       "block": 456,
       "words": [
-        "Narciso",
-        "Noguer,",
-        "primera",
-        "enciclica",
-        "modernismo",
-        "Noguer"
+        "enciclica"
       ]
     },
     {
@@ -627,31 +210,12 @@
       "words": [
         "interconfessional",
         "interconfessional",
-        "tolerari",
         "permitti."
-      ]
-    },
-    {
-      "block": 459,
-      "words": [
-        "mimeographed"
-      ]
-    },
-    {
-      "block": 460,
-      "words": [
-        "Jansen,"
       ]
     },
     {
       "block": 463,
       "words": [
-        "Sutcliffe,",
-        "Strack",
-        "Kommentar",
-        "zum",
-        "Neuen",
-        "Midrasch",
         "Lusseau",
         "lomb,"
       ]
@@ -659,92 +223,33 @@
     {
       "block": 464,
       "words": [
-        "Heichelheim,",
         "Eco-",
-        "nomic",
-        "Dalman,",
-        "Arbeit",
-        "Sitte",
-        "Bertelsmann,",
-        "Krauss,"
+        "nomic"
       ],
-      "n": 13
+      "n": 7
     },
     {
       "block": 465,
       "words": [
-        "tradi-",
-        "Aboth,"
-      ]
-    },
-    {
-      "block": 473,
-      "words": [
-        "Cours",
-        "Sorokin",
-        "nonpositivistic"
-      ]
-    },
-    {
-      "block": 474,
-      "words": [
-        "verstehende",
-        "Soziologie,",
-        "Sombart.."
-      ]
-    },
-    {
-      "block": 475,
-      "words": [
-        "Hemelt,"
-      ]
-    },
-    {
-      "block": 476,
-      "words": [
-        "Sulpician",
-        "Kimball"
+        "tradi-"
       ]
     },
     {
       "block": 480,
       "words": [
-        "Gesellschaftswissenschaft,",
-        "Gustav",
-        "Gundlach,",
-        "sozialen"
-      ]
-    },
-    {
-      "block": 482,
-      "words": [
-        "Husslein,",
-        "Wellsprings."
+        "Gesellschaftswissenschaft,"
       ]
     },
     {
       "block": 486,
-      "words": [
-        "condiciones",
-        "pureza",
-        "orientaciones,",
-        "reuna",
-        "claridad",
-        "sencillez",
-        "“Instruzione",
-        "Affari"
-      ],
-      "n": 12
+      "words": [],
+      "n": 4
     },
     {
       "block": 488,
       "words": [
-        "profanae,",
         "vocant,",
-        "nequeunt",
         "subduci",
-        "philosophicis",
-        "attinent",
         "originem,"
       ]
     },
@@ -756,111 +261,15 @@
       ]
     },
     {
-      "block": 509,
-      "words": [
-        "regimine"
-      ]
-    },
-    {
       "block": 516,
       "words": [
         "douze"
       ]
     },
     {
-      "block": 521,
-      "words": [
-        "Het",
-        "Boek",
-        "(Brugge:",
-        "Catharina",
-        "Drukkerij,"
-      ]
-    },
-    {
-      "block": 525,
-      "words": [
-        "Cronin,"
-      ]
-    },
-    {
-      "block": 531,
-      "words": [
-        "Md.:"
-      ]
-    },
-    {
-      "block": 532,
-      "words": [
-        "psychiatric",
-        "Lippincott,"
-      ]
-    },
-    {
-      "block": 536,
-      "words": [
-        "Robberechts,",
-        "Fernand",
-        "Tonnet,",
-        "Mosane,",
-        "Mieke,",
-        "Diable",
-        "Brouwer,"
-      ]
-    },
-    {
-      "block": 537,
-      "words": [
-        "Pastorale"
-      ]
-    },
-    {
-      "block": 547,
-      "words": [
-        "Psychol.,"
-      ]
-    },
-    {
-      "block": 548,
-      "words": [
-        "Middletown"
-      ]
-    },
-    {
-      "block": 552,
-      "words": [
-        "*Hornell"
-      ]
-    },
-    {
-      "block": 554,
-      "words": [
-        "Neumann,"
-      ]
-    },
-    {
       "block": 555,
       "words": [
         "*Phyllis"
-      ]
-    },
-    {
-      "block": 556,
-      "words": [
-        "Schmiedeler,",
-        "(Huntington,"
-      ]
-    },
-    {
-      "block": 558,
-      "words": [
-        "Taussig,"
-      ]
-    },
-    {
-      "block": 559,
-      "words": [
-        "Mosby,"
       ]
     },
     {
@@ -876,54 +285,6 @@
       ]
     },
     {
-      "block": 574,
-      "words": [
-        "Whelpton"
-      ]
-    },
-    {
-      "block": 575,
-      "words": [
-        "Kiser,"
-      ]
-    },
-    {
-      "block": 576,
-      "words": [
-        "Milbank"
-      ]
-    },
-    {
-      "block": 577,
-      "words": [
-        "Illinois,"
-      ]
-    },
-    {
-      "block": 579,
-      "words": [
-        "Orville"
-      ]
-    },
-    {
-      "block": 580,
-      "words": [
-        "Griese,"
-      ]
-    },
-    {
-      "block": 582,
-      "words": [
-        "Latz,"
-      ]
-    },
-    {
-      "block": 583,
-      "words": [
-        "Latz"
-      ]
-    },
-    {
       "block": 585,
       "words": [
         "Casti",
@@ -931,75 +292,10 @@
       ]
     },
     {
-      "block": 600,
-      "words": [
-        "Jenness,"
-      ]
-    },
-    {
-      "block": 603,
-      "words": [
-        "Weatherford"
-      ]
-    },
-    {
       "block": 613,
       "words": [
-        "Audistis,",
         "Venerabiles",
         "etl"
-      ]
-    },
-    {
-      "block": 615,
-      "words": [
-        "evenisse",
-        "sollemnia,"
-      ]
-    },
-    {
-      "block": 616,
-      "words": [
-        "compulsi,"
-      ]
-    },
-    {
-      "block": 617,
-      "words": [
-        "Summi"
-      ]
-    },
-    {
-      "block": 624,
-      "words": [
-        "Koenig"
-      ]
-    },
-    {
-      "block": 627,
-      "words": [
-        "compulsi."
-      ]
-    },
-    {
-      "block": 629,
-      "words": [
-        "Koppel",
-        "Pinson,"
-      ]
-    },
-    {
-      "block": 630,
-      "words": [
-        "Brinton,",
-        "Bruun,"
-      ]
-    },
-    {
-      "block": 633,
-      "words": [
-        "Sanford,",
-        "Psychol.,"
       ]
     },
     {
@@ -1009,50 +305,10 @@
       ]
     },
     {
-      "block": 636,
-      "words": [
-        "Noldin,",
-        "(Oeniponte:",
-        "Rauch,"
-      ]
-    },
-    {
       "block": 637,
       "words": [
-        "Tanquerey,",
         "Desclee,",
-        "Sabetti,",
-        "Pustet,",
-        "Vermeersch,",
         "Garr."
-      ]
-    },
-    {
-      "block": 638,
-      "words": [
-        "Typis",
-        "Civilitatis",
-        "Ballerini,",
-        "Giachetti,",
-        "Lehmkuhl,"
-      ]
-    },
-    {
-      "block": 640,
-      "words": [
-        "Gestermann,",
-        "Alphonsianae",
-        "Vitte,",
-        "Genicot,",
-        "Polleunis",
-        "Ceuterick,"
-      ]
-    },
-    {
-      "block": 644,
-      "words": [
-        "Circondati",
-        "concorso,"
       ]
     }
   ],
@@ -1573,13 +829,230 @@
     "psychiatrists",
     "Lundberg",
     "behavioristic",
-    "quaedam"
+    "quaedam",
+    "Aboth",
+    "Addams",
+    "Affari",
+    "Ala",
+    "Allo",
+    "Alphonsianae",
+    "Antéchrist",
+    "Arbeit",
+    "Audistis",
+    "Avah",
+    "Ballerini",
+    "Behavioristic",
+    "Bertelsmann",
+    "Boek",
+    "Brinton",
+    "Brouwer",
+    "Brugge",
+    "Bruun",
+    "Buzy",
+    "Casablanca",
+    "Catharina",
+    "Catholicize",
+    "Ceuterick",
+    "Chalmers",
+    "Chesnelong",
+    "Circondati",
+    "Civilitatis",
+    "Costello",
+    "Cours",
+    "Cristiana",
+    "Cronin",
+    "Cutha",
+    "Dalman",
+    "Desclée",
+    "Diable",
+    "Drukkerij",
+    "Ecclesiastici",
+    "Emath",
+    "Ermoni",
+    "Fernand",
+    "Fock",
+    "Gasparri",
+    "Genicot",
+    "Gestermann",
+    "Giachetti",
+    "Griese",
+    "Gruener",
+    "Gundlach",
+    "Gustav",
+    "Heichelheim",
+    "Hemelt",
+    "Het",
+    "Homilia",
+    "Hornell",
+    "Huntington",
+    "Husslein",
+    "Illinois",
+    "Instruzione",
+    "Interracial",
+    "Jansen",
+    "Jenness",
+    "Jennette",
+    "Kimball",
+    "Kiser",
+    "Koenig",
+    "Kommentar",
+    "Koppel",
+    "Krauss",
+    "Latz",
+    "Lehmkuhl",
+    "Lethielleux",
+    "Libby",
+    "Lippincott",
+    "Md",
+    "Merrill",
+    "Middletown",
+    "Midrasch",
+    "Mieke",
+    "Milbank",
+    "Mosane",
+    "Mosby",
+    "Narciso",
+    "Neuen",
+    "Neumann",
+    "Noguer",
+    "Noldin",
+    "Oeniponte",
+    "Orville",
+    "Pacelli",
+    "Pascendi",
+    "Pastorale",
+    "Pinson",
+    "Pirot",
+    "Polleunis",
+    "Psychol",
+    "Pustet",
+    "Rauch",
+    "Robberechts",
+    "Roberta",
+    "Sabetti",
+    "Sanford",
+    "Sargon",
+    "Schmiedeler",
+    "Sitte",
+    "Sociologia",
+    "Sombart",
+    "Sorokin",
+    "Soziologie",
+    "Strack",
+    "Straordinari",
+    "Sulpician",
+    "Summi",
+    "Supplément",
+    "Sutcliffe",
+    "Symbolorum",
+    "Tanquerey",
+    "Taussig",
+    "Thessalonian",
+    "Thessalonicenses",
+    "Tonnet",
+    "Tratado",
+    "Typis",
+    "Téqui",
+    "Vermeersch",
+    "Vitte",
+    "Weatherford",
+    "Wellsprings",
+    "Whelpton",
+    "antagonize",
+    "antireligious",
+    "antisupernatural",
+    "assortment",
+    "attinent",
+    "catholique",
+    "checkup",
+    "claridad",
+    "compulsi",
+    "concorso",
+    "condiciones",
+    "contraceptive",
+    "contraceptives",
+    "contro",
+    "crossbreeds",
+    "defeminization",
+    "demoralize",
+    "disciplinam",
+    "divinae",
+    "divinized",
+    "duro",
+    "enrollment",
+    "esagerato",
+    "evenisse",
+    "extramarital",
+    "fraternized",
+    "halfhearted",
+    "identifiable",
+    "immoderatus",
+    "impermanence",
+    "infinitate",
+    "interchangeably",
+    "interclass",
+    "intermarried",
+    "interregional",
+    "keymen",
+    "meritorius",
+    "meritorous",
+    "mimeographed",
+    "modernismo",
+    "nequeunt",
+    "nonpositivistic",
+    "oeconomicam",
+    "onanism",
+    "orientaciones",
+    "outdistance",
+    "philosophicis",
+    "poolrooms",
+    "popolare",
+    "primera",
+    "profanae",
+    "professionalized",
+    "propagandiste",
+    "psychiatric",
+    "psychiatrist",
+    "pureza",
+    "quegli",
+    "regimine",
+    "rentiers",
+    "reuna",
+    "salariée",
+    "scrimp",
+    "secularization",
+    "seeps",
+    "seminarian",
+    "sencillez",
+    "sidestep",
+    "socialem",
+    "sociologia",
+    "sollemnia",
+    "sozialen",
+    "squad",
+    "stessa",
+    "supervisor",
+    "suspicio",
+    "taxonomy",
+    "ticklish",
+    "tolerari",
+    "umane",
+    "uncial",
+    "uncials",
+    "underemphasizes",
+    "underemphasizing",
+    "underprivileged",
+    "utebatur",
+    "vehemens",
+    "verstehende",
+    "wholeheartedly",
+    "zum"
   ],
   "readGate": {
     "gate": 0.995,
     "words": 58909,
-    "unknown": 282,
-    "readRate": 0.9952,
+    "unknown": 65,
+    "readRate": 0.9989,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1601,9 +1074,68 @@
       }
     ],
     "handFixes": 72,
-    "verifiedWords": 73,
+    "verifiedWords": 290,
     "foreignWords": {},
-    "measured": "2026-11-23"
+    "measured": "2026-12-16",
+    "scorerVersion": 2,
+    "scriptGate": "each",
+    "scripts": {
+      "latin": {
+        "words": 58885,
+        "unread": 78,
+        "readRate": 0.9987
+      }
+    },
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 58836,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9989
+      },
+      "fr": {
+        "name": "French",
+        "words": 23,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9565
+      },
+      "de": {
+        "name": "German",
+        "words": 8,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.75
+      },
+      "it": {
+        "name": "Italian",
+        "words": 7,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8571
+      },
+      "la": {
+        "name": "Latin",
+        "words": 7,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 4,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.75
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ]
   },
   "omitted": [
     {

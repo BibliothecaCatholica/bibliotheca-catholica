@@ -24207,7 +24207,9 @@
     "plasmatio",
     "principalem",
     "righte",
-    "whereinto"
+    "whereinto",
+    "φυραθέντες",
+    "σειγὴ"
   ],
   "readGate": {
     "gate": 0.995,
@@ -24241,9 +24243,57 @@
       }
     ],
     "handFixes": 2458,
-    "verifiedWords": 64,
+    "verifiedWords": 66,
     "foreignWords": {},
-    "measured": "2026-12-11"
+    "measured": "2026-12-16",
+    "scorerVersion": 2,
+    "scriptGate": "each",
+    "scripts": {
+      "latin": {
+        "words": 221710,
+        "unread": 1061,
+        "readRate": 0.9952
+      },
+      "grc": {
+        "words": 16,
+        "unread": 3,
+        "unreadForms": {
+          "Αβήρπος": 1,
+          "χρειστὸς": 1,
+          "εὐαγγελῶν": 1
+        },
+        "readRate": 0.8125
+      }
+    },
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 221699,
+        "unread": 1105,
+        "readByList": 0,
+        "readRate": 0.995
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 5,
+        "unread": 2,
+        "readByList": 0,
+        "readRate": 0.6
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ]
   },
   "omitted": [
     {

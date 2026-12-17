@@ -25,3 +25,6 @@ dist/
 !/tools/**
 !/tests/**
 !/src/**
+# Re-ignore compiled Python after the re-includes above
+**/__pycache__/
+*.pyc

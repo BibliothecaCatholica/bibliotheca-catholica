@@ -2,7 +2,7 @@
  "edition": "pg-17611",
  "title": "Summa Theologiae",
  "checked": "2026-12-13",
- "status": "below 95%",
+ "status": "accepted",
  "agreement": 0.9465,
  "agreementHyphensJoined": 0.953,
  "sourceWords": 502413,
@@ -36,8 +36,15 @@
   }
  ],
  "editionEvidence": {
-  "printing": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1922. Part I, five volumes: volume 1 is R. & T. Washbourne 1911, volumes 2 to 5 are Burns Oates & Washbourne 1921 and 1922.",
-  "checked": "2026-12-13"
+  "printing": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1911 to 1922. Part I, five volumes: volume 1 is R. & T. Washbourne 1911, volumes 2 to 5 are Burns Oates & Washbourne 1921 and 1922. Score is 95.82% once the hosted text's editorial article labels (\"[I, Q. 1, Art. 1]\", which no printing has) are set aside; the raw score is 94.65%.",
+  "checked": "2026-12-17",
+  "rightsBasis": "pd-date"
  },
- "agreementLabelsRemovedHyphensJoined": 0.9582
+ "agreementLabelsRemovedHyphensJoined": 0.9582,
+ "statusBefore": "below 95%",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "labels excluded",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
+ }
 }

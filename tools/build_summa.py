@@ -19,9 +19,9 @@ WORK='summa-theologiae';SIZE=35
 # slug, bracket token, English name, Latin name, edition, New Advent prefix, questions; ARTICLES are the standard totals
 ARTICLES={'1':584,'1-2':619,'2-2':917,'3':549,'supp':446}
 PARTS=[('1','I','First Part','Prima Pars','pg-17611-r2',1,119),
-       ('1-2','I-II','First Part of the Second Part','Prima Secundae','pg-17897',2,114),
-       ('2-2','II-II','Second Part of the Second Part','Secunda Secundae','pg-18755',3,189),
-       ('3','III','Third Part','Tertia Pars','pg-19950',4,90),
+       ('1-2','I-II','First Part of the Second Part','Prima Secundae','pg-17897-r2',2,114),
+       ('2-2','II-II','Second Part of the Second Part','Secunda Secundae','pg-18755-r2',3,189),
+       ('3','III','Third Part','Tertia Pars','pg-19950-r2',4,90),
        ('supp','Suppl.','Supplement','Supplementum Tertiae Partis','ia-summa-supplement',5,99)]
 OCR_FLAGS=ROOT/'data/summa-supplement-ocr.json'
 NUM={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen'.split())}

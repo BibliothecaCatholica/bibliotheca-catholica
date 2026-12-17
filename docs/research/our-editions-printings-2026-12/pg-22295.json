@@ -9,7 +9,9 @@
  "scans": [
   {
    "identifier": "onprayercontempl00thomuoft",
-   "url": "https://archive.org/details/onprayercontempl00thomuoft"
+   "url": "https://archive.org/details/onprayercontempl00thomuoft",
+   "ocrSha256": "d42b81adb142a8bff2c8677f8aee4b0b718f892a76e57d33f932d248cc8091dc",
+   "ocrNote": "SHA-256 of the OCR-2 page texts used for the score: the 294 files ~/bibliotheca/cache/uocr/onprayercontempl00thomuoft/NNNN-s1.txt, in name order, each read as UTF-8 and joined with one newline; not archive.org's own OCR. OCR-2 markup (<PAGE>, <BLOCK>kind[box]<FORK>) was stripped before scoring."
   }
  ],
  "method": "OCR-2 re-read of the whole scan (home PC, 2026-12-17), anchored in-order word match against the hosted body; archive.org OCR had scored 93.58%.",
@@ -18,5 +20,6 @@
   "printing": "London: R. & T. Washbourne, Ltd., 1914. Translated by Hugh Pope, O.P., preface by Vincent McNabb, O.P.",
   "rightsBasis": "pd-date",
   "checked": "2026-12-17"
- }
+ },
+ "titlePageLeaf": "n8"
 }

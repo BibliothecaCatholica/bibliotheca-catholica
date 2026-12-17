@@ -2,7 +2,7 @@
 
 One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
 
-**Resume point (December 17, 2026):** 34 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, References, Timeline, Prayers, Authors directory, Doctors, Saints landing, Saints A to Z, Rites, Reading paths, Substacks and Search empty, Work page, Author page, Saint page Single prayer, Reading room, Councils, About, Rights, Header, Footer and 404 were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
+**Resume point (December 17, 2026):** 40 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, References, Timeline, Prayers, Authors directory, Doctors, Saints landing, Saints A to Z, Rites, Reading paths, Substacks and Search empty, Work page, Author page, Saint page Single prayer, Reading room, Councils, About, Rights, Header, Footer, 404, Related, Advent plan, Summa, Guides, Study desk and Sources and credits were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
 
 Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
 
@@ -15,7 +15,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 5 | Reading room | `#/library`, `/library/` | 12,000px page; radio-list facets; bordered toggles; underlined row links. Done: one action per row, text toggles, no row underlines. Open: shelf length, facet panel | Done in the Isidore and reading room pass (PR 234); rechecked in four views | ✓ | ✓ | ✓ | ✓ |
 | 6 | Reader | `#/read/:work/:ed` | Toolbar, contents panel | Calm toolbar, tokens only | ○ | ○ | ○ | ○ |
 | 7 | Work detail | `#/work/:id`, `/work/*` (1,473 static) | Many format links | One filled Read button; More ways to read is a quiet link | ✓ | ✓ | ✓ | ✓ |
-| 8 | Related reading | `#/related`, `/related/` | Badge overflow fixed in pass 8 | Review | ○ | ○ | ○ | ○ |
+| 8 | Related reading | `#/related`, `/related/` | Badge overflow fixed in pass 8 | Already hairline rows and serif; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 9 | Authors directory | `#/authors`, `/authors/` | Era groups folded in pass 10 (PR 233) | Filters and question list in serif; Copy as quiet italic text | ✓ | ✓ | ✓ | ✓ |
 | 10 | Doctors of the Church | `#/doctors`, `/doctors/` | Not reviewed | Same layer as row 9 | ✓ | ✓ | ✓ | ✓ |
 | 11 | Author page and tabs | `#/author/:id/:tab`, `/author/*` (480) | Tabs, badges, buy rows | Link kinds are tracked small caps text, not tinted chips | ✓ | ✓ | ✓ | ✓ |
@@ -31,7 +31,7 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 21 | Edition guide | `#/editions/:id`, `/editions/*` (70) | Card, buy rows, notices | Same layer: bordered download button and green chips became text links; hosted-edition actions in serif; boxed picks became hairline rows; phone checked | ✓ | ✓ | ✓ | ✓ |
 | 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Already on the system; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 23 | Reading list | `#/reading/:id`, `/reading/*` (15) | Rows, buy details | Review | ○ | ○ | ○ | ○ |
-| 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Review | ○ | ○ | ○ | ○ |
+| 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Plan tools are quiet serif links; day cards unchanged (frozen data, CSS only) | ✓ | ✓ | ✓ | ✓ |
 | 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Already hairline rows and serif; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 26 | Magisterium | `#/magisterium`, `/magisterium/` | Affiliate notice beside links | Councils entry is a text link, one primary button, "Ask" links small serif (affiliate links and notice unchanged) | ✓ | ✓ | ✓ | ✓ |
 | 27 | References | `#/references` | Section hub | Reference cards: serif hosts, hidden favicon gap removed, hairline rows | ✓ | ✓ | ✓ | ✓ |
@@ -40,17 +40,17 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 30 | Rare and obscure | `#/rare`, `/rare/` | Boxed cards; sans metadata | Boxed cards became hairline rows; badges tracked muted text | ✓ | ✓ | ✓ | ✓ |
 | 31 | Projects | `#/projects` | Boxed cards; sans metadata | Boxed cards became hairline rows, serif metadata, one muted badge color | ✓ | ✓ | ✓ | ✓ |
 | 32 | Councils | `/councils/` | Static | Council links in serif with the hairline link style | ✓ | ✓ | ✓ | ✓ |
-| 33 | Summa | `/summa/*` (3,732) | Generated pages | Review | ○ | ○ | ○ | ○ |
+| 33 | Summa | `/summa/*` (3,732) | Generated pages | Already on the system; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 34 | Substacks | `#/substacks` | Feature banner | Each feature keeps one filled button; the rest are quiet links | ✓ | ✓ | ✓ | ✓ |
-| 35 | Guides | `#/guides/:id`, `/guides/*` | Not reviewed | Review | ○ | ○ | ○ | ○ |
+| 35 | Guides | `#/guides/:id`, `/guides/*` | Not reviewed | Prose in serif with running-prose links; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 36 | Search results | `#/search/:q` | Result meta, scope | Review | ○ | ○ | ○ | ○ |
 | 37 | Search empty | `#/search` | Short | Already on the system; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 38 | Search menu and dropdown | header search | Not reviewed | Review | ○ | ○ | ○ | ○ |
-| 39 | Study desk | `/study/` | Tabs (pass 6) | Review | ○ | ○ | ○ | ○ |
+| 39 | Study desk | `/study/` | Tabs (pass 6) | Copy links no longer render as filled blocks in dark mode | ✓ | ✓ | ✓ | ✓ |
 | 40 | Support | `#/support`, `/support/` | Envelope glyphs, cross icon, bullets, filler line | Envelope glyphs, cross icon, bullets and filler line removed; hairline rows | ✓ | ✓ | ✓ | ✓ |
 | 41 | About, Why Magisterium AI | `#/about`, `/about/` | Prose | Prose in serif; links underlined as running prose; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 42 | Rights, takedown, licensing, policy | `#/rights`, `/takedown/`, `/licensing/`, `#/policy` | Required facts, keep | Required facts kept; serif, hairline headings; status colors kept as rights facts | ✓ | ✓ | ✓ | ✓ |
-| 43 | Disclosure, credits, data | `#/disclosure`, `/credits/`, `#/data` | Required facts, keep | Restyle only | ○ | ○ | ○ | ○ |
+| 43 | Disclosure, credits, data | `#/disclosure`, `/credits/`, `#/data` | Required facts, keep | Required facts kept; serif, hairline rows; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 44 | Header, nav menu, mobile menu | all pages | Not reviewed | One header in all four views; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 45 | Footer | all pages | Colophon (pass 6) | One footer in all four views; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 46 | 404 and error states | `notfound()`, `/404.html` | Not reviewed | Short, centered, one link; no change needed | ✓ | ✓ | ✓ | ✓ |

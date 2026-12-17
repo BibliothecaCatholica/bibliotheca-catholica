@@ -1,24 +1,22 @@
 {
  "edition": "pg-22295",
  "title": "On Prayer and the Contemplative Life",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "checked": "2026-12-17",
+ "status": "accepted",
+ "statusBefore": "not found",
+ "agreement": 0.9663,
+ "sourceWords": 73552,
+ "scans": [
   {
    "identifier": "onprayercontempl00thomuoft",
-   "agreement": 0.9358,
-   "year": 1914
-  },
-  {
-   "identifier": "cu31924031177292",
-   "agreement": 0.931,
-   "year": 1914
-  },
-  {
-   "identifier": "edensfourfoldriv0000unse",
-   "agreement": 0.0178,
-   "year": 1927
+   "url": "https://archive.org/details/onprayercontempl00thomuoft"
   }
- ]
+ ],
+ "method": "OCR-2 re-read of the whole scan (home PC, 2026-12-17), anchored in-order word match against the hosted body; archive.org OCR had scored 93.58%.",
+ "titlePageReadBy": "OCR-2, from the page image (title page names Washbourne, London, 1914; Nihil obstat page also read)",
+ "editionEvidence": {
+  "printing": "London: R. & T. Washbourne, Ltd., 1914. Translated by Hugh Pope, O.P., preface by Vincent McNabb, O.P.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-17"
+ }
 }

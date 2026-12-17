@@ -2,7 +2,7 @@
 
 One row per page type, route, and section. A row is done only when it is checked in all four views (desktop light, desktop dark, phone light, phone dark) with before and after screenshots. `✓` done, `○` open. A session that runs out of time updates this file and resumes at the first `○` row. Sources: generators in `tools/`, the hash router in `app.js`, `docs/static-pages.txt` (grep it, do not open it whole).
 
-**Resume point (December 13, 2026):** 19 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, References, Timeline, Prayers, Authors directory, Doctors, Saints landing and Saints A to Z were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
+**Resume point (December 17, 2026):** 23 of 48 rows are done in all four views (Isidore authors A to Z, Editions guide list, Edition guide, References, Timeline, Prayers, Authors directory, Doctors, Saints landing, Saints A to Z, Rites, Reading paths, Substacks and Search empty were finished December 12 and 13). The next session starts at the first row marked `○ ○ ○ ○`. After the rows: fold the remaining stylesheet layers (`refresh.css`, `library.css`, `saints.css`, `rites.css`, `rights.css`, `home.css`, `resilience.css`, `plans.css`, `reader.css`, `timeline.css`) into the base tokens, then run the separate reviewer pass over the screenshots. Start each batch on a fresh branch from main; design PRs wait for the owner's review.
 
 Per-row checks: what can be removed, folded, or moved below the content; one obvious primary action; colors from tokens only; no emoji or symbol icons, pill chips, boxed cards, repeated disclaimers, or filler intro copy; underline only for links in running prose.
 
@@ -26,10 +26,10 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 16 | Timeline person | `#/timeline/person/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 17 | Prayers | `#/prayers`, `/prayers/` | Daily links folded (PR 233) | Already hairline rows and serif; century folds kept; jump links and Reset are quiet serif text | ✓ | ✓ | ✓ | ✓ |
 | 18 | Single prayer | `#/prayers/:id` | Not reviewed | Review | ○ | ○ | ○ | ○ |
-| 19 | Rites | `#/rites`, `/rites/*` (33) | Tables | Review | ○ | ○ | ○ | ○ |
+| 19 | Rites | `#/rites`, `/rites/*` (33) | Tables | Table in serif with a plain header; Show on map is a quiet link | ✓ | ✓ | ✓ | ✓ |
 | 20 | Editions guide list | `#/editions`, `/editions/` | Cards | Edition notes and pick boxes became hairline rows; badge and author line in serif | ✓ | ✓ | ✓ | ✓ |
 | 21 | Edition guide | `#/editions/:id`, `/editions/*` (70) | Card, buy rows, notices | Same layer: bordered download button and green chips became text links; hosted-edition actions in serif; boxed picks became hairline rows; phone checked | ✓ | ✓ | ✓ | ✓ |
-| 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Review | ○ | ○ | ○ | ○ |
+| 22 | Reading paths | `#/reading`, `/reading/` | Glyph tiles | Already on the system; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 23 | Reading list | `#/reading/:id`, `/reading/*` (15) | Rows, buy details | Review | ○ | ○ | ○ | ○ |
 | 24 | Advent plan | `#/reading/advent-2026` | Frozen data, CSS only | Review | ○ | ○ | ○ | ○ |
 | 25 | Scripture | `#/scripture`, `/scripture/` | Section hub | Already hairline rows and serif; no change needed | ✓ | ✓ | ✓ | ✓ |
@@ -41,10 +41,10 @@ Per-row checks: what can be removed, folded, or moved below the content; one obv
 | 31 | Projects | `#/projects` | Boxed cards; sans metadata | Boxed cards became hairline rows, serif metadata, one muted badge color | ✓ | ✓ | ✓ | ✓ |
 | 32 | Councils | `/councils/` | Static | Review | ○ | ○ | ○ | ○ |
 | 33 | Summa | `/summa/*` (3,732) | Generated pages | Review | ○ | ○ | ○ | ○ |
-| 34 | Substacks | `#/substacks` | Feature banner | Review | ○ | ○ | ○ | ○ |
+| 34 | Substacks | `#/substacks` | Feature banner | Each feature keeps one filled button; the rest are quiet links | ✓ | ✓ | ✓ | ✓ |
 | 35 | Guides | `#/guides/:id`, `/guides/*` | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 36 | Search results | `#/search/:q` | Result meta, scope | Review | ○ | ○ | ○ | ○ |
-| 37 | Search empty | `#/search` | Short | Review | ○ | ○ | ○ | ○ |
+| 37 | Search empty | `#/search` | Short | Already on the system; no change needed | ✓ | ✓ | ✓ | ✓ |
 | 38 | Search menu and dropdown | header search | Not reviewed | Review | ○ | ○ | ○ | ○ |
 | 39 | Study desk | `/study/` | Tabs (pass 6) | Review | ○ | ○ | ○ | ○ |
 | 40 | Support | `#/support`, `/support/` | Envelope glyphs, cross icon, bullets, filler line | Envelope glyphs, cross icon, bullets and filler line removed; hairline rows | ✓ | ✓ | ✓ | ✓ |

@@ -314,3 +314,19 @@ main a:hover{text-decoration:none}
 .study-partner-qs li{font-family:var(--serif)}
 .au-bar input,.au-bar select{font-family:var(--serif);font-size:17px}
 }
+
+/* Row 19 (design sweep batch 7): the rites table reads in serif, with a plain header and a quiet "Show on map" link. */
+@media screen{
+.rites-table{font-family:var(--serif);font-size:16px;line-height:1.45}
+.rites-table thead th{background:none;font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--gold-ink);border-bottom:1px solid var(--gold)}
+.rites-table tbody th{font-weight:600}
+.rites-table .small{font-size:14px}
+.rites-show{border:0;background:none;padding:0;font:italic 15px var(--serif);color:var(--rubric)}
+.rites-show:hover,.rites-show:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;border-color:transparent}
+}
+
+/* Row 34 (design sweep batch 7): each featured Substack keeps one filled button; the others are quiet serif links. */
+@media screen{
+.featured .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
+.featured .btn.ghost:hover,.featured .btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+}

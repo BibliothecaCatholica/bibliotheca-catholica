@@ -29,6 +29,9 @@ Read-gate process (owner approval, November 22, 2026; docs/PROJECT-RULES.md rule
     checked against the page images and every sampled form was right; otherwise every form is checked by hand;
   * Greek and Hebrew script words are counted too (December 11, 2026): read only if checked on the image (verifiedWords, a hand
     fix's reading, foreignWords `grc`/`heb`) or known to the proofread hosted texts; per-script rates are saved in readGate.scripts;
+  * `disclosedUncertain` [{word, leaf, footnote, readings}] (owner approval, December 16, 2026): an unread word counts as read only
+    if the hosted text prints an editor's footnote right after it that says the scan is uncertain and quotes the differing
+    local-model readings exactly (disclosed_notes()); a word whose footnote is missing or does not match stays unread;
   * `omitted` [{what, leaves, pages}]: an index, bibliography, or long appendix after the body may be left out, with a
     sentence in the text's header pointing to the full scan; body text, footnotes, and front matter never are;
   * `blankLeaves` [leaf, ...]: leaves checked on the page image to carry no print (show-through from the facing page, a
@@ -125,7 +128,7 @@ def read_set(e):
     """Greek and Hebrew words a person checked against the page image of the scan, from a spec or a source record."""
     out = set(w for w in e.get('verifiedWords', []) if SCRIPT_ANY.search(w))
     for f in e.get('handFixes', []):
-        out.update(SCRIPT_ANY.findall(f.get('reading', '')))
+        out.update(SCRIPT_ANY.findall(NOTE_WITH_WORD.sub(' ', f.get('reading', ''))))  # a disclosed word is not checked
     return {x for w in out for x in (w, norm_word(w))}
 
 
@@ -1037,7 +1040,7 @@ def build(e, cache, V, unlimited=None):
     if info.get('thirdOcr'):
         completeness(e, words, info['thirdOcr']['completeness'], out)
     unknown = sum(f.get('n', len(f['words'])) for f in flagged)
-    info['scripts'] = script_report(out, V, verified)
+    info['scripts'] = script_report(out, V, verified, e.get('disclosedUncertain'))
     return out, corrections, flagged, words, unknown, meta, xml, info
 
 
@@ -1058,11 +1061,53 @@ def later_printing(e):
     return first
 
 
-def script_report(paras, V, read):
+NOTE_RE = re.compile(r"\[Editor’s note ([A-Za-z0-9-]+): ([^\]]*)\]")
+NOTE_WITH_WORD = re.compile(r"\S+ ?\[Editor’s note [A-Za-z0-9-]+: [^\]]*\]")
+_CORE = re.compile(r"^[^\w]+|[^\w]+$")
+
+
+def disclosed_notes(entries, text):
+    """Disclosed-uncertain words (owner approval, December 16, 2026). An entry {word, leaf, footnote, readings} is accepted only if
+    the text prints, once, "WORD [Editor’s note ID: ... uncertain in the scan; the readings differ: X / Y ...]" with the word
+    right before the note, the id the entry names, and every reading of the entry quoted exactly in the note. Returns
+    (text with the accepted notes cut out, so the readings they quote are not scored, Counter of accepted words, problems).
+    A word with no such footnote, or a footnote that does not match, is not accepted and stays unread."""
+    notes = {}
+    for m in re.finditer(r"(\S+) ?" + NOTE_RE.pattern, text):
+        notes.setdefault(m.group(2), []).append(m)
+    ok, words, problems = [], collections.Counter(), []
+    for en in entries or []:
+        w, nid, rd = en.get('word'), str(en.get('footnote', '')), en.get('readings') or []
+        why = None
+        if not (w and nid and en.get('leaf') is not None):
+            why = 'needs word, leaf and footnote'
+        elif len(notes.get(nid, [])) != 1:
+            why = f'footnote {nid} is printed {len(notes.get(nid, []))} times, not once'
+        else:
+            m = notes[nid][0]
+            body = m.group(3)
+            if _CORE.sub('', m.group(1)) != w:
+                why = f'footnote {nid} does not follow the word {w}'
+            elif 'uncertain in the scan' not in body or 'the readings differ' not in body:
+                why = f'footnote {nid} does not say the scan is uncertain and the readings differ'
+            elif len(set(rd)) < 2 or any(r not in body for r in rd):
+                why = f'footnote {nid} does not quote at least two differing readings exactly'
+        if why:
+            problems.append({'word': w, 'footnote': nid, 'why': why})
+        else:
+            ok.append(notes[nid][0])
+            words[w] += 1
+    for m in sorted(ok, key=lambda m: -m.start()):
+        text = text[:m.start() + len(m.group(1))] + text[m.end():]
+    return text, words, problems
+
+
+def script_report(paras, V, read, disclosed=None):
     """Words and unread words per script (owner decision, December 11, 2026): the Latin alphabet (every word of English, Latin,
     Italian, French, German, and transliterated Greek), then Greek and Hebrew. A Greek or Hebrew word is unread unless
     script_read() says a person checked it on the page image or the proofread hosted texts have it."""
     text = '\n'.join(paras)
+    text, disc, _ = disclosed_notes(disclosed, text)  # accepted footnotes: their quoted readings are not scored
     stripped = SCRIPT_ANY.sub(' ', text)
     latin_words = len(WORD.findall(stripped))
     rep = {'latin': {'words': latin_words}}
@@ -1071,6 +1116,10 @@ def script_report(paras, V, read):
         if not c:
             continue
         bad = {w: n for w, n in c.items() if not script_read(w, V, read)}
+        for w in list(bad):  # a disclosed occurrence counts as read; any other occurrence of the same form does not
+            bad[w] -= min(bad[w], disc.get(w, 0))
+            if not bad[w]:
+                del bad[w]
         rep[name] = {'words': sum(c.values()), 'unread': sum(bad.values()), 'unreadForms': dict(sorted(bad.items(), key=lambda x: -x[1]))}
     return rep
 
@@ -1124,6 +1173,7 @@ def read_gate_record(e, words, unknown, info):
             'omitted': e.get('omitted', []),
             **({'blankLeaves': e['blankLeaves']} if e.get('blankLeaves') else {}),
             'handFixes': len(e.get('handFixes', [])), 'verifiedWords': len(e.get('verifiedWords', [])),
+            **({'disclosedUncertain': len(e['disclosedUncertain'])} if e.get('disclosedUncertain') else {}),
             'foreignWords': {k: {x: v[x] for x in ('sampleSize', 'wrong', 'result')} | {'forms': len(v['forms'])}
                              for k, v in info.get('foreignWords', {}).items()},
             'measured': time.strftime('%Y-%m-%d')}
@@ -1146,8 +1196,11 @@ def rescore_record(rec, V, text=None):
         verified |= ok
         if lang in ('grc', 'heb'):
             read |= {x for w in ok for x in (w, norm_word(w))}
+    rep = script_report(body_text.split('\n\n'), V, read, rec.get('disclosedUncertain'))
+    body_text, disc, _ = disclosed_notes(rec.get('disclosedUncertain'), body_text)
+    disc_left = collections.Counter(disc)
+    removed = 0  # disclosed Latin-letter words the record's own unknownWords counted as unread
     paras = body_text.split('\n\n')
-    rep = script_report(paras, V, read)
     langs = collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0})
     accent = collections.Counter()
     forms = collections.Counter()  # (language, form) of every unread Latin-alphabet word
@@ -1164,6 +1217,11 @@ def rescore_record(rec, V, text=None):
             if m and read_in_language(m.group(1), lang):
                 langs[lang]['readByList'] += 1
                 continue
+            if disc_left[re.sub(r"^[^\w]+|[^\w]+$", '', t)] > 0:  # disclosed in an accepted footnote: counted read
+                disc_left[re.sub(r"^[^\w]+|[^\w]+$", '', t)] -= 1
+                if not re.search(r"[^\x00-\x7f]", m.group(1) if m else ''):
+                    removed += 1  # the record's flagged count had this unaccented word; accented ones are counted below
+                continue
             langs[lang]['unread'] += 1
             forms[(lang, re.sub(r"^[^\w]+|[^\w]+$", '', t))] += 1
             if re.search(r"[^\x00-\x7f]", m.group(1) if m else ''):
@@ -1171,11 +1229,12 @@ def rescore_record(rec, V, text=None):
     extra_words = sum(d['words'] for k, d in rep.items() if k != 'latin')
     extra_unread = sum(d.get('unread', 0) for k, d in rep.items() if k != 'latin')
     words = latin_words + extra_words
-    unknown = rec['unknownWords'] + sum(accent.values()) + extra_unread
+    unknown = rec['unknownWords'] - removed + sum(accent.values()) + extra_unread
     scripts = script_rates({**rep, 'latin': {'words': latin_words}}, unknown - extra_unread)
     rate = round(1 - unknown / max(1, words), 4)
     ok, failing = gate_passes(rate, scripts)
     return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts,
+            'disclosedWords': dict(disc),
             'accentUnread': sum(accent.values()), 'accentForms': dict(accent.most_common(12)),
             'languages': language_rates(langs), 'unreadForms': forms, 'passes': ok, 'failing': failing}
 
@@ -1285,6 +1344,8 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
             rec['verifiedWords'] = e['verifiedWords']
             rec['method'] += (f" {len(e['verifiedWords'])} words the vocabulary does not know (names, Latin, and foreign "
                               f"titles) were checked by hand against the page images and are listed in verifiedWords.")
+        if e.get('disclosedUncertain'):
+            rec['disclosedUncertain'] = e['disclosedUncertain']
         rg = read_gate_record(e, words, unknown, info)
         rec['readGate'] = rg
         if info.get('secondOcr'):

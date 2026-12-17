@@ -19,7 +19,7 @@ import build_text_search as TS  # noqa: E402
 from build_text_pages import split_text  # noqa: E402
 
 ORTHODOXY = 'pg-130-r2'                       # Chesterton, Orthodoxy (designed edition with chapter pages)
-SAMPLE = {ORTHODOXY, 'pg-3296', 'pg-1653'}    # plus Confessions and The Imitation of Christ
+SAMPLE = {ORTHODOXY, 'pg-3296', 'pg-1653-r2'}    # plus Confessions and The Imitation of Christ
 LIB = json.loads((ROOT / 'data/library.json').read_text(encoding='utf-8'))
 EDS = {e['id']: (w, e) for w, e in TS.hosted_editions(LIB)}
 

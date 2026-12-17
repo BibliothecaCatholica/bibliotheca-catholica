@@ -343,3 +343,10 @@ main a:hover{text-decoration:none}
 @media screen{
 .saint-statusline,.saint-statusline .small{font-family:var(--serif);font-size:17px}
 }
+
+/* Row 32 (design sweep batch 9): council rows follow the list rule, serif links with no underline at rest. */
+@media screen{
+.council-acts,.council-acts a{font-family:var(--serif);font-size:16px}
+.council-acts a,main p.council-acts a{text-decoration:none;color:var(--rubric);border-bottom:0;box-shadow:none;background-image:none}
+.council-acts a:hover,.council-acts a:focus-visible,main p.council-acts a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+}

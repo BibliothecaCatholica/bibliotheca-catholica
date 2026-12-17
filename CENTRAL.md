@@ -55,9 +55,9 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `pg-17611-r2` (95.3% with hyphens rejoined; the import test takes the better of the two scores). `build_summa.py` and the Summa tests follow the new id; Part I's source line links the edition record. The pinned About note still says "from the Project Gutenberg e-text" (owner wording). Parts II and III still Gutenberg.
 
-### 2026-12-17, Claude (Claude Code): pg-18482 own edition, Gutenberg links off our editions (branch `claude/strip-gutenberg-18482`)
+### 2026-12-17, Claude (Claude Code): chapter maps batch 8 (branch `claude/project-thread-fuc3mz`)
 
-- `strip_gutenberg.py` also drops a leading "E-text prepared by" credit and the "Note: Project Gutenberg also has an HTML version" paragraph. Still on Gutenberg: Summa I (Summa tooling), Orthodoxy (scan-bound formatting), the Confessions (Latin pairing).
+- Faustula, Catechism of Trent (4 parts), Irenaeus (Books II to V), Bernard, Ascent of Mount Carmel, Dark Night. Garbled OCR headings (True Devotion, Interior Castle, Way of Perfection, Gregory, Anselm, Devout Life) wait for a home-PC hand pass. Maps only.
 
 ## Open items
 

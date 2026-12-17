@@ -2534,7 +2534,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 385225,
+      "sha256": "7a87cfc161c96acbd4890d79501d2317fcae9f92fc7c6612092efa4cf7950fdc",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -3637,36 +3643,36 @@
   {
    "source": {
     "kind": "epub",
-    "id": "pg-22295",
-    "url": "https://bibliothecacatholica.com/downloads/epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub"
+    "id": "pg-22295-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub"
    },
    "fringe": false,
-   "slug": "aquinas-prayer-contemplative-pg-22295.9032c22e5b36",
+   "slug": "aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c",
    "title": "On Prayer and the Contemplative Life",
    "author": "Thomas Aquinas",
-   "year": null,
+   "year": 1914,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-22295 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-22295-r2 (data/library.json)",
    "readGate": "hosted",
    "workId": "aquinas-prayer-contemplative",
-   "editionId": "pg-22295",
-   "hostedEditionId": "pg-22295",
+   "editionId": "pg-22295-r2",
+   "hostedEditionId": "pg-22295-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub",
-     "bytes": 499431,
-     "sha256": "9032c22e5b36961ed94d9534164f39cc43d424ffc37a7a0f67b0249a78a0973f",
+     "key": "epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub",
+     "bytes": 479587,
+     "sha256": "ebf4f36f3a1c06cc16ee928145f088a316c1e806f2b295285c3f016616cfbfdd",
      "sourceUrl": null,
-     "localPath": "downloads/epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub",
+     "localPath": "downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub",
      "upload": {
-      "at": "2026-12-11",
+      "at": "2026-12-17",
       "batch": "batch-1",
-      "bytes": 499431,
-      "sha256": "9032c22e5b36961ed94d9534164f39cc43d424ffc37a7a0f67b0249a78a0973f",
+      "bytes": 479587,
+      "sha256": "ebf4f36f3a1c06cc16ee928145f088a316c1e806f2b295285c3f016616cfbfdd",
       "verified": true
      }
     }
@@ -4838,7 +4844,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/sacred-legendary-art-pg-69581.83ab74e22f34.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 937330,
+      "sha256": "83ab74e22f346cdc62e6fab586e5b754c1ecdbd96b7059cee6ebef42e5059f67",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -9075,7 +9087,7 @@
     "four-faultless-felons-pga-0300781.596445808fbc",
     "fancies-versus-fads-pg-60164.9decc2c89ae6",
     "return-don-quixote-pga-0900401.5dd29529f308",
-    "aquinas-prayer-contemplative-pg-22295.9032c22e5b36",
+    "aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c",
     "innocence-father-brown-pg-204-r2.60e5dc46e290",
     "ball-and-cross-pg-5265-r2.79161233289c",
     "ayscough-faustula-ia-cu31924013588847.7b3ec44d2618",
@@ -9149,7 +9161,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1516601994
+   "bytes": 1516582150
   },
   "batch-2": {
    "items": [

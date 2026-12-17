@@ -81,7 +81,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Orthodoxy flow batch 3 (November 20, 2026)
                   ('catherine-letters', 'pg-7403-r2'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442-r2'),
                   # Orthodoxy flow batch 4 (November 20, 2026)
-                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295'), ('glories-of-mary', 'pg-72411'),
+                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411'),
                   # Councils Part 3 (November 20, 2026)
                   ('council-of-trent', 'peo-trent-1848-r2'),
                   # Chesterton polish batch 1 (November 21, 2026)

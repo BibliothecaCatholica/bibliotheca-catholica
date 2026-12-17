@@ -6,7 +6,7 @@ library holds or can source, with its rights basis and a priority rank for uploa
 
 ## Totals
 
-- **206 items, 3.06 GB** in all, against the **10 GB** free tier (31%). Held in git now: 58.8 MB.
+- **206 items, 3.06 GB** in all, against the **10 GB** free tier (31%). Held in git now: 58.7 MB.
 - Waiting on the owner's review of a non-renewal scan: 3 items, 0.12 GB.
 - Excluded (no clean basis or no public file): 3.
 - The page images behind these scans (JP2) come to 73.81 GB: too large for the free tier, so the site serves the scan PDF and
@@ -109,7 +109,7 @@ Batch 1 is what pairs with or was built from hosted texts; batch 2, near-gate bo
 | 81 | Four Faultless Felons, G. K. Chesterton (`pga-0300781`) | 1930 | pd-date | hosted | `epub/four-faultless-felons-pga-0300781.596445808fbc.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 82 | Fancies Versus Fads, G. K. Chesterton (`pg-60164`) | 1923 | pd-date | hosted | `epub/fancies-versus-fads-pg-60164.9decc2c89ae6.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 83 | The Return of Don Quixote, G. K. Chesterton (`pga-0900401`) | 1927 | pd-date | hosted | `epub/return-don-quixote-pga-0900401.5dd29529f308.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 84 | On Prayer and the Contemplative Life, Thomas Aquinas (`pg-22295`) | pre-1931 | pd-date | hosted | `epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 84 | On Prayer and the Contemplative Life, Thomas Aquinas (`pg-22295-r2`) | 1914 | pd-date | hosted | `epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 85 | The Innocence of Father Brown, G. K. Chesterton (`pg-204-r2`) | 1911 | pd-date | hosted | `epub/innocence-father-brown-pg-204-r2.60e5dc46e290.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 86 | The Ball and the Cross, G. K. Chesterton (`pg-5265-r2`) | 1909 | pd-date | hosted | `epub/ball-and-cross-pg-5265-r2.79161233289c.epub` | 0.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 87 | Faustula, John Ayscough (`ia-cu31924013588847`) | 1912 | pd-date | hosted | `epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub` | 0.6 MB | batch-1 | already built from a hosted text; moves the file out of git |

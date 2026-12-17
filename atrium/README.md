@@ -21,6 +21,7 @@ python3 tools/build_catalog.py --bc ../bc-main --denz ../denzinger --lect ../lec
   --fig ../the-figueiredo-modernized-polygot-bible --quiz ../definitive-catholic-theology-quiz \
   --bossuet ../bossuet-rule-of-faith-and-grace --db
 python3 tools/inventory_md.py
+python3 tools/build_search.py --bc ../bc-main     # the full-text index; only when the hosted texts change
 ```
 
 `--db` also builds `build/atrium.db` (SQLite, from `schema/atrium.sql`; not committed). Review the diff of `dist/data/` before committing.
@@ -36,9 +37,9 @@ python3 -m http.server 8766 -d dist & node tests/smoke.cjs   # the app in a brow
 
 | Path | What |
 |---|---|
-| `dist/` | the site: `index.html`, `app.js`, `app/` (data layer, reader), `style.css`, `tokens.css`, `data/` (built catalog) |
+| `dist/` | the site: `index.html`, `app.js`, `app/` (data layer, reader, search, Word export), `style.css`, `tokens.css`, `data/` (built catalog and search index) |
 | `dist/hall/`, `dist/vendor/` | the 3D Grand Reading Hall (second agent, branch `atrium-hall`) |
-| `tools/` | `build_catalog.py`, `inventory_md.py`, `features.json` (dashboard status) |
+| `tools/` | `build_catalog.py`, `build_search.py` (full-text index in `dist/data/search/`), `inventory_md.py`, `features.json` (dashboard status) |
 | `schema/atrium.sql` | the unified schema |
 | `docs/` | architecture, inventory (generated), schema, contract, and the second agent's design, licensing, migration and backlog documents |
 | `tests/` | `test_catalog.py`, `smoke.cjs` |

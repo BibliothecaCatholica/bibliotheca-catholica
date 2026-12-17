@@ -381,3 +381,25 @@ main a:hover{text-decoration:none}
 .bookd .linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;color:var(--gold-ink);min-width:0;margin-right:var(--s-3)}
 .bookd .b-tag{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em}
 }
+/* Header search: serif field, quiet submit, hairline suggestion list (row 38) */
+@media screen{
+.searchwrap input{font-family:var(--serif);font-weight:400;font-size:17px;box-shadow:none}
+.searchwrap input::placeholder{font-style:italic;color:var(--muted)}
+.searchwrap:focus-within{outline:0;box-shadow:none}
+.searchwrap input:focus,.searchwrap input:focus-visible{outline:0;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.searchwrap input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;width:14px;height:14px;margin-right:6px;cursor:pointer;background:linear-gradient(45deg,transparent 46%,var(--muted) 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,var(--muted) 46% 54%,transparent 54%)}
+.search-submit{border:0;background:none;color:var(--rubric);font:italic 400 17px var(--serif);padding:0 10px}
+.suggest{font-family:var(--serif);font-size:17px;border-radius:6px;padding:4px}
+.suggest a{border-radius:4px;padding:8px 10px}
+.suggest a small{font-style:italic;font-size:15px}
+.suggest .sg-all{font-weight:400;font-style:italic;border-top:1px solid var(--line);border-radius:0;margin-top:4px}
+}
+/* Print: plain ink on white, no tinted heroes, shadows or action buttons (row 48) */
+@media print{
+body,main{background:#fff!important;color:#000!important}
+.hero,.hero *,.hero-title,.hero-trans,.hero-credit,.hero-credit *,.page-head,.page-head *{color:#000!important;text-shadow:none!important;-webkit-text-fill-color:#000!important}
+.hero-cta,.hero-credit .hero-link,.hero-orb,.page-art,.hero-art,.novena-card .btn,.btn.ghost,.btn,.pill,.chips,.tab-row,.rl-tabs{display:none!important}
+.page-head h1::after{display:none!important}
+*{box-shadow:none!important}
+.bookd .cover,.b-cover,.ed-card img{box-shadow:none!important}
+}

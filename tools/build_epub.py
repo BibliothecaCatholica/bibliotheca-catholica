@@ -134,7 +134,8 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     docs.append(('notice', 'notice.xhtml', 'Source notice and license', xhtml('Source notice and license', notice), []))
     f = e.get('readerFormatting')
     colophon = ('<section class="colophon"><h1>About this edition</h1>'
-                '<p>' + E(w['author']) + ', <i>' + E(w['title']) + '</i>. ' + E(e['label']) + '. Source: ' + E(e['source']) + '.</p>'
+                + ('<p class="edition-credit">' + E(e['editionCredit']) + '.</p>' if e.get('editionCredit') else '')
+                + '<p>' + E(w['author']) + ', <i>' + E(w['title']) + '</i>. ' + E(e['label']) + '. Source: ' + E(e['source']) + '.</p>'
                 '<p>' + E(e['rights']) + '</p>'
                 '<p>Prepared by Bibliotheca Catholica from the hosted text (SHA-256 ' + e['sha256'] + '), with '
                 + ('divisions from the site\'s map of the hosted text' if S['gate'].get('mode') == 'map'

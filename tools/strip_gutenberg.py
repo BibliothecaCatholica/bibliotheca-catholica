@@ -62,7 +62,7 @@ def build(ed, lib, check):
     blocks = re.split(r'(\n\s*\n)', body)
     while True:
         i = next((k for k in range(0, len(blocks), 2) if blocks[k].strip()), None)
-        if i is not None and re.match(r'\s*Produced by\b', blocks[i]) and BAD.search(blocks[i]):
+        if i is not None and (re.match(r'\s*Produced by\b', blocks[i]) and BAD.search(blocks[i]) or re.match(r'\s*E-text prepared by\b', blocks[i]) or re.match(r'\s*Note: Project Gutenberg also has an HTML version', blocks[i])):
             removed.append(' '.join(blocks[i].split())); blocks[i:i + 2] = []
             continue
         j = next((k for k in range(len(blocks) - 1, -1, -2) if blocks[k].strip()), None)

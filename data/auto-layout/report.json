@@ -1243,6 +1243,20 @@
     "indented line": 1
    }
   },
+  "pg-18482-r2": {
+   "work": "The Most Ancient Lives of Saint Patrick",
+   "multiLineBlocks": 561,
+   "reflowed": 473,
+   "kept": 88,
+   "share": 0.843,
+   "emphasisSpans": 483,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1,
+    "indented line": 84,
+    "short line": 3
+   }
+  },
   "pg-18482": {
    "work": "The Most Ancient Lives of Saint Patrick",
    "multiLineBlocks": 562,
@@ -2523,19 +2537,11 @@
  "spotCheck": [
   {
    "edition": "fp-20170322",
-   "block": 420
-  },
-  {
-   "edition": "fp-20170322",
-   "block": 1307
+   "block": 543
   },
   {
    "edition": "pg-1695",
    "block": 850
-  },
-  {
-   "edition": "pg-1718",
-   "block": 181
   },
   {
    "edition": "pg-18755",
@@ -2566,12 +2572,12 @@
    "block": 4301
   },
   {
-   "edition": "pg-2015",
-   "block": 381
-  },
-  {
    "edition": "pg-20450",
    "block": 410
+  },
+  {
+   "edition": "pg-27250",
+   "block": 164
   },
   {
    "edition": "pg-35155-r2",
@@ -2587,7 +2593,7 @@
   },
   {
    "edition": "pg-59239",
-   "block": 1235
+   "block": 648
   },
   {
    "edition": "pg-7403",
@@ -2600,6 +2606,14 @@
   {
    "edition": "pg-8120",
    "block": 1895
+  },
+  {
+   "edition": "pg-9656",
+   "block": 214
+  },
+  {
+   "edition": "pga-0900441",
+   "block": 59
   }
  ]
 }

@@ -80,7 +80,8 @@ class PartD(unittest.TestCase):
                                            'bernard-on-the-love-of-god', 'ascent-of-mount-carmel', 'dark-night-of-the-soul',
                                            # Chapter maps batch 9 (December 17, 2026)
                                            'spiritual-exercises-adapted', 'sacred-legendary-art',
-                                           'baring-gould-lives-january', 'baring-gould-lives-february', 'baring-gould-lives-march'})
+                                           'baring-gould-lives-january', 'baring-gould-lives-february', 'baring-gould-lives-march',
+                                           'generally-speaking'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

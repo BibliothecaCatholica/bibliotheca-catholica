@@ -18,12 +18,25 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - name: Internal links (offline)
+      # Generated pages are not committed; Cloudflare Pages builds them with tools/deploy_build.sh. Mirror those steps so the
+      # internal check sees the real site in dist/ and not only the few tracked template pages.
+      - name: Build the site (as tools/deploy_build.sh does)
         continue-on-error: true
-        run: python3 tools/check_internal_links.py --out link-report/internal.json
+        run: |
+          npm ci
+          npm run build
+          python3 tools/build_static.py
+          npm run build:study
+          python3 tools/assemble_dist.py
+      - name: Internal links (offline, built site in dist/)
+        continue-on-error: true
+        run: python3 tools/check_internal_links.py --root dist --out link-report/internal.json
       - name: 'Outbound links (polite, 8 workers, 1 s between requests to one host, 40-minute cap)'
         continue-on-error: true
         run: python3 tools/check_links.py --workers 8 --per-host-interval 1 --max-seconds 2400 --out link-report/outbound.json

@@ -31,8 +31,25 @@ class Internal(unittest.TestCase):
         self.assertIn("cron: '23 10 * * 0'", wf)
         self.assertNotIn('pull_request', wf)
         self.assertNotIn('push:', wf)
-        self.assertEqual(wf.count('continue-on-error: true'), 5)  # every step after setup tolerates failure
+        self.assertEqual(wf.count('continue-on-error: true'), 6)  # every step after setup tolerates failure
+        self.assertIn('check_internal_links.py --root dist', wf)  # generated pages are untracked: check the built site
+        self.assertIn('tools/assemble_dist.py', wf)
         self.assertIn('--per-host-interval 1', wf)
+
+    def test_root_checks_the_files_on_disk(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'work/x').mkdir(parents=True)
+            (root / 'index.html').write_text('<a href="/work/x/">x</a> <a href="/work/gone/">gone</a> <a href="https://archive.org/a">o</a>')
+            (root / 'work/x/index.html').write_text('<a href="/">home</a>')
+            self.assertEqual(IL.on_disk(root), {'index.html', 'work/x/index.html'})
+            out = root / 'r' / 'internal.json'
+            self.assertEqual(IL.main(['--root', str(root), '--out', str(out)]), 0)
+            rep = json.loads(out.read_text())
+            self.assertEqual(rep['pages'], 2)
+            self.assertEqual([b['path'] for b in rep['broken']], ['work/gone/'])
 
 
 class Polite(unittest.TestCase):

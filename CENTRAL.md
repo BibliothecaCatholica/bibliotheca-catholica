@@ -56,9 +56,9 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 - `pg-1653-r2` (Imitation), `pg-17897-r2`, `pg-18755-r2`, `pg-19950-r2` (Summa I-II, II-II, III), `pg-63084-r2` (St Francis); run records from `local/our-editions-printings` merged. Percival's Councils has an `editionCredit`. EPUBs and the St Francis PDF are on R2, old names redirect.
 - Still on Gutenberg: the Confessions (`pg-3296`; its Latin side needs its own printing). The Summa lists all four `-r2` editions first, then the retired ones.
 
-### 2026-12-17, Claude (Claude Code): chapter maps batch 9 (branch `claude/project-thread-fuc3mz`)
+### 2026-12-17, Claude (Claude Code): chapter maps batch 10 (branch `claude/project-thread-fuc3mz`)
 
-- Maps for the adapted Spiritual Exercises (preparation, eight days, Triduums A to F) and Sacred and Legendary Art vol. 1 (38 sections, the book's own headings). Next: Sacred and Legendary Art vol. 2 (scan), saints' lives; OCR-dependent books stay in HOLDS.
+- Maps for Baring-Gould's Lives of the Saints Jan to Mar (one page per saint plus a page per day's list of saints). Next: Baring-Gould and Butler scan volumes after their read gate; Sacred and Legendary Art vol. 2 needs OCR. Next: Sacred and Legendary Art vol. 2 (scan), saints' lives; OCR-dependent books stay in HOLDS.
 
 ## Open items
 

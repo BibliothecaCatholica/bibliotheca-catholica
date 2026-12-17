@@ -1,6 +1,6 @@
 # Analytics rules
 
-Mandatory for analytics changes. Moved verbatim from [PROJECT-RULES](PROJECT-RULES.md) on November 13, 2026. Paths in code spans are repository-root-relative. Read [AGENTS](../AGENTS.md) and [CENTRAL](../CENTRAL.md) first.
+Mandatory for analytics changes. Moved verbatim from [PROJECT-RULES](PROJECT-RULES.md) on November 13, 2026. Paths in code spans are repository-root-relative. Read [AGENTS](../AGENTS.md) and `CENTRAL.md` (private `bibliotheca-ops` repository, `site-notes/`) first.
 
 ## Google Analytics (GA4)
 

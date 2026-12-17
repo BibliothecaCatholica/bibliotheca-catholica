@@ -1,5 +1,5 @@
 """tools/assemble_dist.py ships only public site paths (build-on-deploy Phase 2 prep, November 22, 2026;
-docs/plans/build-on-deploy-plan.md section 5)."""
+build-on-deploy-plan.md section 5, in the private bibliotheca-ops repository under site-notes/docs/plans/)."""
 import subprocess, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]

@@ -6,7 +6,7 @@ Bibliotheca Catholica is a free Catholic **reading room and curated resource ind
 
 ## Contributor starting point
 
-Read [AGENTS](AGENTS.md) and [CENTRAL](CENTRAL.md), then the relevant [topic documentation](docs/README.md). Use [OPERATIONS](docs/OPERATIONS.md) for the current validation sequence and recovery procedures. Historical reviews describe their dated snapshots.
+Read [AGENTS](AGENTS.md), then the relevant [topic documentation](docs/README.md). Use [OPERATIONS](docs/OPERATIONS.md) for the current validation sequence and recovery procedures. Historical reviews describe their dated snapshots.
 
 Cloudflare Pages deploys `main` to https://bibliothecacatholica.com and gives every pull request a preview; GitHub Pages for this repository was turned off on November 15, 2026. Hosting and DNS settings are the owner's. Existing analytics are production-host gated and privacy constrained; affiliate placements use the configured Bookshop, TAN Books, and Magisterium AI links with disclosures. Detailed boundaries are in [PROJECT-RULES](docs/PROJECT-RULES.md).
 

@@ -1,6 +1,6 @@
 """Assemble the deployable site into dist/ from tracked sources and generated outputs.
 
-Only public site paths ship (`is_public()`, Phase 2 prep, docs/plans/build-on-deploy-plan.md section 5): the site shell
+Only public site paths ship (`is_public()`, Phase 2 prep, build-on-deploy-plan.md section 5, in the private bibliotheca-ops repository under site-notes/docs/plans/): the site shell
 and root host files, every generated route directory, the assets the pages load, the app's data (less three build-only
 folders), and docs/CATALOG.md, which the Open Data page links. Tools, tests, notes, and other repository-only files stay
 in the repository and are not published."""

@@ -2,7 +2,7 @@
 
 Bibliotheca Catholica is a static Catholic reading room and curated resource index. Owner: Micah Watson. These instructions apply to every contributor and agent.
 
-Read [CENTRAL.md](CENTRAL.md) next for site implementation. Cross-channel assignments, review, and approval scope are kept privately outside this repository, and so are private editorial and approval records. Do not treat a dated implementation note as a current task or fresh approval.
+Internal handoff and planning notes are kept privately outside this repository: `CENTRAL.md` (handoff) and `HOLDS.md` (parked work) now live in the private `BibliothecaCatholica/bibliotheca-ops` repository, under `site-notes/` at the same names (moved December 17, 2026), together with cross-channel assignments, review and approval scope, and private editorial and approval records. If your session cannot read that repository, this file and `docs/` are enough to work from: do not fail or stall on the missing files, and put your handoff in the pull request description instead. Do not treat a dated implementation note as a current task or fresh approval.
 
 ## Rules to retain
 
@@ -27,7 +27,7 @@ Use the [current validation procedure](docs/OPERATIONS.md#validation), matching 
 
 Review source changes only: `git diff origin/main -- . ':(exclude,attr:linguist-generated=true)'` (generated paths are marked in `.gitattributes`). Confirm generated output with the drift check in [OPERATIONS](docs/OPERATIONS.md#validation), never by reading generated pages. Search `docs/static-pages.txt` and `docs/HOSTED-TEXT-INVENTORY.md` with grep; do not open them whole.
 
-Update [CENTRAL.md](CENTRAL.md) in place with significant updates, handoffs, decisions, and status notes, newest first. Handoff entries are at most 5 lines, only the 3 newest are kept, and the file stays under 80 lines (`tests/test_central.py`). No separate dated report files for handoffs. Check live PR state before acting. Do not overwrite another contributor's work.
+Record significant updates, handoffs, decisions, and status notes in `site-notes/CENTRAL.md` in the private `bibliotheca-ops` repository, in place, newest first (handoff entries at most 5 lines, only the 3 newest kept, the file under 80 lines; no test in this repository enforces that any more). A session with no access to that repository puts the same note in its pull request description. No separate dated report files for handoffs in this repository. Check live PR state before acting. Do not overwrite another contributor's work.
 
 Visual and layout changes follow the [design rules](docs/DESIGN.md).
 

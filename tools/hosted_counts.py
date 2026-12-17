@@ -42,7 +42,6 @@ def count():
 STATED = [
     ('README.md', r'(?P<works>\d+) individual work records, including (?P<hosted>\d+) hosted reading editions', None),
     ('README.md', r'The (?P<hosted>\d+) hosted text editions', None),
-    ('CENTRAL.md', r'(?P<works>\d+) work records; (?P<hosted>\d+) hosted editions of (?P<hosted_works>\d+) works', None),
     ('docs/CATALOG.md', r'The (?P<hosted>\d+) hosted TXT editions', None),
     ('docs/CATALOG.md', r'(?P<pg>\d+) Gutenberg editions in the catalog, (?P<pg_hosted>\d+) hosted', None),
     ('docs/HOSTED-TEXT-QUALITY.md', r'has (?P<works>\d+) works and (?P<editions>\d+) edition records\. Only (?P<hosted>\d+) editions, belonging to (?P<hosted_works>\d+) works', None),

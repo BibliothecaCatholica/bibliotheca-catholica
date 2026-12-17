@@ -9,7 +9,7 @@ is what the site follows.
 
   python3 tools/publish_pdfs.py pg-130 pg-3296            # build only, into /tmp/bc-pdf-build (dry run)
   CLOUDFLARE_API_TOKEN=proxy-injected python3 tools/publish_pdfs.py pg-130 --apply   # upload, verify, record
-Owner approval for R2 writes applies (docs/R2-RUNBOOK.md); nothing is uploaded without --apply.
+Owner approval for R2 writes applies (R2-RUNBOOK.md in the private bibliotheca-ops repository, site-notes/docs/); nothing is uploaded without --apply.
 """
 import argparse, hashlib, json, sys
 from pathlib import Path

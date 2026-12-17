@@ -4156,8 +4156,28 @@
       "date": "5th–12th centuries (this edition 1880)",
       "editions": [
         {
+          "id": "pg-18482-r2",
+          "label": "Bibliotheca Catholica edition (New York: P. J. Kenedy, 1883)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-18482-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "O'Leary, James"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "Gutenberg's title page: fifth edition, P. J. Kenedy, New York, 1880 (entered 1874). Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Most Ancient Lives of Saint Patrick Including the Life by Jocelin, Hitherto Unpublished in America, and His Extant Writings",
+          "access": "full-text",
+          "text": "data/texts/pg-18482-r2.txt",
+          "sha256": "3d50f9d5d4b8daa91c9c676859c784052b7c3ca11ce4f6f2db481545e08d4a1b",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: P. J. Kenedy, 1883)"
+        },
+        {
           "id": "pg-18482",
-          "label": "Project Gutenberg #18482",
+          "label": "Project Gutenberg #18482 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/18482",
           "language": "English",
           "contributors": [
@@ -4174,7 +4194,11 @@
           "access": "full-text",
           "text": "data/texts/pg-18482.txt",
           "sha256": "c5dff515aa87f3dea983fb9b469cb6189318dd8fe6719c963eace5de914e418b",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #18482 and checked against the printing (New York: P. J. Kenedy, 1883)"
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-18482-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

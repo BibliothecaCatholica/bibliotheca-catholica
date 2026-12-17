@@ -6,10 +6,10 @@ def main(s):return s[s.index('<main'):s.index('</main>')]
 def footer(s):return s[s.index('<footer'):s.index('</footer>')]
 class Licensing(unittest.TestCase):
     def test_license_files_and_package_field(self):
-        self.assertTrue(R('LICENSE').startswith('MIT License'))
+        self.assertIn('GNU AFFERO GENERAL PUBLIC LICENSE',R('LICENSE')[:200]);self.assertIn('Version 3, 19 November 2007',R('LICENSE')[:200])
         lic=R('LICENSING.md')
-        for k in('not legal advice','draft','MIT','CC0','CC BY 4.0','CC BY-SA 4.0','data/library.json','data/catholic-hub.json','data/data.js','Project Gutenberg','Wikimedia Commons','no license'):self.assertIn(k,lic)
-        self.assertEqual(json.loads(R('package.json')).get('license'),'MIT')
+        for k in('not legal advice','draft','AGPL-3.0-or-later','were released under the MIT License','## 6. Name and identity','CC0','CC BY 4.0','CC BY-SA 4.0','data/library.json','data/catholic-hub.json','data/data.js','Project Gutenberg','Wikimedia Commons','no license'):self.assertIn(k,lic)
+        self.assertEqual(json.loads(R('package.json')).get('license'),'AGPL-3.0-or-later')
         self.assertIn('## License',R('README.md'))
         self.assertIn('NOTICE.md',R('tools/build_text_archive.py'))
         t=R('tools/build_text_archive.py');self.assertNotIn('catalog metadata in the main repository is CC0',t)  # v18.2: CC0 scope as in LICENSING.md
@@ -25,7 +25,7 @@ class Licensing(unittest.TestCase):
             f=footer(R(p))
             with self.subTest(p):
                 self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>',f);self.assertNotIn('LICENSING.md',f);self.assertIn('https://creativecommons.org/licenses/by-sa/4.0/',f)
-                self.assertIn('code MIT, open data CC0, site writing CC BY 4.0, hosted texts public domain in the US',f)
+                self.assertIn('code AGPL, open data CC0, site writing CC BY 4.0, hosted texts public domain in the US',f)
                 self.assertIn('href="https://en.wikipedia.org/"',f)
                 self.assertIn('is an independent project and is not affiliated with other projects of a similar name',f)
                 self.assertNotIn('—',f[f.index('non-affiliation'):])
@@ -84,7 +84,7 @@ class V181(unittest.TestCase):
     def test_licensing_page_renders_licensing_md_and_is_in_sitemap(self):
         m=main(R('licensing/index.html'))
         self.assertEqual(m.count('<h1'),1);self.assertIn('<h1>Licensing &amp; credits</h1>',m);self.assertNotIn('(draft)',m);self.assertNotIn('<div class="eyebrow">Rights &amp; Permissions</div>',m);self.assertIn('not legal advice',m)
-        for k in('MIT','CC0 1.0','CC BY 4.0','CC BY-SA 4.0','Project Gutenberg License','data/library.json','does not vouch for'):self.assertIn(k,m)
+        for k in('AGPL','Name and identity','CC0 1.0','CC BY 4.0','CC BY-SA 4.0','Project Gutenberg License','data/library.json','does not vouch for'):self.assertIn(k,m)
         self.assertIn('<loc>https://bibliothecacatholica.com/licensing/</loc>',R('sitemap.xml'))
         self.assertIn("case 'licensing':rightsPage(p[0])",R('app.js'))
     def test_cc0_scope_matches_in_license_txt_and_licensing_md(self):

@@ -72,13 +72,13 @@ Some older import scripts expect source material such as `metadata.db` or a hist
 - Catalog records distinguish hosted reading editions, external full-text sources, and references. Never describe a reference or a scan link as a text hosted by this site.
 - Hosted editions require a recorded, edition-specific basis and retain their original source notices. Public domain in the US by date is the usual basis (in 2026, first published 1930 or earlier, moving each January 1); later editions need written evidence of no renewal, a defective notice, an open license, or permission ([rule 1](docs/PROJECT-RULES.md)). This is a United States designation, not worldwide legal clearance. Unknown rights fail closed.
 - Isidore catalog rows are imported and unreviewed as a whole; automated author associations can be imperfect. CatholicSaints.Info remains link-only; do not copy or crawl it.
-- Current terms differ by material: code is MIT; open data and reading-catalog metadata are CC0; site writing is CC BY 4.0; hosted texts carry their source terms and no blanket license from this project. See [LICENSING.md](LICENSING.md) and the live [licensing note](https://bibliothecacatholica.com/licensing/).
+- Current terms differ by material: code is AGPL-3.0-or-later; open data and reading-catalog metadata are CC0; site writing is CC BY 4.0; hosted texts carry their source terms and no blanket license from this project. See [LICENSING.md](LICENSING.md) and the live [licensing note](https://bibliothecacatholica.com/licensing/).
 
 For broken links, metadata corrections, search/reader problems, or accessibility reports, use the [site problem form](https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml). Do not include private reader notes or credentials in public issues. See [SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
 ## License
 
-This repository contains material under different terms; the root [MIT License](LICENSE) applies to code only. The full [licensing summary](LICENSING.md) explains the scope and exceptions. Do not infer a license for a text, image, dataset, or excerpt from its location in this repository.
+This repository contains material under different terms; the root [GNU AGPL 3.0 or later](LICENSE) applies to code only, and the project's name and look are not licensed. The full [licensing summary](LICENSING.md) explains the scope and exceptions. Do not infer a license for a text, image, dataset, or excerpt from its location in this repository.
 
 ### Reading and citation updates (November 9, 2026)
 

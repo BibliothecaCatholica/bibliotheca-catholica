@@ -4,19 +4,24 @@ Bibliotheca Catholica (bibliothecacatholica.com) contains several kinds of mater
 
 | Material | Where | Terms |
 |---|---|---|
-| Code | HTML templates, `app.js`, `scripts/`, `styles*`, `tools/`, `tests/` | MIT License (`LICENSE`) |
+| Code | HTML templates, `app.js`, `scripts/`, `styles*`, `tools/`, `tests/` | GNU AGPL 3.0 or later (`LICENSE`) |
 | Open data | `data/open/`, and the reading catalog metadata in `data/library.json` | CC0 1.0 public domain dedication |
 | Site writing | text written for this site | CC BY 4.0 |
 | Hosted texts | `data/texts/` and texts.bibliothecacatholica.com | public domain in the US; no license from us; source notices apply |
-| Wikipedia excerpts | the `extract` field in `data/catholic-hub.json` and `data/authors-detail.js` (split from it by `tools/hubio.py`; `data/data.js` carries no excerpts) | CC BY-SA 4.0, not MIT and not CC0 |
+| Wikipedia excerpts | the `extract` field in `data/catholic-hub.json` and `data/authors-detail.js` (split from it by `tools/hubio.py`; `data/data.js` carries no excerpts) | CC BY-SA 4.0, not AGPL and not CC0 |
 | Portraits | images shown on author pages | the license on each image's file page |
+| Name and look | the name "Bibliotheca Catholica", logo, wordmark, design | not licensed; see section 6 |
 | Fonts | `fonts/` (Cormorant Garamond, EB Garamond, Inter, self-hosted copies of the Google Fonts files) | SIL Open Font License 1.1 (`fonts/OFL-*.txt`) |
 
 ## 1. Code
 
-The HTML templates, JavaScript, CSS, Python tools, and tests in this repository are released under the [MIT License](LICENSE). Copyright (c) 2026 Bibliotheca Catholica contributors.
+The HTML templates, JavaScript, CSS, Python tools, and tests in this repository are released under the [GNU Affero General Public License, version 3 or (at your option) any later version](LICENSE) (AGPL-3.0-or-later). Copyright (c) 2026 Bibliotheca Catholica contributors.
 
-The MIT License covers code only. It does not cover the data files the code reads, the writing it displays, the hosted texts, or any third-party material described below, even where those files sit in the same folders.
+In plain words: you may read, use, change, and share the code, but if you run a changed copy as a website or other network service, you must offer its users the source of your changed version under the same license.
+
+Versions of the code published before December 17, 2026 were released under the MIT License, and copies taken from those versions keep the MIT terms.
+
+The AGPL covers code only. It does not cover the data files the code reads, the writing it displays, the hosted texts, or any third-party material described below, even where those files sit in the same folders.
 
 ## 2. Open data (CC0)
 
@@ -36,7 +41,7 @@ The texts in `data/texts/` and at https://texts.bibliothecacatholica.com are edi
 
 ## 5. Third-party material
 
-- **Wikipedia.** Author excerpts are shortened from the English Wikipedia article named and linked beside them (shown only on the pages of authors with a hosted work), and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They are stored in the `extract` field of `data/catholic-hub.json` and `data/data.js`. They are carved out of the MIT License and of CC0, and are not part of the open data.
+- **Wikipedia.** Author excerpts are shortened from the English Wikipedia article named and linked beside them (shown only on the pages of authors with a hosted work), and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They are stored in the `extract` field of `data/catholic-hub.json` and `data/data.js`. They are carved out of the AGPL and of CC0, and are not part of the open data.
 - **Wikimedia Commons and Wikipedia images.** Author portraits are shown only with a credit taken from the image's file page (author where named, license, and a link to the file page), recorded in `data/portrait-credits.json`. That file is the credit record: for each author portrait it gives the file page, the license, `artist` (the credit name as the site shows it, "Author unknown" when the file page names no one), `artistRaw` (the author text exactly as the file page gives it), and `shown` (whether the portrait appears); its `fields` key explains each field. Each image stays under the license on its file page. Images marked non-free (fair use) are not shown.
 - **Project Gutenberg.** Texts and catalog snapshots from Project Gutenberg follow the [Project Gutenberg License](https://www.gutenberg.org/policy/license.html) and terms of use.
 - **Isidore Index.** The Index reproduces catalog information from the St. Isidore e-book library (isidore.co). Files listed there are held by isidore.co, not by this site; Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.
@@ -46,3 +51,7 @@ The texts in `data/texts/` and at https://texts.bibliothecacatholica.com are edi
 This note is also shown on the site at https://bibliothecacatholica.com/licensing/.
 
 Questions or rights concerns: see https://bibliothecacatholica.com/rights/ and https://bibliothecacatholica.com/takedown/.
+
+## 6. Name and identity
+
+None of the licenses above covers the name "Bibliotheca Catholica", the site's logo and wordmark, or its overall look. You may describe your work as based on Bibliotheca Catholica, with a link, but a copy or fork offered to the public must use a different name and must not present itself as this site or as affiliated with it.

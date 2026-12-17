@@ -399,12 +399,13 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
-TEXT_SEARCH_V='20261217-ts1'  # bump when scripts/text-search.js changes
+TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
     keeps its stable anchor, id="reading-p-N" (N: the block number in the hosted TXT), which works without JavaScript."""
     tr=[re.split(r', (?=[0-9])',c['name'])[0] for c in e.get('contributors') or [] if re.search('translator',c.get('role',''),re.I)]
-    part=(d['noun']+' '+x['num']+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) else x['title']
+    lead=d['noun']+' '+x['num']  # mirror: partLabel() in scripts/cite.js
+    part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',e.get('editionCredit') or e['label'])]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
 def part_pages(out,lib,by_html,author_ld):

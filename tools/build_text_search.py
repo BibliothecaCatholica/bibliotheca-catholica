@@ -33,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data/search'
-VERSION = 1          # bump when the tokenizer, postings format, or file layout changes
+VERSION = 2          # bump when the tokenizer, postings format, or file layout changes
 SHARDS = 512         # word shards; a query loads one per distinct word
 # Paragraph splitting: the same rule as splitText() in scripts/library.js and split_text() in tools/build_text_pages.py.
 SEP = re.compile(r'\n\s*\n')
@@ -41,6 +41,8 @@ START = re.compile(r'\*\*\* ?START OF (THE |THIS )?(PROJECT GUTENBERG|HOSTED TEX
 END = re.compile(r'\*\*\* ?END OF (THE |THIS )?(PROJECT GUTENBERG|HOSTED TEXT|TRANSCRIPTION)', re.I)
 # The reader's fallback headings (read() in scripts/library.js) for editions without a chapter map.
 HEAD = re.compile(r'^(BOOK|CHAPTER|CANTO|PART)\s+([IVXLCDM]+|\d+)([. :\n]|$)', re.I)
+ITEMS = re.compile(r'\s[IVXLC]+\.\s|\ufffd', re.I)   # a second numbered item after the heading's own: a contents line
+CONTENTS = re.compile(r'\.\.|\s\d+\s*$|\n\s*(BOOK|CHAPTER|CANTO|PART)\b', re.I)   # a contents line: leader dots or a page number
 # Words too common to index. A query skips them when looking words up; a quoted phrase is still checked word for word
 # against the paragraph's own text, so "the city of God" finds that phrase. Mirror: STOP in scripts/text-search.js
 # comes from manifest.json, so the list lives here only.
@@ -134,19 +136,29 @@ def fingerprint(eds, maps):
     return h.hexdigest()
 
 
+def part_label(d, x):
+    """"Chapter II. The Maniac"; a title that already names its number ("Book I") stands alone. Mirror: partLabel() in
+    scripts/cite.js and cite_attrs() in tools/build_static.py."""
+    noun, num, title = d.get('noun') or '', x['num'], x['title']
+    if re.fullmatch(r'[0-9]+|[IVXLC]+', num):
+        lead = noun + ' ' + num
+        return title if norm(title).startswith(norm(lead)) else lead + '. ' + title
+    return title if num == title or norm(title).startswith(norm(num)) else num + '. ' + title
+
+
 def edition_heads(w, e, blocks, maps):
     """[(first_block, label, page)] in block order: the chapter map's parts (page = their chapter page path) or, for
     other editions, the reader's own fallback headings."""
     d = maps.get(w['id'])
     if d and d['edition'] == e['id']:
-        noun = d.get('noun') or ''
-        return [(x['heading'], ((noun + ' ' + x['num'] + '. ') if re.fullmatch(r'[0-9]+|[IVXLC]+', x['num'])
-                                else (x['num'] + '. ' if x['num'] != x['title'] else '')) + x['title'],
-                 'work/' + w['id'] + '/' + d['kind'] + '/' + x['slug'] + '/', x['end']) for x in d['items']]
+        return [(x['heading'], part_label(d, x), 'work/' + w['id'] + '/' + d['kind'] + '/' + x['slug'] + '/', x['end'])
+                for x in d['items']]
     out = []
     for i, b in enumerate(blocks):
-        if len(b) < 140 and HEAD.match(b):
-            out.append((i, re.sub(r'\s+', ' ', b), None, None))
+        # a heading is one or two short lines; a block of several (a table of contents) is not
+        m = HEAD.match(b)
+        if m and len(b) < 140 and b.count('\n') < 2 and not CONTENTS.search(b) and not ITEMS.search(b[m.end():]):
+            out.append((i, re.sub(r'\s+', ' ', b).rstrip('.'), None, None))
     return out
 
 

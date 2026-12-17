@@ -200,7 +200,7 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 .reading-text p:hover>.pmark,.reading-text .pmark:focus-visible,.reading-text .pmark[aria-expanded=true]{opacity:1}
 .reading-text .pmark:hover{color:var(--rubric)}
 @media (hover:none){.reading-text .pmark{opacity:1}}
-.pmenu{position:absolute;z-index:60;width:min(380px,calc(100vw - 16px));padding:12px 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);font-family:var(--sans)}
+.pmenu{position:fixed;z-index:60;width:min(380px,calc(100vw - 16px));padding:12px 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);font-family:var(--sans)}
 .pmenu-row{display:flex;flex-wrap:wrap;gap:8px}
 .pmenu-cite{margin:10px 0 0;font:15px/1.45 var(--serif);color:var(--ink2);white-space:normal;overflow-wrap:anywhere}
 .pmenu-status{margin:6px 0 0}.pmenu-status:empty{display:none}

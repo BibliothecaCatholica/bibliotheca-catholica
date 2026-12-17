@@ -33,18 +33,24 @@ function rank(lists){
  eds.sort(function(x,y){return y.b.length-x.b.length||x.k-y.k});
  var out=[];eds.forEach(function(x){x.b.forEach(function(b){out.push({k:x.k,b:b})})});return out;
 }
-/* Where the first query word falls in a paragraph, as a short snippet with every query word marked. */
-function snippet(text,qwords){
+/* A short snippet around the first quoted phrase (else the first looked-up word), with the phrase and every
+   looked-up word marked; common words are marked only inside a phrase. */
+function snippet(text,look,phrases){
  text=text.replace(/\s+/g,' ').trim();
  var map=[],n='';for(var i=0;i<text.length;i++){var c=text.codePointAt(i),ch=String.fromCodePoint(c),f=norm(ch);for(var j=0;j<f.length;j++)map.push(i);n+=f;if(c>0xffff)i++}
  map.push(text.length);
- var spans=[],want={};qwords.forEach(function(w){want[w]=1});
- var re=/[\p{L}\p{N}]+/gu,m;while((m=re.exec(n)))if(want[m[0]])spans.push([map[m.index],map[m.index+m[0].length]]);
- var first=spans.length?spans[0][0]:0,lo=Math.max(0,first-90),hi=Math.min(text.length,first+170);
+ var toks=[],re=/[\p{L}\p{N}]+/gu,m;while((m=re.exec(n)))if(m[0].length>1)toks.push({w:m[0],s:map[m.index],e:map[m.index+m[0].length]});
+ var want={},spans=[],first=null;(look||[]).forEach(function(w){want[w]=1});
+ (phrases||[]).forEach(function(ph){for(var i=0;i+ph.length<=toks.length;i++){var ok=true;for(var j=0;j<ph.length;j++)if(toks[i+j].w!==ph[j]){ok=false;break}
+  if(ok){spans.push([toks[i].s,toks[i+ph.length-1].e]);if(first==null||toks[i].s<first)first=toks[i].s}}});
+ toks.forEach(function(t){if(want[t.w])spans.push([t.s,t.e])});
+ spans.sort(function(x,y){return x[0]-y[0]||y[1]-x[1]});
+ if(first==null)first=spans.length?spans[0][0]:0;
+ var lo=Math.max(0,first-90),hi=Math.min(text.length,first+190);
  if(lo>0){var sp=text.indexOf(' ',lo);if(sp>=0&&sp<first)lo=sp+1}
  if(hi<text.length){var sp2=text.lastIndexOf(' ',hi);if(sp2>first)hi=sp2}
  var out=(lo>0?'…':''),at=lo;
- spans.forEach(function(s){if(s[0]<at||s[1]>hi)return;out+=esc(text.slice(at,s[0]))+'<mark>'+esc(text.slice(s[0],s[1]))+'</mark>';at=s[1]});
+ spans.forEach(function(x){if(x[0]<at||x[1]>hi)return;out+=esc(text.slice(at,x[0]))+'<mark>'+esc(text.slice(x[0],x[1]))+'</mark>';at=x[1]});
  return out+esc(text.slice(at,hi))+(hi<text.length?'…':'');
 }
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -106,7 +112,7 @@ function row(s,h){
 function fill(s,li,heads,paras){
  var k=+li.getAttribute('data-k'),b=+li.getAttribute('data-b'),ed=s.man.eds[k],head=headFor(heads,b),a=li.querySelector('a');
  li.hidden=false;a.setAttribute('href',hitHref(ed,b,head));if(head)li.querySelector('.ts-sec').textContent=head[1];
- if(paras&&paras[b]!=null){li.querySelector('.ts-snip').innerHTML=snippet(paras[b],s.P.words);var btn=li.querySelector('.ts-load');if(btn)btn.remove()}
+ if(paras&&paras[b]!=null){li.querySelector('.ts-snip').innerHTML=snippet(paras[b],s.P.look,s.P.phrases);var btn=li.querySelector('.ts-load');if(btn)btn.remove()}
 }
 function heads(ed){return json('h/'+ed.e+'.json').catch(function(){return []})}
 /* Load one book's text and fill (and, for a phrase, check) its rows on screen. */
@@ -122,16 +128,17 @@ function loadBook(s,k){
  });
 }
 /* The next PAGE results. A phrase needs each book's text to check it, so phrase searches load books until PAGE rows
-   are confirmed; a plain search shows its rows at once and loads the text for the first AUTO books on the page. */
+   are confirmed or four books were read; a plain search shows its rows at once and loads the text for the first AUTO books on the page. */
 function page(s,first){
- var out=$('ts-out'),more=$('ts-more-p'),start=out.children.length,auto=0,seen={};more.hidden=true;
+ var out=$('ts-out'),more=$('ts-more-p'),start=out.children.length,auto=0,seen={},books=0;more.hidden=true;
  function next(){
   if(S!==s)return;
+  if(s.P.phrases.length&&books>=AUTO+1)return finish();  // a phrase: at most four books' texts per page
   var rows=[];
   while(s.at<s.hits.length&&s.shown<start+PAGE&&(!s.P.phrases.length||!rows.length||rows[0].k===s.hits[s.at].k)){var h=s.hits[s.at++];rows.push(h);s.shown++}
   if(!rows.length)return finish();
   rows.forEach(function(h){out.appendChild(row(s,h))});
-  var ks=[];rows.forEach(function(h){if(!seen[h.k]){seen[h.k]=1;ks.push(h.k)}});
+  var ks=[];rows.forEach(function(h){if(!seen[h.k]){seen[h.k]=1;ks.push(h.k);books++}});
   return Promise.all(ks.map(function(k){var ed=s.man.eds[k];
    if(s.P.phrases.length||auto++<AUTO)return loadBook(s,k).catch(function(){markLater(s,k)});
    return heads(ed).then(function(hd){Array.prototype.forEach.call(out.querySelectorAll('li[data-k="'+k+'"]'),function(li){fill(s,li,hd,null)});markLater(s,k)});
@@ -139,7 +146,7 @@ function page(s,first){
  }
  function finish(){
   if(S!==s)return;
-  if(!s.shown&&s.at>=s.hits.length)$('ts-meta').textContent='No paragraph has that exact phrase. Try it without quotation marks.';
+  if(!s.shown)$('ts-meta').textContent=s.at>=s.hits.length?'No paragraph has that exact phrase. Try it without quotation marks.':'No exact match in the books checked so far. Choose Show more to keep looking.';
   more.hidden=s.at>=s.hits.length;
   if(!first&&out.children[start])out.children[start].querySelector('a').focus();
  }

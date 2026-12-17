@@ -18,6 +18,7 @@ test('paragraph URLs: a designed chapter page when the paragraph is on one, else
   assert.strictEqual(C.paragraphUrl('orthodoxy','pg-130-r2',3,parts,'ch'),'https://bibliothecacatholica.com/#/read/orthodoxy/pg-130-r2/0/3');
   assert.strictEqual(C.paragraphUrl('confessions','pg-3296',700,[],'ch'),'https://bibliothecacatholica.com/#/read/confessions/pg-3296/20/700');
   assert.strictEqual(C.partLabel(parts[1],'Chapter'),'Chapter II, “The Maniac”');
+  assert.strictEqual(C.partLabel(['01-book-i','I','Book I',15,53],'Book'),'Book I');
   assert.deepStrictEqual(C.translators([{role:'translator',name:'Marcus Dods, 1834-1909'},{role:'adapter',name:'Q'}]),['Marcus Dods']);
 });
 
@@ -44,9 +45,15 @@ test('search helpers: parsing, postings, intersecting, ranking, snippets, links'
   assert.deepStrictEqual(T.postings('0:a,2;1c:0,1'),{0:[10,12],48:[0,1]});
   assert.deepStrictEqual(T.intersect([1,4,9,12],[4,5,12]),[4,12]);
   assert.deepStrictEqual(T.rank({0:[5],3:[1,2]}),[{k:3,b:1},{k:3,b:2},{k:0,b:5}]);
-  const s=T.snippet('Thoroughly   worldly people never <understand> even the world.',['worldly','understand']);
+  const s=T.snippet('Thoroughly   worldly people never <understand> even the world.',['worldly','understand'],[]);
   assert.strictEqual(s,'Thoroughly <mark>worldly</mark> people never &lt;<mark>understand</mark>&gt; even the world.');
-  assert.strictEqual(T.snippet('Glória in excélsis',['excelsis']),'Glória in <mark>excélsis</mark>');
+  assert.strictEqual(T.snippet('Glória in excélsis',['excelsis'],[]),'Glória in <mark>excélsis</mark>');
+  // a phrase is marked whole, and the snippet starts near it rather than at an earlier common word
+  const long='Nor does this take away from the dignity of this doctrine. '+'x '.repeat(80)+'Since therefore grace does not destroy nature but perfects it.';
+  const q=T.parse('"grace does not destroy nature"',['does','not']);
+  const sn=T.snippet(long,q.look,q.phrases);
+  assert.match(sn,/<mark>grace does not destroy nature<\/mark> but perfects it\.$/);
+  assert.doesNotMatch(sn,/Nor does/);
   const ed={w:'orthodoxy',e:'pg-130-r2'};
   assert.strictEqual(T.hitHref(ed,30,[23,'Chapter II. The Maniac','work/orthodoxy/ch/02-the-maniac/',43]),'/work/orthodoxy/ch/02-the-maniac/#reading-p-30');
   assert.strictEqual(T.hitHref(ed,300,[23,'Chapter II. The Maniac','work/orthodoxy/ch/02-the-maniac/',43]),'/#/read/orthodoxy/pg-130-r2/8/300');

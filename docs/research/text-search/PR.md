@@ -47,8 +47,8 @@ Per query: the manifest (11 KB gzip, once per visit) plus one shard per uncommon
 
 ## Screenshots
 
-- `docs/research/text-search/search-page.png`: a search with results.
-- `docs/research/text-search/reading-page-cite.png`: a chapter page with a paragraph's Copy link / Copy citation open.
+- `docs/research/text-search/search-page.jpg`: a search for restless heart (the Confessions first).
+- `docs/research/text-search/reading-page-cite.jpg`: Orthodoxy, Chapter II, opened from a paragraph link (`#reading-p-28`, tinted), with that paragraph's Copy link and Copy citation open.
 
 ## For the owner
 

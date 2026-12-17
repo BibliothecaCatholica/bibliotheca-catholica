@@ -23,7 +23,8 @@ function paragraphUrl(wid,eid,n,parts,kind){
  if(x)return SITE+'/work/'+wid+'/'+(kind||'ch')+'/'+x[0]+'/#reading-p-'+n;
  return SITE+'/#/read/'+wid+'/'+eid+'/'+Math.floor(n/35)+'/'+n;
 }
-function partLabel(x,noun){if(!x)return '';return (/^([0-9]+|[IVXLC]+)$/.test(x[1])?noun+' '+x[1]+', “'+x[2]+'”':x[2])}
+function partLabel(x,noun){if(!x)return '';var lead=noun+' '+x[1];
+ return /^([0-9]+|[IVXLC]+)$/.test(x[1])&&x[2].toLowerCase().indexOf(lead.toLowerCase())!==0?lead+', “'+x[2]+'”':x[2]}
 
 var UI={menu:null,btn:null,info:null};
 function copy(text){
@@ -42,6 +43,7 @@ function menu(){
   else if(ev.key==='Tab'){var f=Array.prototype.slice.call(m.querySelectorAll('button')),i=f.indexOf(document.activeElement);if(ev.shiftKey&&i===0){ev.preventDefault();f[f.length-1].focus()}else if(!ev.shiftKey&&i===f.length-1){ev.preventDefault();f[0].focus()}}});
  document.addEventListener('mousedown',function(ev){if(!m.hidden&&!m.contains(ev.target)&&ev.target!==UI.btn)close(false)});
  addEventListener('hashchange',function(){close(false)});
+ addEventListener('scroll',function(){if(!m.hidden&&!m.contains(document.activeElement))close(false);else if(!m.hidden)close(true)},{passive:true});
  document.body.appendChild(m);UI.menu=m;return m;
 }
 function close(restore){var m=UI.menu;if(!m||m.hidden)return;m.hidden=true;if(UI.btn){UI.btn.setAttribute('aria-expanded','false');if(restore&&document.body.contains(UI.btn))UI.btn.focus()}UI.btn=null;UI.info=null}
@@ -49,9 +51,10 @@ function open(btn,info){
  var m=menu();if(UI.btn===btn&&!m.hidden){close(true);return}close(false);
  UI.btn=btn;UI.info=info;btn.setAttribute('aria-expanded','true');
  m.querySelector('.pmenu-cite').textContent=citation(info);m.querySelector('.pmenu-status').textContent='';m.hidden=false;
- var r=btn.getBoundingClientRect(),w=Math.min(m.offsetWidth||360,innerWidth-16),left=Math.min(Math.max(8,r.right-w),innerWidth-w-8),top=r.bottom+6+scrollY;
- if(r.bottom+m.offsetHeight+12>innerHeight&&r.top>m.offsetHeight+12)top=r.top-m.offsetHeight-6+scrollY;
- m.style.left=left+'px';m.style.top=top+'px';m.querySelector('button').focus();
+ // placed in the viewport (position:fixed) under the button, or above it when there is no room; scrolling closes it
+ var r=btn.getBoundingClientRect(),w=Math.min(m.offsetWidth||360,innerWidth-16),h=m.offsetHeight,left=Math.min(Math.max(8,r.right-w),innerWidth-w-8),top=r.bottom+6;
+ if(top+h+8>innerHeight&&r.top-h-6>8)top=r.top-h-6;
+ m.style.left=left+'px';m.style.top=Math.max(8,top)+'px';m.querySelector('button').focus({preventScroll:true});
 }
 /* decorate(article, ctx): ctx.info(n) returns the citation info for paragraph n. */
 function decorate(article,ctx){

@@ -193,3 +193,26 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
  .reading-text.parallel>.la-has{grid-column:1}
  .reading-text.parallel>.la-line{grid-column:2;margin-top:0;align-self:start}
 }
+/* Paragraph links and citations (scripts/cite.js). The control holds no text, so a paragraph's textContent is unchanged. */
+.reading-text p:target{background:color-mix(in srgb,var(--hl-yellow) 55%,transparent);border-radius:4px;box-shadow:0 0 0 .3em color-mix(in srgb,var(--hl-yellow) 55%,transparent)}
+.reading-text .pmark{display:inline-block;vertical-align:baseline;min-width:24px;min-height:24px;margin-inline-start:.3em;padding:0 .2em;border:0;border-radius:4px;background:none;color:var(--muted);font:400 .85em/24px var(--sans);text-indent:0;cursor:pointer;opacity:0;transition:opacity .15s}
+.reading-text .pmark::before{content:"¶"}
+.reading-text p:hover>.pmark,.reading-text .pmark:focus-visible,.reading-text .pmark[aria-expanded=true]{opacity:1}
+.reading-text .pmark:hover{color:var(--rubric)}
+@media (hover:none){.reading-text .pmark{opacity:1}}
+.pmenu{position:absolute;z-index:60;width:min(380px,calc(100vw - 16px));padding:12px 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);font-family:var(--sans)}
+.pmenu-row{display:flex;flex-wrap:wrap;gap:8px}
+.pmenu-cite{margin:10px 0 0;font:15px/1.45 var(--serif);color:var(--ink2);white-space:normal;overflow-wrap:anywhere}
+.pmenu-status{margin:6px 0 0}.pmenu-status:empty{display:none}
+@media print{.reading-text .pmark,.pmenu{display:none!important}}
+/* Search inside the texts (/search-texts/, scripts/text-search.js) */
+.ts-form label{display:block;font:600 15px var(--sans);margin:0 0 8px}
+.ts-form .toolbar{margin-bottom:10px}
+.ts-list{list-style:none;padding:0;margin:14px 0 18px}
+.ts-list li{border-top:1px solid var(--line)}.ts-list li:last-child{border-bottom:1px solid var(--line)}
+.ts-list a{display:grid;gap:.3rem;padding:.9rem .5rem;color:var(--ink);text-decoration:none}
+.ts-list a:is(:hover,:focus-visible){background:var(--bg2)}
+.ts-where{font:600 .92rem/1.35 var(--sans);color:var(--rubric)}
+.ts-snip{font:1.08rem/1.55 var(--serif)}
+.ts-ed{font:.85rem/1.35 var(--sans);color:var(--muted)}
+.ts-list mark{color:var(--ink);background:var(--hl-yellow);border-radius:.15em}

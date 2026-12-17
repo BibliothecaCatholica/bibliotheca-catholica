@@ -127,7 +127,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
-                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain')):
+                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain'),
+                  # Chapter maps batch 9 (December 17, 2026)
+                  ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 
 

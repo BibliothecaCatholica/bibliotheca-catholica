@@ -77,7 +77,9 @@ class PartD(unittest.TestCase):
                                            'legends-of-the-madonna', 'von-hugel-essays-addresses',
                                            # Chapter maps batch 8 (December 17, 2026)
                                            'ayscough-faustula', 'catechism-of-the-council-of-trent', 'irenaeus-against-heresies',
-                                           'bernard-on-the-love-of-god', 'ascent-of-mount-carmel', 'dark-night-of-the-soul'})
+                                           'bernard-on-the-love-of-god', 'ascent-of-mount-carmel', 'dark-night-of-the-soul',
+                                           # Chapter maps batch 9 (December 17, 2026)
+                                           'spiritual-exercises-adapted', 'sacred-legendary-art'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

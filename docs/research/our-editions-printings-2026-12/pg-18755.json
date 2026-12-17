@@ -2,7 +2,7 @@
  "edition": "pg-18755",
  "title": "Summa Theologiae",
  "checked": "2026-12-13",
- "status": "year not confirmed",
+ "status": "accepted",
  "agreement": 0.9573,
  "agreementHyphensJoined": 0.9623,
  "sourceWords": 731443,
@@ -41,8 +41,15 @@
   }
  ],
  "editionEvidence": {
-  "printing": "London: Burns Oates & Washbourne, no year printed. Part II-II, six volumes: volumes 10, 12, 13 and 14 are dated 1921 to 1929; volumes 9 and 11 print no year.",
-  "checked": "2026-12-13"
+  "printing": "London: Burns Oates & Washbourne, 1920 to 1929. Part II-II, six volumes: volumes 10, 12, 13 and 14 are dated 1921 to 1929; volumes 9 and 11 print no year (the archive.org record dates volume 9 to 1920). Every volume is before 1930.",
+  "checked": "2026-12-17",
+  "rightsBasis": "pd-date"
  },
- "agreementLabelsRemovedHyphensJoined": 0.9692
+ "agreementLabelsRemovedHyphensJoined": 0.9692,
+ "statusBefore": "year not confirmed",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "imprint range",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
+ }
 }

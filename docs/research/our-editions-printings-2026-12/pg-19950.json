@@ -2,7 +2,7 @@
  "edition": "pg-19950",
  "title": "Summa Theologiae",
  "checked": "2026-12-13",
- "status": "year not confirmed",
+ "status": "accepted",
  "agreement": 0.9611,
  "agreementHyphensJoined": 0.967,
  "sourceWords": 481734,
@@ -31,8 +31,15 @@
   }
  ],
  "editionEvidence": {
-  "printing": "London: R. & T. Washbourne; Burns Oates & Washbourne, no year printed. Part III, four volumes: volumes 16 to 18 are dated 1914 to 1923; volume 15 prints no year.",
-  "checked": "2026-12-13"
+  "printing": "London: R. & T. Washbourne; Burns Oates & Washbourne, 1914 to 1923. Part III, four volumes: volumes 16 to 18 are dated 1914 to 1923; volume 15 prints no year.",
+  "checked": "2026-12-17",
+  "rightsBasis": "pd-date"
  },
- "agreementLabelsRemovedHyphensJoined": 0.9723
+ "agreementLabelsRemovedHyphensJoined": 0.9723,
+ "statusBefore": "year not confirmed",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "imprint range",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
+ }
 }

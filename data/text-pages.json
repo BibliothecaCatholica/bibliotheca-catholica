@@ -2435,21 +2435,21 @@
     "words": 43819,
     "minutes": 191
    },
-   "edition": "pg-63084",
+   "edition": "pg-63084-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Chapter",
    "nouns": "Chapters",
-   "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
-   "blocks": 247,
+   "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+   "blocks": 191,
    "items": [
     {
      "slug": "01-the-problem-of-st-francis",
      "num": "I",
      "title": "The Problem of St. Francis",
-     "heading": 28,
-     "start": 29,
-     "end": 35,
+     "heading": 23,
+     "start": 24,
+     "end": 30,
      "section": 0,
      "words": 2753,
      "firstWords": "A sketch of St. Francis of Assisi in modern English may be"
@@ -2458,10 +2458,10 @@
      "slug": "02-the-world-st-francis-found",
      "num": "II",
      "title": "The World St. Francis Found",
-     "heading": 36,
-     "start": 37,
-     "end": 56,
-     "section": 1,
+     "heading": 31,
+     "start": 32,
+     "end": 51,
+     "section": 0,
      "words": 5374,
      "firstWords": "The modern innovation which has substituted journalism for history, or for that"
     },
@@ -2469,9 +2469,9 @@
      "slug": "03-francis-the-fighter",
      "num": "III",
      "title": "Francis the Fighter",
-     "heading": 57,
-     "start": 58,
-     "end": 71,
+     "heading": 52,
+     "start": 53,
+     "end": 66,
      "section": 1,
      "words": 4426,
      "firstWords": "According to one tale, which if not true would be none the"
@@ -2480,10 +2480,10 @@
      "slug": "04-francis-the-builder",
      "num": "IV",
      "title": "Francis the Builder",
-     "heading": 72,
-     "start": 73,
-     "end": 87,
-     "section": 2,
+     "heading": 67,
+     "start": 68,
+     "end": 82,
+     "section": 1,
      "words": 3870,
      "firstWords": "We have now reached the great break in the life of Francis"
     },
@@ -2491,9 +2491,9 @@
      "slug": "05-le-jongleur-de-dieu",
      "num": "V",
      "title": "Le Jongleur de Dieu",
-     "heading": 88,
-     "start": 89,
-     "end": 104,
+     "heading": 83,
+     "start": 84,
+     "end": 99,
      "section": 2,
      "words": 4971,
      "firstWords": "Many signs and symbols might be used to give a hint of"
@@ -2502,10 +2502,10 @@
      "slug": "06-the-little-poor-man",
      "num": "VI",
      "title": "The Little Poor Man",
-     "heading": 105,
-     "start": 106,
-     "end": 119,
-     "section": 3,
+     "heading": 100,
+     "start": 101,
+     "end": 114,
+     "section": 2,
      "words": 4870,
      "firstWords": "From that cavern, that was a furnace of glowing gratitude and humility,"
     },
@@ -2513,9 +2513,9 @@
      "slug": "07-the-three-orders",
      "num": "VII",
      "title": "The Three Orders",
-     "heading": 120,
-     "start": 121,
-     "end": 134,
+     "heading": 115,
+     "start": 116,
+     "end": 129,
      "section": 3,
      "words": 5012,
      "firstWords": "There is undoubtedly a sense in which two is company and three"
@@ -2524,9 +2524,9 @@
      "slug": "08-the-mirror-of-christ",
      "num": "VIII",
      "title": "The Mirror of Christ",
-     "heading": 135,
-     "start": 136,
-     "end": 148,
+     "heading": 130,
+     "start": 131,
+     "end": 143,
      "section": 3,
      "words": 4767,
      "firstWords": "No man who has been given the freedom of the Faith is"
@@ -2535,9 +2535,9 @@
      "slug": "09-miracles-and-death",
      "num": "IX",
      "title": "Miracles and Death",
-     "heading": 149,
-     "start": 150,
-     "end": 165,
+     "heading": 144,
+     "start": 145,
+     "end": 160,
      "section": 4,
      "words": 4494,
      "firstWords": "The tremendous story of the Stigmata of St. Francis, which was the"
@@ -2546,56 +2546,56 @@
      "slug": "10-the-testament-of-st-francis",
      "num": "X",
      "title": "The Testament of St. Francis",
-     "heading": 166,
-     "start": 167,
-     "end": 176,
+     "heading": 161,
+     "start": 162,
+     "end": 171,
      "section": 4,
      "words": 3282,
      "firstWords": "In one sense doubtless it is a sad irony that St. Francis,"
     }
    ],
    "structure": {
-    "sha256": "aa52d050e45fd4fc5423b1282f84d9fc6337b687b86dce0bae85d6349d2dcfeb",
-    "source": "data/structured/chesterton-francis-pg-63084.json",
+    "sha256": "7e760c87ecb30d00a2ff76a7667d61621204254d7421891927d8c40cb5411d09",
+    "source": "data/structured/chesterton-francis-pg-63084-r2.json",
     "roles": [
      [
-      28,
+      23,
       "chapter"
      ],
      [
-      36,
+      31,
       "chapter"
      ],
      [
-      57,
+      52,
       "chapter"
      ],
      [
-      72,
+      67,
       "chapter"
      ],
      [
-      88,
+      83,
       "chapter"
      ],
      [
-      105,
+      100,
       "chapter"
      ],
      [
-      120,
+      115,
       "chapter"
      ],
      [
-      135,
+      130,
       "chapter"
      ],
      [
-      149,
+      144,
       "chapter"
      ],
      [
-      166,
+      161,
       "chapter"
      ]
     ],

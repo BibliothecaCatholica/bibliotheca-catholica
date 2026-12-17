@@ -17,7 +17,9 @@ class CorrectedEditions(unittest.TestCase):
             raw = (ROOT / e['text']).read_bytes()
             self.assertEqual(hashlib.sha256(raw).hexdigest(), e['sha256'], e['id'])  # the old file, unchanged
             new = next(x for x in w['editions'] if x['id'] == e['retired']['replacedBy'])
-            self.assertEqual(w['editions'][0]['id'], new['id'])  # the reading pages use the correction
+            ids = [x['id'] for x in w['editions']]  # the reading pages use the correction: it leads the retired original, and no retired edition leads the work
+            self.assertLess(ids.index(new['id']), ids.index(e['id']))
+            self.assertFalse(w['editions'][0].get('retired'))
             self.assertIn('retired', e['label'])
             for field, text in (('note', new['note']), ('text', (ROOT / new['text']).read_text(encoding='utf-8')[:3000])):
                 # a correction says so; our own edition of an imported text (December 14, 2026) says that instead

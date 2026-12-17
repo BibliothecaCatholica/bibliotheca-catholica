@@ -32,6 +32,20 @@
    "pinnedHtml": false,
    "keptBecause": {}
   },
+  "pg-1653-r2": {
+   "work": "The Imitation of Christ",
+   "multiLineBlocks": 600,
+   "reflowed": 587,
+   "kept": 13,
+   "share": 0.978,
+   "emphasisSpans": 28,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 4,
+    "indented line": 7,
+    "short line": 2
+   }
+  },
   "pg-1653": {
    "work": "The Imitation of Christ",
    "multiLineBlocks": 600,
@@ -333,6 +347,18 @@
     "indented line": 3,
     "known verse (last stanza of the dedication)": 1,
     "short line": 3
+   }
+  },
+  "pg-63084-r2": {
+   "work": "Saint Francis of Assisi",
+   "multiLineBlocks": 167,
+   "reflowed": 142,
+   "kept": 25,
+   "share": 0.85,
+   "emphasisSpans": 45,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 25
    }
   },
   "pg-63084": {
@@ -712,6 +738,51 @@
     "indented line": 6,
     "run of spaces": 1,
     "short line": 278
+   }
+  },
+  "pg-17897-r2": {
+   "work": "Summa Theologiae",
+   "multiLineBlocks": 6423,
+   "reflowed": 6011,
+   "kept": 412,
+   "share": 0.936,
+   "emphasisSpans": 1950,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 128,
+    "indented line": 3,
+    "run of spaces": 2,
+    "short line": 279
+   }
+  },
+  "pg-18755-r2": {
+   "work": "Summa Theologiae",
+   "multiLineBlocks": 9473,
+   "reflowed": 8885,
+   "kept": 588,
+   "share": 0.938,
+   "emphasisSpans": 2750,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 194,
+    "indented line": 3,
+    "run of spaces": 12,
+    "short line": 379
+   }
+  },
+  "pg-19950-r2": {
+   "work": "Summa Theologiae",
+   "multiLineBlocks": 5947,
+   "reflowed": 5594,
+   "kept": 353,
+   "share": 0.941,
+   "emphasisSpans": 1437,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 100,
+    "indented line": 4,
+    "run of spaces": 7,
+    "short line": 242
    }
   },
   "pg-17611": {
@@ -2565,84 +2636,84 @@
  },
  "spotCheck": [
   {
-   "edition": "pg-13468",
-   "block": 56
+   "edition": "pg-12047",
+   "block": 941
   },
   {
-   "edition": "pg-1695",
-   "block": 581
+   "edition": "pg-1695-r2",
+   "block": 860
   },
   {
-   "edition": "pg-17897",
-   "block": 3146
+   "edition": "pg-17611",
+   "block": 2150
   },
   {
-   "edition": "pg-17897",
-   "block": 4553
+   "edition": "pg-18639",
+   "block": 44
   },
   {
-   "edition": "pg-18755",
-   "block": 4668
+   "edition": "pg-18755-r2",
+   "block": 3667
   },
   {
-   "edition": "pg-18755",
-   "block": 6941
+   "edition": "pg-18755-r2",
+   "block": 9443
   },
   {
-   "edition": "pg-18755",
-   "block": 8425
+   "edition": "pg-18755-r2",
+   "block": 10345
   },
   {
-   "edition": "pg-18787",
-   "block": 2740
+   "edition": "pg-18755-r2",
+   "block": 11043
   },
   {
    "edition": "pg-19094",
-   "block": 92
+   "block": 104
   },
   {
-   "edition": "pg-19690",
-   "block": 924
+   "edition": "pg-20450",
+   "block": 410
   },
   {
-   "edition": "pg-19950",
-   "block": 4801
+   "edition": "pg-223-r2",
+   "block": 408
   },
   {
-   "edition": "pg-35155-r2",
-   "block": 1568
+   "edition": "pg-24574",
+   "block": 450
   },
   {
-   "edition": "pg-45305",
-   "block": 1655
+   "edition": "pg-48395",
+   "block": 617
   },
   {
-   "edition": "pg-5265",
-   "block": 59
+   "edition": "pg-52057-r2",
+   "block": 469
   },
   {
-   "edition": "pg-5265-r2",
-   "block": 855
+   "edition": "pg-52958",
+   "block": 839
   },
   {
-   "edition": "pg-60164",
-   "block": 127
+   "edition": "pg-53841",
+   "block": 779
   },
   {
-   "edition": "pg-62254",
-   "block": 328
+   "edition": "pg-59239",
+   "block": 139
   },
   {
-   "edition": "pg-8120",
-   "block": 1549
+   "edition": "pg-70690",
+   "block": 1677
   },
   {
-   "edition": "pg-8120",
-   "block": 1895
+   "edition": "pg-7403-r2",
+   "block": 418
   },
   {
-   "edition": "pga-1100451",
-   "block": 357
+   "edition": "pga-0500731",
+   "block": 2535
   }
  ]
 }

@@ -360,3 +360,24 @@ main a:hover{text-decoration:none}
 .study-partner-qs .sp-copy{background:none;border:0;padding:2px 6px;min-height:24px;cursor:pointer;box-shadow:none}
 }
 @media (max-width:760px){.plan-tools .btn{flex:0 1 auto;text-align:left}}
+
+/* Rows 36 and 47 (design sweep batch 11): search results are hairline rows, not boxed cards; the kind label is small caps serif. */
+@media screen{
+.sr-item{border:0;border-top:1px solid var(--line);border-radius:0;background:none;margin-bottom:0;padding:var(--s-3) 0}
+.sr-item:hover{border-color:var(--line)}
+.sr-item:hover b{color:var(--rubric)}
+.sr-item small{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--gold-ink)}
+.sr-item span{font-size:17px}
+.sr-group .sr-item:last-child{border-bottom:1px solid var(--line)}
+.empty{font-family:var(--serif);font-size:18px;font-style:italic;color:var(--muted)}
+}
+
+/* Row 4 (design sweep batch 11): the Isidore book page has one filled button; the source link is quiet, and the byline and kind labels read in serif. */
+@media screen{
+.bookd .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
+.bookd .btn.ghost:hover,.bookd .btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.bookd .b-meta,.bookd .b-meta *{font-family:var(--serif)}
+.bookd .b-meta.big{font-size:19px}
+.bookd .linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;color:var(--gold-ink);min-width:0;margin-right:var(--s-3)}
+.bookd .b-tag{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em}
+}

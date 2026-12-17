@@ -867,7 +867,7 @@ WORKS = {
   ]),
  # On Prayer and the Contemplative Life (Aquinas, tr. Pope): one page per question, with the Supplement's question
  # where the volume places it; the introduction and indexes stay in the reader.
- 'aquinas-prayer-contemplative': dict(edition='pg-22295', kind='ch', noun='Question', nouns='Questions',
+ 'aquinas-prayer-contemplative': dict(edition='pg-22295-r2', kind='ch', noun='Question', nouns='Questions',
   start_after='[32] _Ibid._, _s.v._ Hugo a S. Caro.',
   end_before='INDEX',
   parts=[

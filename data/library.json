@@ -2054,8 +2054,32 @@
       "added": "2026-10-22",
       "editions": [
         {
+          "id": "pg-22295-r2",
+          "label": "Bibliotheca Catholica edition (London: R. & T. Washbourne, 1914)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-22295-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Hugh Pope, O.P."
+            },
+            {
+              "role": "preface",
+              "name": "Vincent McNabb, O.P."
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "Published 1914 by R. & T. Washbourne, London, with a 1913 Imprimatur. These are questions from the Summa, not a separate treatise by Aquinas. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "On prayer and the contemplative life",
+          "access": "full-text",
+          "text": "data/texts/pg-22295-r2.txt",
+          "sha256": "3f684bcf4bd64ec7228bf370516c2e958d09add871de3f84fa2940e4cc9c33d9",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. & T. Washbourne, 1914)"
+        },
+        {
           "id": "pg-22295",
-          "label": "Project Gutenberg #22295",
+          "label": "Project Gutenberg #22295 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/22295",
           "language": "English",
           "contributors": [
@@ -2075,7 +2099,12 @@
           "digitalRelease": "Aug 10, 2007",
           "access": "full-text",
           "text": "data/texts/pg-22295.txt",
-          "sha256": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b"
+          "sha256": "97039fc2a806568693df12797f12e0db2cf98f1213dfdddc7a0c8e9dd25c217b",
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-22295-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

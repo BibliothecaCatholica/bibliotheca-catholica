@@ -399,6 +399,15 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
+TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
+def cite_attrs(w,e,d,x):
+    """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
+    keeps its stable anchor, id="reading-p-N" (N: the block number in the hosted TXT), which works without JavaScript."""
+    tr=[re.split(r', (?=[0-9])',c['name'])[0] for c in e.get('contributors') or [] if re.search('translator',c.get('role',''),re.I)]
+    lead=d['noun']+' '+x['num']  # mirror: partLabel() in scripts/cite.js
+    part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
+    attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',e.get('editionCredit') or e['label'])]+([('translators','|'.join(tr))] if tr else [])
+    return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']}
     for wid,d in TPD.items():
@@ -424,7 +433,7 @@ def part_pages(out,lib,by_html,author_ld):
                       '<span class="ch-next-t">Next: '+E(nxt['num'])+'. '+E(nxt['title'])+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             body=(crumb_html(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html
-              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'">'+''.join(reading_block(e,B[i],i) for i in range(x['start'],x['end']+1))+'</article>'
+              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+cite_attrs(w,e,d,x)+'>'+''.join(reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
                  +'<p class="ch-reader"><a href="'+E(reader)+'">Continue in the reading room</a></p></div>'
@@ -978,6 +987,19 @@ def main():
     directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'+study_partner.contextual_cta('search_helper')
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
+    # Search inside the hosted texts (scripts/text-search.js; the index is data/search/ from tools/build_text_search.py).
+    n_ed=sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))
+    ts=(head('Search the reading room','Search inside the texts','Find a word or phrase in the '+str(n_ed)+' editions hosted here. Put a phrase in quotation marks to find it exactly. Each result opens the book at that paragraph.')
+        +'<form class="ts-form" id="ts-form" role="search" action="/search-texts/" method="get"><label for="ts-q">Words or a phrase</label>'
+        +'<div class="toolbar"><input type="search" id="ts-q" name="q" maxlength="200" autocomplete="off" spellcheck="false"><button class="btn" type="submit">Search</button></div></form>'
+        +'<noscript><p class="callout">Searching inside the texts needs JavaScript. Without it, open a book and use your browser’s Find command, or browse the '+a('/search/','title and author directory')+'.</p></noscript>'
+        +'<p class="result-meta" id="ts-meta" role="status" aria-live="polite"></p><ol class="ts-list" id="ts-out"></ol><p id="ts-more-p" hidden><button class="btn ghost" type="button" id="ts-more">Show more</button></p>'
+        +'<details class="panel"><summary>How this search works</summary><p>The search runs in your browser. The site keeps a list of the paragraphs where each word appears; your search loads only the small parts of that list it needs, and each snippet is read from the hosted text file itself. Very common words (such as “the” and “of”) are not listed, but a phrase in quotation marks is still matched word for word. Nothing you type is sent to another site.</p>'
+        +'<p>To search titles, authors, and saints instead, use '+a('/search/','Search and browse')+'.</p></details>'
+        +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script>')
+    out['search-texts']=('Search inside the texts · Bibliotheca Catholica','Search the full text of every edition hosted at Bibliotheca Catholica for a word or phrase, with a snippet and a link to the exact paragraph.',
+                         crumb_html(('Search and browse','search/'),('Search inside the texts',''))+ts,[crumbs(('Search and browse','search/'),('Search inside the texts','search-texts/'))])
+    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions.</p><h2>Selected reading editions</h2>',1)
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
     extra_pages=ROOT/'tools/static_extra.json'
     if extra_pages.exists():

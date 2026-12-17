@@ -322,6 +322,8 @@ function read(render,id,editionId,part,anchor){
   if(gaOnce('open_text',w.id+'/'+e.id)){gaReset('open_text');gaOnce('open_text',w.id+'/'+e.id);gaReset('reader_section');track('open_text',{work_id:w.id,edition_id:e.id,text_source:'hosted'})}
   if(gaOnce('reader_section',w.id+'/'+e.id+'/'+page))track('reader_section',{work_id:w.id,edition_id:e.id,section_index:page,sections_total:total});
   if(window.BCReader)window.BCReader.enhance({w:w,e:e,blocks:blocks,size:size,total:total,page:page,base:base,headings:headings,anchor:anchor});
+  // Paragraph links and citations (scripts/cite.js): one small control per paragraph; the reading-p-N anchors are unchanged.
+  if(window.BCCite)window.BCCite.reader(document.getElementById('reading-text'),w,e);
   if(part==='find'){
     var input=document.getElementById('reader-term');
     input.closest('details').open=true;

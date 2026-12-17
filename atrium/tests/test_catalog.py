@@ -83,6 +83,28 @@ class Catalog(unittest.TestCase):
         for old in ('w-confessions', 'a-thomas-aquinas', 'd-1839', 'app0', 'app3', 'book0'):
             self.assertIn(old, self.legacy)
 
+    def test_liturgical_texts_from_lectionarium(self):
+        books = [w for w in self.cat['works'] if w['source'] == 'lect']
+        self.assertGreaterEqual(len(books), 20)
+        for w in books:
+            self.assertEqual(w['kind'], 'liturgy')
+            self.assertIn('Y', w['collections'])
+            self.assertFalse(w['title'].startswith('http'), w['id'])
+            e = w['editions'][0]
+            self.assertTrue(e['source'].startswith('https://') and e['rights']['statement'])
+
+    def test_search_index_matches_the_catalog(self):
+        meta_path = os.path.join(DATA, 'search', 'meta.json')
+        if not os.path.exists(meta_path):
+            self.skipTest('the search index is built by tools/build_search.py')
+        meta = load('search/meta.json')
+        hosted = {e['id']: e['text']['sha256'] for w in self.cat['works'] for e in w['editions'] if e['rights']['hosting'] == 'hosted'}
+        self.assertEqual(dict(zip(meta['editions'], meta['sha256'])), hosted, 'rebuild the search index after the hosted texts change')
+        for word in ('grace', 'church', 'faith', 'sin'):
+            self.assertNotIn(word, meta['stop'])
+            shard = load(f'search/{word[:2]}.json')
+            self.assertIn(word, shard, f'{word} must be searchable')
+
     def test_database_builds(self):
         db_path = os.path.join(ATRIUM, 'build', 'atrium.db')
         if not os.path.exists(db_path):

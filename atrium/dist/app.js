@@ -4,7 +4,9 @@
 //   #/hall  #/dashboard  #/credits  #/assessment
 // Old prototype addresses (#w-confessions, #a-thomas-aquinas, #d-1839, #app0 …) are redirected through data/legacy.json.
 import { D, esc, enc, fold, load, loadStatus, mine, personGroup, resolveLegacy, search, store, worksOfPerson } from './app/data.js';
-import { citation, findEdition, notesMarkdown, renderReader } from './app/reader.js';
+import { citation, findEdition, notesBlocks, notesMarkdown, renderReader } from './app/reader.js';
+import { docx } from './app/docx.js';
+import { fullText, passages } from './app/search.js';
 
 const main = document.getElementById('main');
 const q = document.getElementById('q');
@@ -217,7 +219,7 @@ function viewLibrary(tab) {
   }
   if (tab === 'notes') {
     const n = mine.notes();
-    body = n.length ? `<p><button class="btn" id="exportmd">Export notes as Markdown</button></p><ul class="notes">${n.map(x => { const f = findEdition(x.edition); return `<li class="note"><blockquote>${esc(x.quote)}</blockquote>${x.note ? `<p>${esc(x.note)}</p>` : ''}<p class="small">${f ? `<a href="#/read/${enc(x.edition)}/${x.section}">${esc(f.work.title)}, section ${x.section + 1}</a>` : esc(x.edition)} · ${new Date(x.at).toLocaleDateString()}</p></li>`; }).join('')}</ul>` : '<p class="empty">Select words in any text you are reading and choose Note.</p>';
+    body = n.length ? `<p><button class="btn" id="exportmd">Export as Markdown</button> <button class="btn" id="exportdocx">Export as Word (.docx)</button></p><ul class="notes">${n.map(x => { const f = findEdition(x.edition); return `<li class="note"><blockquote>${esc(x.quote)}</blockquote>${x.note ? `<p>${esc(x.note)}</p>` : ''}<p class="small">${f ? `<a href="#/read/${enc(x.edition)}/${x.section}">${esc(f.work.title)}, section ${x.section + 1}</a>` : esc(x.edition)} · ${new Date(x.at).toLocaleDateString()}</p></li>`; }).join('')}</ul>` : '<p class="empty">Select words in any text you are reading and choose Note.</p>';
   }
   if (tab === 'lists') {
     const L = mine.lists();
@@ -231,24 +233,27 @@ function viewLibrary(tab) {
     <nav class="tabs">${tabs.map(([k, v]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/library/${k}">${v}</a>`).join('')}</nav>${body}`);
   const ex = document.getElementById('exportmd');
   if (ex) ex.addEventListener('click', () => download('atrium-notes.md', notesMarkdown(), 'text/markdown'));
+  const exd = document.getElementById('exportdocx');
+  if (exd) exd.addEventListener('click', () => downloadBlob('atrium-notes.docx', docx(notesBlocks(), 'Notes from Atrium')));
   const ch = document.getElementById('clearh');
   if (ch) ch.addEventListener('click', () => { store.set('history', []); viewLibrary('history'); });
   document.querySelectorAll('[data-dl]').forEach(b => b.addEventListener('click', () => { mine.saveLists(mine.lists().filter(l => l.id !== b.dataset.dl)); viewLibrary('lists'); }));
 }
 
-function download(name, text, type) {
+function download(name, text, type) { downloadBlob(name, new Blob([text], { type })); }
+function downloadBlob(name, blob) {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.href = URL.createObjectURL(blob);
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
-async function viewRead(edId, section) {
+async function viewRead(edId, section, focus) {
   navOn('works');
   const f = findEdition(edId);
   document.title = (f ? f.work.title : 'Reader') + ' · Atrium';
   main.innerHTML = '<div id="reader"></div>';
-  await renderReader(document.getElementById('reader'), edId, section);
+  await renderReader(document.getElementById('reader'), edId, section, {}, focus);
 }
 
 async function viewDesk() {
@@ -257,6 +262,7 @@ async function viewDesk() {
   const d = mine.desk();
   const opts = sel => `<option value="">Choose a text…</option>` + hosted.map(([id, t]) => `<option value="${esc(id)}" ${sel === id ? 'selected' : ''}>${esc(t)}</option>`).join('');
   page('Research Desk', `<h1 class="title">Research Desk</h1><p class="lede">Two texts side by side, each keeping its own place. The desk is saved on this device and reopens as you left it.</p>
+    <p class="filter"><label><input type="checkbox" id="dlink" ${d.linked ? 'checked' : ''}> Keep the two texts at the same place</label><span class="small">Moving one text moves the other to the matching section: the same section when both texts have the same number, otherwise the same proportion of the way through.</span></p>
     <div class="desk"><section><select id="dl" aria-label="Left text">${opts(d.left)}</select><div id="pl"></div></section>
     <section><select id="dr" aria-label="Right text">${opts(d.right)}</select><div id="pr"></div></section></div>`);
   const open = async (side, id, sec) => {
@@ -267,19 +273,71 @@ async function viewDesk() {
   for (const side of ['left', 'right']) {
     document.getElementById(side === 'left' ? 'dl' : 'dr').addEventListener('change', ev => { const x = mine.desk(); x[side] = ev.target.value || null; mine.saveDesk(x); open(side, x[side]); });
   }
+  document.getElementById('dlink').addEventListener('change', ev => { const x = mine.desk(); x.linked = ev.target.checked; mine.saveDesk(x); });
   const pos = deskPos;
+  if (d.linked && pos.moved && d.left && d.right) {
+    const other = pos.moved === 'left' ? 'right' : 'left';
+    const pr = mine.progress(), a = pr[d[pos.moved]], b = pr[d[other]];
+    const k = Number(pos[pos.moved] ?? (a ? a.section : 0));
+    if (a && b) pos[other] = a.of === b.of ? k : Math.round(k * (b.of - 1) / Math.max(1, a.of - 1));
+  }
+  pos.moved = null;
   await Promise.all([open('left', d.left, pos.left), open('right', d.right, pos.right)]);
 }
-const deskPos = { left: undefined, right: undefined };
+const deskPos = { left: undefined, right: undefined, moved: null };
 
-function viewSearch(qs) {
+function viewSearch(qs, tab) {
   const r = search(qs);
   q.value = qs;
-  page('Search', `<h1 class="title">Search</h1><p class="lede">${r.works.length} works, ${r.persons.length} authors and ${r.passages.length} passages for “${esc(qs)}”. Searching inside the texts themselves is in the reader for now; full-text search across all texts is phase III of the plan.</p>
+  tab = tab || 'catalog';
+  const tabs = `<nav class="tabs"><a class="tab ${tab === 'catalog' ? 'on' : ''}" href="#/search/${enc(qs)}">In the catalog</a><a class="tab ${tab === 'texts' ? 'on' : ''}" href="#/search/${enc(qs)}/texts">Inside the texts</a></nav>`;
+  if (tab === 'texts') return viewSearchTexts(qs, tabs);
+  page('Search', `<h1 class="title">Search</h1>${tabs}<p class="lede">${r.works.length} works, ${r.persons.length} authors and ${r.passages.length} passages for “${esc(qs)}”. <a href="#/search/${enc(qs)}/texts">Search inside the ${D.cat.works.filter(w => w.hosted.length).length} texts</a> as well.</p>
     ${r.works.length ? `<h2 class="rule">Works</h2>${more(r.works, workRow, 20)}` : ''}
     ${r.persons.length ? `<h2 class="rule">Authors</h2>${more(r.persons, personRow, 20)}` : ''}
     ${r.passages.length ? `<h2 class="rule">Passages</h2>${more(r.passages, p => `<li class="rec"><a href="#/passage/${enc(p[0])}"><span class="t">${esc(p[1])}</span><span class="m">${esc(p[0])}${p[3] ? ' · ' + esc(p[3]) : ''}</span></a>${mark(p[0])}</li>`, 30)}` : ''}
-    ${!r.works.length && !r.persons.length && !r.passages.length ? '<p class="empty">Nothing matches. Try fewer words.</p>' : ''}`);
+    ${!r.works.length && !r.persons.length && !r.passages.length ? '<p class="empty">Nothing matches in the catalog. Try fewer words, or search inside the texts.</p>' : ''}`);
+}
+
+function hilite(text, words) {
+  const stems = words.map(w => w.replace('*', '')).filter(Boolean);
+  const re = stems.length ? new RegExp('\\b(' + stems.map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')[a-z]*', 'gi') : null;
+  // a window of about 600 characters around the first match, so long paragraphs show where the words are
+  let s = text;
+  if (text.length > 700 && re) {
+    const m = text.search(re);
+    const at = Math.max(0, (m < 0 ? 0 : m) - 200);
+    s = (at ? '…' : '') + text.slice(at, at + 600) + (at + 600 < text.length ? '…' : '');
+  }
+  const h = esc(s);
+  return re ? h.replace(re, '<mark>$&</mark>') : h;
+}
+
+async function viewSearchTexts(qs, tabs) {
+  page('Search inside the texts', `<h1 class="title">Search</h1>${tabs}<p class="loading">Searching the index…</p>`);
+  let res;
+  try { res = await fullText(qs); }
+  catch (e) { main.insertAdjacentHTML('beforeend', `<p class="empty">${esc(e.message)}</p>`); return; }
+  const n = res.editions.length;
+  const note = [res.ignored.length ? `Not searched (too common to help): ${res.ignored.map(esc).join(', ')}.` : '', 'Words of three letters or more; end a word with * to match its beginning; put a phrase in quotes.'].filter(Boolean).join(' ');
+  main.innerHTML = `<h1 class="title">Search</h1>${tabs}
+    <p class="lede">${n ? `${n} ${n === 1 ? 'text holds' : 'texts hold'} ${res.ignored.length ? 'every searched word' : 'every word'} of “${esc(qs)}”, in ${res.blocks} ${res.blocks === 1 ? 'place' : 'places'}.` : `No hosted text holds ${res.ignored.length ? 'every searched word' : 'every word'} of “${esc(qs)}”.`}</p>
+    <p class="small">${note} Passages are read from the texts themselves, each checked against its checksum.</p>
+    <ol class="hits">${res.editions.map((e, i) => `<li class="hit" data-ed="${esc(e.id)}"><h3><a href="#/work/${enc(e.found.work.id)}">${esc(e.found.work.title)}</a></h3>
+      <p class="m">${esc(e.found.work.author || '')} · ${esc(e.found.edition.label)} · ${e.firsts.length} ${e.firsts.length === 1 ? 'block' : 'blocks'} of ${res.block} paragraphs</p>
+      <div class="found">${i < 5 ? '<p class="loading">Finding the passages…</p>' : '<button class="btn" data-find>Show the passages</button>'}</div></li>`).join('')}</ol>`;
+  const show = async li => {
+    const e = res.editions.find(x => x.id === li.dataset.ed);
+    const box = li.querySelector('.found');
+    box.innerHTML = '<p class="loading">Finding the passages…</p>';
+    try {
+      const p = await passages(res, e);
+      box.innerHTML = p.list.length ? `<ul class="snips">${p.list.map(x => `<li><a href="#/read/${enc(e.id)}/0/g${x.g}">${hilite(x.text, res.used)}</a><span class="small"> paragraph ${x.g + 1}</span></li>`).join('')}</ul>${p.verified ? '' : '<p class="small">This copy did not match the catalog checksum.</p>'}`
+        : '<p class="small">The words are in this text, but not together in one paragraph.</p>';
+    } catch (err) { box.innerHTML = `<p class="small">The text could not be loaded (${esc(err.message)}).</p>`; }
+  };
+  main.querySelectorAll('.hit').forEach((li, i) => { if (i < 5) show(li); });
+  main.addEventListener('click', ev => { const b = ev.target.closest('[data-find]'); if (b) show(b.closest('.hit')); });
 }
 
 function viewPassage(id) {
@@ -379,10 +437,10 @@ async function route() {
     else if (kind === 'person') viewPerson(a);
     else if (kind === 'works') viewWorks();
     else if (kind === 'work') viewWork(a);
-    else if (kind === 'read') await viewRead(a, b);
-    else if (kind === 'desk') { if (a === 'left' || a === 'right') deskPos[a] = b; await viewDesk(); }
+    else if (kind === 'read') await viewRead(a, b, rest[2]);
+    else if (kind === 'desk') { if (a === 'left' || a === 'right') { deskPos[a] = b; deskPos.moved = a; } await viewDesk(); }
     else if (kind === 'library') viewLibrary(a);
-    else if (kind === 'search') viewSearch(rest.map(decodeURIComponent).join('/'));
+    else if (kind === 'search') { const texts = rest[rest.length - 1] === 'texts'; await viewSearch(decodeURIComponent(texts ? rest.slice(0, -1).join('/') : rest.join('/')), texts ? 'texts' : 'catalog'); }
     else if (kind === 'passage') viewPassage(a);
     else if (kind === 'tradition') viewTradition(a);
     else if (kind === 'app') viewApp(a);

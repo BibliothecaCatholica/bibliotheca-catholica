@@ -88,6 +88,16 @@ ERA = {'apostolic': 'B', 'ante-nicene': 'C', 'post-nicene': 'C', 'desert': 'C', 
        '19th-century': 'X', '20th-century': 'X'}
 
 
+# Lectionarium file prefix -> (tradition as described, collections beyond Y)
+LECT_TRADITION = {
+    'bcp1784': ('Methodist (Wesley)', []), 'bcp': ('Anglican', ['J']), 'dayhours': ('Anglican', ['J']), 'lutheran': ('Lutheran', ['H']),
+    'byz': ('Eastern Orthodox', ['T']), 'coptic': ('Coptic Orthodox', ['U']), 'eastsyriac': ('Church of the East (East Syriac)', []),
+    'mercersburg': ('German Reformed (Mercersburg)', ['I']), 'rca1882': ('Reformed Church in America', ['I']),
+    'ambrosian': ('Catholic, Ambrosian rite', []), 'ordo': ('Catholic, Roman and other Latin uses', []), 'votive': ('Catholic, Roman rite', []),
+    'monastic': ('Catholic, monastic office', []),
+}
+
+
 def place(w):
     """Collections for a work, each with the rule that placed it."""
     out = {}
@@ -99,6 +109,8 @@ def place(w):
         out['D'] = 'conciliar-text'
     if w['kind'] == 'liturgy' or w.get('category') == 'Liturgy':
         out['Y'] = 'kind-liturgy'
+    for code in w.get('lectCollections', []):
+        out[code] = 'lect-tradition'
     if w.get('category') == 'Philosophy':
         out['Z'] = 'bc-category-philosophy'
     if w.get('category') in ('Spiritual life', 'Monastic life'):
@@ -248,28 +260,40 @@ def from_lect(path, cat, inv):
     cat['traditions'] = [{'id': 'lect:tradition/' + t['id'], 'name': t['name'], 'family': t.get('family'), 'parent': ('lect:tradition/' + t['parent']) if t.get('parent') else None,
                           'kind': t.get('kind'), 'selfDescription': t.get('self_description'), 'alsoCalled': t.get('also_called', []),
                           'url': 'https://jcalepos146.github.io/LECTIONARIUM/#/t/' + t['id']} for t in trad]
-    books = 0
+    books, skipped = 0, []
     for f in sorted(os.listdir(os.path.join(path, 'data'))):
-        if not f.endswith('.json'):
+        if not f.endswith('.json') or f in ('traditions.json', 'text-sources.json'):
             continue
         try:
             dd = read(os.path.join(path, 'data', f))
         except Exception:
+            inv['problems'].append(f'lect data/{f}: not valid JSON')
             continue
-        meta = dd if isinstance(dd, dict) else {}
-        title = meta.get('title') or meta.get('name')
-        src = meta.get('source') or meta.get('sources')
-        if not title or not src:
+        src = dd.get('source') if isinstance(dd, dict) else None
+        if not src:
+            skipped.append(f)
             continue
+        stem = f[:-5]
+        if isinstance(src, dict):
+            title, url, note = src.get('title') or stem, src.get('url') or src.get('repository'), src.get('note') or src.get('licence') or ''
+        else:
+            title = re.split(r'\.\s+(?:Public domain|Text|Read|Transcribed)|;\s', src)[0].strip().rstrip('.')
+            m = re.search(r'https://\S+', src)
+            url, note = dd.get('url') or (m.group(0).rstrip(').,') if m else None), src
+        if url and not url.startswith('https://'):
+            url = None
+        if title.startswith('http'):   # the source record is only a link: name the text by its file and the link's project
+            title = stem.replace('-', ' ').capitalize() + ' (data from ' + re.sub(r'^https?://(www\.)?(github\.com/)?', '', title).split('/')[-1] + ')'
+        trad, codes = LECT_TRADITION.get(next((k for k in LECT_TRADITION if stem.startswith(k)), ''), ('', []))
         books += 1
-        wid = 'lect:book/' + f[:-5]
-        url = src if isinstance(src, str) else (src[0].get('url') if isinstance(src, list) and src and isinstance(src[0], dict) else None)
-        cat['works'][wid] = {'id': wid, 'source': 'lect', 'title': str(title), 'kind': 'liturgy', 'authority': 'liturgical', 'personIds': [],
-                             'author': None, 'category': 'Liturgy', 'description': str(meta.get('about') or meta.get('description') or '')[:400],
-                             'editions': [{'id': wid.replace('book', 'edition'), 'label': 'Source', 'source': url,
-                                           'rights': {'basis': 'link-only', 'hosting': 'link', 'statement': 'As recorded in Lectionarium.', 'decidedBy': 'lect'}}] if isinstance(url, str) and url.startswith('https://') else [],
+        wid = 'lect:book/' + stem
+        cat['works'][wid] = {'id': wid, 'source': 'lect', 'title': title[:200], 'kind': 'liturgy', 'authority': 'liturgical', 'personIds': [],
+                             'author': None, 'category': 'Liturgy', 'tradition': trad, 'year': year_of(title), 'lectCollections': codes,
+                             'description': f'Liturgical text used by Lectionarium ({f}). Its source as Lectionarium records it: {note[:300]}',
+                             'editions': [{'id': 'lect:edition/' + stem, 'label': 'Source of the Lectionarium text', 'source': url or 'https://github.com/jcalepos146/LECTIONARIUM/blob/main/data/' + f,
+                                           'rights': {'basis': 'link-only', 'hosting': 'link', 'statement': str(dd.get('rights') or 'As recorded in Lectionarium: ' + note[:200]), 'decidedBy': 'lect'}}],
                              'links': {'lect': 'https://jcalepos146.github.io/LECTIONARIUM/'}}
-    inv['sources']['lect'] = {'traditions': len(trad), 'liturgicalBooksWithSourceRecord': books}
+    inv['sources']['lect'] = {'traditions': len(trad), 'liturgicalTexts': books, 'filesWithoutSourceRecord': len(skipped)}
 
 
 def from_fig(path, cat, inv, passages):

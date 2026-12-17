@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Browser check for the Advent reading plan (docs/ADVENT-LAUNCH.md, Implementation/QA).
+/* Browser check for the Advent reading plan (ADVENT-LAUNCH.md in the private bibliotheca-ops repository, site-notes/docs/, Implementation/QA).
  * Not part of CI or `npm run validate`; it needs Playwright with Chromium installed.
  *
  *   python3 tools/serve.py &                      # local copy at http://127.0.0.1:4173

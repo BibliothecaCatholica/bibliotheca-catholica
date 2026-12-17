@@ -1,6 +1,6 @@
 # Reading lists and edition guide
 
-> Dated implementation details and counts below describe their recorded release. Use [CENTRAL](../CENTRAL.md) for current work, [OPERATIONS](OPERATIONS.md) for validation, and the maintained data/code for current counts. Existing content and rights restrictions still apply.
+> Dated implementation details and counts below describe their recorded release. Use `CENTRAL.md` (private `bibliotheca-ops` repository, `site-notes/`) for current work, [OPERATIONS](OPERATIONS.md) for validation, and the maintained data/code for current counts. Existing content and rights restrictions still apply.
 
 The reading-list landing page offers paths rather than rendering every recommendation. Each path has a suggested starting point, book search, and reading-access filters. Church Fathers, Church Documents, and Related Christian Voices reuse source-checked catalog records. Lewis is identified as Anglican, with references rather than hosted texts.
 

@@ -1,6 +1,6 @@
 # Design rules
 
-The site is a calm reading library: few choices on a screen, type doing the work, light used as a signal, and the engravings and portraits as the only decoration. One system covers every page and both themes. The owner's full design sweep of December 10, 2026 replaced the earlier pass-by-pass rules with this description and may change any design rule here, in markup, generators, scripts, CSS, interface copy, and the tests that pin the old look. Content is outside it: hosted words, rights facts and source records, required credits and disclosures, URLs, reader data, analytics, and accessibility do not change. Per-page status is in [design-audit.md](design-audit.md).
+The site is a calm reading library: few choices on a screen, type doing the work, light used as a signal, and the engravings and portraits as the only decoration. One system covers every page and both themes. The owner's full design sweep of December 10, 2026 replaced the earlier pass-by-pass rules with this description and may change any design rule here, in markup, generators, scripts, CSS, interface copy, and the tests that pin the old look. Content is outside it: hosted words, rights facts and source records, required credits and disclosures, URLs, reader data, analytics, and accessibility do not change. Per-page status is in `design-audit.md` (private `bibliotheca-ops` repository, `site-notes/docs/`).
 
 ## Shape and light
 

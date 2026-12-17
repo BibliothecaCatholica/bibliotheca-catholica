@@ -1,6 +1,6 @@
 # Hosted editions: how we prepare and present the books
 
-Read this before any task that touches a hosted book: its text, reader, chapter pages, EPUB, cover, or work page. It describes the process proved on Orthodoxy (PR #24, November 2026) and the presentation the owner wants for every hosted edition. The editorial assessment of the 64 hosted editions, and the procedure for substantive corrections, are in [HOSTED-TEXT-QUALITY.md](HOSTED-TEXT-QUALITY.md). Visual rules are in [DESIGN.md](DESIGN.md). Hosting and rights rules are in [PROJECT-RULES.md](PROJECT-RULES.md). Status and approvals are in [CENTRAL.md](../CENTRAL.md).
+Read this before any task that touches a hosted book: its text, reader, chapter pages, EPUB, cover, or work page. It describes the process proved on Orthodoxy (PR #24, November 2026) and the presentation the owner wants for every hosted edition. The editorial assessment of the 64 hosted editions, and the procedure for substantive corrections, are in [HOSTED-TEXT-QUALITY.md](HOSTED-TEXT-QUALITY.md). Visual rules are in [DESIGN.md](DESIGN.md). Hosting and rights rules are in [PROJECT-RULES.md](PROJECT-RULES.md). Status and approvals are in `CENTRAL.md` (private `bibliotheca-ops` repository, `site-notes/`).
 
 ## The goal
 

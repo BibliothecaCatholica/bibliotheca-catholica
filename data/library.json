@@ -1740,8 +1740,28 @@
       "date": "1265–1274 (this translation 1911–1925)",
       "editions": [
         {
+          "id": "pg-17611-r2",
+          "label": "Bibliotheca Catholica edition (London: R. & T. Washbourne; Burns Oates & Washbourne, 1922)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-17611-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Fathers of the English Dominican Province"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-17",
+          "note": "The First Part of the Summa in the English Dominican translation (first printed 1911 to 1925; second and revised edition from 1920). A sample check on 2026-11-09 against pre-1931 printings at the Internet Archive (first printings of 1915 and 1916 and the second and revised edition of the 1920s) found that the article text matches, with no 1947 introduction, synopsis, or index. The phrase “From the Complete American Edition” in Gutenberg's catalog title is a provenance note only. Question and article numbers were added by the transcriber. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Summa Theologica, Part I (Prima Pars) From the Complete American Edition",
+          "access": "full-text",
+          "text": "data/texts/pg-17611-r2.txt",
+          "sha256": "0ab70a9734009793ac3b0ebfcb484d5200a01a3d81f970d8e0ea3006806f65f9",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. & T. Washbourne; Burns Oates & Washbourne, 1922)"
+        },
+        {
           "id": "pg-17611",
-          "label": "Project Gutenberg #17611, First Part (Prima Pars)",
+          "label": "Project Gutenberg #17611, First Part (Prima Pars) (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/17611",
           "language": "English",
           "contributors": [
@@ -1758,7 +1778,11 @@
           "access": "full-text",
           "text": "data/texts/pg-17611.txt",
           "sha256": "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from Project Gutenberg #17611 and checked against the printing (London: R. & T. Washbourne; Burns Oates & Washbourne, 1922)"
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "pg-17611-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "pg-17897",

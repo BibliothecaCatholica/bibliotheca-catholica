@@ -685,6 +685,21 @@
     "indented line": 32
    }
   },
+  "pg-17611-r2": {
+   "work": "Summa Theologiae",
+   "multiLineBlocks": 6149,
+   "reflowed": 5733,
+   "kept": 416,
+   "share": 0.932,
+   "emphasisSpans": 1589,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 131,
+    "indented line": 6,
+    "run of spaces": 1,
+    "short line": 278
+   }
+  },
   "pg-17611": {
    "work": "Summa Theologiae",
    "multiLineBlocks": 6150,
@@ -2536,24 +2551,32 @@
  },
  "spotCheck": [
   {
-   "edition": "fp-20170322",
-   "block": 543
-  },
-  {
    "edition": "pg-1695",
    "block": 850
   },
   {
-   "edition": "pg-18755",
-   "block": 1349
+   "edition": "pg-17897",
+   "block": 3435
+  },
+  {
+   "edition": "pg-17897",
+   "block": 4825
   },
   {
    "edition": "pg-18755",
-   "block": 3003
+   "block": 4951
   },
   {
    "edition": "pg-18755",
-   "block": 4408
+   "block": 7225
+  },
+  {
+   "edition": "pg-18755",
+   "block": 8713
+  },
+  {
+   "edition": "pg-19094",
+   "block": 540
   },
   {
    "edition": "pg-19690",
@@ -2561,27 +2584,19 @@
   },
   {
    "edition": "pg-19950",
-   "block": 635
-  },
-  {
-   "edition": "pg-19950",
-   "block": 2891
-  },
-  {
-   "edition": "pg-19950",
-   "block": 4301
-  },
-  {
-   "edition": "pg-20450",
-   "block": 410
+   "block": 5073
   },
   {
    "edition": "pg-27250",
-   "block": 164
+   "block": 81
   },
   {
    "edition": "pg-35155-r2",
    "block": 1814
+  },
+  {
+   "edition": "pg-38326",
+   "block": 111
   },
   {
    "edition": "pg-5265",
@@ -2592,12 +2607,16 @@
    "block": 1104
   },
   {
-   "edition": "pg-59239",
-   "block": 648
+   "edition": "pg-60164",
+   "block": 386
   },
   {
-   "edition": "pg-7403",
-   "block": 210
+   "edition": "pg-62254",
+   "block": 591
+  },
+  {
+   "edition": "pg-6367-r2",
+   "block": 193
   },
   {
    "edition": "pg-8120",
@@ -2608,12 +2627,8 @@
    "block": 1895
   },
   {
-   "edition": "pg-9656",
-   "block": 214
-  },
-  {
-   "edition": "pga-0900441",
-   "block": 59
+   "edition": "pga-0500731",
+   "block": 17
   }
  ]
 }

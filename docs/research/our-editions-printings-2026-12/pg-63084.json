@@ -2,7 +2,7 @@
  "edition": "pg-63084",
  "title": "Saint Francis of Assisi",
  "checked": "2026-12-13",
- "status": "year not confirmed",
+ "status": "accepted",
  "agreement": 0.9847,
  "agreementHyphensJoined": 0.9894,
  "sourceWords": 44389,
@@ -16,8 +16,14 @@
   }
  ],
  "editionEvidence": {
-  "printing": "London; Toronto: Hodder and Stoughton Ltd., no year printed. People's Library. No year on the title page or the imprint pages read.",
+  "printing": "London; Toronto: Hodder and Stoughton Ltd., People's Library edition, undated on the page; catalogued 1923 (archive.org date 1923, LCCN 24001666). The work was first published in 1923.",
   "rightsBasis": "pd-date",
-  "checked": "2026-12-13"
+  "checked": "2026-12-17"
+ },
+ "statusBefore": "year not confirmed",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "catalogue",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
  }
 }

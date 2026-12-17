@@ -63,7 +63,7 @@ download the owner would have to approve. So the 2-of-3 check was OCR-2, `lfm3-v
 
 `σειγὴ` is already printed that way in the text, so it needed no fix and went into `verifiedWords`. Greek is now 13 of 16
 read (81%). The other three have no 2-of-3 reading and no proposed handFix. A draft editor's note for each, worded as asked and
-quoting the models exactly, is in `irenaeus-r2-footnotes.json` (the spec has no footnote key yet, so it is only a draft).
+quoting the models exactly, is in `disclosed-uncertain-drafts.json` (the spec has no footnote key yet, so it is only a draft).
 \*the exact `lfm3-vision` token on the line crop was `εὐαγηελίων`; the note quotes that.
 
 ### How the gate scores footnoted words (nothing changed)
@@ -77,3 +77,10 @@ To accept footnoted words as "disclosed uncertain" the scorer would need two cha
    read or left out of the Greek total in `script_report`; and
 2. editor's-note text left out of the count, so the quoted readings are not scored as unread Greek.
 The rule question is whether a disclosed word counts as read. Today the gate says unread words "stay flagged", and these would be.
+
+### Disclosed-uncertain drafts (owner approval, December 16, 2026)
+The owner approved counting a word as read when the edition prints a footnote quoting the differing readings. The scorer rule is
+on branch `feat/gate-disclosed-uncertain`, separate from this one. `disclosed-uncertain-drafts.json` holds the `disclosedUncertain`
+entries and the exact note to print for Irenaeus's three words (ids d1 to d3) and Furfey's five unagreed tokens (d1 to d5), for the
+`-r2` specs. The old `irenaeus-r2-footnotes.json` (notes without ids) is replaced by it. Nothing is built, so this branch's
+records have no `disclosedUncertain` field yet.

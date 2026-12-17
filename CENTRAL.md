@@ -51,13 +51,10 @@ Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRA
 
 - `pg-17611-r2` (95.3% with hyphens rejoined; the import test takes the better of the two scores). `build_summa.py` and the Summa tests follow the new id; Part I's source line links the edition record. The pinned About note still says "from the Project Gutenberg e-text" (owner wording). Parts II and III still Gutenberg.
 
-### 2026-12-14, Claude (Claude Code): second pass, 10 more own editions (branch `claude/strip-gutenberg-pass2`)
+### 2026-12-17, Claude (Claude Code): pg-18482 own edition, Gutenberg links off our editions (branch `claude/strip-gutenberg-18482`)
 
-- Same tool on 10 editions with no structure, EPUB or PDF (pg-70790, 1004, 78085, 45304, 46947, 45604, 48395, 22112, 7165, 70690), so no redirects or R2 work. Left: Summa Part I (pg-17611, wired into Summa tooling and tests), Orthodoxy (scan-bound formatting), pg-18482 (body names Gutenberg), the Confessions.
+- `strip_gutenberg.py` also drops a leading "E-text prepared by" credit and the "Note: Project Gutenberg also has an HTML version" paragraph. Still on Gutenberg: Summa I (Summa tooling), Orthodoxy (scan-bound formatting), the Confessions (Latin pairing).
 
-### 2026-12-14, Claude (Claude Code): our own editions of 25 Gutenberg texts (branch `claude/strip-gutenberg-editions`)
-
-- `tools/strip_gutenberg.py` makes `pg-N-r2`: our preamble, the original body (a credit or closing line naming Gutenberg is dropped and logged), no Gutenberg header or licence, a new notice kind (`BC_NOTICE`), the printing from the home-PC run record. The old edition is retired and kept. EPUBs (R2 and `/downloads`), covers, redirects and 13 PDFs rebuilt. Not done: the 13 HTML-mode and scan-formatted Gutenberg editions (Orthodoxy, Summa, Newman volumes), the Confessions (its Latin pairing is built from the Gutenberg text), and 18 with no named printing.
 ## Open items
 
 - Parked items, owners, and next steps: [HOLDS.md](HOLDS.md).

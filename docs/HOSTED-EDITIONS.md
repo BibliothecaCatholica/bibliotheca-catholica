@@ -210,7 +210,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-48395-r2 | The Lives of the Saints: March | 81% | · | · | yes | · |
 | pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
-| pg-18482 | The Most Ancient Lives of Saint Patrick | 84% | · | · | yes | · |
+| pg-18482-r2 | The Most Ancient Lives of Saint Patrick | 84% | · | · | yes | · |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
 | pg-20058 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |
 | pg-13468 | The New Jerusalem | 68% | map | yes | yes | yes |

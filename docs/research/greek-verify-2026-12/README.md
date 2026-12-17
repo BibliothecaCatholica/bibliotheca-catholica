@@ -47,3 +47,33 @@ every other book to pass, and Gregory and Furfey now pass. `tests/test_transcrib
 `a1-vision-greek-greg`, `a1-vision-greek-iren`, `a0-vision-greek-iren2` (single-word crops) and `a1-vision-greek-furf`, all
 vision-readings jobs on the GPU runner (peak 7.6 to 15.4 GB). The Furfey job's proof-image step failed on a missing `span`
 key after its accept stage had written `accepted.json`; the readings and accepted list are complete.
+
+## Irenaeus, second pass: a third reader, then footnotes (December 16, 2026)
+Readers available on the CPU: OCR-2 (its reading is in the text), the two vision models, Kraken (CATMuS Print, the only model
+here; its alphabet has Greek letters but it returned nothing usable on the italic Greek crops) and Tesseract. This machine's
+Tesseract has no Greek data (`deu eng fra ita lat osd`), so no Tesseract grc reading exists; getting `grc.traineddata` is a
+download the owner would have to approve. So the 2-of-3 check was OCR-2, `lfm3-vision` and `local-uncensored`.
+
+| Word | OCR-2 | lfm3-vision | local-uncensored | 2 of 3 exactly |
+|---|---|---|---|---|
+| σειγὴ (page 62) | σειγὴ | σευγη | σειγὴ | yes: OCR-2 and local-uncensored |
+| Αβήρπος | Αβήρπος | Aρρητος | Aῤῥήτος | no |
+| χρειστὸς | χρειστὸς | χρειστός | χρειστòs | no |
+| εὐαγγελῶν | εὐαγγελῶν | εὐαγγελίων\* | εὐαγγελίων | no (lfm3-vision read `εὐαγηελίων` on the line crop, `εἴαγελιωπ` on the word crop; local-uncensored read `εὐαγγελίων` both times) |
+
+`σειγὴ` is already printed that way in the text, so it needed no fix and went into `verifiedWords`. Greek is now 13 of 16
+read (81%). The other three have no 2-of-3 reading and no proposed handFix. A draft editor's note for each, worded as asked and
+quoting the models exactly, is in `irenaeus-r2-footnotes.json` (the spec has no footnote key yet, so it is only a draft).
+\*the exact `lfm3-vision` token on the line crop was `εὐαγηελίων`; the note quotes that.
+
+### How the gate scores footnoted words (nothing changed)
+I scored the hosted text with the three notes inserted, on the CPU. A footnote does not help: the gate counts every Greek word
+in the text, and the three words stay unread (Greek 13 of 16 with or without a note). A note that quotes the two readings makes it
+worse, because the quoted readings are Greek words too and none is checked: Greek went to 22 words with 9 unread (59%).
+A note worded without Greek letters leaves the count at 3 unread.
+
+To accept footnoted words as "disclosed uncertain" the scorer would need two changes, which are the owner's to make:
+1. a way to mark a word as disclosed (an editor's-note marker right after it, or a `disclosedWords` list in the spec), counted
+   read or left out of the Greek total in `script_report`; and
+2. editor's-note text left out of the count, so the quoted readings are not scored as unread Greek.
+The rule question is whether a disclosed word counts as read. Today the gate says unread words "stay flagged", and these would be.

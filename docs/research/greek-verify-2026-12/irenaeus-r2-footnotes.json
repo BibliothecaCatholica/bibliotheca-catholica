@@ -1,0 +1,47 @@
+{
+  "note": "Draft for the Irenaeus -r2 spec, for the owner to review. Nothing here is built. Readings are copied exactly from the two local vision models (the line-crop run a1-vision-greek-iren); the word-crop run a0-vision-greek-iren2 is in readings.json. No reading of my own. The spec has no footnote key yet: this is the wording and the place for each.",
+  "agreedByTwoOfThree": [
+    {
+      "word": "σειγὴ",
+      "leaf": 62,
+      "readers": {
+        "OCR-2": "σειγὴ",
+        "local-uncensored": "σειγὴ",
+        "lfm3-vision": "σευγη"
+      },
+      "action": "already in the text; added to verifiedWords in the record, no text change"
+    }
+  ],
+  "footnotes": [
+    {
+      "leaf": 62,
+      "after": "Αβήρπος",
+      "readers": {
+        "OCR-2": "Αβήρπος",
+        "lfm3-vision": "Aρρητος",
+        "local-uncensored": "Aῤῥήτος"
+      },
+      "note": "[Editor’s note: Greek uncertain in the scan; the readings differ: Aρρητος / Aῤῥήτος.]"
+    },
+    {
+      "leaf": 62,
+      "after": "χρειστὸς",
+      "readers": {
+        "OCR-2": "χρειστὸς",
+        "lfm3-vision": "χρειστός",
+        "local-uncensored": "χρειστòs"
+      },
+      "note": "[Editor’s note: Greek uncertain in the scan; the readings differ: χρειστός / χρειστòs.]"
+    },
+    {
+      "leaf": 248,
+      "after": "εὐαγγελῶν",
+      "readers": {
+        "OCR-2": "εὐαγγελῶν",
+        "lfm3-vision": "εὐαγηελίων",
+        "local-uncensored": "εὐαγγελίων"
+      },
+      "note": "[Editor’s note: Greek uncertain in the scan; the readings differ: εὐαγηελίων / εὐαγγελίων.]"
+    }
+  ]
+}

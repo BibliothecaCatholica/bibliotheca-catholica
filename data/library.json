@@ -6792,8 +6792,24 @@
       "date": "1928",
       "editions": [
         {
+          "id": "ia-generallyspeakin00ches-r2-ocr2",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (second reading)",
+          "source": "https://archive.org/details/generallyspeakin00ches",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-17",
+          "note": "First published 1928. Transcribed by Bibliotheca Catholica from the scan of the 1929 printing: running heads and page numbers removed, words rejoined across line breaks, 290 OCR confusions repaired, and 137 paragraphs that keep a word the OCR could not read (99.6% of words read). Not a manual proofread. Corrected edition (November 17, 2026): replaces ia-generallyspeakin00ches. The scanned copy's library stamp was transcribed into the text 20 times, and 161 semicolons were read as the letter j. Second reading (December 17, 2026): re-read from the same scan so that the printed chapter headings are restored; replaces ia-generallyspeakin00ches-r2, which is kept as a retired edition. Still not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Generally Speaking",
+          "text": "data/texts/ia-generallyspeakin00ches-r2-ocr2.txt",
+          "sha256": "c51ca58c3fcb3e30aec8ccfc402ea827d9bf90259d63efdb2dee143818cdbfc5",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & Co., 1929) and corrected"
+        },
+        {
           "id": "ia-generallyspeakin00ches-r2",
-          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & Co., 1929), corrected (retired; replaced by the second reading)",
           "source": "https://archive.org/details/generallyspeakin00ches",
           "language": "English",
           "contributors": [],
@@ -6805,7 +6821,11 @@
           "sourceTitle": "Generally Speaking",
           "text": "data/texts/ia-generallyspeakin00ches-r2.txt",
           "sha256": "290683ac73ec108ffc0948bfcf5c6ab9e3638b45114c6fb5eb9d805ffe080038",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & Co., 1929) and corrected"
+          "retired": {
+            "date": "2026-12-17",
+            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-generallyspeakin00ches",
@@ -6823,7 +6843,7 @@
           "sha256": "98895c857d04b76e027c57c6868ee9d06939ea563fcd63665bf6f5fe1d7843b2",
           "retired": {
             "date": "2026-11-17",
-            "replacedBy": "ia-generallyspeakin00ches-r2",
+            "replacedBy": "ia-generallyspeakin00ches-r2-ocr2",
             "reason": "The scanned copy's library stamp was transcribed into the text 20 times, and 161 semicolons were read as the letter j. Kept so that earlier links and reader notes still open it."
           }
         }

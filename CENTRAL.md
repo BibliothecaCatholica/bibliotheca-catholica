@@ -47,6 +47,10 @@ As of December 10, 2026: `main` at `3af1557e83` (after #222):
 
 Newest first, 3 entries of at most 5 lines. Older entries: `git log -p -- CENTRAL.md`.
 
+### 2026-12-17, Claude (Claude Code): Orthodoxy own edition (branch `claude/strip-orthodoxy`)
+
+- `pg-130-r2`: the tool now shifts scan-verified `readerFormatting` by the block offset and proves the formatted blocks are unchanged; structure spec, tests, EPUB (R2), redirect and PDF follow. Block numbers moved by -4 (preamble and no PG header). Still on Gutenberg: the Confessions (Latin pairing).
+
 ### 2026-12-17, Claude (Claude Code): Summa Part I own edition (branch `claude/strip-summa-1`)
 
 - `pg-17611-r2` (95.3% with hyphens rejoined; the import test takes the better of the two scores). `build_summa.py` and the Summa tests follow the new id; Part I's source line links the edition record. The pinned About note still says "from the Project Gutenberg e-text" (owner wording). Parts II and III still Gutenberg.

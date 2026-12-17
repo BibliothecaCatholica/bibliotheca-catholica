@@ -61,25 +61,25 @@ process.stdout.write(JSON.stringify(blocks.map((b,i)=>c.render(edition,b,i,true)
         e['readerFormatting']['sha256'] = '0'*64
         with self.assertRaises(AssertionError):
             validate_formatting(e,self.blocks)
-        self.assertNotIn('class=',reading_block(e,self.blocks[93],93))
+        self.assertNotIn('class=',reading_block(e,self.blocks[89],89))
         e = copy.deepcopy(self.edition)
         e['readerFormatting']['emphasis'][0]['text'] = 'IF'
         with self.assertRaises(AssertionError):
             validate_formatting(e,self.blocks)
         for i,b in enumerate(self.blocks):
             h=reading_block(self.edition,b,i)
-            if not 77 <= i <= 110:
+            if not 73 <= i <= 106:
                 self.assertNotIn('class=',h)
-        verse=reading_block(self.edition,self.blocks[93],93)
+        verse=reading_block(self.edition,self.blocks[89],89)
         self.assertEqual(verse.count('class="verse-line"'),2)
         self.assertIn('<span class="verse-line">And dance\nupon',verse)
-        self.assertEqual(reading_block(self.edition,self.blocks[92],92).count('<em>if</em>'),2)
+        self.assertEqual(reading_block(self.edition,self.blocks[88],88).count('<em>if</em>'),2)
 
     def test_generated_chapter_keeps_complete_original_order(self):
         page=(ROOT/'work/orthodoxy/ch/04-the-ethics-of-elfland/index.html').read_text()
         article=page.split('<article class="reading-text',1)[1].split('>',1)[1].split('</article>',1)[0]
         parser=Text(article)
-        self.assertEqual(''.join(parser.parts),''.join(self.blocks[77:111]))
+        self.assertEqual(''.join(parser.parts),''.join(self.blocks[73:107]))
         self.assertEqual(article.count('<p'),34)
         self.assertIn('not a full manual proofread',page)
 

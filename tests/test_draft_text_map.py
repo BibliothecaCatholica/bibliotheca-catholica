@@ -40,7 +40,7 @@ class DraftTextMap(unittest.TestCase):
         spec, _ = D.draft('orthodoxy')
         ns = {}
         exec('W={' + D.render('orthodoxy', spec) + '}', ns)
-        self.assertEqual(ns['W']['orthodoxy']['edition'], 'pg-130')
+        self.assertEqual(ns['W']['orthodoxy']['edition'], 'pg-130-r2')
         self.assertTrue(all(len(p[0]) <= 60 for p in ns['W']['orthodoxy']['parts']))
 
 

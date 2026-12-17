@@ -25,11 +25,11 @@ class TextPages(unittest.TestCase):
         slim=json.loads(js[len('window.TEXT_PAGES='):].rstrip().rstrip(';'))
         for wid,d in TP.items():self.assertEqual([i[0] for i in slim[wid]['i']],[x['slug'] for x in d['items']])
     def test_orthodoxy_nine_chapters_on_the_hosted_130(self):
-        d=TP['orthodoxy'];self.assertEqual(d['edition'],'pg-130');self.assertEqual(d['kind'],'ch')
+        d=TP['orthodoxy'];self.assertEqual(d['edition'],'pg-130-r2');self.assertEqual(d['kind'],'ch')
         self.assertEqual([x['slug'] for x in d['items']],['01-introduction-in-defence-of-everything-else','02-the-maniac','03-the-suicide-of-thought','04-the-ethics-of-elfland','05-the-flag-of-the-world','06-the-paradoxes-of-christianity','07-the-eternal-revolution','08-the-romance-of-orthodoxy','09-authority-and-the-adventurer'])
         self.assertEqual([x['num'] for x in d['items']],['I','II','III','IV','V','VI','VII','VIII','IX'])
-        self.assertEqual([x['id'] for x in LIB['orthodoxy']['editions']],['pg-130'])  # no 1934 reprint is hosted or listed
-        e=next(x for x in LIB['orthodoxy']['editions'] if x['id']=='pg-130')
+        self.assertEqual([x['id'] for x in LIB['orthodoxy']['editions']],['pg-130-r2','pg-130'])  # no 1934 reprint is hosted or listed; the retired original follows
+        e=next(x for x in LIB['orthodoxy']['editions'] if x['id']=='pg-130-r2')
         self.assertEqual(hashlib.sha256((ROOT/e['text']).read_bytes()).hexdigest(),d['sha256'])
         B=BTP.split_text((ROOT/e['text']).read_text(encoding='utf-8'))
         for x,(_,_,title,head,first,last) in zip(d['items'],BTP.TP.WORKS['orthodoxy']['parts']):
@@ -38,7 +38,7 @@ class TextPages(unittest.TestCase):
             self.assertTrue(BTP.norm(B[x['end']]).endswith(BTP.norm(last)),title)
         # chapters tile the body: each ends right before the next heading, the last right before the END marker
         for a,b in zip(d['items'],d['items'][1:]):self.assertEqual(a['end']+1,b['heading'])
-        self.assertRegex(B[d['items'][-1]['end']+1],r'\*\*\* END OF THE PROJECT GUTENBERG')
+        self.assertRegex(B[d['items'][-1]['end']+1],r'\*\*\* END OF THE (PROJECT GUTENBERG|HOSTED TEXT)')
     def test_pages_are_real_static_pages(self):
         for wid,d in TP.items():
             w=LIB[wid];e=next(x for x in w['editions'] if x['id']==d['edition'])

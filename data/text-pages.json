@@ -7,21 +7,21 @@
     "words": 63497,
     "minutes": 276
    },
-   "edition": "pg-130",
+   "edition": "pg-130-r2",
    "kind": "ch",
    "editionLine": "The 1908 first edition text (New York: John Lane Company; London: John Lane, The Bodley Head), with the Preface. An earlier automated word-level comparison used OCR of the 1909 John Lane Company printing at the Internet Archive; it was not a manual line-by-line proofread.",
    "noun": "Chapter",
    "nouns": "Chapters",
-   "sha256": "ec525c93afddb05465bf6fa0af8f873078b8e42a2a24f9b999582994f054fdf2",
-   "blocks": 317,
+   "sha256": "fd75a04293dbbd4433f0367d130f333d88d67501e4ecdce312a5668a503ea2a1",
+   "blocks": 263,
    "items": [
     {
      "slug": "01-introduction-in-defence-of-everything-else",
      "num": "I",
      "title": "Introduction in Defence of Everything Else",
-     "heading": 19,
-     "start": 20,
-     "end": 26,
+     "heading": 15,
+     "start": 16,
+     "end": 22,
      "section": 0,
      "words": 1887,
      "firstWords": "THE only possible excuse for this book is that it is an"
@@ -30,9 +30,9 @@
      "slug": "02-the-maniac",
      "num": "II",
      "title": "The Maniac",
-     "heading": 27,
-     "start": 28,
-     "end": 47,
+     "heading": 23,
+     "start": 24,
+     "end": 43,
      "section": 0,
      "words": 6737,
      "firstWords": "Thoroughly worldly people never understand even the world; they rely altogether on"
@@ -41,9 +41,9 @@
      "slug": "03-the-suicide-of-thought",
      "num": "III",
      "title": "The Suicide of Thought",
-     "heading": 48,
-     "start": 49,
-     "end": 75,
+     "heading": 44,
+     "start": 45,
+     "end": 71,
      "section": 1,
      "words": 6366,
      "firstWords": "The phrases of the street are not only forcible but subtle: for"
@@ -52,9 +52,9 @@
      "slug": "04-the-ethics-of-elfland",
      "num": "IV",
      "title": "The Ethics of Elfland",
-     "heading": 76,
-     "start": 77,
-     "end": 110,
+     "heading": 72,
+     "start": 73,
+     "end": 106,
      "section": 2,
      "words": 8511,
      "firstWords": "When the business man rebukes the idealism of his office-boy, it is"
@@ -63,9 +63,9 @@
      "slug": "05-the-flag-of-the-world",
      "num": "V",
      "title": "The Flag of the World",
-     "heading": 111,
-     "start": 112,
-     "end": 137,
+     "heading": 107,
+     "start": 108,
+     "end": 133,
      "section": 3,
      "words": 6488,
      "firstWords": "When I was a boy there were two curious men running about"
@@ -74,9 +74,9 @@
      "slug": "06-the-paradoxes-of-christianity",
      "num": "VI",
      "title": "The Paradoxes of Christianity",
-     "heading": 138,
-     "start": 139,
-     "end": 170,
+     "heading": 134,
+     "start": 135,
+     "end": 166,
      "section": 3,
      "words": 8757,
      "firstWords": "The real trouble with this world of ours is not that it"
@@ -85,9 +85,9 @@
      "slug": "07-the-eternal-revolution",
      "num": "VII",
      "title": "The Eternal Revolution",
-     "heading": 171,
-     "start": 172,
-     "end": 209,
+     "heading": 167,
+     "start": 168,
+     "end": 205,
      "section": 4,
      "words": 9369,
      "firstWords": "The following propositions have been urged: First, that some faith in our"
@@ -96,10 +96,10 @@
      "slug": "08-the-romance-of-orthodoxy",
      "num": "VIII",
      "title": "The Romance of Orthodoxy",
-     "heading": 210,
-     "start": 211,
-     "end": 237,
-     "section": 6,
+     "heading": 206,
+     "start": 207,
+     "end": 233,
+     "section": 5,
      "words": 6858,
      "firstWords": "It is customary to complain of the bustle and strenuousness of our"
     },
@@ -107,85 +107,85 @@
      "slug": "09-authority-and-the-adventurer",
      "num": "IX",
      "title": "Authority and the Adventurer",
-     "heading": 238,
-     "start": 239,
-     "end": 265,
+     "heading": 234,
+     "start": 235,
+     "end": 261,
      "section": 6,
      "words": 8524,
      "firstWords": "The last chapter has been concerned with the contention that orthodoxy is"
     }
    ],
    "structure": {
-    "sha256": "ec525c93afddb05465bf6fa0af8f873078b8e42a2a24f9b999582994f054fdf2",
-    "source": "data/structured/orthodoxy-pg-130.json",
+    "sha256": "fd75a04293dbbd4433f0367d130f333d88d67501e4ecdce312a5668a503ea2a1",
+    "source": "data/structured/orthodoxy-pg-130-r2.json",
     "roles": [
      [
-      10,
+      6,
       "title"
      ],
      [
-      11,
+      7,
       "byline"
+     ],
+     [
+      8,
+      "byline"
+     ],
+     [
+      9,
+      "heading"
      ],
      [
       12,
-      "byline"
+      "heading"
      ],
      [
       13,
-      "heading"
-     ],
-     [
-      16,
-      "heading"
-     ],
-     [
-      17,
       "contents"
      ],
      [
-      18,
+      14,
       "heading"
      ],
      [
-      19,
+      15,
       "chapter"
      ],
      [
-      27,
+      23,
       "chapter"
      ],
      [
-      48,
+      44,
       "chapter"
      ],
      [
-      76,
+      72,
       "chapter"
      ],
      [
-      111,
+      107,
       "chapter"
      ],
      [
-      138,
+      134,
       "chapter"
      ],
      [
-      171,
+      167,
       "chapter"
      ],
      [
-      210,
+      206,
       "chapter"
      ],
      [
-      238,
+      234,
       "chapter"
      ]
     ],
     "front": [
-     9
+     5
     ],
     "em": []
    }

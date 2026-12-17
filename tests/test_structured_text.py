@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import structure_text as ST  # noqa: E402
 from reader_formatting import reading_block, with_structure  # noqa: E402
 
-SPEC = ST.EDITIONS[('orthodoxy', 'pg-130')]
+SPEC = ST.EDITIONS[('orthodoxy', 'pg-130-r2')]
 STORED = json.loads((ROOT / SPEC['out']).read_text())
 
 
@@ -32,7 +32,7 @@ class StructuredText(unittest.TestCase):
         cls.blocks = ST.txt_blocks(cls.edition['text'])
 
     def test_gate_passes_and_the_stored_file_is_current(self):
-        fresh, problems = ST.build('orthodoxy', 'pg-130', SPEC, write=False)
+        fresh, problems = ST.build('orthodoxy', 'pg-130-r2', SPEC, write=False)
         self.assertEqual(problems, [])
         self.assertEqual(fresh, STORED)
         g = STORED['gate']
@@ -114,25 +114,25 @@ process.stdout.write(JSON.stringify(blocks.map((b,i)=>c.render(edition,b,i,true)
         """Step 2b: "by" is a byline; the proofreader's credit goes to the front matter."""
         p = STORED['presentation']
         self.assertIn('Step 2b', p['decision'])
-        self.assertEqual(p['roles'], [{'block': 11, 'role': 'byline', 'was': 'paragraph'}])
-        self.assertEqual(self.blocks[11], 'by')
-        self.assertEqual(p['front'], [9])
-        self.assertTrue(self.blocks[9].startswith('This etext was proofread by Martin Ward'))
-        self.assertIn([11, 'byline'], with_structure(self.edition)['structure']['roles'])
+        self.assertEqual(p['roles'], [{'block': 7, 'role': 'byline', 'was': 'paragraph'}])
+        self.assertEqual(self.blocks[7], 'by')
+        self.assertEqual(p['front'], [5])
+        self.assertTrue(self.blocks[5].startswith('This etext was proofread by Martin Ward'))
+        self.assertIn([7, 'byline'], with_structure(self.edition)['structure']['roles'])
         js = (ROOT / 'data/text-pages.js').read_text()
         tp = json.loads(js[len('window.TEXT_PAGES='):].rstrip().rstrip(';'))['orthodoxy']
-        self.assertEqual(tp['s']['f'], [9])
+        self.assertEqual(tp['s']['f'], [5])
         self.assertIn('FRONT.indexOf(i)>=0', (ROOT / 'scripts/library.js').read_text())
         # the EPUB: credit moved to the notice appendix, verbatim; the byline is centred by its role class
         import tempfile, zipfile, build_epub
         with tempfile.TemporaryDirectory() as d:
             r = build_epub.build(out_dir=Path(d))
-            z = zipfile.ZipFile(Path(d) / 'orthodoxy-pg-130.epub')
+            z = zipfile.ZipFile(Path(d) / 'orthodoxy-pg-130-r2.epub')
             front = z.read('OEBPS/front.xhtml').decode()
             notice = z.read('OEBPS/notice.xhtml').decode()
         self.assertNotIn('proofread by Martin Ward', front)
         self.assertIn('class="reading-byline">by</p>', front)
-        self.assertIn(self.blocks[9].split('\n')[0], notice)
+        self.assertIn(self.blocks[5].split('\n')[0], notice)
 
 
 if __name__ == '__main__':

@@ -228,6 +228,20 @@
     "short line": 19
    }
   },
+  "pg-130-r2": {
+   "work": "Orthodoxy",
+   "multiLineBlocks": 241,
+   "reflowed": 205,
+   "kept": 36,
+   "share": 0.851,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 1,
+    "run of spaces": 1,
+    "scan-verified formatting": 34
+   }
+  },
   "pg-130": {
    "work": "Orthodoxy",
    "multiLineBlocks": 241,
@@ -2551,32 +2565,40 @@
  },
  "spotCheck": [
   {
+   "edition": "pg-13468",
+   "block": 56
+  },
+  {
    "edition": "pg-1695",
-   "block": 850
+   "block": 581
   },
   {
    "edition": "pg-17897",
-   "block": 3435
+   "block": 3146
   },
   {
    "edition": "pg-17897",
-   "block": 4825
+   "block": 4553
   },
   {
    "edition": "pg-18755",
-   "block": 4951
+   "block": 4668
   },
   {
    "edition": "pg-18755",
-   "block": 7225
+   "block": 6941
   },
   {
    "edition": "pg-18755",
-   "block": 8713
+   "block": 8425
+  },
+  {
+   "edition": "pg-18787",
+   "block": 2740
   },
   {
    "edition": "pg-19094",
-   "block": 540
+   "block": 92
   },
   {
    "edition": "pg-19690",
@@ -2584,39 +2606,31 @@
   },
   {
    "edition": "pg-19950",
-   "block": 5073
-  },
-  {
-   "edition": "pg-27250",
-   "block": 81
+   "block": 4801
   },
   {
    "edition": "pg-35155-r2",
-   "block": 1814
+   "block": 1568
   },
   {
-   "edition": "pg-38326",
-   "block": 111
+   "edition": "pg-45305",
+   "block": 1655
   },
   {
    "edition": "pg-5265",
-   "block": 352
+   "block": 59
   },
   {
    "edition": "pg-5265-r2",
-   "block": 1104
+   "block": 855
   },
   {
    "edition": "pg-60164",
-   "block": 386
+   "block": 127
   },
   {
    "edition": "pg-62254",
-   "block": 591
-  },
-  {
-   "edition": "pg-6367-r2",
-   "block": 193
+   "block": 328
   },
   {
    "edition": "pg-8120",
@@ -2627,8 +2641,8 @@
    "block": 1895
   },
   {
-   "edition": "pga-0500731",
-   "block": 17
+   "edition": "pga-1100451",
+   "block": 357
   }
  ]
 }

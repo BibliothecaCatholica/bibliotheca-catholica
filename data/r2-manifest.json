@@ -2635,6 +2635,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-130-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/orthodoxy-pg-130-r2.1a6eb1d3fa69.epub"
+   },
+   "fringe": false,
+   "slug": "orthodoxy-pg-130-r2.1a6eb1d3fa69",
+   "title": "Orthodoxy",
+   "author": "G. K. Chesterton",
+   "year": 1909,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-130-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "orthodoxy",
+   "editionId": "pg-130-r2",
+   "hostedEditionId": "pg-130-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/orthodoxy-pg-130-r2.1a6eb1d3fa69.epub",
+     "bytes": 397453,
+     "sha256": "1a6eb1d3fa69aaeaa6ac256aaba6166a1eae36f166a39fde4bfb0b1a6e5c6f5c",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/orthodoxy-pg-130-r2.1a6eb1d3fa69.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/orthodoxy-pg-130-r2.1a6eb1d3fa69.epub",
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 397453,
+      "sha256": "1a6eb1d3fa69aaeaa6ac256aaba6166a1eae36f166a39fde4bfb0b1a6e5c6f5c",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 60,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "ia-mysteryofiniquit00furf",
     "url": "https://bibliothecacatholica.com/downloads/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.6f6fedef3a40.epub"
    },
@@ -2671,7 +2713,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 60,
+   "priority": 61,
    "batch": "batch-1"
   },
   {
@@ -2713,7 +2755,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 61,
+   "priority": 62,
    "batch": "batch-1"
   },
   {
@@ -2755,7 +2797,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 62,
+   "priority": 63,
    "batch": "batch-1"
   },
   {
@@ -2797,7 +2839,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 63,
+   "priority": 64,
    "batch": "batch-1"
   },
   {
@@ -2839,7 +2881,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 64,
+   "priority": 65,
    "batch": "batch-1"
   },
   {
@@ -2881,7 +2923,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 65,
+   "priority": 66,
    "batch": "batch-1"
   },
   {
@@ -2923,7 +2965,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 66,
+   "priority": 67,
    "batch": "batch-1"
   },
   {
@@ -2959,48 +3001,6 @@
       "batch": "batch-1",
       "bytes": 416081,
       "sha256": "37818ec5c085d0ba801423bfe969366e85293e6a329d1809575e70b5176a94b3",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 67,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-130",
-    "url": "https://bibliothecacatholica.com/downloads/epub/orthodoxy-pg-130.e9fc069cb95e.epub"
-   },
-   "fringe": false,
-   "slug": "orthodoxy-pg-130.e9fc069cb95e",
-   "title": "Orthodoxy",
-   "author": "G. K. Chesterton",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-130 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "orthodoxy",
-   "editionId": "pg-130",
-   "hostedEditionId": "pg-130",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/orthodoxy-pg-130.e9fc069cb95e.epub",
-     "bytes": 417220,
-     "sha256": "e9fc069cb95e8b78758a5837dd45bcabeed8197022507aebd836989d63a4d64a",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/orthodoxy-pg-130.e9fc069cb95e.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/orthodoxy-pg-130.e9fc069cb95e.epub",
-     "upload": {
-      "at": "2026-12-11",
-      "batch": "batch-1",
-      "bytes": 417220,
-      "sha256": "e9fc069cb95e8b78758a5837dd45bcabeed8197022507aebd836989d63a4d64a",
       "verified": true
      }
     }
@@ -4340,7 +4340,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/von-hugel-essays-addresses-fp-20241220.cc314f425f00.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 790623,
+      "sha256": "cc314f425f0011afda2c426753236703a3fc55da3ee5762a5bdfa3c1abbb25fe",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -4376,7 +4382,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/legends-of-the-madonna-pg-12047.e86b867c8a77.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-17",
+      "batch": "batch-1",
+      "bytes": 796134,
+      "sha256": "e86b867c8a77b0b179d8f9fbf73e4297752ed29bc03c113e7ca6b5eccc7dd0e0",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -8607,6 +8619,7 @@
     "tremendous-trifles-pg-8092.fd3638f698e1",
     "manalive-pg-1718.b4299dae1754",
     "napoleon-notting-hill-pg-20058.3a753241c055",
+    "orthodoxy-pg-130-r2.1a6eb1d3fa69",
     "furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.6f6fedef3a40",
     "whats-wrong-world-pg-1717-r2.b280659e4e6c",
     "heretics-pg-470-r2.434f450b084d",
@@ -8615,7 +8628,6 @@
     "short-history-england-pg-20897.2bc82159673b",
     "robert-browning-pg-13342.620de6cb2a66",
     "tales-long-bow-pg-69185.37818ec5c085",
-    "orthodoxy-pg-130.e9fc069cb95e",
     "secret-father-brown-pg-70175-r2.4ead81ad36f4",
     "poet-and-lunatics-pga-0900711.dd986235459c",
     "pga-0900731",
@@ -8694,7 +8706,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1507651881
+   "bytes": 1507632114
   },
   "batch-2": {
    "items": [

@@ -47,7 +47,6 @@ def build(ed, lib, check):
                 work, old = w, e
     assert old, ed + ' is not in the library'
     assert not old.get('retired') and old.get('text'), ed + ' is not a live hosted edition'
-    assert not old.get('readerFormatting'), ed + ' has scan-verified formatting bound to its checksum; do it by hand'
     run = json.loads((RUNS / (ed + '.json')).read_text())
     assert run['status'] == 'accepted' or ed == 'pg-17611', ed + ' has no accepted printing'
     raw = (ROOT / old['text']).read_bytes()
@@ -91,7 +90,9 @@ def build(ed, lib, check):
             'which agrees with them at %s; the comparison and the electronic text this edition began from are recorded in '
             'its provenance file.' % (printing, scan['identifier'], pct), '',
             '*** START OF THE HOSTED TEXT: %s ***' % T, '']
-    text = '\n'.join(head) + body.strip('\n') + '\n\n*** END OF THE HOSTED TEXT: %s ***\n' % T
+    # a proofreader credit that opens the body stays its own block, as in the original (structure specs key on it)
+    sep = '\n' if re.match(r'\s*This etext was proofread by', body) else ''
+    text = '\n'.join(head) + sep + body.strip('\n') + '\n\n*** END OF THE HOSTED TEXT: %s ***\n' % T
     data = text.encode('utf-8')
     sha = hashlib.sha256(data).hexdigest()
     if check:
@@ -124,6 +125,16 @@ def build(ed, lib, check):
                'checked': time.strftime('%Y-%m-%d'), 'text': 'data/texts/%s.txt' % new, 'sha256': sha,
                'note': ((old.get('note') or '').strip() + ' ' if old.get('note') else '') + NOTE,
                'editionCredit': 'Bibliotheca Catholica edition, checked against the printing (%s)' % printing})
+    rf = old.get('readerFormatting')
+    if rf:  # scan-verified formatting is keyed by block number and bound to the checksum: shift it and prove the blocks are the same
+        split = lambda t: [p.strip() for p in re.split(r'\n\s*\n', t.replace('\r', '')) if p.strip()]
+        ob, nb = split((ROOT / old['text']).read_text(encoding='utf-8')), split(text)
+        first = rf['proseRanges'][0][0]
+        shift = nb.index(ob[first]) - first
+        assert all(nb[i + shift] == ob[i] for lo, hi in rf['proseRanges'] for i in range(lo, hi + 1)), ed + ': formatted blocks differ'
+        ne['readerFormatting'] = dict(rf, sha256=sha, proseRanges=[[lo + shift, hi + shift] for lo, hi in rf['proseRanges']],
+                                      verse=[dict(v, block=v['block'] + shift) for v in rf.get('verse', [])],
+                                      emphasis=[dict(x, block=x['block'] + shift) for x in rf.get('emphasis', [])])
     if 'retired' not in old.get('label', ''):
         old['label'] += ' (retired; replaced by our own edition)'
     old['retired'] = {'date': time.strftime('%Y-%m-%d'), 'replacedBy': new,

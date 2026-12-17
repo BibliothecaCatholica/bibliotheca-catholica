@@ -10,7 +10,7 @@ class PublicationStatus(unittest.TestCase):
         data = P.rows()
         hosted = [e['id'] for w in P.load('data/library.json')['works'] for e in w['editions'] if e.get('text') and not e.get('retired')]
         self.assertEqual(sorted(r[0] for r in data), sorted(hosted))
-        orthodoxy = next(r for r in data if r[0] == 'pg-130')
+        orthodoxy = next(r for r in data if r[0] == 'pg-130-r2')
         self.assertEqual([k for k, (_, ok) in orthodoxy[2].items() if not ok], [])  # Orthodoxy is the standard
 
     def test_read_gate(self):

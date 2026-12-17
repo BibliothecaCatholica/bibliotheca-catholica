@@ -139,7 +139,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-22295 | On Prayer and the Contemplative Life | 60% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft | On the Love of God | 0% | · | · | yes | · |
 | ia-OnThePriesthood | On the Priesthood | 0% | · | · | yes | · |
-| pg-130 | Orthodoxy | 84% | HTML | yes | yes | yes |
+| pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
 | pg-31184 | Poems | 0% | · | · | yes | · |
 | pg-22403 | Poems of Gerard Manley Hopkins | excluded (verse) | · | · | yes | · |

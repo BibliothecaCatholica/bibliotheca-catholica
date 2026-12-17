@@ -350,3 +350,13 @@ main a:hover{text-decoration:none}
 .council-acts a,main p.council-acts a{text-decoration:none;color:var(--rubric);border-bottom:0;box-shadow:none;background-image:none}
 .council-acts a:hover,.council-acts a:focus-visible,main p.council-acts a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
 }
+
+/* Rows 24 and 39 (design sweep batch 10): the Advent plan tools are quiet serif text, and the Study desk Copy links keep their reset without styles.css. */
+@media screen{
+.plan-tools,.plan-tools #plan-progress{font-family:var(--serif);font-size:17px}
+.plan-tools .btn,.plan-tools .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
+.plan-tools .btn:hover,.plan-tools .btn:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.plan-tools .small,.plan-head+.small{font-family:var(--serif);font-size:16px}
+.study-partner-qs .sp-copy{background:none;border:0;padding:2px 6px;min-height:24px;cursor:pointer;box-shadow:none}
+}
+@media (max-width:760px){.plan-tools .btn{flex:0 1 auto;text-align:left}}

@@ -10,14 +10,14 @@ def main(p):s=R(p);return s[s.find('<main'):s.find('</main>')]
 def blocks(path):return [p.strip() for p in re.split(r'\n\s*\n',R(path).replace('\r','')) if p.strip()]
 class Summa(unittest.TestCase):
     def test_editions_are_the_four_gutenberg_volumes_and_the_supplement(self):
-        self.assertEqual([e['id'] for e in W['editions']],['pg-17611','pg-17897','pg-18755','pg-19950','ia-summa-supplement'])
-        for e in W['editions'][:4]:
-            self.assertEqual(e['source'],'https://www.gutenberg.org/ebooks/'+e['id'][3:])
+        self.assertEqual([e['id'] for e in W['editions']],['pg-17611-r2','pg-17611','pg-17897','pg-18755','pg-19950','ia-summa-supplement'])
+        for e in W['editions'][:5]:
+            self.assertEqual(e['source'],'https://bibliothecacatholica.com/credits/#ed-pg-17611-r2' if e['id']=='pg-17611-r2' else 'https://www.gutenberg.org/ebooks/'+e['id'][3:])
             self.assertEqual(hashlib.sha256((ROOT/e['text']).read_bytes()).hexdigest(),e['sha256'])
             self.assertIn('sample check',e['note']);self.assertIn('no 1947 introduction, synopsis, or index',e['note'])
             self.assertEqual('provenance note only' in e['note'],'Complete American Edition' in e['sourceTitle'],e['id'])
             raw=R(e['text']);self.assertNotIn('1947',raw);self.assertNotIn('Complete American Edition',raw)
-        self.assertNotIn('newadvent',json.dumps(W['editions'][:4]));self.assertNotIn('newadvent.org',json.dumps(W));self.assertNotIn('corpusthomisticum',json.dumps(W))
+        self.assertNotIn('newadvent',json.dumps(W['editions'][:5]));self.assertNotIn('newadvent.org',json.dumps(W));self.assertNotIn('corpusthomisticum',json.dumps(W))
     def test_standard_totals(self):
         got={P['slug']:(len(P['questions']),sum(len(q['articles']) for q in P['questions'])) for P in S['parts']}
         self.assertEqual(got,{'1':(119,584),'1-2':(114,619),'2-2':(189,917),'3':(90,549),'supp':(99,446)})
@@ -25,7 +25,7 @@ class Summa(unittest.TestCase):
             self.assertEqual([q['n'] for q in P['questions']],list(range(1,len(P['questions'])+1)))
             for q in P['questions']:self.assertEqual([x['n'] for x in q['articles']],list(range(1,len(q['articles'])+1)))
     def test_block_ranges_match_the_reader_split(self):
-        P=S['parts'][0];B=blocks('data/texts/pg-17611.txt')
+        P=S['parts'][0];B=blocks('data/texts/pg-17611-r2.txt')
         q2=P['questions'][1];self.assertEqual(B[q2['heading']],'QUESTION 2');a3=q2['articles'][2]
         self.assertEqual(B[a3['heading']],'THIRD ARTICLE [I, Q. 2, Art. 3]');self.assertEqual(a3['title'],'Whether God Exists?')
         self.assertTrue(B[a3['start']].startswith('Objection 1: It seems that God does not exist'))
@@ -50,7 +50,7 @@ class Summa(unittest.TestCase):
     def test_article_page(self):
         m=main('summa/1/q2/a3/index.html')
         self.assertIn('<h1>Whether God Exists?</h1>',m)
-        self.assertIn('href="/#/read/summa-theologiae/pg-17611/%d/%d"'%(S['parts'][0]['questions'][1]['articles'][2]['heading']//35,S['parts'][0]['questions'][1]['articles'][2]['heading']),m)
+        self.assertIn('href="/#/read/summa-theologiae/pg-17611-r2/%d/%d"'%(S['parts'][0]['questions'][1]['articles'][2]['heading']//35,S['parts'][0]['questions'][1]['articles'][2]['heading']),m)
         self.assertIn('href="https://www.newadvent.org/summa/1002.htm#article3"',m)
         self.assertIn('rel="prev" href="/summa/1/q2/a2/"',m);self.assertIn('rel="next" href="/summa/1/q3/a1/"',m)
         self.assertIn('<em>I answer that,</em> The existence of God can be proved in five ways.',m)
@@ -77,7 +77,7 @@ class Summa(unittest.TestCase):
         p=main('summa/1-2/index.html');self.assertIn('<h2>Prologue</h2>',p);self.assertIn('<h3>Treatise on Law</h3>',p);self.assertIn('href="/summa/1-2/q90/"',p)
         i=main('summa/index.html')
         for P in S['parts']:self.assertIn('href="/summa/%s/"'%P['slug'],i)
-        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][3]['note']);self.assertIn('corpusthomisticum.org',i);self.assertIn('newadvent.org/summa/',i)
+        self.assertIn('Supplement',i);self.assertIn('question 90',i);self.assertIn('sample check',i);self.assertIn('href="/summa/supp/"',main('summa/3/index.html'));self.assertIn('the Supplement is a separate edition here',W['editions'][4]['note']);self.assertIn('corpusthomisticum.org',i);self.assertIn('newadvent.org/summa/',i)
         self.assertIn('href="/summa/"',main('work/summa-theologiae/index.html'))
     def test_app_keeps_summa_static(self):
         app=R('app.js');self.assertRegex(app,r'function staticOnly\(path\)\{.*summa')

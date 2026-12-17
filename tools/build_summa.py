@@ -18,7 +18,7 @@ ROOT=Path(__file__).resolve().parents[1]
 WORK='summa-theologiae';SIZE=35
 # slug, bracket token, English name, Latin name, edition, New Advent prefix, questions; ARTICLES are the standard totals
 ARTICLES={'1':584,'1-2':619,'2-2':917,'3':549,'supp':446}
-PARTS=[('1','I','First Part','Prima Pars','pg-17611',1,119),
+PARTS=[('1','I','First Part','Prima Pars','pg-17611-r2',1,119),
        ('1-2','I-II','First Part of the Second Part','Prima Secundae','pg-17897',2,114),
        ('2-2','II-II','Second Part of the Second Part','Secunda Secundae','pg-18755',3,189),
        ('3','III','Third Part','Tertia Pars','pg-19950',4,90),
@@ -75,7 +75,7 @@ def role(p):
 def parse(slug,token,ed,expect_q):
     raw=(ROOT/ed['text']).read_bytes();assert hashlib.sha256(raw).hexdigest()==ed['sha256'],(ed['id'],'text changed')
     B=split_text(raw.decode('utf-8'))
-    end=next(i for i,b in enumerate(B) if re.search(r'\*\*\* ?END OF (THE |THIS )?(PROJECT GUTENBERG|TRANSCRIPTION)',b,re.I))
+    end=next(i for i,b in enumerate(B) if re.search(r'\*\*\* ?END OF (THE |THIS )?(PROJECT GUTENBERG|TRANSCRIPTION|HOSTED TEXT)',b,re.I))
     # the part's own title block, after the transcriber's contents list: FIRST PART\n["I," "Prima Pars"]
     start=next(i for i,b in enumerate(B) if ('\n["'+token+',"') in b)
     toc={}
@@ -192,7 +192,7 @@ def build():
     lib=json.loads((ROOT/'data/library.json').read_text());w=next(x for x in lib['works'] if x['id']==WORK);eds={e['id']:e for e in w['editions']}
     parts,problems=[],[]
     for slug,token,en,la,edid,na,eq in PARTS:
-        ed=eds[edid];assert ('gutenberg.org' in ed['source'] or slug=='supp' and ed['source'].startswith('https://archive.org/')) and ed.get('text'),edid
+        ed=eds[edid];assert ('gutenberg.org' in ed['source'] or 'bibliothecacatholica.com/credits' in ed['source'] or slug=='supp' and ed['source'].startswith('https://archive.org/')) and ed.get('text'),edid
         d,p=parse(slug,token,ed,eq);problems+=p
         if slug=='supp':d['ocrFlags']=ocr_flags(ed)
         parts.append(dict(slug=slug,token=token,name=en,latin=la,edition=edid,newAdvent=na,**d))

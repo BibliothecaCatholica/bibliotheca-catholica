@@ -1,0 +1,318 @@
+{
+  "id": "ia-rightswrongsinin00haas-ocr2",
+  "kind": "ocr-transcription",
+  "title": "Rights and Wrongs in Industry",
+  "author": "Francis J. Haas",
+  "rights": "Public domain in the USA. First published in the United States in 1933 and not renewed; the evidence is in nonRenewal.",
+  "rightsBasis": "pd-nonrenewal",
+  "nonRenewal": {
+    "firstPublicationYear": 1933,
+    "firstPublicationCountry": "US",
+    "firstPublicationPlace": "New York",
+    "firstPublicationPublisher": "The Paulist Press",
+    "stanford": {
+      "result": "no renewal found",
+      "checked": "2026-11-16",
+      "method": "one plain curl query (title words and surname), default user agent"
+    },
+    "nypl": {
+      "result": "no renewal found",
+      "checked": "2026-11-16",
+      "method": "NYPL cce-renewals data, 1950 to 2001"
+    },
+    "hathitrust": "pd",
+    "hathitrustRecord": "pd (wu.89096185061)",
+    "uraa": "US imprint (New York: The Paulist Press) and US copyright page; no earlier or simultaneous edition abroad was found, so URAA restoration does not apply.",
+    "scan": "rightswrongsinin00haas",
+    "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+  },
+  "volumes": [
+    {
+      "identifier": "rightswrongsinin00haas",
+      "url": "https://archive.org/details/rightswrongsinin00haas",
+      "year": 1933,
+      "publisher": "New York : The Paulist Press",
+      "ocr": "rightswrongsinin00haas_djvu.xml",
+      "ocrSha256": "9ee4cdd45e430e3ebdce14930d1dd267ecbf9e9bf8e09adfbd47880f07c568d4",
+      "leaves": [
+        3,
+        35
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1242,
+          "tesseract": 2
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (2 of 1244 lines).",
+  "words": 10666,
+  "unknownWords": 45,
+  "readRate": 0.9958,
+  "flaggedBlocks": 29,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "ie",
+        "IeoR",
+        "amc",
+        "ee",
+        "Naame",
+        "iene",
+        "Ee"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "uw"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "insofar"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "issuance"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "replaceable"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "sys-",
+        "tem"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Unionization",
+        "dispensaries,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "investor"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Ironclad"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "equivalence"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "(adminiculante,",
+        "warmheartedly"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "interorganized,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Unionization",
+        "unionize"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Unionization",
+        "unionize"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "attorneyship"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "unionized"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "insofar",
+        "conveyors"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Racketeering",
+        "racketeering."
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "unionization"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "decentralized",
+        "decentralized."
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "technician"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "oii"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "oeconomico",
+        "attemperanda"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "apportionment"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "cooperative"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "coopera-"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "discriminatory"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "biennial",
+        "Doak"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "secretariates"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "tive",
+      "reading": "five"
+    }
+  ],
+  "text": "data/texts/ia-rightswrongsinin00haas-ocr2.txt",
+  "sha256": "31b827dccbaddf4504f6130c20bfc6b40b40e09a388df4cfb37a0f31be4955bf",
+  "checked": "2026-12-17",
+  "readGate": {
+    "gate": 0.995,
+    "words": 10666,
+    "unknown": 45,
+    "readRate": 0.9958,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1242,
+      "tesseract": 2
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 8
+      },
+      "completeness": {
+        "ocr2Words": 10624,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 10666,
+        "ratio": 1.004,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 10666,
+        "unread": 45,
+        "readRate": 0.9958
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 10666,
+        "unread": 45,
+        "readByList": 0,
+        "readRate": 0.9958
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt"
+    ],
+    "leavesScored": [
+      3,
+      35
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-17"
+  }
+}

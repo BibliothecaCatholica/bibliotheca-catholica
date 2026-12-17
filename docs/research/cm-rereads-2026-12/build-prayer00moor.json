@@ -1,0 +1,41 @@
+[
+ {
+  "edition": "ia-prayer00moor-ocr2",
+  "ia": "prayer00moor",
+  "title": "PRAYER",
+  "sourceTitle": "Prayer",
+  "author": "Thomas Verner Moore",
+  "year": 1931,
+  "firstPublished": "1931 (St. Louis: B. Herder Book Co.)",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "firstLeaf": 5,
+  "lastLeaf": 228,
+  "omitted": [],
+  "rightsBasis": "pd-nonrenewal",
+  "nonRenewal": {
+   "firstPublicationYear": 1931,
+   "firstPublicationCountry": "US",
+   "firstPublicationPlace": "St. Louis",
+   "firstPublicationPublisher": "B. Herder Book Co.",
+   "stanford": {
+    "result": "no renewal found",
+    "checked": "2026-11-16",
+    "method": "one plain curl query (title words and surname), default user agent"
+   },
+   "nypl": {
+    "result": "no renewal found",
+    "checked": "2026-11-16",
+    "method": "NYPL cce-renewals data, 1950 to 2001"
+   },
+   "hathitrust": "pdus",
+   "hathitrustRecord": "pdus (hvd.hn2h3v)",
+   "uraa": "Imprint names St. Louis and B. Herder's London office (33 Queen Square); the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). Proposed reading, approved only with PR #53.",
+   "scan": "prayer00moor",
+   "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+  }
+ }
+]

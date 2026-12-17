@@ -1,0 +1,41 @@
+[
+ {
+  "edition": "ia-rightswrongsinin00haas-ocr2",
+  "ia": "rightswrongsinin00haas",
+  "title": "RIGHTS AND WRONGS IN INDUSTRY",
+  "sourceTitle": "Rights and Wrongs in Industry",
+  "author": "Francis J. Haas",
+  "year": 1933,
+  "firstPublished": "1933 (New York: The Paulist Press)",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "firstLeaf": 3,
+  "lastLeaf": 35,
+  "omitted": [],
+  "rightsBasis": "pd-nonrenewal",
+  "nonRenewal": {
+   "firstPublicationYear": 1933,
+   "firstPublicationCountry": "US",
+   "firstPublicationPlace": "New York",
+   "firstPublicationPublisher": "The Paulist Press",
+   "stanford": {
+    "result": "no renewal found",
+    "checked": "2026-11-16",
+    "method": "one plain curl query (title words and surname), default user agent"
+   },
+   "nypl": {
+    "result": "no renewal found",
+    "checked": "2026-11-16",
+    "method": "NYPL cce-renewals data, 1950 to 2001"
+   },
+   "hathitrust": "pd",
+   "hathitrustRecord": "pd (wu.89096185061)",
+   "uraa": "US imprint (New York: The Paulist Press) and US copyright page; no earlier or simultaneous edition abroad was found, so URAA restoration does not apply.",
+   "scan": "rightswrongsinin00haas",
+   "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+  }
+ }
+]

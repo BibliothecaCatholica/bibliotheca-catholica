@@ -890,6 +890,74 @@ class KeepOcr2Only(unittest.TestCase):
             self.assertEqual(report['ratio'], words / 100)
 
 
+class DisclosedUncertain(unittest.TestCase):
+    """Owner approval, December 16, 2026: an unread word counts as read only if the hosted text prints an editor's footnote at that
+    point saying the scan is uncertain and quoting the differing local-model readings exactly."""
+    V = {w: 50 for w in 'the name hath in itself seven letters and a book called'.split()}
+    NOTE = ' [Editor’s note d1: Greek uncertain in the scan; the readings differ: Aρρητος / Aῤῥήτος.]'
+    ENTRY = {'word': 'Αβήρπος', 'leaf': 62, 'footnote': 'd1', 'readings': ['Aρρητος', 'Aῤῥήτος']}
+
+    def score(self, text, entries=None, **extra):
+        rec = {'verifiedWords': [], 'unknownWords': 0, 'readRate': 1.0, 'words': 12, **extra}
+        if entries is not None:
+            rec['disclosedUncertain'] = entries
+        return T.rescore_record(rec, self.V, text=text)
+
+    def test_footnote_present_the_word_counts_as_read(self):
+        rs = self.score('the name Αβήρπος' + self.NOTE + ' hath in itself seven letters', [self.ENTRY])
+        self.assertEqual((rs['scripts']['grc']['words'], rs['scripts']['grc']['unread']), (1, 0))  # the quoted readings are not scored
+        self.assertEqual(rs['disclosedWords'], {'Αβήρπος': 1})
+        self.assertTrue(rs['passes'])
+
+    def test_footnote_missing_the_word_fails(self):
+        text = 'the name Αβήρπος hath in itself seven letters'
+        rs = self.score(text, [self.ENTRY])
+        self.assertEqual(rs['scripts']['grc']['unread'], 1)
+        self.assertFalse(rs['passes'])
+        self.assertEqual(T.disclosed_notes([self.ENTRY], text)[2][0]['footnote'], 'd1')
+
+    def test_an_entry_without_its_footnote_text_is_refused(self):
+        base = 'the name Αβήρπος'
+        for text, entry in [
+                (base + self.NOTE.replace('Greek uncertain in the scan', 'Greek is fine'), self.ENTRY),       # does not say uncertain
+                (base + self.NOTE.replace('Aῤῥήτος', 'Ἄρρητος'), self.ENTRY),                                  # reading not quoted exactly
+                (base + self.NOTE, {**self.ENTRY, 'readings': ['Aρρητος']}),                                   # one reading is not a disagreement
+                (base + self.NOTE, {**self.ENTRY, 'footnote': 'd2'}),                                          # no such footnote
+                ('the Αβήρπος hath' + self.NOTE + ' in', self.ENTRY),                                          # note after a different word
+                (base + self.NOTE + ' the' + self.NOTE, self.ENTRY)]:                                          # printed twice
+            rs = self.score(text, [entry])
+            self.assertIn('Αβήρπος', rs['scripts']['grc']['unreadForms'], text)  # a refused note is scored like any other text
+            self.assertEqual(rs['disclosedWords'], {}, text)
+
+    def test_another_occurrence_of_the_word_stays_unread(self):
+        rs = self.score('the name Αβήρπος' + self.NOTE + ' and Αβήρπος', [self.ENTRY])
+        self.assertEqual((rs['scripts']['grc']['words'], rs['scripts']['grc']['unread']), (2, 1))
+
+    def test_a_latin_letter_misread_is_disclosed_the_same_way(self):
+        note = ' [Editor’s note d2: Greek uncertain in the scan; the readings differ: ψυχικὸς / ψυχικδς.]'
+        entry = {'word': 'yvxwós', 'leaf': 175, 'footnote': 'd2', 'readings': ['ψυχικὸς', 'ψυχικδς']}
+        bare = self.score('the name yvxwós hath', [])
+        self.assertEqual(bare['accentUnread'], 1)
+        rs = self.score('the name yvxwós' + note + ' hath', [entry])
+        self.assertEqual(rs['accentUnread'], 0)
+        self.assertEqual(rs['disclosedWords'], {'yvxwós': 1})
+        plain = self.score('the name zévytes hath', [], unknownWords=1)  # the record's flagged total already counted this form
+        note3 = note.replace('d2', 'd3')
+        rs3 = self.score('the name zévytes' + note3 + ' hath', [{**entry, 'word': 'zévytes', 'footnote': 'd3'}], unknownWords=1)
+        self.assertEqual(rs3['unknown'], plain['unknown'] - 1)  # the record's flagged count had zévytes; the footnote takes it out
+
+    def test_a_hand_fix_cannot_check_a_disclosed_word(self):
+        fix = {'leaf': 62, 'page': None, 'ocr': 'x', 'reading': 'the name Αβήρπος' + self.NOTE + ' hath'}
+        self.assertNotIn('Αβήρπος', T.read_set({'handFixes': [fix]}))
+        self.assertIn('Αβήρπος', T.read_set({'handFixes': [{**fix, 'reading': 'the name Αβήρπος hath'}]}))
+
+    def test_every_record_entry_matches_its_footnote(self):
+        for r in RECORDS:
+            if r.get('disclosedUncertain'):
+                text = (ROOT / r['text']).read_text(encoding='utf-8')
+                self.assertEqual(T.disclosed_notes(r['disclosedUncertain'], text)[2], [], r['id'])
+
+
 class Records(unittest.TestCase):
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:

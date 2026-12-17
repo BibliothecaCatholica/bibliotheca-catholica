@@ -1,635 +1,644 @@
 {
-  "id": "ia-prayer00moor-ocr2",
-  "kind": "ocr-transcription",
-  "title": "Prayer",
-  "author": "Thomas Verner Moore",
-  "rights": "Public domain in the USA. First published in the United States in 1931 and not renewed; the evidence is in nonRenewal.",
-  "rightsBasis": "pd-nonrenewal",
-  "nonRenewal": {
-    "firstPublicationYear": 1931,
-    "firstPublicationCountry": "US",
-    "firstPublicationPlace": "St. Louis",
-    "firstPublicationPublisher": "B. Herder Book Co.",
-    "stanford": {
-      "result": "no renewal found",
-      "checked": "2026-11-16",
-      "method": "one plain curl query (title words and surname), default user agent"
-    },
-    "nypl": {
-      "result": "no renewal found",
-      "checked": "2026-11-16",
-      "method": "NYPL cce-renewals data, 1950 to 2001"
-    },
-    "hathitrust": "pdus",
-    "hathitrustRecord": "pdus (hvd.hn2h3v)",
-    "uraa": "Imprint names St. Louis and B. Herder's London office (33 Queen Square); the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). Proposed reading, approved only with PR #53.",
-    "scan": "prayer00moor",
-    "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+ "id": "ia-prayer00moor-ocr2",
+ "kind": "ocr-transcription",
+ "title": "Prayer",
+ "author": "Thomas Verner Moore",
+ "rights": "Public domain in the USA. First published in the United States in 1931 and not renewed; the evidence is in nonRenewal.",
+ "rightsBasis": "pd-nonrenewal",
+ "nonRenewal": {
+  "firstPublicationYear": 1931,
+  "firstPublicationCountry": "US",
+  "firstPublicationPlace": "St. Louis",
+  "firstPublicationPublisher": "B. Herder Book Co.",
+  "stanford": {
+   "result": "no renewal found",
+   "checked": "2026-11-16",
+   "method": "one plain curl query (title words and surname), default user agent"
   },
-  "volumes": [
-    {
-      "identifier": "prayer00moor",
-      "url": "https://archive.org/details/prayer00moor",
-      "year": 1931,
-      "publisher": "St. Louis, Mo. ; London : B. Herder Book Co.",
-      "ocr": "prayer00moor_djvu.xml",
-      "ocrSha256": "50c85dafb62edca48a8fd74f5f170d03fdbc5c33fa56c7a36adc5450f28a7608",
-      "leaves": [
-        5,
-        228
-      ],
-      "secondOcr": {
-        "engine": "tesseract 5.3.4",
-        "langs": "eng+lat+ita",
-        "scale": 1,
-        "lineChoices": {
-          "archive.org": 6041,
-          "tesseract": 33
-        }
-      }
-    }
-  ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (33 of 6074 lines).",
-  "words": 47592,
-  "unknownWords": 111,
-  "readRate": 0.9977,
-  "flaggedBlocks": 71,
-  "flagged": [
-    {
-      "block": 3,
-      "words": [
-        "Dieckhoff,"
-      ]
-    },
-    {
-      "block": 4,
-      "words": [
-        "Ludovici,",
-        "Holweck,",
-        "Ludovici,",
-        "Glennon,"
-      ]
-    },
-    {
-      "block": 6,
-      "words": [
-        "Placidian."
-      ]
-    },
-    {
-      "block": 12,
-      "words": [
-        "ReEvatTiIon",
-        "Gop"
-      ]
-    },
-    {
-      "block": 13,
-      "words": [
-        "Fortra",
-        "eee",
-        "Tht",
-        "dg",
-        "eae",
-        "BeENeEpDICcTINE",
-        "BeEneEpicTINE",
-        "Praver"
-      ],
-      "n": 11
-    },
-    {
-      "block": 17,
-      "words": [
-        "Oa",
-        "Lg"
-      ]
-    },
-    {
-      "block": 23,
-      "words": [
-        "“planetesimal’’",
-        "planetesimals?"
-      ]
-    },
-    {
-      "block": 25,
-      "words": [
-        "gasoline,",
-        "utilization"
-      ]
-    },
-    {
-      "block": 26,
-      "words": [
-        "erg"
-      ]
-    },
-    {
-      "block": 46,
-      "words": [
-        "“Orationi"
-      ]
-    },
-    {
-      "block": 63,
-      "words": [
-        "Coenobitorum",
-        "Gazaeus"
-      ]
-    },
-    {
-      "block": 81,
-      "words": [
-        "crystallize"
-      ]
-    },
-    {
-      "block": 117,
-      "words": [
-        "Ean",
-        "eae"
-      ]
-    },
-    {
-      "block": 118,
-      "words": [
-        "Exercitia"
-      ]
-    },
-    {
-      "block": 134,
-      "words": [
-        "Gia"
-      ]
-    },
-    {
-      "block": 150,
-      "words": [
-        "schemata"
-      ]
-    },
-    {
-      "block": 159,
-      "words": [
-        "submerges"
-      ]
-    },
-    {
-      "block": 162,
-      "words": [
-        "Gazaeus"
-      ]
-    },
-    {
-      "block": 168,
-      "words": [
-        "experiential",
-        "seniorum,",
-        "fainteth"
-      ]
-    },
-    {
-      "block": 178,
-      "words": [
-        "gemitu)."
-      ]
-    },
-    {
-      "block": 180,
-      "words": [
-        "Diadema"
-      ]
-    },
-    {
-      "block": 191,
-      "words": [
-        "Enarratio"
-      ]
-    },
-    {
-      "block": 198,
-      "words": [
-        "Delatte,"
-      ]
-    },
-    {
-      "block": 200,
-      "words": [
-        "Delatte,",
-        "McCann,"
-      ]
-    },
-    {
-      "block": 209,
-      "words": [
-        "iE",
-        "Rovia"
-      ]
-    },
-    {
-      "block": 211,
-      "words": [
-        "Quintaval,"
-      ]
-    },
-    {
-      "block": 215,
-      "words": [
-        "breviter",
-        "orandum"
-      ]
-    },
-    {
-      "block": 223,
-      "words": [
-        "Baltazar"
-      ]
-    },
-    {
-      "block": 224,
-      "words": [
-        "Poulain,",
-        "Inquisitione"
-      ]
-    },
-    {
-      "block": 225,
-      "words": [
-        "paternae",
-        "proferens,",
-        "illuminans!"
-      ]
-    },
-    {
-      "block": 229,
-      "words": [
-        "focally"
-      ]
-    },
-    {
-      "block": 239,
-      "words": [
-        "Responsio"
-      ]
-    },
-    {
-      "block": 256,
-      "words": [
-        "Psi:"
-      ]
-    },
-    {
-      "block": 342,
-      "words": [
-        "valebam"
-      ]
-    },
-    {
-      "block": 362,
-      "words": [
-        "portance",
-        "“Ascétique”",
-        "Catholique.",
-        "Dublanchy",
-        "Précepte"
-      ]
-    },
-    {
-      "block": 390,
-      "words": [
-        "Cassiani"
-      ]
-    },
-    {
-      "block": 401,
-      "words": [
-        "Nestero,"
-      ]
-    },
-    {
-      "block": 402,
-      "words": [
-        "Nestero,"
-      ]
-    },
-    {
-      "block": 404,
-      "words": [
-        "Collatio"
-      ]
-    },
-    {
-      "block": 413,
-      "words": [
-        "renunci-",
-        "sensory"
-      ]
-    },
-    {
-      "block": 418,
-      "words": [
-        "oftimes"
-      ]
-    },
-    {
-      "block": 423,
-      "words": [
-        "patos:"
-      ]
-    },
-    {
-      "block": 425,
-      "words": [
-        "tT"
-      ]
-    },
-    {
-      "block": 477,
-      "words": [
-        "agine"
-      ]
-    },
-    {
-      "block": 489,
-      "words": [
-        "suf-"
-      ]
-    },
-    {
-      "block": 494,
-      "words": [
-        "Grieg",
-        "Sousa",
-        "jazz",
-        "Idyls"
-      ]
-    },
-    {
-      "block": 495,
-      "words": [
-        "focal"
-      ]
-    },
-    {
-      "block": 514,
-      "words": [
-        "pulsate"
-      ]
-    },
-    {
-      "block": 532,
-      "words": [
-        "Psallendi,?"
-      ]
-    },
-    {
-      "block": 534,
-      "words": [
-        "mands"
-      ]
-    },
-    {
-      "block": 539,
-      "words": [
-        "(processu"
-      ]
-    },
-    {
-      "block": 541,
-      "words": [
-        "(delicias),"
-      ]
-    },
-    {
-      "block": 546,
-      "words": [
-        "correlate"
-      ]
-    },
-    {
-      "block": 554,
-      "words": [
-        "focal"
-      ]
-    },
-    {
-      "block": 555,
-      "words": [
-        "selfseeking."
-      ]
-    },
-    {
-      "block": 569,
-      "words": [
-        "stabilizing"
-      ]
-    },
-    {
-      "block": 573,
-      "words": [
-        "Kirchengeschichte,",
-        "Gologie",
-        "Liturgik,",
-        "Tibingen,"
-      ]
-    },
-    {
-      "block": 581,
-      "words": [
-        "Stromata,"
-      ]
-    },
-    {
-      "block": 613,
-      "words": [
-        "interpersed"
-      ]
-    },
-    {
-      "block": 615,
-      "words": [
-        "Coenobitorum"
-      ]
-    },
-    {
-      "block": 621,
-      "words": [
-        "Psallendi,”"
-      ]
-    },
-    {
-      "block": 622,
-      "words": [
-        "psalmistry"
-      ]
-    },
-    {
-      "block": 627,
-      "words": [
-        "attente"
-      ]
-    },
-    {
-      "block": 631,
-      "words": [
-        "Quintaval,",
-        "Albon,",
-        "hae"
-      ]
-    },
-    {
-      "block": 633,
-      "words": [
-        "Delatte,"
-      ]
-    },
-    {
-      "block": 634,
-      "words": [
-        "Dublanchy,"
-      ]
-    },
-    {
-      "block": 637,
-      "words": [
-        "Gazaeus,"
-      ]
-    },
-    {
-      "block": 643,
-      "words": [
-        "McCann,"
-      ]
-    },
-    {
-      "block": 646,
-      "words": [
-        "Nestero,"
-      ]
-    },
-    {
-      "block": 647,
-      "words": [
-        "Benedictina,"
-      ]
-    },
-    {
-      "block": 650,
-      "words": [
-        "Poulain,"
-      ]
-    }
-  ],
-  "corrections": 5,
-  "correctionList": [
-    {
-      "ocr": "Tuomas",
-      "reading": "Thomas"
-    },
-    {
-      "ocr": "Joun",
-      "reading": "John"
-    },
-    {
-      "ocr": "Wuen",
-      "reading": "When"
-    },
-    {
-      "ocr": "Ammae",
-      "reading": "Animae"
-    },
-    {
-      "ocr": "fiber",
-      "reading": "tiber"
-    }
-  ],
-  "text": "data/texts/ia-prayer00moor-ocr2.txt",
-  "sha256": "877e8dcb6b4ace76aa93f178d3cdb4b17b3f64550334c09ea4e4a736c2201791",
-  "checked": "2026-12-17",
-  "readGate": {
-    "gate": 0.995,
-    "words": 47592,
-    "unknown": 111,
-    "readRate": 0.9977,
-    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
-    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "nypl": {
+   "result": "no renewal found",
+   "checked": "2026-11-16",
+   "method": "NYPL cce-renewals data, 1950 to 2001"
+  },
+  "hathitrust": "pdus",
+  "hathitrustRecord": "pdus (hvd.hn2h3v)",
+  "uraa": "Imprint names St. Louis and B. Herder's London office (33 Queen Square); the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). Proposed reading, approved only with PR #53.",
+  "scan": "prayer00moor",
+  "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+ },
+ "volumes": [
+  {
+   "identifier": "prayer00moor",
+   "url": "https://archive.org/details/prayer00moor",
+   "year": 1931,
+   "publisher": "St. Louis, Mo. ; London : B. Herder Book Co.",
+   "ocr": "prayer00moor_djvu.xml",
+   "ocrSha256": "50c85dafb62edca48a8fd74f5f170d03fdbc5c33fa56c7a36adc5450f28a7608",
+   "leaves": [
+    5,
+    228
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.3.4",
+    "langs": "eng+lat+ita",
+    "scale": 1,
     "lineChoices": {
-      "archive.org": 6041,
-      "tesseract": 33
-    },
-    "thirdOcr": {
-      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
-      "lineChoices": {
-        "unlimited-ocr": 28
-      },
-      "completeness": {
-        "ocr2Words": 47267,
-        "shortLeaves": [],
-        "leavesLostText": [],
-        "outputWords": 47592,
-        "ratio": 1.0069,
-        "leavesMissingRuns": []
-      }
-    },
-    "scripts": {
-      "latin": {
-        "words": 47589,
-        "unread": 111,
-        "readRate": 0.9977
-      },
-      "grc": {
-        "words": 3,
-        "unread": 0,
-        "unreadForms": {},
-        "readRate": 1.0
-      }
-    },
-    "scriptGate": "each",
-    "scorerVersion": 2,
-    "languages": {
-      "en": {
-        "name": "English",
-        "words": 47559,
-        "unread": 107,
-        "readByList": 0,
-        "readRate": 0.9978
-      },
-      "fr": {
-        "name": "French",
-        "words": 15,
-        "unread": 2,
-        "readByList": 0,
-        "readRate": 0.8667
-      },
-      "de": {
-        "name": "German",
-        "words": 8,
-        "unread": 2,
-        "readByList": 0,
-        "readRate": 0.75
-      },
-      "la": {
-        "name": "Latin",
-        "words": 7,
-        "unread": 0,
-        "readByList": 0,
-        "readRate": 1.0
-      }
-    },
-    "languageLists": [
-      "grc-lxx-swete.txt",
-      "grc-sblgnt.txt",
-      "heb-wlc.txt",
-      "la-vulgate.txt"
-    ],
-    "leavesScored": [
-      5,
-      228
-    ],
-    "omitted": [],
-    "handFixes": 0,
-    "verifiedWords": 0,
-    "foreignWords": {},
-    "measured": "2026-12-17"
+     "archive.org": 6041,
+     "tesseract": 33
+    }
+   }
   }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (33 of 6074 lines).",
+ "words": 47592,
+ "unknownWords": 111,
+ "readRate": 0.9977,
+ "flaggedBlocks": 71,
+ "flagged": [
+  {
+   "block": 3,
+   "words": [
+    "Dieckhoff,"
+   ]
+  },
+  {
+   "block": 4,
+   "words": [
+    "Ludovici,",
+    "Holweck,",
+    "Ludovici,",
+    "Glennon,"
+   ]
+  },
+  {
+   "block": 6,
+   "words": [
+    "Placidian."
+   ]
+  },
+  {
+   "block": 12,
+   "words": [
+    "ReEvatTiIon",
+    "Gop"
+   ]
+  },
+  {
+   "block": 13,
+   "words": [
+    "Fortra",
+    "eee",
+    "Tht",
+    "dg",
+    "eae",
+    "BeENeEpDICcTINE",
+    "BeEneEpicTINE",
+    "Praver"
+   ],
+   "n": 11
+  },
+  {
+   "block": 17,
+   "words": [
+    "Oa",
+    "Lg"
+   ]
+  },
+  {
+   "block": 23,
+   "words": [
+    "“planetesimal’’",
+    "planetesimals?"
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "gasoline,",
+    "utilization"
+   ]
+  },
+  {
+   "block": 26,
+   "words": [
+    "erg"
+   ]
+  },
+  {
+   "block": 46,
+   "words": [
+    "“Orationi"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "Coenobitorum",
+    "Gazaeus"
+   ]
+  },
+  {
+   "block": 81,
+   "words": [
+    "crystallize"
+   ]
+  },
+  {
+   "block": 117,
+   "words": [
+    "Ean",
+    "eae"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "Exercitia"
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "Gia"
+   ]
+  },
+  {
+   "block": 150,
+   "words": [
+    "schemata"
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "submerges"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "Gazaeus"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "experiential",
+    "seniorum,",
+    "fainteth"
+   ]
+  },
+  {
+   "block": 178,
+   "words": [
+    "gemitu)."
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "Diadema"
+   ]
+  },
+  {
+   "block": 191,
+   "words": [
+    "Enarratio"
+   ]
+  },
+  {
+   "block": 198,
+   "words": [
+    "Delatte,"
+   ]
+  },
+  {
+   "block": 200,
+   "words": [
+    "Delatte,",
+    "McCann,"
+   ]
+  },
+  {
+   "block": 209,
+   "words": [
+    "iE",
+    "Rovia"
+   ]
+  },
+  {
+   "block": 211,
+   "words": [
+    "Quintaval,"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "breviter",
+    "orandum"
+   ]
+  },
+  {
+   "block": 223,
+   "words": [
+    "Baltazar"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "Poulain,",
+    "Inquisitione"
+   ]
+  },
+  {
+   "block": 225,
+   "words": [
+    "paternae",
+    "proferens,",
+    "illuminans!"
+   ]
+  },
+  {
+   "block": 229,
+   "words": [
+    "focally"
+   ]
+  },
+  {
+   "block": 239,
+   "words": [
+    "Responsio"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "Psi:"
+   ]
+  },
+  {
+   "block": 342,
+   "words": [
+    "valebam"
+   ]
+  },
+  {
+   "block": 362,
+   "words": [
+    "portance",
+    "“Ascétique”",
+    "Catholique.",
+    "Dublanchy",
+    "Précepte"
+   ]
+  },
+  {
+   "block": 390,
+   "words": [
+    "Cassiani"
+   ]
+  },
+  {
+   "block": 401,
+   "words": [
+    "Nestero,"
+   ]
+  },
+  {
+   "block": 402,
+   "words": [
+    "Nestero,"
+   ]
+  },
+  {
+   "block": 404,
+   "words": [
+    "Collatio"
+   ]
+  },
+  {
+   "block": 413,
+   "words": [
+    "renunci-",
+    "sensory"
+   ]
+  },
+  {
+   "block": 418,
+   "words": [
+    "oftimes"
+   ]
+  },
+  {
+   "block": 423,
+   "words": [
+    "patos:"
+   ]
+  },
+  {
+   "block": 425,
+   "words": [
+    "tT"
+   ]
+  },
+  {
+   "block": 477,
+   "words": [
+    "agine"
+   ]
+  },
+  {
+   "block": 489,
+   "words": [
+    "suf-"
+   ]
+  },
+  {
+   "block": 494,
+   "words": [
+    "Grieg",
+    "Sousa",
+    "jazz",
+    "Idyls"
+   ]
+  },
+  {
+   "block": 495,
+   "words": [
+    "focal"
+   ]
+  },
+  {
+   "block": 514,
+   "words": [
+    "pulsate"
+   ]
+  },
+  {
+   "block": 532,
+   "words": [
+    "Psallendi,?"
+   ]
+  },
+  {
+   "block": 534,
+   "words": [
+    "mands"
+   ]
+  },
+  {
+   "block": 539,
+   "words": [
+    "(processu"
+   ]
+  },
+  {
+   "block": 541,
+   "words": [
+    "(delicias),"
+   ]
+  },
+  {
+   "block": 546,
+   "words": [
+    "correlate"
+   ]
+  },
+  {
+   "block": 554,
+   "words": [
+    "focal"
+   ]
+  },
+  {
+   "block": 555,
+   "words": [
+    "selfseeking."
+   ]
+  },
+  {
+   "block": 569,
+   "words": [
+    "stabilizing"
+   ]
+  },
+  {
+   "block": 573,
+   "words": [
+    "Kirchengeschichte,",
+    "Gologie",
+    "Liturgik,",
+    "Tibingen,"
+   ]
+  },
+  {
+   "block": 581,
+   "words": [
+    "Stromata,"
+   ]
+  },
+  {
+   "block": 613,
+   "words": [
+    "interpersed"
+   ]
+  },
+  {
+   "block": 615,
+   "words": [
+    "Coenobitorum"
+   ]
+  },
+  {
+   "block": 621,
+   "words": [
+    "Psallendi,”"
+   ]
+  },
+  {
+   "block": 622,
+   "words": [
+    "psalmistry"
+   ]
+  },
+  {
+   "block": 627,
+   "words": [
+    "attente"
+   ]
+  },
+  {
+   "block": 631,
+   "words": [
+    "Quintaval,",
+    "Albon,",
+    "hae"
+   ]
+  },
+  {
+   "block": 633,
+   "words": [
+    "Delatte,"
+   ]
+  },
+  {
+   "block": 634,
+   "words": [
+    "Dublanchy,"
+   ]
+  },
+  {
+   "block": 637,
+   "words": [
+    "Gazaeus,"
+   ]
+  },
+  {
+   "block": 643,
+   "words": [
+    "McCann,"
+   ]
+  },
+  {
+   "block": 646,
+   "words": [
+    "Nestero,"
+   ]
+  },
+  {
+   "block": 647,
+   "words": [
+    "Benedictina,"
+   ]
+  },
+  {
+   "block": 650,
+   "words": [
+    "Poulain,"
+   ]
+  }
+ ],
+ "corrections": 5,
+ "correctionList": [
+  {
+   "ocr": "Tuomas",
+   "reading": "Thomas"
+  },
+  {
+   "ocr": "Joun",
+   "reading": "John"
+  },
+  {
+   "ocr": "Wuen",
+   "reading": "When"
+  },
+  {
+   "ocr": "Ammae",
+   "reading": "Animae"
+  },
+  {
+   "ocr": "fiber",
+   "reading": "tiber"
+  }
+ ],
+ "text": "data/texts/ia-prayer00moor-ocr2.txt",
+ "sha256": "4e77c77ba1daf9ac1aaf732914098ff31c3c0f347dfec5041411e54ce7df5384",
+ "checked": "2026-12-17",
+ "readGate": {
+  "gate": 0.995,
+  "words": 47592,
+  "unknown": 111,
+  "readRate": 0.9977,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 6041,
+   "tesseract": 33
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 28
+   },
+   "completeness": {
+    "ocr2Words": 47267,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 47592,
+    "ratio": 1.0069,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 47589,
+    "unread": 111,
+    "readRate": 0.9977
+   },
+   "grc": {
+    "words": 3,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 47559,
+    "unread": 107,
+    "readByList": 0,
+    "readRate": 0.9978
+   },
+   "fr": {
+    "name": "French",
+    "words": 15,
+    "unread": 2,
+    "readByList": 0,
+    "readRate": 0.8667
+   },
+   "de": {
+    "name": "German",
+    "words": 8,
+    "unread": 2,
+    "readByList": 0,
+    "readRate": 0.75
+   },
+   "la": {
+    "name": "Latin",
+    "words": 7,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   5,
+   228
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-17"
+ },
+ "headingsRestored": {
+  "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
+  "counts": {
+   "inserted": 25,
+   "present": 12,
+   "unanchored": 4
+  },
+  "report": "docs/research/cm-rereads-2026-12/headings/ia-prayer00moor-ocr2.rep.json"
+ }
 }

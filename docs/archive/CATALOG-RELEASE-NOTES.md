@@ -1,6 +1,6 @@
 # Catalog release notes, October–November 2026
 
-Historical change descriptions migrated from CATALOG.md. They include later corrections and are not a current work count, review guarantee, or to-do list. Paths in code spans are repository-root-relative. Current instructions: [CATALOG](../CATALOG.md); current work: [CENTRAL](../../CENTRAL.md). The Summa exclusion claim has been corrected to reflect the existing approved hosted editions.
+Historical change descriptions migrated from CATALOG.md. They include later corrections and are not a current work count, review guarantee, or to-do list. Paths in code spans are repository-root-relative. Current instructions: [CATALOG](../CATALOG.md); current work: `CENTRAL.md` (private `bibliotheca-ops` repository, `site-notes/`). The Summa exclusion claim has been corrected to reflect the existing approved hosted editions.
 
 ## Saints and hagiography books (2026-10-25, v14)
 

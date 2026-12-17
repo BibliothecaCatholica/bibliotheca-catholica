@@ -81,7 +81,7 @@ Owner must select a separate storage destination and schedule. A proposed minimu
 
 ## Agents and automation
 
-One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decisions, and status: [CENTRAL](../CENTRAL.md). Parked work: [HOLDS](../HOLDS.md). Who may write, and what runs on its own: this section. Cross-channel assignments and approvals are kept privately, outside this repository. Do not copy rules into another file: a tool that needs its own filename gets a one-line pointer to AGENTS.md, as `CLAUDE.md` does.
+One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decisions, and status: `CENTRAL.md`. Parked work: `HOLDS.md`. Both live in the private `bibliotheca-ops` repository under `site-notes/` (moved December 17, 2026). Who may write, and what runs on its own: this section. Cross-channel assignments and approvals are kept privately, outside this repository. Do not copy rules into another file: a tool that needs its own filename gets a one-line pointer to AGENTS.md, as `CLAUDE.md` does.
 
 - **Identity.** Claude, Codex, Antigravity (Gemini), and the owner all push through the owner's GitHub login, so commit authors and PR owners do not show which tool did the work. Name the tool and the responsibility on the first line of the PR body and in the CENTRAL entry, and keep each tool to its own branch prefix (`claude/`, `codex/`, `antigravity/`; `local/` for jobs on the owner's PC). Never push to another agent's branch.
 - **Research executors** (the "Grok Bot executor" named in `data/modern-authors.json`, November 3, 2026, and any like it) produce files the owner or an implementer copies in. They have no repository, Actions, or Cloudflare access, and a file they wrote is a lead, not evidence.
@@ -94,7 +94,7 @@ One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decis
 
 | Kind of file | Home | Rule |
 |---|---|---|
-| Rules, handoff, parked work | This repo: `AGENTS.md`, `CENTRAL.md`, `HOLDS.md`, `docs/` | Edit in place; one source per question (see Agents and automation) |
+| Rules | This repo: `AGENTS.md`, `docs/` | Edit in place; one source per question (see Agents and automation) |
 | Catalogue, provenance, source records | This repo: `data/library.json`, `data/sources/`, `docs/research/` run records | Source of truth; generated bundles are rebuilt, never hand-edited |
 | Original hosted text bytes | This repo: `data/texts/` | Never altered; checksums recorded |
 | Site code and generated pages | This repo, deployed from `main` by Cloudflare Pages (project `bibliotheca-catholica`) | Change generators, then regenerate |
@@ -116,7 +116,7 @@ This is a responsibility checklist, not proof of dashboard access. Never commit 
 | GA4 / Search Console | Existing tag and root verification file | Owner confirms admin access and enhanced-measurement settings |
 | Substack | Newsletter links and limited embeds | Owner/publishing role confirms draft and schedule state |
 | Bookshop / TAN LeadDyno | `data/affiliates.js` | Owner confirms account and existing approved placements |
-| Cloudflare R2 | bucket `bibliotheca-files`, `tools/r2_upload.py`, [R2-RUNBOOK](R2-RUNBOOK.md) | Created November 23, 2026; empty on December 10; uploads wait for an approved batch |
+| Cloudflare R2 | bucket `bibliotheca-files`, `tools/r2_upload.py`, `R2-RUNBOOK.md` (private `bibliotheca-ops` repository, `site-notes/docs/`) | Created November 23, 2026; empty on December 10; uploads wait for an approved batch |
 | Text delivery | `data/library.json` textArchive config | Owner confirms delivery deployment and independent backup |
 
 Not used: Ryze (owner, November 9, 2026, to keep costs lean).

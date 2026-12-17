@@ -1,6 +1,6 @@
 # Implementation reference
 
-Current behaviour, checked against the code on November 13, 2026. Paths in code spans are repository-root-relative. Rules live in [PROJECT-RULES](PROJECT-RULES.md) and [ANALYTICS](ANALYTICS.md); current work in [CENTRAL](../CENTRAL.md); validation in [OPERATIONS](OPERATIONS.md#validation). The version-by-version history, dated asides, and approval quotations are kept verbatim in [archive/IMPLEMENTATION-HISTORY](archive/IMPLEMENTATION-HISTORY.md). Read only the sections relevant to the task.
+Current behaviour, checked against the code on November 13, 2026. Paths in code spans are repository-root-relative. Rules live in [PROJECT-RULES](PROJECT-RULES.md) and [ANALYTICS](ANALYTICS.md); current work in `CENTRAL.md` (private `bibliotheca-ops` repository, `site-notes/`); validation in [OPERATIONS](OPERATIONS.md#validation). The version-by-version history, dated asides, and approval quotations are kept verbatim in [archive/IMPLEMENTATION-HISTORY](archive/IMPLEMENTATION-HISTORY.md). Read only the sections relevant to the task.
 
 ## Architecture
 
@@ -69,7 +69,7 @@ Current behaviour, checked against the code on November 13, 2026. Paths in code 
 
 ## SEO and discoverability
 
-The shared wording is “a library of libraries,” a selected Catholic reading room and curated resource index. See `docs/archive/QUALITY-AUDIT-2026-10-26.md`, `CONTRIBUTING.md`, and `SECURITY.md`.
+The shared wording is “a library of libraries,” a selected Catholic reading room and curated resource index. See `QUALITY-AUDIT-2026-10-26.md` (private `bibliotheca-ops` repository, `site-notes/docs/archive/`), `CONTRIBUTING.md`, and `SECURITY.md`.
 
 Full notes: `docs/SEO.md`. `tests/test_seo.py` enforces these rules.
 

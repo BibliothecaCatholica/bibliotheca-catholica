@@ -18,7 +18,7 @@ Auth: the Cloudflare API at api.cloudflare.com with an API token that has R2 Sto
 (in the cloud environment the network proxy injects the real token, so any placeholder value works there) and
 optionally CLOUDFLARE_ACCOUNT_ID. Without it the tool asks the API for the token's one account (GET /accounts), so the account
 ID is never written into the repository (QA, Round 8: tests/test_r2.py fails if it appears). The token is never printed.
-Docs: docs/R2-RUNBOOK.md.
+Docs: R2-RUNBOOK.md (private bibliotheca-ops repository, site-notes/docs/).
 """
 import argparse
 import datetime

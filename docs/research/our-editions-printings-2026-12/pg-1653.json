@@ -2,7 +2,7 @@
  "edition": "pg-1653",
  "title": "The Imitation of Christ",
  "checked": "2026-12-13",
- "status": "year not confirmed",
+ "status": "accepted",
  "agreement": 0.9541,
  "agreementHyphensJoined": 0.9611,
  "sourceWords": 63661,
@@ -16,7 +16,14 @@
   }
  ],
  "editionEvidence": {
-  "printing": "New York: P. F. Collier & Son Company, no year printed. Harvard Classics volume 7. No year on the title page; its verso has copyright 1909.",
-  "checked": "2026-12-13"
+  "printing": "New York: P. F. Collier & Son Company, 1909 (Harvard Classics volume 7). The title page prints no year; its verso gives copyright 1909.",
+  "checked": "2026-12-17",
+  "rightsBasis": "pd-date"
+ },
+ "statusBefore": "year not confirmed",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "verso",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
  }
 }

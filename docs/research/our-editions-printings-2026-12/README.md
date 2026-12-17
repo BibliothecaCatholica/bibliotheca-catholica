@@ -112,3 +112,14 @@ Each part was scored against its set of volumes read together, revised volumes p
 - Title pages and imprint pages were read by Claude from the page images. This confirms the publisher and date only; no text was transcribed.
 - Searched: archive.org (library scans dated 1930 or earlier; uploads with no holding library were left out), and Open Library for the two PG Australia titles. HathiTrust was not searched, so "not found" means not found on archive.org.
 - Python 3.13.17 on Windows. Search results and OCR text stay on the PC; each accepted record keeps the OCR file's SHA-256.
+
+## Update 2026-12-17
+
+Decisions taken on the home PC (no hosted text changed):
+
+- **Six editions moved to accepted**, with the year source stated in each record's printing line (not read from a title page): pg-1653 (verso copyright 1909), pg-17897 (verso: first printing 1915, second edition 1927), pg-18755 (volumes dated 1921 to 1929; two volumes undated; range 1920 to 1929), pg-19950 (volumes dated 1914 to 1923), pg-63084 (undated on the page; archive.org and the Library of Congress card number give 1923, the first publication year) and pg-17611 (Summa Part I; 95.82% with the editorial article labels set aside, 94.65% raw). Each file has `statusBefore` and a `decision` block. The credit text for these should repeat where the year came from.
+- **pg-3296 (Confessions, English, Pusey 1838): already accepted at 98.25%.**
+- **Latin Confessions (pg-33849)**, Du Bois and Pusey, Oxford: J. H. Parker, 1838 (title page read from the OCR; confirm on the image). Two scans of that printing: `a545544600auguuoft` and `confessionespos00dubogoog`. On archive.org's own OCR the hosted body scores 90.7% and 89.6% in order (ligatures expanded, hyphens joined, the hosted "Sidenote" blocks and notes section set aside). Counting near-miss OCR variants (word pairs at 0.7 similarity or better) the first scan is at 95.5%. The 95% line is not reached on strict words, so an OCR-2 re-read of the scan is queued (job `gpu-h1-confessions-latin-a545544600auguuoft`) and will be scored against the hosted body. The hosted text moves the notes and variant readings to a NOTES section at the end; 96.2% of those note words are found on the scan.
+- **Queued OCR-2 re-reads** (job ids `gpu-h1-pg-<n>-<scan>`) for the near-miss texts, so the scan side is no longer limited by archive.org's OCR: pg-12047, 16772, 22295, 35110, 45305, 48927, 52958, 62254, 64882, 69581, 8120. Results are scored by hand when the runner finishes them.
+- The other seven not-found texts (pg-18787, 20450, 22403, 38326, 49604, 72411, 77576) scored 76 to 88% against every candidate printing tried; the hosted file is probably a different edition or has large extras. Still searching.
+- HathiTrust's catalogue sits behind a bot check, so it was not searched.

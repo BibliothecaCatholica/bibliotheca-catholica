@@ -2,7 +2,7 @@
  "edition": "pg-17897",
  "title": "Summa Theologiae",
  "checked": "2026-12-13",
- "status": "year not confirmed",
+ "status": "accepted",
  "agreement": 0.9671,
  "agreementHyphensJoined": 0.9732,
  "sourceWords": 505264,
@@ -26,8 +26,15 @@
   }
  ],
  "editionEvidence": {
-  "printing": "London: Burns Oates & Washbourne, no year printed. Part I-II, three volumes. No year on the title pages of volumes 6 and 7; the versos of volumes 7 and 8 give first printing 1915 and second edition 1927.",
-  "checked": "2026-12-13"
+  "printing": "London: Burns Oates & Washbourne, 1915 (first printing; volume 8 lists a second edition of 1927). Part I-II, three volumes. Volumes 6 and 7 print no year on the title page; the versos of volumes 7 and 8 give the first printing as 1915 and the second edition as 1927.",
+  "checked": "2026-12-17",
+  "rightsBasis": "pd-date"
  },
- "agreementLabelsRemovedHyphensJoined": 0.98
+ "agreementLabelsRemovedHyphensJoined": 0.98,
+ "statusBefore": "year not confirmed",
+ "decision": {
+  "decidedBy": "Claude (home PC session, 2026-12-17), under the standing instruction to decide without waiting",
+  "yearBasis": "verso",
+  "note": "Year read from the verso, a dated volume range or the catalogue, not from the title page, as stated in the printing line. Credit text should repeat that source."
+ }
 }

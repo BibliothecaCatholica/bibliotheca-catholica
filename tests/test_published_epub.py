@@ -58,8 +58,12 @@ class PublishedEpub(unittest.TestCase):
                     # notice is the header of our own transcription, the blocks before its START marker, kept verbatim
                     raw = (ROOT / 'data/texts' / (ed + '.txt')).read_text(encoding='utf-8')
                     notice = raw.split('*** START OF THE TRANSCRIPTION ***')[0].strip()
-                else:
+                elif 'sourceNotice' in rec:
                     notice = rec['sourceNotice'][:600]
+                else:  # a public-domain text whose source record has no separate notice (CCEL, December 18, 2026): the header
+                    # of the hosted text itself, the blocks before its START marker, kept verbatim
+                    raw = (ROOT / 'data/texts' / (ed + '.txt')).read_text(encoding='utf-8')
+                    notice = raw.split('*** START OF THE HOSTED TEXT')[0].strip()
                 for block in notice.split('\n\n')[:-1]:
                     if ' '.join(block.split()) in heads(ed):
                         continue  # a source with no header of its own (eBible, November 21, 2026): its notice is the

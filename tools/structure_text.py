@@ -146,6 +146,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074'),
                   ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
+                  # Chapter maps batch 15 (December 18, 2026)
+                  ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

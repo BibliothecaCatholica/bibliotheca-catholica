@@ -83,7 +83,7 @@ class PartD(unittest.TestCase):
                                            # Chapter maps batch 9 (December 17, 2026)
                                            'spiritual-exercises-adapted', 'sacred-legendary-art',
                                            'baring-gould-lives-january', 'baring-gould-lives-february', 'baring-gould-lives-march',
-                                           'generally-speaking'})
+                                           'generally-speaking', 'interior-castle', 'catholic-church-history', 'ancient-lives-saint-patrick', 'child-book-of-saints', 'trial-of-john-jasper', 'anselm-proslogium-monologium-cur-deus-homo'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))
@@ -154,7 +154,7 @@ class PartD(unittest.TestCase):
         self.assertIn('End of Chapter', js)
         self.assertIn("if(ENDS[i])body+=ENDS[i]", js)
         self.assertIn("d.className='edition-designed'", (ROOT / 'scripts/reader.js').read_text())
-        css = (ROOT / 'styles/library.css').read_text()
+        css = (ROOT / 'styles.css').read_text()
         for rule in ('.edition-designed p.reading-chapter::before{content:"Chapter"', '::first-letter', 'text-indent:1.5em', 'break-before:page'):
             self.assertIn(rule, css)
 

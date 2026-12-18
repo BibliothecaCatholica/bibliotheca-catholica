@@ -125,7 +125,7 @@ class ReadingPlans(unittest.TestCase):
             for fg in ('ink','ink2','muted','gold-ink','rubric'):
                 for bg in ('card','bg'):self.assertGreaterEqual(ratio(v[fg],v[bg]),4.5,(fg,bg,v[fg],v[bg]))
             self.assertGreaterEqual(ratio(v['on-rubric'],v['rubric']),4.5)
-        pc=(ROOT/'styles/plans.css').read_text()
+        pc=(ROOT/'styles.css').read_text().split('/* ==== plans ==== */')[1].split('/* ==== system ==== */')[0]  # the plans layer of the merged sheet
         self.assertIn('@media print',pc);self.assertNotRegex(pc,r'opacity:\s*\.[0-8]')
         used=set(re.findall(r'color:var\(--([a-z0-9-]+)\)',pc))
         self.assertTrue(used<= {'ink','ink2','muted','gold-ink','rubric','on-rubric'},used)

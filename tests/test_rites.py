@@ -79,7 +79,7 @@ class RitesMap(unittest.TestCase):
         for lid,L in J['layers'].items():
             for c in L['present']+L['heartland']:self.assertIn(c,drawn,(lid,c));self.assertIn(c,D['names'])
     def test_no_pins_markers_tiles_or_cdn(self):
-        blob=J['svg']+J['insets']+R('scripts/rites.js')+R('styles/rites.css')
+        blob=J['svg']+J['insets']+R('scripts/rites.js')+R('styles.css')
         for bad in('<circle','<marker','<image','<use','leaflet','tile.','unpkg','cdnjs','jsdelivr','googleapis','mapbox','openstreetmap'):self.assertNotIn(bad,blob.lower(),bad)
         for route in ROUTES:
             m=main_html(page(route))
@@ -92,7 +92,7 @@ class RitesMap(unittest.TestCase):
             if k and 'rmap-slot' in pg['html']:
                 on=set(re.findall(r'<path data-c="([A-Z]{2})" class="on"',main_html(page('rites/'+k))));self.assertEqual(on,set(J['layers'][k]['present']),k)
     def test_colour_is_paired_with_hatching_and_text(self):
-        css=R('styles/rites.css')
+        css=R('styles.css')
         for f in B.FAM_ORDER:
             self.assertIn('<pattern id="rmp-'+f+'"',J['svg']);self.assertIn('<pattern id="rmh-'+f+'"',J['svg'])
             self.assertIn('path.on{fill:url(#rmp-'+f+')}',css);self.assertIn('path.on{fill:url(#rmh-'+f+')}',css)
@@ -104,7 +104,7 @@ class RitesMap(unittest.TestCase):
         for mode in('light','dark'):
             for f in B.FAM_ORDER:
                 for bg in('land','sea'):self.assertGreaterEqual(B.ratio(P[mode]['fill-'+f],P[mode][bg]),3.0,(mode,f,bg))
-        css=R('styles/rites.css');self.assertIn(B.palette_css(P),css)
+        css=R('styles.css');self.assertIn(B.palette_css(P),css)
         site=R('styles.css');light=dict(re.findall(r'--(\w+):(#[0-9a-f]{6})',site.split('[data-theme=dark]')[0]));dark=dict(light);dark.update(re.findall(r'--(\w+):(#[0-9a-f]{6})',site.split('[data-theme=dark]{')[1].split('}')[0]))
         for T in(light,dark):
             for fg in('ink','ink2','muted','rubric'):

@@ -125,7 +125,7 @@ process.stdout.write(JSON.stringify(jobs.map(j=>j.blocks.map((b,i)=>c.render(j.e
         self.assertIn('id="reader-breaks"> Original line breaks', lib)
         self.assertIn("localStorage.getItem('bc:reader-breaks')", lib)
         self.assertIn("var AUTO_LABEL='" + A.LABEL + "'", lib)
-        css = (ROOT / 'styles/library.css').read_text()
+        css = (ROOT / 'styles.css').read_text()
         self.assertIn('.reading-text.orig-breaks p.reading-prose{white-space:pre-wrap}', css)
         self.assertIn('.reading-text .us,#print-all .us{display:none}', css)
         # the label sits in the edition details, never above the text

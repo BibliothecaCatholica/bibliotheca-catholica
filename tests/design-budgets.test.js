@@ -72,7 +72,7 @@ test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keybo
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
  for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/reading/advent-2026/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
  assert.ok(nav.includes('href="/search/" data-nav="search"')&&nav.includes('href="/support/" data-nav="support" data-support="header"'),'Search and Support items; Support keeps its support_click target');
- const css=fs.readFileSync('styles/refresh.css','utf8');
+ const css=fs.readFileSync('styles.css','utf8');
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
@@ -122,10 +122,10 @@ test('reading room: subject facets with counts; author index: one filter bar, no
 
 // Design refresh (owner's pick, November 17, 2026): masthead navigation and footer.
 test('masthead: small-caps sections with an underlined current section, list menu on phones, focus not gold',()=>{
- const css=fs.readFileSync('styles/refresh.css','utf8'),blk=css.slice(css.indexOf('/* Navigation and footer (design refresh'));
+ const css=fs.readFileSync('styles.css','utf8'),blk=css.slice(css.indexOf('/* Navigation and footer (design refresh'));
  assert.ok(blk.length>100,'masthead block');
  assert.match(blk,/\.mainnav a\{font:500 18px\/1 var\(--serif\);font-variant-caps:all-small-caps/);
  assert.match(blk,/\.mainnav a\[aria-current=page\],\.mainnav a\.on,\[data-theme=dark\] \.mainnav a\.on\{color:var\(--rubric\);border-bottom-color:var\(--rubric\)\}/);
  assert.match(blk,/\.mainnav\.open \.nav-row\{display:block\}/);
- for(const f of ['styles/library.css','styles/home.css','styles/saints.css'])assert.ok(!/outline:[^;}]*var\(--gold\)/.test(fs.readFileSync(f,'utf8')),f);
+ for(const f of ['styles.css'])assert.ok(!/outline:[^;}]*var\(--gold\)/.test(fs.readFileSync(f,'utf8')),f);
 });

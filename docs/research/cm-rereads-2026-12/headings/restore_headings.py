@@ -23,42 +23,74 @@ def main(text_p, d, a, b, out_p, rep_p):
         pages[leaf] = [(m.group(1), m.group(3).strip()) for m in BLK.finditer(open(f, encoding='utf8', errors='replace').read())]
         for k, t in pages[leaf]:
             if k == 'header': running.add(' '.join(norm(t)))
-    for leaf, blocks in pages.items():
-        for i, (k, t) in enumerate(blocks):
-            if k not in ('title', 'section_header') or not t: continue
-            if ' '.join(norm(t)) in running or re.fullmatch(r'[\d\sivxlcdm.]*', t.lower()): continue
-            nxt = next((x for kk, x in blocks[i + 1:] if kk in ('text', 'title', 'section_header', 'list') and norm(x)), None)
-            prv = next((x for kk, x in reversed(blocks[:i]) if kk in ('text',) and norm(x)), None)
-            heads.append((leaf, re.sub(r'\s+', ' ', t).lstrip('.,;: '), norm(nxt)[:7] if nxt else None, norm(prv)[-7:] if prv else None))
-    flat = [norm(p) for p in paras]
+    from collections import Counter
+    def clean(t): return re.sub(r'\$\^\{[^}]*\}\$|[\u00b9\u00b2\u00b3*]', '', re.sub(r'\s+', ' ', t)).lstrip('.,;: ').strip()
+    seen = Counter()
+    for blocks in pages.values():
+        for k in {' '.join(norm(clean(t))) for kk, t in blocks if kk in ('title', 'section_header')}: seen[k] += 1
+    tops = set()
+    for blocks in pages.values():
+        first = next(((kk, t) for kk, t in blocks if kk not in ('page_number', 'image') and norm(t)), None)
+        if first: tops.add(first)
+    def is_head(k, t):
+        if k not in ('title', 'section_header'): return False
+        h = ' '.join(norm(clean(t)))
+        if os.environ.get('DROPTOP') and (k, t) in tops and not h.startswith(('chapter', 'book', 'part', 'the first book', 'the second book', 'the third book', 'the fourth book')): return False
+        if not h or h in running or re.fullmatch(r'[\d\sivxlcdm.]*', h): return False
+        return seen[h] < 3 or h.startswith(('chapter', 'book', 'part'))
+    groups = []   # (leaf, [headings], words of following text block, words of preceding text block)
+    for leaf, blocks in sorted(pages.items()):
+        i = 0
+        while i < len(blocks):
+            if not is_head(*blocks[i]): i += 1; continue
+            g = []
+            while i < len(blocks) and is_head(*blocks[i]): g.append(clean(blocks[i][1])); i += 1
+            def body(seq): return [norm(x) for kk, x in seq if kk in ('text', 'list') and len(norm(x)) >= 6]
+            nxt = body(blocks[i:])
+            if not nxt and leaf + 1 in pages: nxt = body(pages[leaf + 1])
+            groups.append((leaf, g, nxt[0] if nxt else None))
+    stream = []   # (word, paragraph, index of word in paragraph)
+    for j, p in enumerate(paras):
+        for n, w in enumerate(norm(p)): stream.append((w, j, n))
+    grams = {}
+    for i in range(len(stream) - 4):
+        grams.setdefault(tuple(x[0] for x in stream[i:i + 5]), []).append(i)
     report = {'inserted': [], 'present': [], 'unanchored': []}
-    inserts = {}   # paragraph index -> [headings] (before)
+    cuts = {}   # (paragraph, word index) -> [headings]
     cursor = 0
-    for leaf, h, anc, prv in heads:
-        hn = ' '.join(norm(h)); pos = None
-        if anc:
-            for j in range(cursor, len(paras)):
-                if ' '.join(flat[j][:len(anc)]) == ' '.join(anc) or ' '.join(anc) in ' '.join(flat[j][:len(anc) + 6]): pos = j; break
-        if pos is None and prv:
-            for j in range(cursor, len(paras)):
-                if ' '.join(prv) in ' '.join(flat[j][-(len(prv) + 6):]): pos = j + 1; break
-        if pos is None:
-            # the heading may already be a short paragraph further on (the build kept it); then it is present
-            for j in range(cursor, min(len(paras), cursor + 400)):
-                if len(flat[j]) < 14 and ' '.join(flat[j]) == hn:
-                    report['present'].append({'leaf': leaf, 'heading': h}); cursor = j; pos = -1; break
-            if pos == -1: continue
-            report['unanchored'].append({'leaf': leaf, 'heading': h}); continue
-        near = [' '.join(flat[x]) for x in range(max(0, pos - 3), pos)] + inserts.get(pos, [])
-        if any(hn == n or hn in n for n in near if len(n.split()) < 14):
-            report['present'].append({'leaf': leaf, 'heading': h}); cursor = pos; continue
-        inserts.setdefault(pos, []).append(h); cursor = pos
-        report['inserted'].append({'leaf': leaf, 'heading': h, 'before': ' '.join(paras[pos].split()[:8]) if pos < len(paras) else ''})
+    for leaf, g, nxt in groups:
+        hit = None
+        if nxt:
+            for off in range(0, min(len(nxt) - 4, 25)):
+                c = [i for i in grams.get(tuple(nxt[off:off + 5]), []) if cursor - 50 <= i < cursor + 40000]
+                if c: hit = max(0, min(c) - off); break
+        if hit is None:
+            report['unanchored'] += [{'leaf': leaf, 'heading': h} for h in g]; continue
+        _, j, n = stream[hit]
+        if n < 6: n = 0
+        near = [' '.join(norm(paras[x])) for x in range(max(0, j - 4), j + (1 if n else 0)) if len(norm(paras[x])) < 30]
+        for h in g:
+            hn = ' '.join(norm(h))
+            if any(hn in x for x in near): report['present'].append({'leaf': leaf, 'heading': h})
+            else:
+                cuts.setdefault((j, n), []).append(h)
+                report['inserted'].append({'leaf': leaf, 'heading': h, 'before': ' '.join(x[0] for x in stream[hit:hit + 8])})
+        cursor = hit
+    def split(p, n):
+        ms = [m for m in re.finditer(r'\S+', p)]
+        count = 0
+        for m in ms:
+            if count >= n: return p[:m.start()].rstrip(), p[m.start():]
+            count += len(norm(m.group()))
+        return p, ''
     outp = []
     for j, p in enumerate(paras):
-        outp += inserts.get(j, []); outp.append(p)
-    outp += inserts.get(len(paras), [])
-    # inserts store raw headings; for dedupe above they were mixed with normalised text, harmless
+        rest, done = p, 0
+        for n, hs in sorted((n, h) for (x, n), h in cuts.items() if x == j):
+            if n:
+                head, rest = split(rest, n - done); outp.append(head); done = n
+            outp += hs
+        if rest: outp.append(rest)
     open(out_p, 'w', encoding='utf8').write('\n\n'.join(outp))
     report['counts'] = {k: len(v) for k, v in report.items() if isinstance(v, list)}
     json.dump(report, open(rep_p, 'w', encoding='utf8'), indent=1, ensure_ascii=False)

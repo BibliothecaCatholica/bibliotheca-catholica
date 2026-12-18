@@ -365,7 +365,7 @@
   }
  ],
  "text": "data/texts/ia-introductiontodefran-ocr2.txt",
- "sha256": "6e6610e5f34781a6cc87986c742039c5afaefaf519c92c1846ca6c82fe583269",
+ "sha256": "70ce342228ba5839e47406e6dbd150395d0fd0a1aa87190b193e5081ea08fe27",
  "checked": "2026-12-17",
  "handFixes": [
   {
@@ -1459,9 +1459,9 @@
  "headingsRestored": {
   "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
   "counts": {
-   "inserted": 144,
-   "present": 4,
-   "unanchored": 15
+   "inserted": 133,
+   "present": 10,
+   "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-introductiontodefran-ocr2.rep.json"
  }

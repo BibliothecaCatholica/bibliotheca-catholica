@@ -544,7 +544,7 @@
   }
  ],
  "text": "data/texts/ia-prayer00moor-ocr2.txt",
- "sha256": "4e77c77ba1daf9ac1aaf732914098ff31c3c0f347dfec5041411e54ce7df5384",
+ "sha256": "bce240a1f2f3666f5e33f3dc7864d78044b2cdb2c97cb2693ccb40b78e59644c",
  "checked": "2026-12-17",
  "readGate": {
   "gate": 0.995,
@@ -635,9 +635,9 @@
  "headingsRestored": {
   "method": "title blocks read by Unlimited-OCR-2 inserted as their own paragraphs by docs/research/cm-rereads-2026-12/headings/restore_headings.py; no hand text",
   "counts": {
-   "inserted": 25,
-   "present": 12,
-   "unanchored": 4
+   "inserted": 24,
+   "present": 13,
+   "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-prayer00moor-ocr2.rep.json"
  }

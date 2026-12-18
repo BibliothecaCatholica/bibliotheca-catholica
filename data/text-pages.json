@@ -64700,6 +64700,690 @@
     "front": [],
     "em": []
    }
+  },
+  "charles-dickens-bookman": {
+   "partD": {
+    "about": "Project Gutenberg #61760: the Bookman Booklet on Dickens. Chesterton's essay, F. G. Kitton's biographical sketch, the notes on the illustrations, and the note on portraits, each its own page. No words were changed.",
+    "words": 10011,
+    "minutes": 44
+   },
+   "edition": "pg-61760",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "b89d0880475b6634f56e772864a71d8cdbe135cbd33af1ef3aba53d31149d779",
+   "blocks": 428,
+   "items": [
+    {
+     "slug": "01-charles-dickens",
+     "num": "I",
+     "title": "Charles Dickens",
+     "heading": 112,
+     "start": 113,
+     "end": 183,
+     "section": 3,
+     "words": 2577,
+     "firstWords": "[Illustration:"
+    },
+    {
+     "slug": "02-a-biographical-sketch",
+     "num": "II",
+     "title": "A Biographical Sketch",
+     "heading": 184,
+     "start": 186,
+     "end": 271,
+     "section": 5,
+     "words": 3964,
+     "firstWords": "The asseveration that “Dickens” is “a name to conjure with” seems almost",
+     "titleBlocks": [
+      185
+     ]
+    },
+    {
+     "slug": "03-notes-on-the-illustrations",
+     "num": "III",
+     "title": "Notes on the Illustrations",
+     "heading": 272,
+     "start": 273,
+     "end": 338,
+     "section": 7,
+     "words": 2135,
+     "firstWords": "[Sidenote: =The Birthplace of Charles Dickens, No. 387, Commercial Road, Landport, Portsea="
+    },
+    {
+     "slug": "04-some-portraits-of-charles-dickens",
+     "num": "IV",
+     "title": "Some Portraits of Charles Dickens",
+     "heading": 339,
+     "start": 340,
+     "end": 376,
+     "section": 9,
+     "words": 1335,
+     "firstWords": "[Sidenote: =“Boz” (Charles Dickens). From a drawing by S. Laurence; in the"
+    }
+   ],
+   "structure": {
+    "sha256": "b89d0880475b6634f56e772864a71d8cdbe135cbd33af1ef3aba53d31149d779",
+    "source": "data/structured/charles-dickens-bookman-pg-61760.json",
+    "roles": [
+     [
+      112,
+      "chapter"
+     ],
+     [
+      184,
+      "chapter"
+     ],
+     [
+      185,
+      "heading"
+     ],
+     [
+      272,
+      "chapter"
+     ],
+     [
+      339,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "thomas-carlyle-bookman": {
+   "partD": {
+    "about": "Project Gutenberg #71159: the Bookman Booklet on Carlyle. Chesterton's essay, the biographical note, and the note on portraits, each its own page. The publishers' advertisements stay in the reader. No words were changed.",
+    "words": 8503,
+    "minutes": 37
+   },
+   "edition": "pg-71159",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "a4666aaafdbdc2e22fddadf5920f5ec4a526168ffaa6e7caf881bde2cbba0777",
+   "blocks": 448,
+   "items": [
+    {
+     "slug": "01-thomas-carlyle",
+     "num": "I",
+     "title": "Thomas Carlyle",
+     "heading": 117,
+     "start": 118,
+     "end": 264,
+     "section": 3,
+     "words": 5657,
+     "firstWords": "[Illustration: THOMAS CARLYLE’S MOTHER"
+    },
+    {
+     "slug": "02-biographical-note",
+     "num": "II",
+     "title": "Biographical Note",
+     "heading": 265,
+     "start": 266,
+     "end": 339,
+     "section": 7,
+     "words": 2281,
+     "firstWords": "[Sidenote: =Arch House, Ecclefechan="
+    },
+    {
+     "slug": "03-note-on-some-portraits-of-thomas-carlyle",
+     "num": "III",
+     "title": "Note on Some Portraits of Thomas Carlyle",
+     "heading": 340,
+     "start": 341,
+     "end": 364,
+     "section": 9,
+     "words": 565,
+     "firstWords": "[Sidenote: =From a portrait by Daniel Maclise, R.A.="
+    }
+   ],
+   "structure": {
+    "sha256": "a4666aaafdbdc2e22fddadf5920f5ec4a526168ffaa6e7caf881bde2cbba0777",
+    "source": "data/structured/thomas-carlyle-bookman-pg-71159.json",
+    "roles": [
+     [
+      117,
+      "chapter"
+     ],
+     [
+      265,
+      "chapter"
+     ],
+     [
+      340,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "leo-tolstoy-bookman": {
+   "partD": {
+    "about": "Project Gutenberg #62045: the Bookman Booklet on Tolstoy. Chesterton's essay, the two essays that follow it, and the biographical note, each its own page. No words were changed.",
+    "words": 9592,
+    "minutes": 42
+   },
+   "edition": "pg-62045",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "9a6ea19a791a32d7c0a242f099310f9a67d156a48a673b3ee9640f1f36666356",
+   "blocks": 268,
+   "items": [
+    {
+     "slug": "01-tolstoy",
+     "num": "I",
+     "title": "Tolstoy",
+     "heading": 52,
+     "start": 53,
+     "end": 69,
+     "section": 1,
+     "words": 1596,
+     "firstWords": "[Illustration: TOLSTOY AS AN OFFICER]"
+    },
+    {
+     "slug": "02-leo-tolstoy-as-writer",
+     "num": "II",
+     "title": "Leo Tolstoy as Writer",
+     "heading": 70,
+     "start": 71,
+     "end": 120,
+     "section": 2,
+     "words": 2951,
+     "firstWords": "Half the ignorance or misunderstanding of this greatest living figure in literature"
+    },
+    {
+     "slug": "03-tolstoy-s-place-in-european-literature",
+     "num": "III",
+     "title": "Tolstoy’s Place in European Literature",
+     "heading": 121,
+     "start": 122,
+     "end": 148,
+     "section": 3,
+     "words": 2126,
+     "firstWords": "The justness of the word great applied to a nation’s writers is"
+    },
+    {
+     "slug": "04-biographical-note",
+     "num": "IV",
+     "title": "Biographical Note",
+     "heading": 149,
+     "start": 150,
+     "end": 216,
+     "section": 4,
+     "words": 2919,
+     "firstWords": "[Sidenote: =Count Tolstoy="
+    }
+   ],
+   "structure": {
+    "sha256": "9a6ea19a791a32d7c0a242f099310f9a67d156a48a673b3ee9640f1f36666356",
+    "source": "data/structured/leo-tolstoy-bookman-pg-62045.json",
+    "roles": [
+     [
+      52,
+      "chapter"
+     ],
+     [
+      70,
+      "chapter"
+     ],
+     [
+      121,
+      "chapter"
+     ],
+     [
+      149,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "thackeray-bookman": {
+   "partD": {
+    "about": "Project Gutenberg #62086: the Bookman Booklet on Thackeray. Chesterton's essay, the guide to the characters and places, Lewis Melville's biographical note, and the notes on portraits, each its own page. No words were changed.",
+    "words": 9289,
+    "minutes": 40
+   },
+   "edition": "pg-62086",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "f632fd1853fc25750e4c2c0605a05a1c39a45eb944a35c59578e289857772af8",
+   "blocks": 329,
+   "items": [
+    {
+     "slug": "01-thackeray",
+     "num": "I",
+     "title": "Thackeray",
+     "heading": 53,
+     "start": 54,
+     "end": 95,
+     "section": 1,
+     "words": 1878,
+     "firstWords": "[Illustration:"
+    },
+    {
+     "slug": "02-the-characters-and-places-of-thackeray-s-books",
+     "num": "II",
+     "title": "The Characters and Places of Thackeray’s Books",
+     "heading": 96,
+     "start": 97,
+     "end": 179,
+     "section": 2,
+     "words": 4051,
+     "firstWords": "“Since the author of ‘Tom Jones’ was buried, no writer of fiction"
+    },
+    {
+     "slug": "03-biographical-note",
+     "num": "III",
+     "title": "Biographical Note",
+     "heading": 180,
+     "start": 181,
+     "end": 246,
+     "section": 5,
+     "words": 2538,
+     "firstWords": "[Sidenote: =William Makepeace Thackeray="
+    },
+    {
+     "slug": "04-notes-on-the-portraits-of-thackeray",
+     "num": "IV",
+     "title": "Notes on the Portraits of Thackeray",
+     "heading": 247,
+     "start": 248,
+     "end": 277,
+     "section": 7,
+     "words": 822,
+     "firstWords": "Thackeray was striking in appearance, being over six feet in height and"
+    }
+   ],
+   "structure": {
+    "sha256": "f632fd1853fc25750e4c2c0605a05a1c39a45eb944a35c59578e289857772af8",
+    "source": "data/structured/thackeray-bookman-pg-62086.json",
+    "roles": [
+     [
+      53,
+      "chapter"
+     ],
+     [
+      96,
+      "chapter"
+     ],
+     [
+      180,
+      "chapter"
+     ],
+     [
+      247,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "tennyson-bookman": {
+   "partD": {
+    "about": "Project Gutenberg #61764: the Bookman Booklet on Tennyson (New York: James Pott and Company; London: Hodder and Stoughton). Chesterton's essay, Richard Garnett's essay, and the biographical note, each its own page. No words were changed.",
+    "words": 7700,
+    "minutes": 33
+   },
+   "edition": "pg-61764",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "9011836ddae574c081465c55bbd1984f7654c0bfa89b0cda16e7361bd6eaff74",
+   "blocks": 405,
+   "items": [
+    {
+     "slug": "01-tennyson",
+     "num": "I",
+     "title": "Tennyson",
+     "heading": 67,
+     "start": 68,
+     "end": 127,
+     "section": 1,
+     "words": 2050,
+     "firstWords": "[Illustration:"
+    },
+    {
+     "slug": "02-tennyson-as-an-intellectual-force",
+     "num": "II",
+     "title": "Tennyson as an Intellectual Force",
+     "heading": 128,
+     "start": 129,
+     "end": 237,
+     "section": 3,
+     "words": 2801,
+     "firstWords": "[Illustration: MARIANA IN THE SOUTH"
+    },
+    {
+     "slug": "03-biographical-note",
+     "num": "III",
+     "title": "Biographical Note",
+     "heading": 238,
+     "start": 239,
+     "end": 353,
+     "section": 6,
+     "words": 2849,
+     "firstWords": "[Sidenote: =Somersby Rectory, the birthplace of Alfred Tennyson="
+    }
+   ],
+   "structure": {
+    "sha256": "9011836ddae574c081465c55bbd1984f7654c0bfa89b0cda16e7361bd6eaff74",
+    "source": "data/structured/tennyson-bookman-pg-61764.json",
+    "roles": [
+     [
+      67,
+      "chapter"
+     ],
+     [
+      128,
+      "chapter"
+     ],
+     [
+      238,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "chesterton-calendar": {
+   "partD": {
+    "about": "Project Gutenberg #45811: A Chesterton Calendar, a day-by-day book of passages from Chesterton (Kegan Paul, Trench, Trubner and Company). Twelve pages, one for each month, each running through every day of the month. The prefatory note stays in the reader. No words were changed.",
+    "words": 40541,
+    "minutes": 176
+   },
+   "edition": "pg-45811",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Month",
+   "nouns": "Months",
+   "sha256": "d13a913134a56bb6f768098ad8384a0b83522ee71e53f2d78d74a848793d5500",
+   "blocks": 1284,
+   "items": [
+    {
+     "slug": "01-january",
+     "num": "January",
+     "title": "January",
+     "heading": 16,
+     "start": 17,
+     "end": 126,
+     "section": 0,
+     "words": 3406,
+     "firstWords": "Mere light sophistry is the thing that I happen to despise most"
+    },
+    {
+     "slug": "02-february",
+     "num": "February",
+     "title": "February",
+     "heading": 127,
+     "start": 128,
+     "end": 212,
+     "section": 3,
+     "words": 3102,
+     "firstWords": "FEBRUARY 1st"
+    },
+    {
+     "slug": "03-march",
+     "num": "March",
+     "title": "March",
+     "heading": 213,
+     "start": 214,
+     "end": 311,
+     "section": 6,
+     "words": 3292,
+     "firstWords": "March 1st ST. DAVID'S DAY"
+    },
+    {
+     "slug": "04-april",
+     "num": "April",
+     "title": "April",
+     "heading": 312,
+     "start": 313,
+     "end": 404,
+     "section": 8,
+     "words": 3203,
+     "firstWords": "APRIL 1st ALL FOOLS' DAY"
+    },
+    {
+     "slug": "05-may",
+     "num": "May",
+     "title": "May",
+     "heading": 405,
+     "start": 406,
+     "end": 501,
+     "section": 11,
+     "words": 4124,
+     "firstWords": "MAY 1st LABOUR DAY"
+    },
+    {
+     "slug": "06-june",
+     "num": "June",
+     "title": "June",
+     "heading": 502,
+     "start": 503,
+     "end": 598,
+     "section": 14,
+     "words": 3366,
+     "firstWords": "JUNE 1st"
+    },
+    {
+     "slug": "07-july",
+     "num": "July",
+     "title": "July",
+     "heading": 599,
+     "start": 600,
+     "end": 692,
+     "section": 17,
+     "words": 3839,
+     "firstWords": "JULY 1st"
+    },
+    {
+     "slug": "08-august",
+     "num": "August",
+     "title": "August",
+     "heading": 693,
+     "start": 694,
+     "end": 787,
+     "section": 19,
+     "words": 2752,
+     "firstWords": "AUGUST 1st"
+    },
+    {
+     "slug": "09-september",
+     "num": "September",
+     "title": "September",
+     "heading": 788,
+     "start": 789,
+     "end": 881,
+     "section": 22,
+     "words": 2666,
+     "firstWords": "SEPTEMBER 1st"
+    },
+    {
+     "slug": "10-october",
+     "num": "October",
+     "title": "October",
+     "heading": 882,
+     "start": 883,
+     "end": 975,
+     "section": 25,
+     "words": 2938,
+     "firstWords": "OCTOBER 1st"
+    },
+    {
+     "slug": "11-november",
+     "num": "November",
+     "title": "November",
+     "heading": 976,
+     "start": 977,
+     "end": 1073,
+     "section": 27,
+     "words": 3212,
+     "firstWords": "NOVEMBER 1st ALL SAINTS' DAY"
+    },
+    {
+     "slug": "12-december",
+     "num": "December",
+     "title": "December",
+     "heading": 1074,
+     "start": 1075,
+     "end": 1232,
+     "section": 30,
+     "words": 4641,
+     "firstWords": "DECEMBER 1st"
+    }
+   ],
+   "structure": {
+    "sha256": "d13a913134a56bb6f768098ad8384a0b83522ee71e53f2d78d74a848793d5500",
+    "source": "data/structured/chesterton-calendar-pg-45811.json",
+    "roles": [
+     [
+      16,
+      "chapter"
+     ],
+     [
+      127,
+      "chapter"
+     ],
+     [
+      213,
+      "chapter"
+     ],
+     [
+      312,
+      "chapter"
+     ],
+     [
+      405,
+      "chapter"
+     ],
+     [
+      502,
+      "chapter"
+     ],
+     [
+      599,
+      "chapter"
+     ],
+     [
+      693,
+      "chapter"
+     ],
+     [
+      788,
+      "chapter"
+     ],
+     [
+      882,
+      "chapter"
+     ],
+     [
+      976,
+      "chapter"
+     ],
+     [
+      1074,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "superstitions-of-the-sceptic": {
+   "partD": {
+    "about": "Internet Archive scan transcription of the 1925 Heffer printing (Cambridge: W. Heffer and Sons): Chesterton's address, with the editor's preface and the correspondence between the author and G. G. Coulton. Three pages. No words were changed.",
+    "words": 13797,
+    "minutes": 60
+   },
+   "edition": "ia-superstitionsofs0000unse-q9f6",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "9194287ecc528b22e1520627d0adf0dd8b57f2259d29f75806519509414e75ff",
+   "blocks": 96,
+   "items": [
+    {
+     "slug": "01-preface",
+     "num": "Preface",
+     "title": "Preface",
+     "heading": 12,
+     "start": 13,
+     "end": 18,
+     "section": 0,
+     "words": 147,
+     "firstWords": "IT is proposed from time to time to publish Addresses given to"
+    },
+    {
+     "slug": "02-the-superstitions-of-the-sceptic",
+     "num": "I",
+     "title": "The Superstitions of the Sceptic",
+     "heading": 19,
+     "start": 21,
+     "end": 28,
+     "section": 0,
+     "words": 5460,
+     "firstWords": "I PROPOSE to start my rambling discourse by taking whatever has lately",
+     "titleBlocks": [
+      20
+     ]
+    },
+    {
+     "slug": "03-the-correspondence-between-the-author-and-mr-g-g-c",
+     "num": "II",
+     "title": "The Correspondence between the Author and Mr. G. G. Coulton",
+     "heading": 29,
+     "start": 31,
+     "end": 94,
+     "section": 0,
+     "words": 8190,
+     "firstWords": "THE CORRESPONDENCE",
+     "titleBlocks": [
+      30
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "9194287ecc528b22e1520627d0adf0dd8b57f2259d29f75806519509414e75ff",
+    "source": "data/structured/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.json",
+    "roles": [
+     [
+      12,
+      "chapter"
+     ],
+     [
+      19,
+      "chapter"
+     ],
+     [
+      20,
+      "heading"
+     ],
+     [
+      29,
+      "chapter"
+     ],
+     [
+      30,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

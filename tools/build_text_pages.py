@@ -93,6 +93,13 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'prophecy-of-osee-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Prophecy of Osee, each verse a paragraph with its number."},
+    'prophecy-of-jonas-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Prophecy of Jonas, each verse a paragraph with its number."},
+    'prophecy-of-micheas-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the seven chapters of The Prophecy of Micheas, each verse a paragraph with its number."},
+    'prophecy-of-aggeus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the two chapters of The Prophecy of Aggeus, each verse a paragraph with its number."},
+    'prophecy-of-zacharias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Prophecy of Zacharias, each verse a paragraph with its number."},
+    'lamentations-of-jeremias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the five chapters of The Lamentations of Jeremias, each verse a paragraph with its number."},
+    'prophecy-of-daniel-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Prophecy of Daniel, each verse a paragraph with its number."},
     'prophecy-of-joel-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Joel, each verse a paragraph with its number."},
     'prophecy-of-amos-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nine chapters of The Prophecy of Amos, each verse a paragraph with its number."},
     'prophecy-of-abdias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the one chapters of The Prophecy of Abdias, each verse a paragraph with its number."},

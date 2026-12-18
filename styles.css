@@ -2028,3 +2028,10 @@ body,main{background:#fff!important;color:#000!important}
 input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 [data-theme=dark] input[type=checkbox],[data-theme=dark] input[type=radio]{color-scheme:dark}
 }
+/* Reviewer pass 2: Advent day links stay quiet in dark mode (a dark-mode .btn rule was winning); pray and affiliate lines serif */
+@media screen{
+.plan-day .pd-foot a.btn,[data-theme=dark] .plan-day .pd-foot a.btn:not(.ghost){background:none;border:0;box-shadow:none;color:var(--rubric)}
+.plan-day .pd-foot a.btn:hover,[data-theme=dark] .plan-day .pd-foot a.btn:not(.ghost):hover{background:none;color:var(--rubric2)}
+[data-theme=dark] main .plan-day .pd-foot a.btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2){background:none;border:0;color:var(--rubric)}
+[data-theme=dark] main .plan-day .pd-foot a.btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2):hover{background:none;color:var(--rubric2)}
+}

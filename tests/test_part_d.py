@@ -50,6 +50,7 @@ class PartD(unittest.TestCase):
                                            'eugenics-other-evils', 'tales-long-bow',
                                            # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                                            'book-of-wisdom-douay-rheims', 'ecclesiasticus-douay-rheims',
+                                           'prophecy-of-joel-douay-rheims', 'prophecy-of-amos-douay-rheims', 'prophecy-of-abdias-douay-rheims', 'prophecy-of-nahum-douay-rheims', 'prophecy-of-habacuc-douay-rheims', 'prophecy-of-sophonias-douay-rheims', 'prophecy-of-malachias-douay-rheims',
                                            'book-of-exodus-douay-rheims', 'book-of-leviticus-douay-rheims', 'book-of-deuteronomy-douay-rheims', 'book-of-judges-douay-rheims',
                                            'book-of-ruth-douay-rheims', 'book-of-tobias-douay-rheims', 'book-of-judith-douay-rheims', 'book-of-job-douay-rheims', 'book-of-proverbs-douay-rheims', 'ecclesiastes-douay-rheims', 'canticle-of-canticles-douay-rheims',
                                            # Chesterton polish batch 6 (November 22, 2026)

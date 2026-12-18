@@ -93,6 +93,13 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'prophecy-of-joel-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Joel, each verse a paragraph with its number."},
+    'prophecy-of-amos-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nine chapters of The Prophecy of Amos, each verse a paragraph with its number."},
+    'prophecy-of-abdias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the one chapters of The Prophecy of Abdias, each verse a paragraph with its number."},
+    'prophecy-of-nahum-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Nahum, each verse a paragraph with its number."},
+    'prophecy-of-habacuc-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Habacuc, each verse a paragraph with its number."},
+    'prophecy-of-sophonias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Sophonias, each verse a paragraph with its number."},
+    'prophecy-of-malachias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Prophecy of Malachias, each verse a paragraph with its number."},
     'book-of-exodus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the forty chapters of The Book of Exodus, each verse a paragraph with its number."},
     'book-of-leviticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-seven chapters of The Book of Leviticus, each verse a paragraph with its number."},
     'book-of-deuteronomy-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirty-four chapters of The Book of Deuteronomy, each verse a paragraph with its number."},

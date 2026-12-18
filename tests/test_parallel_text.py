@@ -201,9 +201,10 @@ class Consolation(unittest.TestCase):
 
 
 class DouayBooks(unittest.TestCase):
-    """The seven books added December 18, 2026: every English verse paired once with its Latin verse."""
+    """The books added December 18, 2026: every English verse paired once with its Latin verse."""
     COUNTS = {'ruth': (85, 85), 'tobias': (298, 297), 'judith': (345, 345), 'job': (1070, 1070), 'proverbs': (915, 915),
-              'ecclesiastes': (222, 222), 'canticle': (116, 116)}  # (English verses, groups shown)
+              'ecclesiastes': (222, 222), 'canticle': (116, 116),
+              'exodus': (1211, 1211), 'leviticus': (858, 857), 'deuteronomy': (959, 959), 'judges': (618, 618)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -215,6 +216,14 @@ class DouayBooks(unittest.TestCase):
             self.assertEqual(sum(len(e) for e, _ in align['pairs']), nv, slug)
             for (e, l), (c, v) in zip(align['pairs'], align['refs']):
                 self.assertTrue(en[e[0]].startswith('%d ' % v), (slug, c, v))
+
+    def test_leviticus_6_21_22_joined(self):
+        align, _, _, en, la = load('ebible-dra-leviticus')
+        got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+        e, l = got[(6, 21)]
+        self.assertEqual((len(e), len(l)), (2, 2))
+        self.assertTrue(la[l[1]].startswith('22 '))
+        self.assertNotIn((6, 22), got)
 
     def test_judith_4_versification(self):
         align, _, _, en, la = load('ebible-dra-judith')

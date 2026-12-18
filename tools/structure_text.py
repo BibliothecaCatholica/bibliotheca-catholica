@@ -140,6 +140,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 13 (December 18, 2026)
                   ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('butler-eulalia-merida', 'ia-butler-1842-eulalia'),
+                  # Chapter maps batch 14 (December 18, 2026)
+                  ('servile-state', 'pg-64882'), ('dickens-appreciations-criticisms', 'pg-22362'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037'), ('ballad-st-barbara', 'pg-32167'), ('wine-water-song', 'pg-35115'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467'), ('london-chesterton', 'pg-62048'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

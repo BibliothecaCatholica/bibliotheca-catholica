@@ -158,6 +158,10 @@ function enhance(ctx){
  var shell=document.createElement('div');shell.className='reader-shell';
  var side=document.createElement('aside');side.className='reader-side';side.id='reader-side';side.setAttribute('aria-labelledby','rs-h');side.tabIndex=-1;
  side.innerHTML=tocHTML(pr);
+ // Cover (Micah, December 18, 2026): the painted cover sits at the top of the contents and, on the first section, above the title
+ var he=(w.editions||[]).filter(function(x){return x.text&&!x.retired})[0]||e,cvUrl='/assets/covers/'+he.id+'.webp',cvAlt='Cover of '+w.title+(w.author?' by '+w.author:'');
+ var cvImg=function(cls,wd){return '<img class="'+cls+'" src="'+esc(cvUrl)+'" width="'+wd+'" height="'+Math.round(wd*1.5)+'" decoding="async" alt="'+esc(cvAlt)+'" onerror="this.parentNode.hidden=true">'};
+ side.insertAdjacentHTML('afterbegin','<a class="side-cover" href="#/work/'+esc(w.id)+'" aria-label="'+esc('About '+w.title)+'">'+cvImg('side-cover-img',180)+'</a>');
  var col=document.createElement('div');col.className='reader-col';
  while(main.firstChild)col.appendChild(main.firstChild);
  shell.appendChild(side);shell.appendChild(col);main.appendChild(shell);R.root=shell;
@@ -174,6 +178,7 @@ function enhance(ctx){
   '<details class="rb-print"><summary class="rb-btn">Print</summary><div class="rb-menu"><button type="button" data-act="print-section">This section</button><button type="button" data-act="print-work">Whole work</button></div></details><button type="button" class="rb-btn rb-help" data-act="help" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button></div>'+
   '<div class="print-edition">'+esc(w.author)+'. Reading: '+esc(line)+'. Section '+pr.section+' of '+pr.total+'. bibliothecacatholica.com/'+esc(ctx.base)+'</div>';
  var head=col.querySelector('.page-head');col.insertBefore(banner,head?head.nextSibling:col.firstChild);
+ if(pr.section===1)col.insertBefore((function(){var a=document.createElement('a');a.className='reader-cover';a.href='#/work/'+w.id;a.setAttribute('aria-label','About '+w.title);a.innerHTML=cvImg('reader-cover-img',320);return a})(),banner.nextSibling);
  banner.querySelector('.rb-chip').onclick=function(){var o=banner.classList.toggle('expanded');this.setAttribute('aria-expanded',o?'true':'false')};
  banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');if(d)d.open=false;act(b.getAttribute('data-act'),b)});
  // Pagination a11y
@@ -334,7 +339,7 @@ function closeToc(restore){var s=document.getElementById('reader-side');if(wide(
 // ---------- help overlay ----------
 function openHelp(){
  if(!UI.help){var h=document.createElement('div');h.className='kb-help';h.id='kb-help';h.setAttribute('role','dialog');h.setAttribute('aria-modal','true');h.setAttribute('aria-labelledby','kb-h');h.hidden=true;
-  h.innerHTML='<div class="kb-box"><div class="np-head"><h2 id="kb-h" tabindex="-1">Keyboard shortcuts</h2><button type="button" class="kb-close" aria-label="Close keyboard shortcuts">×</button></div><dl class="kb-list">'+[['← or k','Previous section'],['→ or j','Next section'],['/','Find in this work'],['t','Contents'],['n','My notes'],['Esc','Close a panel'],['?','Show this help']].map(function(x){return '<div><dt><kbd>'+x[0].split(' or ').join('</kbd> or <kbd>')+'</kbd></dt><dd>'+x[1]+'</dd></div>'}).join('')+'</dl><p class="small">Shortcuts are off while you type in a field. Select text to highlight it or add a note.</p></div>';
+  h.innerHTML='<div class="kb-box"><div class="np-head"><h2 id="kb-h" tabindex="-1">Keyboard shortcuts</h2><button type="button" class="kb-close" aria-label="Close keyboard shortcuts">×</button></div><dl class="kb-list">'+[['Left or k','Previous section'],['Right or j','Next section'],['/','Find in this work'],['t','Contents'],['n','My notes'],['Esc','Close a panel'],['?','Show this help']].map(function(x){return '<div><dt><kbd>'+x[0].split(' or ').join('</kbd> or <kbd>')+'</kbd></dt><dd>'+x[1]+'</dd></div>'}).join('')+'</dl><p class="small">Shortcuts are off while you type in a field. Select text to highlight it or add a note.</p></div>';
   h.addEventListener('click',function(ev){if(ev.target===h||ev.target.closest('.kb-close'))closeHelp()});
   h.addEventListener('keydown',function(ev){if(ev.key==='Tab'){ev.preventDefault();h.querySelector('.kb-close').focus()}});
   document.body.appendChild(h);UI.help=h}

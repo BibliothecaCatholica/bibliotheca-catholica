@@ -152,7 +152,7 @@ class PartD(unittest.TestCase):
         self.assertIn('End of Chapter', js)
         self.assertIn("if(ENDS[i])body+=ENDS[i]", js)
         self.assertIn("d.className='edition-designed'", (ROOT / 'scripts/reader.js').read_text())
-        css = (ROOT / 'styles/library.css').read_text()
+        css = (ROOT / 'styles.css').read_text()
         for rule in ('.edition-designed p.reading-chapter::before{content:"Chapter"', '::first-letter', 'text-indent:1.5em', 'break-before:page'):
             self.assertIn(rule, css)
 

@@ -12,7 +12,7 @@ fields shown with a visible "Unverified" marker), and RESOURCE_FIX (corrected re
 
 Writes data/rites.json (the public, display-ready records), data/rites.js (window.RITES_DATA: the same
 plus the map and the page HTML, lazy-loaded by scripts/rites.js; books.js is untouched), and the
-generated palette block in styles/rites.css. tools/build_static.py renders /rites/ pages from data/rites.js.
+generated palette block in styles.css. tools/build_static.py renders /rites/ pages from data/rites.js.
 No population numbers, no pins, no dioceses, no dominant-rite layer.
 """
 import colorsys,json,re,sys
@@ -322,8 +322,8 @@ def main():
     js={'v':'v19','layers':{k:{'family':v['family'],'present':v['present'],'heartland':v['heartland']} for k,v in layers.items()},'svg':svg_world(geo),'insets':svg_insets(geo)}
     js.update(B)
     (ROOT/'data/rites.js').write_text('window.RITES_DATA='+json.dumps(js,ensure_ascii=False,separators=(',',':'))+';\n')
-    css=ROOT/'styles/rites.css';s=css.read_text()
+    css=ROOT/'styles.css';s=css.read_text()
     s2=re.sub(r'/\* palette:start.*?/\* palette:end \*/',lambda m:palette_css(P),s,flags=re.S)
-    assert s2!=s or palette_css(P) in s,'styles/rites.css needs the palette markers';css.write_text(s2)
+    assert s2!=s or palette_css(P) in s,'styles.css needs the palette markers';css.write_text(s2)
     print('rites: %d records, %d layers, %d unverified shown, %d left out, %d dropped; rites.js %d bytes'%(len(recs),len(layers),len(set(LOG['unv'])),len(set(LOG['nyv'])),len(set(LOG['dropped'])),(ROOT/'data/rites.js').stat().st_size))
 if __name__=='__main__':main()

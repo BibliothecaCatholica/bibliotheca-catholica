@@ -57,7 +57,7 @@ class Batch2(unittest.TestCase):
         self.assertIn('class="reading-chapter ch-named"', reading_block(e, B[x['heading']], x['heading']))
         p = edition('paradoxes-catholicism'); y = TP['paradoxes-catholicism']['items'][0]
         self.assertNotIn('ch-named', reading_block(p, 'I', y['heading']))
-        css = (ROOT / 'styles/library.css').read_text()
+        css = (ROOT / 'styles.css').read_text()
         self.assertIn('.edition-designed p.reading-chapter.ch-named::before{content:none}', css)
         js = (ROOT / 'scripts/library.js').read_text()
         self.assertIn("/^_?(chapter|book|part|discourse|lecture)\\b/i.test(p)?'ch-named'", js)

@@ -115,7 +115,7 @@ class ContentsNumerals(unittest.TestCase):
     def test_self_numbered_lists_drop_the_bullet(self):
         own = re.compile(r"^(?:[IVXLC]+|\d+)[.)]\s")
         lib = json.loads((ROOT / "data/library.json").read_text())
-        css = (ROOT / "styles/library.css").read_text()
+        css = (ROOT / "styles.css").read_text()
         self.assertIn(".work-contents ul.own-numbers{list-style:none", css)
         for w in lib["works"]:
             if not w.get("contents"):

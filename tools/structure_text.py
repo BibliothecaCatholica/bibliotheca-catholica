@@ -136,6 +136,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
                   # Chapter maps batch 12 (December 18, 2026)
                   ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft'),
+                  # Chapter maps batch 13 (December 18, 2026)
+                  ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

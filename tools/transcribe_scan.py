@@ -56,7 +56,7 @@ are 0-based page indexes of the djvu.xml, chosen by looking at the scan (front m
 publisher's advertisements out). Output per entry: data/texts/<edition>.txt and data/sources/<edition>.json
 (kind `ocr-transcription`, validated by tools/build_library.py and tests/test_transcribed_scans.py).
 """
-import argparse, collections, difflib, glob, hashlib, html, json, math, os, random, re, statistics, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
+import argparse, collections, difflib, glob, hashlib, html, http.client, json, math, os, random, re, statistics, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -211,9 +211,18 @@ def read_in_language(core, lang):
     return w in LANG_WORDS.get(lang, ()) or any(chk(core) or chk(w) for chk in LANG_CHECK.get(lang, ()))
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180) as r:
-        return r.read()
+def get(url, tries=6):
+    """Fetch with retries: a dropped or slow connection to archive.org must not lose a whole run. 4xx errors are not retried (429 is)."""
+    for attempt in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180) as r:
+                return r.read()
+        except (OSError, http.client.HTTPException) as err:
+            code = getattr(err, 'code', None)
+            if attempt == tries or (code is not None and code < 500 and code != 429):
+                raise
+            print(f'fetch attempt {attempt} of {tries} failed ({err}); retrying', file=sys.stderr)
+            time.sleep(min(15 * 2 ** (attempt - 1), 240))
 
 
 def fetch(ia, cache):

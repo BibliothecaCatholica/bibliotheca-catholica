@@ -77,3 +77,9 @@ test('print stylesheet keeps the edition line and the Gutenberg notice',()=>{
  assert.ok(!/(^|[,}\s])\.pg-notice[^{]*\{display:none/.test(print.replace(/:not\(\.pg-notice\)/g,'')));
  const js=fs.readFileSync('scripts/reader.js','utf8');assert.match(js,/PG_NOTICE='This eBook is for the use of anyone anywhere/);
 });
+test('the reader shows the work\'s cover in the contents and above the first section (owner, December 18, 2026)',()=>{
+ const js=fs.readFileSync('scripts/reader.js','utf8'),css=fs.readFileSync('styles.css','utf8');
+ assert.match(js,/class="side-cover"/);assert.match(js,/reader-cover-img/);assert.match(js,/pr\.section===1/);
+ assert.match(js,/\/assets\/covers\/'\+he\.id\+'\.webp/);assert.match(css,/\.reader-cover\{/);
+ assert.ok(!/[←→]/.test(js.slice(js.indexOf('kb-list'),js.indexOf('kb-list')+400)),'keyboard help names keys in words, not arrows');
+});

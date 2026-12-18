@@ -62,7 +62,7 @@ def rows():
             source = json.loads(source_file.read_text(encoding='utf-8')) if source_file.exists() else {}
             gate_cell, gate_ok = read_gate(eid, source)
             badge = bool(e.get('checked')) and str(e.get('rights', '')).startswith(BADGES)
-            panel = 'mw-toggle' in html and '/#/read/%s/%s"' % (w['id'], eid) in html
+            panel = 'ways-open' in html and '/#/read/%s/%s"' % (w['id'], eid) in html
             yes = lambda b: ('yes' if b else NO, bool(b))
             cells = {'structure': (structured.get(eid, NO), eid in structured), 'map': yes(t), 'pages': yes(built),
                      'about': yes(about) if about or not w.get('about') else ('work only', False), 'epub': yes(eid in epubs),

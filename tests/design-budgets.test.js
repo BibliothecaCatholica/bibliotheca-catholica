@@ -23,7 +23,7 @@ test('every work page has at most one filled button and at most six buttons',()=
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
  const h=workHtml('divine-comedy');  // an unmapped hosted work (verse, kept out of chapter maps); mapped works get the title-page work page
  assert.match(h,/<a class="btn" href="#\/read\/divine-comedy\/pg-1004-r2">Read here<\/a>/);
- assert.ok(h.indexOf('Read here')<h.indexOf('More ways to read'));
+ assert.ok(h.indexOf('Read here')<h.indexOf('Listen, download, and print copies'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
  const e=W.LIBRARY_DATA.works.find(w=>w.id==='divine-comedy').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
@@ -31,15 +31,18 @@ test('a hosted work leads with one "Read here" and keeps its rights evidence beh
  // rule 7 (owner, November 14, 2026): the one-line disclosure appears once, beside the affiliate links, with Details
  assert.equal(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>\./g),1);
 });
-test('reading actions (owner, December 6, 2026): Read, one "More ways to read" toggle, and a closed panel with Buy in print last',()=>{
+test('reading actions (owner, December 18, 2026): Read at the top, no "More ways to read" toggle, and an open ways section lower on the page with Buy in print last',()=>{
  for(const id of ['orthodoxy','divine-comedy']){const h=workHtml(id);
-  assert.equal(count(h,/<button type="button" class="btn ghost mw-toggle" aria-expanded="false" aria-controls="more-ways-/g),1,id);
-  assert.ok(h.includes('<section class="more-ways" id="more-ways-'+id+'" aria-label="More ways to read" hidden>'),id);
-  const p=h.slice(h.indexOf('<section class="more-ways"'));
+  assert.ok(!h.includes('mw-toggle')&&!h.includes('More ways to read'),id+': the toggle is gone');
+  assert.ok(h.includes('<section class="more-ways ways-open" id="more-ways-'+id+'" aria-label="Listen, download, and print copies">'),id);
+  assert.ok(!/<section class="more-ways[^>]*hidden/.test(h),id+': the panel is open');
+  const p=h.slice(h.indexOf('<section class="more-ways'));
   assert.ok(p.indexOf('<h3>Download</h3>')<p.indexOf('<h3>Buy in print</h3>')&&p.indexOf('<h3>Find in a library</h3>')<p.indexOf('<h3>Buy in print</h3>'),id);
+  assert.ok(h.indexOf('<section class="work-editions"')<h.indexOf('<section class="more-ways'),id+': ways sit below the editions');
   assert.ok(!h.includes('Other ways to read'),id);}
- const o=workHtml('orthodoxy');assert.ok(!/class="choice"/.test(o),'Listen and Download live in the panel, not beside Read');
- assert.ok(o.indexOf('>EPUB ↓<')<o.indexOf('>Plain text ↓<'),'the edition EPUB comes before the plain text');
+ const o=workHtml('orthodoxy');assert.ok(!/class="choice"/.test(o),'Listen and Download live in the ways section, not beside Read');
+ assert.ok(o.indexOf('>EPUB<')<o.indexOf('>Plain text<'),'the edition EPUB comes before the plain text');
+ assert.ok(!/[↓→←↗]/.test(o.replace(/<script[\s\S]*?<\/script>/g,'')),'no arrows in download links');
 });
 test('no bordered card inside a bordered panel on work pages',()=>{
  // rows use hairline dividers; the only bordered boxes left are context notes (.ef-box) and the

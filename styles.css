@@ -585,8 +585,7 @@ details.au-credit summary{cursor:pointer}details.au-credit p{margin:4px 0 0}
 /* quiet notice: one style for credits, disclaimers and source notes */
 .notice{max-width:68ch;margin:var(--s-4) 0;font:italic 15px/1.55 var(--serif);color:var(--muted)}
 .isx-refine{width:100%}.isx-refine>summary{cursor:pointer;list-style:none;font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);padding:6px 0}
-.isx-refine>summary::-webkit-details-marker{display:none}.isx-refine>summary::after{content:"";display:inline-block;width:.45em;height:.45em;margin-left:.6em;border:solid var(--gold);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translateY(-.15em);transition:transform .2s}
-.isx-refine[open]>summary::after{transform:rotate(-135deg)}
+.isx-refine>summary::-webkit-details-marker{display:none}
 .isx-refine>*+*{margin-top:var(--s-3)}
 .isx-tools{background:none;padding-left:0;padding-right:0}
 .isx-tools #bk-q{font:400 19px var(--serif);padding:14px 18px;border-radius:999px}
@@ -785,7 +784,7 @@ body.has-listen-dock footer{padding-bottom:64px}
   .lf-set{flex-direction:row;flex-wrap:wrap;gap:0 16px}.lf-n{margin-left:2px}}
 
 /* Reading pages (design refresh, November 17, 2026; docs/DESIGN.md "Reading pages") */
-.ch-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}.ch-main{min-width:0}.ch-main .reading-text{line-height:1.65}.ch-toc{padding-top:40px;font:16px/1.35 var(--serif)}.ch-toc p{margin:0}.ch-toc-bk{font:600 21px/1.2 var(--display)}.ch-toc-bk a{color:var(--ink);text-decoration:none}.ch-toc-bk a:hover{color:var(--rubric);text-decoration:underline}.ch-toc-by{color:var(--muted);margin:0 0 16px!important}.ch-toc-d summary{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);cursor:pointer;min-height:32px;display:flex;align-items:center;gap:6px}.ch-toc-d summary::-webkit-details-marker{display:none}.ch-toc-d summary::before{content:'\25B8';font-size:12px}.ch-toc-d[open] summary::before{content:'\25BE'}.ch-toc-d ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}.ch-toc-d a{display:flex;gap:8px;padding:4px 12px;margin-left:-1px;border-left:2px solid transparent;text-decoration:none;color:var(--ink2);min-height:24px}.ch-toc-d a:hover{color:var(--rubric)}.ch-toc-d a[aria-current]{color:var(--ink);border-left-color:var(--rubric);font-weight:600}.ch-toc-n{flex:none;min-width:2.4em;color:var(--muted);font-family:var(--display);font-weight:500}.ch-toc-pos{margin-top:16px!important;font:14px var(--sans);color:var(--muted)}.ch-end .ch-next{display:block;max-width:26em;margin:24px auto 0;padding:24px 0;border-block:1px solid var(--field);text-decoration:none;color:var(--ink)}.ch-next span{display:block}.ch-next-k{font:500 14px var(--sans);color:var(--muted)}.ch-next-t{font:600 26px/1.2 var(--display);color:var(--ink);margin-top:8px;text-wrap:balance}.ch-next:hover .ch-next-t{color:var(--rubric);text-decoration:underline}.ch-next-f{font:18px/1.5 var(--serif);color:var(--ink2);margin-top:8px}.ch-next-f::before{content:'\201C'}.ch-next-f::after{content:'\201D'}.ch-end .ch-fin{font:600 26px/1.2 var(--display);font-variant-caps:all-small-caps;letter-spacing:.14em;color:var(--ink);margin-top:8px}.ch-end .ch-reader{margin-top:16px;font:14px var(--sans)}.end-colophon{max-width:30em;margin:48px auto 0;text-align:center;font-size:16px;line-height:1.6;color:var(--ink2)}.end-colophon h2{font:500 21px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.14em;color:var(--gold-ink);margin:0 0 16px}.end-colophon p{margin:0 0 12px}.end-colophon b{font-weight:600;color:var(--ink)}.end-colophon .sha{font-size:.8em;overflow-wrap:anywhere}@media(max-width:860px){.ch-layout{grid-template-columns:1fr;gap:0}.ch-toc{padding:16px 0 4px;border-bottom:1px solid var(--line)}.ch-toc-pos{margin:8px 0!important}}@media print{.ch-toc,.ch-next,.ch-reader{display:none!important}.ch-layout{display:block}}.ch-main>.pg-notice,.ch-main>.edition-details,.ch-main>p:last-child{max-width:40em;margin-left:auto;margin-right:auto}
+.ch-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}.ch-main{min-width:0}.ch-main .reading-text{line-height:1.65}.ch-toc{padding-top:40px;font:16px/1.35 var(--serif)}.ch-toc p{margin:0}.ch-toc-bk{font:600 21px/1.2 var(--display)}.ch-toc-bk a{color:var(--ink);text-decoration:none}.ch-toc-bk a:hover{color:var(--rubric);text-decoration:underline}.ch-toc-by{color:var(--muted);margin:0 0 16px!important}.ch-toc-d summary{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);cursor:pointer;min-height:32px;display:flex;align-items:center;gap:6px}.ch-toc-d summary::-webkit-details-marker{display:none}.ch-toc-d summary::before{content:'+';font-size:16px}.ch-toc-d[open] summary::before{content:'\2013'}.ch-toc-d ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}.ch-toc-d a{display:flex;gap:8px;padding:4px 12px;margin-left:-1px;border-left:2px solid transparent;text-decoration:none;color:var(--ink2);min-height:24px}.ch-toc-d a:hover{color:var(--rubric)}.ch-toc-d a[aria-current]{color:var(--ink);border-left-color:var(--rubric);font-weight:600}.ch-toc-n{flex:none;min-width:2.4em;color:var(--muted);font-family:var(--display);font-weight:500}.ch-toc-pos{margin-top:16px!important;font:14px var(--sans);color:var(--muted)}.ch-end .ch-next{display:block;max-width:26em;margin:24px auto 0;padding:24px 0;border-block:1px solid var(--field);text-decoration:none;color:var(--ink)}.ch-next span{display:block}.ch-next-k{font:500 14px var(--sans);color:var(--muted)}.ch-next-t{font:600 26px/1.2 var(--display);color:var(--ink);margin-top:8px;text-wrap:balance}.ch-next:hover .ch-next-t{color:var(--rubric);text-decoration:underline}.ch-next-f{font:18px/1.5 var(--serif);color:var(--ink2);margin-top:8px}.ch-next-f::before{content:'\201C'}.ch-next-f::after{content:'\201D'}.ch-end .ch-fin{font:600 26px/1.2 var(--display);font-variant-caps:all-small-caps;letter-spacing:.14em;color:var(--ink);margin-top:8px}.ch-end .ch-reader{margin-top:16px;font:14px var(--sans)}.end-colophon{max-width:30em;margin:48px auto 0;text-align:center;font-size:16px;line-height:1.6;color:var(--ink2)}.end-colophon h2{font:500 21px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.14em;color:var(--gold-ink);margin:0 0 16px}.end-colophon p{margin:0 0 12px}.end-colophon b{font-weight:600;color:var(--ink)}.end-colophon .sha{font-size:.8em;overflow-wrap:anywhere}@media(max-width:860px){.ch-layout{grid-template-columns:1fr;gap:0}.ch-toc{padding:16px 0 4px;border-bottom:1px solid var(--line)}.ch-toc-pos{margin:8px 0!important}}@media print{.ch-toc,.ch-next,.ch-reader{display:none!important}.ch-layout{display:block}}.ch-main>.pg-notice,.ch-main>.edition-details,.ch-main>p:last-child{max-width:40em;margin-left:auto;margin-right:auto}
 /* Sources and credits (November 2026): the colophon at the end of a book sits with the source's notice; /credits/ records are compact. */
 .colophon{max-width:760px;margin:8px auto 0;color:var(--muted)}
 .reader-notices .colophon{max-width:none}
@@ -806,8 +805,6 @@ body.has-listen-dock footer{padding-bottom:64px}
 /* Reading actions (owner-approved design, December 6, 2026; docs/DESIGN.md "Editions"): Read is the one filled button; "More ways to read" is the one outlined
    secondary and opens a tinted panel (tint, no border) of compact rows: Listen, Download, Find in a library, Buy in print last. */
 .work-cta .btn{min-height:44px}
-.mw-toggle::after{content:"";width:7px;height:7px;margin-left:4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
-.mw-toggle[aria-expanded=true]::after{transform:translateY(1px) rotate(-135deg)}
 .more-ways{display:flow-root;margin:16px 0 0;padding:8px 0;background:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;max-width:640px}
 .more-ways>h2{font-size:21px;margin:8px 0 4px}
 .more-ways .ways{border-top:0;margin:0}
@@ -826,10 +823,7 @@ body.has-listen-dock footer{padding-bottom:64px}
 @media(max-width:600px){.more-ways{padding:4px 16px}.more-ways .way{grid-template-columns:1fr;gap:4px}.work-cta .btn{flex:1 1 auto;justify-content:center}}
 .more-ways[hidden]{display:none}
 .more-ways .buy-list,.more-ways .buy-list li,.more-ways .buy-tan{display:inline}.more-ways .buy-tan::before{content:" · ";color:var(--muted)}.more-ways .buy-print .disclosure{display:block}
-.mw-d>summary{list-style:none}.mw-d>summary::-webkit-details-marker{display:none}
-.mw-d[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
-.work-cta .mw-d[open]{flex-basis:100%}
-@media print{.mw-toggle,.more-ways,.mw-d{display:none}}
+@media print{.more-ways{display:none}}
 
 /* reading room: filter toggles read as quiet small-caps text, rows carry one action */
 .lib-hosted .btn,.lib-hosted .btn.ghost{border:0;background:none;padding:10px 0;min-height:44px;border-radius:0;font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
@@ -1799,9 +1793,7 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .tl-person>summary{list-style:none;position:relative;padding-right:28px}
 .tl-person>summary::-webkit-details-marker{display:none}
 .tl-person>summary::before{content:none}
-.tl-person>summary::after{content:"";position:absolute;right:6px;top:.9em;width:8px;height:8px;border-right:1.5px solid var(--gold-ink);border-bottom:1.5px solid var(--gold-ink);transform:rotate(45deg);transition:transform .2s ease}
-.tl-person[open]>summary::after{transform:rotate(-135deg);top:1.1em}
-@media(prefers-reduced-motion:reduce){.tl-person>summary::after{transition:none}}
+@media(prefers-reduced-motion:reduce){}
 /* footer: a quiet colophon with a gold hairline, serif headings, two-column long lists, a smaller credit line */
 .footer{border-top:0;position:relative;margin-top:var(--s-8,64px);padding-top:var(--s-6)}
 .footer::before{content:"";display:block;width:44px;height:1px;background:var(--gold);margin:0 auto var(--s-6)}
@@ -1817,8 +1809,6 @@ details.tl-century[open]>summary::after{content:"\2212"}
 details.au-grp>summary{list-style:none;cursor:pointer;position:relative;padding-right:28px}
 details.au-grp>summary::-webkit-details-marker{display:none}
 details.au-grp>summary h2{margin:0}
-details.au-grp>summary::after,.daily-more>summary::after{content:"";position:absolute;right:6px;top:.8em;width:8px;height:8px;border-right:1.5px solid var(--gold-ink);border-bottom:1.5px solid var(--gold-ink);transform:rotate(45deg)}
-details.au-grp[open]>summary::after,.daily-more[open]>summary::after{transform:rotate(-135deg);top:1em}
 details.au-grp{margin-bottom:var(--s-3)}
 .daily-more{margin-top:var(--s-2)}
 .daily-more>summary{position:relative;cursor:pointer;list-style:none;padding:var(--s-2) 28px var(--s-2) 0;font:500 17px var(--serif);color:var(--rubric)}
@@ -1829,7 +1819,7 @@ details.au-grp{margin-bottom:var(--s-3)}
 .study-partner{max-width:46rem;margin-top:var(--s-7)}
 .study-partner h2{font-size:22px}
 }
-@media(prefers-reduced-motion:no-preference){.daily-more>summary::after,details.au-grp>summary::after{transition:transform .2s ease}}
+@media(prefers-reduced-motion:no-preference){}
 @media screen{
 /* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
 main a,.footer a,.topbar a{text-decoration:none}
@@ -1932,8 +1922,6 @@ main a:hover{text-decoration:none}
 
 /* Rows 7 and 11 (design sweep batch 8): the work page keeps one filled button; link-list kinds are tracked small caps text, not tinted chips. */
 @media screen{
-.mw-toggle.btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
-.mw-toggle.btn.ghost:hover,.mw-toggle.btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
 .linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;border-radius:0;color:var(--gold-ink);text-align:left;margin-right:var(--s-3)}
 .linklist,.linklist li{font-family:var(--serif)}
 }
@@ -2035,3 +2023,32 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .rites-page :is(label,legend,select,figcaption,.rm-legend,.rm-cap),.rmap :is(label,legend,figcaption,select,li){font-family:var(--serif);font-size:16px}
 .sg-arch{box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 75%,transparent),0 0 28px -8px color-mix(in srgb,var(--gold) 45%,transparent)}
 }
+/* One disclosure marker everywhere: a gold plus that becomes a minus. No arrows, chevrons or triangles (Micah, December 18, 2026) */
+@media screen{
+:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary{list-style:none}
+:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::-webkit-details-marker{display:none}
+:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::after{content:"+";margin-left:.5em;font:500 1.2em/1 var(--serif);color:var(--gold-ink)}
+:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)[open]>summary::after{content:"\2013"}
+:is(.tl-person,.au-grp,.daily-more)>summary::after{content:"+";position:absolute;right:6px;top:50%;width:auto;height:auto;border:0;transform:translateY(-50%);transition:none;font:500 22px/1 var(--serif);color:var(--gold-ink)}
+:is(.tl-person,.au-grp,.daily-more)[open]>summary::after{content:"\2013";transform:translateY(-50%)}
+.side-cover,.reader-cover{display:block;line-height:0}
+.side-cover{margin:0 0 var(--s-4)}
+.side-cover-img{display:block;width:100%;max-width:180px;height:auto;border-radius:2px;outline:1px solid var(--line)}
+.reader-cover{margin:0 auto var(--s-5);max-width:320px}
+.reader-cover-img{display:block;width:100%;height:auto;border-radius:2px;outline:1px solid var(--line)}
+@media(max-width:860px){.side-cover{display:none}}
+@media print{.side-cover,.reader-cover{display:none}}
+}
+/* Editions & Translations, calmer (Micah, December 18, 2026): one hairline-separated column, no duplicate access label, quiet guide links */
+@media screen{
+.ed-list{grid-template-columns:1fr;gap:0;max-width:860px}
+.ed-card{border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none;padding:var(--s-5) 0}
+.ed-card:first-child{border-top:0}
+.ed-head .pd-badge{display:none}
+.ed-card .free-l{display:none}
+.ed-card .free{gap:var(--s-1) var(--s-4);margin-top:var(--s-3)}
+.ed-card .guide-paths,.ed-card .edition-note{font:16px/1.5 var(--serif);color:var(--ink2)}
+.ed-card>a.small{display:inline-block;margin-top:var(--s-2);font:italic 16px var(--serif);color:var(--gold-ink)}
+.ed-card .listen{margin:var(--s-3) 0 0}
+}
+

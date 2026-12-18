@@ -96,6 +96,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('eugenics-other-evils', 'pg-25308'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                   ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus'),
+                  # Douay-Rheims books (December 18, 2026)
+                  ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith'), ('book-of-job-douay-rheims', 'ebible-dra-job'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),
                   # Chesterton polish batch 6 (November 22, 2026)
                   ('robert-browning', 'pg-13342'), ('superstition-divorce', 'pg-62680'), ('the-defendant', 'pg-12245'),
                   # Chesterton polish batch 7 (November 23, 2026)

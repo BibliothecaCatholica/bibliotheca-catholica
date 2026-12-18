@@ -123,3 +123,7 @@ Decisions taken on the home PC (no hosted text changed):
 - **Queued OCR-2 re-reads** (job ids `gpu-h1-pg-<n>-<scan>`) for the near-miss texts, so the scan side is no longer limited by archive.org's OCR: pg-12047, 16772, 22295, 35110, 45305, 48927, 52958, 62254, 64882, 69581, 8120. Results are scored by hand when the runner finishes them.
 - The other seven not-found texts (pg-18787, 20450, 22403, 38326, 49604, 72411, 77576) scored 76 to 88% against every candidate printing tried; the hosted file is probably a different edition or has large extras. Still searching.
 - HathiTrust's catalogue sits behind a bot check, so it was not searched.
+
+## Update 2026-12-18
+
+The 18 Gutenberg editions still "not found", with the printing each file names and a second scan search, are in `unmatched-2026-12-18.md`. No edition reached 95%; status is unchanged. Home-PC re-OCR job H1b is queued from the project files.

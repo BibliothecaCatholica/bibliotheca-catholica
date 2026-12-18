@@ -81,7 +81,7 @@ def art_credit(key):
     return ('Gustave Doré, <cite>' + E(canto) + '</cite>, from the 1871 Berlin <cite>Göttliche Komödie</cite>. Public domain, via '
             '<a href="' + E(url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 def art_figure(key):
-    """The engraving and its credit, placed first inside the page's .page-head (styles/home.css, .page-head.has-art)."""
+    """The engraving and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
     f, canto, url, w, h, alt = PAGE_ART[key]
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))

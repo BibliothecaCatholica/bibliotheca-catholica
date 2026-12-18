@@ -22,7 +22,7 @@ const TL=fs.readFileSync('scripts/timeline.js','utf8');
 const STUDY_JS=fs.readFileSync('assets/study/study.js','utf8');
 const STUDY_CSS=fs.readFileSync('assets/study/study.css','utf8');
 const CSS=fs.readFileSync('styles.css','utf8');
-const HOME_CSS=fs.readFileSync('styles/home.css','utf8');
+const HOME_CSS=fs.readFileSync('styles.css','utf8');
 
 test('warm sepia-charcoal dark palette meets WCAG AA text (4.5:1) and field (3:1) contrast on all dark surfaces',()=>{
  const m=CSS.match(/\[data-theme=dark\]\{([^}]*)\}/);assert.ok(m,'dark theme block');

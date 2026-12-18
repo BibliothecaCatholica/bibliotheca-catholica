@@ -27,7 +27,7 @@ test('the paragraph control adds no text to the paragraph and is a labelled butt
   assert.match(js,/b\.type='button';b\.className='pmark'/);
   assert.match(js,/aria-label','Link or cite the paragraph beginning “'\+lead\+'”'/);
   assert.doesNotMatch(js,/b\.textContent|b\.innerHTML|appendChild\(document\.createTextNode/);
-  const css=fs.readFileSync('styles/reader.css','utf8');
+  const css=fs.readFileSync('styles.css','utf8');
   assert.match(css,/\.reading-text \.pmark::before\{content:"¶"\}/);
   assert.match(css,/\.reading-text \.pmark:focus-visible/);
   assert.match(css,/@media print\{\.reading-text \.pmark,\.pmenu\{display:none!important\}\}/);

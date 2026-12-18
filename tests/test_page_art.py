@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class PageArt(unittest.TestCase):
     def test_section_heads_span_full_content_width_like_the_home_hero(self):
-        css = (ROOT / 'styles/home.css').read_text()
+        css = (ROOT / 'styles.css').read_text()
         # has-art must cancel the 900px .page-head cap so the band matches the home hero
         self.assertIn('.page-head.has-art{position:relative;max-width:none;', css)
         self.assertIn('width:min(44%,520px)', css)  # the same art width as .hero-art

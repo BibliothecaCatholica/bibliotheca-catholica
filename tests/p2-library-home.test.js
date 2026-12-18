@@ -40,5 +40,5 @@ test('Copy buttons are buttons added by the app, with no analytics',()=>{
 test('one newsletter call to action on the home page: the footer\'s (redesign, December 9, 2026)',()=>{
  const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>')),foot=html.slice(html.indexOf('<footer'));
  assert.equal((main.match(/newsletter-box/g)||[]).length,0);assert.equal((foot.match(/class="footer-newsletter"/g)||[]).length,1);
- assert.doesNotMatch(fs.readFileSync('styles/home.css','utf8'),/footer-newsletter\{display:none\}/);
+ assert.doesNotMatch(fs.readFileSync('styles.css','utf8'),/footer-newsletter\{display:none\}/);
 });

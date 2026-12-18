@@ -69,10 +69,10 @@ test('backup import merges by id, keeps newer edits, and rejects other files',()
 });
 test('index.html loads the reader after the library and before app.js',()=>{
  const html=fs.readFileSync('index.html','utf8'),lib=html.indexOf('scripts/library.js'),rd=html.indexOf('scripts/reader.js'),app=html.indexOf('app.js?');
- assert.ok(lib>0&&rd>lib&&app>rd);assert.match(html,/styles\/reader\.css\?v=/);assert.match(html,/viewport-fit=cover/);
+ assert.ok(lib>0&&rd>lib&&app>rd);assert.match(html,/styles\.css\?v=/);assert.match(html,/viewport-fit=cover/);
 });
 test('print stylesheet keeps the edition line and the Gutenberg notice',()=>{
- const css=fs.readFileSync('styles/reader.css','utf8'),print=css.slice(css.indexOf('@media print'));
+ const css=fs.readFileSync('styles.css','utf8'),print=css.slice(css.indexOf('@media print'));
  assert.match(print,/\.print-edition\{display:block!important/);assert.match(print,/\.pg-notice\{display:block!important/);
  assert.ok(!/(^|[,}\s])\.pg-notice[^{]*\{display:none/.test(print.replace(/:not\(\.pg-notice\)/g,'')));
  const js=fs.readFileSync('scripts/reader.js','utf8');assert.match(js,/PG_NOTICE='This eBook is for the use of anyone anywhere/);

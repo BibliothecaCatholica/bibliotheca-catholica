@@ -33,7 +33,6 @@ BUILT_ROOT_FILES = (
     'robots.txt',
     'build.json',
     'docs/static-pages.txt',
-    'styles/rites.css',
 )
 BUILT_DIRS = (
     'drafts',

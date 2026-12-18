@@ -130,7 +130,7 @@ class V182(unittest.TestCase):
         self.assertNotIn('also shown on the site at',page)
         self.assertIn('also shown on the site at',R('LICENSING.md'))
         self.assertIn('<td data-label="Terms">',page);self.assertIn('<td data-label="Material">',page)
-        css=R('styles/rights.css');self.assertIn('.licensing-table td::before{content:attr(data-label)',css)
+        css=R('styles.css');self.assertIn('.licensing-table td::before{content:attr(data-label)',css)
         self.assertRegex(css,r'@media \(max-width:640px\)\{\s*\.licensing-table thead')
     def test_licensing_contents_rail(self):
         # design refresh (owner's pick, November 17, 2026): the same text beside an "On this page" list of buttons, no #anchors

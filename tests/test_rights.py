@@ -87,7 +87,7 @@ class Pages(unittest.TestCase):
         unhash=lambda h:re.sub(r'href="/?#/([a-z0-9/-]+?)/?"',lambda m:'href="/'+m.group(1)+'/"' if (ROOT/m.group(1)/'index.html').exists() else m.group(0),h)
         for k in ('rights','takedown'):self.assertIn(unhash(P[k]),(ROOT/k/'index.html').read_text())
     def test_badge_contrast_aa_light_and_dark(self):
-        css=(ROOT/'styles/rights.css').read_text()
+        css=(ROOT/'styles.css').read_text()
         pairs=re.findall(r'(\[data-theme=dark\] )?\.rb-([a-z-]+)\{color:(#[0-9a-f]{6});background:(#[0-9a-f]{6})',css)
         self.assertEqual(len(pairs),10)
         for dark,k,fg,bg in pairs:self.assertGreaterEqual(ratio(fg,bg),4.5,(k,dark))

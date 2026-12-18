@@ -93,6 +93,9 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'prophecy-of-isaias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the sixty-six chapters of The Prophecy of Isaias, each verse a paragraph with its number."},
+    'prophecy-of-jeremias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-two chapters of The Prophecy of Jeremias, each verse a paragraph with its number."},
+    'prophecy-of-baruch-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the six chapters of The Prophecy of Baruch, each verse a paragraph with its number."},
     'prophecy-of-osee-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Prophecy of Osee, each verse a paragraph with its number."},
     'prophecy-of-jonas-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Prophecy of Jonas, each verse a paragraph with its number."},
     'prophecy-of-micheas-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the seven chapters of The Prophecy of Micheas, each verse a paragraph with its number."},

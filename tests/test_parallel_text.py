@@ -208,7 +208,8 @@ class DouayBooks(unittest.TestCase):
               'joel': (73, 73), 'amos': (147, 147), 'abdias': (21, 21), 'nahum': (47, 47), 'habacuc': (56, 56),
               'sophonias': (53, 53), 'malachias': (55, 54),
               'osee': (198, 198), 'jonas': (48, 48), 'micheas': (104, 104), 'aggeus': (38, 38), 'zacharias': (211, 211),
-              'lamentations': (154, 154), 'daniel': (531, 531)}  # (English verses, groups shown)
+              'lamentations': (154, 154), 'daniel': (531, 531),
+              'isaias': (1292, 1291), 'jeremias': (1363, 1363), 'baruch': (213, 213)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -243,6 +244,13 @@ class DouayBooks(unittest.TestCase):
             self.assertNotRegex(la, r'\n\d+ (Beth|Ghimel|Daleth)[A-Z]')
         la = open(ROOT / 'data/parallel/texts/ebible-dra-lamentations-la.txt', encoding='utf-8').read()
         self.assertIn('\n2 Beth Plorans ploravit', la)
+
+    def test_isaias_45_46_versification(self):
+        align, _, _, en, la = load('ebible-dra-isaias')
+        got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+        self.assertEqual([len(x) for x in got[(45, 23)]], [2, 1])
+        self.assertEqual([len(x) for x in got[(46, 11)]], [1, 2])
+        self.assertTrue(la[got[(46, 12)][1][0]].startswith('13 '))
 
     def test_judith_4_versification(self):
         align, _, _, en, la = load('ebible-dra-judith')

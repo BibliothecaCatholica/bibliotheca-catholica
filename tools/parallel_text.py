@@ -214,6 +214,26 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
+    'ebible-dra-isaias': {
+        'kind': 'verse', 'work': 'prophecy-of-isaias-douay-rheims', 'usfm': 'sources/ebible-latVUC-24-ISA.usfm.gz',
+        'en_heading': r'^Isaiah (\d+)$', 'la_title': 'ISAIÆ PROPHETA', 'la_chapter': 'ISAIAS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'groups': [([(45, 23), (45, 24)], [(45, 23)]), ([(45, 25)], [(45, 24)]), ([(45, 26)], [(45, 25)]),
+                   ([(46, 11)], [(46, 11), (46, 12)]), ([(46, 12)], [(46, 13)])],
+        'vmap': {},
+    },
+    'ebible-dra-jeremias': {
+        'kind': 'verse', 'work': 'prophecy-of-jeremias-douay-rheims', 'usfm': 'sources/ebible-latVUC-25-JER.usfm.gz',
+        'en_heading': r'^Jeremiah (\d+)$', 'la_title': 'JEREMIÆ PROPHETA', 'la_chapter': 'JEREMIAS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-baruch': {
+        'kind': 'verse', 'work': 'prophecy-of-baruch-douay-rheims', 'usfm': 'sources/ebible-latVUC-47-BAR.usfm.gz',
+        'en_heading': r'^Baruch (\d+)$', 'la_title': 'BARUCH', 'la_chapter': 'BARUCH',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
     'pg-14328-r2': {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',

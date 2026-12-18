@@ -93,6 +93,13 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'book-of-ruth-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Book of Ruth, each verse a paragraph with its number."},
+    'book-of-tobias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Book of Tobias, each verse a paragraph with its number."},
+    'book-of-judith-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the sixteen chapters of The Book of Judith, each verse a paragraph with its number."},
+    'book-of-job-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the forty-two chapters of The Book of Job, each verse a paragraph with its number."},
+    'book-of-proverbs-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirty-one chapters of The Book of Proverbs, each verse a paragraph with its number."},
+    'ecclesiastes-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twelve chapters of Ecclesiastes, each verse a paragraph with its number."},
+    'canticle-of-canticles-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the eight chapters of The Canticle of Canticles, each verse a paragraph with its number."},
     # Chesterton polish batch 6 (November 22, 2026). Each sentence restates the edition's record and its map.
     'robert-browning':{'about':'Project Gutenberg #13342: first published in 1903; the file does not name the printing it follows. Eight chapters; the index stays in the reader.'},
     'superstition-divorce':{'about':"Project Gutenberg #62680: first published in 1920; the transcribed copy is the John Lane Company, New York printing. Five chapters and a conclusion, as the book's contents lists them; the footnotes stay with the conclusion."},

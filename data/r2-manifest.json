@@ -1375,48 +1375,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "pg-76305-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/catholic-church-conversion-pg-76305-r2.7fa13c3a78db.epub"
-   },
-   "fringe": false,
-   "slug": "catholic-church-conversion-pg-76305-r2.7fa13c3a78db",
-   "title": "The Catholic Church and Conversion",
-   "author": "G. K. Chesterton",
-   "year": 1927,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-76305-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "catholic-church-conversion",
-   "editionId": "pg-76305-r2",
-   "hostedEditionId": "pg-76305-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/catholic-church-conversion-pg-76305-r2.7fa13c3a78db.epub",
-     "bytes": 181766,
-     "sha256": "7fa13c3a78db04f714e6bab11ca5aeddde8ba95e1294683e3a333e440be762c7",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/catholic-church-conversion-pg-76305-r2.7fa13c3a78db.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/catholic-church-conversion-pg-76305-r2.7fa13c3a78db.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 181766,
-      "sha256": "7fa13c3a78db04f714e6bab11ca5aeddde8ba95e1294683e3a333e440be762c7",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 30,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "pg-1721",
     "url": "https://bibliothecacatholica.com/downloads/epub/trees-of-pride-pg-1721.5e177750cbf5.epub"
    },
@@ -1453,7 +1411,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 31,
+   "priority": 30,
    "batch": "batch-1"
   },
   {
@@ -1495,7 +1453,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 32,
+   "priority": 31,
    "batch": "batch-1"
   },
   {
@@ -1537,7 +1495,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 33,
+   "priority": 32,
    "batch": "batch-1"
   },
   {
@@ -1579,7 +1537,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 34,
+   "priority": 33,
    "batch": "batch-1"
   },
   {
@@ -1621,49 +1579,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 35,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-16309-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7.epub"
-   },
-   "fringe": false,
-   "slug": "paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7",
-   "title": "Paradoxes of Catholicism",
-   "author": "Robert Hugh Benson",
-   "year": 1913,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-16309-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "paradoxes-catholicism",
-   "editionId": "pg-16309-r2",
-   "hostedEditionId": "pg-16309-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7.epub",
-     "bytes": 240420,
-     "sha256": "f6fcb10a94f787ca2799e3246c77e92b7ccbfd6aea0e68dbe8d9397d4e3d16a7",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 240420,
-      "sha256": "f6fcb10a94f787ca2799e3246c77e92b7ccbfd6aea0e68dbe8d9397d4e3d16a7",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 36,
+   "priority": 34,
    "batch": "batch-1"
   },
   {
@@ -1705,7 +1621,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 37,
+   "priority": 35,
    "batch": "batch-1"
   },
   {
@@ -1747,7 +1663,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 38,
+   "priority": 36,
    "batch": "batch-1"
   },
   {
@@ -1789,7 +1705,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 39,
+   "priority": 37,
    "batch": "batch-1"
   },
   {
@@ -1831,49 +1747,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 40,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-63084-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub"
-   },
-   "fringe": false,
-   "slug": "chesterton-francis-pg-63084-r2.8d36b9f5561d",
-   "title": "Saint Francis of Assisi",
-   "author": "G. K. Chesterton",
-   "year": 1923,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-63084-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "chesterton-francis",
-   "editionId": "pg-63084-r2",
-   "hostedEditionId": "pg-63084-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
-     "bytes": 288553,
-     "sha256": "8d36b9f5561d92f5a71182823b3fbbd7d8bd50f35c7d2718b96885ea439ce4ca",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 288553,
-      "sha256": "8d36b9f5561d92f5a71182823b3fbbd7d8bd50f35c7d2718b96885ea439ce4ca",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 41,
+   "priority": 38,
    "batch": "batch-1"
   },
   {
@@ -1915,7 +1789,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 42,
+   "priority": 39,
    "batch": "batch-1"
   },
   {
@@ -1957,7 +1831,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 43,
+   "priority": 40,
    "batch": "batch-1"
   },
   {
@@ -1999,133 +1873,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 44,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-14328-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/consolation-philosophy-pg-14328-r2.9ba7186ea6ff.epub"
-   },
-   "fringe": false,
-   "slug": "consolation-philosophy-pg-14328-r2.9ba7186ea6ff",
-   "title": "The Consolation of Philosophy",
-   "author": "Boethius",
-   "year": 1897,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-14328-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "consolation-philosophy",
-   "editionId": "pg-14328-r2",
-   "hostedEditionId": "pg-14328-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/consolation-philosophy-pg-14328-r2.9ba7186ea6ff.epub",
-     "bytes": 299142,
-     "sha256": "9ba7186ea6ff712be7b7d373e7feae41ecba8be184ae69291ffc11af0d780a35",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/consolation-philosophy-pg-14328-r2.9ba7186ea6ff.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/consolation-philosophy-pg-14328-r2.9ba7186ea6ff.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 299142,
-      "sha256": "9ba7186ea6ff712be7b7d373e7feae41ecba8be184ae69291ffc11af0d780a35",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 45,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-moldersofmedieva00cass",
-    "url": "https://bibliothecacatholica.com/downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8.epub"
-   },
-   "fringe": false,
-   "slug": "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8",
-   "title": "Molders of the Medieval Mind",
-   "author": "Francis P. Cassidy",
-   "year": 1944,
-   "rightsBasis": "pd-nonrenewal",
-   "rightsEvidence": "the hosted edition ia-moldersofmedieva00cass (data/library.json)",
-   "readGate": "hosted",
-   "workId": "cassidy-molders-of-the-medieval-mind",
-   "editionId": "ia-moldersofmedieva00cass",
-   "hostedEditionId": "ia-moldersofmedieva00cass",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8.epub",
-     "bytes": 301059,
-     "sha256": "71c1c8c6eee8275cf56adc4389845a8fa463b12037809f60bb742c63fc107cda",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 301059,
-      "sha256": "71c1c8c6eee8275cf56adc4389845a8fa463b12037809f60bb742c63fc107cda",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 46,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-saintbernardlove00bernuoft",
-    "url": "https://bibliothecacatholica.com/downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22.epub"
-   },
-   "fringe": false,
-   "slug": "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22",
-   "title": "On the Love of God",
-   "author": "Bernard of Clairvaux",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-saintbernardlove00bernuoft (data/library.json)",
-   "readGate": "hosted",
-   "workId": "bernard-on-the-love-of-god",
-   "editionId": "ia-saintbernardlove00bernuoft",
-   "hostedEditionId": "ia-saintbernardlove00bernuoft",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22.epub",
-     "bytes": 305099,
-     "sha256": "fb92f44b3a22d13e68a4ac2beb43ef3fffc79992274cd237fdd471c092f998fb",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 305099,
-      "sha256": "fb92f44b3a22d13e68a4ac2beb43ef3fffc79992274cd237fdd471c092f998fb",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 47,
+   "priority": 41,
    "batch": "batch-1"
   },
   {
@@ -2167,17 +1915,17 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 48,
+   "priority": 42,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
     "id": "ia-darknightofsoul00sain",
-    "url": "https://bibliothecacatholica.com/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub"
    },
    "fringe": false,
-   "slug": "dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f",
+   "slug": "dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa",
    "title": "The Dark Night of the Soul",
    "author": "John of the Cross",
    "year": null,
@@ -2190,26 +1938,26 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub",
-     "bytes": 313075,
-     "sha256": "8701f197673faac0aa0128e92e767cca1d015cfa16e05cba14b87973a460bc53",
+     "key": "epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub",
+     "bytes": 312156,
+     "sha256": "91d8bacee6fad4c53ad9f4972e5bbf8cbb5fdfaa0b0e0abcdc6e51fa02078e09",
      "sourceUrl": null,
-     "localPath": "downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub",
+     "localPath": "downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 313075,
-      "sha256": "8701f197673faac0aa0128e92e767cca1d015cfa16e05cba14b87973a460bc53",
+      "bytes": 312156,
+      "sha256": "91d8bacee6fad4c53ad9f4972e5bbf8cbb5fdfaa0b0e0abcdc6e51fa02078e09",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 49,
+   "priority": 43,
    "batch": "batch-1"
   },
   {
@@ -2251,7 +1999,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 50,
+   "priority": 44,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-76305-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/catholic-church-conversion-pg-76305-r2.07a697c750d4.epub"
+   },
+   "fringe": false,
+   "slug": "catholic-church-conversion-pg-76305-r2.07a697c750d4",
+   "title": "The Catholic Church and Conversion",
+   "author": "G. K. Chesterton",
+   "year": 1927,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-76305-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "catholic-church-conversion",
+   "editionId": "pg-76305-r2",
+   "hostedEditionId": "pg-76305-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/catholic-church-conversion-pg-76305-r2.07a697c750d4.epub",
+     "bytes": 336441,
+     "sha256": "07a697c750d4147296294839869da20d9bce26fca0169819126f0cb436920377",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/catholic-church-conversion-pg-76305-r2.07a697c750d4.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/catholic-church-conversion-pg-76305-r2.07a697c750d4.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 336441,
+      "sha256": "07a697c750d4147296294839869da20d9bce26fca0169819126f0cb436920377",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 45,
    "batch": "batch-1"
   },
   {
@@ -2293,7 +2083,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 51,
+   "priority": 46,
    "batch": "batch-1"
   },
   {
@@ -2335,7 +2125,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 52,
+   "priority": 47,
    "batch": "batch-1"
   },
   {
@@ -2377,7 +2167,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 53,
+   "priority": 48,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-16309-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/paradoxes-catholicism-pg-16309-r2.9934b5b49443.epub"
+   },
+   "fringe": false,
+   "slug": "paradoxes-catholicism-pg-16309-r2.9934b5b49443",
+   "title": "Paradoxes of Catholicism",
+   "author": "Robert Hugh Benson",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-16309-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "paradoxes-catholicism",
+   "editionId": "pg-16309-r2",
+   "hostedEditionId": "pg-16309-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/paradoxes-catholicism-pg-16309-r2.9934b5b49443.epub",
+     "bytes": 369576,
+     "sha256": "9934b5b494439dfc22f7f657bdfa3db2090405d60eb396c0794934e2f6d57966",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/paradoxes-catholicism-pg-16309-r2.9934b5b49443.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/paradoxes-catholicism-pg-16309-r2.9934b5b49443.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 369576,
+      "sha256": "9934b5b494439dfc22f7f657bdfa3db2090405d60eb396c0794934e2f6d57966",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 49,
    "batch": "batch-1"
   },
   {
@@ -2419,7 +2251,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 54,
+   "priority": 50,
    "batch": "batch-1"
   },
   {
@@ -2461,91 +2293,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 55,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-1695-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/man-thursday-pg-1695-r2.53f3b64e34ac.epub"
-   },
-   "fringe": false,
-   "slug": "man-thursday-pg-1695-r2.53f3b64e34ac",
-   "title": "The Man Who Was Thursday",
-   "author": "G. K. Chesterton",
-   "year": 1910,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-1695-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "man-thursday",
-   "editionId": "pg-1695-r2",
-   "hostedEditionId": "pg-1695-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/man-thursday-pg-1695-r2.53f3b64e34ac.epub",
-     "bytes": 380080,
-     "sha256": "53f3b64e34ac3b86b52b6d06a21bfc95e72542155011491afb10a6d6f6a9420f",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/man-thursday-pg-1695-r2.53f3b64e34ac.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/man-thursday-pg-1695-r2.53f3b64e34ac.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 380080,
-      "sha256": "53f3b64e34ac3b86b52b6d06a21bfc95e72542155011491afb10a6d6f6a9420f",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 56,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-70790-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9.epub"
-   },
-   "fringe": false,
-   "slug": "spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9",
-   "title": "Spiritual Exercises: adapted retreat edition",
-   "author": "Ignatius of Loyola",
-   "year": 1916,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-70790-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "spiritual-exercises-adapted",
-   "editionId": "pg-70790-r2",
-   "hostedEditionId": "pg-70790-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9.epub",
-     "bytes": 385225,
-     "sha256": "7a87cfc161c96acbd4890d79501d2317fcae9f92fc7c6612092efa4cf7950fdc",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 385225,
-      "sha256": "7a87cfc161c96acbd4890d79501d2317fcae9f92fc7c6612092efa4cf7950fdc",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 57,
+   "priority": 51,
    "batch": "batch-1"
   },
   {
@@ -2587,7 +2335,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 58,
+   "priority": 52,
    "batch": "batch-1"
   },
   {
@@ -2629,7 +2377,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 59,
+   "priority": 53,
    "batch": "batch-1"
   },
   {
@@ -2671,7 +2419,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 60,
+   "priority": 54,
    "batch": "batch-1"
   },
   {
@@ -2713,7 +2461,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 61,
+   "priority": 55,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-14328-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/consolation-philosophy-pg-14328-r2.ae6dcc88c662.epub"
+   },
+   "fringe": false,
+   "slug": "consolation-philosophy-pg-14328-r2.ae6dcc88c662",
+   "title": "The Consolation of Philosophy",
+   "author": "Boethius",
+   "year": 1897,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-14328-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "consolation-philosophy",
+   "editionId": "pg-14328-r2",
+   "hostedEditionId": "pg-14328-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/consolation-philosophy-pg-14328-r2.ae6dcc88c662.epub",
+     "bytes": 392961,
+     "sha256": "ae6dcc88c6620c44c1260b0e1261a21dc32e8931eed6c9174f5a139a829e66f3",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/consolation-philosophy-pg-14328-r2.ae6dcc88c662.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/consolation-philosophy-pg-14328-r2.ae6dcc88c662.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 392961,
+      "sha256": "ae6dcc88c6620c44c1260b0e1261a21dc32e8931eed6c9174f5a139a829e66f3",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 56,
    "batch": "batch-1"
   },
   {
@@ -2755,7 +2545,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 62,
+   "priority": 57,
    "batch": "batch-1"
   },
   {
@@ -2797,133 +2587,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 63,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-mysteryofiniquit00furf",
-    "url": "https://bibliothecacatholica.com/downloads/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac.epub"
-   },
-   "fringe": false,
-   "slug": "furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac",
-   "title": "The Mystery of Iniquity",
-   "author": "Paul Hanly Furfey",
-   "year": 1944,
-   "rightsBasis": "pd-nonrenewal",
-   "rightsEvidence": "the hosted edition ia-mysteryofiniquit00furf (data/library.json)",
-   "readGate": "hosted",
-   "workId": "furfey-mystery-of-iniquity",
-   "editionId": "ia-mysteryofiniquit00furf",
-   "hostedEditionId": "ia-mysteryofiniquit00furf",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac.epub",
-     "bytes": 405438,
-     "sha256": "8a3ce65ecbac8903e0e872031607aab535300f7fb4b8ec689ac8cdb73d059c08",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 405438,
-      "sha256": "8a3ce65ecbac8903e0e872031607aab535300f7fb4b8ec689ac8cdb73d059c08",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 64,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-1717-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/whats-wrong-world-pg-1717-r2.c0506c29906a.epub"
-   },
-   "fringe": false,
-   "slug": "whats-wrong-world-pg-1717-r2.c0506c29906a",
-   "title": "What's Wrong with the World",
-   "author": "G. K. Chesterton",
-   "year": 1910,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-1717-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "whats-wrong-world",
-   "editionId": "pg-1717-r2",
-   "hostedEditionId": "pg-1717-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/whats-wrong-world-pg-1717-r2.c0506c29906a.epub",
-     "bytes": 408564,
-     "sha256": "c0506c29906a376b4afa59ac7e4c404801cabed7e0b28cd0caf87070a14844c9",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/whats-wrong-world-pg-1717-r2.c0506c29906a.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/whats-wrong-world-pg-1717-r2.c0506c29906a.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 408564,
-      "sha256": "c0506c29906a376b4afa59ac7e4c404801cabed7e0b28cd0caf87070a14844c9",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 65,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-470-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/heretics-pg-470-r2.a515b208bba0.epub"
-   },
-   "fringe": false,
-   "slug": "heretics-pg-470-r2.a515b208bba0",
-   "title": "Heretics",
-   "author": "G. K. Chesterton",
-   "year": 1919,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-470-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "heretics",
-   "editionId": "pg-470-r2",
-   "hostedEditionId": "pg-470-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/heretics-pg-470-r2.a515b208bba0.epub",
-     "bytes": 409125,
-     "sha256": "a515b208bba080eeba271a419ceb324df10c3d6ba5c3cac4316660136246ce4b",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/heretics-pg-470-r2.a515b208bba0.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/heretics-pg-470-r2.a515b208bba0.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 409125,
-      "sha256": "a515b208bba080eeba271a419ceb324df10c3d6ba5c3cac4316660136246ce4b",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 66,
+   "priority": 58,
    "batch": "batch-1"
   },
   {
@@ -2965,7 +2629,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 67,
+   "priority": 59,
    "batch": "batch-1"
   },
   {
@@ -3007,7 +2671,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 68,
+   "priority": 60,
    "batch": "batch-1"
   },
   {
@@ -3049,7 +2713,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 69,
+   "priority": 61,
    "batch": "batch-1"
   },
   {
@@ -3091,7 +2755,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 70,
+   "priority": 62,
    "batch": "batch-1"
   },
   {
@@ -3133,49 +2797,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 71,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-70175-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/secret-father-brown-pg-70175-r2.3747ef02ac2b.epub"
-   },
-   "fringe": false,
-   "slug": "secret-father-brown-pg-70175-r2.3747ef02ac2b",
-   "title": "The Secret of Father Brown",
-   "author": "G. K. Chesterton",
-   "year": 1929,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-70175-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "secret-father-brown",
-   "editionId": "pg-70175-r2",
-   "hostedEditionId": "pg-70175-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/secret-father-brown-pg-70175-r2.3747ef02ac2b.epub",
-     "bytes": 417881,
-     "sha256": "3747ef02ac2ba2d582f14814d7d156855141d9d9bd3364b1ba077b4f9dba7683",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/secret-father-brown-pg-70175-r2.3747ef02ac2b.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/secret-father-brown-pg-70175-r2.3747ef02ac2b.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 417881,
-      "sha256": "3747ef02ac2ba2d582f14814d7d156855141d9d9bd3364b1ba077b4f9dba7683",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 72,
+   "priority": 63,
    "batch": "batch-1"
   },
   {
@@ -3217,7 +2839,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 73,
+   "priority": 64,
    "batch": "batch-1"
   },
   {
@@ -3259,49 +2881,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 74,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-53841-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267.epub"
-   },
-   "fringe": false,
-   "slug": "virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267",
-   "title": "Virgin Saints and Martyrs",
-   "author": "Sabine Baring-Gould",
-   "year": 1901,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-53841-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "virgin-saints-and-martyrs",
-   "editionId": "pg-53841-r2",
-   "hostedEditionId": "pg-53841-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267.epub",
-     "bytes": 427213,
-     "sha256": "6fed0afa42671dee1b906435b3f1f000f33f0f39999b1bc97918d21acd777271",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 427213,
-      "sha256": "6fed0afa42671dee1b906435b3f1f000f33f0f39999b1bc97918d21acd777271",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 75,
+   "priority": 65,
    "batch": "batch-1"
   },
   {
@@ -3343,7 +2923,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 76,
+   "priority": 66,
    "batch": "batch-1"
   },
   {
@@ -3374,12 +2954,18 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2.c30da10b3326.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 441432,
+      "sha256": "c30da10b3326874afe411eed36b594a39636a4b6add49c1a1d9d91327e36778e",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 77,
+   "priority": 67,
    "batch": "batch-1"
   },
   {
@@ -3421,133 +3007,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 78,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-8442-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/europe-faith-pg-8442-r2.7614cb1d32d6.epub"
-   },
-   "fringe": false,
-   "slug": "europe-faith-pg-8442-r2.7614cb1d32d6",
-   "title": "Europe and the Faith",
-   "author": "Hilaire Belloc",
-   "year": 1921,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-8442-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "europe-faith",
-   "editionId": "pg-8442-r2",
-   "hostedEditionId": "pg-8442-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/europe-faith-pg-8442-r2.7614cb1d32d6.epub",
-     "bytes": 447055,
-     "sha256": "7614cb1d32d6fd23ecd4d55f9c1a3c58ac581e023418f89c65f5a4703b340699",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/europe-faith-pg-8442-r2.7614cb1d32d6.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/europe-faith-pg-8442-r2.7614cb1d32d6.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 447055,
-      "sha256": "7614cb1d32d6fd23ecd4d55f9c1a3c58ac581e023418f89c65f5a4703b340699",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 79,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "se-incredulity-father-brown",
-    "url": "https://bibliothecacatholica.com/downloads/epub/incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0.epub"
-   },
-   "fringe": false,
-   "slug": "incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0",
-   "title": "The Incredulity of Father Brown",
-   "author": "G. K. Chesterton",
-   "year": 1926,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition se-incredulity-father-brown (data/library.json)",
-   "readGate": "hosted",
-   "workId": "incredulity-father-brown",
-   "editionId": "se-incredulity-father-brown",
-   "hostedEditionId": "se-incredulity-father-brown",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0.epub",
-     "bytes": 450243,
-     "sha256": "f6e047231fd020ac5af7f8363f56ac9e6924a18c65ed8d968e52037b946da154",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 450243,
-      "sha256": "f6e047231fd020ac5af7f8363f56ac9e6924a18c65ed8d968e52037b946da154",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 80,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-223-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/wisdom-father-brown-pg-223-r2.b09bb632b330.epub"
-   },
-   "fringe": false,
-   "slug": "wisdom-father-brown-pg-223-r2.b09bb632b330",
-   "title": "The Wisdom of Father Brown",
-   "author": "G. K. Chesterton",
-   "year": 1914,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-223-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "wisdom-father-brown",
-   "editionId": "pg-223-r2",
-   "hostedEditionId": "pg-223-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/wisdom-father-brown-pg-223-r2.b09bb632b330.epub",
-     "bytes": 457025,
-     "sha256": "b09bb632b330603511e3479227a98276d15619b8b31e7e603b71969d4508b9eb",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/wisdom-father-brown-pg-223-r2.b09bb632b330.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/wisdom-father-brown-pg-223-r2.b09bb632b330.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 457025,
-      "sha256": "b09bb632b330603511e3479227a98276d15619b8b31e7e603b71969d4508b9eb",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 81,
+   "priority": 68,
    "batch": "batch-1"
   },
   {
@@ -3589,7 +3049,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 82,
+   "priority": 69,
    "batch": "batch-1"
   },
   {
@@ -3631,7 +3091,91 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 83,
+   "priority": 70,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-63084-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-francis-pg-63084-r2.a2d3b10ea003.epub"
+   },
+   "fringe": false,
+   "slug": "chesterton-francis-pg-63084-r2.a2d3b10ea003",
+   "title": "Saint Francis of Assisi",
+   "author": "G. K. Chesterton",
+   "year": 1923,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-63084-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "chesterton-francis",
+   "editionId": "pg-63084-r2",
+   "hostedEditionId": "pg-63084-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/chesterton-francis-pg-63084-r2.a2d3b10ea003.epub",
+     "bytes": 473598,
+     "sha256": "a2d3b10ea003e9419a0ab1777a6c00964f2bfa4607380f94dac206aa1c3b681b",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/chesterton-francis-pg-63084-r2.a2d3b10ea003.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/chesterton-francis-pg-63084-r2.a2d3b10ea003.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 473598,
+      "sha256": "a2d3b10ea003e9419a0ab1777a6c00964f2bfa4607380f94dac206aa1c3b681b",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 71,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-1695-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/man-thursday-pg-1695-r2.9c46bcc60ca2.epub"
+   },
+   "fringe": false,
+   "slug": "man-thursday-pg-1695-r2.9c46bcc60ca2",
+   "title": "The Man Who Was Thursday",
+   "author": "G. K. Chesterton",
+   "year": 1910,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-1695-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "man-thursday",
+   "editionId": "pg-1695-r2",
+   "hostedEditionId": "pg-1695-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/man-thursday-pg-1695-r2.9c46bcc60ca2.epub",
+     "bytes": 478073,
+     "sha256": "9c46bcc60ca2ae5141529ce7e0eaa58870bd6c02b6df12e98377c67f9dfcaba4",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/man-thursday-pg-1695-r2.9c46bcc60ca2.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/man-thursday-pg-1695-r2.9c46bcc60ca2.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 478073,
+      "sha256": "9c46bcc60ca2ae5141529ce7e0eaa58870bd6c02b6df12e98377c67f9dfcaba4",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 72,
    "batch": "batch-1"
   },
   {
@@ -3673,7 +3217,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 84,
+   "priority": 73,
    "batch": "batch-1"
   },
   {
@@ -3715,7 +3259,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 85,
+   "priority": 74,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-saintbernardlove00bernuoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6.epub"
+   },
+   "fringe": false,
+   "slug": "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6",
+   "title": "On the Love of God",
+   "author": "Bernard of Clairvaux",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-saintbernardlove00bernuoft (data/library.json)",
+   "readGate": "hosted",
+   "workId": "bernard-on-the-love-of-god",
+   "editionId": "ia-saintbernardlove00bernuoft",
+   "hostedEditionId": "ia-saintbernardlove00bernuoft",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6.epub",
+     "bytes": 483287,
+     "sha256": "9d2ff0f074c6bab7f0627e6b2eb8da3c0b89ea2a3619245e6e05b9cff075a346",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 483287,
+      "sha256": "9d2ff0f074c6bab7f0627e6b2eb8da3c0b89ea2a3619245e6e05b9cff075a346",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 75,
    "batch": "batch-1"
   },
   {
@@ -3757,59 +3343,143 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 86,
+   "priority": 76,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-5265-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ball-and-cross-pg-5265-r2.79161233289c.epub"
+    "id": "ia-moldersofmedieva00cass",
+    "url": "https://bibliothecacatholica.com/downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845.epub"
    },
    "fringe": false,
-   "slug": "ball-and-cross-pg-5265-r2.79161233289c",
-   "title": "The Ball and the Cross",
-   "author": "G. K. Chesterton",
-   "year": 1909,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-5265-r2 (data/library.json)",
+   "slug": "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845",
+   "title": "Molders of the Medieval Mind",
+   "author": "Francis P. Cassidy",
+   "year": 1944,
+   "rightsBasis": "pd-nonrenewal",
+   "rightsEvidence": "the hosted edition ia-moldersofmedieva00cass (data/library.json)",
    "readGate": "hosted",
-   "workId": "ball-and-cross",
-   "editionId": "pg-5265-r2",
-   "hostedEditionId": "pg-5265-r2",
+   "workId": "cassidy-molders-of-the-medieval-mind",
+   "editionId": "ia-moldersofmedieva00cass",
+   "hostedEditionId": "ia-moldersofmedieva00cass",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/ball-and-cross-pg-5265-r2.79161233289c.epub",
-     "bytes": 505382,
-     "sha256": "79161233289cbb88a9b69c75d91521375c119b249d23abe0b31a9a45a25d2d14",
+     "key": "epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845.epub",
+     "bytes": 507856,
+     "sha256": "f241aae73845dcc28b3b94964fd565eac6c2b23d30bd15621f14892b99da5edb",
      "sourceUrl": null,
-     "localPath": "downloads/epub/ball-and-cross-pg-5265-r2.79161233289c.epub",
+     "localPath": "downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ball-and-cross-pg-5265-r2.79161233289c.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 505382,
-      "sha256": "79161233289cbb88a9b69c75d91521375c119b249d23abe0b31a9a45a25d2d14",
+      "bytes": 507856,
+      "sha256": "f241aae73845dcc28b3b94964fd565eac6c2b23d30bd15621f14892b99da5edb",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 87,
+   "priority": 77,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-470-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/heretics-pg-470-r2.b1df0be3782b.epub"
+   },
+   "fringe": false,
+   "slug": "heretics-pg-470-r2.b1df0be3782b",
+   "title": "Heretics",
+   "author": "G. K. Chesterton",
+   "year": 1919,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-470-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "heretics",
+   "editionId": "pg-470-r2",
+   "hostedEditionId": "pg-470-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/heretics-pg-470-r2.b1df0be3782b.epub",
+     "bytes": 535577,
+     "sha256": "b1df0be3782b84e1789f47dbb0382dd25d1cee87bb2241a9023329e83f2698b0",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/heretics-pg-470-r2.b1df0be3782b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/heretics-pg-470-r2.b1df0be3782b.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 535577,
+      "sha256": "b1df0be3782b84e1789f47dbb0382dd25d1cee87bb2241a9023329e83f2698b0",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 78,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-70175-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/secret-father-brown-pg-70175-r2.546de9fb4fbc.epub"
+   },
+   "fringe": false,
+   "slug": "secret-father-brown-pg-70175-r2.546de9fb4fbc",
+   "title": "The Secret of Father Brown",
+   "author": "G. K. Chesterton",
+   "year": 1929,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-70175-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "secret-father-brown",
+   "editionId": "pg-70175-r2",
+   "hostedEditionId": "pg-70175-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/secret-father-brown-pg-70175-r2.546de9fb4fbc.epub",
+     "bytes": 557908,
+     "sha256": "546de9fb4fbc9aa6c9104cdf3665ce4d29b6ff44f85e8c7b50d4076075b975f5",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/secret-father-brown-pg-70175-r2.546de9fb4fbc.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/secret-father-brown-pg-70175-r2.546de9fb4fbc.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 557908,
+      "sha256": "546de9fb4fbc9aa6c9104cdf3665ce4d29b6ff44f85e8c7b50d4076075b975f5",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 79,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
     "id": "ia-cu31924013588847",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/ayscough-faustula-ia-cu31924013588847.ea88678947bd.epub"
    },
    "fringe": false,
-   "slug": "ayscough-faustula-ia-cu31924013588847.7b3ec44d2618",
+   "slug": "ayscough-faustula-ia-cu31924013588847.ea88678947bd",
    "title": "Faustula",
    "author": "John Ayscough",
    "year": 1912,
@@ -3822,26 +3492,194 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub",
-     "bytes": 560152,
-     "sha256": "7b3ec44d2618981d38be10de0428086f5cce4e5d447ee1c93822ad3b6aea94cb",
+     "key": "epub/ayscough-faustula-ia-cu31924013588847.ea88678947bd.epub",
+     "bytes": 559652,
+     "sha256": "ea88678947bd12650d55e0aee67410b4ef43d9e6bb5c7ed339d6c799ab4fb9e4",
      "sourceUrl": null,
-     "localPath": "downloads/epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub",
+     "localPath": "downloads/epub/ayscough-faustula-ia-cu31924013588847.ea88678947bd.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/ayscough-faustula-ia-cu31924013588847.ea88678947bd.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 560152,
-      "sha256": "7b3ec44d2618981d38be10de0428086f5cce4e5d447ee1c93822ad3b6aea94cb",
+      "bytes": 559652,
+      "sha256": "ea88678947bd12650d55e0aee67410b4ef43d9e6bb5c7ed339d6c799ab4fb9e4",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 88,
+   "priority": 80,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-70790-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44.epub"
+   },
+   "fringe": false,
+   "slug": "spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44",
+   "title": "Spiritual Exercises: adapted retreat edition",
+   "author": "Ignatius of Loyola",
+   "year": 1916,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-70790-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "spiritual-exercises-adapted",
+   "editionId": "pg-70790-r2",
+   "hostedEditionId": "pg-70790-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44.epub",
+     "bytes": 562117,
+     "sha256": "9ea36d5ffa446bc1580d44ef2a9474f310dc256e093372e2c516b4e85044d5d5",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 562117,
+      "sha256": "9ea36d5ffa446bc1580d44ef2a9474f310dc256e093372e2c516b4e85044d5d5",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 81,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-mysteryofiniquit00furf",
+    "url": "https://bibliothecacatholica.com/downloads/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e.epub"
+   },
+   "fringe": false,
+   "slug": "furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e",
+   "title": "The Mystery of Iniquity",
+   "author": "Paul Hanly Furfey",
+   "year": 1944,
+   "rightsBasis": "pd-nonrenewal",
+   "rightsEvidence": "the hosted edition ia-mysteryofiniquit00furf (data/library.json)",
+   "readGate": "hosted",
+   "workId": "furfey-mystery-of-iniquity",
+   "editionId": "ia-mysteryofiniquit00furf",
+   "hostedEditionId": "ia-mysteryofiniquit00furf",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e.epub",
+     "bytes": 564769,
+     "sha256": "7e8a2d30350e32da8e0b81b5e7c2a6b24df6e8eb6b160199e60884ffa059d4ad",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 564769,
+      "sha256": "7e8a2d30350e32da8e0b81b5e7c2a6b24df6e8eb6b160199e60884ffa059d4ad",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 82,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-53841-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c.epub"
+   },
+   "fringe": false,
+   "slug": "virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c",
+   "title": "Virgin Saints and Martyrs",
+   "author": "Sabine Baring-Gould",
+   "year": 1901,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-53841-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "virgin-saints-and-martyrs",
+   "editionId": "pg-53841-r2",
+   "hostedEditionId": "pg-53841-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c.epub",
+     "bytes": 566274,
+     "sha256": "f15c695eaf4c64654e9376f152ed0f6f8befb7bb21abd7527993bb1e35b487b8",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 566274,
+      "sha256": "f15c695eaf4c64654e9376f152ed0f6f8befb7bb21abd7527993bb1e35b487b8",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 83,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-1717-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/whats-wrong-world-pg-1717-r2.7ecd1a5959ad.epub"
+   },
+   "fringe": false,
+   "slug": "whats-wrong-world-pg-1717-r2.7ecd1a5959ad",
+   "title": "What's Wrong with the World",
+   "author": "G. K. Chesterton",
+   "year": 1910,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-1717-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "whats-wrong-world",
+   "editionId": "pg-1717-r2",
+   "hostedEditionId": "pg-1717-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/whats-wrong-world-pg-1717-r2.7ecd1a5959ad.epub",
+     "bytes": 568225,
+     "sha256": "7ecd1a5959ad90680c872bfa4dab00a5da8087cb6f7e1e361b501bfaa25f7498",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/whats-wrong-world-pg-1717-r2.7ecd1a5959ad.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/whats-wrong-world-pg-1717-r2.7ecd1a5959ad.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 568225,
+      "sha256": "7ecd1a5959ad90680c872bfa4dab00a5da8087cb6f7e1e361b501bfaa25f7498",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 84,
    "batch": "batch-1"
   },
   {
@@ -3883,7 +3721,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 89,
+   "priority": 85,
    "batch": "batch-1"
   },
   {
@@ -3925,7 +3763,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 90,
+   "priority": 86,
    "batch": "batch-1"
   },
   {
@@ -3967,7 +3805,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 91,
+   "priority": 87,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "se-incredulity-father-brown",
+    "url": "https://bibliothecacatholica.com/downloads/epub/incredulity-father-brown-se-incredulity-father-brown.08810e7042d6.epub"
+   },
+   "fringe": false,
+   "slug": "incredulity-father-brown-se-incredulity-father-brown.08810e7042d6",
+   "title": "The Incredulity of Father Brown",
+   "author": "G. K. Chesterton",
+   "year": 1926,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition se-incredulity-father-brown (data/library.json)",
+   "readGate": "hosted",
+   "workId": "incredulity-father-brown",
+   "editionId": "se-incredulity-father-brown",
+   "hostedEditionId": "se-incredulity-father-brown",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/incredulity-father-brown-se-incredulity-father-brown.08810e7042d6.epub",
+     "bytes": 585467,
+     "sha256": "08810e7042d6bbf1d97d605facbb026d860b5add0d9b28803105eb00e58bb844",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/incredulity-father-brown-se-incredulity-father-brown.08810e7042d6.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/incredulity-father-brown-se-incredulity-father-brown.08810e7042d6.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 585467,
+      "sha256": "08810e7042d6bbf1d97d605facbb026d860b5add0d9b28803105eb00e58bb844",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 88,
    "batch": "batch-1"
   },
   {
@@ -4009,7 +3889,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 92,
+   "priority": 89,
    "batch": "batch-1"
   },
   {
@@ -4051,91 +3931,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 93,
+   "priority": 90,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-30664-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/callista-pg-30664-r2.f1a8d5b62e02.epub"
+    "id": "pg-8442-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/europe-faith-pg-8442-r2.cc6c7f5d8e2e.epub"
    },
    "fringe": false,
-   "slug": "callista-pg-30664-r2.f1a8d5b62e02",
-   "title": "Callista: A Tale of the Third Century",
-   "author": "John Henry Newman",
-   "year": 1898,
+   "slug": "europe-faith-pg-8442-r2.cc6c7f5d8e2e",
+   "title": "Europe and the Faith",
+   "author": "Hilaire Belloc",
+   "year": 1921,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-30664-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-8442-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "callista",
-   "editionId": "pg-30664-r2",
-   "hostedEditionId": "pg-30664-r2",
+   "workId": "europe-faith",
+   "editionId": "pg-8442-r2",
+   "hostedEditionId": "pg-8442-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/callista-pg-30664-r2.f1a8d5b62e02.epub",
-     "bytes": 601934,
-     "sha256": "f1a8d5b62e028f278bf72e032b9780821bba0faccc9a6587c588a91c671537cb",
+     "key": "epub/europe-faith-pg-8442-r2.cc6c7f5d8e2e.epub",
+     "bytes": 614755,
+     "sha256": "cc6c7f5d8e2e45e39261abb9d60216cdfce38f6eeddf8126cb31b4f4c369cbfb",
      "sourceUrl": null,
-     "localPath": "downloads/epub/callista-pg-30664-r2.f1a8d5b62e02.epub",
+     "localPath": "downloads/epub/europe-faith-pg-8442-r2.cc6c7f5d8e2e.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/callista-pg-30664-r2.f1a8d5b62e02.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/europe-faith-pg-8442-r2.cc6c7f5d8e2e.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 601934,
-      "sha256": "f1a8d5b62e028f278bf72e032b9780821bba0faccc9a6587c588a91c671537cb",
+      "bytes": 614755,
+      "sha256": "cc6c7f5d8e2e45e39261abb9d60216cdfce38f6eeddf8126cb31b4f4c369cbfb",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 94,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-highpointsofmedi00wals-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6.epub"
-   },
-   "fringe": false,
-   "slug": "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6",
-   "title": "High Points of Medieval Culture",
-   "author": "James J. Walsh",
-   "year": 1937,
-   "rightsBasis": "pd-nonrenewal",
-   "rightsEvidence": "the hosted edition ia-highpointsofmedi00wals-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "walsh-high-points-medieval-culture",
-   "editionId": "ia-highpointsofmedi00wals-r2",
-   "hostedEditionId": "ia-highpointsofmedi00wals-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6.epub",
-     "bytes": 609351,
-     "sha256": "d24238c999c69ff98ab5e49ad305f2cceef66ee4a7cdfa9732f683b4b417ff38",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 609351,
-      "sha256": "d24238c999c69ff98ab5e49ad305f2cceef66ee4a7cdfa9732f683b4b417ff38",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 95,
+   "priority": 91,
    "batch": "batch-1"
   },
   {
@@ -4177,7 +4015,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 96,
+   "priority": 92,
    "batch": "batch-1"
   },
   {
@@ -4219,7 +4057,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 97,
+   "priority": 93,
    "batch": "batch-1"
   },
   {
@@ -4261,49 +4099,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 98,
+   "priority": 94,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-65688-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/everlasting-man-pg-65688-r2.7bc7cbaf31af.epub"
+    "id": "pg-223-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/wisdom-father-brown-pg-223-r2.f335804b4ab2.epub"
    },
    "fringe": false,
-   "slug": "everlasting-man-pg-65688-r2.7bc7cbaf31af",
-   "title": "The Everlasting Man",
+   "slug": "wisdom-father-brown-pg-223-r2.f335804b4ab2",
+   "title": "The Wisdom of Father Brown",
    "author": "G. K. Chesterton",
-   "year": 1928,
+   "year": 1914,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-65688-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-223-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "everlasting-man",
-   "editionId": "pg-65688-r2",
-   "hostedEditionId": "pg-65688-r2",
+   "workId": "wisdom-father-brown",
+   "editionId": "pg-223-r2",
+   "hostedEditionId": "pg-223-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/everlasting-man-pg-65688-r2.7bc7cbaf31af.epub",
-     "bytes": 645007,
-     "sha256": "7bc7cbaf31afe035a4afc6488e2a1dd98afa76bbd4760e664e8c9d8d47684d5f",
+     "key": "epub/wisdom-father-brown-pg-223-r2.f335804b4ab2.epub",
+     "bytes": 640272,
+     "sha256": "f335804b4ab256925313506364efb57eb87269d696c10766884e7a84c3f88fa0",
      "sourceUrl": null,
-     "localPath": "downloads/epub/everlasting-man-pg-65688-r2.7bc7cbaf31af.epub",
+     "localPath": "downloads/epub/wisdom-father-brown-pg-223-r2.f335804b4ab2.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/everlasting-man-pg-65688-r2.7bc7cbaf31af.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/wisdom-father-brown-pg-223-r2.f335804b4ab2.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 645007,
-      "sha256": "7bc7cbaf31afe035a4afc6488e2a1dd98afa76bbd4760e664e8c9d8d47684d5f",
+      "bytes": 640272,
+      "sha256": "f335804b4ab256925313506364efb57eb87269d696c10766884e7a84c3f88fa0",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 99,
+   "priority": 95,
    "batch": "batch-1"
   },
   {
@@ -4345,7 +4183,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 100,
+   "priority": 96,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-5265-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/ball-and-cross-pg-5265-r2.97e3c6afda5e.epub"
+   },
+   "fringe": false,
+   "slug": "ball-and-cross-pg-5265-r2.97e3c6afda5e",
+   "title": "The Ball and the Cross",
+   "author": "G. K. Chesterton",
+   "year": 1909,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-5265-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "ball-and-cross",
+   "editionId": "pg-5265-r2",
+   "hostedEditionId": "pg-5265-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/ball-and-cross-pg-5265-r2.97e3c6afda5e.epub",
+     "bytes": 661280,
+     "sha256": "97e3c6afda5e508dca0f6962af22b45749a79fdec6262449f230baf1101a24cd",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/ball-and-cross-pg-5265-r2.97e3c6afda5e.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/ball-and-cross-pg-5265-r2.97e3c6afda5e.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 661280,
+      "sha256": "97e3c6afda5e508dca0f6962af22b45749a79fdec6262449f230baf1101a24cd",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 97,
    "batch": "batch-1"
   },
   {
@@ -4387,175 +4267,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 101,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-ascentofmountcar00johnuoft",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub"
-   },
-   "fringe": false,
-   "slug": "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170",
-   "title": "The Ascent of Mount Carmel",
-   "author": "John of the Cross",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-ascentofmountcar00johnuoft (data/library.json)",
-   "readGate": "hosted",
-   "workId": "ascent-of-mount-carmel",
-   "editionId": "ia-ascentofmountcar00johnuoft",
-   "hostedEditionId": "ia-ascentofmountcar00johnuoft",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub",
-     "bytes": 691237,
-     "sha256": "78d329027170baebf4ceb746d1d372685b72b62c3601e0a61fe36608749f2af5",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 691237,
-      "sha256": "78d329027170baebf4ceb746d1d372685b72b62c3601e0a61fe36608749f2af5",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 102,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-7403-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/catherine-letters-pg-7403-r2.a2fb5de4ced8.epub"
-   },
-   "fringe": false,
-   "slug": "catherine-letters-pg-7403-r2.a2fb5de4ced8",
-   "title": "Saint Catherine of Siena as Seen in Her Letters",
-   "author": "Catherine of Siena",
-   "year": 1911,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-7403-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "catherine-letters",
-   "editionId": "pg-7403-r2",
-   "hostedEditionId": "pg-7403-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/catherine-letters-pg-7403-r2.a2fb5de4ced8.epub",
-     "bytes": 699378,
-     "sha256": "a2fb5de4ced825cbcbc6c3653763dd1b6e0984b020b28aa69004cd14e6cb7cb6",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/catherine-letters-pg-7403-r2.a2fb5de4ced8.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/catherine-letters-pg-7403-r2.a2fb5de4ced8.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 699378,
-      "sha256": "a2fb5de4ced825cbcbc6c3653763dd1b6e0984b020b28aa69004cd14e6cb7cb6",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 103,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-jameslaynezjesui00fich",
-    "url": "https://bibliothecacatholica.com/downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7.epub"
-   },
-   "fringe": false,
-   "slug": "fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7",
-   "title": "James Laynez, Jesuit",
-   "author": "Joseph H. Fichter",
-   "year": 1944,
-   "rightsBasis": "pd-nonrenewal",
-   "rightsEvidence": "the hosted edition ia-jameslaynezjesui00fich (data/library.json)",
-   "readGate": "hosted",
-   "workId": "fichter-james-laynez",
-   "editionId": "ia-jameslaynezjesui00fich",
-   "hostedEditionId": "ia-jameslaynezjesui00fich",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7.epub",
-     "bytes": 713089,
-     "sha256": "0d7b65cdb0b79c1283bf5e543613bb2e1f9f60ef68467c776c49c92ba00ac8bc",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 713089,
-      "sha256": "0d7b65cdb0b79c1283bf5e543613bb2e1f9f60ef68467c776c49c92ba00ac8bc",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 104,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-24574-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/loss-and-gain-pg-24574-r2.64abcb7dfecf.epub"
-   },
-   "fringe": false,
-   "slug": "loss-and-gain-pg-24574-r2.64abcb7dfecf",
-   "title": "Loss and Gain: The Story of a Convert",
-   "author": "John Henry Newman",
-   "year": 1893,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-24574-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "loss-and-gain",
-   "editionId": "pg-24574-r2",
-   "hostedEditionId": "pg-24574-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/loss-and-gain-pg-24574-r2.64abcb7dfecf.epub",
-     "bytes": 716548,
-     "sha256": "64abcb7dfecfc0d20198c8632f4833a4240f0b5d5217d64afe7b82263186dbca",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/loss-and-gain-pg-24574-r2.64abcb7dfecf.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/loss-and-gain-pg-24574-r2.64abcb7dfecf.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 716548,
-      "sha256": "64abcb7dfecfc0d20198c8632f4833a4240f0b5d5217d64afe7b82263186dbca",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 105,
+   "priority": 98,
    "batch": "batch-1"
   },
   {
@@ -4597,7 +4309,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 106,
+   "priority": 99,
    "batch": "batch-1"
   },
   {
@@ -4639,91 +4351,175 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 107,
+   "priority": 100,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-19690-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/apologia-pg-19690-r2.a7d198ebcd98.epub"
+    "id": "pg-30664-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/callista-pg-30664-r2.1c8d52fb8e1c.epub"
    },
    "fringe": false,
-   "slug": "apologia-pg-19690-r2.a7d198ebcd98",
-   "title": "Apologia pro vita sua",
+   "slug": "callista-pg-30664-r2.1c8d52fb8e1c",
+   "title": "Callista: A Tale of the Third Century",
    "author": "John Henry Newman",
-   "year": 1913,
+   "year": 1898,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-19690-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-30664-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "apologia",
-   "editionId": "pg-19690-r2",
-   "hostedEditionId": "pg-19690-r2",
+   "workId": "callista",
+   "editionId": "pg-30664-r2",
+   "hostedEditionId": "pg-30664-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/apologia-pg-19690-r2.a7d198ebcd98.epub",
-     "bytes": 819232,
-     "sha256": "a7d198ebcd98140b3e6fd10979e6540906715b2980cf502e17ddc44a98d170de",
+     "key": "epub/callista-pg-30664-r2.1c8d52fb8e1c.epub",
+     "bytes": 796351,
+     "sha256": "1c8d52fb8e1c956d7f885b47a163c248ed1aac7900ac986bd26644e8cf3cd13f",
      "sourceUrl": null,
-     "localPath": "downloads/epub/apologia-pg-19690-r2.a7d198ebcd98.epub",
+     "localPath": "downloads/epub/callista-pg-30664-r2.1c8d52fb8e1c.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/apologia-pg-19690-r2.a7d198ebcd98.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/callista-pg-30664-r2.1c8d52fb8e1c.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 819232,
-      "sha256": "a7d198ebcd98140b3e6fd10979e6540906715b2980cf502e17ddc44a98d170de",
+      "bytes": 796351,
+      "sha256": "1c8d52fb8e1c956d7f885b47a163c248ed1aac7900ac986bd26644e8cf3cd13f",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 108,
+   "priority": 101,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-34022-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/grammar-assent-pg-34022-r2.0c642f08dff4.epub"
+    "id": "ia-ascentofmountcar00johnuoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub"
    },
    "fringe": false,
-   "slug": "grammar-assent-pg-34022-r2.0c642f08dff4",
-   "title": "An Essay in Aid of a Grammar of Assent",
-   "author": "John Henry Newman",
-   "year": 1874,
+   "slug": "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66",
+   "title": "The Ascent of Mount Carmel",
+   "author": "John of the Cross",
+   "year": null,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-34022-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition ia-ascentofmountcar00johnuoft (data/library.json)",
    "readGate": "hosted",
-   "workId": "grammar-assent",
-   "editionId": "pg-34022-r2",
-   "hostedEditionId": "pg-34022-r2",
+   "workId": "ascent-of-mount-carmel",
+   "editionId": "ia-ascentofmountcar00johnuoft",
+   "hostedEditionId": "ia-ascentofmountcar00johnuoft",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/grammar-assent-pg-34022-r2.0c642f08dff4.epub",
-     "bytes": 831437,
-     "sha256": "0c642f08dff4b78037a81b23aa6b894881c314f6e84ca01b626e73eaa865445c",
+     "key": "epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub",
+     "bytes": 805166,
+     "sha256": "83a36a098d663c574d337ac6914e77cf293b25974ccbe04505d7de0370822b33",
      "sourceUrl": null,
-     "localPath": "downloads/epub/grammar-assent-pg-34022-r2.0c642f08dff4.epub",
+     "localPath": "downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/grammar-assent-pg-34022-r2.0c642f08dff4.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 831437,
-      "sha256": "0c642f08dff4b78037a81b23aa6b894881c314f6e84ca01b626e73eaa865445c",
+      "bytes": 805166,
+      "sha256": "83a36a098d663c574d337ac6914e77cf293b25974ccbe04505d7de0370822b33",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 109,
+   "priority": 102,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-65688-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/everlasting-man-pg-65688-r2.beb08875be23.epub"
+   },
+   "fringe": false,
+   "slug": "everlasting-man-pg-65688-r2.beb08875be23",
+   "title": "The Everlasting Man",
+   "author": "G. K. Chesterton",
+   "year": 1928,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-65688-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "everlasting-man",
+   "editionId": "pg-65688-r2",
+   "hostedEditionId": "pg-65688-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/everlasting-man-pg-65688-r2.beb08875be23.epub",
+     "bytes": 810346,
+     "sha256": "beb08875be2332aad2cc4228940cd0050b3a4f415248cf0064106b04b23a1a3c",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/everlasting-man-pg-65688-r2.beb08875be23.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/everlasting-man-pg-65688-r2.beb08875be23.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 810346,
+      "sha256": "beb08875be2332aad2cc4228940cd0050b3a4f415248cf0064106b04b23a1a3c",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 103,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-highpointsofmedi00wals-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088.epub"
+   },
+   "fringe": false,
+   "slug": "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088",
+   "title": "High Points of Medieval Culture",
+   "author": "James J. Walsh",
+   "year": 1937,
+   "rightsBasis": "pd-nonrenewal",
+   "rightsEvidence": "the hosted edition ia-highpointsofmedi00wals-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "walsh-high-points-medieval-culture",
+   "editionId": "ia-highpointsofmedi00wals-r2",
+   "hostedEditionId": "ia-highpointsofmedi00wals-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088.epub",
+     "bytes": 820438,
+     "sha256": "4b0be9b550884e48498c970b0e7fefb19c08f749593eb0aad76feff52bf2ab5e",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 820438,
+      "sha256": "4b0be9b550884e48498c970b0e7fefb19c08f749593eb0aad76feff52bf2ab5e",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 104,
    "batch": "batch-1"
   },
   {
@@ -4765,49 +4561,133 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 110,
+   "priority": 105,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-15992-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/come-rack-pg-15992-r2.e46c2e493757.epub"
+    "id": "pg-7403-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/catherine-letters-pg-7403-r2.95a2706a98ca.epub"
    },
    "fringe": false,
-   "slug": "come-rack-pg-15992-r2.e46c2e493757",
-   "title": "Come Rack! Come Rope!",
-   "author": "Robert Hugh Benson",
-   "year": 1912,
+   "slug": "catherine-letters-pg-7403-r2.95a2706a98ca",
+   "title": "Saint Catherine of Siena as Seen in Her Letters",
+   "author": "Catherine of Siena",
+   "year": 1911,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-15992-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-7403-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "come-rack",
-   "editionId": "pg-15992-r2",
-   "hostedEditionId": "pg-15992-r2",
+   "workId": "catherine-letters",
+   "editionId": "pg-7403-r2",
+   "hostedEditionId": "pg-7403-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/come-rack-pg-15992-r2.e46c2e493757.epub",
-     "bytes": 843224,
-     "sha256": "e46c2e4937575d896f8bb7d9efb946f202567a38b9f17c68321e442cacfdcf42",
+     "key": "epub/catherine-letters-pg-7403-r2.95a2706a98ca.epub",
+     "bytes": 855711,
+     "sha256": "95a2706a98ca2efe6e49228729b3080f2761ded7c4781c59846b5354267545cd",
      "sourceUrl": null,
-     "localPath": "downloads/epub/come-rack-pg-15992-r2.e46c2e493757.epub",
+     "localPath": "downloads/epub/catherine-letters-pg-7403-r2.95a2706a98ca.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/come-rack-pg-15992-r2.e46c2e493757.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/catherine-letters-pg-7403-r2.95a2706a98ca.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 843224,
-      "sha256": "e46c2e4937575d896f8bb7d9efb946f202567a38b9f17c68321e442cacfdcf42",
+      "bytes": 855711,
+      "sha256": "95a2706a98ca2efe6e49228729b3080f2761ded7c4781c59846b5354267545cd",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 111,
+   "priority": 106,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-24574-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/loss-and-gain-pg-24574-r2.f095d108fada.epub"
+   },
+   "fringe": false,
+   "slug": "loss-and-gain-pg-24574-r2.f095d108fada",
+   "title": "Loss and Gain: The Story of a Convert",
+   "author": "John Henry Newman",
+   "year": 1893,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-24574-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "loss-and-gain",
+   "editionId": "pg-24574-r2",
+   "hostedEditionId": "pg-24574-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/loss-and-gain-pg-24574-r2.f095d108fada.epub",
+     "bytes": 884063,
+     "sha256": "f095d108fadaccf94e7f42cb430d2681ab427126ff9c224be4f88b37af97bb71",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/loss-and-gain-pg-24574-r2.f095d108fada.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/loss-and-gain-pg-24574-r2.f095d108fada.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 884063,
+      "sha256": "f095d108fadaccf94e7f42cb430d2681ab427126ff9c224be4f88b37af97bb71",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 107,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-jameslaynezjesui00fich",
+    "url": "https://bibliothecacatholica.com/downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756.epub"
+   },
+   "fringe": false,
+   "slug": "fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756",
+   "title": "James Laynez, Jesuit",
+   "author": "Joseph H. Fichter",
+   "year": 1944,
+   "rightsBasis": "pd-nonrenewal",
+   "rightsEvidence": "the hosted edition ia-jameslaynezjesui00fich (data/library.json)",
+   "readGate": "hosted",
+   "workId": "fichter-james-laynez",
+   "editionId": "ia-jameslaynezjesui00fich",
+   "hostedEditionId": "ia-jameslaynezjesui00fich",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756.epub",
+     "bytes": 896863,
+     "sha256": "6a35cfc8e75626e79d9119937657c73df6710cb4c5b701078408f616d1d01d13",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 896863,
+      "sha256": "6a35cfc8e75626e79d9119937657c73df6710cb4c5b701078408f616d1d01d13",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 108,
    "batch": "batch-1"
   },
   {
@@ -4849,7 +4729,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 112,
+   "priority": 109,
    "batch": "batch-1"
   },
   {
@@ -4891,7 +4771,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 113,
+   "priority": 110,
    "batch": "batch-1"
   },
   {
@@ -4933,91 +4813,133 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 114,
+   "priority": 111,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-6367-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/life-legends-francis-pg-6367-r2.f71edc76dcdf.epub"
+    "id": "pg-34022-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/grammar-assent-pg-34022-r2.0f8b332d6eb7.epub"
    },
    "fringe": false,
-   "slug": "life-legends-francis-pg-6367-r2.f71edc76dcdf",
-   "title": "The Life and Legends of Saint Francis of Assisi",
-   "author": "Candide Chalippe, O.F.M.",
-   "year": 1918,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-6367-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "life-legends-francis",
-   "editionId": "pg-6367-r2",
-   "hostedEditionId": "pg-6367-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/life-legends-francis-pg-6367-r2.f71edc76dcdf.epub",
-     "bytes": 975000,
-     "sha256": "f71edc76dcdfb5eb1d6df6b037fb59fc0c23878d03328a1f023cf53e67f76398",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/life-legends-francis-pg-6367-r2.f71edc76dcdf.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/life-legends-francis-pg-6367-r2.f71edc76dcdf.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 975000,
-      "sha256": "f71edc76dcdfb5eb1d6df6b037fb59fc0c23878d03328a1f023cf53e67f76398",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 115,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-24526-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/idea-university-pg-24526-r2.9a51f2d8ece2.epub"
-   },
-   "fringe": false,
-   "slug": "idea-university-pg-24526-r2.9a51f2d8ece2",
-   "title": "The Idea of a University",
+   "slug": "grammar-assent-pg-34022-r2.0f8b332d6eb7",
+   "title": "An Essay in Aid of a Grammar of Assent",
    "author": "John Henry Newman",
-   "year": 1905,
+   "year": 1874,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-24526-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-34022-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "idea-university",
-   "editionId": "pg-24526-r2",
-   "hostedEditionId": "pg-24526-r2",
+   "workId": "grammar-assent",
+   "editionId": "pg-34022-r2",
+   "hostedEditionId": "pg-34022-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/idea-university-pg-24526-r2.9a51f2d8ece2.epub",
-     "bytes": 979366,
-     "sha256": "9a51f2d8ece218e0d739a62a3d8e9b519494bc622b76805b3eb162af3cb2ab9c",
+     "key": "epub/grammar-assent-pg-34022-r2.0f8b332d6eb7.epub",
+     "bytes": 944056,
+     "sha256": "0f8b332d6eb703defb00660e1cbc088e3635aa4f22981385844c5b05733171c1",
      "sourceUrl": null,
-     "localPath": "downloads/epub/idea-university-pg-24526-r2.9a51f2d8ece2.epub",
+     "localPath": "downloads/epub/grammar-assent-pg-34022-r2.0f8b332d6eb7.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/idea-university-pg-24526-r2.9a51f2d8ece2.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/grammar-assent-pg-34022-r2.0f8b332d6eb7.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 979366,
-      "sha256": "9a51f2d8ece218e0d739a62a3d8e9b519494bc622b76805b3eb162af3cb2ab9c",
+      "bytes": 944056,
+      "sha256": "0f8b332d6eb703defb00660e1cbc088e3635aa4f22981385844c5b05733171c1",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 116,
+   "priority": 112,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-15992-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/come-rack-pg-15992-r2.3a764972ff10.epub"
+   },
+   "fringe": false,
+   "slug": "come-rack-pg-15992-r2.3a764972ff10",
+   "title": "Come Rack! Come Rope!",
+   "author": "Robert Hugh Benson",
+   "year": 1912,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-15992-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "come-rack",
+   "editionId": "pg-15992-r2",
+   "hostedEditionId": "pg-15992-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/come-rack-pg-15992-r2.3a764972ff10.epub",
+     "bytes": 956210,
+     "sha256": "3a764972ff10b3a67630edaf65651ca5b37f4137356fe29c4df23ed66868b0ed",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/come-rack-pg-15992-r2.3a764972ff10.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/come-rack-pg-15992-r2.3a764972ff10.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 956210,
+      "sha256": "3a764972ff10b3a67630edaf65651ca5b37f4137356fe29c4df23ed66868b0ed",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 113,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-19690-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/apologia-pg-19690-r2.2004bb6b6d44.epub"
+   },
+   "fringe": false,
+   "slug": "apologia-pg-19690-r2.2004bb6b6d44",
+   "title": "Apologia pro vita sua",
+   "author": "John Henry Newman",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-19690-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "apologia",
+   "editionId": "pg-19690-r2",
+   "hostedEditionId": "pg-19690-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/apologia-pg-19690-r2.2004bb6b6d44.epub",
+     "bytes": 1007494,
+     "sha256": "2004bb6b6d4417eaf36ef454a851dbc8ae163ea57ed76fcff0a6d54b631211e8",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/apologia-pg-19690-r2.2004bb6b6d44.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/apologia-pg-19690-r2.2004bb6b6d44.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1007494,
+      "sha256": "2004bb6b6d4417eaf36ef454a851dbc8ae163ea57ed76fcff0a6d54b631211e8",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 114,
    "batch": "batch-1"
   },
   {
@@ -5059,7 +4981,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 117,
+   "priority": 115,
    "batch": "batch-1"
   },
   {
@@ -5101,121 +5023,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 118,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-45604-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-february-pg-45604-r2.62a6d9850684.epub"
-   },
-   "fringe": false,
-   "slug": "baring-gould-lives-february-pg-45604-r2.62a6d9850684",
-   "title": "The Lives of the Saints: February",
-   "author": "Sabine Baring-Gould",
-   "year": 1897,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-45604-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "baring-gould-lives-february",
-   "editionId": "pg-45604-r2",
-   "hostedEditionId": "pg-45604-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/baring-gould-lives-february-pg-45604-r2.62a6d9850684.epub",
-     "bytes": 1025746,
-     "sha256": "62a6d9850684d0f5c0c677cbe31385e7bb250aa3965e28a28d423ee723fae1b9",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/baring-gould-lives-february-pg-45604-r2.62a6d9850684.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-february-pg-45604-r2.62a6d9850684.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 119,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-35155-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/betrothed-pg-35155-r2.60f08fed4209.epub"
-   },
-   "fringe": false,
-   "slug": "betrothed-pg-35155-r2.60f08fed4209",
-   "title": "The Betrothed",
-   "author": "Alessandro Manzoni",
-   "year": 1834,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-35155-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "betrothed",
-   "editionId": "pg-35155-r2",
-   "hostedEditionId": "pg-35155-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/betrothed-pg-35155-r2.60f08fed4209.epub",
-     "bytes": 1032427,
-     "sha256": "60f08fed420962ed432a46fd3d48cfafb2d954b2c2da71f7cb4f9fd77e6da036",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/betrothed-pg-35155-r2.60f08fed4209.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/betrothed-pg-35155-r2.60f08fed4209.epub",
-     "upload": {
-      "at": "2026-12-17",
-      "batch": "batch-1",
-      "bytes": 1032427,
-      "sha256": "60f08fed420962ed432a46fd3d48cfafb2d954b2c2da71f7cb4f9fd77e6da036",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 120,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-46947-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-january-pg-46947-r2.ae86698f12a7.epub"
-   },
-   "fringe": false,
-   "slug": "baring-gould-lives-january-pg-46947-r2.ae86698f12a7",
-   "title": "The Lives of the Saints: January",
-   "author": "Sabine Baring-Gould",
-   "year": 1897,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-46947-r2 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "baring-gould-lives-january",
-   "editionId": "pg-46947-r2",
-   "hostedEditionId": "pg-46947-r2",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/baring-gould-lives-january-pg-46947-r2.ae86698f12a7.epub",
-     "bytes": 1107165,
-     "sha256": "ae86698f12a7ff3647e42c7854a24392fbf78fe709b53f729eccbd6ad63c8d8b",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/baring-gould-lives-january-pg-46947-r2.ae86698f12a7.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-january-pg-46947-r2.ae86698f12a7.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 121,
+   "priority": 116,
    "batch": "batch-1"
   },
   {
@@ -5257,43 +5065,91 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 122,
+   "priority": 117,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-48395-r2",
-    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-march-pg-48395-r2.df1befb6af03.epub"
+    "id": "pg-35155-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/betrothed-pg-35155-r2.5d56e4d0ead7.epub"
    },
    "fringe": false,
-   "slug": "baring-gould-lives-march-pg-48395-r2.df1befb6af03",
-   "title": "The Lives of the Saints: March",
-   "author": "Sabine Baring-Gould",
-   "year": 1897,
+   "slug": "betrothed-pg-35155-r2.5d56e4d0ead7",
+   "title": "The Betrothed",
+   "author": "Alessandro Manzoni",
+   "year": 1834,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-48395-r2 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-35155-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "baring-gould-lives-march",
-   "editionId": "pg-48395-r2",
-   "hostedEditionId": "pg-48395-r2",
+   "workId": "betrothed",
+   "editionId": "pg-35155-r2",
+   "hostedEditionId": "pg-35155-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/baring-gould-lives-march-pg-48395-r2.df1befb6af03.epub",
-     "bytes": 1135549,
-     "sha256": "df1befb6af03cf8c7d96c16e55a734d8aa11e8e24604fda96c20dd68e4041c86",
+     "key": "epub/betrothed-pg-35155-r2.5d56e4d0ead7.epub",
+     "bytes": 1165938,
+     "sha256": "5d56e4d0ead79cfdfa41b6e1562e374f056dd43f429669c66658c8d176b253f9",
      "sourceUrl": null,
-     "localPath": "downloads/epub/baring-gould-lives-march-pg-48395-r2.df1befb6af03.epub",
+     "localPath": "downloads/epub/betrothed-pg-35155-r2.5d56e4d0ead7.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-march-pg-48395-r2.df1befb6af03.epub",
-     "upload": null
+     "url": "https://files.bibliothecacatholica.com/epub/betrothed-pg-35155-r2.5d56e4d0ead7.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1165938,
+      "sha256": "5d56e4d0ead79cfdfa41b6e1562e374f056dd43f429669c66658c8d176b253f9",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 123,
+   "priority": 118,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-6367-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/life-legends-francis-pg-6367-r2.3ecc9ef85015.epub"
+   },
+   "fringe": false,
+   "slug": "life-legends-francis-pg-6367-r2.3ecc9ef85015",
+   "title": "The Life and Legends of Saint Francis of Assisi",
+   "author": "Candide Chalippe, O.F.M.",
+   "year": 1918,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-6367-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "life-legends-francis",
+   "editionId": "pg-6367-r2",
+   "hostedEditionId": "pg-6367-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/life-legends-francis-pg-6367-r2.3ecc9ef85015.epub",
+     "bytes": 1169253,
+     "sha256": "3ecc9ef85015c2d4259b76ff57d55957374b585b8a7bb04b97271ee79cf4707a",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/life-legends-francis-pg-6367-r2.3ecc9ef85015.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/life-legends-francis-pg-6367-r2.3ecc9ef85015.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1169253,
+      "sha256": "3ecc9ef85015c2d4259b76ff57d55957374b585b8a7bb04b97271ee79cf4707a",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 119,
    "batch": "batch-1"
   },
   {
@@ -5335,91 +5191,91 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 124,
+   "priority": 120,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "ia-thecatechismofth00donouoft",
-    "url": "https://bibliothecacatholica.com/downloads/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493.epub"
+    "id": "pg-24526-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/idea-university-pg-24526-r2.01d47416cdc3.epub"
    },
    "fringe": false,
-   "slug": "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493",
-   "title": "The Catechism of the Council of Trent",
-   "author": "Catholic Church",
-   "year": null,
+   "slug": "idea-university-pg-24526-r2.01d47416cdc3",
+   "title": "The Idea of a University",
+   "author": "John Henry Newman",
+   "year": 1905,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-thecatechismofth00donouoft (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-24526-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "catechism-of-the-council-of-trent",
-   "editionId": "ia-thecatechismofth00donouoft",
-   "hostedEditionId": "ia-thecatechismofth00donouoft",
+   "workId": "idea-university",
+   "editionId": "pg-24526-r2",
+   "hostedEditionId": "pg-24526-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493.epub",
-     "bytes": 1258947,
-     "sha256": "2765acb0c4931fcb796c9438deb9a6a5480fdca1544f940575934a75a0e06886",
+     "key": "epub/idea-university-pg-24526-r2.01d47416cdc3.epub",
+     "bytes": 1187649,
+     "sha256": "01d47416cdc380bdf4d6bb6cca2b174e0064624e738c13672fc251f18c80fb92",
      "sourceUrl": null,
-     "localPath": "downloads/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493.epub",
+     "localPath": "downloads/epub/idea-university-pg-24526-r2.01d47416cdc3.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/idea-university-pg-24526-r2.01d47416cdc3.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 1258947,
-      "sha256": "2765acb0c4931fcb796c9438deb9a6a5480fdca1544f940575934a75a0e06886",
+      "bytes": 1187649,
+      "sha256": "01d47416cdc380bdf4d6bb6cca2b174e0064624e738c13672fc251f18c80fb92",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 125,
+   "priority": 121,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "ia-fivebooksofsiren42iren",
-    "url": "https://bibliothecacatholica.com/downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c.epub"
+    "id": "pg-45604-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-february-pg-45604-r2.39a1d412fd9d.epub"
    },
    "fringe": false,
-   "slug": "irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c",
-   "title": "Against Heresies",
-   "author": "Irenaeus of Lyons",
-   "year": null,
+   "slug": "baring-gould-lives-february-pg-45604-r2.39a1d412fd9d",
+   "title": "The Lives of the Saints: February",
+   "author": "Sabine Baring-Gould",
+   "year": 1897,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-fivebooksofsiren42iren (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-45604-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "irenaeus-against-heresies",
-   "editionId": "ia-fivebooksofsiren42iren",
-   "hostedEditionId": "ia-fivebooksofsiren42iren",
+   "workId": "baring-gould-lives-february",
+   "editionId": "pg-45604-r2",
+   "hostedEditionId": "pg-45604-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c.epub",
-     "bytes": 1265124,
-     "sha256": "ed9fec4c771c9cbc6f456b99ce7edbd93fda7e042311ef974732a48bc952da56",
+     "key": "epub/baring-gould-lives-february-pg-45604-r2.39a1d412fd9d.epub",
+     "bytes": 1227092,
+     "sha256": "39a1d412fd9d02f2dbf95ec0b39fee00dd72c3cce4a4b23343449ac5a610c47a",
      "sourceUrl": null,
-     "localPath": "downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c.epub",
+     "localPath": "downloads/epub/baring-gould-lives-february-pg-45604-r2.39a1d412fd9d.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-february-pg-45604-r2.39a1d412fd9d.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 1265124,
-      "sha256": "ed9fec4c771c9cbc6f456b99ce7edbd93fda7e042311ef974732a48bc952da56",
+      "bytes": 1227092,
+      "sha256": "39a1d412fd9d02f2dbf95ec0b39fee00dd72c3cce4a4b23343449ac5a610c47a",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 126,
+   "priority": 122,
    "batch": "batch-1"
   },
   {
@@ -5461,6 +5317,174 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 123,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-48395-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-march-pg-48395-r2.a8f96d795a81.epub"
+   },
+   "fringe": false,
+   "slug": "baring-gould-lives-march-pg-48395-r2.a8f96d795a81",
+   "title": "The Lives of the Saints: March",
+   "author": "Sabine Baring-Gould",
+   "year": 1897,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-48395-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "baring-gould-lives-march",
+   "editionId": "pg-48395-r2",
+   "hostedEditionId": "pg-48395-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/baring-gould-lives-march-pg-48395-r2.a8f96d795a81.epub",
+     "bytes": 1337795,
+     "sha256": "a8f96d795a813cc0472792e5f96050e035e466c876dacf48aa9cced2671208e4",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/baring-gould-lives-march-pg-48395-r2.a8f96d795a81.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-march-pg-48395-r2.a8f96d795a81.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1337795,
+      "sha256": "a8f96d795a813cc0472792e5f96050e035e466c876dacf48aa9cced2671208e4",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 124,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-46947-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-january-pg-46947-r2.da330e317e47.epub"
+   },
+   "fringe": false,
+   "slug": "baring-gould-lives-january-pg-46947-r2.da330e317e47",
+   "title": "The Lives of the Saints: January",
+   "author": "Sabine Baring-Gould",
+   "year": 1897,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-46947-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "baring-gould-lives-january",
+   "editionId": "pg-46947-r2",
+   "hostedEditionId": "pg-46947-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/baring-gould-lives-january-pg-46947-r2.da330e317e47.epub",
+     "bytes": 1341967,
+     "sha256": "da330e317e47387c777261aa405242ba528126270c7cf22b95ab3502b5fe774d",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/baring-gould-lives-january-pg-46947-r2.da330e317e47.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-january-pg-46947-r2.da330e317e47.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1341967,
+      "sha256": "da330e317e47387c777261aa405242ba528126270c7cf22b95ab3502b5fe774d",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 125,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-thecatechismofth00donouoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1.epub"
+   },
+   "fringe": false,
+   "slug": "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1",
+   "title": "The Catechism of the Council of Trent",
+   "author": "Catholic Church",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-thecatechismofth00donouoft (data/library.json)",
+   "readGate": "hosted",
+   "workId": "catechism-of-the-council-of-trent",
+   "editionId": "ia-thecatechismofth00donouoft",
+   "hostedEditionId": "ia-thecatechismofth00donouoft",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1.epub",
+     "bytes": 1472001,
+     "sha256": "42aac473ceb175f7ccab80e5b2f1b93b51a0f4c04b95f0303d8d341fd1ae3be2",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1472001,
+      "sha256": "42aac473ceb175f7ccab80e5b2f1b93b51a0f4c04b95f0303d8d341fd1ae3be2",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 126,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-fivebooksofsiren42iren",
+    "url": "https://bibliothecacatholica.com/downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092.epub"
+   },
+   "fringe": false,
+   "slug": "irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092",
+   "title": "Against Heresies",
+   "author": "Irenaeus of Lyons",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-fivebooksofsiren42iren (data/library.json)",
+   "readGate": "hosted",
+   "workId": "irenaeus-against-heresies",
+   "editionId": "ia-fivebooksofsiren42iren",
+   "hostedEditionId": "ia-fivebooksofsiren42iren",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092.epub",
+     "bytes": 1475682,
+     "sha256": "5e194237b09227805dec0efbb101d2819c7939be174192388e9465d2a7c3fd6b",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092.epub",
+     "upload": {
+      "at": "2026-12-18",
+      "batch": "batch-1",
+      "bytes": 1475682,
+      "sha256": "5e194237b09227805dec0efbb101d2819c7939be174192388e9465d2a7c3fd6b",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
    "priority": 127,
    "batch": "batch-1"
   },
@@ -5468,10 +5492,10 @@
    "source": {
     "kind": "epub",
     "id": "ia-sevenecumenicalc00perc",
-    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb.epub"
    },
    "fringe": false,
-   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99",
+   "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb",
    "title": "The Seven Ecumenical Councils",
    "author": "Henry R. Percival",
    "year": 1900,
@@ -5484,19 +5508,19 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
-     "bytes": 1303751,
-     "sha256": "3343118fdb990d6830b7058fe094a25be70ab11d561efe86b0055c38881594d3",
+     "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb.epub",
+     "bytes": 1519616,
+     "sha256": "f8d03a0b2fcb68ac893f5d9922936f4cae4000214577325d7e206814b449b4ce",
      "sourceUrl": null,
-     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
+     "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb.epub",
      "upload": {
-      "at": "2026-12-17",
+      "at": "2026-12-18",
       "batch": "batch-1",
-      "bytes": 1303751,
-      "sha256": "3343118fdb990d6830b7058fe094a25be70ab11d561efe86b0055c38881594d3",
+      "bytes": 1519616,
+      "sha256": "f8d03a0b2fcb68ac893f5d9922936f4cae4000214577325d7e206814b449b4ce",
       "verified": true
      }
     }
@@ -9069,105 +9093,105 @@
     "barbarism-of-berlin-pg-11560.8670a9a0b9ea",
     "ballad-white-horse-pg-1719-r2.4660a7b0d3d3",
     "appetite-of-tyranny-pg-11605.8b2755b7575e",
-    "catholic-church-conversion-pg-76305-r2.7fa13c3a78db",
     "trees-of-pride-pg-1721.5e177750cbf5",
     "superstition-divorce-pg-62680.bd1f6d6b56ac",
     "twelve-types-pg-12491.1d902d4f4206",
     "the-defendant-pg-12245.939c931a8954",
     "crimes-of-england-pg-11554.cc7f37780082",
-    "paradoxes-catholicism-pg-16309-r2.f6fcb10a94f7",
     "ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus.3691a6dd677b",
     "utopia-usurers-pg-2134.2910ab71cdb7",
     "abandonment-pg-52057-r2.5bc15ae6ba53",
     "robert-louis-stevenson-1927-pga-0900631.4e8c721db0fb",
-    "chesterton-francis-pg-63084-r2.8d36b9f5561d",
     "varied-types-pg-14203.6af61e8799fb",
     "irish-impressions-pg-61758.d2a25b7708b7",
     "william-cobbett-pga-0900441.177643dc3e9b",
-    "consolation-philosophy-pg-14328-r2.9ba7186ea6ff",
-    "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.71c1c8c6eee8",
-    "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.fb92f44b3a22",
     "victorian-age-literature-pg-18639.7fc5363412a6",
-    "dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f",
+    "dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa",
     "club-queer-trades-pg-1696.f995ea32e2e0",
+    "catholic-church-conversion-pg-76305-r2.07a697c750d4",
     "eugenics-other-evils-pg-25308.be193f165ff7",
     "alarms-discursions-pg-9656.c84249c77f1a",
     "george-bernard-shaw-pg-19535.3ea89c812e73",
+    "paradoxes-catholicism-pg-16309-r2.9934b5b49443",
     "miscellany-of-men-pg-2015.55bb83bfcce1",
     "uses-of-diversity-pg-60057.3ec50ad564c8",
-    "man-thursday-pg-1695-r2.53f3b64e34ac",
-    "spiritual-exercises-adapted-pg-70790-r2.7a87cfc161c9",
     "outline-of-sanity-ia-outlineofsanity0000ches.377461355ad6",
     "jesuit-martyrs-of-canada-fp-20240310.8452796a8bf9",
     "tremendous-trifles-pg-8092.fd3638f698e1",
     "manalive-pg-1718.b4299dae1754",
+    "consolation-philosophy-pg-14328-r2.ae6dcc88c662",
     "napoleon-notting-hill-pg-20058.3a753241c055",
     "orthodoxy-pg-130-r2.ad55c26d84a4",
-    "furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.8a3ce65ecbac",
-    "whats-wrong-world-pg-1717-r2.c0506c29906a",
-    "heretics-pg-470-r2.a515b208bba0",
     "man-who-knew-too-much-pg-1720.d3a3caa1e6c3",
     "all-things-considered-pg-11505.50a1b20042ea",
     "short-history-england-pg-20897.2bc82159673b",
     "robert-browning-pg-13342.620de6cb2a66",
     "tales-long-bow-pg-69185.37818ec5c085",
-    "secret-father-brown-pg-70175-r2.3747ef02ac2b",
     "poet-and-lunatics-pga-0900711.dd986235459c",
     "pga-0900731",
-    "virgin-saints-and-martyrs-pg-53841-r2.6fed0afa4267",
     "footsteps-at-the-lock-fp-20090501.3d27fafa88ce",
     "generally-speaking-ia-generallyspeakin00ches-r2-ocr2.c30da10b3326",
     "charles-dickens-critical-study-pg-68682.b47752a69b35",
-    "europe-faith-pg-8442-r2.7614cb1d32d6",
-    "incredulity-father-brown-se-incredulity-father-brown.f6e047231fd0",
-    "wisdom-father-brown-pg-223-r2.b09bb632b330",
     "four-faultless-felons-pga-0300781.596445808fbc",
     "fancies-versus-fads-pg-60164.9decc2c89ae6",
+    "chesterton-francis-pg-63084-r2.a2d3b10ea003",
+    "man-thursday-pg-1695-r2.9c46bcc60ca2",
     "return-don-quixote-pga-0900401.5dd29529f308",
     "aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c",
+    "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6",
     "innocence-father-brown-pg-204-r2.60e5dc46e290",
-    "ball-and-cross-pg-5265-r2.79161233289c",
-    "ayscough-faustula-ia-cu31924013588847.7b3ec44d2618",
+    "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845",
+    "heretics-pg-470-r2.b1df0be3782b",
+    "secret-father-brown-pg-70175-r2.546de9fb4fbc",
+    "ayscough-faustula-ia-cu31924013588847.ea88678947bd",
+    "spiritual-exercises-adapted-pg-70790-r2.9ea36d5ffa44",
+    "furfey-mystery-of-iniquity-ia-mysteryofiniquit00furf.7e8a2d30350e",
+    "virgin-saints-and-martyrs-pg-53841-r2.f15c695eaf4c",
+    "whats-wrong-world-pg-1717-r2.7ecd1a5959ad",
     "new-jerusalem-pg-13468.2102327458ce",
     "what-i-saw-america-pg-27250.a3f81b03627d",
     "walsh-worlds-debt-catholic-church-pga-1100451.49febd96d8f1",
+    "incredulity-father-brown-se-incredulity-father-brown.08810e7042d6",
     "revelations-divine-love-pg-52958.fedb43eb0f81",
     "flying-inn-pg-59239.0838c845366e",
-    "callista-pg-30664-r2.f1a8d5b62e02",
-    "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.d24238c999c6",
+    "europe-faith-pg-8442-r2.cc6c7f5d8e2e",
     "council-of-trent-peo-trent-1848-r2.bd56649e7d9d",
     "the-coward-fp-20170322.7cd7fe179b0f",
     "lord-world-pg-14021-r2.fb3a7f97f163",
-    "everlasting-man-pg-65688-r2.7bc7cbaf31af",
+    "wisdom-father-brown-pg-223-r2.f335804b4ab2",
     "story-of-a-soul-pg-16772.db8a88602a4b",
+    "ball-and-cross-pg-5265-r2.97e3c6afda5e",
     "confessions-pg-3296.902ef0a3e926",
-    "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170",
-    "catherine-letters-pg-7403-r2.a2fb5de4ced8",
-    "fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7",
-    "loss-and-gain-pg-24574-r2.64abcb7dfecf",
     "von-hugel-essays-addresses-fp-20241220.cc314f425f00",
     "legends-of-the-madonna-pg-12047.e86b867c8a77",
-    "apologia-pg-19690-r2.a7d198ebcd98",
-    "grammar-assent-pg-34022-r2.0c642f08dff4",
+    "callista-pg-30664-r2.1c8d52fb8e1c",
+    "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66",
+    "everlasting-man-pg-65688-r2.beb08875be23",
+    "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088",
     "pga-1100451",
-    "come-rack-pg-15992-r2.e46c2e493757",
+    "catherine-letters-pg-7403-r2.95a2706a98ca",
+    "loss-and-gain-pg-24574-r2.f095d108fada",
+    "fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756",
     "development-doctrine-pg-35110.c1bdfe2c51f9",
     "sacred-legendary-art-pg-69581.83ab74e22f34",
     "fabiola-pg-62254.34e2b7bdee0d",
-    "life-legends-francis-pg-6367-r2.f71edc76dcdf",
-    "idea-university-pg-24526-r2.9a51f2d8ece2",
+    "grammar-assent-pg-34022-r2.0f8b332d6eb7",
+    "come-rack-pg-15992-r2.3a764972ff10",
+    "apologia-pg-19690-r2.2004bb6b6d44",
     "apostolic-fathers-pg-77576.1f7e30bd3d8d",
     "sabatier-francis-pg-18787.5347b032012e",
-    "baring-gould-lives-february-pg-45604-r2.62a6d9850684",
-    "betrothed-pg-35155-r2.60f08fed4209",
-    "baring-gould-lives-january-pg-46947-r2.ae86698f12a7",
     "bede-ecclesiastical-history-pg-38326.a2044078a35f",
-    "baring-gould-lives-march-pg-48395-r2.df1befb6af03",
+    "betrothed-pg-35155-r2.5d56e4d0ead7",
+    "life-legends-francis-pg-6367-r2.3ecc9ef85015",
     "life-of-teresa-pg-8120.4173291b1880",
-    "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.2765acb0c493",
-    "irenaeus-against-heresies-ia-fivebooksofsiren42iren.ed9fec4c771c",
+    "idea-university-pg-24526-r2.01d47416cdc3",
+    "baring-gould-lives-february-pg-45604-r2.39a1d412fd9d",
     "glories-of-mary-pg-72411.290cfb9b54bc",
-    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.3343118fdb99",
+    "baring-gould-lives-march-pg-48395-r2.a8f96d795a81",
+    "baring-gould-lives-january-pg-46947-r2.da330e317e47",
+    "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.42aac473ceb1",
+    "irenaeus-against-heresies-ia-fivebooksofsiren42iren.5e194237b092",
+    "seven-ecumenical-councils-ia-sevenecumenicalc00perc.f8d03a0b2fcb",
     "pga-0500731",
     "ia-queenofsevenswor0000ches",
     "ia-imitationchrist07thomgoog",
@@ -9198,7 +9222,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1517023582
+   "bytes": 1523031508
   },
   "batch-2": {
    "items": [

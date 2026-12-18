@@ -165,4 +165,4 @@ def page_html(lib, hub, hero_credit):
             + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page engraving: ' + hero_credit + '</li>'
             + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'
-            + ''.join('<li id="cover-' + k + '">Cover of ' + k + ': ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')
+            + ''.join('<li id="cover-' + k + '">Cover of ' + html.escape(next((w['title'] for w, e in books if e['id'] == k), k)) + ' (' + html.escape(k) + '): ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')

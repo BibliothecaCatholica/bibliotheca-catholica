@@ -96,6 +96,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('eugenics-other-evils', 'pg-25308'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                   ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus'),
+                  ('prophecy-of-joel-douay-rheims', 'ebible-dra-joel'), ('prophecy-of-amos-douay-rheims', 'ebible-dra-amos'), ('prophecy-of-abdias-douay-rheims', 'ebible-dra-abdias'), ('prophecy-of-nahum-douay-rheims', 'ebible-dra-nahum'), ('prophecy-of-habacuc-douay-rheims', 'ebible-dra-habacuc'), ('prophecy-of-sophonias-douay-rheims', 'ebible-dra-sophonias'), ('prophecy-of-malachias-douay-rheims', 'ebible-dra-malachias'),
                   ('book-of-exodus-douay-rheims', 'ebible-dra-exodus'), ('book-of-leviticus-douay-rheims', 'ebible-dra-leviticus'), ('book-of-deuteronomy-douay-rheims', 'ebible-dra-deuteronomy'), ('book-of-judges-douay-rheims', 'ebible-dra-judges'),
                   # Douay-Rheims books (December 18, 2026)
                   ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith'), ('book-of-job-douay-rheims', 'ebible-dra-job'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),

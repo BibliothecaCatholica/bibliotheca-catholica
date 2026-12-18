@@ -22618,6 +22618,564 @@
     "em": []
    }
   },
+  "prophecy-of-joel-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Joel, each verse a paragraph with its number.",
+    "words": 2139,
+    "minutes": 9
+   },
+   "edition": "ebible-dra-joel",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "4665391f8f7fd386543ad37881d74fbd557773c4d35bd759a1c4ec996ae39a42",
+   "blocks": 82,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 25,
+     "section": 0,
+     "words": 537,
+     "firstWords": "1 The word of the Lord that came to Joel the son"
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 26,
+     "start": 27,
+     "end": 58,
+     "section": 0,
+     "words": 997,
+     "firstWords": "1 Blow ye the trumpet in Sion, sound an alarm in my"
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 59,
+     "start": 60,
+     "end": 80,
+     "section": 1,
+     "words": 605,
+     "firstWords": "1 For behold in those days, and in that time when I"
+    }
+   ],
+   "structure": {
+    "sha256": "4665391f8f7fd386543ad37881d74fbd557773c4d35bd759a1c4ec996ae39a42",
+    "source": "data/structured/prophecy-of-joel-douay-rheims-ebible-dra-joel.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      26,
+      "chapter"
+     ],
+     [
+      59,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-amos-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the nine chapters of The Prophecy of Amos, each verse a paragraph with its number.",
+    "words": 4379,
+    "minutes": 19
+   },
+   "edition": "ebible-dra-amos",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "8d661ec8df7847b8838f94cf3382e99cfd504468a31e4ec39da55af78b26e487",
+   "blocks": 162,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 20,
+     "section": 0,
+     "words": 461,
+     "firstWords": "1 The words of Amos, who was among herdsmen of Thecua: which"
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 21,
+     "start": 22,
+     "end": 37,
+     "section": 0,
+     "words": 451,
+     "firstWords": "1 Thus saith the Lord: For three crimes of Moab, and for"
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 38,
+     "start": 39,
+     "end": 53,
+     "section": 1,
+     "words": 416,
+     "firstWords": "1 Hear the word that the Lord hath spoken concerning you, O"
+    },
+    {
+     "slug": "04-chapter-4",
+     "num": "4",
+     "title": "Chapter 4",
+     "heading": 54,
+     "start": 55,
+     "end": 67,
+     "section": 1,
+     "words": 442,
+     "firstWords": "1 Hear this word, ye fat kine that are in the mountains"
+    },
+    {
+     "slug": "05-chapter-5",
+     "num": "5",
+     "title": "Chapter 5",
+     "heading": 68,
+     "start": 69,
+     "end": 95,
+     "section": 1,
+     "words": 686,
+     "firstWords": "1 Hear ye this word, which I take up concerning you for"
+    },
+    {
+     "slug": "06-chapter-6",
+     "num": "6",
+     "title": "Chapter 6",
+     "heading": 96,
+     "start": 97,
+     "end": 111,
+     "section": 2,
+     "words": 432,
+     "firstWords": "1 Woe to you that are wealthy in Sion, and to you"
+    },
+    {
+     "slug": "07-chapter-7",
+     "num": "7",
+     "title": "Chapter 7",
+     "heading": 112,
+     "start": 113,
+     "end": 129,
+     "section": 3,
+     "words": 506,
+     "firstWords": "1 These things the Lord God shewed to me: and behold the"
+    },
+    {
+     "slug": "08-chapter-8",
+     "num": "8",
+     "title": "Chapter 8",
+     "heading": 130,
+     "start": 131,
+     "end": 144,
+     "section": 3,
+     "words": 415,
+     "firstWords": "1 These things the Lord shewed to me: and behold a hook"
+    },
+    {
+     "slug": "09-chapter-9",
+     "num": "9",
+     "title": "Chapter 9",
+     "heading": 145,
+     "start": 146,
+     "end": 160,
+     "section": 4,
+     "words": 570,
+     "firstWords": "1 I saw the Lord standing upon the altar, and he said:"
+    }
+   ],
+   "structure": {
+    "sha256": "8d661ec8df7847b8838f94cf3382e99cfd504468a31e4ec39da55af78b26e487",
+    "source": "data/structured/prophecy-of-amos-douay-rheims-ebible-dra-amos.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      21,
+      "chapter"
+     ],
+     [
+      38,
+      "chapter"
+     ],
+     [
+      54,
+      "chapter"
+     ],
+     [
+      68,
+      "chapter"
+     ],
+     [
+      96,
+      "chapter"
+     ],
+     [
+      112,
+      "chapter"
+     ],
+     [
+      130,
+      "chapter"
+     ],
+     [
+      145,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-abdias-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the one chapters of The Prophecy of Abdias, each verse a paragraph with its number.",
+    "words": 691,
+    "minutes": 3
+   },
+   "edition": "ebible-dra-abdias",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "81379e31c43be89d9c68d590965b0d471cabede4a6bd6683b078c6867e21ddaa",
+   "blocks": 28,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 26,
+     "section": 0,
+     "words": 691,
+     "firstWords": "1 The vision of Abdias. Thus saith the Lord God to Edom:"
+    }
+   ],
+   "structure": {
+    "sha256": "81379e31c43be89d9c68d590965b0d471cabede4a6bd6683b078c6867e21ddaa",
+    "source": "data/structured/prophecy-of-abdias-douay-rheims-ebible-dra-abdias.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-nahum-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Nahum, each verse a paragraph with its number.",
+    "words": 1362,
+    "minutes": 6
+   },
+   "edition": "ebible-dra-nahum",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "0c02d32566114ebf11d7efae97714ba16cc667cbb758432d04ba134e2bbeb06e",
+   "blocks": 56,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 20,
+     "section": 0,
+     "words": 424,
+     "firstWords": "1 The burden of Ninive. The book of the vision of Nahum"
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 21,
+     "start": 22,
+     "end": 34,
+     "section": 0,
+     "words": 388,
+     "firstWords": "1 He is come up that shall destroy before thy face, that"
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 35,
+     "start": 36,
+     "end": 54,
+     "section": 1,
+     "words": 550,
+     "firstWords": "1 Woe to thee, O city of blood, all full of lies"
+    }
+   ],
+   "structure": {
+    "sha256": "0c02d32566114ebf11d7efae97714ba16cc667cbb758432d04ba134e2bbeb06e",
+    "source": "data/structured/prophecy-of-nahum-douay-rheims-ebible-dra-nahum.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      21,
+      "chapter"
+     ],
+     [
+      35,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-habacuc-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Habacuc, each verse a paragraph with its number.",
+    "words": 1589,
+    "minutes": 7
+   },
+   "edition": "ebible-dra-habacuc",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "141f23e79c16c14d999ba48db6119d8bc26bf3e41d3fb2b76423396c7f8b6765",
+   "blocks": 65,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 22,
+     "section": 0,
+     "words": 445,
+     "firstWords": "1 The burden that Habacuc the prophet saw."
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 23,
+     "start": 24,
+     "end": 43,
+     "section": 0,
+     "words": 613,
+     "firstWords": "1 I will stand upon my watch, and fix my foot upon"
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 44,
+     "start": 45,
+     "end": 63,
+     "section": 1,
+     "words": 531,
+     "firstWords": "1 A PRAYER OF HABACUC THE PROPHET FOR IGNORANCES."
+    }
+   ],
+   "structure": {
+    "sha256": "141f23e79c16c14d999ba48db6119d8bc26bf3e41d3fb2b76423396c7f8b6765",
+    "source": "data/structured/prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      23,
+      "chapter"
+     ],
+     [
+      44,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-sophonias-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Prophecy of Sophonias, each verse a paragraph with its number.",
+    "words": 1737,
+    "minutes": 8
+   },
+   "edition": "ebible-dra-sophonias",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "7410a75261e1121b83c8edacf639ee95cece0cc9fa70ea824068a02dde8512f9",
+   "blocks": 62,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 23,
+     "section": 0,
+     "words": 594,
+     "firstWords": "1 The word of the Lord that came to Sophonias the son"
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 24,
+     "start": 25,
+     "end": 39,
+     "section": 0,
+     "words": 498,
+     "firstWords": "1 Assemble yourselves together, be gathered together, O nation not worthy to"
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 40,
+     "start": 41,
+     "end": 60,
+     "section": 1,
+     "words": 645,
+     "firstWords": "1 Woe to the provoking, and redeemed city, the dove."
+    }
+   ],
+   "structure": {
+    "sha256": "7410a75261e1121b83c8edacf639ee95cece0cc9fa70ea824068a02dde8512f9",
+    "source": "data/structured/prophecy-of-sophonias-douay-rheims-ebible-dra-sophonias.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      24,
+      "chapter"
+     ],
+     [
+      40,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
+  "prophecy-of-malachias-douay-rheims": {
+   "partD": {
+    "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Prophecy of Malachias, each verse a paragraph with its number.",
+    "words": 1823,
+    "minutes": 8
+   },
+   "edition": "ebible-dra-malachias",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "86406e55c999a4bca7071fb4df85bf5b64ebc206c8652ab9346d99e5eff46db0",
+   "blocks": 65,
+   "items": [
+    {
+     "slug": "01-chapter-1",
+     "num": "1",
+     "title": "Chapter 1",
+     "heading": 5,
+     "start": 6,
+     "end": 19,
+     "section": 0,
+     "words": 524,
+     "firstWords": "1 The burden of the word of the Lord to Israel by"
+    },
+    {
+     "slug": "02-chapter-2",
+     "num": "2",
+     "title": "Chapter 2",
+     "heading": 20,
+     "start": 21,
+     "end": 37,
+     "section": 0,
+     "words": 549,
+     "firstWords": "1 And now, O ye priests, this commandment is to you."
+    },
+    {
+     "slug": "03-chapter-3",
+     "num": "3",
+     "title": "Chapter 3",
+     "heading": 38,
+     "start": 39,
+     "end": 56,
+     "section": 1,
+     "words": 568,
+     "firstWords": "1 Behold I send my angel, and he shall prepare the way"
+    },
+    {
+     "slug": "04-chapter-4",
+     "num": "4",
+     "title": "Chapter 4",
+     "heading": 57,
+     "start": 58,
+     "end": 63,
+     "section": 1,
+     "words": 182,
+     "firstWords": "1 For behold the day shall come kindled as a furnace: and"
+    }
+   ],
+   "structure": {
+    "sha256": "86406e55c999a4bca7071fb4df85bf5b64ebc206c8652ab9346d99e5eff46db0",
+    "source": "data/structured/prophecy-of-malachias-douay-rheims-ebible-dra-malachias.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      20,
+      "chapter"
+     ],
+     [
+      38,
+      "chapter"
+     ],
+     [
+      57,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "book-of-wisdom-douay-rheims": {
    "partD": {
     "about": "eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number.",

@@ -50,6 +50,7 @@ class PartD(unittest.TestCase):
                                            'eugenics-other-evils', 'tales-long-bow',
                                            # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                                            'book-of-wisdom-douay-rheims', 'ecclesiasticus-douay-rheims',
+                                           'book-of-ruth-douay-rheims', 'book-of-tobias-douay-rheims', 'book-of-judith-douay-rheims', 'book-of-job-douay-rheims', 'book-of-proverbs-douay-rheims', 'ecclesiastes-douay-rheims', 'canticle-of-canticles-douay-rheims',
                                            # Chesterton polish batch 6 (November 22, 2026)
                                            'robert-browning', 'superstition-divorce', 'the-defendant',
                                            # Chesterton polish batch 7 (November 23, 2026)
@@ -81,7 +82,7 @@ class PartD(unittest.TestCase):
                                            # Chapter maps batch 9 (December 17, 2026)
                                            'spiritual-exercises-adapted', 'sacred-legendary-art',
                                            'baring-gould-lives-january', 'baring-gould-lives-february', 'baring-gould-lives-march',
-                                           'generally-speaking'})
+                                           'generally-speaking', 'interior-castle', 'catholic-church-history', 'ancient-lives-saint-patrick', 'child-book-of-saints', 'trial-of-john-jasper', 'anselm-proslogium-monologium-cur-deus-homo'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

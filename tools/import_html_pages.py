@@ -60,7 +60,8 @@ def extract_ebible(raw):
     title = [clean(t) for t in re.findall(r"<div class='mt2?'>(.*?)</div>", main, re.S)]
     out = ['\n'.join(title)] if title else []
     out.append(book + ' ' + clean(re.search(r"<div class='chapterlabel'[^>]*>(.*?)</div>", main, re.S).group(1)))
-    body = main[main.index("<div class='p'>"):]
+    # prose books open with a paragraph block (p); a book that is all verse (the Psalms) opens with line blocks (q)
+    body = main[main.index("<div class='p'>") if "<div class='p'>" in main else main.index("<div class='q'>"):]
     for n, verse in re.findall(r'<span class="verse" id="V\d+">(\d+)&#160;</span>(.*?)(?=<span class="verse"|$)', body, re.S):
         out.append(n + ' ' + clean(verse))
     return '\n\n'.join(out)  # one paragraph per verse, so each verse has its own place in the reader

@@ -16,12 +16,61 @@
    "og": "bd91bbf841c5dbb40f3c004c0a0aaa041515d7f87f041303629e71476641296b",
    "epub": "43b7c9a428cc687c99ce6137e3756963a942d23237d7fb5ab612c7bea3eb0d4b"
   },
+  "ebible-dra-canticle": {
+   "work": "canticle-of-canticles-douay-rheims",
+   "svg": "510a872709bbd8cd81c4c13f8720f8e52cc3b11a3688c225eba0eac3b9a9b723",
+   "webp": "9958457818b22279b0c78c0d9493c80a03fb1e115b317233e3e5d9d8a2e7fee2",
+   "og": "cabeb69d03b71dedbdad5871c2661f43f6c2763d30efece8dd9aaa55a3944c24",
+   "epub": "50c3a8e7d891757947ea8fab7185cab6268f0ed12f9b59a5467680ea10b16dca"
+  },
+  "ebible-dra-ecclesiastes": {
+   "work": "ecclesiastes-douay-rheims",
+   "svg": "f3df4eeefb97a38421e34c23c126ca84d88497eb27b0bbbe4638deeff88b96b0",
+   "webp": "eb82c584a553bf28ec49fa696e2335da606bf1077cb8e974804848bc4d4c253e",
+   "og": "4edea4d0802f0cfc1bc76d0c1f2520db999683dcd273c763fa1ba3693560a347",
+   "epub": "63d1a1e3d478cef6f626be2e0bb3b8665b3a72bb3acb79171517829123346c37"
+  },
   "ebible-dra-ecclesiasticus": {
    "work": "ecclesiasticus-douay-rheims",
    "svg": "68a22aab535cdde9d5519d75fdb59677ff430646ba4da064e7c7a351a35aacbf",
    "webp": "489c7b8c1b97f8111f1e9bcdb21dd3069eb444075442c103f25cee9dc37eb951",
    "og": "698c4da2260bd93ac96986f0c3449472d0f9c1ec23623495a07c3bf192d22e5f",
    "epub": "82fdb16ba4525717477b708c552b61a2af359b5c05c1db9fa7a48c63eb7a3d04"
+  },
+  "ebible-dra-job": {
+   "work": "book-of-job-douay-rheims",
+   "svg": "fbcda8ad2a500504ef48d5e22c3428ef3902e03462fb301332f11de4ede33730",
+   "webp": "bac67f0a17726055b70a0c583fab24f21714698b4a758b781e2f3c51279eb745",
+   "og": "3e5ff128cb71d532aab2029cb705b2a2d0b8eddf52742315962770ebcda09021",
+   "epub": "5a5c3da50557c74eb3dedf0983a945a87900d375354d31f6d9aa2404ec5d3c96"
+  },
+  "ebible-dra-judith": {
+   "work": "book-of-judith-douay-rheims",
+   "svg": "d7cc34519d4a631401cddc0583191b1a19cea1cc1d240d7d9932678b67949469",
+   "webp": "3014f2040dc28f62f4f5fb159dee676a48e2536835e321c3c3617ff3d2fd3570",
+   "og": "9e9eabaa2225629cd64db1f538207a11cccf575e72f5a6a8ec0920f0419ad372",
+   "epub": "7237cc0a0d50d74059cc40b6b40013cd6cd5f2ba5c92ad9b587a26721cc5c91f"
+  },
+  "ebible-dra-proverbs": {
+   "work": "book-of-proverbs-douay-rheims",
+   "svg": "677eded68b9f56969573bc1250eb36bacd6d3e8c44bd7a203eb739c02b1c7d61",
+   "webp": "28fab54479360547a0c5d4ab62ff08c9931bece7b52ce4d4b0f2886f7031f731",
+   "og": "1f5968a48436b6d0992f3d9ebcae118a1a9333bbaae32d5531cfde3a6167ad21",
+   "epub": "431c7a575b1d83659c6d2f93b4585776a2760b1cfb3d7df2a93bd5d7d49fd31c"
+  },
+  "ebible-dra-ruth": {
+   "work": "book-of-ruth-douay-rheims",
+   "svg": "9e8844d1a102c1a2dd5218d8de2941f840f6b16236138e335a91c4c8ad6ef7ab",
+   "webp": "b4241280be503e2b232cdb8eac4bf4feb07fb16eb3709829c389da20a9fca47e",
+   "og": "63b8b817a9433ce72d785e6093920cd0e363db07c157e987e0e0962c7e0af7a4",
+   "epub": "4910e40c510906892d3ff263cf5ad16e1d546e100c5246c0fab1978b26fa41b7"
+  },
+  "ebible-dra-tobias": {
+   "work": "book-of-tobias-douay-rheims",
+   "svg": "be8419829bbe4debc21364628d7604f25d9eb61ff44a15cc26de9424a61ea991",
+   "webp": "eda9837d320ee5fe949d0f6775395b336e218b127cfa88b7825cbadaf77faa99",
+   "og": "dd92e33c310993a76fda8e6494a5bb471cd7467ab9011264353c6405016dadc3",
+   "epub": "b10cf4769fb262f8c628f199983b10e9dcb993480d3ae6a0fb6164769b9bc82e"
   },
   "ebible-dra-wisdom": {
    "work": "book-of-wisdom-douay-rheims",
@@ -110,16 +159,16 @@
   "ia-cu31924013588847": {
    "work": "ayscough-faustula",
    "svg": "e891d24939eb44d0619605e25f9edc4938ffb5faffdfed4464e6c5a273fdd92c",
-   "webp": "607981edd812df68b0b7d7c1ed4417aff57bd126636c1ea82ab03d18c7ff0f30",
-   "og": "4764c2ddf42a15f08eed38c4228332c3a91872180634f45d65abb7e6b8e6bc7a",
-   "epub": "662654806f9972ee27bf7b4f6b974ffd4bff26161a5fe266505fbd2c0ee3f1aa"
+   "webp": "4a5c86484003a131a53f59d0c85349d4af80d581bf82ca09b8a8e31ca3804efb",
+   "og": "0695538932287c63d9ee9d98a71f24d2373e36fc1ce4ed807b0bb7a373fa77ef",
+   "epub": "c9a205da4a63ddeaae38bd270645ee0b51615238c7e135d8cba437217520bd56"
   },
   "ia-darknightofsoul00sain": {
    "work": "dark-night-of-the-soul",
    "svg": "4a068d81f43720dfc9dcd4829e5bfee78861d2d13c2ca03af2cbb68c7b884941",
-   "webp": "3b86c27efce9f202021584d01260ad280b0db4481592e95a66ce80453d549f5f",
-   "og": "6fc50375df6f23b57dc82f259afb6013d27d31446075431fd10d15c8d2da27b9",
-   "epub": "ce0f723662cf463385f9c7f758390a222ac8c4094ba6a8b322c211c8406a02a9"
+   "webp": "b5740f4b3de348faee63b5d2bc20d2eb2e9f46459d3c5d520cfbd323bf8ebe99",
+   "og": "39343700d03d093fede284d63284b174a913856f643700b2baefb443baafb025",
+   "epub": "3cb4c7cd8c382d8351d40f9ca03aa9fe8ae4dbbc0fe460a9df15b96648a5e6e8"
   },
   "ia-dialoguesofsaint00greg": {
    "work": "dialogues-of-saint-gregory",
@@ -131,9 +180,9 @@
   "ia-doweagree0000gkch": {
    "work": "do-we-agree",
    "svg": "41ad92d3df47da8be788c71c26595f1492a243b1329518dfba007a75aec21bb1",
-   "webp": "fd9f331cd634cba4333f1ffbf9f4f60f42f022fa9502545b99efac0bbd9890c9",
-   "og": "797ae04b55858f230470f6c3db5c9f46224bae65d2d0f1127e0cfd2fe30b0df4",
-   "epub": "4ed27bbd4df0fba9093b86978f457d469979a67c1cd269bb266757062e5a8bd4"
+   "webp": "e29ba4c5cb77f71922615ee7f41e5bf7d2ed61daef72d89f2472cfe1475046e3",
+   "og": "542bd0db98890491d00dd7517fd0b1650b2cd8db5c689a2774e9796365293948",
+   "epub": "a51f1a3ae97e6f593bde64df9576e901b896da3c2a6058e1e7b07cd0e8dbd8fc"
   },
   "ia-fivebooksofsiren42iren": {
    "work": "irenaeus-against-heresies",
@@ -229,9 +278,9 @@
   "ia-outlineofsanity0000ches": {
    "work": "outline-of-sanity",
    "svg": "d240916d804e11e79b725ef42665f729fd713e5bb8434ac5924a619f2acde2c1",
-   "webp": "6570c65a988f0a0ac3bbdb2dc370989b97504427a7ae4d94960080741d1a416b",
-   "og": "a0013831b4d7ab6a875da246b5d57095b718be919bc8f1a75a3739e9ad867182",
-   "epub": "d6d568e7c7fb6d386b8f3ce9fb5408fc7140b091147c96c60166614852b835dd"
+   "webp": "581517dbf739eade24f2e2664e07a043f4e2bbc6ca891253d9851c077b1f42da",
+   "og": "f2930f12f395c3663788fcffc8156fd756ca14bb8475c430bc6eae7a6189afd6",
+   "epub": "41d8f31db53250cd13b6a81331ee94ec85a7220428d213e3e8149c81edbfd0f1"
   },
   "ia-prayer00moor": {
    "work": "moore-prayer",
@@ -320,16 +369,16 @@
   "ia-superstitionsofs0000unse-q9f6": {
    "work": "superstitions-of-the-sceptic",
    "svg": "473935c1faec813e070f65dcfa463e3044a09edfdc9361977bbca3766f4e0062",
-   "webp": "8a5c395a2807b329a5b97ea73e05b0ad38577f9296038eae182829fc05a5ce3f",
-   "og": "e4d99845749286e97d053032c5943eea21b570fdd18af8fc499cac3bedf58722",
-   "epub": "926b6174c3beefa34ab629258d277607c6f2dd118301cbc8492e882aa1bcc899"
+   "webp": "e3ecee9c5132ee4dc90fd6c1a57a9ee75581919e0c99e61540c66c7885e2c06d",
+   "og": "1124c3f23d9ec46e8398ab1815dd84083bdb163703d0c7239b265cc6b401be31",
+   "epub": "fdd92b1c107e94c63a9b1a1f908ff47244ae96f3d6cc2831068241960aa8e66f"
   },
   "ia-thackeray-1890-eulalia": {
    "work": "prudentius-eulalia",
    "svg": "1ea60004931531264f50690fe0a4d2e34ab91dde5e01778f2a0e4f8d2cadde86",
-   "webp": "d1b050bdff2f9534de65dd03473cd09f15091ebc9dcea53698e76013dba422d0",
-   "og": "d06322151bbf1feaccbbe41a3f69943a34dca5eed99955a2bae1a1732c3357ed",
-   "epub": "e53602db4291ff3c0517ca492923756ec445cdb7f6400c2e05adc52b4234dd90"
+   "webp": "954aca09c5e2b54341aae4eff4368f3313d86e1c10f04096764182fb1d927640",
+   "og": "7184e0b5fcf65772e21a12b3966c98f32b0f6f0231f87e6d79ae724dfbc3c645",
+   "epub": "0d5b413ef4b740ffc833a404dac8e04fd9451146151ae3cc9481fccd85cbc470"
   },
   "ia-thecatechismofth00donouoft": {
    "work": "catechism-of-the-council-of-trent",
@@ -481,9 +530,9 @@
   "pg-14021-r2": {
    "work": "lord-world",
    "svg": "eb849915276ba87829f6b9a7ef811805b3fbb8a97fa6a51cdc283c83bc9de524",
-   "webp": "a787397efcba9206217a949f3cb4aadef2fcb65fd227a48d45a83582ecbd62e8",
-   "og": "dbf8b69c1f3b488df2380f44f15d38d3eaea460ab55a75a55d877e4f71f53153",
-   "epub": "a48d7ea30e05fb1d2421938df4396ccfa78b6a1d7b798693baf06a2575ff2ac5"
+   "webp": "ea2ef998b32b08516a7284084e4fcf8922340af856c138ff88ecda4cb3975539",
+   "og": "2e09c768d0951490e4bfc7313fb58b4dcf6fc6e5326e5fa18bcdeaa27c493e80",
+   "epub": "29af344d78f76a71aa2a63c538d6b33174213e8346210e6299e0bac640a0907a"
   },
   "pg-14203": {
    "work": "varied-types",
@@ -614,9 +663,9 @@
   "pg-1719-r2": {
    "work": "ballad-white-horse",
    "svg": "64e8478dc1c7bbdcb63c6d9a68b177db51078b66a6b8faa5b423921bd2be04a9",
-   "webp": "bec9878ed581e38615e5263558c5a42eba05010abdb6107683f7fcd6b49e21f7",
-   "og": "f9f12d25854f8f873297b62c10b056727999b9a985252e3a05154fb5b313ea32",
-   "epub": "16ca1d74f5bd58ecf51c0fbc549d8d1fdd494c3064c5e7c62955d8d17da2d9b7"
+   "webp": "9d6ad0c8f71341077e332cd9a904c277b1967b95cca506028bfb2353ae4ee802",
+   "og": "045a5508cb6536944d55f7f4971942a0fb2964a5331cf53318af7e99c26dd3de",
+   "epub": "a8ed70f168ce3ab8a8f464793150b0e2419f70e9372a51477658a1719d120205"
   },
   "pg-1720": {
    "work": "man-who-knew-too-much",
@@ -1090,9 +1139,9 @@
   "pg-52057-r2": {
    "work": "abandonment",
    "svg": "eff350f7ddc7c34d6335cf293d3cd4de09427e472b4f5c20b916c16deca2fc52",
-   "webp": "55f712849b45cbd29e04b59bcd25d62265dd4dba10aad682808cd49fc89f677d",
-   "og": "4274ce3a7d66a4b4d8218844f19e3d23643e859e6f9cae42a2d045dc83e3d1b7",
-   "epub": "a977b0ae5a324c132c4f2ab543e4ed8fe3a917f484d532867a6f5da1f8646410"
+   "webp": "fcd68181fb5f9824e97ee104ab95a328d40f4ecde80e753f0f1ebf98db3538d5",
+   "og": "37a3cb9598ee08deadef40351eb7fbea12a1499bc1452af411c4b8bdc0f5977e",
+   "epub": "ef2f55f3a8faf262ea78da031c0930b52208729863b1c300d83e34270588dd7e"
   },
   "pg-5265": {
    "work": "ball-and-cross",
@@ -1356,9 +1405,9 @@
   "pg-7165-r2": {
    "work": "legends-of-saint-patrick",
    "svg": "a2ee500a24a7824e8287950decef2debb3ae3751feb7bf9a4a95dd0ed306f603",
-   "webp": "29fe6faaa0924e9909b7b56f3de5b7910e02ffb4481458fcc19b6f6aa4b4faf5",
-   "og": "31189bee52f5d0c8583f88748ca5fe899fbc3911b399dbbe58444a1943c2803f",
-   "epub": "61a09489231eef5a4434507bb8e4a253834e8bc7eb921e5e7446552e645f0b2a"
+   "webp": "16295764a690a312654f64e9a50d31eda4982d62490265b2fda8d131f1dc0ff5",
+   "og": "b607a02c0d4247fee9a292dbb5094c0c216361ad38015957181f5003123d3afc",
+   "epub": "2dee0427a5f095c3fcc2fce854f64765b745d7690a77823936acd17e78025ddf"
   },
   "pg-72411": {
    "work": "glories-of-mary",

@@ -57,6 +57,52 @@ EDITIONS = {
         # of the Douay-Rheims from 17 through 33, and English 34 is Latin 35.
         'vmap': dict([((29, 16), [(29, 16), (29, 17)])] + [((29, n), [(29, n + 1)]) for n in range(17, 35)]),
     },
+    'ebible-dra-ruth': {
+        'kind': 'verse', 'work': 'book-of-ruth-douay-rheims', 'usfm': 'sources/ebible-latVUC-09-RUT.usfm.gz',
+        'en_heading': r'^Ruth (\d+)$', 'la_title': 'LIBER RUTH', 'la_chapter': 'RUTH',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-tobias': {
+        'kind': 'verse', 'work': 'book-of-tobias-douay-rheims', 'usfm': 'sources/ebible-latVUC-41-TOB.usfm.gz',
+        'en_heading': r'^Tobit (\d+)$', 'la_title': 'LIBER TOBIÆ', 'la_chapter': 'TOBIÆ',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+        # Tobias 7: the Douay-Rheims divides the Latin verse 3 into its verses 3 and 4 and joins the Latin 6 and 7 in its 7.
+        'groups': [([(7, 3), (7, 4)], [(7, 3)]), ([(7, 5)], [(7, 4)]), ([(7, 6)], [(7, 5)]), ([(7, 7)], [(7, 6), (7, 7)])],
+    },
+    'ebible-dra-judith': {
+        'kind': 'verse', 'work': 'book-of-judith-douay-rheims', 'usfm': 'sources/ebible-latVUC-42-JDT.usfm.gz',
+        'en_heading': r'^Judith (\d+)$', 'la_title': 'LIBER JUDITH', 'la_chapter': 'JUDITH',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        # Judith 4: the Douay-Rheims joins the Clementine verses 5 and 6 in its verse 5, so its verses 6 to 16 are the Latin 7 to 17.
+
+        'vmap': dict([((4, 5), [(4, 5), (4, 6)])] + [((4, n), [(4, n + 1)]) for n in range(6, 17)]),
+    },
+    'ebible-dra-job': {
+        'kind': 'verse', 'work': 'book-of-job-douay-rheims', 'usfm': 'sources/ebible-latVUC-19-JOB.usfm.gz',
+        'en_heading': r'^Job (\d+)$', 'la_title': 'LIBER JOB', 'la_chapter': 'JOB',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-proverbs': {
+        'kind': 'verse', 'work': 'book-of-proverbs-douay-rheims', 'usfm': 'sources/ebible-latVUC-21-PRO.usfm.gz',
+        'en_heading': r'^Proverbs (\d+)$', 'la_title': 'LIBER PROVERBIORUM', 'la_chapter': 'PROVERBIORUM',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-ecclesiastes': {
+        'kind': 'verse', 'work': 'ecclesiastes-douay-rheims', 'usfm': 'sources/ebible-latVUC-22-ECC.usfm.gz',
+        'en_heading': r'^Ecclesiastes (\d+)$', 'la_title': 'LIBER ECCLESIASTES', 'la_chapter': 'ECCLESIASTES',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-canticle': {
+        'kind': 'verse', 'work': 'canticle-of-canticles-douay-rheims', 'usfm': 'sources/ebible-latVUC-23-SNG.usfm.gz',
+        'en_heading': r'^Song of Solomon (\d+)$', 'la_title': 'CANTICUM CANTICORUM', 'la_chapter': 'CANTICORUM',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
     'pg-14328-r2': {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
@@ -82,6 +128,7 @@ def blocks(raw):
 def latin_verses(usfm):
     """(chapter, verse) -> text, plus counts of what was left out."""
     chapter, out, notes, brackets = None, {}, 0, 0
+    usfm = re.sub(r'\r?\n(?!\\)', ' ', usfm)  # a line with no marker continues the line before it (a footnote that wraps, Job 1:1)
     for line in usfm.splitlines():
         m = re.match(r'\\c (\d+)', line)
         if m:
@@ -151,7 +198,22 @@ def build_verse(eid, cfg, en_raw):
         raise SystemExit('%s: Latin verse blocks do not match the verse count' % eid)
     idx = dict(zip(sorted(verses), order))
     vmap, used, groups, refs = cfg['vmap'], set(), [], []
+    # 'groups': explicit groups of English verses with the Latin verses they translate, where the English divides the
+    # verses differently from the Latin in a way a one-to-one map cannot say (Tobias 7: its verses 3 and 4 are the Latin 3)
+    first = {tuple(e[0]): (e, l) for e, l in cfg.get('groups', [])}
+    skipped = {tuple(k) for e, _ in cfg.get('groups', []) for k in e[1:]}
     for key, eb in sorted(en.items()):
+        if key in skipped:
+            continue
+        if key in first:
+            eks, lks = first[key]
+            for lkey in map(tuple, lks):
+                if lkey not in idx or lkey in used:
+                    raise SystemExit('Latin verse missing or used twice: %d:%d' % lkey)
+                used.add(lkey)
+            groups.append([[en[tuple(k)] for k in eks], [idx[tuple(k)] for k in lks]])
+            refs.append(list(key))
+            continue
         lkeys = [tuple(k) for k in vmap.get(key, [key])]
         for lkey in lkeys:
             if lkey not in idx:

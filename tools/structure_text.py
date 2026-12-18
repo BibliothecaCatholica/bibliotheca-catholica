@@ -96,6 +96,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('eugenics-other-evils', 'pg-25308'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                   ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus'),
+                  # Douay-Rheims books (December 18, 2026)
+                  ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith'), ('book-of-job-douay-rheims', 'ebible-dra-job'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),
                   # Chesterton polish batch 6 (November 22, 2026)
                   ('robert-browning', 'pg-13342'), ('superstition-divorce', 'pg-62680'), ('the-defendant', 'pg-12245'),
                   # Chesterton polish batch 7 (November 23, 2026)
@@ -130,6 +132,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain'),
                   # Chapter maps batch 9 (December 17, 2026)
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
+                  # Chapter maps batch 12 (December 18, 2026)
+                  ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

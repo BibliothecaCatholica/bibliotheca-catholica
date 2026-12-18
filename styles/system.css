@@ -403,3 +403,8 @@ body,main{background:#fff!important;color:#000!important}
 *{box-shadow:none!important}
 .bookd .cover,.b-cover,.ed-card img{box-shadow:none!important}
 }
+/* Links that sit inside a line of text carry a quiet gold underline so they are not told apart by colour alone (WCAG 1.4.1) */
+@media screen{
+.listen .listen-btn,.sup-list li>a,.sup-list li a,.rites-page li a:not(.btn),.rites-page p a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,var(--gold) 80%,transparent)}
+.listen .listen-btn:hover,.sup-list li a:hover,.rites-page li a:not(.btn):hover,.rites-page p a:not(.btn):hover{text-decoration-color:var(--rubric)}
+}

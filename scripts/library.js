@@ -183,9 +183,10 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  // Published EPUB of this edition (tools/build_epub.py --publish, data/epubs.js) first, then the plain text.
  var ep=hosted&&(window.EPUBS||{})[hosted.id];if(ep)dl.push('<a download href="'+esc(ep.url||'/'+ep.path)+'">EPUB ↓</a>');if(ep&&ep.pdf)dl.push('<a download href="'+esc(ep.pdf.url)+'">PDF ↓</a>');
  if(hosted)dl.push('<a download href="'+esc(hosted.text)+'">Plain text ↓</a>');
- opts.forEach(function(o){(ep?elsewhere:dl).push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(ep?esc(o.provider):(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider))+'</a>')});
+ // Where we host the EPUB ourselves, no outside copies are offered (owner, December 18, 2026: host rather than send readers away).
+ if(!ep)opts.forEach(function(o){dl.push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider)+'</a>')});
  var iso=otherFormats(w);
- if(iso)(dl.length?elsewhere:dl).push(iso);
+ if(iso&&!ep)(dl.length?elsewhere:dl).push(iso);
  var dlRow=dl.length?'<p>'+dl.join(' · ')+(ep||opts.length?' · <a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
  var buy=printEditions(w).replace('<h2>Buy in print</h2>','');
  var q=encodeURIComponent(w.title+' '+(w.author||''));

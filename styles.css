@@ -2035,3 +2035,9 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 [data-theme=dark] main .plan-day .pd-foot a.btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2){background:none;border:0;color:var(--rubric)}
 [data-theme=dark] main .plan-day .pd-foot a.btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2):hover{background:none;color:var(--rubric2)}
 }
+/* Final small fixes from the design review: serif for the saints-of-the-day link, rites map controls, softer arch light */
+@media screen{
+.hodie-saints,.hodie-saints a{font-family:var(--serif);font-size:17px;font-weight:400}
+.rites-page :is(label,legend,select,figcaption,.rm-legend,.rm-cap),.rmap :is(label,legend,figcaption,select,li){font-family:var(--serif);font-size:16px}
+.sg-arch{box-shadow:0 0 0 1px color-mix(in srgb,var(--gold) 75%,transparent),0 0 28px -8px color-mix(in srgb,var(--gold) 45%,transparent)}
+}

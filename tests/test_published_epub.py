@@ -21,7 +21,8 @@ def heads(ed):
         if w['edition'] != ed:
             continue
         for p in w['parts']:
-            h = p[3]['text'] if isinstance(p[3], dict) else ' '.join(p[3]) if isinstance(p[3], tuple) else p[3]
+            h = p[3]['text'] if isinstance(p[3], dict) else p[3]
+            h = ' '.join(h) if isinstance(h, tuple) else h  # a tuple of blocks, also inside an occurrence dict
             out.add(' '.join(h.split()))
     return out
 

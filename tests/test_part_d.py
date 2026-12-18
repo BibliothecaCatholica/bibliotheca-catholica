@@ -85,7 +85,7 @@ class PartD(unittest.TestCase):
                                            # Chapter maps batch 9 (December 17, 2026)
                                            'spiritual-exercises-adapted', 'sacred-legendary-art',
                                            'baring-gould-lives-january', 'baring-gould-lives-february', 'baring-gould-lives-march',
-                                           'generally-speaking', 'interior-castle', 'catholic-church-history', 'ancient-lives-saint-patrick', 'child-book-of-saints', 'trial-of-john-jasper', 'anselm-proslogium-monologium-cur-deus-homo', 'gkc-as-mc', 'grant-john-england', 'meyer-ancient-irish-poetry', 'samuel-johnson-meynell', 'simplicity-and-tolstoy'})
+                                           'generally-speaking', 'interior-castle', 'catholic-church-history', 'ancient-lives-saint-patrick', 'child-book-of-saints', 'trial-of-john-jasper', 'anselm-proslogium-monologium-cur-deus-homo', 'gkc-as-mc', 'grant-john-england', 'meyer-ancient-irish-poetry', 'samuel-johnson-meynell', 'simplicity-and-tolstoy', 'butler-eulalia-merida'})
         for wid, d in TP.items():
             self.assertIn('partD', d, wid)
             self.assertEqual(d['partD']['words'], sum(x['words'] for x in d['items']))

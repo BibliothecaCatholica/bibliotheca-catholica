@@ -27,7 +27,8 @@ class Common(unittest.TestCase):
             self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
     def test_pinned_originals_match_records(self):
-        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz'):
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz',
+                    *['ebible-latVUC-%s.usfm.gz' % c for c in ('09-RUT', '41-TOB', '42-JDT', '19-JOB', '21-PRO', '22-ECC', '23-SNG')]):
             rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
             raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
             self.assertEqual(rec['sha256'], hashlib.sha256(raw).hexdigest())
@@ -197,3 +198,44 @@ class Consolation(unittest.TestCase):
         self.assertNotIn('review', self.align)
         for e, l in self.align['pairs']:
             self.assertTrue(e and l)
+
+
+class DouayBooks(unittest.TestCase):
+    """The seven books added December 18, 2026: every English verse paired once with its Latin verse."""
+    COUNTS = {'ruth': (85, 85), 'tobias': (298, 297), 'judith': (345, 345), 'job': (1070, 1070), 'proverbs': (915, 915),
+              'ecclesiastes': (222, 222), 'canticle': (116, 116)}  # (English verses, groups shown)
+
+    def test_every_verse_paired_and_numbers_agree(self):
+        for slug, (nv, ng) in self.COUNTS.items():
+            align, _, _, en, la = load('ebible-dra-' + slug)
+            self.assertEqual(len(align['pairs']), ng, slug)
+            self.assertNotIn('review', align)
+            used = [y for _, l in align['pairs'] for y in l]
+            self.assertEqual(len(used), len(set(used)), slug)
+            self.assertEqual(sum(len(e) for e, _ in align['pairs']), nv, slug)
+            for (e, l), (c, v) in zip(align['pairs'], align['refs']):
+                self.assertTrue(en[e[0]].startswith('%d ' % v), (slug, c, v))
+
+    def test_judith_4_versification(self):
+        align, _, _, en, la = load('ebible-dra-judith')
+        got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+        e, l = got[(4, 5)]
+        self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['5', '6'])
+        e, l = got[(4, 16)]
+        self.assertTrue(la[l[0]].startswith('17 '))
+        self.assertIn('visit his people', en[e[0]])
+
+    def test_tobias_7_versification(self):
+        align, _, _, en, la = load('ebible-dra-tobias')
+        got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+        e, l = got[(7, 3)]
+        self.assertEqual([en[i].split(' ', 1)[0] for i in e], ['3', '4'])
+        self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['3'])
+        e, l = got[(7, 7)]
+        self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['6', '7'])
+        self.assertTrue(la[got[(7, 8)][1][0]].startswith('8 '))
+
+    def test_job_1_1_has_no_footnote_text(self):
+        _, _, _, _, la = load('ebible-dra-job')
+        v1 = next(b for b in la if b.startswith('1 Vir erat'))
+        self.assertEqual(v1, '1 Vir erat in terra Hus, nomine Job: et erat vir ille simplex, et rectus, ac timens Deum, et recedens a malo.')

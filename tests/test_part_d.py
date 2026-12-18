@@ -50,6 +50,7 @@ class PartD(unittest.TestCase):
                                            'eugenics-other-evils', 'tales-long-bow',
                                            # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                                            'book-of-wisdom-douay-rheims', 'ecclesiasticus-douay-rheims',
+                                           'book-of-ruth-douay-rheims', 'book-of-tobias-douay-rheims', 'book-of-judith-douay-rheims', 'book-of-job-douay-rheims', 'book-of-proverbs-douay-rheims', 'ecclesiastes-douay-rheims', 'canticle-of-canticles-douay-rheims',
                                            # Chesterton polish batch 6 (November 22, 2026)
                                            'robert-browning', 'superstition-divorce', 'the-defendant',
                                            # Chesterton polish batch 7 (November 23, 2026)

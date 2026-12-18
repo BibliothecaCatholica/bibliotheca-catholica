@@ -59815,6 +59815,45 @@
     "front": [],
     "em": []
    }
+  },
+  "butler-eulalia-merida": {
+   "partD": {
+    "about": "Alban Butler's life of the virgin martyr Eulalia of Merida, from the 1846 Derby printing of his Lives of the Saints (first published 1756 to 1759). One page, with the footnotes where the book prints them. A short life, so it is a single section. No words were changed.",
+    "words": 3027,
+    "minutes": 13
+   },
+   "edition": "ia-butler-1842-eulalia",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Life",
+   "nouns": "Lives",
+   "sha256": "bb29f332c6e48fa780524ac5455117bee1861afae50a6d0baba98041148d790d",
+   "blocks": 21,
+   "items": [
+    {
+     "slug": "01-st-eulalia-virgin-and-martyr",
+     "num": "I",
+     "title": "St. Eulalia, Virgin and Martyr",
+     "heading": 5,
+     "start": 6,
+     "end": 19,
+     "section": 0,
+     "words": 3027,
+     "firstWords": "PRUDENTIUS¹ has celebrated the triumph of this holy virgin, who was a"
+    }
+   ],
+   "structure": {
+    "sha256": "bb29f332c6e48fa780524ac5455117bee1861afae50a6d0baba98041148d790d",
+    "source": "data/structured/butler-eulalia-merida-ia-butler-1842-eulalia.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

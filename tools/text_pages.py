@@ -3952,4 +3952,9 @@ WORKS = {
    ('03-william-morris-and-his-school', 'III', 'William Morris and His School', {'text': ('WILLIAM MORRIS AND HIS', 'SCHOOL'), 'occurrence': 1}, 'WILLIAM MORRIS AND HIS', "'^ttl ilP^"),
    ('04-thomas-carlyle', 'IV', 'Thomas Carlyle', {'text': 'THOMAS CARLYLE', 'occurrence': 1}, 'THOMAS CARLYLE', "has Carlyle's intellectual courage brought many at last."),
   ]),
+ 'butler-eulalia-merida': dict(edition='ia-butler-1842-eulalia', kind='ch', noun='Life', nouns='Lives',
+  start_after='*** START OF THE TRANSCRIPTION ***',
+  parts=[
+   ('01-st-eulalia-virgin-and-martyr', 'I', 'St. Eulalia, Virgin and Martyr', 'ST. EULALIA, V. M.', 'PRUDENTIUS¹ has celebrated the triumph of this holy', 'jurisdiction. Leg. 12 et 13. de officio Procons.]'),
+  ]),
 }

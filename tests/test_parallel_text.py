@@ -206,7 +206,9 @@ class DouayBooks(unittest.TestCase):
               'ecclesiastes': (222, 222), 'canticle': (116, 116),
               'exodus': (1211, 1211), 'leviticus': (858, 857), 'deuteronomy': (959, 959), 'judges': (618, 618),
               'joel': (73, 73), 'amos': (147, 147), 'abdias': (21, 21), 'nahum': (47, 47), 'habacuc': (56, 56),
-              'sophonias': (53, 53), 'malachias': (55, 54)}  # (English verses, groups shown)
+              'sophonias': (53, 53), 'malachias': (55, 54),
+              'osee': (198, 198), 'jonas': (48, 48), 'micheas': (104, 104), 'aggeus': (38, 38), 'zacharias': (211, 211),
+              'lamentations': (154, 154), 'daniel': (531, 531)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -233,6 +235,14 @@ class DouayBooks(unittest.TestCase):
         e, l = got[(1, 6)]
         self.assertEqual((len(e), len(l)), (2, 2))
         self.assertNotIn((1, 7), got)
+
+    def test_italic_marks_do_not_run_words_together(self):
+        for slug in ('lamentations', 'ecclesiasticus'):
+            la = open(ROOT / ('data/parallel/texts/ebible-dra-%s-la.txt' % slug), encoding='utf-8').read()
+            self.assertNotIn('PrologusEt', la)
+            self.assertNotRegex(la, r'\n\d+ (Beth|Ghimel|Daleth)[A-Z]')
+        la = open(ROOT / 'data/parallel/texts/ebible-dra-lamentations-la.txt', encoding='utf-8').read()
+        self.assertIn('\n2 Beth Plorans ploravit', la)
 
     def test_judith_4_versification(self):
         align, _, _, en, la = load('ebible-dra-judith')

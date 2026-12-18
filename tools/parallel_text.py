@@ -171,6 +171,49 @@ EDITIONS = {
         'groups': [([(1, 6), (1, 7)], [(1, 6), (1, 7)])],
         'vmap': {},
     },
+    'ebible-dra-osee': {
+        'kind': 'verse', 'work': 'prophecy-of-osee-douay-rheims', 'usfm': 'sources/ebible-latVUC-29-HOS.usfm.gz',
+        'en_heading': r'^Hosea (\d+)$', 'la_title': 'OSEE PROPHETA', 'la_chapter': 'OSEE',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-jonas': {
+        'kind': 'verse', 'work': 'prophecy-of-jonas-douay-rheims', 'usfm': 'sources/ebible-latVUC-33-JON.usfm.gz',
+        'en_heading': r'^Jonah (\d+)$', 'la_title': 'JONAS PROPHETA', 'la_chapter': 'JONAS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-micheas': {
+        'kind': 'verse', 'work': 'prophecy-of-micheas-douay-rheims', 'usfm': 'sources/ebible-latVUC-34-MIC.usfm.gz',
+        'en_heading': r'^Micah (\d+)$', 'la_title': 'MICHA PROPHETA', 'la_chapter': 'MICHA',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-aggeus': {
+        'kind': 'verse', 'work': 'prophecy-of-aggeus-douay-rheims', 'usfm': 'sources/ebible-latVUC-38-HAG.usfm.gz',
+        'en_heading': r'^Haggai (\d+)$', 'la_title': 'AGGÆI PROPHETÆ', 'la_chapter': 'AGGÆUS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-zacharias': {
+        'kind': 'verse', 'work': 'prophecy-of-zacharias-douay-rheims', 'usfm': 'sources/ebible-latVUC-39-ZEC.usfm.gz',
+        'en_heading': r'^Zechariah (\d+)$', 'la_title': 'ZACCHARIAS PROPHETA', 'la_chapter': 'ZACHARIAS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-lamentations': {
+        'kind': 'verse', 'work': 'lamentations-of-jeremias-douay-rheims', 'usfm': 'sources/ebible-latVUC-26-LAM.usfm.gz',
+        'en_heading': r'^Lamentations (\d+)$', 'la_title': 'LAMENTATIONES', 'la_chapter': 'LAMENTATIONES',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'prologue_marker': 'Aleph Quomodo sedet',
+        'vmap': {},
+    },
+    'ebible-dra-daniel': {
+        'kind': 'verse', 'work': 'prophecy-of-daniel-douay-rheims', 'usfm': 'sources/ebible-latVUC-28-DAN.usfm.gz',
+        'en_heading': r'^Daniel (\d+)$', 'la_title': 'DANIHELIS PROPHETÆ', 'la_chapter': 'DANIEL',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
     'pg-14328-r2': {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
@@ -208,7 +251,7 @@ def latin_verses(usfm):
         text = m.group(2)
         text, n = re.subn(r'\\f .*?\\f\*', '', text)
         notes += n
-        text = re.sub(r'\\it\*?\s*', '', text)  # italic marks (the title word "Prologus")
+        text = re.sub(r'\\it\*\s*', ' ', re.sub(r'\\it\s+', '', text))  # italic marks (a title word such as "Prologus" or a Hebrew letter name) end in a space, not run into the next word
         brackets += text.count('[') + text.count(']')
         text = re.sub(r'[\[\]]', '', text)
         out[(chapter, int(m.group(1)))] = re.sub(r'\s+', ' ', text).strip()

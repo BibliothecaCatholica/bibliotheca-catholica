@@ -93,6 +93,10 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'book-of-exodus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the forty chapters of The Book of Exodus, each verse a paragraph with its number."},
+    'book-of-leviticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-seven chapters of The Book of Leviticus, each verse a paragraph with its number."},
+    'book-of-deuteronomy-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirty-four chapters of The Book of Deuteronomy, each verse a paragraph with its number."},
+    'book-of-judges-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-one chapters of The Book of Judges, each verse a paragraph with its number."},
     'book-of-ruth-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the four chapters of The Book of Ruth, each verse a paragraph with its number."},
     'book-of-tobias-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fourteen chapters of The Book of Tobias, each verse a paragraph with its number."},
     'book-of-judith-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the sixteen chapters of The Book of Judith, each verse a paragraph with its number."},

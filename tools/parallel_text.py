@@ -103,6 +103,31 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
+    'ebible-dra-exodus': {
+        'kind': 'verse', 'work': 'book-of-exodus-douay-rheims', 'usfm': 'sources/ebible-latVUC-03-EXO.usfm.gz',
+        'en_heading': r'^Exodus (\d+)$', 'la_title': 'LIBER EXODUS', 'la_chapter': 'EXODUS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-leviticus': {
+        'kind': 'verse', 'work': 'book-of-leviticus-douay-rheims', 'usfm': 'sources/ebible-latVUC-04-LEV.usfm.gz',
+        'en_heading': r'^Leviticus (\d+)$', 'la_title': 'LIBER LEVITICUS', 'la_chapter': 'LEVITICUS',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'groups': [([(6, 21), (6, 22)], [(6, 21), (6, 22)])],
+        'vmap': {},
+    },
+    'ebible-dra-deuteronomy': {
+        'kind': 'verse', 'work': 'book-of-deuteronomy-douay-rheims', 'usfm': 'sources/ebible-latVUC-06-DEU.usfm.gz',
+        'en_heading': r'^Deuteronomy (\d+)$', 'la_title': 'LIBER DEUTERONOMII', 'la_chapter': 'DEUTERONOMII',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
+    'ebible-dra-judges': {
+        'kind': 'verse', 'work': 'book-of-judges-douay-rheims', 'usfm': 'sources/ebible-latVUC-08-JDG.usfm.gz',
+        'en_heading': r'^Judges (\d+)$', 'la_title': 'LIBER JUDICUM', 'la_chapter': 'JUDICUM',
+        'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
+        'vmap': {},
+    },
     'pg-14328-r2': {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',

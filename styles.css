@@ -2013,3 +2013,18 @@ body,main{background:#fff!important;color:#000!important}
 .listen .listen-btn,.sup-list li>a,.sup-list li a,.rites-page li a:not(.btn),.rites-page p a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,var(--gold) 80%,transparent)}
 .listen .listen-btn:hover,.sup-list li a:hover,.rites-page li a:not(.btn):hover,.rites-page p a:not(.btn):hover{text-decoration-color:var(--rubric)}
 }
+/* Reviewer pass 1: quiet reading-list numerals, calm Advent plan days, serif controls and utility lines */
+@media screen{
+.rec::before{display:none}
+.rec .library-finders a,.rec .guide-compare,.rec .rec-buy summary{font-family:var(--serif);font-size:16px;font-weight:400}
+.pd-head,.pd-head time,.pd-head .pd-min{font:500 16px var(--serif);color:var(--ink2)}
+.pd-head .pd-num{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--gold-ink)}
+.pd-marker{font:500 17px var(--serif);font-style:italic;color:var(--rubric)}
+.pd-ref{font:400 16px/1.5 var(--serif);color:var(--ink2)}
+.pd-foot .btn{background:none;border:0;border-radius:0;padding:0;min-height:0;color:var(--rubric);font:500 18px var(--serif);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,var(--gold) 80%,transparent)}
+.pd-foot .btn:hover{background:none;color:var(--rubric2);text-decoration-color:var(--rubric)}
+.toolbar input[type=search],.toolbar select,.toolbar input[type=text],.hero-search input{font-family:var(--serif);font-size:17px;font-weight:400}
+.toolbar label{font-family:var(--serif);font-size:16px;font-weight:500}
+input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
+[data-theme=dark] input[type=checkbox],[data-theme=dark] input[type=radio]{color-scheme:dark}
+}

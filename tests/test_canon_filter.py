@@ -60,6 +60,15 @@ class CanonFilterTest(unittest.TestCase):
         self.assertEqual(keep(7, lines('outside'), 1000), [])
 
 
+    def test_drop_and_cut_below(self):
+        cfg = {'drop': r'^\d{2,3} DECREES OF THE COUNCILS$', 'cutBelow': {'2': 300},
+               'regions': [{'leaves': [1, 2], 'begin': r'^CANON\b', 'end': r'^Comment\b'}]}
+        keep = canon_filter(cfg)
+        a = keep(1, lines('CANON 1', '432 DECREES OF THE COUNCILS', 'We decree.'), 1000)
+        b = keep(2, lines('It stands.', 'Also this.', 'Once they were known', 'as such.', y0=200), 1000)
+        self.assertEqual([l['text'] for l in a], ['CANON 1', 'We decree.'])
+        self.assertEqual([l['text'] for l in b], ['It stands.', 'Also this.'])
+
     def test_leaf_numbers_follow_leaf_ranges_with_gaps(self):
         # Schroeder's hosting spec: leaves 450 to 459 and others lie between runs, so the page after leaf 449 is leaf 460.
         e = {'edition': 'x', 'firstLeaf': 164, 'lastLeaf': 516, 'leafRanges': [[164, 449], [460, 462], [480, 486], [494, 516]]}

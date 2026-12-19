@@ -1,0 +1,138 @@
+{
+ "edition": "ia-disciplinarycouncils-08-constantinople-iv",
+ "ia": "DisciplinaryCouncils",
+ "readGate": {
+  "gate": 0.995,
+  "words": 8534,
+  "unknown": 83,
+  "readRate": 0.9903,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 813,
+   "tesseract": 8
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 9
+   },
+   "completeness": {
+    "ocr2Words": 8527,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "outputWords": 8534,
+    "ratio": 1.0008,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 8534,
+    "unread": 83,
+    "readRate": 0.9903
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 8505,
+    "unread": 83,
+    "readByList": 0,
+    "readRate": 0.9902
+   },
+   "la": {
+    "name": "Latin",
+    "words": 28,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   },
+   "fr": {
+    "name": "French",
+    "words": 1,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "la-vulgate.txt"
+  ],
+  "leavesScored": [
+   164,
+   183
+  ],
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "measured": "2026-12-19"
+ },
+ "unreadForms": {
+  "Hergenrother": 8,
+  "Denzinger": 7,
+  "Photian": 3,
+  "lectorate": 3,
+  "Bosporus": 2,
+  "Regensburg": 2,
+  "conciliabulum": 2,
+  "Bogoris": 2,
+  "Giintherian": 2,
+  "Giinther": 2,
+  "libelous": 2,
+  "Asbestas": 1,
+  "interned": 1,
+  "Constantinopel": 1,
+  "Acacian": 1,
+  "longstanding": 1,
+  "nullified": 1,
+  "Pseudosynodus": 1,
+  "Photiana": 1,
+  "ecumenicity": 1,
+  "Mansi": 1,
+  "adorare": 1,
+  "stantinople": 1,
+  "Tarasii": 1,
+  "Heikel": 1,
+  "Helsingfors": 1,
+  "perversive": 1,
+  "hawever": 1,
+  "Quinquagesima": 1,
+  "origival": 1,
+  "Pneumatomachian": 1,
+  "condemnatus": 1,
+  "Eudokia": 1,
+  "Montumenta": 1,
+  "graeca": 1,
+  "Photium": 1,
+  "Myriobiblion": 1,
+  "édov": 1,
+  "Yuyis": 1,
+  "odparos": 1,
+  "ovvecrds": 1,
+  "antagonize": 1,
+  "Geissel": 1,
+  "Colonien": 1,
+  "mediocri": 1,
+  "Wratislavien": 1,
+  "20-Denzinger": 1,
+  "perosum": 1,
+  "legistis": 1,
+  "antecessores": 1,
+  "synodalibus": 1,
+  "conventibus": 1,
+  "interfuisse": 1,
+  "sacerdotibus": 1,
+  "eveniunt": 1,
+  "emphyteusis": 1,
+  "Dioscurus": 1,
+  "ecumenial": 1,
+  "Leclercq": 1
+ }
+}

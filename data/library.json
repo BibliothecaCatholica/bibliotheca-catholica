@@ -11682,8 +11682,29 @@
       "date": "1843",
       "editions": [
         {
+          "id": "ia-bub_gb_OccCAAAAQAAJ-r2",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863), corrected",
+          "source": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Faber, Frederick William"
+            }
+          ],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the French by Frederick William Faber, D.D. (London: Burns and Lambert, 1863). Transcribed by Bibliotheca Catholica from the Internet Archive scan, a Google Books copy: running heads and page numbers removed, a second OCR (Tesseract) used where it read more words, 342 OCR confusions repaired, and 69 paragraphs that keep a word the OCR could not read (99.61% of 49,328 words read). Printed pages 90 and 91 are missing from this scan and are transcribed from another Internet Archive scan of the same 1863 printing (TreatiseTrueDevotionBlessedVirgin). The title page, the table of contents and the section headings, in large display type, were read badly by the OCR and are garbled in the text; the page image is the authority. Not a manual proofread. Corrected edition (December 19, 2026), a second reading: replaces ia-bub_gb_OccCAAAAQAAJ, which is kept as a retired edition.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "A treatise on the true devotion to the blessed virgin, tr. by F.W. Faber",
+          "text": "data/texts/ia-bub_gb_OccCAAAAQAAJ-r2.txt",
+          "sha256": "48f80e86e94e5d67e5cf449a71eeada7a20e8f631e5e601af1c0c307b02a5262",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863) and corrected"
+        },
+        {
           "id": "ia-bub_gb_OccCAAAAQAAJ",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863)",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
           "language": "English",
           "contributors": [
@@ -11700,7 +11721,11 @@
           "sourceTitle": "A treatise on the true devotion to the blessed virgin, tr. by F.W. Faber",
           "text": "data/texts/ia-bub_gb_OccCAAAAQAAJ.txt",
           "sha256": "1e7193dedbfd6f41c03f8fee9d9cba287f5dcbe3b483343825c3484ca2325e94",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-bub_gb_OccCAAAAQAAJ-r2",
+            "reason": "Replaced by a second reading of the same scan: more words read, the last scan watermark lines removed, and printed pages 90 and 91, which the scan lacks, supplied from another scan of the same 1863 printing. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

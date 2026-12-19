@@ -3685,6 +3685,23 @@ WORKS = {
    ('05-a-note-on-emigration', 'V', 'A Note on Emigration', 'A NOTE ON EMIGRATION', '1. The Need of a New Spirit 2.', 'they believe it, they travel hopefully no longer.'),
    ('06-a-summary', 'VI', 'A Summary', 'A SUMMARY', 'I once debated with a learned man who', 'I wonder when men will be like men.'),
   ]),
+ 'disciplinary-decrees-of-the-general-councils': dict(edition='ia-disciplinarycouncils', kind='ch', noun='Section', nouns='Sections',
+  # One section per council (numbered 1 to 11 so 'Section 5 of 11' reads right; the title names the council), under its two printed title lines; the section titles are the site's own wording of them (December 19, 2026).
+  start_after='*** START OF THE TRANSCRIPTION ***\nTHE EIGHTH GENERAL COUNCIL (869-70)',
+  edition_line='Internet Archive scan transcription of H. J. Schroeder, Disciplinary Decrees of the General Councils (1937): the canons and decrees of the eighth to the eighteenth general councils in his English translation.',
+  parts=[
+   ('01-fourth-council-of-constantinople', '1', 'Fourth Council of Constantinople (869 to 870)', 'FOURTH COUNCIL OF CONSTANTINOPLE', 'CANON 1', 'submit to correction, let him be deposed.'),
+   ('02-first-lateran-council', '2', 'First Lateran Council (1123)', ('THE NINTH GENERAL COUNCIL (1123)', 'FIRST LATERAN COUNCIL'), 'CANON 1', 'into the Roman see by Henry IV.'),
+   ('03-second-lateran-council', '3', 'Second Lateran Council (1139)', ('THE TENTH GENERAL COUNCIL (1139)', 'SECOND LATERAN COUNCIL'), 'CANON 1', 'and heretics, we declare null and void.'),
+   ('04-third-lateran-council', '4', 'Third Lateran Council (1179)', ('THE ELEVENTH GENERAL COUNCIL (1179)', 'THIRD LATERAN COUNCIL'), 'CANON 1', 'obtained the mercy of the Apostolic See.'),
+   ('05-fourth-lateran-council', '5', 'Fourth Lateran Council (1215)', ('THE TWELFTH GENERAL COUNCIL (1215)', 'FOURTH LATERAN COUNCIL'), 'CANON 1', 'they may advance worthily to salvation. Amen.'),
+   ('06-first-council-of-lyons', '6', 'First Council of Lyons (1245)', ('THE THIRTEENTH GENERAL COUNCIL (1245)', 'FIRST COUNCIL OF LYONS'), 'CANON 1', 'them to that effect in the constitutions.'),
+   ('07-second-council-of-lyons', '7', 'Second Council of Lyons (1274)', ('THE FOURTEENTH GENERAL COUNCIL (1274)', 'SECOND COUNCIL OF LYONS'), 'CANON 1', 'that they may advance worthily to salvation.'),
+   ('08-council-of-vienne', '8', 'Council of Vienne (1311 to 1312)', ('THE FIFTEENTH GENERAL COUNCIL (1311-12)', 'COUNCIL OF VIENNE'), 'CANON 1', 'V, 10.)'),
+   ('09-council-of-constance', '9', 'Council of Constance (1414 to 1418)', ('THE SIXTEENTH GENERAL COUNCIL (1414-18)', 'COUNCIL OF CONSTANCE'), '1', 'portion shall be applied to that church.'),
+   ('10-council-of-basel', '10', 'Council of Basel (1431 to 1449)', ('THE SEVENTEENTH GENERAL COUNCIL (1431-49)', 'COUNCIL OF BASLE'), 'Of the following decrees, the first four were', 'void, unless perchance they provide severer penalties.'),
+   ('11-fifth-lateran-council', '11', 'Fifth Lateran Council (1512 to 1517)', ('THE EIGHTEENTH GENERAL COUNCIL (1512-17)', 'FIFTH LATERAN COUNCIL'), 'From the bull Apostolici regiminis', 'expressly mentioned in the above remain unchanged.'),
+  ]),
  'seven-ecumenical-councils': dict(edition='ia-sevenecumenicalc00perc', kind='ch', noun='Section', nouns='Sections',
   # Section titles are the site's own, naming what the printed headings in each span cover (December 13, 2026).
   start_after='The Synodal Letter with the Decree on the Keeping of Easter.',

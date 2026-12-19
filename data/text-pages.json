@@ -53015,6 +53015,260 @@
     "em": []
    }
   },
+  "disciplinary-decrees-of-the-general-councils": {
+   "edition": "ia-disciplinarycouncils",
+   "kind": "ch",
+   "editionLine": "Internet Archive scan transcription of H. J. Schroeder, Disciplinary Decrees of the General Councils (1937): the canons and decrees of the eighth to the eighteenth general councils in his English translation.",
+   "noun": "Section",
+   "nouns": "Sections",
+   "sha256": "b5e975e770990450fb8365d28a0920d569ea81925fd977486228abbd28599030",
+   "blocks": 821,
+   "items": [
+    {
+     "slug": "01-fourth-council-of-constantinople",
+     "num": "1",
+     "title": "Fourth Council of Constantinople (869 to 870)",
+     "heading": 5,
+     "start": 6,
+     "end": 60,
+     "section": 0,
+     "words": 2915,
+     "firstWords": "CANON 1"
+    },
+    {
+     "slug": "02-first-lateran-council",
+     "num": "2",
+     "title": "First Lateran Council (1123)",
+     "heading": 61,
+     "start": 63,
+     "end": 107,
+     "section": 1,
+     "words": 1416,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      62
+     ]
+    },
+    {
+     "slug": "03-second-lateran-council",
+     "num": "3",
+     "title": "Second Lateran Council (1139)",
+     "heading": 108,
+     "start": 110,
+     "end": 169,
+     "section": 3,
+     "words": 2579,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      109
+     ]
+    },
+    {
+     "slug": "04-third-lateran-council",
+     "num": "4",
+     "title": "Third Lateran Council (1179)",
+     "heading": 170,
+     "start": 172,
+     "end": 231,
+     "section": 4,
+     "words": 6579,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      171
+     ]
+    },
+    {
+     "slug": "05-fourth-lateran-council",
+     "num": "5",
+     "title": "Fourth Lateran Council (1215)",
+     "heading": 232,
+     "start": 234,
+     "end": 409,
+     "section": 6,
+     "words": 19688,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      233
+     ]
+    },
+    {
+     "slug": "06-first-council-of-lyons",
+     "num": "6",
+     "title": "First Council of Lyons (1245)",
+     "heading": 410,
+     "start": 412,
+     "end": 479,
+     "section": 11,
+     "words": 8140,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      411
+     ]
+    },
+    {
+     "slug": "07-second-council-of-lyons",
+     "num": "7",
+     "title": "Second Council of Lyons (1274)",
+     "heading": 480,
+     "start": 482,
+     "end": 557,
+     "section": 13,
+     "words": 9758,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      481
+     ]
+    },
+    {
+     "slug": "08-council-of-vienne",
+     "num": "8",
+     "title": "Council of Vienne (1311 to 1312)",
+     "heading": 558,
+     "start": 560,
+     "end": 684,
+     "section": 15,
+     "words": 19002,
+     "firstWords": "CANON 1",
+     "titleBlocks": [
+      559
+     ]
+    },
+    {
+     "slug": "09-council-of-constance",
+     "num": "9",
+     "title": "Council of Constance (1414 to 1418)",
+     "heading": 685,
+     "start": 687,
+     "end": 699,
+     "section": 19,
+     "words": 1001,
+     "firstWords": "1",
+     "titleBlocks": [
+      686
+     ]
+    },
+    {
+     "slug": "10-council-of-basel",
+     "num": "10",
+     "title": "Council of Basel (1431 to 1449)",
+     "heading": 700,
+     "start": 702,
+     "end": 732,
+     "section": 20,
+     "words": 2698,
+     "firstWords": "Of the following decrees, the first four were issued by the council",
+     "titleBlocks": [
+      701
+     ]
+    },
+    {
+     "slug": "11-fifth-lateran-council",
+     "num": "11",
+     "title": "Fifth Lateran Council (1512 to 1517)",
+     "heading": 733,
+     "start": 735,
+     "end": 819,
+     "section": 20,
+     "words": 9842,
+     "firstWords": "From the bull Apostolici regiminis (session VIII, December 19, 1513):",
+     "titleBlocks": [
+      734
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "b5e975e770990450fb8365d28a0920d569ea81925fd977486228abbd28599030",
+    "source": "data/structured/disciplinary-decrees-of-the-general-councils-ia-disciplinarycouncils.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      61,
+      "chapter"
+     ],
+     [
+      62,
+      "heading"
+     ],
+     [
+      108,
+      "chapter"
+     ],
+     [
+      109,
+      "heading"
+     ],
+     [
+      170,
+      "chapter"
+     ],
+     [
+      171,
+      "heading"
+     ],
+     [
+      232,
+      "chapter"
+     ],
+     [
+      233,
+      "heading"
+     ],
+     [
+      410,
+      "chapter"
+     ],
+     [
+      411,
+      "heading"
+     ],
+     [
+      480,
+      "chapter"
+     ],
+     [
+      481,
+      "heading"
+     ],
+     [
+      558,
+      "chapter"
+     ],
+     [
+      559,
+      "heading"
+     ],
+     [
+      685,
+      "chapter"
+     ],
+     [
+      686,
+      "heading"
+     ],
+     [
+      700,
+      "chapter"
+     ],
+     [
+      701,
+      "heading"
+     ],
+     [
+      733,
+      "chapter"
+     ],
+     [
+      734,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "seven-ecumenical-councils": {
    "partD": {
     "about": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900; public domain). All seven ecumenical councils, from First Nicaea to Second Nicaea, with Percival’s notes and excursuses. The section titles are this site’s own. The Greek in the notes was checked against the page images by an AI model, not proofread by a person.",

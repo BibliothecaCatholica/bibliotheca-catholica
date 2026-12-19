@@ -27,6 +27,12 @@ class CanonFilterTest(unittest.TestCase):
         out = keep(1, lines('CANON 2', 'Text. Be it so.', 'Sunrmary. Not part.', 'History of it.'), 1000)
         self.assertEqual([l['text'] for l in out], ['CANON 2', 'Be it so.'])
 
+    def test_summary_label_with_a_stray_quote_or_bar_still_ends_the_canon(self):
+        cfg = {'regions': [{'leaves': [1, 1], 'begin': r'^(CANON\b|Text\b)', 'end': r'^[^\w]{0,2}(Su\w{1,4}ary\b|Comment\b)'}]}
+        keep = canon_filter(cfg)
+        out = keep(1, lines('CANON 5', 'Text. Be it so.', '\u2018Summary. Next canon gloss.', '| Summary. Another.', 'Gloss.'), 1000)
+        self.assertEqual([l['text'] for l in out], ['CANON 5', 'Text. Be it so.'])
+
     def test_vienne_misread_comment_and_symbol_footnotes(self):
         cfg = {'regions': [{'leaves': [1, 3], 'begin': r'^(CANON\b|Text\b)',
                             'end': r'^(Su\w{1,4}ary\b|Co[mnr]{1,3}ent\b|We have thus far considered)', 'dropNotes': True}]}

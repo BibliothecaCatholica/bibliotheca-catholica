@@ -649,6 +649,8 @@ def part_d_html(w,pd,acts=''):
     return ('<p class="work-facts">'+E(facts_words(pd['words'])+' · '+facts_time(pd['minutes']))+'</p>'+acts+
             '<h2>About this edition</h2><p>'+E(pd['about'])+'</p>')
 LIBRIVOX=json.loads((ROOT/'data/librivox.json').read_text())['work'] if (ROOT/'data/librivox.json').exists() else {}
+# Our own recordings (tools/build_audio.py) replace LibriVox for a work that has one, as audioFor() does in scripts/library.js.
+AUDIO=json.loads((ROOT/'data/audio.json').read_text())['work'] if (ROOT/'data/audio.json').exists() else {}
 def _way(label,body):return '<li class="way"><h3>'+label+'</h3><div class="way-body">'+body+'</div></li>' if body else ''
 def reading_actions(w,PE,pd):
     """Reading actions (owner-approved design, December 6, 2026; docs/DESIGN.md "Editions"): static mirror of work() in
@@ -656,8 +658,8 @@ def reading_actions(w,PE,pd):
     disclosure line, rules 3 and 7) sit in their own open section lower on the page (Micah, December 18, 2026: no "More ways to read" toggle).
     Returns (actions, ways)."""
     e=next((x for x in w['editions'] if x.get('text') and not x.get('retired')),None)
-    recs=LIBRIVOX.get(w['id'],[])
-    listen=('<p>'+' · '.join('<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+'</a>' for i,r in enumerate(recs))+'</p>') if recs else ''
+    recs=AUDIO.get(w['id']) or LIBRIVOX.get(w['id'],[])
+    listen=('<p>'+' · '.join(('<a href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">Listen here · '+E(r['title'].replace('Read by ','read by '))+'</a>' if r.get('own') and e else '<a href="'+E(r['url'])+'" target="_blank" rel="noopener" title="'+E(r['title']+(' · '+r['time'] if r.get('time') else ''))+'">'+('Reading '+str(i+1) if i else 'LibriVox recording')+(' ('+E(r['lang'])+')' if r.get('lang') and r['lang']!='English' else '')+'</a>') for i,r in enumerate(recs))+'</p>') if recs else ''
     dl=[]
     if e and e['id'] in EPUBS:dl.append('<a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB</a>')
     if e and e['id'] in EPUBS and EPUBS[e['id']].get('pdf'):dl.append('<a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF</a>')

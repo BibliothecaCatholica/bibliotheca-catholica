@@ -93,11 +93,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (240 of 13621 lines).",
-  "words": 70566,
-  "unknownWords": 65,
-  "readRate": 0.9991,
-  "flaggedBlocks": 48,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 42 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (240 of 13621 lines).",
+  "words": 84550,
+  "unknownWords": 204,
+  "readRate": 0.9976,
+  "flaggedBlocks": 96,
   "flagged": [
     {
       "block": 108,
@@ -106,82 +106,82 @@
       ]
     },
     {
-      "block": 147,
+      "block": 144,
       "words": [
         "confréres"
       ]
     },
     {
-      "block": 224,
+      "block": 221,
       "words": [
         "essense,"
       ]
     },
     {
-      "block": 229,
+      "block": 226,
       "words": [
         "2Denzinger,"
       ]
     },
     {
-      "block": 231,
+      "block": 228,
       "words": [
         "4Gietl,",
         "Sentenzen"
       ]
     },
     {
-      "block": 232,
+      "block": 229,
       "words": [
         "cerning"
       ]
     },
     {
-      "block": 237,
+      "block": 234,
       "words": [
         "intestable,"
       ]
     },
     {
-      "block": 257,
+      "block": 254,
       "words": [
         "ture,"
       ]
     },
     {
-      "block": 281,
+      "block": 278,
       "words": [
         "maleficii",
         "Mansi,"
       ]
     },
     {
-      "block": 309,
+      "block": 306,
       "words": [
         "procurationes"
       ]
     },
     {
-      "block": 313,
+      "block": 310,
       "words": [
         "causae"
       ]
     },
     {
-      "block": 348,
+      "block": 345,
       "words": [
         "affinitatis"
       ]
     },
     {
-      "block": 363,
+      "block": 360,
       "words": [
         "confréres)",
         "denarii,"
       ]
     },
     {
-      "block": 376,
+      "block": 373,
       "words": [
         "recepturi",
         "messionis",
@@ -192,68 +192,68 @@
       ]
     },
     {
-      "block": 382,
+      "block": 379,
       "words": [
         "dispensationis"
       ]
     },
     {
-      "block": 408,
+      "block": 405,
       "words": [
         "(causae)"
       ]
     },
     {
-      "block": 410,
+      "block": 407,
       "words": [
         "recidente,"
       ]
     },
     {
-      "block": 430,
+      "block": 426,
       "words": [
         "(excommunicatione",
         "(excommunicatione"
       ]
     },
     {
-      "block": 432,
+      "block": 428,
       "words": [
         "delapidated"
       ]
     },
     {
-      "block": 441,
+      "block": 437,
       "words": [
         "trated."
       ]
     },
     {
-      "block": 454,
+      "block": 450,
       "words": [
         "Mansi"
       ]
     },
     {
-      "block": 464,
+      "block": 460,
       "words": [
         "excommuni-"
       ]
     },
     {
-      "block": 480,
+      "block": 475,
       "words": [
         "Kirchenbann,"
       ]
     },
     {
-      "block": 486,
+      "block": 481,
       "words": [
         "vinculum"
       ]
     },
     {
-      "block": 504,
+      "block": 498,
       "words": [
         "causae",
         "interveniente",
@@ -261,151 +261,491 @@
       ]
     },
     {
-      "block": 511,
+      "block": 505,
       "words": [
         "(Jocorum),"
       ]
     },
     {
-      "block": 517,
+      "block": 511,
       "words": [
         "ordinandi,"
       ]
     },
     {
-      "block": 533,
+      "block": 527,
       "words": [
         "advocatione"
       ]
     },
     {
-      "block": 544,
+      "block": 538,
       "words": [
         "cee",
         "renin"
       ]
     },
     {
-      "block": 564,
+      "block": 558,
       "words": [
         "sequest,"
       ]
     },
     {
-      "block": 565,
+      "block": 559,
       "words": [
         "unitatem"
       ]
     },
     {
-      "block": 579,
+      "block": 573,
       "words": [
         "(canonicae"
       ]
     },
     {
-      "block": 607,
+      "block": 601,
       "words": [
         "remissionibus"
       ]
     },
     {
-      "block": 617,
+      "block": 611,
       "words": [
         "Pudence"
       ]
     },
     {
-      "block": 627,
+      "block": 621,
       "words": [
         "praecise"
       ]
     },
     {
-      "block": 629,
+      "block": 623,
       "words": [
         "eleemosynae."
       ]
     },
     {
-      "block": 632,
+      "block": 626,
       "words": [
         "perantiae,"
       ]
     },
     {
-      "block": 637,
+      "block": 631,
       "words": [
         "forane"
       ]
     },
     {
-      "block": 641,
+      "block": 635,
       "words": [
         "prelatorum,"
       ]
     },
     {
-      "block": 643,
-      "words": [
-        "hapters",
-        "sacre"
-      ]
-    },
-    {
-      "block": 650,
+      "block": 644,
       "words": [
         "thority",
         "competenti,"
       ]
     },
     {
-      "block": 654,
+      "block": 648,
       "words": [
         "incon-",
         "Sistent"
       ]
     },
     {
-      "block": 662,
+      "block": 656,
       "words": [
         "accouterments."
       ]
     },
     {
-      "block": 665,
+      "block": 659,
       "words": [
         "claustralis.’*~"
       ]
     },
     {
-      "block": 672,
+      "block": 666,
       "words": [
         "€mptions,"
       ]
     },
     {
-      "block": 676,
+      "block": 670,
       "words": [
         "Mansi,",
         "Mansi,"
       ]
     },
     {
-      "block": 682,
+      "block": 676,
       "words": [
         "erties,"
       ]
     },
     {
-      "block": 691,
+      "block": 685,
       "words": [
         "consures",
         "excomm.,"
       ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "exemptionts"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "archdiaconate,"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "generaliter"
+      ]
+    },
+    {
+      "block": 696,
+      "words": [
+        "concuDinarius,",
+        "concubinarius",
+        "concubinarii",
+        "concubinarius",
+        "concubinarii"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "suffragio)"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "vitandi,",
+        "tolerati.",
+        "evitanda",
+        "scandala,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "termi-"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "evitanda",
+        "scandala",
+        "approbante",
+        "fidelibus),",
+        "annates,",
+        "minuta",
+        "servitia,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "tibiae",
+        "&ressors"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "consuetudinibus."
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "mumble",
+        "abbreviate"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "agreeme",
+        "nt"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "quotidianae,"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "Aposrolici",
+        "regiminis"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "Supernae",
+        "dispositionis"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "(curialitatis"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "eport",
+        "mdjority",
+        "(ocufata"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "ee",
+        "translationibus",
+        "transferuntur,",
+        "plerumque",
+        "gravibus",
+        "elatl",
+        "libertates",
+        "translationis"
+      ],
+      "n": 48
+    },
+    {
+      "block": 723,
+      "words": [
+        "qualitatibus",
+        "resignantium",
+        "Exsecrabilis"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "pracb.",
+        "dignitat.,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "tituli"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "parafrenarii"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "beneficiati,"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "optimorum"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "allegatis"
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "congistory,",
+        "Jatae"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "(mitra",
+        "infamiae)",
+        "conscientiae"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "Concubinarii,",
+        "Aegidii"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "reiterative"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "dissi-",
+        "Albornoz,",
+        "constitutionum,"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "/atae"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "multiplices"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "gratuiti,",
+        "/atae"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Regimini"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "continui",
+        "recreationis"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Manding",
+        "notwith-"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "semiplene",
+        "litigate"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "coloratus,",
+        "tands,"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "av",
+        "eir",
+        "presu",
+        "devastators"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "Provin-",
+        "Cial"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "plerisque,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "sollicitudines"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "praesidio"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "exem-",
+        "Plariness"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "servato,",
+        "excomminication"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Sententiis",
+        "latis."
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "mantellati,",
+        "pizochatae,",
+        "chordellati",
+        "sacerdote"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "(collegialiter",
+        "expresso"
+      ]
     }
   ],
-  "corrections": 13,
+  "corrections": 17,
   "correctionList": [
     {
       "ocr": "shail",
@@ -458,11 +798,281 @@
     {
       "ocr": "Ciem",
       "reading": "Clem"
+    },
+    {
+      "ocr": "throug",
+      "reading": "throng"
+    },
+    {
+      "ocr": "commendaim",
+      "reading": "commendam"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eriforce",
+      "reading": "enforce"
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils.txt",
-  "sha256": "5ef76e4dd8df1ec0b6de63c4497fa75bbdba4c4578abd10407429cc7fccf8b6e",
+  "sha256": "02cb6feb63886b0221fffc5b3fa5aa8b0b0f58e4ff0bab06e999b2db09131d8c",
   "checked": "2026-12-19",
+  "handFixes": [
+    {
+      "leaf": 166,
+      "page": 159,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 173,
+      "page": 166,
+      "ocr": "‘CANON 10",
+      "reading": "CANON 10"
+    },
+    {
+      "leaf": 174,
+      "page": 167,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 179,
+      "page": 172,
+      "ocr": "CANON 2I",
+      "reading": "CANON 21"
+    },
+    {
+      "leaf": 185,
+      "page": 178,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 193,
+      "page": 186,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 195,
+      "page": 188,
+      "ocr": "CANON I5",
+      "reading": "CANON 15"
+    },
+    {
+      "leaf": 199,
+      "page": 192,
+      "ocr": "CANON 2I",
+      "reading": "CANON 21"
+    },
+    {
+      "leaf": 209,
+      "page": 202,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 215,
+      "page": 208,
+      "ocr": "CANON 2I",
+      "reading": "CANON 21"
+    },
+    {
+      "leaf": 221,
+      "page": 214,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 231,
+      "page": 224,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 244,
+      "page": 237,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 259,
+      "page": 252,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 265,
+      "page": 258,
+      "ocr": "CANON I9",
+      "reading": "CANON 19"
+    },
+    {
+      "leaf": 281,
+      "page": 274,
+      "ocr": "CANON 4I",
+      "reading": "CANON 41"
+    },
+    {
+      "leaf": 308,
+      "page": 301,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 310,
+      "page": 303,
+      "ocr": "CANON §",
+      "reading": "CANON 5"
+    },
+    {
+      "leaf": 312,
+      "page": 305,
+      "ocr": "CANON I0",
+      "reading": "CANON 10"
+    },
+    {
+      "leaf": 312,
+      "page": 305,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 324,
+      "page": 317,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 337,
+      "page": 330,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 347,
+      "page": 340,
+      "ocr": "CANON I10",
+      "reading": "CANON 10"
+    },
+    {
+      "leaf": 348,
+      "page": 341,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 351,
+      "page": 344,
+      "ocr": "CANON I5",
+      "reading": "CANON 15"
+    },
+    {
+      "leaf": 362,
+      "page": 355,
+      "ocr": "‘CANON 26",
+      "reading": "CANON 26"
+    },
+    {
+      "leaf": 379,
+      "page": 372,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 402,
+      "page": 395,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 421,
+      "page": 414,
+      "ocr": "CANON I",
+      "reading": "CANON 1"
+    },
+    {
+      "leaf": 423,
+      "page": 416,
+      "ocr": "CANON §",
+      "reading": "CANON 5"
+    },
+    {
+      "leaf": 431,
+      "page": 424,
+      "ocr": "CANON II",
+      "reading": "CANON 11"
+    },
+    {
+      "leaf": 208,
+      "page": 201,
+      "ocr": "been separated from each ot n:",
+      "reading": "been separated from each other, shall do penance commensurate"
+    },
+    {
+      "leaf": 208,
+      "page": 201,
+      "ocr": "er, shall do penance commensurate",
+      "reading": ""
+    },
+    {
+      "leaf": 423,
+      "page": 416,
+      "ocr": "hapters of cathedral and",
+      "reading": ""
+    },
+    {
+      "leaf": 423,
+      "page": 416,
+      "ocr": "ch is annexed a sacre",
+      "reading": ""
+    },
+    {
+      "leaf": 423,
+      "page": 416,
+      "ocr": "his voice in the chapter",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "26 Hardouin, IX, 1 1875; Hefele-Leclercq, VIII, 297-557; Hergenrother, Hand-",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "buch d. allg. Kirchengeschichte, III, 5th ed., 287–93; Auglia, “Studien zur Gesch. d. V",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "Laterankonzils,” in Sitzungsberichte d. k. Akademie d. Wissenschaften, bist. Klasse,",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "len, 140 ( 1899), 152 (1906); Dict. de théol. cath. VIII, 2667-87; Pastor, History of",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "the Popes, VI-VIH; Renaudet, Le concile gallican de Pise-Milan 1510-12, Paris, 1922;",
+      "reading": ""
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "Baudrillart, Quatre cents ans de concordat (Paris, 1 905), Pp. 42-145.",
+      "reading": ""
+    }
+  ],
   "verifiedWords": [
     "Almaricus",
     "Amalricus",
@@ -674,9 +1284,9 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 70566,
-    "unknown": 65,
-    "readRate": 0.9991,
+    "words": 84550,
+    "unknown": 204,
+    "readRate": 0.9976,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -712,9 +1322,9 @@
     },
     "scripts": {
       "latin": {
-        "words": 70566,
-        "unread": 65,
-        "readRate": 0.9991
+        "words": 84550,
+        "unread": 204,
+        "readRate": 0.9976
       }
     },
     "scriptGate": "each",
@@ -722,17 +1332,17 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 70461,
-        "unread": 61,
+        "words": 84427,
+        "unread": 196,
         "readByList": 0,
-        "readRate": 0.9991
+        "readRate": 0.9977
       },
       "la": {
         "name": "Latin",
-        "words": 87,
-        "unread": 3,
-        "readByList": 4,
-        "readRate": 0.9655
+        "words": 105,
+        "unread": 7,
+        "readByList": 6,
+        "readRate": 0.9333
       },
       "fr": {
         "name": "French",
@@ -799,7 +1409,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 42,
     "verifiedWords": 207,
     "foreignWords": {},
     "measured": "2026-12-19"

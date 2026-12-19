@@ -95,11 +95,6 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     lo, hi = S['txt']['bodyStart'], S['txt']['bodyEnd']
     tp = json.loads((ROOT / 'data/text-pages.json').read_text())['works'].get(work)
     GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
-    # An edition whose typeset PDF is already published keeps its contents list flat until the next re-hash: a new EPUB makes its PDF
-    # stale (tools/publish_pdfs.py). Set BC_NEST_PUBLISHED=1 when the PDFs are rebuilt in the same change.
-    pdfs = ROOT / 'data/pdfs.json'
-    if GROUPS and not os.environ.get('BC_NEST_PUBLISHED') and pdfs.exists() and edition in json.loads(pdfs.read_text())['pdfs']:
-        GROUPS = {}
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
     pg = re.search(r'gutenberg\.org/ebooks/(\d+)', e['source'])
 

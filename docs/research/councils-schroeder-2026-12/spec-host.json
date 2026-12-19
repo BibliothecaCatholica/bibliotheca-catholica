@@ -22,103 +22,156 @@
       164,
       183
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       184,
       201
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       202,
       220
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       221,
       242
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       243,
       303
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       304,
       330
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|SECOND SERIES$|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b|There is no doubt that in addition)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       331,
       371
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       372,
       449
      ],
-     "begin": "^(CANON\\b|Text\\b)",
-     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Co[mnr]{1,3}ent\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b|We have thus far considered)",
+     "begin": "^(CANON\\b|THE \\w+ GEN\\w+\\.? COUNCIL \\(|Text\\b)",
+     "end": "^[^\\w]{0,2}(History\\b|Su\\w{1,4}ary\\b|Co[mnr]{1,3}ent\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b|We have thus far considered)",
      "label": "^Text\\W{0,2}\\s*",
-     "dropNotes": true
+     "dropNotes": true,
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
+    },
+    {
+     "leaves": [
+      450,
+      450
+     ],
+     "begin": "^(THE \\w+ GEN\\w+\\.? COUNCIL \\()",
+     "end": "^[^\\w]{0,2}(History\\b)",
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       460,
       462
      ],
-     "from": "^Wishing to remove"
+     "from": "^Wishing to remove",
+     "dropNotes": "^\\W{0,2}\\d{1,3}\\s?[A-Z(“\"]"
+    },
+    {
+     "leaves": [
+      463,
+      463
+     ],
+     "begin": "^(THE \\w+ GEN\\w+\\.? COUNCIL \\()",
+     "end": "^[^\\w]{0,2}(History\\b)",
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       480,
       486
      ],
-     "from": "^Of the following decrees"
+     "from": "^Of the following decrees",
+     "dropNotes": "^\\W{0,2}\\d{1,3}\\s?[A-Z(“\"]"
+    },
+    {
+     "leaves": [
+      487,
+      487
+     ],
+     "begin": "^(THE \\w+ GEN\\w+\\.? COUNCIL \\()",
+     "end": "^[^\\w]{0,2}(History\\b)",
+     "rescue": "^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$"
     },
     {
      "leaves": [
       494,
       516
      ],
-     "from": "^From the bull Apo"
+     "from": "^From the bull Apo",
+     "dropNotes": "^\\W{0,2}\\d{1,3}\\s?[A-Z(“\"]"
     }
-   ]
+   ],
+   "drop": "^(\\d{2,3} DECREES OF THE COUNCILS|[A-Z][A-Z ,]+ COUNCILS? [A-Z ,]*\\d{3}|[A-Z][A-Z ,]+ \\d{3}|[a-z]{1,2}|[\\W_]+( ?\\d)?)$",
+   "cutBelow": {
+    "246": 3674,
+    "324": 3209,
+    "330": 3805,
+    "438": 3449,
+    "460": 3551,
+    "461": 3537,
+    "481": 3165,
+    "482": 2783,
+    "206": 3082,
+    "312": 3665,
+    "358": 3585,
+    "497": 3027
+   }
   },
   "leafRanges": [
    [
@@ -154,15 +207,15 @@
     449
    ],
    [
-    460,
+    450,
     462
    ],
    [
-    480,
+    463,
     486
    ],
    [
-    494,
+    487,
     516
    ]
   ],
@@ -184,6 +237,291 @@
    "uraa": "The imprint names St. Louis and B. Herder's London office and the copyright page says 'Printed in U.S.A.' (Copyright 1937 B. Herder Book Co.), with no earlier London edition indicated: first published in the US at least simultaneously with any London issue, so URAA restoration does not apply (17 USC 104A(h)(6)(D); the Herder reading approved 2026-11-17).",
    "scan": "DisciplinaryCouncils",
    "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
-  }
+  },
+  "handFixes": [
+   {
+    "leaf": 166,
+    "page": 159,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 173,
+    "page": 166,
+    "ocr": "‘CANON 10",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 174,
+    "page": 167,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 179,
+    "page": 172,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 185,
+    "page": 178,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 193,
+    "page": 186,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 195,
+    "page": 188,
+    "ocr": "CANON I5",
+    "reading": "CANON 15",
+    "heading": true
+   },
+   {
+    "leaf": 199,
+    "page": 192,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 209,
+    "page": 202,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 215,
+    "page": 208,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 221,
+    "page": 214,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 231,
+    "page": 224,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 244,
+    "page": 237,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 259,
+    "page": 252,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 265,
+    "page": 258,
+    "ocr": "CANON I9",
+    "reading": "CANON 19",
+    "heading": true
+   },
+   {
+    "leaf": 281,
+    "page": 274,
+    "ocr": "CANON 4I",
+    "reading": "CANON 41",
+    "heading": true
+   },
+   {
+    "leaf": 308,
+    "page": 301,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 310,
+    "page": 303,
+    "ocr": "CANON §",
+    "reading": "CANON 5",
+    "heading": true
+   },
+   {
+    "leaf": 312,
+    "page": 305,
+    "ocr": "CANON I0",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 312,
+    "page": 305,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 324,
+    "page": 317,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 337,
+    "page": 330,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 347,
+    "page": 340,
+    "ocr": "CANON I10",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 348,
+    "page": 341,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 351,
+    "page": 344,
+    "ocr": "CANON I5",
+    "reading": "CANON 15",
+    "heading": true
+   },
+   {
+    "leaf": 362,
+    "page": 355,
+    "ocr": "‘CANON 26",
+    "reading": "CANON 26",
+    "heading": true
+   },
+   {
+    "leaf": 379,
+    "page": 372,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 402,
+    "page": 395,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 421,
+    "page": 414,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "CANON §",
+    "reading": "CANON 5",
+    "heading": true
+   },
+   {
+    "leaf": 431,
+    "page": 424,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 208,
+    "page": 201,
+    "ocr": "been separated from each ot n:",
+    "reading": "been separated from each other, shall do penance commensurate"
+   },
+   {
+    "leaf": 208,
+    "page": 201,
+    "ocr": "er, shall do penance commensurate",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "hapters of cathedral and",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "ch is annexed a sacre",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "his voice in the chapter",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "26 Hardouin, IX, 1 1875; Hefele-Leclercq, VIII, 297-557; Hergenrother, Hand-",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "buch d. allg. Kirchengeschichte, III, 5th ed., 287–93; Auglia, “Studien zur Gesch. d. V",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "Laterankonzils,” in Sitzungsberichte d. k. Akademie d. Wissenschaften, bist. Klasse,",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "len, 140 ( 1899), 152 (1906); Dict. de théol. cath. VIII, 2667-87; Pastor, History of",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "the Popes, VI-VIH; Renaudet, Le concile gallican de Pise-Milan 1510-12, Paris, 1922;",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "Baudrillart, Quatre cents ans de concordat (Paris, 1 905), Pp. 42-145.",
+    "reading": ""
+   }
+  ]
  }
 ]

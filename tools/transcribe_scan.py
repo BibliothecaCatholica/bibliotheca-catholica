@@ -486,7 +486,7 @@ def split_notes(lines, height):
     return lines, []
 
 
-FOOTNOTE = re.compile(r'^(?:\d{1,3}\.?\s+(?:[A-Z(\u201c"]|cf\.?\b|ibid)|[\u00ae\u00b0*]{1,2}[\w?]?\s?[A-Z(\u201c"])')  # "20 That is", "6 Cc. 2", "7C.un.": a number, then the note; or, where the scan prints the number as a superscript the OCR reads as a symbol (Schroeder, Vienne: "\u00ae2 Principalis", "\u00b0\u00b0 Third Lateran", "*? Miller"), one or two of those symbols
+FOOTNOTE = re.compile(r'^(?:\d{1,3}\.?\s+(?:[A-Z(\u201c"]|cf\.?\b|ibid)|[\u00ae\u00b0*]{1,2}[\w?]?\s?[A-Z(\u201c"]|\d{1,3}(?:[A-Z][a-z]|[\u201c"]))')  # "20 That is", "6 Cc. 2", "7C.un.": a number, then the note; or, where the scan prints the number as a superscript the OCR reads as a symbol (Schroeder, Vienne: "\u00ae2 Principalis", "\u00b0\u00b0 Third Lateran", "*? Miller"), one or two of those symbols; or the number run into the note's first word ("12Fortescue", "45Cf.", "19\u201cPresbyteri")
 
 
 def canon_filter(cfg):
@@ -504,12 +504,23 @@ def canon_filter(cfg):
       line is already rescued); they go back in their place before the region decides what to keep;
     - `label` is removed from the start of a kept line (the printer's "Text." tag before a translation);
     - a region may also give `from` (a regex): its first kept line is the first line of the first leaf matching it, so a
-      leaf can begin with history before the decrees do. Lines outside every region are dropped."""
+      leaf can begin with history before the decrees do. Lines outside every region are dropped.
+    Two options for the whole spec (December 19, 2026, Schroeder's eleven councils in one edition):
+    - `drop` (a regex): a line matching it is dropped wherever it stands, before the regions see it (a running head
+      that body() kept because the OCR put a stray mark above it: "432 DECREES OF THE COUNCILS");
+    - `cutBelow` ({leaf: y}): on that leaf, lines at or below y are dropped (a footnote block whose first line the
+      OCR left without its number, or one carried over from the page before, read off the page's line positions)."""
     regions = cfg['regions']
     state = {}
+    drop = re.compile(cfg['drop']) if cfg.get('drop') else None
+    cut_below = {int(k): v for k, v in (cfg.get('cutBelow') or {}).items()}
 
     def keep(leaf, lines, height):
         out = []
+        if drop:
+            lines = [l for l in lines if not drop.search(l['text'].strip())]
+        if leaf in cut_below:
+            lines = [l for l in lines if l['y'] < cut_below[leaf]]
         for k, r in enumerate(regions):
             a, b = r['leaves']
             if not a <= leaf <= b:
@@ -535,7 +546,9 @@ def canon_filter(cfg):
                     out.append(l)
             state[k] = on
             if r.get('dropNotes'):  # footnotes at the foot of the page: from the first line that starts "12 Mansi" to the end
-                cut = next((i for i, l in enumerate(out) if l['y'] > 0.3 * height and FOOTNOTE.match(l['text'])), None)
+                # a region whose own text has numbered paragraphs ("12. Regulars may not") gives its own pattern as the value
+                note = FOOTNOTE if r['dropNotes'] is True else re.compile(r['dropNotes'])
+                cut = next((i for i, l in enumerate(out) if l['y'] > 0.3 * height and note.match(l['text'])), None)
                 out = out[:cut] if cut is not None else out
             break
         return out

@@ -93,7 +93,7 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 235 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 15124 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 239 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 15124 lines).",
   "words": 83304,
   "unknownWords": 120,
   "readRate": 0.9986,
@@ -671,7 +671,7 @@
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils.txt",
-  "sha256": "5c9ebf4c0dd7eb4669d1e5d978f0ddd1f30d7b4039107c3484367706ab068c6f",
+  "sha256": "6a26e559bcce3b5ef15ce41388bd93e66617dc206ad25091af111513df787e3e",
   "checked": "2026-12-19",
   "handFixes": [
     {
@@ -1284,7 +1284,7 @@
       "leaf": 495,
       "page": 488,
       "ocr": "in‘the Lateran Council,”’ that is, with persons of mature ag® goo",
-      "reading": "in the Lateran Council,” that is, with persons of mature age, good"
+      "reading": "in the Lateran Council, that is, with persons of mature age, good"
     },
     {
       "leaf": 485,
@@ -1452,7 +1452,7 @@
       "leaf": 494,
       "page": 487,
       "ocr": "From the bull Aposrolici regiminis (session VHT, December 19,1513):",
-      "reading": "From the bull Apostolici regiminis (session VHT, December 19,1513):"
+      "reading": "From the bull Apostolici regiminis (session VIII, December 19, 1513):"
     },
     {
       "leaf": 495,
@@ -2064,7 +2064,7 @@
       "leaf": 505,
       "page": 498,
       "ocr": "face VIII *! and Si quis suadente of Clement V,* and also all other",
-      "reading": "face VIII *! and Si quis suadente of Clement V, and also all other"
+      "reading": "face VIII and Si quis suadente of Clement V, and also all other"
     },
     {
       "leaf": 506,
@@ -2083,6 +2083,30 @@
       "page": 503,
       "ocr": "Vienne,** decreeing for the protection of the honor of the episcopal",
       "reading": "Vienne, decreeing for the protection of the honor of the episcopal"
+    },
+    {
+      "leaf": 480,
+      "page": 473,
+      "ocr": "_Every cleric, whatever may be his status, condition, order, or dig-",
+      "reading": "Every cleric, whatever may be his status, condition, order, or dig-"
+    },
+    {
+      "leaf": 484,
+      "page": 477,
+      "ocr": "_ With regard to those who say the divine office privately, that",
+      "reading": "With regard to those who say the divine office privately, that"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": ".. Since from the indiscreet and arbitrary imposition of interdicts",
+      "reading": "Since from the indiscreet and arbitrary imposition of interdicts"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "“ He who appeals frivolously or unjustly before the final decision",
+      "reading": "He who appeals frivolously or unjustly before the final decision"
     }
   ],
   "verifiedWords": [
@@ -2425,7 +2449,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 235,
+    "handFixes": 239,
     "verifiedWords": 207,
     "foreignWords": {},
     "measured": "2026-12-19"

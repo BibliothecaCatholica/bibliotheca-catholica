@@ -93,8 +93,8 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 239 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 15124 lines).",
-  "words": 83304,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 247 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 15124 lines).",
+  "words": 83311,
   "unknownWords": 120,
   "readRate": 0.9986,
   "flaggedBlocks": 79,
@@ -671,7 +671,7 @@
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils.txt",
-  "sha256": "6a26e559bcce3b5ef15ce41388bd93e66617dc206ad25091af111513df787e3e",
+  "sha256": "b5e975e770990450fb8365d28a0920d569ea81925fd977486228abbd28599030",
   "checked": "2026-12-19",
   "handFixes": [
     {
@@ -1206,7 +1206,7 @@
       "leaf": 482,
       "page": 475,
       "ocr": "‘18 rendered shall, in addition to the expenses of the trial, be con-",
-      "reading": "18 rendered shall, in addition to the expenses of the trial, be con-"
+      "reading": "is rendered shall, in addition to the expenses of the trial, be con-"
     },
     {
       "leaf": 496,
@@ -2107,6 +2107,54 @@
       "page": 475,
       "ocr": "“ He who appeals frivolously or unjustly before the final decision",
       "reading": "He who appeals frivolously or unjustly before the final decision"
+    },
+    {
+      "leaf": 249,
+      "page": 242,
+      "ocr": "avoided by all until they have made suitable satisfaction; but if they 2",
+      "reading": "avoided by all until they have made suitable satisfaction; but if they"
+    },
+    {
+      "leaf": 461,
+      "page": 454,
+      "ocr": "Church should require it, and then with the advice and consent 0",
+      "reading": "Church should require it, and then with the advice and consent of"
+    },
+    {
+      "leaf": 484,
+      "page": 477,
+      "ocr": "18, Outside the choir, this holy council admonishes all who are con-",
+      "reading": "is, outside the choir, this holy council admonishes all who are con-"
+    },
+    {
+      "leaf": 495,
+      "page": 488,
+      "ocr": "may find a means wherewith to cleanse and heal the infected roots 0",
+      "reading": "may find a means wherewith to cleanse and heal the infected roots of"
+    },
+    {
+      "leaf": 507,
+      "page": 500,
+      "ocr": "by anyone exempt becomes known to them, let them proceed 10",
+      "reading": "by anyone exempt becomes known to them, let them proceed to"
+    },
+    {
+      "leaf": 511,
+      "page": 504,
+      "ocr": "cur the sentence of excommunication, and, should they continue 1",
+      "reading": "cur the sentence of excommunication, and, should they continue in"
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "5. Those who act in contravention of the above provisions, 1",
+      "reading": "5. Those who act in contravention of the above provisions, in"
+    },
+    {
+      "leaf": 427,
+      "page": 420,
+      "ocr": "themselves by privileges obtained from kings and princes, which 1s",
+      "reading": "themselves by privileges obtained from kings and princes, which is"
     }
   ],
   "verifiedWords": [
@@ -2320,7 +2368,7 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 83304,
+    "words": 83311,
     "unknown": 120,
     "readRate": 0.9986,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -2362,7 +2410,7 @@
     },
     "scripts": {
       "latin": {
-        "words": 83304,
+        "words": 83311,
         "unread": 120,
         "readRate": 0.9986
       }
@@ -2372,7 +2420,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 83223,
+        "words": 83230,
         "unread": 118,
         "readByList": 0,
         "readRate": 0.9986
@@ -2449,7 +2497,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 239,
+    "handFixes": 247,
     "verifiedWords": 207,
     "foreignWords": {},
     "measured": "2026-12-19"

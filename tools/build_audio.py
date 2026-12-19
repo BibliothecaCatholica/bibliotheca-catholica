@@ -50,6 +50,17 @@ def speakable(block):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def roman_to_int(num):
+    """'IV' -> 4 so Kokoro says "Chapter four", not letters; anything that is not a roman numeral is returned unchanged."""
+    vals = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
+    if not num or any(c not in vals for c in num):
+        return num
+    total = 0
+    for c, nxt in zip(num, num[1:] + ' '):
+        total += -vals[c] if nxt in vals and vals[nxt] > vals[c] else vals[c]
+    return str(total)
+
+
 def sections(work_id, edition, blocks, text_pages):
     """[(title, [block, ...])]: chapter pages when the edition has a map, else parts of about PART_WORDS words."""
     tp = (text_pages.get('works') or {}).get(work_id)
@@ -57,7 +68,7 @@ def sections(work_id, edition, blocks, text_pages):
         out = []
         for it in tp['items']:
             body = blocks[it['start']:it['end'] + 1]
-            lead = (tp.get('noun', 'Chapter') + ' ' + it['num'] + '. ' if tp.get('kind') == 'ch' and it.get('num') else '') + it['title']
+            lead = (tp.get('noun', 'Chapter') + ' ' + roman_to_int(it['num']) + '. ' if tp.get('kind') == 'ch' and it.get('num') else '') + it['title']
             out.append((it['title'], [lead + '.'] + body))
         return out
     out, cur, n = [], [], 0
@@ -148,6 +159,8 @@ def main(argv=None):
     ap.add_argument('--speaker')
     ap.add_argument('--limit', type=int, help='only the first N sections (to listen before running a whole book)')
     ap.add_argument('--out', default=os.path.join(tempfile.gettempdir(), 'bc-audio-build'))
+    ap.add_argument('--resume', action='store_true', help='keep chapters whose MP3 already exists in --out (a stopped run continues)')
+    ap.add_argument('--from-dir', action='store_true', help='make no audio: take the NN.mp3 files already in --out/<work>, upload them, and record (for MP3s rendered on another machine)')
     ap.add_argument('--upload', action='store_true', help='PUT each MP3 to R2 (needs CLOUDFLARE_API_TOKEN)')
     ap.add_argument('--record', action='store_true', help='write the playlist and data/audio.json and .js')
     a = ap.parse_args(argv)
@@ -164,7 +177,7 @@ def main(argv=None):
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
     secs = sections(a.work, ed, blocks, text_pages)[:a.limit]
     name = VOICES.get(a.voice, (a.voice, ''))[0]
-    engine = Kokoro(a.voice) if a.backend == 'kokoro' else Piper(a.model, a.speaker)
+    engine = None
     out = Path(a.out) / a.work
     out.mkdir(parents=True, exist_ok=True)
     client = None
@@ -176,9 +189,14 @@ def main(argv=None):
     for i, (title, body) in enumerate(secs, 1):
         paras = [t for t in (speakable(b) for b in body) if t]
         wav, mp3 = out / ('%02d.wav' % i), out / ('%02d.mp3' % i)
-        engine.wav(paras, wav)
-        encode(wav, mp3)
-        wav.unlink()
+        if a.from_dir and not mp3.exists():
+            sys.exit('--from-dir: missing ' + str(mp3))
+        if not (a.from_dir or (a.resume and mp3.exists())):
+            if engine is None:
+                engine = Kokoro(a.voice) if a.backend == 'kokoro' else Piper(a.model, a.speaker)
+            engine.wav(paras, wav)
+            encode(wav, mp3)
+            wav.unlink()
         secs_n = seconds(mp3)
         total += secs_n
         data = mp3.read_bytes()

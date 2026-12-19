@@ -9946,8 +9946,24 @@
       "date": "1929",
       "editions": [
         {
+          "id": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & company, 1930), corrected (second reading)",
+          "source": "https://archive.org/details/thingwhyiamcatho00ches_0",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-19",
+          "note": "First published 1929. Transcribed by Bibliotheca Catholica from the scan of the 1930 printing: running heads and page numbers removed, words rejoined across line breaks, 22 OCR confusions repaired, and 86 paragraphs that keep a word the OCR could not read (99.81% of words read). Not a manual proofread. Corrected edition (November 17, 2026): replaces ia-thingwhyiamcatho00ches-0. Two footnotes were left in the running text, one in mid-sentence. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thingwhyiamcatho00ches-0-r2, which is kept as a retired edition. Still not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Thing: Why I Am a Catholic",
+          "text": "data/texts/ia-thingwhyiamcatho00ches-0-r2-ocr2.txt",
+          "sha256": "769ebab72ccf5af0086e90bcd68a7443fc0ca1190f2d314d042b649c87691523",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & company, 1930) and corrected"
+        },
+        {
           "id": "ia-thingwhyiamcatho00ches-0-r2",
-          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & company, 1930), corrected",
+          "label": "Transcription of the Internet Archive scan (New York : Dodd, Mead & company, 1930), corrected (retired; replaced by the second reading)",
           "source": "https://archive.org/details/thingwhyiamcatho00ches_0",
           "language": "English",
           "contributors": [],
@@ -9959,7 +9975,11 @@
           "sourceTitle": "The Thing: Why I Am a Catholic",
           "text": "data/texts/ia-thingwhyiamcatho00ches-0-r2.txt",
           "sha256": "bd4ef1a3e2d61965559c18012b43cbd18908147a3fc379048900b646b3718140",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York : Dodd, Mead & company, 1930) and corrected"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-thingwhyiamcatho00ches-0",
@@ -9977,7 +9997,7 @@
           "sha256": "401a4cf96698c4af0f80d6609b9f4092eb97e7c4dc89f8935cea72536481531c",
           "retired": {
             "date": "2026-11-17",
-            "replacedBy": "ia-thingwhyiamcatho00ches-0-r2",
+            "replacedBy": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
             "reason": "Two footnotes were left in the running text, one in mid-sentence. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -9996,8 +10016,24 @@
       "date": "1930",
       "editions": [
         {
+          "id": "ia-resurrectionofro0000gilb-r2-ocr2",
+          "label": "Transcription of the Internet Archive scan (Dodd, Mead & Company, 1930), corrected (second reading)",
+          "source": "https://archive.org/details/resurrectionofro0000gilb",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-19",
+          "note": "First published 1930. Transcribed by Bibliotheca Catholica from the scan of the 1930 printing: running heads and page numbers removed, words rejoined across line breaks, 56 OCR confusions repaired, and 111 paragraphs that keep a word the OCR could not read (99.73% of words read). Not a manual proofread. Corrected edition (November 17, 2026): replaces ia-resurrectionofro0000gilb. Three footnotes were left in the running text. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-resurrectionofro0000gilb-r2, which is kept as a retired edition. Still not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Resurrection of Rome",
+          "text": "data/texts/ia-resurrectionofro0000gilb-r2-ocr2.txt",
+          "sha256": "c8eb1aab2f7d75eceae7d526a56228909c415cf22db8dedca92150cdbd89f490",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Dodd, Mead & Company, 1930) and corrected"
+        },
+        {
           "id": "ia-resurrectionofro0000gilb-r2",
-          "label": "Transcription of the Internet Archive scan (Dodd, Mead & Company, 1930), corrected",
+          "label": "Transcription of the Internet Archive scan (Dodd, Mead & Company, 1930), corrected (retired; replaced by the second reading)",
           "source": "https://archive.org/details/resurrectionofro0000gilb",
           "language": "English",
           "contributors": [],
@@ -10009,7 +10045,11 @@
           "sourceTitle": "The Resurrection of Rome",
           "text": "data/texts/ia-resurrectionofro0000gilb-r2.txt",
           "sha256": "d2956db7d4942707b2052f160e1cec79c16379cf5ce475221596f926649e362f",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Dodd, Mead & Company, 1930) and corrected"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-resurrectionofro0000gilb-r2-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-resurrectionofro0000gilb",
@@ -10027,7 +10067,7 @@
           "sha256": "0f184b98efaf75273fe2e9a6f0b97104bfa09dc18636d9d49034046c7e3e3021",
           "retired": {
             "date": "2026-11-17",
-            "replacedBy": "ia-resurrectionofro0000gilb-r2",
+            "replacedBy": "ia-resurrectionofro0000gilb-r2-ocr2",
             "reason": "Three footnotes were left in the running text. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -10595,8 +10635,25 @@
       "date": "1931",
       "editions": [
         {
+          "id": "ia-prayer00moor-ocr2",
+          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1931) (second reading)",
+          "source": "https://archive.org/details/prayer00moor",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rightsBasis": "pd-nonrenewal",
+          "rightsEvidence": "First published in St. Louis by B. Herder Book Co., 1931. No renewal was found in the Stanford Copyright Renewal Database or in NYPL's renewal data (checked 2026-11-16); HathiTrust rights code pdus. Imprint names St. Louis and B. Herder's London office (33 Queen Square); the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). Proposed reading, approved only with PR #53.",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1931. Transcribed by Bibliotheca Catholica from the scan: running heads and page numbers removed, footnotes placed after their paragraphs, 5 OCR confusions repaired, and 103 paragraphs that keep a word the OCR could not read (99.7% of words read). Not a manual proofread. Public domain in the USA because its copyright was not renewed. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-prayer00moor, which is kept as a retired edition. Still not a manual proofread.",
+          "sourceTitle": "Prayer",
+          "text": "data/texts/ia-prayer00moor-ocr2.txt",
+          "sha256": "d702ada69c01e38d79f260979e346e8c695f288e430d15ba66b6cba5c0d73fa9",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (St. Louis: B. Herder Book Co., 1931)"
+        },
+        {
           "id": "ia-prayer00moor",
-          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1931)",
+          "label": "Transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1931) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/prayer00moor",
           "language": "English",
           "contributors": [],
@@ -10609,7 +10666,11 @@
           "sourceTitle": "Prayer",
           "text": "data/texts/ia-prayer00moor.txt",
           "sha256": "eeb7f15216bc2d73d880fb29c25552cb5597f7c65de074805c45962e91bcbb9a",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (St. Louis: B. Herder Book Co., 1931)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-prayer00moor-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-11-17"
@@ -11085,8 +11146,25 @@
       "date": "1933",
       "editions": [
         {
+          "id": "ia-rightswrongsinin00haas-ocr2",
+          "label": "Transcription of the Internet Archive scan (New York: The Paulist Press, 1933) (second reading)",
+          "source": "https://archive.org/details/rightswrongsinin00haas",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rightsBasis": "pd-nonrenewal",
+          "rightsEvidence": "First published in New York by The Paulist Press, 1933. No renewal was found in the Stanford Copyright Renewal Database or in NYPL's renewal data (checked 2026-11-16); HathiTrust rights code pd. US imprint (New York: The Paulist Press) and US copyright page; no earlier or simultaneous edition abroad was found, so URAA restoration does not apply.",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1933. Transcribed by Bibliotheca Catholica from the scan: running heads and page numbers removed, footnotes placed after their paragraphs, 40 misreadings corrected by hand against the scan's page images, and 30 paragraphs that keep a word the OCR could not read (99.6% of words read). Not a manual proofread. Public domain in the USA because its copyright was not renewed. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-rightswrongsinin00haas, which is kept as a retired edition. Still not a manual proofread.",
+          "sourceTitle": "Rights and Wrongs in Industry",
+          "text": "data/texts/ia-rightswrongsinin00haas-ocr2.txt",
+          "sha256": "7df9ebc06fe7f9de6f7a8d4a701201b235658ceeb1de42ab594d1cb75d975710",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: The Paulist Press, 1933)"
+        },
+        {
           "id": "ia-rightswrongsinin00haas",
-          "label": "Transcription of the Internet Archive scan (New York: The Paulist Press, 1933)",
+          "label": "Transcription of the Internet Archive scan (New York: The Paulist Press, 1933) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/rightswrongsinin00haas",
           "language": "English",
           "contributors": [],
@@ -11099,7 +11177,11 @@
           "sourceTitle": "Rights and Wrongs in Industry",
           "text": "data/texts/ia-rightswrongsinin00haas.txt",
           "sha256": "b3e51f6e31ba3e73eb6ae6984ceae62347c947918a23710419d7754715a544e9",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: The Paulist Press, 1933)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-rightswrongsinin00haas-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-11-17"
@@ -11159,8 +11241,24 @@
       "date": "1609",
       "editions": [
         {
+          "id": "ia-introductiontodefran-ocr2",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading)",
+          "source": "https://archive.org/details/introductiontodefran",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
+          "text": "data/texts/ia-introductiontodefran-ocr2.txt",
+          "sha256": "940bd737be6745b9b53a850677dda9f53fe29f3affb987454b38c3da9db477fb",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900)"
+        },
+        {
           "id": "ia-introductiontodefran",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900)",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/introductiontodefran",
           "language": "English",
           "contributors": [],
@@ -11172,7 +11270,11 @@
           "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
           "text": "data/texts/ia-introductiontodefran.txt",
           "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-introductiontodefran-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -11416,8 +11518,33 @@
       "date": "1583",
       "editions": [
         {
+          "id": "ia-thewayofperfecti00tereuoft-ocr2",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading)",
+          "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "The Benedictines of Stanbrook"
+            },
+            {
+              "role": "reviser and annotator",
+              "name": "Zimmerman, Benedict (Prior), O.C.D."
+            }
+          ],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The way of perfection",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2.txt",
+          "sha256": "d6026e7a8b007ce5568d14c10ae9652dfb6910d762a6d37ccde761354ed9d100",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition)"
+        },
+        {
           "id": "ia-thewayofperfecti00tereuoft",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition)",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/thewayofperfecti00tereuoft",
           "language": "English",
           "contributors": [
@@ -11438,7 +11565,11 @@
           "sourceTitle": "The way of perfection",
           "text": "data/texts/ia-thewayofperfecti00tereuoft.txt",
           "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -11571,8 +11702,29 @@
       "date": "390",
       "editions": [
         {
+          "id": "ia-OnThePriesthood-ocr2",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading)",
+          "source": "https://archive.org/details/OnThePriesthood",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Cowper, B. Harris (Benjamin Harris)"
+            }
+          ],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; the read gate is a floor and not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
+          "text": "data/texts/ia-OnThePriesthood-ocr2.txt",
+          "sha256": "87a0532e39ecd4f455b8d4d419911f606a446ae954961b68c6069ae515d3d2de",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)"
+        },
+        {
           "id": "ia-OnThePriesthood",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/OnThePriesthood",
           "language": "English",
           "contributors": [
@@ -11589,7 +11741,11 @@
           "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
           "text": "data/texts/ia-OnThePriesthood.txt",
           "sha256": "c0dd54fe09a9d99b3793331ccd82820045c0c4e5ce494440634e450b454aa86a",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-OnThePriesthood-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

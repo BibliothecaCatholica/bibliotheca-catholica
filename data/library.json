@@ -11845,8 +11845,29 @@
       "date": "1616",
       "editions": [
         {
+          "id": "ia-oftheloveofgod-nb-ocr2",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading)",
+          "source": "https://archive.org/details/OfTheLoveOfGod",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lear, H. L. Sidney"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-19",
+          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Of the Love of God",
+          "text": "data/texts/ia-oftheloveofgod-nb-ocr2.txt",
+          "sha256": "6fad66856e75031b3b7f4c10f73c7a46eeaf66b249d5f5fb5a2d6f7bd1cbc499",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888)"
+        },
+        {
           "id": "ia-oftheloveofgod-nb",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888)",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/OfTheLoveOfGod",
           "language": "English",
           "contributors": [
@@ -11863,7 +11884,11 @@
           "sourceTitle": "Of the Love of God",
           "text": "data/texts/ia-oftheloveofgod-nb.txt",
           "sha256": "c42c4ddd1f549e974ee2809922eba58c15c5d2c60890f382de2d4ddecf7b6190",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-oftheloveofgod-nb-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"
@@ -11944,8 +11969,24 @@
       "date": "1589",
       "editions": [
         {
+          "id": "ia-thespiritualcombat-nb-ocr2",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875) (second reading)",
+          "source": "https://archive.org/details/TheSpiritualCombat",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-19",
+          "note": "First published 1875 (the scanned printing is of 1875). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 175 OCR confusions repaired, and 92 paragraphs that keep a word the OCR could not read (99.81% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-thespiritualcombat-nb, which is kept as a retired edition. Still not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Spiritual Combat",
+          "text": "data/texts/ia-thespiritualcombat-nb-ocr2.txt",
+          "sha256": "49a0ec1098bde5267f7abef41a4ac146f1d80bee73315d0ff359bdb2303803a4",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1875)"
+        },
+        {
           "id": "ia-thespiritualcombat-nb",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875)",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1875) (retired; replaced by the second reading)",
           "source": "https://archive.org/details/TheSpiritualCombat",
           "language": "English",
           "contributors": [],
@@ -11957,7 +11998,11 @@
           "sourceTitle": "The Spiritual Combat",
           "text": "data/texts/ia-thespiritualcombat-nb.txt",
           "sha256": "2a466bebec83f7f44be88e6cfa35ec81a7d999b03177eb2d3923167678c6c784",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1875)"
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ia-thespiritualcombat-nb-ocr2",
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"

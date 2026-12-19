@@ -22,8 +22,10 @@ class CorrectedEditions(unittest.TestCase):
             self.assertFalse(w['editions'][0].get('retired'))
             self.assertIn('retired', e['label'])
             for field, text in (('note', new['note']), ('text', (ROOT / new['text']).read_text(encoding='utf-8')[:3000])):
-                # a correction says so; our own edition of an imported text (December 14, 2026) says that instead
-                self.assertTrue('Corrected edition' in text or 'Bibliotheca Catholica edition' in text, (new['id'], field))
+                # a correction says so; our own edition of an imported text (December 14, 2026) says that instead; a second
+                # reading of our own scan transcription (December 19, 2026) keeps the transcription's own header in its file
+                self.assertTrue('Corrected edition' in text or 'Bibliotheca Catholica edition' in text
+                                or (field == 'text' and 'Transcribed for Bibliotheca Catholica' in text), (new['id'], field))
 
     def test_retired_editions_are_left_out_of_the_public_count(self):
         sys.path.insert(0, str(ROOT / 'tools'))

@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
-from transcribe_scan import canon_filter  # noqa: E402
+from transcribe_scan import canon_filter, leaf_at, leaf_pos  # noqa: E402
 
 
 def lines(*texts, y0=100):
@@ -58,6 +58,18 @@ class CanonFilterTest(unittest.TestCase):
         self.assertEqual([l['text'] for l in out], ['Wishing to remove', 'we revoke'])
         self.assertEqual([l['text'] for l in keep(6, lines('more decree'), 1000)], ['more decree'])
         self.assertEqual(keep(7, lines('outside'), 1000), [])
+
+
+    def test_leaf_numbers_follow_leaf_ranges_with_gaps(self):
+        # Schroeder's hosting spec: leaves 450 to 459 and others lie between runs, so the page after leaf 449 is leaf 460.
+        e = {'edition': 'x', 'firstLeaf': 164, 'lastLeaf': 516, 'leafRanges': [[164, 449], [460, 462], [480, 486], [494, 516]]}
+        self.assertEqual([leaf_at(e, k) for k in (0, 285, 286, 288, 289, 295, 296, 318)], [164, 449, 460, 462, 480, 486, 494, 516])
+        for leaf in (164, 449, 460, 486, 494, 516):
+            self.assertEqual(leaf_at(e, leaf_pos(e, leaf)), leaf)
+        one = {'edition': 'y', 'firstLeaf': 10, 'lastLeaf': 20}
+        self.assertEqual(leaf_at(one, 3), 13)
+        with self.assertRaises(AssertionError):
+            leaf_at(e, 319)
 
 
 if __name__ == '__main__':

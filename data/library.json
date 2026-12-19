@@ -3129,6 +3129,54 @@
       ]
     },
     {
+      "id": "disciplinary-decrees-of-the-general-councils",
+      "title": "Disciplinary Decrees of the General Councils",
+      "author": "H. J. Schroeder",
+      "category": "Magisterium",
+      "tradition": "Catholic",
+      "description": "H. J. Schroeder's 1937 English translation of the disciplinary canons and decrees of the eighth to the eighteenth general councils, from the Fourth Council of Constantinople (869 to 870) to the Fifth Lateran Council (1512 to 1517); this edition holds the canons and decrees only.",
+      "reviewStatus": "source-checked",
+      "date": "1937",
+      "contents": [
+        "The Fourth Council of Constantinople (869 to 870)",
+        "The First Lateran Council (1123)",
+        "The Second Lateran Council (1139)",
+        "The Third Lateran Council (1179)",
+        "The Fourth Lateran Council (1215)",
+        "The First Council of Lyons (1245)",
+        "The Second Council of Lyons (1274)",
+        "The Council of Vienne (1311 to 1312)",
+        "The Council of Constance (1414 to 1418)",
+        "The Council of Basel (1431 to 1449)",
+        "The Fifth Lateran Council (1512 to 1517)"
+      ],
+      "added": "2026-12-19",
+      "editions": [
+        {
+          "id": "ia-disciplinarycouncils",
+          "label": "Schroeder's translation of the canons and decrees, transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1937)",
+          "source": "https://archive.org/details/DisciplinaryCouncils",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Schroeder, H. J."
+            }
+          ],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1937 as Disciplinary Decrees of the General Councils: Text, Translation, and Commentary, by H. J. Schroeder, O.P. This edition holds Schroeder's English translation of the canons and decrees of the eighth to the eighteenth general councils, each under its printed title. His histories of the councils, summaries, commentary, footnotes, and bibliographies are left out, and so is the Latin and Greek text printed at the back of the volume; see the scan. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 13 OCR confusions repaired, 277 lines corrected against the page images (council names, canon and decree numerals, damaged page edges, and footnote marks removed) from readings a local vision model proposed, 171 names and words checked against the images, and 78 paragraphs that keep a word the OCR could not read (99.86% of words read). A second OCR (Tesseract) supplied lines where it read more words. Not a manual proofread. Public domain in the USA because its copyright was not renewed.",
+          "rightsBasis": "pd-nonrenewal",
+          "rightsEvidence": "First published in St. Louis by B. Herder Book Co., 1937 (copyright page: Copyright 1937 B. Herder Book Co.; Printed in U.S.A.). No renewal was found in the Stanford Copyright Renewal Database (checked 2026-12-19) or in NYPL's renewal data for 1963 to 1966 (checked 2026-11-19). Imprint names St. Louis and B. Herder's London office; the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). The searches are recorded in data/sources/ia-disciplinarycouncils.json.",
+          "sourceTitle": "Disciplinary Decrees of the General Councils",
+          "text": "data/texts/ia-disciplinarycouncils.txt",
+          "sha256": "7c2930e57bfc6463e42df90a679059182b9f884246fb13910d244dd60b0ee84a",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder Book Co., 1937)"
+        }
+      ]
+    },
+    {
       "id": "catholic-encyclopedia-advent",
       "title": "Advent (The Catholic Encyclopedia, 1907)",
       "author": "Francis Mershman",

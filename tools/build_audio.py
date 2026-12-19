@@ -9,7 +9,7 @@ and the hosted text with an open-weight voice, encodes a 64 kbps mono MP3, and w
 data/librivox/<id>.json (`data/audio/<id>.json`). `--record` adds the recording to `data/audio.json` and `data/audio.js`
 (window.BC_AUDIO), which the Listen dock reads before LibriVox. Works with our own audio no longer show LibriVox links.
 
-Voices: Kokoro (Apache-2.0; the owner is choosing four narrators, December 18 to 19, 2026: Fable, Daniel, Isabella, and one more woman), run on the
+Voices: Kokoro (Apache-2.0; narrators chosen December 18 to 19, 2026: Fable, Daniel, Isabella, and Bella), run on the
 home PC GPU; `--backend piper --model VOICE.onnx` is the CPU fallback used for tests. Every recording is labelled as a
 synthetic voice. MP3s go to R2 under a content-hashed key (audio/<work>-<edition>.<voice>.<NN>.<sha12>.mp3, immutable).
 """
@@ -30,6 +30,7 @@ FILES = 'https://files.bibliothecacatholica.com/'
 VOICES = {  # voice id -> (name shown, Kokoro language code): every British Kokoro voice, so the narrators can change
     'bm_fable': ('Fable', 'b'), 'bm_daniel': ('Daniel', 'b'), 'bm_george': ('George', 'b'), 'bm_lewis': ('Lewis', 'b'),
     'bf_isabella': ('Isabella', 'b'), 'bf_emma': ('Emma', 'b'), 'bf_alice': ('Alice', 'b'), 'bf_lily': ('Lily', 'b'),
+    'af_bella': ('Bella', 'a'),  # American; the fourth narrator
 }
 PART_WORDS = 5000
 CACHE = 'public, max-age=31536000, immutable'

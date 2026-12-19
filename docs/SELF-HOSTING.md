@@ -44,7 +44,7 @@ MP3 (about 64 kbps mono, speech) for broad support, with Opus as a smaller optio
 Reuse the existing Listen dock, pointed at our playlist JSON instead of `data/librivox/`. Add speed control, resume position (already stored in localStorage), and a Listen button on each chapter page. Keep `listen_open`, `listen_play`, and `listen_complete` analytics, with `listen_source` set to `site`.
 
 ### Decisions (owner, December 18, 2026)
-Four narrators, all Kokoro (Apache-2.0, no credit needed): men `bm_fable` (Fable) and `bm_daniel` (Daniel), and women `bf_isabella` (Isabella) plus a fourth still being chosen (candidates `bf_emma`, `bf_alice`, `bf_lily`). George was liked and is available. Jenny (Piper) was tried and set aside. Which voice reads which book is not decided yet; the tool takes `--voice` and a work can later carry both recordings.
+Four narrators, all Kokoro (Apache-2.0, no credit needed): men `bm_fable` (Fable) and `bm_daniel` (Daniel), women `bf_isabella` (Isabella, British) and `af_bella` (Bella, American, chosen over Lily). George, Lily, and the other Kokoro voices stay available. Jenny (Piper) and the other projects tried (MeloTTS, Parler, Chatterbox) were set aside.
 
 ### What is built
 `tools/build_audio.py` makes one MP3 per chapter page (or parts of about 5,000 words where no chapter map exists), uploads them to R2 under immutable content-hashed keys, and records the playlist in `data/audio/<id>.json` plus `data/audio.json` and `data/audio.js`. The Listen dock and the work page read our recordings first, and a work that has one no longer shows LibriVox. Run it on the home PC GPU: `python3 tools/build_audio.py --work orthodoxy --voice bm_george --upload --record`. Use `--limit 1` first to listen to one chapter.

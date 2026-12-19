@@ -20,7 +20,7 @@ Fidelity:
 
   python3 tools/build_epub.py [--out DIR]
 """
-import argparse, hashlib, html, io, json, re, sys, zipfile
+import argparse, os, hashlib, html, io, json, re, sys, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -94,10 +94,17 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     B = ST.txt_blocks(e['text'])
     lo, hi = S['txt']['bodyStart'], S['txt']['bodyEnd']
     tp = json.loads((ROOT / 'data/text-pages.json').read_text())['works'].get(work)
+    GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
+    # An edition whose typeset PDF is already published keeps its contents list flat until the next re-hash: a new EPUB makes its PDF
+    # stale (tools/publish_pdfs.py). Set BC_NEST_PUBLISHED=1 when the PDFs are rebuilt in the same change.
+    pdfs = ROOT / 'data/pdfs.json'
+    if GROUPS and not os.environ.get('BC_NEST_PUBLISHED') and pdfs.exists() and edition in json.loads(pdfs.read_text())['pdfs']:
+        GROUPS = {}
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
     pg = re.search(r'gutenberg\.org/ebooks/(\d+)', e['source'])
 
     docs = []  # (id, file, title, xhtml, blocks it carries)
+    group_of = {}  # file -> the book, part or volume that file opens (contents list nests the chapters under it)
     # The edition cover (design C; tools/covers.py), first in the book.
     cover = (ROOT / 'assets/covers' / (edition + '-epub.jpg')).read_bytes()  # JPEG: a core EPUB media type, unlike WebP
     docs.append(('cover', 'cover.xhtml', 'Cover', xhtml('Cover', '<section epub:type="cover" class="cover"><img src="cover.jpg" alt="Cover of '
@@ -113,6 +120,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
                 + ''.join(to_xml(reading_block(e, B[i], i)) for i in ids) + '</section>')
         docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
+        if c['heading'] in GROUPS: group_of[docs[-1][1]] = GROUPS[c['heading']]
     back = list(range(S['chapters'][-1]['end'] + 1, hi + 1))
     if back:  # what follows the last chapter (Story of a Soul: the epilogue, counsels, letters, prayers, and poems)
         docs.append(('back', 'back.xhtml', 'After the last chapter', xhtml(w['title'], '<section epub:type="backmatter">'
@@ -152,8 +160,14 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
             got = [norm(''.join(p.itertext())) for p in root.iter('{http://www.w3.org/1999/xhtml}p')]
             assert got == [norm(B[i]) for i in ids], 'text differs in ' + fn
 
-    nav = ('<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>'
-           + ''.join('<li><a href="%s">%s</a></li>' % (fn, E(t)) for did, fn, t, doc, ids in docs) + '</ol></nav>')
+    items, open_group = [], False
+    for did, fn, t, doc, ids in docs:
+        if fn in group_of:
+            items.append(('</ol></li>' if open_group else '') + '<li><span>%s</span><ol>' % E(group_of[fn])); open_group = True
+        elif open_group and did in ('back', 'notice', 'colophon'):
+            items.append('</ol></li>'); open_group = False
+        items.append('<li><a href="%s">%s</a></li>' % (fn, E(t)))
+    nav = '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + ''.join(items) + ('</ol></li>' if open_group else '') + '</ol></nav>'
     navdoc = xhtml('Contents', nav)
     ET.fromstring(navdoc.encode('utf-8'))
     uid = 'urn:bibliotheca-catholica:%s:%s:%s' % (work, edition, e['sha256'][:12])

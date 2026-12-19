@@ -164,6 +164,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
+                  # batch 22 (Dec 19 2026)
+                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

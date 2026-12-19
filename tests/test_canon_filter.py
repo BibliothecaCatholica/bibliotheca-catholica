@@ -27,6 +27,18 @@ class CanonFilterTest(unittest.TestCase):
         out = keep(1, lines('CANON 2', 'Text. Be it so.', 'Sunrmary. Not part.', 'History of it.'), 1000)
         self.assertEqual([l['text'] for l in out], ['CANON 2', 'Be it so.'])
 
+    def test_vienne_misread_comment_and_symbol_footnotes(self):
+        cfg = {'regions': [{'leaves': [1, 3], 'begin': r'^(CANON\b|Text\b)',
+                            'end': r'^(Su\w{1,4}ary\b|Co[mnr]{1,3}ent\b|We have thus far considered)', 'dropNotes': True}]}
+        keep = canon_filter(cfg)
+        a = keep(1, lines('CANON 2', 'Though the city official', 'We do not wish this.', 'Conrment. Neither of the two',
+                          '\u00ae2 Principalis officialis episcopi', y0=400), 1000)
+        b = keep(2, lines('CANON 3', 'Since it is not in', '\u00b0\u00b0 Third Lateran Council, canon 8', y0=400), 1000)
+        c = keep(3, lines('CANON 4', 'Text here.', 'We have thus far considered only those decrees', 'prose'), 1000)
+        self.assertEqual([l['text'] for l in a], ['CANON 2', 'Though the city official', 'We do not wish this.'])
+        self.assertEqual([l['text'] for l in b], ['CANON 3', 'Since it is not in'])
+        self.assertEqual([l['text'] for l in c], ['CANON 4', 'Text here.'])
+
     def test_footnote_block_is_cut(self):
         keep = canon_filter(self.CFG)
         out = keep(1, [{'text': 'CANON 3', 'y': 100, 'h': 40}, {'text': 'Text. Decreed.', 'y': 150, 'h': 40},

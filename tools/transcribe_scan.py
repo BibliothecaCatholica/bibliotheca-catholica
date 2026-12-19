@@ -593,6 +593,17 @@ def leaf_pos(e, leaf):
     raise AssertionError((e['edition'], 'leaf outside the scored leaves', leaf))
 
 
+def leaf_at(e, pos):
+    """The leaf at an index in the pages the tool holds: the inverse of leaf_pos. With `leafRanges` the runs need not
+    touch (Schroeder, December 19, 2026: leaves 450 to 459 lie between two runs), so first leaf plus index is wrong
+    after the first gap."""
+    for a, b in leaf_ranges(e):
+        if pos <= b - a:
+            return a + pos
+        pos -= b - a + 1
+    raise AssertionError((e['edition'], 'page index outside the scored leaves', pos))
+
+
 def apply_hand_fixes(raw_pages, e):
     for f in e.get('handFixes', []):
         lines = raw_pages[leaf_pos(e, f['leaf'])][1]
@@ -929,7 +940,7 @@ def build(e, cache, V, unlimited=None):
             if e.get('dropScanStamps'):
                 ls = drop_scan_stamps(ls)
             if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
-                ls, notes = canons(first_leaf + n_page, ls, height), []  # split_notes would take a canon set in smaller type for notes
+                ls, notes = canons(leaf_at(e, n_page), ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:
                 ls, notes = split_notes(ls, height)
             if not ls:

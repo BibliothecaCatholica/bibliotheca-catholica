@@ -486,7 +486,7 @@ def split_notes(lines, height):
     return lines, []
 
 
-FOOTNOTE = re.compile(r'^\d{1,3}\.?\s+(?:[A-Z(\u201c"]|cf\.?\b|ibid)')  # "20 That is", "6 Cc. 2", "7C.un.": a number, then the note
+FOOTNOTE = re.compile(r'^(?:\d{1,3}\.?\s+(?:[A-Z(\u201c"]|cf\.?\b|ibid)|[\u00ae\u00b0*]{1,2}[\w?]?\s?[A-Z(\u201c"])')  # "20 That is", "6 Cc. 2", "7C.un.": a number, then the note; or, where the scan prints the number as a superscript the OCR reads as a symbol (Schroeder, Vienne: "\u00ae2 Principalis", "\u00b0\u00b0 Third Lateran", "*? Miller"), one or two of those symbols
 
 
 def canon_filter(cfg):

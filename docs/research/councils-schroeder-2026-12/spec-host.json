@@ -165,6 +165,25 @@
     494,
     516
    ]
-  ]
+  ],
+  "nonRenewal": {
+   "firstPublicationYear": 1937,
+   "firstPublicationCountry": "US",
+   "firstPublicationPlace": "St. Louis",
+   "firstPublicationPublisher": "B. Herder Book Co.",
+   "stanford": {
+    "result": "no renewal found",
+    "checked": "2026-12-19",
+    "method": "plain curl queries to exhibits.stanford.edu/copyrightrenewals, default user agent: 'Schroeder', 'Schroeder disciplinary decrees', 'Disciplinary decrees of the general councils', 'general councils', 'decrees councils', 'Schroeder councils Herder'. No Schroeder entry names decrees, councils or canons; the 40 'Schroeder' hits are other works. Control: 'Herder' and 'Catholic' queries return entries. Earlier run 2026-11-19 gave the same result."
+   },
+   "nypl": {
+    "result": "no renewal found",
+    "checked": "2026-11-19",
+    "method": "NYPL cce-renewals (github.com/NYPL/cce-renewals, commit ebb61562), data/1963-1.tsv to 1966-1.tsv: 'schroeder', 'disciplinary decrees', 'general councils', and every Herder claimant on a 1936 to 1938 registration, 0 matches; control: 6,173 renewals of 1937 registrations in the 1964 and 1965 files. Not re-run on 2026-12-19: the cloud sandbox cannot read the NYPL data."
+   },
+   "uraa": "The imprint names St. Louis and B. Herder's London office and the copyright page says 'Printed in U.S.A.' (Copyright 1937 B. Herder Book Co.), with no earlier London edition indicated: first published in the US at least simultaneously with any London issue, so URAA restoration does not apply (17 USC 104A(h)(6)(D); the Herder reading approved 2026-11-17).",
+   "scan": "DisciplinaryCouncils",
+   "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+  }
  }
 ]

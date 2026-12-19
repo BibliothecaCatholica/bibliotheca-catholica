@@ -1,13 +1,13 @@
 {
  "ia": "libriduocurdeushomofritzsche2ed",
  "engine": "Unlimited-OCR-2",
- "firstLeaf": 14,
- "lastLeaf": 118,
- "words": 23521,
- "shareOfWordsInLatinList": 0.9263,
- "sameForOcr2": 0.9263,
- "linesOrBlocksDropped": 404,
- "leavesWithoutKraken": [],
- "leavesBelow80": [],
- "wordList": "58042 forms from data/parallel/texts/*-la.txt; a gauge only, not an accuracy measure"
+ "steps": [
+  "chapter lists (leaves 16 to 19) left out",
+  "superscript note marks removed",
+  "apparatus lines with manuscript sigla removed",
+  "line-end hyphens joined"
+ ],
+ "apparatusLinesDropped": 3,
+ "words": 22980,
+ "shareOfWordsInLatinList": 0.9223
 }

@@ -1,214 +1,24 @@
 {
  "ia": "sanctibenedictir0000dcut",
- "engine": "Kraken CATMuS-Print (lines), Unlimited-OCR-2 block types used to drop notes",
- "firstLeaf": 29,
- "lastLeaf": 152,
- "words": 17391,
- "shareOfWordsInLatinList": 0.8241,
- "sameForOcr2": 0.7537,
- "linesOrBlocksDropped": 594,
- "leavesWithoutKraken": [],
- "leavesBelow80": [
-  [
-   29,
-   0.76,
-   113
-  ],
-  [
-   33,
-   0.79,
-   210
-  ],
-  [
-   35,
-   0.79,
-   152
-  ],
-  [
-   36,
-   0.74,
-   47
-  ],
-  [
-   37,
-   0.73,
-   139
-  ],
-  [
-   38,
-   0.7,
-   168
-  ],
-  [
-   39,
-   0.77,
-   184
-  ],
-  [
-   42,
-   0.78,
-   190
-  ],
-  [
-   44,
-   0.78,
-   193
-  ],
-  [
-   45,
-   0.78,
-   175
-  ],
-  [
-   47,
-   0.79,
-   123
-  ],
-  [
-   50,
-   0.75,
-   166
-  ],
-  [
-   54,
-   0.76,
-   188
-  ],
-  [
-   61,
-   0.79,
-   178
-  ],
-  [
-   64,
-   0.79,
-   168
-  ],
-  [
-   68,
-   0.76,
-   97
-  ],
-  [
-   70,
-   0.78,
-   166
-  ],
-  [
-   71,
-   0.79,
-   138
-  ],
-  [
-   72,
-   0.77,
-   132
-  ],
-  [
-   75,
-   0.8,
-   128
-  ],
-  [
-   78,
-   0.77,
-   159
-  ],
-  [
-   81,
-   0.79,
-   152
-  ],
-  [
-   83,
-   0.77,
-   71
-  ],
-  [
-   87,
-   0.8,
-   181
-  ],
-  [
-   89,
-   0.77,
-   97
-  ],
-  [
-   91,
-   0.79,
-   149
-  ],
-  [
-   92,
-   0.77,
-   83
-  ],
-  [
-   95,
-   0.79,
-   174
-  ],
-  [
-   96,
-   0.78,
-   156
-  ],
-  [
-   98,
-   0.77,
-   134
-  ],
-  [
-   109,
-   0.76,
-   119
-  ],
-  [
-   110,
-   0.77,
-   105
-  ],
-  [
-   115,
-   0.78,
-   196
-  ],
-  [
-   116,
-   0.8,
-   178
-  ],
-  [
-   123,
-   0.78,
-   210
-  ],
-  [
-   124,
-   0.78,
-   119
-  ],
-  [
-   128,
-   0.78,
-   79
-  ],
-  [
-   132,
-   0.79,
-   174
-  ],
-  [
-   147,
-   0.75,
-   102
-  ],
-  [
-   152,
-   0.75,
-   77
-  ]
+ "engine": "Kraken CATMuS-Print",
+ "steps": [
+  "lines below the first printed rule on each page dropped as notes",
+  "margin dates and line numbers dropped",
+  "line-end hyphens joined"
  ],
- "wordList": "58042 forms from data/parallel/texts/*-la.txt; a gauge only, not an accuracy measure"
+ "leavesWithNoRuleFound": [
+  43,
+  64,
+  69,
+  70,
+  71,
+  73,
+  80,
+  81,
+  107,
+  116
+ ],
+ "marginLinesDropped": 56,
+ "words": 13856,
+ "shareOfWordsInLatinList": 0.8487
 }

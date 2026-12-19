@@ -1,13 +1,12 @@
 {
  "ia": "a545544600auguuoft",
- "engine": "Kraken CATMuS-Print (lines), Unlimited-OCR-2 block types used to drop notes",
- "firstLeaf": 19,
- "lastLeaf": 298,
- "words": 102997,
- "shareOfWordsInLatinList": 0.9578,
- "sameForOcr2": 0.9471,
- "linesOrBlocksDropped": 2452,
- "leavesWithoutKraken": [],
- "leavesBelow80": [],
- "wordList": "58042 forms from data/parallel/texts/*-la.txt; a gauge only, not an accuracy measure"
+ "engine": "Kraken CATMuS-Print",
+ "steps": [
+  "leftover note ranges from confessions-leftover-note-lines-2026-12-19.tsv dropped",
+  "margin references and summaries dropped by position",
+  "line-end hyphens joined"
+ ],
+ "marginLinesDropped": 1007,
+ "words": 82129,
+ "shareOfWordsInLatinList": 0.9815
 }

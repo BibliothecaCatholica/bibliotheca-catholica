@@ -1,19 +1,13 @@
 {
  "ia": "patrologiaecursu0182mign",
- "engine": "Unlimited-OCR-2",
- "firstLeaf": 493,
- "lastLeaf": 506,
- "words": 11335,
- "shareOfWordsInLatinList": 0.8599,
- "sameForOcr2": 0.8599,
- "linesOrBlocksDropped": 43,
- "leavesWithoutKraken": [],
- "leavesBelow80": [
-  [
-   493,
-   0.79,
-   755
-  ]
+ "engine": "Kraken CATMuS-Print, one column at a time",
+ "steps": [
+  "starts at the treatise heading",
+  "footnotes below the (number) mark dropped in both columns",
+  "column numbers and letters dropped",
+  "line-end hyphens joined"
  ],
- "wordList": "58042 forms from data/parallel/texts/*-la.txt; a gauge only, not an accuracy measure"
+ "footnoteLinesDropped": 88,
+ "words": 10294,
+ "shareOfWordsInLatinList": 0.8798
 }

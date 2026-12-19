@@ -2630,7 +2630,7 @@ WORKS = {
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 John 1', '1 The ancient to the lady Elect, and', 'of thy sister Elect salute thee.'),
   ]),
- 'book-of-psalms-douay-rheims': dict(edition='ebible-dra-psalms', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-psalms-douay-rheims': dict(edition='ebible-dra-psalms-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF PSALMS ***\nThe Psalms',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Psalms 1', '1 Blessed is the man who hath not', 'way of the wicked shall perish.'),

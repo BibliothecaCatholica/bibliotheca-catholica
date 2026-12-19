@@ -29,3 +29,13 @@ test('the shipped browser metadata exactly matches the JSON source',()=>{
  const context={window:{}};vm.runInNewContext(fs.readFileSync('data/library.js','utf8'),context);
  assert.equal(JSON.stringify(context.window.LIBRARY_DATA),JSON.stringify(catalog));
 });
+test('a whole word of the title outranks a fragment inside another word',()=>{
+ const e=[{type:'Author',t:'Martin Luther',x:'martin luther',w:3},{type:'Author',t:'Art of Prayer',x:'art of prayer',w:3}];
+ assert.equal(search(e,'art','all')[0].t,'Art of Prayer');
+});
+test('suggest finds a near miss in curated titles only',()=>{
+ const {suggest}=require('../scripts/search.js');
+ assert.equal(suggest(selected,'confesions').t,'Confessions');
+ assert.equal(suggest(selected,'zzzzzzz'),null);
+ assert.equal(suggest(external.concat([{type:'Book',t:'Zorglub tales',x:'zorglub'}]),'zorglub'),null);
+});

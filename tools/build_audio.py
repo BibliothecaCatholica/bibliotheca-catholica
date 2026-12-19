@@ -147,6 +147,8 @@ def main(argv=None):
     ap.add_argument('--speaker')
     ap.add_argument('--limit', type=int, help='only the first N sections (to listen before running a whole book)')
     ap.add_argument('--out', default=os.path.join(tempfile.gettempdir(), 'bc-audio-build'))
+    ap.add_argument('--resume', action='store_true', help='keep chapters whose MP3 already exists in --out (a stopped run continues)')
+    ap.add_argument('--from-dir', action='store_true', help='make no audio: take the NN.mp3 files already in --out/<work>, upload them, and record (for MP3s rendered on another machine)')
     ap.add_argument('--upload', action='store_true', help='PUT each MP3 to R2 (needs CLOUDFLARE_API_TOKEN)')
     ap.add_argument('--record', action='store_true', help='write the playlist and data/audio.json and .js')
     a = ap.parse_args(argv)
@@ -160,7 +162,7 @@ def main(argv=None):
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
     secs = sections(a.work, ed, blocks, text_pages)[:a.limit]
     name = VOICES.get(a.voice, (a.voice, ''))[0]
-    engine = Kokoro(a.voice) if a.backend == 'kokoro' else Piper(a.model, a.speaker)
+    engine = None
     out = Path(a.out) / a.work
     out.mkdir(parents=True, exist_ok=True)
     client = None
@@ -172,9 +174,14 @@ def main(argv=None):
     for i, (title, body) in enumerate(secs, 1):
         paras = [t for t in (speakable(b) for b in body) if t]
         wav, mp3 = out / ('%02d.wav' % i), out / ('%02d.mp3' % i)
-        engine.wav(paras, wav)
-        encode(wav, mp3)
-        wav.unlink()
+        if a.from_dir and not mp3.exists():
+            sys.exit('--from-dir: missing ' + str(mp3))
+        if not (a.from_dir or (a.resume and mp3.exists())):
+            if engine is None:
+                engine = Kokoro(a.voice) if a.backend == 'kokoro' else Piper(a.model, a.speaker)
+            engine.wav(paras, wav)
+            encode(wav, mp3)
+            wav.unlink()
         secs_n = seconds(mp3)
         total += secs_n
         data = mp3.read_bytes()

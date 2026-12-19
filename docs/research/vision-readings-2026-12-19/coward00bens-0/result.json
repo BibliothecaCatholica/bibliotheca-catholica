@@ -1,0 +1,25 @@
+{
+ "before": [
+  100318,
+  10,
+  "99.99%"
+ ],
+ "acceptedForms": 3,
+ "acceptedOccurrences": 3,
+ "after": [
+  100318,
+  7,
+  "99.993%"
+ ],
+ "gateAllows": 501,
+ "rejected": {
+  "lowercase and only ever starts a line (maybe half a word)": 1,
+  "the two OCR engines differ": 2,
+  "made by joining lines, or not locatable": 3,
+  "piece of a split word": 1
+ },
+ "models": [
+  "lfm3-vision",
+  "local-uncensored"
+ ]
+}

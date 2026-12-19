@@ -1,0 +1,26 @@
+{
+ "before": [
+  65266,
+  126,
+  "99.81%"
+ ],
+ "acceptedForms": 4,
+ "acceptedOccurrences": 5,
+ "after": [
+  65266,
+  121,
+  "99.815%"
+ ],
+ "gateAllows": 326,
+ "rejected": {
+  "the two OCR engines differ": 72,
+  "made by joining lines, or not locatable": 23,
+  "lowercase and only ever starts a line (maybe half a word)": 20,
+  "the first model reads it differently": 2,
+  "piece of a split word": 3
+ },
+ "models": [
+  "lfm3-vision",
+  "local-uncensored"
+ ]
+}

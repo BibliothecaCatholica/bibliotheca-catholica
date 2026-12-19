@@ -22,7 +22,10 @@ class AudioTests(unittest.TestCase):
         secs = BA.sections('orthodoxy', ed, blocks, tp)
         self.assertEqual(len(secs), 9)
         self.assertEqual(secs[0][0], 'Introduction in Defence of Everything Else')
-        self.assertTrue(secs[0][1][0].startswith('Chapter I.'))
+        self.assertTrue(secs[0][1][0].startswith('Chapter 1.'))
+
+    def test_roman_numerals_are_spoken_as_numbers(self):
+        self.assertEqual([BA.roman_to_int(n) for n in ('I', 'IV', 'IX', 'XIV', '12', 'A')], ['1', '4', '9', '14', '12', 'A'])
 
     def test_unmapped_edition_gets_parts(self):
         blocks = ['word ' * 1000] * 11

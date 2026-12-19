@@ -49,6 +49,17 @@ def speakable(block):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def roman_to_int(num):
+    """'IV' -> 4 so Kokoro says "Chapter four", not letters; anything that is not a roman numeral is returned unchanged."""
+    vals = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
+    if not num or any(c not in vals for c in num):
+        return num
+    total = 0
+    for c, nxt in zip(num, num[1:] + ' '):
+        total += -vals[c] if nxt in vals and vals[nxt] > vals[c] else vals[c]
+    return str(total)
+
+
 def sections(work_id, edition, blocks, text_pages):
     """[(title, [block, ...])]: chapter pages when the edition has a map, else parts of about PART_WORDS words."""
     tp = (text_pages.get('works') or {}).get(work_id)
@@ -56,7 +67,7 @@ def sections(work_id, edition, blocks, text_pages):
         out = []
         for it in tp['items']:
             body = blocks[it['start']:it['end'] + 1]
-            lead = (tp.get('noun', 'Chapter') + ' ' + it['num'] + '. ' if tp.get('kind') == 'ch' and it.get('num') else '') + it['title']
+            lead = (tp.get('noun', 'Chapter') + ' ' + roman_to_int(it['num']) + '. ' if tp.get('kind') == 'ch' and it.get('num') else '') + it['title']
             out.append((it['title'], [lead + '.'] + body))
         return out
     out, cur, n = [], [], 0

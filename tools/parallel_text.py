@@ -509,7 +509,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-psalms': {
+    'ebible-dra-psalms-r2': {
         'kind': 'verse', 'work': 'book-of-psalms-douay-rheims', 'usfm': 'sources/ebible-latVUC-20-PSA.usfm.gz',
         'en_heading': r'^Psalms (\d+)$', 'la_title': 'PSALMORUM', 'la_chapter': 'PSALMORUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',

@@ -18,12 +18,18 @@ class ImportHtmlPages(unittest.TestCase):
         self.assertTrue(RECORDS)
 
     def test_corrected_edition_differs_only_by_its_logged_corrections(self):
-        # Trent r2 (November 20, 2026): same characters as the edition it corrects except the listed words, in order
+        # Trent r2 (November 20, 2026): same characters as the edition it corrects except the listed words, in order,
+        # and the listed restored passages
         body = lambda i: (lambda t: t[t.index('*** START'):])((ROOT / 'data/texts' / (i + '.txt')).read_text(encoding='utf-8'))
         for r in RECORDS:
             if not r.get('correctedFrom'):
                 continue
             a, b = body(r['correctedFrom']), body(r['id'])
+            for x in r.get('restoredPassages', []):  # Psalm 127:3 (December 19, 2026): words the source left out, put back from the scans
+                self.assertEqual(a.count(x['after'] + '\n'), 1, x['place'])
+                self.assertEqual(set(x['witnesses'].values()), {x['restored']}, x['place'])  # every named scan reads the same words
+                self.assertEqual(x['approved']['by'], 'owner', x['place'])
+                a = a.replace(x['after'] + '\n', x['after'] + ' ' + x['restored'] + '\n')
             self.assertEqual(re.split(r'[A-Za-z]+', a), re.split(r'[A-Za-z]+', b), r['id'])  # nothing else moved
             diffs = [(x, y) for x, y in zip(re.findall(r'[A-Za-z]+', a), re.findall(r'[A-Za-z]+', b)) if x != y]
             self.assertEqual(diffs, [(c['old'], c['new']) for c in r['typoCorrections']], r['id'])

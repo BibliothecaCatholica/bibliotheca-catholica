@@ -222,7 +222,7 @@ class DouayBooks(unittest.TestCase):
               'hebrews': (303, 303), 'james': (108, 108), 'peter-1': (105, 105),
               'john-1': (105, 105), 'john-3': (14, 14), 'jude': (25, 25),
               'apocalypse': (405, 405),
-              'ezechiel': (1272, 1272), 'galatians': (149, 149), 'timothy-1': (113, 113), 'philemon': (25, 25), 'peter-2': (61, 61), 'john-2': (13, 13), 'psalms': (2530, 2525)}  # (English verses, groups shown)
+              'ezechiel': (1272, 1272), 'galatians': (149, 149), 'timothy-1': (113, 113), 'philemon': (25, 25), 'peter-2': (61, 61), 'john-2': (13, 13), 'psalms-r2': (2530, 2525)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -297,7 +297,7 @@ class DouayBooks(unittest.TestCase):
             self.assertEqual([len(x) for x in got[ref]], sizes, (slug, ref))
 
     def test_psalms_joined_verses(self):
-        align, _, _, en, la = load('ebible-dra-psalms')
+        align, _, _, en, la = load('ebible-dra-psalms-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         for ref, sizes in (((15, 10), [2, 1]), ((19, 9), [1, 2]), ((42, 4), [3, 2]), ((125, 6), [2, 1]), ((135, 26), [2, 1])):
             self.assertEqual([len(x) for x in got[ref]], sizes, ref)

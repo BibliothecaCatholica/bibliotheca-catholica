@@ -1316,7 +1316,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/john-2-douay-rheims-ebible-dra-john-2.49d563ce01c6.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 43076,
+      "sha256": "49d563ce01c62c0fe93d98063dad4d6009b2bd448bc16bfadc75dea03ae06994",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -1394,7 +1400,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/philemon-douay-rheims-ebible-dra-philemon.765910c42e22.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 45601,
+      "sha256": "765910c42e22e70b54d34ffebc86134ae3451e42281b24ddbf8db5ec205c0279",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -1766,7 +1778,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/peter-2-douay-rheims-ebible-dra-peter-2.07b1aee693ea.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 52095,
+      "sha256": "07b1aee693ea212759ccd4a46abbedc4811a21ed49c75e3127988ce58ce1b564",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -2222,7 +2240,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/timothy-1-douay-rheims-ebible-dra-timothy-1.cf8d8e57608a.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 60752,
+      "sha256": "cf8d8e57608ad1831797b1096e051f91afd1b4d34d6898cbf2952a9e9335f89d",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -2426,7 +2450,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/galatians-douay-rheims-ebible-dra-galatians.eafb31e294cc.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 65110,
+      "sha256": "eafb31e294cc45001d653ac834edb284baba60b9805fb1332a7653404c49f143",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -5251,42 +5281,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "ia-confessionsofaco00bensuoft-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb.epub"
-   },
-   "fringe": false,
-   "slug": "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb",
-   "title": "The Confessions of a Convert",
-   "author": "Robert Hugh Benson",
-   "year": 1913,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-confessionsofaco00bensuoft-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "confessions-of-a-convert",
-   "editionId": "ia-confessionsofaco00bensuoft-nb",
-   "hostedEditionId": "ia-confessionsofaco00bensuoft-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb.epub",
-     "bytes": 245675,
-     "sha256": "4b1244eb13fb20b07689236cd3e21d86cc56243578e7255d70ef2999304fdae9",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 123,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "ebible-dra-ecclesiasticus",
     "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus.3691a6dd677b.epub"
    },
@@ -5323,7 +5317,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 124,
+   "priority": 123,
    "batch": "batch-1"
   },
   {
@@ -5365,7 +5359,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 125,
+   "priority": 124,
    "batch": "batch-1"
   },
   {
@@ -5407,7 +5401,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 126,
+   "priority": 125,
    "batch": "batch-1"
   },
   {
@@ -5449,7 +5443,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 127,
+   "priority": 126,
    "batch": "batch-1"
   },
   {
@@ -5491,7 +5485,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 128,
+   "priority": 127,
    "batch": "batch-1"
   },
   {
@@ -5533,43 +5527,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 129,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-friendshipofchri00bens-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4.epub"
-   },
-   "fringe": false,
-   "slug": "friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4",
-   "title": "The Friendship of Christ",
-   "author": "Robert Hugh Benson",
-   "year": 1912,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-friendshipofchri00bens-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "friendship-of-christ",
-   "editionId": "ia-friendshipofchri00bens-nb",
-   "hostedEditionId": "ia-friendshipofchri00bens-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4.epub",
-     "bytes": 285428,
-     "sha256": "e1d36aa952c448dec9c04eadba104a6ef52081abb0007ff0ae747ca0c6982226",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 130,
+   "priority": 128,
    "batch": "batch-1"
   },
   {
@@ -5611,7 +5569,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 131,
+   "priority": 129,
    "batch": "batch-1"
   },
   {
@@ -5642,12 +5600,18 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel.39d0a897b408.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 286728,
+      "sha256": "39d0a897b4086c8ec8945efde7c41fdcf59ac8113a5d77e506e9bf1d0e138542",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 132,
+   "priority": 130,
    "batch": "batch-1"
   },
   {
@@ -5689,7 +5653,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 133,
+   "priority": 131,
    "batch": "batch-1"
   },
   {
@@ -5731,7 +5695,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 134,
+   "priority": 132,
    "batch": "batch-1"
   },
   {
@@ -5773,7 +5737,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 135,
+   "priority": 133,
    "batch": "batch-1"
   },
   {
@@ -5815,43 +5779,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 136,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-themirrorofperfection-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33.epub"
-   },
-   "fringe": false,
-   "slug": "mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33",
-   "title": "The Mirror of Perfection",
-   "author": "Brother Leo of Assisi (ascribed)",
-   "year": 1902,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-themirrorofperfection-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "mirror-of-perfection",
-   "editionId": "ia-themirrorofperfection-nb",
-   "hostedEditionId": "ia-themirrorofperfection-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33.epub",
-     "bytes": 295682,
-     "sha256": "3fea8e7cac33309f6b3844f85d752ad22c9069de6d459f8cbdc85cc2e610d771",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 137,
+   "priority": 134,
    "batch": "batch-1"
   },
   {
@@ -5893,7 +5821,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 138,
+   "priority": 135,
    "batch": "batch-1"
   },
   {
@@ -5935,7 +5863,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 139,
+   "priority": 136,
    "batch": "batch-1"
   },
   {
@@ -5977,7 +5905,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 140,
+   "priority": 137,
    "batch": "batch-1"
   },
   {
@@ -6019,7 +5947,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 141,
+   "priority": 138,
    "batch": "batch-1"
   },
   {
@@ -6061,7 +5989,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 142,
+   "priority": 139,
    "batch": "batch-1"
   },
   {
@@ -6103,7 +6031,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 143,
+   "priority": 140,
    "batch": "batch-1"
   },
   {
@@ -6145,7 +6073,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 144,
+   "priority": 141,
    "batch": "batch-1"
   },
   {
@@ -6187,7 +6115,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 145,
+   "priority": 142,
    "batch": "batch-1"
   },
   {
@@ -6229,7 +6157,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 146,
+   "priority": 143,
    "batch": "batch-1"
   },
   {
@@ -6271,7 +6199,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 147,
+   "priority": 144,
    "batch": "batch-1"
   },
   {
@@ -6313,7 +6241,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 148,
+   "priority": 145,
    "batch": "batch-1"
   },
   {
@@ -6355,7 +6283,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 149,
+   "priority": 146,
    "batch": "batch-1"
   },
   {
@@ -6397,7 +6325,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 150,
+   "priority": 147,
    "batch": "batch-1"
   },
   {
@@ -6439,7 +6367,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 151,
+   "priority": 148,
    "batch": "batch-1"
   },
   {
@@ -6470,12 +6398,18 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/book-of-psalms-douay-rheims-ebible-dra-psalms.72a75b1070e1.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 386999,
+      "sha256": "72a75b1070e172b4fbc029a743fdc8a8a6b916b08d668c2b9d67ac7f1fac0bc3",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 152,
+   "priority": 149,
    "batch": "batch-1"
   },
   {
@@ -6517,7 +6451,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 153,
+   "priority": 150,
    "batch": "batch-1"
   },
   {
@@ -6559,7 +6493,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 154,
+   "priority": 151,
    "batch": "batch-1"
   },
   {
@@ -6601,7 +6535,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 155,
+   "priority": 152,
    "batch": "batch-1"
   },
   {
@@ -6643,7 +6577,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 156,
+   "priority": 153,
    "batch": "batch-1"
   },
   {
@@ -6685,7 +6619,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 157,
+   "priority": 154,
    "batch": "batch-1"
   },
   {
@@ -6727,7 +6661,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 158,
+   "priority": 155,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-confessionsofaco00bensuoft-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d.epub"
+   },
+   "fringe": false,
+   "slug": "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d",
+   "title": "The Confessions of a Convert",
+   "author": "Robert Hugh Benson",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-confessionsofaco00bensuoft-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "confessions-of-a-convert",
+   "editionId": "ia-confessionsofaco00bensuoft-nb",
+   "hostedEditionId": "ia-confessionsofaco00bensuoft-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d.epub",
+     "bytes": 394148,
+     "sha256": "6d7566ea9e5df626ee310800f4a6bf2832cc439a89282017153bfe15e7491b61",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 394148,
+      "sha256": "6d7566ea9e5df626ee310800f4a6bf2832cc439a89282017153bfe15e7491b61",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 156,
    "batch": "batch-1"
   },
   {
@@ -6769,7 +6745,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 159,
+   "priority": 157,
    "batch": "batch-1"
   },
   {
@@ -6811,7 +6787,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 160,
+   "priority": 158,
    "batch": "batch-1"
   },
   {
@@ -6853,7 +6829,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 161,
+   "priority": 159,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-friendshipofchri00bens-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4.epub"
+   },
+   "fringe": false,
+   "slug": "friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4",
+   "title": "The Friendship of Christ",
+   "author": "Robert Hugh Benson",
+   "year": 1912,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-friendshipofchri00bens-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "friendship-of-christ",
+   "editionId": "ia-friendshipofchri00bens-nb",
+   "hostedEditionId": "ia-friendshipofchri00bens-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4.epub",
+     "bytes": 407188,
+     "sha256": "6d8b91af00f42c557ebcdd575a01a8141f1d49c345161d7c5c35804d0b9caf3f",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 407188,
+      "sha256": "6d8b91af00f42c557ebcdd575a01a8141f1d49c345161d7c5c35804d0b9caf3f",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 160,
    "batch": "batch-1"
   },
   {
@@ -6895,7 +6913,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 162,
+   "priority": 161,
    "batch": "batch-1"
   },
   {
@@ -6937,7 +6955,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 163,
+   "priority": 162,
    "batch": "batch-1"
   },
   {
@@ -6979,7 +6997,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 164,
+   "priority": 163,
    "batch": "batch-1"
   },
   {
@@ -7021,7 +7039,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 165,
+   "priority": 164,
    "batch": "batch-1"
   },
   {
@@ -7063,7 +7081,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 166,
+   "priority": 165,
    "batch": "batch-1"
   },
   {
@@ -7105,7 +7123,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 167,
+   "priority": 166,
    "batch": "batch-1"
   },
   {
@@ -7147,7 +7165,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 168,
+   "priority": 167,
    "batch": "batch-1"
   },
   {
@@ -7189,7 +7207,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 169,
+   "priority": 168,
    "batch": "batch-1"
   },
   {
@@ -7231,7 +7249,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 170,
+   "priority": 169,
    "batch": "batch-1"
   },
   {
@@ -7267,6 +7285,48 @@
       "batch": "batch-1",
       "bytes": 441506,
       "sha256": "b47752a69b351098fb1477eaf0125435f0ac55a24dc4890deb2ae93ded2ab532",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 170,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-themirrorofperfection-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d.epub"
+   },
+   "fringe": false,
+   "slug": "mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d",
+   "title": "The Mirror of Perfection",
+   "author": "Brother Leo of Assisi (ascribed)",
+   "year": 1902,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-themirrorofperfection-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "mirror-of-perfection",
+   "editionId": "ia-themirrorofperfection-nb",
+   "hostedEditionId": "ia-themirrorofperfection-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d.epub",
+     "bytes": 460845,
+     "sha256": "4acfcd31551d6e37df1c6bd206b60c45c295265faccda234ffbbabff36af439a",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 460845,
+      "sha256": "4acfcd31551d6e37df1c6bd206b60c45c295265faccda234ffbbabff36af439a",
       "verified": true
      }
     }
@@ -7615,42 +7675,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "ia-minorworksofstte00tere-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903.epub"
-   },
-   "fringe": false,
-   "slug": "minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903",
-   "title": "The Minor Works of St. Teresa",
-   "author": "Teresa of Ávila",
-   "year": 1913,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-minorworksofstte00tere-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "minor-works-of-st-teresa",
-   "editionId": "ia-minorworksofstte00tere-nb",
-   "hostedEditionId": "ia-minorworksofstte00tere-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903.epub",
-     "bytes": 484456,
-     "sha256": "5bce817549037acdcacca9e6bb06b5b472be2ce21eff2f44433ed485c6a9cd61",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 180,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "pg-204-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/innocence-father-brown-pg-204-r2.60e5dc46e290.epub"
    },
@@ -7687,7 +7711,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 181,
+   "priority": 180,
    "batch": "batch-1"
   },
   {
@@ -7729,7 +7753,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 182,
+   "priority": 181,
    "batch": "batch-1"
   },
   {
@@ -7771,7 +7795,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 183,
+   "priority": 182,
    "batch": "batch-1"
   },
   {
@@ -7813,43 +7837,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 184,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-spiritualletters00fn-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1.epub"
-   },
-   "fringe": false,
-   "slug": "fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1",
-   "title": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
-   "author": "François Fénelon",
-   "year": 1877,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-spiritualletters00fn-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "fenelon-letters-to-women",
-   "editionId": "ia-spiritualletters00fn-nb",
-   "hostedEditionId": "ia-spiritualletters00fn-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1.epub",
-     "bytes": 525826,
-     "sha256": "e0f50d3943d18169aa1a9598d8984a5a38475a6130a37cdcdcfb061e16795d7d",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 185,
+   "priority": 183,
    "batch": "batch-1"
   },
   {
@@ -7891,7 +7879,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 186,
+   "priority": 184,
    "batch": "batch-1"
   },
   {
@@ -7933,7 +7921,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 187,
+   "priority": 185,
    "batch": "batch-1"
   },
   {
@@ -7975,7 +7963,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 188,
+   "priority": 186,
    "batch": "batch-1"
   },
   {
@@ -8017,7 +8005,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 189,
+   "priority": 187,
    "batch": "batch-1"
   },
   {
@@ -8059,7 +8047,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 190,
+   "priority": 188,
    "batch": "batch-1"
   },
   {
@@ -8101,7 +8089,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 191,
+   "priority": 189,
    "batch": "batch-1"
   },
   {
@@ -8143,7 +8131,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 192,
+   "priority": 190,
    "batch": "batch-1"
   },
   {
@@ -8185,7 +8173,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 193,
+   "priority": 191,
    "batch": "batch-1"
   },
   {
@@ -8227,7 +8215,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 194,
+   "priority": 192,
    "batch": "batch-1"
   },
   {
@@ -8269,7 +8257,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 195,
+   "priority": 193,
    "batch": "batch-1"
   },
   {
@@ -8311,7 +8299,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 196,
+   "priority": 194,
    "batch": "batch-1"
   },
   {
@@ -8353,7 +8341,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 197,
+   "priority": 195,
    "batch": "batch-1"
   },
   {
@@ -8395,7 +8383,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 198,
+   "priority": 196,
    "batch": "batch-1"
   },
   {
@@ -8437,7 +8425,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 199,
+   "priority": 197,
    "batch": "batch-1"
   },
   {
@@ -8479,7 +8467,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 200,
+   "priority": 198,
    "batch": "batch-1"
   },
   {
@@ -8521,7 +8509,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 201,
+   "priority": 199,
    "batch": "batch-1"
   },
   {
@@ -8563,7 +8551,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 202,
+   "priority": 200,
    "batch": "batch-1"
   },
   {
@@ -8605,7 +8593,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 203,
+   "priority": 201,
    "batch": "batch-1"
   },
   {
@@ -8647,7 +8635,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 204,
+   "priority": 202,
    "batch": "batch-1"
   },
   {
@@ -8689,7 +8677,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 205,
+   "priority": 203,
    "batch": "batch-1"
   },
   {
@@ -8731,7 +8719,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 206,
+   "priority": 204,
    "batch": "batch-1"
   },
   {
@@ -8773,7 +8761,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 207,
+   "priority": 205,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-spiritualletters00fn-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42.epub"
+   },
+   "fringe": false,
+   "slug": "fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42",
+   "title": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
+   "author": "François Fénelon",
+   "year": 1877,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-spiritualletters00fn-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "fenelon-letters-to-women",
+   "editionId": "ia-spiritualletters00fn-nb",
+   "hostedEditionId": "ia-spiritualletters00fn-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42.epub",
+     "bytes": 652168,
+     "sha256": "710ba95c8a42a0c0531c3b8ae4a1df5484be63164b7c79e64fa4642e84d7aaeb",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 652168,
+      "sha256": "710ba95c8a42a0c0531c3b8ae4a1df5484be63164b7c79e64fa4642e84d7aaeb",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 206,
    "batch": "batch-1"
   },
   {
@@ -8809,6 +8839,48 @@
       "batch": "batch-1",
       "bytes": 657281,
       "sha256": "db8a88602a4b1e03d38130632ee77b3ac5b6e71ca01b3632b227627efcd192be",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 207,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-minorworksofstte00tere-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065.epub"
+   },
+   "fringe": false,
+   "slug": "minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065",
+   "title": "The Minor Works of St. Teresa",
+   "author": "Teresa of Ávila",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-minorworksofstte00tere-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "minor-works-of-st-teresa",
+   "editionId": "ia-minorworksofstte00tere-nb",
+   "hostedEditionId": "ia-minorworksofstte00tere-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065.epub",
+     "bytes": 658792,
+     "sha256": "0c3a40e9b065a8308faccead5924f62dd38de3ea2848b841f0f95e13b1ab28e4",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 658792,
+      "sha256": "0c3a40e9b065a8308faccead5924f62dd38de3ea2848b841f0f95e13b1ab28e4",
       "verified": true
      }
     }
@@ -9031,42 +9103,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "ia-discoursesaddres00newm-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c.epub"
-   },
-   "fringe": false,
-   "slug": "discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c",
-   "title": "Discourses Addressed to Mixed Congregations",
-   "author": "John Henry Newman",
-   "year": 1849,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-discoursesaddres00newm-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "discourses-to-mixed-congregations",
-   "editionId": "ia-discoursesaddres00newm-nb",
-   "hostedEditionId": "ia-discoursesaddres00newm-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c.epub",
-     "bytes": 780584,
-     "sha256": "41de7acfde8ce6e3cd001cff2e19ab415dcc18653cfd51c145d08bf6d92d1419",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 214,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "fp-20241220",
     "url": "https://bibliothecacatholica.com/downloads/epub/von-hugel-essays-addresses-fp-20241220.cc314f425f00.epub"
    },
@@ -9103,7 +9139,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 215,
+   "priority": 214,
    "batch": "batch-1"
   },
   {
@@ -9145,7 +9181,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 216,
+   "priority": 215,
    "batch": "batch-1"
   },
   {
@@ -9187,7 +9223,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 217,
+   "priority": 216,
    "batch": "batch-1"
   },
   {
@@ -9229,7 +9265,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 218,
+   "priority": 217,
    "batch": "batch-1"
   },
   {
@@ -9271,7 +9307,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 219,
+   "priority": 218,
    "batch": "batch-1"
   },
   {
@@ -9313,7 +9349,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 220,
+   "priority": 219,
    "batch": "batch-1"
   },
   {
@@ -9355,43 +9391,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 221,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-oftheloveofgod-nb",
-    "url": "https://bibliothecacatholica.com/downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d.epub"
-   },
-   "fringe": false,
-   "slug": "of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d",
-   "title": "Of the Love of God",
-   "author": "Francis de Sales",
-   "year": 1888,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-oftheloveofgod-nb (data/library.json)",
-   "readGate": "hosted",
-   "workId": "of-the-love-of-god",
-   "editionId": "ia-oftheloveofgod-nb",
-   "hostedEditionId": "ia-oftheloveofgod-nb",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d.epub",
-     "bytes": 837162,
-     "sha256": "775840d4376d69ca910894727d3037c4d74efc7eca23768ad5bad3447c4916db",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d.epub",
-     "upload": null
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 222,
+   "priority": 220,
    "batch": "batch-1"
   },
   {
@@ -9433,7 +9433,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 223,
+   "priority": 221,
    "batch": "batch-1"
   },
   {
@@ -9475,7 +9475,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 224,
+   "priority": 222,
    "batch": "batch-1"
   },
   {
@@ -9517,7 +9517,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 225,
+   "priority": 223,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-discoursesaddres00newm-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665.epub"
+   },
+   "fringe": false,
+   "slug": "discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665",
+   "title": "Discourses Addressed to Mixed Congregations",
+   "author": "John Henry Newman",
+   "year": 1849,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-discoursesaddres00newm-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "discourses-to-mixed-congregations",
+   "editionId": "ia-discoursesaddres00newm-nb",
+   "hostedEditionId": "ia-discoursesaddres00newm-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665.epub",
+     "bytes": 903954,
+     "sha256": "8cb94e63666596936b593b6b187184a95f1f2459a8d5481331d1dc8684f34a3a",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 903954,
+      "sha256": "8cb94e63666596936b593b6b187184a95f1f2459a8d5481331d1dc8684f34a3a",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 224,
    "batch": "batch-1"
   },
   {
@@ -9559,7 +9601,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 226,
+   "priority": 225,
    "batch": "batch-1"
   },
   {
@@ -9601,7 +9643,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 227,
+   "priority": 226,
    "batch": "batch-1"
   },
   {
@@ -9643,7 +9685,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 228,
+   "priority": 227,
    "batch": "batch-1"
   },
   {
@@ -9685,7 +9727,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 229,
+   "priority": 228,
    "batch": "batch-1"
   },
   {
@@ -9727,7 +9769,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 230,
+   "priority": 229,
    "batch": "batch-1"
   },
   {
@@ -9769,7 +9811,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 231,
+   "priority": 230,
    "batch": "batch-1"
   },
   {
@@ -9811,7 +9853,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 232,
+   "priority": 231,
    "batch": "batch-1"
   },
   {
@@ -9853,7 +9895,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 233,
+   "priority": 232,
    "batch": "batch-1"
   },
   {
@@ -9889,6 +9931,48 @@
       "batch": "batch-1",
       "bytes": 1013407,
       "sha256": "5347b032012e0e51b73e168ac6aed090c072d3a187bbd3c4d147b550caafb07b",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 233,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-oftheloveofgod-nb",
+    "url": "https://bibliothecacatholica.com/downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b.epub"
+   },
+   "fringe": false,
+   "slug": "of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b",
+   "title": "Of the Love of God",
+   "author": "Francis de Sales",
+   "year": 1888,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-oftheloveofgod-nb (data/library.json)",
+   "readGate": "hosted",
+   "workId": "of-the-love-of-god",
+   "editionId": "ia-oftheloveofgod-nb",
+   "hostedEditionId": "ia-oftheloveofgod-nb",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b.epub",
+     "bytes": 1059581,
+     "sha256": "64e34b06a21bda4f748198bbb863f9fa9f367b5b49cc5f8a83cd8712044ceab0",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b.epub",
+     "upload": {
+      "at": "2026-12-19",
+      "batch": "batch-1",
+      "bytes": 1059581,
+      "sha256": "64e34b06a21bda4f748198bbb863f9fa9f367b5b49cc5f8a83cd8712044ceab0",
       "verified": true
      }
     }
@@ -14184,21 +14268,18 @@
     "book-of-exodus-douay-rheims-ebible-dra-exodus.7310f358303e",
     "chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.341dbadcf55d",
     "crimes-of-england-pg-11554.cc7f37780082",
-    "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb",
     "ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus.3691a6dd677b",
     "utopia-usurers-pg-2134.2910ab71cdb7",
     "butler-eulalia-merida-ia-butler-1842-eulalia.f2c0f0971172",
     "book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4",
     "simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.6021a4287e86",
     "robert-louis-stevenson-1927-pga-0900631.4e8c721db0fb",
-    "friendship-of-christ-ia-friendshipofchri00bens-nb.e1d36aa952c4",
     "prophecy-of-isaias-douay-rheims-ebible-dra-isaias.bab93cc04705",
     "prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel.39d0a897b408",
     "ballad-white-horse-pg-1719-r2.f4bc1452d6b0",
     "varied-types-pg-14203.6af61e8799fb",
     "servile-state-pg-64882.80a7777fb6ff",
     "irish-impressions-pg-61758.d2a25b7708b7",
-    "mirror-of-perfection-ia-themirrorofperfection-nb.3fea8e7cac33",
     "william-cobbett-pga-0900441.177643dc3e9b",
     "chesterton-calendar-pg-45811.27c3033b8662",
     "victorian-age-literature-pg-18639.7fc5363412a6",
@@ -14220,9 +14301,11 @@
     "manalive-pg-1718.65e4c1d9a23f",
     "consolation-philosophy-pg-14328-r2.ae6dcc88c662",
     "dark-night-of-the-soul-ia-darknightofsoul00sain.8ee3bd90e26c",
+    "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.6d7566ea9e5d",
     "napoleon-notting-hill-pg-20058.8446303ba8be",
     "orthodoxy-pg-130-r2.ad55c26d84a4",
     "meyer-ancient-irish-poetry-ia-selectancientiri00meye.9322923940a2",
+    "friendship-of-christ-ia-friendshipofchri00bens-nb.6d8b91af00f4",
     "man-who-knew-too-much-pg-1720.d3a3caa1e6c3",
     "all-things-considered-pg-11505.50a1b20042ea",
     "short-history-england-pg-20897.2bc82159673b",
@@ -14233,6 +14316,7 @@
     "footsteps-at-the-lock-fp-20090501.3d27fafa88ce",
     "generally-speaking-ia-generallyspeakin00ches-r2-ocr2.c30da10b3326",
     "charles-dickens-critical-study-pg-68682.b47752a69b35",
+    "mirror-of-perfection-ia-themirrorofperfection-nb.4acfcd31551d",
     "four-faultless-felons-pga-0300781.596445808fbc",
     "fancies-versus-fads-pg-60164.9decc2c89ae6",
     "legends-of-saint-patrick-pg-7165-r2.3bc33b7827c8",
@@ -14241,12 +14325,10 @@
     "return-don-quixote-pga-0900401.5dd29529f308",
     "aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c",
     "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.9d2ff0f074c6",
-    "minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.5bce81754903",
     "innocence-father-brown-pg-204-r2.60e5dc46e290",
     "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.f241aae73845",
     "dickens-appreciations-criticisms-pg-22362.4a85436efd6d",
     "samuel-johnson-meynell-ia-samueljohnson00chesuoft.5a27d448667a",
-    "fenelon-letters-to-women-ia-spiritualletters00fn-nb.e0f50d3943d1",
     "outline-of-sanity-ia-outlineofsanity0000ches.063c63a7949d",
     "heretics-pg-470-r2.b1df0be3782b",
     "child-book-of-saints-pg-22112-r2.3790963fb93d",
@@ -14269,13 +14351,14 @@
     "on-christian-doctrine-ccel-npnf102-doctrine.ca73c6142cee",
     "interior-castle-ia-interiorcastleor00tere.454dd3ddbc13",
     "wisdom-father-brown-pg-223-r2.f335804b4ab2",
+    "fenelon-letters-to-women-ia-spiritualletters00fn-nb.710ba95c8a42",
     "story-of-a-soul-pg-16772.db8a88602a4b",
+    "minor-works-of-st-teresa-ia-minorworksofstte00tere-nb.0c3a40e9b065",
     "ball-and-cross-pg-5265-r2.97e3c6afda5e",
     "confessions-pg-3296.902ef0a3e926",
     "ayscough-faustula-ia-cu31924013588847.b81293947f7d",
     "anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft.666519287757",
     "lord-world-pg-14021-r2.eff5881c2184",
-    "discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.41de7acfde8c",
     "von-hugel-essays-addresses-fp-20241220.cc314f425f00",
     "legends-of-the-madonna-pg-12047.e86b867c8a77",
     "callista-pg-30664-r2.1c8d52fb8e1c",
@@ -14283,10 +14366,10 @@
     "everlasting-man-pg-65688-r2.3857b451ba33",
     "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.4b0be9b55088",
     "pga-1100451",
-    "of-the-love-of-god-ia-oftheloveofgod-nb.775840d4376d",
     "catherine-letters-pg-7403-r2.95a2706a98ca",
     "loss-and-gain-pg-24574-r2.dffcc3c22782",
     "fichter-james-laynez-ia-jameslaynezjesui00fich.6a35cfc8e756",
+    "discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.8cb94e636665",
     "development-doctrine-pg-35110.206aa49569e4",
     "ancient-lives-saint-patrick-pg-18482-r2.cacf6736a097",
     "sacred-legendary-art-pg-69581.83ab74e22f34",
@@ -14296,6 +14379,7 @@
     "apologia-pg-19690-r2.2004bb6b6d44",
     "apostolic-fathers-pg-77576.1f7e30bd3d8d",
     "sabatier-francis-pg-18787.5347b032012e",
+    "of-the-love-of-god-ia-oftheloveofgod-nb.64e34b06a21b",
     "bede-ecclesiastical-history-pg-38326.a2044078a35f",
     "baring-c-pga-0500731.27c9d53d362b",
     "betrothed-pg-35155-r2.5d56e4d0ead7",
@@ -14341,7 +14425,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1552330508
+   "bytes": 1553412371
   },
   "batch-2": {
    "items": [

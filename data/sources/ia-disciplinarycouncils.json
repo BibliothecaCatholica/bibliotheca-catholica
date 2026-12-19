@@ -70,15 +70,15 @@
           449
         ],
         [
-          460,
+          450,
           462
         ],
         [
-          480,
+          463,
           486
         ],
         [
-          494,
+          487,
           516
         ]
       ],
@@ -87,101 +87,63 @@
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 13381,
-          "tesseract": 240
+          "archive.org": 14825,
+          "tesseract": 299
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 42 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (240 of 13621 lines).",
-  "words": 84550,
-  "unknownWords": 204,
-  "readRate": 0.9976,
-  "flaggedBlocks": 96,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 235 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 207 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (299 of 15124 lines).",
+  "words": 83304,
+  "unknownWords": 120,
+  "readRate": 0.9986,
+  "flaggedBlocks": 79,
   "flagged": [
     {
-      "block": 108,
-      "words": [
-        "sensions,"
-      ]
-    },
-    {
-      "block": 144,
+      "block": 149,
       "words": [
         "confréres"
       ]
     },
     {
-      "block": 221,
+      "block": 231,
       "words": [
         "essense,"
       ]
     },
     {
-      "block": 226,
-      "words": [
-        "2Denzinger,"
-      ]
-    },
-    {
-      "block": 228,
-      "words": [
-        "4Gietl,",
-        "Sentenzen"
-      ]
-    },
-    {
-      "block": 229,
-      "words": [
-        "cerning"
-      ]
-    },
-    {
-      "block": 234,
+      "block": 241,
       "words": [
         "intestable,"
       ]
     },
     {
-      "block": 254,
-      "words": [
-        "ture,"
-      ]
-    },
-    {
-      "block": 278,
-      "words": [
-        "maleficii",
-        "Mansi,"
-      ]
-    },
-    {
-      "block": 306,
+      "block": 311,
       "words": [
         "procurationes"
       ]
     },
     {
-      "block": 310,
+      "block": 315,
       "words": [
         "causae"
       ]
     },
     {
-      "block": 345,
+      "block": 350,
       "words": [
         "affinitatis"
       ]
     },
     {
-      "block": 360,
+      "block": 365,
       "words": [
         "confréres)",
         "denarii,"
       ]
     },
     {
-      "block": 373,
+      "block": 377,
       "words": [
         "recepturi",
         "messionis",
@@ -192,62 +154,44 @@
       ]
     },
     {
-      "block": 379,
+      "block": 383,
       "words": [
         "dispensationis"
       ]
     },
     {
-      "block": 405,
+      "block": 411,
       "words": [
         "(causae)"
       ]
     },
     {
-      "block": 407,
+      "block": 413,
       "words": [
         "recidente,"
       ]
     },
     {
-      "block": 426,
+      "block": 431,
       "words": [
         "(excommunicatione",
         "(excommunicatione"
       ]
     },
     {
-      "block": 428,
+      "block": 433,
       "words": [
         "delapidated"
       ]
     },
     {
-      "block": 437,
-      "words": [
-        "trated."
-      ]
-    },
-    {
-      "block": 450,
-      "words": [
-        "Mansi"
-      ]
-    },
-    {
-      "block": 460,
+      "block": 461,
       "words": [
         "excommuni-"
       ]
     },
     {
-      "block": 475,
-      "words": [
-        "Kirchenbann,"
-      ]
-    },
-    {
-      "block": 481,
+      "block": 483,
       "words": [
         "vinculum"
       ]
@@ -273,106 +217,93 @@
       ]
     },
     {
-      "block": 527,
-      "words": [
-        "advocatione"
-      ]
-    },
-    {
-      "block": 538,
-      "words": [
-        "cee",
-        "renin"
-      ]
-    },
-    {
-      "block": 558,
+      "block": 557,
       "words": [
         "sequest,"
       ]
     },
     {
-      "block": 559,
+      "block": 558,
       "words": [
         "unitatem"
       ]
     },
     {
-      "block": 573,
+      "block": 572,
       "words": [
         "(canonicae"
       ]
     },
     {
-      "block": 601,
+      "block": 600,
       "words": [
         "remissionibus"
       ]
     },
     {
-      "block": 611,
+      "block": 609,
       "words": [
         "Pudence"
       ]
     },
     {
-      "block": 621,
+      "block": 619,
       "words": [
         "praecise"
       ]
     },
     {
-      "block": 623,
+      "block": 621,
       "words": [
         "eleemosynae."
       ]
     },
     {
-      "block": 626,
+      "block": 624,
       "words": [
         "perantiae,"
       ]
     },
     {
-      "block": 631,
+      "block": 629,
       "words": [
         "forane"
       ]
     },
     {
-      "block": 635,
+      "block": 633,
       "words": [
         "prelatorum,"
       ]
     },
     {
-      "block": 644,
+      "block": 642,
       "words": [
         "thority",
         "competenti,"
       ]
     },
     {
-      "block": 648,
+      "block": 646,
       "words": [
         "incon-",
         "Sistent"
       ]
     },
     {
-      "block": 656,
+      "block": 654,
       "words": [
         "accouterments."
       ]
     },
     {
-      "block": 659,
+      "block": 657,
       "words": [
         "claustralis.’*~"
       ]
     },
     {
-      "block": 666,
+      "block": 664,
       "words": [
         "€mptions,"
       ]
@@ -380,31 +311,24 @@
     {
       "block": 670,
       "words": [
-        "Mansi,",
-        "Mansi,"
-      ]
-    },
-    {
-      "block": 676,
-      "words": [
         "erties,"
       ]
     },
     {
-      "block": 685,
+      "block": 679,
       "words": [
         "consures",
         "excomm.,"
       ]
     },
     {
-      "block": 687,
+      "block": 684,
       "words": [
         "exemptionts"
       ]
     },
     {
-      "block": 692,
+      "block": 691,
       "words": [
         "archdiaconate,"
       ]
@@ -416,9 +340,9 @@
       ]
     },
     {
-      "block": 696,
+      "block": 700,
       "words": [
-        "concuDinarius,",
+        "concubinarius,",
         "concubinarius",
         "concubinarii",
         "concubinarius",
@@ -426,115 +350,74 @@
       ]
     },
     {
-      "block": 697,
+      "block": 701,
       "words": [
         "suffragio)"
       ]
     },
     {
-      "block": 698,
+      "block": 708,
       "words": [
-        "vitandi,",
-        "tolerati.",
-        "evitanda",
-        "scandala,"
-      ]
-    },
-    {
-      "block": 699,
-      "words": [
-        "termi-"
-      ]
-    },
-    {
-      "block": 702,
-      "words": [
-        "evitanda",
-        "scandala",
-        "approbante",
-        "fidelibus),",
         "annates,",
         "minuta",
         "servitia,"
       ]
     },
     {
-      "block": 704,
+      "block": 712,
       "words": [
-        "tibiae",
-        "&ressors"
+        "tibiae"
       ]
     },
     {
-      "block": 705,
+      "block": 714,
       "words": [
         "consuetudinibus."
       ]
     },
     {
-      "block": 706,
+      "block": 716,
       "words": [
         "mumble",
         "abbreviate"
       ]
     },
     {
-      "block": 711,
-      "words": [
-        "agreeme",
-        "nt"
-      ]
-    },
-    {
-      "block": 712,
+      "block": 726,
       "words": [
         "quotidianae,"
       ]
     },
     {
-      "block": 714,
+      "block": 731,
       "words": [
-        "Aposrolici",
+        "Apostolici",
         "regiminis"
       ]
     },
     {
-      "block": 716,
+      "block": 733,
       "words": [
         "Supernae",
         "dispositionis"
       ]
     },
     {
-      "block": 717,
+      "block": 734,
       "words": [
-        "(curialitatis"
+        "(curialitatis",
+        "(oculata"
       ]
     },
     {
-      "block": 718,
+      "block": 735,
       "words": [
-        "eport",
-        "mdjority",
-        "(ocufata"
+        "commendatarii",
+        "resignationis"
       ]
     },
     {
-      "block": 720,
-      "words": [
-        "ee",
-        "translationibus",
-        "transferuntur,",
-        "plerumque",
-        "gravibus",
-        "elatl",
-        "libertates",
-        "translationis"
-      ],
-      "n": 48
-    },
-    {
-      "block": 723,
+      "block": 738,
       "words": [
         "qualitatibus",
         "resignantium",
@@ -542,51 +425,44 @@
       ]
     },
     {
-      "block": 724,
-      "words": [
-        "pracb.",
-        "dignitat.,"
-      ]
-    },
-    {
-      "block": 727,
+      "block": 743,
       "words": [
         "tituli"
       ]
     },
     {
-      "block": 733,
+      "block": 749,
       "words": [
         "parafrenarii"
       ]
     },
     {
-      "block": 735,
+      "block": 751,
       "words": [
         "beneficiati,"
       ]
     },
     {
-      "block": 736,
+      "block": 752,
       "words": [
         "optimorum"
       ]
     },
     {
-      "block": 739,
+      "block": 755,
       "words": [
         "allegatis"
       ]
     },
     {
-      "block": 740,
+      "block": 756,
       "words": [
         "congistory,",
         "Jatae"
       ]
     },
     {
-      "block": 743,
+      "block": 759,
       "words": [
         "(mitra",
         "infamiae)",
@@ -594,142 +470,136 @@
       ]
     },
     {
-      "block": 744,
+      "block": 760,
       "words": [
         "Concubinarii,",
         "Aegidii"
       ]
     },
     {
-      "block": 746,
+      "block": 762,
       "words": [
         "reiterative"
       ]
     },
     {
-      "block": 747,
+      "block": 763,
       "words": [
-        "dissi-",
-        "Albornoz,",
-        "constitutionum,"
+        "dissi-"
       ]
     },
     {
-      "block": 748,
+      "block": 764,
       "words": [
         "/atae"
       ]
     },
     {
-      "block": 752,
+      "block": 768,
       "words": [
         "multiplices"
       ]
     },
     {
-      "block": 758,
+      "block": 772,
       "words": [
         "gratuiti,",
-        "/atae"
+        "latae"
       ]
     },
     {
-      "block": 759,
+      "block": 773,
       "words": [
         "Regimini"
       ]
     },
     {
-      "block": 764,
+      "block": 778,
       "words": [
         "continui",
         "recreationis"
       ]
     },
     {
-      "block": 765,
+      "block": 779,
       "words": [
-        "Manding",
         "notwith-"
       ]
     },
     {
-      "block": 767,
+      "block": 780,
       "words": [
         "semiplene",
         "litigate"
       ]
     },
     {
-      "block": 768,
+      "block": 781,
       "words": [
         "coloratus,",
         "tands,"
       ]
     },
     {
-      "block": 769,
+      "block": 782,
       "words": [
-        "av",
-        "eir",
-        "presu",
         "devastators"
       ]
     },
     {
-      "block": 770,
+      "block": 783,
       "words": [
         "Provin-",
         "Cial"
       ]
     },
     {
-      "block": 771,
+      "block": 784,
       "words": [
         "plerisque,"
       ]
     },
     {
-      "block": 773,
+      "block": 785,
       "words": [
         "sollicitudines"
       ]
     },
     {
-      "block": 776,
+      "block": 788,
       "words": [
+        "Supernae",
         "praesidio"
       ]
     },
     {
-      "block": 777,
+      "block": 789,
       "words": [
         "exem-",
         "Plariness"
       ]
     },
     {
-      "block": 778,
+      "block": 790,
       "words": [
         "ee"
       ]
     },
     {
-      "block": 779,
+      "block": 792,
       "words": [
-        "servato,",
-        "excomminication"
+        "servato,"
       ]
     },
     {
-      "block": 786,
+      "block": 799,
       "words": [
-        "Sententiis",
+        "sententiis",
         "latis."
       ]
     },
     {
-      "block": 800,
+      "block": 813,
       "words": [
         "mantellati,",
         "pizochatae,",
@@ -738,14 +608,14 @@
       ]
     },
     {
-      "block": 801,
+      "block": 814,
       "words": [
-        "(collegialiter",
+        "(collegialiter)",
         "expresso"
       ]
     }
   ],
-  "corrections": 17,
+  "corrections": 13,
   "correctionList": [
     {
       "ocr": "shail",
@@ -754,10 +624,6 @@
     {
       "ocr": "rernove",
       "reading": "remove"
-    },
-    {
-      "ocr": "cight",
-      "reading": "eight"
     },
     {
       "ocr": "morai",
@@ -800,24 +666,12 @@
       "reading": "Clem"
     },
     {
-      "ocr": "throug",
-      "reading": "throng"
-    },
-    {
-      "ocr": "commendaim",
-      "reading": "commendam"
-    },
-    {
       "ocr": "tlie",
       "reading": "the"
-    },
-    {
-      "ocr": "eriforce",
-      "reading": "enforce"
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils.txt",
-  "sha256": "02cb6feb63886b0221fffc5b3fa5aa8b0b0f58e4ff0bab06e999b2db09131d8c",
+  "sha256": "5c9ebf4c0dd7eb4669d1e5d978f0ddd1f30d7b4039107c3484367706ab068c6f",
   "checked": "2026-12-19",
   "handFixes": [
     {
@@ -1071,6 +925,1164 @@
       "page": 487,
       "ocr": "Baudrillart, Quatre cents ans de concordat (Paris, 1 905), Pp. 42-145.",
       "reading": ""
+    },
+    {
+      "leaf": 164,
+      "page": 157,
+      "ocr": "THE EIGHTH GENERAL COUNCIL (869-70)",
+      "reading": "THE EIGHTH GENERAL COUNCIL (869-70)"
+    },
+    {
+      "leaf": 184,
+      "page": 177,
+      "ocr": "THE NINTH GENERAL COUNCIL (1123)",
+      "reading": "THE NINTH GENERAL COUNCIL (1123)"
+    },
+    {
+      "leaf": 202,
+      "page": 195,
+      "ocr": "THE TENTH GENERAL COUNCIL (1139)",
+      "reading": "THE TENTH GENERAL COUNCIL (1139)"
+    },
+    {
+      "leaf": 221,
+      "page": 214,
+      "ocr": "THE ELEVENTH GENERAL COUNCIL (1179)",
+      "reading": "THE ELEVENTH GENERAL COUNCIL (1179)"
+    },
+    {
+      "leaf": 243,
+      "page": 236,
+      "ocr": "THE TWELFTH GENERAL COUNCIL (1215)",
+      "reading": "THE TWELFTH GENERAL COUNCIL (1215)"
+    },
+    {
+      "leaf": 304,
+      "page": 297,
+      "ocr": "THE THIRTEENTH GENERAL COUNCIL (1245)",
+      "reading": "THE THIRTEENTH GENERAL COUNCIL (1245)"
+    },
+    {
+      "leaf": 331,
+      "page": 324,
+      "ocr": "THE FOURTEENTH GENERAL COUNCIL (1274)",
+      "reading": "THE FOURTEENTH GENERAL COUNCIL (1274)"
+    },
+    {
+      "leaf": 372,
+      "page": 365,
+      "ocr": "THE FIFTEENTH GENERAL COUNCIL (1311-12)",
+      "reading": "THE FIFTEENTH GENERAL COUNCIL (1311-12)"
+    },
+    {
+      "leaf": 450,
+      "page": 443,
+      "ocr": "THE SIXTEENTH GENFRAI. COUNCIL (1414-18)",
+      "reading": "THE SIXTEENTH GENERAL COUNCIL (1414-18)"
+    },
+    {
+      "leaf": 463,
+      "page": 456,
+      "ocr": "THE SEVENTEENTH GENERAL COUNCIL (1431-49)",
+      "reading": "THE SEVENTEENTH GENERAL COUNCIL (1431-49)"
+    },
+    {
+      "leaf": 487,
+      "page": 480,
+      "ocr": "THE EIGHTEENTH GENERAL COUNCIL (1512-17)",
+      "reading": "THE EIGHTEENTH GENERAL COUNCIL (1512-17)"
+    },
+    {
+      "leaf": 164,
+      "page": 157,
+      "ocr": "FourTH CouNCIL OF CONSTANTINOPLE",
+      "reading": "FOURTH COUNCIL OF CONSTANTINOPLE"
+    },
+    {
+      "leaf": 184,
+      "page": 177,
+      "ocr": "First LATERAN CoUNCIL",
+      "reading": "FIRST LATERAN COUNCIL"
+    },
+    {
+      "leaf": 202,
+      "page": 195,
+      "ocr": "SECOND LATERAN CoUNCIL",
+      "reading": "SECOND LATERAN COUNCIL"
+    },
+    {
+      "leaf": 221,
+      "page": 214,
+      "ocr": "THIRD LATERAN COUNCIL",
+      "reading": "THIRD LATERAN COUNCIL"
+    },
+    {
+      "leaf": 243,
+      "page": 236,
+      "ocr": "Fourtu LATERAN COUNCIL",
+      "reading": "FOURTH LATERAN COUNCIL"
+    },
+    {
+      "leaf": 304,
+      "page": 297,
+      "ocr": "First CounciL or Lyons",
+      "reading": "FIRST COUNCIL OF LYONS"
+    },
+    {
+      "leaf": 331,
+      "page": 324,
+      "ocr": "SECOND COUNCIL OF LYONS",
+      "reading": "SECOND COUNCIL OF LYONS"
+    },
+    {
+      "leaf": 372,
+      "page": 365,
+      "ocr": "CouNCIL OF VIENNE",
+      "reading": "COUNCIL OF VIENNE"
+    },
+    {
+      "leaf": 450,
+      "page": 443,
+      "ocr": "COUNCIL OF CONSTANCE",
+      "reading": "COUNCIL OF CONSTANCE"
+    },
+    {
+      "leaf": 487,
+      "page": 480,
+      "ocr": "FirtH LATERAN COUNCIL",
+      "reading": "FIFTH LATERAN COUNCIL"
+    },
+    {
+      "leaf": 463,
+      "page": 456,
+      "ocr": "CounciL or BASLE",
+      "reading": "COUNCIL OF BASLE"
+    },
+    {
+      "leaf": 460,
+      "page": 453,
+      "ocr": "I",
+      "reading": "1"
+    },
+    {
+      "leaf": 460,
+      "page": 453,
+      "ocr": "Since, in regard to the unions and incorporations of benefices",
+      "reading": "2 Since, in regard to the unions and incorporations of benefices"
+    },
+    {
+      "leaf": 460,
+      "page": 453,
+      "ocr": "3",
+      "reading": "3"
+    },
+    {
+      "leaf": 460,
+      "page": 453,
+      "ocr": "4",
+      "reading": "4"
+    },
+    {
+      "leaf": 461,
+      "page": 454,
+      "ocr": "5",
+      "reading": "5"
+    },
+    {
+      "leaf": 461,
+      "page": 454,
+      "ocr": "6",
+      "reading": "6"
+    },
+    {
+      "leaf": 462,
+      "page": 455,
+      "ocr": "7",
+      "reading": "7"
+    },
+    {
+      "leaf": 480,
+      "page": 473,
+      "ocr": "I",
+      "reading": "1"
+    },
+    {
+      "leaf": 481,
+      "page": 474,
+      "ocr": "To avoid scandals and numerous dangers and likewise to relieve",
+      "reading": "2 To avoid scandals and numerous dangers and likewise to relieve"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "3",
+      "reading": "3"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "4",
+      "reading": "4"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "5",
+      "reading": "5"
+    },
+    {
+      "leaf": 483,
+      "page": 476,
+      "ocr": "6",
+      "reading": "6"
+    },
+    {
+      "leaf": 483,
+      "page": 476,
+      "ocr": "7",
+      "reading": "7"
+    },
+    {
+      "leaf": 484,
+      "page": 477,
+      "ocr": "8",
+      "reading": "8"
+    },
+    {
+      "leaf": 484,
+      "page": 477,
+      "ocr": "9",
+      "reading": "9"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "Io",
+      "reading": "10"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "II",
+      "reading": "11"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "I2",
+      "reading": "12"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "13",
+      "reading": "13"
+    },
+    {
+      "leaf": 486,
+      "page": 479,
+      "ocr": "14",
+      "reading": "14"
+    },
+    {
+      "leaf": 486,
+      "page": 479,
+      "ocr": "15",
+      "reading": "15"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "= nated, a second appeal is hereby forbidden if it is question of the",
+      "reading": "nated, a second appeal is hereby forbidden if it is question of the"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "‘fame complaint or if appeal is taken from the same interlocutory",
+      "reading": "same complaint or if appeal is taken from the same interlocutory"
+    },
+    {
+      "leaf": 482,
+      "page": 475,
+      "ocr": "‘18 rendered shall, in addition to the expenses of the trial, be con-",
+      "reading": "18 rendered shall, in addition to the expenses of the trial, be con-"
+    },
+    {
+      "leaf": 496,
+      "page": 489,
+      "ocr": "eport before the candidate has visited the mdjority",
+      "reading": "report before the candidate has visited the majority"
+    },
+    {
+      "leaf": 496,
+      "page": 489,
+      "ocr": "ceried, learn through interview (ocufata fide) and personal contact",
+      "reading": "cerned, learn through interview (oculata fide) and personal contact"
+    },
+    {
+      "leaf": 503,
+      "page": 496,
+      "ocr": "_ 4. For the peace and benefit of the cities and of",
+      "reading": "4. For the peace and benefit of the cities and of all localities sub-"
+    },
+    {
+      "leaf": 503,
+      "page": 496,
+      "ocr": "ject to the Roman Church, we hereby renew the Const",
+      "reading": "ject to the Roman Church, we hereby renew the Constitutiones"
+    },
+    {
+      "leaf": 505,
+      "page": 498,
+      "ocr": "not without scandal to the people, a controversy which, as W",
+      "reading": "not without scandal to the people, a controversy which, as we have"
+    },
+    {
+      "leaf": 509,
+      "page": 502,
+      "ocr": "revenues, whatever their nature, be taken out of th",
+      "reading": "revenues, whatever their nature, be taken out of their cities and"
+    },
+    {
+      "leaf": 509,
+      "page": 502,
+      "ocr": "reasonable to eriforce the law against those who presu",
+      "reading": "reasonable to enforce the law against those who presume to offend"
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "tence of excomminication from which, except in mortis articulo,",
+      "reading": "tence of excommunication from which, except in mortis articulo,"
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "hat by their",
+      "reading": "they can be absolved only by the Roman pontiff. And that by their"
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "ar offenses,",
+      "reading": "example others may be deterred from perpetrating similar offenses,\nwe decree that they be forever deprived of the office of preaching."
+    },
+    {
+      "leaf": 515,
+      "page": 508,
+      "ocr": "a1. Women living in community (collegialiter",
+      "reading": "21. Women living in community (collegialiter) or in convents"
+    },
+    {
+      "leaf": 515,
+      "page": 508,
+      "ocr": "with nuns and who have vowed themselves expresso voto",
+      "reading": "with nuns and who have vowed themselves expresso voto et sub"
+    },
+    {
+      "leaf": 495,
+      "page": 488,
+      "ocr": "in‘the Lateran Council,”’ that is, with persons of mature ag® goo",
+      "reading": "in the Lateran Council,” that is, with persons of mature age, good"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "That abuse also, so manifestly incongruous with div",
+      "reading": "That abuse also, so manifestly incongruous with divine worship,"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "by which some canons contract debts with the agreeme",
+      "reading": "by which some canons contract debts with the agreement that they"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "will satisfy their creditors at a specified time or absent",
+      "reading": "will satisfy their creditors at a specified time or absent themselves"
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "from the divine offices, is hereby abolished, and every ©",
+      "reading": "from the divine offices, is hereby abolished, and every obligation so"
+    },
+    {
+      "leaf": 495,
+      "page": 488,
+      "ocr": "&",
+      "reading": ""
+    },
+    {
+      "leaf": 503,
+      "page": 496,
+      "ocr": "all localities gub-",
+      "reading": ""
+    },
+    {
+      "leaf": 503,
+      "page": 496,
+      "ocr": "itutiones",
+      "reading": ""
+    },
+    {
+      "leaf": 505,
+      "page": 498,
+      "ocr": "e",
+      "reading": ""
+    },
+    {
+      "leaf": 509,
+      "page": 502,
+      "ocr": "eir cities an",
+      "reading": ""
+    },
+    {
+      "leaf": 509,
+      "page": 502,
+      "ocr": "av me to offend",
+      "reading": ""
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "——",
+      "reading": ""
+    },
+    {
+      "leaf": 515,
+      "page": 508,
+      "ocr": ") or in convents",
+      "reading": ""
+    },
+    {
+      "leaf": 515,
+      "page": 508,
+      "ocr": "o et SU",
+      "reading": ""
+    },
+    {
+      "leaf": 495,
+      "page": 488,
+      "ocr": ". ce",
+      "reading": ""
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "ine worship,",
+      "reading": ""
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "nt that they",
+      "reading": ""
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "themselves",
+      "reading": ""
+    },
+    {
+      "leaf": 485,
+      "page": 478,
+      "ocr": "obligation so",
+      "reading": ""
+    },
+    {
+      "leaf": 318,
+      "page": 311,
+      "ocr": "ene Oo",
+      "reading": ""
+    },
+    {
+      "leaf": 318,
+      "page": 311,
+      "ocr": "“~",
+      "reading": ""
+    },
+    {
+      "leaf": 408,
+      "page": 401,
+      "ocr": "Your er",
+      "reading": ""
+    },
+    {
+      "leaf": 364,
+      "page": 357,
+      "ocr": "Oe 8 cee renin fate",
+      "reading": "satisfaction for the remainder. All religious and others who dare\nin contravention of this constitution to admit notorious usurers to"
+    },
+    {
+      "leaf": 480,
+      "page": 473,
+      "ocr": "tion in the cathedral churches is still a notorious concuDinarius, shall",
+      "reading": "tion in the cathedral churches is still a notorious concubinarius, shall"
+    },
+    {
+      "leaf": 484,
+      "page": 477,
+      "ocr": "&ressors shall be punished according to the degree of their guilt.",
+      "reading": "gressors shall be punished according to the degree of their guilt."
+    },
+    {
+      "leaf": 491,
+      "page": 484,
+      "ocr": "against them in the future incurred excommunication /atae sententiae.”",
+      "reading": "against them in the future incurred excommunication latae sententiae.\""
+    },
+    {
+      "leaf": 491,
+      "page": 484,
+      "ocr": "Inter sollicitudines,° which prohibited under penalty of excommunication",
+      "reading": "Inter sollicitudines, which prohibited under penalty of excommunication"
+    },
+    {
+      "leaf": 492,
+      "page": 485,
+      "ocr": "Jatae sententiae, absolution from which was reserved to the pope, the",
+      "reading": "latae sententiae, absolution from which was reserved to the pope, the"
+    },
+    {
+      "leaf": 494,
+      "page": 487,
+      "ocr": "From the bull Aposrolici regiminis (session VHT, December 19,1513):",
+      "reading": "From the bull Apostolici regiminis (session VHT, December 19,1513):"
+    },
+    {
+      "leaf": 495,
+      "page": 488,
+      "ocr": "honored courtesy or common consent (curialitatis antiquae) com",
+      "reading": "honored courtesy or common consent (curialitatis antiquae) com-"
+    },
+    {
+      "leaf": 497,
+      "page": 490,
+      "ocr": "that when in monasteries the office of abbot becomes vacant throug",
+      "reading": "that when in monasteries the office of abbot becomes vacant through"
+    },
+    {
+      "leaf": 498,
+      "page": 491,
+      "ocr": "nues of these churches, except ex resignaticnis causa or for some",
+      "reading": "nues of these churches, except ex resignationis causa or for some"
+    },
+    {
+      "leaf": 498,
+      "page": 491,
+      "ocr": "ares), in which case they may be given in commendaim to the cardinals,",
+      "reading": "ares), in which case they may be given in commendam to the cardinals,"
+    },
+    {
+      "leaf": 507,
+      "page": 500,
+      "ocr": "incur the penalty of excommunication /atae sententiae, privileges of",
+      "reading": "incur the penalty of excommunication latae sententiae, privileges of"
+    },
+    {
+      "leaf": 508,
+      "page": 501,
+      "ocr": "Manding ordinaries to visit annually the convents and monasteries",
+      "reading": "manding ordinaries to visit annually the convents and monasteries"
+    },
+    {
+      "leaf": 512,
+      "page": 505,
+      "ocr": "From the bull Supernæ majestatis praesidio (session XI, December 19,",
+      "reading": "From the bull Supernae majestatis praesidio (session XI, December 19,"
+    },
+    {
+      "leaf": 513,
+      "page": 506,
+      "ocr": "3. The constitution religiosi of Clement V,°* which is hereby ap-",
+      "reading": "3. The constitution religiosi of Clement V, which is hereby ap-"
+    },
+    {
+      "leaf": 514,
+      "page": 507,
+      "ocr": "Sententiis ab homine latis.",
+      "reading": "sententiis ab homine latis."
+    },
+    {
+      "leaf": 318,
+      "page": 311,
+      "ocr": "prtionately to meet this common danger. We will, moreover, in",
+      "reading": "portionately to meet this common danger. We will, moreover, in"
+    },
+    {
+      "leaf": 497,
+      "page": 490,
+      "ocr": "only to cardinals and well-qualified and well-deserving persons, S®",
+      "reading": "only to cardinals and well-qualified and well-deserving persons, so,"
+    },
+    {
+      "leaf": 499,
+      "page": 492,
+      "ocr": "or other aid, let him make his donation for this purpose, according 4°",
+      "reading": "or other aid, let him make his donation for this purpose, according as"
+    },
+    {
+      "leaf": 499,
+      "page": 492,
+      "ocr": "subject to their title, shall be vigilant regarding divine worsh!p and",
+      "reading": "subject to their title, shall be vigilant regarding divine worship and"
+    },
+    {
+      "leaf": 407,
+      "page": 400,
+      "ocr": "knowingly attempt on account of the delinquency of clerics to sei7®",
+      "reading": "knowingly attempt on account of the delinquency of clerics to seize"
+    },
+    {
+      "leaf": 165,
+      "page": 158,
+      "ocr": "on the occasion of the Acacian Schism.? Altogether ten sessions were held.",
+      "reading": "on the occasion of the Acacian Schism. Altogether ten sessions were held."
+    },
+    {
+      "leaf": 166,
+      "page": 159,
+      "ocr": "the Church, must be firmly maintained.*",
+      "reading": "the Church, must be firmly maintained."
+    },
+    {
+      "leaf": 168,
+      "page": 161,
+      "ocr": "monasteries) shall be deposed,® and that the churches consecrated",
+      "reading": "monasteries) shall be deposed, and that the churches consecrated"
+    },
+    {
+      "leaf": 169,
+      "page": 162,
+      "ocr": "nople.’®",
+      "reading": "nople.’"
+    },
+    {
+      "leaf": 175,
+      "page": 168,
+      "ocr": "deposed.!®",
+      "reading": "deposed."
+    },
+    {
+      "leaf": 177,
+      "page": 170,
+      "ocr": "anathematized.”°",
+      "reading": "anathematized.”"
+    },
+    {
+      "leaf": 179,
+      "page": 172,
+      "ocr": "elder Rome.??",
+      "reading": "elder Rome."
+    },
+    {
+      "leaf": 187,
+      "page": 180,
+      "ocr": "concerning whom no suspicion could arise.°",
+      "reading": "concerning whom no suspicion could arise."
+    },
+    {
+      "leaf": 187,
+      "page": 180,
+      "ocr": "Text. In accordance with the decision of Pope Stephen,® we de-",
+      "reading": "Text. In accordance with the decision of Pope Stephen, we de-"
+    },
+    {
+      "leaf": 191,
+      "page": 184,
+      "ocr": "demned.®",
+      "reading": "demned."
+    },
+    {
+      "leaf": 198,
+      "page": 191,
+      "ocr": "that the present canon prohibited.’®",
+      "reading": "that the present canon prohibited.’"
+    },
+    {
+      "leaf": 204,
+      "page": 197,
+      "ocr": "he shall lose the office thus illicitly obtained.®",
+      "reading": "he shall lose the office thus illicitly obtained."
+    },
+    {
+      "leaf": 204,
+      "page": 197,
+      "ocr": "conferred on him.®",
+      "reading": "conferred on him."
+    },
+    {
+      "leaf": 208,
+      "page": 201,
+      "ocr": "Church.’®",
+      "reading": "Church.’"
+    },
+    {
+      "leaf": 209,
+      "page": 202,
+      "ocr": "dained, let them be deprived of the honor received.’® We forbid,",
+      "reading": "dained, let them be deprived of the honor received.’ We forbid,"
+    },
+    {
+      "leaf": 210,
+      "page": 203,
+      "ocr": "times be secure.”°",
+      "reading": "times be secure.”"
+    },
+    {
+      "leaf": 214,
+      "page": 207,
+      "ocr": "such unions.”®",
+      "reading": "such unions.”"
+    },
+    {
+      "leaf": 216,
+      "page": 209,
+      "ocr": "carries arms in contravention of justice.**",
+      "reading": "carries arms in contravention of justice."
+    },
+    {
+      "leaf": 217,
+      "page": 210,
+      "ocr": "cree the same penalty.*",
+      "reading": "cree the same penalty."
+    },
+    {
+      "leaf": 218,
+      "page": 211,
+      "ocr": "no authority to dispose of ecclesiastical property.**",
+      "reading": "no authority to dispose of ecclesiastical property."
+    },
+    {
+      "leaf": 220,
+      "page": 213,
+      "ocr": "clare null and void.*?",
+      "reading": "clare null and void."
+    },
+    {
+      "leaf": 221,
+      "page": 214,
+      "ocr": "pline.*",
+      "reading": "pline."
+    },
+    {
+      "leaf": 227,
+      "page": 220,
+      "ocr": "patrimony.®",
+      "reading": "patrimony."
+    },
+    {
+      "leaf": 231,
+      "page": 224,
+      "ocr": "of the brethren they are promoted to a higher office.®",
+      "reading": "of the brethren they are promoted to a higher office."
+    },
+    {
+      "leaf": 231,
+      "page": 224,
+      "ocr": "removed from his ecclesiastical benefice.’°",
+      "reading": "removed from his ecclesiastical benefice.’"
+    },
+    {
+      "leaf": 239,
+      "page": 232,
+      "ocr": "suitable protection.!®",
+      "reading": "suitable protection."
+    },
+    {
+      "leaf": 240,
+      "page": 233,
+      "ocr": "let him remain suspended from his office.’®",
+      "reading": "let him remain suspended from his office.’"
+    },
+    {
+      "leaf": 242,
+      "page": 235,
+      "ocr": "the fruit of eternal reward.?° Trusting in the mercy of God and in",
+      "reading": "the fruit of eternal reward. Trusting in the mercy of God and in"
+    },
+    {
+      "leaf": 248,
+      "page": 241,
+      "ocr": "garded not so much heretical as insane.°",
+      "reading": "garded not so much heretical as insane."
+    },
+    {
+      "leaf": 253,
+      "page": 246,
+      "ocr": "humbly respected.’°",
+      "reading": "humbly respected.’"
+    },
+    {
+      "leaf": 261,
+      "page": 254,
+      "ocr": "protect.**",
+      "reading": "protect."
+    },
+    {
+      "leaf": 265,
+      "page": 258,
+      "ocr": "sons, let him be restrained by ecclesiastical censure.’* Nor may any",
+      "reading": "sons, let him be restrained by ecclesiastical censure.’ Nor may any"
+    },
+    {
+      "leaf": 265,
+      "page": 258,
+      "ocr": "as judge in the case of the Rottarii,\"* archers, or other men of this",
+      "reading": "as judge in the case of the Rottarii,\" archers, or other men of this"
+    },
+    {
+      "leaf": 265,
+      "page": 258,
+      "ocr": "household goods and also for those of others,'® so that the churches",
+      "reading": "household goods and also for those of others, so that the churches"
+    },
+    {
+      "leaf": 267,
+      "page": 260,
+      "ocr": "penance for the remainder of his life.?°",
+      "reading": "penance for the remainder of his life."
+    },
+    {
+      "leaf": 268,
+      "page": 261,
+      "ocr": "unintelligible.2* And they must do so at least once a year to their own",
+      "reading": "unintelligible. And they must do so at least once a year to their own"
+    },
+    {
+      "leaf": 274,
+      "page": 267,
+      "ocr": "diction let them receive as has so far been the custom.*",
+      "reading": "diction let them receive as has so far been the custom."
+    },
+    {
+      "leaf": 275,
+      "page": 268,
+      "ocr": "cil,*’ let not only its collation devolve on another, but also let him",
+      "reading": "cil, let not only its collation devolve on another, but also let him"
+    },
+    {
+      "leaf": 276,
+      "page": 269,
+      "ocr": "suspended from their benefices.**",
+      "reading": "suspended from their benefices."
+    },
+    {
+      "leaf": 277,
+      "page": 270,
+      "ocr": "Text. The procurationes *® which by reason of visitation are due",
+      "reading": "Text. The procurationes which by reason of visitation are due"
+    },
+    {
+      "leaf": 277,
+      "page": 270,
+      "ocr": "Lateran Council *° in regard to the number of horses and persons",
+      "reading": "Lateran Council in regard to the number of horses and persons"
+    },
+    {
+      "leaf": 283,
+      "page": 276,
+      "ocr": "and other exactions, the Lateran Council,*! desiring to protect ec-",
+      "reading": "and other exactions, the Lateran Council, desiring to protect ec-"
+    },
+    {
+      "leaf": 289,
+      "page": 282,
+      "ocr": "Christians.** To these some owners entrust the cultivation of their",
+      "reading": "Christians. To these some owners entrust the cultivation of their"
+    },
+    {
+      "leaf": 290,
+      "page": 283,
+      "ocr": "better and more perfectly.*",
+      "reading": "better and more perfectly."
+    },
+    {
+      "leaf": 292,
+      "page": 285,
+      "ocr": "ties.*®",
+      "reading": "ties."
+    },
+    {
+      "leaf": 293,
+      "page": 286,
+      "ocr": "excommunicated or nominally under interdict.‘* Wishing to curb",
+      "reading": "excommunicated or nominally under interdict. Wishing to curb"
+    },
+    {
+      "leaf": 296,
+      "page": 289,
+      "ocr": "out their dioceses.*®",
+      "reading": "out their dioceses."
+    },
+    {
+      "leaf": 298,
+      "page": 291,
+      "ocr": "for us.*°",
+      "reading": "for us."
+    },
+    {
+      "leaf": 298,
+      "page": 291,
+      "ocr": "also to pagans.*?",
+      "reading": "also to pagans."
+    },
+    {
+      "leaf": 302,
+      "page": 295,
+      "ocr": "at their own expense, a full remission of their sins °? which they",
+      "reading": "at their own expense, a full remission of their sins which they"
+    },
+    {
+      "leaf": 305,
+      "page": 298,
+      "ocr": "tured and imprisoned.? The Emperor himself proceeded toward Rome and",
+      "reading": "tured and imprisoned. The Emperor himself proceeded toward Rome and"
+    },
+    {
+      "leaf": 313,
+      "page": 306,
+      "ocr": "penalty.?°",
+      "reading": "penalty."
+    },
+    {
+      "leaf": 319,
+      "page": 312,
+      "ocr": "quired.’?",
+      "reading": "quired.’"
+    },
+    {
+      "leaf": 330,
+      "page": 323,
+      "ocr": "pontiff.*°",
+      "reading": "pontiff."
+    },
+    {
+      "leaf": 337,
+      "page": 330,
+      "ocr": "principles and not as from one.*®",
+      "reading": "principles and not as from one."
+    },
+    {
+      "leaf": 347,
+      "page": 340,
+      "ocr": "own defense.*?",
+      "reading": "own defense."
+    },
+    {
+      "leaf": 350,
+      "page": 343,
+      "ocr": "cura animarum.* This decree of the Council of Lyons together with the",
+      "reading": "cura animarum. This decree of the Council of Lyons together with the"
+    },
+    {
+      "leaf": 351,
+      "page": 344,
+      "ocr": "jure null.*",
+      "reading": "jure null."
+    },
+    {
+      "leaf": 361,
+      "page": 354,
+      "ocr": "to competent diocesan clerics.** Archdeacons also had the right to make",
+      "reading": "to competent diocesan clerics. Archdeacons also had the right to make"
+    },
+    {
+      "leaf": 361,
+      "page": 354,
+      "ocr": "have been provided in kind.** At the same time they were warned to keep",
+      "reading": "have been provided in kind. At the same time they were warned to keep"
+    },
+    {
+      "leaf": 362,
+      "page": 355,
+      "ocr": "similar acts in the future.®*",
+      "reading": "similar acts in the future."
+    },
+    {
+      "leaf": 369,
+      "page": 362,
+      "ocr": "exercise temporal jurisdiction therein.”* These fines are to be col-",
+      "reading": "exercise temporal jurisdiction therein.” These fines are to be col-"
+    },
+    {
+      "leaf": 373,
+      "page": 366,
+      "ocr": "the preservation of ecclesiastical liberty.? Letters to this effect were sent",
+      "reading": "the preservation of ecclesiastical liberty. Letters to this effect were sent"
+    },
+    {
+      "leaf": 379,
+      "page": 372,
+      "ocr": "other than which, as the Apostle testifies, no one can lay,”* we openly",
+      "reading": "other than which, as the Apostle testifies, no one can lay,” we openly"
+    },
+    {
+      "leaf": 381,
+      "page": 374,
+      "ocr": "tism, as one God and one faith,”* administered in water in the name",
+      "reading": "tism, as one God and one faith,” administered in water in the name"
+    },
+    {
+      "leaf": 381,
+      "page": 374,
+      "ocr": "the modern doctors of theology.”°",
+      "reading": "the modern doctors of theology.”"
+    },
+    {
+      "leaf": 392,
+      "page": 385,
+      "ocr": "in the hands of the general of each order.®",
+      "reading": "in the hands of the general of each order."
+    },
+    {
+      "leaf": 394,
+      "page": 387,
+      "ocr": "proved orders.*°",
+      "reading": "proved orders."
+    },
+    {
+      "leaf": 395,
+      "page": 388,
+      "ocr": "kind, be visited by the ordinaries of the localities; ® if they are not",
+      "reading": "kind, be visited by the ordinaries of the localities; if they are not"
+    },
+    {
+      "leaf": 398,
+      "page": 391,
+      "ocr": "women.® Under these circumstances, thousands of religiously inclined",
+      "reading": "women. Under these circumstances, thousands of religiously inclined"
+    },
+    {
+      "leaf": 403,
+      "page": 396,
+      "ocr": "Hebrew, Greek,’”® Arabic, and Chaldaic languages be engaged, two",
+      "reading": "Hebrew, Greek,’” Arabic, and Chaldaic languages be engaged, two"
+    },
+    {
+      "leaf": 407,
+      "page": 400,
+      "ocr": "in conflict with the above, shall remain in force.*’",
+      "reading": "in conflict with the above, shall remain in force."
+    },
+    {
+      "leaf": 411,
+      "page": 404,
+      "ocr": "law on this point.**",
+      "reading": "law on this point."
+    },
+    {
+      "leaf": 413,
+      "page": 406,
+      "ocr": "hawks,*’ and unless their demands in regard to these are met, they",
+      "reading": "hawks, and unless their demands in regard to these are met, they"
+    },
+    {
+      "leaf": 420,
+      "page": 413,
+      "ocr": "of fraud and partiality.®® (C.1 in Clem., De verb. signif., V, 11.)",
+      "reading": "of fraud and partiality. (C.1 in Clem., De verb. signif., V, 11.)"
+    },
+    {
+      "leaf": 425,
+      "page": 418,
+      "ocr": "ter of ecclesiastical benefices.?°? This is confirmed by the Munich \\MS.2°s",
+      "reading": "ter of ecclesiastical benefices. This is confirmed by the Munich \\MS.2°s"
+    },
+    {
+      "leaf": 426,
+      "page": 419,
+      "ocr": "and deceitful.'!° The processes conducted and the sentences imposed",
+      "reading": "and deceitful. The processes conducted and the sentences imposed"
+    },
+    {
+      "leaf": 436,
+      "page": 429,
+      "ocr": "Council of Vienne,'*° while the Synod of Valladolid (1 322) speaks merely:",
+      "reading": "Council of Vienne, while the Synod of Valladolid (1 322) speaks merely:"
+    },
+    {
+      "leaf": 443,
+      "page": 436,
+      "ocr": "people,'** and in the popular mind it meant simply the remission of the",
+      "reading": "people, and in the popular mind it meant simply the remission of the"
+    },
+    {
+      "leaf": 444,
+      "page": 437,
+      "ocr": "our own day.'*° To the people it was simply an indulgence a poena et culpa",
+      "reading": "our own day. To the people it was simply an indulgence a poena et culpa"
+    },
+    {
+      "leaf": 447,
+      "page": 440,
+      "ocr": "in force.'*! Those, however, who deliberately neglect to impress upon",
+      "reading": "in force. Those, however, who deliberately neglect to impress upon"
+    },
+    {
+      "leaf": 460,
+      "page": 453,
+      "ocr": "the ordinaries, we,'? with the approval of the holy council, revoke",
+      "reading": "the ordinaries, we, with the approval of the holy council, revoke"
+    },
+    {
+      "leaf": 461,
+      "page": 454,
+      "ocr": "face VIII in the constitution Quum ex eo.'* We decree, further-",
+      "reading": "face VIII in the constitution Quum ex eo. We decree, further-"
+    },
+    {
+      "leaf": 481,
+      "page": 474,
+      "ocr": "dict.1*",
+      "reading": "dict."
+    },
+    {
+      "leaf": 496,
+      "page": 489,
+      "ocr": "the form and decree of the Council of Constance.?*",
+      "reading": "the form and decree of the Council of Constance."
+    },
+    {
+      "leaf": 498,
+      "page": 491,
+      "ocr": "XXII.2° We likewise decree that special reservations of benefices of",
+      "reading": "XXII. We likewise decree that special reservations of benefices of"
+    },
+    {
+      "leaf": 504,
+      "page": 497,
+      "ocr": "Aegidii olim episcopi Sabinensis (1356) *° and prescribe their strict",
+      "reading": "Aegidii olim episcopi Sabinensis (1356) and prescribe their strict"
+    },
+    {
+      "leaf": 505,
+      "page": 498,
+      "ocr": "face VIII *! and Si quis suadente of Clement V,* and also all other",
+      "reading": "face VIII *! and Si quis suadente of Clement V, and also all other"
+    },
+    {
+      "leaf": 506,
+      "page": 499,
+      "ocr": "practice (Luke 6: 34).** For usury means nothing else than gain or",
+      "reading": "practice (Luke 6: 34). For usury means nothing else than gain or"
+    },
+    {
+      "leaf": 508,
+      "page": 501,
+      "ocr": "4. The constitution Attendentes of the Council of Vienne,** com-",
+      "reading": "4. The constitution Attendentes of the Council of Vienne, com-"
+    },
+    {
+      "leaf": 510,
+      "page": 503,
+      "ocr": "Vienne,** decreeing for the protection of the honor of the episcopal",
+      "reading": "Vienne, decreeing for the protection of the honor of the episcopal"
     }
   ],
   "verifiedWords": [
@@ -1284,27 +2296,29 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 84550,
-    "unknown": 204,
-    "readRate": 0.9976,
+    "words": 83304,
+    "unknown": 120,
+    "readRate": 0.9986,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 13381,
-      "tesseract": 240
+      "archive.org": 14825,
+      "tesseract": 299
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 246
+        "unlimited-ocr": 332
       },
       "completeness": {
-        "ocr2Words": 144698,
+        "ocr2Words": 162039,
         "shortLeaves": [
           390,
           420,
-          462,
-          468
+          488,
+          489,
+          496,
+          502
         ],
         "leavesLostText": [
           342,
@@ -1313,18 +2327,20 @@
           376,
           390,
           420,
-          462,
-          464,
-          468,
-          479
+          488,
+          489,
+          496,
+          498,
+          502,
+          513
         ]
       }
     },
     "scripts": {
       "latin": {
-        "words": 84550,
-        "unread": 204,
-        "readRate": 0.9976
+        "words": 83304,
+        "unread": 120,
+        "readRate": 0.9986
       }
     },
     "scriptGate": "each",
@@ -1332,17 +2348,17 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 84427,
-        "unread": 196,
+        "words": 83223,
+        "unread": 118,
         "readByList": 0,
-        "readRate": 0.9977
+        "readRate": 0.9986
       },
       "la": {
         "name": "Latin",
-        "words": 105,
-        "unread": 7,
-        "readByList": 6,
-        "readRate": 0.9333
+        "words": 63,
+        "unread": 1,
+        "readByList": 3,
+        "readRate": 0.9841
       },
       "fr": {
         "name": "French",
@@ -1396,20 +2412,20 @@
         449
       ],
       [
-        460,
+        450,
         462
       ],
       [
-        480,
+        463,
         486
       ],
       [
-        494,
+        487,
         516
       ]
     ],
     "omitted": [],
-    "handFixes": 42,
+    "handFixes": 235,
     "verifiedWords": 207,
     "foreignWords": {},
     "measured": "2026-12-19"

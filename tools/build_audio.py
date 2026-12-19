@@ -142,7 +142,7 @@ def record(rec, playlist):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--work', required=True)
-    ap.add_argument('--voice', default='bm_george')
+    ap.add_argument('--voice', default='auto', help='a Kokoro voice id, or auto: the narrator tools/audio_voice.py assigns to this work')
     ap.add_argument('--backend', choices=['kokoro', 'piper'], default='kokoro')
     ap.add_argument('--model', help='Piper voice .onnx')
     ap.add_argument('--speaker')
@@ -157,6 +157,9 @@ def main(argv=None):
     ed = work and next((e for e in work['editions'] if e.get('text') and not e.get('retired')), None)
     if not ed:
         sys.exit('no hosted edition for ' + a.work)
+    if a.voice == 'auto':
+        from audio_voice import voice_for
+        a.voice = voice_for(work)
     text_pages = json.loads((ROOT / 'data/text-pages.json').read_text())
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
     secs = sections(a.work, ed, blocks, text_pages)[:a.limit]

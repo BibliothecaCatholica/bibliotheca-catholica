@@ -43,6 +43,16 @@ class AudioTests(unittest.TestCase):
                     self.assertTrue(t['mp3'].startswith(BA.FILES + 'audio/'))
                     self.assertIn('synthetic', t['r'])
 
+    def test_narrator_rules_cover_every_hosted_work(self):
+        import audio_voice
+        lib = json.loads((ROOT / 'data/library.json').read_text())
+        for w in lib['works']:
+            self.assertIn(audio_voice.voice_for(w), BA.VOICES)
+        by_id = {w['id']: w for w in lib['works']}
+        self.assertEqual(audio_voice.voice_for(by_id['orthodoxy']), 'bm_fable')
+        self.assertEqual(audio_voice.voice_for(by_id['book-of-ruth-douay-rheims']), 'bf_isabella')
+        self.assertEqual(audio_voice.voice_for(by_id['prophecy-of-amos-douay-rheims']), 'bm_daniel')
+
 
 if __name__ == '__main__':
     unittest.main()

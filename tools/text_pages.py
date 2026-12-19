@@ -3691,7 +3691,7 @@ WORKS = {
   edition_line='Internet Archive scan transcription of H. J. Schroeder, Disciplinary Decrees of the General Councils (1937): the canons and decrees of the eighth to the eighteenth general councils in his English translation.',
   parts=[
    ('01-fourth-council-of-constantinople', '1', 'Fourth Council of Constantinople (869 to 870)', 'FOURTH COUNCIL OF CONSTANTINOPLE', 'CANON 1', 'submit to correction, let him be deposed.'),
-   ('02-first-lateran-council', '2', 'First Lateran Council (1123)', ('THE NINTH GENERAL COUNCIL (1123)', 'FIRST LATERAN COUNCIL'), 'CANON 1', 'into the Roman see by Henry IV.'),
+   ('02-first-lateran-council', '2', 'First Lateran Council (1123)', ('THE NINTH GENERAL COUNCIL (1123)', 'FIRST LATERAN COUNCIL'), 'CANON 1', 'be subject to the canonical penalties.”'),
    ('03-second-lateran-council', '3', 'Second Lateran Council (1139)', ('THE TENTH GENERAL COUNCIL (1139)', 'SECOND LATERAN COUNCIL'), 'CANON 1', 'and heretics, we declare null and void.'),
    ('04-third-lateran-council', '4', 'Third Lateran Council (1179)', ('THE ELEVENTH GENERAL COUNCIL (1179)', 'THIRD LATERAN COUNCIL'), 'CANON 1', 'obtained the mercy of the Apostolic See.'),
    ('05-fourth-lateran-council', '5', 'Fourth Lateran Council (1215)', ('THE TWELFTH GENERAL COUNCIL (1215)', 'FOURTH LATERAN COUNCIL'), 'CANON 1', 'they may advance worthily to salvation. Amen.'),

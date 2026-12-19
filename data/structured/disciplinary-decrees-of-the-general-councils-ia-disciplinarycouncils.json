@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-disciplinarycouncils.txt",
-  "sha256": "b5e975e770990450fb8365d28a0920d569ea81925fd977486228abbd28599030",
-  "blocks": 821,
+  "sha256": "7c2930e57bfc6463e42df90a679059182b9f884246fb13910d244dd60b0ee84a",
+  "blocks": 817,
   "bodyStart": 5,
-  "bodyEnd": 819
+  "bodyEnd": 815
  },
  "source": "chapter map (tools/text_pages.py), 11 sections",
  "blocks": [
@@ -17,83 +17,83 @@
    "role": "chapter"
   },
   {
+   "block": 60,
+   "role": "chapter"
+  },
+  {
    "block": 61,
-   "role": "chapter"
-  },
-  {
-   "block": 62,
    "role": "heading"
   },
   {
-   "block": 108,
+   "block": 106,
    "role": "chapter"
   },
   {
-   "block": 109,
+   "block": 107,
    "role": "heading"
   },
   {
-   "block": 170,
+   "block": 168,
    "role": "chapter"
   },
   {
-   "block": 171,
+   "block": 169,
    "role": "heading"
+  },
+  {
+   "block": 231,
+   "role": "chapter"
   },
   {
    "block": 232,
-   "role": "chapter"
+   "role": "heading"
   },
   {
-   "block": 233,
-   "role": "heading"
+   "block": 409,
+   "role": "chapter"
   },
   {
    "block": 410,
-   "role": "chapter"
+   "role": "heading"
   },
   {
-   "block": 411,
-   "role": "heading"
+   "block": 479,
+   "role": "chapter"
   },
   {
    "block": 480,
-   "role": "chapter"
+   "role": "heading"
   },
   {
-   "block": 481,
-   "role": "heading"
+   "block": 557,
+   "role": "chapter"
   },
   {
    "block": 558,
-   "role": "chapter"
-  },
-  {
-   "block": 559,
    "role": "heading"
   },
   {
-   "block": 685,
+   "block": 682,
    "role": "chapter"
   },
   {
-   "block": 686,
+   "block": 683,
    "role": "heading"
   },
   {
-   "block": 700,
+   "block": 697,
    "role": "chapter"
   },
   {
-   "block": 701,
+   "block": 698,
    "role": "heading"
   },
   {
-   "block": 733,
+   "block": 730,
    "role": "chapter"
   },
   {
-   "block": 734,
+   "block": 731,
    "role": "heading"
   }
  ],
@@ -103,88 +103,88 @@
    "title": "Fourth Council of Constantinople (869 to 870)",
    "heading": 5,
    "start": 6,
-   "end": 60,
-   "words": 2915
+   "end": 59,
+   "words": 2911
   },
   {
    "num": "2",
    "title": "First Lateran Council (1123)",
-   "heading": 61,
-   "start": 63,
-   "end": 107,
-   "words": 1416
+   "heading": 60,
+   "start": 62,
+   "end": 105,
+   "words": 1387
   },
   {
    "num": "3",
    "title": "Second Lateran Council (1139)",
-   "heading": 108,
-   "start": 110,
-   "end": 169,
-   "words": 2579
+   "heading": 106,
+   "start": 108,
+   "end": 167,
+   "words": 2578
   },
   {
    "num": "4",
    "title": "Third Lateran Council (1179)",
-   "heading": 170,
-   "start": 172,
-   "end": 231,
-   "words": 6579
+   "heading": 168,
+   "start": 170,
+   "end": 230,
+   "words": 6577
   },
   {
    "num": "5",
    "title": "Fourth Lateran Council (1215)",
-   "heading": 232,
-   "start": 234,
-   "end": 409,
-   "words": 19688
+   "heading": 231,
+   "start": 233,
+   "end": 408,
+   "words": 19685
   },
   {
    "num": "6",
    "title": "First Council of Lyons (1245)",
-   "heading": 410,
-   "start": 412,
-   "end": 479,
+   "heading": 409,
+   "start": 411,
+   "end": 478,
    "words": 8140
   },
   {
    "num": "7",
    "title": "Second Council of Lyons (1274)",
-   "heading": 480,
-   "start": 482,
-   "end": 557,
+   "heading": 479,
+   "start": 481,
+   "end": 556,
    "words": 9758
   },
   {
    "num": "8",
    "title": "Council of Vienne (1311 to 1312)",
-   "heading": 558,
-   "start": 560,
-   "end": 684,
-   "words": 19002
+   "heading": 557,
+   "start": 559,
+   "end": 681,
+   "words": 18966
   },
   {
    "num": "9",
    "title": "Council of Constance (1414 to 1418)",
-   "heading": 685,
-   "start": 687,
-   "end": 699,
+   "heading": 682,
+   "start": 684,
+   "end": 696,
    "words": 1001
   },
   {
    "num": "10",
    "title": "Council of Basel (1431 to 1449)",
-   "heading": 700,
-   "start": 702,
-   "end": 732,
+   "heading": 697,
+   "start": 699,
+   "end": 729,
    "words": 2698
   },
   {
    "num": "11",
    "title": "Fifth Lateran Council (1512 to 1517)",
-   "heading": 733,
-   "start": 735,
-   "end": 819,
-   "words": 9842
+   "heading": 730,
+   "start": 732,
+   "end": 815,
+   "words": 9814
   }
  ],
  "presentation": null,

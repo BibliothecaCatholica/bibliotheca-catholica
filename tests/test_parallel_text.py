@@ -213,7 +213,15 @@ class DouayBooks(unittest.TestCase):
               'kings-1': (811, 810), 'kings-2': (695, 695), 'kings-3': (817, 817), 'kings-4': (719, 719),
               'paralipomenon-2': (822, 822), 'esther': (275, 275), 'machabees-1': (929, 929), 'machabees-2': (558, 558),
               'genesis': (1531, 1529), 'numbers': (1288, 1287), 'josue': (658, 658), 'paralipomenon-1': (940, 940),
-              'esdras-1': (280, 280), 'nehemias': (404, 404)}  # (English verses, groups shown)
+              'esdras-1': (280, 280), 'nehemias': (404, 404),
+              'matthew': (1070, 1068), 'mark': (677, 677), 'luke': (1151, 1151),
+              'john': (880, 879), 'acts': (1004, 1003), 'romans': (433, 433),
+              'corinthians-1': (437, 437), 'corinthians-2': (256, 255), 'ephesians': (155, 155),
+              'philippians': (104, 104), 'colossians': (95, 95), 'thessalonians-1': (88, 88),
+              'thessalonians-2': (46, 46), 'timothy-2': (83, 83), 'titus': (46, 46),
+              'hebrews': (303, 303), 'james': (108, 108), 'peter-1': (105, 105),
+              'john-1': (105, 105), 'john-3': (14, 14), 'jude': (25, 25),
+              'apocalypse': (405, 405)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -279,6 +287,13 @@ class DouayBooks(unittest.TestCase):
             self.assertGreaterEqual(rec['readGate']['readRate'], 0.995, slug)
             for w in c['confirmedNames']:
                 self.assertTrue(w[:1].isupper(), (slug, w))
+
+    def test_new_testament_joined_verses(self):
+        for slug, ref, sizes in (('matthew', (1, 5), [2, 2]), ('john', (11, 56), [2, 1]), ('acts', (8, 7), [2, 1]),
+                                 ('acts', (8, 9), [1, 2]), ('thessalonians-1', (4, 11), [1, 2]), ('corinthians-2', (1, 23), [2, 1])):
+            align, _, _, en, la = load('ebible-dra-' + slug)
+            got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+            self.assertEqual([len(x) for x in got[ref]], sizes, (slug, ref))
 
     def test_judith_4_versification(self):
         align, _, _, en, la = load('ebible-dra-judith')

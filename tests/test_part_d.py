@@ -50,6 +50,7 @@ class PartD(unittest.TestCase):
                                            'eugenics-other-evils', 'tales-long-bow',
                                            # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                                            'book-of-wisdom-douay-rheims', 'ecclesiasticus-douay-rheims',
+                                           'first-book-of-kings-douay-rheims', 'second-book-of-kings-douay-rheims', 'third-book-of-kings-douay-rheims', 'fourth-book-of-kings-douay-rheims', 'second-book-of-paralipomenon-douay-rheims', 'book-of-esther-douay-rheims', 'first-book-of-machabees-douay-rheims', 'second-book-of-machabees-douay-rheims',
                                            'prophecy-of-isaias-douay-rheims', 'prophecy-of-jeremias-douay-rheims', 'prophecy-of-baruch-douay-rheims',
                                            'prophecy-of-osee-douay-rheims', 'prophecy-of-jonas-douay-rheims', 'prophecy-of-micheas-douay-rheims', 'prophecy-of-aggeus-douay-rheims', 'prophecy-of-zacharias-douay-rheims', 'lamentations-of-jeremias-douay-rheims', 'prophecy-of-daniel-douay-rheims',
                                            'prophecy-of-joel-douay-rheims', 'prophecy-of-amos-douay-rheims', 'prophecy-of-abdias-douay-rheims', 'prophecy-of-nahum-douay-rheims', 'prophecy-of-habacuc-douay-rheims', 'prophecy-of-sophonias-douay-rheims', 'prophecy-of-malachias-douay-rheims',

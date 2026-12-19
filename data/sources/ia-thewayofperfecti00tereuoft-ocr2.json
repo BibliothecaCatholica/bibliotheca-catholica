@@ -478,7 +478,7 @@
   }
  ],
  "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2.txt",
- "sha256": "e16b27d974aef04557e5131a725e460bc5365a162fa99114b3d060d2601a5645",
+ "sha256": "6c1dbb46276a03b2bd9ed2df6334e9788a58074fed0c292fdda8f2170ff95bd3",
  "checked": "2026-12-17",
  "handFixes": [
   {
@@ -815,5 +815,6 @@
    "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-thewayofperfecti00tereuoft-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

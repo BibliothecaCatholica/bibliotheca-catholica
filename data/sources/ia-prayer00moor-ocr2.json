@@ -544,7 +544,7 @@
   }
  ],
  "text": "data/texts/ia-prayer00moor-ocr2.txt",
- "sha256": "bce240a1f2f3666f5e33f3dc7864d78044b2cdb2c97cb2693ccb40b78e59644c",
+ "sha256": "d702ada69c01e38d79f260979e346e8c695f288e430d15ba66b6cba5c0d73fa9",
  "checked": "2026-12-17",
  "readGate": {
   "gate": 0.995,
@@ -640,5 +640,6 @@
    "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-prayer00moor-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

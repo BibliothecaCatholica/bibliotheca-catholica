@@ -1541,7 +1541,7 @@
   }
  ],
  "text": "data/texts/ia-dialoguesofsaint00greg-ocr2.txt",
- "sha256": "27e31bf9c2903a0b9676b75d14e0dd963cdfadf85842fed7b365b570133e0f55",
+ "sha256": "c9a9b2f0616976247d7cdbc3586eed92656c1bed5856c0a7b133890095fca171",
  "checked": "2026-12-17",
  "handFixes": [
   {
@@ -2104,5 +2104,6 @@
    "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-dialoguesofsaint00greg-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

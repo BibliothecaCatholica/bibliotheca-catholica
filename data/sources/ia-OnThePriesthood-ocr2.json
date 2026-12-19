@@ -144,7 +144,7 @@
   }
  ],
  "text": "data/texts/ia-OnThePriesthood-ocr2.txt",
- "sha256": "0b3c4032e5fcacb51f38cbfdb558b19736c8dc3208966d16530866494acf244e",
+ "sha256": "87a0532e39ecd4f455b8d4d419911f606a446ae954961b68c6069ae515d3d2de",
  "checked": "2026-12-17",
  "handFixes": [
   {
@@ -885,5 +885,6 @@
    "unanchored": 2
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-OnThePriesthood-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

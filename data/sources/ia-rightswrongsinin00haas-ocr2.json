@@ -254,7 +254,7 @@
   }
  ],
  "text": "data/texts/ia-rightswrongsinin00haas-ocr2.txt",
- "sha256": "03f7f87e53bf71dec17c4f744554b9ab176c9d4ad54c36a24e6a7d98e99d574b",
+ "sha256": "f9e7670dc550c8717609314fbaa9f9fd8c6d8a84d761131d305acb430cdd8540",
  "checked": "2026-12-17",
  "readGate": {
   "gate": 0.995,
@@ -323,5 +323,6 @@
    "unanchored": 0
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-rightswrongsinin00haas-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

@@ -365,7 +365,7 @@
   }
  ],
  "text": "data/texts/ia-introductiontodefran-ocr2.txt",
- "sha256": "70ce342228ba5839e47406e6dbd150395d0fd0a1aa87190b193e5081ea08fe27",
+ "sha256": "940bd737be6745b9b53a850677dda9f53fe29f3affb987454b38c3da9db477fb",
  "checked": "2026-12-17",
  "handFixes": [
   {
@@ -1464,5 +1464,6 @@
    "unanchored": 1
   },
   "report": "docs/research/cm-rereads-2026-12/headings/ia-introductiontodefran-ocr2.rep.json"
- }
+ },
+ "headingNote": "Heading order fixed after the build (chapter numbers and titles taken from the Unlimited-OCR-2 page reads; repeated heading lines removed). readRate and words are those of the build before this step."
 }

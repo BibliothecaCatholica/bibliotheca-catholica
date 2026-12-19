@@ -193,7 +193,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-nehemias | The Book of Nehemias (Second Esdras) (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-numbers | The Book of Numbers (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-proverbs | The Book of Proverbs (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-psalms | The Book of Psalms (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-psalms-r2 | The Book of Psalms (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-ruth | The Book of Ruth (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-tobias | The Book of Tobias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-wisdom | The Book of Wisdom (Douay-Rheims) | 0% | map | yes | yes | yes |

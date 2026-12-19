@@ -6592,7 +6592,7 @@
         "The text hosted here is the Douay Old Testament of 1609 as revised by Bishop Richard Challoner in 1749-1752, in the form eBible.org gives as the Douay-Rheims American Edition of 1899, in 150 chapters with each verse as its own paragraph. The chapter summaries and Challoner's notes of the printed Bibles are not in this transcription, which was compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing. The Latin Vulgate can be shown beside the English with the Latin switch in the reader."
       ],
       "excerpt": {
-        "editionId": "ebible-dra-psalms",
+        "editionId": "ebible-dra-psalms-r2",
         "note": "Psalms 1:1-5, from the hosted Douay-Rheims American Edition of 1899.",
         "text": "1 Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, nor sat in the chair of pestilence.\n\n2 But his will is in the law of the Lord, and on his law he shall meditate day and night.\n\n3 And he shall be like a tree which is planted near the running waters, which shall bring forth its fruit, in due season. And his leaf shall not fall off: and all whatsoever he shall do shall prosper.\n\n4 Not so the wicked, not so: but like the dust, which the wind driveth from the face of the earth.\n\n5 Therefore the wicked shall not rise again in judgment: nor sinners in the council of the just."
       },
@@ -6601,8 +6601,32 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-psalms-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-19",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (150 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 97.1% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.93% of its words pass the read gate. Corrected edition (December 19, 2026): replaces ebible-dra-psalms. The second half of Psalm 127:3 (\"Thy children as olive plants, round about thy table.\"), missing from the eBible.org transcription, is restored as the 1899 Benziger Brothers and 1912 Fitzgibbon scans both print it; the restoration is listed in the provenance record.",
+          "sourceTitle": "The Book of Psalms (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-psalms-r2.txt",
+          "sha256": "e9984abec7cb0f055b8969f1f96160ab44c766cf9f26afa38547d6228ad0e048",
+          "rightsBasis": "pd-date"
+        },
+        {
           "id": "ebible-dra-psalms",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -6622,7 +6646,12 @@
           "access": "full-text",
           "text": "data/texts/ebible-dra-psalms.txt",
           "sha256": "770fc67e0506dc6f50c7ad0ce629b865e066eaf26e4fa35e414034b2890ab93d",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "ebible-dra-psalms-r2",
+            "reason": "The eBible.org transcription leaves out the second half of Psalm 127:3; it is restored in the new edition from the 1899 and 1912 scans. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

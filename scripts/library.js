@@ -134,7 +134,7 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
  r.addEventListener('change',function(){track('filter_use',{filter_name:'Read on this site',filter_value:r.checked?'on':'off',filter_scope:'library'})});
 }
 /* Deep-link gaps (2026-11-09): chapter and story pages, data/text-pages.js from tools/build_text_pages.py; real paths to the static pages */
-function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';return '<h2>'+esc(T.n)+'</h2><ol class="text-parts">'+T.i.map(function(x){return '<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
+function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{};return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3><ol class="text-parts">':(k?'':'<ol class="text-parts">');return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
 /* Deep-link gaps (2026-11-09): writers outside the Catholic communion with their own static author page (LIBRARY_DATA.relatedAuthors) */
 function relatedAuthor(w){return (C.relatedAuthors||[]).find(function(r){return r.workIds.indexOf(w.id)>=0})}
 function raBadge(r){return '<span class="ef-badge tradition-badge" title="'+esc(r.evidence)+'">'+esc(r.badge+' · '+r.tradition)+'</span>'}

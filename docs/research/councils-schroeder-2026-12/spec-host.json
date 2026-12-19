@@ -23,7 +23,7 @@
       183
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -33,7 +33,7 @@
       201
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -43,7 +43,7 @@
       220
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -53,7 +53,7 @@
       242
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -63,7 +63,7 @@
       303
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -73,7 +73,7 @@
       330
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -83,7 +83,7 @@
       371
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },
@@ -93,7 +93,7 @@
       449
      ],
      "begin": "^(CANON\\b|Text\\b)",
-     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "end": "^[^\\w]{0,2}(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
      "label": "^Text\\W{0,2}\\s*",
      "dropNotes": true
     },

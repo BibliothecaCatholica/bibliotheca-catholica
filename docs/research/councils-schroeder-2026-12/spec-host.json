@@ -1,0 +1,170 @@
+[
+ {
+  "ia": "DisciplinaryCouncils",
+  "title": "DISCIPLINARY DECREES OF THE GENERAL COUNCILS",
+  "sourceTitle": "Disciplinary Decrees of the General Councils",
+  "author": "H. J. Schroeder",
+  "year": 1937,
+  "firstPublished": "1937",
+  "rightsBasis": "pd-nonrenewal",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-disciplinarycouncils",
+  "firstLeaf": 164,
+  "lastLeaf": 516,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      164,
+      183
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      184,
+      201
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      202,
+      220
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      221,
+      242
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      243,
+      303
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      304,
+      330
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      331,
+      371
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      372,
+      449
+     ],
+     "begin": "^(CANON\\b|Text\\b)",
+     "end": "^(Su\\w{1,4}ary\\b|Comment\\b|Bibliography\\b|BIBLIOGRAPHY\\b|Literature\\b|Sources\\b)",
+     "label": "^Text\\W{0,2}\\s*",
+     "dropNotes": true
+    },
+    {
+     "leaves": [
+      460,
+      462
+     ],
+     "from": "^Wishing to remove"
+    },
+    {
+     "leaves": [
+      480,
+      486
+     ],
+     "from": "^Of the following decrees"
+    },
+    {
+     "leaves": [
+      494,
+      516
+     ],
+     "from": "^From the bull Apo"
+    }
+   ]
+  },
+  "leafRanges": [
+   [
+    164,
+    183
+   ],
+   [
+    184,
+    201
+   ],
+   [
+    202,
+    220
+   ],
+   [
+    221,
+    242
+   ],
+   [
+    243,
+    303
+   ],
+   [
+    304,
+    330
+   ],
+   [
+    331,
+    371
+   ],
+   [
+    372,
+    449
+   ],
+   [
+    460,
+    462
+   ],
+   [
+    480,
+    486
+   ],
+   [
+    494,
+    516
+   ]
+  ]
+ }
+]

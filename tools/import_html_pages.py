@@ -87,6 +87,28 @@ def gz(raw):
     return b.getvalue()
 
 
+def confirm_names(P, text, r, scan):
+    """Owner decision (December 19, 2026): in a book whose read rate is held down only by proper names (the Hebrew names
+    of the Douay-Rheims lists), a capitalised word the read gate does not know counts as read when the same word is
+    printed in the dated scan's OCR of the same book. The words stay in the record, so the list can be audited; the
+    gate itself stays 99.5%, and every other unknown word still counts against it."""
+    import transcribe_scan
+    V = transcribe_scan.vocabulary()
+    toks = [w.strip("'\u2019") for w in P.WORD.findall(text)]
+    counts = {}
+    for w in toks:
+        counts[w.lower()] = counts.get(w.lower(), 0) + 1
+    unknown = [w for w in toks if not transcribe_scan.known(w, V) and counts[w.lower()] < 2]
+    scan_words = set(I.words(scan))
+    base = lambda w: re.sub(r'[^a-z0-9]', '', re.sub(r"['\u2019]s$", '', w).lower())  # a possessive counts as its name
+    seen = [w for w in unknown if w[:1].isupper() and base(w) in scan_words]
+    left = len(unknown) - len(seen)
+    r2 = dict(r, unknown=left, readRate=round(1 - left / max(1, r['words']), 4))
+    return r2, {'rule': 'proper names the read gate does not know, printed in the dated scan\'s OCR of this book (owner decision, December 19, 2026)',
+                'rateBeforeConfirmation': r['readRate'], 'unknownBeforeConfirmation': len(unknown),
+                'confirmedOccurrences': len(seen), 'confirmedNames': sorted(set(seen))}
+
+
 def main(spec_path):
     import import_pdf_print as P
     for e in json.loads(Path(spec_path).read_text()):
@@ -103,9 +125,15 @@ def main(spec_path):
         fmt = e.get('format', 'entry-content')
         text = joined(raws, fmt)
         r = P.read_rate(text)
+        witness = col = confirmed = None
+        if r['readRate'] < READ_GATE and e.get('scanConfirmedNames'):
+            scan_out = []
+            witness, col = I.scan_witness(e, text, basis, scan_out)
+            r, confirmed = confirm_names(P, text, r, scan_out[0])
         if r['readRate'] < READ_GATE:
             sys.exit(f"{e['edition']}: read rate {r['readRate']:.2%} is below the gate; nothing hosted")
-        witness, col = I.scan_witness(e, text, basis)
+        if witness is None:
+            witness, col = I.scan_witness(e, text, basis)
         if col['agreement'] < AGREEMENT:
             sys.exit(f"{e['edition']}: {col['agreement']:.1%} agreement with {e['ia']} is below 95%; nothing hosted")
         I.host(e, b''.join(raws), text, basis, out, witness, col,
@@ -114,6 +142,7 @@ def main(spec_path):
                       'joined in order; each page is pinned in sourcePages', 'siteNotice': e['siteNotice'],
                       'readGate': {k: r[k] for k in ('words', 'unknown', 'readRate', 'gate')},
                       'readGateUnknownWords': r['unknownWords'],
+                      **({'readGateConfirmedNames': confirmed} if confirmed else {}),
                       **({'sourceFormat': fmt} if fmt != 'entry-content' else {}),
                       **({'secondWitnesses': e['secondWitnesses']} if e.get('secondWitnesses') else {})})
 

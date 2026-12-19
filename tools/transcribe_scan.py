@@ -225,6 +225,15 @@ def get(url, tries=6):
             time.sleep(min(15 * 2 ** (attempt - 1), 240))
 
 
+PAGE_SETS = ('_jp2.zip', '_jp2.tar', '_tif.zip')
+
+
+def page_set(stem, names):
+    """Which page-image archive an item has, for where.json; nothing to record for the usual _jp2.zip."""
+    found = next((x for x in PAGE_SETS if stem + x in names), '_jp2.zip')
+    return {} if found == '_jp2.zip' else {'images': found[1:4], 'archive': found[5:]}
+
+
 def fetch(ia, cache):
     p = Path(cache) / f'{ia}_djvu.xml'
     if not p.exists():
@@ -233,13 +242,14 @@ def fetch(ia, cache):
         # Digital Library of India items name their files after a catalog number and title, not the identifier
         # ("531861-The Footsteps At The Lock_djvu.xml"): the stem is read from the item's own file list.
         stem = ia
+        names = {f['name'] for f in meta.get('files', [])}
         if not any(f['name'] == f'{ia}_djvu.xml' for f in meta.get('files', [])):
             stems = [f['name'][:-len('_djvu.xml')] for f in meta.get('files', []) if f['name'].endswith('_djvu.xml')]
-            assert len(stems) == 1 and any(f['name'] == f'{stems[0]}_jp2.zip' for f in meta['files']), f'{ia}: no single djvu.xml and jp2.zip'
+            assert len(stems) == 1 and any(f['name'] in [stems[0] + x for x in PAGE_SETS] for f in meta['files']), f'{ia}: no single djvu.xml and page image zip'
             stem = stems[0]
         p.write_bytes(get(f"https://{meta['server']}{meta['dir']}/{urllib.parse.quote(stem)}_djvu.xml"))
         (Path(cache) / f'{ia}.meta.json').write_text(json.dumps(meta['metadata']))
-        (Path(cache) / f'{ia}.where.json').write_text(json.dumps({'server': meta['server'], 'dir': meta['dir'], **({'stem': stem} if stem != ia else {})}))
+        (Path(cache) / f'{ia}.where.json').write_text(json.dumps({'server': meta['server'], 'dir': meta['dir'], **({'stem': stem} if stem != ia else {}), **page_set(stem, names)}))
     return p.read_bytes(), json.loads((Path(cache) / f'{ia}.meta.json').read_text())
 
 
@@ -292,7 +302,8 @@ def tesseract_version():
 
 
 def page_image(ia, obj, cache, scale=1):
-    """The scan's own page image for one leaf (BookReader, the same JPEG 2000 the djvu.xml was made from), cached."""
+    """The scan's own page image for one leaf (BookReader, the same JPEG 2000 the djvu.xml was made from), cached.
+    Some items have the set as a tar, and Google-scanned ones only TIFF pages: where.json then says so."""
     where = json.loads((Path(cache) / f'{ia}.where.json').read_text())
     n = re.search(r'_(\d{4})\.djvu', obj.get('usemap')).group(1)
     out = Path(cache) / 'img' / ia / f'{n}-s{scale}.jpg'
@@ -300,8 +311,9 @@ def page_image(ia, obj, cache, scale=1):
         out.parent.mkdir(parents=True, exist_ok=True)
         st = where.get('stem', ia)
         q = urllib.parse.quote
-        out.write_bytes(get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{q(st)}_jp2.zip"
-                            f"&file={q(st)}_jp2/{q(st)}_{n}.jp2&id={ia}&scale={scale}&rotate=0"))
+        kind = where.get('images', 'jp2')
+        out.write_bytes(get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{q(st)}_{kind}.{where.get('archive', 'zip')}"
+                            f"&file={q(st)}_{kind}/{q(st)}_{n}.{kind}&id={ia}&scale={scale}&rotate=0"))
     return out
 
 

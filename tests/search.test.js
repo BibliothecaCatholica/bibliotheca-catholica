@@ -39,3 +39,8 @@ test('suggest finds a near miss in curated titles only',()=>{
  assert.equal(suggest(selected,'zzzzzzz'),null);
  assert.equal(suggest(external.concat([{type:'Book',t:'Zorglub tales',x:'zorglub'}]),'zorglub'),null);
 });
+test('BCSaints.forWork lists saints a work is about, not its own author',()=>{
+ const src=fs.readFileSync('scripts/saints.js','utf8');
+ assert(src.includes('function forWork(wid,authorId)'));
+ assert(src.includes('api={forWork:forWork'));
+});

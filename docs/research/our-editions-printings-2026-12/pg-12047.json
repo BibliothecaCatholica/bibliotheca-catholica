@@ -1,30 +1,50 @@
 {
  "edition": "pg-12047",
  "title": "Legends of the Madonna",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "checked": "2026-12-19",
+ "status": "accepted",
+ "statusBefore": "not found",
+ "agreement": 0.957,
+ "sourceWords": 122522,
+ "scans": [
   {
-   "identifier": "legendsofmadonna1904jame",
-   "agreement": 0.9358,
-   "year": 1904
-  },
-  {
-   "identifier": "legendsofmadonna00jameiala",
-   "agreement": 0.9352,
-   "year": 1903
-  },
-  {
-   "identifier": "legendsofmadonna0000anna",
-   "agreement": 0.9332,
-   "year": 1903
+   "identifier": "legendsofmadonna00jame_4",
+   "url": "https://archive.org/details/legendsofmadonna00jame_4",
+   "ocrSha256": "947a564882e641e2fbd32e5f38350de729be4bbdf1bcd5276625deb9865febf3",
+   "ocrNote": "SHA-256 of the OCR-2 page texts used for the score: the 492 files ~/bibliotheca/cache/uocr/legendsofmadonna00jame_4/NNNN-s1.txt, in name order, each read as UTF-8 and joined with one newline; not archive.org's own OCR. OCR-2 markup (<PAGE>, <BLOCK>kind[box]<FORK>) was stripped before scoring."
   }
  ],
- "ocr2Rescore": {
-  "checked": "2026-12-17",
-  "scan": "Jameson, Legends of the Madonna, Unit Library 1904 (legendsofmadonna1904jame)",
-  "inOrderAgreement": 0.9339,
-  "note": "OCR-2 re-read of the whole scan; still under 95%, so not accepted. Bag-of-words recall is above 99%, so the words are there; the order or extra matter differs from this printing."
+ "method": "OCR-2 read of the whole scan (home PC, 2026-12-18), anchored in-order word match against the hosted body.",
+ "titlePageReadBy": "OCR-2, from the page image (Boston and New York: Houghton, Mifflin and Company, The Riverside Press, Cambridge, 1898; 'Corrected and Enlarged Edition')",
+ "editionEvidence": {
+  "printing": "Boston and New York: Houghton, Mifflin and Company (The Riverside Press, Cambridge), 1898. Corrected and enlarged edition.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-19"
+ },
+ "titlePageLeaf": "n5",
+ "earlier": {
+  "closest": [
+   {
+    "identifier": "legendsofmadonna1904jame",
+    "agreement": 0.9358,
+    "year": 1904
+   },
+   {
+    "identifier": "legendsofmadonna00jameiala",
+    "agreement": 0.9352,
+    "year": 1903
+   },
+   {
+    "identifier": "legendsofmadonna0000anna",
+    "agreement": 0.9332,
+    "year": 1903
+   }
+  ],
+  "ocr2Rescore": {
+   "checked": "2026-12-17",
+   "scan": "Jameson, Legends of the Madonna, Unit Library 1904 (legendsofmadonna1904jame)",
+   "inOrderAgreement": 0.9339,
+   "note": "OCR-2 re-read of the whole scan; still under 95%, so not accepted. Bag-of-words recall is above 99%, so the words are there; the order or extra matter differs from this printing."
+  }
  }
 }

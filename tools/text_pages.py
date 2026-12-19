@@ -6496,7 +6496,7 @@ WORKS = {
    ('01-the-sceptic-as-a-critic', 'II', 'The Sceptic as a Critic', 'THE SCEPTIC AS A CRITIC', 'Ir takes three to make a quarrel. There', 'citizen in a city of paralytics.'),
    ('02-is-humanism-a-religion', 'III', 'Is Humanism a Religion?', 'IS HUMANISM A RELIGION?', 'I wave just been reading Mr. Norman Foerster’s', 'baptism upon an aqueduct of Rome.'),
    ('03-the-drift-from-domesticity', 'IV', 'The Drift from Domesticity', 'THE DRIFT FROM DOMESTICITY', 'In the matter of reforming things, as distinct', 'liberty and the pursuit of happiness.'),
-   ('04-logic-and-lawn-tennis', 'V', 'Logic—and Lawn Tennis', 'LOGIC—AND LAWN TENNIS', 'WHEN we say that we doubt the intellectual', 'as intelligently as it is played.'),
+   ('04-logic-and-lawn-tennis', 'V', 'Logic and Lawn Tennis', 'LOGIC—AND LAWN TENNIS', 'WHEN we say that we doubt the intellectual', 'as intelligently as it is played.'),
    ('05-obstinate-orthodoxy', 'VI', 'Obstinate Orthodoxy', 'OBSTINATE ORTHODOXY', 'I wave been asked to explain something about', 'in this fashion. Why should I?'),
    ('06-the-usual-article', 'VII', 'The Usual Article', 'THE USUAL ARTICLE', 'Tue Editor of an evening paper published recently', 'mentioning it for the last time.'),
    ('07-why-i-am-a-catholic', 'VIII', 'Why I Am a Catholic', 'WHY I AM A CATHOLIC', 'A LEADING article in a daily paper was', 'is in the centre; he knows.'),

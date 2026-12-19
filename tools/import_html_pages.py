@@ -118,7 +118,7 @@ def main(spec_path):
         d.mkdir(parents=True, exist_ok=True)
         for n, url in enumerate(e['pages'], 1):
             raw = I.get(url); raws.append(raw)
-            f = d / f'{n:02d}.html.gz'
+            f = d / f'{n:0{max(2, len(str(len(e["pages"]))))}d}.html.gz'  # three digits from 100 pages up, so the files sort in page order
             f.write_bytes(gz(raw))
             pages.append({'url': url, 'sha256': hashlib.sha256(raw).hexdigest(), 'file': str(f.relative_to(ROOT))})
             time.sleep(1)

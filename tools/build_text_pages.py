@@ -93,6 +93,13 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'prophecy-of-ezechiel-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the forty-eight chapters of The Prophecy of Ezechiel, each verse a paragraph with its number."},
+    'galatians-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the six chapters of The Epistle of St. Paul to the Galatians, each verse a paragraph with its number."},
+    'timothy-1-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the six chapters of The First Epistle of St. Paul to Timothy, each verse a paragraph with its number."},
+    'philemon-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the one chapters of The Epistle of St. Paul to Philemon, each verse a paragraph with its number."},
+    'peter-2-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the three chapters of The Second Epistle of St. Peter, each verse a paragraph with its number."},
+    'john-2-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the one chapters of The Second Epistle of St. John, each verse a paragraph with its number."},
+    'book-of-psalms-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the 150 chapters of The Book of Psalms, each verse a paragraph with its number."},
     'gospel-of-matthew-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-eight chapters of The Gospel According to St. Matthew, each verse a paragraph with its number."},
     'gospel-of-mark-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the sixteen chapters of The Gospel According to St. Mark, each verse a paragraph with its number."},
     'gospel-of-luke-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-four chapters of The Gospel According to St. Luke, each verse a paragraph with its number."},

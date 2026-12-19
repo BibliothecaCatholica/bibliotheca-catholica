@@ -93,6 +93,12 @@ PART_D={
     # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026). Each sentence restates the edition's record and its map.
     'book-of-wisdom-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the nineteen chapters of the Book of Wisdom, each verse a paragraph with its number."},
     'ecclesiasticus-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty-one chapters of Ecclesiasticus, each verse a paragraph with its number."},
+    'book-of-genesis-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the fifty chapters of The Book of Genesis, each verse a paragraph with its number."},
+    'book-of-numbers-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirty-six chapters of The Book of Numbers, each verse a paragraph with its number."},
+    'book-of-josue-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-four chapters of The Book of Josue, each verse a paragraph with its number."},
+    'first-book-of-paralipomenon-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-nine chapters of The First Book of Paralipomenon, each verse a paragraph with its number."},
+    'first-book-of-esdras-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the ten chapters of The First Book of Esdras, each verse a paragraph with its number."},
+    'second-book-of-esdras-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirteen chapters of The Book of Nehemias (Second Esdras), each verse a paragraph with its number."},
     'first-book-of-kings-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the thirty-one chapters of The First Book of Kings, each verse a paragraph with its number."},
     'second-book-of-kings-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-four chapters of The Second Book of Kings, each verse a paragraph with its number."},
     'third-book-of-kings-douay-rheims':{'about':"eBible.org's transcription of the Douay-Rheims American edition of 1899: the twenty-two chapters of The Third Book of Kings, each verse a paragraph with its number."},

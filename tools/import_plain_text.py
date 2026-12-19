@@ -76,7 +76,7 @@ def check_basis(e):
     return out, basis
 
 
-def scan_witness(e, text, basis):
+def scan_witness(e, text, basis, scan_out=None):
     """Downloads the dated scan's metadata and OCR and collates the source text with it (step 2)."""
     meta = json.loads(get(f"https://archive.org/metadata/{e['ia']}"))
     m = meta['metadata']
@@ -89,6 +89,8 @@ def scan_witness(e, text, basis):
     scan = decode(ocr)
     if e.get('scanFrom'):  # one book of a larger volume (a Bible): compare with that part of the OCR only
         scan = excerpt(scan, e['scanFrom'], e['scanTo'])
+    if scan_out is not None:
+        scan_out.append(scan)
     col = collate(text, scan)
     witness = {'identifier': e['ia'], 'url': f"https://archive.org/details/{e['ia']}", 'year': year,
                'publisher': m.get('publisher'), 'ocr': ocr_name, 'ocrSha256': hashlib.sha256(ocr).hexdigest(),

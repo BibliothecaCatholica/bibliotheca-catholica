@@ -211,7 +211,9 @@ class DouayBooks(unittest.TestCase):
               'lamentations': (154, 154), 'daniel': (531, 531),
               'isaias': (1292, 1291), 'jeremias': (1363, 1363), 'baruch': (213, 213),
               'kings-1': (811, 810), 'kings-2': (695, 695), 'kings-3': (817, 817), 'kings-4': (719, 719),
-              'paralipomenon-2': (822, 822), 'esther': (275, 275), 'machabees-1': (929, 929), 'machabees-2': (558, 558)}  # (English verses, groups shown)
+              'paralipomenon-2': (822, 822), 'esther': (275, 275), 'machabees-1': (929, 929), 'machabees-2': (558, 558),
+              'genesis': (1531, 1529), 'numbers': (1288, 1287), 'josue': (658, 658), 'paralipomenon-1': (940, 940),
+              'esdras-1': (280, 280), 'nehemias': (404, 404)}  # (English verses, groups shown)
 
     def test_every_verse_paired_and_numbers_agree(self):
         for slug, (nv, ng) in self.COUNTS.items():
@@ -259,6 +261,24 @@ class DouayBooks(unittest.TestCase):
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         self.assertEqual([len(x) for x in got[(24, 14)]], [2, 2])
         self.assertNotIn((24, 15), got)
+
+    def test_genesis_and_numbers_joined_verses(self):
+        for slug, ref, sizes in (('genesis', (5, 31), [2, 1]), ('genesis', (7, 2), [2, 2]), ('numbers', (4, 4), [2, 2])):
+            align, _, _, en, la = load('ebible-dra-' + slug)
+            got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
+            self.assertEqual([len(x) for x in got[ref]], sizes, (slug, ref))
+
+    def test_names_confirmed_against_the_scan_are_recorded(self):
+        import json
+        # Genesis now passes on its own (99.57%, the names of the other hosted books being known words by then)
+        for slug in ('numbers', 'josue', 'paralipomenon-1', 'esdras-1', 'nehemias'):
+            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            c = rec['readGateConfirmedNames']
+            self.assertTrue(c['confirmedNames'] and c['confirmedOccurrences'] >= len(c['confirmedNames']), slug)
+            self.assertLess(c['rateBeforeConfirmation'], 0.995, slug)
+            self.assertGreaterEqual(rec['readGate']['readRate'], 0.995, slug)
+            for w in c['confirmedNames']:
+                self.assertTrue(w[:1].isupper(), (slug, w))
 
     def test_judith_4_versification(self):
         align, _, _, en, la = load('ebible-dra-judith')

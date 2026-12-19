@@ -2089,6 +2089,42 @@
   {
    "source": {
     "kind": "epub",
+    "id": "ebible-dra-esdras-1",
+    "url": "https://bibliothecacatholica.com/downloads/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158.epub"
+   },
+   "fringe": false,
+   "slug": "first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158",
+   "title": "The First Book of Esdras (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-esdras-1 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "first-book-of-esdras-douay-rheims",
+   "editionId": "ebible-dra-esdras-1",
+   "hostedEditionId": "ebible-dra-esdras-1",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158.epub",
+     "bytes": 87274,
+     "sha256": "bd90a93741585241cee6efcc4d3e7350f4366dbefc78e911a17dac4ff6b0a596",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 47,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-35115",
     "url": "https://bibliothecacatholica.com/downloads/epub/wine-water-song-pg-35115.b45ec74d3334.epub"
    },
@@ -2125,7 +2161,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 47,
+   "priority": 48,
    "batch": "batch-1"
   },
   {
@@ -2161,7 +2197,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 48,
+   "priority": 49,
    "batch": "batch-1"
   },
   {
@@ -2203,7 +2239,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 49,
+   "priority": 50,
    "batch": "batch-1"
   },
   {
@@ -2245,7 +2281,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 50,
+   "priority": 51,
    "batch": "batch-1"
   },
   {
@@ -2287,7 +2323,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 51,
+   "priority": 52,
    "batch": "batch-1"
   },
   {
@@ -2329,7 +2365,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 52,
+   "priority": 53,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ebible-dra-nehemias",
+    "url": "https://bibliothecacatholica.com/downloads/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b.epub"
+   },
+   "fringe": false,
+   "slug": "second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b",
+   "title": "The Book of Nehemias (Second Esdras) (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-nehemias (data/library.json)",
+   "readGate": "hosted",
+   "workId": "second-book-of-esdras-douay-rheims",
+   "editionId": "ebible-dra-nehemias",
+   "hostedEditionId": "ebible-dra-nehemias",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b.epub",
+     "bytes": 112256,
+     "sha256": "01dec45b7a4badb02be821682f95bb6a7e4b36941502426eb3bb53f6523003b1",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 54,
    "batch": "batch-1"
   },
   {
@@ -2371,7 +2443,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 53,
+   "priority": 55,
    "batch": "batch-1"
   },
   {
@@ -2413,7 +2485,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 54,
+   "priority": 56,
    "batch": "batch-1"
   },
   {
@@ -2455,7 +2527,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 55,
+   "priority": 57,
    "batch": "batch-1"
   },
   {
@@ -2497,7 +2569,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 56,
+   "priority": 58,
    "batch": "batch-1"
   },
   {
@@ -2539,7 +2611,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 57,
+   "priority": 59,
    "batch": "batch-1"
   },
   {
@@ -2581,7 +2653,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 58,
+   "priority": 60,
    "batch": "batch-1"
   },
   {
@@ -2623,7 +2695,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 59,
+   "priority": 61,
    "batch": "batch-1"
   },
   {
@@ -2665,7 +2737,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 60,
+   "priority": 62,
    "batch": "batch-1"
   },
   {
@@ -2701,7 +2773,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 61,
+   "priority": 63,
    "batch": "batch-1"
   },
   {
@@ -2743,7 +2815,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 62,
+   "priority": 64,
    "batch": "batch-1"
   },
   {
@@ -2785,7 +2857,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 63,
+   "priority": 65,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ebible-dra-josue",
+    "url": "https://bibliothecacatholica.com/downloads/epub/book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9.epub"
+   },
+   "fringe": false,
+   "slug": "book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9",
+   "title": "The Book of Josue (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-josue (data/library.json)",
+   "readGate": "hosted",
+   "workId": "book-of-josue-douay-rheims",
+   "editionId": "ebible-dra-josue",
+   "hostedEditionId": "ebible-dra-josue",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9.epub",
+     "bytes": 153430,
+     "sha256": "d157dee6f5b93171dd7171f5335a2fbc2be2fab92b167d7918b09585e2d9c5d5",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 66,
    "batch": "batch-1"
   },
   {
@@ -2827,7 +2935,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 64,
+   "priority": 67,
    "batch": "batch-1"
   },
   {
@@ -2869,7 +2977,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 65,
+   "priority": 68,
    "batch": "batch-1"
   },
   {
@@ -2911,7 +3019,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 66,
+   "priority": 69,
    "batch": "batch-1"
   },
   {
@@ -2947,7 +3055,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 67,
+   "priority": 70,
    "batch": "batch-1"
   },
   {
@@ -2989,7 +3097,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 68,
+   "priority": 71,
    "batch": "batch-1"
   },
   {
@@ -3031,7 +3139,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 69,
+   "priority": 72,
    "batch": "batch-1"
   },
   {
@@ -3073,7 +3181,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 70,
+   "priority": 73,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ebible-dra-paralipomenon-1",
+    "url": "https://bibliothecacatholica.com/downloads/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee.epub"
+   },
+   "fringe": false,
+   "slug": "first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee",
+   "title": "The First Book of Paralipomenon (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-paralipomenon-1 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "first-book-of-paralipomenon-douay-rheims",
+   "editionId": "ebible-dra-paralipomenon-1",
+   "hostedEditionId": "ebible-dra-paralipomenon-1",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee.epub",
+     "bytes": 176184,
+     "sha256": "9da42dd241eee27c2eb7c86fdace2df1d892d063c0223da3ac1bf7dd2d6770f7",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 74,
    "batch": "batch-1"
   },
   {
@@ -3115,7 +3259,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 71,
+   "priority": 75,
    "batch": "batch-1"
   },
   {
@@ -3157,7 +3301,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 72,
+   "priority": 76,
    "batch": "batch-1"
   },
   {
@@ -3193,7 +3337,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 73,
+   "priority": 77,
    "batch": "batch-1"
   },
   {
@@ -3229,7 +3373,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 74,
+   "priority": 78,
    "batch": "batch-1"
   },
   {
@@ -3265,7 +3409,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 75,
+   "priority": 79,
    "batch": "batch-1"
   },
   {
@@ -3301,7 +3445,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 76,
+   "priority": 80,
    "batch": "batch-1"
   },
   {
@@ -3343,7 +3487,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 77,
+   "priority": 81,
    "batch": "batch-1"
   },
   {
@@ -3385,7 +3529,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 78,
+   "priority": 82,
    "batch": "batch-1"
   },
   {
@@ -3427,7 +3571,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 79,
+   "priority": 83,
    "batch": "batch-1"
   },
   {
@@ -3469,7 +3613,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 80,
+   "priority": 84,
    "batch": "batch-1"
   },
   {
@@ -3505,7 +3649,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 81,
+   "priority": 85,
    "batch": "batch-1"
   },
   {
@@ -3547,7 +3691,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 82,
+   "priority": 86,
    "batch": "batch-1"
   },
   {
@@ -3589,7 +3733,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 83,
+   "priority": 87,
    "batch": "batch-1"
   },
   {
@@ -3631,7 +3775,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 84,
+   "priority": 88,
    "batch": "batch-1"
   },
   {
@@ -3673,7 +3817,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 85,
+   "priority": 89,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ebible-dra-numbers",
+    "url": "https://bibliothecacatholica.com/downloads/epub/book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73.epub"
+   },
+   "fringe": false,
+   "slug": "book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73",
+   "title": "The Book of Numbers (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-numbers (data/library.json)",
+   "readGate": "hosted",
+   "workId": "book-of-numbers-douay-rheims",
+   "editionId": "ebible-dra-numbers",
+   "hostedEditionId": "ebible-dra-numbers",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73.epub",
+     "bytes": 229336,
+     "sha256": "299764768b73da8240a1f775d7de75d08d26141fa79c3a4b68042500a324cead",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 90,
    "batch": "batch-1"
   },
   {
@@ -3715,7 +3895,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 86,
+   "priority": 91,
    "batch": "batch-1"
   },
   {
@@ -3757,7 +3937,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 87,
+   "priority": 92,
    "batch": "batch-1"
   },
   {
@@ -3799,7 +3979,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 88,
+   "priority": 93,
    "batch": "batch-1"
   },
   {
@@ -3841,7 +4021,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 89,
+   "priority": 94,
    "batch": "batch-1"
   },
   {
@@ -3883,7 +4063,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 90,
+   "priority": 95,
    "batch": "batch-1"
   },
   {
@@ -3925,7 +4105,43 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 91,
+   "priority": 96,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ebible-dra-genesis",
+    "url": "https://bibliothecacatholica.com/downloads/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4.epub"
+   },
+   "fringe": false,
+   "slug": "book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4",
+   "title": "The Book of Genesis (Douay-Rheims)",
+   "author": "Douay-Rheims Bible",
+   "year": 1899,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ebible-dra-genesis (data/library.json)",
+   "readGate": "hosted",
+   "workId": "book-of-genesis-douay-rheims",
+   "editionId": "ebible-dra-genesis",
+   "hostedEditionId": "ebible-dra-genesis",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4.epub",
+     "bytes": 270258,
+     "sha256": "f65468aae8f4e97027fa1a72998e8bb2f67c5282250a1dd1e07275ab99ecbe9c",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 97,
    "batch": "batch-1"
   },
   {
@@ -3967,7 +4183,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 92,
+   "priority": 98,
    "batch": "batch-1"
   },
   {
@@ -4009,7 +4225,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 93,
+   "priority": 99,
    "batch": "batch-1"
   },
   {
@@ -4051,7 +4267,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 94,
+   "priority": 100,
    "batch": "batch-1"
   },
   {
@@ -4093,7 +4309,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 95,
+   "priority": 101,
    "batch": "batch-1"
   },
   {
@@ -4135,7 +4351,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 96,
+   "priority": 102,
    "batch": "batch-1"
   },
   {
@@ -4177,7 +4393,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 97,
+   "priority": 103,
    "batch": "batch-1"
   },
   {
@@ -4219,7 +4435,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 98,
+   "priority": 104,
    "batch": "batch-1"
   },
   {
@@ -4261,7 +4477,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 99,
+   "priority": 105,
    "batch": "batch-1"
   },
   {
@@ -4303,7 +4519,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 100,
+   "priority": 106,
    "batch": "batch-1"
   },
   {
@@ -4345,7 +4561,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 101,
+   "priority": 107,
    "batch": "batch-1"
   },
   {
@@ -4387,7 +4603,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 102,
+   "priority": 108,
    "batch": "batch-1"
   },
   {
@@ -4429,7 +4645,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 103,
+   "priority": 109,
    "batch": "batch-1"
   },
   {
@@ -4471,7 +4687,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 104,
+   "priority": 110,
    "batch": "batch-1"
   },
   {
@@ -4513,7 +4729,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 105,
+   "priority": 111,
    "batch": "batch-1"
   },
   {
@@ -4555,7 +4771,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 106,
+   "priority": 112,
    "batch": "batch-1"
   },
   {
@@ -4597,7 +4813,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 107,
+   "priority": 113,
    "batch": "batch-1"
   },
   {
@@ -4639,7 +4855,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 108,
+   "priority": 114,
    "batch": "batch-1"
   },
   {
@@ -4681,7 +4897,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 109,
+   "priority": 115,
    "batch": "batch-1"
   },
   {
@@ -4723,7 +4939,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 110,
+   "priority": 116,
    "batch": "batch-1"
   },
   {
@@ -4765,7 +4981,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 111,
+   "priority": 117,
    "batch": "batch-1"
   },
   {
@@ -4807,7 +5023,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 112,
+   "priority": 118,
    "batch": "batch-1"
   },
   {
@@ -4849,7 +5065,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 113,
+   "priority": 119,
    "batch": "batch-1"
   },
   {
@@ -4891,7 +5107,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 114,
+   "priority": 120,
    "batch": "batch-1"
   },
   {
@@ -4933,7 +5149,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 115,
+   "priority": 121,
    "batch": "batch-1"
   },
   {
@@ -4975,7 +5191,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 116,
+   "priority": 122,
    "batch": "batch-1"
   },
   {
@@ -5017,7 +5233,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 117,
+   "priority": 123,
    "batch": "batch-1"
   },
   {
@@ -5059,7 +5275,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 118,
+   "priority": 124,
    "batch": "batch-1"
   },
   {
@@ -5101,7 +5317,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 119,
+   "priority": 125,
    "batch": "batch-1"
   },
   {
@@ -5143,7 +5359,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 120,
+   "priority": 126,
    "batch": "batch-1"
   },
   {
@@ -5185,7 +5401,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 121,
+   "priority": 127,
    "batch": "batch-1"
   },
   {
@@ -5227,7 +5443,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 122,
+   "priority": 128,
    "batch": "batch-1"
   },
   {
@@ -5269,7 +5485,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 123,
+   "priority": 129,
    "batch": "batch-1"
   },
   {
@@ -5311,7 +5527,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 124,
+   "priority": 130,
    "batch": "batch-1"
   },
   {
@@ -5353,7 +5569,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 125,
+   "priority": 131,
    "batch": "batch-1"
   },
   {
@@ -5395,7 +5611,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 126,
+   "priority": 132,
    "batch": "batch-1"
   },
   {
@@ -5437,7 +5653,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 127,
+   "priority": 133,
    "batch": "batch-1"
   },
   {
@@ -5479,7 +5695,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 128,
+   "priority": 134,
    "batch": "batch-1"
   },
   {
@@ -5521,7 +5737,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 129,
+   "priority": 135,
    "batch": "batch-1"
   },
   {
@@ -5563,7 +5779,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 130,
+   "priority": 136,
    "batch": "batch-1"
   },
   {
@@ -5605,7 +5821,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 131,
+   "priority": 137,
    "batch": "batch-1"
   },
   {
@@ -5647,7 +5863,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 132,
+   "priority": 138,
    "batch": "batch-1"
   },
   {
@@ -5689,7 +5905,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 133,
+   "priority": 139,
    "batch": "batch-1"
   },
   {
@@ -5731,7 +5947,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 134,
+   "priority": 140,
    "batch": "batch-1"
   },
   {
@@ -5773,7 +5989,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 135,
+   "priority": 141,
    "batch": "batch-1"
   },
   {
@@ -5815,7 +6031,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 136,
+   "priority": 142,
    "batch": "batch-1"
   },
   {
@@ -5857,7 +6073,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 137,
+   "priority": 143,
    "batch": "batch-1"
   },
   {
@@ -5899,7 +6115,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 138,
+   "priority": 144,
    "batch": "batch-1"
   },
   {
@@ -5941,7 +6157,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 139,
+   "priority": 145,
    "batch": "batch-1"
   },
   {
@@ -5983,7 +6199,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 140,
+   "priority": 146,
    "batch": "batch-1"
   },
   {
@@ -6025,7 +6241,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 141,
+   "priority": 147,
    "batch": "batch-1"
   },
   {
@@ -6067,7 +6283,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 142,
+   "priority": 148,
    "batch": "batch-1"
   },
   {
@@ -6109,7 +6325,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 143,
+   "priority": 149,
    "batch": "batch-1"
   },
   {
@@ -6151,7 +6367,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 144,
+   "priority": 150,
    "batch": "batch-1"
   },
   {
@@ -6193,7 +6409,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 145,
+   "priority": 151,
    "batch": "batch-1"
   },
   {
@@ -6235,7 +6451,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 146,
+   "priority": 152,
    "batch": "batch-1"
   },
   {
@@ -6277,7 +6493,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 147,
+   "priority": 153,
    "batch": "batch-1"
   },
   {
@@ -6319,7 +6535,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 148,
+   "priority": 154,
    "batch": "batch-1"
   },
   {
@@ -6361,7 +6577,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 149,
+   "priority": 155,
    "batch": "batch-1"
   },
   {
@@ -6403,7 +6619,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 150,
+   "priority": 156,
    "batch": "batch-1"
   },
   {
@@ -6445,7 +6661,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 151,
+   "priority": 157,
    "batch": "batch-1"
   },
   {
@@ -6487,7 +6703,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 152,
+   "priority": 158,
    "batch": "batch-1"
   },
   {
@@ -6529,7 +6745,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 153,
+   "priority": 159,
    "batch": "batch-1"
   },
   {
@@ -6571,7 +6787,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 154,
+   "priority": 160,
    "batch": "batch-1"
   },
   {
@@ -6613,7 +6829,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 155,
+   "priority": 161,
    "batch": "batch-1"
   },
   {
@@ -6655,7 +6871,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 156,
+   "priority": 162,
    "batch": "batch-1"
   },
   {
@@ -6697,7 +6913,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 157,
+   "priority": 163,
    "batch": "batch-1"
   },
   {
@@ -6739,7 +6955,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 158,
+   "priority": 164,
    "batch": "batch-1"
   },
   {
@@ -6781,7 +6997,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 159,
+   "priority": 165,
    "batch": "batch-1"
   },
   {
@@ -6823,7 +7039,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 160,
+   "priority": 166,
    "batch": "batch-1"
   },
   {
@@ -6865,7 +7081,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 161,
+   "priority": 167,
    "batch": "batch-1"
   },
   {
@@ -6907,7 +7123,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 162,
+   "priority": 168,
    "batch": "batch-1"
   },
   {
@@ -6949,7 +7165,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 163,
+   "priority": 169,
    "batch": "batch-1"
   },
   {
@@ -6991,7 +7207,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 164,
+   "priority": 170,
    "batch": "batch-1"
   },
   {
@@ -7033,7 +7249,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 165,
+   "priority": 171,
    "batch": "batch-1"
   },
   {
@@ -7075,7 +7291,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 166,
+   "priority": 172,
    "batch": "batch-1"
   },
   {
@@ -7117,7 +7333,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 167,
+   "priority": 173,
    "batch": "batch-1"
   },
   {
@@ -7159,7 +7375,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 168,
+   "priority": 174,
    "batch": "batch-1"
   },
   {
@@ -7201,7 +7417,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 169,
+   "priority": 175,
    "batch": "batch-1"
   },
   {
@@ -7243,7 +7459,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 170,
+   "priority": 176,
    "batch": "batch-1"
   },
   {
@@ -7285,7 +7501,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 171,
+   "priority": 177,
    "batch": "batch-1"
   },
   {
@@ -7327,7 +7543,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 172,
+   "priority": 178,
    "batch": "batch-1"
   },
   {
@@ -7369,7 +7585,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 173,
+   "priority": 179,
    "batch": "batch-1"
   },
   {
@@ -7411,7 +7627,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 174,
+   "priority": 180,
    "batch": "batch-1"
   },
   {
@@ -7453,7 +7669,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 175,
+   "priority": 181,
    "batch": "batch-1"
   },
   {
@@ -7495,7 +7711,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 176,
+   "priority": 182,
    "batch": "batch-1"
   },
   {
@@ -7537,7 +7753,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 177,
+   "priority": 183,
    "batch": "batch-1"
   },
   {
@@ -7579,7 +7795,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 178,
+   "priority": 184,
    "batch": "batch-1"
   },
   {
@@ -7621,7 +7837,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 179,
+   "priority": 185,
    "batch": "batch-1"
   },
   {
@@ -7663,7 +7879,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 180,
+   "priority": 186,
    "batch": "batch-1"
   },
   {
@@ -7705,7 +7921,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 181,
+   "priority": 187,
    "batch": "batch-1"
   },
   {
@@ -7747,7 +7963,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 182,
+   "priority": 188,
    "batch": "batch-1"
   },
   {
@@ -7789,7 +8005,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 183,
+   "priority": 189,
    "batch": "batch-1"
   },
   {
@@ -7831,7 +8047,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 184,
+   "priority": 190,
    "batch": "batch-1"
   },
   {
@@ -7873,7 +8089,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 185,
+   "priority": 191,
    "batch": "batch-1"
   },
   {
@@ -7915,7 +8131,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 186,
+   "priority": 192,
    "batch": "batch-1"
   },
   {
@@ -7957,7 +8173,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 187,
+   "priority": 193,
    "batch": "batch-1"
   },
   {
@@ -7999,7 +8215,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 188,
+   "priority": 194,
    "batch": "batch-1"
   },
   {
@@ -8041,7 +8257,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 189,
+   "priority": 195,
    "batch": "batch-1"
   },
   {
@@ -8083,7 +8299,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 190,
+   "priority": 196,
    "batch": "batch-1"
   },
   {
@@ -8125,7 +8341,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 191,
+   "priority": 197,
    "batch": "batch-1"
   },
   {
@@ -8167,7 +8383,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 192,
+   "priority": 198,
    "batch": "batch-1"
   },
   {
@@ -8209,7 +8425,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 193,
+   "priority": 199,
    "batch": "batch-1"
   },
   {
@@ -8251,7 +8467,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 194,
+   "priority": 200,
    "batch": "batch-1"
   },
   {
@@ -8293,7 +8509,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 195,
+   "priority": 201,
    "batch": "batch-1"
   },
   {
@@ -8335,7 +8551,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 196,
+   "priority": 202,
    "batch": "batch-1"
   },
   {
@@ -8377,7 +8593,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 197,
+   "priority": 203,
    "batch": "batch-1"
   },
   {
@@ -8419,7 +8635,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 198,
+   "priority": 204,
    "batch": "batch-1"
   },
   {
@@ -8461,7 +8677,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 199,
+   "priority": 205,
    "batch": "batch-1"
   },
   {
@@ -8503,7 +8719,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 200,
+   "priority": 206,
    "batch": "batch-1"
   },
   {
@@ -8545,7 +8761,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 201,
+   "priority": 207,
    "batch": "batch-1"
   },
   {
@@ -8587,7 +8803,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 202,
+   "priority": 208,
    "batch": "batch-1"
   },
   {
@@ -8629,7 +8845,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 203,
+   "priority": 209,
    "batch": "batch-1"
   },
   {
@@ -8671,7 +8887,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 204,
+   "priority": 210,
    "batch": "batch-1"
   },
   {
@@ -8713,7 +8929,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 205,
+   "priority": 211,
    "batch": "batch-1"
   },
   {
@@ -8755,7 +8971,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 206,
+   "priority": 212,
    "batch": "batch-1"
   },
   {
@@ -8803,7 +9019,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 207,
+   "priority": 213,
    "batch": "batch-1"
   },
   {
@@ -8851,7 +9067,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 208,
+   "priority": 214,
    "batch": "batch-1"
   },
   {
@@ -8899,7 +9115,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 209,
+   "priority": 215,
    "batch": "batch-1"
   },
   {
@@ -8947,7 +9163,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 210,
+   "priority": 216,
    "batch": "batch-1"
   },
   {
@@ -8995,7 +9211,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 211,
+   "priority": 217,
    "batch": "batch-1"
   },
   {
@@ -9043,7 +9259,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 212,
+   "priority": 218,
    "batch": "batch-1"
   },
   {
@@ -9091,7 +9307,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 213,
+   "priority": 219,
    "batch": "batch-1"
   },
   {
@@ -9139,7 +9355,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 214,
+   "priority": 220,
    "batch": "batch-1"
   },
   {
@@ -9187,7 +9403,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 215,
+   "priority": 221,
    "batch": "batch-1"
   },
   {
@@ -9235,7 +9451,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 216,
+   "priority": 222,
    "batch": "batch-1"
   },
   {
@@ -9283,7 +9499,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 217,
+   "priority": 223,
    "batch": "batch-1"
   },
   {
@@ -9331,7 +9547,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 218,
+   "priority": 224,
    "batch": "batch-1"
   },
   {
@@ -9379,7 +9595,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 219,
+   "priority": 225,
    "batch": "batch-1"
   },
   {
@@ -9427,7 +9643,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 220,
+   "priority": 226,
    "batch": "batch-1"
   },
   {
@@ -9475,7 +9691,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 221,
+   "priority": 227,
    "batch": "batch-1"
   },
   {
@@ -9523,7 +9739,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 222,
+   "priority": 228,
    "batch": "batch-1"
   },
   {
@@ -9571,7 +9787,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 223,
+   "priority": 229,
    "batch": "batch-1"
   },
   {
@@ -9619,7 +9835,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 224,
+   "priority": 230,
    "batch": "batch-1"
   },
   {
@@ -9667,7 +9883,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 225,
+   "priority": 231,
    "batch": "batch-1"
   },
   {
@@ -9715,7 +9931,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 226,
+   "priority": 232,
    "batch": "batch-1"
   },
   {
@@ -9763,7 +9979,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 227,
+   "priority": 233,
    "batch": "batch-1"
   },
   {
@@ -9811,7 +10027,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 228,
+   "priority": 234,
    "batch": "batch-1"
   },
   {
@@ -9859,7 +10075,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 229,
+   "priority": 235,
    "batch": "batch-1"
   },
   {
@@ -9907,7 +10123,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 230,
+   "priority": 236,
    "batch": "batch-1"
   },
   {
@@ -9955,7 +10171,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 231,
+   "priority": 237,
    "batch": "batch-1"
   },
   {
@@ -10003,7 +10219,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 232,
+   "priority": 238,
    "batch": "batch-1"
   },
   {
@@ -10052,7 +10268,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 233,
+   "priority": 239,
    "batch": "batch-1"
   },
   {
@@ -10101,7 +10317,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 234,
+   "priority": 240,
    "batch": "batch-1"
   },
   {
@@ -10146,7 +10362,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 235
+   "priority": 241
   },
   {
    "source": {
@@ -10190,7 +10406,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 236
+   "priority": 242
   },
   {
    "source": {
@@ -10231,7 +10447,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 237,
+   "priority": 243,
    "batch": "batch-2"
   },
   {
@@ -10273,7 +10489,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 238,
+   "priority": 244,
    "batch": "batch-2"
   },
   {
@@ -10315,7 +10531,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 239,
+   "priority": 245,
    "batch": "batch-2"
   },
   {
@@ -10357,7 +10573,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 240,
+   "priority": 246,
    "batch": "batch-2"
   },
   {
@@ -10399,7 +10615,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 241,
+   "priority": 247,
    "batch": "batch-2"
   },
   {
@@ -10441,7 +10657,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 242,
+   "priority": 248,
    "batch": "batch-2"
   },
   {
@@ -10483,7 +10699,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 243,
+   "priority": 249,
    "batch": "batch-2"
   },
   {
@@ -10524,7 +10740,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 244,
+   "priority": 250,
    "batch": "batch-2"
   },
   {
@@ -10566,7 +10782,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 245,
+   "priority": 251,
    "batch": "batch-2"
   },
   {
@@ -10608,7 +10824,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 246,
+   "priority": 252,
    "batch": "batch-2"
   },
   {
@@ -10650,7 +10866,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 247,
+   "priority": 253,
    "batch": "batch-2"
   },
   {
@@ -10692,7 +10908,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 248,
+   "priority": 254,
    "batch": "batch-2"
   },
   {
@@ -10734,7 +10950,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 249,
+   "priority": 255,
    "batch": "batch-2"
   },
   {
@@ -10776,7 +10992,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 250,
+   "priority": 256,
    "batch": "batch-2"
   },
   {
@@ -10818,7 +11034,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 251,
+   "priority": 257,
    "batch": "batch-2"
   },
   {
@@ -10860,7 +11076,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 252,
+   "priority": 258,
    "batch": "batch-2"
   },
   {
@@ -10902,7 +11118,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 253,
+   "priority": 259,
    "batch": "batch-2"
   },
   {
@@ -10944,7 +11160,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 254,
+   "priority": 260,
    "batch": "batch-2"
   },
   {
@@ -10986,7 +11202,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 255,
+   "priority": 261,
    "batch": "batch-2"
   },
   {
@@ -11028,7 +11244,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 256,
+   "priority": 262,
    "batch": "batch-2"
   },
   {
@@ -11070,7 +11286,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 257,
+   "priority": 263,
    "batch": "batch-2"
   },
   {
@@ -11112,7 +11328,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 258,
+   "priority": 264,
    "batch": "batch-2"
   },
   {
@@ -11154,7 +11370,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 259,
+   "priority": 265,
    "batch": "batch-2"
   },
   {
@@ -11196,7 +11412,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 260,
+   "priority": 266,
    "batch": "batch-2"
   },
   {
@@ -11238,7 +11454,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 261,
+   "priority": 267,
    "batch": "batch-2"
   },
   {
@@ -11280,7 +11496,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 262,
+   "priority": 268,
    "batch": "batch-2"
   },
   {
@@ -11322,7 +11538,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 263,
+   "priority": 269,
    "batch": "batch-2"
   },
   {
@@ -11364,7 +11580,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 264,
+   "priority": 270,
    "batch": "batch-2"
   },
   {
@@ -11406,7 +11622,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 265,
+   "priority": 271,
    "batch": "batch-2"
   },
   {
@@ -11448,7 +11664,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 266,
+   "priority": 272,
    "batch": "batch-2"
   },
   {
@@ -11490,7 +11706,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 267,
+   "priority": 273,
    "batch": "batch-2"
   },
   {
@@ -11532,7 +11748,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 268,
+   "priority": 274,
    "batch": "batch-2"
   },
   {
@@ -11574,7 +11790,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 269,
+   "priority": 275,
    "batch": "batch-2"
   },
   {
@@ -11616,7 +11832,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 270,
+   "priority": 276,
    "batch": "batch-3"
   },
   {
@@ -11658,7 +11874,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 271,
+   "priority": 277,
    "batch": "batch-3"
   },
   {
@@ -11700,7 +11916,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 272,
+   "priority": 278,
    "batch": "batch-3"
   },
   {
@@ -11742,7 +11958,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 273,
+   "priority": 279,
    "batch": "batch-3"
   },
   {
@@ -11784,7 +12000,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 274,
+   "priority": 280,
    "batch": "batch-3"
   },
   {
@@ -11826,7 +12042,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 275,
+   "priority": 281,
    "batch": "batch-3"
   },
   {
@@ -11868,7 +12084,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 276,
+   "priority": 282,
    "batch": "batch-3"
   },
   {
@@ -11910,7 +12126,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 277,
+   "priority": 283,
    "batch": "batch-3"
   },
   {
@@ -11952,7 +12168,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 278,
+   "priority": 284,
    "batch": "batch-3"
   },
   {
@@ -11994,7 +12210,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 279,
+   "priority": 285,
    "batch": "batch-3"
   },
   {
@@ -12036,7 +12252,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 280,
+   "priority": 286,
    "batch": "batch-3"
   },
   {
@@ -12078,7 +12294,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 281,
+   "priority": 287,
    "batch": "batch-3"
   },
   {
@@ -12120,7 +12336,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 282,
+   "priority": 288,
    "batch": "batch-3"
   },
   {
@@ -12163,7 +12379,7 @@
    "large": true,
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 283,
+   "priority": 289,
    "batch": "batch-3"
   },
   {
@@ -12206,7 +12422,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 284
+   "priority": 290
   }
  ],
  "excluded": [
@@ -12296,12 +12512,14 @@
     "divorce-versus-democracy-pg-62467.f43006373672",
     "prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias.2947a5646b81",
     "book-of-tobias-douay-rheims-ebible-dra-tobias.3d7e4e0b6820",
+    "first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.bd90a9374158",
     "wine-water-song-pg-35115.b45ec74d3334",
     "book-of-esther-douay-rheims-ebible-dra-esther.9be894779dea",
     "book-of-judith-douay-rheims-ebible-dra-judith.18f993a8b62b",
     "lord-kitchener-pg-25795.e824a3b992f6",
     "book-of-wisdom-douay-rheims-ebible-dra-wisdom.90f60a8ee313",
     "tennyson-bookman-pg-61764.91fa8d06e3f4",
+    "second-book-of-esdras-douay-rheims-ebible-dra-nehemias.01dec45b7a4b",
     "thackeray-bookman-pg-62086.271b439e1ff7",
     "leo-tolstoy-bookman-pg-62045.89bc1e6d927e",
     "thomas-carlyle-bookman-pg-71159.a6c6f4dd735f",
@@ -12313,6 +12531,7 @@
     "second-book-of-machabees-douay-rheims-ebible-dra-machabees-2.d4907f216cfb",
     "book-of-proverbs-douay-rheims-ebible-dra-proverbs.4c7d76852eb5",
     "book-of-judges-douay-rheims-ebible-dra-judges.d2f1185d6f6e",
+    "book-of-josue-douay-rheims-ebible-dra-josue.d157dee6f5b9",
     "poems-1915-pg-31184.89b26945b1a5",
     "appetite-of-tyranny-pg-11605.8b2755b7575e",
     "wild-knight-pg-12037.25ecbeb7845f",
@@ -12320,6 +12539,7 @@
     "book-of-job-douay-rheims-ebible-dra-job.09050d71a094",
     "catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.9f6f32461302",
     "book-of-leviticus-douay-rheims-ebible-dra-leviticus.5bdaf9f5714b",
+    "first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.9da42dd241ee",
     "catholic-encyclopedia-advent-ia-cathencyc-1907-advent.d43db1b99a71",
     "g-f-watts-pg-64074.42a252ea3513",
     "fourth-book-of-kings-douay-rheims-ebible-dra-kings-4.98a82c78cea7",
@@ -12335,12 +12555,14 @@
     "superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.85949d68748e",
     "the-defendant-pg-12245.939c931a8954",
     "william-blake-pg-67639.b6306d3acb01",
+    "book-of-numbers-douay-rheims-ebible-dra-numbers.299764768b73",
     "book-of-exodus-douay-rheims-ebible-dra-exodus.7310f358303e",
     "chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.341dbadcf55d",
     "crimes-of-england-pg-11554.cc7f37780082",
     "ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus.3691a6dd677b",
     "utopia-usurers-pg-2134.2910ab71cdb7",
     "butler-eulalia-merida-ia-butler-1842-eulalia.f2c0f0971172",
+    "book-of-genesis-douay-rheims-ebible-dra-genesis.f65468aae8f4",
     "simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.6021a4287e86",
     "robert-louis-stevenson-1927-pga-0900631.4e8c721db0fb",
     "prophecy-of-isaias-douay-rheims-ebible-dra-isaias.bab93cc04705",
@@ -12485,7 +12707,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1544686084
+   "bytes": 1545714822
   },
   "batch-2": {
    "items": [

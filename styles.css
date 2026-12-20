@@ -2124,3 +2124,16 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .shelf-a .shelf-read{font-weight:600}
 .shelf-a :is(.shelf-read,.chip):hover{box-shadow:0 1px 0 0 var(--gold)}
 @media(max-width:600px){.shelf-item{grid-template-columns:64px minmax(0,1fr);gap:var(--s-4)}.shelf-cv,.shelf-cover{width:64px;height:96px}.shelf-nocover{border-radius:32px 32px 0 0}.shelf-dl{grid-template-columns:1fr}}
+
+/* ==== serif for every label that is not a button, field, or the navigation (docs/DESIGN.md; December 19, 2026) ==== */
+main .au-grp h2 span,main .result-meta,main .council-more,main .council-more a,main .tl-method p,main .tl-method p a,main .rsrc,main .rsrc a{font-family:var(--serif);font-size:16px}
+main .au-grp h2 span{font-style:italic;letter-spacing:0;text-transform:none;font-variant-caps:normal;color:var(--muted)}
+main .b-meta,main .b-meta :is(span,a){font-family:var(--serif);font-size:16px}
+main .b-fmts{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
+main :is(.saint-status,.saint-flag,.rights-badge,.b-tag,.pdb,.tl-status,.rites-unv,.ef-badge,.ef-cat,.pd-today){font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
+main .cal-d,main .cal-key,main .cal-key .cal-d{font-family:var(--serif);font-size:16px}
+main .cal-d.has{font-weight:600}
+main .pr-tools .chip{font-family:var(--serif);font-size:16px}
+main .pr-body .vr{font:italic 600 17px var(--serif)}
+main .study-partner .study-partner-link:not(.btn){font:italic 600 17px var(--serif)}
+main .au-bar .result-meta,main #tl-count{font:italic 16px var(--serif)}

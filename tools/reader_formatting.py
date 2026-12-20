@@ -135,7 +135,11 @@ def reading_block(edition, text, index, anchor=False):
         prose = any(lo <= index <= hi for lo, hi in a['reflow'])
     sem = [] if verified else structure_em(edition, index)
     role = block_role(edition, index)
+    # Display-only kinds from the file's own marks (auto_layout.block_kind): a class only, where nothing else names the block
+    kind = next((k for k, rs in sorted(a.get('kinds', {}).items()) if any(lo <= index <= hi for lo, hi in rs)), '') \
+        if auto and not role and not verse else ''
     cls = ' '.join(x for x in (('reading-' + role) if role else '', 'reading-verse' if verse else 'reading-prose' if prose else '',
+                               ('reading-' + kind) if kind else '',
                                # a heading that already names itself ("CHAPTER I.", "Part I") gets no second label
                                'ch-named' if role == 'chapter' and NAMED.match(text) else '',
                                # a block that opens with an editorial mark such as "[Page 53]" gets no drop cap (Trent, 2026-11-20)

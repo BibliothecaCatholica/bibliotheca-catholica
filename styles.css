@@ -2202,8 +2202,8 @@ main .rb-chip{font:500 18px var(--serif)}
 .edition-designed p.reading-para{margin:0;text-indent:1.5em}
 .edition-designed p:is(.reading-caps,.reading-break,.reading-note)+p:is(.reading-para,.reading-prose,:not([class])){text-indent:0}
 .edition-designed p.reading-note{margin:.9em 0}
-.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p){text-indent:0}
-.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark){text-indent:0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
 @media(max-width:600px){.reading-text p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3}}
 @media print{.reading-text p.reading-note{font-size:9.5pt}.reading-text p.reading-caps{break-after:avoid}}
 /* ==== Fresh-eyes review, December 20, 2026: serif for card and table labels, quiet rights notes in dark, lining figures in Timeline headings, level link rows, the site's own + marker and dark checkboxes ==== */
@@ -2224,6 +2224,22 @@ details.tl-century:before{top:23px}
 .edition-details[open]>summary::after{content:"\2013"}
 [data-theme=dark] input[type=checkbox],[data-theme=dark] input[type=radio]{color-scheme:dark;accent-color:var(--gold)}
 
+/* Display-only quotation marks and dashes (December 20, 2026): the glyph is drawn before the file's own character, which
+   stays in the page at zero size, so text, offsets, copying, notes, and highlights are the file's. Original view shows the file. */
+.tq::before{content:attr(data-t)}
+.tqs{font-size:0;letter-spacing:0}
+.reading-text.orig-breaks .tq::before{content:none}
+.reading-text.orig-breaks .tqs{font-size:inherit;letter-spacing:inherit}
+/* A numbered paragraph's own number in the rubric colour, and note calls raised (December 20, 2026). Display only. */
+.reading-text .pn{color:var(--rubric);font-variant-numeric:lining-nums;font-weight:500}
+.reading-text sup.nc{font-size:.62em;line-height:0;vertical-align:super;color:var(--rubric);font-variant-numeric:lining-nums;letter-spacing:0;padding-inline-start:.08em}
+.reading-text sup.nc.sym{font-size:inherit;vertical-align:baseline;line-height:inherit;padding:0}
+.reading-text p.reading-note sup.nc{color:inherit}
+.reading-text.orig-breaks .pn{color:inherit;font-weight:inherit}
+.reading-text.orig-breaks sup.nc{font-size:inherit;vertical-align:baseline;color:inherit;padding:0}
+@media print{.reading-text .pn,.reading-text sup.nc{color:#000}}
+.edition-designed p.lead-mark:not(.numbered):not(.reading-note):not(.reading-caps):not(.reading-quote):not(:first-child){margin:0;text-indent:1.5em}
+.edition-designed p.numbered{margin:0;text-indent:0}
 
 /* ==== reading paths for the liturgical seasons (tools/seasonal_paths.py; December 20, 2026) ==== */
 .season-when{font:500 16px/1.4 var(--serif);font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;color:var(--gold-ink);margin:0 0 var(--s-4)}
@@ -2236,3 +2252,9 @@ details.tl-century:before{top:23px}
 .season-nav a{color:var(--gold-ink)}
 .season-nav a:hover,.season-nav a:focus-visible{color:var(--rubric)}
 .season-t{font-size:1.08em}
+/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, filter labels at the left edge, phone Isidore rows, the not-found page ==== */
+main .panel.policy>:is(p,ul,ol,dl,blockquote,h2,h3,h4,details){max-width:760px}
+.guide-toolbar>label{align-items:stretch}
+@media (max-width:700px){.b-fmts{align-items:flex-start;max-width:none}}
+.notfound-ways{font-size:19px;margin:0 0 20vh}
+

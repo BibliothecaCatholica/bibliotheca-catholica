@@ -91,7 +91,105 @@ def _no_overlap(spans):
     return out
 
 
-def _emphasis_html(text, spans, marked):
+LEAD_APOSTROPHE = {'tis', 'twas', 'twere', 'twill', 'twould', 'em', 'gainst', 'neath', 'mid', 'midst', 'tween', 'twixt', 'scape', 'cause', 'un', 'til', 'ere'}
+_OPEN_BEFORE = ' \n\t([{\u2014\u2013'
+_CLOSE_AFTER = ' \n\t.,;:!?)]}\u2014\u2013*\u2020\u2021'
+
+
+def typo_marks(t):
+    """Display-only typographic marks for a block (December 20, 2026): {offset: (length, glyph)} for a straight quotation
+    mark or apostrophe whose direction is certain from its neighbours, and for a double hyphen standing for a dash.
+    Anything doubtful is left as the file has it. The file's own characters stay in the page (class tqs, zero size on
+    screen), so the block's text, offsets, notes, and highlights are unchanged. Mirror: typoMarks() in scripts/library.js."""
+    n, M, i = len(t), {}, 0
+
+    def sp(c): return c in (' ', '\n', '\t')
+
+    def dg(c): return c != '' and '0' <= c <= '9'
+
+    def al(c): return c != '' and c.lower() != c.upper()
+
+    def prev(i):
+        i -= 1
+        while i >= 0 and t[i] == '_':
+            i -= 1
+        return (t[i], i) if i >= 0 else ('', -1)
+
+    def nxt(i):
+        while i < n and t[i] == '_':
+            i += 1
+        return (t[i], i) if i < n else ('', n)
+
+    def opens(c, k):   # the character before a mark lets a quotation open
+        return c == '' or c in _OPEN_BEFORE or (c == '-' and k >= 1 and t[k - 1] == '-')
+
+    def closes(c, k):  # the character after a mark lets a quotation close
+        return c == '' or c in _CLOSE_AFTER or (c == '-' and k + 1 < n and t[k + 1] == '-')
+
+    # A numbered paragraph's own number ("2. We are to keep in mind"), set in the rubric colour: kind 'n'.
+    k = 0
+    while k < 3 and k < n and dg(t[k]):
+        k += 1
+    if 0 < k and n >= 80 and t[k:k + 2] == '. ' and (('A' <= t[k + 2] <= 'Z') or (t[k + 2] in '"\'\u201c\u2018' and 'A' <= t[k + 3:k + 4] <= 'Z')):
+        M[0] = (k + 1, '', 'n')
+        i = k + 1
+    while i < n:
+        c = t[i]
+        # A note call in running text, raised: "[12]" after the start of the block, or an asterisk or dagger closing a word: kind 's'.
+        if c == '[' and i > 0:
+            k = i + 1
+            while k < n and k - i <= 3 and dg(t[k]):
+                k += 1
+            if k > i + 1 and k < n and t[k] == ']':
+                M[i] = (k + 1 - i, '', 's')
+                i = k + 1
+                continue
+        if c in '*\u2020\u2021' and i > 0 and (al(t[i - 1]) or dg(t[i - 1]) or t[i - 1] in '.,;:!?\'")\u201d\u2019') \
+                and (i + 1 == n or t[i + 1] in ' \n\t.,;:!?)\u201d\u2019"\''):
+            M[i] = (1, '', 's')
+            i += 1
+            continue
+        if c == '-' and i + 1 < n and t[i + 1] == '-' and (i == 0 or t[i - 1] != '-') and (i + 2 >= n or t[i + 2] != '-'):
+            if not (i > 0 and dg(t[i - 1]) and i + 2 < n and dg(t[i + 2])):
+                M[i] = (2, '\u2014')
+            i += 2
+            continue
+        if c == '"':
+            (p, pk), (x, xk) = prev(i), nxt(i + 1)
+            o = opens(p, pk) and x != '' and not sp(x)
+            cl = closes(x, xk) and p != '' and not sp(p)
+            if o != cl:
+                M[i] = (1, '\u201c' if o else '\u201d')
+        elif c == "'":
+            (p, pk), (x, xk) = prev(i), nxt(i + 1)
+            if al(p) and al(x):
+                M[i] = (1, '\u2019')
+            elif p != '' and not sp(p) and p not in '([{\'"\u201c\u2018' and (closes(x, xk) or x in '"\u201d'):
+                M[i] = (1, '\u2019')
+            elif (opens(p, pk) or p in '"\u201c') and (al(x) or dg(x)):
+                k = xk
+                while k < n and al(t[k]):
+                    k += 1
+                M[i] = (1, '\u2019' if dg(x) or t[xk:k].lower() in LEAD_APOSTROPHE else '\u2018')
+        i += 1
+    return M
+
+
+def _tesc(text, a, b, marks, direct=False):
+    """html.escape(text[a:b]) with the typographic marks that start inside the slice."""
+    if not marks:
+        return html.escape(text[a:b])
+    out, at = [], a
+    for k in sorted(k for k in marks if a <= k and k + marks[k][0] <= b):
+        n, g = marks[k][0], marks[k][1]
+        kind, inner = (marks[k][2] if len(marks[k]) > 2 else 'q'), html.escape(text[k:k + n])
+        out.append(html.escape(text[at:k]) + ('<span class="pn">' + inner + '</span>' if kind == 'n' else '<sup class="nc' + (' sym' if n == 1 else '') + '">' + inner + '</sup>' if kind == 's'
+                                             else g if direct else '<span class="tq" data-t="' + g + '"><span class="tqs">' + inner + '</span></span>'))
+        at = k + n
+    return ''.join(out) + html.escape(text[at:b])
+
+
+def _emphasis_html(text, spans, marked, marks=None, direct=False):
     """Escape text with <em> spans. marked=True keeps the source's underscores inside the span, hidden on screen;
     marked=None takes it from each (start, end, marked) span."""
     at, parts = 0, []
@@ -101,13 +199,13 @@ def _emphasis_html(text, spans, marked):
             m = sp[2]
         else:
             m = marked
-        parts.append(html.escape(text[at:a]))
+        parts.append(_tesc(text, at, a, marks, direct))
         if m:
-            parts.append('<em class="u"><span class="us">_</span>' + html.escape(text[a + 1:b - 1]) + '<span class="us">_</span></em>')
+            parts.append('<em class="u"><span class="us">_</span>' + _tesc(text, a + 1, b - 1, marks, direct) + '<span class="us">_</span></em>')
         else:
-            parts.append('<em>' + html.escape(text[a:b]) + '</em>')
+            parts.append('<em>' + _tesc(text, a, b, marks, direct) + '</em>')
         at = b
-    return ''.join(parts) + html.escape(text[at:])
+    return ''.join(parts) + _tesc(text, at, len(text), marks, direct)
 
 
 NAMED = re.compile(r'_?(chapter|book|part|discourse|lecture)\b', re.I)
@@ -120,8 +218,9 @@ def block_role(edition, index):
     return next((r for b, r in s['roles'] if b == index), '')
 
 
-def reading_block(edition, text, index, anchor=False):
-    """Mirror of renderReadingBlock() in scripts/library.js. Precedence: scan-verified readerFormatting for the blocks
+def reading_block(edition, text, index, anchor=False, direct=False):
+    """direct=True (EPUB and PDF): a curled mark or dash is written in place of the file's character instead of drawn by CSS.
+    Mirror of renderReadingBlock() in scripts/library.js. Precedence: scan-verified readerFormatting for the blocks
     it covers, then automatic layout (autoLayout); every character of the block is kept, in order."""
     f = edition.get('readerFormatting')
     active = bool(f) and f['sha256'] == edition['sha256']
@@ -138,12 +237,16 @@ def reading_block(edition, text, index, anchor=False):
     # Display-only kinds from the file's own marks (auto_layout.block_kind): a class only, where nothing else names the block
     kind = next((k for k, rs in sorted(a.get('kinds', {}).items()) if any(lo <= index <= hi for lo, hi in rs)), '') \
         if auto and not role and not verse else ''
+    # display-only quotation marks and dashes, where automatic layout is on and nothing else designs the block
+    marks = typo_marks(text) if auto and not verse and not vem and role not in ('contents', 'chapter') else {}
     cls = ' '.join(x for x in (('reading-' + role) if role else '', 'reading-verse' if verse else 'reading-prose' if prose else '',
                                ('reading-' + kind) if kind else '',
                                # a heading that already names itself ("CHAPTER I.", "Part I") gets no second label
                                'ch-named' if role == 'chapter' and NAMED.match(text) else '',
                                # a block that opens with an editorial mark such as "[Page 53]" gets no drop cap (Trent, 2026-11-20)
-                               'lead-mark' if text.startswith('[Page ') and not role else '') if x)
+                               # so does a block that opens with a display quotation mark: the drop cap would take the mark alone
+                               'lead-mark' if (text.startswith('[Page ') or 0 in marks) and not role else '',
+                               'numbered' if 0 in marks and len(marks[0]) > 2 and not role else '') if x)
     if verse:
         starts = verse['lineStarts'] + [len(text)]
         content = ''.join('<span class="verse-line">'+html.escape(text[a:b])+'</span>' for a, b in zip(starts, starts[1:]))
@@ -155,7 +258,7 @@ def reading_block(edition, text, index, anchor=False):
         content = _emphasis_html(text, vem, False)
     elif auto or sem:
         spans = ([(s, e, True) for b, s, e in a['em'] if b == index] if auto else []) + sem
-        content = _emphasis_html(text, _no_overlap(spans), None)
+        content = _emphasis_html(text, _no_overlap(spans), None, marks, direct)
     else:
         content = html.escape(text)
     return '<p'+(' id="reading-p-'+str(index)+'"' if anchor else '')+(' class="'+cls+'"' if cls else '')+'>'+content+'</p>'

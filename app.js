@@ -753,7 +753,7 @@ function results(q){
     track('search',{search_term:cleanTerm(q),search_scope:SCOPE_LABEL[searchScope]||'Everything',results_count:n})},ready?300:8000);
 }
 var srchT=null,SCOPE_LABEL={all:'Everything',curated:'Selected library',isidore:'Isidore Index'};
-function notfound(){render('<div class="empty"><h2>Not found</h2><p><a href="#/">Return home</a></p></div>','')}
+function notfound(){render('<div class="page-head notfound"><div class="eyebrow">Not on the shelves</div><h1>Page not found</h1><p class="lede">That address is not in the library. It may have moved, or the link may be mistyped.</p></div><p class="notfound-ways">Try the <a href="#/library">Reading Room</a>, <a href="/search/">search the library</a>, or <a href="#/">return home</a>.</p>','')}
 /* ---------- v7: Support the Library ---------- */
 var SUPPORT={paypal:'https://www.paypal.com/donate/?hosted_button_id=D48R9YU7SH43A'};
 function support(){var shop=AFF.bookshopShop||'';
@@ -883,4 +883,6 @@ document.addEventListener('click',function(e){var wide=window.matchMedia&&matchM
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g.nav-open'),function(g){if(!l||g!==l.parentNode)g.classList.remove('nav-open')});
   if(!wide||!l||!l.parentNode.querySelector('.nav-sub'))return;var g=l.parentNode;if(!g.classList.contains('nav-open')){e.preventDefault();g.classList.add('nav-open')}});
 route();gaPageView();if(window.BCBoot)window.BCBoot.ready();
+/* Offline reading (sw.js): pages and books already opened stay readable without a connection. Production and local preview only. */
+if('serviceWorker' in navigator&&(window.BC_PROD||/^(localhost|127\.0\.0\.1)$/.test(location.hostname)))window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
 })();

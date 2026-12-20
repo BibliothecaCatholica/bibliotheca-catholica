@@ -112,9 +112,8 @@ def block_kind(block, raw_block):
     lines = raw_block.split('\n')
     if NOTE.match(block) and (len(block) <= 1500 if block[0] == "[" else (len(lines) == 1 and len(block) < 240)):
         return 'note'
-    if len(block) <= 400 and all(all_caps(l) for l in lines) and not re.search(r'\S {3,}\S', raw_block) \
-            and not any(l[:1].isspace() for l in lines[1:]):
-        return 'caps'
+    if len(block) <= 400 and all(all_caps(l) for l in lines) and not re.search(r'\S {3,}\S', raw_block):
+        return 'caps'  # lines the file centres with spaces are centred by the page instead; aligned columns stay
     if len(lines) == 1 and len(block) >= PARA_MIN and re.match(r'["\'\u201c\u2018(]?[A-Za-z]', block) \
             and not re.match(r'[IVXLC]+\. ', block):  # a numbered paragraph keeps its plain indent and takes no drop cap
         return 'para'

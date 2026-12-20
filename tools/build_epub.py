@@ -26,13 +26,25 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from reader_formatting import reading_block, with_structure  # noqa: E402
+from reader_formatting import reading_block, with_auto_layout, with_structure  # noqa: E402
 import structure_text as ST  # noqa: E402
 import auto_layout as AL  # noqa: E402
 from notices import PG_LINE, SE_NOTICE  # noqa: E402
 
 E = html.escape
 STAMP = (2026, 11, 14, 0, 0, 0)
+# The display layer (December 20, 2026): the reader's block kinds (caps, note, quote, break, numbered paragraphs, raised note calls),
+# curled quotation marks and dashes written straight into the text, and underscore italics, as in the site's reader. Every EPUB
+# changes when it is on, so it stays off until the one batched rebuild (set BC_EPUB_DISPLAY=1, or make it the default there).
+DISPLAY = os.environ.get('BC_EPUB_DISPLAY') == '1'
+DISPLAY_CSS = """em.u .us{display:none}
+.reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:1.4em 0 .6em;white-space:pre-line}
+.reading-break{text-align:center;letter-spacing:.35em;margin:1.2em 0}
+.reading-note{font-size:.82em;line-height:1.45;margin:.6em 0 .6em .6em}
+.reading-quote{margin-left:1.4em;font-size:.95em}
+.pn{font-weight:bold}
+sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
+"""
 CSS = """body{font-family:serif;line-height:1.55;margin:0 1em}
 h1,h2{font-weight:normal;text-align:center;line-height:1.25}
 h1{font-size:1.8em;margin:2em 0 .4em}h2{font-size:1.25em;margin:2.5em 0 1.2em;font-variant:small-caps;letter-spacing:.04em}
@@ -47,7 +59,7 @@ p{margin:0 0 .9em;text-indent:0}
 .colophon{font-size:.85em}
 .cover{text-align:center;margin:0}.cover img{max-width:100%;max-height:100%}
 .pg-line{font-size:.8em;margin-top:2em}
-"""
+""" + (DISPLAY_CSS if DISPLAY else '')
 
 
 def xhtml(title, body, lang='en'):
@@ -89,6 +101,12 @@ def lines_class(fragment, text, width, verse_book=False):
     return head + '>' + rest
 
 
+def fold_marks(s):
+    """The curled quotation marks and em dashes the display layer writes (reader_formatting.typo_marks) folded back to the file's
+    straight marks and double hyphen, on both sides of the text check; every other character must match exactly."""
+    return s.translate({0x201c: '"', 0x201d: '"', 0x2018: "'", 0x2019: "'"}).replace('\u2014', '--')
+
+
 def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
@@ -116,6 +134,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == work)
     e = with_structure(next(x for x in w['editions'] if x['id'] == edition))
+    if DISPLAY: e = with_auto_layout(e)
     S = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text())
     raw = (ROOT / e['text']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == e['sha256'] == S['txt']['sha256'], 'TXT changed since the structure was built'
@@ -129,7 +148,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     if not verse_book and al.exists():
         st = json.loads(al.read_text()).get('stats', {})
         verse_book = st.get('multiLineBlocks', 0) >= 20 and st.get('share', 1) < 0.2
-    def block(i): return lines_class(to_xml(reading_block(e, B[i], i)), B[i], width, verse_book)
+    def block(i): return lines_class(to_xml(reading_block(e, B[i], i, direct=DISPLAY)), B[i], width, verse_book)
     tp = json.loads((ROOT / 'data/text-pages.json').read_text())['works'].get(work)
     GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
@@ -195,7 +214,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         root = ET.fromstring(doc.encode('utf-8'))  # well-formed XML or fail
         if ids:
             got = [norm(''.join(p.itertext())) for p in root.iter('{http://www.w3.org/1999/xhtml}p')]
-            assert got == [norm(B[i]) for i in ids], 'text differs in ' + fn
+            assert [fold_marks(x) for x in got] == [fold_marks(norm(B[i])) for i in ids], 'text differs in ' + fn
 
     items, open_group = [], False
     for did, fn, t, doc, ids in docs:

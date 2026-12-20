@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import auto_layout as AL  # noqa: E402
-from reader_formatting import reading_block, with_auto_layout, with_structure  # noqa: E402
+from reader_formatting import reading_block, typo_marks, with_auto_layout, with_structure  # noqa: E402
 
 
 class BlockKind(unittest.TestCase):
@@ -67,5 +67,93 @@ class BlockKind(unittest.TestCase):
         self.assertNotIn('\np{white-space:pre-wrap', css)
 
 
+class DisplayMarks(unittest.TestCase):
+    """Curly quotation marks and dashes on screen only: the file's characters stay in the page."""
+    def shown(self, t):
+        m, out, at = typo_marks(t), '', 0
+        for k in sorted(m):
+            out += t[at:k] + m[k][1]
+            at = k + m[k][0]
+        return out + t[at:]
+
+    def test_certain_marks_turn_and_doubtful_ones_stay(self):
+        for a, b in (
+            ('"Come," he said--"at once."', '\u201cCome,\u201d he said\u2014\u201cat once.\u201d'),
+            ("the king's orders, the saints' days", 'the king\u2019s orders, the saints\u2019 days'),
+            ('"\'Come,\' he said."', '\u201c\u2018Come,\u2019 he said.\u201d'),
+            ("'Tis the '98 rising", '\u2019Tis the \u201998 rising'),
+            ('"_Voluntas_" is will', '\u201c_Voluntas_\u201d is will'),
+            ('speech. " No man is', 'speech. " No man is'),           # a mark with a space on both sides is doubtful
+            ("Jonathan '' Thy love", "Jonathan '' Thy love"),         # two apostrophes for a mark the scan lost
+            ('pages 12--14, and a rule ----', 'pages 12--14, and a rule ----'),
+            ('well-known', 'well-known'),
+        ):
+            self.assertEqual(self.shown(a), b, a)
+
+    def test_page_keeps_the_files_characters_and_both_renderers_agree(self):
+        import subprocess
+        lib = json.loads((ROOT / 'data/library.json').read_text())
+        e = with_auto_layout(next(x for w in lib['works'] for x in w['editions'] if x['id'] == 'pg-7403-r2'))
+        B = [b.strip() for b in re.split(r'\n\s*\n', (ROOT / e['text']).read_text(encoding='utf-8-sig').replace('\r', '')) if b.strip()]
+        lo, hi = e['autoLayout']['body']
+        blocks = B[lo:lo + 400]
+        html = [reading_block(e, b, lo + i) for i, b in enumerate(blocks)]
+        self.assertIn('<span class="tq" data-t="\u201c"><span class="tqs">&quot;</span></span>', ''.join(html))
+        for h, b in zip(html, blocks):
+            text = re.sub(r'<[^>]+>', '', h)
+            for x, y in (('&lt;', '<'), ('&gt;', '>'), ('&quot;', '"'), ('&#x27;', "'"), ('&amp;', '&')):
+                text = text.replace(x, y)
+            self.assertEqual(text, b)
+        js = """
+const fs=require('fs'),vm=require('vm');const s=fs.readFileSync('scripts/library.js','utf8');
+const a=s.indexOf('function typoMarks('),z=s.indexOf('window.BCReadingBlock=',a);const c={};
+vm.runInNewContext(s.slice(a,z)+';this.tm=typoMarks;',c);
+const B=JSON.parse(fs.readFileSync(0,'utf8'));
+process.stdout.write(JSON.stringify(B.map(t=>{const m=c.tm(t);return Object.keys(m).map(Number).sort((x,y)=>x-y).map(k=>[k,m[k][0],m[k][1]])})));
+"""
+        out = subprocess.run(['node', '-e', js], cwd=ROOT, input=json.dumps(blocks), text=True, capture_output=True, check=True)
+        py = [[[k, m[k][0], m[k][1]] for k in sorted(m)] for m in map(typo_marks, blocks)]
+        self.assertEqual(json.loads(out.stdout), py)
+
+    def test_paragraph_numbers_and_note_calls(self):
+        t = '2. We are to keep in mind that a soul, when seriously converted to the service of God,* is nursed.[12] So it is.'
+        m = typo_marks(t)
+        self.assertEqual(m[0], (2, '', 'n'))
+        self.assertEqual(m[t.index('*')], (1, '', 's'))
+        self.assertEqual(m[t.index('[12]')], (4, '', 's'))
+        self.assertNotIn(0, typo_marks('2. Short.'))                      # a short numbered line is left alone
+        self.assertEqual(typo_marks('*       *       *'), {})              # a break is not a note call
+        self.assertEqual(typo_marks('[12] _Boll._, p. 669, and more of the note to fill the line out.'), {})
+        from reader_formatting import _tesc
+        self.assertEqual(_tesc(t, 0, 5, m), '<span class="pn">2.</span> We')
+
+    def test_original_view_shows_the_file(self):
+        css = (ROOT / 'styles.css').read_text()
+        self.assertIn('.tq::before{content:attr(data-t)}', css)
+        self.assertIn('.reading-text.orig-breaks .tq::before{content:none}', css)
+
+
 if __name__ == '__main__':
     unittest.main()
+
+
+class EpubDisplayLayer(unittest.TestCase):
+    """The EPUB takes the reader's display layer only when BC_EPUB_DISPLAY=1 (the one batched rebuild); otherwise it is
+    byte-identical to the published file, so this change re-hashes nothing."""
+    def build(self, flag, ed='ia-friendshipofchri00bens-nb'):
+        import os, subprocess, tempfile
+        code = ("import sys,json,tempfile,zipfile,re;sys.path.insert(0,'tools');import build_epub as B;from pathlib import Path;"
+                "M=json.load(open('data/epubs.json'))['epubs'];ed=%r;d=Path(tempfile.mkdtemp());r=B.build(M[ed]['work'],ed,d);"
+                "z=zipfile.ZipFile(d/(M[ed]['work']+'-'+ed+'.epub'));x=''.join(z.read(n).decode() for n in z.namelist() if n.endswith('.xhtml'));"
+                "print(json.dumps([r['sha256']==M[ed]['sha256'],'reading-caps' in x,'class=\"tq\"' in x,'\\u201c' in x]))") % ed
+        out = subprocess.run([sys.executable, '-c', code], cwd=ROOT, env=dict(os.environ, BC_EPUB_DISPLAY=flag), text=True, capture_output=True, check=True)
+        return json.loads(out.stdout.strip().splitlines()[-1])
+
+    def test_off_by_default_and_on_when_asked(self):
+        same, caps, tq, curly = self.build('0')
+        self.assertTrue(same)
+        self.assertFalse(caps or tq)
+        same, caps, tq, curly = self.build('1')
+        self.assertFalse(same)
+        self.assertTrue(caps)
+        self.assertFalse(tq)  # glyphs are written straight into the text, not drawn by CSS

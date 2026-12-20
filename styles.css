@@ -1672,6 +1672,7 @@ main .eyebrow:not(.page-head .eyebrow):not(.au-head .eyebrow):not(.detail-head .
 .pg-front{margin:var(--s-3) 0 0;font-size:14px;color:var(--muted)}
 .work-facts{font:italic 16px var(--serif);color:var(--muted);margin:var(--s-3) 0 0}
 .text-parts{max-width:36rem;padding-left:1.4em;line-height:1.75}
+.text-parts.tp-own{list-style:none;padding-left:0}
 /* footer: a colophon, not a link wall */
 .footer{background:none;font-size:15px}
 .footer a{color:var(--ink2)}

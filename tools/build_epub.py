@@ -35,8 +35,8 @@ E = html.escape
 STAMP = (2026, 11, 14, 0, 0, 0)
 # The display layer (December 20, 2026): the reader's block kinds (caps, note, quote, break, numbered paragraphs, raised note calls),
 # curled quotation marks and dashes written straight into the text, and underscore italics, as in the site's reader. Every EPUB
-# changes when it is on, so it stays off until the one batched rebuild (set BC_EPUB_DISPLAY=1, or make it the default there).
-DISPLAY = os.environ.get('BC_EPUB_DISPLAY') == '1'
+# changes when it is on; it has been on by default since the batched rebuild of December 20, 2026.
+DISPLAY = os.environ.get('BC_EPUB_DISPLAY') != '0'  # on by default since the batched rebuild of December 20, 2026; BC_EPUB_DISPLAY=0 turns it off
 DISPLAY_CSS = """em.u .us{display:none}
 .reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:1.4em 0 .6em;white-space:pre-line}
 .reading-break{text-align:center;letter-spacing:.35em;margin:1.2em 0}

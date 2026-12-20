@@ -2095,3 +2095,32 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 @media(max-width:900px){.ra-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.ra-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}.wrow-cv{flex-basis:56px;width:56px;height:84px}.wrow-cv .wrow-cover{width:56px;height:84px}.wrow-nocover{border-radius:28px 28px 0 0}.wrow.has-cover{flex-wrap:wrap}.wrow.has-cover .wrow-main{flex:1 1 calc(100% - 80px)}.wrow.has-cover .wrow-acts{flex-basis:100%;padding-left:calc(56px + var(--s-4))}}
 .recent-added:has(.ra-all)>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ==== timeline rows: name, then a quiet italic line beneath (December 19, 2026) ==== */
+.tl-person>summary{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:0;padding:var(--s-3) 32px var(--s-3) 0;font:500 20px/1.3 var(--serif)}
+.tl-person-meta{padding-top:0;gap:var(--s-2)}
+.tl-connection{margin-left:0;font:italic 15px/1.4 var(--serif);color:var(--muted)}
+
+/* ==== libraries hub: the six questions as hairline rows (December 19, 2026) ==== */
+.library-paths{grid-template-columns:1fr;gap:0;max-width:860px;margin:var(--s-4) 0 var(--s-6)}
+.library-paths article{display:grid;grid-template-columns:1fr auto;column-gap:var(--s-5);align-items:center;padding:var(--s-3) 0;border-bottom:1px solid var(--line)}
+.library-paths article h3{grid-column:1;margin:0;font:500 21px/1.25 var(--serif)}
+.library-paths article p{grid-column:1;margin:2px 0 0;font:italic 16px/1.4 var(--serif);color:var(--muted)}
+.library-paths article a{grid-column:2;grid-row:1/span 2;margin:0;font:italic 16px var(--serif);text-align:right;white-space:nowrap}
+@media(max-width:600px){.library-paths article{grid-template-columns:1fr}.library-paths article a{grid-column:1;grid-row:auto;text-align:left;margin-top:var(--s-1)}}
+
+/* ==== hagiography shelf: cover beside each book, quiet actions, rights facts kept in full (December 19, 2026) ==== */
+.shelf-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--s-5);align-items:start;padding:var(--s-5) 0}
+.shelf-cv{display:block;width:96px;height:144px}
+.shelf-cv.gone{visibility:hidden}
+.shelf-cover{width:96px;height:144px;display:block;object-fit:cover;outline:1px solid var(--line)}
+.shelf-nocover{border:1px solid var(--line);border-radius:48px 48px 0 0;box-sizing:border-box;opacity:.7}
+.shelf-t b{font:500 23px/1.25 var(--serif)}
+.shelf-t .saint-meta{font:italic 16px var(--serif)}
+.shelf-dl{font:16px/1.5 var(--serif);grid-template-columns:minmax(110px,150px) 1fr;margin:var(--s-3) 0}
+.shelf-dl dt{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.shelf-a{gap:var(--s-1) var(--s-4)}
+.shelf-a .shelf-read,.shelf-a .chip{border:0;background:none;padding:0;border-radius:0;font:italic 17px var(--serif);color:var(--rubric);text-decoration:none;min-height:0}
+.shelf-a .shelf-read{font-weight:600}
+.shelf-a :is(.shelf-read,.chip):hover{box-shadow:0 1px 0 0 var(--gold)}
+@media(max-width:600px){.shelf-item{grid-template-columns:64px minmax(0,1fr);gap:var(--s-4)}.shelf-cv,.shelf-cover{width:64px;height:96px}.shelf-nocover{border-radius:32px 32px 0 0}.shelf-dl{grid-template-columns:1fr}}

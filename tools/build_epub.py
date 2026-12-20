@@ -93,9 +93,10 @@ def keeps_lines(text, width, verse_book=False):
 def lines_class(fragment, text, width, verse_book=False):
     """December 19, 2026: e-readers collapse a paragraph's line breaks, which ran verse together. A block that is not
     reflowed prose or scan-verified verse and keeps_lines() gets class reading-lines (white-space: pre-wrap), as the
-    site's reader shows it. No character of the text changes."""
+    site's reader shows it. In a verse book the display layer's reflow mark (reading-prose) does not take the lines away, as
+    keeps_lines() says for every block there (December 20, 2026). No character of the text changes."""
     head, rest = fragment.split('>', 1)
-    if 'reading-prose' in head or 'reading-verse' in head or 'reading-contents' in head or not keeps_lines(text, width, verse_book):
+    if ('reading-prose' in head and not verse_book) or 'reading-verse' in head or 'reading-contents' in head or not keeps_lines(text, width, verse_book):
         return fragment
     head = head[:-1] + ' reading-lines"' if head.endswith('"') and ' class="' in head else head + ' class="reading-lines"'
     return head + '>' + rest

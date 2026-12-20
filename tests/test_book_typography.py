@@ -138,8 +138,8 @@ if __name__ == '__main__':
 
 
 class EpubDisplayLayer(unittest.TestCase):
-    """The EPUB takes the reader's display layer only when BC_EPUB_DISPLAY=1 (the one batched rebuild); otherwise it is
-    byte-identical to the published file, so this change re-hashes nothing."""
+    """The EPUB takes the reader's display layer by default since the batched rebuild of December 20, 2026; BC_EPUB_DISPLAY=0
+    turns it off. On, it is byte-identical to the published file."""
     def build(self, flag, ed='ia-friendshipofchri00bens-nb'):
         import os, subprocess, tempfile
         code = ("import sys,json,tempfile,zipfile,re;sys.path.insert(0,'tools');import build_epub as B;from pathlib import Path;"
@@ -149,11 +149,11 @@ class EpubDisplayLayer(unittest.TestCase):
         out = subprocess.run([sys.executable, '-c', code], cwd=ROOT, env=dict(os.environ, BC_EPUB_DISPLAY=flag), text=True, capture_output=True, check=True)
         return json.loads(out.stdout.strip().splitlines()[-1])
 
-    def test_off_by_default_and_on_when_asked(self):
-        same, caps, tq, curly = self.build('0')
-        self.assertTrue(same)
-        self.assertFalse(caps or tq)
+    def test_on_by_default_and_off_when_asked(self):
         same, caps, tq, curly = self.build('1')
-        self.assertFalse(same)
+        self.assertTrue(same)
         self.assertTrue(caps)
         self.assertFalse(tq)  # glyphs are written straight into the text, not drawn by CSS
+        same, caps, tq, curly = self.build('0')
+        self.assertFalse(same)
+        self.assertFalse(caps or tq)

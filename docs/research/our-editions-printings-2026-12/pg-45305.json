@@ -1,9 +1,26 @@
 {
  "edition": "pg-45305",
  "title": "The City of God",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
+ "checked": "2026-12-19",
+ "status": "accepted",
+ "statusBefore": "not found",
+ "agreement": 0.9624,
+ "agreementHyphensJoined": 0.9625,
+ "sourceWords": 246183,
+ "titlePageLeaf": "n8",
+ "titlePageReadBy": "Claude, from the page image",
+ "scanText": "Unlimited-OCR-2 read of all 592 leaves of the scan (home PC). The December 13 run scored the same scan at 94.79% on archive.org's own OCR.",
+ "scans": [
+  {
+   "identifier": "worksofaureli02augu",
+   "url": "https://archive.org/details/worksofaureli02augu",
+   "ocrSha256": "981000b4c4bfa36bcd302464c9a3f376d86c2f0065d8c21e51fddd12dc613f41"
+  }
+ ],
+ "editionEvidence": {
+  "printing": "Edinburgh: T. & T. Clark, 1871. Volume II.",
+  "checked": "2026-12-19"
+ },
  "closest": [
   {
    "identifier": "worksofaureli02augu",

@@ -136,6 +136,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     pg = re.search(r'gutenberg\.org/ebooks/(\d+)', e['source'])
 
     docs = []  # (id, file, title, xhtml, blocks it carries)
+    subs = {}  # file -> the anchors inside it that the contents list names under it
     group_of = {}  # file -> the book, part or volume that file opens (contents list nests the chapters under it)
     # The edition cover (design C; tools/covers.py), first in the book.
     cover = (ROOT / 'assets/covers' / (edition + '-epub.jpg')).read_bytes()  # JPEG: a core EPUB media type, unlike WebP
@@ -144,15 +145,18 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     first_ch = S['chapters'][0]['heading']
     moved = (S.get('presentation') or {}).get('front', [])  # step 2b: e.g. the proofreader's credit, with the notices
     front = [i for i in range(lo, first_ch) if i not in moved]
-    docs.append(('front', 'front.xhtml', w['title'],
-                 xhtml(w['title'], '<section epub:type="frontmatter">' + ''.join(block(i) for i in front) + '</section>'), front))
+    book = S.get('title') or w['title']  # a part of a work in several books names its part (the Summa)
+    docs.append(('front', 'front.xhtml', book,
+                 xhtml(book, '<section epub:type="frontmatter">' + ''.join(block(i) for i in front) + '</section>'), front))
     for n, c in enumerate(S['chapters']):
         ids = c.get('before', []) + list(range(c['start'], c['end'] + 1))  # a division heading or plate printed before it
         title = c['num'] + '. ' + TITLES.get(c['heading'], c['title'])
+        marks = {x['block']: x for x in c.get('anchors', [])}  # the articles of a Summa question: a contents entry each
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
-                + ''.join(block(i) for i in ids) + '</section>')
+                + ''.join(block(i).replace('<p', '<p id="%s"' % marks[i]['id'], 1) if i in marks else block(i) for i in ids) + '</section>')
         docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
-        if c['heading'] in GROUPS: group_of[docs[-1][1]] = GROUPS[c['heading']]
+        if marks: subs[docs[-1][1]] = [(x['id'], x['title']) for x in c['anchors']]
+        if c['heading'] in GROUPS or c.get('group'): group_of[docs[-1][1]] = GROUPS.get(c['heading']) or c['group']
     back = list(range(S['chapters'][-1]['end'] + 1, hi + 1))
     if back:  # what follows the last chapter (Story of a Soul: the epilogue, counsels, letters, prayers, and poems)
         docs.append(('back', 'back.xhtml', 'After the last chapter', xhtml(w['title'], '<section epub:type="backmatter">'
@@ -175,10 +179,11 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     f = e.get('readerFormatting')
     colophon = ('<section class="colophon"><h1>About this edition</h1>'
                 + ('<p class="edition-credit">' + E(e['editionCredit']) + '.</p>' if e.get('editionCredit') else '')
-                + '<p>' + E(w['author']) + ', <i>' + E(w['title']) + '</i>. ' + E(e['label']) + '. Source: ' + E(e['source']) + '.</p>'
+                + '<p>' + E(w['author']) + ', <i>' + E(book) + '</i>. ' + E(e['label']) + '. Source: ' + E(e['source']) + '.</p>'
                 '<p>' + E(e['rights']) + '</p>'
                 '<p>Prepared by Bibliotheca Catholica from the hosted text (SHA-256 ' + e['sha256'] + '), with '
                 + ('divisions from the site\'s map of the hosted text' if S['gate'].get('mode') == 'map'
+                   else 'questions and articles from the site\'s index of the hosted text' if S['gate'].get('mode') == 'summa'
                    else 'chapter structure from Project Gutenberg\'s HTML for the same eBook, matched word for word with the hosted text')
                 + '. No words were changed.</p>'
                 + ('<p>' + E(f['note']) + ' Witness: ' + E(f['evidence']) + '.</p>' if f and f.get('sha256') == e['sha256'] else '')
@@ -198,14 +203,14 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
             items.append(('</ol></li>' if open_group else '') + '<li><span>%s</span><ol>' % E(group_of[fn])); open_group = True
         elif open_group and did in ('back', 'notice', 'colophon'):
             items.append('</ol></li>'); open_group = False
-        items.append('<li><a href="%s">%s</a></li>' % (fn, E(t)))
+        items.append('<li><a href="%s">%s</a>%s</li>' % (fn, E(t), '<ol>' + ''.join('<li><a href="%s#%s">%s</a></li>' % (fn, i, E(x)) for i, x in subs[fn]) + '</ol>' if fn in subs else ''))
     nav = '<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>' + ''.join(items) + ('</ol></li>' if open_group else '') + '</ol></nav>'
     navdoc = xhtml('Contents', nav)
     ET.fromstring(navdoc.encode('utf-8'))
     uid = 'urn:bibliotheca-catholica:%s:%s:%s' % (work, edition, e['sha256'][:12])
     opf = ('<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">'
            '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">'
-           '<dc:identifier id="uid">' + uid + '</dc:identifier><dc:title>' + E(w['title']) + '</dc:title>'
+           '<dc:identifier id="uid">' + uid + '</dc:identifier><dc:title>' + E(book) + '</dc:title>'
            '<dc:creator>' + E(w['author']) + '</dc:creator><dc:language>en</dc:language>'
            '<dc:source>' + E(e['source']) + '</dc:source><dc:rights>' + E(e['rights']) + '</dc:rights>'
            '<dc:publisher>Bibliotheca Catholica</dc:publisher>' + extra_metadata(w, e) +
@@ -259,6 +264,8 @@ def publish():
             shutil.copyfile(Path(tmp) / ('%s-%s.epub' % (work, edition)), out / name)
             keep.add(name)
             rows[edition] = {'work': work, 'path': 'downloads/epub/' + name, 'sha256': r['sha256'], 'size': r['bytes']}
+            part = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text()).get('part')
+            if part: rows[edition]['part'] = part  # one book of a work published in several (the Summa): the site names it beside the link
     for p in out.glob('*.epub'):
         if p.name not in keep:
             p.unlink()
@@ -281,7 +288,7 @@ def publish():
                  'every character of the text comes from the hosted TXT.',
          'epubs': rows}
     (ROOT / 'data/epubs.json').write_text(json.dumps(m, indent=1) + '\n')
-    (ROOT / 'data/epubs.js').write_text('window.EPUBS=' + json.dumps({k: {x: v[x] for x in ('path', 'size', 'url', 'pdf') if x in v} for k, v in rows.items()}, separators=(',', ':')) + ';\n')
+    (ROOT / 'data/epubs.js').write_text('window.EPUBS=' + json.dumps({k: {x: v[x] for x in ('path', 'size', 'url', 'pdf', 'part') if x in v} for k, v in rows.items()}, separators=(',', ':')) + ';\n')
     return m
 
 

@@ -86,6 +86,7 @@ def build(edition, out_dir, full_notice=False):
     w = next(x for x in lib['works'] if x['id'] == m['work'])
     text_file = next(e['text'] for e in w['editions'] if e['id'] == edition)
     z = zipfile.ZipFile(ROOT / m['path'])
+    title = html.unescape(re.search(r'<dc:title>(.*?)</dc:title>', z.read('OEBPS/content.opf').decode('utf-8')).group(1))  # the work's title; a part of the Summa names its part
     files = spine(z)
     art = ROOT / 'assets/cover-art' / (edition + '.jpg')  # an owner-supplied cover (assets/cover-art/), when there is one
     if art.exists():
@@ -95,7 +96,7 @@ def build(edition, out_dir, full_notice=False):
         svg = (ROOT / 'assets/covers' / (edition + '.svg')).read_text(encoding='utf-8')
     parts = ['<section class="cover">' + svg + '</section>',
              '<section class="titlepage"><h1>%s</h1><p class="by">%s</p><p class="cross">&#10013;</p>'
-             '<p class="pub">Bibliotheca Catholica<br/>bibliothecacatholica.com</p></section>' % (E(w['title']), E(w['author']))]
+             '<p class="pub">Bibliotheca Catholica<br/>bibliothecacatholica.com</p></section>' % (E(title), E(w['author']))]
     for f in files:
         if f in ('cover.xhtml',):
             continue
@@ -109,7 +110,7 @@ def build(edition, out_dir, full_notice=False):
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
     if edition in VERSE:
         css += 'p{white-space:pre-line;text-align:left;hyphens:manual}'
-    head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(w['title']), css)
+    head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(title), css)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     import subprocess
@@ -124,7 +125,7 @@ def build(edition, out_dir, full_notice=False):
     try:
         from pypdf import PdfReader, PdfWriter
         r = PdfReader(str(pdf)); wr = PdfWriter(clone_from=r)
-        wr.add_metadata({'/Title': w['title'], '/Author': w['author'], '/Subject': 'Bibliotheca Catholica edition ' + edition,
+        wr.add_metadata({'/Title': title, '/Author': w['author'], '/Subject': 'Bibliotheca Catholica edition ' + edition,
                          '/Producer': 'Bibliotheca Catholica'})
         wr.write(str(pdf))
     except ImportError:

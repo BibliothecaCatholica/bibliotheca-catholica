@@ -44,7 +44,7 @@ def rows():
     structured = {}
     for p in sorted((ROOT / 'data/structured').glob('*.json')):
         d = json.loads(p.read_text(encoding='utf-8'))
-        structured[d['edition']] = 'map' if d['gate'].get('mode') == 'map' else 'HTML'
+        structured[d['edition']] = {'map': 'map', 'summa': 'index'}.get(d['gate'].get('mode'), 'HTML')
     out = []
     for w in sorted(lib['works'], key=lambda w: w['title'].lower()):
         page = ROOT / 'work' / w['id'] / 'index.html'

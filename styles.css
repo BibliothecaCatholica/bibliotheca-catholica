@@ -2108,3 +2108,19 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .library-paths article p{grid-column:1;margin:2px 0 0;font:italic 16px/1.4 var(--serif);color:var(--muted)}
 .library-paths article a{grid-column:2;grid-row:1/span 2;margin:0;font:italic 16px var(--serif);text-align:right;white-space:nowrap}
 @media(max-width:600px){.library-paths article{grid-template-columns:1fr}.library-paths article a{grid-column:1;grid-row:auto;text-align:left;margin-top:var(--s-1)}}
+
+/* ==== hagiography shelf: cover beside each book, quiet actions, rights facts kept in full (December 19, 2026) ==== */
+.shelf-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--s-5);align-items:start;padding:var(--s-5) 0}
+.shelf-cv{display:block;width:96px;height:144px}
+.shelf-cv.gone{visibility:hidden}
+.shelf-cover{width:96px;height:144px;display:block;object-fit:cover;outline:1px solid var(--line)}
+.shelf-nocover{border:1px solid var(--line);border-radius:48px 48px 0 0;box-sizing:border-box;opacity:.7}
+.shelf-t b{font:500 23px/1.25 var(--serif)}
+.shelf-t .saint-meta{font:italic 16px var(--serif)}
+.shelf-dl{font:16px/1.5 var(--serif);grid-template-columns:minmax(110px,150px) 1fr;margin:var(--s-3) 0}
+.shelf-dl dt{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.shelf-a{gap:var(--s-1) var(--s-4)}
+.shelf-a .shelf-read,.shelf-a .chip{border:0;background:none;padding:0;border-radius:0;font:italic 17px var(--serif);color:var(--rubric);text-decoration:none;min-height:0}
+.shelf-a .shelf-read{font-weight:600}
+.shelf-a :is(.shelf-read,.chip):hover{box-shadow:0 1px 0 0 var(--gold)}
+@media(max-width:600px){.shelf-item{grid-template-columns:64px minmax(0,1fr);gap:var(--s-4)}.shelf-cv,.shelf-cover{width:64px;height:96px}.shelf-nocover{border-radius:32px 32px 0 0}.shelf-dl{grid-template-columns:1fr}}

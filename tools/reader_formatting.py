@@ -93,7 +93,7 @@ def _no_overlap(spans):
 
 LEAD_APOSTROPHE = {'tis', 'twas', 'twere', 'twill', 'twould', 'em', 'gainst', 'neath', 'mid', 'midst', 'tween', 'twixt', 'scape', 'cause', 'un', 'til', 'ere'}
 _OPEN_BEFORE = ' \n\t([{\u2014\u2013'
-_CLOSE_AFTER = ' \n\t.,;:!?)]}\u2014\u2013'
+_CLOSE_AFTER = ' \n\t.,;:!?)]}\u2014\u2013*\u2020\u2021'
 
 
 def typo_marks(t):
@@ -126,8 +126,29 @@ def typo_marks(t):
     def closes(c, k):  # the character after a mark lets a quotation close
         return c == '' or c in _CLOSE_AFTER or (c == '-' and k + 1 < n and t[k + 1] == '-')
 
+    # A numbered paragraph's own number ("2. We are to keep in mind"), set in the rubric colour: kind 'n'.
+    k = 0
+    while k < 3 and k < n and dg(t[k]):
+        k += 1
+    if 0 < k and n >= 80 and t[k:k + 2] == '. ' and (('A' <= t[k + 2] <= 'Z') or (t[k + 2] in '"\'\u201c\u2018' and 'A' <= t[k + 3:k + 4] <= 'Z')):
+        M[0] = (k + 1, '', 'n')
+        i = k + 1
     while i < n:
         c = t[i]
+        # A note call in running text, raised: "[12]" after the start of the block, or an asterisk or dagger closing a word: kind 's'.
+        if c == '[' and i > 0:
+            k = i + 1
+            while k < n and k - i <= 3 and dg(t[k]):
+                k += 1
+            if k > i + 1 and k < n and t[k] == ']':
+                M[i] = (k + 1 - i, '', 's')
+                i = k + 1
+                continue
+        if c in '*\u2020\u2021' and i > 0 and (al(t[i - 1]) or dg(t[i - 1]) or t[i - 1] in '.,;:!?\'")\u201d\u2019') \
+                and (i + 1 == n or t[i + 1] in ' \n\t.,;:!?)\u201d\u2019"\''):
+            M[i] = (1, '', 's')
+            i += 1
+            continue
         if c == '-' and i + 1 < n and t[i + 1] == '-' and (i == 0 or t[i - 1] != '-') and (i + 2 >= n or t[i + 2] != '-'):
             if not (i > 0 and dg(t[i - 1]) and i + 2 < n and dg(t[i + 2])):
                 M[i] = (2, '\u2014')
@@ -160,8 +181,10 @@ def _tesc(text, a, b, marks):
         return html.escape(text[a:b])
     out, at = [], a
     for k in sorted(k for k in marks if a <= k and k + marks[k][0] <= b):
-        n, g = marks[k]
-        out.append(html.escape(text[at:k]) + '<span class="tq" data-t="' + g + '"><span class="tqs">' + html.escape(text[k:k + n]) + '</span></span>')
+        n, g = marks[k][0], marks[k][1]
+        kind, inner = (marks[k][2] if len(marks[k]) > 2 else 'q'), html.escape(text[k:k + n])
+        out.append(html.escape(text[at:k]) + ('<span class="pn">' + inner + '</span>' if kind == 'n' else '<sup class="nc' + (' sym' if n == 1 else '') + '">' + inner + '</sup>' if kind == 's'
+                                             else '<span class="tq" data-t="' + g + '"><span class="tqs">' + inner + '</span></span>'))
         at = k + n
     return ''.join(out) + html.escape(text[at:b])
 
@@ -221,7 +244,8 @@ def reading_block(edition, text, index, anchor=False):
                                'ch-named' if role == 'chapter' and NAMED.match(text) else '',
                                # a block that opens with an editorial mark such as "[Page 53]" gets no drop cap (Trent, 2026-11-20)
                                # so does a block that opens with a display quotation mark: the drop cap would take the mark alone
-                               'lead-mark' if (text.startswith('[Page ') or 0 in marks) and not role else '') if x)
+                               'lead-mark' if (text.startswith('[Page ') or 0 in marks) and not role else '',
+                               'numbered' if 0 in marks and len(marks[0]) > 2 and not role else '') if x)
     if verse:
         starts = verse['lineStarts'] + [len(text)]
         content = ''.join('<span class="verse-line">'+html.escape(text[a:b])+'</span>' for a, b in zip(starts, starts[1:]))

@@ -260,9 +260,9 @@ function renderReadingBlock(e,p,i,anchor){
  // Display-only kinds from the file's own marks (tools/auto_layout.py block_kind): a class only, where nothing else names the block.
  var kind='';if(auto&&!st&&!v&&a.kinds)Object.keys(a.kinds).sort().some(function(k){if(a.kinds[k].some(function(r){return i>=r[0]&&i<=r[1]})){kind=k;return true}return false});
  var TM=auto&&!v&&!vem.length&&!(st&&(st[1]==='contents'||st[1]==='chapter'))?typoMarks(p):null;
- var cls=[st?'reading-'+st[1]:'',v?'reading-verse':prose?'reading-prose':'',kind?'reading-'+kind:'',st&&st[1]==='chapter'&&/^_?(chapter|book|part|discourse|lecture)\b/i.test(p)?'ch-named':'',(p.slice(0,6)==='[Page '||TM&&TM[0])&&!st?'lead-mark':''].filter(Boolean).join(' '),content;
+ var cls=[st?'reading-'+st[1]:'',v?'reading-verse':prose?'reading-prose':'',kind?'reading-'+kind:'',st&&st[1]==='chapter'&&/^_?(chapter|book|part|discourse|lecture)\b/i.test(p)?'ch-named':'',(p.slice(0,6)==='[Page '||TM&&TM[0])&&!st?'lead-mark':'',TM&&TM[0]&&TM[0][2]&&!st?'numbered':''].filter(Boolean).join(' '),content;
  // Display-only quotation marks and dashes (December 20, 2026): the file's own characters stay in the page (class tqs, zero size on screen).
- function tesc(a,b){if(!TM)return esc(p.slice(a,b));var out='',at=a;Object.keys(TM).map(Number).sort(function(x,y){return x-y}).forEach(function(k){var m=TM[k];if(k<a||k+m[0]>b)return;out+=esc(p.slice(at,k))+'<span class="tq" data-t="'+m[1]+'"><span class="tqs">'+esc(p.slice(k,k+m[0]))+'</span></span>';at=k+m[0]});return out+esc(p.slice(at,b))}
+ function tesc(a,b){if(!TM)return esc(p.slice(a,b));var out='',at=a;Object.keys(TM).map(Number).sort(function(x,y){return x-y}).forEach(function(k){var m=TM[k];if(k<a||k+m[0]>b)return;var inner=esc(p.slice(k,k+m[0]));out+=esc(p.slice(at,k))+(m[2]==='n'?'<span class="pn">'+inner+'</span>':m[2]==='s'?'<sup class="nc'+(m[0]===1?' sym':'')+'">'+inner+'</sup>':'<span class="tq" data-t="'+m[1]+'"><span class="tqs">'+inner+'</span></span>');at=k+m[0]});return out+esc(p.slice(at,b))}
  function ems(spans,marked){var at=0,out='';spans.forEach(function(x){var m=marked==null?x[2]:marked;out+=tesc(at,x[0])+(m?'<em class="u"><span class="us">_</span>'+tesc(x[0]+1,x[1]-1)+'<span class="us">_</span></em>':'<em>'+tesc(x[0],x[1])+'</em>');at=x[1]});return out+tesc(at,p.length)}
  if(v){var starts=v.lineStarts.concat([p.length]);content=v.lineStarts.map(function(x,k){return '<span class="verse-line">'+esc(p.slice(x,starts[k+1]))+'</span>'}).join('')}
  else if(st&&st[1]==='chapter'&&/^[IVXLC]+\.? \S/.test(p)){var sp1=p.indexOf(' ');content='<span class="ch-n">'+esc(p.slice(0,sp1))+'</span> <span class="ch-t">'+esc(p.slice(sp1+1))+'</span>'}
@@ -275,13 +275,17 @@ function renderReadingBlock(e,p,i,anchor){
 // direction is certain from its neighbours, and for a double hyphen standing for a dash. Anything doubtful stays as the file has it.
 function typoMarks(t){
  var LEAD_APOSTROPHE={tis:1,twas:1,twere:1,twill:1,twould:1,em:1,gainst:1,neath:1,mid:1,midst:1,tween:1,twixt:1,scape:1,cause:1,un:1,til:1,ere:1};
- var n=t.length,M={},OB=' \n\t([{\u2014\u2013',CA=' \n\t.,;:!?)]}\u2014\u2013';
- function alpha(c){return c!==''&&c.toLowerCase()!==c.toUpperCase()}function digit(c){return c>='0'&&c<='9'&&c!==''}function space(c){return c===' '||c==='\n'||c==='\t'}
+ var n=t.length,M={},OB=' \n\t([{\u2014\u2013',CA=' \n\t.,;:!?)]}\u2014\u2013*\u2020\u2021';
+ function alpha(c){return c!==''&&c.toLowerCase()!==c.toUpperCase()}function digit(c){return c!==undefined&&c!==''&&c>='0'&&c<='9'}function space(c){return c===' '||c==='\n'||c==='\t'}
  function prev(i){i--;while(i>=0&&t[i]==='_')i--;return i>=0?[t[i],i]:['',-1]}
  function nxt(i){while(i<n&&t[i]==='_')i++;return i<n?[t[i],i]:['',n]}
  function opens(c,k){return c===''||OB.indexOf(c)>=0||(c==='-'&&k>=1&&t[k-1]==='-')}
  function closes(c,k){return c===''||CA.indexOf(c)>=0||(c==='-'&&k+1<n&&t[k+1]==='-')}
- for(var i=0;i<n;i++){var c=t[i],P,X,p,x;
+ var i=0,k=0;while(k<3&&k<n&&digit(t[k]))k++;
+ if(k>0&&n>=80&&t.slice(k,k+2)==='. '&&((t[k+2]>='A'&&t[k+2]<='Z')||('"\'\u201c\u2018'.indexOf(t[k+2])>=0&&t[k+3]>='A'&&t[k+3]<='Z'))){M[0]=[k+1,'','n'];i=k+1}
+ for(;i<n;i++){var c=t[i],P,X,p,x;
+  if(c==='['&&i>0){k=i+1;while(k<n&&k-i<=3&&digit(t[k]))k++;if(k>i+1&&k<n&&t[k]===']'){M[i]=[k+1-i,'','s'];i=k;continue}}
+  if('*\u2020\u2021'.indexOf(c)>=0&&i>0&&(alpha(t[i-1])||digit(t[i-1])||'.,;:!?\'")\u201d\u2019'.indexOf(t[i-1])>=0)&&(i+1===n||' \n\t.,;:!?)\u201d\u2019"\''.indexOf(t[i+1])>=0)){M[i]=[1,'','s'];continue}
   if(c==='-'&&t[i+1]==='-'&&(i===0||t[i-1]!=='-')&&t[i+2]!=='-'){if(!(i>0&&digit(t[i-1])&&i+2<n&&digit(t[i+2])))M[i]=[2,'\u2014'];i++;continue}
   if(c==='"'){P=prev(i);X=nxt(i+1);p=P[0];x=X[0];var o=opens(p,P[1])&&x!==''&&!space(x),cl=closes(x,X[1])&&p!==''&&!space(p);if(o!==cl)M[i]=[1,o?'\u201c':'\u201d']}
   else if(c==="'"){P=prev(i);X=nxt(i+1);p=P[0];x=X[0];

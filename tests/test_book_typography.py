@@ -115,6 +115,18 @@ process.stdout.write(JSON.stringify(B.map(t=>{const m=c.tm(t);return Object.keys
         py = [[[k, m[k][0], m[k][1]] for k in sorted(m)] for m in map(typo_marks, blocks)]
         self.assertEqual(json.loads(out.stdout), py)
 
+    def test_paragraph_numbers_and_note_calls(self):
+        t = '2. We are to keep in mind that a soul, when seriously converted to the service of God,* is nursed.[12] So it is.'
+        m = typo_marks(t)
+        self.assertEqual(m[0], (2, '', 'n'))
+        self.assertEqual(m[t.index('*')], (1, '', 's'))
+        self.assertEqual(m[t.index('[12]')], (4, '', 's'))
+        self.assertNotIn(0, typo_marks('2. Short.'))                      # a short numbered line is left alone
+        self.assertEqual(typo_marks('*       *       *'), {})              # a break is not a note call
+        self.assertEqual(typo_marks('[12] _Boll._, p. 669, and more of the note to fill the line out.'), {})
+        from reader_formatting import _tesc
+        self.assertEqual(_tesc(t, 0, 5, m), '<span class="pn">2.</span> We')
+
     def test_original_view_shows_the_file(self):
         css = (ROOT / 'styles.css').read_text()
         self.assertIn('.tq::before{content:attr(data-t)}', css)

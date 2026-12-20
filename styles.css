@@ -2230,3 +2230,13 @@ details.tl-century:before{top:23px}
 .tqs{font-size:0;letter-spacing:0}
 .reading-text.orig-breaks .tq::before{content:none}
 .reading-text.orig-breaks .tqs{font-size:inherit;letter-spacing:inherit}
+/* A numbered paragraph's own number in the rubric colour, and note calls raised (December 20, 2026). Display only. */
+.reading-text .pn{color:var(--rubric);font-variant-numeric:lining-nums;font-weight:500}
+.reading-text sup.nc{font-size:.62em;line-height:0;vertical-align:super;color:var(--rubric);font-variant-numeric:lining-nums;letter-spacing:0;padding-inline-start:.08em}
+.reading-text sup.nc.sym{font-size:inherit;vertical-align:baseline;line-height:inherit;padding:0}
+.reading-text p.reading-note sup.nc{color:inherit}
+.reading-text.orig-breaks .pn{color:inherit;font-weight:inherit}
+.reading-text.orig-breaks sup.nc{font-size:inherit;vertical-align:baseline;color:inherit;padding:0}
+@media print{.reading-text .pn,.reading-text sup.nc{color:#000}}
+.edition-designed p.lead-mark:not(.numbered):not(.reading-note):not(.reading-caps):not(.reading-quote):not(:first-child){margin:0;text-indent:1.5em}
+.edition-designed p.numbered{margin:0;text-indent:0}

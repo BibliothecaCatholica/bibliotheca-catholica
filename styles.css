@@ -2095,3 +2095,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 @media(max-width:900px){.ra-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.ra-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}.wrow-cv{flex-basis:56px;width:56px;height:84px}.wrow-cv .wrow-cover{width:56px;height:84px}.wrow-nocover{border-radius:28px 28px 0 0}.wrow.has-cover{flex-wrap:wrap}.wrow.has-cover .wrow-main{flex:1 1 calc(100% - 80px)}.wrow.has-cover .wrow-acts{flex-basis:100%;padding-left:calc(56px + var(--s-4))}}
 .recent-added:has(.ra-all)>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ==== timeline rows: name, then a quiet italic line beneath (December 19, 2026) ==== */
+.tl-person>summary{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:0;padding:var(--s-3) 32px var(--s-3) 0;font:500 20px/1.3 var(--serif)}
+.tl-person-meta{padding-top:0;gap:var(--s-2)}
+.tl-connection{margin-left:0;font:italic 15px/1.4 var(--serif);color:var(--muted)}

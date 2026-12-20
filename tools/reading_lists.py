@@ -165,3 +165,7 @@ L.extend([
        ('lewis-screwtape-letters','A fictional treatment of temptation and the habits of the spiritual life.'),
        ('lewis-abolition-man','A short argument about education, value, and human nature.')]])
 ])
+
+# Reading paths for the liturgical seasons (tools/seasonal_paths.py): hosted texts only, in calendar order.
+import seasonal_paths
+L.extend(seasonal_paths.build())

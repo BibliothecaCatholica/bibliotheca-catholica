@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import site_copy,build_info,councils_page,credits_page,study_partner
+sys.path.insert(0,str(ROOT/'tools'));import site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
@@ -93,7 +93,7 @@ SECTIONS={
  'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and the Isidore catalogue, free to reuse.'),
  'support':('Support the Library','How to support Bibliotheca Catholica, an independent, ad-free index of Catholic sources.'),
  'editions':('Editions & Translations','Read a free edition, compare translations, or choose a print copy of the Catholic classics, with EPUB options and recommended picks.'),
- 'reading':('Reading Lists','Curated Catholic reading lists: start here, apologetics, spiritual classics, fiction, philosophy, Church history, and more.'),
+ 'reading':('Reading Lists','Curated Catholic reading lists: start here, a path for each liturgical season, apologetics, spiritual classics, fiction, philosophy, and Church history.'),
  'substacks':('Catholic Substacks','Catholic writers and newsletters on Substack, with recent posts.'),
  'saints':('Saints & Hagiography','A sourced guide to 185 saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'),
 }
@@ -685,6 +685,27 @@ def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'
 STUDY_TEMPLATE=ROOT/'tools/templates/study/index.html'
+SITEMAP_MAX=45000  # URLs per sitemap file; the protocol allows 50,000 URLs and 50 MB
+def write_sitemaps(root,urls,limit=SITEMAP_MAX):
+    """sitemap.xml lists every URL while they fit in one file. Past the limit it becomes a sitemap index of
+    sitemap-1.xml, sitemap-2.xml, and so on (robots.txt keeps naming sitemap.xml). Returns the files written.
+    tools/check_baseline.py and tools/assemble_dist.py read both forms; sitemap_urls() below gives tests the URLs."""
+    X='<?xml version="1.0" encoding="UTF-8"?>\n';NS=' xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    urlset=lambda us:X+'<urlset'+NS+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in us)+'</urlset>\n'
+    for old in root.glob('sitemap-*.xml'):old.unlink()
+    if len(urls)<=limit:
+        (root/'sitemap.xml').write_text(urlset(urls));return ['sitemap.xml']
+    names=[]
+    for n in range(0,len(urls),limit):
+        names.append('sitemap-%d.xml'%(n//limit+1));(root/names[-1]).write_text(urlset(urls[n:n+limit]))
+    (root/'sitemap.xml').write_text(X+'<sitemapindex'+NS+''.join('  <sitemap><loc>'+E(SITE+f)+'</loc></sitemap>\n' for f in names)+'</sitemapindex>\n')
+    return ['sitemap.xml']+names
+def sitemap_urls(root=ROOT):
+    """Every page URL in the sitemap, whether sitemap.xml is one file or an index of several."""
+    locs=lambda f:[html.unescape(u) for u in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>',(root/f).read_text(encoding='utf-8'))]
+    top=locs('sitemap.xml')
+    if '<sitemapindex' not in (root/'sitemap.xml').read_text(encoding='utf-8'):return top
+    return [u for f in top for u in locs(f.rsplit('/',1)[1])]
 def main():
     tpl=(HOME_TEMPLATE if HOME_TEMPLATE.exists() else ROOT/'index.html').read_text();global GA_TAG;GA_TAG=ga_tag(tpl);hub=json.loads((ROOT/'data/catholic-hub.json').read_text())
     lib=json.loads((ROOT/'data/library.json').read_text());guide=jsvar('data/guide.js','GUIDE_DATA')
@@ -906,6 +927,19 @@ def main():
         out['editions/'+ed['id']]=(ed['t']+': Editions & Translations · Bibliotheca Catholica',md,body,[crumbs(('Editions & Translations','editions/'),(ed['t'],'editions/'+ed['id']+'/'))])
     for L in guide['lists']:
         items=''.join('<li>'+list_item_title(i,gid,libw)+(': '+E(i['b']) if i.get('b') else '')+'</li>' for i in L['items'])
+        if L.get('season'):
+            # Reading paths for the liturgical seasons (tools/seasonal_paths.py, docs/READING-GUIDES.md): hosted texts in a suggested
+            # order, the season's next dates (this page is rebuilt on every deploy), where to begin, and the other seasons.
+            wl=seasonal_paths.when_line(L)
+            body=(head('A reading path for the season',L['t'],L.get('sub','')).replace('<div class="page-head">','<div class="page-head season-head">',1)
+              +('<p class="season-when">'+E(wl)+'</p>' if wl else '')+'<p class="season-start">'+E(L['start'])+'</p>'
+              +'<ol class="season-path">'+''.join('<li><span class="season-t">'+', '.join(a('/work/'+w['id']+'/',w['title'])+('' if w['author'].startswith('Douay-Rheims') else ', '+E(w['author'])) for w in [libw[x] for x in i['workIds']])+'</span>: <span class="season-b">'+E(i['b'])+'</span></li>' for i in L['items'])+'</ol>'
+              +''.join('<p class="season-see">'+a('/'+r+'/',t)+'</p>' for r,t in L.get('see') or [])
+              +'<p class="season-nav">'+' · '.join(E(x['t']) if x is L else a('/reading/'+x['id']+'/',x['t']) for x in guide['lists'] if x.get('season'))+'</p>'
+              +'<p>'+a('/reading/','All reading lists')+'</p>')
+            md=fit(['Reading for '+L['t']+':',L.get('sub','').rstrip('.')+'.'],((str(len(L['items']))+' books to read free online, in a suggested order.',str(len(L['items']))+' books to read free online.'),)+DESC_EXTRA)
+            out['reading/'+L['id']]=(L['t']+': a reading path for the season · Bibliotheca Catholica',md,crumb_html(('Reading Lists','reading/'),(L['t'],''))+body,[crumbs(('Reading Lists','reading/'),(L['t'],'reading/'+L['id']+'/'))])
+            continue
         body=head('Reading list',L['t'],L.get('sub',''))+'<ol>'+items+'</ol>'+study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=L['t'])+'<p>'+a('/reading/','All reading lists')+'</p>'
         md=fit([L['t']+', a Catholic reading list:',L.get('sub','').rstrip('.')+'.'],((str(len(L['items']))+' books, with edition guides and free texts.',str(len(L['items']))+' books.'),)+DESC_EXTRA)
         out['reading/'+L['id']]=(L['t']+' · Reading Lists · Bibliotheca Catholica',md,crumb_html(('Reading Lists','reading/'),(L['t'],''))+body,[crumbs(('Reading Lists','reading/'),(L['t'],'reading/'+L['id']+'/'))])
@@ -962,7 +996,7 @@ def main():
         elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
         elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
-        elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'])+'</ul>'
+        elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
         if k=='isidore':extra=(extra or '')+study_partner.contextual_cta('text_inline',prompt_kind='author')
@@ -1047,7 +1081,7 @@ def main():
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
     urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
-    (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
+    write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'
         'User-agent: OAI-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'

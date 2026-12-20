@@ -1,0 +1,29 @@
+{
+ "edition": "pg-68682",
+ "title": "Charles Dickens: A Critical Study",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9818,
+ "sourceWords": 67414,
+ "scans": [
+  {
+   "identifier": "cu31924013462407",
+   "url": "https://archive.org/details/cu31924013462407",
+   "ocrSha256": "d6b0ad5e85fa67391b99b412f57989db397066040c2e6d0c69d3509b58439cf2",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "CHARLES DICKENS \nA CRITICAL STUDY \nG.K.CHESTERTON \nCORNELL \nUNIVERSITY \nLIBRARY \nGIFT OF \nGeorge H. Sabine \nPR4453.C C 4C4 e, 1 U 909 r8,,yL,brary \nChaj-les Dickens; a critical study. \n3 1924 013 462 407 \nH Cornell University \nS Library \nThe original of this book is in \nthe Cornell University Library. \nThere are no known copyright restrictions in \nthe United States on the use of the text. \nhttp://www.archive.org/details/cu31924013462407 \nCHARLES DICKENS \nCHARLES DICKENS \nA CRITICAL STUDY \nBY \nG. K. CHESTERTON \nAuthor of Varied Types, Heretics, Etc. \nNEW YORK \nDODD MEAD & COMPANY \n1909 \nCopyright, 1906, by \nDODD, MEAD & COMPANY \n* \nFirst Edition Published in September, igob \nRHODA BASTABLE \n. CONTENTS \nCHAPTER I \nPACK \nTHE DICKENS PERIOD I \nCHAPTER II \nTHE BOYHOOD OF DICKENS »4 \nCHAPTER III \nTHE YOUTH OF DICKENS 43 \nCHAPTER IV \n\"THE PICKWICK PAPERS\" 7 1 \nCHAPTER V \nTHE GREAT POPULARITY IOO \nCHAPTER VI \nDICKENS AND AMERICA . . „ . . ,127 \nCHAPTER VII \nDICKENS AND CHRISTMAS 1 55 \nCONTENTS \nCHAPTER VIII \n* PAGE \nTHE TIME OF TRANSITION l8l \nCHAPTER IX \nLATER LIFE AND WORKS 2 1 1 \nCHAPTER X \nTHE GREAT DICKENS CHARACTERS .... 24.4 \nCHAPTER XI \nON THE ALLEGED OPTIMISM OF DICKENS . . z66 \nCHAPTER XII \nA NOTE ON THE FUTURE OF DICKENS . . .291 \nCHAPTER I \nTHE DICKENS PERIOD \nMuch of our modern difficulty, in religion and \nother things, arises merely from this, that we \nconfuse the word \" indefinable \" with the word \n\" vague.\" If some one speaks of a spiritual fact \nas \" indefinable \" we promptly picture something \nmisty, a cloud with indeterminate edges. But this \nis an error even in common-place logic. The \nthing that cannot be defined is the first thing; the \nprimary fact. It is our arms and legs, our pots \nand pans, that are indefinable. The indefinable \nis the indisputable. Th",
+ "editionEvidence": {
+  "printing": "New York: Dodd, Mead & Company, 1909. Copyright 1906.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

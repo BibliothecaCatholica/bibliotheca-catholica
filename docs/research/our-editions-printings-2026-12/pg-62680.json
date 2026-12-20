@@ -1,0 +1,29 @@
+{
+ "edition": "pg-62680",
+ "title": "The Superstition of Divorce",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9866,
+ "sourceWords": 24364,
+ "scans": [
+  {
+   "identifier": "thesuperstition00chesuoft",
+   "url": "https://archive.org/details/thesuperstition00chesuoft",
+   "ocrSha256": "617f48bb2b5a2f0a04ea8a18df837dfa7b6ba0383a0d22a3d3d5ca970be3ff89",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "THE   SUPERSTITION  OF  DIVORCE \nTHE    SUPERSTITION \nOF    DIVORCE \nBY \nG.  K.  CHESTERTON \nLONDON \nCHATTO    6?   WINDUS \n1920 \nPRINTED    IN    ENGLAND    BY \nWILLIAM   CLOWES   AND   SONS,    LIMITED, \nLONDON   AND    BECCLE5. \nAll  rights  reserved \nINTRODUCTORY   NOTE \nTHE  earlier  part  of  this  book  came  out  in  the \nform  of  five  articles  which  appeared  in  the \n\"New  Witness\"  at  the  crisis  of  the  recent \ncontroversy  in  the  Press  on  the  subject  of \ndivorce.  Crude  and  sketchy  as  they  con \nfessedly  were,  they  had  a  certain  rude  plan \nof  their  own,  which  I  find  it  very  difficult  to \nrecast  even  in  order  to  expand.  I  have  there \nfore  decided  to  reprint  the  original  articles  as \nthey  stood,  save  for  a  few  introductory  words ; \nand  then,  at  the  risk  of  repetition,  to  add  a  few \nfurther  chapters,  explaining  more  fully  any \nconceptions  that  may  seem  to  have  been  too \ncrudely  assumed  or  dismissed.  I  have  set \nforth  the  original  matter  as  it  appeared,  under \na  general  heading,  without  dividing  it  into \nchapters. \nG    K.  C. \nCONTENTS \nPAGE \nTHE  SUPERSTITION    OF   DIVORCE  3 \nTHE  STORY  OF  THE   FAMILY  57 \nTHE  STORY  OF  THE  VOW  gl \nTHE  TRAGEDIES  OF  MARRIAGE  105 \nTHE  VISTA  OF   DIVORCE \nCONCLUSION \n129 \nTHE   SUPERSTITION   OF \nDIVORCE \nTHE   SUPERSTITION    OF \nDIVORCE \nI \nIT  is  futile  to  talk  of  reform  without  reference \nto  form.  To  take  a  case  from  my  own  taste \nand  fancy,  there  is  nothing  I  feel  to  be  so \nbeautiful  and  wonderful  as  a  window.  All \ncasements  are  magic  casements,  whether  they \nopen  on  the  foam  or  the  front-garden ;  they \nlie  close  to  the  ultimate  mystery  and  paradox \nof  limitation ",
+ "editionEvidence": {
+  "printing": "London: Chatto & Windus, 1920.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

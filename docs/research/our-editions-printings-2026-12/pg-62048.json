@@ -1,0 +1,29 @@
+{
+ "edition": "pg-62048",
+ "title": "London",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.958,
+ "sourceWords": 1974,
+ "scans": [
+  {
+   "identifier": "bwb_S0-BSF-371",
+   "url": "https://archive.org/details/bwb_S0-BSF-371",
+   "ocrSha256": "75a235d2067cf1c4280974debe35cd05442dc403c9236d6a5d1bd24169f5d555",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": ". \n; ie : aCe Ke CHESTERTO \nea \nCOBU \nN \nH \n[OTOGRAPHS BY \nIN LA \n= * ¥ 4) er 7 LL oe Pi J \n% “ et oe - * . \nren r ae - oy \ni? 4 % \\ ~ \n‘ > Ly \n. i+ ‘ \" bie A / \n\\ \nu 5 % \ni ‘. ; hE \n: \\ J ba yi ' ° \n: ll : ; ie \nro a \nRN \nNGDON \nVy \n¢ \ney eee Pe a toe er \nwa \n‘ \n\\ \n. ’ \nRimbAtee Onn) SEP ee So ad ee : . a ‘ 2 \nA] oe, ; 4 >a 1 aan re a a ry i \\ : 7 : ee : \n¥ at en y ra aie RY Ange ee ~* h or) . x 7 : ‘ Aa ee anes \nj ; ¢ al - | \\ ‘>. : a ee ayy \net 3 : 7 ‘ 7 . ire Nee \ni: ¥ ¥ il cevtt ’ , \\ \n4 a. ; \nBe ; : \n—— 4 . <4 \nees de mera \noi af . 7 : : ' \naos eS i a - * hea V \nh 5 ' Ne \n. oS, eae \n~ \n: \n= ee \nre eS \n> i \n. \n' \n- \n= oh \n—, \nAS | } \nwi AAS : \nete ee \nine \\ athe’ oy ead Vee \nee be ‘begs oe \nAbe ian Gi ie te \n-aeceean it ant soa fe Pee ae +, hw cored ape Bee \nen Ny Oy eee Se TR \nLONDON \nBY \nG. K. CHESTERTON \nWITH TEN PHOTOGRAPHS BY \nALVIN LANGDON COBURN \n¥ \nLONDON: PRIVATELY PRINTED FOR \nEDMUND D. BROOKS AND ALVIN \nLANGDON COBURN & THEIR FRIENDS \nMINNEAPOLIS \n1914 \nate \nrn \n) \nj =i \n* \n‘ \ns \n) ; \n* \n7 \n7 \nt \nis \nLONDON \nee is an old London story that has \nnever lost its loveliness for me. It was \nabout a stout old lady from the country, who \ntravelled round and round the Underground \nRailway in a circle, because at each station she \ntried to get out backwards, and at each station \nthe guard pitched her in again, under the im- \npression that she was trying to get in. Itisa \nbeautiful story; doing honour alike to the pati- \nence of the female sex and the prompt courtesy \nof the male; it is a song without words. But \nthere is another and milder version (perhaps \nwe might dare to say a more probable version) \nof the same story. It describes an aged farmer \nand his daughter travelling the same sad circle, \nand failing to alight anywhere, partly because \nof the zmpediment",
+ "editionEvidence": {
+  "printing": "London: privately printed for Edmund D. Brooks and Alvin Langdon Coburn, 1914. The title page adds Minneapolis.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

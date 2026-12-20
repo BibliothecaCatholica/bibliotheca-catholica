@@ -1,0 +1,29 @@
+{
+ "edition": "pg-22362",
+ "title": "Appreciations and Criticisms of the Works of Charles Dickens",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9881,
+ "sourceWords": 75127,
+ "scans": [
+  {
+   "identifier": "appreciations00chesuoft",
+   "url": "https://archive.org/details/appreciations00chesuoft",
+   "ocrSha256": "a7c024c6f7e7ef5568269680fb971ddf2f0e5f05e77aea8fdcd3f50d9e3f2cd2",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "l< \nAPPRECIATIONS AND \nCRITICISMS OF THE WORKS \nOF CHARLES DICKENS \nBY \nG. K. CHESTERTON \n1911 \nLONDON: J. M. DENT & SONS, LTD. \nNEW YORK: E. P. BUTTON & CO. \nAll rights reserved \nCONTENTS \nCHAPTER PAGE \nI. INTRODUCTION vii \nII. SKETCHES BY Boz . . . . i \nIII. PICKWICK PAPERS 13 \nIV. NICHOLAS NICKLEBY . . . .26 \nV. OLIVER TWIST 38 \nVI. OLD CURIOSITY SHOP .... 50 \nVII. BARNABY RUDGE 65 \nVIII. AMERICAN NOTES ..... 76 \nIX. PICTURES FROM ITALY .... 87 \nX. MARTIN CHUZZLEWIT .... 90 \nXI. CHRISTMAS BOOKS .... 103 \nXII. DOMBEY AND SON . . . .114 \nXIII. DAVID COPPERFIELD .... 129 \nXIV. CHRISTMAS STORIES .... 140 \nXV. BLEAK HOUSE ..... 148 \nXVI. CHILD'S HISTORY OF ENGLAND 160 \niv Contents \nCHAPTER \nXVII. HARD TIMES ... .169 \nXVIII. LITTLE DORRIT ... .178 \nXIX. A TALE OF Two CITIES . . .188 \nXX. GREAT EXPECTATIONS . . 197 \nXXI. OUR MUTUAL FRIEND . . 207 \nXXII. EDWIN DROOD . . .218 \nXXIII. MASTER HUMPHREY'S CLOCK . . 229 \nXXIV. REPRINTED PIECES . . .239 \nILLUSTRATIONS \nPAGE \nCHARLES DICKENS, CIRCA 1840 . Frontispiece \nFrom an oil painting by R. J. Lane. \nCHARLES DICKENS, 1842 ..... 76 \nFrom a bust by H. Dexter, executed during Dickens's first \nvisit to America. \nCHARLES DICKENS, 1844 ..... 90 \nFrom a miniature by Margaret Gillies. \nCHARLES DICKENS, 1849 ..... 130 \nFrom a daguerreotype by Mayall. \nCHARLES DICKENS, 1858 . . . . .184 \nFrom a black and white drawing by Baughiet. \nCHARLES DICKENS, 1859 . . . . .188 \nFrom an oil painting by W. P. Frith, R.A. \nCHARLES DICKENS, CIRCA 1860 . . . .198 \nPhotograph by J. & C. Watkins. \nCHARLES DICKENS, 1868 . . . . .218 \nFrom a photograph by Gurney. \nCriticisms and Appreciations \nINTRODUCTION \nTHESE papers were originally published as prefaces \nto the separate books of Dickens in one of the most \nextensive of those cheap libraries of the class",
+ "editionEvidence": {
+  "printing": "London: J. M. Dent & Sons, 1911.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

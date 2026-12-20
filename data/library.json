@@ -3202,6 +3202,44 @@
       ]
     },
     {
+      "id": "dogmatic-constitutions-of-the-first-vatican-council",
+      "title": "The Dogmatic Constitutions of the First Vatican Council",
+      "author": "First Vatican Council",
+      "category": "Magisterium",
+      "tradition": "Catholic",
+      "description": "The two dogmatic constitutions of the First Vatican Council (1869 to 1870), Dei Filius on the Catholic faith and Pastor Aeternus on the Church of Christ, with their chapters and canons, in the English translation Henry Edward Manning printed in 1870.",
+      "reviewStatus": "source-checked",
+      "date": "1870",
+      "contents": [
+        "Dogmatic Constitution on the Catholic Faith (Dei Filius)",
+        "First Dogmatic Constitution on the Church of Christ (Pastor Aeternus)"
+      ],
+      "added": "2026-12-19",
+      "editions": [
+        {
+          "id": "ia-cu31924029359332-vatican-i-english",
+          "label": "The English translation in Manning's pastoral letter, transcription of the Internet Archive scan (London: Longmans, Green, and Co., 1870)",
+          "source": "https://archive.org/details/cu31924029359332",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Manning, Henry Edward"
+            }
+          ],
+          "checked": "2026-12-19",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1870 as Appendix IV, \"Text of the Constitutions,\" of Henry Edward Manning, The Vatican Council and Its Definitions: A Pastoral Letter to the Clergy. This edition holds the English translation of the two constitutions, each under its printed title. The Latin text printed before each translation and Manning's footnotes (Scripture and source references) are left out; see the scan. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 2 OCR confusions repaired, 147 lines corrected against the page images (headings, canon numerals, footnote marks removed, and misread words) from readings a local vision model proposed, and 4 paragraphs that keep a word the OCR could not read (99.95% of words read). A second OCR (Tesseract) supplied lines where it read more words. Not a manual proofread.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Vatican Council and Its Definitions: A Pastoral Letter to the Clergy (Appendix IV: Text of the Constitutions)",
+          "text": "data/texts/ia-cu31924029359332-vatican-i-english.txt",
+          "sha256": "216db4c07b500fed1c043635d4bb7f934275b95085740415d55cd5f7ee88b88e",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Henry Edward Manning, The Vatican Council and Its Definitions (London: Longmans, Green, and Co., 1870)"
+        }
+      ]
+    },
+    {
       "id": "catholic-encyclopedia-advent",
       "title": "Advent (The Catholic Encyclopedia, 1907)",
       "author": "Francis Mershman",

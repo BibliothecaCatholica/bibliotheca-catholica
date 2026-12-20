@@ -132,6 +132,27 @@ def validate(catalog):
                     assert edition.get('language') == 'Latin', edition['id']
                     assert source.get('collation', {}).get('agreement') == 1.0, edition['id']
                     continue
+                if source.get('kind') == 'machine-translation':
+                    # Our own machine-assisted translation of a hosted non-English original (docs/PROJECT-RULES.md, rule 13;
+                    # first: Jerome, Isaiah prologue, 2026-12-20). The original is a live hosted edition of the same work,
+                    # listed first; the record names the model, the original's checksum, and the checks, and the text carries
+                    # the label until a named person has reviewed it. tools/parallel_text.py pairs the two and runs the checks.
+                    tr = source['translation']
+                    orig = next(x for x in work['editions'] if x['id'] == tr['original'])
+                    assert ids_here.index(orig['id']) < ids_here.index(edition['id']), edition['id']
+                    assert orig.get('text') and not orig.get('retired') and orig['sha256'] == tr['originalSha256'], edition['id']
+                    assert orig.get('language') and orig['language'] != 'English' and edition.get('language') == 'English', edition['id']
+                    assert source['sha256'] == edition['sha256'] and source['title'] == edition['sourceTitle'], edition['id']
+                    assert edition.get('rightsBasis') == 'open-license' and edition['rights'].startswith('Open license: CC BY 4.0'), edition['id']
+                    assert b'*** END OF THE HOSTED TEXT' in raw, edition['id']
+                    assert tr['model'] and tr['checks']['flags'] == [] and tr['backTranslation']['sample'] and tr['sampleRead']['findings'] is not None, edition['id']
+                    assert edition.get('translation') == {'of': orig['id'], 'model': tr['model'].split(' (')[0], 'humanReviewed': bool(tr.get('humanReview'))}, edition['id']
+                    assert edition['editionCredit'] == tr['credit'] and 'machine-assisted' in tr['credit'], edition['id']
+                    if tr.get('humanReview'):
+                        assert tr['humanReview'].get('reviewer') and tr['humanReview'].get('date'), edition['id']
+                    else:  # the label is in the text's header and leads the edition note
+                        assert tr['label'].encode() in raw and edition['note'].startswith(tr['label']), edition['id']
+                    continue
                 if source.get('kind') == 'public-domain-text':
                     # On Christian Doctrine (2026-11-09): Shaw translation from CCEL NPNF1-02 Public Domain plain text
                     # (no Gutenberg ebook). Print witness public domain by date; New Advent stays link-only.

@@ -7080,10 +7080,10 @@
       "authorId": "jerome",
       "category": "Church Fathers",
       "tradition": "Catholic tradition",
-      "description": "Jerome's Latin prologue to his commentary on Isaiah, written for Eustochium around 408 to 410. This is the prologue only, from Migne's 1845 Patrologia Latina, volume 24, including the line ignoratio Scripturarum, ignoratio Christi est. No English translation published before 1931 is known, so none is hosted here.",
+      "description": "Jerome's Latin prologue to his commentary on Isaiah, written for Eustochium around 408 to 410. This is the prologue only, from Migne's 1845 Patrologia Latina, volume 24, including the line ignoratio Scripturarum, ignoratio Christi est. No English translation published before 1931 is known; a machine-assisted English translation made for this site, not reviewed by a person, can be read beside the Latin.",
       "about": [
         "This is Jerome's Latin prologue to his Commentary on Isaiah, written for the virgin Eustochium around 408 to 410. He says he turns to Isaiah after finishing his work on the twelve prophets and on Daniel, and that he is keeping a promise made to Eustochium's mother, Paula, and to her brother Pammachius. The text is the prologue only, from J. P. Migne, Patrologia Latina, volume 24 (Paris: Petit-Montrouge, 1845), printed columns 17-22. The wording follows the Corpus Corporum edition at the University of Zurich and was collated word for word against the 1845 Migne scan.",
-        "No English translation published before 1931 is known, so none is hosted here. The prologue includes the line ignoratio Scripturarum, ignoratio Christi est (\"ignorance of the Scriptures is ignorance of Christ\"), which has its own stable page at /work/jerome-isaiah-prologue/ignoratio-scripturarum/. Jerome presents Isaiah not only as a prophet but as evangelist and apostle, and he writes as one who would imitate the householder who brings forth things new and old."
+        "No English translation published before 1931 is known. The second edition listed here is an English translation made for this site with a language model in December 2026. No person has reviewed it, so it carries a label saying so, and the reader shows the Latin beside it. The prologue includes the line ignoratio Scripturarum, ignoratio Christi est (\"ignorance of the Scriptures is ignorance of Christ\"), which has its own stable page at /work/jerome-isaiah-prologue/ignoratio-scripturarum/. Jerome presents Isaiah not only as a prophet but as evangelist and apostle, and he writes as one who would imitate the householder who brings forth things new and old."
       ],
       "excerpt": {
         "editionId": "cc-pl24-1845-isaiah-prologue",
@@ -7105,10 +7105,38 @@
           "access": "full-text",
           "rightsBasis": "pd-date",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "The prologue only, from J. P. Migne, Patrologia Latina, volume 24 (Paris: Petit-Montrouge, 1845), printed columns 17-22. The wording follows the Corpus Corporum edition at the University of Zurich (mlat.uzh.ch, idno 7170, section 7170:1), was cross-checked against the Latin Wikisource text, and was collated word for word against the 1845 Migne scan at the Internet Archive (item PatrologiaLatina, Patrologia Latina Vol. 24.pdf, PDF pages 13-15). Every word was read against the scan; no wording differences were found. Ligatures were expanded and punctuation spacing was normalized, following Corpus Corporum. In-text scripture citations are kept as Migne prints them. The editor's footnotes are omitted. No English translation is hosted, because none published before 1931 is known. The line ignoratio Scripturarum, ignoratio Christi est has a stable page at /work/jerome-isaiah-prologue/ignoratio-scripturarum/.",
+          "note": "The prologue only, from J. P. Migne, Patrologia Latina, volume 24 (Paris: Petit-Montrouge, 1845), printed columns 17-22. The wording follows the Corpus Corporum edition at the University of Zurich (mlat.uzh.ch, idno 7170, section 7170:1), was cross-checked against the Latin Wikisource text, and was collated word for word against the 1845 Migne scan at the Internet Archive (item PatrologiaLatina, Patrologia Latina Vol. 24.pdf, PDF pages 13-15). Every word was read against the scan; no wording differences were found. Ligatures were expanded and punctuation spacing was normalized, following Corpus Corporum. In-text scripture citations are kept as Migne prints them. The editor's footnotes are omitted. No English translation published before 1931 is known; a machine-assisted translation made for this site is listed as its own edition. The line ignoratio Scripturarum, ignoratio Christi est has a stable page at /work/jerome-isaiah-prologue/ignoratio-scripturarum/.",
           "sourceTitle": "Commentariorum in Isaiam prophetam Prologus (Migne, Patrologia Latina 24, 1845)",
           "text": "data/texts/cc-pl24-1845-isaiah-prologue.txt",
           "sha256": "b3376e7f0efab33ba56bac20d06b8493305de71df393dbb268d7d5de5d0dfd19"
+        },
+        {
+          "id": "cc-pl24-1845-isaiah-prologue-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Migne, Patrologia Latina, volume 24 (Paris, 1845)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-20",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as cc-pl24-1845-isaiah-prologue (Migne, 1845, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin text, one English paragraph for each Latin paragraph; it was checked by script for paragraph count, numerals, names, and length, and read back against the Latin, but no person has reviewed it. The Latin is shown beside it in the reader. Citations are kept as Migne prints them.",
+          "sourceTitle": "Prologue to the Commentary on Isaiah, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from Migne, Patrologia Latina, volume 24 (Paris, 1845), columns 17-22",
+          "translation": {
+            "of": "cc-pl24-1845-isaiah-prologue",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/cc-pl24-1845-isaiah-prologue-en.txt",
+          "sha256": "c19adbc6d61d3f0795728672896c564f9a9c76cd49fbd498ada7b2a46febb49d"
         }
       ]
     },

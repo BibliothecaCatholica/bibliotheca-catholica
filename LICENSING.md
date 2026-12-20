@@ -39,6 +39,8 @@ Text written for this site, such as the About page, section introductions, editi
 
 The texts in `data/texts/` and at https://texts.bibliothecacatholica.com are editions checked as public domain in the United States. We claim no rights in them and add no license; there is no blanket license over them. Each Project Gutenberg file keeps its full Project Gutenberg License and credits, and those terms apply to the file as distributed. "Project Gutenberg" is a registered trademark of the Project Gutenberg Literary Archive Foundation. Outside the United States, check your local law.
 
+One kind of hosted text is ours: an English translation made for this site from a hosted non-English original (first, Jerome's prologue to his Commentary on Isaiah, December 2026). Such a translation is site writing under section 3, licensed CC BY 4.0, and its edition record names the license, the language model that drafted it, and whether a person has reviewed it. The original beside it stays in the public domain.
+
 ## 5. Third-party material
 
 - **Wikipedia.** Author excerpts are shortened from the English Wikipedia article named and linked beside them (shown only on the pages of authors with a hosted work), and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They are stored in the `extract` field of `data/catholic-hub.json` and `data/data.js`. They are carved out of the AGPL and of CC0, and are not part of the open data.

@@ -58,6 +58,13 @@ def source_record(eid):
 
 def checks(r):
     """The collation or transcription result, from the edition's source record, in plain words."""
+    if r.get('kind') == 'machine-translation':  # a translation of ours (docs/PROJECT-RULES.md, rule 13)
+        t = r['translation']
+        return ('Drafted by a language model (' + E(t['model']) + ') from ' + E(t['originalPrinting']) + ', ' + plural(t['blocks'], 'block')
+                + ', one for each block of the original. Checked by script for block count, numerals, names, and length, with no flags; '
+                + plural(len(t['backTranslation']['sample']), 'sentence') + ' translated back and compared; '
+                + plural(len(t['uncertain']), 'rendering') + ' marked uncertain in the source record. '
+                + ('Reviewed by ' + E(t['humanReview']['reviewer']) + ', ' + E(t['humanReview']['date']) + '.' if t.get('humanReview') else 'Not reviewed by a person.'))
     if isinstance(r.get('collation'), str):  # a collation written up in words (the Standard Ebooks edition)
         return E(r['collation'])
     if r.get('kind') == 'collation' and isinstance(r.get('collation'), dict):
@@ -99,7 +106,8 @@ def book_record(w, e, libw):
         rt = e['retired']
         rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '
                         + E(rt['reason'])))
-    return ('<section class="credit-record" id="ed-' + E(e['id']) + '"><h3><a href="/work/' + E(w['id']) + '/">' + E(w['title']) + '</a>, '
+    tr = '<a id="tr-' + E(e['id']) + '"></a>' if '/credits/#tr-' in e['source'] else ''  # a translation of ours links here as its source
+    return ('<section class="credit-record" id="ed-' + E(e['id']) + '">' + tr + '<h3><a href="/work/' + E(w['id']) + '/">' + E(w['title']) + '</a>, '
             + E(w['author']) + '</h3><p class="small muted">' + E(e['label']) + ' (' + E(e['id']) + ')</p><dl class="credit-fields">'
             + ''.join('<dt>' + k + '</dt><dd>' + v + '</dd>' for k, v in rows if v) + '</dl></section>')
 

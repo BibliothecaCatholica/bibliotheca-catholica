@@ -11,7 +11,7 @@ import parallel_text as pt  # noqa: E402
 def load(eid):
     align = json.loads((ROOT / 'data/parallel' / (eid + '.json')).read_text())
     en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
-    la_raw = (ROOT / 'data/parallel/texts' / (eid + '-la.txt')).read_bytes()
+    la_raw = (ROOT / align['latin']['path'].lstrip('/')).read_bytes()  # data/parallel/texts/<eid>-la.txt, or the hosted original of a translation of ours
     return align, en_raw, la_raw, pt.blocks(en_raw.decode('utf-8-sig')), pt.blocks(la_raw.decode('utf-8'))
 
 
@@ -397,3 +397,54 @@ class CurDeusHomo(unittest.TestCase):
     def test_only_cur_deus_homo_is_paired_in_this_volume(self):
         first = self.en.index("ANSELM'S CUR DEUS HOMO.")
         self.assertTrue(all(e[0] > first for e, _ in self.align['pairs']))
+
+
+class OwnTranslation(unittest.TestCase):
+    """A machine-assisted translation of ours beside its hosted original (docs/PROJECT-RULES.md, rule 13)."""
+    EID, OID = 'cc-pl24-1845-isaiah-prologue-en', 'cc-pl24-1845-isaiah-prologue'
+
+    def setUp(self):
+        import translation_checks
+        self.tc = translation_checks
+        self.align, self.en_raw, self.la_raw, self.en, self.la = load(self.EID)
+        self.rec = json.loads((ROOT / 'data/sources' / (self.EID + '.json')).read_text())
+        lib = json.loads((ROOT / 'data/library.json').read_text())
+        self.work = next(w for w in lib['works'] if w['id'] == 'jerome-isaiah-prologue')
+
+    def test_the_other_column_is_the_hosted_original_block_for_block(self):
+        self.assertEqual(self.align['kind'], 'translation')
+        self.assertEqual(self.align['latin']['path'], '/data/texts/%s.txt' % self.OID)
+        self.assertFalse((ROOT / 'data/parallel/texts' / (self.EID + '-la.txt')).exists())
+        self.assertEqual(len(self.align['pairs']), 8)
+        self.assertNotIn('review', self.align)
+        for (a,), (b,) in self.align['pairs']:
+            self.assertNotIn('Translation:', self.en[a])  # header blocks are not paired
+        self.assertIn('ignorance of the Scriptures is ignorance of Christ', self.en[self.align['pairs'][4][0][0]])
+        self.assertIn('ignoratio Scripturarum, ignoratio Christi est', self.la[self.align['pairs'][4][1][0]])
+
+    def test_label_credit_model_and_order(self):
+        ids = [e['id'] for e in self.work['editions']]
+        self.assertLess(ids.index(self.OID), ids.index(self.EID))  # the original is listed first
+        e = self.work['editions'][ids.index(self.EID)]
+        tr = self.rec['translation']
+        self.assertEqual(self.rec['kind'], 'machine-translation')
+        self.assertIsNone(tr['humanReview'])
+        self.assertIn(self.tc.LABEL, self.en_raw.decode('utf-8'))
+        self.assertTrue(e['note'].startswith(self.tc.LABEL))
+        self.assertIn('machine-assisted, Claude Fable 5.2', e['editionCredit'])
+        self.assertIn('Patrologia Latina, volume 24 (Paris, 1845)', e['editionCredit'])
+        self.assertEqual(e['rightsBasis'], 'open-license')
+        self.assertEqual(e['translation'], {'of': self.OID, 'model': 'Claude Fable 5.2', 'humanReviewed': False})
+        self.assertEqual(tr['originalSha256'], hashlib.sha256(self.la_raw).hexdigest())
+        js = (ROOT / 'scripts/library.js').read_text(encoding='utf-8')
+        self.assertIn("var TR_LABEL='" + self.tc.LABEL + "';", js)
+
+    def test_a_changed_numeral_or_a_dropped_block_fails_the_build(self):
+        cfg = pt.EDITIONS[self.EID]
+        with self.assertRaises(SystemExit):
+            pt.build_translation(self.EID, cfg, self.en_raw.replace(b'(John V, 39)', b'(John V, 93)'))
+        cut = self.en_raw.decode('utf-8').replace('\n\nIN EIGHTEEN BOOKS', '').encode('utf-8')
+        with self.assertRaises(SystemExit):
+            pt.build_translation(self.EID, cfg, cut)
+        with self.assertRaises(SystemExit):  # an unreviewed translation without its label
+            pt.build_translation(self.EID, cfg, self.en_raw.replace(b'not human-reviewed', b'reviewed'))

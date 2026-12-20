@@ -25,6 +25,8 @@ IA_NOTICE=('This text is Bibliotheca Catholica’s transcription of public-domai
 CCEL_NOTICE=('This text is the public-domain Shaw translation from the Nicene and Post-Nicene Fathers (Series I, Volume II), taken from the CCEL Public Domain plain-text edition, not a Project Gutenberg eBook.')
 MLAT_NOTICE=('This Latin text is the prologue of the Commentary on Isaiah by Jerome, taken from the Corpus Corporum edition of J. P. Migne, Patrologia Latina, volume 24 (Paris, 1845), at the University of Zurich, and collated against the 1845 Migne scan. It is in the public domain in the United States. It is not from Project Gutenberg or from Standard Ebooks.')
 BC_NOTICE=('This is a Bibliotheca Catholica edition of a public-domain work. Its text was checked against the dated printing named in the edition details, a scan of which is at the Internet Archive. It is not a Project Gutenberg eBook.')
+# Our own machine-assisted translations (docs/PROJECT-RULES.md, rule 13); same words as TR_NOTICE in scripts/library.js.
+TR_NOTICE=('This English text is a translation made by Bibliotheca Catholica with a language model, and no person has reviewed it. Check it against the original, shown beside it in the reader. The translation is licensed CC BY 4.0; the original is in the public domain in the United States. It is not a Project Gutenberg eBook.')
 GENERIC_NOTICE=('This text is taken from the linked source. See the edition rights for what may be done with it. '
   'It is not from Project Gutenberg or from Standard Ebooks.')
 RECORD_LABEL = {
@@ -35,6 +37,7 @@ RECORD_LABEL = {
     'peo': 'Papal Encyclicals Online record',
     'ia': 'Internet Archive record',
     'bc': 'Edition record',
+    'bctr': 'Edition record',
     'ccel': 'CCEL record',
     'mlat': 'Corpus Corporum record',
     'other': 'Source record',
@@ -44,7 +47,7 @@ def source_kind(source):
     """Classify a hosted edition by the host of its source URL."""
     s = source or ''
     if 'bibliothecacatholica.com/credits' in s:
-        return 'bc'
+        return 'bctr' if '/credits/#tr-' in s else 'bc'  # a translation of ours (rule 13) or an edition of ours
     if 'gutenberg.net.au' in s:
         return 'pga'
     if 'gutenberg.org' in s:
@@ -74,6 +77,7 @@ def notice_for(source):
         'pga': PGA_NOTICE,
         'ia': IA_NOTICE,
         'bc': BC_NOTICE,
+        'bctr': TR_NOTICE,
         'ccel': CCEL_NOTICE,
         'mlat': MLAT_NOTICE,
         'other': GENERIC_NOTICE,

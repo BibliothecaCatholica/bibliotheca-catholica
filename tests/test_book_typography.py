@@ -135,3 +135,25 @@ process.stdout.write(JSON.stringify(B.map(t=>{const m=c.tm(t);return Object.keys
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class EpubDisplayLayer(unittest.TestCase):
+    """The EPUB takes the reader's display layer only when BC_EPUB_DISPLAY=1 (the one batched rebuild); otherwise it is
+    byte-identical to the published file, so this change re-hashes nothing."""
+    def build(self, flag, ed='ia-friendshipofchri00bens-nb'):
+        import os, subprocess, tempfile
+        code = ("import sys,json,tempfile,zipfile,re;sys.path.insert(0,'tools');import build_epub as B;from pathlib import Path;"
+                "M=json.load(open('data/epubs.json'))['epubs'];ed=%r;d=Path(tempfile.mkdtemp());r=B.build(M[ed]['work'],ed,d);"
+                "z=zipfile.ZipFile(d/(M[ed]['work']+'-'+ed+'.epub'));x=''.join(z.read(n).decode() for n in z.namelist() if n.endswith('.xhtml'));"
+                "print(json.dumps([r['sha256']==M[ed]['sha256'],'reading-caps' in x,'class=\"tq\"' in x,'\\u201c' in x]))") % ed
+        out = subprocess.run([sys.executable, '-c', code], cwd=ROOT, env=dict(os.environ, BC_EPUB_DISPLAY=flag), text=True, capture_output=True, check=True)
+        return json.loads(out.stdout.strip().splitlines()[-1])
+
+    def test_off_by_default_and_on_when_asked(self):
+        same, caps, tq, curly = self.build('0')
+        self.assertTrue(same)
+        self.assertFalse(caps or tq)
+        same, caps, tq, curly = self.build('1')
+        self.assertFalse(same)
+        self.assertTrue(caps)
+        self.assertFalse(tq)  # glyphs are written straight into the text, not drawn by CSS

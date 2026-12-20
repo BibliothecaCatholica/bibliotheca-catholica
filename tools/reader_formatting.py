@@ -175,7 +175,7 @@ def typo_marks(t):
     return M
 
 
-def _tesc(text, a, b, marks):
+def _tesc(text, a, b, marks, direct=False):
     """html.escape(text[a:b]) with the typographic marks that start inside the slice."""
     if not marks:
         return html.escape(text[a:b])
@@ -184,12 +184,12 @@ def _tesc(text, a, b, marks):
         n, g = marks[k][0], marks[k][1]
         kind, inner = (marks[k][2] if len(marks[k]) > 2 else 'q'), html.escape(text[k:k + n])
         out.append(html.escape(text[at:k]) + ('<span class="pn">' + inner + '</span>' if kind == 'n' else '<sup class="nc' + (' sym' if n == 1 else '') + '">' + inner + '</sup>' if kind == 's'
-                                             else '<span class="tq" data-t="' + g + '"><span class="tqs">' + inner + '</span></span>'))
+                                             else g if direct else '<span class="tq" data-t="' + g + '"><span class="tqs">' + inner + '</span></span>'))
         at = k + n
     return ''.join(out) + html.escape(text[at:b])
 
 
-def _emphasis_html(text, spans, marked, marks=None):
+def _emphasis_html(text, spans, marked, marks=None, direct=False):
     """Escape text with <em> spans. marked=True keeps the source's underscores inside the span, hidden on screen;
     marked=None takes it from each (start, end, marked) span."""
     at, parts = 0, []
@@ -199,13 +199,13 @@ def _emphasis_html(text, spans, marked, marks=None):
             m = sp[2]
         else:
             m = marked
-        parts.append(_tesc(text, at, a, marks))
+        parts.append(_tesc(text, at, a, marks, direct))
         if m:
-            parts.append('<em class="u"><span class="us">_</span>' + _tesc(text, a + 1, b - 1, marks) + '<span class="us">_</span></em>')
+            parts.append('<em class="u"><span class="us">_</span>' + _tesc(text, a + 1, b - 1, marks, direct) + '<span class="us">_</span></em>')
         else:
-            parts.append('<em>' + _tesc(text, a, b, marks) + '</em>')
+            parts.append('<em>' + _tesc(text, a, b, marks, direct) + '</em>')
         at = b
-    return ''.join(parts) + _tesc(text, at, len(text), marks)
+    return ''.join(parts) + _tesc(text, at, len(text), marks, direct)
 
 
 NAMED = re.compile(r'_?(chapter|book|part|discourse|lecture)\b', re.I)
@@ -218,8 +218,9 @@ def block_role(edition, index):
     return next((r for b, r in s['roles'] if b == index), '')
 
 
-def reading_block(edition, text, index, anchor=False):
-    """Mirror of renderReadingBlock() in scripts/library.js. Precedence: scan-verified readerFormatting for the blocks
+def reading_block(edition, text, index, anchor=False, direct=False):
+    """direct=True (EPUB and PDF): a curled mark or dash is written in place of the file's character instead of drawn by CSS.
+    Mirror of renderReadingBlock() in scripts/library.js. Precedence: scan-verified readerFormatting for the blocks
     it covers, then automatic layout (autoLayout); every character of the block is kept, in order."""
     f = edition.get('readerFormatting')
     active = bool(f) and f['sha256'] == edition['sha256']
@@ -257,7 +258,7 @@ def reading_block(edition, text, index, anchor=False):
         content = _emphasis_html(text, vem, False)
     elif auto or sem:
         spans = ([(s, e, True) for b, s, e in a['em'] if b == index] if auto else []) + sem
-        content = _emphasis_html(text, _no_overlap(spans), None, marks)
+        content = _emphasis_html(text, _no_overlap(spans), None, marks, direct)
     else:
         content = html.escape(text)
     return '<p'+(' id="reading-p-'+str(index)+'"' if anchor else '')+(' class="'+cls+'"' if cls else '')+'>'+content+'</p>'

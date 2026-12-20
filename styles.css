@@ -1685,7 +1685,7 @@ main>section+section,main .home-body>section+section,.au-panel>section+section{m
 .chips .chip.on,.chips .chip[aria-pressed=true],.chips .chip[aria-current]{background:none;color:var(--rubric);font-weight:700;box-shadow:inset 0 -2px 0 var(--rubric)}
 }
 /* A text's title page is not prose: with the Gutenberg front matter tucked into the colophon, its first line became the first child and took a drop cap */
-.edition-designed>p:first-child:not(.reading-prose):not(.lead-mark):not(.reading-title):not(.reading-byline):not(.reading-chapter):not(.reading-heading)::first-letter{float:none;font:inherit;color:inherit;padding:0}
+.edition-designed>p:first-child:not(.reading-prose):not(.reading-para):not(.lead-mark):not(.reading-title):not(.reading-byline):not(.reading-chapter):not(.reading-heading)::first-letter{float:none;font:inherit;color:inherit;padding:0}
 /* ---- Polish layer: identity across every page (was styles/polish.css) ---- */
 /* Site-wide polish (owner brief, December 10, 2026; docs/DESIGN.md "Polish pass"). One identity from the home page inward:
    serif for everything read, a gold hairline as the one ornament, circular gold-ringed glyphs for icons, aligned columns.
@@ -2184,3 +2184,24 @@ main .rb-chip{font:500 18px var(--serif)}
 }
 @media(max-width:360px){.reader-bar button{min-width:0;padding:0}.reader-bar .rbar-l{font-size:14px;letter-spacing:.01em}}
 .ld-audio:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+
+/* ==== Book typography for every hosted text (December 20, 2026). Display only: classes from the file's own marks
+   (tools/auto_layout.py block_kind), no character of a text changes. Headings set in capitals become centred small
+   capitals; rows of asterisks become a quiet break; the file's notes sit small beside a hairline; one-line paragraphs
+   of our own transcriptions are book paragraphs, and a chapter's first paragraph takes the drop cap. ==== */
+.reading-text{text-wrap:pretty;font-variant-numeric:oldstyle-nums;font-kerning:normal;font-variant-ligatures:common-ligatures;hanging-punctuation:first}
+.reading-text p.reading-caps{white-space:pre-line;text-align:center;text-indent:0;text-wrap:balance;font-variant-caps:all-small-caps;font-variant-numeric:lining-nums;letter-spacing:.07em;line-height:1.4;color:var(--ink2);margin:1.7em 0 .6em}
+.reading-text p.reading-caps+p.reading-caps{margin-top:-.45em}
+.reading-text p.reading-break{white-space:normal;text-align:center;text-indent:0;color:var(--gold);letter-spacing:.35em;margin:1.5em 0}
+.reading-text p.reading-note{white-space:normal;text-indent:0;font-size:.8em;line-height:1.55;color:var(--ink2);margin:.7em 0;padding-inline-start:.9em;border-inline-start:1px solid var(--line)}
+.reading-text p.reading-note+p.reading-note{margin-top:-.2em}
+.reading-text p.reading-quote,.edition-designed p.reading-quote{text-indent:0;margin:.9em 0 .9em 1.4em;font-size:.94em;line-height:1.65}
+.edition-designed p.reading-quote+p:is(.reading-para,.reading-prose,:not([class])){text-indent:0}
+.reading-text.orig-breaks p.reading-note,.reading-text.orig-breaks p.reading-caps{white-space:pre-wrap}
+.edition-designed p.reading-para{margin:0;text-indent:1.5em}
+.edition-designed p:is(.reading-caps,.reading-break,.reading-note)+p:is(.reading-para,.reading-prose,:not([class])){text-indent:0}
+.edition-designed p.reading-note{margin:.9em 0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p){text-indent:0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
+@media(max-width:600px){.reading-text p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3}}
+@media print{.reading-text p.reading-note{font-size:9.5pt}.reading-text p.reading-caps{break-after:avoid}}

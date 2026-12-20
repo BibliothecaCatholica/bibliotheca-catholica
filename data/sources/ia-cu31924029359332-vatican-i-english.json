@@ -38,8 +38,8 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 138 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 826 lines).",
-  "words": 7334,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 147 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 826 lines).",
+  "words": 7336,
   "unknownWords": 4,
   "readRate": 0.9995,
   "flaggedBlocks": 4,
@@ -51,19 +51,19 @@
       ]
     },
     {
-      "block": 67,
+      "block": 69,
       "words": [
         "Polten,"
       ]
     },
     {
-      "block": 99,
+      "block": 101,
       "words": [
         "irreformable"
       ]
     },
     {
-      "block": 103,
+      "block": 105,
       "words": [
         "Polten,"
       ]
@@ -81,7 +81,7 @@
     }
   ],
   "text": "data/texts/ia-cu31924029359332-vatican-i-english.txt",
-  "sha256": "db257c283c91ad99339ba766d7d79c5fc3970b94e98992b6a93c72cbf0b09e96",
+  "sha256": "216db4c07b500fed1c043635d4bb7f934275b95085740415d55cd5f7ee88b88e",
   "checked": "2026-12-19",
   "handFixes": [
     {
@@ -118,7 +118,7 @@
       "leaf": 208,
       "page": 193,
       "ocr": "Church, especially by the last (Ecumenical Council, we cannot",
-      "reading": "Church, especially by the last Ecumenical Council, we cannot"
+      "reading": "Church, especially by the last Œcumenical Council, we cannot"
     },
     {
       "leaf": 208,
@@ -911,11 +911,65 @@
       "page": 212,
       "ocr": "CHAPTER I;",
       "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "from Ecumenical Councils, and particularly from that of Trent,",
+      "reading": "from Œcumenical Councils, and particularly from that of Trent,"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "and in the Holy Spirit, in this Oecumenical Council, we, supported",
+      "reading": "and in the Holy Spirit, in this Œcumenical Council, we, supported"
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "renew the definition of the Ecumenical Council of Florence, in",
+      "reading": "renew the definition of the Œcumenical Council of Florence, in"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "from the judgments of the Roman Pontiffs to an (Ecumenical",
+      "reading": "from the judgments of the Roman Pontiffs to an Œcumenical"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "Church confirms, and Ecumenical Councils also have declared,",
+      "reading": "Church confirms, and Œcumenical Councils also have declared,"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "circumstances, sometimes assembling Ecumenical Councils, or",
+      "reading": "circumstances, sometimes assembling Œcumenical Councils, or"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "in harmony with reason, God willed that to the interior help of-",
+      "reading": "in harmony with reason, God willed that to the interior help of"
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "I.",
+      "reading": "I."
+    },
+    {
+      "leaf": 218,
+      "page": 203,
+      "ocr": "IV.",
+      "reading": "IV."
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 7334,
+    "words": 7336,
     "unknown": 4,
     "readRate": 0.9995,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -937,7 +991,7 @@
     },
     "scripts": {
       "latin": {
-        "words": 7334,
+        "words": 7336,
         "unread": 4,
         "readRate": 0.9995
       }
@@ -947,7 +1001,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 7334,
+        "words": 7336,
         "unread": 4,
         "readByList": 0,
         "readRate": 0.9995
@@ -975,7 +1029,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 138,
+    "handFixes": 147,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-19"

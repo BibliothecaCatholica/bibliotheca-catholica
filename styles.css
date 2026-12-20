@@ -2100,3 +2100,11 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .tl-person>summary{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:0;padding:var(--s-3) 32px var(--s-3) 0;font:500 20px/1.3 var(--serif)}
 .tl-person-meta{padding-top:0;gap:var(--s-2)}
 .tl-connection{margin-left:0;font:italic 15px/1.4 var(--serif);color:var(--muted)}
+
+/* ==== libraries hub: the six questions as hairline rows (December 19, 2026) ==== */
+.library-paths{grid-template-columns:1fr;gap:0;max-width:860px;margin:var(--s-4) 0 var(--s-6)}
+.library-paths article{display:grid;grid-template-columns:1fr auto;column-gap:var(--s-5);align-items:center;padding:var(--s-3) 0;border-bottom:1px solid var(--line)}
+.library-paths article h3{grid-column:1;margin:0;font:500 21px/1.25 var(--serif)}
+.library-paths article p{grid-column:1;margin:2px 0 0;font:italic 16px/1.4 var(--serif);color:var(--muted)}
+.library-paths article a{grid-column:2;grid-row:1/span 2;margin:0;font:italic 16px var(--serif);text-align:right;white-space:nowrap}
+@media(max-width:600px){.library-paths article{grid-template-columns:1fr}.library-paths article a{grid-column:1;grid-row:auto;text-align:left;margin-top:var(--s-1)}}

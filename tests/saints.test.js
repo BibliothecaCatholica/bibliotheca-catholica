@@ -32,3 +32,9 @@ test('day lists separate Vatican News from other calendars',()=>{
 test('no CatholicSaints.Info link outside tier 1',()=>{
  for(const s of raw.saints)if(s.tier>1)assert.equal(s.catholicsaints,null,s.id);
 });
+test('a work links back to the saints it is about (works_about), not to its own author',()=>{
+ const by=Object.fromEntries(raw.saints.map(s=>[s.id,s]));
+ assert.ok(by['monica'].works_about.includes('confessions'));
+ assert.ok(by['agnes-of-rome'].works_about.includes('fabiola')&&raw.novels.includes('fabiola'));
+ for(const s of raw.saints)for(const w of s.works_about||[])assert.ok(!(s.lives_about||[]).some(b=>(raw.shelf.find(x=>x.id===b)||{}).work_id===w),s.id+' repeats '+w);
+});

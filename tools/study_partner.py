@@ -355,9 +355,11 @@ def placement_files():
     files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
     files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'})
     sp=ROOT/'docs/static-pages.txt'
+    import seasonal_paths  # the seasonal reading paths carry no referral (December 20, 2026): quiet pages, and no new placement without the owner
+    quiet={'reading/advent-2026/index.html'}|{'reading/'+sid+'/index.html' for sid in seasonal_paths.ORDER}
     if sp.exists():
         for line in sp.read_text(encoding='utf-8').split():
-            if (line.startswith('summa/') and line.count('/')>=3) or line.startswith('author/') or (line.startswith('reading/') and line.count('/')==2 and line!='reading/advent-2026/index.html'):
+            if (line.startswith('summa/') and line.count('/')>=3) or line.startswith('author/') or (line.startswith('reading/') and line.count('/')==2 and line not in quiet):
                 files.add(line)
     return files
 STUDY_START='<!-- study-partner:start -->';STUDY_END='<!-- study-partner:end -->'

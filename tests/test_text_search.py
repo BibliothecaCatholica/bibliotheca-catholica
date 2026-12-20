@@ -125,11 +125,13 @@ class FullIndex(unittest.TestCase):
 
     def test_shard_sizes(self):
         s = TS.sizes()
-        self.assertEqual(s['shards']['files'], TS.SHARDS)
+        self.assertEqual(s['shards']['files'], self.man['shards'])
+        self.assertGreaterEqual(self.man['shards'], TS.SHARDS)
         self.assertLess(s['shards']['largest_gzip'], 80_000)        # one word's shard, compressed
         self.assertLess(s['heads']['largest_gzip'], 12_000)         # one edition's headings, compressed
         self.assertLess(s['manifest']['gzip'], 30_000)
-        self.assertLess(s['shards']['gzip'] + s['heads']['gzip'], 16_000_000)   # the whole index, compressed
+        # the whole index, compressed: it grows with the library, so the budget is per edition (45 KB on December 20, 2026)
+        self.assertLess(s['shards']['gzip'] + s['heads']['gzip'], 70_000 * len(self.man['eds']))
         for f in (TS.OUT / 't').glob('*.json'):
             self.assertLess(f.stat().st_size, 200_000, f.name)
 
@@ -196,3 +198,21 @@ class Parity(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ShardCount(unittest.TestCase):
+    """The shard count doubles with the index, so one word's download stays level as books are added."""
+
+    def test_count_doubles_past_the_mean_size(self):
+        self.assertEqual(TS.shard_count(0), TS.SHARDS)
+        self.assertEqual(TS.shard_count(TS.SHARDS * TS.SHARD_BYTES), TS.SHARDS)
+        self.assertEqual(TS.shard_count(TS.SHARDS * TS.SHARD_BYTES + 1), TS.SHARDS * 2)
+        self.assertEqual(TS.shard_count(5 * TS.SHARDS * TS.SHARD_BYTES), TS.SHARDS * 8)
+
+    def test_the_page_names_shards_as_the_build_does(self):
+        import subprocess
+        js = ("var T=require('./scripts/text-search.js');console.log(JSON.stringify([T.shardName('grace',512),"
+              "T.shardName('grace',4096),T.shardName('charity',4096)]))")
+        got = json.loads(subprocess.run(['node', '-e', js], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(got, ['%03d' % (TS.fnv1a('grace') % 512), '%03d' % (TS.fnv1a('grace') % 4096),
+                               '%03d' % (TS.fnv1a('charity') % 4096)])

@@ -57,6 +57,11 @@ def page_file(root, url):
 def check_sitemap(root):
     problems = []
     text = (root / 'sitemap.xml').read_text(encoding='utf-8')
+    if '<sitemapindex' in text:  # past 45,000 URLs tools/build_static.py writes an index of sitemap-N.xml files
+        parts = [html.unescape(u).rsplit('/', 1)[1] for u in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', text)]
+        missing = [f for f in parts if not (root / f).is_file()]
+        problems += [f'sitemap: index names {f}, which is not built' for f in missing]
+        text = ''.join((root / f).read_text(encoding='utf-8') for f in parts if f not in missing)
     for url in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', text):
         url = html.unescape(url)
         if '#' in url or '?' in url:

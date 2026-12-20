@@ -1,0 +1,2016 @@
+[
+ {
+  "ia": "DisciplinaryCouncils",
+  "title": "DISCIPLINARY DECREES OF THE GENERAL COUNCILS",
+  "sourceTitle": "Disciplinary Decrees of the General Councils",
+  "author": "H. J. Schroeder",
+  "year": 1937,
+  "firstPublished": "1937",
+  "rightsBasis": "pd-nonrenewal",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-disciplinarycouncils-full",
+  "firstLeaf": 164,
+  "lastLeaf": 516,
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      164,
+      516
+     ],
+     "rescue": "(?:^([A-Z][A-Za-z]+ )?(LATERAN )?C[A-Za-z]{5,6}( [Oo][FfRr] [A-Za-z]+)?$)|^(CANON\\b|History\\b|Comment\\b|Summary\\b|Text\\b)"
+    }
+   ],
+   "drop": "^(\\d{2,3} DECREES OF THE COUNCILS|[A-Z][A-Z ,]+ COUNCILS? [A-Z ,]*\\d{3}|[A-Z][A-Z ,]+ \\d{3}|[a-z]{1,2}|[\\W_]+( ?\\d)?)$",
+   "cutBelow": {
+    "164": 3088,
+    "165": 2920,
+    "166": 3609,
+    "167": 3757,
+    "168": 3763,
+    "169": 3660,
+    "170": 2322,
+    "171": 3711,
+    "173": 3463,
+    "174": 3199,
+    "175": 3482,
+    "177": 3766,
+    "178": 3942,
+    "179": 3744,
+    "183": 2267,
+    "185": 3455,
+    "186": 3328,
+    "187": 3714,
+    "189": 3863,
+    "190": 3819,
+    "191": 3328,
+    "195": 3685,
+    "196": 3548,
+    "197": 3650,
+    "198": 3537,
+    "199": 3663,
+    "200": 2879,
+    "201": 664,
+    "202": 3013,
+    "203": 3031,
+    "204": 3429,
+    "205": 2929,
+    "206": 3082,
+    "207": 3599,
+    "208": 3739,
+    "209": 3779,
+    "210": 3783,
+    "211": 3660,
+    "212": 3413,
+    "214": 3700,
+    "215": 3675,
+    "216": 3411,
+    "217": 3539,
+    "218": 3682,
+    "219": 3410,
+    "220": 1948,
+    "221": 3014,
+    "224": 3730,
+    "225": 2953,
+    "226": 3622,
+    "227": 3736,
+    "231": 2940,
+    "232": 3403,
+    "234": 3259,
+    "236": 3592,
+    "237": 3640,
+    "238": 3713,
+    "239": 3738,
+    "240": 3750,
+    "242": 2087,
+    "244": 3436,
+    "246": 3674,
+    "248": 3748,
+    "249": 3340,
+    "253": 3331,
+    "255": 3766,
+    "258": 3792,
+    "261": 3677,
+    "263": 3570,
+    "264": 3679,
+    "265": 3255,
+    "266": 3672,
+    "267": 3213,
+    "268": 2673,
+    "269": 3074,
+    "270": 3722,
+    "271": 3661,
+    "273": 3796,
+    "274": 3778,
+    "275": 3685,
+    "276": 3770,
+    "277": 3636,
+    "283": 3674,
+    "287": 3650,
+    "289": 3708,
+    "290": 2929,
+    "292": 3755,
+    "293": 3775,
+    "294": 3691,
+    "295": 3735,
+    "296": 3761,
+    "298": 2786,
+    "302": 3768,
+    "305": 3655,
+    "307": 3385,
+    "308": 3215,
+    "309": 3051,
+    "310": 3607,
+    "311": 3732,
+    "312": 3665,
+    "313": 3867,
+    "317": 3691,
+    "319": 3436,
+    "323": 3746,
+    "324": 3209,
+    "327": 3598,
+    "330": 3805,
+    "331": 3508,
+    "332": 3725,
+    "333": 3032,
+    "334": 2165,
+    "335": 3244,
+    "336": 2757,
+    "337": 3559,
+    "338": 3613,
+    "341": 3628,
+    "342": 2889,
+    "344": 3551,
+    "345": 3721,
+    "346": 3728,
+    "347": 3423,
+    "349": 3608,
+    "350": 3612,
+    "351": 3611,
+    "352": 3609,
+    "353": 3668,
+    "354": 3678,
+    "356": 3656,
+    "357": 3564,
+    "358": 3585,
+    "359": 3689,
+    "360": 2625,
+    "361": 3180,
+    "362": 3295,
+    "364": 3650,
+    "365": 3645,
+    "366": 3748,
+    "367": 3732,
+    "368": 3502,
+    "369": 3543,
+    "370": 3746,
+    "371": 2400,
+    "373": 3248,
+    "374": 2399,
+    "375": 3442,
+    "376": 2889,
+    "377": 2640,
+    "378": 3548,
+    "379": 2913,
+    "380": 3596,
+    "381": 3250,
+    "382": 3128,
+    "383": 3324,
+    "384": 3071,
+    "385": 2991,
+    "386": 3614,
+    "388": 3637,
+    "389": 3749,
+    "390": 1301,
+    "391": 2892,
+    "392": 2716,
+    "393": 2760,
+    "394": 3746,
+    "395": 3442,
+    "397": 3749,
+    "398": 3199,
+    "400": 3737,
+    "402": 3521,
+    "403": 3070,
+    "404": 3136,
+    "407": 3125,
+    "409": 3320,
+    "411": 3411,
+    "412": 3395,
+    "413": 3470,
+    "420": 3334,
+    "421": 3200,
+    "422": 3350,
+    "423": 3060,
+    "424": 3408,
+    "425": 3367,
+    "426": 3139,
+    "427": 3195,
+    "428": 3083,
+    "429": 3141,
+    "430": 3511,
+    "431": 3525,
+    "432": 3294,
+    "433": 3329,
+    "435": 2947,
+    "436": 3195,
+    "437": 3361,
+    "438": 3449,
+    "440": 3449,
+    "441": 3304,
+    "442": 3342,
+    "443": 3152,
+    "444": 2505,
+    "445": 2808,
+    "446": 3354,
+    "447": 3353,
+    "448": 3337,
+    "449": 805,
+    "452": 1350,
+    "453": 3012,
+    "455": 3550,
+    "456": 3399,
+    "457": 3326,
+    "458": 2721,
+    "459": 1295,
+    "460": 3551,
+    "461": 3537,
+    "464": 3451,
+    "470": 2615,
+    "471": 2092,
+    "472": 2816,
+    "474": 3444,
+    "475": 2421,
+    "476": 1271,
+    "477": 3295,
+    "478": 3472,
+    "479": 2242,
+    "481": 3165,
+    "482": 2783,
+    "485": 3534,
+    "487": 3256,
+    "488": 2878,
+    "489": 2695,
+    "490": 3168,
+    "491": 3281,
+    "492": 3185,
+    "493": 3420,
+    "494": 3228,
+    "495": 3532,
+    "497": 3027,
+    "498": 3570,
+    "504": 3540,
+    "506": 3494,
+    "508": 3498,
+    "510": 3402,
+    "513": 3488
+   }
+  },
+  "leafRanges": [
+   [
+    164,
+    516
+   ]
+  ],
+  "nonRenewal": {
+   "firstPublicationYear": 1937,
+   "firstPublicationCountry": "US",
+   "firstPublicationPlace": "St. Louis",
+   "firstPublicationPublisher": "B. Herder Book Co.",
+   "stanford": {
+    "result": "no renewal found",
+    "checked": "2026-12-19",
+    "method": "plain curl queries to exhibits.stanford.edu/copyrightrenewals, default user agent: 'Schroeder', 'Schroeder disciplinary decrees', 'Disciplinary decrees of the general councils', 'general councils', 'decrees councils', 'Schroeder councils Herder'. No Schroeder entry names decrees, councils or canons; the 40 'Schroeder' hits are other works. Control: 'Herder' and 'Catholic' queries return entries. Earlier run 2026-11-19 gave the same result."
+   },
+   "nypl": {
+    "result": "no renewal found",
+    "checked": "2026-11-19",
+    "method": "NYPL cce-renewals (github.com/NYPL/cce-renewals, commit ebb61562), data/1963-1.tsv to 1966-1.tsv: 'schroeder', 'disciplinary decrees', 'general councils', and every Herder claimant on a 1936 to 1938 registration, 0 matches; control: 6,173 renewals of 1937 registrations in the 1964 and 1965 files. Not re-run on 2026-12-19: the cloud sandbox cannot read the NYPL data."
+   },
+   "uraa": "The imprint names St. Louis and B. Herder's London office and the copyright page says 'Printed in U.S.A.' (Copyright 1937 B. Herder Book Co.), with no earlier London edition indicated: first published in the US at least simultaneously with any London issue, so URAA restoration does not apply (17 USC 104A(h)(6)(D); the Herder reading approved 2026-11-17).",
+   "scan": "DisciplinaryCouncils",
+   "research": "docs/research/us-pd-renewal-checks-2026-11.csv"
+  },
+  "handFixes": [
+   {
+    "leaf": 166,
+    "page": 159,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 173,
+    "page": 166,
+    "ocr": "‘CANON 10",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 174,
+    "page": 167,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 179,
+    "page": 172,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 185,
+    "page": 178,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 193,
+    "page": 186,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 195,
+    "page": 188,
+    "ocr": "CANON I5",
+    "reading": "CANON 15",
+    "heading": true
+   },
+   {
+    "leaf": 199,
+    "page": 192,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 209,
+    "page": 202,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 215,
+    "page": 208,
+    "ocr": "CANON 2I",
+    "reading": "CANON 21",
+    "heading": true
+   },
+   {
+    "leaf": 221,
+    "page": 214,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 231,
+    "page": 224,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 244,
+    "page": 237,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 259,
+    "page": 252,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 265,
+    "page": 258,
+    "ocr": "CANON I9",
+    "reading": "CANON 19",
+    "heading": true
+   },
+   {
+    "leaf": 281,
+    "page": 274,
+    "ocr": "CANON 4I",
+    "reading": "CANON 41",
+    "heading": true
+   },
+   {
+    "leaf": 308,
+    "page": 301,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 310,
+    "page": 303,
+    "ocr": "CANON §",
+    "reading": "CANON 5",
+    "heading": true
+   },
+   {
+    "leaf": 312,
+    "page": 305,
+    "ocr": "CANON I0",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 312,
+    "page": 305,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 324,
+    "page": 317,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 337,
+    "page": 330,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 347,
+    "page": 340,
+    "ocr": "CANON I10",
+    "reading": "CANON 10",
+    "heading": true
+   },
+   {
+    "leaf": 348,
+    "page": 341,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 351,
+    "page": 344,
+    "ocr": "CANON I5",
+    "reading": "CANON 15",
+    "heading": true
+   },
+   {
+    "leaf": 362,
+    "page": 355,
+    "ocr": "‘CANON 26",
+    "reading": "CANON 26",
+    "heading": true
+   },
+   {
+    "leaf": 379,
+    "page": 372,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 402,
+    "page": 395,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 421,
+    "page": 414,
+    "ocr": "CANON I",
+    "reading": "CANON 1",
+    "heading": true
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "CANON §",
+    "reading": "CANON 5",
+    "heading": true
+   },
+   {
+    "leaf": 431,
+    "page": 424,
+    "ocr": "CANON II",
+    "reading": "CANON 11",
+    "heading": true
+   },
+   {
+    "leaf": 208,
+    "page": 201,
+    "ocr": "been separated from each ot n:",
+    "reading": "been separated from each other, shall do penance commensurate"
+   },
+   {
+    "leaf": 208,
+    "page": 201,
+    "ocr": "er, shall do penance commensurate",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "hapters of cathedral and",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "ch is annexed a sacre",
+    "reading": ""
+   },
+   {
+    "leaf": 423,
+    "page": 416,
+    "ocr": "his voice in the chapter",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "26 Hardouin, IX, 1 1875; Hefele-Leclercq, VIII, 297-557; Hergenrother, Hand-",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "buch d. allg. Kirchengeschichte, III, 5th ed., 287–93; Auglia, “Studien zur Gesch. d. V",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "Laterankonzils,” in Sitzungsberichte d. k. Akademie d. Wissenschaften, bist. Klasse,",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "len, 140 ( 1899), 152 (1906); Dict. de théol. cath. VIII, 2667-87; Pastor, History of",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "the Popes, VI-VIH; Renaudet, Le concile gallican de Pise-Milan 1510-12, Paris, 1922;",
+    "reading": ""
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "Baudrillart, Quatre cents ans de concordat (Paris, 1 905), Pp. 42-145.",
+    "reading": ""
+   },
+   {
+    "leaf": 164,
+    "ocr": "THE EIGHTH GENERAL COUNCIL (869-70)",
+    "reading": "THE EIGHTH GENERAL COUNCIL (869-70)",
+    "heading": true,
+    "page": 157
+   },
+   {
+    "leaf": 184,
+    "ocr": "THE NINTH GENERAL COUNCIL (1123)",
+    "reading": "THE NINTH GENERAL COUNCIL (1123)",
+    "heading": true,
+    "page": 177
+   },
+   {
+    "leaf": 202,
+    "ocr": "THE TENTH GENERAL COUNCIL (1139)",
+    "reading": "THE TENTH GENERAL COUNCIL (1139)",
+    "heading": true,
+    "page": 195
+   },
+   {
+    "leaf": 221,
+    "ocr": "THE ELEVENTH GENERAL COUNCIL (1179)",
+    "reading": "THE ELEVENTH GENERAL COUNCIL (1179)",
+    "heading": true,
+    "page": 214
+   },
+   {
+    "leaf": 243,
+    "ocr": "THE TWELFTH GENERAL COUNCIL (1215)",
+    "reading": "THE TWELFTH GENERAL COUNCIL (1215)",
+    "heading": true,
+    "page": 236
+   },
+   {
+    "leaf": 304,
+    "ocr": "THE THIRTEENTH GENERAL COUNCIL (1245)",
+    "reading": "THE THIRTEENTH GENERAL COUNCIL (1245)",
+    "heading": true,
+    "page": 297
+   },
+   {
+    "leaf": 331,
+    "ocr": "THE FOURTEENTH GENERAL COUNCIL (1274)",
+    "reading": "THE FOURTEENTH GENERAL COUNCIL (1274)",
+    "heading": true,
+    "page": 324
+   },
+   {
+    "leaf": 372,
+    "ocr": "THE FIFTEENTH GENERAL COUNCIL (1311-12)",
+    "reading": "THE FIFTEENTH GENERAL COUNCIL (1311-12)",
+    "heading": true,
+    "page": 365
+   },
+   {
+    "leaf": 450,
+    "ocr": "THE SIXTEENTH GENFRAI. COUNCIL (1414-18)",
+    "reading": "THE SIXTEENTH GENERAL COUNCIL (1414-18)",
+    "heading": true,
+    "page": 443
+   },
+   {
+    "leaf": 463,
+    "ocr": "THE SEVENTEENTH GENERAL COUNCIL (1431-49)",
+    "reading": "THE SEVENTEENTH GENERAL COUNCIL (1431-49)",
+    "heading": true,
+    "page": 456
+   },
+   {
+    "leaf": 487,
+    "ocr": "THE EIGHTEENTH GENERAL COUNCIL (1512-17)",
+    "reading": "THE EIGHTEENTH GENERAL COUNCIL (1512-17)",
+    "heading": true,
+    "page": 480
+   },
+   {
+    "leaf": 164,
+    "ocr": "FourTH CouNCIL OF CONSTANTINOPLE",
+    "reading": "FOURTH COUNCIL OF CONSTANTINOPLE",
+    "heading": true,
+    "page": 157
+   },
+   {
+    "leaf": 184,
+    "ocr": "First LATERAN CoUNCIL",
+    "reading": "FIRST LATERAN COUNCIL",
+    "heading": true,
+    "page": 177
+   },
+   {
+    "leaf": 202,
+    "ocr": "SECOND LATERAN CoUNCIL",
+    "reading": "SECOND LATERAN COUNCIL",
+    "heading": true,
+    "page": 195
+   },
+   {
+    "leaf": 221,
+    "ocr": "THIRD LATERAN COUNCIL",
+    "reading": "THIRD LATERAN COUNCIL",
+    "heading": true,
+    "page": 214
+   },
+   {
+    "leaf": 243,
+    "ocr": "Fourtu LATERAN COUNCIL",
+    "reading": "FOURTH LATERAN COUNCIL",
+    "heading": true,
+    "page": 236
+   },
+   {
+    "leaf": 304,
+    "ocr": "First CounciL or Lyons",
+    "reading": "FIRST COUNCIL OF LYONS",
+    "heading": true,
+    "page": 297
+   },
+   {
+    "leaf": 331,
+    "ocr": "SECOND COUNCIL OF LYONS",
+    "reading": "SECOND COUNCIL OF LYONS",
+    "heading": true,
+    "page": 324
+   },
+   {
+    "leaf": 372,
+    "ocr": "CouNCIL OF VIENNE",
+    "reading": "COUNCIL OF VIENNE",
+    "heading": true,
+    "page": 365
+   },
+   {
+    "leaf": 450,
+    "ocr": "COUNCIL OF CONSTANCE",
+    "reading": "COUNCIL OF CONSTANCE",
+    "heading": true,
+    "page": 443
+   },
+   {
+    "leaf": 487,
+    "ocr": "FirtH LATERAN COUNCIL",
+    "reading": "FIFTH LATERAN COUNCIL",
+    "heading": true,
+    "page": 480
+   },
+   {
+    "leaf": 463,
+    "ocr": "CounciL or BASLE",
+    "reading": "COUNCIL OF BASLE",
+    "heading": true,
+    "page": 456
+   },
+   {
+    "leaf": 460,
+    "ocr": "I",
+    "reading": "1",
+    "page": 453
+   },
+   {
+    "leaf": 460,
+    "ocr": "Since, in regard to the unions and incorporations of benefices",
+    "reading": "2 Since, in regard to the unions and incorporations of benefices",
+    "page": 453
+   },
+   {
+    "leaf": 460,
+    "ocr": "3",
+    "reading": "3",
+    "page": 453
+   },
+   {
+    "leaf": 460,
+    "ocr": "4",
+    "reading": "4",
+    "page": 453
+   },
+   {
+    "leaf": 461,
+    "ocr": "5",
+    "reading": "5",
+    "page": 454
+   },
+   {
+    "leaf": 461,
+    "ocr": "6",
+    "reading": "6",
+    "page": 454
+   },
+   {
+    "leaf": 462,
+    "ocr": "7",
+    "reading": "7",
+    "page": 455
+   },
+   {
+    "leaf": 480,
+    "ocr": "I",
+    "reading": "1",
+    "page": 473
+   },
+   {
+    "leaf": 481,
+    "ocr": "To avoid scandals and numerous dangers and likewise to relieve",
+    "reading": "2 To avoid scandals and numerous dangers and likewise to relieve",
+    "page": 474
+   },
+   {
+    "leaf": 482,
+    "ocr": "3",
+    "reading": "3",
+    "page": 475
+   },
+   {
+    "leaf": 482,
+    "ocr": "4",
+    "reading": "4",
+    "page": 475
+   },
+   {
+    "leaf": 482,
+    "ocr": "5",
+    "reading": "5",
+    "page": 475
+   },
+   {
+    "leaf": 483,
+    "ocr": "6",
+    "reading": "6",
+    "page": 476
+   },
+   {
+    "leaf": 483,
+    "ocr": "7",
+    "reading": "7",
+    "page": 476
+   },
+   {
+    "leaf": 484,
+    "ocr": "8",
+    "reading": "8",
+    "page": 477
+   },
+   {
+    "leaf": 484,
+    "ocr": "9",
+    "reading": "9",
+    "page": 477
+   },
+   {
+    "leaf": 485,
+    "ocr": "Io",
+    "reading": "10",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "II",
+    "reading": "11",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "I2",
+    "reading": "12",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "13",
+    "reading": "13",
+    "page": 478
+   },
+   {
+    "leaf": 486,
+    "ocr": "14",
+    "reading": "14",
+    "page": 479
+   },
+   {
+    "leaf": 486,
+    "ocr": "15",
+    "reading": "15",
+    "page": 479
+   },
+   {
+    "leaf": 482,
+    "ocr": "= nated, a second appeal is hereby forbidden if it is question of the",
+    "reading": "nated, a second appeal is hereby forbidden if it is question of the",
+    "page": 475
+   },
+   {
+    "leaf": 482,
+    "ocr": "‘fame complaint or if appeal is taken from the same interlocutory",
+    "reading": "same complaint or if appeal is taken from the same interlocutory",
+    "page": 475
+   },
+   {
+    "leaf": 482,
+    "ocr": "‘18 rendered shall, in addition to the expenses of the trial, be con-",
+    "reading": "is rendered shall, in addition to the expenses of the trial, be con-",
+    "page": 475
+   },
+   {
+    "leaf": 496,
+    "ocr": "eport before the candidate has visited the mdjority",
+    "reading": "report before the candidate has visited the majority",
+    "page": 489
+   },
+   {
+    "leaf": 496,
+    "ocr": "ceried, learn through interview (ocufata fide) and personal contact",
+    "reading": "cerned, learn through interview (oculata fide) and personal contact",
+    "page": 489
+   },
+   {
+    "leaf": 503,
+    "ocr": "_ 4. For the peace and benefit of the cities and of",
+    "reading": "4. For the peace and benefit of the cities and of all localities sub-",
+    "page": 496
+   },
+   {
+    "leaf": 503,
+    "ocr": "ject to the Roman Church, we hereby renew the Const",
+    "reading": "ject to the Roman Church, we hereby renew the Constitutiones",
+    "page": 496
+   },
+   {
+    "leaf": 505,
+    "ocr": "not without scandal to the people, a controversy which, as W",
+    "reading": "not without scandal to the people, a controversy which, as we have",
+    "page": 498
+   },
+   {
+    "leaf": 509,
+    "ocr": "revenues, whatever their nature, be taken out of th",
+    "reading": "revenues, whatever their nature, be taken out of their cities and",
+    "page": 502
+   },
+   {
+    "leaf": 509,
+    "ocr": "reasonable to eriforce the law against those who presu",
+    "reading": "reasonable to enforce the law against those who presume to offend",
+    "page": 502
+   },
+   {
+    "leaf": 513,
+    "ocr": "tence of excomminication from which, except in mortis articulo,",
+    "reading": "tence of excommunication from which, except in mortis articulo,",
+    "page": 506
+   },
+   {
+    "leaf": 513,
+    "ocr": "hat by their",
+    "reading": "they can be absolved only by the Roman pontiff. And that by their",
+    "page": 506
+   },
+   {
+    "leaf": 513,
+    "ocr": "ar offenses,",
+    "reading": "example others may be deterred from perpetrating similar offenses,\nwe decree that they be forever deprived of the office of preaching.",
+    "page": 506
+   },
+   {
+    "leaf": 515,
+    "ocr": "a1. Women living in community (collegialiter",
+    "reading": "21. Women living in community (collegialiter) or in convents",
+    "page": 508
+   },
+   {
+    "leaf": 515,
+    "ocr": "with nuns and who have vowed themselves expresso voto",
+    "reading": "with nuns and who have vowed themselves expresso voto et sub",
+    "page": 508
+   },
+   {
+    "leaf": 495,
+    "ocr": "in‘the Lateran Council,”’ that is, with persons of mature ag® goo",
+    "reading": "in the Lateran Council, that is, with persons of mature age, good",
+    "page": 488
+   },
+   {
+    "leaf": 485,
+    "ocr": "That abuse also, so manifestly incongruous with div",
+    "reading": "That abuse also, so manifestly incongruous with divine worship,",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "by which some canons contract debts with the agreeme",
+    "reading": "by which some canons contract debts with the agreement that they",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "will satisfy their creditors at a specified time or absent",
+    "reading": "will satisfy their creditors at a specified time or absent themselves",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "from the divine offices, is hereby abolished, and every ©",
+    "reading": "from the divine offices, is hereby abolished, and every obligation so",
+    "page": 478
+   },
+   {
+    "leaf": 495,
+    "ocr": "&",
+    "reading": "",
+    "page": 488
+   },
+   {
+    "leaf": 503,
+    "ocr": "all localities gub-",
+    "reading": "",
+    "page": 496
+   },
+   {
+    "leaf": 503,
+    "ocr": "itutiones",
+    "reading": "",
+    "page": 496
+   },
+   {
+    "leaf": 505,
+    "ocr": "e",
+    "reading": "",
+    "page": 498
+   },
+   {
+    "leaf": 509,
+    "ocr": "eir cities an",
+    "reading": "",
+    "page": 502
+   },
+   {
+    "leaf": 509,
+    "ocr": "av me to offend",
+    "reading": "",
+    "page": 502
+   },
+   {
+    "leaf": 513,
+    "ocr": "——",
+    "reading": "",
+    "page": 506
+   },
+   {
+    "leaf": 515,
+    "ocr": ") or in convents",
+    "reading": "",
+    "page": 508
+   },
+   {
+    "leaf": 515,
+    "ocr": "o et SU",
+    "reading": "",
+    "page": 508
+   },
+   {
+    "leaf": 495,
+    "ocr": ". ce",
+    "reading": "",
+    "page": 488
+   },
+   {
+    "leaf": 485,
+    "ocr": "ine worship,",
+    "reading": "",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "nt that they",
+    "reading": "",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "themselves",
+    "reading": "",
+    "page": 478
+   },
+   {
+    "leaf": 485,
+    "ocr": "obligation so",
+    "reading": "",
+    "page": 478
+   },
+   {
+    "leaf": 318,
+    "ocr": "ene Oo",
+    "reading": "",
+    "page": 311
+   },
+   {
+    "leaf": 318,
+    "ocr": "“~",
+    "reading": "",
+    "page": 311
+   },
+   {
+    "leaf": 408,
+    "ocr": "Your er",
+    "reading": "",
+    "page": 401
+   },
+   {
+    "leaf": 364,
+    "ocr": "Oe 8 cee renin fate",
+    "reading": "satisfaction for the remainder. All religious and others who dare\nin contravention of this constitution to admit notorious usurers to",
+    "page": 357
+   },
+   {
+    "leaf": 480,
+    "ocr": "tion in the cathedral churches is still a notorious concuDinarius, shall",
+    "reading": "tion in the cathedral churches is still a notorious concubinarius, shall",
+    "page": 473
+   },
+   {
+    "leaf": 484,
+    "ocr": "&ressors shall be punished according to the degree of their guilt.",
+    "reading": "gressors shall be punished according to the degree of their guilt.",
+    "page": 477
+   },
+   {
+    "leaf": 491,
+    "ocr": "against them in the future incurred excommunication /atae sententiae.”",
+    "reading": "against them in the future incurred excommunication latae sententiae.\"",
+    "page": 484
+   },
+   {
+    "leaf": 491,
+    "ocr": "Inter sollicitudines,° which prohibited under penalty of excommunication",
+    "reading": "Inter sollicitudines, which prohibited under penalty of excommunication",
+    "page": 484
+   },
+   {
+    "leaf": 492,
+    "ocr": "Jatae sententiae, absolution from which was reserved to the pope, the",
+    "reading": "latae sententiae, absolution from which was reserved to the pope, the",
+    "page": 485
+   },
+   {
+    "leaf": 494,
+    "ocr": "From the bull Aposrolici regiminis (session VHT, December 19,1513):",
+    "reading": "From the bull Apostolici regiminis (session VIII, December 19, 1513):",
+    "page": 487
+   },
+   {
+    "leaf": 495,
+    "ocr": "honored courtesy or common consent (curialitatis antiquae) com",
+    "reading": "honored courtesy or common consent (curialitatis antiquae) com-",
+    "page": 488
+   },
+   {
+    "leaf": 497,
+    "ocr": "that when in monasteries the office of abbot becomes vacant throug",
+    "reading": "that when in monasteries the office of abbot becomes vacant through",
+    "page": 490
+   },
+   {
+    "leaf": 498,
+    "ocr": "nues of these churches, except ex resignaticnis causa or for some",
+    "reading": "nues of these churches, except ex resignationis causa or for some",
+    "page": 491
+   },
+   {
+    "leaf": 498,
+    "ocr": "ares), in which case they may be given in commendaim to the cardinals,",
+    "reading": "ares), in which case they may be given in commendam to the cardinals,",
+    "page": 491
+   },
+   {
+    "leaf": 507,
+    "ocr": "incur the penalty of excommunication /atae sententiae, privileges of",
+    "reading": "incur the penalty of excommunication latae sententiae, privileges of",
+    "page": 500
+   },
+   {
+    "leaf": 508,
+    "ocr": "Manding ordinaries to visit annually the convents and monasteries",
+    "reading": "manding ordinaries to visit annually the convents and monasteries",
+    "page": 501
+   },
+   {
+    "leaf": 512,
+    "ocr": "From the bull Supernæ majestatis praesidio (session XI, December 19,",
+    "reading": "From the bull Supernae majestatis praesidio (session XI, December 19,",
+    "page": 505
+   },
+   {
+    "leaf": 513,
+    "ocr": "3. The constitution religiosi of Clement V,°* which is hereby ap-",
+    "reading": "3. The constitution religiosi of Clement V, which is hereby ap-",
+    "page": 506
+   },
+   {
+    "leaf": 514,
+    "ocr": "Sententiis ab homine latis.",
+    "reading": "sententiis ab homine latis.",
+    "page": 507
+   },
+   {
+    "leaf": 318,
+    "ocr": "prtionately to meet this common danger. We will, moreover, in",
+    "reading": "portionately to meet this common danger. We will, moreover, in",
+    "page": 311
+   },
+   {
+    "leaf": 497,
+    "page": 490,
+    "ocr": "only to cardinals and well-qualified and well-deserving persons, S®",
+    "reading": "only to cardinals and well-qualified and well-deserving persons, so,"
+   },
+   {
+    "leaf": 499,
+    "page": 492,
+    "ocr": "or other aid, let him make his donation for this purpose, according 4°",
+    "reading": "or other aid, let him make his donation for this purpose, according as"
+   },
+   {
+    "leaf": 499,
+    "page": 492,
+    "ocr": "subject to their title, shall be vigilant regarding divine worsh!p and",
+    "reading": "subject to their title, shall be vigilant regarding divine worship and"
+   },
+   {
+    "leaf": 407,
+    "page": 400,
+    "ocr": "knowingly attempt on account of the delinquency of clerics to sei7®",
+    "reading": "knowingly attempt on account of the delinquency of clerics to seize"
+   },
+   {
+    "leaf": 165,
+    "page": 158,
+    "ocr": "on the occasion of the Acacian Schism.? Altogether ten sessions were held.",
+    "reading": "on the occasion of the Acacian Schism. Altogether ten sessions were held."
+   },
+   {
+    "leaf": 166,
+    "page": 159,
+    "ocr": "the Church, must be firmly maintained.*",
+    "reading": "the Church, must be firmly maintained."
+   },
+   {
+    "leaf": 168,
+    "page": 161,
+    "ocr": "monasteries) shall be deposed,® and that the churches consecrated",
+    "reading": "monasteries) shall be deposed, and that the churches consecrated"
+   },
+   {
+    "leaf": 169,
+    "page": 162,
+    "ocr": "nople.’®",
+    "reading": "nople.’"
+   },
+   {
+    "leaf": 175,
+    "page": 168,
+    "ocr": "deposed.!®",
+    "reading": "deposed."
+   },
+   {
+    "leaf": 177,
+    "page": 170,
+    "ocr": "anathematized.”°",
+    "reading": "anathematized.”"
+   },
+   {
+    "leaf": 179,
+    "page": 172,
+    "ocr": "elder Rome.??",
+    "reading": "elder Rome."
+   },
+   {
+    "leaf": 187,
+    "page": 180,
+    "ocr": "concerning whom no suspicion could arise.°",
+    "reading": "concerning whom no suspicion could arise."
+   },
+   {
+    "leaf": 187,
+    "page": 180,
+    "ocr": "Text. In accordance with the decision of Pope Stephen,® we de-",
+    "reading": "Text. In accordance with the decision of Pope Stephen, we de-"
+   },
+   {
+    "leaf": 191,
+    "page": 184,
+    "ocr": "demned.®",
+    "reading": "demned."
+   },
+   {
+    "leaf": 198,
+    "page": 191,
+    "ocr": "that the present canon prohibited.’®",
+    "reading": "that the present canon prohibited.’"
+   },
+   {
+    "leaf": 204,
+    "page": 197,
+    "ocr": "he shall lose the office thus illicitly obtained.®",
+    "reading": "he shall lose the office thus illicitly obtained."
+   },
+   {
+    "leaf": 204,
+    "page": 197,
+    "ocr": "conferred on him.®",
+    "reading": "conferred on him."
+   },
+   {
+    "leaf": 208,
+    "page": 201,
+    "ocr": "Church.’®",
+    "reading": "Church.’"
+   },
+   {
+    "leaf": 209,
+    "page": 202,
+    "ocr": "dained, let them be deprived of the honor received.’® We forbid,",
+    "reading": "dained, let them be deprived of the honor received.’ We forbid,"
+   },
+   {
+    "leaf": 210,
+    "page": 203,
+    "ocr": "times be secure.”°",
+    "reading": "times be secure.”"
+   },
+   {
+    "leaf": 214,
+    "page": 207,
+    "ocr": "such unions.”®",
+    "reading": "such unions.”"
+   },
+   {
+    "leaf": 216,
+    "page": 209,
+    "ocr": "carries arms in contravention of justice.**",
+    "reading": "carries arms in contravention of justice."
+   },
+   {
+    "leaf": 217,
+    "page": 210,
+    "ocr": "cree the same penalty.*",
+    "reading": "cree the same penalty."
+   },
+   {
+    "leaf": 218,
+    "page": 211,
+    "ocr": "no authority to dispose of ecclesiastical property.**",
+    "reading": "no authority to dispose of ecclesiastical property."
+   },
+   {
+    "leaf": 220,
+    "page": 213,
+    "ocr": "clare null and void.*?",
+    "reading": "clare null and void."
+   },
+   {
+    "leaf": 221,
+    "page": 214,
+    "ocr": "pline.*",
+    "reading": "pline."
+   },
+   {
+    "leaf": 227,
+    "page": 220,
+    "ocr": "patrimony.®",
+    "reading": "patrimony."
+   },
+   {
+    "leaf": 231,
+    "page": 224,
+    "ocr": "of the brethren they are promoted to a higher office.®",
+    "reading": "of the brethren they are promoted to a higher office."
+   },
+   {
+    "leaf": 231,
+    "page": 224,
+    "ocr": "removed from his ecclesiastical benefice.’°",
+    "reading": "removed from his ecclesiastical benefice.’"
+   },
+   {
+    "leaf": 239,
+    "page": 232,
+    "ocr": "suitable protection.!®",
+    "reading": "suitable protection."
+   },
+   {
+    "leaf": 240,
+    "page": 233,
+    "ocr": "let him remain suspended from his office.’®",
+    "reading": "let him remain suspended from his office.’"
+   },
+   {
+    "leaf": 242,
+    "page": 235,
+    "ocr": "the fruit of eternal reward.?° Trusting in the mercy of God and in",
+    "reading": "the fruit of eternal reward. Trusting in the mercy of God and in"
+   },
+   {
+    "leaf": 248,
+    "page": 241,
+    "ocr": "garded not so much heretical as insane.°",
+    "reading": "garded not so much heretical as insane."
+   },
+   {
+    "leaf": 253,
+    "page": 246,
+    "ocr": "humbly respected.’°",
+    "reading": "humbly respected.’"
+   },
+   {
+    "leaf": 261,
+    "page": 254,
+    "ocr": "protect.**",
+    "reading": "protect."
+   },
+   {
+    "leaf": 265,
+    "page": 258,
+    "ocr": "sons, let him be restrained by ecclesiastical censure.’* Nor may any",
+    "reading": "sons, let him be restrained by ecclesiastical censure.’ Nor may any"
+   },
+   {
+    "leaf": 265,
+    "page": 258,
+    "ocr": "as judge in the case of the Rottarii,\"* archers, or other men of this",
+    "reading": "as judge in the case of the Rottarii,\" archers, or other men of this"
+   },
+   {
+    "leaf": 265,
+    "page": 258,
+    "ocr": "household goods and also for those of others,'® so that the churches",
+    "reading": "household goods and also for those of others, so that the churches"
+   },
+   {
+    "leaf": 267,
+    "page": 260,
+    "ocr": "penance for the remainder of his life.?°",
+    "reading": "penance for the remainder of his life."
+   },
+   {
+    "leaf": 268,
+    "page": 261,
+    "ocr": "unintelligible.2* And they must do so at least once a year to their own",
+    "reading": "unintelligible. And they must do so at least once a year to their own"
+   },
+   {
+    "leaf": 274,
+    "page": 267,
+    "ocr": "diction let them receive as has so far been the custom.*",
+    "reading": "diction let them receive as has so far been the custom."
+   },
+   {
+    "leaf": 275,
+    "page": 268,
+    "ocr": "cil,*’ let not only its collation devolve on another, but also let him",
+    "reading": "cil, let not only its collation devolve on another, but also let him"
+   },
+   {
+    "leaf": 276,
+    "page": 269,
+    "ocr": "suspended from their benefices.**",
+    "reading": "suspended from their benefices."
+   },
+   {
+    "leaf": 277,
+    "page": 270,
+    "ocr": "Text. The procurationes *® which by reason of visitation are due",
+    "reading": "Text. The procurationes which by reason of visitation are due"
+   },
+   {
+    "leaf": 277,
+    "page": 270,
+    "ocr": "Lateran Council *° in regard to the number of horses and persons",
+    "reading": "Lateran Council in regard to the number of horses and persons"
+   },
+   {
+    "leaf": 283,
+    "page": 276,
+    "ocr": "and other exactions, the Lateran Council,*! desiring to protect ec-",
+    "reading": "and other exactions, the Lateran Council, desiring to protect ec-"
+   },
+   {
+    "leaf": 289,
+    "page": 282,
+    "ocr": "Christians.** To these some owners entrust the cultivation of their",
+    "reading": "Christians. To these some owners entrust the cultivation of their"
+   },
+   {
+    "leaf": 290,
+    "page": 283,
+    "ocr": "better and more perfectly.*",
+    "reading": "better and more perfectly."
+   },
+   {
+    "leaf": 292,
+    "page": 285,
+    "ocr": "ties.*®",
+    "reading": "ties."
+   },
+   {
+    "leaf": 293,
+    "page": 286,
+    "ocr": "excommunicated or nominally under interdict.‘* Wishing to curb",
+    "reading": "excommunicated or nominally under interdict. Wishing to curb"
+   },
+   {
+    "leaf": 296,
+    "page": 289,
+    "ocr": "out their dioceses.*®",
+    "reading": "out their dioceses."
+   },
+   {
+    "leaf": 298,
+    "page": 291,
+    "ocr": "for us.*°",
+    "reading": "for us."
+   },
+   {
+    "leaf": 298,
+    "page": 291,
+    "ocr": "also to pagans.*?",
+    "reading": "also to pagans."
+   },
+   {
+    "leaf": 302,
+    "page": 295,
+    "ocr": "at their own expense, a full remission of their sins °? which they",
+    "reading": "at their own expense, a full remission of their sins which they"
+   },
+   {
+    "leaf": 305,
+    "page": 298,
+    "ocr": "tured and imprisoned.? The Emperor himself proceeded toward Rome and",
+    "reading": "tured and imprisoned. The Emperor himself proceeded toward Rome and"
+   },
+   {
+    "leaf": 313,
+    "page": 306,
+    "ocr": "penalty.?°",
+    "reading": "penalty."
+   },
+   {
+    "leaf": 319,
+    "page": 312,
+    "ocr": "quired.’?",
+    "reading": "quired.’"
+   },
+   {
+    "leaf": 330,
+    "page": 323,
+    "ocr": "pontiff.*°",
+    "reading": "pontiff."
+   },
+   {
+    "leaf": 337,
+    "page": 330,
+    "ocr": "principles and not as from one.*®",
+    "reading": "principles and not as from one."
+   },
+   {
+    "leaf": 347,
+    "page": 340,
+    "ocr": "own defense.*?",
+    "reading": "own defense."
+   },
+   {
+    "leaf": 350,
+    "page": 343,
+    "ocr": "cura animarum.* This decree of the Council of Lyons together with the",
+    "reading": "cura animarum. This decree of the Council of Lyons together with the"
+   },
+   {
+    "leaf": 351,
+    "page": 344,
+    "ocr": "jure null.*",
+    "reading": "jure null."
+   },
+   {
+    "leaf": 361,
+    "page": 354,
+    "ocr": "to competent diocesan clerics.** Archdeacons also had the right to make",
+    "reading": "to competent diocesan clerics. Archdeacons also had the right to make"
+   },
+   {
+    "leaf": 361,
+    "page": 354,
+    "ocr": "have been provided in kind.** At the same time they were warned to keep",
+    "reading": "have been provided in kind. At the same time they were warned to keep"
+   },
+   {
+    "leaf": 362,
+    "page": 355,
+    "ocr": "similar acts in the future.®*",
+    "reading": "similar acts in the future."
+   },
+   {
+    "leaf": 369,
+    "page": 362,
+    "ocr": "exercise temporal jurisdiction therein.”* These fines are to be col-",
+    "reading": "exercise temporal jurisdiction therein.” These fines are to be col-"
+   },
+   {
+    "leaf": 373,
+    "page": 366,
+    "ocr": "the preservation of ecclesiastical liberty.? Letters to this effect were sent",
+    "reading": "the preservation of ecclesiastical liberty. Letters to this effect were sent"
+   },
+   {
+    "leaf": 379,
+    "page": 372,
+    "ocr": "other than which, as the Apostle testifies, no one can lay,”* we openly",
+    "reading": "other than which, as the Apostle testifies, no one can lay,” we openly"
+   },
+   {
+    "leaf": 381,
+    "page": 374,
+    "ocr": "tism, as one God and one faith,”* administered in water in the name",
+    "reading": "tism, as one God and one faith,” administered in water in the name"
+   },
+   {
+    "leaf": 381,
+    "page": 374,
+    "ocr": "the modern doctors of theology.”°",
+    "reading": "the modern doctors of theology.”"
+   },
+   {
+    "leaf": 392,
+    "page": 385,
+    "ocr": "in the hands of the general of each order.®",
+    "reading": "in the hands of the general of each order."
+   },
+   {
+    "leaf": 394,
+    "page": 387,
+    "ocr": "proved orders.*°",
+    "reading": "proved orders."
+   },
+   {
+    "leaf": 395,
+    "page": 388,
+    "ocr": "kind, be visited by the ordinaries of the localities; ® if they are not",
+    "reading": "kind, be visited by the ordinaries of the localities; if they are not"
+   },
+   {
+    "leaf": 398,
+    "page": 391,
+    "ocr": "women.® Under these circumstances, thousands of religiously inclined",
+    "reading": "women. Under these circumstances, thousands of religiously inclined"
+   },
+   {
+    "leaf": 403,
+    "page": 396,
+    "ocr": "Hebrew, Greek,’”® Arabic, and Chaldaic languages be engaged, two",
+    "reading": "Hebrew, Greek,’” Arabic, and Chaldaic languages be engaged, two"
+   },
+   {
+    "leaf": 407,
+    "page": 400,
+    "ocr": "in conflict with the above, shall remain in force.*’",
+    "reading": "in conflict with the above, shall remain in force."
+   },
+   {
+    "leaf": 411,
+    "page": 404,
+    "ocr": "law on this point.**",
+    "reading": "law on this point."
+   },
+   {
+    "leaf": 413,
+    "page": 406,
+    "ocr": "hawks,*’ and unless their demands in regard to these are met, they",
+    "reading": "hawks, and unless their demands in regard to these are met, they"
+   },
+   {
+    "leaf": 420,
+    "page": 413,
+    "ocr": "of fraud and partiality.®® (C.1 in Clem., De verb. signif., V, 11.)",
+    "reading": "of fraud and partiality. (C.1 in Clem., De verb. signif., V, 11.)"
+   },
+   {
+    "leaf": 425,
+    "page": 418,
+    "ocr": "ter of ecclesiastical benefices.?°? This is confirmed by the Munich \\MS.2°s",
+    "reading": "ter of ecclesiastical benefices. This is confirmed by the Munich \\MS.2°s"
+   },
+   {
+    "leaf": 426,
+    "page": 419,
+    "ocr": "and deceitful.'!° The processes conducted and the sentences imposed",
+    "reading": "and deceitful. The processes conducted and the sentences imposed"
+   },
+   {
+    "leaf": 436,
+    "page": 429,
+    "ocr": "Council of Vienne,'*° while the Synod of Valladolid (1 322) speaks merely:",
+    "reading": "Council of Vienne, while the Synod of Valladolid (1 322) speaks merely:"
+   },
+   {
+    "leaf": 443,
+    "page": 436,
+    "ocr": "people,'** and in the popular mind it meant simply the remission of the",
+    "reading": "people, and in the popular mind it meant simply the remission of the"
+   },
+   {
+    "leaf": 444,
+    "page": 437,
+    "ocr": "our own day.'*° To the people it was simply an indulgence a poena et culpa",
+    "reading": "our own day. To the people it was simply an indulgence a poena et culpa"
+   },
+   {
+    "leaf": 447,
+    "page": 440,
+    "ocr": "in force.'*! Those, however, who deliberately neglect to impress upon",
+    "reading": "in force. Those, however, who deliberately neglect to impress upon"
+   },
+   {
+    "leaf": 460,
+    "page": 453,
+    "ocr": "the ordinaries, we,'? with the approval of the holy council, revoke",
+    "reading": "the ordinaries, we, with the approval of the holy council, revoke"
+   },
+   {
+    "leaf": 461,
+    "page": 454,
+    "ocr": "face VIII in the constitution Quum ex eo.'* We decree, further-",
+    "reading": "face VIII in the constitution Quum ex eo. We decree, further-"
+   },
+   {
+    "leaf": 481,
+    "page": 474,
+    "ocr": "dict.1*",
+    "reading": "dict."
+   },
+   {
+    "leaf": 496,
+    "page": 489,
+    "ocr": "the form and decree of the Council of Constance.?*",
+    "reading": "the form and decree of the Council of Constance."
+   },
+   {
+    "leaf": 498,
+    "page": 491,
+    "ocr": "XXII.2° We likewise decree that special reservations of benefices of",
+    "reading": "XXII. We likewise decree that special reservations of benefices of"
+   },
+   {
+    "leaf": 504,
+    "page": 497,
+    "ocr": "Aegidii olim episcopi Sabinensis (1356) *° and prescribe their strict",
+    "reading": "Aegidii olim episcopi Sabinensis (1356) and prescribe their strict"
+   },
+   {
+    "leaf": 505,
+    "page": 498,
+    "ocr": "face VIII *! and Si quis suadente of Clement V,* and also all other",
+    "reading": "face VIII and Si quis suadente of Clement V, and also all other"
+   },
+   {
+    "leaf": 506,
+    "page": 499,
+    "ocr": "practice (Luke 6: 34).** For usury means nothing else than gain or",
+    "reading": "practice (Luke 6: 34). For usury means nothing else than gain or"
+   },
+   {
+    "leaf": 508,
+    "page": 501,
+    "ocr": "4. The constitution Attendentes of the Council of Vienne,** com-",
+    "reading": "4. The constitution Attendentes of the Council of Vienne, com-"
+   },
+   {
+    "leaf": 510,
+    "page": 503,
+    "ocr": "Vienne,** decreeing for the protection of the honor of the episcopal",
+    "reading": "Vienne, decreeing for the protection of the honor of the episcopal"
+   },
+   {
+    "leaf": 480,
+    "page": 473,
+    "ocr": "_Every cleric, whatever may be his status, condition, order, or dig-",
+    "reading": "Every cleric, whatever may be his status, condition, order, or dig-"
+   },
+   {
+    "leaf": 484,
+    "page": 477,
+    "ocr": "_ With regard to those who say the divine office privately, that",
+    "reading": "With regard to those who say the divine office privately, that"
+   },
+   {
+    "leaf": 482,
+    "page": 475,
+    "ocr": ".. Since from the indiscreet and arbitrary imposition of interdicts",
+    "reading": "Since from the indiscreet and arbitrary imposition of interdicts"
+   },
+   {
+    "leaf": 482,
+    "page": 475,
+    "ocr": "“ He who appeals frivolously or unjustly before the final decision",
+    "reading": "He who appeals frivolously or unjustly before the final decision"
+   },
+   {
+    "leaf": 249,
+    "page": 242,
+    "ocr": "avoided by all until they have made suitable satisfaction; but if they 2",
+    "reading": "avoided by all until they have made suitable satisfaction; but if they"
+   },
+   {
+    "leaf": 461,
+    "page": 454,
+    "ocr": "Church should require it, and then with the advice and consent 0",
+    "reading": "Church should require it, and then with the advice and consent of"
+   },
+   {
+    "leaf": 484,
+    "page": 477,
+    "ocr": "18, Outside the choir, this holy council admonishes all who are con-",
+    "reading": "is, outside the choir, this holy council admonishes all who are con-"
+   },
+   {
+    "leaf": 495,
+    "page": 488,
+    "ocr": "may find a means wherewith to cleanse and heal the infected roots 0",
+    "reading": "may find a means wherewith to cleanse and heal the infected roots of"
+   },
+   {
+    "leaf": 507,
+    "page": 500,
+    "ocr": "by anyone exempt becomes known to them, let them proceed 10",
+    "reading": "by anyone exempt becomes known to them, let them proceed to"
+   },
+   {
+    "leaf": 511,
+    "page": 504,
+    "ocr": "cur the sentence of excommunication, and, should they continue 1",
+    "reading": "cur the sentence of excommunication, and, should they continue in"
+   },
+   {
+    "leaf": 513,
+    "page": 506,
+    "ocr": "5. Those who act in contravention of the above provisions, 1",
+    "reading": "5. Those who act in contravention of the above provisions, in"
+   },
+   {
+    "leaf": 427,
+    "page": 420,
+    "ocr": "themselves by privileges obtained from kings and princes, which 1s",
+    "reading": "themselves by privileges obtained from kings and princes, which is"
+   },
+   {
+    "leaf": 174,
+    "page": 167,
+    "ocr": "and society of Christians.'¢",
+    "reading": "and society of Christians.'"
+   },
+   {
+    "leaf": 187,
+    "page": 180,
+    "ocr": "sacrilege. |",
+    "reading": "sacrilege."
+   },
+   {
+    "leaf": 199,
+    "page": 192,
+    "ocr": "persons be condemned to do penance. a",
+    "reading": "persons be condemned to do penance."
+   },
+   {
+    "leaf": 207,
+    "page": 200,
+    "ocr": "same penalty.'¢",
+    "reading": "same penalty.'"
+   },
+   {
+    "leaf": 211,
+    "page": 204,
+    "ocr": "deprived of Christian burial. |",
+    "reading": "deprived of Christian burial."
+   },
+   {
+    "leaf": 220,
+    "page": 213,
+    "ocr": "against Christians and Catholics. |",
+    "reading": "against Christians and Catholics."
+   },
+   {
+    "leaf": 238,
+    "page": 231,
+    "ocr": "deprived. of Christian burial. t",
+    "reading": "deprived of Christian burial."
+   },
+   {
+    "leaf": 241,
+    "page": 234,
+    "ocr": "ceive Christian burial. |",
+    "reading": "ceive Christian burial."
+   },
+   {
+    "leaf": 249,
+    "page": 242,
+    "ocr": "have been under excommunication for one year, then let them_be",
+    "reading": "have been under excommunication for one year, then let them be"
+   },
+   {
+    "leaf": 264,
+    "page": 257,
+    "ocr": "and apply themselves diligently to the study of the divine offices |",
+    "reading": "and apply themselves diligently to the study of the divine offices"
+   },
+   {
+    "leaf": 264,
+    "page": 257,
+    "ocr": "and other useful subjects. Their garments must be worn clasped at ©",
+    "reading": "and other useful subjects. Their garments must be worn clasped at"
+   },
+   {
+    "leaf": 272,
+    "page": 265,
+    "ocr": "_be absolute unanimity among the electors, as if by divine inspira-",
+    "reading": "be absolute unanimity among the electors, as if by divine inspira-"
+   },
+   {
+    "leaf": 289,
+    "page": 282,
+    "ocr": "passes with the thing from one possessor to another. |",
+    "reading": "passes with the thing from one possessor to another."
+   },
+   {
+    "leaf": 347,
+    "page": 340,
+    "ocr": "the Apostolic See. But, when_in cases of such elections an appeal",
+    "reading": "the Apostolic See. But, when in cases of such elections an appeal"
+   },
+   {
+    "leaf": 411,
+    "page": 404,
+    "ocr": "interdict have masses and the other divine offices celebrate¢ P",
+    "reading": "interdict have masses and the other divine offices celebrated pub-"
+   },
+   {
+    "leaf": 435,
+    "page": 428,
+    "ocr": "the sciences.'*¢",
+    "reading": "the sciences.'"
+   },
+   {
+    "leaf": 438,
+    "page": 431,
+    "ocr": "the tithes and revenues due them;|they even go so far as to forbid",
+    "reading": "the tithes and revenues due them; they even go so far as to forbid"
+   },
+   {
+    "leaf": 438,
+    "page": 431,
+    "ocr": "| their churches and houses if they refuse obedience to them in those",
+    "reading": "their churches and houses if they refuse obedience to them in those"
+   },
+   {
+    "leaf": 442,
+    "page": 435,
+    "ocr": "unction or Viaticum,|solemnize matrimony,’*-/or who absolve anyone",
+    "reading": "unction or Viaticum, solemnize matrimony, or who absolve anyone"
+   },
+   {
+    "leaf": 442,
+    "page": 435,
+    "ocr": "icur_eo ipso suspension till they have made such satisfaction, not-",
+    "reading": "incur eo ipso suspension till they have made such satisfaction, not-"
+   },
+   {
+    "leaf": 482,
+    "page": 475,
+    "ocr": "_ ot made known as such in the church, and the officials, despite ju-",
+    "reading": "or made known as such in the church, and the officials, despite ju-"
+   },
+   {
+    "leaf": 494,
+    "page": 487,
+    "ocr": "¢very assertion contrary to truth illumined by faith is absolutely",
+    "reading": "every assertion contrary to truth illumined by faith is absolutely"
+   },
+   {
+    "leaf": 496,
+    "page": 489,
+    "ocr": "_ 3. That the episcopal dignity may be protected against the mach-",
+    "reading": "3. That the episcopal dignity may be protected against the mach-"
+   },
+   {
+    "leaf": 504,
+    "page": 497,
+    "ocr": "5- That that nefarious pest known as simony be forever banished |",
+    "reading": "5. That that nefarious pest known as simony be forever banished"
+   },
+   {
+    "leaf": 505,
+    "page": 498,
+    "ocr": "11. These decrees and ordinations concern life, morals, and ¢c",
+    "reading": "11. These decrees and ordinations concern life, morals, and"
+   },
+   {
+    "leaf": 507,
+    "page": 500,
+    "ocr": "obtained. from the Apostolic_See, have been guilty of many abuses",
+    "reading": "obtained from the Apostolic See, have been guilty of many abuses"
+   },
+   {
+    "leaf": 509,
+    "page": 502,
+    "ocr": "_7. We have heard on good authority that many Churches and the",
+    "reading": "7. We have heard on good authority that many Churches and the"
+   },
+   {
+    "leaf": 512,
+    "page": 505,
+    "ocr": "of Christ by abstaining from that_scandalous practice of defaming",
+    "reading": "of Christ by abstaining from that scandalous practice of defaming"
+   },
+   {
+    "leaf": 513,
+    "page": 506,
+    "ocr": "deem it advisable. _",
+    "reading": "deem it advisable."
+   },
+   {
+    "leaf": 264,
+    "page": 257,
+    "ocr": "me top and neither too short nor too long. They are not to use red",
+    "reading": "the top and neither too short nor too long. They are not to use red"
+   }
+  ]
+ }
+]

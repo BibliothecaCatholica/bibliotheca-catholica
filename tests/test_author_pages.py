@@ -17,7 +17,7 @@ def page(id):return (ROOT/'author'/id/'index.html').read_text()
 def main(s):return s[s.find('<main'):s.find('</main>')]
 class AuthorPages(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(len(NOH),446);self.assertEqual(len(AUTH)-len(NOH),30)
+        self.assertEqual(len(NOH),440);self.assertEqual(len(AUTH)-len(NOH),36)  # December 20, 2026: six saints' hosted books gained their author link
     def test_intro_not_wikipedia_excerpt(self):
         for a in NOH:
             m=main(page(a['id']))
@@ -38,7 +38,7 @@ class AuthorPages(unittest.TestCase):
                     for h in re.findall(r'href="([^"]+)"',li):
                         self.assertRegex(h,r'^(https://isidore\.co/calibre/legacy/book/\d+/CalibreLibrary|/work/[a-z0-9-]+/|/rights/)$',a['id'])
             self.assertNotRegex(m,r'/get/|calibre/mobile|CalibreLibrary/[^"]|#book_id=|>Download|>Read here<',a['id'])
-        self.assertGreater(n,1000)
+        self.assertGreater(n,900)  # 973 after six well-stocked saints (Francis de Sales, John of the Cross, and others) moved to hosted pages, December 20, 2026
     def test_flagged_books_never_listed(self):
         ids={k for k in FL['books']};allm=''.join(main(page(a['id'])) for a in NOH)
         for k in ids:self.assertNotIn('legacy/book/%s/CalibreLibrary'%k,allm)

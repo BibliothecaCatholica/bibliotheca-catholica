@@ -87,6 +87,14 @@ class SaintSchemaTests(unittest.TestCase):
         ids={s['id'] for s in S}
         for s in S:
             for w in s['reading_room_works']:self.assertIn(w,works,s['id'])
+            for w in s.get('works_about',[]):self.assertIn(w,works,s['id'])  # December 20, 2026: books about a saint, beyond the shelf
+        self.assertLessEqual(set(D.get('novels',[])),works)
+        by_id={s['id']:s for s in S}
+        self.assertIn('dialogues-of-saint-gregory',by_id['benedict-of-nursia']['works_about'])
+        self.assertIn('romans-douay-rheims',by_id['paul-the-apostle']['reading_room_works'])
+        lib={w['id']:w for w in json.loads((ROOT/'data/library.json').read_text())['works']}
+        for wid,aid in(('introduction-to-the-devout-life','francis-de-sales'),('dark-night-of-the-soul','john-of-the-cross'),('dialogues-of-saint-gregory','gregory-the-great'),('true-devotion-to-the-blessed-virgin','louis-de-montfort')):
+            self.assertEqual(lib[wid].get('authorId'),aid,wid)  # a saint's own book opens from the saint's (author) page
         for b in D['shelf']:
             self.assertTrue(b['url'].startswith('https://'));self.assertNotIn('amazon.',b['url'])
             self.assertTrue(b['public_domain'] and b['evidence'] and b['imprint'],b['id'])

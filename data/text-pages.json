@@ -53274,6 +53274,67 @@
     "em": []
    }
   },
+  "dogmatic-constitutions-of-the-first-vatican-council": {
+   "partD": {
+    "about": "Internet Archive scan transcription of the English translation of Dei Filius and Pastor Aeternus printed in Henry Edward Manning, The Vatican Council and Its Definitions (London: Longmans, Green, and Co., 1870), Appendix IV. One section for each constitution, headed as the book prints it. The Latin text and Manning’s footnotes are left out. The section titles are this site’s own. No words were changed.",
+    "words": 7350,
+    "minutes": 32
+   },
+   "edition": "ia-cu31924029359332-vatican-i-english",
+   "kind": "ch",
+   "editionLine": "Internet Archive scan transcription of the English translation of the two constitutions of the First Vatican Council printed in Henry Edward Manning, The Vatican Council and Its Definitions (1870).",
+   "noun": "Section",
+   "nouns": "Sections",
+   "sha256": "216db4c07b500fed1c043635d4bb7f934275b95085740415d55cd5f7ee88b88e",
+   "blocks": 111,
+   "items": [
+    {
+     "slug": "01-dei-filius",
+     "num": "1",
+     "title": "Dogmatic Constitution on the Catholic Faith (Dei Filius)",
+     "heading": 5,
+     "start": 6,
+     "end": 73,
+     "section": 0,
+     "words": 4459,
+     "firstWords": "PIUS, BISHOP, SERVANT OF THE SERVANTS OF GOD, WITH"
+    },
+    {
+     "slug": "02-pastor-aeternus",
+     "num": "2",
+     "title": "First Dogmatic Constitution on the Church of Christ (Pastor Aeternus)",
+     "heading": 74,
+     "start": 76,
+     "end": 109,
+     "section": 2,
+     "words": 2891,
+     "firstWords": "PUBLISHED IN THE FOURTH SESSION OF THE HOLY ECUMENICAL",
+     "titleBlocks": [
+      75
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "216db4c07b500fed1c043635d4bb7f934275b95085740415d55cd5f7ee88b88e",
+    "source": "data/structured/dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      74,
+      "chapter"
+     ],
+     [
+      75,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "seven-ecumenical-councils": {
    "partD": {
     "about": "Internet Archive scan transcription of Henry R. Percival, The Seven Ecumenical Councils (1900; public domain). All seven ecumenical councils, from First Nicaea to Second Nicaea, with Percival’s notes and excursuses. The section titles are this site’s own. The Greek in the notes was checked against the page images by an AI model, not proofread by a person.",

@@ -3702,6 +3702,14 @@ WORKS = {
    ('10-council-of-basel', '10', 'Council of Basel (1431 to 1449)', ('THE SEVENTEENTH GENERAL COUNCIL (1431-49)', 'COUNCIL OF BASLE'), 'Of the following decrees, the first four were', 'void, unless perchance they provide severer penalties.'),
    ('11-fifth-lateran-council', '11', 'Fifth Lateran Council (1512 to 1517)', ('THE EIGHTEENTH GENERAL COUNCIL (1512-17)', 'FIFTH LATERAN COUNCIL'), 'From the bull Apostolici regiminis', 'expressly mentioned in the above remain unchanged.'),
   ]),
+ 'dogmatic-constitutions-of-the-first-vatican-council': dict(edition='ia-cu31924029359332-vatican-i-english', kind='ch', noun='Section', nouns='Sections',
+  # One section per constitution, under its printed title lines; the section titles are the site's own wording of them (December 19, 2026).
+  start_after='*** START OF THE TRANSCRIPTION ***\nDOGMATIC CONSTITUTION ON THE',
+  edition_line='Internet Archive scan transcription of the English translation of the two constitutions of the First Vatican Council printed in Henry Edward Manning, The Vatican Council and Its Definitions (1870).',
+  parts=[
+   ('01-dei-filius', '1', 'Dogmatic Constitution on the Catholic Faith (Dei Filius)', 'CATHOLIC FAITH.', 'PIUS, BISHOP, SERVANT OF THE SERVANTS OF GOD', 'JOSEPH, Bishop of S. Polten, Secretary of the Vatican Council.'),
+   ('02-pastor-aeternus', '2', 'First Dogmatic Constitution on the Church of Christ (Pastor Aeternus)', ('FIRST DOGMATIC CONSTITUTION ON THE CHURCH', 'OF CHRIST.'), 'PUBLISHED IN THE FOURTH SESSION', 'JOSEPH, Bishop of S. Polten, Secretary to the Vatican Council.'),
+  ]),
  'seven-ecumenical-councils': dict(edition='ia-sevenecumenicalc00perc', kind='ch', noun='Section', nouns='Sections',
   # Section titles are the site's own, naming what the printed headings in each span cover (December 13, 2026).
   start_after='The Synodal Letter with the Decree on the Keeping of Easter.',

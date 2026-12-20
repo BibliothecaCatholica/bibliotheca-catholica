@@ -1,0 +1,42 @@
+{
+ "ia": "sanctibenedictir0000dcut",
+ "engine": "Kraken CATMuS-Print",
+ "steps": [
+  "lines below the first printed rule on each page dropped as notes",
+  "margin dates and line numbers dropped",
+  "line-end hyphens joined"
+ ],
+ "leavesWithNoRuleFound": [
+  43,
+  64,
+  69,
+  70,
+  71,
+  73,
+  80,
+  81,
+  107,
+  116
+ ],
+ "marginLinesDropped": 56,
+ "words": 13982,
+ "shareOfWordsInLatinList": 0.8487,
+ "from": "clean.txt",
+ "twoRead": "Kraken text changed only where Unlimited-OCR-2 and the archive.org OCR agree",
+ "editorNoteLinesRemoved": 43,
+ "editorNoteWordsRemoved": 267,
+ "marginDatesRemoved": 9,
+ "lineNumbersRemoved": 42,
+ "digitWordsRepaired": 6,
+ "digitTokensLeft": [
+  "leaf 45: parvipen-1s.",
+  "leaf 60: pro3°.",
+  "leaf 73: omni-17",
+  "leaf 79: praesen-24.",
+  "leaf 83: ex-3r.",
+  "leaf 98: mi1s.",
+  "leaf 101: re¡0",
+  "leaf 148: praesumptio2s.",
+  "leaf 149: se-3"
+ ]
+}

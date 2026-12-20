@@ -883,4 +883,6 @@ document.addEventListener('click',function(e){var wide=window.matchMedia&&matchM
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g.nav-open'),function(g){if(!l||g!==l.parentNode)g.classList.remove('nav-open')});
   if(!wide||!l||!l.parentNode.querySelector('.nav-sub'))return;var g=l.parentNode;if(!g.classList.contains('nav-open')){e.preventDefault();g.classList.add('nav-open')}});
 route();gaPageView();if(window.BCBoot)window.BCBoot.ready();
+/* Offline reading (sw.js): pages and books already opened stay readable without a connection. Production and local preview only. */
+if('serviceWorker' in navigator&&(window.BC_PROD||/^(localhost|127\.0\.0\.1)$/.test(location.hostname)))window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
 })();

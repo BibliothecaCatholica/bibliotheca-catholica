@@ -46,4 +46,9 @@ class Feeds(unittest.TestCase):
         tpl=(ROOT/'tools/templates/index.html').read_text()
         for f in ('feed.xml','opensearch.xml','manifest.webmanifest'):self.assertIn('href="/'+f+'"',tpl)
 
+    def test_offline_worker_ships_and_is_network_first(self):
+        self.assertTrue(A.is_public(Path('sw.js'),frozenset()))
+        sw=(ROOT/'sw.js').read_text();self.assertIn('fetch(req).then',sw);self.assertNotIn('addAll',sw)  # no precache: online readers always get the server's copy
+        self.assertIn("navigator.serviceWorker.register('/sw.js')",(ROOT/'app.js').read_text())
+
 if __name__=='__main__':unittest.main()

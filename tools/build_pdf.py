@@ -43,6 +43,7 @@ section.chapter h2::after{content:'';display:block;width:14mm;border-top:.6pt so
 .reading-chapter{display:none}
 .reading-contents{white-space:pre-line;text-align:left}
 .reading-verse{margin-left:1.5em}.verse-line{display:block}
+.reading-lines{white-space:pre-wrap;text-align:left;hyphens:manual}
 .pg-line{font-size:8.5pt;margin-top:10mm;text-align:center}
 section.notice,section.colophon{page-break-before:always;font-size:8.5pt}
 section.notice h1,section.colophon h1{font-size:12pt;font-weight:400;text-align:center;font-variant:small-caps}
@@ -51,7 +52,7 @@ section.notice pre{white-space:pre-wrap;font:inherit}
 """
 
 
-VERSE = {'pg-1719', 'pg-1004', 'pg-22403', 'pg-48927', 'pg-7165'}  # the five verse works tools/auto_layout.py leaves unflowed: keep the file's line breaks
+VERSE = {'pg-1719', 'pg-1004', 'pg-1004-r2', 'pg-22403', 'pg-48927', 'pg-48927-r2', 'pg-7165'}  # the five verse works tools/auto_layout.py leaves unflowed: keep the file's line breaks
 
 
 def spine(z):

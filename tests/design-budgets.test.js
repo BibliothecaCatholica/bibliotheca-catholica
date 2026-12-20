@@ -21,18 +21,18 @@ test('every work page has at most one filled button and at most six buttons',()=
  for(const id of ids){const h=workHtml(id);assert.ok(h.length>0,id);assert.ok(filled(h)<=1,id+': '+filled(h)+' filled buttons');assert.ok(buttons(h)<=6,id+': '+buttons(h)+' buttons')}
 });
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
- const h=workHtml('divine-comedy');  // an unmapped hosted work (verse, kept out of chapter maps); mapped works get the title-page work page
- assert.match(h,/<a class="btn" href="#\/read\/divine-comedy\/pg-1004-r2">Read here<\/a>/);
+ const h=workHtml('city-of-god');  // an unmapped hosted work (two volumes as two editions); mapped works get the title-page work page
+ assert.match(h,/<a class="btn" href="#\/read\/city-of-god\/pg-45304-r2">Read here<\/a>/);
  assert.ok(h.indexOf('Read here')<h.indexOf('Listen, download, and print copies'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
- const e=W.LIBRARY_DATA.works.find(w=>w.id==='divine-comedy').editions[0];
+ const e=W.LIBRARY_DATA.works.find(w=>w.id==='city-of-god').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
  for(const way of ['Listen','Download','Buy in print','Find in a library'])assert.ok(h.includes('<h3>'+way+'</h3>'),way);
  // rule 7 (owner, November 14, 2026): the one-line disclosure appears once, beside the affiliate links, with Details
  assert.equal(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>\./g),1);
 });
 test('reading actions (owner, December 18, 2026): Read at the top, no "More ways to read" toggle, and an open ways section lower on the page with Buy in print last',()=>{
- for(const id of ['orthodoxy','divine-comedy']){const h=workHtml(id);
+ for(const id of ['orthodoxy','city-of-god']){const h=workHtml(id);
   assert.ok(!h.includes('mw-toggle')&&!h.includes('More ways to read'),id+': the toggle is gone');
   assert.ok(h.includes('<section class="more-ways ways-open" id="more-ways-'+id+'" aria-label="Listen, download, and print copies">'),id);
   assert.ok(!/<section class="more-ways[^>]*hidden/.test(h),id+': the panel is open');

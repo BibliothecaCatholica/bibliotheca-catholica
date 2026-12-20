@@ -1807,8 +1807,28 @@
       "date": "1865",
       "editions": [
         {
+          "id": "pg-48927-r2",
+          "label": "Project Gutenberg #48927, corrected",
+          "source": "https://www.gutenberg.org/ebooks/48927",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor and commentator",
+              "name": "Maurice Francis Egan"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-19",
+          "note": "Poem first published 1865. This school edition, with Maurice Francis Egan's introduction and notes, is the Longmans, Green and Co. 1910 printing (copyright 1903). Corrected edition (December 19, 2026): replaces pg-48927. Seventeen characters that the Project Gutenberg plain-text file shows wrongly (for example AbbÈ for Abbé, eleÔson for eleïson, ß1 for §1) are restored as Project Gutenberg's HTML edition prints them; each is listed in the provenance record. No other character was changed.",
+          "sourceTitle": "The Dream of Gerontius",
+          "digitalRelease": "May 10, 2015",
+          "access": "full-text",
+          "text": "data/texts/pg-48927-r2.txt",
+          "sha256": "744726fe0e2ad9d2fcbceb090a06bd437be95674d71a74ce854509b20848dd68"
+        },
+        {
           "id": "pg-48927",
-          "label": "Project Gutenberg #48927",
+          "label": "Project Gutenberg #48927 (retired; replaced by the corrected edition)",
           "source": "https://www.gutenberg.org/ebooks/48927",
           "language": "English",
           "contributors": [
@@ -1824,7 +1844,12 @@
           "digitalRelease": "May 10, 2015",
           "access": "full-text",
           "text": "data/texts/pg-48927.txt",
-          "sha256": "4380b7b5eae11a51b546ce425451bc8b44dba0017a64519e5d6004a7961c0e19"
+          "sha256": "4380b7b5eae11a51b546ce425451bc8b44dba0017a64519e5d6004a7961c0e19",
+          "retired": {
+            "date": "2026-12-19",
+            "replacedBy": "pg-48927-r2",
+            "reason": "Seventeen accented letters and section signs were shown as wrong characters (for example AbbÈ, eleÔson, ß1); the corrected edition restores them. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

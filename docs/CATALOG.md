@@ -14,7 +14,7 @@ Dated additions, skipped candidates, and source-check results are in [catalog re
 
 ## Catalog snapshot (November 9, 2026)
 
-113 Gutenberg editions in the catalog, 110 hosted. This count is checked against `data/library.json` by `tests/test_counts.py`. Use the catalog for edition details; source snapshots establish the scope of each individual check.
+114 Gutenberg editions in the catalog, 111 hosted. This count is checked against `data/library.json` by `tests/test_counts.py`. Use the catalog for edition details; source snapshots establish the scope of each individual check.
 
 ## Corrections and boundaries
 

@@ -170,6 +170,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
                   # batch 23 (Dec 19 2026)
                   ('true-devotion-to-the-blessed-virgin', 'ia-bub_gb_OccCAAAAQAAJ-r2'),
+                  # batch 24 (Dec 19 2026)
+                  ('divine-comedy', 'pg-1004-r2'),
+                  # Batch 25 (December 19, 2026): The Dream of Gerontius, corrected edition pg-48927-r2 (seventeen characters restored).
+                  ('dream-gerontius', 'pg-48927-r2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

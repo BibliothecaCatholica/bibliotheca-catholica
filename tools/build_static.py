@@ -319,9 +319,11 @@ def parts_list(wid,d):
     """The contents list a work page shows (static work page; the app mirrors it from data/text-pages.js)."""
     # a work that prints several books, parts or volumes names each one above its chapters (2026-12-19, owner request)
     h=''
+    # a chapter link carries its own printed number, so the list draws no marker of its own (no "1. 1.")
+    ol='<ol class="text-parts'+(' tp-own' if d['kind']=='ch' else '')+'">'
     for k,x in enumerate(d['items']):
-        if x.get('group'):h+=('</ol>' if k else '')+'<h3>'+E(x['group'])+'</h3><ol class="text-parts">'
-        elif not k:h+='<ol class="text-parts">'
+        if x.get('group'):h+=('</ol>' if k else '')+'<h3>'+E(x['group'])+'</h3>'+ol
+        elif not k:h+=ol
         h+='<li>'+a('/'+part_path(wid,d,x)+'/',(x['num']+'. ' if d['kind']=='ch' else '')+x['title'])+'</li>'
     return '<h2>'+E(d['nouns'])+'</h2>'+h+'</ol>'
 def ra_note_html(ra,libw,listing):

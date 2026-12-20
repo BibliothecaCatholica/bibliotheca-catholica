@@ -6991,4 +6991,20 @@ WORKS = {
    ('59-b4-how-we-ought-to-procure-sorrow-of-heart-at-the-time-of', 'LIX', 'How we ought to procure sorrow of heart, at the time of the holy mysteries: and of the custom of our soul after contrition', 'Chapter Fifty-nine: how we ought to procure sorrow of heart, at the time of the holy mysteries: and of the custom of our soul after contrition.', 'But necessary it is that, when we do', 'of that gift which she requested.'),
    ('60-b4-that-we-ought-to-pardon-other-men-their-sins-that-we-m', 'LX', 'That we ought to pardon other men their sins, that we may obtain remission of our own', 'Chapter Sixty: that we ought to pardon other men their sins, that we may obtain remission of our own.', '€] We have also further to know, that', 'for a sacrifice unto almighty God.'),
   ]),
+ # batch 23 (Dec 19 2026)
+ 'true-devotion-to-the-blessed-virgin': dict(edition='ia-bub_gb_OccCAAAAQAAJ-r2', kind='ch', noun='Section', nouns='Sections',
+  start_after='ON D£VOXION TO OUB BLESSED LADY IN OENESAL.',
+  divisions=['PART II.'],
+  books=[('01-p1-excellence-and-necessity-of-devotion-to-our-blessed-la', 'Part I: On Devotion to Our Blessed Lady in General'), ('01-p2-preliminary-observations', 'Part II: On the Most Excellent Devotion to Our Blessed Lady, or the Perfect Consecration to Jesus by Mary')],
+  parts=[
+   ('01-p1-excellence-and-necessity-of-devotion-to-our-blessed-la', 'I', 'Excellence and Necessity of Devotion to Our Blessed Lady', ('L EXCELLENCE AND NECESSITT OF DEVOTION', 'TO OUB BLESSED LADY.'), 'I Avow, with all the Church, that Mary,', 'to wait, — exsj)ec tans exspectavL'),
+   ('02-p1-discernment-of-the-true-devotion-to-our-blessed-lady', 'II', 'Discernment of the True Devotion to Our Blessed Lady', ('II. DISCERNMENT OF THE TRUE DEVOTION TO', 'CUB BLESSED LADY.'), 'Having said something so far of the necessity', 'legit ianidUgoL Qui potest capere, capiat.'),
+   ('01-p2-preliminary-observations', 'Preliminary', 'Preliminary Observations', ('ON THE MOST EXCELLENT DEVOTION TO OUR', 'BLESSED LADY, OB THE PEKFECT CONSS.', 'CBATION TO JESUS BY MAEY.'), 'THERE are several interior practices of true devotion', 'and of His glory in heaven.'),
+   ('02-p2-in-what-consists-the-perfect-consecration-to-jesus-chr', 'I', 'In What Consists the Perfect Consecration to Jesus Christ', ('L IN WHAT CONSISTS THE PERFECT CONSECRA-', 'TION TO JESUS CHRIST.'), 'All our perfection consists in being conformed, united,', 'of the faithful, and its practices.'),
+   ('03-p2-the-motives-of-this-perfect-consecration', 'II', 'The Motives of This Perfect Consecration', 'II. THE MOTIVES OF THIS PERFECT CONSECRATION.', 'First Motive, which shows us the excellence of', 'unknown, and so full of mysteries.'),
+   ('04-p2-the-wonderful-effects-which-this-devotion-produces-in', 'III', 'The Wonderful Effects Which This Devotion Produces in the Soul Which Is Faithful to It', ('HL IH£ WONDERFUL EFFECTS WHICH THIS DE-', 'VOTION PB0DUCB8 IN THE 80UL WHICH 18', 'FAITHFUL TO IT.'), 'My dear brother, be sure that, if you', 'God by Mary and in Mary.'),
+   ('05-p2-particular-practices-of-this-devotion', 'IV', 'Particular Practices of This Devotion', ('IV. PARTICULAR PRACTICES OF THIS', 'D£Y0II0K.'), 'l. External Practices.', 'Glory to God Alone!'),
+   ('06-p2-manner-of-practising-this-devotion-to-our-lady-when-we', 'Practice', 'Manner of Practising This Devotion to Our Lady, When We Go to Holy Communion', ('MAXNEB OF PBACTISIKG THIS DEVOTION TO 0U&', 'LADY, -WHEN GO TO HOLT OOMUUNIOH.'), '1. Before Communion.', 'faith. Justus meus ex fide vivit.'),
+   ('07-p2-consecration-of-ourselves-to-jesus-christ-the-incarnat', 'Act', 'Consecration of Ourselves to Jesus Christ, the Incarnate Wisdom, by the Hands of Mary', ('CONSECRATION OF OURSELVES TO JESUS CHRIST,', 'THE INGAENATE WISDOM, BY IH£ HANDS OF', 'MARY.'), 'O Eternal and Incarnate Wisdom! O sweetest and', 'Great New Street and Fetter Lane.]'),
+  ]),
 }

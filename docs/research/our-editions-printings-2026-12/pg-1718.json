@@ -1,0 +1,29 @@
+{
+ "edition": "pg-1718",
+ "title": "Manalive",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9842,
+ "sourceWords": 58308,
+ "scans": [
+  {
+   "identifier": "manalive00chesiala",
+   "url": "https://archive.org/details/manalive00chesiala",
+   "ocrSha256": "bb551549b41fa95668befe414251c9e9422ede63e63e265557ac77820d1f0f25",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "\\\\\\E-UNIVER%        v \n~° \n\\\\\\E-UNIVER%.        ^ \n^UIBRARYQr \n'£    S \n27     ^ \n^Aavaan-^ \n.vNlOS-ANCEl£n> \nI \n4MO& \n.f. \ns     £<- \n•5  ^n  1 1 \nlOS-ANCEl^> \nJ?    * \ni  s    s \n)g  £ \n•s \n^i  i \nJ3     S \n^IOS«1% \nS     3 \ns  i \n1  § \n1   § \ni  1 \n1   f \nMANALIVE \nBy  G.  K.  CHESTERTON \nTHOMAS     NELSON     AND     SONS \nLONDON,  EDINBURGH,  DUBLIN \nLEEDS,  AND  NEW  YORK \nLEIPZIG:  35-37  Konigstrasse.       PARIS:    189,  rue  Saint- Jacques \nFirst  published  in  1912. \nCONTENTS. \nPART    I. \nTHE    ENIGMAS    OF    INNOCENT \nSMITH. \nCHAP.  PACK \nI.  How    THE    GREAT    WIND    CAME     TO \nBEACON  HOUSE    ....          7 \nI \nII.  THE  LUGGAGE  OF  AN  OPTIMIST  .       36 \nIII.  THE  BANNER  OF  BEACON     .         .         .'63 \nIV.  THE  GARDEN  OF  THE  GOD          .         .       90 \nV.  THE  ALLEGORICAL  PRACTICAL  JOKER  .      119 \nPART    II. \nTHE    EXPLANATIONS    OF    INNOCENT \nSMITH. \nI.  THE  EYE  OF  DEATH  ;  OR,  THE  MURDER \nCHARGE 173 \nII.  THE  Two  CURATES  ;  OR,  THE  BURGLARY \nCHARGE 229 \n720889 \niv  CONTENTS. \nIII.  THE  ROUND  ROAD  ;  OR,  THE  DESERTION \nCHARGE       .         .         .         .         .291 \nIV.  THE  WILD  WEDDINGS  ;    OR,  THE  PO- \nLYGAMY CHARGE          .         .         -339 \nV.  How  THE    GREAT  WIND  WENT   FROM \nBEACON   HOUSE   ....     376 \nPART    I. \nTHE \nENIGMAS    OF    INNOCENT    SMITH. \nChapter  I. \nHOW    THE    GREAT    WIND    CAME    TO \nBEACON   HOUSE. \n^  WIND  sprang  high  in  the  west,  like  a \nwave  of  unreasonable  happiness,  and  tore \neastward  across  England,  trailing  with  it  the \nfrosty  scent  of  forests  and  the  cold  intoxi- \ncation of  the  sea.  In  a  million  holes  and \ncorners  it  refreshed  a  man  like  a  flagon,  and \nastonished  him  like",
+ "editionEvidence": {
+  "printing": "London; Edinburgh; Dublin; Leeds; New York: Thomas Nelson and Sons, 1912. The title page reads \"First published in 1912\".",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

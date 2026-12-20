@@ -1,0 +1,29 @@
+{
+ "edition": "pg-2015",
+ "title": "A Miscellany of Men",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9814,
+ "sourceWords": 52914,
+ "scans": [
+  {
+   "identifier": "cu31924013462894",
+   "url": "https://archive.org/details/cu31924013462894",
+   "ocrSha256": "180ae05d1106cc289162d71277b171a36549993e276f3d2742e9e183d9135d0a",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "CPRNELL * \nUNIVERSITY \nLIBRARY \nFROM \nG.J^.'^abine \nCornell University Library \nPR 4453.C4M6 1912 \nA miscellany of men. \n3 1924 013 462 894 \nB Cornell University \nM Library \nThe original of tliis book is in \ntine Cornell University Library. \nThere are no known copyright restrictions in \nthe United States on the use of the text. \nhttp://www.archive.org/details/cu31924013462894 \nA MISCELLANY OF MEN \nWORKS OF G. K. CHESTERTON \nPUBLISHED BY \nDODD, MEAD & COMPANY \nThe Defendant \nVaried Types \nCharles Dickens \nThe Man Who Was Thursday \nTremendous Trifles \nWhat's Wrong With the World \nA Defence of Nonsense \nAlarms and Discursions \nWit and Wisdom of G. K. Chester- \nton, selected and arranged by his wife \nA Miscellany of Men \nA MISCELLANY \nOF MEN \nBy \nG. K. CHESTERTON \nNEW YORK \nDODD, MEAD AND COMPANY \n1912 \nCopyright, 1912, st \nDODD, MEAD AND COMPANY \nPublished November, 1912 \nPREFACE \nOn the essays that follow, two comments may \ncorrectly be made: first, that they are written \ncontroversially; and second, that they are \nwritten badly. Two explanatory replies may \nbe permitted. The first is that they were \nwritten at different times of a most crucial \nEnglish epoch, from the South African War \nto the first impudences of Eugenics ; a time in \nwhich the liberal tradition, as I hold it, was \nnot only dying but committing suicide. The \nsecond is that I have never felt certain of \nmy writing, but only quite certain of my \nopinions. \nIt is a curious question whether a man ought \nto write when he cannot write well. My own \nview of it is that in writing, as in singing or \ndancing or deer-stalking, he can do it — if he \ncan do it. On this matter the modem world \nmakes one enormous mistake. It remembers the \nPREFACE \nmountain and the chasm ; it forgets the vast- \nness of the plain. It is",
+ "editionEvidence": {
+  "printing": "New York: Dodd, Mead and Company, 1912. Copyright 1912.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "edition": "pg-2134",
+ "title": "Utopia of Usurers and Other Essays",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9746,
+ "sourceWords": 32921,
+ "scans": [
+  {
+   "identifier": "utopiaofusurers00ches",
+   "url": "https://archive.org/details/utopiaofusurers00ches",
+   "ocrSha256": "a876cd9e7929d60f333318c615d8615f3f51ccfa5bb53f100da52ce4573580d4",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "m  GILBERT  K.CHESTERTON \nDigitized  by  the  Internet  Archive \nin  2010  with  funding  from \nUniversity  of  Toronto \nhttp://www.archive.org/details/utopiaofusurersOOches \nUTOPIA  OF  USURERS \nAND  OTHER  ESSAYS \nUTOPIA  OF  USURERS \nAND       OTHER      ESSAYS \nBy  GILBERT  K.  CHESTERTON \nBONI     AND     LIVERIGHT \nNew  York  1917 \nCopyright,  1917,  by \nBoni  &  Liveright,  Inc. \nPrinted  in  the  United  States  of  America \nA  SONG  OF  SWORDS \n\"A  drove  of  cattle  came  into  a  village  called  Swords; \nand  was  stopped  by  the  rioters.\" — Daily  Paper. \nIn  the  place  called  Swords  on  the  Irish  road \nIt  is  told  for  a  new  renown \nHow  we  held  the  horns  of  the  cattle,  and  how \nWe  will  hold  the  horns  of  the  devils  now \nEre  the  lord  of  hell  with  the  horn  on  his  brow \nIs  crowned  in  Dublin  town. \nLight  in  the  East  and  light  in  the  West, \nAnd  light  on  the  cruel  lords, \nOn  the  souls  that  suddenly  all  men  knew, \nAnd  the  green  flag  flew  and  the  red  flag  flew, \nAnd  many  a  wheel  of  the  world  stopped,  too, \nWhen  the  cattle  were  stopped  at  Swords. \nBe  they  sinners  or  less  than  saints \nThat  smite  in  the  street  for  rage, \nWe  know  where  the  shame  shines  bright;  we \nknow \nYou  that  they  smite  at,  you  their  foe, \nLords  of  the  lawless  wage  and  low, \nThis  is  your  lawful  wage. \nA  SONG  OF  SWORDS \nYou  pinched  a  child  to  a  torture  price \nThat  you  dared  not  name  in  words ; \nSo  black  a  jest  was  the  silver  bit \nThat  your  own  speech  shook  for  the  shame  of  it, \nAnd  the  coward  was  plain  as  a  cow  they  hit \nWhen  the  cattle  have  strayed  at  Swords. \nThe  wheel  of  the  torrent  of  wives  went  round \nTo  break  men's  bro",
+ "editionEvidence": {
+  "printing": "New York: Boni and Liveright, 1917. Copyright 1917.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "edition": "pg-8092",
+ "title": "Tremendous Trifles",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9806,
+ "sourceWords": 56337,
+ "scans": [
+  {
+   "identifier": "tremendoustrifle0000gilb_w8h3",
+   "url": "https://archive.org/details/tremendoustrifle0000gilb_w8h3",
+   "ocrSha256": "29edbbe3743461b145f18d23add06969e4a3f9476d75eb2bd8c04632e2e48388",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": ". ae \nA \nÀ N \n; ` \nA : ‘ \n> \nD) 5S \nt TA \nà \n; $ : 3: \na : \nAnes \nà \n+ ; $ \n> A : \n~ A f \ni FON = Ss : \nv = è : \na f ; A \n. : coe \ns f \n> A \n> Á a \neee \nees \nE \nRIFL \na \nTe \nsad § \noe \nS \n(0) \nND \nTREMENDOUS \nTRIFLES \nBy \nG. K. CHESTERTON \nAUTHOR OF “VARIED TYPES,” Soi eae \n“ CHARLES DICKENS,” ETC. \nNEW YORK \nDODD, MEAD AND COMPANY \n1910 \n/ \nek ae TR COPYRIGHT, 1909, BY \nER I: ; DODD, MEAD AN \nPublished, October, 1909 \nKee \nens. \nCHER \nNiet ah \nD - \nNARU \n\"aga, > \nae AN \nee \natk \n© \nK3 \nY - 2 > \nSARE Nes \nPREFACE \nTues fleeting sketches are all republished by \nkind permission of the Editor of the Daily \nNews, in which paper they appeared. They \namount to no more than a sort of sporadic diary \n—a diary recording one day in twenty which \nhappened to stick in the fancy—the only kind \nof diary the author has ever been able to keep. \nEven that diary he could only keep by keeping \nit in public, for bread and cheese. But trivial \nas are the topics they are not utterly without \na connecting thread of motive. As the reader’s \neye strays, with hearty relief, from these pages, \nit probably alights on something, a bed-post \nor a lamp-post, a window blind or a wall. It \nis a thousand to one that the reader is look- \ning at something that he has never seen: \nthat is, never realised. He. could not write \nan essay on such a post or wall: he does \nnot know what the post or wall mean. He \nv \nPREFACE \ncould not even write the synopsis of an \nessay; as “The Bed-Post; Its Significance \n—Security Essential to Idea of Sleep— \nNight Felt as Infinite—Need of Monumental \nArchitecture,” and so on. He could not sketch \nin outline his theoretic attitude towards window- \nblinds, even in the form of a summary. ‘“ The \nWindow-Blind—Its Analogy to the Curtain \nand Veil—Is Modesty Natural?—Worship of \na",
+ "editionEvidence": {
+  "printing": "New York: Dodd, Mead and Company, 1910. Copyright 1909; published October 1909.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

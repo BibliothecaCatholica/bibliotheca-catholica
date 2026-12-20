@@ -1,0 +1,29 @@
+{
+ "edition": "pg-11554",
+ "title": "The Crimes of England",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9897,
+ "sourceWords": 31149,
+ "scans": [
+  {
+   "identifier": "crimesofengland0000ches",
+   "url": "https://archive.org/details/crimesofengland0000ches",
+   "ocrSha256": "9dc8b1330ee5302e33b13e40ba9f1747d62cab3bc692b408040264deee2a99e3",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "342 \nC423c \nBy  G.K. \nCHESTERTON \nOtt£  Shilling \nc/bruicrn  : \nQscil  ‘Palmer  &  Hayward, \nTHE  CRIMES \nOF  ENGLAND \n; \ns'L^l/UU* \nTHE  CRIMES \nOF  ENGLAND \nG.  K.  CHESTERTON \nAuthor  of  ‘Heretics,’  ‘Orthodoxy,’ \n‘What’s  Wrong  with  the  World/ \netc. \nLONDON \nCECIL  PALMER  &  HAYWARD \nOAKLEY  HOUSE,  BLOOMSBURY  STREET \nFirst  Published  ■ \n1915 \nPrinted  in  Great  Britain \nby  Turnbull  Shears,  Edinburgh \nCONTENTS \nCHAPTER  I \nPAGE \nSome  Words  to  Professor  Whirlwind  .  g \nThe  German  Professor,  his  need  of  Education \nfor  Debate — Three  Mistakes  of  German  Contro¬ \nversialists — The  Multiplicity  of  Excuses — False¬ \nhood  against  Experience — Kultur  preached  by \nUnkultur — The  Mistake  about  Bernard  Shaw — \nGerman  Lack  of  Welt-Politik — Where  England \nis  really  Wrong. \nCHAPTER  II \nThe  Protestant  Hero  .  .  .21 \nSuitable  Finale  for  the  German  Emperor — \nFrederick  II.  and  the  Power  of  Fear — German \nInfluence  in  England  since  Luther — Our  German \nKings  and  Allies — Triumph  of  Frederick  the \nGreat. \nCHAPTER  III \nThe  Enigma  of  Waterloo  .  .  .34 \nHow  we  helped  Napoleon — The  Revolution \nand  the  Two  Germanies — Religious  Resistance  of \nAustria  and  Russia  —  Irreligious  Resistance  of \nPrussia  and  England — Negative  Irreligion  of \nEngland ;  its  Idealism  in  Snobbishness — Posi¬ \ntive  Irreligion  of  Prussia ;  no  Idealism  in  Any¬ \nthing — Allegory  and  the  French  Revolution — \nThe  Dual  Personality  of  England  ;  the  Double \nBattle — Triumph  of  Blucher. \n\\ \n6 \nTHE  CRIMES  OF  ENGLAND \nCHAPTER  IV \nThe  Coming  of  the  Janissaries \nThe  Sad  Story  of  Lord  Salisbury — Ireland  and \nHeligoland — The  Young  Men  of  Ireland — The \nDirty  Work — The  Use  of  German  Mercena",
+ "editionEvidence": {
+  "printing": "London: Cecil Palmer & Hayward, 1915. The imprint page reads \"First Published 1915\".",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

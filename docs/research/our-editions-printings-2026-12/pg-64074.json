@@ -1,0 +1,29 @@
+{
+ "edition": "pg-64074",
+ "title": "G. F. Watts",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9903,
+ "sourceWords": 22351,
+ "scans": [
+  {
+   "identifier": "gfwattsg00chesuoft",
+   "url": "https://archive.org/details/gfwattsg00chesuoft",
+   "ocrSha256": "356c06828c98665740cb3df6fb1d3b8111b7e17e8fe0635dd50a78755d09da88",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "fl  cxjxArrxA^  H  .  JD, eM \nxAA^uXAi^Vv^ \nft \nH. \nG.   F.   WATTS \nTHE    HABIT    DOES    NOT    MAKE    THE    MONK. \nG.  F.  WATTS \nBY  G.  K.  CHESTERTON \nLONDON \nDUCKWORTH    &    CO. \nHENRIETTA  ST.  COVENT  GARDEN \nPublished  1904 \nReprinted  1906,  1909,  1913,  1914 \nPRINTED  AT \nTHE  BALLANTYNE  PRESS \nLONDON \nLIST   OF   PHOTOGRAVURES \nFacing  p. \nTHE  HABIT  DOES  NOT  MAKE  THE  MONK \nG.  F.  WATTS,  R.A.  8 \nTHE  RIDER  ON  THE  WHITE  HORSE  10 \nLESLIE  STEPHEN  14 \nWALTER  CRANE  16 \nTHE  SLUMBER  OF  THE  AGES  18 \nCARDINAL  MANNING  20 \nCHAOS  22 \n\\ \n\"  FOR  HE  HAD  GREAT  POSSESSIONS  \"  26 \nAN  IDLE  CHILD  OF  FANCY  28 \nTHE  MINOTAUR  32 \nTHE  COURT  OF  DEATH  34 \nMATTHEW  ARNOLD  36 \nJOHN  STUART  MILL  36 \nROBERT  BROWNING  38 \nLORD  TENNYSON  38 \nTHE  DWELLER  IN  THE  INNERMOST  40 \nGEORGE  MEREDITH  42 \nORPHEUS  AND  EURYDICE  44 \nHOPE  46 \nJONAH  48 \nLIST   OF   PHOTOGRAVURES \nFaeing  p. \nMAMMON  52 \nDEATH  CROWNING  INNOCENCE  54 \nA  STORY  FROM  BOCCACCIO  56 \nLORD  LYTTON  58 \nDAWN  60 \nEVE  REPENTANT  62 \nLOVE  AND  DEATH  64 \nWILLIAM  MORRIS  66 \nDANTE  GABRIEL  ROSSETTI  68 \nTHOMAS  CARLYLE  70 \nGOOD  LUCK  TO  YOUR  FISHING  74 \nThe  Photogravures  are  from  photographs  by  Fredk.  Hollyer. \nPermanent  photographs  of  works  of  Watts,  Rossetti,  Burne- \nJones,  Holbein,  and  of  pictures  in  the  Dublin  and  Hague \nGalleries  can  be  obtained  of  Fredk.  Hollyer,  9  Pembroke \nSquare,  Kensington. \nG.    F.    WATTS,    R.A. \nPhotograph  from  Life  by  Frederick  Hollyer. \nGEORGE  FREDERICK  WATTS    was     born \non  23rd  February  1817.     His  whole  rise  and \ncareer    synchronizes    roughly   with   the    rise \nand   career   of  the   nineteenth   century.     As   a   rule, \nno  doubt,  such  chronological  p",
+ "editionEvidence": {
+  "printing": "London: Duckworth & Co., 1914. Reprint of 1914; first published 1904.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

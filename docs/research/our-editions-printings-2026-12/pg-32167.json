@@ -1,0 +1,29 @@
+{
+ "edition": "pg-32167",
+ "title": "The Ballad of St. Barbara and Other Verses",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.993,
+ "sourceWords": 9730,
+ "scans": [
+  {
+   "identifier": "balladofstbarbar00chesiala",
+   "url": "https://archive.org/details/balladofstbarbar00chesiala",
+   "ocrSha256": "531becb1c7b352fb60fcdb93a3bcd9bd8f4513860a290e0cee081a08a997aa86",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "JB    m \nI  ■  ■  ■ \nI  ■  ■  ■ \nVA\" \nI  ■  ■  ■ \n■  '■  ■ \n■  ■  ■ \nV.' \n■  1^ \nTHE  LIBRARY \nOF \nTHE  UNIVERSITY \nOF  CALIFORNIA \nLOS  ANGELES \nC2><-A.*<t-^      («u. \nDigitized  by  tine  Internet  Arciiive \nin  2007  witii  funding  from \nIVIicrosoft  Corporation \nlittp://www.arcliive.org/details/balladofstbarbarOOcliesiala \nTHE  BALLAD  OF  ST.  BARBARA \nAND  OTHER  VERSES \nThe  Ballad  of  St.  Barbara \nAND  OTHER  VERSES \nBY \nGILBERT  KEITH  CHESTERTON \nLONDON \nCECIL  PALMER \nOAKLEY  HOUSE   BLOOMSBURY  STREET  W.C.i. \nFIRST \nEDITION \n1922 \nCOPY- \nRIGHT \nTO  F.  C.  IN  MEMORIAM  PALESTINE,   '19 \nDO  you  remember  one  immortal \nLost  moment  out  of  time  and  space, \nWhat  time  we  thought,  who  passed  the  portal \nOf  that  divine  disastrous  place \nWhere  Life  was  slain  and  Truth  was  slandered \nOn  that  one  holier  hill  than  Rome, \nHow  far  abroad  our  bodies  wandered \nThat  evening  when  our  souls  came  home  ? \nThe  mystic  city  many-gated, \nWith  monstrous  columns,  was  your  own  : \nHerodian  stones  fell  down  and  waited \nTwo  thousand  years  to  be  your  throne. \nIn  the  grey  rocks  the  burning  blossom \nGlowed  terrible  as  the  sacred  blood  : \nIt  was  no  stranger  to  your  bosom \nThan  bluebells  of  an  English  wood. \nDo  you  remember  a  road  that  follows \nThe  way  of  unforgotten  feet. \nWhere  from  the  waste  of  rocks  and  hollows \nClimb  up  the  crawHng  crooked  street \nvii \nCollege \nLib'ciry \nThe  stages  of  one  towering  drama \nAlways  ahead  and  out  of  sight  .  .  . \nDo  you  remember  Aceldama \nAnd  the  jackal  barking  in  the  night  ? \nLife  is  not  void  or  stuff  for  scorners  : \nWe  have  laughed  loud  and  kept  our  love, \nWe  have  heard  singers  in  tavern  corners \nAnd  ",
+ "editionEvidence": {
+  "printing": "London: Cecil Palmer, 1922. First edition.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

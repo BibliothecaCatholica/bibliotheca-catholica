@@ -1,0 +1,29 @@
+{
+ "edition": "pg-20058",
+ "title": "The Napoleon of Notting Hill",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.984,
+ "sourceWords": 55866,
+ "scans": [
+  {
+   "identifier": "napoleonofnottin00chesiala",
+   "url": "https://archive.org/details/napoleonofnottin00chesiala",
+   "ocrSha256": "2a73f59184b4fec0d3288bdcf09a905c020b685607278226e57938be969dc567",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "OF \nNOTTING  HILL \n01  BERT  K.  CHEST   RTON \nL \nTHE  LIBRARY \nOF \nTHE  UNIVERSITY \nOF  CALIFORNIA \nLOS  ANGELLS \nThe  Napoleon  of  Netting  Hill \nIN  THE   DARK  ENTRANCE  THERE  APPEARED   A   FLAMING   FIGURE \nTHE    NAPOLEON \nNOTTING    HILL \nBy \nGILBERT    K.    CHESTERTON \nAuthor  of  \"HERETICS\" \nWith  Seven  Illustrations  by \nWILLIAM  GRAHAM  ROBERTSON \nand  a  Map  of  the  Seat  of  War \nNEW  YORK  :  JOHN  LANE  COMPANY \nLONDON  :  JOHN   LANE  :  THE  BODLEY  HEAD \nMCMVI \nCopyright   1 904 \nBy  JOHN  LANE \nCopyright  1906 \nBy  JOHN  LANE  COMPANY \nSet  up  and  Electrotyped  by \nWilliam  G.  Hewitt,  New  York,  U.  S.  A. \nCollege \nlibrary \np  fp \nTO  HILAIRE  BELLOC \nFor  every  tiny  town  or  place \nGod  made  the  stars  especially  ; \nBabies  look  up  with  owlish  face \nAnd  see  them  tangled  in  a  tree  : \nYou  saw  a  moon  from  Sussex  Downs, \nA  Sussex  moon,  untravelled  still, \nI  saw  a  moon  that  was  the  town1  s, \nThe  largest  lamp  on  Campden  Hill. \nTea  ;  Heaven  is  everywhere  at  home \nThe  big  blue  cap  that  always  Jits, \nAnd  so  it  is  (be  calm  ;  they  come \nTo  goal  at  last,  my  wandering  wits), \nSo  is  it  with  the  heroic  thing  ; \nThis  shall  not  end  for  the  world's  end \nAnd  though  the  sullen  engines  swing, \nBe  you  not  much  afraid,  my  friend. \nThis  did  not  end  by  Nelson*  s  urn \nWhere  an  immortal  England  sits — \nNor  where  your  tall  young  men  in  turn \nDrank  death  like  wine  at  Austerlitz. \nAnd  when  the  pedants  bade  us  mark \nWhat  cold  mechanic  happenings \nMust  come  ;  our  souls  said  in  the  dark, \n\"  Belike  ;  but  there  are  likelier  things. \" \n7 \n20R41 G9 \nDedication \nLikelier  across  these  fiats  afar \nThese  sulky  levels  smooth  and  free ",
+ "editionEvidence": {
+  "printing": "New York; London: John Lane Company; John Lane, The Bodley Head, 1906. The title page gives the year as MCMVI; copyright 1906.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

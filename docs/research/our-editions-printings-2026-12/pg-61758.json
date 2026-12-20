@@ -1,0 +1,29 @@
+{
+ "edition": "pg-61758",
+ "title": "Irish Impressions",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9907,
+ "sourceWords": 41987,
+ "scans": [
+  {
+   "identifier": "irishimpressions00chesuoft",
+   "url": "https://archive.org/details/irishimpressions00chesuoft",
+   "ocrSha256": "271f7d35eac23089dc2b03d52f0bec6c8ee6a8791d5ad46215073937b2612238",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "ioo \n•o \nloo \n=^r \nCO \nIRISH   IMPRESSIONS \nTHE  HISTORY  OF \nRUHLEBEN \nBY  JOSEPH  POWHLL  (CAPTAIN  OF  THE  CAMP) \nAND  FRANCIS  GRIBBLE  10/6  net \nTRUE  LOVE \nBY  ALLAN  MONKHOUSE  7/-  net \nTHE  YOUNG  PHYSICIAN \nBY  FRANCIS  BRETT  YOUNG          7/-  net \nA  GARDEN  OF  PEACE \nBY  F.  LITTLEMORE  10/6  net \nNEW  WINE \nBY  AGNES  AND  EGERTON  CASTLE  7/-  net \nMADELEINE \nBY  HOPE  MIRRLEES  7/-  net \nCOLLINS       -  LONDON \nIRISH  IMPRESSIONS \nby  G.  K.  CHESTERTON \nLONDON:  48   PALL  MALL \nW.   COLLINS   SONS  &   CO.  LTD. \nGLASGOW  MELBOURNE  AUCKLAND \nCopyright \nFirst  Impression,  November,  1919 \nSecond       „  January,  1920 \nCONTENTS \nMM \nI.    TWO    STONES    IN    A    SQUARE  I \nII.    THE    ROOT    OF    REALITY  IJ \nIII.  THE    FAMILY   AND    THE    FEUD  45 \nIV.  THE    PARADOX    OF    LABOUR  67 \nV.    THE    ENGLISHMAN    IN    IRELAND  93 \nVI.    THE    MISTAKE    OF    ENGLAND  I  1 5 \nVII.    THE    MISTAKE    OF    IRELAND  14! \nVIII.    AN    EXAMPLE    AND    A    QUESTION  173 \nIX.    BELFAST     AND     THE      RELIGIOUS \nPROBLEM  2O7 \nCHAPTER   I \nTWO    STONES    IN    A    SQUARE \nWHEN  I  had  for  the  first  time  crossed  St \nGeorge's  Channel,  and  for  the  first  time  stepped \nout  of  a  Dublin  hotel  on  to  St  Stephen's  Green, \nthe  first  of  all  my  impressions  was  that  of  a \nparticular  statue,  or  rather  portion  of  a  statue. \nI  left  many  traditional  mysteries  already  in  my \ntrack,  but  they  did  not  trouble  me  as  did  this \nrandom  glimpse  or  vision.  I  have  never  under- \nstood why  the  Channel  is  called  St  George's \nChannel;  it  would  seem  more  natural  to  call  it \nSt  Patrick's  Channel  since  the  great  missionary \ndid  almost  certainly  cross  that  unquiet  sea",
+ "editionEvidence": {
+  "printing": "London: W. Collins Sons & Co., 1920. Second impression, January 1920 (first impression November 1919).",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

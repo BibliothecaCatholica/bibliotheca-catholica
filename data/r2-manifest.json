@@ -1291,6 +1291,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-62048-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/london-chesterton-pg-62048-r2.609001eb7f5c.epub"
+   },
+   "fringe": false,
+   "slug": "london-chesterton-pg-62048-r2.609001eb7f5c",
+   "title": "London",
+   "author": "G. K. Chesterton",
+   "year": 1914,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-62048-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "london-chesterton",
+   "editionId": "pg-62048-r2",
+   "hostedEditionId": "pg-62048-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/london-chesterton-pg-62048-r2.609001eb7f5c.epub",
+     "bytes": 41398,
+     "sha256": "609001eb7f5cf9357601bc9db0e5d1938e0e11b5712df104f8f8a10329c3b1b7",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/london-chesterton-pg-62048-r2.609001eb7f5c.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/london-chesterton-pg-62048-r2.609001eb7f5c.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 41398,
+      "sha256": "609001eb7f5cf9357601bc9db0e5d1938e0e11b5712df104f8f8a10329c3b1b7",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 28,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "ebible-dra-john-3",
     "url": "https://bibliothecacatholica.com/downloads/epub/john-3-douay-rheims-ebible-dra-john-3.2deaa99364b6.epub"
    },
@@ -1327,7 +1369,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 28,
+   "priority": 29,
    "batch": "batch-1"
   },
   {
@@ -1369,7 +1411,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 29,
+   "priority": 30,
    "batch": "batch-1"
   },
   {
@@ -1411,7 +1453,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 30,
+   "priority": 31,
    "batch": "batch-1"
   },
   {
@@ -1453,7 +1495,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 31,
+   "priority": 32,
    "batch": "batch-1"
   },
   {
@@ -1495,7 +1537,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 32,
+   "priority": 33,
    "batch": "batch-1"
   },
   {
@@ -1537,7 +1579,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 33,
+   "priority": 34,
    "batch": "batch-1"
   },
   {
@@ -1579,7 +1621,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 34,
+   "priority": 35,
    "batch": "batch-1"
   },
   {
@@ -1621,7 +1663,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 35,
+   "priority": 36,
    "batch": "batch-1"
   },
   {
@@ -1663,7 +1705,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 36,
+   "priority": 37,
    "batch": "batch-1"
   },
   {
@@ -1705,7 +1747,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 37,
+   "priority": 38,
    "batch": "batch-1"
   },
   {
@@ -1747,7 +1789,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 38,
+   "priority": 39,
    "batch": "batch-1"
   },
   {
@@ -1789,7 +1831,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 39,
+   "priority": 40,
    "batch": "batch-1"
   },
   {
@@ -1831,7 +1873,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 40,
+   "priority": 41,
    "batch": "batch-1"
   },
   {
@@ -1873,7 +1915,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 41,
+   "priority": 42,
    "batch": "batch-1"
   },
   {
@@ -1915,7 +1957,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 42,
+   "priority": 43,
    "batch": "batch-1"
   },
   {
@@ -1957,7 +1999,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 43,
+   "priority": 44,
    "batch": "batch-1"
   },
   {
@@ -1999,7 +2041,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 44,
+   "priority": 45,
    "batch": "batch-1"
   },
   {
@@ -2041,7 +2083,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 45,
+   "priority": 46,
    "batch": "batch-1"
   },
   {
@@ -2083,7 +2125,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 46,
+   "priority": 47,
    "batch": "batch-1"
   },
   {
@@ -2125,7 +2167,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 47,
+   "priority": 48,
    "batch": "batch-1"
   },
   {
@@ -2167,7 +2209,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 48,
+   "priority": 49,
    "batch": "batch-1"
   },
   {
@@ -2209,7 +2251,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 49,
+   "priority": 50,
    "batch": "batch-1"
   },
   {
@@ -2251,7 +2293,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 50,
+   "priority": 51,
    "batch": "batch-1"
   },
   {
@@ -2293,7 +2335,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 51,
+   "priority": 52,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-62467-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/divorce-versus-democracy-pg-62467-r2.16a50521af57.epub"
+   },
+   "fringe": false,
+   "slug": "divorce-versus-democracy-pg-62467-r2.16a50521af57",
+   "title": "Divorce versus Democracy",
+   "author": "G. K. Chesterton",
+   "year": 1916,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-62467-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "divorce-versus-democracy",
+   "editionId": "pg-62467-r2",
+   "hostedEditionId": "pg-62467-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/divorce-versus-democracy-pg-62467-r2.16a50521af57.epub",
+     "bytes": 60435,
+     "sha256": "16a50521af574cd4a7d7b4d5f5c671f76af01dfc820a051b219e4289ac8d572e",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/divorce-versus-democracy-pg-62467-r2.16a50521af57.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/divorce-versus-democracy-pg-62467-r2.16a50521af57.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 60435,
+      "sha256": "16a50521af574cd4a7d7b4d5f5c671f76af01dfc820a051b219e4289ac8d572e",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 53,
    "batch": "batch-1"
   },
   {
@@ -2335,7 +2419,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 52,
+   "priority": 54,
    "batch": "batch-1"
   },
   {
@@ -2377,49 +2461,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 53,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-62048",
-    "url": "https://bibliothecacatholica.com/downloads/epub/london-chesterton-pg-62048.3a59e040586f.epub"
-   },
-   "fringe": false,
-   "slug": "london-chesterton-pg-62048.3a59e040586f",
-   "title": "London",
-   "author": "G. K. Chesterton",
-   "year": 1914,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-62048 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "london-chesterton",
-   "editionId": "pg-62048",
-   "hostedEditionId": "pg-62048",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/london-chesterton-pg-62048.3a59e040586f.epub",
-     "bytes": 61069,
-     "sha256": "3a59e040586fad71eb5dda3f26f3eea835330db2aa76f86c481220448e5eca1b",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/london-chesterton-pg-62048.3a59e040586f.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/london-chesterton-pg-62048.3a59e040586f.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 61069,
-      "sha256": "3a59e040586fad71eb5dda3f26f3eea835330db2aa76f86c481220448e5eca1b",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 54,
+   "priority": 55,
    "batch": "batch-1"
   },
   {
@@ -2461,7 +2503,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 55,
+   "priority": 56,
    "batch": "batch-1"
   },
   {
@@ -2503,7 +2545,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 56,
+   "priority": 57,
    "batch": "batch-1"
   },
   {
@@ -2545,7 +2587,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 57,
+   "priority": 58,
    "batch": "batch-1"
   },
   {
@@ -2587,7 +2629,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 58,
+   "priority": 59,
    "batch": "batch-1"
   },
   {
@@ -2629,7 +2671,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 59,
+   "priority": 60,
    "batch": "batch-1"
   },
   {
@@ -2671,7 +2713,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 60,
+   "priority": 61,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-35115-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/wine-water-song-pg-35115-r2.9ddb94c393b7.epub"
+   },
+   "fringe": false,
+   "slug": "wine-water-song-pg-35115-r2.9ddb94c393b7",
+   "title": "Wine, Water, and Song",
+   "author": "G. K. Chesterton",
+   "year": 1915,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-35115-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "wine-water-song",
+   "editionId": "pg-35115-r2",
+   "hostedEditionId": "pg-35115-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/wine-water-song-pg-35115-r2.9ddb94c393b7.epub",
+     "bytes": 69141,
+     "sha256": "9ddb94c393b71576639cb58c82217c6cc7b658de96d99a270bc581a075d43e52",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/wine-water-song-pg-35115-r2.9ddb94c393b7.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/wine-water-song-pg-35115-r2.9ddb94c393b7.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 69141,
+      "sha256": "9ddb94c393b71576639cb58c82217c6cc7b658de96d99a270bc581a075d43e52",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 62,
    "batch": "batch-1"
   },
   {
@@ -2713,7 +2797,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 61,
+   "priority": 63,
    "batch": "batch-1"
   },
   {
@@ -2755,7 +2839,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 62,
+   "priority": 64,
    "batch": "batch-1"
   },
   {
@@ -2797,49 +2881,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 63,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-62467",
-    "url": "https://bibliothecacatholica.com/downloads/epub/divorce-versus-democracy-pg-62467.6cc8160d19c4.epub"
-   },
-   "fringe": false,
-   "slug": "divorce-versus-democracy-pg-62467.6cc8160d19c4",
-   "title": "Divorce versus Democracy",
-   "author": "G. K. Chesterton",
-   "year": 1916,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-62467 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "divorce-versus-democracy",
-   "editionId": "pg-62467",
-   "hostedEditionId": "pg-62467",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/divorce-versus-democracy-pg-62467.6cc8160d19c4.epub",
-     "bytes": 80880,
-     "sha256": "6cc8160d19c4160c7b64cbcc06325810fb1ca4b4e43d0da5dbd10ef6e9169b4a",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/divorce-versus-democracy-pg-62467.6cc8160d19c4.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/divorce-versus-democracy-pg-62467.6cc8160d19c4.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 80880,
-      "sha256": "6cc8160d19c4160c7b64cbcc06325810fb1ca4b4e43d0da5dbd10ef6e9169b4a",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 64,
+   "priority": 65,
    "batch": "batch-1"
   },
   {
@@ -2881,7 +2923,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 65,
+   "priority": 66,
    "batch": "batch-1"
   },
   {
@@ -2923,7 +2965,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 66,
+   "priority": 67,
    "batch": "batch-1"
   },
   {
@@ -2965,7 +3007,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 67,
+   "priority": 68,
    "batch": "batch-1"
   },
   {
@@ -3001,48 +3043,6 @@
       "batch": "batch-1",
       "bytes": 88863,
       "sha256": "f954988ed3fe2a738f59f04ba0f359352f15ed032eb5a32b85ce4db16ef21496",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 68,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-35115",
-    "url": "https://bibliothecacatholica.com/downloads/epub/wine-water-song-pg-35115.e37f416aee46.epub"
-   },
-   "fringe": false,
-   "slug": "wine-water-song-pg-35115.e37f416aee46",
-   "title": "Wine, Water, and Song",
-   "author": "G. K. Chesterton",
-   "year": 1915,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-35115 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "wine-water-song",
-   "editionId": "pg-35115",
-   "hostedEditionId": "pg-35115",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/wine-water-song-pg-35115.e37f416aee46.epub",
-     "bytes": 89288,
-     "sha256": "e37f416aee463131e033acdc2fb8e859fcd417bfcabf81e8da3c8a90d68e60d0",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/wine-water-song-pg-35115.e37f416aee46.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/wine-water-song-pg-35115.e37f416aee46.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 89288,
-      "sha256": "e37f416aee463131e033acdc2fb8e859fcd417bfcabf81e8da3c8a90d68e60d0",
       "verified": true
      }
     }
@@ -3307,6 +3307,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-11560-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/barbarism-of-berlin-pg-11560-r2.9e4997225810.epub"
+   },
+   "fringe": false,
+   "slug": "barbarism-of-berlin-pg-11560-r2.9e4997225810",
+   "title": "The Barbarism of Berlin",
+   "author": "G. K. Chesterton",
+   "year": 1914,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-11560-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "barbarism-of-berlin",
+   "editionId": "pg-11560-r2",
+   "hostedEditionId": "pg-11560-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/barbarism-of-berlin-pg-11560-r2.9e4997225810.epub",
+     "bytes": 103909,
+     "sha256": "9e499722581078f366712ca405ec638e7ae07f1a843f49aae073ea8b3f876128",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/barbarism-of-berlin-pg-11560-r2.9e4997225810.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/barbarism-of-berlin-pg-11560-r2.9e4997225810.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 103909,
+      "sha256": "9e499722581078f366712ca405ec638e7ae07f1a843f49aae073ea8b3f876128",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 76,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "ebible-dra-romans",
     "url": "https://bibliothecacatholica.com/downloads/epub/romans-douay-rheims-ebible-dra-romans.c3bf8e04e02f.epub"
    },
@@ -3343,7 +3385,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 76,
+   "priority": 77,
    "batch": "batch-1"
   },
   {
@@ -3385,7 +3427,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 77,
+   "priority": 78,
    "batch": "batch-1"
   },
   {
@@ -3427,7 +3469,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 78,
+   "priority": 79,
    "batch": "batch-1"
   },
   {
@@ -3469,7 +3511,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 79,
+   "priority": 80,
    "batch": "batch-1"
   },
   {
@@ -3511,7 +3553,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 80,
+   "priority": 81,
    "batch": "batch-1"
   },
   {
@@ -3553,7 +3595,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 81,
+   "priority": 82,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-32167-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/ballad-st-barbara-pg-32167-r2.3fdbb169dcb7.epub"
+   },
+   "fringe": false,
+   "slug": "ballad-st-barbara-pg-32167-r2.3fdbb169dcb7",
+   "title": "The Ballad of St. Barbara and Other Verses",
+   "author": "G. K. Chesterton",
+   "year": 1922,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-32167-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "ballad-st-barbara",
+   "editionId": "pg-32167-r2",
+   "hostedEditionId": "pg-32167-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/ballad-st-barbara-pg-32167-r2.3fdbb169dcb7.epub",
+     "bytes": 119285,
+     "sha256": "3fdbb169dcb72150cda30c953eb6da5545923fbbc4b56363e10a68adfa44d0a5",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/ballad-st-barbara-pg-32167-r2.3fdbb169dcb7.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/ballad-st-barbara-pg-32167-r2.3fdbb169dcb7.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 119285,
+      "sha256": "3fdbb169dcb72150cda30c953eb6da5545923fbbc4b56363e10a68adfa44d0a5",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 83,
    "batch": "batch-1"
   },
   {
@@ -3595,7 +3679,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 82,
+   "priority": 84,
    "batch": "batch-1"
   },
   {
@@ -3637,7 +3721,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 83,
+   "priority": 85,
    "batch": "batch-1"
   },
   {
@@ -3679,49 +3763,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 84,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-11560",
-    "url": "https://bibliothecacatholica.com/downloads/epub/barbarism-of-berlin-pg-11560.9931401efb4d.epub"
-   },
-   "fringe": false,
-   "slug": "barbarism-of-berlin-pg-11560.9931401efb4d",
-   "title": "The Barbarism of Berlin",
-   "author": "G. K. Chesterton",
-   "year": 1914,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-11560 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "barbarism-of-berlin",
-   "editionId": "pg-11560",
-   "hostedEditionId": "pg-11560",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/barbarism-of-berlin-pg-11560.9931401efb4d.epub",
-     "bytes": 123538,
-     "sha256": "9931401efb4d21aab6ad417a96a516d9c13657207c6825ab62e2deb47d2c0011",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/barbarism-of-berlin-pg-11560.9931401efb4d.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/barbarism-of-berlin-pg-11560.9931401efb4d.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 123538,
-      "sha256": "9931401efb4d21aab6ad417a96a516d9c13657207c6825ab62e2deb47d2c0011",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 85,
+   "priority": 86,
    "batch": "batch-1"
   },
   {
@@ -3763,7 +3805,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 86,
+   "priority": 87,
    "batch": "batch-1"
   },
   {
@@ -3805,7 +3847,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 87,
+   "priority": 88,
    "batch": "batch-1"
   },
   {
@@ -3841,48 +3883,6 @@
       "batch": "batch-1",
       "bytes": 136065,
       "sha256": "08002bc6b1c05d80da081d5ccb191bcc9d426166076fc757275294ad02044052",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 88,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-32167",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ballad-st-barbara-pg-32167.f106b9b5e4c4.epub"
-   },
-   "fringe": false,
-   "slug": "ballad-st-barbara-pg-32167.f106b9b5e4c4",
-   "title": "The Ballad of St. Barbara and Other Verses",
-   "author": "G. K. Chesterton",
-   "year": 1922,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-32167 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "ballad-st-barbara",
-   "editionId": "pg-32167",
-   "hostedEditionId": "pg-32167",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/ballad-st-barbara-pg-32167.f106b9b5e4c4.epub",
-     "bytes": 139334,
-     "sha256": "f106b9b5e4c4cb803888ff70348f2a5095d09b2e83bfd70cf0218a056ed3ca3b",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/ballad-st-barbara-pg-32167.f106b9b5e4c4.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ballad-st-barbara-pg-32167.f106b9b5e4c4.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 139334,
-      "sha256": "f106b9b5e4c4cb803888ff70348f2a5095d09b2e83bfd70cf0218a056ed3ca3b",
       "verified": true
      }
     }
@@ -3937,6 +3937,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-11605-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/appetite-of-tyranny-pg-11605-r2.fa060b7d3780.epub"
+   },
+   "fringe": false,
+   "slug": "appetite-of-tyranny-pg-11605-r2.fa060b7d3780",
+   "title": "The Appetite of Tyranny",
+   "author": "G. K. Chesterton",
+   "year": 1915,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-11605-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "appetite-of-tyranny",
+   "editionId": "pg-11605-r2",
+   "hostedEditionId": "pg-11605-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/appetite-of-tyranny-pg-11605-r2.fa060b7d3780.epub",
+     "bytes": 140859,
+     "sha256": "fa060b7d3780b2c08a95992eb5986d0f1580d4efff8959202966ec1924b57512",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/appetite-of-tyranny-pg-11605-r2.fa060b7d3780.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/appetite-of-tyranny-pg-11605-r2.fa060b7d3780.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 140859,
+      "sha256": "fa060b7d3780b2c08a95992eb5986d0f1580d4efff8959202966ec1924b57512",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 91,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "ebible-dra-machabees-2",
     "url": "https://bibliothecacatholica.com/downloads/epub/second-book-of-machabees-douay-rheims-ebible-dra-machabees-2.bc106f5a2822.epub"
    },
@@ -3973,7 +4015,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 91,
+   "priority": 92,
    "batch": "batch-1"
   },
   {
@@ -4015,7 +4057,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 92,
+   "priority": 93,
    "batch": "batch-1"
   },
   {
@@ -4057,7 +4099,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 93,
+   "priority": 94,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-12037-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/wild-knight-pg-12037-r2.f8a4cc28e3c6.epub"
+   },
+   "fringe": false,
+   "slug": "wild-knight-pg-12037-r2.f8a4cc28e3c6",
+   "title": "The Wild Knight and Other Poems",
+   "author": "G. K. Chesterton",
+   "year": 1900,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-12037-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "wild-knight",
+   "editionId": "pg-12037-r2",
+   "hostedEditionId": "pg-12037-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/wild-knight-pg-12037-r2.f8a4cc28e3c6.epub",
+     "bytes": 152701,
+     "sha256": "f8a4cc28e3c68625b65565c6f7e5d115765345a724e4d51608e998003e4b5591",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/wild-knight-pg-12037-r2.f8a4cc28e3c6.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/wild-knight-pg-12037-r2.f8a4cc28e3c6.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 152701,
+      "sha256": "f8a4cc28e3c68625b65565c6f7e5d115765345a724e4d51608e998003e4b5591",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 95,
    "batch": "batch-1"
   },
   {
@@ -4099,7 +4183,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 94,
+   "priority": 96,
    "batch": "batch-1"
   },
   {
@@ -4141,49 +4225,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 95,
+   "priority": 97,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-11605",
-    "url": "https://bibliothecacatholica.com/downloads/epub/appetite-of-tyranny-pg-11605.892c342b4a99.epub"
+    "id": "pg-64074-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/g-f-watts-pg-64074-r2.dc37cafc2d0f.epub"
    },
    "fringe": false,
-   "slug": "appetite-of-tyranny-pg-11605.892c342b4a99",
-   "title": "The Appetite of Tyranny",
+   "slug": "g-f-watts-pg-64074-r2.dc37cafc2d0f",
+   "title": "G. F. Watts",
    "author": "G. K. Chesterton",
-   "year": 1915,
+   "year": 1904,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-11605 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-64074-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "appetite-of-tyranny",
-   "editionId": "pg-11605",
-   "hostedEditionId": "pg-11605",
+   "workId": "g-f-watts",
+   "editionId": "pg-64074-r2",
+   "hostedEditionId": "pg-64074-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/appetite-of-tyranny-pg-11605.892c342b4a99.epub",
-     "bytes": 161426,
-     "sha256": "892c342b4a99d8d0c5e5faf7785d38cde5d32baabb0d5a24556e2bc3f23b4e10",
+     "key": "epub/g-f-watts-pg-64074-r2.dc37cafc2d0f.epub",
+     "bytes": 157646,
+     "sha256": "dc37cafc2d0f3381127e911b7d0e7c263ab00a03d9cfd6d7767308aaab93d4bd",
      "sourceUrl": null,
-     "localPath": "downloads/epub/appetite-of-tyranny-pg-11605.892c342b4a99.epub",
+     "localPath": "downloads/epub/g-f-watts-pg-64074-r2.dc37cafc2d0f.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/appetite-of-tyranny-pg-11605.892c342b4a99.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/g-f-watts-pg-64074-r2.dc37cafc2d0f.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 161426,
-      "sha256": "892c342b4a99d8d0c5e5faf7785d38cde5d32baabb0d5a24556e2bc3f23b4e10",
+      "bytes": 157646,
+      "sha256": "dc37cafc2d0f3381127e911b7d0e7c263ab00a03d9cfd6d7767308aaab93d4bd",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 96,
+   "priority": 98,
    "batch": "batch-1"
   },
   {
@@ -4225,7 +4309,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 97,
+   "priority": 99,
    "batch": "batch-1"
   },
   {
@@ -4267,7 +4351,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 98,
+   "priority": 100,
    "batch": "batch-1"
   },
   {
@@ -4309,7 +4393,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 99,
+   "priority": 101,
    "batch": "batch-1"
   },
   {
@@ -4351,7 +4435,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 100,
+   "priority": 102,
    "batch": "batch-1"
   },
   {
@@ -4393,49 +4477,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 101,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-12037",
-    "url": "https://bibliothecacatholica.com/downloads/epub/wild-knight-pg-12037.0cc9896b57f6.epub"
-   },
-   "fringe": false,
-   "slug": "wild-knight-pg-12037.0cc9896b57f6",
-   "title": "The Wild Knight and Other Poems",
-   "author": "G. K. Chesterton",
-   "year": 1900,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-12037 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "wild-knight",
-   "editionId": "pg-12037",
-   "hostedEditionId": "pg-12037",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/wild-knight-pg-12037.0cc9896b57f6.epub",
-     "bytes": 172683,
-     "sha256": "0cc9896b57f6f15103dfd93786dab8097b6ebada13167c272dd9af939df931df",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/wild-knight-pg-12037.0cc9896b57f6.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/wild-knight-pg-12037.0cc9896b57f6.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 172683,
-      "sha256": "0cc9896b57f6f15103dfd93786dab8097b6ebada13167c272dd9af939df931df",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 102,
+   "priority": 103,
    "batch": "batch-1"
   },
   {
@@ -4477,7 +4519,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 103,
+   "priority": 104,
    "batch": "batch-1"
   },
   {
@@ -4519,7 +4561,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 104,
+   "priority": 105,
    "batch": "batch-1"
   },
   {
@@ -4561,49 +4603,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 105,
+   "priority": 106,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-64074",
-    "url": "https://bibliothecacatholica.com/downloads/epub/g-f-watts-pg-64074.64215edd3a4b.epub"
+    "id": "pg-62680-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/superstition-divorce-pg-62680-r2.ac4a484920a1.epub"
    },
    "fringe": false,
-   "slug": "g-f-watts-pg-64074.64215edd3a4b",
-   "title": "G. F. Watts",
+   "slug": "superstition-divorce-pg-62680-r2.ac4a484920a1",
+   "title": "The Superstition of Divorce",
    "author": "G. K. Chesterton",
-   "year": 1904,
+   "year": 1920,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-64074 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-62680-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "g-f-watts",
-   "editionId": "pg-64074",
-   "hostedEditionId": "pg-64074",
+   "workId": "superstition-divorce",
+   "editionId": "pg-62680-r2",
+   "hostedEditionId": "pg-62680-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/g-f-watts-pg-64074.64215edd3a4b.epub",
-     "bytes": 177419,
-     "sha256": "64215edd3a4b415744c8ab43c33ab54610d5d707f54e0649f8b7d80316f631b6",
+     "key": "epub/superstition-divorce-pg-62680-r2.ac4a484920a1.epub",
+     "bytes": 176942,
+     "sha256": "ac4a484920a1d1d0dee63caf5d58f4e08e2337e34ba894ac36c2677ff63c369d",
      "sourceUrl": null,
-     "localPath": "downloads/epub/g-f-watts-pg-64074.64215edd3a4b.epub",
+     "localPath": "downloads/epub/superstition-divorce-pg-62680-r2.ac4a484920a1.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/g-f-watts-pg-64074.64215edd3a4b.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/superstition-divorce-pg-62680-r2.ac4a484920a1.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 177419,
-      "sha256": "64215edd3a4b415744c8ab43c33ab54610d5d707f54e0649f8b7d80316f631b6",
+      "bytes": 176942,
+      "sha256": "ac4a484920a1d1d0dee63caf5d58f4e08e2337e34ba894ac36c2677ff63c369d",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 106,
+   "priority": 107,
    "batch": "batch-1"
   },
   {
@@ -4645,7 +4687,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 107,
+   "priority": 108,
    "batch": "batch-1"
   },
   {
@@ -4687,7 +4729,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 108,
+   "priority": 109,
    "batch": "batch-1"
   },
   {
@@ -4729,7 +4771,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 109,
+   "priority": 110,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-12491-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/twelve-types-pg-12491-r2.b3e39dda5187.epub"
+   },
+   "fringe": false,
+   "slug": "twelve-types-pg-12491-r2.b3e39dda5187",
+   "title": "Twelve Types",
+   "author": "G. K. Chesterton",
+   "year": 1902,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-12491-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "twelve-types",
+   "editionId": "pg-12491-r2",
+   "hostedEditionId": "pg-12491-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/twelve-types-pg-12491-r2.b3e39dda5187.epub",
+     "bytes": 190806,
+     "sha256": "b3e39dda5187057eba4c127a0ea6f82e9834a3c418c0a29d85dd94b9d3064f9b",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/twelve-types-pg-12491-r2.b3e39dda5187.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/twelve-types-pg-12491-r2.b3e39dda5187.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 190806,
+      "sha256": "b3e39dda5187057eba4c127a0ea6f82e9834a3c418c0a29d85dd94b9d3064f9b",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 111,
    "batch": "batch-1"
   },
   {
@@ -4771,7 +4855,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 110,
+   "priority": 112,
    "batch": "batch-1"
   },
   {
@@ -4813,7 +4897,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 111,
+   "priority": 113,
    "batch": "batch-1"
   },
   {
@@ -4855,7 +4939,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 112,
+   "priority": 114,
    "batch": "batch-1"
   },
   {
@@ -4897,49 +4981,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 113,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-62680",
-    "url": "https://bibliothecacatholica.com/downloads/epub/superstition-divorce-pg-62680.4e435592df69.epub"
-   },
-   "fringe": false,
-   "slug": "superstition-divorce-pg-62680.4e435592df69",
-   "title": "The Superstition of Divorce",
-   "author": "G. K. Chesterton",
-   "year": 1920,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-62680 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "superstition-divorce",
-   "editionId": "pg-62680",
-   "hostedEditionId": "pg-62680",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/superstition-divorce-pg-62680.4e435592df69.epub",
-     "bytes": 196740,
-     "sha256": "4e435592df69262dca09dd0a375d80244e81c8d16a2efb3dd3b8fdcafa161aaf",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/superstition-divorce-pg-62680.4e435592df69.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/superstition-divorce-pg-62680.4e435592df69.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 196740,
-      "sha256": "4e435592df69262dca09dd0a375d80244e81c8d16a2efb3dd3b8fdcafa161aaf",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 114,
+   "priority": 115,
    "batch": "batch-1"
   },
   {
@@ -4981,7 +5023,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 115,
+   "priority": 116,
    "batch": "batch-1"
   },
   {
@@ -5023,7 +5065,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 116,
+   "priority": 117,
    "batch": "batch-1"
   },
   {
@@ -5065,7 +5107,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 117,
+   "priority": 118,
    "batch": "batch-1"
   },
   {
@@ -5107,7 +5149,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 118,
+   "priority": 119,
    "batch": "batch-1"
   },
   {
@@ -5143,48 +5185,6 @@
       "batch": "batch-1",
       "bytes": 209950,
       "sha256": "8a1688c3f9799f0cccc17d9fb0385d4c910d3734f8f14a8d837ef2e15672eae9",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 119,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-12491",
-    "url": "https://bibliothecacatholica.com/downloads/epub/twelve-types-pg-12491.5ab39f568cfc.epub"
-   },
-   "fringe": false,
-   "slug": "twelve-types-pg-12491.5ab39f568cfc",
-   "title": "Twelve Types",
-   "author": "G. K. Chesterton",
-   "year": 1902,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-12491 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "twelve-types",
-   "editionId": "pg-12491",
-   "hostedEditionId": "pg-12491",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/twelve-types-pg-12491.5ab39f568cfc.epub",
-     "bytes": 210473,
-     "sha256": "5ab39f568cfc27d086bc86d0cbece3336d011b6475c8a16cb38a1902dee372bc",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/twelve-types-pg-12491.5ab39f568cfc.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/twelve-types-pg-12491.5ab39f568cfc.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 210473,
-      "sha256": "5ab39f568cfc27d086bc86d0cbece3336d011b6475c8a16cb38a1902dee372bc",
       "verified": true
      }
     }
@@ -5281,6 +5281,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-11554-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/crimes-of-england-pg-11554-r2.970371f1e382.epub"
+   },
+   "fringe": false,
+   "slug": "crimes-of-england-pg-11554-r2.970371f1e382",
+   "title": "The Crimes of England",
+   "author": "G. K. Chesterton",
+   "year": 1915,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-11554-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "crimes-of-england",
+   "editionId": "pg-11554-r2",
+   "hostedEditionId": "pg-11554-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/crimes-of-england-pg-11554-r2.970371f1e382.epub",
+     "bytes": 219178,
+     "sha256": "970371f1e38229bc5d29683241abea058735267868c1266963466e6c0a493136",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/crimes-of-england-pg-11554-r2.970371f1e382.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/crimes-of-england-pg-11554-r2.970371f1e382.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 219178,
+      "sha256": "970371f1e38229bc5d29683241abea058735267868c1266963466e6c0a493136",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 123,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-67639",
     "url": "https://bibliothecacatholica.com/downloads/epub/william-blake-pg-67639.83a137f7fe5c.epub"
    },
@@ -5317,7 +5359,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 123,
+   "priority": 124,
    "batch": "batch-1"
   },
   {
@@ -5359,7 +5401,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 124,
+   "priority": 125,
    "batch": "batch-1"
   },
   {
@@ -5401,7 +5443,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 125,
+   "priority": 126,
    "batch": "batch-1"
   },
   {
@@ -5443,49 +5485,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 126,
+   "priority": 127,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-11554",
-    "url": "https://bibliothecacatholica.com/downloads/epub/crimes-of-england-pg-11554.73871d70f947.epub"
+    "id": "pg-2134-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/utopia-usurers-pg-2134-r2.d741976458bd.epub"
    },
    "fringe": false,
-   "slug": "crimes-of-england-pg-11554.73871d70f947",
-   "title": "The Crimes of England",
+   "slug": "utopia-usurers-pg-2134-r2.d741976458bd",
+   "title": "Utopia of Usurers and Other Essays",
    "author": "G. K. Chesterton",
-   "year": 1915,
+   "year": 1917,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-11554 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-2134-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "crimes-of-england",
-   "editionId": "pg-11554",
-   "hostedEditionId": "pg-11554",
+   "workId": "utopia-usurers",
+   "editionId": "pg-2134-r2",
+   "hostedEditionId": "pg-2134-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/crimes-of-england-pg-11554.73871d70f947.epub",
-     "bytes": 239563,
-     "sha256": "73871d70f947e332460af10f44d38061dab6b25abcd1136818a76f40c4379ed4",
+     "key": "epub/utopia-usurers-pg-2134-r2.d741976458bd.epub",
+     "bytes": 240332,
+     "sha256": "d741976458bdd2eccfd3493332dd36cb7f6ffa9602717a9119b054850194dd57",
      "sourceUrl": null,
-     "localPath": "downloads/epub/crimes-of-england-pg-11554.73871d70f947.epub",
+     "localPath": "downloads/epub/utopia-usurers-pg-2134-r2.d741976458bd.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/crimes-of-england-pg-11554.73871d70f947.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/utopia-usurers-pg-2134-r2.d741976458bd.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 239563,
-      "sha256": "73871d70f947e332460af10f44d38061dab6b25abcd1136818a76f40c4379ed4",
+      "bytes": 240332,
+      "sha256": "d741976458bdd2eccfd3493332dd36cb7f6ffa9602717a9119b054850194dd57",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 127,
+   "priority": 128,
    "batch": "batch-1"
   },
   {
@@ -5521,48 +5563,6 @@
       "batch": "batch-1",
       "bytes": 246177,
       "sha256": "b2729ca1040a9f1bbd5c11f31fd47668af5857b407defc62ac0e20825a76469b",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 128,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-2134",
-    "url": "https://bibliothecacatholica.com/downloads/epub/utopia-usurers-pg-2134.d7350d53a5e6.epub"
-   },
-   "fringe": false,
-   "slug": "utopia-usurers-pg-2134.d7350d53a5e6",
-   "title": "Utopia of Usurers and Other Essays",
-   "author": "G. K. Chesterton",
-   "year": 1917,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-2134 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "utopia-usurers",
-   "editionId": "pg-2134",
-   "hostedEditionId": "pg-2134",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/utopia-usurers-pg-2134.d7350d53a5e6.epub",
-     "bytes": 259959,
-     "sha256": "d7350d53a5e61d1f2354f5bab63e8d7acf5a5c85ce6e215ac63bebf680ad2a06",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/utopia-usurers-pg-2134.d7350d53a5e6.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/utopia-usurers-pg-2134.d7350d53a5e6.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 259959,
-      "sha256": "d7350d53a5e61d1f2354f5bab63e8d7acf5a5c85ce6e215ac63bebf680ad2a06",
       "verified": true
      }
     }
@@ -5743,6 +5743,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-61758-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/irish-impressions-pg-61758-r2.de8a1bdba2b4.epub"
+   },
+   "fringe": false,
+   "slug": "irish-impressions-pg-61758-r2.de8a1bdba2b4",
+   "title": "Irish Impressions",
+   "author": "G. K. Chesterton",
+   "year": 1919,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-61758-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "irish-impressions",
+   "editionId": "pg-61758-r2",
+   "hostedEditionId": "pg-61758-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/irish-impressions-pg-61758-r2.de8a1bdba2b4.epub",
+     "bytes": 274207,
+     "sha256": "de8a1bdba2b4dcd443acb900fbf5d5ac8601ad0a1f2d3a4611d66b90ad9ece47",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/irish-impressions-pg-61758-r2.de8a1bdba2b4.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/irish-impressions-pg-61758-r2.de8a1bdba2b4.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 274207,
+      "sha256": "de8a1bdba2b4dcd443acb900fbf5d5ac8601ad0a1f2d3a4611d66b90ad9ece47",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 134,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pga-0900631",
     "url": "https://bibliothecacatholica.com/downloads/epub/robert-louis-stevenson-1927-pga-0900631.f8b21a4e9733.epub"
    },
@@ -5779,7 +5821,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 134,
+   "priority": 135,
    "batch": "batch-1"
   },
   {
@@ -5821,7 +5863,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 135,
+   "priority": 136,
    "batch": "batch-1"
   },
   {
@@ -5863,7 +5905,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 136,
+   "priority": 137,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-18639-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/victorian-age-literature-pg-18639-r2.b63ae0ec5437.epub"
+   },
+   "fringe": false,
+   "slug": "victorian-age-literature-pg-18639-r2.b63ae0ec5437",
+   "title": "The Victorian Age in Literature",
+   "author": "G. K. Chesterton",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-18639-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "victorian-age-literature",
+   "editionId": "pg-18639-r2",
+   "hostedEditionId": "pg-18639-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/victorian-age-literature-pg-18639-r2.b63ae0ec5437.epub",
+     "bytes": 286827,
+     "sha256": "b63ae0ec5437f45c63d3c3624b02eaebb1a9d0c00eb28f808f2441a1778f534e",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/victorian-age-literature-pg-18639-r2.b63ae0ec5437.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/victorian-age-literature-pg-18639-r2.b63ae0ec5437.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 286827,
+      "sha256": "b63ae0ec5437f45c63d3c3624b02eaebb1a9d0c00eb28f808f2441a1778f534e",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 138,
    "batch": "batch-1"
   },
   {
@@ -5905,7 +5989,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 137,
+   "priority": 139,
    "batch": "batch-1"
   },
   {
@@ -5947,7 +6031,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 138,
+   "priority": 140,
    "batch": "batch-1"
   },
   {
@@ -5989,49 +6073,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 139,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-61758",
-    "url": "https://bibliothecacatholica.com/downloads/epub/irish-impressions-pg-61758.cc7d3c8f5602.epub"
-   },
-   "fringe": false,
-   "slug": "irish-impressions-pg-61758.cc7d3c8f5602",
-   "title": "Irish Impressions",
-   "author": "G. K. Chesterton",
-   "year": 1919,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-61758 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "irish-impressions",
-   "editionId": "pg-61758",
-   "hostedEditionId": "pg-61758",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/irish-impressions-pg-61758.cc7d3c8f5602.epub",
-     "bytes": 293997,
-     "sha256": "cc7d3c8f56024e0bbd7b5e340a051dce6fc98e8427b9f9d59ef7c6dda7941029",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/irish-impressions-pg-61758.cc7d3c8f5602.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/irish-impressions-pg-61758.cc7d3c8f5602.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 293997,
-      "sha256": "cc7d3c8f56024e0bbd7b5e340a051dce6fc98e8427b9f9d59ef7c6dda7941029",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 140,
+   "priority": 141,
    "batch": "batch-1"
   },
   {
@@ -6073,7 +6115,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 141,
+   "priority": 142,
    "batch": "batch-1"
   },
   {
@@ -6115,7 +6157,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 142,
+   "priority": 143,
    "batch": "batch-1"
   },
   {
@@ -6151,48 +6193,6 @@
       "batch": "batch-1",
       "bytes": 301908,
       "sha256": "8098514a83d0dd0e4ed4ccd57975436f906facf575e8080b9d10f4bc9946968d",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 143,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-18639",
-    "url": "https://bibliothecacatholica.com/downloads/epub/victorian-age-literature-pg-18639.d3436b7fbb51.epub"
-   },
-   "fringe": false,
-   "slug": "victorian-age-literature-pg-18639.d3436b7fbb51",
-   "title": "The Victorian Age in Literature",
-   "author": "G. K. Chesterton",
-   "year": 1913,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-18639 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "victorian-age-literature",
-   "editionId": "pg-18639",
-   "hostedEditionId": "pg-18639",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/victorian-age-literature-pg-18639.d3436b7fbb51.epub",
-     "bytes": 306598,
-     "sha256": "d3436b7fbb510621024dadf733a74bd806f8e9bea54e2bbbca86ebf5d4fecbe2",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/victorian-age-literature-pg-18639.d3436b7fbb51.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/victorian-age-literature-pg-18639.d3436b7fbb51.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 306598,
-      "sha256": "d3436b7fbb510621024dadf733a74bd806f8e9bea54e2bbbca86ebf5d4fecbe2",
       "verified": true
      }
     }
@@ -6289,6 +6289,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-25308-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1.epub"
+   },
+   "fringe": false,
+   "slug": "eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1",
+   "title": "Eugenics and Other Evils",
+   "author": "G. K. Chesterton",
+   "year": 1922,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-25308-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "eugenics-other-evils",
+   "editionId": "pg-25308-r2",
+   "hostedEditionId": "pg-25308-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1.epub",
+     "bytes": 326086,
+     "sha256": "4fb9c3ab20e1f10d463491fb92d2d356e798618271aeeb3ab9249d87424045c2",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 326086,
+      "sha256": "4fb9c3ab20e1f10d463491fb92d2d356e798618271aeeb3ab9249d87424045c2",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 147,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-76305-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/catholic-church-conversion-pg-76305-r2.d46945927012.epub"
    },
@@ -6325,7 +6367,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 147,
+   "priority": 148,
    "batch": "batch-1"
   },
   {
@@ -6367,49 +6409,91 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 148,
+   "priority": 149,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-25308",
-    "url": "https://bibliothecacatholica.com/downloads/epub/eugenics-other-evils-pg-25308.2f2774fdc4b1.epub"
+    "id": "pg-2015-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/miscellany-of-men-pg-2015-r2.2e9e63731e86.epub"
    },
    "fringe": false,
-   "slug": "eugenics-other-evils-pg-25308.2f2774fdc4b1",
-   "title": "Eugenics and Other Evils",
+   "slug": "miscellany-of-men-pg-2015-r2.2e9e63731e86",
+   "title": "A Miscellany of Men",
    "author": "G. K. Chesterton",
-   "year": 1922,
+   "year": 1912,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-25308 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-2015-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "eugenics-other-evils",
-   "editionId": "pg-25308",
-   "hostedEditionId": "pg-25308",
+   "workId": "miscellany-of-men",
+   "editionId": "pg-2015-r2",
+   "hostedEditionId": "pg-2015-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/eugenics-other-evils-pg-25308.2f2774fdc4b1.epub",
-     "bytes": 346086,
-     "sha256": "2f2774fdc4b1d812cb99934d0633ae9b7e54a201dfbde7feea53e15da7d051c7",
+     "key": "epub/miscellany-of-men-pg-2015-r2.2e9e63731e86.epub",
+     "bytes": 354839,
+     "sha256": "2e9e63731e86ceefd123d7260333ebd813fb7e62a6429ea03d838e2e50598570",
      "sourceUrl": null,
-     "localPath": "downloads/epub/eugenics-other-evils-pg-25308.2f2774fdc4b1.epub",
+     "localPath": "downloads/epub/miscellany-of-men-pg-2015-r2.2e9e63731e86.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/eugenics-other-evils-pg-25308.2f2774fdc4b1.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/miscellany-of-men-pg-2015-r2.2e9e63731e86.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 346086,
-      "sha256": "2f2774fdc4b1d812cb99934d0633ae9b7e54a201dfbde7feea53e15da7d051c7",
+      "bytes": 354839,
+      "sha256": "2e9e63731e86ceefd123d7260333ebd813fb7e62a6429ea03d838e2e50598570",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 149,
+   "priority": 150,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-60057-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/uses-of-diversity-pg-60057-r2.e678d5111414.epub"
+   },
+   "fringe": false,
+   "slug": "uses-of-diversity-pg-60057-r2.e678d5111414",
+   "title": "The Uses of Diversity",
+   "author": "G. K. Chesterton",
+   "year": 1920,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-60057-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "uses-of-diversity",
+   "editionId": "pg-60057-r2",
+   "hostedEditionId": "pg-60057-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/uses-of-diversity-pg-60057-r2.e678d5111414.epub",
+     "bytes": 358764,
+     "sha256": "e678d5111414b660ea6fec7b924085902c33043845abd045539252e806bc7404",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/uses-of-diversity-pg-60057-r2.e678d5111414.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/uses-of-diversity-pg-60057-r2.e678d5111414.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 358764,
+      "sha256": "e678d5111414b660ea6fec7b924085902c33043845abd045539252e806bc7404",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 151,
    "batch": "batch-1"
   },
   {
@@ -6451,7 +6535,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 150,
+   "priority": 152,
    "batch": "batch-1"
   },
   {
@@ -6493,7 +6577,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 151,
+   "priority": 153,
    "batch": "batch-1"
   },
   {
@@ -6535,91 +6619,133 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 152,
+   "priority": 154,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-2015",
-    "url": "https://bibliothecacatholica.com/downloads/epub/miscellany-of-men-pg-2015.07898a8c425a.epub"
+    "id": "pg-8092-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/tremendous-trifles-pg-8092-r2.23a50eafaddf.epub"
    },
    "fringe": false,
-   "slug": "miscellany-of-men-pg-2015.07898a8c425a",
-   "title": "A Miscellany of Men",
+   "slug": "tremendous-trifles-pg-8092-r2.23a50eafaddf",
+   "title": "Tremendous Trifles",
+   "author": "G. K. Chesterton",
+   "year": 1909,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-8092-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "tremendous-trifles",
+   "editionId": "pg-8092-r2",
+   "hostedEditionId": "pg-8092-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/tremendous-trifles-pg-8092-r2.23a50eafaddf.epub",
+     "bytes": 369892,
+     "sha256": "23a50eafaddfa97326fb11d0fa9ad47640bb8686a106d423c19c47c1ff9ba2f0",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/tremendous-trifles-pg-8092-r2.23a50eafaddf.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/tremendous-trifles-pg-8092-r2.23a50eafaddf.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 369892,
+      "sha256": "23a50eafaddfa97326fb11d0fa9ad47640bb8686a106d423c19c47c1ff9ba2f0",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 155,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-1718-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/manalive-pg-1718-r2.7ec16e621716.epub"
+   },
+   "fringe": false,
+   "slug": "manalive-pg-1718-r2.7ec16e621716",
+   "title": "Manalive",
    "author": "G. K. Chesterton",
    "year": 1912,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-2015 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-1718-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "miscellany-of-men",
-   "editionId": "pg-2015",
-   "hostedEditionId": "pg-2015",
+   "workId": "manalive",
+   "editionId": "pg-1718-r2",
+   "hostedEditionId": "pg-1718-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/miscellany-of-men-pg-2015.07898a8c425a.epub",
-     "bytes": 374470,
-     "sha256": "07898a8c425a76a012792cdd423eba913ba353f2cc1780f56a2acb94d63a6335",
+     "key": "epub/manalive-pg-1718-r2.7ec16e621716.epub",
+     "bytes": 372416,
+     "sha256": "7ec16e6217164784fe20b51f68ed908450f17ed78b02df59bbb106ac4255208c",
      "sourceUrl": null,
-     "localPath": "downloads/epub/miscellany-of-men-pg-2015.07898a8c425a.epub",
+     "localPath": "downloads/epub/manalive-pg-1718-r2.7ec16e621716.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/miscellany-of-men-pg-2015.07898a8c425a.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/manalive-pg-1718-r2.7ec16e621716.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 374470,
-      "sha256": "07898a8c425a76a012792cdd423eba913ba353f2cc1780f56a2acb94d63a6335",
+      "bytes": 372416,
+      "sha256": "7ec16e6217164784fe20b51f68ed908450f17ed78b02df59bbb106ac4255208c",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 153,
+   "priority": 156,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-60057",
-    "url": "https://bibliothecacatholica.com/downloads/epub/uses-of-diversity-pg-60057.26cc166c39fd.epub"
+    "id": "pg-20058-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/napoleon-notting-hill-pg-20058-r2.da98de583ea0.epub"
    },
    "fringe": false,
-   "slug": "uses-of-diversity-pg-60057.26cc166c39fd",
-   "title": "The Uses of Diversity",
+   "slug": "napoleon-notting-hill-pg-20058-r2.da98de583ea0",
+   "title": "The Napoleon of Notting Hill",
    "author": "G. K. Chesterton",
-   "year": 1920,
+   "year": 1904,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-60057 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-20058-r2 (data/library.json)",
    "readGate": "hosted",
-   "workId": "uses-of-diversity",
-   "editionId": "pg-60057",
-   "hostedEditionId": "pg-60057",
+   "workId": "napoleon-notting-hill",
+   "editionId": "pg-20058-r2",
+   "hostedEditionId": "pg-20058-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/uses-of-diversity-pg-60057.26cc166c39fd.epub",
-     "bytes": 378745,
-     "sha256": "26cc166c39fd19254df9ca473f42afe6ae9b0c976a73880899657f2ad21ee1ac",
+     "key": "epub/napoleon-notting-hill-pg-20058-r2.da98de583ea0.epub",
+     "bytes": 378293,
+     "sha256": "da98de583ea03027aae62dec5f5f7b386256d59a2bf0618c91e90ca69bb63867",
      "sourceUrl": null,
-     "localPath": "downloads/epub/uses-of-diversity-pg-60057.26cc166c39fd.epub",
+     "localPath": "downloads/epub/napoleon-notting-hill-pg-20058-r2.da98de583ea0.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/uses-of-diversity-pg-60057.26cc166c39fd.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/napoleon-notting-hill-pg-20058-r2.da98de583ea0.epub",
      "upload": {
       "at": "2026-12-20",
       "batch": "batch-1",
-      "bytes": 378745,
-      "sha256": "26cc166c39fd19254df9ca473f42afe6ae9b0c976a73880899657f2ad21ee1ac",
+      "bytes": 378293,
+      "sha256": "da98de583ea03027aae62dec5f5f7b386256d59a2bf0618c91e90ca69bb63867",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 154,
+   "priority": 157,
    "batch": "batch-1"
   },
   {
@@ -6661,7 +6787,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 155,
+   "priority": 158,
    "batch": "batch-1"
   },
   {
@@ -6703,7 +6829,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 156,
+   "priority": 159,
    "batch": "batch-1"
   },
   {
@@ -6745,49 +6871,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 157,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-8092",
-    "url": "https://bibliothecacatholica.com/downloads/epub/tremendous-trifles-pg-8092.bc63b879c12c.epub"
-   },
-   "fringe": false,
-   "slug": "tremendous-trifles-pg-8092.bc63b879c12c",
-   "title": "Tremendous Trifles",
-   "author": "G. K. Chesterton",
-   "year": 1909,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-8092 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "tremendous-trifles",
-   "editionId": "pg-8092",
-   "hostedEditionId": "pg-8092",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/tremendous-trifles-pg-8092.bc63b879c12c.epub",
-     "bytes": 389458,
-     "sha256": "bc63b879c12c33199271b68fb659e5e78fe6e2f92c38afbe9c1fac73c44f8b6c",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/tremendous-trifles-pg-8092.bc63b879c12c.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/tremendous-trifles-pg-8092.bc63b879c12c.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 389458,
-      "sha256": "bc63b879c12c33199271b68fb659e5e78fe6e2f92c38afbe9c1fac73c44f8b6c",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 158,
+   "priority": 160,
    "batch": "batch-1"
   },
   {
@@ -6829,49 +6913,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 159,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-1718",
-    "url": "https://bibliothecacatholica.com/downloads/epub/manalive-pg-1718.88098dca8364.epub"
-   },
-   "fringe": false,
-   "slug": "manalive-pg-1718.88098dca8364",
-   "title": "Manalive",
-   "author": "G. K. Chesterton",
-   "year": 1912,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-1718 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "manalive",
-   "editionId": "pg-1718",
-   "hostedEditionId": "pg-1718",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/manalive-pg-1718.88098dca8364.epub",
-     "bytes": 391870,
-     "sha256": "88098dca83643e23616c17bdb85e1cf361eb4c9f16f4ea7a831aacc0c5f5e1d5",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/manalive-pg-1718.88098dca8364.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/manalive-pg-1718.88098dca8364.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 391870,
-      "sha256": "88098dca83643e23616c17bdb85e1cf361eb4c9f16f4ea7a831aacc0c5f5e1d5",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 160,
+   "priority": 161,
    "batch": "batch-1"
   },
   {
@@ -6913,7 +6955,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 161,
+   "priority": 162,
    "batch": "batch-1"
   },
   {
@@ -6955,7 +6997,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 162,
+   "priority": 163,
    "batch": "batch-1"
   },
   {
@@ -6997,7 +7039,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 163,
+   "priority": 164,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-13342-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/robert-browning-pg-13342-r2.2f210c8a6811.epub"
+   },
+   "fringe": false,
+   "slug": "robert-browning-pg-13342-r2.2f210c8a6811",
+   "title": "Robert Browning",
+   "author": "G. K. Chesterton",
+   "year": 1903,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-13342-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "robert-browning",
+   "editionId": "pg-13342-r2",
+   "hostedEditionId": "pg-13342-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/robert-browning-pg-13342-r2.2f210c8a6811.epub",
+     "bytes": 397038,
+     "sha256": "2f210c8a68117216b4a5b8f9d2b01499043471b506bb0130c7ec4ed8d111bba3",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/robert-browning-pg-13342-r2.2f210c8a6811.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/robert-browning-pg-13342-r2.2f210c8a6811.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 397038,
+      "sha256": "2f210c8a68117216b4a5b8f9d2b01499043471b506bb0130c7ec4ed8d111bba3",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 165,
    "batch": "batch-1"
   },
   {
@@ -7039,49 +7123,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 164,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-20058",
-    "url": "https://bibliothecacatholica.com/downloads/epub/napoleon-notting-hill-pg-20058.a82cc91301aa.epub"
-   },
-   "fringe": false,
-   "slug": "napoleon-notting-hill-pg-20058.a82cc91301aa",
-   "title": "The Napoleon of Notting Hill",
-   "author": "G. K. Chesterton",
-   "year": 1904,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-20058 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "napoleon-notting-hill",
-   "editionId": "pg-20058",
-   "hostedEditionId": "pg-20058",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/napoleon-notting-hill-pg-20058.a82cc91301aa.epub",
-     "bytes": 397953,
-     "sha256": "a82cc91301aa83b2cf792222977af14597718c133167609b5e878e584b44bd2b",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/napoleon-notting-hill-pg-20058.a82cc91301aa.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/napoleon-notting-hill-pg-20058.a82cc91301aa.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 397953,
-      "sha256": "a82cc91301aa83b2cf792222977af14597718c133167609b5e878e584b44bd2b",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 165,
+   "priority": 166,
    "batch": "batch-1"
   },
   {
@@ -7123,7 +7165,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 166,
+   "priority": 167,
    "batch": "batch-1"
   },
   {
@@ -7165,7 +7207,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 167,
+   "priority": 168,
    "batch": "batch-1"
   },
   {
@@ -7207,7 +7249,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 168,
+   "priority": 169,
    "batch": "batch-1"
   },
   {
@@ -7249,7 +7291,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 169,
+   "priority": 170,
    "batch": "batch-1"
   },
   {
@@ -7291,7 +7333,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 170,
+   "priority": 171,
    "batch": "batch-1"
   },
   {
@@ -7327,48 +7369,6 @@
       "batch": "batch-1",
       "bytes": 416294,
       "sha256": "9b9948a03a5f91666c684ca5d0d130bc3acab2381e8bafd74d8e3ffe5bec86e2",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 171,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-13342",
-    "url": "https://bibliothecacatholica.com/downloads/epub/robert-browning-pg-13342.c6ef3d6f7698.epub"
-   },
-   "fringe": false,
-   "slug": "robert-browning-pg-13342.c6ef3d6f7698",
-   "title": "Robert Browning",
-   "author": "G. K. Chesterton",
-   "year": 1903,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-13342 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "robert-browning",
-   "editionId": "pg-13342",
-   "hostedEditionId": "pg-13342",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/robert-browning-pg-13342.c6ef3d6f7698.epub",
-     "bytes": 416694,
-     "sha256": "c6ef3d6f7698d112d996c713e4b5ae42c078e4c939f20780f9aa40afd6bd49f6",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/robert-browning-pg-13342.c6ef3d6f7698.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/robert-browning-pg-13342.c6ef3d6f7698.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 416694,
-      "sha256": "c6ef3d6f7698d112d996c713e4b5ae42c078e4c939f20780f9aa40afd6bd49f6",
       "verified": true
      }
     }
@@ -7465,6 +7465,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-68682-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede.epub"
+   },
+   "fringe": false,
+   "slug": "charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede",
+   "title": "Charles Dickens: A Critical Study",
+   "author": "G. K. Chesterton",
+   "year": 1906,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-68682-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "charles-dickens-critical-study",
+   "editionId": "pg-68682-r2",
+   "hostedEditionId": "pg-68682-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede.epub",
+     "bytes": 421801,
+     "sha256": "0dbdbc3aeedef6cebc86d8afafe1739aad21fda2d6310e038670e6ad42a4961f",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 421801,
+      "sha256": "0dbdbc3aeedef6cebc86d8afafe1739aad21fda2d6310e038670e6ad42a4961f",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 175,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "fp-20090501",
     "url": "https://bibliothecacatholica.com/downloads/epub/footsteps-at-the-lock-fp-20090501.6bc443adc6c0.epub"
    },
@@ -7501,7 +7543,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 175,
+   "priority": 176,
    "batch": "batch-1"
   },
   {
@@ -7543,7 +7585,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 176,
+   "priority": 177,
    "batch": "batch-1"
   },
   {
@@ -7579,48 +7621,6 @@
       "batch": "batch-1",
       "bytes": 441469,
       "sha256": "2d439ed68f4a6bc8164bf7a7ddff40ecd7650a4d1effa755db59d61ae4117c1f",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 177,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-68682",
-    "url": "https://bibliothecacatholica.com/downloads/epub/charles-dickens-critical-study-pg-68682.1704e4752a2d.epub"
-   },
-   "fringe": false,
-   "slug": "charles-dickens-critical-study-pg-68682.1704e4752a2d",
-   "title": "Charles Dickens: A Critical Study",
-   "author": "G. K. Chesterton",
-   "year": 1906,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-68682 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "charles-dickens-critical-study",
-   "editionId": "pg-68682",
-   "hostedEditionId": "pg-68682",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/charles-dickens-critical-study-pg-68682.1704e4752a2d.epub",
-     "bytes": 441653,
-     "sha256": "1704e4752a2d7d3b16d23deddc248cc4cdb46097169467c0c21b0fa3ecffacc1",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/charles-dickens-critical-study-pg-68682.1704e4752a2d.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/charles-dickens-critical-study-pg-68682.1704e4752a2d.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 441653,
-      "sha256": "1704e4752a2d7d3b16d23deddc248cc4cdb46097169467c0c21b0fa3ecffacc1",
       "verified": true
      }
     }
@@ -8053,6 +8053,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-22362-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d.epub"
+   },
+   "fringe": false,
+   "slug": "dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d",
+   "title": "Appreciations and Criticisms of the Works of Charles Dickens",
+   "author": "G. K. Chesterton",
+   "year": 1911,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-22362-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "dickens-appreciations-criticisms",
+   "editionId": "pg-22362-r2",
+   "hostedEditionId": "pg-22362-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d.epub",
+     "bytes": 492170,
+     "sha256": "e2d98f98816d19d53914129ba1b8dd65c927f486da76f36a75365bbb54924701",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 492170,
+      "sha256": "e2d98f98816d19d53914129ba1b8dd65c927f486da76f36a75365bbb54924701",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 189,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-204-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/innocence-father-brown-pg-204-r2.7e5b937b3bcb.epub"
    },
@@ -8089,7 +8131,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 189,
+   "priority": 190,
    "batch": "batch-1"
   },
   {
@@ -8125,48 +8167,6 @@
       "batch": "batch-1",
       "bytes": 507893,
       "sha256": "fe37921d84ecfdb23af052f1ecf50058f38b9706e58954cf2d17156a89bb66d4",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 190,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-22362",
-    "url": "https://bibliothecacatholica.com/downloads/epub/dickens-appreciations-criticisms-pg-22362.27cf31d432c9.epub"
-   },
-   "fringe": false,
-   "slug": "dickens-appreciations-criticisms-pg-22362.27cf31d432c9",
-   "title": "Appreciations and Criticisms of the Works of Charles Dickens",
-   "author": "G. K. Chesterton",
-   "year": 1911,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-22362 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "dickens-appreciations-criticisms",
-   "editionId": "pg-22362",
-   "hostedEditionId": "pg-22362",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/dickens-appreciations-criticisms-pg-22362.27cf31d432c9.epub",
-     "bytes": 512203,
-     "sha256": "27cf31d432c9eb846d73462438c7c6a8544b5b95cb3992ac4ea5198700bde2c4",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/dickens-appreciations-criticisms-pg-22362.27cf31d432c9.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/dickens-appreciations-criticisms-pg-22362.27cf31d432c9.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 512203,
-      "sha256": "27cf31d432c9eb846d73462438c7c6a8544b5b95cb3992ac4ea5198700bde2c4",
       "verified": true
      }
     }
@@ -9775,6 +9775,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-12047-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/legends-of-the-madonna-pg-12047-r2.a7599c97957e.epub"
+   },
+   "fringe": false,
+   "slug": "legends-of-the-madonna-pg-12047-r2.a7599c97957e",
+   "title": "Legends of the Madonna",
+   "author": "Anna Jameson",
+   "year": 1898,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-12047-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "legends-of-the-madonna",
+   "editionId": "pg-12047-r2",
+   "hostedEditionId": "pg-12047-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/legends-of-the-madonna-pg-12047-r2.a7599c97957e.epub",
+     "bytes": 777925,
+     "sha256": "a7599c97957e1b965a04133ee158b2ac2dc363be4d00698e1eb5807025684577",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/legends-of-the-madonna-pg-12047-r2.a7599c97957e.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/legends-of-the-madonna-pg-12047-r2.a7599c97957e.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 777925,
+      "sha256": "a7599c97957e1b965a04133ee158b2ac2dc363be4d00698e1eb5807025684577",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 230,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "fp-20241220",
     "url": "https://bibliothecacatholica.com/downloads/epub/von-hugel-essays-addresses-fp-20241220.6dff284ba872.epub"
    },
@@ -9811,7 +9853,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 230,
+   "priority": 231,
    "batch": "batch-1"
   },
   {
@@ -9847,48 +9889,6 @@
       "batch": "batch-1",
       "bytes": 797048,
       "sha256": "5d2469b890cf6453a0e13f03f4198e64717a2b89b542b59f1a736d5a03baf4b4",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 231,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-12047",
-    "url": "https://bibliothecacatholica.com/downloads/epub/legends-of-the-madonna-pg-12047.f7be3fa2ca8a.epub"
-   },
-   "fringe": false,
-   "slug": "legends-of-the-madonna-pg-12047.f7be3fa2ca8a",
-   "title": "Legends of the Madonna",
-   "author": "Anna Jameson",
-   "year": 1852,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-12047 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "legends-of-the-madonna",
-   "editionId": "pg-12047",
-   "hostedEditionId": "pg-12047",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/legends-of-the-madonna-pg-12047.f7be3fa2ca8a.epub",
-     "bytes": 797535,
-     "sha256": "f7be3fa2ca8a7c9d260ec4bd675c2a65b41f4cbe1ad24966fbefabb6929ddb90",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/legends-of-the-madonna-pg-12047.f7be3fa2ca8a.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/legends-of-the-madonna-pg-12047.f7be3fa2ca8a.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 797535,
-      "sha256": "f7be3fa2ca8a7c9d260ec4bd675c2a65b41f4cbe1ad24966fbefabb6929ddb90",
       "verified": true
      }
     }
@@ -15139,6 +15139,7 @@
     "ia-07470918-1-emory-edu",
     "ia-sevenecumenicalc00perc",
     "ia-catholicencyclop0011vari-p3b3",
+    "london-chesterton-pg-62048-r2.609001eb7f5c",
     "john-3-douay-rheims-ebible-dra-john-3.2deaa99364b6",
     "prophecy-of-abdias-douay-rheims-ebible-dra-abdias.340bef615ef4",
     "john-2-douay-rheims-ebible-dra-john-2.0e375976830b",
@@ -15163,133 +15164,132 @@
     "philippians-douay-rheims-ebible-dra-philippians.a482b32e848d",
     "canticle-of-canticles-douay-rheims-ebible-dra-canticle.0413ffa56ecf",
     "thessalonians-1-douay-rheims-ebible-dra-thessalonians-1.6c20bd2cc5a9",
+    "divorce-versus-democracy-pg-62467-r2.16a50521af57",
     "timothy-1-douay-rheims-ebible-dra-timothy-1.172e410135ca",
     "prophecy-of-micheas-douay-rheims-ebible-dra-micheas.484f2605ae38",
-    "london-chesterton-pg-62048.3a59e040586f",
     "sword-of-wood-pga-0900731.5f054a46feb9",
     "lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.744c4372c7ff",
     "galatians-douay-rheims-ebible-dra-galatians.21a0cd739d20",
     "ephesians-douay-rheims-ebible-dra-ephesians.5de60d341562",
     "prophecy-of-amos-douay-rheims-ebible-dra-amos.5d918240ef99",
     "greybeards-at-play-pg-14706.1879b4d92d49",
+    "wine-water-song-pg-35115-r2.9ddb94c393b7",
     "prophecy-of-baruch-douay-rheims-ebible-dra-baruch.dedc814de207",
     "ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.d849d9234e0a",
     "prophecy-of-osee-douay-rheims-ebible-dra-osee.7f86dd576061",
-    "divorce-versus-democracy-pg-62467.6cc8160d19c4",
     "prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias.ff6f6f1c76ba",
     "book-of-tobias-douay-rheims-ebible-dra-tobias.bf9186f5786d",
     "first-book-of-esdras-douay-rheims-ebible-dra-esdras-1.31502f00d3ea",
     "corinthians-2-douay-rheims-ebible-dra-corinthians-2.f954988ed3fe",
-    "wine-water-song-pg-35115.e37f416aee46",
     "dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.3628c4109ee4",
     "hebrews-douay-rheims-ebible-dra-hebrews.390409758f30",
     "book-of-esther-douay-rheims-ebible-dra-esther.7019bf9d5432",
     "queen-of-seven-swords-fp-20200364.d90462c6613f",
     "book-of-judith-douay-rheims-ebible-dra-judith.b93b5c12a28e",
     "lord-kitchener-pg-25795.e824a43fbea3",
+    "barbarism-of-berlin-pg-11560-r2.9e4997225810",
     "romans-douay-rheims-ebible-dra-romans.c3bf8e04e02f",
     "corinthians-1-douay-rheims-ebible-dra-corinthians-1.f2e4ed8976b4",
     "book-of-wisdom-douay-rheims-ebible-dra-wisdom.5d42d9dcf1b1",
     "tennyson-bookman-pg-61764.12db7e4bc793",
     "second-book-of-esdras-douay-rheims-ebible-dra-nehemias.7c6000239c22",
     "apocalypse-douay-rheims-ebible-dra-apocalypse.932b6a373f42",
+    "ballad-st-barbara-pg-32167-r2.3fdbb169dcb7",
     "thackeray-bookman-pg-62086.c0d9f802e137",
     "leo-tolstoy-bookman-pg-62045.eb62e8410652",
     "thomas-carlyle-bookman-pg-71159.633046600e8b",
-    "barbarism-of-berlin-pg-11560.9931401efb4d",
     "charles-dickens-bookman-pg-61760.a07950341d52",
     "prophecy-of-daniel-douay-rheims-ebible-dra-daniel.4e1bb09c998d",
     "gospel-of-mark-douay-rheims-ebible-dra-mark.08002bc6b1c0",
-    "ballad-st-barbara-pg-32167.f106b9b5e4c4",
     "magic-fantastic-comedy-pg-19094.b1367212b779",
+    "appetite-of-tyranny-pg-11605-r2.fa060b7d3780",
     "second-book-of-machabees-douay-rheims-ebible-dra-machabees-2.bc106f5a2822",
     "book-of-proverbs-douay-rheims-ebible-dra-proverbs.4a7e9fd647d2",
     "dream-gerontius-pg-48927-r2.d2232ece112a",
+    "wild-knight-pg-12037-r2.f8a4cc28e3c6",
     "book-of-judges-douay-rheims-ebible-dra-judges.bf93a9a93ded",
     "book-of-josue-douay-rheims-ebible-dra-josue.4e78e85f6145",
-    "appetite-of-tyranny-pg-11605.892c342b4a99",
+    "g-f-watts-pg-64074-r2.dc37cafc2d0f",
     "gospel-of-john-douay-rheims-ebible-dra-john.c8c273f8242d",
     "poems-1915-pg-31184.4504dc26fe5e",
     "second-book-of-kings-douay-rheims-ebible-dra-kings-2.4af6c41841af",
     "book-of-job-douay-rheims-ebible-dra-job.dc35a4e39f33",
     "catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.1be70d73bb32",
-    "wild-knight-pg-12037.0cc9896b57f6",
     "book-of-leviticus-douay-rheims-ebible-dra-leviticus.ac767e616e57",
     "first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.6eb5c97e878b",
     "catholic-encyclopedia-advent-ia-cathencyc-1907-advent.2d86ed3cca8e",
-    "g-f-watts-pg-64074.64215edd3a4b",
+    "superstition-divorce-pg-62680-r2.ac4a484920a1",
     "fourth-book-of-kings-douay-rheims-ebible-dra-kings-4.d8e7a0db1547",
     "first-book-of-machabees-douay-rheims-ebible-dra-machabees-1.d4d16700f70b",
     "third-book-of-kings-douay-rheims-ebible-dra-kings-3.6320ad3f620a",
+    "twelve-types-pg-12491-r2.b3e39dda5187",
     "gospel-of-matthew-douay-rheims-ebible-dra-matthew.737c676439d6",
     "acts-douay-rheims-ebible-dra-acts.1dcf51eb2ee7",
     "first-book-of-kings-douay-rheims-ebible-dra-kings-1.26b137631d76",
     "trees-of-pride-pg-1721.8ec5c861f634",
-    "superstition-divorce-pg-62680.4e435592df69",
     "gospel-of-luke-douay-rheims-ebible-dra-luke.51d610ef87d6",
     "do-we-agree-ia-doweagree0000gkch.784d0d5fdd93",
     "prudentius-eulalia-ia-thackeray-1890-eulalia.bdec2933f280",
     "book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy.54ba2c79fccd",
     "second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2.8a1688c3f979",
-    "twelve-types-pg-12491.5ab39f568cfc",
     "superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.37ea8ec67618",
     "the-defendant-pg-12245.998eed8c9464",
+    "crimes-of-england-pg-11554-r2.970371f1e382",
     "william-blake-pg-67639.83a137f7fe5c",
     "book-of-numbers-douay-rheims-ebible-dra-numbers.38725c1e5550",
     "book-of-exodus-douay-rheims-ebible-dra-exodus.1455af6881ae",
     "chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.8ab871924773",
-    "crimes-of-england-pg-11554.73871d70f947",
+    "utopia-usurers-pg-2134-r2.d741976458bd",
     "ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus.b2729ca1040a",
-    "utopia-usurers-pg-2134.d7350d53a5e6",
     "butler-eulalia-merida-ia-butler-1842-eulalia.b43653bb23c3",
     "haas-rights-and-wrongs-in-industry-ia-rightswrongsinin00haas-ocr2.e0143a3cc345",
     "book-of-genesis-douay-rheims-ebible-dra-genesis.920504d776d5",
     "simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.6d6fe36a8498",
+    "irish-impressions-pg-61758-r2.de8a1bdba2b4",
     "robert-louis-stevenson-1927-pga-0900631.f8b21a4e9733",
     "prophecy-of-isaias-douay-rheims-ebible-dra-isaias.5f4e0f0c46a4",
     "prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel.7b7fc6b2a7c1",
+    "victorian-age-literature-pg-18639-r2.b63ae0ec5437",
     "servile-state-pg-64882.999ee749e2ec",
     "varied-types-pg-14203.87f563488e2b",
     "hopkins-poems-pg-22403.bb46f14577e1",
-    "irish-impressions-pg-61758.cc7d3c8f5602",
     "william-cobbett-pga-0900441.0f4389a6ba8b",
     "ballad-white-horse-pg-1719-r2.b9de4113bd7b",
     "chesterton-calendar-pg-45811.8098514a83d0",
-    "victorian-age-literature-pg-18639.d3436b7fbb51",
     "prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias.a4ecd6d22a09",
     "club-queer-trades-pg-1696.34afb56b3ca5",
+    "eugenics-other-evils-pg-25308-r2.4fb9c3ab20e1",
     "catholic-church-conversion-pg-76305-r2.d46945927012",
     "trial-of-john-jasper-pg-70690-r2.a99209d39a5f",
-    "eugenics-other-evils-pg-25308.2f2774fdc4b1",
+    "miscellany-of-men-pg-2015-r2.2e9e63731e86",
+    "uses-of-diversity-pg-60057-r2.e678d5111414",
     "alarms-discursions-pg-9656.8484ad0b5f1a",
     "george-bernard-shaw-pg-19535.f6d460349e65",
     "paradoxes-catholicism-pg-16309-r2.90a32626596a",
-    "miscellany-of-men-pg-2015.07898a8c425a",
-    "uses-of-diversity-pg-60057.26cc166c39fd",
+    "tremendous-trifles-pg-8092-r2.23a50eafaddf",
+    "manalive-pg-1718-r2.7ec16e621716",
+    "napoleon-notting-hill-pg-20058-r2.da98de583ea0",
     "catholic-church-history-pg-78085-r2.7909f9932153",
     "book-of-psalms-douay-rheims-ebible-dra-psalms-r2.9ec5f1ae8454",
     "jesuit-martyrs-of-canada-fp-20240310.49c2a6291b6d",
-    "tremendous-trifles-pg-8092.bc63b879c12c",
     "abandonment-pg-52057-r2.ee1c055b3d6d",
-    "manalive-pg-1718.88098dca8364",
     "dark-night-of-the-soul-ia-darknightofsoul00sain.c3d972ae394e",
     "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.c46db49781d1",
     "consolation-philosophy-pg-14328-r2.7cc3d3594bed",
+    "robert-browning-pg-13342-r2.2f210c8a6811",
     "orthodoxy-pg-130-r2.0806fe738742",
-    "napoleon-notting-hill-pg-20058.a82cc91301aa",
     "friendship-of-christ-ia-friendshipofchri00bens-nb.ef11220aaf4f",
     "man-who-knew-too-much-pg-1720.43e7274b93e0",
     "all-things-considered-pg-11505.286359dc9229",
     "meyer-ancient-irish-poetry-ia-selectancientiri00meye.764994f68467",
     "short-history-england-pg-20897.86a7e0a69840",
     "tales-long-bow-pg-69185.9b9948a03a5f",
-    "robert-browning-pg-13342.c6ef3d6f7698",
     "poet-and-lunatics-pga-0900711.ba4471c8ca90",
     "pga-0900731",
+    "charles-dickens-critical-study-pg-68682-r2.0dbdbc3aeede",
     "footsteps-at-the-lock-fp-20090501.6bc443adc6c0",
     "moore-prayer-ia-prayer00moor-ocr2.f794786e67c6",
     "generally-speaking-ia-generallyspeakin00ches-r2-ocr2.2d439ed68f4a",
-    "charles-dickens-critical-study-pg-68682.1704e4752a2d",
     "true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.6fde6172e18b",
     "mirror-of-perfection-ia-themirrorofperfection-nb.42b37d8b28cc",
     "four-faultless-felons-pga-0300781.b93aff102a87",
@@ -15300,9 +15300,9 @@
     "return-don-quixote-pga-0900401.401fe5812379",
     "aquinas-prayer-contemplative-pg-22295-r2.53dae294c009",
     "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.46ae07c68be3",
+    "dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d",
     "innocence-father-brown-pg-204-r2.7e5b937b3bcb",
     "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.fe37921d84ec",
-    "dickens-appreciations-criticisms-pg-22362.27cf31d432c9",
     "samuel-johnson-meynell-ia-samueljohnson00chesuoft.08ccaa6db19f",
     "outline-of-sanity-ia-outlineofsanity0000ches.cc6d4a18828f",
     "heretics-pg-470-r2.9df16dd49b33",
@@ -15341,9 +15341,9 @@
     "way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2.2bc74a082e72",
     "anselm-proslogium-monologium-cur-deus-homo-ia-stanselmeproslog00anseuoft.f033f0e270f7",
     "lord-world-pg-14021-r2.589c34346dea",
+    "legends-of-the-madonna-pg-12047-r2.a7599c97957e",
     "von-hugel-essays-addresses-fp-20241220.6dff284ba872",
     "callista-pg-30664-r2.5d2469b890cf",
-    "legends-of-the-madonna-pg-12047.f7be3fa2ca8a",
     "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.5f192488bba3",
     "everlasting-man-pg-65688-r2.717f835e262b",
     "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.c0fc00725d39",
@@ -15416,7 +15416,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1660514018
+   "bytes": 1660037274
   },
   "batch-2": {
    "items": [

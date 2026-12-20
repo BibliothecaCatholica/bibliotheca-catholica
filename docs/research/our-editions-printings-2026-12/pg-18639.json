@@ -1,0 +1,29 @@
+{
+ "edition": "pg-18639",
+ "title": "The Victorian Age in Literature",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9861,
+ "sourceWords": 42819,
+ "scans": [
+  {
+   "identifier": "victorianageinli00chesiala",
+   "url": "https://archive.org/details/victorianageinli00chesiala",
+   "ocrSha256": "e79ec20e10683b636ea2bdde1c554ac782a642ff811e2e4a28f9d0985dcf3f4d",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "tf \nifi \nHOME   UNIVERSITY    LIBRARY \nOF  MODERN    KNOWLEDGE \nTHE   VICTORIAN   AGE   IN \nLITERATURE \nBY   G.    K.    CHESTERTON \nLONDON \nWILLIAMS   &   NORGATE \nHENRY    HOLT  &   Co.,  NEW  YORK \nCANADA  :   WM.  BRIGGS,  TORONTO \nINDIA  :  R.  &  T.  WASHBOURNE  LTD. \n1914 \nHOME \nUNIVERSITY \nLIBRARY \nor \nMODERN  KNOWLEDGE \nEditors : \nHERBERT  FISHER,  M.A.,  F.B.A.,  LL.D. \nPROF.   GILBERT   MURRAY,  D.LiTT., \nLL.D.,  F.B.A. \nPROF.  J.  ARTHUR   THOMSON,  M.A.. \nLL.D. \nPROF.  WILLIAM  T.  BREWSTER,  M.A. \n(Columbia  University,  U.S.A.) \nNEW   YORK \nHENRY   HOLT  AND   COMPANY \nf \nr \n1  == \ni' \n' \n1  tt±L                                 r \nVICTORIAN  AGE \nIN  LITERATURE \nBY \nG.  K.  CHESTERTON \ni*                                                                   .H  \nLONDON \nWILLIAMS   AND    NORGATE \nAmony  the  volumes  of  kindred  interest  already  published \nin  the  Library  are  the  following : \n43.     English    Literature:    Medieval.     By  Prof.   W.   I'. \nKer. \n2.     Shakespeare.     By  John  Masefield. \n27.     English  Literature  :  Modern.     By  G.  H,  Mair. \nfit.     Dr.  Johnson  and  his  Circle.     By  John  Bailey. \n77.     Shelley,    Godwin,    and    their    Circle.      By  H.    Is \nBrailsford. \nFirst  Printed,  February  1913 \nRevised  and  Printed,  February  1914 \nCONTENTS \nCHAP.  PAGE \nINTRODUCTION      ......  7 \nI      THE  VICTORIAN   COMPROMISE  AND  ITS  ENEMIES  12 \nII      THE    GREAT    VICTORIAN    NOVELISTS            .            .  90 \nIII      THE    GREAT    VICTORIAN    POETS         .  .  .156 \nIV      THE    BREAK-UP    OF    THE    COMPROMISE      .             .  204 \nBIBLIOGRAPHY 253 \nINDEX                                    .....  255 \nTHE  Editors  wish  to  explain  that  this \nbook  is  not  put  ",
+ "editionEvidence": {
+  "printing": "London: Williams & Norgate, 1914. Home University Library; first printed February 1913, revised and printed February 1914.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

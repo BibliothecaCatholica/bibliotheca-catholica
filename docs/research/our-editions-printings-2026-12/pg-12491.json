@@ -1,0 +1,29 @@
+{
+ "edition": "pg-12491",
+ "title": "Twelve Types",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9849,
+ "sourceWords": 26414,
+ "scans": [
+  {
+   "identifier": "twelvetypes00chesuoft",
+   "url": "https://archive.org/details/twelvetypes00chesuoft",
+   "ocrSha256": "edd2c730548846c2deea44bb7c3dd3b8803ac728f61e1c07bf6563dfa7dd3d98",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "JOHN M. KELLY LIBRARY \nDONATED BY \nPETER W. MOORE \n1988 \nwe beet \nor \nAddn \n- —— \nSTAR & GARTER HOME FOR DISABLED \nSAILORS & SOLDIERS, \n1A) GS = NS ao a \ni‘ \n’ rh t on \nOn eo \n\\ \nSor \n& \nTwelve Types \nBy G. K. CHESTERTON \nLONDON \nARTHUR L. HUMPHREYS \n1902 \n/-. \nNOTE \nTHESE papers, with certain alterations \nand additions, are reprinted with the \nkind permission of the Editors of The \nDaily News and The Speaker. \nG. K. C. \nKENSINGTON. \nCONTENTS \nCHARLOTTE BRONTE . ; ‘ \nWitiram Morris AND HIS SCHOOL \nTue Optimism oF Byron . \nPorE AND THE ART OF SATIRE . \nFRANCIS ‘ P ; \nRosTAND. : P ‘ : \nCuHartes II. ; \nSTEVENSON . ; : \nTHomas CARLYLE . ‘ : \nToLstrory AND THE CULT OF SIMPLICITY \nSAVONAROLA . . : ‘ . \nTue Positrion oF Sik WALTER ScotTr \nPAGE \n107 \n120 \n139 \n167 \n179 \nL'BR aratf \na i. \n9, DEVONSHIRE STREET- \n_— \nCHARLOTTE BRONTE \nOBJECTION is often raised against realistic \nbiography because it reveals so much that \nis important and even sacred about a man’s \nlife. The real objection to it will rather \nbe found in the fact that it reveals about \na man the precise points which are unim- \nportant. It reveals and asserts and insists \non exactly those things in a man’s life of \nwhich the man himself is wholly uncon- \nscious; his exact class in society, the cir- \ncumstances of his ancestry, the place of \nhis present location. These are things \nwhich do not, properly speaking, ever \nA 1 \nCHARLOTTE BRONTE \narise before the human vision. ‘They do \nnot occur to a man’s mind; it may be \nsaid, with almost equal truth, that they \ndo not occur in a man’s life. A man no \nmore thinks about himself as the inhabitant \nof the third house in a row of Brixton \nvillas than he thinks about himself as a \nstrange animal with two legs. What a \nman’s name was, what his income was, \nwhom he married, wh",
+ "editionEvidence": {
+  "printing": "London: Arthur L. Humphreys, 1902.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

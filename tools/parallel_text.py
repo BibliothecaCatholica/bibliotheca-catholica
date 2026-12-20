@@ -24,6 +24,14 @@ Two kinds of pairing:
            and in the English, so the Nth Latin unit of a book is the Nth English unit. Verse units are one group each (James's
            verse runs longer than the Latin, so no length rule applies to them); prose units are cut into paragraph groups by the same length rule when every group fits, otherwise they stay whole.
 
+  dialogue Cur Deus Homo: the Latin is our own transcription of a dated printing (a Bibliotheca Catholica edition). Its pinned
+           original is the transcription as the home machine pushed it, and its record carries the forms checked on the page
+           images; the build fails unless the text passes the Latin read gate (tools/latin_gate.py). The Latin is cut into
+           one block per speaker's turn and aligned book by book to the English paragraphs by length. A group is shown only
+           when its lengths fit and the speaker named at the head of each side is the same; the rest go to "review".
+
+  python3 tools/parallel_text.py --pin-own ID FINAL.txt VERIFIED-FORMS.txt   # pin a new transcription into its record
+
 `--check` (part of `npm run build`) fails if a checksum differs, the Latin TXT or the alignment is not exactly what the
 pinned original and the English TXT yield, a block is in no group or two groups, or a shown group breaks its rule.
 
@@ -522,6 +530,11 @@ EDITIONS = {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
     },
+    'ia-stanselmeproslog00anseuoft': {
+        'kind': 'dialogue', 'work': 'anselm-proslogium-monologium-cur-deus-homo',
+        'source': 'sources/bc-anselm-cur-deus-homo-la.txt.gz',
+        'la_label': 'Bibliotheca Catholica edition, transcribed from the Fritzsche printing, Zurich, 1886',
+    },
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
         'la_label': 'Du Bois and Pusey, Oxford, 1838',
@@ -653,8 +666,10 @@ def cost(le, ll):
     return d * d / 2
 
 
-def align(E, L):
-    """Monotone alignment of two lists of lengths; returns [(english indexes, latin indexes)]."""
+def align(E, L, extra=None):
+    """Monotone alignment of two lists of lengths; returns [(english indexes, latin indexes)].
+
+    extra(i, ni, j, nj), when given, adds a cost to the group of English i..ni-1 and Latin j..nj-1."""
     n, m, INF = len(E), len(L), 1e18
     pe, pl = [0], [0]
     for x in E:
@@ -673,6 +688,8 @@ def align(E, L):
                 if ni > n or nj > m:
                     continue
                 c = D[i][j] + cost(pe[ni] - pe[i], pl[nj] - pl[j]) + pen
+                if extra and a and b:
+                    c += extra(i, ni, j, nj)
                 if c < D[ni][nj]:
                     D[ni][nj], B[ni][nj] = c, (i, j)
     out, i, j = [], n, m
@@ -985,7 +1002,176 @@ def build_units(eid, cfg, en_raw):
     return txt, rec, groups, review, None, left
 
 
-BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units}
+# ---------------------------------------------------------------- dialogue pairing (Cur Deus Homo, our own Latin)
+
+DIALOGUE_RATIO = (0.6, 1.15)  # Latin/English length of a shown group (the two books run at 0.83 and 0.86 overall)
+SPEAKER_CLASH = 8             # alignment cost of a group whose sides open with different speakers
+SHORT_TURN = 90               # below this on both sides a turn is too short for the length rule; the speaker decides
+LEAF = re.compile(r'=== leaf \d+ ===')
+LA_TURN = re.compile(r'(?<=[.?!:]) (?=(?:Ans|Bos|Boso|Anselmus)\. )')
+LA_SPEAKER = re.compile(r'(Ans|Anselmus|Bos|Boso)\. ')
+EN_SPEAKER = re.compile(r'\W?(Anselm|Boso)[.,] ')
+NUMERAL = re.compile(r'[IVXL]+\.')
+
+
+def own_latin(rec, src):
+    """The pinned transcription must pass the Latin read gate with the forms its record says were checked on the page."""
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import latin_gate
+    got = latin_gate.score(LEAF.sub(' ', src.decode('utf-8')), rec['verifiedForms'])
+    gate = {k: got[k] for k in ('words', 'unread', 'readRate', 'gate', 'lists', 'verifiedForms', 'method')}
+    if got['readRate'] < got['gate']:
+        raise SystemExit('%s: Latin read rate %.4f is below the gate' % (rec['id'], got['readRate']))
+    if rec.get('readGate') != gate:
+        raise SystemExit('%s: the recorded read gate is not what the pinned text yields (run --pin-own)' % rec['id'])
+
+
+def parse_cur_deus_homo(raw_text):
+    """(preface, chapter titles of each book, [[(numeral, [turns])]]) from the transcription; leaf marks counted."""
+    lines = [l.strip() for l in LEAF.sub('\n', raw_text).split('\n') if l.strip()]
+    if lines[:2] != ['PRAEFATIO ANSELMI', 'IN LIBRUM CUR DEUS HOMO.']:
+        raise SystemExit('Cur Deus Homo: the Latin does not open with the preface heading')
+    preface, caps, books, cur = [], [], [], None
+    i = 2
+    while i < len(lines):
+        l = lines[i]
+        if l == 'ANSELMI' and re.fullmatch(r'LIBER (PRIMUS|SECUNDUS)', lines[i + 1]) and lines[i + 2] == 'CUR DEUS HOMO.':
+            cur = []
+            books.append(cur)
+            i += 3
+            continue
+        if cur is None and re.fullmatch(r'CAPITULA (PRIMI|SECUNDI) LIBRI\.', l):
+            caps.append([])
+        elif cur is None and caps:
+            m = re.match(r'(\d+)\. (.+)', l)
+            if not m or int(m.group(1)) != len(caps[-1]) + 1:
+                raise SystemExit('Cur Deus Homo: the list of chapter titles is out of order at %r' % l[:40])
+            caps[-1].append(m.group(2))
+        elif cur is None:
+            preface.append(l)
+        elif NUMERAL.fullmatch(l):
+            cur.append((l, []))
+        else:
+            cur[-1][1].append(l)
+        i += 1
+    out = [[(num, [t.strip() for t in LA_TURN.split(re.sub(r'\s+', ' ', ' '.join(ls))) if t.strip()]) for num, ls in b]
+           for b in books]
+    return re.sub(r'\s+', ' ', ' '.join(preface)), caps, out, len(LEAF.findall(raw_text))
+
+
+def build_dialogue(eid, cfg, en_raw):
+    src = gzip.decompress((PAR / cfg['source']).read_bytes())
+    rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
+    if rec['sha256'] != sha(src):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    own_latin(rec, src)
+    preface, caps, books, leaves = parse_cur_deus_homo(src.decode('utf-8'))
+    if [len(b) for b in books] != [25, 22] or [len(c) for c in caps] != [25, 22]:
+        raise SystemExit('Cur Deus Homo: chapters differ from 25 and 22 (%s)' % [len(b) for b in books])
+    for b in books:
+        for num, turns in b:
+            if not turns:
+                raise SystemExit('Cur Deus Homo: chapter %s has no text' % num)
+    eb = blocks(en_raw.decode('utf-8-sig'))
+    b1 = max(i for i, b in enumerate(eb) if b == 'BOOK FIRST.')
+    b2 = max(i for i, b in enumerate(eb) if b == 'BOOK SECOND.')
+    end = next(i for i, b in enumerate(eb) if b.startswith('*** END OF THE TRANSCRIPTION'))
+    if eb[b1 - 2] != 'PREFACE.' or not b1 < b2 < end:
+        raise SystemExit('Cur Deus Homo: the English books are not where they were')
+    title = 'ANSELMI CANTUARIENSIS ARCHIEPISCOPI LIBRI DUO CUR DEUS HOMO'
+    note = ('Latin original of Cur Deus Homo. A Bibliotheca Catholica edition, transcribed from the printing edited by '
+            'O. Fridolin Fritzsche (Zurich: Friedrich Schulthess, second edition, 1886), from the scan at %s. The text was read '
+            'from the page images by character recognition and checked against them; the record of that work is '
+            'data/parallel/sources/%s.json. Left out of this reading text: the title pages, the '
+            "editor's notes on the readings of the manuscripts, and the page headings. The printing sets each chapter as one "
+            'paragraph; here each speaker begins a new paragraph, so that the Latin can stand beside the English. The '
+            'printing gives the titles of the chapters in two lists after the preface, and they stand there in this text. '
+            'No words were changed. Public domain.' % (rec['source'], rec['id']))
+    lines = [title, '', note, '', '*** START OF THE HOSTED TEXT: CUR DEUS HOMO ***', '', title, '',
+             'PRAEFATIO ANSELMI IN LIBRUM CUR DEUS HOMO', '', preface, '']
+    for k, c in enumerate(caps):
+        lines += ['CAPITULA %s LIBRI' % ('PRIMI', 'SECUNDI')[k], '']
+        for n, t in enumerate(c):
+            lines += ['%d. %s' % (n + 1, t), '']
+    for k, b in enumerate(books):
+        lines += ['LIBER %s' % ('PRIMUS', 'SECUNDUS')[k], '']
+        for num, turns in b:
+            lines += [num, '']
+            for t in turns:
+                lines += [t, '']
+    lines += ['*** END OF THE HOSTED TEXT: CUR DEUS HOMO ***', '']
+    txt = '\n'.join(lines)
+    lb = blocks(txt)
+    elen = lambda x: len(re.sub(r'\s+', ' ', eb[x]))
+    who = lambda m: m.group(1)[0] if m else None
+    groups, review = [], []
+
+    en_who = lambda x: who(EN_SPEAKER.match(eb[x]))
+    la_who = lambda y: who(LA_SPEAKER.match(lb[y]))
+
+    def judge(g):
+        ratio = round(sum(len(lb[y]) for y in g[1]) / sum(elen(x) for x in g[0]), 3)
+        # the speakers named in the group must be the same on both sides, in the same order (a paragraph that carries
+        # no name continues the speech before it)
+        se, sl = [en_who(x) for x in g[0]], [la_who(y) for y in g[1]]
+        same = se[0] == sl[0] and [w for w in se if w] == [w for w in sl if w]
+        short = max(sum(elen(x) for x in g[0]), sum(len(lb[y]) for y in g[1])) < SHORT_TURN
+        if same and (DIALOGUE_RATIO[0] <= ratio <= DIALOGUE_RATIO[1] or (short and se[0])):
+            groups.append(g)
+        else:
+            review.append(g + [ratio])
+
+    judge([[b1 - 1], [lb.index('PRAEFATIO ANSELMI IN LIBRUM CUR DEUS HOMO') + 1]])
+    cursor = lb.index('LIBER PRIMUS')
+    titles, heads = 0, {}
+    for k, (a, z) in enumerate(((b1, b2), (b2, end))):
+        # a chapter's printed title (a short block with no speaker at its head) has no Latin beside it: the Latin printing
+        # lists its titles apart, and they are not in the reading text
+        E = [i for i in range(a + 1, z) if EN_SPEAKER.match(eb[i]) or elen(i) >= 300]
+        titles += z - a - 1 - len(E)
+        L = []
+        cursor += 1  # LIBER
+        for n, (num, turns) in enumerate(books[k]):
+            cursor += 1  # the numeral
+            # shown above the chapter's first Latin paragraph: its numeral and its title from the printing's list
+            heads[str(cursor)] = '%s %s' % (num, caps[k][n])
+            for t in turns:
+                if lb[cursor] != t:
+                    raise SystemExit('Cur Deus Homo: Latin block mismatch')
+                L.append(cursor)
+                cursor += 1
+        # a group whose two sides open with different speakers is not a match, whatever its lengths
+        clash = lambda i, ni, j, nj: 0 if en_who(E[i]) == la_who(L[j]) else SPEAKER_CLASH
+        for ea, la in align([elen(i) for i in E], [len(lb[y]) for y in L], clash):
+            g = [[E[x] for x in ea], [L[y] for y in la]]
+            if g[0] and g[1]:
+                judge(g)
+            else:
+                review.append(g + [None])
+    left = {'leafMarks': leaves, 'englishTitleBlocksUnpaired': titles, 'chapters': sum(len(b) for b in books),
+            'turns': sum(len(t) for b in books for _, t in b), 'groupsShown': len(groups), 'groupsForReview': len(review),
+            'readGate': rec['readGate']['readRate'], 'heads': heads}
+    return txt, rec, groups, review, None, left
+
+
+def pin_own(rid, final, verified):
+    """Pin a transcription pushed by the home machine: deterministic gzip, checksum, checked forms and read gate in the record."""
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import latin_gate
+    data = Path(final).read_bytes()
+    rp = PAR / 'sources' / (rid + '.json')
+    rec = json.loads(rp.read_text())
+    forms = sorted(set(Path(verified).read_text(encoding='utf-8').split()))
+    got = latin_gate.score(LEAF.sub(' ', data.decode('utf-8')), forms)
+    (PAR / 'sources' / (rid + '.txt.gz')).write_bytes(gzip.compress(data, 9, mtime=0))
+    rec.update(sha256=sha(data), bytes=len(data), verifiedForms=forms,
+               readGate={k: got[k] for k in ('words', 'unread', 'readRate', 'gate', 'lists', 'verifiedForms', 'method')},
+               unreadForms=got['unreadForms'])
+    rp.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n')
+    print('%s: %d words, read rate %.4f (gate %.3f), %d forms still unread' % (rid, got['words'], got['readRate'], got['gate'], len(got['unreadForms'])))
+
+
+BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue}
 
 
 def check_groups(eid, en_raw, txt, groups, review):
@@ -1048,4 +1234,7 @@ def run(check):
 
 
 if __name__ == '__main__':
-    run('--check' in sys.argv)
+    if '--pin-own' in sys.argv:
+        pin_own(*sys.argv[sys.argv.index('--pin-own') + 1:][:3])
+    else:
+        run('--check' in sys.argv)

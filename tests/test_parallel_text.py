@@ -27,7 +27,7 @@ class Common(unittest.TestCase):
             self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
     def test_pinned_originals_match_records(self):
-        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz',
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz', 'bc-anselm-cur-deus-homo-la.txt.gz',
                     *['ebible-latVUC-%s.usfm.gz' % c for c in ('09-RUT', '41-TOB', '42-JDT', '19-JOB', '21-PRO', '22-ECC', '23-SNG')]):
             rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
             raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
@@ -332,3 +332,68 @@ class DouayBooks(unittest.TestCase):
         _, _, _, _, la = load('ebible-dra-job')
         v1 = next(b for b in la if b.startswith('1 Vir erat'))
         self.assertEqual(v1, '1 Vir erat in terra Hus, nomine Job: et erat vir ille simplex, et rectus, ac timens Deum, et recedens a malo.')
+
+
+class CurDeusHomo(unittest.TestCase):
+    """Our own Latin transcription beside the English: the read gate, the record, and the speakers of each shown pair."""
+    def setUp(self):
+        self.align, _, _, self.en, self.la = load('ia-stanselmeproslog00anseuoft')
+        self.rec = json.loads((ROOT / 'data/parallel/sources/bc-anselm-cur-deus-homo-la.json').read_text())
+        self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-anselm-cur-deus-homo-la.txt.gz').read_bytes()).decode('utf-8')
+
+    def test_the_transcription_passes_the_latin_read_gate_with_its_checked_forms(self):
+        import latin_gate
+        got = latin_gate.score(pt.LEAF.sub(' ', self.src), self.rec['verifiedForms'])
+        self.assertGreaterEqual(got['readRate'], 0.995)
+        self.assertEqual(got['readRate'], self.rec['readGate']['readRate'])
+        self.assertEqual(got['gate'], 0.995)
+        self.assertEqual(self.rec['unreadForms'], got['unreadForms'])
+        folded = {latin_gate.fold(w) for w in latin_gate.WORD.findall(self.src)}
+        for form in self.rec['verifiedForms']:  # a checked form that is not in the text was not checked on this text
+            self.assertIn(latin_gate.fold(form), folded, form)
+
+    def test_the_record_names_the_printing_and_the_scan_agreement_passes(self):
+        self.assertEqual(self.rec['kind'], 'bibliotheca-catholica-transcription')
+        self.assertIn('1886', self.rec['title'])
+        self.assertTrue(self.rec['source'].startswith('https://archive.org/details/'))
+        self.assertIn('No hosted model supplied any word', self.rec['transcription']['rule'])
+        self.assertGreaterEqual(self.rec['scanAgreement']['share'], self.rec['scanAgreement']['gate'])
+        self.assertEqual(self.rec['scanAgreement']['gate'], 0.95)
+        self.assertIn('Bibliotheca Catholica edition', self.align['latin']['label'])
+
+    def test_two_books_with_every_chapter_and_no_leaf_marks(self):
+        a = self.la.index('*** START OF THE HOSTED TEXT: CUR DEUS HOMO ***')
+        b = self.la.index('*** END OF THE HOSTED TEXT: CUR DEUS HOMO ***')
+        body = self.la[a + 1:b]
+        self.assertEqual([x for x in body if x.startswith('LIBER ')], ['LIBER PRIMUS', 'LIBER SECUNDUS'])
+        self.assertEqual(len([x for x in body if pt.NUMERAL.fullmatch(x)]), 47)
+        heads = self.align['heads']
+        self.assertEqual(len(heads), 47)
+        self.assertEqual(heads[min(heads, key=int)], 'I. Quaestio, de qua totum opus pendet.')
+        listed = [b.split('. ', 1)[1] for b in body if re.match(r'\d+\. ', b)]
+        for k, h in heads.items():  # each heading is a title from the printing's own list, above its chapter's first paragraph
+            self.assertIn(h.split('. ', 1)[1], listed)
+            self.assertRegex(self.la[int(k) - 1], r'^[IVXL]+\.$')
+        self.assertNotIn('=== leaf', '\n'.join(self.la))
+        # every word of the pinned transcription is in the reading text, in order (only headings were reset)
+        words = lambda t: re.findall(r'[^\W\d_]+', t)
+        self.assertEqual(words(pt.LEAF.sub(' ', self.src).replace('PRAEFATIO ANSELMI\nIN LIBRUM', 'PRAEFATIO ANSELMI IN LIBRUM')
+                               .replace('LIBRI.\n', 'LIBRI\n')
+                               .replace('ANSELMI\nLIBER PRIMUS\nCUR DEUS HOMO.', 'LIBER PRIMUS')
+                               .replace('ANSELMI\nLIBER SECUNDUS\nCUR DEUS HOMO.', 'LIBER SECUNDUS')),
+                         words('\n'.join(body[1:])))
+
+    def test_shown_pairs_have_the_same_speaker_and_fit_or_are_short(self):
+        en_who = lambda x: (pt.EN_SPEAKER.match(self.en[x]) or [None, None])[1]
+        la_who = lambda y: (pt.LA_SPEAKER.match(self.la[y]) or [None, None])[1]
+        self.assertGreater(len(self.align['pairs']), 440)
+        self.assertLess(len(self.align.get('review', [])), 30)
+        for e, l in self.align['pairs']:
+            self.assertEqual((en_who(e[0]) or ' ')[0], (la_who(l[0]) or ' ')[0])
+            le, ll = sum(len(self.en[x]) for x in e), sum(len(self.la[y]) for y in l)
+            self.assertTrue(pt.DIALOGUE_RATIO[0] <= ll / le <= pt.DIALOGUE_RATIO[1] + 0.02 or max(le, ll) < pt.SHORT_TURN + 10,
+                            (e, l))
+
+    def test_only_cur_deus_homo_is_paired_in_this_volume(self):
+        first = self.en.index("ANSELM'S CUR DEUS HOMO.")
+        self.assertTrue(all(e[0] > first for e, _ in self.align['pairs']))

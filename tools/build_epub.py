@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from reader_formatting import reading_block, with_structure  # noqa: E402
 import structure_text as ST  # noqa: E402
+import auto_layout as AL  # noqa: E402
 from notices import PG_LINE, SE_NOTICE  # noqa: E402
 
 E = html.escape
@@ -41,6 +42,7 @@ p{margin:0 0 .9em;text-indent:0}
 .reading-chapter{display:none}
 .reading-contents{white-space:pre-line}
 .reading-verse{margin-left:1.5em}.verse-line{display:block}
+.reading-lines{white-space:pre-wrap}
 .notice p,.notice pre{font-size:.85em}.notice pre{white-space:pre-wrap;font-family:serif}
 .colophon{font-size:.85em}
 .cover{text-align:center;margin:0}.cover img{max-width:100%;max-height:100%}
@@ -58,6 +60,33 @@ def xhtml(title, body, lang='en'):
 def to_xml(fragment):
     """reading_block() writes HTML; make the two HTML-only spellings XML-safe (no text changes)."""
     return fragment.replace('&#x27;', '&#39;')
+
+
+def keeps_lines(text, width, verse_book=False):
+    """True when a block's line breaks are the book's own (verse, an address, a list, a title page): most of its lines
+    end although the next line's first word would still have fitted (the short-line test of tools/auto_layout.py).
+    Wrapped prose fills its lines, so it keeps flowing to the reader's screen width; one early break in a long
+    paragraph (a file that starts some sentences on a new line) does not make it verse. In a verse book (a work
+    tools/auto_layout.py excludes as verse, or one where it reflows under a fifth of the blocks) every block of two or
+    more lines keeps them unless all its lines are full and none is indented."""
+    lines = text.split('\n')
+    if len(lines) < 2:
+        return False
+    if verse_book:
+        return any(len(a.rstrip()) < width - AL.MARGIN for a in lines[:-1]) or any(l[:1].isspace() for l in lines[1:])
+    short = sum(len(a.rstrip()) + 1 + len((b.split() or [''])[0]) < width - AL.MARGIN for a, b in zip(lines, lines[1:]))
+    return 2 * short > len(lines) - 1
+
+
+def lines_class(fragment, text, width, verse_book=False):
+    """December 19, 2026: e-readers collapse a paragraph's line breaks, which ran verse together. A block that is not
+    reflowed prose or scan-verified verse and keeps_lines() gets class reading-lines (white-space: pre-wrap), as the
+    site's reader shows it. No character of the text changes."""
+    head, rest = fragment.split('>', 1)
+    if 'reading-prose' in head or 'reading-verse' in head or 'reading-contents' in head or not keeps_lines(text, width, verse_book):
+        return fragment
+    head = head[:-1] + ' reading-lines"' if head.endswith('"') and ' class="' in head else head + ' class="reading-lines"'
+    return head + '>' + rest
 
 
 def norm(s):
@@ -93,6 +122,14 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     assert S['gate']['passed'], 'structure gate did not pass'
     B = ST.txt_blocks(e['text'])
     lo, hi = S['txt']['bodyStart'], S['txt']['bodyEnd']
+    width = AL.wrap_width(raw.decode('utf-8-sig'))  # the file's wrap width; a verse-only file has none, so 70 at least there
+    verse_book = work in AL.EXCLUDE
+    if verse_book: width = max(width, 70)
+    al = ROOT / 'data/auto-layout' / (edition + '.json')
+    if not verse_book and al.exists():
+        st = json.loads(al.read_text()).get('stats', {})
+        verse_book = st.get('multiLineBlocks', 0) >= 20 and st.get('share', 1) < 0.2
+    def block(i): return lines_class(to_xml(reading_block(e, B[i], i)), B[i], width, verse_book)
     tp = json.loads((ROOT / 'data/text-pages.json').read_text())['works'].get(work)
     GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
@@ -108,18 +145,18 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     moved = (S.get('presentation') or {}).get('front', [])  # step 2b: e.g. the proofreader's credit, with the notices
     front = [i for i in range(lo, first_ch) if i not in moved]
     docs.append(('front', 'front.xhtml', w['title'],
-                 xhtml(w['title'], '<section epub:type="frontmatter">' + ''.join(to_xml(reading_block(e, B[i], i)) for i in front) + '</section>'), front))
+                 xhtml(w['title'], '<section epub:type="frontmatter">' + ''.join(block(i) for i in front) + '</section>'), front))
     for n, c in enumerate(S['chapters']):
         ids = c.get('before', []) + list(range(c['start'], c['end'] + 1))  # a division heading or plate printed before it
         title = c['num'] + '. ' + TITLES.get(c['heading'], c['title'])
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
-                + ''.join(to_xml(reading_block(e, B[i], i)) for i in ids) + '</section>')
+                + ''.join(block(i) for i in ids) + '</section>')
         docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
         if c['heading'] in GROUPS: group_of[docs[-1][1]] = GROUPS[c['heading']]
     back = list(range(S['chapters'][-1]['end'] + 1, hi + 1))
     if back:  # what follows the last chapter (Story of a Soul: the epilogue, counsels, letters, prayers, and poems)
         docs.append(('back', 'back.xhtml', 'After the last chapter', xhtml(w['title'], '<section epub:type="backmatter">'
-                     + ''.join(to_xml(reading_block(e, B[i], i)) for i in back) + '</section>'), back))
+                     + ''.join(block(i) for i in back) + '</section>'), back))
     end_notice = (PG_LINE.replace(' target="_blank" rel="noopener"', '') if pg
                   else E(SE_NOTICE) if 'standardebooks.org' in e['source'] else '')
     if end_notice:  # rule 2: the source's own notice once, at the end of the text (Gutenberg: the 1.E.1 sentence verbatim)

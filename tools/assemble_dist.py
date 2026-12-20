@@ -38,6 +38,7 @@ BUILT_ROOT_FILES = (
     'build.json',
     'docs/static-pages.txt',
 )
+SITEMAP_PARTS = 'sitemap-*.xml'  # written by tools/build_static.py only when sitemap.xml becomes an index
 BUILT_DIRS = (
     'drafts',
     'data',
@@ -98,7 +99,7 @@ def route_dirs() -> frozenset[str]:
 def is_public(rel: Path, routes: frozenset[str]) -> bool:
     """True when a repository-relative path belongs on the public site."""
     posix = rel.as_posix()
-    if posix in PUBLIC_ROOT_FILES or posix in PUBLIC_EXTRA_FILES:
+    if posix in PUBLIC_ROOT_FILES or posix in PUBLIC_EXTRA_FILES or (len(rel.parts) == 1 and rel.match(SITEMAP_PARTS)):
         return True
     if any(posix == d or posix.startswith(d + '/') for d in BUILD_ONLY_DIRS):
         return False
@@ -135,6 +136,7 @@ def collect_paths() -> list[Path]:
         rel = Path(rel_str)
         if (ROOT / rel).is_file():
             chosen.add(rel)
+    chosen.update(p.relative_to(ROOT) for p in ROOT.glob(SITEMAP_PARTS))
 
     manifest = ROOT / 'docs/static-pages.txt'
     if manifest.is_file():

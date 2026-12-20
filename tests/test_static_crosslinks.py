@@ -16,7 +16,7 @@ class StaticCrosslinks(unittest.TestCase):
     def test_reading_list_entries_have_titles(self):
         for L in GUIDE['lists']:
             m=main('reading/%s/index.html'%L['id'])
-            items=re.findall(r'<li>(.*?)</li>',m[m.find('<ol>'):m.find('</ol>')])
+            items=re.findall(r'<li>(.*?)</li>',m[m.find('<ol'):m.find('</ol>')])  # seasonal paths: <ol class="season-path">
             self.assertEqual(len(items),len(L['items']),L['id'])
             for li in items:
                 title=re.sub(r'<[^>]+>','',li).split(':')[0].strip()

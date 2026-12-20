@@ -14,7 +14,7 @@ function norm(s){return String(s||'').replace(/[łŁøØđĐðÐþÞæÆœŒßı
 function words(s){return (norm(s).match(/[\p{L}\p{N}]+/gu)||[]).filter(function(w){return w.length>1})}
 /* Mirror of fnv1a(): 32-bit FNV-1a over code points. */
 function fnv(w){var h=0x811c9dc5;for(var i=0;i<w.length;i++){var c=w.codePointAt(i);if(c>0xffff)i++;h^=c;h=Math.imul(h,0x01000193)>>>0}return h>>>0}
-function shardName(w,n){return ('00'+(fnv(w)%n)).slice(-3)}
+function shardName(w,n){var s=String(fnv(w)%n);return s.length<3?('00'+s).slice(-3):s}  /* '%03d': four digits once the build has more than 1,000 shards */
 function unb36(s){var out=[],a=0;s.split(',').forEach(function(x,i){var v=parseInt(x,36);a=i?a+v:v;out.push(a)});return out}
 /* Postings "<ed>:<b>,<d>,...;<ed>:..." -> {ed: [blocks]} */
 function postings(s){var m={};if(!s)return m;s.split(';').forEach(function(part){var c=part.indexOf(':');m[parseInt(part.slice(0,c),36)]=unb36(part.slice(c+1))});return m}

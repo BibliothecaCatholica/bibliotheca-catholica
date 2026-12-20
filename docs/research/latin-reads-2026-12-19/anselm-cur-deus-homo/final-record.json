@@ -5,5 +5,17 @@
  "disputedLines": 146,
  "changes": 72,
  "noteMarksRemoved": 2,
- "chapterNumbersOnOwnLine": 47
+ "chapterNumbersOnOwnLine": 47,
+ "unreadFormsCheck": {
+  "model": "gemma4:12b (local, line images)",
+  "also": "Kraken CATMuS-Print; lines viewed on the page image where the three disagreed",
+  "occurrences": 350,
+  "ansSampled": "1 in 25",
+  "noteMarksRemoved": 128,
+  "hyphensJoined": 16,
+  "wordFixes": 20,
+  "inSpellingsRestored": 31,
+  "verifiedForms": 135
+ },
+ "leftOut": "nothing: leaves 20-21 are blank pages (checked on the image)"
 }

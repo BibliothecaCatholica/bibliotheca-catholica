@@ -9,7 +9,7 @@ Where each book stands: [PUBLICATION-STATUS](PUBLICATION-STATUS.md), written by 
 | # | Item | What the reader gets | Passes when | Made by | Proved by |
 |---|---|---|---|---|---|
 | 1 | Structured text | Real title page, headings, and chapters | `data/structured/<work>-<edition>.json` exists and its gate matches the TXT block for block | `tools/structure_text.py` | `tools/structure_text.py --check`, `tests/test_structured_text.py` |
-| 2 | Chapter map | Named chapters or stories, in order | The edition is the mapped one in `data/text-pages.json` | draft with `tools/draft_text_map.py`, review, paste into `tools/text_pages.py` | `tools/build_text_pages.py`, `tests/test_text_pages.py` |
+| 2 | Chapter map | Named chapters or stories, in order | The edition is the mapped one in `data/text-pages.json` | draft with `tools/auto_map.py` (or `tools/draft_text_map.py`), read the CHECK lines, then `--write` or paste into `tools/text_pages.py` | `tools/build_text_pages.py`, `tests/test_text_pages.py` |
 | 3 | Chapter pages | A page per chapter with opener, ending, and next link | `work/<id>/ch/<slug>/` (`story/` for story collections) is built for every mapped part | `tools/build_static.py` | `tests/test_text_pages.py`, `tests/test_part_d.py` |
 | 4 | About note | "About this edition" under the title, with word count and reading time | The edition has a `PART_D` entry with `about` text, written from its source record | `tools/build_text_pages.py` (`PART_D`) | `tests/test_part_d.py` |
 | 5 | EPUB | A download that matches the text, with the full source notice | Listed in `data/epubs.json` | `tools/build_epub.py --publish` | `tests/test_published_epub.py`, EPUBCheck in CI |

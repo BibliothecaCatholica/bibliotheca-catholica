@@ -2152,3 +2152,10 @@ main .home-hero .hero-link{font:italic 500 18px var(--serif)}
 html[data-theme=dark] main .reader-pagination .btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2){background:none;border-color:var(--line);color:var(--rubric)}
 html[data-theme=dark] main .reader-pagination .btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2):hover{border-color:var(--rubric)}
 main .rb-chip{font:500 18px var(--serif)}
+
+/* ==== work page, Buy in print: one pick per line instead of a run-on paragraph (December 19, 2026) ==== */
+.more-ways .buy-list,.more-ways .buy-list li,.more-ways .buy-tan{display:block}
+.more-ways .buy-list{margin:var(--s-1) 0}
+.more-ways .buy-list li{padding:2px 0}
+.more-ways .buy-tan{margin-top:var(--s-1)}
+.more-ways .buy-tan::before{content:none}

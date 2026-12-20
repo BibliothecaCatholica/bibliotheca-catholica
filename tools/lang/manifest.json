@@ -30,5 +30,18 @@
   "licence": "Clementine Vulgate text public domain (the repository has no licence: the text only)",
   "committable": true,
   "commit": "0eb32a6"
+ },
+ "whitaker": {
+  "lang": "la",
+  "words": 1230258,
+  "files": 2,
+  "licence": "Whitaker's WORDS: \"Permission is hereby freely given for any and all use of program and data.\"",
+  "committable": true,
+  "source": "https://github.com/mk270/whitakers-words",
+  "sha256": {
+   "DICTLINE.GEN": "8f6c0fc84d12859abc863eac84ddd49b7e039503855ca34c1d44a6e78abf7569",
+   "INFLECTS.LAT": "dd0f019669719d820f690a6199286f6f54addfb06e959a7592699f8c7e6d2a9b"
+  },
+  "builtBy": "tools/build_latin_forms.py"
  }
 }

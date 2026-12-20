@@ -653,21 +653,21 @@ class Languages(unittest.TestCase):
 
 
 class CommittedLists(unittest.TestCase):
-    """The four word lists in tools/lang (owner decision, December 11, 2026) are the only lists CI uses."""
+    """The word lists in tools/lang (owner decisions, December 11 and 20, 2026) are the only lists CI uses."""
     LANG = ROOT / 'tools/lang'
 
     def test_every_list_is_in_the_sources_file_and_the_manifest(self):
         man = json.loads((self.LANG / 'manifest.json').read_text(encoding='utf-8'))
         sources = (self.LANG / 'SOURCES.md').read_text(encoding='utf-8')
         files = sorted(p.name for p in self.LANG.glob('*.txt'))
-        self.assertEqual(files, ['grc-lxx-swete.txt', 'grc-sblgnt.txt', 'heb-wlc.txt', 'la-vulgate.txt'])  # no share-alike or Hunspell list
+        self.assertEqual(files, ['grc-lxx-swete.txt', 'grc-sblgnt.txt', 'heb-wlc.txt', 'la-vulgate.txt', 'la-whitaker.txt'])  # no share-alike or Hunspell list
         for f in files:
             self.assertIn(f, sources)
             words = (self.LANG / f).read_text(encoding='utf-8').split('\n')[:-1]
             name = f.split('-', 1)[1][:-4]
             self.assertEqual((len(words), man[name]['committable']), (man[name]['words'], True), f)
             self.assertEqual(words, sorted(set(words)), f)
-        for needle in ('CC BY 4.0', 'MIT', 'public domain', 'sblgnt.com'):
+        for needle in ('CC BY 4.0', 'MIT', 'public domain', 'sblgnt.com', 'Permission is hereby freely given'):
             self.assertIn(needle, sources)
 
     def test_lists_are_in_the_comparison_form(self):

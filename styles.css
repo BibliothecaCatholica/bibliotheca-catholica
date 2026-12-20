@@ -2175,3 +2175,12 @@ main .rb-chip{font:500 18px var(--serif)}
 .ld-note,.ld-read{font:italic 15px/1.45 var(--serif)}
 .ld-toggle{font:500 17px var(--serif)}
 [data-theme=dark] .ld-audio{color-scheme:dark}
+/* ==== Phone reader bar: words only, in the reader's own serif; the player's audio control shows keyboard focus (December 20, 2026) ==== */
+@media(max-width:760px){
+ .reader-bar button{font:500 16px/1.1 var(--serif);min-height:48px}
+ .reader-bar .rbar-l{font-size:16px;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.05em;color:var(--ink)}
+ .reader-bar button:disabled .rbar-l{color:var(--muted)}
+ .reader-bar .rbar-l{white-space:nowrap}
+}
+@media(max-width:360px){.reader-bar button{min-width:0;padding:0}.reader-bar .rbar-l{font-size:14px;letter-spacing:.01em}}
+.ld-audio:focus-visible{outline:3px solid var(--focus);outline-offset:2px}

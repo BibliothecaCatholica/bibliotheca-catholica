@@ -1,0 +1,983 @@
+{
+  "id": "ia-cu31924029359332-vatican-i-english",
+  "kind": "ocr-transcription",
+  "title": "The Vatican Council and Its Definitions: A Pastoral Letter to the Clergy (Appendix IV: Text of the Constitutions)",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1870; the scanned printing is of 1870.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cu31924029359332",
+      "url": "https://archive.org/details/cu31924029359332",
+      "year": 1870,
+      "publisher": "London : Longmans, Green, and Co.",
+      "ocr": "cu31924029359332_djvu.xml",
+      "ocrSha256": "10391cd5f992930d47b56e63c7802b05282b858830763f5f797b35ac8ad52662",
+      "leaves": [
+        207,
+        234
+      ],
+      "leafRanges": [
+        [
+          207,
+          218
+        ],
+        [
+          226,
+          234
+        ]
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 774,
+          "tesseract": 52
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 138 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (52 of 826 lines).",
+  "words": 7334,
+  "unknownWords": 4,
+  "readRate": 0.9995,
+  "flaggedBlocks": 4,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Polten,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "irreformable"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Polten,"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "behef",
+      "reading": "belief"
+    },
+    {
+      "ocr": "flourisli",
+      "reading": "flourish"
+    }
+  ],
+  "text": "data/texts/ia-cu31924029359332-vatican-i-english.txt",
+  "sha256": "db257c283c91ad99339ba766d7d79c5fc3970b94e98992b6a93c72cbf0b09e96",
+  "checked": "2026-12-19",
+  "handFixes": [
+    {
+      "leaf": 207,
+      "page": 192,
+      "ocr": "PIUS, BISHOP, SEEVANT OF THE SERVANTS OF GOD, WITH",
+      "reading": "PIUS, BISHOP, SERVANT OF THE SERVANTS OF GOD, WITH"
+    },
+    {
+      "leaf": 207,
+      "page": 192,
+      "ocr": "kind, before returning to bis heavenly Father, promised that He",
+      "reading": "kind, before returning to his heavenly Father, promised that He"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "to he present with His beloved Spouse, to assist her when teach-",
+      "reading": "to be present with His beloved Spouse, to assist her when teach-"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "clergy, colleges have' been established to educate youth for the",
+      "reading": "clergy, colleges have been established to educate youth for the"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "Chi-ist throughout the world, as constantly endures, even to the",
+      "reading": "Christ throughout the world, as constantly endures, even to the"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "Church, especially by the last (Ecumenical Council, we cannot",
+      "reading": "Church, especially by the last Ecumenical Council, we cannot"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "rejected, and all matters regarding rehgion were surrendered to",
+      "reading": "rejected, and all matters regarding religion were surrendered to"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "until at length not a few lost all faith in Christ. .Even the Holy",
+      "reading": "until at length not a few lost all faith in Christ. Even the Holy"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "doctrine of rationahsm, or naturalism, which opposes itself in",
+      "reading": "doctrine of rationalism, or naturalism, which opposes itself in"
+    },
+    {
+      "leaf": 208,
+      "page": 193,
+      "ocr": "every way to the Christian rehgion as a supernatural institution,",
+      "reading": "every way to the Christian religion as a supernatural institution,"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "of Pantheism, Materialism, and Atheism, nntil, denying rational",
+      "reading": "of Pantheism, Materialism, and Atheism, until, denying rational"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "leaches, and endanger the integrity and the soundness of the faith.",
+      "reading": "teaches, and endanger the integrity and the soundness of the faith."
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "stirred ? For, even as God wills all men to be saved, and to",
+      "reading": "stirred? For, even as God wills all men to be saved, and to"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "arrive at the knowledge of the truth ; even as Christ came to",
+      "reading": "arrive at the knowledge of the truth; even as Christ came to"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "\"We, therefore, following the footsteps of our predecessors,",
+      "reading": "We, therefore, following the footsteps of our predecessors,"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "have never ceased, as becomes our supreme Apostolic oflB.ce, from",
+      "reading": "have never ceased, as becomes our supreme Apostolic office, from"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "teaching and defending Catholic tru.th, and condemning doctrines",
+      "reading": "teaching and defending Catholic truth, and condemning doctrines"
+    },
+    {
+      "leaf": 209,
+      "page": 194,
+      "ocr": "forth according to truth,^ — ^have determined to profess and declare",
+      "reading": "forth according to truth,—have determined to profess and declare"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "•CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "OF GOD, THE CEEATOR OP ALL THINGS.",
+      "reading": "OF GOD, THE CREATOR OF ALL THINGS."
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "Infinite in intelligence, ia will, and in all perfection, who, as being",
+      "reading": "Infinite in intelligence, in will, and in all perfection, who, as being"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "tual and the corporeal creature, to wit, the angehcal and the",
+      "reading": "tual and the corporeal creature, to wit, the angelical and the"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "He hath made, ' reaching from end to end mightily, find ordering",
+      "reading": "He hath made, 'reaching from end to end mightily, and ordering"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "all things sweetly ' (\"Wisdom viii. 1). For ' all things are bare",
+      "reading": "all things sweetly' (Wisdom viii. 1). For 'all things are bare"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "and open to His eyes ' (Heb. iv. 13), even those which are yet",
+      "reading": "and open to His eyes' (Heb. iv. 13), even those which are yet"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "OF EETELATION.",
+      "reading": "OF REVELATION."
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "clearly seen, being understood by the things that are made '",
+      "reading": "clearly seen, being understood by the things that are made'"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "having. spoken On divers occasions, and many ways, in times past,",
+      "reading": "having. spoken on divers occasions, and many ways, in times past,"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "to the fathers by the prophets ; last of all, in these days, hath",
+      "reading": "to the fathers by the prophets; last of all, in these days, hath"
+    },
+    {
+      "leaf": 210,
+      "page": 195,
+      "ocr": "spoken to us by His Son ' (Hebrews i. 1, 2).",
+      "reading": "spoken to us by His Son' (Hebrews i. 1, 2)."
+    },
+    {
+      "leaf": 211,
+      "page": 196,
+      "ocr": "intelligence of the human mind : for ' eye hath not seen, nor ear",
+      "reading": "intelligence of the human mind: for 'eye hath not seen, nor ear"
+    },
+    {
+      "leaf": 211,
+      "page": 196,
+      "ocr": "God hath prepared for them that love Him- ' (1 Cor. ii. 9).",
+      "reading": "God hath prepared for them that love Him' (1 Cor. ii. 9)."
+    },
+    {
+      "leaf": 211,
+      "page": 196,
+      "ocr": "as it were, from hand to hand.* And these books of the Old",
+      "reading": "as it were, from hand to hand. And these books of the Old"
+    },
+    {
+      "leaf": 211,
+      "page": 196,
+      "ocr": "decree of the said Council, and are contained in the ancient Latiu",
+      "reading": "decree of the said Council, and are contained in the ancient Latin"
+    },
+    {
+      "leaf": 211,
+      "page": 196,
+      "ocr": "interpretation of the Holy Scripture ; and therefore that it is per-",
+      "reading": "interpretation of the Holy Scripture; and therefore that it is per-"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "the fall obedience of our intelligence and will. And the Catholic",
+      "reading": "the full obedience of our intelligence and will. And the Catholic"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "revealed are true ; not because of the intrinsic truth of the",
+      "reading": "revealed are true; not because of the intrinsic truth of the"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "fies, is ' the substance of things hoped for, the conviction of things",
+      "reading": "fies, is 'the substance of things hoped for, the conviction of things"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "that appear not ' (Hebrews i. 11).",
+      "reading": "that appear not' (Hebrews i. 11)."
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "firming the word with signs that followed ' (Mark xvi. 20). And",
+      "reading": "firming the word with signs that followed' (Mark xvi. 20). And"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "place ' (2 St. Peter i. 19).",
+      "reading": "place' (2 St. Peter i. 19)."
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "senting to and believing in the truth.* Wherefore, Faith itself,",
+      "reading": "senting to and believing in the truth. Wherefore, Faith itself,"
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "Furtber, all those things are to be believed with divine and",
+      "reading": "Further, all those things are to be believed with divine and"
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "Catholic faith which are contained in the \"Word of God, written",
+      "reading": "Catholic faith which are contained in the Word of God, written"
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "poses for behef as having been divinely revealed.",
+      "reading": "poses for belief as having been divinely revealed."
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "obtain eternal life, unless he shaU have persevered in faith unto",
+      "reading": "obtain eternal life, unless he shall have persevered in faith unto"
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "revealed Word ; for to the Catholic Church alone belong all those",
+      "reading": "revealed Word; for to the Catholic Church alone belong all those"
+    },
+    {
+      "leaf": 213,
+      "page": 198,
+      "ocr": "\"the Church by itself, with its marvellous extension, its eminent",
+      "reading": "the Church by itself, with its marvellous extension, its eminent"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "OF FAITH AND EBASON.",
+      "reading": "OF FAITH AND REASON."
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "both in principle and also in object ; in principle, because our",
+      "reading": "both in principle and also in object; in principle, because our"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "all things, yea, the deep things of God ' (1 Cor. ii. 7-9). And the",
+      "reading": "all things, yea, the deep things of God' (1 Cor. ii. 7-9). And the"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "itself, and shrouded in a certain degree of darkness, so long as wo",
+      "reading": "itself, and shrouded in a certain degree of darkness, so long as we"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "are pilgrims in this mortal life, not yet with God ; ' for we walk",
+      "reading": "are pilgrims in this mortal life, not yet with God; 'for we walk"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "by faith and not by sight ' (2 Cor. v. 7).",
+      "reading": "by faith and not by sight' (2 Cor. v. 7)."
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "reason on the human mind> and God cannot deny Himself, nor",
+      "reading": "reason on the human mind, and God cannot deny Himself, nor"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "can truth ever contradict truth. The false appeaj-ance of such a",
+      "reading": "can truth ever contradict truth. The false appearance of such a"
+    },
+    {
+      "leaf": 214,
+      "page": 199,
+      "ocr": "having been understood and expounded according to the mind of ■",
+      "reading": "having been understood and expounded according to the mind of"
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "tion contrary to a truth of enlightened faith is utterly false.*",
+      "reading": "tion contrary to a truth of enlightened faith is utterly false."
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "another, but they are of mutual aid one to the other ; for right",
+      "reading": "another, but they are of mutual aid one to the other; for right"
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "Lord of aU science, so, if they be rightly_used, they lead to God by",
+      "reading": "Lord of all science, so, if they be rightly used, they lead to God by"
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "and its own method ; but, while recognising this just hberty, it",
+      "reading": "and its own method ; but, while recognising this just liberty, it"
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "Tor the doctrine of faith which God hath revealed has not",
+      "reading": "For the doctrine of faith which God hath revealed has not"
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "the Spouse .of Christ, to be faithfully kept and infallibly declared.",
+      "reading": "the Spouse of Christ, to be faithfully kept and infallibly declared."
+    },
+    {
+      "leaf": 215,
+      "page": 200,
+      "ocr": "and of the whole Church, in. all ages and all times, increase and",
+      "reading": "and of the whole Church, in all ages and all times, increase and"
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "flourisli in abundance and vigour ; but simply in its own proper",
+      "reading": "flourisli in abundance and vigour; but simply in its own proper"
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "the same sense, one and the same judgment (Vincent, of Lerins,",
+      "reading": "the same sense, one and the same judgment (Vincent. of Lerins,"
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "Of Ood, the Creator of all things.",
+      "reading": "Of God, the Creator of all things."
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "3. K any one shall say that the substance and essence of God",
+      "reading": "3. If any one shall say that the substance and essence of God"
+    },
+    {
+      "leaf": 216,
+      "page": 201,
+      "ocr": "substance ; or that the divine essence by the manifestation and",
+      "reading": "substance; or that the divine essence by the manifestation and"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "3. If any one shall say that man cannot he raised by divine",
+      "reading": "3. If any one shall say that man cannot be raised by divine"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "himself, to the possession of all that is true and good ; let him be",
+      "reading": "himself, to the possession of all that is true and good; let him be"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "ni.",
+      "reading": "III."
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "8. If any one shall say that divine revelation cannot be made",
+      "reading": "3. If any one shall say that divine revelation cannot be made"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "origin of Christianity cannot be proved by them ; let him bo",
+      "reading": "origin of Christianity cannot be proved by them ; let him be"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "reason ; or that the grace of God is necessary for that living",
+      "reading": "reason; or that the grace of God is necessary for that living"
+    },
+    {
+      "leaf": 217,
+      "page": 202,
+      "ocr": "scientific demo.nstration of the credibility and truth of their faith ;",
+      "reading": "scientific demonstration of the credibility and truth of their faith;"
+    },
+    {
+      "leaf": 218,
+      "page": 203,
+      "ocr": "1. If any one shall say tliat in divine revelation tliere are no",
+      "reading": "1. If any one shall say that in divine revelation there are no"
+    },
+    {
+      "leaf": 218,
+      "page": 203,
+      "ocr": "approach it. We admonish all men of the further duty of observing",
+      "reading": "approach it, We admonish all men of the further duty of observing"
+    },
+    {
+      "leaf": 218,
+      "page": 203,
+      "ocr": "In conformity with the origi/nal.",
+      "reading": "In conformity with the original."
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "PUBLISHED IN THE POUETH SESSION OF THE HOLT OECUMENICAL",
+      "reading": "PUBLISHED IN THE FOURTH SESSION OF THE HOLY ECUMENICAL"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "COUNCIL OP THE VATICAN.",
+      "reading": "COUNCIL OF THE VATICAN."
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "PIUS BISHOP, SERVANT OE THE SERVANTS OE GOD, WITH THE",
+      "reading": "PIUS BISHOP, SERVANT OF THE SERVANTS OF GOD, WITH THE"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "The Eternal Pastor and Bishop of our souls, in order to continue",
+      "reading": "THE Eternal Pastor and Bishop of our souls, in order to continue"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "for all time tlie life-giving work of His Redemption, determined",
+      "reading": "for all time the life-giving work of His Redemption, determined"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "are one.* As then ' He sent the Apostles whom He had",
+      "reading": "are one. As then ' He sent the Apostles whom He had"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "sent by the Father : so He willed that there should ever be",
+      "reading": "sent by the Father: so He willed that there should ever be"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "of that faith should lift her majestic front to Heaven. f And",
+      "reading": "of that faith should lift her majestic front to Heaven. And"
+    },
+    {
+      "leaf": 226,
+      "page": 211,
+      "ocr": "laid by God's own hand,' and so, if that might be, to overthrow",
+      "reading": "laid by God's own hand, and so, if that might be, to overthrow"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "belief and acceptance of all tHe faitliful, in accordance with the",
+      "reading": "belief and acceptance of all the faithful, in accordance with the"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "OF THE INSTITUTION OF THE APOSTOLIC PRIMACY IN BLESSED PETER,",
+      "reading": "OF THE INSTITUTION OF THE APOSTOLIC PRIMACY IN BLESSED PETER."
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "Simon alone, to whom He had already said : Thou shalt be",
+      "reading": "Simon alone, to whom He had already said: Thou shalt be"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "called Cephas,* that the Lord after the confession made by him,",
+      "reading": "called Cephas, that the Lord after the confession made by him,"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "dressed these solemn words : Blessed art thou, Simon Bar- Jona,",
+      "reading": "dressed these solemn words : Blessed art thou, Simon Bar-Jona,"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "keys .of the kingdom of Heaven. And whatsoever thou shalt bind",
+      "reading": "keys of the kingdom of Heaven. And whatsoever thou shalt bind"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "shalt loose on earth, it shall be loosed also in heaven.f And it was",
+      "reading": "shalt loose on earth, it shall be loosed also in heaven. And it was"
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "words : Peed my lambs : feed my sheep.;j: At open variance",
+      "reading": "words : Peed my lambs : feed my sheep. At open variance"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "■was not appointed the Prince of aU the Apostles and the visible",
+      "reading": "was not appointed the Prince of all the Apostles and the visible"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "Head of the whole Church Militant ; or that the same directly",
+      "reading": "Head of the whole Church Militant; or that the same directly"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "ON THE PEEPETTIITT OF THE PEIMACT OP BLESSED PETER IN THE",
+      "reading": "ON THE PERPETUITY OF THE PRIMACY OF BLESSED PETER IN THE"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "EOIVUN PONTIFFS.",
+      "reading": "ROMAN PONTIFFS."
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "the Rock, will stand firin to the end of the world. For none",
+      "reading": "the Rock, will stand firm to the end of the world. For none"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "Rome, which was founded by him, and consecrated by his blood.*",
+      "reading": "Rome, which was founded by him, and consecrated by his blood."
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "abandoned the direction of the Church.j\" Wherefore it has at",
+      "reading": "abandoned the direction of the Church. Wherefore it has at"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "all times been necessary that every particular Church — that is to",
+      "reading": "all times been necessary that every particular Church—that is to"
+    },
+    {
+      "leaf": 228,
+      "page": 213,
+      "ocr": "say, the faithful throughout the world — should agree with the",
+      "reading": "say, the faithful throughout the world—should agree with the"
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "unity of the body.*",
+      "reading": "unity of the body."
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "perpetual line o/ successors in the Primacy over the Universal",
+      "reading": "perpetual line of successors in the Primacy over the Universal"
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "CHAPTER HI.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "ON THE POWBE AKD NATUEB OP THE PRIMACY OF THE EOMAN",
+      "reading": "ON THE POWER AND NATURE OF THE PRIMACY OF THE ROMAN"
+    },
+    {
+      "leaf": 229,
+      "page": 214,
+      "ocr": "of all Christians ; and that full power was given to Mm in Blessed",
+      "reading": "of all Christians ; and that full power was given to him in Blessed"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "Roman Pontiff. This is tlie teaching of Catholic truth, from",
+      "reading": "Roman Pontiff. This is the teaching of Catholic truth, from"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "■which no one can deviate without loss of faith and of salvation.",
+      "reading": "which no one can deviate without loss of faith and of salvation."
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "Ghost to succeed and hold the place of the Apostles,* feed and",
+      "reading": "Ghost to succeed and hold the place of the Apostles, feed and"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "withheld.f",
+      "reading": "withheld."
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "is the supreme judge of the faithful, J and that in all causes,",
+      "reading": "is the supreme judge of the faithful, and that in all causes,"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "to his tribunal, § and that none may re-open the judgment of",
+      "reading": "to his tribunal, and that none may re-open the judgment of"
+    },
+    {
+      "leaf": 230,
+      "page": 215,
+      "ocr": "nor can any lawfully review its judgment. || Wherefore they",
+      "reading": "nor can any lawfully review its judgment. Wherefore they"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": ", throughout the world ; or assert that he possesses merely the",
+      "reading": ", throughout the world; or assert that he possesses merely the"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "principal part, and not all the fullness of this supreme power ; or",
+      "reading": "principal part, and not all the fullness of this supreme power; or"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "CONCERNING THE IKFALLIBLE TEACHING OP THE ROMAN PONTIFF.",
+      "reading": "CONCERNING THE INFALLIBLE TEACHING OF THE ROMAN PONTIFF."
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "Moreover, that the supreme power of teaching, is also included in",
+      "reading": "Moreover, that the supreme power of teaching is also included in"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "predecessors, gave forth this solemn profession : The first con-",
+      "reading": "predecessors, gave forth this solemn profession: The first con-"
+    },
+    {
+      "leaf": 231,
+      "page": 216,
+      "ocr": "my Church,* these things which have been said are approved",
+      "reading": "my Church, these things which have been said are approved"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "whose successor the Roman Pontiff is ; and as the Apostolic See",
+      "reading": "whose successor the Roman Pontiff is; and as the Apostolic See"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "its judgment.* Finally, the Council of Florence defined : f",
+      "reading": "its judgment. Finally, the Council of Florence defined:"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "Christians,; and that to him in blessed Peter was delivered by",
+      "reading": "Christians; and that to him in blessed Peter was delivered by"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "our Lord Jesus Christ the fall power of feeding, ruling, and",
+      "reading": "our Lord Jesus Christ the full power of feeding, ruling, and"
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "governing the whole Church.^",
+      "reading": "governing the whole Church."
+    },
+    {
+      "leaf": 232,
+      "page": 217,
+      "ocr": "custom of Churches,§ and the form of the ancient rule,|| sent",
+      "reading": "custom of Churches, and the form of the ancient rule, sent"
+    },
+    {
+      "leaf": 233,
+      "page": 218,
+      "ocr": "fail not, and, when thou art converted, confirm thy brethren.*",
+      "reading": "fail not, and, when thou art converted, confirm thy brethren."
+    },
+    {
+      "leaf": 233,
+      "page": 218,
+      "ocr": "by Heaven upon Peter and his successors ia this Chair, that they",
+      "reading": "by Heaven upon Peter and his successors in this Chair, that they"
+    },
+    {
+      "leaf": 233,
+      "page": 218,
+      "ocr": "PontifT, when he speaks ex cathedra, that is, when in discharge",
+      "reading": "Pontiff, when he speaks ex cathedra, that is, when in discharge"
+    },
+    {
+      "leaf": 233,
+      "page": 218,
+      "ocr": "his supreme Apostolic authority he defines a doctriue regarding",
+      "reading": "his supreme Apostolic authority he defines a doctrine regarding"
+    },
+    {
+      "leaf": 233,
+      "page": 218,
+      "ocr": "Pontiff are irreformable T of themselves, and not from the consent",
+      "reading": "Pontiff are irreformable of themselves, and not from the consent"
+    },
+    {
+      "leaf": 234,
+      "page": 219,
+      "ocr": "But if anyone — which may God avert — presume to contradict",
+      "reading": "But if anyone—which may God avert—presume to contradict"
+    },
+    {
+      "leaf": 234,
+      "page": 219,
+      "ocr": "Joseph, Bishop of 8. Polten,",
+      "reading": "JOSEPH, Bishop of S. Polten,"
+    },
+    {
+      "leaf": 212,
+      "page": 197,
+      "ocr": "CHAPTER\" III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 227,
+      "page": 212,
+      "ocr": "CHAPTER I;",
+      "reading": "CHAPTER I."
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 7334,
+    "unknown": 4,
+    "readRate": 0.9995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 774,
+      "tesseract": 52
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "completeness": {
+        "ocr2Words": 7978,
+        "shortLeaves": [],
+        "leavesLostText": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 7334,
+        "unread": 4,
+        "readRate": 0.9995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 7334,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.9995
+      }
+    },
+    "languageLists": [
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt"
+    ],
+    "leavesScored": [
+      207,
+      234
+    ],
+    "leafRanges": [
+      [
+        207,
+        218
+      ],
+      [
+        226,
+        234
+      ]
+    ],
+    "omitted": [],
+    "handFixes": 138,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-19"
+  }
+}

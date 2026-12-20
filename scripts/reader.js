@@ -207,7 +207,7 @@ function tocHTML(pr){
  var sec=Array.from({length:R.total},function(_,i){return '<li><a href="'+base+'/'+i+'"'+(i===cur?' aria-current="page"':'')+' aria-label="Section '+(i+1)+' of '+R.total+'">'+(i+1)+'</a></li>'}).join('');
  return '<div class="rs-head"><h2 id="rs-h">Contents</h2><button type="button" class="rs-close" aria-label="Close contents">×</button></div>'+
   (hs.length?'<nav aria-label="Headings in this work"><ul class="rs-heads">'+hs.map(function(h){var s=Math.floor(h.index/size);return '<li'+(s===cur?' class="here"':'')+'><a href="'+base+'/'+s+'/'+h.index+'"'+(s===cur?' aria-current="location"':'')+'>'+esc(h.title)+'</a></li>'}).join('')+'</ul></nav>':'')+
-  '<nav aria-label="Reading sections"><h3 class="rs-sub">Sections</h3><ol class="rs-secs">'+sec+'</ol></nav>';
+  '<nav aria-label="Section numbers"><h3 class="rs-sub">Sections</h3><ol class="rs-secs">'+sec+'</ol></nav>';
 }
 // ---------- highlight painting ----------
 function sectionModel(){var ps=paraEls(),texts=ps.map(function(p){return p.textContent}),starts=paraStarts(texts);return {ps:ps,texts:texts,starts:starts,text:sectionText(texts),idx:ps.map(function(p){return Number(p.id.slice(10))})}}

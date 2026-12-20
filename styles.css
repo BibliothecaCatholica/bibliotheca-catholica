@@ -2164,3 +2164,14 @@ main .rb-chip{font:500 18px var(--serif)}
 .text-parts li>a,.rows li>a:has(+.muted){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,var(--gold) 80%,transparent)}
 .text-parts li>a:hover,.rows li>a:has(+.muted):hover{text-decoration-color:var(--rubric);box-shadow:none}
 [data-theme=dark] .linklist .k.read{background:color-mix(in srgb,var(--rubric) 8%,var(--card))}
+
+/* ==== Listen player: the site's own fields and quiet buttons, right in dark mode too (December 20, 2026) ==== */
+.ld-top b{font:500 21px var(--display)}
+.ld-panel label{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
+.ld-panel select{font:17px var(--serif);font-variant-caps:normal;letter-spacing:0;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);min-height:40px}
+.ld-panel select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.ld-nav button,.ld-ctl button,.ld-here{font:500 16px var(--serif);border-radius:6px;min-height:40px;padding:6px 12px;background:none}
+.ld-nav button:hover:not(:disabled),.ld-ctl button:hover,.ld-here:hover{border-color:var(--gold)}
+.ld-note,.ld-read{font:italic 15px/1.45 var(--serif)}
+.ld-toggle{font:500 17px var(--serif)}
+[data-theme=dark] .ld-audio{color-scheme:dark}

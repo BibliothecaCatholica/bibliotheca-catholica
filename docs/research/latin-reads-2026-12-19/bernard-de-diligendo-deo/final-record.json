@@ -1,0 +1,18 @@
+{
+ "ia": "patrologiaecursu0182mign",
+ "engine": "Kraken CATMuS-Print, one column at a time",
+ "steps": [
+  "starts at the treatise heading",
+  "footnotes below the (number) mark dropped in both columns",
+  "column numbers and letters dropped",
+  "line-end hyphens joined"
+ ],
+ "footnoteLinesDropped": 88,
+ "words": 10294,
+ "shareOfWordsInLatinList": 0.8798,
+ "from": "clean.txt",
+ "titlePageYear": null,
+ "twoRead": "Kraken text changed only where Unlimited-OCR-2 and the archive.org OCR agree against a rare form",
+ "changes": 6,
+ "printed": "the title is printed DE DELIGENDO DEO and chapter X is headed CAQUT X (page 990); both follow the page, so no chapter is missing"
+}

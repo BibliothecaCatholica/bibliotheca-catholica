@@ -15,6 +15,12 @@ Latin, so a Latin word is read when:
 A list only says a spelling is a Latin word. It cannot tell a misread word that is still a word, which is what the
 page-image sample and the hand pass are for.
 
+A checked form must be a whole word as the page prints it. Half of a word that was divided at a line end is not one, and
+entering it in `verified` would pass a broken text: fragments() names every checked form that stands beside a line-end
+hyphen, and unjoined() every hyphen left at a line end. Both must be empty before a text is pinned. edge_only() names
+the checked forms that occur only as the first or last word of a line, which is where a lost half or a margin note
+leaves its mark; those are looked at on the page again.
+
     python3 tools/latin_gate.py TEXT.txt [--id ID] [--verified FORMS.txt]   # prints the score and the unread forms
 """
 import argparse, collections, json, re, sys
@@ -70,6 +76,45 @@ def sample(edition, forms):
     return T.foreign_sample(edition, 'lat', sorted(set(forms)))
 
 
+LETTERS = "A-Za-zÀ-ÿŒœ"
+UNJOINED = re.compile(r'([%s]+)-(?=\s|$|(?:\S{1,6}[ \t]*){1,2}(?:\n|$))' % LETTERS)
+# a word divided at a line end, with up to two short strays between the halves (a margin date, a line number, a note mark)
+SPLIT = re.compile(r'([%s]+)-[ \t]*((?:\S{1,6}[ \t]*){0,2})\n[ \t]*((?:[^%s\s]\S{0,5}[ \t]+|[%s]{1,4}\.[ \t]+){0,2})([%s]+)'
+                   % (LETTERS, LETTERS, LETTERS, LETTERS))
+
+
+def unjoined(text):
+    """Words still ending in a hyphen before a space or a line end: [(word, line number)]."""
+    return [(m.group(1), text.count('\n', 0, m.start()) + 1) for m in UNJOINED.finditer(text)]
+
+
+def fragments(text, verified):
+    """Checked forms that are halves of a divided word here: {form: [(first half, second half, line number)]}."""
+    verified = {fold(w) for w in verified}
+    out = {}
+    for m in SPLIT.finditer(text):
+        a, b = fold(m.group(1)), fold(m.group(4))
+        for f in (a, b):
+            if f in verified:
+                out.setdefault(f, []).append((m.group(1), m.group(4), text.count('\n', 0, m.start()) + 1))
+    return out
+
+
+def edge_only(text, verified):
+    """Checked forms that occur only as the first or the last word of a line (never inside one), with a line number."""
+    verified = {fold(w) for w in verified}
+    inside, edge = set(), {}
+    for n, line in enumerate(text.split('\n'), 1):
+        words = [fold(w) for w in WORD.findall(line) if len(w) > 2]
+        for k, w in enumerate(words):
+            if w in verified:
+                if 0 < k < len(words) - 1:
+                    inside.add(w)
+                else:
+                    edge.setdefault(w, n)
+    return {w: n for w, n in sorted(edge.items()) if w not in inside}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('text'); ap.add_argument('--id'); ap.add_argument('--verified')
@@ -79,6 +124,17 @@ def main():
     r = score(t, ver)
     print(json.dumps({k: v for k, v in r.items() if k != 'unreadForms'}, ensure_ascii=False))
     print('%d unread forms' % len(r['unreadForms']))
+    raw = Path(a.text).read_text(encoding='utf-8')
+    frag, hyph, edge = fragments(raw, ver), unjoined(raw), edge_only(raw, ver)
+    if frag:
+        print('NOT whole words, remove from the checked forms and join the halves:')
+        for f, where in sorted(frag.items()):
+            print('  %s: %s' % (f, '; '.join('%s- / %s (line %d)' % w for w in where[:3])))
+    if hyph:
+        print('%d hyphens left at a line end: %s' % (len(hyph), ', '.join('%s- (line %d)' % h for h in hyph[:20])))
+    if edge:
+        print('checked forms seen only at the edge of a line, look again on the page: '
+              + ', '.join('%s (line %d)' % e for e in edge.items()))
     if a.id:
         print('sample to check on the page images:', ' '.join(sample(a.id, r['unreadForms'])))
 

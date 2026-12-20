@@ -5,6 +5,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import latin_gate as G  # noqa: E402
 import build_latin_forms as B  # noqa: E402
+import latin_witness as W  # noqa: E402
 
 
 class LatinGate(unittest.TestCase):
@@ -22,6 +23,23 @@ class LatinGate(unittest.TestCase):
         self.assertEqual((r['words'], r['unread'], r['unreadForms'], r['verifiedForms']), (10, 1, {'onorem': 1}, 1))
         self.assertEqual(r['readRate'], 0.9)
         self.assertEqual(r['lists'], ['la-vulgate.txt', 'la-whitaker.txt'])
+
+    def test_a_checked_form_must_be_a_whole_printed_word(self):
+        t = 'In abbatis ordinatione illa semper consi-zo. apt\nderetur ratio, ut hic\nstemus ad psallen- (11)\ndum mo-\nnov. nasterio redeat.\n'
+        frag = G.fragments(t, ['deretur', 'psallen', 'nasterio', 'ratio'])
+        self.assertEqual(sorted(frag), ['deretur', 'nasterio', 'psallen'])
+        self.assertEqual(frag['nasterio'], [('mo', 'nasterio', 4)])
+        self.assertEqual([w for w, _ in G.unjoined(t)], ['consi', 'psallen', 'mo'])
+        clean = 'Obsculta, o fili, praecepta magistri,\net inclina aurem cordis tui.\n'
+        self.assertEqual((G.fragments(clean, ['obsculta']), G.unjoined(clean)), ({}, []))
+        self.assertEqual(G.edge_only(clean, ['obsculta', 'praecepta']), {'obsculta': 1})
+
+    def test_second_reading_finds_real_words_the_list_cannot_fault(self):
+        ours = '=== leaf 26 ===\nlassitudinem, fanem, sitim, verbera\net inter latrones crucem xnam mortemque sustinuisse.\n'
+        page = '<html><pre>26 ANSELMI\nlassitudinem, famem, sitim, ver-\nbera et inter latrones crucem nam mortemque sustinuisse. 1) K: et</pre></html>'
+        r = W.compare(ours, W.witness_text(page, 'lassitudinem'))
+        self.assertEqual([(d[0], d[1], d[3]) for d in r['differences']], [('fanem', 'famem', 2), ('xnam', 'nam', 3)])
+        self.assertEqual((r['words'], r['share']), (11, round(9 / 11, 4)))
 
     def test_sample_is_the_foreign_words_rule_and_reproducible(self):
         forms = ['f%03d' % i for i in range(400)]

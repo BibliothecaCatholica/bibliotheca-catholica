@@ -259,8 +259,11 @@ function renderReadingBlock(e,p,i,anchor){
  var sem=S&&S.sha256===e.sha256&&!verified?(S.em||[]).filter(function(x){return x[0]===i}).map(function(x){return [x[1],x[2],x.length>3]}):[];
  // Display-only kinds from the file's own marks (tools/auto_layout.py block_kind): a class only, where nothing else names the block.
  var kind='';if(auto&&!st&&!v&&a.kinds)Object.keys(a.kinds).sort().some(function(k){if(a.kinds[k].some(function(r){return i>=r[0]&&i<=r[1]})){kind=k;return true}return false});
- var cls=[st?'reading-'+st[1]:'',v?'reading-verse':prose?'reading-prose':'',kind?'reading-'+kind:'',st&&st[1]==='chapter'&&/^_?(chapter|book|part|discourse|lecture)\b/i.test(p)?'ch-named':'',p.slice(0,6)==='[Page '&&!st?'lead-mark':''].filter(Boolean).join(' '),content;
- function ems(spans,marked){var at=0,out='';spans.forEach(function(x){var m=marked==null?x[2]:marked;out+=esc(p.slice(at,x[0]))+(m?'<em class="u"><span class="us">_</span>'+esc(p.slice(x[0]+1,x[1]-1))+'<span class="us">_</span></em>':'<em>'+esc(p.slice(x[0],x[1]))+'</em>');at=x[1]});return out+esc(p.slice(at))}
+ var TM=auto&&!v&&!vem.length&&!(st&&(st[1]==='contents'||st[1]==='chapter'))?typoMarks(p):null;
+ var cls=[st?'reading-'+st[1]:'',v?'reading-verse':prose?'reading-prose':'',kind?'reading-'+kind:'',st&&st[1]==='chapter'&&/^_?(chapter|book|part|discourse|lecture)\b/i.test(p)?'ch-named':'',(p.slice(0,6)==='[Page '||TM&&TM[0])&&!st?'lead-mark':''].filter(Boolean).join(' '),content;
+ // Display-only quotation marks and dashes (December 20, 2026): the file's own characters stay in the page (class tqs, zero size on screen).
+ function tesc(a,b){if(!TM)return esc(p.slice(a,b));var out='',at=a;Object.keys(TM).map(Number).sort(function(x,y){return x-y}).forEach(function(k){var m=TM[k];if(k<a||k+m[0]>b)return;out+=esc(p.slice(at,k))+'<span class="tq" data-t="'+m[1]+'"><span class="tqs">'+esc(p.slice(k,k+m[0]))+'</span></span>';at=k+m[0]});return out+esc(p.slice(at,b))}
+ function ems(spans,marked){var at=0,out='';spans.forEach(function(x){var m=marked==null?x[2]:marked;out+=tesc(at,x[0])+(m?'<em class="u"><span class="us">_</span>'+tesc(x[0]+1,x[1]-1)+'<span class="us">_</span></em>':'<em>'+tesc(x[0],x[1])+'</em>');at=x[1]});return out+tesc(at,p.length)}
  if(v){var starts=v.lineStarts.concat([p.length]);content=v.lineStarts.map(function(x,k){return '<span class="verse-line">'+esc(p.slice(x,starts[k+1]))+'</span>'}).join('')}
  else if(st&&st[1]==='chapter'&&/^[IVXLC]+\.? \S/.test(p)){var sp1=p.indexOf(' ');content='<span class="ch-n">'+esc(p.slice(0,sp1))+'</span> <span class="ch-t">'+esc(p.slice(sp1+1))+'</span>'}
  else if(vem.length)content=ems(vem,false);
@@ -268,6 +271,25 @@ function renderReadingBlock(e,p,i,anchor){
  else content=esc(p);
  return '<p'+(anchor?' id="reading-p-'+i+'"':'')+(cls?' class="'+cls+'"':'')+'>'+content+'</p>';
 }
+// Mirror of typo_marks() in tools/reader_formatting.py: {offset:[length,glyph]} for a straight quotation mark or apostrophe whose
+// direction is certain from its neighbours, and for a double hyphen standing for a dash. Anything doubtful stays as the file has it.
+function typoMarks(t){
+ var LEAD_APOSTROPHE={tis:1,twas:1,twere:1,twill:1,twould:1,em:1,gainst:1,neath:1,mid:1,midst:1,tween:1,twixt:1,scape:1,cause:1,un:1,til:1,ere:1};
+ var n=t.length,M={},OB=' \n\t([{\u2014\u2013',CA=' \n\t.,;:!?)]}\u2014\u2013';
+ function alpha(c){return c!==''&&c.toLowerCase()!==c.toUpperCase()}function digit(c){return c>='0'&&c<='9'&&c!==''}function space(c){return c===' '||c==='\n'||c==='\t'}
+ function prev(i){i--;while(i>=0&&t[i]==='_')i--;return i>=0?[t[i],i]:['',-1]}
+ function nxt(i){while(i<n&&t[i]==='_')i++;return i<n?[t[i],i]:['',n]}
+ function opens(c,k){return c===''||OB.indexOf(c)>=0||(c==='-'&&k>=1&&t[k-1]==='-')}
+ function closes(c,k){return c===''||CA.indexOf(c)>=0||(c==='-'&&k+1<n&&t[k+1]==='-')}
+ for(var i=0;i<n;i++){var c=t[i],P,X,p,x;
+  if(c==='-'&&t[i+1]==='-'&&(i===0||t[i-1]!=='-')&&t[i+2]!=='-'){if(!(i>0&&digit(t[i-1])&&i+2<n&&digit(t[i+2])))M[i]=[2,'\u2014'];i++;continue}
+  if(c==='"'){P=prev(i);X=nxt(i+1);p=P[0];x=X[0];var o=opens(p,P[1])&&x!==''&&!space(x),cl=closes(x,X[1])&&p!==''&&!space(p);if(o!==cl)M[i]=[1,o?'\u201c':'\u201d']}
+  else if(c==="'"){P=prev(i);X=nxt(i+1);p=P[0];x=X[0];
+   if(alpha(p)&&alpha(x))M[i]=[1,'\u2019'];
+   else if(p!==''&&!space(p)&&'([{\'"\u201c\u2018'.indexOf(p)<0&&(closes(x,X[1])||(x!==''&&'"\u201d'.indexOf(x)>=0)))M[i]=[1,'\u2019'];
+   else if((opens(p,P[1])||(p!==''&&'"\u201c'.indexOf(p)>=0))&&(alpha(x)||digit(x))){var k=X[1];while(k<n&&alpha(t[k]))k++;M[i]=[1,digit(x)||LEAD_APOSTROPHE[t.slice(X[1],k).toLowerCase()]===1?'\u2019':'\u2018']}}
+ }
+ return M}
 window.BCReadingBlock=renderReadingBlock;
 // Notice rule 2 (owner, November 14, 2026): the Project Gutenberg License's own sentence (clause 1.E.1), verbatim, once per page:
 // at the end of the last section. Same words as PG_LINE in tools/build_static.py.

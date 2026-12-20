@@ -212,6 +212,19 @@ def portrait_ids():  # design part 2: self-hosted public-domain list thumbnails 
     p=ROOT/'data/portraits.json'
     return sorted(json.loads(p.read_text())['portraits']) if p.exists() else []
 PORTRAIT_SET=set(portrait_ids())
+# Search Console fix (December 20, 2026): Google's renderer keeps a script it has fetched under the same URL for weeks.
+# data/library.js kept its hand token (?v=20261115-...) through a month of new works and the richer About, excerpt,
+# and contents text, so Googlebot ran app.js on the November 15 catalog: newer work pages re-rendered as "Work not
+# found" and older ones as their thin November text, and Google folded 23 of them onto other works' pages
+# ("Duplicate, Google chose different canonical than user"). Every local script and stylesheet in the page template
+# now gets ?v= from its own bytes, so a changed file always has a new URL. tests/test_content_tokens.py checks it.
+ASSET_RE=re.compile(r'((?:src|href)=")(/?)((?:scripts|data|styles)/[A-Za-z0-9._/-]+\.(?:js|css)|app\.js|styles\.css)(?:\?v=[^"]*)?(")')
+def content_tokens(s):
+    def tok(m):
+        f=ROOT/m.group(3)
+        if not f.is_file():return m.group(0)
+        return m.group(1)+m.group(2)+m.group(3)+'?v='+hashlib.sha256(f.read_bytes()).hexdigest()[:10]+m.group(4)
+    return ASSET_RE.sub(tok,s)
 def write_home(tpl,counts,snapshot):
     """v17: the home page IS index.html.  Rewrite only its marked regions (the crawlable landing content
     inside <main> and the WebSite/Organization JSON-LD) and data/site-copy.js, so hand edits elsewhere in
@@ -246,6 +259,7 @@ def write_home(tpl,counts,snapshot):
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
     s=re.sub(r'data/epubs\.js\?v=[0-9a-f]*','data/epubs.js?v='+hashlib.sha256((ROOT/'data/epubs.js').read_bytes()).hexdigest()[:10],s)  # published EPUBs: content token
     s=re.sub(r'data/print-editions\.js\?v=[0-9a-f]*','data/print-editions.js?v='+hashlib.sha256((ROOT/'data/print-editions.js').read_bytes()).hexdigest()[:10],s)  # affiliate preview: content token
+    s=content_tokens(s)  # every local script and stylesheet: a token from its bytes (Search Console fix, December 20, 2026)
     s=re.sub(r'window\.BOOKS_COUNT=\d+;window\.BOOKS_LANGS=\d+',lambda m:'window.BOOKS_COUNT=%d;window.BOOKS_LANGS=%d'%(counts['books'],counts['langs']),s,count=1)
     (ROOT/'index.html').write_text(build_info.stamp(s,snapshot))
 # --- Affiliate links (owner-approved preview 2026-11-09): data/print-editions.json from tools/build_print_editions.py
@@ -319,9 +333,11 @@ def parts_list(wid,d):
     """The contents list a work page shows (static work page; the app mirrors it from data/text-pages.js)."""
     # a work that prints several books, parts or volumes names each one above its chapters (2026-12-19, owner request)
     h=''
+    # a chapter link carries its own printed number, so the list draws no marker of its own (no "1. 1.")
+    ol='<ol class="text-parts'+(' tp-own' if d['kind']=='ch' else '')+'">'
     for k,x in enumerate(d['items']):
-        if x.get('group'):h+=('</ol>' if k else '')+'<h3>'+E(x['group'])+'</h3><ol class="text-parts">'
-        elif not k:h+='<ol class="text-parts">'
+        if x.get('group'):h+=('</ol>' if k else '')+'<h3>'+E(x['group'])+'</h3>'+ol
+        elif not k:h+=ol
         h+='<li>'+a('/'+part_path(wid,d,x)+'/',(x['num']+'. ' if d['kind']=='ch' else '')+x['title'])+'</li>'
     return '<h2>'+E(d['nouns'])+'</h2>'+h+'</ol>'
 def ra_note_html(ra,libw,listing):
@@ -1056,6 +1072,7 @@ def main():
         study.write_text(re.sub(r'<!-- site-header:start -->.*?<!-- site-header:end -->',lambda m:'<!-- site-header:start -->'+header+'<!-- site-header:end -->',study.read_text(),flags=re.S))
         footer=re.search(r'<footer class="footer">.*?</footer>',home,re.S).group(0)
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
+        study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
     urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+E(u)+'</loc></url>\n' for u in urls)+'</urlset>\n')
@@ -1077,4 +1094,5 @@ if(p&&/^[A-Za-z0-9._~%\\/-]+$/.test(p)){location.replace('/#/'+p+location.search
 ''')
     print(len(out),'pages;',len(urls),'sitemap URLs')
     import build_drafts;build_drafts.build()
+    import build_feeds;build_feeds.main()  # feed.xml, opds.xml, opensearch.xml, manifest.webmanifest
 if __name__=='__main__':main()

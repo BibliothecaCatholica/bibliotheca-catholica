@@ -2,6 +2,18 @@ https://:project.pages.dev/*
   X-Robots-Tag: noindex
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+/feed.xml
+  Content-Type: application/atom+xml; charset=utf-8
+
+/opds.xml
+  Content-Type: application/atom+xml;profile=opds-catalog;kind=acquisition;charset=utf-8
+
+/opensearch.xml
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+
 /fonts/*
   Cache-Control: public, max-age=2592000
 

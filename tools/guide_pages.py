@@ -35,7 +35,7 @@ def epub_html():
      '<section class="panel policy">'
      '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">Reading Room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
      '<p>EPUB is a common ebook format. The EPUB files linked from this library come from the original digital libraries, such as Project Gutenberg, and are offered only for books that are in the public domain in the United States. These steps are for files without copy protection (DRM). Download the file first, then follow the steps for your device.</p>'
-     '<p class="small">Sections: Kindle, Kobo, Apple Books on Mac, iPhone, and iPad, Android phones and tablets, Calibre on a computer, and PDF.</p>'
+     '<p class="small">Sections: Kindle, Kobo, Apple Books on Mac, iPhone, and iPad, Android phones and tablets, reading apps with a catalog, Calibre on a computer, and PDF.</p>'
      '<h2 id="kindle">Kindle</h2>'
      '<p>Amazon’s Send to Kindle service accepts EPUB files and adds them to your Kindle library, where they open on your Kindle e-reader and in the Kindle app. Choose one of these ways.</p>'
      '<h3>By email</h3>'+ol(
@@ -87,6 +87,8 @@ def epub_html():
      '<h3>Moon+ Reader</h3>'
      '<p>Moon+ Reader is an Android reading app that opens EPUB and PDF files. Install it from Google Play, then use its file browser to open the EPUB from your Downloads folder, or add the file to its bookshelf. Its Google Play listing notes that it contains ads and in-app purchases. We are not affiliated with it.</p>'
      +src('moon')+
+     '<h2 id="catalog">Reading apps with a catalog</h2>'
+     '<p>Some reading apps, such as KOReader and Thorium Reader, can browse a library and download its books from inside the app. The feature is usually called an OPDS catalog. Add this address as a new catalog: <code>https://bibliothecacatholica.com/opds.xml</code>. Every EPUB in the reading room is listed there. We are not affiliated with these apps.</p>'
      '<h2 id="calibre">Calibre on a computer</h2>'
      '<p>Calibre is a free ebook manager for Windows, Mac, and Linux. It can keep your EPUB files in one library, convert them, and copy them to many e-readers.</p>'+ol(
        'Click Add books and choose the EPUB file.',

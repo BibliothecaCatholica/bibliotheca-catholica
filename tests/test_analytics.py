@@ -61,8 +61,8 @@ class TestAnalytics(unittest.TestCase):
             '  X-Robots-Tag: noindex\n'
         ))
         blocks = re.split(r'\n(?=\S)', text.strip())
-        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/fonts/*', '/assets/*', '/scripts/*', '/styles/*', '/data/*.js', '/*'])  # cache rules sit before the bare rule, which test_security_headers reads to the end
-        bare = blocks[7]
+        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/feed.xml', '/opds.xml', '/opensearch.xml', '/manifest.webmanifest', '/fonts/*', '/assets/*', '/scripts/*', '/styles/*', '/data/*.js', '/*'])  # cache rules sit before the bare rule, which test_security_headers reads to the end
+        bare = blocks[-1]
         self.assertNotIn('X-Robots-Tag', bare)
         self.assertNotIn('noindex', bare)
 

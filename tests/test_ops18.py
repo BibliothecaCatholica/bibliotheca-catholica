@@ -1,5 +1,5 @@
 """ops #18 review (December 1, 2026): saint statuses, calendar dates, the Andrew split, unofficial titles, life dates, and the Regina Caeli collect."""
-import json,re,sys,unittest
+import hashlib, json,re,sys,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
@@ -92,15 +92,18 @@ class Ops18(unittest.TestCase):
 
     def test_cache_tokens_bumped(self):
         tok='20261201-ops18'
-        for p in('tools/templates/index.html','index.html'):
-            html=(ROOT/p).read_text(encoding='utf-8')
-            for src in('data/data.js','data/prayers.js'):
-                self.assertIn('src="%s?v=%s"'%(src,tok),html,p+' '+src)
-            for src,v in(('scripts/saints.js','20261220-links1'),('scripts/timeline.js','20261220-links1')):  # bumped in the December 10 polish pass 7; saints again December 17 (gallery link names) and December 19 (hagiography shelf covers)
-                self.assertIn('src="%s?v=%s"'%(src,v),html,p+' '+src)
+        html=(ROOT/'tools/templates/index.html').read_text(encoding='utf-8')
+        for src in('data/data.js','data/prayers.js'):
+            self.assertIn('src="%s?v=%s"'%(src,tok),html,'template '+src)
+        for src,v in(('scripts/saints.js','20261220-calm4'),('scripts/timeline.js','20261210-calm8')):  # bumped in the December 10 polish pass 7; saints again December 17 (gallery link names) and December 19 (hagiography shelf covers)
+            self.assertIn('src="%s?v=%s"'%(src,v),html,'template '+src)
         self.assertIn("var VER='20261201-ops18'",(ROOT/'scripts/saints.js').read_text(encoding='utf-8'))
-        # generated pages copy the home template tokens
-        m=main_of('prayers/index.html')
-        self.assertIn('data/prayers.js?v='+tok,(ROOT/'prayers/index.html').read_text(encoding='utf-8'))
+        # Built pages carry content tokens (content_tokens() in tools/build_static.py, December 20, 2026), and generated
+        # pages copy the home page's tokens.
+        def ctok(f):return hashlib.sha256((ROOT/f).read_bytes()).hexdigest()[:10]
+        for p in('index.html','prayers/index.html'):
+            built=(ROOT/p).read_text(encoding='utf-8')
+            for src in('data/data.js','data/prayers.js','scripts/saints.js','scripts/timeline.js'):
+                self.assertIn('src="%s?v=%s"'%(src,ctok(src)),built,p+' '+src)
 
 if __name__=='__main__':unittest.main()

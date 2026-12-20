@@ -61,7 +61,7 @@ function recentlyAdded(all){var R=recentList();if(!R.length)return '';var G=all?
  return '<section class="recent-added" aria-labelledby="recent-h"><h2 id="recent-h">Recently added</h2><ul class="rows ra-rows'+(all?' ra-all':' ra-shelf')+'">'+G.map(function(g){var w=g.works[0],L=g.works,more=L.length-2;
    var titles=L.length===1?raLink(w):L.length===2?raLink(L[0])+' and '+raLink(L[1]):raLink(L[0])+', '+raLink(L[1])+', and <a href="#/library/recent">'+more+' more</a>';
    var e=w.editions.find(function(x){return x.text});
-   return '<li class="ra-item'+(e?' has-cover':'')+'">'+(e?'<a class="ra-cv" href="#/read/'+w.id+'/'+e.id+'" tabindex="-1" aria-hidden="true">'+coverImg(e,'ra-cover',132)+'</a>':'')+'<span class="ra-body"><span class="ra-t">'+titles+'</span> <span class="muted">'+esc(w.author)+' · added '+esc(fmtDate(w.added))+'</span></span></li>'}).join('')+'</ul>'+(all?'<p><a href="#/library">The whole reading room</a></p>':(R.length>6?'<p class="see-all"><a href="#/library/recent">See all '+R.length+' recent additions</a></p>':''))+'</section>'}
+   return '<li class="ra-item'+(e?' has-cover':'')+'">'+(e?'<a class="ra-cv" href="#/read/'+w.id+'/'+e.id+'" tabindex="-1" aria-hidden="true">'+coverImg(e,'ra-cover',132)+'</a>':'')+'<span class="ra-body"><span class="ra-t">'+titles+'</span> <span class="muted">'+esc(w.author)+' · added '+esc(fmtDate(w.added))+'</span></span></li>'}).join('')+'</ul>'+(all?'<p><a href="#/library">The whole reading room</a> · <a href="/feed.xml">Follow new books in a feed reader</a></p>':(R.length>6?'<p class="see-all"><a href="#/library/recent">See all '+R.length+' recent additions</a></p>':''))+'</section>'}
 // Listen dock: a LibriVox player fixed to the reader that persists across sections of one work.
 // Chapter lists come from data/librivox/<recording id>.json (tools/fetch_librivox.py).
 var DOCK={work:null,el:null,data:{},here:null,along:null};
@@ -149,7 +149,7 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
  r.addEventListener('change',function(){track('filter_use',{filter_name:'Read on this site',filter_value:r.checked?'on':'off',filter_scope:'library'})});
 }
 /* Deep-link gaps (2026-11-09): chapter and story pages, data/text-pages.js from tools/build_text_pages.py; real paths to the static pages */
-function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{};return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3><ol class="text-parts">':(k?'':'<ol class="text-parts">');return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
+function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{},ol='<ol class="text-parts'+(T.k==='ch'?' tp-own':'')+'">';return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3>'+ol:(k?'':ol);return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
 /* Deep-link gaps (2026-11-09): writers outside the Catholic communion with their own static author page (LIBRARY_DATA.relatedAuthors) */
 function relatedAuthor(w){return (C.relatedAuthors||[]).find(function(r){return r.workIds.indexOf(w.id)>=0})}
 function raBadge(r){return '<span class="ef-badge tradition-badge" title="'+esc(r.evidence)+'">'+esc(r.badge+' · '+r.tradition)+'</span>'}

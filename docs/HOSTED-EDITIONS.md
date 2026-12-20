@@ -38,6 +38,8 @@ Scan-verified features (verse lines and exact emphasis spans checked on a named 
 - **Reflow** only when every line break in a block is a wrap: the line, as it stands in the file (first-line indent included), plus one space plus the next line's first word reaches the file's wrap width (98th percentile of its line lengths) minus 14.
 - **Leave the block exactly as it is** if any non-first line is indented, any line is all capitals, or it has a run of three or more spaces between words. Single-line blocks are untouched.
 - **Pinned HTML wins:** where the edition has a pinned Gutenberg HTML, only blocks the HTML marks as ordinary paragraphs reflow.
+- **Set-in prose (December 20, 2026):** a block whose later lines all share one indent (a quotation, a note's later lines) also reflows when it has three lines or more, every break is a wrap, and its later lines do not all open with a capital. Indented verse stays as the file has it.
+- **Book typography (December 20, 2026):** the tool also names a display-only kind for a body block from the file's own marks, and the reader and chapter pages add a class (`reading-<kind>`) where no structure role or verse layer names the block. `break`: a row of asterisks, shown as a quiet centred break. `caps`: a short block wholly in capitals without aligned columns, shown as centred small capitals (the capitals stay in the text). `note`: a block the file marks as a note (`[Note: ...]` or `[Footnote ...]` up to 1,500 characters, `[12] ...`, or one short line led by an asterisk or dagger), shown small beside a hairline. `quote`: a reflowed block whose every line is set in two spaces or more, shown set in (dropped for a file that sets every paragraph in). `para`: a one-line paragraph of 160 characters or more that opens with a letter, so our own transcriptions (one paragraph to a line) get book paragraphs, and the first such paragraph near the top of a chapter page takes the drop cap. No character changes; "Original line breaks" still shows the file's breaks. The EPUB and PDF do not use these classes yet (one batched rebuild later).
 - **Italics:** paired `_underscores_` inside one block show as italics. The underscores stay in the TXT, the download, and the page text (hidden on screen), so anchors and notes are unaffected. A block whose underscores do not pair cleanly gets no italics.
 - **Scan-verified formatting wins** (Orthodoxy Chapter IV keeps its own note). Automatic layout is labelled only in the edition details ("Source, rights, and downloads" in the reader, and under the text on chapter pages), never above the text.
 - **Original line breaks:** a switch in the reader's Aa menu (`bc:reader-breaks`) shows every reflowed block as the file breaks it.
@@ -85,18 +87,18 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-2015 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | pg-20897 | A Short History of England | 97% | map | yes | yes | yes |
 | ia-bub_gb_OccCAAAAQAAJ-r2 | A Treatise on the True Devotion to the Blessed Virgin | 0% | map | yes | yes | yes |
-| pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 79% | map | yes | yes | yes |
+| pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 81% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | map | yes | yes | yes |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | map | yes | yes | yes |
 | pg-9656 | Alarms and Discursions | 96% | map | yes | yes | yes |
 | pg-11505 | All Things Considered | 98% | map | yes | yes | yes |
-| pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 96% | map | yes | yes | yes |
+| pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 98% | map | yes | yes | yes |
 | pg-35110 | An Essay on the Development of Christian Doctrine | 94% | map | yes | yes | yes |
 | pg-19690-r2 | Apologia pro vita sua | 99% | map | yes | yes | yes |
-| pg-22362 | Appreciations and Criticisms of the Works of Charles Dickens | 91% | map | yes | yes | yes |
+| pg-22362 | Appreciations and Criticisms of the Works of Charles Dickens | 92% | map | yes | yes | yes |
 | pga-0500731 | C | 96% | map | yes | yes | yes |
 | pg-30664-r2 | Callista: A Tale of the Third Century | 96% | map | yes | yes | yes |
-| pg-61760 | Charles Dickens (Bookman Booklets) | 73% | map | yes | yes | yes |
+| pg-61760 | Charles Dickens (Bookman Booklets) | 75% | map | yes | yes | yes |
 | pg-68682 | Charles Dickens: A Critical Study | 98% | map | yes | yes | yes |
 | pg-15992-r2 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
 | cc-pl24-1845-isaiah-prologue | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
@@ -108,7 +110,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-62467 | Divorce versus Democracy | 76% | map | yes | yes | yes |
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-38326 | Ecclesiastical History of the English People | 44% | map | yes | yes | yes |
+| pg-38326 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | fp-20241220 | Essays and Addresses on the Philosophy of Religion (First Series) | 90% | map | yes | yes | yes |
 | pg-25308 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
@@ -117,10 +119,10 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-60164 | Fancies Versus Fads | 92% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | map | yes | yes | yes |
 | pga-0300781 | Four Faultless Felons | 100% | map | yes | yes | yes |
-| pg-64074 | G. F. Watts | 97% | map | yes | yes | yes |
+| pg-64074 | G. F. Watts | 98% | map | yes | yes | yes |
 | ia-gkcasmcbeingcoll0000gkch | G.K.C. as M.C. | 0% | map | yes | yes | yes |
 | ia-generallyspeakin00ches-r2-ocr2 | Generally Speaking | 0% | map | yes | yes | yes |
-| pg-19535 | George Bernard Shaw | 79% | map | yes | yes | yes |
+| pg-19535 | George Bernard Shaw | 89% | map | yes | yes | yes |
 | pg-14706 | Greybeards at Play | 0% | map | yes | yes | yes |
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
@@ -128,25 +130,25 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-61758 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |
-| pg-12047 | Legends of the Madonna | 89% | map | yes | yes | yes |
+| pg-12047 | Legends of the Madonna | 91% | map | yes | yes | yes |
 | pg-62045 | Leo Tolstoy (Bookman Booklets) | 76% | map | yes | yes | yes |
-| pg-18787 | Life of St. Francis of Assisi | 65% | map | yes | yes | yes |
+| pg-18787 | Life of St. Francis of Assisi | 89% | map | yes | yes | yes |
 | pg-62048 | London | 55% | map | yes | yes | yes |
 | pg-25795 | Lord Kitchener | 96% | map | yes | yes | yes |
 | pg-14021-r2 | Lord of the World | 99% | map | yes | yes | yes |
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
-| pg-19094 | Magic: A Fantastic Comedy | 83% | map | yes | yes | yes |
+| pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
 | pg-1718 | Manalive | 97% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2 | Of the Love of God | 0% | map | yes | yes | yes |
 | ccel-npnf102-doctrine | On Christian Doctrine | 0% | map | yes | yes | yes |
-| pg-22295-r2 | On Prayer and the Contemplative Life | 59% | map | yes | yes | yes |
+| pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft | On the Love of God | 0% | map | yes | yes | yes |
 | ia-OnThePriesthood-ocr2 | On the Priesthood | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
-| pg-31184 | Poems | 0% | map | yes | yes | yes |
+| pg-31184 | Poems | 1% | map | yes | yes | yes |
 | pg-22403 | Poems of Gerard Manley Hopkins | excluded (verse) | map | yes | yes | yes |
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-stanselmeproslog00anseuoft | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
@@ -155,7 +157,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-13342 | Robert Browning | 80% | map | yes | yes | yes |
 | pga-0900631 | Robert Louis Stevenson | 96% | map | yes | yes | yes |
 | ia-robertlouisstev00nicogoog | Robert Louis Stevenson (Bookman Booklet) | 0% | map | yes | yes | yes |
-| pg-69581 | Sacred and Legendary Art | 86% | map | yes | yes | yes |
+| pg-69581 | Sacred and Legendary Art | 87% | map | yes | yes | yes |
 | pg-7403-r2 | Saint Catherine of Siena as Seen in Her Letters | 89% | map | yes | yes | yes |
 | pg-63084-r2 | Saint Francis of Assisi | 85% | map | yes | yes | yes |
 | ia-samueljohnson00chesuoft | Samuel Johnson | 0% | map | yes | yes | yes |
@@ -170,15 +172,15 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-18755-r2 | Summa Theologiae | 94% | index | · | yes | yes |
 | pg-19950-r2 | Summa Theologiae | 94% | index | · | yes | yes |
 | ia-summa-supplement | Summa Theologiae | 0% | index | · | yes | yes |
-| pg-69185 | Tales of the Long Bow | 97% | map | yes | yes | yes |
-| pg-61764 | Tennyson (Bookman Booklets) | 82% | map | yes | yes | yes |
-| pg-62086 | Thackeray (Bookman Booklets) | 82% | map | yes | yes | yes |
+| pg-69185 | Tales of the Long Bow | 98% | map | yes | yes | yes |
+| pg-61764 | Tennyson (Bookman Booklets) | 83% | map | yes | yes | yes |
+| pg-62086 | Thackeray (Bookman Booklets) | 86% | map | yes | yes | yes |
 | ebible-dra-acts | The Acts of the Apostles (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-apocalypse | The Apocalypse of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-11605 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-ascentofmountcar00johnuoft | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
 | pg-5265-r2 | The Ball and the Cross | 98% | map | yes | yes | yes |
-| pg-32167 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
+| pg-32167 | The Ballad of St. Barbara and Other Verses | 1% | map | yes | yes | yes |
 | pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
 | pg-11560 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
 | pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
@@ -205,11 +207,11 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-78085-r2 | The Catholic Church and History | 96% | map | yes | yes | yes |
 | ebible-dra-james | The Catholic Epistle of St. James (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-jude | The Catholic Epistle of St. Jude (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-45304-45305-r2 | The City of God | 56% | map | yes | yes | yes |
+| pg-45304-45305-r2 | The City of God | 65% | map | yes | yes | yes |
 | pg-1696 | The Club of Queer Trades | 99% | map | yes | yes | yes |
 | ia-confessionsofaco00bensuoft-nb | The Confessions of a Convert | 0% | map | yes | yes | yes |
-| pg-14328-r2 | The Consolation of Philosophy | 64% | map | yes | yes | yes |
-| fp-20170322 | The Coward | 99% | map | yes | yes | yes |
+| pg-14328-r2 | The Consolation of Philosophy | 65% | map | yes | yes | yes |
+| fp-20170322 | The Coward | 100% | map | yes | yes | yes |
 | pg-11554 | The Crimes of England | 87% | map | yes | yes | yes |
 | ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | map | yes | yes | yes |
 | pg-12245 | The Defendant | 95% | map | yes | yes | yes |
@@ -234,8 +236,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-thessalonians-1 | The First Epistle of St. Paul to the Thessalonians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-timothy-1 | The First Epistle of St. Paul to Timothy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-peter-1 | The First Epistle of St. Peter (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-59239 | The Flying Inn | 92% | map | yes | yes | yes |
-| fp-20090501 | The Footsteps at the Lock | 96% | map | yes | yes | yes |
+| pg-59239 | The Flying Inn | 93% | map | yes | yes | yes |
+| fp-20090501 | The Footsteps at the Lock | 99% | map | yes | yes | yes |
 | ebible-dra-kings-4 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-friendshipofchri00bens-nb | The Friendship of Christ | 0% | map | yes | yes | yes |
 | pg-72411 | The Glories of Mary | 97% | map | yes | yes | yes |
@@ -248,17 +250,17 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | se-incredulity-father-brown | The Incredulity of Father Brown | 0% | map | yes | yes | yes |
 | pg-204-r2 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | 0% | map | yes | yes | yes |
-| fp-20240310 | The Jesuit Martyrs of Canada | 94% | map | yes | yes | yes |
+| fp-20240310 | The Jesuit Martyrs of Canada | 96% | map | yes | yes | yes |
 | ebible-dra-lamentations | The Lamentations of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | map | yes | yes | yes |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
 | pg-8120 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | map | yes | yes | yes |
-| pg-45604-r2 | The Lives of the Saints: February | 75% | map | yes | yes | yes |
-| pg-46947-r2 | The Lives of the Saints: January | 77% | map | yes | yes | yes |
-| pg-20450 | The Lives of the Saints: January, February, and March | 76% | map | yes | yes | yes |
-| pg-49604 | The Lives of the Saints: July | 53% | map | yes | yes | yes |
-| pg-48395-r2 | The Lives of the Saints: March | 81% | map | yes | yes | yes |
+| pg-45604-r2 | The Lives of the Saints: February | 85% | map | yes | yes | yes |
+| pg-46947-r2 | The Lives of the Saints: January | 86% | map | yes | yes | yes |
+| pg-20450 | The Lives of the Saints: January, February, and March | 77% | map | yes | yes | yes |
+| pg-49604 | The Lives of the Saints: July | 83% | map | yes | yes | yes |
+| pg-48395-r2 | The Lives of the Saints: March | 89% | map | yes | yes | yes |
 | pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
 | ia-minorworksofstte00tere-nb | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
@@ -309,13 +311,13 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-john-3 | The Third Epistle of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
 | pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | map | yes | yes | yes |
-| pg-60057 | The Uses of Diversity | 90% | map | yes | yes | yes |
+| pg-60057 | The Uses of Diversity | 91% | map | yes | yes | yes |
 | pg-18639 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
 | ia-thewayofperfecti00tereuoft-ocr2 | The Way of Perfection | 0% | map | yes | yes | yes |
 | pg-12037 | The Wild Knight and Other Poems | 3% | map | yes | yes | yes |
 | pg-223-r2 | The Wisdom of Father Brown | 98% | map | yes | yes | yes |
 | pga-1100451 | The World's Debt to the Catholic Church | 94% | map | yes | yes | yes |
-| pg-77576 | The Writings of the Apostolic Fathers | 53% | map | yes | yes | yes |
+| pg-77576 | The Writings of the Apostolic Fathers | 64% | map | yes | yes | yes |
 | pg-71159 | Thomas Carlyle (Bookman Booklets) | 93% | map | yes | yes | yes |
 | pg-8092 | Tremendous Trifles | 95% | map | yes | yes | yes |
 | pg-12491 | Twelve Types | 91% | map | yes | yes | yes |
@@ -324,9 +326,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-53841-r2 | Virgin Saints and Martyrs | 97% | map | yes | yes | yes |
 | pg-27250 | What I Saw in America | 97% | map | yes | yes | yes |
 | pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |
-| pg-67639 | William Blake | 71% | map | yes | yes | yes |
+| pg-67639 | William Blake | 72% | map | yes | yes | yes |
 | pga-0900441 | William Cobbett | 97% | map | yes | yes | yes |
-| pg-35115 | Wine, Water, and Song | 6% | map | yes | yes | yes |
+| pg-35115 | Wine, Water, and Song | 8% | map | yes | yes | yes |
 <!-- edition-status:end -->
 
 ## When you are tasked with a hosted book

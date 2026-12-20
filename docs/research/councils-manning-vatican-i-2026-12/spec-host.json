@@ -1,0 +1,51 @@
+[
+ {
+  "ia": "cu31924029359332",
+  "title": "THE DOGMATIC CONSTITUTIONS OF THE VATICAN COUNCIL",
+  "sourceTitle": "The Vatican Council and Its Definitions: A Pastoral Letter to the Clergy (Appendix IV: Text of the Constitutions)",
+  "author": "Henry Edward Manning",
+  "year": 1870,
+  "firstPublished": "1870",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-cu31924029359332-vatican-i-english",
+  "firstLeaf": 207,
+  "lastLeaf": 234,
+  "leafRanges": [
+   [
+    207,
+    218
+   ],
+   [
+    226,
+    234
+   ]
+  ],
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      207,
+      218
+     ],
+     "from": "^DOGMATIC CONSTITUTION",
+     "dropNotes": "^\\W{0,3}(\\*|[t\\u2020\\u2021\\u00a7»J%] |f |II )\\s?(St\\.|i\\.e\\.|From|Prom|Canons|Ep\\.|See|John|[A-Z])"
+    },
+    {
+     "leaves": [
+      226,
+      234
+     ],
+     "from": "^FIRST DOGMATIC",
+     "dropNotes": "^\\W{0,3}(\\*|[t\\u2020\\u2021\\u00a7»J%] |f |II )\\s?(St\\.|i\\.e\\.|From|Prom|Canons|Ep\\.|See|John|[A-Z])"
+    }
+   ],
+   "drop": "^([a-z] ?\\d|\\d|[^\\w]+)$"
+  },
+  "handFixes": []
+ }
+]

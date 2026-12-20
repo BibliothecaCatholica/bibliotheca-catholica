@@ -59,10 +59,14 @@ def inflections(text):
     return out
 
 
+TACKONS = ('dam', 'cumque', 'cunque', 'libet', 'vis', 'quam', 'piam', 'nam')
+DOUBLED = ('quisquis', 'quidquid', 'quicquid', 'quicquam', 'quemquem', 'quoquo', 'quaqua')
+
+
 def forms(dictline, inflects):
     infl = inflections(inflects)
     use = {'N': ('N',), 'ADJ': ('ADJ',), 'V': ('V', 'VPAR', 'SUPINE'), 'NUM': ('NUM',), 'PRON': ('PRON',), 'PACK': ('PRON',)}
-    seen = set()
+    seen, relative = set(), set()
     for stems, pos, which, var in entries(dictline):
         if pos in ('ADV', 'PREP', 'CONJ', 'INTERJ') or which == 9:
             seen.update(s for s in stems if s)  # not inflected: each stem is a word
@@ -75,6 +79,18 @@ def forms(dictline, inflects):
                 stem = stems[key - 1] if 0 < key <= 4 else ''
                 if stem:
                     seen.add(stem + ending)
+                    if pos in ('PRON', 'PACK') and stems[0] == 'qu':
+                        relative.add(stem + ending)
+    # WORDS keeps the indefinite pronouns as qui or quis with a particle joined on (its PACK entries and TACKONs), which the
+    # tables above do not join: quidam, quaecumque, quilibet, quivis, quisquam, quispiam, quisnam. Before -dam an m is
+    # written n (quendam, quorundam). The doubled and assimilated forms are listed whole.
+    for w in relative:
+        for t in TACKONS:
+            seen.add(w + t)
+        if w.endswith('m'):
+            seen.add(w[:-1] + 'ndam')
+    if relative:
+        seen.update(DOUBLED)
     out = set()
     for w in seen:
         w = w.lower()

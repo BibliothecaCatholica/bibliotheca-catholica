@@ -37,6 +37,14 @@ class LatinGate(unittest.TestCase):
              'N     1 1 GEN P C  2 4 arum         X A\nSUPINE 0 0 ACC S N  4 2 um      X A\n')
         self.assertEqual(B.forms(d, i), ['amat', 'amatum', 'amavit', 'et', 'rosarum'])
 
+    def test_indefinite_pronouns_join_their_particle(self):
+        d = 'qu' + ' ' * 17 + 'cu' + ' ' * 17 + ' ' * 19 + ' ' * 19 + 'PRON   1 0 REL              X X X A O who\n'
+        i = 'PRON  1 0 NOM S F  1 2 ae       X A\nPRON  1 0 ACC S M  1 2 em       X A\nPRON  1 0 GEN S X  2 3 ius      X A\n'
+        got = set(B.forms(d, i))
+        for w in ('quae', 'quaedam', 'quaecumque', 'quemlibet', 'quendam', 'cuiusdam', 'cuiusvis', 'quicquam', 'quisquis'):
+            self.assertIn(w, got)
+        self.assertNotIn('quemdamdam', got)
+
 
 if __name__ == '__main__':
     unittest.main()

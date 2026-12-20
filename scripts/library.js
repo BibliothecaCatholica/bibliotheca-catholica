@@ -187,11 +187,13 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  // Published EPUB of this edition (tools/build_epub.py --publish, data/epubs.js) first, then the plain text.
  var ep=hosted&&(window.EPUBS||{})[hosted.id];if(ep)dl.push('<a download href="'+esc(ep.url||'/'+ep.path)+'">EPUB</a>');if(ep&&ep.pdf)dl.push('<a download href="'+esc(ep.pdf.url)+'">PDF</a>');
  if(hosted)dl.push('<a download href="'+esc(hosted.text)+'">Plain text</a>');
+ // A work published as several books (the Summa, one per part): a line per book, each with its own files. Mirror: reading_actions().
+ var byPart=ep&&ep.part?w.editions.filter(function(x){return x.text&&!x.retired&&(window.EPUBS[x.id]||{}).part}).map(function(x){var b=window.EPUBS[x.id];return esc(b.part)+': <a download href="'+esc(b.url||'/'+b.path)+'">EPUB</a>'+(b.pdf?' · <a download href="'+esc(b.pdf.url)+'">PDF</a>':'')+' · <a download href="'+esc(x.text)+'">Plain text</a>'}):null;
  // Where we host the EPUB ourselves, no outside copies are offered (owner, December 18, 2026: host rather than send readers away).
  if(!ep)opts.forEach(function(o){dl.push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider)+'</a>')});
  var iso=otherFormats(w);
  if(iso&&!ep)(dl.length?elsewhere:dl).push(iso);
- var dlRow=dl.length?'<p>'+dl.join(' · ')+(ep||opts.length?' · <a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
+ var dlRow=dl.length?'<p>'+(byPart?byPart.join('<br>')+'<br>':dl.join(' · ')+(ep||opts.length?' · ':''))+(ep||opts.length?'<a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
  var buy=printEditions(w).replace('<h2>Buy in print</h2>','');
  var q=encodeURIComponent(w.title+' '+(w.author||''));
  var libRow='<p><a href="https://search.worldcat.org/search?q='+q+'" target="_blank" rel="noopener">WorldCat</a> · <a href="https://openlibrary.org/search?q='+q+'" target="_blank" rel="noopener">Open Library</a></p>';

@@ -36,7 +36,7 @@ class PublishedEpub(unittest.TestCase):
             self.assertEqual(len(data), v['size'], ed)
             self.assertEqual(v['path'], 'downloads/epub/%s-%s.%s.epub' % (v['work'], ed, v['sha256'][:12]))
         js = (ROOT / 'data/epubs.js').read_text()
-        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {x: v[x] for x in ('path', 'size', 'url', 'pdf') if x in v} for k, v in M.items()})
+        self.assertEqual(json.loads(js[len('window.EPUBS='):].rstrip().rstrip(';')), {k: {x: v[x] for x in ('path', 'size', 'url', 'pdf', 'part') if x in v} for k, v in M.items()})
         self.assertIn('python3 tools/build_epub.py --publish', (ROOT / 'package.json').read_text())
 
     def test_notice_and_full_licence_inside(self):

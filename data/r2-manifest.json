@@ -11370,6 +11370,48 @@
   },
   {
    "source": {
+    "kind": "epub",
+    "id": "ia-summa-supplement",
+    "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-ia-summa-supplement.8842df6e1676.epub"
+   },
+   "fringe": false,
+   "slug": "summa-theologiae-ia-summa-supplement.8842df6e1676",
+   "title": "Summa Theologiae",
+   "author": "Thomas Aquinas",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-summa-supplement (data/library.json)",
+   "readGate": "hosted",
+   "workId": "summa-theologiae",
+   "editionId": "ia-summa-supplement",
+   "hostedEditionId": "ia-summa-supplement",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/summa-theologiae-ia-summa-supplement.8842df6e1676.epub",
+     "bytes": 2378363,
+     "sha256": "8842df6e16766b66110d9e1790c084cdd32d9661c949b5059012fd4051cf7f26",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/summa-theologiae-ia-summa-supplement.8842df6e1676.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-ia-summa-supplement.8842df6e1676.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 2378363,
+      "sha256": "8842df6e16766b66110d9e1790c084cdd32d9661c949b5059012fd4051cf7f26",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 268,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
     "kind": "pdf-print",
     "id": "pga-0500731",
     "url": "https://gutenberg.net.au/ebooks05/0500731h.html"
@@ -11407,7 +11449,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 268,
+   "priority": 269,
    "batch": "batch-1"
   },
   {
@@ -11449,7 +11491,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 269,
+   "priority": 270,
    "batch": "batch-1"
   },
   {
@@ -11491,7 +11533,175 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 270,
+   "priority": 271,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-19950-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-pg-19950-r2.6ca71d7f852b.epub"
+   },
+   "fringe": false,
+   "slug": "summa-theologiae-pg-19950-r2.6ca71d7f852b",
+   "title": "Summa Theologiae",
+   "author": "Thomas Aquinas",
+   "year": 1914,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-19950-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "summa-theologiae",
+   "editionId": "pg-19950-r2",
+   "hostedEditionId": "pg-19950-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/summa-theologiae-pg-19950-r2.6ca71d7f852b.epub",
+     "bytes": 2996769,
+     "sha256": "6ca71d7f852b9b09e4127da8d5ff690e01c19c949e674fc8a5d0423be433d7d1",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/summa-theologiae-pg-19950-r2.6ca71d7f852b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-pg-19950-r2.6ca71d7f852b.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 2996769,
+      "sha256": "6ca71d7f852b9b09e4127da8d5ff690e01c19c949e674fc8a5d0423be433d7d1",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 272,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-17897-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-pg-17897-r2.20ea51a09521.epub"
+   },
+   "fringe": false,
+   "slug": "summa-theologiae-pg-17897-r2.20ea51a09521",
+   "title": "Summa Theologiae",
+   "author": "Thomas Aquinas",
+   "year": 1915,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-17897-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "summa-theologiae",
+   "editionId": "pg-17897-r2",
+   "hostedEditionId": "pg-17897-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/summa-theologiae-pg-17897-r2.20ea51a09521.epub",
+     "bytes": 3143883,
+     "sha256": "20ea51a095211a420069f1023d25b3558bfeb2ae6611e27bd024314f87bc6fe4",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/summa-theologiae-pg-17897-r2.20ea51a09521.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-pg-17897-r2.20ea51a09521.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 3143883,
+      "sha256": "20ea51a095211a420069f1023d25b3558bfeb2ae6611e27bd024314f87bc6fe4",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 273,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-17611-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-pg-17611-r2.282fdeec1355.epub"
+   },
+   "fringe": false,
+   "slug": "summa-theologiae-pg-17611-r2.282fdeec1355",
+   "title": "Summa Theologiae",
+   "author": "Thomas Aquinas",
+   "year": 1922,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-17611-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "summa-theologiae",
+   "editionId": "pg-17611-r2",
+   "hostedEditionId": "pg-17611-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/summa-theologiae-pg-17611-r2.282fdeec1355.epub",
+     "bytes": 3151017,
+     "sha256": "282fdeec135503c0a5a8c9526785c08680b304e4f27767677bba83b19acc35ed",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/summa-theologiae-pg-17611-r2.282fdeec1355.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-pg-17611-r2.282fdeec1355.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 3151017,
+      "sha256": "282fdeec135503c0a5a8c9526785c08680b304e4f27767677bba83b19acc35ed",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 274,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "pg-18755-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-pg-18755-r2.07f0f576e73b.epub"
+   },
+   "fringe": false,
+   "slug": "summa-theologiae-pg-18755-r2.07f0f576e73b",
+   "title": "Summa Theologiae",
+   "author": "Thomas Aquinas",
+   "year": 1920,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-18755-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "summa-theologiae",
+   "editionId": "pg-18755-r2",
+   "hostedEditionId": "pg-18755-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/summa-theologiae-pg-18755-r2.07f0f576e73b.epub",
+     "bytes": 4592126,
+     "sha256": "07f0f576e73bd77ecb9f825a27691eb1d04f4119c599ab08b4cb195aec3cc7c4",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/summa-theologiae-pg-18755-r2.07f0f576e73b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-pg-18755-r2.07f0f576e73b.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 4592126,
+      "sha256": "07f0f576e73bd77ecb9f825a27691eb1d04f4119c599ab08b4cb195aec3cc7c4",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 275,
    "batch": "batch-1"
   },
   {
@@ -11539,7 +11749,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 271,
+   "priority": 276,
    "batch": "batch-1"
   },
   {
@@ -11587,7 +11797,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 272,
+   "priority": 277,
    "batch": "batch-1"
   },
   {
@@ -11635,7 +11845,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 273,
+   "priority": 278,
    "batch": "batch-1"
   },
   {
@@ -11683,7 +11893,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 274,
+   "priority": 279,
    "batch": "batch-1"
   },
   {
@@ -11731,7 +11941,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 275,
+   "priority": 280,
    "batch": "batch-1"
   },
   {
@@ -11779,7 +11989,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 276,
+   "priority": 281,
    "batch": "batch-1"
   },
   {
@@ -11827,7 +12037,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 277,
+   "priority": 282,
    "batch": "batch-1"
   },
   {
@@ -11875,7 +12085,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 278,
+   "priority": 283,
    "batch": "batch-1"
   },
   {
@@ -11923,7 +12133,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 279,
+   "priority": 284,
    "batch": "batch-1"
   },
   {
@@ -11971,7 +12181,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 280,
+   "priority": 285,
    "batch": "batch-1"
   },
   {
@@ -12019,7 +12229,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 281,
+   "priority": 286,
    "batch": "batch-1"
   },
   {
@@ -12067,7 +12277,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 282,
+   "priority": 287,
    "batch": "batch-1"
   },
   {
@@ -12115,7 +12325,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 283,
+   "priority": 288,
    "batch": "batch-1"
   },
   {
@@ -12163,7 +12373,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 284,
+   "priority": 289,
    "batch": "batch-1"
   },
   {
@@ -12211,7 +12421,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 285,
+   "priority": 290,
    "batch": "batch-1"
   },
   {
@@ -12259,7 +12469,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 286,
+   "priority": 291,
    "batch": "batch-1"
   },
   {
@@ -12307,7 +12517,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 287,
+   "priority": 292,
    "batch": "batch-1"
   },
   {
@@ -12355,7 +12565,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 288,
+   "priority": 293,
    "batch": "batch-1"
   },
   {
@@ -12403,7 +12613,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 289,
+   "priority": 294,
    "batch": "batch-1"
   },
   {
@@ -12451,7 +12661,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 290,
+   "priority": 295,
    "batch": "batch-1"
   },
   {
@@ -12499,7 +12709,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 291,
+   "priority": 296,
    "batch": "batch-1"
   },
   {
@@ -12547,7 +12757,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 292,
+   "priority": 297,
    "batch": "batch-1"
   },
   {
@@ -12595,7 +12805,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 293,
+   "priority": 298,
    "batch": "batch-1"
   },
   {
@@ -12643,7 +12853,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 294,
+   "priority": 299,
    "batch": "batch-1"
   },
   {
@@ -12691,7 +12901,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 295,
+   "priority": 300,
    "batch": "batch-1"
   },
   {
@@ -12739,7 +12949,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 296,
+   "priority": 301,
    "batch": "batch-1"
   },
   {
@@ -12788,7 +12998,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 297,
+   "priority": 302,
    "batch": "batch-1"
   },
   {
@@ -12837,7 +13047,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 298,
+   "priority": 303,
    "batch": "batch-1"
   },
   {
@@ -12882,7 +13092,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 299
+   "priority": 304
   },
   {
    "source": {
@@ -12926,7 +13136,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 300
+   "priority": 305
   },
   {
    "source": {
@@ -12967,7 +13177,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 301,
+   "priority": 306,
    "batch": "batch-2"
   },
   {
@@ -13009,7 +13219,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 302,
+   "priority": 307,
    "batch": "batch-2"
   },
   {
@@ -13051,7 +13261,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 303,
+   "priority": 308,
    "batch": "batch-2"
   },
   {
@@ -13093,7 +13303,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 304,
+   "priority": 309,
    "batch": "batch-2"
   },
   {
@@ -13135,7 +13345,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 305,
+   "priority": 310,
    "batch": "batch-2"
   },
   {
@@ -13177,7 +13387,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 306,
+   "priority": 311,
    "batch": "batch-2"
   },
   {
@@ -13219,7 +13429,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 307,
+   "priority": 312,
    "batch": "batch-2"
   },
   {
@@ -13260,7 +13470,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 308,
+   "priority": 313,
    "batch": "batch-2"
   },
   {
@@ -13302,7 +13512,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 309,
+   "priority": 314,
    "batch": "batch-2"
   },
   {
@@ -13344,7 +13554,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 310,
+   "priority": 315,
    "batch": "batch-2"
   },
   {
@@ -13386,7 +13596,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 311,
+   "priority": 316,
    "batch": "batch-2"
   },
   {
@@ -13428,7 +13638,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 312,
+   "priority": 317,
    "batch": "batch-2"
   },
   {
@@ -13470,7 +13680,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 313,
+   "priority": 318,
    "batch": "batch-2"
   },
   {
@@ -13512,7 +13722,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 314,
+   "priority": 319,
    "batch": "batch-2"
   },
   {
@@ -13554,7 +13764,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 315,
+   "priority": 320,
    "batch": "batch-2"
   },
   {
@@ -13596,7 +13806,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 316,
+   "priority": 321,
    "batch": "batch-2"
   },
   {
@@ -13638,7 +13848,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 317,
+   "priority": 322,
    "batch": "batch-2"
   },
   {
@@ -13680,7 +13890,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 318,
+   "priority": 323,
    "batch": "batch-2"
   },
   {
@@ -13722,7 +13932,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 319,
+   "priority": 324,
    "batch": "batch-2"
   },
   {
@@ -13764,7 +13974,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 320,
+   "priority": 325,
    "batch": "batch-2"
   },
   {
@@ -13806,7 +14016,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 321,
+   "priority": 326,
    "batch": "batch-2"
   },
   {
@@ -13848,7 +14058,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 322,
+   "priority": 327,
    "batch": "batch-2"
   },
   {
@@ -13890,7 +14100,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 323,
+   "priority": 328,
    "batch": "batch-2"
   },
   {
@@ -13932,7 +14142,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 324,
+   "priority": 329,
    "batch": "batch-2"
   },
   {
@@ -13974,7 +14184,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 325,
+   "priority": 330,
    "batch": "batch-2"
   },
   {
@@ -14016,7 +14226,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 326,
+   "priority": 331,
    "batch": "batch-2"
   },
   {
@@ -14058,7 +14268,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 327,
+   "priority": 332,
    "batch": "batch-2"
   },
   {
@@ -14100,7 +14310,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 328,
+   "priority": 333,
    "batch": "batch-2"
   },
   {
@@ -14142,7 +14352,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 329,
+   "priority": 334,
    "batch": "batch-2"
   },
   {
@@ -14184,7 +14394,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 330,
+   "priority": 335,
    "batch": "batch-2"
   },
   {
@@ -14226,7 +14436,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 331,
+   "priority": 336,
    "batch": "batch-2"
   },
   {
@@ -14268,7 +14478,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 332,
+   "priority": 337,
    "batch": "batch-2"
   },
   {
@@ -14310,7 +14520,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 333,
+   "priority": 338,
    "batch": "batch-2"
   },
   {
@@ -14352,7 +14562,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 334,
+   "priority": 339,
    "batch": "batch-3"
   },
   {
@@ -14394,7 +14604,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 335,
+   "priority": 340,
    "batch": "batch-3"
   },
   {
@@ -14436,7 +14646,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 336,
+   "priority": 341,
    "batch": "batch-3"
   },
   {
@@ -14478,7 +14688,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 337,
+   "priority": 342,
    "batch": "batch-3"
   },
   {
@@ -14520,7 +14730,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 338,
+   "priority": 343,
    "batch": "batch-3"
   },
   {
@@ -14562,7 +14772,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 339,
+   "priority": 344,
    "batch": "batch-3"
   },
   {
@@ -14604,7 +14814,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 340,
+   "priority": 345,
    "batch": "batch-3"
   },
   {
@@ -14646,7 +14856,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 341,
+   "priority": 346,
    "batch": "batch-3"
   },
   {
@@ -14688,7 +14898,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 342,
+   "priority": 347,
    "batch": "batch-3"
   },
   {
@@ -14730,7 +14940,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 343,
+   "priority": 348,
    "batch": "batch-3"
   },
   {
@@ -14772,7 +14982,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 344,
+   "priority": 349,
    "batch": "batch-3"
   },
   {
@@ -14814,7 +15024,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 345,
+   "priority": 350,
    "batch": "batch-3"
   },
   {
@@ -14857,7 +15067,7 @@
    "large": true,
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 346,
+   "priority": 351,
    "batch": "batch-3"
   }
  ],
@@ -15169,9 +15379,14 @@
     "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.761f48b2a965",
     "irenaeus-against-heresies-ia-fivebooksofsiren42iren.33b83b5359f6",
     "seven-ecumenical-councils-ia-sevenecumenicalc00perc.b261b0a6ad5d",
+    "summa-theologiae-ia-summa-supplement.8842df6e1676",
     "pga-0500731",
     "butler-lives-january-march-pg-20450.da4c17560cea",
     "city-of-god-pg-45304-45305-r2.6a4403d3d33b",
+    "summa-theologiae-pg-19950-r2.6ca71d7f852b",
+    "summa-theologiae-pg-17897-r2.20ea51a09521",
+    "summa-theologiae-pg-17611-r2.282fdeec1355",
+    "summa-theologiae-pg-18755-r2.07f0f576e73b",
     "ia-queenofsevenswor0000ches",
     "ia-imitationchrist07thomgoog",
     "ia-poetlunaticsepis0000ches-c9m9",
@@ -15201,7 +15416,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1644251860
+   "bytes": 1660514018
   },
   "batch-2": {
    "items": [

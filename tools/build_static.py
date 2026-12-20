@@ -670,7 +670,10 @@ def reading_actions(w,PE,pd):
     if e and e['id'] in EPUBS:dl.append('<a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB</a>')
     if e and e['id'] in EPUBS and EPUBS[e['id']].get('pdf'):dl.append('<a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF</a>')
     if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text</a>')
-    download=('<p>'+' · '.join(dl)+(' · '+a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
+    # A work published as several books (the Summa, one per part): a line per book, each with its own files. Mirror: work() in scripts/library.js.
+    by_part=[E(EPUBS[x['id']]['part'])+': <a download href="'+E(epub_href(EPUBS[x['id']]))+'">EPUB</a>'+(' · <a download href="'+E(EPUBS[x['id']]['pdf']['url'])+'">PDF</a>' if EPUBS[x['id']].get('pdf') else '')+' · <a download href="/'+E(x['text'])+'">Plain text</a>'
+             for x in w['editions'] if x.get('text') and not x.get('retired') and EPUBS.get(x['id'],{}).get('part')] if e and EPUBS.get(e['id'],{}).get('part') else None
+    download=('<p>'+('<br>'.join(by_part)+'<br>' if by_part else ' · '.join(dl)+(' · ' if e and e['id'] in EPUBS else ''))+(a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
     library='<p>'+a('https://search.worldcat.org/search?q='+q,'WorldCat',True)+' · '+a('https://openlibrary.org/search?q='+q,'Open Library',True)+'</p>'
     buy=PE['works'][w['id']]['html'].replace('<h2>Buy in print</h2>','') if w['id'] in PE['works'] else ''

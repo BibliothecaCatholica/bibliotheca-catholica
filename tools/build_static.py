@@ -711,13 +711,24 @@ def main():
             if i.get('e') in gid and L not in list_guides.setdefault(i['e'],[]):list_guides[i['e']].append(L)
     for x in saints:
         if x['id'] in skip_auth:continue
-        for wid in x.get('reading_room_works') or []:
+        for wid in (x.get('reading_room_works') or [])+(x.get('works_about') or []):
             if x not in saints_for.setdefault(wid,[]):saints_for[wid].append(x)
     for b in SD['shelf']:
         for sid in b.get('about') or []:
             x=next((y for y in saints if y['id']==sid and y['id'] not in skip_auth),None)
             if x and b.get('work_id') and x not in saints_for.setdefault(b['work_id'],[]):saints_for[b['work_id']].append(x)
     s_href=lambda x:'/author/'+x['author_id']+'/' if x['tier']==1 and x.get('author_id') else '/saints/'+x['id']+'/'
+    def s_about(x):
+        """Books about a saint, as list items: the shelf's lives (lives_about), then library works (works_about) the page
+        does not already carry. Mirrors livesBlock() in scripts/saints.js, without the month volumes."""
+        seen=set(x.get('reading_room_works') or []);li=[]
+        for b in SD['shelf']:
+            if x['id'] in (b.get('about') or []):
+                seen.add(b.get('work_id'));li.append('<li>'+(a('/work/'+b['work_id']+'/',b['title']) if b.get('work_id') in libw else a(b['url'],b['title'],True))+'</li>')
+        for wid in x.get('works_about') or []:
+            if wid in libw and wid not in seen:
+                seen.add(wid);li.append('<li>'+a('/work/'+wid+'/',libw[wid]['title'])+(' (novel)' if wid in (SD.get('novels') or []) else '')+', '+E(libw[wid]['author'])+'</li>')
+        return ''.join(li)
     # Full-year saints calendar (facts only, optional; tools/saints_calendar.py, docs/SAINTS-CALENDAR.md): day pages
     # /saints/calendar/<MM-DD>/ with ONE merged list per day, and day links on guide saints. No file, no change.
     import saints_calendar as SC
@@ -801,7 +812,7 @@ def main():
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
         sa=saints_by_author.get(au['id'])
-        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+cal_line(sa['id'])+'<p>'+a('/authors/','All authors')+'</p>')
+        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+cal_line(sa['id'])+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
         # v17: facts already in the data (era, century, vocations from tags, Doctor of the Church) and the curated links
         era=eras.get(au.get('era'));tags=[TAGL[t] for t in au.get('tags',[]) if t in TAGL]
         facts=[]
@@ -920,8 +931,8 @@ def main():
         if x.get('wikipedia'):L.append(a(x['wikipedia'],'Wikipedia',True))
         L.append(a(x['wikidata'],'Wikidata '+x['qid'],True))
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
-        ws=''.join('<li>'+(a('/work/'+b['work_id']+'/',b['title']) if b.get('work_id') in libw else a(b['url'],b['title'],True))+'</li>' for b in SD['shelf'] if x['id'] in b.get('about',[]))
-        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+('<h2>Lives</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
+        ws=s_about(x)
+        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
         d=x['name']+': '+s_facts(x)[0].lower()+s_facts(x)[1:]+' Sources, feast days, and where to read more.'
         d=fit([d],DESC_EXTRA)
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))])

@@ -64,6 +64,11 @@ def validate(D,hub,lib):
             if set(cs)-{'url','wayback_url','confidence','source','link_only'}:fail(i+': CatholicSaints.Info entry may hold links only, no copied text')
         for w in s.get('reading_room_works',[]):
             if w not in lib:fail(i+': unknown reading-room work '+w)
+        for w in s.get('works_about',[]):  # library works about this saint (a life, a chapter, a novel), beside the shelf's lives_about
+            if w not in lib:fail(i+': unknown work in works_about '+w)
+        if len(set(s.get('works_about',[])))!=len(s.get('works_about',[])):fail(i+': works_about repeats a work')
+    for w in D.get('novels',[]):
+        if w not in lib:fail('novels: unknown work '+w)
     return ids
 NAME={}
 def aliases(S):
@@ -106,7 +111,7 @@ def main():
     A={'note':'Normalized alias -> saint id. Built by tools/build_saints.py; exact keys only, no fuzzy matching. Keys in collisions map to several saints and are shown as "Did you mean...".','aliases':table,'collisions':coll}
     (ROOT/'data/saints-aliases.json').write_text(json.dumps(A,ensure_ascii=False,indent=1,sort_keys=True)+'\n')
     # compact browser copy: drop fields the UI does not need (sources stay)
-    rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'aliases':table,'collisions':coll}
+    rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'novels':D.get('novels',[]),'aliases':table,'collisions':coll}
     # full-year calendar (facts only, optional): validate data/saints-days.json and add merged per-day counts only
     import saints_calendar
     cal=saints_calendar.load(ROOT)

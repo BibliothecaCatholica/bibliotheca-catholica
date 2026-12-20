@@ -22,6 +22,7 @@ function build(authors,saints,works,shelf,flags,rights){
   var titles=authored.map(function(w){return norm(w.title)});
   var external=uniq((a&&a.works||[]).filter(function(w){return safeSource(w.url)&&titles.indexOf(norm(w.title))<0}),function(w){return w.url});
   var about=(s&&s.lives_about||[]).map(function(id){return shelf.find(function(b){return b.id===id})}).filter(Boolean);
+  (s&&s.works_about||[]).forEach(function(id){var w=workMap[id];if(w&&!about.some(function(b){return b.work_id===id})&&!authored.some(function(x){return x.id===id}))about.push({work_id:id,title:w.title})});
   var collections=(a&&a.links||[]).filter(function(l){return l.kind==='read'&&safeSource(l.url)});
   var c=a&&Number.isInteger(a.century)&&a.century>0?a.century:chronological(s);
   var dateSource=a&&c===a.century?'Author’s principal work':s&&(year(s,'died')||year(s,'born'))&&c?'Life dates in the saints guide':'No chronological placement';

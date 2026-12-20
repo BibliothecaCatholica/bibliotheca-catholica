@@ -24,6 +24,16 @@ python3 tools/build_static.py                                        # /saints/ 
 
 Every claim carries a `source_url`. Fields deliberately left out: emblems and patronages (phase 4), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
 
+## Saints and their books
+
+Each saint record links to the reading room three ways (`data/saints.json`, validated by `tools/build_saints.py`):
+
+- `reading_room_works`: library works by the saint. A tier 1 writer's own books come from the work's `authorId` in `data/library.json`, so list here only what that cannot carry: a shared volume (the Apostolic Fathers for Clement, Ignatius, and Polycarp) or, for tier 2 saints, the Scripture books whose Douay-Rheims titles name them (the epistles of St. Paul, St. Peter, and St. John).
+- `lives_about`: hagiography-shelf books about the saint (shelf ids).
+- `works_about`: other library works about the saint (work ids): a life, a named chapter, or a novel in which the saint is a character. Add a link only when the title, a chapter title, or the text itself shows it. Novels are also listed in the top-level `novels` array and are labelled.
+
+Saint profiles and the Saint panel on author pages show these under "Read about this saint"; work pages link back ("Saint:" or "Saints in this book:"), and the timeline lists them. When a hosted book by a saint arrives, set its `authorId`; when a book about a saint arrives, add it to `works_about`.
+
 ## Labels
 
 Richard Rolle, Julian of Norwich, and Joachim of Fiore carry no "Saint" or "Blessed" label, since none is formally canonized or beatified: list them by name and historical role (owner, December 1, 2026; #195). Rolle's September 29 is his death date, not a feast.

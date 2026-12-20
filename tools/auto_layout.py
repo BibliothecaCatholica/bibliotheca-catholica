@@ -76,7 +76,12 @@ def decide(raw_block, width):
     if len(lines) < 2:
         return 'single line'
     if any(l[:1].isspace() for l in lines[1:]):
-        return 'indented line'
+        # December 20, 2026: a paragraph the file sets in from the margin (a quotation, a note's later lines) is still
+        # wrapped prose when every later line has the same indent and every break is a wrap. Verse stays: it needs
+        # three lines or more here, and a block whose later lines all open with a capital is left as it is.
+        ind = {len(l) - len(l.lstrip()) for l in lines[1:]}
+        if len(ind) != 1 or len(lines) < 3 or all(l.lstrip()[:1].isupper() or not l.lstrip()[:1].isalpha() for l in lines[1:]):
+            return 'indented line'
     if any(all_caps(l) for l in lines):
         return 'all-capitals line'
     if re.search(r'\S {3,}\S', raw_block):
@@ -86,6 +91,51 @@ def decide(raw_block, width):
         if len(a.rstrip()) + 1 + len(first) < width - MARGIN:
             return 'short line'
     return 'reflow'
+
+
+NOTE = re.compile(r'^(\[(Note|Footnote)\b|\[\d{1,3}\] \S|[*\u2020\u2021] ?[A-Za-z0-9(])')
+BREAK = re.compile(r'^[*\u2042 \t]+$')
+PARA_MIN = 160
+
+
+def block_kind(block, raw_block):
+    """Display-only kind of a body block, from the file's own marks (December 20, 2026), or ''. No character changes;
+    the reader only adds a class. 'break': a row of asterisks. 'note': a block the file itself marks as a note
+    ("[Note: ...]", "[Footnote 3: ...]", "[3] ...", or a short line led by an asterisk or dagger). 'caps': a short
+    block set wholly in capitals (a heading in the printed book), without aligned columns. 'para': a long one-line
+    paragraph that opens with a letter (our own transcriptions keep one paragraph to a line, so the reflow rule never
+    names them prose)."""
+    if START.search(block) or END.search(block):
+        return ''
+    if BREAK.match(block):
+        return 'break' if block.count('*') >= 3 or '\u2042' in block else ''
+    lines = raw_block.split('\n')
+    if NOTE.match(block) and (len(block) <= 1500 if block[0] == "[" else (len(lines) == 1 and len(block) < 240)):
+        return 'note'
+    if len(block) <= 400 and all(all_caps(l) for l in lines) and not re.search(r'\S {3,}\S', raw_block) \
+            and not any(l[:1].isspace() for l in lines[1:]):
+        return 'caps'
+    if len(lines) == 1 and len(block) >= PARA_MIN and re.match(r'["\'\u201c\u2018(]?[A-Za-z]', block) \
+            and not re.match(r'[IVXLC]+\. ', block):  # a numbered paragraph keeps its plain indent and takes no drop cap
+        return 'para'
+    return ''
+
+
+def set_in(raw_block):
+    """True when every line of a block starts two or more spaces in from the margin: the file's own mark of a
+    quotation. Used only for blocks the reflow rule already found to be wrapped prose."""
+    lines = raw_block.split('\n')
+    return len(lines) > 1 and all(len(l) - len(l.lstrip()) >= 2 for l in lines)
+
+
+def ranges_of(idx):
+    out = []
+    for i in idx:
+        if out and out[-1][1] == i - 1:
+            out[-1][1] = i
+        else:
+            out.append([i, i])
+    return out
 
 
 def underscore_spans(text):
@@ -198,12 +248,22 @@ def edition_layout(w, e, recs):
         else:
             ranges.append([i, i])
     share = len(reflow) / multi if multi else 0.0
+    kinds, flowed = {}, set(reflow)
+    for i in range(s, t):
+        k = '' if i in verified else block_kind(B[i], RB[i][1])
+        if not k and i in flowed and set_in(RB[i][1]):
+            k = 'quote'
+        if k:
+            kinds.setdefault(k, []).append(i)
+    if len(kinds.get('quote', [])) > 0.4 * max(1, len(reflow)):
+        del kinds['quote']  # a file that sets every paragraph in from the margin has no quotations to show
+    kinds = {k: ranges_of(v) for k, v in sorted(kinds.items())}
     from reader_formatting import structure_for
     st = structure_for(e)
     return {
         **({'structure': st} if st else {}),  # roles and italics from data/structured/ for editions without chapter pages
         'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'wrapWidth': width, 'threshold': width - MARGIN,
-        'body': [s, t - 1], 'reflow': ranges, 'em': em,
+        'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'kinds': kinds} if kinds else {}),
         'stats': {'multiLineBlocks': multi, 'reflowed': len(reflow), 'kept': len(kept), 'share': round(share, 3),
                   'keptBecause': dict(sorted(reasons.items())), 'emphasisSpans': len(em),
                   'pinnedHtml': e['id'] in recs},

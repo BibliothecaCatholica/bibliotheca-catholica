@@ -174,6 +174,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('divine-comedy', 'pg-1004-r2'),
                   # Batch 25 (December 19, 2026): The Dream of Gerontius, corrected edition pg-48927-r2 (seventeen characters restored).
                   ('dream-gerontius', 'pg-48927-r2'),
+                  # Batch 26 (December 20, 2026): The Imitation of Christ (pg-1653-r2), 114 chapters under the four books.
+                  ('imitation-of-christ', 'pg-1653-r2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

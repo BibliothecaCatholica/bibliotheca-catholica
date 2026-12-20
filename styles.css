@@ -2252,3 +2252,9 @@ details.tl-century:before{top:23px}
 .season-nav a{color:var(--gold-ink)}
 .season-nav a:hover,.season-nav a:focus-visible{color:var(--rubric)}
 .season-t{font-size:1.08em}
+/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, filter labels at the left edge, phone Isidore rows, the not-found page ==== */
+main .panel.policy>:is(p,ul,ol,dl,blockquote,h2,h3,h4,details){max-width:760px}
+.guide-toolbar>label{align-items:stretch}
+@media (max-width:700px){.b-fmts{align-items:flex-start;max-width:none}}
+.notfound-ways{font-size:19px;margin:0 0 20vh}
+

@@ -41,13 +41,54 @@ def split_text(raw):
     return [p.strip() for p in re.split(r'\n\s*\n', raw.replace('\r', '')) if p.strip()]
 
 
-def speakable(block):
-    """One block as it is read aloud: emphasis marks, footnote markers, and dashes made speakable. Words are not changed."""
-    s = re.sub(r'\[(?:Footnote|Illustration|Transcriber)[^\]]*\]', ' ', block, flags=re.I)
-    s = re.sub(r'\[\d+\]', ' ', s)
-    s = re.sub(r'[_*]', '', s)
+JUNK = re.compile(r'[\^|\u00ae\u25a0\u2022\\<>~{}\u00a9\u00a2\u2122\u00bb\u00ab#\u00a1\u00bf=+*_]')
+FURNITURE = re.compile(r'^(?:digiti[sz]ed by .{0,20}|[A-Z] ?\d|\W*\d+\W*|[IO1l]*O[IO1l]*|library|university of \S+)$', re.I)
+BOOKS = (r'(?:Gen|Ex(?:od)?|Lev|Num|Deut|Jos|Judges|Ruth|Sam|Kings|Par|Job|Ps|Prov|Eccles?|Ecclus|Cant(?:,? of Cants)?|Wis|Isa?|Jer|Lam|Ez|Dan|Os|'
+         r'Matt?|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Tit|Heb|Jas|James|Pet|Jude|Rev|Apoc|Ibid|[1I]bid)')
+ONE_CITE = r"['\u2019^]?\s?\d{0,2}\s?(?:[1-4I] )?" + BOOKS + r"\b[.,]? ?(?:[ivxlc]+|[IVXLC]+|\d+)[.:,]? ?\d{0,3}[a-z]?(?:[-, ]+\d+)*[.;,]?"
+CITE_TAIL = re.compile(r"(?:\s+" + ONE_CITE + r")+\s*$")
+CITATION = re.compile(r"^[\W\dIM]{0,6}(?:[1-4I]{1,3} )?" + BOOKS + r"\b[.,]?,? ?(?:[ivxlcIVXLC]+|\d+)?[.:,]? ?(?:pp?[.\W]{1,3})?[\d\w]{0,4}(?:[-, ]+\d+)*\W{0,3}f?\.?$")
+
+
+def spoken_case(m):
+    """A RUN OF CAPITALS is read as words, not spelled out: 'SERVANT OF THE SERVANTS' -> 'Servant of the servants'."""
+    t = m.group(0)
+    return t[0] + t[1:].lower()
+
+
+def speakable(block, vocab=None, verse=False):
+    """One block as it is read aloud; '' when nothing in it should be spoken. The hosted words are not changed, only how the
+    narrator meets them: footnotes, footnote markers, editorial brackets, emphasis marks, scan debris and page furniture are
+    left out; dashes become pauses; a word broken at a line end ('re- vealed') is joined when the book itself has the whole
+    word; a run of capitals is read as words; a Scripture verse number (verse=True) is not read."""
+    s = re.sub(r'\[(?:Footnote|Illustration|Transcriber|Note)\b[^\]]*(?:\]|$)', ' ', block, flags=re.I)
+    s = re.sub(r'\[\d[\d ]*\]', ' ', s)
+    s = re.sub(r'[\[\]]', '', s)
+    s = JUNK.sub('', s)
+    if verse:
+        s = re.sub(r'^\s*\d+\s+(?=\S)', '', s)
     s = s.replace('\u2014', ', ').replace('\u2013', ' to ').replace('--', ', ')
-    return re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s+', ' ', s).strip()
+    s = CITE_TAIL.sub('', ' ' + s).strip()                                    # footnote references run on at a paragraph's end
+    s = re.sub(r'(?<![\w.,])0(?= [A-Za-z])', 'O', s)                           # a scanned 'O Lord' read as zero
+    s = re.sub(r'(?<=[.,;:!?\u201d"\u2019\'])\s?[1-9]\d?(?=\s+[A-Za-z]|$)', '', s)   # a footnote number after punctuation
+    s = s.replace('\u00a7', 'Section ')
+
+    def join(m):
+        whole = (m.group(1) + m.group(2)).lower()
+        return m.group(1) + m.group(2) if vocab and whole in vocab else m.group(1) + '-' + m.group(2)
+    s = re.sub(r'\b([A-Za-z]{2,})- ([A-Za-z]{2,})\b', join, s)
+    s = re.sub(r'\b(chapter|book|part|letter|psalm|canon|session|discourse|prayer) ([IVXLC]+)(?=[.:,;]|$)', lambda m: m.group(1).capitalize() + ' ' + roman_to_int(m.group(2)), s, flags=re.I)
+    s = re.sub(r'^[IVXLC]{1,7}\.?$', lambda m: roman_to_int(m.group(0).rstrip('.')) + '.', s)
+    s = re.sub(r"\b[A-Z][A-Z'\u2019]+(?:[ ,;:-]+[A-Z][A-Z'\u2019]*)+\b", spoken_case, s)
+    if not re.search(r'[A-Za-z]{2}', s) or FURNITURE.match(s) or (len(s) < 60 and CITATION.match(s)):
+        return ''
+    return s
+
+
+def vocabulary(blocks):
+    """Every whole word of the book, lower case, so a word broken at a line end can be recognised."""
+    return set(re.findall(r"[a-z]{4,}", ' '.join(blocks).lower()))
 
 
 def roman_to_int(num):
@@ -68,7 +109,11 @@ def sections(work_id, edition, blocks, text_pages):
         out = []
         for it in tp['items']:
             body = blocks[it['start']:it['end'] + 1]
-            lead = (tp.get('noun', 'Chapter') + ' ' + roman_to_int(it['num']) + '. ' if tp.get('kind') == 'ch' and it.get('num') else '') + it['title']
+            noun = 'Psalm' if 'psalms' in work_id else tp.get('noun', 'Chapter')
+            num = roman_to_int(it['num']) if it.get('num') else ''
+            plain = re.fullmatch(r'(?:chapter|psalm|' + re.escape(noun) + r')\s+' + re.escape(str(it.get('num') or '')) + r'\.?', it['title'], re.I)
+            lead = noun + ' ' + num if plain and num else (noun + ' ' + num + '. ' if tp.get('kind') == 'ch' and num else '') + it['title']
+            lead = re.sub(r'\b(chapter|book|part|letter|psalm) ([IVXLC]+)$', lambda m: m.group(1) + ' ' + roman_to_int(m.group(2)), lead, flags=re.I)
             out.append((it['title'], [lead + '.'] + body))
         return out
     out, cur, n = [], [], 0
@@ -161,6 +206,7 @@ def main(argv=None):
     ap.add_argument('--out', default=os.path.join(tempfile.gettempdir(), 'bc-audio-build'))
     ap.add_argument('--resume', action='store_true', help='keep chapters whose MP3 already exists in --out (a stopped run continues)')
     ap.add_argument('--from-dir', action='store_true', help='make no audio: take the NN.mp3 files already in --out/<work>, upload them, and record (for MP3s rendered on another machine)')
+    ap.add_argument('--script', action='store_true', help='make no audio: write what the narrator would say, one file per work, to --out/<work>/script.txt (to check a text before recording it)')
     ap.add_argument('--upload', action='store_true', help='PUT each MP3 to R2 (needs CLOUDFLARE_API_TOKEN)')
     ap.add_argument('--record', action='store_true', help='write the playlist and data/audio.json and .js')
     a = ap.parse_args(argv)
@@ -176,6 +222,7 @@ def main(argv=None):
     text_pages = json.loads((ROOT / 'data/text-pages.json').read_text())
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
     secs = sections(a.work, ed, blocks, text_pages)[:a.limit]
+    vocab, verse = vocabulary(blocks), work.get('category') == 'Scripture'
     name = VOICES.get(a.voice, (a.voice, ''))[0]
     engine = None
     out = Path(a.out) / a.work
@@ -184,10 +231,18 @@ def main(argv=None):
     if a.upload:
         import r2_upload
         client = r2_upload.client_from_env(json.loads((ROOT / 'data/r2-manifest.json').read_text()))
+    if a.script:
+        lines = []
+        for i, (title, body) in enumerate(secs, 1):
+            lines.append('\n===== %02d %s =====' % (i, title))
+            lines += [t for t in (speakable(b, vocab, verse) for b in body) if t]
+        (out / 'script.txt').write_text('\n\n'.join(lines) + '\n', encoding='utf-8')
+        print('wrote', out / 'script.txt', sum(len(x.split()) for x in lines), 'words')
+        return
     rid = 'bc-%s-%s' % (a.work, a.voice)
     tracks, total = [], 0
     for i, (title, body) in enumerate(secs, 1):
-        paras = [t for t in (speakable(b) for b in body) if t]
+        paras = [t for t in (speakable(b, vocab, verse) for b in body) if t]
         wav, mp3 = out / ('%02d.wav' % i), out / ('%02d.mp3' % i)
         if a.from_dir and not mp3.exists():
             sys.exit('--from-dir: missing ' + str(mp3))

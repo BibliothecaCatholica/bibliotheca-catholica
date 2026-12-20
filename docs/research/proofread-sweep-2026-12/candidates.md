@@ -620,7 +620,7 @@
 - lone-number (1 lines): blank-bounded line that is only a number (page number or running head?)
   - line 49: 1907
 
-## pg-45304-r2.txt
+## pg-45304-45305-r2.txt
 
 - lone-number (1 lines): blank-bounded line that is only a number (page number or running head?)
   - line 20710: [561]
@@ -631,6 +631,8 @@
   - line 22244: Any 12 vols. of First Series (or more at same       | / ratio),                                        |  3   3    0 / |
   - line 22245: ratio),                                        |  3   3    0 / | / =FIRST SERIES=, 29 vols. demy 8vo.       _netto_    |  7  12
   - line 22246: | / =FIRST SERIES=, 29 vols. demy 8vo.       _netto_    |  7  12 / |
+- repeated line x23 (running head or heading?): "FOOTNOTES:"
+- repeated line x22 (running head or heading?): "ARGUMENT."
 
 ## pg-45811.txt
 

@@ -11,3 +11,9 @@ Notes for triage:
 - Candidate counts are not error counts.
 
 Re-run, December 19: ten editions flagged on December 18 have since been replaced by corrected `-ocr2` or `-r2` editions from the home PC (On the Priesthood, True Devotion, Gregory's Dialogues, Devout Life, Moore's Prayer, The Resurrection of Rome, Haas, The Way of Perfection, The Thing, The Dream of Gerontius); their replacements and nine newly hosted editions are listed afresh.
+
+## Triage order (December 19, late)
+
+`ranking.md` (from `python3 docs/research/proofread-sweep-2026-12/rank.py`) orders the candidate editions worst first: weighted candidate lines per 10,000 words plus each edition's own unread words per 10,000 from its read-gate record. It is a triage order, not an error count.
+
+Encoding check, same night: every live text was searched for mis-decoded characters of the kind corrected in The Dream of Gerontius (`pg-48927-r2`). None is left in a book's text. Three Project Gutenberg files (`pg-25308`, `pg-27250`, `pg-45811`) carry one control character (U+008A) in the name of a volunteer in Gutenberg's own "Credits:" header line; that line is Gutenberg's, not the book's, and it goes when those editions are re-transcribed, so no `-r2` was made for it. Nothing else could be proved from the text alone, so no hosted text changed.

@@ -312,9 +312,13 @@ def items_for(wid,spec,B):
     before the next chapter): they are left out of the part before them, recorded as that next part's `before` blocks,
     and kept in the reader and the EPUB."""
     end=text_end(B)
-    at=next(i for i,b in enumerate(B) if norm(b)==norm(spec['start_after']))
+    # each block is normalized once (December 20, 2026): the search below used to normalize every block again for every part,
+    # which made this step and structure_text.py --check two minutes each; NB and WHERE give the same answers
+    NB=[norm(b) for b in B];WHERE={}
+    for i,x in enumerate(NB):WHERE.setdefault(x,[]).append(i)
+    at=NB.index(norm(spec['start_after']))
     # back matter after the last part: the first match after start_after (a contents list may print the same words earlier)
-    if spec.get('end_before'):end=next(i for i in range(at+1,len(B)) if norm(B[i])==norm(spec['end_before']))
+    if spec.get('end_before'):end=next(i for i in WHERE.get(norm(spec['end_before']),()) if i>at)
     div={norm(x) for x in spec.get('divisions',())}
     heads=[]
     for slug,num,title,head,first,last in spec['parts']:
@@ -322,7 +326,8 @@ def items_for(wid,spec,B):
         nth=None
         if isinstance(head,dict):head,nth=head['text'],head['occurrence']  # a heading the book prints more than once
         hs=head if isinstance(head,tuple) else (head,)
-        hits=[i for i in range(at+1,end) if all(i+j<end and norm(B[i+j])==norm(x) for j,x in enumerate(hs))]
+        hn=[norm(x) for x in hs]
+        hits=[i for i in WHERE.get(hn[0],()) if at<i<end and all(i+j<end and NB[i+j]==x for j,x in enumerate(hn))]
         if nth is None:assert len(hits)==1,(wid,slug,'heading must occur once',hits)
         else:assert nth>=1 and len(hits)>=nth,(wid,slug,'occurrence',nth,hits);hits=[hits[nth-1]]
         assert not heads or hits[0]>heads[-1][0],(wid,slug,'out of order')
@@ -332,12 +337,12 @@ def items_for(wid,spec,B):
     items=[];prev_end=None
     for k,(slug,num,title,head,first,last) in enumerate(spec['parts']):
         h,n=heads[k];stop=(heads[k+1][0] if k+1<len(heads) else end)-1
-        while stop>h and (re.fullmatch(r'[IVXLC]+\.?',B[stop]) or norm(B[stop]) in div):stop-=1  # a numeral or a division printed above the next heading
+        while stop>h and (re.fullmatch(r'[IVXLC]+\.?',B[stop]) or NB[stop] in div):stop-=1  # a numeral or a division printed above the next heading
         body=list(range(h+n,stop+1))
         assert body,(wid,slug,'empty part')
-        assert norm(B[body[0]]).startswith(norm(first)),(wid,slug,'first words do not match',B[body[0]][:80])
-        assert norm(B[body[-1]]).endswith(norm(last)),(wid,slug,'last words do not match',B[body[-1]][-80:])
-        before=[i for i in range(prev_end+1,h) if norm(B[i]) in div] if prev_end is not None and div else []
+        assert NB[body[0]].startswith(norm(first)),(wid,slug,'first words do not match',B[body[0]][:80])
+        assert NB[body[-1]].endswith(norm(last)),(wid,slug,'last words do not match',B[body[-1]][-80:])
+        before=[i for i in range(prev_end+1,h) if NB[i] in div] if prev_end is not None and div else []
         items.append(dict(slug=slug,num=num,title=title,**({'group':bk[slug]} if slug in bk else {}),heading=h,start=body[0],end=body[-1],section=h//SIZE,
                           words=sum(words(B[i]) for i in body),firstWords=' '.join(re.sub(r'[_]','',B[body[0]]).split()[:12]),
                           **({'titleBlocks':list(range(h+1,h+n))} if n>1 else {}),**({'before':before} if before else {})))

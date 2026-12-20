@@ -301,6 +301,13 @@ def tesseract_version():
         return None
 
 
+def write_whole(path, data):
+    """Write a cache file under another name first, so an interrupted run never leaves half a file behind."""
+    tmp = path.with_name(f'{path.name}.{os.getpid()}.part')
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
+
+
 def page_image(ia, obj, cache, scale=1):
     """The scan's own page image for one leaf (BookReader, the same JPEG 2000 the djvu.xml was made from), cached.
     Some items have the set as a tar, and Google-scanned ones only TIFF pages: where.json then says so."""
@@ -312,8 +319,8 @@ def page_image(ia, obj, cache, scale=1):
         st = where.get('stem', ia)
         q = urllib.parse.quote
         kind = where.get('images', 'jp2')
-        out.write_bytes(get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{q(st)}_{kind}.{where.get('archive', 'zip')}"
-                            f"&file={q(st)}_{kind}/{q(st)}_{n}.{kind}&id={ia}&scale={scale}&rotate=0"))
+        write_whole(out, get(f"https://{where['server']}/BookReader/BookReaderImages.php?zip={where['dir']}/{q(st)}_{kind}.{where.get('archive', 'zip')}"
+                             f"&file={q(st)}_{kind}/{q(st)}_{n}.{kind}&id={ia}&scale={scale}&rotate=0"))
     return out
 
 
@@ -321,10 +328,10 @@ def tesseract_lines(img, langs, obj_width):
     """Lines from Tesseract (TSV), in the djvu.xml's coordinate space: [{x, x2, top, y, h, text}]."""
     tsv = img.with_suffix(f'.{langs.replace("+", "-")}.tsv')
     if not tsv.exists():
-        # one thread per process: second_ocr() runs four at once, and Tesseract's own threads would oversubscribe the CPUs
+        # one thread per process: second_ocr() runs several at once, and Tesseract's own threads would oversubscribe the CPUs
         r = subprocess.run(['tesseract', str(img), '-', '-l', langs, '--psm', '3', 'tsv'], capture_output=True, text=True,
-                           env={**__import__('os').environ, 'OMP_THREAD_LIMIT': '1'})
-        tsv.write_text(r.stdout)
+                           env={**os.environ, 'OMP_THREAD_LIMIT': '1'})
+        write_whole(tsv, r.stdout.encode())
     rows = [l.split('\t') for l in tsv.read_text().splitlines()[1:]]
     page_w = next((int(r[8]) for r in rows if len(r) >= 12 and r[0] == '1'), 0) or 1
     k = obj_width / page_w
@@ -763,6 +770,50 @@ def foreign_read(e):
     return read, rec
 
 
+def tesseract_workers():
+    """Half the logical processors, between 4 and 8: the rest is left to the OCR server and whatever else runs."""
+    return max(4, min(8, (os.cpu_count() or 8) // 2))
+
+
+def ocr2_requests():
+    """Pages asked of the OCR-2 server at once (UNLIMITED_OCR_CONCURRENCY). The documented server takes four."""
+    return max(1, int(os.environ.get('UNLIMITED_OCR_CONCURRENCY', '4')))
+
+
+def read_pages(e, objs, cache, client):
+    """Fill the raw OCR-2 cache for every leaf that lacks it, several pages at once. Each page is still its own
+    request, so what is asked and what is cached are the same as one at a time."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(o):
+        img = page_image(e['ia'], o, cache, 1)
+        path = Path(cache) / 'uocr' / e['ia'] / (img.stem + '.txt')
+        if path.exists():
+            return
+        for attempt in range(3):
+            try:
+                raw = client.raw_for_images([img])
+                break
+            except (OSError, ValueError):
+                if attempt == 2:
+                    raise
+                time.sleep(5 * (attempt + 1))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_whole(path, raw.encode('utf-8'))
+
+    pool = ThreadPoolExecutor(ocr2_requests())
+    try:
+        for _ in pool.map(one, objs):
+            pass
+    finally:
+        pool.shutdown(cancel_futures=True)  # after one page fails for good, do not ask for the rest
+
+
+def ocr2_client(endpoint):
+    from ocr.unlimited.client import UnlimitedOCRClient, UnlimitedOCRConfig
+    return UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
+
+
 def second_ocr(e, objs, raw_pages, cache, V, verified):
     """Re-OCR each leaf's page image with Tesseract and let choose_lines() pick per line (spec `secondOcr`:
     {"engine": "tesseract", "langs": "eng+lat+ita", "scale": 1}). Images and Tesseract output are cached."""
@@ -770,7 +821,7 @@ def second_ocr(e, objs, raw_pages, cache, V, verified):
     assert cfg.get('engine', 'tesseract') == 'tesseract', cfg
     langs, scale = cfg.get('langs', 'eng'), cfg.get('scale', 1)
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(tesseract_workers()) as pool:
         tess = list(pool.map(lambda o: tesseract_lines(page_image(e['ia'], o, cache, scale), langs, int(o.get('width'))), objs))
     counts = collections.Counter()
     for i, (height, ls) in enumerate(raw_pages):
@@ -786,21 +837,16 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     gives --unlimited-ocr and --unlimited-endpoint; never in validate, build, or CI. Each leaf's page image is sent as a
     one-page request and the raw layout output is cached; each block is cut back into the printed lines it covers. Like every engine,
     its readings still need page-image verification before anything is hosted."""
-    from ocr.unlimited.client import UnlimitedOCRClient, UnlimitedOCRConfig
     from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, lost_runs, take_blocks, page_lines as uocr_lines, parse as uocr_parse
-    client = client or UnlimitedOCRClient(UnlimitedOCRConfig(endpoint=endpoint, page_window=1))
+    client = client or ocr2_client(endpoint)
+    read_pages(e, objs, cache, client)
     counts = collections.Counter()
     kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
     for i, o in enumerate(objs):
         leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
         raw_path = Path(cache) / 'uocr' / e['ia'] / (img.stem + '.txt')
-        if raw_path.exists():
-            raw = raw_path.read_text(encoding='utf-8')
-        else:
-            raw = client.raw_for_images([img])
-            raw_path.parent.mkdir(parents=True, exist_ok=True)
-            raw_path.write_text(raw, encoding='utf-8')
+        raw = raw_path.read_text(encoding='utf-8')
         pages = uocr_parse(raw)
         lines = uocr_lines(pages[0] if pages else [], int(o.get('width')), int(o.get('height') or 3000))
         if e.get('dropScanStamps'):
@@ -929,10 +975,19 @@ def build(e, cache, V, unlimited=None):
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign | read_set(e)  # a hand fix's Greek or Hebrew reading was checked on the image
     verified |= {norm_word(w) for w in verified if SCRIPT_ANY.search(w)}
+    # the graphics card reads ahead while the processor runs Tesseract; third_ocr() then finds the pages cached
+    ahead = None
+    if unlimited and e.get('secondOcr'):
+        from concurrent.futures import ThreadPoolExecutor
+        reader = ThreadPoolExecutor(1)
+        ahead = reader.submit(read_pages, e, objs, cache, ocr2_client(unlimited))
+        reader.shutdown(wait=False)
     info = {'foreignWords': foreign_rec, 'secondOcr': second_ocr(e, objs, raw_pages, cache, V, verified) if e.get('secondOcr') else None,
-            'unread': collections.Counter(),
-            'languages': collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0, 'forms': collections.Counter()})}
+        'unread': collections.Counter(),
+        'languages': collections.defaultdict(lambda: {'words': 0, 'unread': 0, 'readByList': 0, 'forms': collections.Counter()})}
     if unlimited:  # optional third engine: only with --unlimited-ocr and --unlimited-endpoint (off by default)
+        if ahead:
+            ahead.result()
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
     if e.get('dropScanStamps'):
         # only counted here: they are taken out after body() has judged the page foot, or a footnote's short last line

@@ -80,6 +80,10 @@ class Client(unittest.TestCase):
         self.assertEqual(cl.raw_for_images(self.imgs).count('<PAGE>'), 3)
         self.assertEqual(len(StubServer.requests), 1)
 
+    def test_a_cut_off_stream_is_refused(self):
+        with self.assertRaises(IOError):
+            C.parse_response([b'data: {"choices": [{"delta": {"content": "half a page"}}]}\n', b'\n'])
+
     def test_pymupdf_is_imported_lazily(self):
         self.assertNotIn('fitz', sys.modules.get('ocr.unlimited.client').__dict__)
 

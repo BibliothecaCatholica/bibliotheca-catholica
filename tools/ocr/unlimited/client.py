@@ -120,17 +120,20 @@ def parse_response(lines: Iterable[bytes]) -> str:
     if not any(l.lstrip().startswith('data:') for l in raw):
         body = json.loads(''.join(raw))
         return body['choices'][0]['message']['content']
-    out = []
+    out, done = [], False
     for line in raw:
         line = line.strip()
         if not line.startswith('data:'):
             continue
         data = line[len('data:'):].strip()
         if data == '[DONE]':
+            done = True
             break
         choices = json.loads(data).get('choices') or []  # the final chunk may carry usage only
         if choices:
             out.append((choices[0].get('delta') or {}).get('content') or '')
+    if not done:  # a stream that just stops (server killed, connection lost) must never be cached as a whole page
+        raise IOError('the OCR-2 answer was cut off before [DONE]')
     return ''.join(out)
 
 

@@ -2137,3 +2137,12 @@ main .pr-tools .chip{font-family:var(--serif);font-size:16px}
 main .pr-body .vr{font:italic 600 17px var(--serif)}
 main .study-partner .study-partner-link:not(.btn){font:italic 600 17px var(--serif)}
 main .au-bar .result-meta,main #tl-count{font:italic 16px var(--serif)}
+
+/* ==== serif labels, second pass: work page, catalogue, author page, reader, home (December 19, 2026) ==== */
+main .way-body :is(p,p a,.small,.small a),main .ed-acts,main .ed-acts a,main .reading-actions.library-finders a{font-family:var(--serif);font-size:16px}
+main .lib-facets .lf-l,main .lf-count,main .cr-list span,main .cr-list .cr-pos{font-family:var(--serif);font-size:16px}
+main .lf-count,main .cr-list .cr-pos{font-style:italic}
+main li:has(>.rf-d)>a,main .rf-d,main .dr-meta,main .dr-meta :is(a,b),main .au-feast,main .au-tabs a .tc,main .au-tabs a.on .tc{font-family:var(--serif);font-size:16px}
+main .badges .badge{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
+main .reader-tools label{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;text-transform:none}
+main .home-hero .hero-link{font:italic 500 18px var(--serif)}

@@ -1,0 +1,29 @@
+{
+ "edition": "pg-13342",
+ "title": "Robert Browning",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9829,
+ "sourceWords": 61035,
+ "scans": [
+  {
+   "identifier": "robertbrowning00ches",
+   "url": "https://archive.org/details/robertbrowning00ches",
+   "ocrSha256": "63a248a8486270bc3dc6ca7e5bc47b765847c33c483e5aa2f1cd3f50d4ca1e93",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "I \n5 \n►S \n^B.9  J3i3^<oLP^  '-' \n^ \nwimuB \n% \n►5  '^M.aunPJSeBojn.orh  s^ \n4 \n1 \nO    -  Ci \nENGLISH   ^MEN   OF   LETTERS \n1{pBERT  \"BROWNING \n3^ \nENGLISH   ^EN    OF   LETTER \nROBERT    BROWNING \nBY \nG.     K.     CHESTERTON \nLONDON:    MACMILLAN    ^    CO.,    LIMITED \nNINETEEN     HUNDRED     AND     THREE \nCopyright  in  the  United  States  of  America,  1903 \nUPB \nCONTENTS \nCHAPTER    I \nPAGE \nBbowning  in  Early  Life     ......  1 \nCHAPTER    II \nEarly  Works 34 \nCHAPTER    III \nBrowning  and  His  Marriage 55 \nCHAPTER    IV \nBrowning  in  Italy 81 \nCHAPTER    V \nBrowning  in  Later  Life     .        .        .        .        o        .105 \nCHAPTER    VI \nBrowning  as  a  Literary  Artist         .        ,        »        ,      133 \nCHAPTER    VII \n\"The  Ring  and  the  Book\"        .        .        ,        «        .      160 \nCHAPTER    VIII \nThe  Philosophy  of  Browning 177 \nIndex 203 \nEOBEET   BEOWNING \nCHAPTEE    I \nBROWNING  IN   EARLY  LIFE \nOn  the  subject  of  Browning's  work  innumerable  things \nhave  been  said  and  remain  to  be  said ;  of  his  life,  con- \nsidered as  a  narrative  of  facts,  there  is  little  or  nothing \nto  say.  It  was  a  lucid  and  public  and  yet  quiet  life, \nwhich  culminated  in  one  great  dramatic  test  of  char- \nacter, and  then  fell  back  again  into  this  union,  of \nquietude  and  publicity.  And  yet,  in  spite  of  this,  it \nis  a  great  deal  more  difficult  to  speak  finally  about \nhis  life  than  about  his  work.  His  work  has  the  mystery \nwhich  belongs  to  the  complex ;  his  life  the  much  greater \nmystery  which  belongs  to  the  simple.  He  was  clever \nenough  to  understand  his  own  poetry;  and  if  he \nunderstood  it,  we  can  understand  it.  But  he  wa",
+ "editionEvidence": {
+  "printing": "London: Macmillan & Co., 1903. English Men of Letters; the title page spells the year out (\"Nineteen hundred and three\").",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

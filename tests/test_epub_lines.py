@@ -37,7 +37,7 @@ class EpubLines(unittest.TestCase):
         self.assertEqual(BE.lines_class('<p>' + PROSE + '</p>', PROSE, 70), '<p>' + PROSE + '</p>')
 
     def test_published_verse_keeps_its_lines_and_prose_flows(self):
-        for ed, low in (('pg-1004-r2', 0.99), ('pg-1719-r2', 0.95), ('pg-12037', 0.95)):  # Divine Comedy, White Horse, Wild Knight
+        for ed, low in (('pg-1004-r2', 0.99), ('pg-1719-r2', 0.95), ('pg-12037-r2', 0.95)):  # Divine Comedy, White Horse, Wild Knight
             text, css = body(ed)
             self.assertIn('.reading-lines{white-space:pre-wrap}', css)
             multi = [c for c, b in re.findall(r'<p(?: class="([^"]*)")?>(.*?)</p>', text, flags=re.S) if '\n' in b]

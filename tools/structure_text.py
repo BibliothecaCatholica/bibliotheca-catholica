@@ -73,7 +73,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
                   ('catholic-church-conversion', 'pg-76305-r2'), ('ballad-white-horse', 'pg-1719-r2'), ('whats-wrong-world', 'pg-1717-r2'),
-                  ('manalive', 'pg-1718'), ('club-queer-trades', 'pg-1696'), ('short-history-england', 'pg-20897'),
+                  ('manalive', 'pg-1718-r2'), ('club-queer-trades', 'pg-1696'), ('short-history-england', 'pg-20897'),
                   ('man-who-knew-too-much', 'pg-1720'), ('flying-inn', 'pg-59239'), ('trees-of-pride', 'pg-1721'),
                   # Orthodoxy flow batch 1 (November 19, 2026)
                   ('confessions', 'pg-3296'), ('betrothed', 'pg-35155-r2'), ('revelations-divine-love', 'pg-52958'),
@@ -86,15 +86,15 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Councils Part 3 (November 20, 2026)
                   ('council-of-trent', 'peo-trent-1848-r2'),
                   # Chesterton polish batch 1 (November 21, 2026)
-                  ('everlasting-man', 'pg-65688-r2'), ('tremendous-trifles', 'pg-8092'), ('new-jerusalem', 'pg-13468'),
+                  ('everlasting-man', 'pg-65688-r2'), ('tremendous-trifles', 'pg-8092-r2'), ('new-jerusalem', 'pg-13468'),
                   # Chesterton polish batch 2 (November 21, 2026)
-                  ('charles-dickens-critical-study', 'pg-68682'), ('poet-and-lunatics', 'pga-0900711'), ('return-don-quixote', 'pga-0900401'),
+                  ('charles-dickens-critical-study', 'pg-68682-r2'), ('poet-and-lunatics', 'pga-0900711'), ('return-don-quixote', 'pga-0900401'),
                   # Chesterton polish batch 3 (November 21, 2026)
-                  ('william-cobbett', 'pga-0900441'), ('robert-louis-stevenson-1927', 'pga-0900631'), ('irish-impressions', 'pg-61758'),
+                  ('william-cobbett', 'pga-0900441'), ('robert-louis-stevenson-1927', 'pga-0900631'), ('irish-impressions', 'pg-61758-r2'),
                   # Chesterton polish batch 4 (November 21, 2026)
-                  ('napoleon-notting-hill', 'pg-20058'), ('victorian-age-literature', 'pg-18639'), ('four-faultless-felons', 'pga-0300781'),
+                  ('napoleon-notting-hill', 'pg-20058-r2'), ('victorian-age-literature', 'pg-18639-r2'), ('four-faultless-felons', 'pga-0300781'),
                   # Chesterton polish batch 5 (November 21, 2026)
-                  ('eugenics-other-evils', 'pg-25308'), ('tales-long-bow', 'pg-69185'),
+                  ('eugenics-other-evils', 'pg-25308-r2'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
                   ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus'),
                   ('prophecy-of-ezechiel-douay-rheims', 'ebible-dra-ezechiel'), ('galatians-douay-rheims', 'ebible-dra-galatians'), ('timothy-1-douay-rheims', 'ebible-dra-timothy-1'), ('philemon-douay-rheims', 'ebible-dra-philemon'), ('peter-2-douay-rheims', 'ebible-dra-peter-2'), ('john-2-douay-rheims', 'ebible-dra-john-2'), ('book-of-psalms-douay-rheims', 'ebible-dra-psalms-r2'),
@@ -108,21 +108,21 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Douay-Rheims books (December 18, 2026)
                   ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith'), ('book-of-job-douay-rheims', 'ebible-dra-job'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),
                   # Chesterton polish batch 6 (November 22, 2026)
-                  ('robert-browning', 'pg-13342'), ('superstition-divorce', 'pg-62680'), ('the-defendant', 'pg-12245'),
+                  ('robert-browning', 'pg-13342-r2'), ('superstition-divorce', 'pg-62680-r2'), ('the-defendant', 'pg-12245'),
                   # Chesterton polish batch 7 (November 23, 2026)
-                  ('twelve-types', 'pg-12491'), ('george-bernard-shaw', 'pg-19535'), ('varied-types', 'pg-14203'),
+                  ('twelve-types', 'pg-12491-r2'), ('george-bernard-shaw', 'pg-19535'), ('varied-types', 'pg-14203'),
                   # Chesterton polish batch 8 (November 23, 2026)
-                  ('all-things-considered', 'pg-11505'), ('alarms-discursions', 'pg-9656'), ('miscellany-of-men', 'pg-2015'),
+                  ('all-things-considered', 'pg-11505'), ('alarms-discursions', 'pg-9656'), ('miscellany-of-men', 'pg-2015-r2'),
                   # Chesterton polish batch 9 (November 23, 2026)
-                  ('crimes-of-england', 'pg-11554'), ('uses-of-diversity', 'pg-60057'), ('fancies-versus-fads', 'pg-60164'),
+                  ('crimes-of-england', 'pg-11554-r2'), ('uses-of-diversity', 'pg-60057-r2'), ('fancies-versus-fads', 'pg-60164'),
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
                   ('what-i-saw-america', 'pg-27250'),
                   # Chapter maps batch 1 (December 10, 2026)
-                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
+                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
                   # Chapter maps batch 2 (December 10, 2026)
-                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605'),
+                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605-r2'),
                   # Chapter maps batch 3 (December 10, 2026)
-                  ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134'),
+                  ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
                   ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
@@ -137,7 +137,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
-                  ('legends-of-the-madonna', 'pg-12047'), ('von-hugel-essays-addresses', 'fp-20241220'),
+                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'fp-20241220'),
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
@@ -150,9 +150,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('butler-eulalia-merida', 'ia-butler-1842-eulalia'),
                   # Chapter maps batch 14 (December 18, 2026)
-                  ('servile-state', 'pg-64882'), ('dickens-appreciations-criticisms', 'pg-22362'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037'), ('ballad-st-barbara', 'pg-32167'), ('wine-water-song', 'pg-35115'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467'), ('london-chesterton', 'pg-62048'), ('do-we-agree', 'ia-doweagree0000gkch'),
+                  ('servile-state', 'pg-64882'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
-                  ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074'),
+                  ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
                   ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),

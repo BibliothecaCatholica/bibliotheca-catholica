@@ -1,0 +1,29 @@
+{
+ "edition": "pg-35115",
+ "title": "Wine, Water, and Song",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9727,
+ "sourceWords": 4032,
+ "scans": [
+  {
+   "identifier": "winewatersong00chesiala",
+   "url": "https://archive.org/details/winewatersong00chesiala",
+   "ocrSha256": "a3ba38e86adc15d56789ff51ab7d690626714c3d81fa536183a42df6824f044b",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "me \nater \nd  Song \njms  by \nK.  Chesterton \nLondon \nMethuen  &  Co.  Ltd. \nOne  Shilling;  Net \n— >     • \n9 \nWINE,  WATER,  AND  SONG \nBY  THE  SAME  AUTHOR \nCHARLES  DICKENS \nTHE   BALLAD  OF   THE   WHITE   HORSE \nTHE  FLYING  INN \nALL  THINGS  CONSIDERED \nTREMENDOUS  TRIFLES \nALARMS  AND  DISCURSIONS \nA   MISCELLANY  OF  MEN \nWINE,   WATER \nAND   SONG \nBY \nG.    K.    CHESTERTON \nTHIRD  EDITION \nMETHUEN   &   GO.   LTD. \n36   ESSEX    STREET   W.G. \nLONDON \nFirst  Published  .  .  .  August  6th  1915 \nSecond  Edition  .  .  .  August  loth  1915 \nThird  Edition  .  .  .  August  2$rd  1915 \nNOTE \nThe  Songs  in  this  book  are  taken  from  \"THE \nFLYING  INN,\"  with  the  exception  of  \"  The \nGood  Rich  Man \"  and  \"  The  Song  of  the \nStrange  Ascetic,\"  which  are  here  included  by \nkind  permission  of  the  editor  of  The  New \nWitness,  where  they  originally  appeared. \nCONTENTS \nPage \nThe  Englishman   .            .           .  .  .9 \nWine  and  Water .            .            .  .  .11 \nThe  Song  against  Grocers         .  .  .15 \nThe  Rolling  English  Road        .  .  .    20 \nThe  Song  of  Quoodle      .            .  .  .24 \nPioneers,  O  Pioneers       .            .  .  -27 \nThe  Logical  Vegetarian .            .  .  .     31 \n\"  The  Saracen's  Head  \"  .            .  .  .34 \nThe  Good  Rich  Man       .            .  .  .37 \nThe  Song  against  Songs           .  .  .42 \nMe  Heart    .            . '                     .  .  .45 \nThe  Song  of  the  Oak      .            .  .  .49 \nThe  Road  to  Roundabout          .  .  .53 \nThe  Song  of  the  Strange  Ascetic  .  .    57 \nThe  Song  of  Right  and  Wrong  .  .     60 \nWho  Goes  Home?           .            .  .  .63 \n7 \nWINE,  WATER,  AND \nSONG \nThe  Englishman \nST.  GEORGE  ",
+ "editionEvidence": {
+  "printing": "London: Methuen & Co., 1915. Third edition, August 1915.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

@@ -29,6 +29,7 @@ BAD = re.compile(r'gutenberg|distributed proofread|pgdp|\bpglaf\b', re.I)
 
 NOTE = ('Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired '
         'edition so that earlier links and reader notes still open it.')
+OWN_FIRST_BLOCK = {'pg-12037', 'pg-32167', 'pg-62467', 'pg-62048', 'pg-64074'}  # chapter specs that start at the marker: the first line stays its own block
 REMOVED = []  # paragraphs taken out of bodies in this run
 TAILS = []  # (removed closing paragraph, the last words of the text that now ends the book)
 
@@ -91,7 +92,7 @@ def build(ed, lib, check):
             'its provenance file.' % (printing, scan['identifier'], pct), '',
             '*** START OF THE HOSTED TEXT: %s ***' % T, '']
     # a proofreader credit that opens the body stays its own block, as in the original (structure specs key on it)
-    sep = '\n' if re.match(r'\s*This etext was proofread by', body) else ''
+    sep = '\n' if re.match(r'\s*This etext was proofread by', body) or ed in OWN_FIRST_BLOCK else ''
     text = '\n'.join(head) + sep + body.strip('\n') + '\n\n*** END OF THE HOSTED TEXT: %s ***\n' % T
     data = text.encode('utf-8')
     sha = hashlib.sha256(data).hexdigest()

@@ -412,7 +412,7 @@ WORKS = {
    ('48-on-cleanliness-in-education', 'II', 'On Cleanliness in Education', 'II. ON CLEANLINESS IN EDUCATION', 'On re-reading my protest, which I honestly think much', '*****'),
    ('49-on-peasant-proprietorship', 'III', 'On Peasant Proprietorship', 'III. ON PEASANT PROPRIETORSHIP', 'I have not dealt with any details touching distributed', 'leave it so horribly the same.'),
   ]),
- 'manalive': dict(edition='pg-1718', kind='ch', noun='Chapter', nouns='Chapters',
+ 'manalive': dict(edition='pg-1718-r2', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('01-how-the-great-wind-came-to-beacon-house', 'Part I'), ('06-the-eye-of-death-or-the-murder-charge', 'Part II: The Explanations of Innocent Smith')],
   start_after='PART I\nTHE ENIGMAS OF INNOCENT SMITH',
   divisions=['PART II\nTHE EXPLANATIONS OF INNOCENT SMITH'],
@@ -978,7 +978,7 @@ WORKS = {
    ('17-on-authority-and-accuracy', 'Appendix II', 'On Authority and Accuracy', ('APPENDIX II', 'ON AUTHORITY AND ACCURACY'), 'In this book, which is merely meant as', 'is to me the trackless sand.'),
   ]),
  # Tremendous Trifles: thirty-nine essays as the file numbers them.
- 'tremendous-trifles': dict(edition='pg-8092', kind='ch', noun='Chapter', nouns='Chapters',
+ 'tremendous-trifles': dict(edition='pg-8092-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='I  Tremendous Trifles\n          II  A Piece of Chalk\n         III  The Secret of a Train\n          IV  The Perfect Game\n           V  The Extraordinary Cabman\n          VI  An Accident\n         VII  The Advantages of Having One Leg\n        VIII  The End of the World\n          IX  In the Place de la Bastille\n           X  On Lying in Bed\n          XI  The Twelve Men\n         XII  The Wind and the Trees\n        XIII  The Dickensian\n         XIV  In Topsy-Turvy Land\n          XV  What I Found in My Pocket\n         XVI  The Dragon’s Grandmother\n        XVII  The Red Angel\n       XVIII  The Tower\n         XIX  How I Met the President\n          XX  The Giant\n         XXI  The Great Man\n        XXII  The Orthodox Barber\n       XXIII  The Toy Theatre\n        XXIV  A Tragedy of Twopence\n         XXV  A Cab Ride Across Country\n        XXVI  The Two Noises\n       XXVII  Some Policemen and a Moral\n      XXVIII  The Lion\n        XXIX  Humanity: An Interlude\n         XXX  The Little Birds Who Won’t Sing\n        XXXI  The Riddle of the Ivy\n       XXXII  The Travellers in State\n      XXXIII  The Prehistoric Railway Station\n       XXXIV  The Diabolist\n        XXXV  A Glimpse of My Country\n       XXXVI  A Somewhat Improbable Story\n      XXXVII  The Shop of Ghosts\n     XXXVIII  The Ballade of a Strange Town\n       XXXIX  The Mystery of a Pageant',
   parts=[
    ('01-tremendous-trifles', 'I', 'Tremendous Trifles', 'I. Tremendous Trifles', 'Once upon a time there were two little', 'but only for want of wonder.'),
@@ -1041,7 +1041,7 @@ WORKS = {
    ('14-conclusion', 'Conclusion', 'Conclusion', 'CONCLUSION', 'To have worn a large scallop shell in', 'heard the barking of a dog.'),
   ]),
  # Charles Dickens: twelve chapters.
- 'charles-dickens-critical-study': dict(edition='pg-68682', kind='ch', noun='Chapter', nouns='Chapters',
+ 'charles-dickens-critical-study': dict(edition='pg-68682-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='A NOTE ON THE FUTURE OF DICKENS          291',
   parts=[
    ('01-the-dickens-period', 'I', 'The Dickens Period', ('CHAPTER I', 'THE DICKENS PERIOD'), 'Much of our modern difficulty, in religion and', 'hopelessness, all ye who enter here.'),
@@ -1122,7 +1122,7 @@ WORKS = {
    ('10-the-moral-of-stevenson', 'X', '# the Moral of Stevenson', 'CHAPTER X # THE MORAL OF STEVENSON', 'Even those unfortunates for whom the tale of', 'Project Gutenberg Australia'),
   ]),
  # Irish Impressions: nine chapters.
- 'irish-impressions': dict(edition='pg-61758', kind='ch', noun='Chapter', nouns='Chapters',
+ 'irish-impressions': dict(edition='pg-61758-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='IX. BELFAST AND THE RELIGIOUS PROBLEM      207',
   parts=[
    ('01-two-stones-in-a-square', 'I', 'Two Stones in a Square', ('CHAPTER I', 'TWO STONES IN A SQUARE'), 'When I had for the first time crossed', 'is the resurrection of the body.'),
@@ -1136,7 +1136,7 @@ WORKS = {
    ('09-belfast-and-the-religious-problem', 'IX', 'Belfast and the Religious Problem', ('CHAPTER IX', 'BELFAST AND THE RELIGIOUS PROBLEM'), 'Of that cloud of dream which seems to', 'Obvious typographical errors have been corrected.'),
   ]),
  # The Napoleon of Notting Hill: five books of three chapters; the dedication and illustrations list stay in the reader.
- 'napoleon-notting-hill': dict(edition='pg-20058', kind='ch', noun='Chapter', nouns='Chapters',
+ 'napoleon-notting-hill': dict(edition='pg-20058-r2', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('02-the-man-in-green', 'Book I'), ('04-the-charter-of-the-cities', 'Book II'), ('07-the-mental-condition-of-adam-wayne', 'Book III'), ('10-the-battle-of-the-lamps', 'Book IV'), ('13-the-empire-of-notting-hill', 'Book V')],
   start_after='"WAYNE, IT WAS ALL A JOKE!"                                  296',
   end_before='THE END',
@@ -1159,7 +1159,7 @@ WORKS = {
    ('15-two-voices', 'III', 'Two Voices', 'CHAPTER III--_Two Voices_', 'In a place in which there was total', 'away together into the unknown world.'),
   ]),
  # The Victorian Age in Literature: four chapters.
- 'victorian-age-literature': dict(edition='pg-18639', kind='ch', noun='Chapter', nouns='Chapters',
+ 'victorian-age-literature': dict(edition='pg-18639-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='It only remains for me, therefore, to take the more delicate and\nentangled task; and deal with the great Victorians, not only by dates\nand names, but rather by schools and streams of thought. It is a task\nfor which I feel myself wholly incompetent; but as that applies to every\nother literary enterprise I ever went in for, the sensation is not\nwholly novel: indeed, it is rather reassuring than otherwise to realise\nthat I am now doing something that nobody could do properly. The chief\nperil of the process, however, will be an inevitable tendency to make\nthe spiritual landscape too large for the figures. I must ask for\nindulgence if such criticism traces too far back into politics or ethics\nthe roots of which great books were the blossoms; makes Utilitarianism\nmore important than _Liberty_ or talks more of the Oxford Movement than\nof _The Christian Year_. I can only answer in the very temper of the\nage of which I write: for I also was born a Victorian; and sympathise\nnot a little with the serious Victorian spirit. I can only answer, I\nshall not make religion more important than it was to Keble, or politics\nmore sacred than they were to Mill.',
   parts=[
    ('01-the-victorian-compromise-and-its-enemies', 'I', 'The Victorian Compromise and Its Enemies', ('CHAPTER I', 'THE VICTORIAN COMPROMISE AND ITS ENEMIES'), 'The previous literary life of this country had', 'the rush of that unreal army.'),
@@ -1199,7 +1199,7 @@ WORKS = {
    ('25-the-speaking-of-the-word', 'VI', 'The Speaking of the Word', 'VI THE SPEAKING OF THE WORD', 'COLONEL GRIMM of the Pavonian Police was very', 'Project Gutenberg Australia'),
   ]),
  # Eugenics and Other Evils: two parts of eight and nine chapters; the note to the reader stays in the reader.
- 'eugenics-other-evils': dict(edition='pg-25308', kind='ch', noun='Chapter', nouns='Chapters',
+ 'eugenics-other-evils': dict(edition='pg-25308-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='9. A SHORT CHAPTER                                   180',
   divisions=['THE FALSE THEORY', 'THE REAL AIM'],
   parts=[
@@ -1219,7 +1219,7 @@ WORKS = {
    ('14-the-eclipse-of-liberty', 'VI', 'The Eclipse of Liberty', ('CHAPTER VI', 'THE ECLIPSE OF LIBERTY'), 'If such a thing as the Eugenic sociology', 'The English will have destroyed England.'),
    ('15-the-transformation-of-socialism', 'VII', 'The Transformation of Socialism', ('CHAPTER VII', 'THE TRANSFORMATION OF SOCIALISM'), 'Socialism is one of the simplest ideas in', 'and to pour away the wine.'),
    ('16-the-end-of-the-household-gods', 'VIII', 'The End of the Household Gods', ('CHAPTER VIII', 'THE END OF THE HOUSEHOLD GODS'), 'The only place where it is possible to', 'granite of the wrath of God.'),
-   ('17-a-short-chapter', 'IX', 'A Short Chapter', ('CHAPTER IX', 'A SHORT CHAPTER'), 'Round about the year 1913 Eugenics was turned', 'Other Evils, by G. K. Chesterton'),
+   ('17-a-short-chapter', 'IX', 'A Short Chapter', ('CHAPTER IX', 'A SHORT CHAPTER'), 'Round about the year 1913 Eugenics was turned', '* * * * *'),
   ]),
  # Tales of the Long Bow: eight tales, each title printed twice in the file; the second is the heading.
  'tales-long-bow': dict(edition='pg-69185', kind='ch', noun='Chapter', nouns='Chapters',
@@ -2862,7 +2862,7 @@ WORKS = {
    ('50-chapter-50', '50', 'Chapter 50', 'Sirach 50', '1 Simon the high priest, the son of', 'light of God guideth his steps.'),
    ('51-chapter-51', '51', 'Chapter 51', 'Sirach 51', '1 A prayer of Jesus the son of', 'you your reward in his time.'),
   ]),
- 'robert-browning': dict(edition='pg-13342', kind='ch', noun='Chapter', nouns='Chapters',
+ 'robert-browning': dict(edition='pg-13342-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='INDEX                              203',
   end_before='INDEX',
   parts=[
@@ -2875,7 +2875,7 @@ WORKS = {
    ('07-the-ring-and-the-book', 'VII', 'The Ring and the Book', ('CHAPTER VII', '_THE RING AND THE BOOK_'), 'When we have once realised the great conception', 'serpents without reason and without result.'),
    ('08-the-philosophy-of-browning', 'VIII', 'The Philosophy of Browning', ('CHAPTER VIII', 'THE PHILOSOPHY OF BROWNING'), 'The great fault of most of the appreciation', 'of God, uttering His everlasting soliloquy.'),
   ]),
- 'superstition-divorce': dict(edition='pg-62680', kind='ch', noun='Chapter', nouns='Chapters',
+ 'superstition-divorce': dict(edition='pg-62680-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='CONCLUSION                                                           147',
   parts=[
    ('01-the-superstition-of-divorce', '1', 'The Superstition of Divorce', 'THE SUPERSTITION OF DIVORCE', '_I.--The Superstition of Divorce_', 'only slowly discover in the end.'),
@@ -2909,7 +2909,7 @@ WORKS = {
    ('17-a-defence-of-detective-stories', 'XV', 'A Defence of Detective Stories', 'A DEFENCE OF DETECTIVE STORIES', 'In attempting to reach the genuine psychological reason', '* * * * *'),
    ('18-a-defence-of-patriotism', 'XVI', 'A Defence of Patriotism', 'A DEFENCE OF PATRIOTISM', 'The decay of patriotism in England during the', 'transgression of failing to appreciate ourselves.'),
   ]),
- 'twelve-types': dict(edition='pg-12491', kind='ch', noun='Essay', nouns='Essays',
+ 'twelve-types': dict(edition='pg-12491-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='CHARLOTTE BRONTË\nWILLIAM MORRIS AND HIS SCHOOL\nTHE OPTIMISM OF BYRON\nPOPE AND THE ART OF SATIRE\nFRANCIS\nROSTAND\nCHARLES II\nSTEVENSON\nTHOMAS CARLYLE\nTOLSTOY AND THE CULT OF SIMPLICITY\nSAVONAROLA\nTHE POSITION OF SIR WALTER SCOTT',
   parts=[
    ('01-charlotte-bront', 'I', 'Charlotte Brontë', 'CHARLOTTE BRONTË', 'Objection is often raised against realistic biography because', 'things and the end of travel.'),
@@ -3045,7 +3045,7 @@ WORKS = {
    ('38-the-chorus', 'XXXVIII', 'The Chorus', 'The Chorus', 'One of the most marked instances of the', 'and thunder of some distant sea.'),
    ('39-a-romance-of-the-marshes', 'XXXIX', 'A Romance of the Marshes', 'A Romance of the Marshes', 'In books as a whole marshes are described', 'its depths with a bubbling groan.'),
   ]),
- 'miscellany-of-men': dict(edition='pg-2015', kind='ch', noun='Essay', nouns='Essays',
+ 'miscellany-of-men': dict(edition='pg-2015-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='THE ANGRY AUTHOR: HIS FAREWELL',
   parts=[
    ('01-the-suffragist', 'I', 'The Suffragist', 'THE SUFFRAGIST', 'Rightly or wrongly, it is certain that a', 'tocsin and a warning of nature.'),
@@ -3087,9 +3087,8 @@ WORKS = {
    ('37-the-contented-man', 'XXXVII', 'The Contented Man', 'THE CONTENTED MAN', 'The word content is not inspiring nowadays; rather', 'because we have drunk them dry.'),
    ('38-the-angry-author-his-farewell', 'XXXVIII', 'The Angry Author: His Farewell', 'THE ANGRY AUTHOR: HIS FAREWELL', 'I have republished all these old articles of', 'that I was writing a book.'),
   ]),
- 'crimes-of-england': dict(edition='pg-11554', kind='ch', noun='Chapter', nouns='Chapters',
+ 'crimes-of-england': dict(edition='pg-11554-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='The Hour of Peril--The Human Deluge--The\nEnglish at the Marne.',
-  end_before="End of Project Gutenberg's The Crimes of England, by G.K. Chesterton",
   parts=[
    ('01-some-words-to-professor-whirlwind', 'I', 'Some Words to Professor Whirlwind', 'I--_Some Words to Professor Whirlwind_', 'DEAR PROFESSOR WHIRLWIND,', 'G. K. CHESTERTON'),
    ('02-the-protestant-hero', 'II', 'The Protestant Hero', 'II--_The Protestant Hero_', 'A question is current in our looser English', 'from Warsaw to the western isles.'),
@@ -3103,7 +3102,7 @@ WORKS = {
    ('10-the-battle-of-the-marne', 'X', 'The Battle of the Marne', 'X--_The Battle of the Marne_', 'The impression produced by the first week of', 'of St. Denys and St. George.'),
    ('11-note-on-the-word-english', 'Note', 'Note on the Word “English”', '_NOTE ON THE WORD "ENGLISH"_', '_The words "England" and "English" as used here', 'result of plutocracy and class contempt_.'),
   ]),
- 'uses-of-diversity': dict(edition='pg-60057', kind='ch', noun='Essay', nouns='Essays',
+ 'uses-of-diversity': dict(edition='pg-60057-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='THE USES OF DIVERSITY',
   end_before='PRINTED BY\n  MORRISON AND GIBB LTD.\n       EDINBURGH',
   parts=[
@@ -3247,7 +3246,7 @@ WORKS = {
    ('35-the-corpo-santo', 'XXXV', 'The Corpo Santo', ('CHAPTER XXXV.', 'THE CORPO SANTO.'), 'The sun of Africa has passed over the heavens,', 'that they should not recognise them.'),
    ('36-lux-perpetua-sanctis-tuis-domine', 'XXXVI', 'Lux Perpetua Sanctis Tuis, Domine', ('CHAPTER XXXVI.', 'LUX PERPETUA SANCTIS TUIS, DOMINE.'), 'The bier and its bearers, and its protectors, have', 'martyrdom, St. Agellius was placed under the high altar also.'),
   ]),
- 'barbarism-of-berlin': dict(edition='pg-11560', kind='ch', noun='Chapter', nouns='Chapters',
+ 'barbarism-of-berlin': dict(edition='pg-11560-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='IV. THE ESCAPE OF FOLLY',
   parts=[
    ('01-the-facts-of-the-case', 'Introduction', 'The Facts of the Case', ('INTRODUCTION.', 'THE FACTS OF THE CASE.'), 'Unless we are all mad, there is at the back of the most bewildering', 'all the nations of the earth.'),
@@ -3367,9 +3366,8 @@ WORKS = {
    ('55-the-stranger-in-rome', 'II', 'The Stranger in Rome', ('CHAPTER II.', 'THE STRANGER IN ROME.'), 'Early next morning, the pilgrim was passing through the', 'friend saw how unrepenting persecutors died.'),
    ('56-and-last', 'III', 'And Last', ('CHAPTER III.', 'AND LAST.'), 'The next morning, the pilgrim proceeded to discharge the', 'b. xi. ch. viii. § 14.'),
   ]),
- 'appetite-of-tyranny': dict(edition='pg-11605', kind='ch', noun='Chapter', nouns='Chapters',
+ 'appetite-of-tyranny': dict(edition='pg-11605-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='IV  THE ESCAPE OF FOLLY',
-  end_before="End of Project Gutenberg's The Appetite of Tyranny, by G.K. Chesterton",
   parts=[
    ('01-the-facts-of-the-case', 'Introduction', 'The Facts of the Case', 'THE FACTS OF THE CASE', 'Unless we are all mad, there is at the back of the most bewildering', 'has flowed upon all the nations of the earth.'),
    ('02-the-war-on-the-word', 'I', 'The War on the Word', ('I', 'THE WAR ON THE WORD'), 'It will hardly be denied that there is one', 'give him the mastery of time."'),
@@ -3400,7 +3398,7 @@ WORKS = {
    ('14-helping-men-to-help-themselves', 'XIV', 'Helping Men to Help Themselves', ('Chapter XIV', 'Helping Men to Help Themselves'), 'Christianity recognized from the very beginning th', 'rhood of God and the brotherhood of man.'),
    ('15-the-life-of-the-spirit', 'XV', 'The Life of the Spirit', ('{284}\nChapter XV', 'The Life of the Spirit'), 'Christ came to give men life and give it more abun', '{303}'),
   ]),
- 'utopia-usurers': dict(edition='pg-2134', kind='ch', noun='Essay', nouns='Essays',
+ 'utopia-usurers': dict(edition='pg-2134-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='The Escape\n     The New Raid\n     The New Name\n     A Workman’s History of England\n     The French Revolution and the Irish\n     Liberalism: A Sample\n     The Fatigue of Fleet Street\n     The Amnesty for Aggression\n     Revive the Court Jester\n     The Art of Missing the Point\n     The Servile State Again\n     The Empire of the Ignorant\n     The Symbolism of Krupp\n     The Tower of Bebel\n     A Real Danger\n     The Dregs of Puritanism\n     The Tyranny of Bad Journalism\n     The Poetry of the Revolution',
   divisions=['UTOPIA OF USURERS'],
   parts=[
@@ -3814,7 +3812,7 @@ WORKS = {
    ('04-book-iv', 'IV', 'Book IV', 'BOOK IV', 'After the chapter, Francis, notwithstanding the bad state of', 'fulfilled the duties of his profession.'),
    ('05-book-v', 'V', 'Book V', 'BOOK V', 'The cruel and continued pain under which the holy', 'THE END'),
   ]),
- 'legends-of-the-madonna': dict(edition='pg-12047', kind='ch', noun='Chapter', nouns='Chapters',
+ 'legends-of-the-madonna': dict(edition='pg-12047-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='INTRODUCTION',
   divisions=['DEVOTIONAL SUBJECTS.', 'HISTORICAL SUBJECTS', 'HISTORICAL SUBJECTS.'],
   parts=[
@@ -5124,7 +5122,7 @@ WORKS = {
    ('11-the-servile-state-has-begun', 'Section 9', 'The Servile State Has Begun', 'Section Nine\nThe Servile State Has Begun', 'In this last division of my book I', '_Videat Deus_.'),
    ('12-endnotes', 'Endnotes', 'Endnotes', 'Endnotes', '[1] Save in this special sense of "Collectivist,"', 'in due process as a Bill in Parliament!'),
   ]),
- 'dickens-appreciations-criticisms': dict(edition='pg-22362', kind='ch', noun='Chapter', nouns='Chapters',
+ 'dickens-appreciations-criticisms': dict(edition='pg-22362-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='CONTENTS',
   end_before='THE END',
   parts=[
@@ -5185,8 +5183,8 @@ WORKS = {
    ('06-miscellaneous-poems', 'VI', 'Miscellaneous Poems', {'text': 'MISCELLANEOUS POEMS', 'occurrence': 2}, 'LOST', 'your life as I shall laugh in death.'),
    ('07-ballades', 'VII', 'Ballades', {'text': 'BALLADES', 'occurrence': 2}, "BALLADE D'UNE GRANDE DAME", 'A storm is coming on the Chiltern Hills.'),
   ]),
- 'wild-knight': dict(edition='pg-12037', kind='ch', noun='Poem', nouns='Poems',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK THE WILD KNIGHT AND OTHER POEMS ***',
+ 'wild-knight': dict(edition='pg-12037-r2', kind='ch', noun='Poem', nouns='Poems',
+  start_after='*** START OF THE HOSTED TEXT: THE WILD KNIGHT AND OTHER POEMS ***',
   parts=[
    ('01-by-the-babe-unborn', 'I', 'By the Babe Unborn', {'text': 'BY THE BABE UNBORN', 'occurrence': 2}, 'If trees were tall and grasses short, As', 'find the door, If only I were born.'),
    ('02-the-world-s-lover', 'II', "The World's Lover", {'text': "THE WORLD'S LOVER", 'occurrence': 2}, 'My eyes are full of lonely mirth: Reeling', "Lord Omnipotent, The vultures have a feast to-night.'"),
@@ -5247,8 +5245,8 @@ WORKS = {
    ('57-the-wild-knight-ii', 'LVII', 'The Wild Knight II', {'text': 'THE WILD KNIGHT', 'occurrence': 4}, '_A dark manor-house shuttered and unlighted, outlined against', 'no good deed. I fear him. Come away.'),
    ('58-good-news', 'LVIII', 'Good News', 'GOOD NEWS', 'Between a meadow and a cloud that sped', "shout, 'The daisy has a ring of red.'"),
   ]),
- 'ballad-st-barbara': dict(edition='pg-32167', kind='ch', noun='Poem', nouns='Poems',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK THE BALLAD OF ST. BARBARA, AND OTHER VERSES ***',
+ 'ballad-st-barbara': dict(edition='pg-32167-r2', kind='ch', noun='Poem', nouns='Poems',
+  start_after='*** START OF THE HOSTED TEXT: THE BALLAD OF ST. BARBARA AND OTHER VERSES ***',
   end_before='THE ARDEN PRESS\n                     STAMFORD STREET LONDON, S.E.1',
   parts=[
    ('01-the-ballad-of-st-barbara', 'I', 'The Ballad of St. Barbara', 'THE BALLAD OF ST. BARBARA', '_(St. Barbara is the patron saint of artillery', 'eye of God on Paris in the plain.'),
@@ -5278,7 +5276,7 @@ WORKS = {
    ('25-the-convert', 'XXV', 'The Convert', 'THE CONVERT', 'After one moment when I bowed my head', 'Because my name is Lazarus and I live.'),
    ('26-songs-of-education', 'XXVI', 'Songs of Education', 'SONGS OF EDUCATION', 'SONGS OF EDUCATION:', 'catches the worm, The Worm that dieth not.'),
   ]),
- 'wine-water-song': dict(edition='pg-35115', kind='ch', noun='Poem', nouns='Poems',
+ 'wine-water-song': dict(edition='pg-35115-r2', kind='ch', noun='Poem', nouns='Poems',
   start_after='WINE, WATER, AND SONG',
   end_before='Printed in Great Britain by\n  UNWIN BROTHERS, LIMITED, PRINTERS, WOKING AND LONDON',
   parts=[
@@ -5320,15 +5318,14 @@ WORKS = {
   parts=[
    ('01-lord-kitchener', 'I', 'Lord Kitchener', {'text': 'LORD KITCHENER', 'occurrence': 2}, 'Horatio Herbert Kitchener was Irish by birth but', 'the world and the reunion of Christian men.'),
   ]),
- 'divorce-versus-democracy': dict(edition='pg-62467', kind='ch', noun='Part', nouns='Parts',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK DIVORCE VERSUS DEMOCRACY ***',
-  end_before="End of Project Gutenberg's Divorce versus Democracy, by G. K. Chesterton",
+ 'divorce-versus-democracy': dict(edition='pg-62467-r2', kind='ch', noun='Part', nouns='Parts',
+  start_after='*** START OF THE HOSTED TEXT: DIVORCE VERSUS DEMOCRACY ***',
   parts=[
    ('01-preface', 'Preface', 'Preface', 'Preface', 'I have been asked to put forward in', 'G. K. CHESTERTON'),
    ('02-divorce-versus-democracy', 'I', 'Divorce versus Democracy', {'text': 'Divorce _versus_ Democracy', 'occurrence': 2}, 'On this question of divorce I do not', '[Illustration]'),
   ]),
- 'london-chesterton': dict(edition='pg-62048', kind='ch', noun='Essay', nouns='Essays',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK LONDON ***',
+ 'london-chesterton': dict(edition='pg-62048-r2', kind='ch', noun='Essay', nouns='Essays',
+  start_after='*** START OF THE HOSTED TEXT: LONDON ***',
   end_before='CHISWICK PRESS: CHAS. WHITTINGHAM AND CO.\nTOOKS COURT, CHANCERY LANE, LONDON.',
   parts=[
    ('01-london', 'I', 'London', {'text': 'LONDON', 'occurrence': 3}, 'There is an old London story that has', '[Illustration: X]'),
@@ -5716,8 +5713,8 @@ WORKS = {
   parts=[
    ('01-william-blake', 'I', 'William Blake', {'text': 'WILLIAM BLAKE', 'occurrence': 2}, 'William Blake would have been the first to', 'heaven because it is so like the earth.'),
   ]),
- 'g-f-watts': dict(edition='pg-64074', kind='ch', noun='Essay', nouns='Essays',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK G. F. WATTS ***',
+ 'g-f-watts': dict(edition='pg-64074-r2', kind='ch', noun='Essay', nouns='Essays',
+  start_after='*** START OF THE HOSTED TEXT: G. F. WATTS ***',
   parts=[
    ('01-g-f-watts', 'I', 'G. F. Watts', {'text': 'G. F. WATTS', 'occurrence': 3}, 'George Frederick Watts was born on 23rd February', 'his right hand has taught him terrible things.'),
   ]),

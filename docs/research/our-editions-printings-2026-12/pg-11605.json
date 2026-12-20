@@ -1,0 +1,29 @@
+{
+ "edition": "pg-11605",
+ "title": "The Appetite of Tyranny",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9745,
+ "sourceWords": 18382,
+ "scans": [
+  {
+   "identifier": "appetiteoftyrann00ches",
+   "url": "https://archive.org/details/appetiteoftyrann00ches",
+   "ocrSha256": "e7f898e549942cc68003cbca2942dd703f2af0085f8d02ae4fdacb47f9cddcbf",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "ilKi;li:i:i  ■ \n7 \n^^^=  =2 \n5 \n!^^^^_    E> \n2 \n^^^^|  55 \n2 \nl=^=g \n7 \n^=^=  3> \n1  6 \n6 \nTHE  LIBRARY \nOF \nTHE  UNIVERSITY \nOF  CALIFORNIA \nLOS  ANGELES \nDigitized  by  the  Internet  Archive \nin  2008  with  funding  from \nMicrosoft  Corporation \nhttp://www.archive.org/details/appetiteoftyrannOOches \nTHE  APPETITE  OF \nTYRANNY \nBY  THE  SAME  AUTHOR \nThe  Defendant \nVaried  Types \nCharles  Dickens.  A  Critical  Study \nThe  Man  Who  Was  Thursday \nTremendous  Trifles \nWhat's  Wrong  with  the  World \nAlarms  and  Discursions \nA  Miscellany  of  Men \nThe  Defence  of  Nonsense,  and \nOther  Essays \nWit  and  Wisdom  of  G.  K.  Chester- \nton, Selected  and  Arranged \nby  His  Wife \nThe  Appetite  of  Tyranny,  In- \ncluding Letters  to  an  Old \nGaribaldian \nTHE  APPETITE \nOF  TYRANNY \nIncluding  Letters  to  an \nOld  Garibaldian \nBy \nG.    K.    CHESTERTON \nNEW   YORK \nDODD,    MEAD   AND   COMPANY \n191  5 \nCopyright,  1915,  by \nDODD,  MEAD  AND  COMPANY \n53 \nCONTENTS \nCIIAPTER \nThe  Facts  of  the  Case \nI     The  War  on  the  Word \nII     The  Refusal  of  Reciprocity \nIII     The  Appetite  of  Tyranny  . \nIV     The  Escape  of  Folly    . \nLetters  to  an  Old  Garibaldlvn \n1 \n15 \n31 \n50 \n66 \n80 \nB55i: \nTHE  FACTS  OF  THE  CASE \nUnless  we  are  all  mad,  there  is  at  the  back \nof  the  most  bewildering  business  a  story: \nand  if  we  are  all  mad,  there  is  no  such  thing \nas  madness.  If  I  set  a  house  on  fire,  it  is \nquite  true  that  I  may  illuminate  many  other \npeople's  weaknesses  as  well  as  my  own.  It \nmay  be  that  the  master  of  the  house  was \nburned  because  he  was  drunk;  it  may  be  that \nthe  mistress  of  the  house  was  burned  because \nshe  was  stingy,  and  perished  arguing  about \nthe  expense  of",
+ "editionEvidence": {
+  "printing": "New York: Dodd, Mead and Company, 1915. Copyright 1915 by Dodd, Mead and Company.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

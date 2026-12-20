@@ -1,0 +1,29 @@
+{
+ "edition": "pg-25308",
+ "title": "Eugenics and Other Evils",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9885,
+ "sourceWords": 49283,
+ "scans": [
+  {
+   "identifier": "eugenics00chesuoft",
+   "url": "https://archive.org/details/eugenics00chesuoft",
+   "ocrSha256": "a425c597ea248249bccc24298cca4a5d7c71e5e39eb2239553cbd218524d7997",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "JOHN M. KELLY LIBRARY \nDONATED BY \nPETER W. MOORE \n1988 \nfttfe \nEUGENICS AND OTHER EVILS \nEugenics and \nOther Evils \nBy \nG. K. Chesterton \nGassell and Company, Limited \nLondon, New York, Toronto & Melbourne \n1922 \nTO THE READER \nI PUBLISH these essays at the present time for a par- \nticular reason connected with the present situation ; \na reason which I should like briefly to emphasise and \nmake clear. \nThough most of the conclusions, especially towards \nthe end, are conceived with reference to recent events, \nthe actual bulk of preliminary notes about the science \nof Eugenics were written before the war. It was a \ntime when this theme was the topic of the hour ; when \neugenic babies (not visibly very distinguishable from \nother babies) sprawled all over the illustrated papers ; \nwhen the evolutionary fancy of Nietzsche was the new \ncry among the intellectuals ; and when Mr. Bernard \nShaw and others were considering the idea that to \nbreed a man like a cart-horse was the true way to \nattain that higher civilisation, of intellectual mag- \nnanimity and sympathetic insight, which may be \nfound in cart-horses. It may therefore appear that I \ntook the opinion too controversially, and it seems to \nme that I sometimes took it too seriously. But the \ncriticism of Eugenics soon expanded of itself into a \nmore general criticism of a modern craze for scientific \nofficialism and strict social organisation. \nAnd then the hour came when I felt, not without \nTo the Reader \nrelief, that I might well fling all my notes into the fire. \nThe fire was a very big one, and was burning up bigger \nthings than such pedantic quackeries. And, anyhow, \nthe issue itself was being settled in a very different \nstyle. Scientific officialism and organisation in the \nState which had specialised in them, ",
+ "editionEvidence": {
+  "printing": "London; New York; Toronto; Melbourne: Cassell and Company, 1922.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

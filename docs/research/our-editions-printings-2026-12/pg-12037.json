@@ -1,0 +1,29 @@
+{
+ "edition": "pg-12037",
+ "title": "The Wild Knight and Other Poems",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9832,
+ "sourceWords": 12326,
+ "scans": [
+  {
+   "identifier": "wildknightotherp0000unse",
+   "url": "https://archive.org/details/wildknightotherp0000unse",
+   "ocrSha256": "3caa90ffe0b354b73dc19954ac9120a38fc4d3cb6c86fdc21663499dca56d52d",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "UM \nSt. ALBERT’S COLLEGE LidRary \nKG wladysloudeSmub \nGRR. \n——— \nP28. 1GOO- \n_ THE WILD KNIGHT \nAND OTHER POEMS| \nPUBLISHER’S ANNOUNCEMENT \nUniform with this Volume \nTHE CITY OF THE SOUL \nBY \nALFRED DOUGLAS \n(Second Edition.) 5s. net. \nTHE FIELD FLORIDUS \nBY \nEUGENE MASON \n5s. net. \nLONDON: GRANT RICHARDS \n9 HENRIETTA STREET, W.C. \nTHE WILD KNIGHT \nAND OTHER POEMS \nBY \nGILBERT CHESTERTON \ne \nProperty of \nCOSA \n8T. ALSER oem ee RY \nGraduate Thaologic \nUnion Lrorary \nLONDON \nGRANT RICHARDS \n9 HENRIETTA STREET \n1900 \nNOTE \nMy thanks are due to the Editors of the Outlook \nand the Speaker for the kind permission they have \ngiven me to reprint a considerable number of the \nfollowing poems. They have been selected and \narranged rather with a view to unity of spirit \nthan to unity of time or value; many of \nthem being juvenile. \n% \nCONTENTS \nBY THE BABE UNBORN . : \nTHE WORLD'S LOVER \nTHE SKELETON : : : : \nA CHORD OF COLOUR F : : \nTHE HAPPY MAN . \nTHE UNPARDONABLE SIN. \nA NOVELTY . : \nULTIMATE ‘ \nTHE DONKEY . \nTHE BEATIFIC VISION \nTHE HOPE OF THE STREETS \nECCLESIASTES . : ; \nTHE SONG OF THE CHILDREN \nv \nPAGE \nCONTENTS \nPAGE \nTHE FISH : . : ; ; ; : 24 \nGOLD LEAVES . i ; : : : ; 26 \nTHOU SHALT NOT KILL . Z : : : 28 \nA CERTAIN EVENING : : : 4 - 30 \nA MAN AND HIS IMAGE . ‘ : ¥ d 32 \nTHE MARINER : : i! : : 37 \nTHE TRIUMPH OF MAN . ‘ : : : 39 \nCYCLOPEAN . é : : ; : 40 \nJOSEPH . , : : 4 é : : 42 \nMODERN ELFLAND . : : : : : 4A \nETERNITIES . ; : : : : 5 47 \nA CHRISTMAS CAROL - : : ; : 48 \nALONE . ; : . : ; 50 \nKING’S CROSS STATION . : : 5 ; 52 \nTHE HUMAN TREE . : ; j : : 53 \nTO THEM THAT MOURN : 4 : 55 \nTHE OUTLAW . : : : ; : ‘ 57 \nCONTENTS \nPAGE \nBEHIND . : : : 3 ; ‘ : 59 \nTHE END OF FEAR . : : , : : 61 \nTHE HOLY OF HOLIES . : : : : 63 \nTHE MIRROR OF MADMEN : : : . 65 \nE. \"OC, .B. ‘ : ;",
+ "editionEvidence": {
+  "printing": "London: Grant Richards, 1900.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

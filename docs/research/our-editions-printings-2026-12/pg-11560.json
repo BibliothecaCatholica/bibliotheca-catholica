@@ -1,0 +1,29 @@
+{
+ "edition": "pg-11560",
+ "title": "The Barbarism of Berlin",
+ "checked": "2026-12-20",
+ "status": "accepted",
+ "agreement": 0.9842,
+ "sourceWords": 11733,
+ "scans": [
+  {
+   "identifier": "barbarismofberli00ches",
+   "url": "https://archive.org/details/barbarismofberli00ches",
+   "ocrSha256": "e68cf648fcf033755ea4be69afc21fb5478efc7f471ca877ee164dd199bb398e",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8)"
+  }
+ ],
+ "method": "Cloud run, 2026-12-20: archive.org's own OCR of the scan, word alignment as in tools/import_plain_text.py (collate), against the hosted body between the original START and END markers.",
+ "titlePageReadBy": "archive.org OCR of the title page and its verso (not a page-image read); the lines read are in titlePageOcr",
+ "titlePageOcr": "THE  LIBRARY \nOF \nTHE  UNIVERSITY \nOF  CALIFORNIA \nLOS  ANGELES \nTH  F \nBARBARISM \nOF  BERLIN \nC.K.CHESTERTON \n%. \nTHE  BARBARISM  OF  BERLIN \n•ST  W \nThe \nBarbarism  of  Berlin \nBY \nG.   K.   CHESTERTON \nC — \nCASSELL    AND    COMPANY,    LTD \nLondon,   New    York,    Toronto    and    Melbourne \nFirst  Published  1914 \nC,H2  u>  b \nContents \nPAGK \nIntroduction  :    The    Facts    of \nthe  Case  .         ...  7 \nI.  The  War  on  the  Word.         .  22 \nII.  The  Refusal  of  Reciprocity    .  40 \nIII.  The  Appetite  of  Tyranny       .  62 \nIV.  The  Escape  of  Folly       .         .  80 \n398067 \nTHE  BARBARISM  OF \nBERLIN \nINTRODUCTION. \nTHE  FACTS  OF  THE  CASE. \nUnless  we  are  all  mad,  there  is  at  the \nback  of  the  most  bewildering  business \na  story  :  and  if  we  are  all  mad,  there  is \nno  such  thing  as  madness.  If  I  set  a \nhouse  on  fire,  it  is  quite  true  that  I \nmay  illuminate  many  other  people's \nweaknesses  as  well  as  my  own.  It  may \nbe  that  the  master  of  the  house  was \nburned  because  he  was  drunk :  it  may \nbe  that  the  mistress  of  the  house  was \nburned  because  she  was  stingy,  and \nperished  arguing  about  the  expense  of \n7 \nThe  Barbarism  of  Berlin \na  fire-escape.  It  is,  nevertheless,  broadly \ntrue  that  they  both  were  burned  be- \ncause I  set  fire  to  their  house.  That \nis  the  story  of  the  thing.  The  mere \nfacts  of  the  story  about  the  present \nEuropean  conflagration  are  quite  as \neasy  to  tell. \nBefore  we  go  on  to  the  deeper  things \nwhich  make  this  war  the  most  sincere \nwar  of  human  history,  it  is  as  easy  to \nanswer  the  question  of  why  England \ncame  to  be  in  it  at  all,  as  it  is  to  ask  how \na  man  fell  down  ",
+ "editionEvidence": {
+  "printing": "London; New York; Toronto; Melbourne: Cassell and Company, 1914. The imprint page reads \"First Published 1914\".",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-20"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-20), under the standing instruction to decide without waiting",
+  "yearBasis": "title page or imprint page, as read by archive.org OCR",
+  "note": "Accepted at 95% or better with the year legible in the scan's own OCR of the title or imprint page. Texts whose year or publisher was not legible there were left for a page-image read on the home PC."
+ }
+}

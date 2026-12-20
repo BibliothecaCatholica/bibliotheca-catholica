@@ -56,6 +56,17 @@ class AudioTests(unittest.TestCase):
         self.assertEqual(audio_voice.voice_for(by_id['book-of-ruth-douay-rheims']), 'bf_isabella')
         self.assertEqual(audio_voice.voice_for(by_id['prophecy-of-amos-douay-rheims']), 'bm_daniel')
 
+    def test_player_keeps_a_place_in_each_chapter_and_follows_the_reader(self):
+        """Owner brief, December 19, 2026: chapter navigation and a remembered position in the Listen player."""
+        js = (ROOT / 'scripts/library.js').read_text(encoding='utf-8')
+        for needle in ('function keepPlace()', "st.p[st.sec]=Math.floor(au.currentTime)", "addEventListener('pause',keepPlace)",
+                       'class="ld-back"', 'class="ld-fwd"', 'class="ld-speed"', "'bc-listen-speed'", 'class="ld-here"',
+                       'class="ld-text"', 'DOCK.here=', "'Continue listening · '", 'a.listen-here', "setActionHandler('nexttrack'"):
+            self.assertIn(needle, js)
+        css = (ROOT / 'styles.css').read_text(encoding='utf-8')
+        self.assertIn('.ld-ctl{', css)
+        self.assertIn('.ld-along[hidden]', css)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -63,7 +63,7 @@ An accepted printing agrees with the hosted words. That does not show it is the 
 | pg-35155 | The Betrothed | accepted | 97.76 | 98.82 | London: Richard Bentley, 1834. | [betrothed00manzuoft](https://archive.org/details/betrothed00manzuoft) |
 | pg-38326 | Ecclesiastical History of the English People | not found |  |  | No candidate accepted. | closest bedesecclesiast00bede 78.56 |
 | pg-45304 | The City of God | accepted | 95.12 | 95.69 | Edinburgh: T. & T. Clark, 1913. Volume I. | [cityofgodtransla01auguuoft](https://archive.org/details/cityofgodtransla01auguuoft) |
-| pg-45305 | The City of God | not found |  |  | No candidate accepted. | closest worksofaureli02augu 94.79 |
+| pg-45305 | The City of God | accepted | 96.24 | 96.25 | Edinburgh: T. & T. Clark, 1871. Volume II. Scored against an OCR-2 read of the scan (2026-12-19). | [worksofaureli02augu](https://archive.org/details/worksofaureli02augu) |
 | pg-45604 | The Lives of the Saints: February | accepted | 96.87 | 97.45 | London: John C. Nimmo, 1897. Volume 2 of the sixteen-volume new edition. | [livesofsaints0000bari_j3b4](https://archive.org/details/livesofsaints0000bari_j3b4) |
 | pg-46947 | The Lives of the Saints: January | accepted | 96.46 | 97.05 | London: John C. Nimmo, 1897. Volume 1 of the sixteen-volume new edition. | [livesofsaints0001bari](https://archive.org/details/livesofsaints0001bari) |
 | pg-470 | Heretics | accepted | 97.83 | 98.80 | London; New York: John Lane, The Bodley Head; John Lane Company, 1919. n7: The Plimpton Press. Matches the printing Gutenberg states (1919) | [cu31924013462738](https://archive.org/details/cu31924013462738) |
@@ -127,3 +127,7 @@ Decisions taken on the home PC (no hosted text changed):
 ## Update 2026-12-18
 
 The 18 Gutenberg editions still "not found", with the printing each file names and a second scan search, are in `unmatched-2026-12-18.md`. No edition reached 95%; status is unchanged. Home-PC re-OCR job H1b is queued from the project files.
+
+## Update 2026-12-19
+
+pg-45305 (City of God, vol. II) moved from not found to accepted. All 592 leaves of worksofaureli02augu were read with Unlimited-OCR-2 on the home PC, and the hosted body scores 96.24% against that read (96.25% with hyphens joined). The same script on archive.org's OCR gives 94.79%, the December 13 figure. The title page image reads Edinburgh, T. & T. Clark, MDCCCLXXI. The counts table above is the December 13 snapshot.

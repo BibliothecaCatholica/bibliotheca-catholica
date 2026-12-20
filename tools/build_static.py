@@ -1066,4 +1066,5 @@ if(p&&/^[A-Za-z0-9._~%\\/-]+$/.test(p)){location.replace('/#/'+p+location.search
 ''')
     print(len(out),'pages;',len(urls),'sitemap URLs')
     import build_drafts;build_drafts.build()
+    import build_feeds;build_feeds.main()  # feed.xml, opds.xml, opensearch.xml, manifest.webmanifest
 if __name__=='__main__':main()

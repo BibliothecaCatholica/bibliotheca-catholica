@@ -1163,6 +1163,10 @@ def pin_own(rid, final, verified):
     rec = json.loads(rp.read_text())
     forms = sorted(set(Path(verified).read_text(encoding='utf-8').split()))
     got = latin_gate.score(LEAF.sub(' ', data.decode('utf-8')), forms)
+    frag, hyph = latin_gate.fragments(data.decode('utf-8'), forms), latin_gate.unjoined(data.decode('utf-8'))
+    if frag or hyph:
+        raise SystemExit('%s: not pinned. Checked forms that are halves of divided words: %s. Hyphens left at a line end: %s'
+                         % (rid, sorted(frag) or 'none', ['%s- (line %d)' % h for h in hyph[:20]] or 'none'))
     (PAR / 'sources' / (rid + '.txt.gz')).write_bytes(gzip.compress(data, 9, mtime=0))
     rec.update(sha256=sha(data), bytes=len(data), verifiedForms=forms,
                readGate={k: got[k] for k in ('words', 'unread', 'readRate', 'gate', 'lists', 'verifiedForms', 'method')},

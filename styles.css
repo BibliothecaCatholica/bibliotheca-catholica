@@ -2147,3 +2147,8 @@ main li:has(>.rf-d)>a,main .rf-d,main .dr-meta,main .dr-meta :is(a,b),main .au-f
 main .badges .badge{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
 main .reader-tools label{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;text-transform:none}
 main .home-hero .hero-link{font:italic 500 18px var(--serif)}
+
+/* ==== Summa part pager stays a quiet outline in dark mode; phone reader bar title in serif (December 19, 2026) ==== */
+html[data-theme=dark] main .reader-pagination .btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2){background:none;border-color:var(--line);color:var(--rubric)}
+html[data-theme=dark] main .reader-pagination .btn:not(.ghost):not(.gold):not(.sup-btn):not(.q1):not(.q2):hover{border-color:var(--rubric)}
+main .rb-chip{font:500 18px var(--serif)}

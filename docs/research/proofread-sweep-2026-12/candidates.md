@@ -1,4 +1,8 @@
 
+## ebible-dra-ezechiel.txt
+
+- repeated line x18 (running head or heading?): "1 And the word of the Lord came to me, saying:"
+
 ## fp-20241220.txt
 
 - lone-number (7 lines): blank-bounded line that is only a number (page number or running head?)
@@ -9,13 +13,13 @@
   - line 7082: 3
   - line 7244: 4
 
-## ia-OnThePriesthood.txt
+## ia-OnThePriesthood-ocr2.txt
 
 - symbol (4 lines): symbol inside text (note mark or OCR noise)
-  - line 180: 35. I am reluctant to tell them the truth, and how the case 
-  - line 984: 802. The class of widows, on account of poverty, age, and se
-  - line 1366: 441. And the saying is not mine, but that of the Saviour him
-  - line 1438: 455. If one of those should be wanting, that which remains b
+  - line 194: 35. I am reluctant to tell them the truth, and how the case 
+  - line 1056: 802. The class of widows, on account of poverty, age, and se
+  - line 1464: 441. And the saying is not mine, but that of the Saviour him
+  - line 1544: 455. If one of those should be wanting, that which remains b
 
 ## ia-ascentofmountcar00johnuoft.txt
 
@@ -29,7 +33,7 @@
 - digit-glued (1 lines): digit fused to word
   - line 516: up, as alive, in His wrath.’* Before your thorns, your desir
 
-## ia-bub_gb_OccCAAAAQAAJ.txt
+## ia-bub_gb_OccCAAAAQAAJ-r2.txt
 
 - symbol (14 lines): symbol inside text (note mark or OCR noise)
   - line 90: Ho Lad been drawn from his earliest in&ncy, in quite a parti
@@ -37,14 +41,14 @@
   - line 270: ‘¢ Christe Jesu, amabilis Domine, cur amavi, quare concupivi
   - line 294: Having premised this, I say that we ought to be to Jesus Chr
   - line 344: The critical devotees are, for the most part, prond scholars
-  - line 474: How comes it, then, some of the faithful servants of Mary wi
+  - line 482: How comes it, then, some of the faithful servants of Mary wi
 - digit-glued (4 lines): digit fused to word
   - line 344: The critical devotees are, for the most part, prond scholars
-  - line 564: They even throw themselves, hide themselves, and lose themse
-  - line 620: 4. Our Blessed Lady will fill you with a great confidence. i
-  - line 708: IL We must do our actions with Mary; that is to say, we must
+  - line 572: They even throw themselves, hide themselves, and lose themse
+  - line 628: 4. Our Blessed Lady will fill you with a great confidence. i
+  - line 716: IL We must do our actions with Mary; that is to say, we must
 - lone-number (1 lines): blank-bounded line that is only a number (page number or running head?)
-  - line 554: 135
+  - line 562: 135
 
 ## ia-cu31924013588847.txt
 
@@ -60,21 +64,52 @@
   - line 988: [Note: * Ch. V. § I. T [S. Thorn. 29® qu. 180, art. 1. Et pr
   - line 1046: [Note: * Cant. iii. 1,2. f Ps. civ. 4. j Cant. iii. 4. § St.
 
-## ia-dialoguesofsaint00greg.txt
+## ia-dialoguesofsaint00greg-ocr2.txt
 
-- symbol (22 lines): symbol inside text (note mark or OCR noise)
+- symbol (21 lines): symbol inside text (note mark or OCR noise)
   - line 12: Divided into Four Books, wherein he entreateth of the Lives 
-  - line 308: Peter. Desirous I am that you would vouchsafe to make me par
-  - line 310: Chapter One: of Honoratus, Abbot of the Monastery of Funda, 
-  - line 362: Gregory. Why do you marvel, Peter? for the reason why we are
-  - line 430: Gregory. Many things, Peter, seem to be good and yet are not
-  - line 526: im ■VUtiniii 'i*i% 'n-°- S
+  - line 324: Peter. Desirous I am that you would vouchsafe to make me par
+  - line 328: € In times past one Venantius, a noble man, had a living in 
+  - line 386: Gregory. Why do you marvel, Peter? for the reason why we are
+  - line 462: Gregory. Many things, Peter, seem to be good and yet are not
+  - line 582: im ■VUtiniii 'i*i% 'n-°- S
 - lone-number (1 lines): blank-bounded line that is only a number (page number or running head?)
-  - line 126: 146
+  - line 132: 146
 - digit-glued (3 lines): digit fused to word
-  - line 264: Some four or five years after the death of Bo(3thius, Benedi
-  - line 362: Gregory. Why do you marvel, Peter? for the reason why we are
-  - line 1088: The Resurrection of the Body affirmed nor denied: for the so
+  - line 276: Some four or five years after the death of Bo(3thius, Benedi
+  - line 386: Gregory. Why do you marvel, Peter? for the reason why we are
+  - line 1310: The Resurrection of the Body affirmed nor denied: for the so
+
+## ia-disciplinarycouncils.txt
+
+- symbol (3 lines): symbol inside text (note mark or OCR noise)
+  - line 586: That the ravenous wolf may not invade the Lord’s flock that 
+  - line 1340: Complaints come to us frequently from religious that many bi
+  - line 1350: Religious who without special permission from the parish pri
+- lone-number (20 lines): blank-bounded line that is only a number (page number or running head?)
+  - line 1370: 1
+  - line 1376: 3
+  - line 1380: 4
+  - line 1384: 5
+  - line 1388: 6
+  - line 1392: 7
+
+## ia-discoursesaddres00newm-nb.txt
+
+- symbol (19 lines): symbol inside text (note mark or OCR noise)
+  - line 38: New Edition, revised; with Notes and Maps. 8 vols. 8vo. £\. 
+  - line 68: JSIR HARRIS NICOLAS'* CHRONOLOGY of|' II 1STOKY, from the Ea
+  - line 146: We know how the world goes on, especially in this country; i
+  - line 332: But further, he would gain knowledge of something closer to 
+  - line 548: And you, my brethren also, if such be present, who are not a
+  - line 586: No; when He brings you from error to truth, He \vill have do
+- digit-glued (6 lines): digit fused to word
+  - line 1598: 9. Donoyan’s Treatise on Chemistry 1vol. 6s.
+  - line 1616: Fergus's History of the United States 2vols. 12s.
+  - line 1640: James's Li ves of Foreign Statesmen 5 vols. 30*. 31. Kater a
+  - line 1668: 45. Porter's Treatise on the Manufacture of Porcelain and Gl
+  - line 1692: 57. Swainson’s Birds............ 2vols. 12.
+  - line 2030: By THOMAS MOORE, Author of "Lalla Rookh," "Irish Melodies," 
 
 ## ia-doweagree0000gkch.txt
 
@@ -99,6 +134,15 @@
   - line 1022: § 3. But neither is the passion of Christ like the passion o
 - lone-number (1 lines): blank-bounded line that is only a number (page number or running head?)
   - line 3138: 19
+
+## ia-friendshipofchri00bens-nb.txt
+
+- symbol (3 lines): symbol inside text (note mark or OCR noise)
+  - line 70: K l'd47 L Copyright, 1912, by | All Rights Reserved
+  - line 394: But the affair is much greater than this. For in the words "
+  - line 752: This is the moment, then, when oui souls are most exalted in
+- digit-glued (1 lines): digit fused to word
+  - line 476: ^ Ps. ex: 4. 2 2ach. vi: 13.
 
 ## ia-generallyspeakin00ches-r2-ocr2.txt
 
@@ -150,15 +194,15 @@
   - line 786: aereed with me that the mind must 2.d: until called to recol
   - line 888: ' The soul does not see the good Master who teaches it, alth
 
-## ia-introductiontodefran.txt
+## ia-introductiontodefran-ocr2.txt
 
 - symbol (29 lines): symbol inside text (note mark or OCR noise)
-  - line 166: HEY who discouraged the Israelites from *° going into the la
-  - line 190: Now, such a guide, when you have found him, ought always to 
-  - line 406: 3. In line, consider how happy the blessed are in the enjoym
-  - line 452: 2. On the right hand, behold Jesus Christ crucified, who, wi
-  - line 530: jfcF-E have, moreover, Philothea, certain natural e|0|o incl
-  - line 592: |7J|FTER these two general points of the preparay tion, ther
+  - line 186: HEY who discouraged the Israelites from *° going into the la
+  - line 214: Now, such a guide, when you have found him, ought always to 
+  - line 462: 3. In line, consider how happy the blessed are in the enjoym
+  - line 510: 2. On the right hand, behold Jesus Christ crucified, who, wi
+  - line 598: jfcF-E have, moreover, Philothea, certain natural e|0|o incl
+  - line 668: |7J|FTER these two general points of the preparay tion, ther
 
 ## ia-jameslaynezjesui00fich.txt
 
@@ -176,6 +220,25 @@
   - line 52: 1813
 - symbol (1 lines): symbol inside text (note mark or OCR noise)
   - line 172: With maturity and research I have come to understand why int
+
+## ia-minorworksofstte00tere-nb.txt
+
+- lone-number (9 lines): blank-bounded line that is only a number (page number or running head?)
+  - line 172: 78
+  - line 176: 80
+  - line 180: 82
+  - line 184: 84
+  - line 200: 90
+  - line 204: 92
+- symbol (18 lines): symbol inside text (note mark or OCR noise)
+  - line 296: PEEVQUOSIUIVINER Mt \. =< » + Yepes.
+  - line 370: [Note: 1 Ribera, bk. iv. ch. vi. Ada SS. St. Teresa, no. 155
+  - line 1698: 3. Oh! we do not understand that sin is a pitched battle of 
+  - line 1796: SO perfect a " partaker of His divine nature " * that thou w
+  - line 1862: 12. I own that the words have many meanings, yet the soul in
+  - line 1914: 12. Read no further, daughters, without first thanking God v
+- digit-glued (1 lines): digit fused to word
+  - line 2508: The burial was to take place beneath the grating separating 
 
 ## ia-moldersofmedieva00cass.txt
 
@@ -199,45 +262,60 @@
   - line 108: The Catholic viewpoint on social problems and their remedies
   - line 122: The coming of Antichrist, says St. Paul, will be ‘‘with all 
 
+## ia-oftheloveofgod-nb-ocr2.txt
+
+- symbol (33 lines): symbol inside text (note mark or OCR noise)
+  - line 144: I. The graciousness of this precept 318 II. This commandment
+  - line 262: Again, there are other impulses of love, by which we desire 
+  - line 366: ®f Different Emu* of Jlo&e.
+  - line 502: To turn to spiritual things. God in His Foreknowledge having
+  - line 504: I A word as to God’s natural Providence. Through I it He has
+  - line 650: so high by nature, exalted yet higher by grace, fell, while 
+- lone-number (2 lines): blank-bounded line that is only a number (page number or running head?)
+  - line 658: 3
+  - line 2320: 3
+- digit-glued (1 lines): digit fused to word
+  - line 1678: [Note: 8 The English version has, “ Like a crane or a 9wallo
+
 ## ia-outlineofsanity0000ches.txt
 
 - symbol (1 lines): symbol inside text (note mark or OCR noise)
   - line 184: \ We do not offer perfection; what we offer is proportion. W
 
-## ia-prayer00moor.txt
+## ia-prayer00moor-ocr2.txt
 
-- symbol (44 lines): symbol inside text (note mark or OCR noise)
-  - line 114: The “Our Father” should become particularly dear to us as th
-  - line 130: Though the Master was not spared, by the very fact that He h
-  - line 160: _ ©The things which are written are written for our instruct
-  - line 328: “Often we willingly occupy ourselves with the cares of this 
-  - line 344: It is related of the Abbot Macarius that, while he was at hi
-  - line 386: Paul. Prayer cannot remain long concerned with self alone, a
+- symbol (43 lines): symbol inside text (note mark or OCR noise)
+  - line 52: VIDE DiscIPLiINA-PsaALtENpr |. 2 075 2s. 200 108 122 133 143
+  - line 116: The “Our Father” should become particularly dear to us as th
+  - line 132: Though the Master was not spared, by the very fact that He h
+  - line 162: _ ©The things which are written are written for our instruct
+  - line 336: “Often we willingly occupy ourselves with the cares of this 
+  - line 352: It is related of the Abbot Macarius that, while he was at hi
 
-## ia-resurrectionofro0000gilb-r2.txt
+## ia-resurrectionofro0000gilb-r2-ocr2.txt
 
-- symbol (12 lines): symbol inside text (note mark or OCR noise)
-  - line 30: i| NEW YORK 7 DODD, MEAD
-  - line 50: ° THE OUTLINE OF A CITY:
-  - line 52: ° THE STORY OF THE STATUES
-  - line 60: ° THE HOLY ISLAND:
-  - line 162: L 50 |
-  - line 208: Not very long after the great Greek Emperor, Leo the Isauria
+- symbol (7 lines): symbol inside text (note mark or OCR noise)
+  - line 119: L 50 |
+  - line 165: Not very long after the great Greek Emperor, Leo the Isauria
+  - line 243: In this rough study, which is devoted to resurrections, it i
+  - line 351: [ 162 | a ee
+  - line 497: virtues. He has reverted to the original ideal that public l
+  - line 629: Was I worshipping the image? No. Oh, no. Only with dulia. No
 
-## ia-rightswrongsinin00haas.txt
+## ia-rightswrongsinin00haas-ocr2.txt
 
-- symbol (8 lines): symbol inside text (note mark or OCR noise)
-  - line 60: Because of the inability of government effectively to regula
-  - line 100: The question is now: how can competition be controlled so th
-  - line 174: To make a contract a person must know what he is doing and b
-  - line 188: Labor Racketeering No discussion of the right of workers to 
-  - line 196: Those who know the present financial system first-hand will 
-  - line 200: Jurisdiction of the Church The moral jurisdiction which the 
+- symbol (9 lines): symbol inside text (note mark or OCR noise)
+  - line 16: E _ kata vie 5 ie IeoR amc PE ee Naame iene Ee meen ce FR RO
+  - line 36: Because of the inability of government effectively to regula
+  - line 88: The question is now: how can competition be controlled so th
+  - line 206: To make a contract a person must know what he is doing and b
+  - line 226: No discussion of the right of workers to organize should ove
+  - line 238: Those who know the present financial system first-hand will 
 
 ## ia-robertlouisstev00nicogoog.txt
 
 - symbol (1 lines): symbol inside text (note mark or OCR noise)
-  - line 44: Another very striking quality in his personality was his for
+  - line 46: Another very striking quality in his personality was his for
 
 ## ia-saintbernardlove00bernuoft.txt
 
@@ -292,6 +370,16 @@
 - symbol (1 lines): symbol inside text (note mark or OCR noise)
   - line 74: They were forbidden, by fantastic monastic rules, to indulge
 
+## ia-spiritualletters00fn-nb.txt
+
+- symbol (15 lines): symbol inside text (note mark or OCR noise)
+  - line 14: [Note: 7T X^^^T^-l^ TZT r ^S^ hiAJ^W\ dxJ^ l^h^^^y^^]
+  - line 224: Fen. Sp. L.—II.'\ A When once penetrated with this truth, as
+  - line 280: | Elizabeth Hamilton, daughter of the Marquis of Hamilton an
+  - line 608: July 26, 1 700. I AM very irregular, but you require my irre
+  - line 622: Sept. 2, 1700.... I WISH you were as simple in your confessi
+  - line 806: CAMBRAI, uly 30, 1703. It is long since anything has pleased
+
 ## ia-stanselmeproslog00anseuoft.txt
 
 - digit-glued (1 lines): digit fused to word
@@ -342,25 +430,48 @@
   - line 2840: The circumstances which accompanied the promulgation of The 
 - repeated line x31 (running head or heading?): "The Catechism of the Council of Trent."
 
-## ia-thewayofperfecti00tereuoft.txt
+## ia-themirrorofperfection-nb.txt
 
-- symbol (10 lines): symbol inside text (note mark or OCR noise)
-  - line 494: [Note: 4. St. Francis of Assisi; 5. St. Augustine; 6. St. Je
-  - line 768: [Note: ° Life, ch. xxxi. 23 sqq.]
-  - line 780: 6. You may ask why the Prioress gives these dispensations. I
-  - line 1090: i. DAUGHTERS, I assure those of you whom God does not lead b
-  - line 1154: [Note: 6 St. John iv. 13: *Qui autem biberit ex aqua quam eg
-  - line 1442: [Note: DESCRIBES THE PRAYER OF RECOLLECTION AND LAYS DOWN RU
+- symbol (3 lines): symbol inside text (note mark or OCR noise)
+  - line 274: This man, endowed with virtue from above, was warmed far mor
+  - line 398: And first how he resigned the office of General \ and made B
+  - line 520: Brother Peter, taking the rope, did as he had been told, but
 
-## ia-thingwhyiamcatho00ches-0-r2.txt
+## ia-thespiritualcombat-nb-ocr2.txt
+
+- lone-number (5 lines): blank-bounded line that is only a number (page number or running head?)
+  - line 54: 138
+  - line 64: 136
+  - line 78: 150
+  - line 82: 152
+  - line 88: 155
+- symbol (151 lines): symbol inside text (note mark or OCR noise)
+  - line 114: Some indeed, (and amongst this class not a few Religious per
+  - line 120: They are also fruits of the Spirit in truly spiritual person
+  - line 128: And if God Himself visits them with trials and infirmities, 
+  - line 148: I For, although in itself the conversion of souls; is dearer
+  - line 156: Concerning all these, with God’s help, we i intend plainly a
+  - line 172: In this way, present yourself again and again; before the Di
+
+## ia-thewayofperfecti00tereuoft-ocr2.txt
+
+- symbol (11 lines): symbol inside text (note mark or OCR noise)
+  - line 322: If I fail, Father Master, who is to read these writings firs
+  - line 410: [Note: 4. St. Francis of Assisi; 5. St. Augustine; 6. St. Je
+  - line 670: [Note: ° Life, ch. xxxi. 23 sqq.]
+  - line 682: 6. You may ask why the Prioress gives these dispensations. I
+  - line 972: i. DAUGHTERS, I assure those of you whom God does not lead b
+  - line 1036: [Note: 6 St. John iv. 13: *Qui autem biberit ex aqua quam eg
+
+## ia-thingwhyiamcatho00ches-0-r2-ocr2.txt
 
 - symbol (9 lines): symbol inside text (note mark or OCR noise)
-  - line 138: What is the matter with the cult of Service is that, like so
-  - line 144: But not to make Mr. Mencken a mere victim of the argumentum 
-  - line 208: Some social reformers try to evade this difficulty, I know, 
-  - line 234: On the contrary, it is the sceptics who are the sentimentali
-  - line 238: What we call the intellectual world is divided into two type
-  - line 290: Anyhow, that was the situation I found myself facing when I 
+  - line 139: What is the matter with the cult of Service is that, like so
+  - line 145: But not to make Mr. Mencken a mere victim of the argumentum 
+  - line 213: Some social reformers try to evade this difficulty, I know, 
+  - line 243: On the contrary, it is the sceptics who are the sentimentali
+  - line 247: What we call the intellectual world is divided into two type
+  - line 303: Anyhow, that was the situation I found myself facing when I 
 
 ## peo-trent-1848-r2.txt
 
@@ -535,15 +646,15 @@
 
 - repeated line x27 (running head or heading?): "FOOTNOTES:"
 
-## pg-48927.txt
+## pg-48927-r2.txt
 
 - lone-number (17 lines): blank-bounded line that is only a number (page number or running head?)
-  - line 88: 1865
-  - line 2138: 1
-  - line 2146: 2
-  - line 2154: 3
-  - line 2161: 4
-  - line 2169: 5
+  - line 92: 1865
+  - line 2142: 1
+  - line 2150: 2
+  - line 2158: 3
+  - line 2165: 4
+  - line 2173: 5
 - repeated line x23 (running head or heading?): "ANGEL"
 - repeated line x19 (running head or heading?): "SOUL"
 

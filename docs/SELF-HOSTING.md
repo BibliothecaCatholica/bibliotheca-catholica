@@ -43,6 +43,8 @@ MP3 (about 64 kbps mono, speech) for broad support, with Opus as a smaller optio
 ### On-site player
 Reuse the existing Listen dock, pointed at our playlist JSON instead of `data/librivox/`. Add speed control, resume position (already stored in localStorage), and a Listen button on each chapter page. Keep `listen_open`, `listen_play`, and `listen_complete` analytics, with `listen_source` set to `site`.
 
+Built December 19, 2026: the chapter list shows each chapter's length; Back 15 s, Forward 30 s and a speed choice (kept in `bc-listen-speed`); the place in every chapter is kept (`p` in `bc-listen:<work>`, saved on pause, on leaving the page and every four seconds, cleared when a chapter ends); for our own recordings with a chapter map, "Play the chapter I am reading" follows the reader page and "Read this chapter" opens the text at the chapter being heard; the work page says "Continue listening" with the chapter and time, and opens the player on arrival; lock-screen controls through the Media Session API.
+
 ### Decisions (owner, December 18, 2026)
 Four narrators, all Kokoro (Apache-2.0, no credit needed): men `bm_fable` (Fable) and `bm_daniel` (Daniel), women `bf_isabella` (Isabella, British) and `af_bella` (Bella, American, chosen over Lily). George, Lily, and the other Kokoro voices stay available. Jenny (Piper) and the other projects tried (MeloTTS, Parler, Chatterbox) were set aside.
 

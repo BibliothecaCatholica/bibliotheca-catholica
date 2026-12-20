@@ -35,3 +35,18 @@ The English rows leave out the title lines of the *Dei Filius* translation at th
 ## Method and toolchain
 
 `python3 tools/transcribe_scan.py spec.json --cache DIR --measure DIR` at `main` 013106ce0b3, with `secondOcr` (Tesseract `eng+lat+ita`, scale 1). Tesseract is 5.3.4, as every earlier readGate records, built from the upstream tag with Ubuntu's 4.1.0 language data (home-infrastructure `windows/wsl/bibliotheca-setup.sh`). Checked first by re-measuring the November 23 Cassidy run record at its own commit (ff27086af79): identical.
+
+## One edition, footnotes out (December 19, 2026)
+
+`spec-host.json` now describes one edition, `ia-cu31924029359332-vatican-i-english`: the English of *Dei Filius* (from its title at the foot of leaf 207 to leaf 218) and of *Pastor Aeternus* (leaves 226 to 234), in that order. The Latin (leaves 197 to 207 and 219 to 225) is left out by `leafRanges` and by `from` on leaf 207.
+
+Manning's footnotes (Scripture and Labbe references, marked with an asterisk, dagger, and so on) are cut with `dropNotes`, and the printer's signature marks ("p 2", "o 2") with `drop`. The filter was replayed in the cloud over the home PC's line dump (`docs/research/council-reads-2026-12-19/manning-vatican-i/leaves-207-234-lines.json` on branch `local/council-reads-2026-12-19`): every footnote block on the 21 leaves is cut (leaves 211, 212, 215, and 226 to 233), no body line is lost, and each page ends on body text.
+
+Left for the local model on the home PC (hand fixes read from the page images, never typed by a frontier model):
+
+- the small-capital headings (the two titles, the "Pius, Bishop" lines, and the chapter titles on leaves 210, 212, 214, 227, 228, 229, and 231);
+- the canon group numerals I. to IV. on leaves 216 to 218 (III. reads "ni."), and canon 3 of group III on leaf 217, which reads "8.";
+- about 22 footnote marks left inside the body where a note was cut (asterisk, "f", "t", section mark), to be removed;
+- "Œcumenical", the attestation lines on leaves 218 and 234, and the remaining misreads.
+
+Then the cloud builds one work with two parts (each constitution with its chapters and canons), and links it from council 20 on /councils/.

@@ -21,13 +21,14 @@ test('every work page has at most one filled button and at most six buttons',()=
  for(const id of ids){const h=workHtml(id);assert.ok(h.length>0,id);assert.ok(filled(h)<=1,id+': '+filled(h)+' filled buttons');assert.ok(buttons(h)<=6,id+': '+buttons(h)+' buttons')}
 });
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
- const h=workHtml('city-of-god');  // an unmapped hosted work (two volumes as two editions); mapped works get the title-page work page
- assert.match(h,/<a class="btn" href="#\/read\/city-of-god\/pg-45304-r2">Read here<\/a>/);
+ const h=workHtml('summa-theologiae');  // an unmapped hosted work (several editions, its own article pages); mapped works get the title-page work page
+ assert.match(h,/<a class="btn" href="#\/read\/summa-theologiae\/pg-17611-r2">Read here<\/a>/);
  assert.ok(h.indexOf('Read here')<h.indexOf('Listen, download, and print copies'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
- const e=W.LIBRARY_DATA.works.find(w=>w.id==='city-of-god').editions[0];
+ const e=W.LIBRARY_DATA.works.find(w=>w.id==='summa-theologiae').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
- for(const way of ['Listen','Download','Buy in print','Find in a library'])assert.ok(h.includes('<h3>'+way+'</h3>'),way);
+ for(const way of ['Download','Buy in print','Find in a library'])assert.ok(h.includes('<h3>'+way+'</h3>'),way);
+ assert.ok(workHtml('city-of-god').includes('<h3>Listen</h3>'),'Listen');  // a work with a LibriVox recording
  // rule 7 (owner, November 14, 2026): the one-line disclosure appears once, beside the affiliate links, with Details
  assert.equal(count(h,/Affiliate links: we may earn a commission\. <a href="\/disclosure\/">Details<\/a>\./g),1);
 });

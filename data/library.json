@@ -2145,8 +2145,37 @@
       "added": "2026-10-22",
       "editions": [
         {
+          "id": "pg-45304-45305-r2",
+          "label": "Bibliotheca Catholica edition, both volumes (Edinburgh: T. & T. Clark, 1871; volume I from the 1913 reprint)",
+          "translationYear": 1871,
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator and editor",
+              "name": "Marcus Dods"
+            },
+            {
+              "role": "translator (Books IV, XVII, XVIII)",
+              "name": "George Wilson"
+            },
+            {
+              "role": "translator (Books V–VIII)",
+              "name": "J. J. Smith"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "access": "full-text",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-45304-45305-r2",
+          "checked": "2026-12-20",
+          "note": "Both volumes (Books I–XXII) of the Edinburgh T. & T. Clark translation, 1871, in one text. Bibliotheca Catholica edition. The two volumes were hosted as separate editions; they are joined here without changing a word, and both are kept as retired editions so that earlier links and reader notes still open them.",
+          "sourceTitle": "The City of God",
+          "text": "data/texts/pg-45304-45305-r2.txt",
+          "sha256": "194899fdff5b9de2a39ad285d8110d8731e059684c08622abfbaf3d92617c433",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printings (Edinburgh: T. & T. Clark, 1913; Edinburgh: T. & T. Clark, 1871)"
+        },
+        {
           "id": "pg-45304-r2",
-          "label": "Bibliotheca Catholica edition (Edinburgh: T. & T. Clark, 1913)",
+          "label": "Bibliotheca Catholica edition (Edinburgh: T. & T. Clark, 1913) (retired; joined into the edition with both volumes)",
           "translationYear": 1871,
           "source": "https://bibliothecacatholica.com/credits/#ed-pg-45304-r2",
           "language": "English",
@@ -2171,7 +2200,46 @@
           "access": "full-text",
           "text": "data/texts/pg-45304-r2.txt",
           "sha256": "b2a9719643be8f95040f7e31350a0ee88c4869da768abc66529073d2e40863a6",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (Edinburgh: T. & T. Clark, 1913)"
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (Edinburgh: T. & T. Clark, 1913)",
+          "retired": {
+            "date": "2026-12-20",
+            "replacedBy": "pg-45304-45305-r2",
+            "reason": "The two volumes are now one edition, so the whole work has one chapter map and one EPUB. Kept so that earlier links and reader notes still open it."
+          }
+        },
+        {
+          "id": "pg-45305-r2",
+          "label": "Bibliotheca Catholica edition (Edinburgh: T. & T. Clark, 1871) (retired; joined into the edition with both volumes)",
+          "translationYear": 1871,
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-45305-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator and editor",
+              "name": "Marcus Dods"
+            },
+            {
+              "role": "translator (Books IV, XVII, XVIII)",
+              "name": "George Wilson"
+            },
+            {
+              "role": "translator (Books V–VIII)",
+              "name": "J. J. Smith"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-20",
+          "note": "Volume II (Books XIV–XXII) of the Edinburgh T. & T. Clark translation, 1871. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The City of God, Volume II",
+          "access": "full-text",
+          "text": "data/texts/pg-45305-r2.txt",
+          "sha256": "5695ce81a5de887e59412f8b0918acbc7349ab9b887ccd8f7ca6e1224f9c80a3",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (Edinburgh: T. & T. Clark, 1871)",
+          "retired": {
+            "date": "2026-12-20",
+            "replacedBy": "pg-45304-45305-r2",
+            "reason": "The two volumes are now one edition, so the whole work has one chapter map and one EPUB. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "pg-45304",
@@ -2203,13 +2271,13 @@
           "sha256": "3bbc1ec72bb2629fb8f787f786c39e05571ce7bedadcdfd8963b348068a70391",
           "retired": {
             "date": "2026-12-14",
-            "replacedBy": "pg-45304-r2",
+            "replacedBy": "pg-45304-45305-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
         },
         {
           "id": "pg-45305",
-          "label": "Project Gutenberg #45305 · Volume II",
+          "label": "Project Gutenberg #45305 · Volume II (retired; replaced by our own edition)",
           "translationYear": 1871,
           "source": "https://www.gutenberg.org/ebooks/45305",
           "language": "English",
@@ -2234,7 +2302,12 @@
           "digitalRelease": "Apr 8, 2014",
           "access": "full-text",
           "text": "data/texts/pg-45305.txt",
-          "sha256": "612d851c4be99c3684110c67e796af572d7bd75503b8e87d94004ddc76310e5f"
+          "sha256": "612d851c4be99c3684110c67e796af572d7bd75503b8e87d94004ddc76310e5f",
+          "retired": {
+            "date": "2026-12-20",
+            "replacedBy": "pg-45304-45305-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

@@ -885,6 +885,18 @@
     "short line": 40
    }
   },
+  "pg-45304-45305-r2": {
+   "work": "The City of God",
+   "multiLineBlocks": 2291,
+   "reflowed": 1285,
+   "kept": 1006,
+   "share": 0.561,
+   "emphasisSpans": 1525,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 1006
+   }
+  },
   "pg-45304-r2": {
    "work": "The City of God",
    "multiLineBlocks": 1073,
@@ -895,6 +907,18 @@
    "pinnedHtml": false,
    "keptBecause": {
     "indented line": 392
+   }
+  },
+  "pg-45305-r2": {
+   "work": "The City of God",
+   "multiLineBlocks": 1218,
+   "reflowed": 604,
+   "kept": 614,
+   "share": 0.496,
+   "emphasisSpans": 657,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 614
    }
   },
   "pg-45304": {
@@ -3623,20 +3647,20 @@
  },
  "spotCheck": [
   {
-   "edition": "pg-12047",
-   "block": 276
+   "edition": "fp-20090501",
+   "block": 955
   },
   {
-   "edition": "pg-16309",
-   "block": 13
+   "edition": "fp-20170322",
+   "block": 1804
   },
   {
    "edition": "pg-1695-r2",
    "block": 860
   },
   {
-   "edition": "pg-1696",
-   "block": 533
+   "edition": "pg-1718",
+   "block": 95
   },
   {
    "edition": "pg-17611",
@@ -3659,6 +3683,10 @@
    "block": 11043
   },
   {
+   "edition": "pg-2015",
+   "block": 115
+  },
+  {
    "edition": "pg-223-r2",
    "block": 408
   },
@@ -3667,12 +3695,16 @@
    "block": 450
   },
   {
-   "edition": "pg-38326",
-   "block": 617
+   "edition": "pg-45305-r2",
+   "block": 1841
   },
   {
-   "edition": "pg-48395-r2",
-   "block": 1504
+   "edition": "pg-45604-r2",
+   "block": 740
+  },
+  {
+   "edition": "pg-48395",
+   "block": 622
   },
   {
    "edition": "pg-52057-r2",
@@ -3684,23 +3716,15 @@
   },
   {
    "edition": "pg-53841",
-   "block": 178
+   "block": 333
   },
   {
-   "edition": "pg-60164",
-   "block": 174
+   "edition": "pg-59239",
+   "block": 1365
   },
   {
-   "edition": "pg-70690",
-   "block": 371
-  },
-  {
-   "edition": "pg-9656",
-   "block": 210
-  },
-  {
-   "edition": "pga-0500731",
-   "block": 1802
+   "edition": "pg-72411",
+   "block": 647
   }
  ]
 }

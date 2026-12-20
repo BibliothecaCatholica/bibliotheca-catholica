@@ -11454,6 +11454,48 @@
   },
   {
    "source": {
+    "kind": "epub",
+    "id": "pg-45304-45305-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/city-of-god-pg-45304-45305-r2.6a4403d3d33b.epub"
+   },
+   "fringe": false,
+   "slug": "city-of-god-pg-45304-45305-r2.6a4403d3d33b",
+   "title": "The City of God",
+   "author": "Augustine of Hippo",
+   "year": 1913,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-45304-45305-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "city-of-god",
+   "editionId": "pg-45304-45305-r2",
+   "hostedEditionId": "pg-45304-45305-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/city-of-god-pg-45304-45305-r2.6a4403d3d33b.epub",
+     "bytes": 2970631,
+     "sha256": "6a4403d3d33baeee4539cb64dfe5d83e2fb3ee42147d422de8058a31b4401395",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/city-of-god-pg-45304-45305-r2.6a4403d3d33b.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/city-of-god-pg-45304-45305-r2.6a4403d3d33b.epub",
+     "upload": {
+      "at": "2026-12-20",
+      "batch": "batch-1",
+      "bytes": 2970631,
+      "sha256": "6a4403d3d33baeee4539cb64dfe5d83e2fb3ee42147d422de8058a31b4401395",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 270,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
     "kind": "archive.org",
     "id": "queenofsevenswor0000ches",
     "url": "https://archive.org/details/queenofsevenswor0000ches"
@@ -11497,7 +11539,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 270,
+   "priority": 271,
    "batch": "batch-1"
   },
   {
@@ -11545,7 +11587,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 271,
+   "priority": 272,
    "batch": "batch-1"
   },
   {
@@ -11593,7 +11635,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 272,
+   "priority": 273,
    "batch": "batch-1"
   },
   {
@@ -11641,7 +11683,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 273,
+   "priority": 274,
    "batch": "batch-1"
   },
   {
@@ -11689,7 +11731,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 274,
+   "priority": 275,
    "batch": "batch-1"
   },
   {
@@ -11737,7 +11779,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 275,
+   "priority": 276,
    "batch": "batch-1"
   },
   {
@@ -11785,7 +11827,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 276,
+   "priority": 277,
    "batch": "batch-1"
   },
   {
@@ -11833,7 +11875,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 277,
+   "priority": 278,
    "batch": "batch-1"
   },
   {
@@ -11881,7 +11923,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 278,
+   "priority": 279,
    "batch": "batch-1"
   },
   {
@@ -11929,7 +11971,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 279,
+   "priority": 280,
    "batch": "batch-1"
   },
   {
@@ -11977,7 +12019,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 280,
+   "priority": 281,
    "batch": "batch-1"
   },
   {
@@ -12025,7 +12067,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 281,
+   "priority": 282,
    "batch": "batch-1"
   },
   {
@@ -12073,7 +12115,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 282,
+   "priority": 283,
    "batch": "batch-1"
   },
   {
@@ -12121,7 +12163,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 283,
+   "priority": 284,
    "batch": "batch-1"
   },
   {
@@ -12169,7 +12211,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 284,
+   "priority": 285,
    "batch": "batch-1"
   },
   {
@@ -12217,7 +12259,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 285,
+   "priority": 286,
    "batch": "batch-1"
   },
   {
@@ -12265,7 +12307,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 286,
+   "priority": 287,
    "batch": "batch-1"
   },
   {
@@ -12313,7 +12355,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 287,
+   "priority": 288,
    "batch": "batch-1"
   },
   {
@@ -12361,7 +12403,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 288,
+   "priority": 289,
    "batch": "batch-1"
   },
   {
@@ -12409,7 +12451,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 289,
+   "priority": 290,
    "batch": "batch-1"
   },
   {
@@ -12457,7 +12499,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 290,
+   "priority": 291,
    "batch": "batch-1"
   },
   {
@@ -12505,7 +12547,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 291,
+   "priority": 292,
    "batch": "batch-1"
   },
   {
@@ -12553,7 +12595,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 292,
+   "priority": 293,
    "batch": "batch-1"
   },
   {
@@ -12601,7 +12643,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 293,
+   "priority": 294,
    "batch": "batch-1"
   },
   {
@@ -12649,7 +12691,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 294,
+   "priority": 295,
    "batch": "batch-1"
   },
   {
@@ -12697,7 +12739,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 295,
+   "priority": 296,
    "batch": "batch-1"
   },
   {
@@ -12746,7 +12788,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 296,
+   "priority": 297,
    "batch": "batch-1"
   },
   {
@@ -12795,7 +12837,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 297,
+   "priority": 298,
    "batch": "batch-1"
   },
   {
@@ -12840,7 +12882,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 298
+   "priority": 299
   },
   {
    "source": {
@@ -12884,7 +12926,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 299
+   "priority": 300
   },
   {
    "source": {
@@ -12925,7 +12967,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 300,
+   "priority": 301,
    "batch": "batch-2"
   },
   {
@@ -12967,7 +13009,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 301,
+   "priority": 302,
    "batch": "batch-2"
   },
   {
@@ -13009,7 +13051,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 302,
+   "priority": 303,
    "batch": "batch-2"
   },
   {
@@ -13051,7 +13093,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 303,
+   "priority": 304,
    "batch": "batch-2"
   },
   {
@@ -13093,7 +13135,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 304,
+   "priority": 305,
    "batch": "batch-2"
   },
   {
@@ -13135,7 +13177,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 305,
+   "priority": 306,
    "batch": "batch-2"
   },
   {
@@ -13177,7 +13219,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 306,
+   "priority": 307,
    "batch": "batch-2"
   },
   {
@@ -13218,7 +13260,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 307,
+   "priority": 308,
    "batch": "batch-2"
   },
   {
@@ -13260,7 +13302,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 308,
+   "priority": 309,
    "batch": "batch-2"
   },
   {
@@ -13302,7 +13344,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 309,
+   "priority": 310,
    "batch": "batch-2"
   },
   {
@@ -13344,7 +13386,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 310,
+   "priority": 311,
    "batch": "batch-2"
   },
   {
@@ -13386,7 +13428,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 311,
+   "priority": 312,
    "batch": "batch-2"
   },
   {
@@ -13428,7 +13470,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 312,
+   "priority": 313,
    "batch": "batch-2"
   },
   {
@@ -13470,7 +13512,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 313,
+   "priority": 314,
    "batch": "batch-2"
   },
   {
@@ -13512,7 +13554,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 314,
+   "priority": 315,
    "batch": "batch-2"
   },
   {
@@ -13554,7 +13596,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 315,
+   "priority": 316,
    "batch": "batch-2"
   },
   {
@@ -13596,7 +13638,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 316,
+   "priority": 317,
    "batch": "batch-2"
   },
   {
@@ -13638,7 +13680,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 317,
+   "priority": 318,
    "batch": "batch-2"
   },
   {
@@ -13680,7 +13722,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 318,
+   "priority": 319,
    "batch": "batch-2"
   },
   {
@@ -13722,7 +13764,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 319,
+   "priority": 320,
    "batch": "batch-2"
   },
   {
@@ -13764,7 +13806,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 320,
+   "priority": 321,
    "batch": "batch-2"
   },
   {
@@ -13806,7 +13848,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 321,
+   "priority": 322,
    "batch": "batch-2"
   },
   {
@@ -13848,7 +13890,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 322,
+   "priority": 323,
    "batch": "batch-2"
   },
   {
@@ -13890,7 +13932,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 323,
+   "priority": 324,
    "batch": "batch-2"
   },
   {
@@ -13932,7 +13974,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 324,
+   "priority": 325,
    "batch": "batch-2"
   },
   {
@@ -13974,7 +14016,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 325,
+   "priority": 326,
    "batch": "batch-2"
   },
   {
@@ -14016,7 +14058,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 326,
+   "priority": 327,
    "batch": "batch-2"
   },
   {
@@ -14058,7 +14100,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 327,
+   "priority": 328,
    "batch": "batch-2"
   },
   {
@@ -14100,7 +14142,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 328,
+   "priority": 329,
    "batch": "batch-2"
   },
   {
@@ -14142,7 +14184,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 329,
+   "priority": 330,
    "batch": "batch-2"
   },
   {
@@ -14184,7 +14226,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 330,
+   "priority": 331,
    "batch": "batch-2"
   },
   {
@@ -14226,7 +14268,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 331,
+   "priority": 332,
    "batch": "batch-2"
   },
   {
@@ -14268,7 +14310,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 332,
+   "priority": 333,
    "batch": "batch-2"
   },
   {
@@ -14310,7 +14352,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 333,
+   "priority": 334,
    "batch": "batch-3"
   },
   {
@@ -14352,7 +14394,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 334,
+   "priority": 335,
    "batch": "batch-3"
   },
   {
@@ -14394,7 +14436,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 335,
+   "priority": 336,
    "batch": "batch-3"
   },
   {
@@ -14436,7 +14478,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 336,
+   "priority": 337,
    "batch": "batch-3"
   },
   {
@@ -14478,7 +14520,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 337,
+   "priority": 338,
    "batch": "batch-3"
   },
   {
@@ -14520,7 +14562,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 338,
+   "priority": 339,
    "batch": "batch-3"
   },
   {
@@ -14562,7 +14604,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 339,
+   "priority": 340,
    "batch": "batch-3"
   },
   {
@@ -14604,7 +14646,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 340,
+   "priority": 341,
    "batch": "batch-3"
   },
   {
@@ -14646,7 +14688,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 341,
+   "priority": 342,
    "batch": "batch-3"
   },
   {
@@ -14688,7 +14730,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 342,
+   "priority": 343,
    "batch": "batch-3"
   },
   {
@@ -14730,7 +14772,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 343,
+   "priority": 344,
    "batch": "batch-3"
   },
   {
@@ -14772,7 +14814,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 344,
+   "priority": 345,
    "batch": "batch-3"
   },
   {
@@ -14815,7 +14857,7 @@
    "large": true,
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 345,
+   "priority": 346,
    "batch": "batch-3"
   }
  ],
@@ -15129,6 +15171,7 @@
     "seven-ecumenical-councils-ia-sevenecumenicalc00perc.b261b0a6ad5d",
     "pga-0500731",
     "butler-lives-january-march-pg-20450.da4c17560cea",
+    "city-of-god-pg-45304-45305-r2.6a4403d3d33b",
     "ia-queenofsevenswor0000ches",
     "ia-imitationchrist07thomgoog",
     "ia-poetlunaticsepis0000ches-c9m9",
@@ -15158,7 +15201,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1641281229
+   "bytes": 1644251860
   },
   "batch-2": {
    "items": [

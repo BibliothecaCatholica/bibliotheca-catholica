@@ -177,6 +177,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('dream-gerontius', 'pg-48927-r2'),
                   # Batch 26 (December 20, 2026): The Imitation of Christ (pg-1653-r2), 114 chapters under the four books.
                   ('imitation-of-christ', 'pg-1653-r2'),
+                  # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
+                  ('city-of-god', 'pg-45304-45305-r2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

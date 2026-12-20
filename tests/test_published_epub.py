@@ -41,6 +41,7 @@ class PublishedEpub(unittest.TestCase):
 
     def test_notice_and_full_licence_inside(self):
         sentence = ' '.join(html.unescape(re.sub(r'<[^>]+>', '', PG_LINE)).split())
+        flat_cache = flat_text = None
         for ed, v in M.items():
             z = zipfile.ZipFile(io.BytesIO((ROOT / v['path']).read_bytes()))
             self.assertEqual(z.namelist()[0], 'mimetype')
@@ -68,7 +69,12 @@ class PublishedEpub(unittest.TestCase):
                     if ' '.join(block.split()) in heads(ed):
                         continue  # a source with no header of its own (eBible, November 21, 2026): its notice is the
                         # text's opening, where a mapped chapter heading is shown as the chapter's title instead
-                    self.assertIn(' '.join(block.split()), text, ed)
+                    # the display layer (December 20, 2026) hides underscore italics in spans, so compare without them
+                    # (and curls quotation marks and dashes, so compare with those straightened)
+                    flat = lambda x: ' '.join(x.replace('_', ' ').replace('*', ' ').translate({0x2018: 39, 0x2019: 39, 0x201c: 34, 0x201d: 34, 0x2014: 45, 0x2013: 45}).replace('--', '-').split()).replace(' ', '')  # raised note calls are tags that spacing cannot survive
+                    flat_text = flat_text if flat_cache == ed else flat(text)
+                    flat_cache = ed
+                    self.assertIn(flat(block), flat_text, ed)
             else:  # Standard Ebooks: its own notice at the end and its CC0 dedication from the source file
                 from notices import SE_NOTICE
                 self.assertIn(' '.join(SE_NOTICE.split()), text, ed)

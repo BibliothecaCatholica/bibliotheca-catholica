@@ -35,8 +35,8 @@ E = html.escape
 STAMP = (2026, 11, 14, 0, 0, 0)
 # The display layer (December 20, 2026): the reader's block kinds (caps, note, quote, break, numbered paragraphs, raised note calls),
 # curled quotation marks and dashes written straight into the text, and underscore italics, as in the site's reader. Every EPUB
-# changes when it is on, so it stays off until the one batched rebuild (set BC_EPUB_DISPLAY=1, or make it the default there).
-DISPLAY = os.environ.get('BC_EPUB_DISPLAY') == '1'
+# changes when it is on; it has been on by default since the batched rebuild of December 20, 2026.
+DISPLAY = os.environ.get('BC_EPUB_DISPLAY') != '0'  # on by default since the batched rebuild of December 20, 2026; BC_EPUB_DISPLAY=0 turns it off
 DISPLAY_CSS = """em.u .us{display:none}
 .reading-caps{text-align:center;font-variant:small-caps;letter-spacing:.07em;margin:1.4em 0 .6em;white-space:pre-line}
 .reading-break{text-align:center;letter-spacing:.35em;margin:1.2em 0}
@@ -93,9 +93,10 @@ def keeps_lines(text, width, verse_book=False):
 def lines_class(fragment, text, width, verse_book=False):
     """December 19, 2026: e-readers collapse a paragraph's line breaks, which ran verse together. A block that is not
     reflowed prose or scan-verified verse and keeps_lines() gets class reading-lines (white-space: pre-wrap), as the
-    site's reader shows it. No character of the text changes."""
+    site's reader shows it. In a verse book the display layer's reflow mark (reading-prose) does not take the lines away, as
+    keeps_lines() says for every block there (December 20, 2026). No character of the text changes."""
     head, rest = fragment.split('>', 1)
-    if 'reading-prose' in head or 'reading-verse' in head or 'reading-contents' in head or not keeps_lines(text, width, verse_book):
+    if ('reading-prose' in head and not verse_book) or 'reading-verse' in head or 'reading-contents' in head or not keeps_lines(text, width, verse_book):
         return fragment
     head = head[:-1] + ' reading-lines"' if head.endswith('"') and ' class="' in head else head + ' class="reading-lines"'
     return head + '>' + rest

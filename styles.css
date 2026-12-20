@@ -2068,3 +2068,30 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .rl-n{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink)}
 .rl-aud{font:italic 15px var(--serif);color:var(--muted)}
 @media(max-width:600px){.rl-shelf{grid-template-columns:40px 1fr;gap:var(--s-3)}.rl-ico{width:40px;height:40px}.rl-meta2{grid-column:2;text-align:left;flex-direction:row;gap:var(--s-3)}}
+
+/* ==== reading room catalogue: covers lead, rows stay quiet (December 19, 2026) ==== */
+.wrow.has-cover{gap:4px var(--s-4);padding:var(--s-4) 0}
+.wrow-cv{flex:0 0 72px;width:72px;height:108px;display:block}
+.wrow-cv .wrow-cover{width:72px;height:108px;display:block;object-fit:cover}
+.wrow-nocover{border:1px solid var(--line);border-radius:36px 36px 0 0;box-sizing:border-box;opacity:.7}
+.wrow-cover.gone{display:none}
+.wrow.has-cover .wrow-main{gap:2px;align-self:center}
+.wrow-t{font-weight:500;font-size:22px}
+.wrow-by{font:italic 16px var(--serif)}
+.ra-shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s-5);margin:var(--s-4) 0 0;padding:0}
+.recent-added:has(.ra-shelf){max-width:none}
+.ra-shelf .ra-item{display:flex;flex-direction:column;gap:var(--s-3);padding:0;border:0}
+.ra-cv{display:block}
+.ra-shelf .ra-cover{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;display:block;outline:1px solid var(--line)}
+.ra-shelf .ra-item:not(.has-cover)::before{content:"";display:block;aspect-ratio:2/3;border:1px solid var(--line);border-radius:999px 999px 0 0;opacity:.7}
+.ra-shelf .ra-body{display:flex;flex-direction:column;gap:2px}
+.ra-shelf .ra-t{font:500 18px/1.25 var(--serif)}
+.ra-shelf .ra-t a{text-decoration:none}
+.ra-shelf .muted{font:italic 15px/1.35 var(--serif)}
+.js .ra-cover:not(.ld){visibility:hidden}.ra-cover.gone{display:none}
+.ra-all .ra-item{display:flex;gap:var(--s-4);align-items:center}
+.ra-all .ra-cv{flex:0 0 48px}.ra-all .ra-cover{width:48px;height:72px;display:block;outline:1px solid var(--line)}
+.ra-all .ra-item:not(.has-cover){padding-left:calc(48px + var(--s-4))}
+@media(max-width:900px){.ra-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.ra-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}.wrow-cv{flex-basis:56px;width:56px;height:84px}.wrow-cv .wrow-cover{width:56px;height:84px}.wrow-nocover{border-radius:28px 28px 0 0}.wrow.has-cover{flex-wrap:wrap}.wrow.has-cover .wrow-main{flex:1 1 calc(100% - 80px)}.wrow.has-cover .wrow-acts{flex-basis:100%;padding-left:calc(56px + var(--s-4))}}
+.recent-added:has(.ra-all)>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

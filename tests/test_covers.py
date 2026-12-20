@@ -56,7 +56,7 @@ class Covers(unittest.TestCase):
         self.assertIn('assets/og-image.png', home)  # the site image stays for every other page
         self.assertIn('list-cover', (ROOT / 'author/g-k-chesterton/index.html').read_text())
         lib = (ROOT / 'scripts/library.js').read_text()
-        self.assertIn("coverImg(local,'wrow-cover',48)", lib)
+        self.assertIn("coverImg(local,'wrow-cover',72)", lib)  # larger catalogue covers (calm design queue, December 19, 2026)
         self.assertIn("coverImg(hosted,'work-cover',220)", lib)
         self.assertIn('alt="" aria-hidden="true"', lib)
         self.assertIn('pa-cover', (ROOT / 'scripts/reader.js').read_text())

@@ -21,15 +21,15 @@ function libraryLinks(title,author){var query=encodeURIComponent(title+' '+(auth
 // or "New" badges in rows: formats are shown on the work page.
 // Edition covers (design C; tools/covers.py): one for every hosted edition.
 /* Dec 10, 2026: a cover shows once it has loaded and disappears if it fails, so a row never carries an empty box */
-var COVER_RE=/(^| )(wrow|list)-cover( |$)/;
-function sweepCovers(){Array.prototype.forEach.call(document.querySelectorAll('img.wrow-cover,img.list-cover'),function(t){if(t.complete)t.classList.add(t.naturalWidth?'ld':'gone')})}
+var COVER_RE=/(^| )(wrow|list|ra)-cover( |$)/;
+function sweepCovers(){Array.prototype.forEach.call(document.querySelectorAll('img.wrow-cover,img.list-cover,img.ra-cover'),function(t){if(t.complete)t.classList.add(t.naturalWidth?'ld':'gone')})}
 if(document.addEventListener){
   document.addEventListener('load',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&COVER_RE.test(t.className))t.classList.add('ld')},true);
   document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&COVER_RE.test(t.className))t.classList.add('gone')},true);
   document.addEventListener('DOMContentLoaded',sweepCovers);if(window.addEventListener)window.addEventListener('load',sweepCovers)}
 function coverImg(e,cls,wd){return e&&e.text?'<img class="'+cls+'" src="/assets/covers/'+esc(e.id)+'.webp" width="'+wd+'" height="'+Math.round(wd*1.5)+'" loading="lazy" decoding="async" alt="" aria-hidden="true">':''}
 function wrow(w){var local=w.editions.find(function(e){return e.text}),external=w.editions.find(function(e){return e.access==='full-text'});
- return '<li class="wrow'+(local?' has-cover':'')+'">'+coverImg(local,'wrow-cover',48)+'<div class="wrow-main"><a class="wrow-t" href="#/work/'+w.id+'">'+esc(w.title)+'</a><span class="wrow-by">'+esc(w.author)+(w.date?' · '+esc(w.date):'')+'</span><span class="wrow-d">'+esc(firstSentence(w.description))+'</span></div><p class="wrow-acts">'+(local?'<a href="#/read/'+w.id+'/'+local.id+'">Read here</a>':external?extLink(external.source,'Read at source',w.id):'')+(local||external?'':'<a href="#/work/'+w.id+'">Find a copy</a>')+'</p></li>'}
+ return '<li class="wrow has-cover">'+(local?'<a class="wrow-cv" href="#/read/'+w.id+'/'+local.id+'" tabindex="-1" aria-hidden="true">'+coverImg(local,'wrow-cover',72)+'</a>':'<span class="wrow-cv wrow-nocover" aria-hidden="true"></span>')+'<div class="wrow-main"><a class="wrow-t" href="#/work/'+w.id+'">'+esc(w.title)+'</a><span class="wrow-by">'+esc(w.author)+(w.date?' · '+esc(w.date):'')+'</span><span class="wrow-d">'+esc(firstSentence(w.description))+'</span></div><p class="wrow-acts">'+(local?'<a href="#/read/'+w.id+'/'+local.id+'">Read here</a>':external?extLink(external.source,'Read at source',w.id):'')+(local||external?'':'<a href="#/work/'+w.id+'">Find a copy</a>')+'</p></li>'}
 function cards(works){return works.length?'<ul class="rows wrows">'+works.map(wrow).join('')+'</ul>':''}
 // P2 (2026-11-29): subjects with one to four works are shown on a broader shelf. Display only: each record keeps its
 // category (work pages, open data); an old #/library/<category> link opens the shelf that now holds it.
@@ -56,9 +56,10 @@ function recentList(){return C.works.map(function(w,i){return {w:w,i:i}}).filter
 function recentGroups(R){var G=[];R.forEach(function(w){var k=w.added+'|'+(w.authorId||w.author),g=G.length&&G[G.length-1].k===k?G[G.length-1]:null;if(g)g.works.push(w);else G.push({k:k,works:[w]})});return G}
 function raLink(w){var e=w.editions.find(function(x){return x.text});return '<a href="'+(e?'#/read/'+w.id+'/'+e.id:'#/work/'+w.id)+'">'+esc(w.title)+'</a>'}
 function recentlyAdded(all){var R=recentList();if(!R.length)return '';var G=all?R.map(function(w){return {works:[w]}}):recentGroups(R).slice(0,6);
- return '<section class="recent-added" aria-labelledby="recent-h"><h2 id="recent-h">Recently added</h2><ul class="rows ra-rows">'+G.map(function(g){var w=g.works[0],L=g.works,more=L.length-2;
+ return '<section class="recent-added" aria-labelledby="recent-h"><h2 id="recent-h">Recently added</h2><ul class="rows ra-rows'+(all?' ra-all':' ra-shelf')+'">'+G.map(function(g){var w=g.works[0],L=g.works,more=L.length-2;
    var titles=L.length===1?raLink(w):L.length===2?raLink(L[0])+' and '+raLink(L[1]):raLink(L[0])+', '+raLink(L[1])+', and <a href="#/library/recent">'+more+' more</a>';
-   return '<li>'+titles+' <span class="muted">'+esc(w.author)+' · added '+esc(fmtDate(w.added))+'</span></li>'}).join('')+'</ul>'+(all?'<p><a href="#/library">The whole reading room</a></p>':(R.length>6?'<p class="see-all"><a href="#/library/recent">See all '+R.length+' recent additions</a></p>':''))+'</section>'}
+   var e=w.editions.find(function(x){return x.text});
+   return '<li class="ra-item'+(e?' has-cover':'')+'">'+(e?'<a class="ra-cv" href="#/read/'+w.id+'/'+e.id+'" tabindex="-1" aria-hidden="true">'+coverImg(e,'ra-cover',132)+'</a>':'')+'<span class="ra-body"><span class="ra-t">'+titles+'</span> <span class="muted">'+esc(w.author)+' · added '+esc(fmtDate(w.added))+'</span></span></li>'}).join('')+'</ul>'+(all?'<p><a href="#/library">The whole reading room</a></p>':(R.length>6?'<p class="see-all"><a href="#/library/recent">See all '+R.length+' recent additions</a></p>':''))+'</section>'}
 // Listen dock: a LibriVox player fixed to the reader that persists across sections of one work.
 // Chapter lists come from data/librivox/<recording id>.json (tools/fetch_librivox.py).
 var DOCK={work:null,el:null,data:{}};

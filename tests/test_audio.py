@@ -67,6 +67,32 @@ class AudioTests(unittest.TestCase):
         self.assertIn('.ld-ctl{', css)
         self.assertIn('.ld-along[hidden]', css)
 
+    def test_narration_leaves_out_what_is_not_the_text(self):
+        """Wave 3 prep, December 20, 2026: verse numbers, footnotes, scan debris and page furniture are not read; words are kept."""
+        sp = BA.speakable
+        self.assertEqual(sp('1 After this Job opened his mouth', verse=True), 'After this Job opened his mouth')
+        self.assertEqual(sp('1 After this Job opened his mouth'), '1 After this Job opened his mouth')
+        for skipped in ('[Note: 3 Ps. lxii. 8. 1 Sam. i. 15.]', '1 Col. i: 24.', '^ 2 Cor. iii. 17.', 'Digitized by Google', 'B2', '* * * *', 'IOI'):
+            self.assertEqual(sp(skipped), '', skipped)
+        for kept in ('He paused.', 'Why?', 'Amen.', 'It is I.', 'Mark the day well.', 'Psalm 3.', '3. After the temptation.'):
+            self.assertEqual(sp(kept), kept)
+        self.assertEqual(sp('SERVANT OF THE SERVANTS OF GOD, for a re- vealed self- dissection.', {'revealed'}),
+                         'Servant of the servants of god, for a revealed self-dissection.')
+        self.assertEqual(sp('CHAPTER IV.'), 'Chapter 4.')
+        self.assertEqual(sp('John saw it [the writer] says.'), 'John saw it the writer says.')
+        self.assertEqual(sp('sweeter than honey,\u201d 1 for all men know'), 'sweeter than honey,\u201d for all men know')
+        self.assertEqual(sp('held Him fast in love. Imperfect love longs 1 Gen. xxv. 3 John xx.'), 'held Him fast in love. Imperfect love longs')
+        self.assertEqual(sp('Thou lightest my lamp, 0 Lord.'), 'Thou lightest my lamp, O Lord.')
+        self.assertEqual(sp('7. Often have I thought of the woman'), '7. Often have I thought of the woman')
+
+    def test_scripture_chapters_are_announced_once(self):
+        lib = {w['id']: w for w in json.loads((ROOT / 'data/library.json').read_text())['works']}
+        tp = json.loads((ROOT / 'data/text-pages.json').read_text())
+        for wid, lead in (('book-of-job-douay-rheims', 'Chapter 3.'), ('book-of-psalms-douay-rheims', 'Psalm 3.')):
+            ed = next(e for e in lib[wid]['editions'] if e.get('text') and not e.get('retired'))
+            secs = BA.sections(wid, ed, BA.split_text((ROOT / ed['text']).read_text(encoding='utf-8')), tp)
+            self.assertEqual(secs[2][1][0], lead)
+
 
 if __name__ == '__main__':
     unittest.main()

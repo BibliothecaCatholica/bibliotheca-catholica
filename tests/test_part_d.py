@@ -129,7 +129,7 @@ class PartD(unittest.TestCase):
                 self.assertLess(m.index('<nav class="ch-toc"'), m.index('<article'))
                 self.assertEqual(toc.count('aria-current="page"'), 1)
                 self.assertIn('href="/work/%s/%s/%s/" aria-current="page"' % (wid, d['kind'], x['slug']), toc)
-                self.assertEqual(m.count('<ol class="text-parts">'), 0)  # the contents list is not repeated after the pager
+                self.assertEqual(m.count('<ol class="text-parts'), 0)  # the contents list is not repeated after the pager
                 end = m[m.index('</article>'):]
                 if k + 1 < len(items):
                     self.assertIn('class="ch-next" rel="next"', end)

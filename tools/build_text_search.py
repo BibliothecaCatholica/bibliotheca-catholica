@@ -10,7 +10,7 @@ byte-range request with the whole file, so the page fetches a book's TXT whole, 
 Output (generated, ignored by git, rebuilt on deploy like `pagefind/`), under data/search/:
   manifest.json     the editions searched (work, title, author, edition line, TXT path, paragraph count), the shard
                     count, the ignored common words, and a fingerprint of every input
-  t/<nnn>.json      word shards: {word: postings}; a word's shard is fnv1a(word) % SHARDS, so a query loads one
+  t/<nnn>.json      word shards: {word: postings}; a word's shard is fnv1a(word) % the manifest's shard count, so a query loads one
                     shard per word. Postings: "<edition>:<block>,<delta>,<delta>;<edition>:..." in base 36.
   h/<edition>.json  the edition's headings: [first block, label, chapter page path, last block of that page]
 
@@ -34,7 +34,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data/search'
 VERSION = 2          # bump when the tokenizer, postings format, or file layout changes
-SHARDS = 512         # word shards; a query loads one per distinct word
+SHARDS = 512         # the fewest word shards; a query loads one per distinct word
+SHARD_BYTES = 48_000 # shards double (512, 1024, ...) until the mean shard is under this, so a query's download stays level as the library grows
 # Paragraph splitting: the same rule as splitText() in scripts/library.js and split_text() in tools/build_text_pages.py.
 SEP = re.compile(r'\n\s*\n')
 START = re.compile(r'\*\*\* ?START OF (THE |THIS )?(PROJECT GUTENBERG|HOSTED TEXT|TRANSCRIPTION)', re.I)
@@ -126,7 +127,7 @@ def chapter_maps():
 
 def fingerprint(eds, maps):
     h = hashlib.sha256()
-    h.update(json.dumps([VERSION, SHARDS, STOP], separators=(',', ':')).encode())
+    h.update(json.dumps([VERSION, SHARDS, SHARD_BYTES, STOP], separators=(',', ':')).encode())
     for w, e in eds:
         h.update(json.dumps([w['id'], e['id'], e['text'], e.get('sha256')], separators=(',', ':')).encode())
     for wid in sorted(maps):
@@ -200,23 +201,35 @@ def build(force=False, out=None, only=None):
         heads = [[h[0], h[1]] + ([h[2], h[3]] if h[2] else []) for h in edition_heads(w, e, blocks, maps)]
         (out / 'h' / (e['id'] + '.json')).write_text(json.dumps(heads, ensure_ascii=False, separators=(',', ':')),
                                                      encoding='utf-8')
-    shards = [{} for _ in range(SHARDS)]
+    lines = {}
     for word in sorted(post):
         parts = []
         for k in sorted(post[word]):
             bl = post[word][k]
             parts.append(b36(k) + ':' + ','.join([b36(bl[0])] + [b36(bl[j] - bl[j - 1]) for j in range(1, len(bl))]))
-        shards[fnv1a(word) % SHARDS][word] = ';'.join(parts)
+        lines[word] = ';'.join(parts)
+    count = shard_count(sum(len(w.encode()) + len(v) + 6 for w, v in lines.items()))
+    shards = [{} for _ in range(count)]
+    for word, line in lines.items():
+        shards[fnv1a(word) % count][word] = line
     for n, sh in enumerate(shards):
         (out / 't' / ('%03d.json' % n)).write_text(json.dumps(sh, ensure_ascii=False, separators=(',', ':')),
                                                    encoding='utf-8')
-    man = {'v': VERSION, 'fp': fp, 'shards': SHARDS, 'stop': STOP, 'words': len(post), 'eds': meta}
+    man = {'v': VERSION, 'fp': fp, 'shards': count, 'stop': STOP, 'words': len(post), 'eds': meta}
     man_path.write_text(json.dumps(man, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    print('text search: indexed %d editions, %d words, %d shards' % (len(eds), len(post), SHARDS))
+    print('text search: indexed %d editions, %d words, %d shards' % (len(eds), len(post), count))
     return man
 
 
 STOP_SET = frozenset(STOP)
+
+
+def shard_count(index_bytes):
+    """SHARDS, doubled until the mean shard is under SHARD_BYTES. The page reads the count from the manifest."""
+    n = SHARDS
+    while index_bytes / n > SHARD_BYTES:
+        n *= 2
+    return n
 
 
 def sizes(out=None):

@@ -11,10 +11,10 @@
   "pinned": "bc-anselm-cur-deus-homo-la.txt.gz (deterministic gzip of final.txt as the home machine pushed it)",
   "transcription": {
     "branch": "local/latin-reads-2026-12-19",
-    "commit": "05adf88",
+    "commit": "a4c02b5",
     "path": "docs/research/latin-reads-2026-12-19/anselm-cur-deus-homo/final.txt",
-    "leaves": "14-15 (Anselm's preface) and 22-118 (the two books)",
-    "notTranscribed": "leaves 16-19, the lists of chapter titles (capitula); leaves 20-21 are blank",
+    "leaves": "14-15 (Anselm's preface), 16-19 (the lists of chapter titles) and 22-118 (the two books)",
+    "notTranscribed": "the editor's notes, running heads and page numbers; leaves 20-21 are blank",
     "rule": "No hosted model supplied any word. Readings come from the character-recognition engines and the local model named below, checked against the line images.",
     "record": {
       "from": "clean.txt",
@@ -35,17 +35,22 @@
         "inSpellingsRestored": 31,
         "verifiedForms": 135
       },
-      "leftOut": "nothing: leaves 20-21 are blank pages (checked on the image)"
+      "leftOut": "footnotes, running heads, page numbers; leaves 20-21 are blank",
+      "lastPass": {
+        "method": "OCR-2, Kraken and archive.org OCR compared; faults checked on line images",
+        "chapterLists": "leaves 16-19 (CAPITULA) added from OCR-2, footnotes and note marks left out",
+        "printerMarksDropped": "stray sign before \"nam\" (leaf 37), pencil \"1\" before \"Multo\", dot inside \"quod.dicit\" (leaf 73)"
+      }
     }
   },
   "scanAgreement": {
     "witness": "the Internet Archive's own character recognition of the same scan (libriduocurdeushomofritzsche2ed_djvu.txt), which keeps the editor's notes and page headings",
-    "share": 0.9668,
+    "share": 0.9682,
     "gate": 0.95,
     "method": "share of the transcription's words found in the same order in the witness (ligatures folded, line-end hyphens joined)"
   },
-  "sha256": "b890cdb4786dbd20fa936761577bc91e598d4426093ea9bfb438029574c0d66e",
-  "bytes": 150297,
+  "sha256": "1fb6eac258d6a532eafdb833b2801cb3fa82f895ce223f9b83563516e0f040f0",
+  "bytes": 154422,
   "verifiedForms": [
     "abrahae",
     "aliquatinus",
@@ -74,7 +79,6 @@
     "creasse",
     "cuiuscunque",
     "cuiusdam",
-    "débet",
     "eandem",
     "eidem",
     "eiusdem",
@@ -123,7 +127,6 @@
     "laeticiam",
     "laudabiliter",
     "literati",
-    "loc",
     "maliciae",
     "mavult",
     "misericordius",
@@ -179,36 +182,26 @@
     "veniale",
     "veruntamen",
     "vicio",
-    "volendi",
-    "xnam",
-    "àliis"
+    "volendi"
   ],
   "readGate": {
-    "words": 22860,
-    "unread": 20,
-    "readRate": 0.9991,
+    "words": 23455,
+    "unread": 13,
+    "readRate": 0.9994,
     "gate": 0.995,
     "lists": [
       "la-vulgate.txt",
       "la-whitaker.txt"
     ],
-    "verifiedForms": 135,
+    "verifiedForms": 131,
     "method": "share of words known to the committed Latin lists (with -que, -ne, -ve), Roman numerals, or forms checked against the page image (tools/latin_gate.py)"
   },
   "unreadForms": {
-    "aliquandoimmortalitate": 1,
-    "alièno": 1,
-    "co": 1,
     "inpossibilem": 1,
     "inpossibilia": 1,
     "inpossibilibus": 1,
-    "inpossibilitas": 5,
+    "inpossibilitas": 6,
     "inpossibilitatem": 3,
-    "inpossibilitati": 1,
-    "perhominem": 1,
-    "qu": 1,
-    "quèmadmodum": 1,
-    "rel": 1,
-    "xat": 1
+    "inpossibilitati": 1
   }
 }

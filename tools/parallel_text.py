@@ -1027,11 +1027,11 @@ def own_latin(rec, src):
 
 
 def parse_cur_deus_homo(raw_text):
-    """(preface, [[(numeral, [turns])]]) from the transcription; leaf marks counted."""
+    """(preface, chapter titles of each book, [[(numeral, [turns])]]) from the transcription; leaf marks counted."""
     lines = [l.strip() for l in LEAF.sub('\n', raw_text).split('\n') if l.strip()]
     if lines[:2] != ['PRAEFATIO ANSELMI', 'IN LIBRUM CUR DEUS HOMO.']:
         raise SystemExit('Cur Deus Homo: the Latin does not open with the preface heading')
-    preface, books, cur = [], [], None
+    preface, caps, books, cur = [], [], [], None
     i = 2
     while i < len(lines):
         l = lines[i]
@@ -1040,7 +1040,14 @@ def parse_cur_deus_homo(raw_text):
             books.append(cur)
             i += 3
             continue
-        if cur is None:
+        if cur is None and re.fullmatch(r'CAPITULA (PRIMI|SECUNDI) LIBRI\.', l):
+            caps.append([])
+        elif cur is None and caps:
+            m = re.match(r'(\d+)\. (.+)', l)
+            if not m or int(m.group(1)) != len(caps[-1]) + 1:
+                raise SystemExit('Cur Deus Homo: the list of chapter titles is out of order at %r' % l[:40])
+            caps[-1].append(m.group(2))
+        elif cur is None:
             preface.append(l)
         elif NUMERAL.fullmatch(l):
             cur.append((l, []))
@@ -1049,7 +1056,7 @@ def parse_cur_deus_homo(raw_text):
         i += 1
     out = [[(num, [t.strip() for t in LA_TURN.split(re.sub(r'\s+', ' ', ' '.join(ls))) if t.strip()]) for num, ls in b]
            for b in books]
-    return re.sub(r'\s+', ' ', ' '.join(preface)), out, len(LEAF.findall(raw_text))
+    return re.sub(r'\s+', ' ', ' '.join(preface)), caps, out, len(LEAF.findall(raw_text))
 
 
 def build_dialogue(eid, cfg, en_raw):
@@ -1058,8 +1065,8 @@ def build_dialogue(eid, cfg, en_raw):
     if rec['sha256'] != sha(src):
         raise SystemExit('%s: pinned original does not match its record' % eid)
     own_latin(rec, src)
-    preface, books, leaves = parse_cur_deus_homo(src.decode('utf-8'))
-    if [len(b) for b in books] != [25, 22]:
+    preface, caps, books, leaves = parse_cur_deus_homo(src.decode('utf-8'))
+    if [len(b) for b in books] != [25, 22] or [len(c) for c in caps] != [25, 22]:
         raise SystemExit('Cur Deus Homo: chapters differ from 25 and 22 (%s)' % [len(b) for b in books])
     for b in books:
         for num, turns in b:
@@ -1075,12 +1082,17 @@ def build_dialogue(eid, cfg, en_raw):
     note = ('Latin original of Cur Deus Homo. A Bibliotheca Catholica edition, transcribed from the printing edited by '
             'O. Fridolin Fritzsche (Zurich: Friedrich Schulthess, second edition, 1886), from the scan at %s. The text was read '
             'from the page images by character recognition and checked against them; the record of that work is '
-            'data/parallel/sources/%s.json. Left out of this reading text: the title pages, the lists of chapter titles, the '
+            'data/parallel/sources/%s.json. Left out of this reading text: the title pages, the '
             "editor's notes on the readings of the manuscripts, and the page headings. The printing sets each chapter as one "
-            'paragraph; here each speaker begins a new paragraph, so that the Latin can stand beside the English. No words '
-            'were changed. Public domain.' % (rec['source'], rec['id']))
+            'paragraph; here each speaker begins a new paragraph, so that the Latin can stand beside the English. The '
+            'printing gives the titles of the chapters in two lists after the preface, and they stand there in this text. '
+            'No words were changed. Public domain.' % (rec['source'], rec['id']))
     lines = [title, '', note, '', '*** START OF THE HOSTED TEXT: CUR DEUS HOMO ***', '', title, '',
              'PRAEFATIO ANSELMI IN LIBRUM CUR DEUS HOMO', '', preface, '']
+    for k, c in enumerate(caps):
+        lines += ['CAPITULA %s LIBRI' % ('PRIMI', 'SECUNDI')[k], '']
+        for n, t in enumerate(c):
+            lines += ['%d. %s' % (n + 1, t), '']
     for k, b in enumerate(books):
         lines += ['LIBER %s' % ('PRIMUS', 'SECUNDUS')[k], '']
         for num, turns in b:
@@ -1111,7 +1123,7 @@ def build_dialogue(eid, cfg, en_raw):
 
     judge([[b1 - 1], [lb.index('PRAEFATIO ANSELMI IN LIBRUM CUR DEUS HOMO') + 1]])
     cursor = lb.index('LIBER PRIMUS')
-    titles = 0
+    titles, heads = 0, {}
     for k, (a, z) in enumerate(((b1, b2), (b2, end))):
         # a chapter's printed title (a short block with no speaker at its head) has no Latin beside it: the Latin printing
         # lists its titles apart, and they are not in the reading text
@@ -1119,8 +1131,10 @@ def build_dialogue(eid, cfg, en_raw):
         titles += z - a - 1 - len(E)
         L = []
         cursor += 1  # LIBER
-        for num, turns in books[k]:
+        for n, (num, turns) in enumerate(books[k]):
             cursor += 1  # the numeral
+            # shown above the chapter's first Latin paragraph: its numeral and its title from the printing's list
+            heads[str(cursor)] = '%s %s' % (num, caps[k][n])
             for t in turns:
                 if lb[cursor] != t:
                     raise SystemExit('Cur Deus Homo: Latin block mismatch')
@@ -1136,7 +1150,7 @@ def build_dialogue(eid, cfg, en_raw):
                 review.append(g + [None])
     left = {'leafMarks': leaves, 'englishTitleBlocksUnpaired': titles, 'chapters': sum(len(b) for b in books),
             'turns': sum(len(t) for b in books for _, t in b), 'groupsShown': len(groups), 'groupsForReview': len(review),
-            'readGate': rec['readGate']['readRate']}
+            'readGate': rec['readGate']['readRate'], 'heads': heads}
     return txt, rec, groups, review, None, left
 
 

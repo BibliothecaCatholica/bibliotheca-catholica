@@ -367,10 +367,18 @@ class CurDeusHomo(unittest.TestCase):
         body = self.la[a + 1:b]
         self.assertEqual([x for x in body if x.startswith('LIBER ')], ['LIBER PRIMUS', 'LIBER SECUNDUS'])
         self.assertEqual(len([x for x in body if pt.NUMERAL.fullmatch(x)]), 47)
+        heads = self.align['heads']
+        self.assertEqual(len(heads), 47)
+        self.assertEqual(heads[min(heads, key=int)], 'I. Quaestio, de qua totum opus pendet.')
+        listed = [b.split('. ', 1)[1] for b in body if re.match(r'\d+\. ', b)]
+        for k, h in heads.items():  # each heading is a title from the printing's own list, above its chapter's first paragraph
+            self.assertIn(h.split('. ', 1)[1], listed)
+            self.assertRegex(self.la[int(k) - 1], r'^[IVXL]+\.$')
         self.assertNotIn('=== leaf', '\n'.join(self.la))
         # every word of the pinned transcription is in the reading text, in order (only headings were reset)
         words = lambda t: re.findall(r'[^\W\d_]+', t)
         self.assertEqual(words(pt.LEAF.sub(' ', self.src).replace('PRAEFATIO ANSELMI\nIN LIBRUM', 'PRAEFATIO ANSELMI IN LIBRUM')
+                               .replace('LIBRI.\n', 'LIBRI\n')
                                .replace('ANSELMI\nLIBER PRIMUS\nCUR DEUS HOMO.', 'LIBER PRIMUS')
                                .replace('ANSELMI\nLIBER SECUNDUS\nCUR DEUS HOMO.', 'LIBER SECUNDUS')),
                          words('\n'.join(body[1:])))

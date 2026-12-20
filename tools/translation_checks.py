@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scripted checks for a machine-assisted translation of a hosted non-English original (docs/PROJECT-RULES.md, rule 13).
 
-    python3 tools/translation_checks.py ORIGINAL.txt TRANSLATION.txt [--ratio LOW HIGH] [--glossary G.json] [--out report.json]
+    python3 tools/translation_checks.py ORIGINAL.txt TRANSLATION.txt [--ratio LOW HIGH] [--glossary G.json] [--names N.json] [--out report.json]
 
 Both files are blocks separated by blank lines, one translation block per original block, in order. The tool checks, per block:
   count      the two files have the same number of blocks (checked first; nothing else runs if not);
@@ -9,7 +9,8 @@ Both files are blocks separated by blank lines, one translation block per origin
              number of times (a Roman numeral is a run of I V X L C D M of two letters or more, or a lone numeral after "cap.",
              "lib." or "art."); a numeral the translation adds is listed too;
   names      every capitalised word in the middle of a sentence of the original (a proper name) is in the translation, matched by its
-             first four letters without accents and case (Augustinus ~ Augustine); capitalised words like Dominus are translated, so skipped;
+             first four letters without accents and case (Augustinus ~ Augustine), or by the English form --names gives it (Joan -> John);
+             capitalised words like Dominus are translated, so skipped;
   length     the translation's length over the original's falls in --ratio (default 0.8 to 1.6, a wide band that catches a dropped
              or doubled block, not a style);
   glossary   each glossary term (original form -> required translation form, one JSON object) that is in the original appears in
@@ -20,6 +21,8 @@ unflagged blocks is read too (rule 13). Exit status is 1 if anything is flagged.
 import argparse, json, re, sys, unicodedata
 from collections import Counter
 
+# The label every unreviewed translation of ours carries (docs/PROJECT-RULES.md, rule 13), in its header and in the reader.
+LABEL = 'Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.'
 ROMAN = re.compile(r'\b(?=[IVXLCDM]{2,}\b)M{0,4}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\b')
 NUM = re.compile(r'\d+')
 # Capitalised common words of devotion (Dominus, Pater, Filius ...) are translated, not carried over, so the names check skips them.
@@ -50,8 +53,10 @@ def names(b):
     return out
 
 
-def check(orig, trans, ratio=(0.8, 1.6), glossary=None):
+def check(orig, trans, ratio=(0.8, 1.6), glossary=None, names_map=None):
+    """names_map: {original name, folded: its English form}; a name listed there is looked for in that form (Joan -> John)."""
     glossary = glossary or {}
+    names_map = {fold(k): fold(v) for k, v in (names_map or {}).items()}
     ob, tb = blocks(orig), blocks(trans)
     if len(ob) != len(tb):
         return [{'block': None, 'check': 'count', 'detail': f'{len(ob)} original blocks, {len(tb)} translation blocks'}]
@@ -61,7 +66,7 @@ def check(orig, trans, ratio=(0.8, 1.6), glossary=None):
         if no != nt:
             flags.append({'block': i, 'check': 'numbers', 'detail': f'original {dict(no - nt)} missing, translation adds {dict(nt - no)}'})
         ft = set(fold(w) for w in WORD.findall(t))
-        miss = sorted(n for n in names(o) if not any(w.startswith(n[:4]) for w in ft))  # Augustinus ~ Augustine
+        miss = sorted(n for n in names(o) if not (names_map[n] in fold(t) if n in names_map else any(w.startswith(n[:4]) for w in ft)))  # Augustinus ~ Augustine
         if miss:
             flags.append({'block': i, 'check': 'names', 'detail': 'not in translation: ' + ', '.join(miss)})
         r = len(t) / max(1, len(o))
@@ -77,10 +82,11 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('original'); ap.add_argument('translation')
     ap.add_argument('--ratio', nargs=2, type=float, default=[0.8, 1.6])
-    ap.add_argument('--glossary'); ap.add_argument('--out')
+    ap.add_argument('--glossary'); ap.add_argument('--names'); ap.add_argument('--out')
     a = ap.parse_args(argv)
     g = json.load(open(a.glossary, encoding='utf-8')) if a.glossary else None
-    flags = check(open(a.original, encoding='utf-8').read(), open(a.translation, encoding='utf-8').read(), tuple(a.ratio), g)
+    n = json.load(open(a.names, encoding='utf-8')) if a.names else None
+    flags = check(open(a.original, encoding='utf-8').read(), open(a.translation, encoding='utf-8').read(), tuple(a.ratio), g, n)
     rep = {'blocks': len(blocks(open(a.original, encoding='utf-8').read())), 'flagged': len({f['block'] for f in flags}), 'flags': flags}
     if a.out:
         json.dump(rep, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

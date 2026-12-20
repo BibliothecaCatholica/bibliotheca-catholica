@@ -48,9 +48,10 @@ test('work pages: the Download row links only the Isidore record page or Index s
 test('every match in isidore-matches carries the status from rights.json',()=>{
  const im=JSON.parse(fs.readFileSync('data/isidore-matches.json','utf8'));
  for(const L of Object.values(im.matches))for(const b of L)assert.equal(b.r,RT.resolve(RD,b.id).status,b.id)});
-test('every hosted reading-room edition maps to public domain (US); external editions are link only',()=>{
+test('every hosted reading-room edition maps to public domain (US), or open license for a translation of ours; external editions are link only',()=>{
  let n=0;for(const w of lib.works)for(const e of w.editions){const x=RT.edition(e);
-  if(e.text){n++;assert.equal(x.status,'public_domain_us',e.id)}else if(e.access==='reference')assert.equal(x,null);else assert.equal(x.status,'link_only',e.id)}
+  if(e.text){n++;assert.equal(x.status,e.translation?'open_license':'public_domain_us',e.id);
+   if(e.translation)assert.equal(RT.edition(w.editions.find(o=>o.id===e.translation.of)).status,'public_domain_us',e.id)}else if(e.access==='reference')assert.equal(x,null);else assert.equal(x.status,'link_only',e.id)}
  assert(n>=50)});
 test('badges are calm and accessible: a link to #/rights with evidence and checked date in the title',()=>{
  const h=RT.badge(RT.resolve(RD,idsBy('link_only')[0]));assert.match(h,/href="#\/rights"/);assert.match(h,/title="Link only\. .+ Checked 2026-10-25\. Not legal advice\."/);assert(!/!|warning|illegal|pirat/i.test(h))});

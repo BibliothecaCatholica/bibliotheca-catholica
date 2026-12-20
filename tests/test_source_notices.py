@@ -62,6 +62,7 @@ class SourceNotices(unittest.TestCase):
             ('GENERIC_NOTICE', N.GENERIC_NOTICE),
             ('BC_NOTICE', N.BC_NOTICE),
             ('MLAT_NOTICE', N.MLAT_NOTICE),
+            ('TR_NOTICE', N.TR_NOTICE),
             ('SE_NOTICE', N.SE_NOTICE),
         ):
             compact = ' '.join(val.split())

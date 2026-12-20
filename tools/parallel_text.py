@@ -539,6 +539,12 @@ EDITIONS = {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
         'la_label': 'Du Bois and Pusey, Oxford, 1838',
     },
+    # Our own machine-assisted translation (docs/PROJECT-RULES.md, rule 13): the hosted English edition is the translation and
+    # the "Latin" side is the hosted original itself, block for block.
+    'cc-pl24-1845-isaiah-prologue-en': {
+        'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue',
+        'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
+    },
 }
 
 
@@ -1171,7 +1177,63 @@ def pin_own(rid, final, verified):
     print('%s: %d words, read rate %.4f (gate %.3f), %d forms still unread' % (rid, got['words'], got['readRate'], got['gate'], len(got['unreadForms'])))
 
 
-BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue}
+MARKS = ('*** START OF THE HOSTED TEXT ***', '*** END OF THE HOSTED TEXT ***')
+
+
+def hosted_body(text, eid):
+    """(index among the file's blocks of the first block of the text, the text's blocks without the START and END lines).
+    A START or END line may stand alone or be joined to the first or last block, as in the files hosted before rule 13."""
+    if text.count(MARKS[0]) != 1 or text.count(MARKS[1]) != 1:
+        raise SystemExit('%s: the hosted text needs one START and one END line' % eid)
+    whole = blocks(text)
+    a = next(i for i, b in enumerate(whole) if MARKS[0] in b)
+    z = next(i for i, b in enumerate(whole) if MARKS[1] in b)
+    first = a + 1 if whole[a] == MARKS[0] else a
+    last = z - 1 if whole[z] == MARKS[1] else z
+    body = [b.replace(MARKS[0], '').replace(MARKS[1], '').strip() for b in whole[first:last + 1]]
+    if not body or not all(body):
+        raise SystemExit('%s: no text between the START and END lines' % eid)
+    return first, body
+
+
+def build_translation(eid, cfg, en_raw):
+    """A translation of ours beside its hosted original (rule 13): one translation block for each block of the original, in
+    order, between the START and END lines of both files. The original's hosted TXT is the other column as it stands (no
+    second copy is written). The scripted checks of tools/translation_checks.py must pass with the names map kept in the
+    translation's source record, and the record must name the model, carry the label and say no person has reviewed it,
+    unless it names the reviewer."""
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import translation_checks
+    lib = json.loads((ROOT / 'data/library.json').read_text())
+    eds = {e['id']: e for w in lib['works'] if w['id'] == cfg['work'] for e in w['editions']}
+    orig, mine = eds[cfg['original']], eds[eid]
+    la_raw = (ROOT / orig['text']).read_bytes()
+    if sha(la_raw) != orig['sha256']:
+        raise SystemExit('%s: the original is not the hosted file of its record' % eid)
+    if list(eds).index(cfg['original']) > list(eds).index(eid):
+        raise SystemExit('%s: the original is listed before its translation' % eid)
+    rec = json.loads((ROOT / 'data/sources' / (eid + '.json')).read_text())
+    tr = rec.get('translation') or {}
+    if rec.get('kind') != 'machine-translation' or tr.get('original') != cfg['original'] or tr.get('originalSha256') != orig['sha256']:
+        raise SystemExit('%s: the source record does not name this original and its checksum' % eid)
+    if not tr.get('model') or not (tr.get('humanReview') is None or tr['humanReview'].get('reviewer')):
+        raise SystemExit('%s: the source record needs the model, and a reviewer if it claims a human review' % eid)
+    la_text, en_text = la_raw.decode('utf-8'), en_raw.decode('utf-8-sig')
+    la0, lb = hosted_body(la_text, cfg['original'])
+    en0, ebk = hosted_body(en_text, eid)
+    if tr.get('humanReview') is None and translation_checks.LABEL not in en_text:
+        raise SystemExit('%s: an unreviewed translation carries the label in its header' % eid)
+    flags = translation_checks.check('\n\n'.join(lb), '\n\n'.join(ebk), names_map=tr.get('names'), glossary=tr.get('glossary'))
+    if flags:
+        raise SystemExit('%s: translation checks flag %s' % (eid, json.dumps(flags, ensure_ascii=False)))
+    groups = [[[en0 + i], [la0 + i]] for i in range(len(lb))]
+    left = {'path': '/' + orig['text'], 'record': '/data/sources/%s.json' % cfg['original'], 'translation': True,
+            'blocks': len(lb), 'model': tr['model'], 'humanReviewed': bool(tr.get('humanReview'))}
+    return la_text, {'id': cfg['original'], 'source': orig['source'], 'rights': orig['rights'], 'rightsBasis': orig['rightsBasis']}, groups, [], None, left
+
+
+BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue,
+            'translation': build_translation}
 
 
 def check_groups(eid, en_raw, txt, groups, review):
@@ -1215,14 +1277,17 @@ def run(check):
             out['refs'] = refs
         out_s = json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n'
         lp, ap = PAR / 'texts' / (eid + '-la.txt'), PAR / (eid + '.json')
+        if cfg['kind'] == 'translation':  # the other column is the hosted original itself: no copy under data/parallel/texts
+            lp = ROOT / out['latin']['path'].lstrip('/')
         if check:
             if not lp.exists() or lp.read_bytes() != txt_b:
                 bad.append('%s: Latin TXT is not what the pinned original yields (run tools/parallel_text.py)' % eid)
             if not ap.exists() or ap.read_text() != out_s:
                 bad.append('%s: alignment file is out of date (run tools/parallel_text.py)' % eid)
         else:
-            lp.parent.mkdir(parents=True, exist_ok=True)
-            lp.write_bytes(txt_b)
+            if cfg['kind'] != 'translation':
+                lp.parent.mkdir(parents=True, exist_ok=True)
+                lp.write_bytes(txt_b)
             ap.write_text(out_s)
             print('%s: %d groups shown, %d for review; left out of the Latin text: %s' % (
                 eid, len(groups), len(review), {k: v for k, v in left.items() if not k.startswith('groups')}))

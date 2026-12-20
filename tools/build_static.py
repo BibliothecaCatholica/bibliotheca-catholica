@@ -868,7 +868,7 @@ def main():
         md=fit([w['title']+' by '+w['author']+':',d.rstrip('.')+'.'],(('Read it free online, with source and rights notes.','Read it free online.') if hosted else ('Editions and sources, with rights notes.','Editions and sources.'),)+DESC_EXTRA)
         if w['id']=='jerome-isaiah-prologue':
             body=body.replace('<h2>Reading editions &amp; sources</h2>',
-                '<p>This is the Latin prologue only. No English translation published before 1931 is known, so none is hosted here. The line <i lang="la">ignoratio Scripturarum, ignoratio Christi est</i> has a stable page at '+a('/work/jerome-isaiah-prologue/ignoratio-scripturarum/','/work/jerome-isaiah-prologue/ignoratio-scripturarum/')+'.</p>'
+                '<p>The Latin edition is the prologue only. No English translation published before 1931 is known. The second edition is an English translation made for this site with a language model; no person has reviewed it, so read it against the Latin beside it. The line <i lang="la">ignoratio Scripturarum, ignoratio Christi est</i> has a stable page at '+a('/work/jerome-isaiah-prologue/ignoratio-scripturarum/','/work/jerome-isaiah-prologue/ignoratio-scripturarum/')+'.</p>'
                 +'<h2>Reading editions &amp; sources</h2>')
         out['work/'+w['id']]=(w['title']+' · Bibliotheca Catholica',md,body,[book,crumbs(('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/'))])
     # Original-scan pages (R2, Round 8 Job B3): books not yet transcribed whose scan is uploaded and verified; none while the bucket is empty
@@ -885,7 +885,7 @@ def main():
             +'<p>Jerome is writing to Eustochium at the opening of his commentary on Isaiah. After recalling Christ as the power and wisdom of God, he adds:</p>'
             +'<blockquote><p lang="la">'+E(passage)+'</p></blockquote>'
             +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'. This page exists so the line has a stable URL that does not use a hash fragment.</p>'
-            +'<p>Latin only. No English translation published before 1931 is known, so none is hosted here.</p>'
+            +'<p>No English translation published before 1931 is known. An English translation made for this site with a language model, not reviewed by a person, can be '+a('/#/read/'+jw['id']+'/'+jw['editions'][-1]['id'],'read beside the Latin')+'.</p>'
             +'<p>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' · '+a('/library/','Selected library')+'</p>')
         jd=fit([quote+".","A line from the prologue to Jerome's Commentary on Isaiah, in the 1845 Migne Latin text."],(("Read the Latin sentence in context, with a link to the full prologue.","The Latin sentence, with a link to the full prologue."),))
         out['work/jerome-isaiah-prologue/ignoratio-scripturarum']=(quote+' · Bibliotheca Catholica',jd,jbody,[crumbs(('Discover & Read','library/'),(jw['title'],'work/jerome-isaiah-prologue/'),(quote,'work/jerome-isaiah-prologue/ignoratio-scripturarum/'))])

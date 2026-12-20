@@ -23,6 +23,12 @@ class TranslationChecks(unittest.TestCase):
         self.assertIn((2, 'names'), kinds)
         self.assertIn((3, 'length'), kinds)
 
+    def test_names_map_gives_the_english_form(self):
+        la, en = 'Et dixit Joan. V, 39 cum Judaeis.', 'And he said, John V, 39, with the Jews.'
+        self.assertEqual([x['check'] for x in TC.check(la, en)], ['names'])
+        self.assertEqual(TC.check(la, en, names_map={'Joan': 'John', 'Judaeis': 'Jews'}), [])
+        self.assertEqual([x['check'] for x in TC.check(la, en.replace('Jews', 'crowd'), names_map={'Joan': 'John', 'Judaeis': 'Jews'})], ['names'])
+
     def test_glossary(self):
         f = TC.check(LA, OK, glossary={'Filium': 'Word'})
         self.assertEqual([(x['block'], x['check']) for x in f], [(3, 'glossary')])

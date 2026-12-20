@@ -46,6 +46,11 @@ class TextArchiveTests(unittest.TestCase):
                     self.assertEqual(record['year'], 1845)
                     self.assertTrue(pd_by_date(record['year']))
                     self.assertEqual(record['collation']['agreement'], 1.0)
+                elif record.get('kind') == 'machine-translation':  # a translation of ours (rule 13): CC BY 4.0, the license named in the record
+                    self.assertTrue(record['rights'].startswith('Open license: CC BY 4.0'))
+                    self.assertEqual(record['licenseUrl'], 'https://creativecommons.org/licenses/by/4.0/legalcode')
+                    self.assertEqual(record['sha256'], entry['sha256'])
+                    self.assertIsNone(record['translation']['humanReview'])
                 else:
                     self.assertEqual(['Public domain in the USA.'], record['metadata']['Copyright'])
             exported = {e['editionId'] for e in manifest['documents']}

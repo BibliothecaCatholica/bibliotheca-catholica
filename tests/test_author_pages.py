@@ -17,7 +17,7 @@ def page(id):return (ROOT/'author'/id/'index.html').read_text()
 def main(s):return s[s.find('<main'):s.find('</main>')]
 class AuthorPages(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(len(NOH),440);self.assertEqual(len(AUTH)-len(NOH),36)  # December 20, 2026: six saints' hosted books gained their author link
+        self.assertEqual(len(NOH),439);self.assertEqual(len(AUTH)-len(NOH),37)  # December 21, 2026: Eusebius; December 20: six saints' hosted books gained their author link
     def test_intro_not_wikipedia_excerpt(self):
         for a in NOH:
             m=main(page(a['id']))

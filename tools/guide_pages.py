@@ -165,6 +165,85 @@ def verify_quotes_html():
      '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, search <a href="/isidore/">the Isidore Index</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</section></div>')
+def misattributed_augustine_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts</h1>'
+     '<p class="lede">How to separate real passages from St. Augustine’s works from viral social media paraphrases and AI hallucinations, using free public-domain translations.</p></div>'
+     '<section class="panel policy">'
+     '<p class="notice"><b>Verify before sharing:</b> Never attribute a quote to a Church Father solely because it appears on a graphic, a blog post, or an AI chat answer. Always confirm the work, book, chapter, and wording in a primary text.</p>'
+     '<h2>Commonly misattributed or unverified quotes</h2>'
+     '<table><thead><tr><th>Popular Line</th><th>Status</th><th>How to Check It</th></tr></thead><tbody>'
+     '<tr><td>“Pray as though everything depended on God; work as though everything depended on you.”</td><td>Not found in Augustine’s known writings (often linked to Ignatian tradition)</td><td>Check <a href="/work/confessions/">Confessions</a> and <a href="/guides/verify-church-father-quotes-with-ai/">our AI verification guide</a></td></tr>'
+     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">Reading Room</a> and <a href="/isidore/">Isidore Index</a></td></tr>'
+     '<tr><td>“To fall in love with God is the greatest romance.”</td><td>Widely misattributed; unverified in Augustine’s corpus</td><td>Search hosted works via <a href="/search/">Library Search</a> before citing</td></tr>'
+     '<tr><td>“In essentials unity, in non-essentials liberty, in all things charity.”</td><td>Traced to seventeenth-century writers, not Augustine</td><td>Check edition dates and provenance in <a href="/credits/">Sources and credits</a></td></tr>'
+     '</tbody></table>'
+     '<h2>Three verified places to start reading St. Augustine directly</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a> (with optional parallel Latin in the browser reader, including Book I’s “our heart is restless until it rests in Thee”).</li>'
+     '<li><a href="/author/augustine-of-hippo/">Augustine of Hippo</a> author page for linked primary works, dates, and related editions.</li>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a> for checking any quote directly.</li>'
+     '</ul>'
+     '<h2>Our three-step quote check</h2>'
+     '<ol>'
+     '<li>Search for the exact phrase inside the <a href="/library/">Reading Room</a> or <a href="/search/">Library Search</a>.</li>'
+     '<li>Confirm the surrounding paragraph so a Father’s objection or rhetorical question is not mistaken for his conclusion.</li>'
+     '<li>Cite the translator, edition, and chapter using <a href="/study/">Study Desk</a> and verify source records in <a href="/credits/">Sources and credits</a>.</li>'
+     '</ol>'
+     '</section></div>')
+def aquinas_eucharist_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Summa Theologiae</div>'
+     '<h1>St. Thomas Aquinas on the Eucharist: A Guided Summa Reading</h1>'
+     '<p class="lede">A clear, mobile-friendly roadmap into St. Thomas Aquinas’s questions on the Real Presence and the Sacrament of the Eucharist.</p></div>'
+     '<section class="panel policy">'
+     '<p>In the Third Part of the <a href="/summa/">Summa Theologiae</a>, St. Thomas Aquinas turns from Christ’s life and Passion to the sacraments that communicate His grace. His treatise on the Eucharist is one of the clearest, most revered explanations of Catholic Eucharistic faith ever written.</p>'
+     '<h2>Recommended reading order</h2>'
+     '<ol>'
+     '<li><strong><a href="/summa/3/q73/">III, q. 73: On the Sacrament of the Eucharist</a></strong> (the sacrament itself, its necessity, its unity, and why Christ instituted it).</li>'
+     '<li><strong><a href="/summa/3/q75/">III, q. 75: On the Change of Bread and Wine into the Body and Blood of Christ</a></strong> (the heart of Aquinas’s teaching on the Real Presence and substantial change).</li>'
+     '</ol>'
+     '<h2>Read alongside the Early Church</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/ch/07-ignatius-to-the-ephesians/">St. Ignatius of Antioch to the Ephesians</a> (early second-century witness to the Eucharist as the “medicine of immortality”).</li>'
+     '<li><a href="/councils/">The 21 Ecumenical Councils</a> for the historic conciliar definitions on the sacraments and Real Presence.</li>'
+     '<li><a href="/prayers/">Prayers and Devotions</a> and the <a href="/summa/">Summa Theologiae</a> index.</li>'
+     '</ul>'
+     '</section></div>')
+def aquinas_natural_law_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Summa Theologiae</div>'
+     '<h1>St. Thomas Aquinas on Natural Law: A Guided Summa Reading</h1>'
+     '<p class="lede">An approachable entry into St. Thomas Aquinas’s famous Treatise on Law in the Summa Theologiae, free to read on any phone or computer.</p></div>'
+     '<section class="panel policy">'
+     '<p>Aquinas defines law not as raw willpower, but as an ordinance of reason for the common good, promulgated by the one who has care of the community. Because every human being participates in God’s eternal wisdom through reason, Catholic moral thought begins with intelligibility rather than arbitrary rules.</p>'
+     '<h2>Core questions to read first</h2>'
+     '<ol>'
+     '<li><strong><a href="/summa/1-2/q90/">I-II, q. 90: Of the Essence of Law</a></strong> (the four parts of Aquinas’s classic definition of law).</li>'
+     '<li><strong><a href="/summa/1-2/q94/">I-II, q. 94: Of the Natural Law</a></strong> (how human reason grasps the first principles of practical action: good is to be done and pursued, and evil avoided).</li>'
+     '</ol>'
+     '<h2>Continue exploring</h2>'
+     '<ul>'
+     '<li><a href="/summa/1-2/q71/">I-II, q. 71: Vice and Sin Considered in Themselves</a> and <a href="/summa/1-2/q88/">I-II, q. 88: Venial and Mortal Sin</a>.</li>'
+     '<li><a href="/timeline/">Timeline of Saints and Writers</a> and <a href="/library/">Reading Room</a>.</li>'
+     '</ul>'
+     '</section></div>')
+def aquinas_prayer_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Summa Theologiae</div>'
+     '<h1>St. Thomas Aquinas on Prayer: A Guided Summa Reading</h1>'
+     '<p class="lede">Why Catholics pray if God already knows everything, how Aquinas defines prayer as an act of reason and love, and where to read next.</p></div>'
+     '<section class="panel policy">'
+     '<p>When people ask why Christians pray to an all-knowing, unchanging God, St. Thomas Aquinas answers with remarkable calm: we do not pray to inform God or to bend His will, but to dispose ourselves rightly to receive what He has eternally willed to give through our prayers.</p>'
+     '<h2>Start here</h2>'
+     '<ul>'
+     '<li><strong><a href="/summa/2-2/q83/">II-II, q. 83: Of Prayer</a></strong> (seventeen crisp articles on whether prayer is fitting, whether we should pray for specific things, perseverance, and the Our Father).</li>'
+     '<li><strong><a href="/summa/1-2/q109/">I-II, q. 109: On the Necessity of Grace</a></strong> (why daily prayer depends on God’s help from start to finish).</li>'
+     '</ul>'
+     '<h2>Pair Aquinas with practical classics</h2>'
+     '<ul>'
+     '<li><a href="/work/introduction-to-the-devout-life/">Introduction to the Devout Life</a> by St. Francis de Sales.</li>'
+     '<li><a href="/work/imitation-of-christ/">The Imitation of Christ</a> by Thomas a Kempis.</li>'
+     '<li><a href="/prayers/">Prayers and Devotions</a> (traditional Catholic prayers with Latin toggles).</li>'
+     '</ul>'
+     '</section></div>')
 def ocia_sin_grace_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
      '<h1>OCIA Study Guide: Sin, Grace, Repentance, and Confession</h1>'
@@ -339,6 +418,46 @@ PAGES={
    ]
   ),
  },
+ 'misattributed-st-augustine-quotes':{
+  'title':'Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts',
+  'desc':'A practical guide checking commonly misattributed St. Augustine quotes against verified public-domain primary texts and provenance records.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-st-augustine-quotes',
+   'Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts',
+   'A practical guide checking commonly misattributed St. Augustine quotes against verified public-domain primary texts and provenance records.'
+  ),
+ },
+ 'aquinas-on-the-eucharist':{
+  'title':'St. Thomas Aquinas on the Eucharist: A Guided Summa Reading',
+  'desc':'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence of Christ.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-on-the-eucharist',
+   'St. Thomas Aquinas on the Eucharist: A Guided Summa Reading',
+   'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence of Christ.'
+  ),
+ },
+ 'aquinas-on-natural-law':{
+  'title':'St. Thomas Aquinas on Natural Law: A Guided Summa Reading',
+  'desc':'A clear entry into St. Thomas Aquinas’s Treatise on Law in Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-on-natural-law',
+   'St. Thomas Aquinas on Natural Law: A Guided Summa Reading',
+   'A clear entry into St. Thomas Aquinas’s Treatise on Law in Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.'
+  ),
+ },
+ 'aquinas-on-prayer':{
+  'title':'St. Thomas Aquinas on Prayer: A Guided Summa Reading',
+  'desc':'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace every day.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-on-prayer',
+   'St. Thomas Aquinas on Prayer: A Guided Summa Reading',
+   'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace every day.'
+  ),
+ },
  'ocia-sin-grace-and-confession':{
   'title':'OCIA Study Guide: Sin, Grace, Repentance, and Confession',
   'desc':'A printable OCIA class handout on sin, mortal and venial distinctions, grace, Penance, examination of conscience, and Confession with primary sources.',
@@ -384,6 +503,10 @@ def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
     PAGES['verify-church-father-quotes-with-ai']['html']=verify_quotes_html()
+    PAGES['misattributed-st-augustine-quotes']['html']=misattributed_augustine_html()
+    PAGES['aquinas-on-the-eucharist']['html']=aquinas_eucharist_html()
+    PAGES['aquinas-on-natural-law']['html']=aquinas_natural_law_html()
+    PAGES['aquinas-on-prayer']['html']=aquinas_prayer_html()
     PAGES['ocia-sin-grace-and-confession']['html']=ocia_sin_grace_html()
     PAGES['ocia-primary-source-starter-packet']['html']=ocia_starter_html()
     PAGES['classical-catholic-homeschool-reading-companion']['html']=homeschool_companion_html()

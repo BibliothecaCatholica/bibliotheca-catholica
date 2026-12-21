@@ -1,0 +1,316 @@
+{
+  "id": "ia-shilling191600chesuoft-c1",
+  "kind": "ocr-transcription",
+  "title": "A Shilling for My Thoughts",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "shilling191600chesuoft",
+      "url": "https://archive.org/details/shilling191600chesuoft",
+      "year": 1916,
+      "publisher": "London : Methuen",
+      "ocr": "shilling191600chesuoft_djvu.xml",
+      "ocrSha256": "9c4c6f499e98df0d7841d915e5a4ef3a4c37d015ff98b7e749d413f6cff5ba08",
+      "leaves": [
+        0,
+        203
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7251,
+          "tesseract": 53
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 5 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (53 of 7304 lines).",
+  "words": 64637,
+  "unknownWords": 67,
+  "readRate": 0.999,
+  "flaggedBlocks": 13,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "Orczy",
+        "Dolf",
+        "Wyllarde",
+        "Botor",
+        "Danby",
+        "ao",
+        "Whitty",
+        "Doif"
+      ],
+      "n": 12
+    },
+    {
+      "block": 4,
+      "words": [
+        "Kallu"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Charmides",
+        "Nevill",
+        "Lorimer",
+        "Tickner",
+        "Ransome",
+        "Morwenstow",
+        "Chalmers",
+        "Chitral"
+      ],
+      "n": 10
+    },
+    {
+      "block": 115,
+      "words": [
+        "virescence"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "pastrycooks"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "imagina-"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "glebis,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Js"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "whizzygig"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Pebbleswick,"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "guish"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Lavilettes",
+        "Hoadley's",
+        "Derrick",
+        "Inca's",
+        "Balgowrie",
+        "Cutcliffe",
+        "Hyne",
+        "Townshend"
+      ],
+      "n": 15
+    },
+    {
+      "block": 583,
+      "words": [
+        "Lauristons",
+        "Albanesi",
+        "Cutcliffe",
+        "Hyne",
+        "Lowndes",
+        "Lowndes",
+        "Crockett",
+        "Whitty"
+      ],
+      "n": 21
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "eorSe",
+      "reading": "corSe"
+    },
+    {
+      "ocr": "tbus",
+      "reading": "thus"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "Diseursions",
+      "reading": "Discursions"
+    },
+    {
+      "ocr": "urgecl",
+      "reading": "urged"
+    },
+    {
+      "ocr": "niade",
+      "reading": "made"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "niore",
+      "reading": "more"
+    },
+    {
+      "ocr": "coniposedly",
+      "reading": "composedly"
+    },
+    {
+      "ocr": "Methnen",
+      "reading": "Methuen"
+    }
+  ],
+  "text": "data/texts/ia-shilling191600chesuoft-c1.txt",
+  "sha256": "3c14c7dba81cbc08dbd58d10cc743a40086bf36491ff61fc1f73311977c9b8b4",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 4,
+      "page": null,
+      "ocr": "98(Chronicles of a German Town Author of MarciainGermany",
+      "reading": "98(Chronicles of a German Town Author of Marcia in Germany"
+    },
+    {
+      "leaf": 4,
+      "page": null,
+      "ocr": "153 The Sea Maid Ronald Makaousts",
+      "reading": "153 The Sea Maid Ronald mouths"
+    },
+    {
+      "leaf": 5,
+      "page": null,
+      "ocr": "63 Oscar Wilde Arthur Ransomc",
+      "reading": "63 Oscar Wilde Arthur Ransome"
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "DICKENS AND CHRISTMAS . - - . l8o",
+      "reading": "DICKENS AND CHRISTMAS . - - . 180"
+    },
+    {
+      "leaf": 195,
+      "page": null,
+      "ocr": "Firemen Hot C. J. Cutclifte Hyne",
+      "reading": "Firemen Hot C. J. Cutcliffe Hyne"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 64637,
+    "unknown": 67,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7251,
+      "tesseract": 53
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 22
+      },
+      "completeness": {
+        "ocr2Words": 67778,
+        "shortLeaves": [
+          195
+        ],
+        "leavesLostText": [
+          2,
+          4
+        ],
+        "outputWords": 64637,
+        "ratio": 0.9537,
+        "leavesMissingRuns": [
+          4,
+          5
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 64637,
+        "unread": 67,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 64633,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.999
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      203
+    ],
+    "omitted": [],
+    "handFixes": 5,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C1 measure: OCR-2 read of the whole scan; front and back matter ranges set after the title and copyright pages are read."
+}

@@ -46,11 +46,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 898 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 92 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (975 of 18519 lines).",
-  "words": 187742,
-  "unknownWords": 557,
-  "readRate": 0.997,
-  "flaggedBlocks": 278,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 906 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 92 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (975 of 18519 lines).",
+  "words": 187741,
+  "unknownWords": 536,
+  "readRate": 0.9971,
+  "flaggedBlocks": 276,
   "flagged": [
     {
       "block": 29,
@@ -1184,7 +1184,6 @@
     {
       "block": 925,
       "words": [
-        "Hymenzus,",
         "Nicomas",
         "Bolanus"
       ]
@@ -1731,12 +1730,6 @@
       ]
     },
     {
-      "block": 1299,
-      "words": [
-        "Hymenæus."
-      ]
-    },
-    {
       "block": 1338,
       "words": [
         "Callisthus."
@@ -1869,25 +1862,21 @@
         "laoc",
         "stvat",
         "avrov",
-        "yevofievuv,",
-        "ειναι",
-        "αντον",
-        "γενομενων"
+        "yevofievuv,"
       ]
     },
     {
       "block": 1462,
       "words": [
-        "τοσουντον",
-        "^eov",
-        "laov",
-        "^ov",
-        "vtzo",
-        "vfisTepatc",
-        "evxai^",
-        "kcc"
-      ],
-      "n": 22
+        "Scolasticus,",
+        "prudentiá",
+        "credibile",
+        "Socratem.",
+        "Valcsius,",
+        "Musculus,",
+        "Grinaeus,",
+        "tausd.\"]"
+      ]
     },
     {
       "block": 1466,
@@ -1898,13 +1887,6 @@
         "aeiyevvijc",
         "sotlv,",
         "ayevvgroyevne"
-      ]
-    },
-    {
-      "block": 1469,
-      "words": [
-        "γεννητον",
-        "ονσια"
       ]
     },
     {
@@ -3139,7 +3121,7 @@
     }
   ],
   "text": "data/texts/ia-ecclesiasticalhi00euse.txt",
-  "sha256": "5297d37995c419deec804937320581da7fdce65f94d694131dd484fde444da38",
+  "sha256": "28ac72a2ebda5669201981d1ddd565133efa28af7c6a0000626dda0f55d116af",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -6935,6 +6917,54 @@
       "reading": "for a short time at the entreaties of his wife, Constantine's sister."
     },
     {
+      "leaf": 325,
+      "page": null,
+      "ocr": "banus, Hymen^us followed as his successor in the episcopal seat,",
+      "reading": "banus, Hymenæus followed as his successor in the episcopal seat,"
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "under heaven: Helenus, Hymenzus, and Theophilus, and Theo-",
+      "reading": "under heaven: Helenus, Hymenæus, and Theophilus, and Theo-"
+    },
+    {
+      "leaf": 532,
+      "page": null,
+      "ocr": "Leo Allatius, εις ειναι των δι αντον γενομενων, preferred by Valesius, is followed by",
+      "reading": "Leo Allatius, εις ειναι των δι αυτου γενομενων, preferred by Valesius, is followed by"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "* This passage is thus written in the manuscript of Leo Allatius. τοσουντον τον",
+      "reading": "* This passage is thus written in the manuscript of Leo Allatius. τοσουτον του"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "^eov laov ^ov vtzo rate vfisTepatc evxai^ kcc (ppeacv svd^veiadat irpomjKei, dixovotiv",
+      "reading": "θεου λαον ‘ον υπο ταις υμετεραις ευχαις και φρεσιν ευθυνεισθαι προσηκει, διχονοειν"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "OVTE irpETToVy &c. Epiphanius Scolasticus, it appears, followed the same read-",
+      "reading": "ουτε πρεπον, &c. Epiphanius Scolasticus, it appears, followed the same read-"
+    },
+    {
+      "leaf": 536,
+      "page": null,
+      "ocr": "t The original expression in this passage, et de ty 775 excaTnune aperg, 1s",
+      "reading": "t The original expression in this passage, ει δε τη της επιστημης αρετη, is"
+    },
+    {
+      "leaf": 540,
+      "page": null,
+      "ocr": "and begotten in the substance, (γεννητον τη ονσια,) in an immutable",
+      "reading": "and begotten in the substance, (γεννητον τη ουσια,) in an immutable"
+    },
+    {
       "leaf": 496,
       "page": null,
       "ocr": "18. Cyrillus.",
@@ -7057,36 +7087,6 @@
     {
       "leaf": 496,
       "page": null,
-      "ocr": "17. Cassianus.",
-      "reading": "37. Hymenæus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "7. John.",
-      "reading": "17. Cassianus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "2. Symeon, son of Cleopas.",
-      "reading": "7. John."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "30. Narcissus.",
-      "reading": "2. Symeon, son of Cleopas."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "3. Heron.",
-      "reading": "30. Narcissus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
       "ocr": "8. Serapion.",
       "reading": "Bishops of Antioch."
     },
@@ -7123,36 +7123,6 @@
     {
       "leaf": 496,
       "page": null,
-      "ocr": "20. Julian.",
-      "reading": "3. Heron."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "39. Hermon.",
-      "reading": "20. Julian."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "18. Publius.",
-      "reading": "39. Hermon."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "38. Zabdas.",
-      "reading": "18. Publius."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "7. Maximinus.",
-      "reading": "38. Zabdas."
-    },
-    {
-      "leaf": 496,
-      "page": null,
       "ocr": "10. Philetus.",
       "reading": "4. Cornelius."
     },
@@ -7161,54 +7131,6 @@
       "page": null,
       "ocr": "11. Zebinas.",
       "reading": "6. Theophilus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "22. Symmachus.",
-      "reading": "7. Maximinus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "10. Seneca.",
-      "reading": "22. Symmachus."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "34. Narcissus II.",
-      "reading": "10. Seneca."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "5. Eros.",
-      "reading": "34. Narcissus II."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "21. Caius.",
-      "reading": "5. Eros."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "9. Philip.",
-      "reading": "21. Caius."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "3. Justus.",
-      "reading": "9. Philip."
-    },
-    {
-      "leaf": 496,
-      "page": null,
-      "ocr": "1. James the brother of our",
-      "reading": "3. Justus."
     },
     {
       "leaf": 496,
@@ -7267,8 +7189,116 @@
     {
       "leaf": 496,
       "page": null,
-      "ocr": "37. Hymenaeus.",
+      "ocr": "37. Hymenæus.",
       "reading": "16. Marcus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "17. Cassianus.",
+      "reading": "37. Hymenæus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. John.",
+      "reading": "17. Cassianus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "2. Symeon, son of Cleopas.",
+      "reading": "7. John."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "30. Narcissus.",
+      "reading": "2. Symeon, son of Cleopas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Heron.",
+      "reading": "30. Narcissus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "20. Julian.",
+      "reading": "3. Heron."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "39. Hermon.",
+      "reading": "20. Julian."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "18. Publius.",
+      "reading": "39. Hermon."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "38. Zabdas.",
+      "reading": "18. Publius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "7. Maximinus.",
+      "reading": "38. Zabdas."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "22. Symmachus.",
+      "reading": "7. Maximinus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "10. Seneca.",
+      "reading": "22. Symmachus."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "34. Narcissus II.",
+      "reading": "10. Seneca."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "5. Eros.",
+      "reading": "34. Narcissus II."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "21. Caius.",
+      "reading": "5. Eros."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "9. Philip.",
+      "reading": "21. Caius."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "3. Justus.",
+      "reading": "9. Philip."
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "1. James the brother of our",
+      "reading": "3. Justus."
     },
     {
       "leaf": 496,
@@ -8585,7 +8615,7 @@
     "Hemerobaptists",
     "Heraclas",
     "Hermophilus",
-    "Hymenaeus",
+    "Hymenæus",
     "Hypotyposes",
     "Lanctantius",
     "Leonides",
@@ -8627,9 +8657,9 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 187742,
-    "unknown": 557,
-    "readRate": 0.997,
+    "words": 187741,
+    "unknown": 536,
+    "readRate": 0.9971,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -8639,7 +8669,7 @@
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 216
+        "unlimited-ocr": 217
       },
       "completeness": {
         "ocr2Words": 186859,
@@ -8648,29 +8678,22 @@
           9,
           456
         ],
-        "outputWords": 187742,
+        "outputWords": 187741,
         "ratio": 1.0047,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 187727,
-        "unread": 551,
+        "words": 187706,
+        "unread": 536,
         "readRate": 0.9971
       },
       "grc": {
-        "words": 15,
-        "unread": 6,
-        "unreadForms": {
-          "ειναι": 1,
-          "αντον": 1,
-          "γενομενων": 1,
-          "τοσουντον": 1,
-          "γεννητον": 1,
-          "ονσια": 1
-        },
-        "readRate": 0.6
+        "words": 35,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
       }
     },
     "scriptGate": "each",
@@ -8678,10 +8701,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 187687,
-        "unread": 549,
+        "words": 187666,
+        "unread": 534,
         "readByList": 0,
-        "readRate": 0.9971
+        "readRate": 0.9972
       },
       "la": {
         "name": "Latin",
@@ -8738,7 +8761,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 898,
+    "handFixes": 906,
     "verifiedWords": 92,
     "foreignWords": {},
     "measured": "2026-12-21"

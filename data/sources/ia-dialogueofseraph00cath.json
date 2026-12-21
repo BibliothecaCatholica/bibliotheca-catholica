@@ -1,0 +1,433 @@
+{
+  "id": "ia-dialogueofseraph00cath",
+  "kind": "ocr-transcription",
+  "title": "The dialogue of the seraphic virgin, Catherine of Siena",
+  "author": "Catherine of Siena",
+  "rights": "Public domain in the USA. First published 1378; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dialogueofseraph00cath",
+      "url": "https://archive.org/details/dialogueofseraph00cath",
+      "year": 1907,
+      "publisher": "Kegan Paul, Trench, Trubner & Co.",
+      "ocr": "dialogueofseraph00cath_djvu.xml",
+      "ocrSha256": "b6bd61d2272c07eb82aece17913701b0198fb1b6180c1435d552cf3e33135e49",
+      "leaves": [
+        6,
+        357
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11092,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 11117 lines).",
+  "words": 90907,
+  "unknownWords": 67,
+  "readRate": 0.9993,
+  "flaggedBlocks": 44,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "Arindelensis,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "fcRIGHAM"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "narrandum^"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "uniformities"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "crenellated"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Guelf",
+        "pinchbeck",
+        "Prefettura.",
+        "enwrap"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Sponsae",
+        "Xti",
+        "Katerinae"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Mucio",
+        "Piagenti,"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "victima",
+        "Grex",
+        "immolatorum",
+        "coronis",
+        "luditis!"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Premonstratensian,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Piatta,"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Avignonese",
+        "papaliter",
+        "poco",
+        "religioso,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Donnino,"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Popolana"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "parasitic,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Ornement",
+        "Platonician.",
+        "objets",
+        "Dialogo"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Gigli,",
+        "cinquecento"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "nee"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "dolour"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "pardonest"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "procreated"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "owedst"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "exaltatus"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "temperest",
+        "suffocates"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "underway"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Lolla,",
+        "Lolla"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "askedst"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "askedst,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "askedst"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "beggest"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Satisfier"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "umbilical"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "stoodst",
+        "sawedst",
+        "sawedst"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "prelacies,"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "prelacies"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "prelacies,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "voyagest",
+        "boardest"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "rigged"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "concealest",
+        "fliest"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "proisme,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "satisfiest"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Alessia"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "roil",
+      "reading": "roll"
+    },
+    {
+      "ocr": "nght",
+      "reading": "right"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    }
+  ],
+  "text": "data/texts/ia-dialogueofseraph00cath.txt",
+  "sha256": "dec0d8864170fb58c09439fd2d0307c3a7877da9d06064f4fbcd4f0851647d3d",
+  "checked": "2026-12-21",
+  "readGate": {
+    "gate": 0.995,
+    "words": 90907,
+    "unknown": 67,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11092,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 91108,
+        "shortLeaves": [
+          9
+        ],
+        "leavesLostText": [
+          9
+        ],
+        "outputWords": 90907,
+        "ratio": 0.9978,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 90907,
+        "unread": 67,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 90897,
+        "unread": 67,
+        "readByList": 0,
+        "readRate": 0.9993
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      357
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  }
+}

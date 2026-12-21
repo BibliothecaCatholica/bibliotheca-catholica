@@ -1,0 +1,267 @@
+{
+  "id": "ia-thedecreesofthe00unknuoft",
+  "kind": "ocr-transcription",
+  "title": "The Decrees of the Vatican Council",
+  "author": "First Vatican Council",
+  "rights": "Public domain in the USA. First published 1907 (London: Burns and Oates), edited by Vincent McNabb; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thedecreesofthe00unknuoft",
+      "url": "https://archive.org/details/thedecreesofthe00unknuoft",
+      "year": 1907,
+      "publisher": "London : Burns and Oates",
+      "ocr": "thedecreesofthe00unknuoft_djvu.xml",
+      "ocrSha256": "a2d31806af0460945966668517d9a39cb5294fed2e59a4a0defd73d804bca949",
+      "leaves": [
+        0,
+        55
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1113,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 1138 lines).",
+  "words": 9047,
+  "unknownWords": 27,
+  "readRate": 0.997,
+  "flaggedBlocks": 19,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "iru"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Provincialis"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Arindelensh"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "vj"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Aterni"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "deprave"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Denzinger's",
+        "Enchiri",
+        "Symbolorum,^."
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "(magisterio)"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "rcgiminis,\""
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "(magisterio)"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Ballerini,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "(dispositio",
+        "accepta",
+        "erans],"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Ro-"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "leia,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "soliditate.,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "(inagisteri'i]"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "dox",
+        "apo"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "irreformable.*"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "ican",
+        "Counc",
+        "Counc",
+        "(mcab)"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "Acla",
+      "reading": "Ada"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "taith",
+      "reading": "faith"
+    },
+    {
+      "ocr": "vari",
+      "reading": "van"
+    }
+  ],
+  "text": "data/texts/ia-thedecreesofthe00unknuoft.txt",
+  "sha256": "743314413211827cc24cbb2a788464cf0136c4f25d9612cd357cde0507429407",
+  "checked": "2026-12-21",
+  "readGate": {
+    "gate": 0.995,
+    "words": 9047,
+    "unknown": 27,
+    "readRate": 0.997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1113,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 85
+      },
+      "completeness": {
+        "ocr2Words": 8921,
+        "shortLeaves": [],
+        "leavesLostText": [
+          12
+        ],
+        "outputWords": 9047,
+        "ratio": 1.0141,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 9047,
+        "unread": 27,
+        "readRate": 0.997
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 9047,
+        "unread": 27,
+        "readByList": 0,
+        "readRate": 0.997
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      55
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "note": "C11: leaf range is the whole scan; read the title page before using the credit"
+}

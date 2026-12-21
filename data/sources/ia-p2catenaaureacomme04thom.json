@@ -1,0 +1,1347 @@
+{
+  "id": "ia-p2catenaaureacomme04thom",
+  "kind": "ocr-transcription",
+  "title": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part II: St. John)",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. First published 1264; the scanned printing is of 1864.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "p2catenaaureacomme04thom",
+      "url": "https://archive.org/details/p2catenaaureacomme04thom",
+      "year": 1864,
+      "publisher": "John Henry and James Parker",
+      "ocr": "p2catenaaureacomme04thom_djvu.xml",
+      "ocrSha256": "157645c63f2b990682bd6e309afde99d697967d87b949749fe6a1b3dc8a71cec",
+      "leaves": [
+        4,
+        273
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 410,
+          "archive.org": 10014
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (410 of 10424 lines).",
+  "words": 106917,
+  "unknownWords": 184,
+  "readRate": 0.9983,
+  "flaggedBlocks": 125,
+  "flagged": [
+    {
+      "block": 32,
+      "words": [
+        "Cassion",
+        "Bostrum"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Areopagita"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Geometer"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "occ.",
+        "copulative;,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Ixii.",
+        "as'yet",
+        "(]ie"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "fellowdisciples,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "dormit,",
+        "surgit."
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "lifeb;"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "cus-"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "ixHi."
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "graveclothes:"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "riously"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "besetments"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "phas,",
+        "phas,",
+        "gelists",
+        "Caia-"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "iyyuS"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "pistici",
+        "pistici"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "approachest"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "(pistici)"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "praisest,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "occthe"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "grudgelh"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "JJat£"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "hatelh"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Chkys.",
+        "Jxvii."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "recon-"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Aqu."
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "MCi"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Augparticularly",
+        "nauryiw,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Mys-",
+        "tm"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Wovioif."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "qHRYs."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Ivi"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "HeleUgEe*"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "extolleth"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "hospi-",
+        "pleros-",
+        "tality."
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "tiaspi-"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "tute"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "cence,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "secre-"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "dispensatione."
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "lxxm"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "hastenest",
+        "ihou",
+        "presumest"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "denieej^^"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "viseen,",
+        "Trlxxthe"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "eLtePri'HiS",
+        "Tril",
+        "Tnn."
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "consub-",
+        "stantiality,"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "descension."
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Didym."
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "legati"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "legati",
+        "smipjy"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "consub-",
+        "stantial"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "thismanebit"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "consub-",
+        "stantiality."
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "X3rv*"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Theophyl."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Scariot,",
+        "lract-"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "isDidym.",
+        "usedgerft"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "hxv."
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Trm.",
+        "rpke"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "assertors,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Augbright"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "mandments,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "£vang."
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "tribula-"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "municated",
+        "stle",
+        "|neffable"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Chry.",
+        "fusest"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "vabit,"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "xs",
+        "jj.■>•/"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "sq!"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "y0U",
+        "nl",
+        "vv0mb",
+        "TTrl"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "thev",
+        "mevulg."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "tnen"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "jje",
+        "Didym.",
+        "usurpeth"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "parison"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "gamus"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "tiam"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "manente"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "fcsxxii.",
+        "tnem"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "ixxxi'i."
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "jfte"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "cxn.",
+        "ciples"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "mands"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "didi^!^",
+        "andmade"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "porteress."
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "smitest"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "smitest",
+        "agest",
+        "smitest",
+        "admiredst?"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Caiato",
+        "vn.",
+        "lxxxm.]"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "contradic-"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "theixxxin."
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "inhacreas",
+        "ltdc"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "remem-"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "coccinea,",
+        "coccula,"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "|Xxxi'v.",
+        "Conthe"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "Lithostraton,"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "KingTract"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "Arbah."
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "physicse,"
+      ]
+    },
+    {
+      "block": 802,
+      "words": [
+        "Aav)?"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Hisixxxv'.2.",
+        "toTr'cxix*"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "spunge"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "spunge",
+        "spunge",
+        "spunge",
+        "spunge"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "gelist"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Parasceue,"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "approachest"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Pentet."
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Elkanah,"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "avaritious,"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "CXXll."
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "sepul-"
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "-gy",
+        "jjjg",
+        "tw0",
+        "iceepest"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "ixxTvi.",
+        "tne"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "ane"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Trcxxi"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "'disposi-",
+        "raculum"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "Thamian"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "tiplied"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "septenary",
+        "tellui"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "deVerb."
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "nonocc."
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Serin"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "mony:"
+      ]
+    }
+  ],
+  "corrections": 84,
+  "correctionList": [
+    {
+      "ocr": "Laufranc",
+      "reading": "Lanfranc"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixii",
+      "reading": "lxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "badst",
+      "reading": "hadst"
+    },
+    {
+      "ocr": "m0uths",
+      "reading": "mouths"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "l**xiii",
+      "reading": "lxiii"
+    },
+    {
+      "ocr": "sinnetb",
+      "reading": "sinneth"
+    },
+    {
+      "ocr": "ixxxiii",
+      "reading": "lxxxiii"
+    },
+    {
+      "ocr": "wouder",
+      "reading": "wonder"
+    },
+    {
+      "ocr": "tentli",
+      "reading": "tenth"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ratu",
+      "reading": "rath"
+    },
+    {
+      "ocr": "ixvii",
+      "reading": "lxvii"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "clraws",
+      "reading": "draws"
+    },
+    {
+      "ocr": "ixviii",
+      "reading": "lxviii"
+    },
+    {
+      "ocr": "mauy",
+      "reading": "many"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "iXviii",
+      "reading": "lXviii"
+    },
+    {
+      "ocr": "believetli",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "feei",
+      "reading": "feel"
+    },
+    {
+      "ocr": "xxxu",
+      "reading": "xxxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "glonfying",
+      "reading": "glorifying"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Hirn",
+      "reading": "Him"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "helieveth",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "ixxiv",
+      "reading": "lxxiv"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxv",
+      "reading": "lxxv"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "weakuess",
+      "reading": "weakness"
+    },
+    {
+      "ocr": "DornT",
+      "reading": "DorriT"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "xxxj",
+      "reading": "xxxi"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "maus",
+      "reading": "mans"
+    },
+    {
+      "ocr": "Vuig",
+      "reading": "Vulg"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "meaus",
+      "reading": "means"
+    },
+    {
+      "ocr": "T*rin",
+      "reading": "Trin"
+    },
+    {
+      "ocr": "corneth",
+      "reading": "cometh"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "leam",
+      "reading": "learn"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxx",
+      "reading": "lxxx"
+    },
+    {
+      "ocr": "Tliy",
+      "reading": "Thy"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "thern",
+      "reading": "them"
+    },
+    {
+      "ocr": "lxxxli",
+      "reading": "lxxxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxxii",
+      "reading": "lxxxii"
+    },
+    {
+      "ocr": "ixxxiii",
+      "reading": "lxxxiii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Orit",
+      "reading": "Ont"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "lxXXlV",
+      "reading": "lxXXiV"
+    },
+    {
+      "ocr": "ixxxv",
+      "reading": "lxxxv"
+    },
+    {
+      "ocr": "iXXXv",
+      "reading": "lXXXv"
+    },
+    {
+      "ocr": "g0es",
+      "reading": "goes"
+    },
+    {
+      "ocr": "Tlien",
+      "reading": "Then"
+    },
+    {
+      "ocr": "xxji",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "spiri",
+      "reading": "spin"
+    },
+    {
+      "ocr": "frin",
+      "reading": "trin"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "ixxxiv",
+      "reading": "lxxxiv"
+    },
+    {
+      "ocr": "whjch",
+      "reading": "which"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    },
+    {
+      "ocr": "vvere",
+      "reading": "were"
+    },
+    {
+      "ocr": "Curys",
+      "reading": "Chrys"
+    }
+  ],
+  "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
+  "sha256": "d0a39a225fa1bd60d1c00efad495606be594c8dfbfef98299986e5a9b3825d9f",
+  "checked": "2026-12-21",
+  "readGate": {
+    "gate": 0.995,
+    "words": 106917,
+    "unknown": 184,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 410,
+      "archive.org": 10014
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 275
+      },
+      "completeness": {
+        "ocr2Words": 111860,
+        "shortLeaves": [
+          37,
+          99,
+          178,
+          196,
+          253
+        ],
+        "leavesLostText": [
+          14,
+          21,
+          34,
+          36,
+          48,
+          64,
+          69,
+          70,
+          73,
+          84,
+          90,
+          105,
+          106,
+          113,
+          114,
+          117,
+          131,
+          133,
+          136,
+          142,
+          145,
+          151,
+          158,
+          162,
+          163,
+          166,
+          169,
+          171,
+          178,
+          179,
+          181,
+          183,
+          185,
+          188,
+          194,
+          196,
+          204,
+          214,
+          216,
+          219,
+          220,
+          222,
+          225,
+          227,
+          228,
+          233,
+          234,
+          244,
+          245,
+          253,
+          259,
+          263,
+          264,
+          266,
+          269,
+          270
+        ],
+        "outputWords": 106917,
+        "ratio": 0.9558,
+        "leavesMissingRuns": [
+          69,
+          70,
+          73,
+          105,
+          106,
+          131,
+          145,
+          169,
+          178,
+          214,
+          253
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 106916,
+        "unread": 184,
+        "readRate": 0.9983
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 106919,
+        "unread": 184,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      273
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  }
+}

@@ -354,6 +354,11 @@ function reading(arg){
      rlRow('/guides/aquinas-on-the-eucharist/',RL_ICONS.start,'Summa','Aquinas on the Eucharist','Guided reading through Summa III, q. 73 and q. 75.','Summa')+
      rlRow('/guides/aquinas-on-natural-law/',RL_ICONS.start,'Summa','Aquinas on Natural Law','Guided reading through Summa I-II, q. 90 and q. 94.','Summa')+
      rlRow('/guides/aquinas-on-prayer/',RL_ICONS.start,'Summa','Aquinas on Prayer','Guided reading through Summa II-II, q. 83.','Summa')+
+     rlRow('/guides/eucharist-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','The Eucharist in the Early Church','Fathers, Councils, and Aquinas on the Real Presence and Mass.','Patristics')+
+     rlRow('/guides/baptism-in-the-church-fathers/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Baptism in the Church Fathers','Primary texts on regeneration, grace, and baptismal practice.','Patristics')+
+     rlRow('/guides/mary-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Mary in the Early Church','New Eve, Theotokos, and Patristic Marian witness.','Patristics')+
+     rlRow('/guides/papacy-and-apostolic-succession/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','The Papacy and Apostolic Succession','Clement, Ignatius, Irenaeus, Chalcedon, and Vatican I.','Patristics')+
+     rlRow('/guides/scripture-and-tradition/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Scripture and Tradition','The rule of faith, biblical canon, and apostolic tradition.','Patristics')+
      '</section>';
     $('#rl-out').innerHTML='<div class="rl-shelves">'+out+'</div>';return}
    var count=L.reduce(function(n,x){return n+x.items.length},0);$('#rl-meta').textContent=count+' reading-list entries'+(filtering?' match your filters':' · suggested starting points below')+(arg&&!cur?' · Unknown path; showing available lists':'');

@@ -165,6 +165,142 @@ def verify_quotes_html():
      '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, search <a href="/isidore/">the Isidore Index</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</section></div>')
+def ocia_sin_grace_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
+     '<h1>OCIA Study Guide: Sin, Grace, Repentance, and Confession</h1>'
+     '<p class="lede">A calm, source-grounded study sheet for Lenten OCIA sessions on sin, grace, and the Sacrament of Penance, ready to read on a phone or print for a parish class.</p></div>'
+     '<section class="panel policy">'
+     '<p class="notice"><b>Free parish handout:</b> Use your browser’s Print command (File, Print, Save as PDF) to print clean copies for any OCIA class, small group, or personal review. Every reading linked below is free, ad-free, and requires no account.</p>'
+     '<h2>1. What sin is (and is not)</h2>'
+     '<p>In Catholic teaching, sin is not simply breaking an arbitrary rule. St. Augustine describes sin as a word, deed, or desire contrary to the eternal law, and St. Thomas Aquinas explains it as turning the heart away from God toward a smaller, created good in a disordered way (<a href="/summa/1-2/q71/">Summa Theologiae I-II, q. 71</a>). Every sin wounds our friendship with God, weakens interior freedom, and affects the Body of Christ.</p>'
+     '<table><thead><tr><th>Kind of Sin</th><th>Conditions</th><th>Effect on the Soul</th></tr></thead><tbody>'
+     '<tr><td><strong>Mortal sin</strong></td><td>All three at once: grave matter, full knowledge, and deliberate consent</td><td>Breaks friendship with God (sanctifying grace) and calls for sacramental Confession</td></tr>'
+     '<tr><td><strong>Venial sin</strong></td><td>Lesser matter, or grave matter without full knowledge or deliberate consent</td><td>Wounds love and forms bad habits without destroying sanctifying grace; remitted by sorrow, prayer, Eucharist, and Confession</td></tr>'
+     '</tbody></table>'
+     '<h2>2. Grace: God’s remedy and gift</h2>'
+     '<p>Catholic faith begins with <strong>grace</strong>, not self-improvement. Aquinas teaches that grace both heals a nature wounded by sin and elevates us to share in God’s divine life (<a href="/summa/1-2/q109/">I-II, q. 109</a> and <a href="/summa/1-2/q113/">I-II, q. 113</a>). Even the desire to repent begins with God’s grace moving our hearts first.</p>'
+     '<h2>3. The three parts of Penance</h2>'
+     '<ol>'
+     '<li><strong>Contrition:</strong> genuine sorrow for sin and a firm purpose not to repeat it (<a href="/summa/supp/q1/">Supplement, q. 1</a>).</li>'
+     '<li><strong>Confession:</strong> speaking our sins plainly and concretely to Christ through His priest, naming mortal sins in kind and approximate number (<a href="/summa/supp/q6/">Supplement, q. 6</a>).</li>'
+     '<li><strong>Satisfaction:</strong> completing the penance given by the priest to begin repairing the disorder caused by sin.</li>'
+     '</ol>'
+     '<p>See also Aquinas’s overview of the sacrament in <a href="/summa/3/q84/">III, q. 84</a> and <a href="/summa/3/q90/">III, q. 90</a>. The Seal of Confession is absolute: a priest may never reveal anything heard in Confession for any reason (<a href="/summa/supp/q11/">Supplement, q. 11</a>).</p>'
+     '<h2>4. Four classic primary-source readings</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a> by St. Augustine: Book II (the pear tree) and Book VIII (conversion), showing how small disordered desires pull us from God and how grace breaks the stalemate.</li>'
+     '<li><a href="/summa/1-2/q88/">Summa Theologiae I-II, q. 88</a> by St. Thomas Aquinas: clear distinctions between mortal and venial sin, alongside <a href="/summa/1-2/q109/">q. 109</a> (necessity of grace) and <a href="/summa/supp/q6/">Supplement, q. 6</a> (confession).</li>'
+     '<li><a href="/work/introduction-to-the-devout-life/">Introduction to the Devout Life</a> by St. Francis de Sales: Part I on turning from sin gently and practically inside ordinary lay life.</li>'
+     '<li><a href="/work/imitation-of-christ/">The Imitation of Christ</a> by Thomas a Kempis: Book I, short evening reflections on compunction and amendment.</li>'
+     '</ul>'
+     '<h2>5. Brief examination of conscience</h2>'
+     '<ul>'
+     '<li>Have I placed work, comfort, approval, money, or screens ahead of God, or neglected daily prayer and Sunday Mass?</li>'
+     '<li>Have I used God’s name carelessly or spoken irreverently of sacred things?</li>'
+     '<li>Have I failed in patience, honesty, forgiveness, or care toward family, friends, or coworkers?</li>'
+     '<li>Have I held onto anger, gossip, envy, lust, or impurity in thought, speech, media, or action?</li>'
+     '</ul>'
+     '<h2>6. First Confession walkthrough</h2>'
+     '<p class="small"><em>Note for unbaptized catechumens:</em> Baptism washes away all original and personal sin; you do not go to Confession before Baptism. Baptized candidates typically celebrate their first Confession during Lent before Easter.</p>'
+     '<ol>'
+     '<li>Enter behind the screen or face-to-face, make the Sign of the Cross, and say: “Bless me, Father, for I have sinned. It has been [time] since my last confession” (or “This is my first confession”).</li>'
+     '<li>Name each sin plainly and honestly without excuses or long stories. If you forget a sin unintentionally, it is still forgiven.</li>'
+     '<li>Listen to the priest’s counsel and receive your penance.</li>'
+     '<li>Pray the Act of Contrition: “My God, I am sorry for my sins with all my heart. In choosing to do wrong and failing to do good, I have sinned against You whom I should love above all things. I firmly intend, with Your help, to do penance, to sin no more, and to avoid whatever leads me to sin. Our Savior Jesus Christ suffered and died for us. In His name, my God, have mercy. Amen.”</li>'
+     '<li>Receive absolution, answer “Amen,” give thanks, and complete your penance promptly.</li>'
+     '</ol>'
+     '<h2>7. Small-group discussion questions</h2>'
+     '<ol>'
+     '<li>Where does modern culture shrink the word sin down to guilt feelings, or treat it as hopeless?</li>'
+     '<li>St. Augustine prayed to be made good, “but not yet.” What makes us hesitate to surrender a stubborn habit?</li>'
+     '<li>How does viewing grace as medicine rather than a scoreboard change how you approach Confession?</li>'
+     '<li>Which part of Penance feels most reassuring, and which raises the most questions?</li>'
+     '</ol>'
+     '<p>Continue with the <a href="/guides/ocia-primary-source-starter-packet/">OCIA Primary-Source Reading Guide</a>, <a href="/prayers/">Prayers and Devotions</a>, and the <a href="/reading/">Reading Lists</a>.</p>'
+     '</section></div>')
+def ocia_starter_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
+     '<h1>OCIA Primary-Source Reading Guide</h1>'
+     '<p class="lede">A four-stage, twelve-week roadmap into classic Catholic books, all free to read in your browser or download as EPUBs for an e-reader.</p></div>'
+     '<section class="panel policy">'
+     '<p class="notice"><b>Start with ten minutes a day.</b> Entering the Church is not only learning summaries; it is meeting the saints, martyrs, and thinkers in their own voice. Every link below opens a free, ad-free page in Bibliotheca Catholica.</p>'
+     '<table><thead><tr><th>Stage</th><th>Core Primary Sources</th><th>What You Will Discover</th></tr></thead><tbody>'
+     '<tr><td><strong>Stage 1 (Weeks 1 to 3)</strong><br>Foundations</td><td><a href="/work/orthodoxy/">Orthodoxy</a> (Chesterton) or <a href="/work/apologia/">Apologia pro vita sua</a> (Newman)</td><td>Why Christian orthodoxy illuminates wonder, sanity, conscience, and conversion</td></tr>'
+     '<tr><td><strong>Stage 2 (Weeks 4 to 6)</strong><br>Early Church</td><td><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, including <a href="/work/apostolic-fathers/ch/07-ignatius-to-the-ephesians/">St. Ignatius to the Ephesians</a></td><td>Witnesses who knew the Apostles: the earliest testimony to the Eucharist, the bishop, and the Catholic Church</td></tr>'
+     '<tr><td><strong>Stage 3 (Weeks 7 to 9)</strong><br>Sin, Grace, and Prayer</td><td><a href="/work/confessions/">Confessions</a> (Augustine), <a href="/work/introduction-to-the-devout-life/">Introduction to the Devout Life</a> (Francis de Sales), and <a href="/work/imitation-of-christ/">The Imitation of Christ</a> (Thomas a Kempis)</td><td>How grace heals a restless heart and how ordinary laypeople cultivate daily holiness</td></tr>'
+     '<tr><td><strong>Stage 4 (Weeks 10 to 12)</strong><br>Councils and Depth</td><td><a href="/councils/">The 21 Ecumenical Councils</a>, <a href="/summa/">Summa Theologiae</a> selections, and <a href="/work/interior-castle/">The Interior Castle</a> (Teresa of Avila)</td><td>How the Church defined the truth about Christ, Aquinas’s clear questions and answers, and contemplative prayer</td></tr>'
+     '</tbody></table>'
+     '<h2>Preparing for Lenten and March OCIA classes</h2>'
+     '<p>When your class covers sin, grace, and Confession, use our printable <a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>. For seasonal daily readings, see <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</p>'
+     '<h2>How to read anywhere and verify quotes</h2>'
+     '<ul>'
+     '<li>Open any hosted book on your phone from the <a href="/library/">Reading Room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
+     '<li>Put public-domain books on a Kindle or Kobo using <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
+     '<li>Check quotes found on social media or AI tools with <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
+     '</ul>'
+     '</section></div>')
+def homeschool_companion_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Education</div>'
+     '<h1>Classical Catholic Homeschool Reading Companion</h1>'
+     '<p class="lede">A free primary-source index organizing classic Catholic texts commonly assigned in classical curricula such as Kolbe Academy, Mother of Divine Grace, Seton Home Study, and TAN Academy.</p></div>'
+     '<section class="panel policy">'
+     '<p class="notice"><b>Independent companion:</b> Bibliotheca Catholica is not affiliated with or endorsed by any homeschool academy. This index simply pairs classic public-domain works with clean, ad-free browser editions, EPUBs, and reference tools.</p>'
+     '<h2>Ancient and Patristic era</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, including <a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch</a> (<a href="/work/apostolic-fathers/ch/07-ignatius-to-the-ephesians/">Epistle to the Ephesians</a>).</li>'
+     '<li><a href="/work/confessions/">Confessions</a> by St. Augustine of Hippo (with optional parallel Latin in the browser reader).</li>'
+     '<li><a href="/councils/">The 21 Ecumenical Councils</a> for Nicaea, Ephesus, Chalcedon, and early Christological definitions.</li>'
+     '</ul>'
+     '<h2>Medieval and Scholastic era</h2>'
+     '<ul>'
+     '<li><a href="/summa/">Summa Theologiae</a> by St. Thomas Aquinas, indexed across all five parts (questions on God, virtue, law, sin in <a href="/summa/1-2/q71/">I-II, q. 71</a>, grace in <a href="/summa/1-2/q109/">I-II, q. 109</a>, and the sacraments).</li>'
+     '<li><a href="/work/imitation-of-christ/">The Imitation of Christ</a> by Thomas a Kempis.</li>'
+     '</ul>'
+     '<h2>Early Modern spiritual classics and Counter-Reformation</h2>'
+     '<ul>'
+     '<li><a href="/work/interior-castle/">The Interior Castle</a> by St. Teresa of Avila.</li>'
+     '<li><a href="/work/introduction-to-the-devout-life/">Introduction to the Devout Life</a> by St. Francis de Sales.</li>'
+     '</ul>'
+     '<h2>Modern apologetics and literature</h2>'
+     '<ul>'
+     '<li><a href="/work/orthodoxy/">Orthodoxy</a> by G. K. Chesterton.</li>'
+     '<li><a href="/work/apologia/">Apologia pro vita sua</a> by St. John Henry Newman.</li>'
+     '</ul>'
+     '<h2>Helpful tools for parents and students</h2>'
+     '<ul>'
+     '<li>Browse writers chronologically on the <a href="/timeline/">Timeline of Saints and Writers</a>.</li>'
+     '<li>Look up extra public-domain editions and rights statuses in the <a href="/isidore/">Isidore Index</a>.</li>'
+     '<li>Generate citations and check provenance records on <a href="/study/">Study Desk</a> and <a href="/credits/">Sources and credits</a>.</li>'
+     '<li>Move EPUBs onto family e-readers with <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
+     '</ul>'
+     '</section></div>')
+def church_fathers_order_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>How to Read the Church Fathers: A Practical Primary-Source Order</h1>'
+     '<p class="lede">Where to start reading the early Christian writers without getting lost in multi-volume anthologies, using free, mobile-friendly editions.</p></div>'
+     '<section class="panel policy">'
+     '<p>Trying to read the Ante-Nicene and Nicene Fathers cover to cover stops most readers inside the first week. A better path follows four clear steps from short apostolic letters to the great Doctors and Councils.</p>'
+     '<h2>Step 1: Start with the Apostolic Fathers (AD 90 to 150)</h2>'
+     '<p>Begin with the bishops who knew the Apostles personally. Their letters are short, direct, and vivid, showing the Eucharist, the bishop, and the Church right after the New Testament. Open <a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, and start with <a href="/work/apostolic-fathers/ch/07-ignatius-to-the-ephesians/">St. Ignatius of Antioch to the Ephesians</a> or browse his author page at <a href="/author/ignatius-of-antioch/">Ignatius of Antioch</a>.</p>'
+     '<h2>Step 2: Read St. Augustine’s Confessions</h2>'
+     '<p>Before tackling long doctrinal treatises, read <a href="/work/confessions/">Confessions</a>. It is simultaneously autobiography, prayer, and philosophy, and our browser reader includes a parallel Latin toggle for students who want to inspect the original wording.</p>'
+     '<h2>Step 3: Anchor debates in the Ecumenical Councils</h2>'
+     '<p>As you read later fourth- and fifth-century Fathers, keep <a href="/councils/">The 21 Ecumenical Councils</a> open beside you so the terms settled at Nicaea (325), Ephesus (431), and Chalcedon (451) stay clear in context.</p>'
+     '<h2>Step 4: Read alongside the liturgical year and Aquinas</h2>'
+     '<ul>'
+     '<li>Pair short patristic readings with the seasons through <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</li>'
+     '<li>Trace how medieval theology synthesizes the Fathers in the <a href="/summa/">Summa Theologiae</a>.</li>'
+     '<li>Always verify viral or AI-generated quotes against the hosted text using <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
+     '</ul>'
+     '<p>Explore more authors and editions in the <a href="/library/">Reading Room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
+     '</section></div>')
+def _article_ld(slug, title, desc):
+    url='https://bibliothecacatholica.com/guides/'+slug+'/'
+    return [
+        {'@context':'https://schema.org','@type':'Article','headline':title[:110],'name':title,'description':desc,'url':url,'mainEntityOfPage':url,'inLanguage':'en','isAccessibleForFree':True,
+         'author':{'@type':'Organization','name':'Bibliotheca Catholica','url':'https://bibliothecacatholica.com/','@id':'https://bibliothecacatholica.com/#organization'},
+         'publisher':{'@id':'https://bibliothecacatholica.com/#organization'}},
+    ]
 def _article_faq_ld(slug, title, desc, faqs):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -203,9 +339,53 @@ PAGES={
    ]
   ),
  },
+ 'ocia-sin-grace-and-confession':{
+  'title':'OCIA Study Guide: Sin, Grace, Repentance, and Confession',
+  'desc':'A printable OCIA class handout on sin, mortal and venial distinctions, grace, Penance, examination of conscience, and Confession with primary sources.',
+  'html':None,
+  'jsonld':_article_ld(
+   'ocia-sin-grace-and-confession',
+   'OCIA Study Guide: Sin, Grace, Repentance, and Confession',
+   'A printable OCIA class handout on sin, mortal and venial distinctions, grace, Penance, examination of conscience, and Confession with primary sources.'
+  ),
+ },
+ 'ocia-primary-source-starter-packet':{
+  'title':'OCIA Primary-Source Reading Guide',
+  'desc':'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs for any e-reader.',
+  'html':None,
+  'jsonld':_article_ld(
+   'ocia-primary-source-starter-packet',
+   'OCIA Primary-Source Reading Guide',
+   'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs for any e-reader.'
+  ),
+ },
+ 'classical-catholic-homeschool-reading-companion':{
+  'title':'Classical Catholic Homeschool Reading Companion',
+  'desc':'A free index mapping classic Catholic primary sources commonly assigned in classical homeschool curricula to ad-free browser editions and EPUBs.',
+  'html':None,
+  'jsonld':_article_ld(
+   'classical-catholic-homeschool-reading-companion',
+   'Classical Catholic Homeschool Reading Companion',
+   'A free index mapping classic Catholic primary sources commonly assigned in classical homeschool curricula to ad-free browser editions and EPUBs.'
+  ),
+ },
+ 'church-fathers-reading-order':{
+  'title':'How to Read the Church Fathers: A Practical Primary-Source Order',
+  'desc':'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.',
+  'html':None,
+  'jsonld':_article_ld(
+   'church-fathers-reading-order',
+   'How to Read the Church Fathers: A Practical Primary-Source Order',
+   'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
     PAGES['verify-church-father-quotes-with-ai']['html']=verify_quotes_html()
+    PAGES['ocia-sin-grace-and-confession']['html']=ocia_sin_grace_html()
+    PAGES['ocia-primary-source-starter-packet']['html']=ocia_starter_html()
+    PAGES['classical-catholic-homeschool-reading-companion']['html']=homeschool_companion_html()
+    PAGES['church-fathers-reading-order']['html']=church_fathers_order_html()
     return PAGES

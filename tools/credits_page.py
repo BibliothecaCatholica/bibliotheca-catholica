@@ -104,7 +104,7 @@ def book_record(w, e, libw):
             ('Checked', E(e['checked']))]
     if e.get('retired'):
         rt = e['retired']
-        rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '
+        rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="' + URL + '#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '
                         + E(rt['reason'])))
     tr = '<a id="tr-' + E(e['id']) + '"></a>' if '/credits/#tr-' in e['source'] else ''  # a translation of ours links here as its source
     return ('<section class="credit-record" id="ed-' + E(e['id']) + '">' + tr + '<h3><a href="/work/' + E(w['id']) + '/">' + E(w['title']) + '</a>, '
@@ -163,8 +163,8 @@ def page_html(lib, hub, hero_credit):
             'record on this page. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
             'licences are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
             '<a href="/takedown/">Takedown requests</a>.</p>'
-            '<nav class="credits-toc" aria-label="On this page"><a href="#books">Books (' + str(len(books)) + ')</a> · <a href="#portraits">Portraits ('
-            + str(len(P)) + ')</a> · <a href="#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="#images">Other images</a></nav>'
+            '<nav class="credits-toc" aria-label="On this page"><a href="' + URL + '#books">Books (' + str(len(books)) + ')</a> · <a href="' + URL + '#portraits">Portraits ('
+            + str(len(P)) + ')</a> · <a href="' + URL + '#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="' + URL + '#images">Other images</a></nav>'
             '<h2 id="books">Books</h2><p>Every hosted edition, including retired editions kept for earlier links. A SHA-256 identifies the exact file served.</p>'
             + ''.join(book_record(w, e, libw) for w, e in books)
             + '<h2 id="portraits">Portraits</h2><ul class="credit-list">' + ''.join(portrait_entry(a) for a in P) + '</ul>'

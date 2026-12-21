@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1727 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (728 of 14973 lines).",
-  "words": 151979,
-  "unknownWords": 237,
-  "readRate": 0.9984,
-  "flaggedBlocks": 156,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1732 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (728 of 14973 lines).",
+  "words": 151983,
+  "unknownWords": 228,
+  "readRate": 0.9985,
+  "flaggedBlocks": 148,
   "flagged": [
     {
       "block": 21,
@@ -334,7 +334,6 @@
     {
       "block": 230,
       "words": [
-        "pnr-",
         "parationem",
         "iP",
         "cvviyivito",
@@ -495,21 +494,9 @@
       ]
     },
     {
-      "block": 358,
-      "words": [
-        "Hexxv^2."
-      ]
-    },
-    {
       "block": 363,
       "words": [
         "lutarem."
-      ]
-    },
-    {
-      "block": 365,
-      "words": [
-        "Yetc."
       ]
     },
     {
@@ -663,12 +650,6 @@
       ]
     },
     {
-      "block": 620,
-      "words": [
-        "erb'this"
-      ]
-    },
-    {
       "block": 640,
       "words": [
         "immu-"
@@ -773,12 +754,6 @@
       ]
     },
     {
-      "block": 823,
-      "words": [
-        "bodyb"
-      ]
-    },
-    {
       "block": 847,
       "words": [
         "Theophyl."
@@ -794,12 +769,6 @@
       "block": 857,
       "words": [
         "occ."
-      ]
-    },
-    {
-      "block": 874,
-      "words": [
-        "mam"
       ]
     },
     {
@@ -884,7 +853,7 @@
       "block": 983,
       "words": [
         "Mani-",
-        "chaeans"
+        "chæans"
       ]
     },
     {
@@ -920,12 +889,6 @@
       ]
     },
     {
-      "block": 1041,
-      "words": [
-        "thatjjj?\"]"
-      ]
-    },
-    {
       "block": 1053,
       "words": [
         "i*i"
@@ -941,12 +904,6 @@
       "block": 1096,
       "words": [
         "fidence"
-      ]
-    },
-    {
-      "block": 1105,
-      "words": [
-        "thish"
       ]
     },
     {
@@ -983,12 +940,6 @@
       "block": 1216,
       "words": [
         "sq."
-      ]
-    },
-    {
-      "block": 1217,
-      "words": [
-        "deVerb."
       ]
     },
     {
@@ -1035,7 +986,7 @@
       "words": [
         "Encenia",
         "xctivov,",
-        "encaenia."
+        "encænia."
       ]
     },
     {
@@ -1560,7 +1511,7 @@
     }
   ],
   "text": "data/texts/ia-p1catenaaureacomme04thom.txt",
-  "sha256": "de718ffcdbd34eca613c704f07b7b36113999c28a1f7b6cb63c6a5fae01faaad",
+  "sha256": "9e47d34fdbb6b8573114a481af0679b3fd56c769e7fd024fcfb20132ba4f89a1",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -2269,7 +2220,7 @@
       "leaf": 351,
       "page": null,
       "ocr": "deVerb. |je enters by the door, who enters bv Christ, who imitates",
-      "reading": "deVerb. |je enters by the door, who enters by Christ, who imitates"
+      "reading": "de Verb. |je enters by the door, who enters by Christ, who imitates"
     },
     {
       "leaf": 352,
@@ -2377,7 +2328,7 @@
       "leaf": 72,
       "page": null,
       "ocr": "x <rov ^ihu.ffx.a.'koV) i. e. John. In the rgo'rov tov xec^u^au. The Cat. has\" pnr-",
-      "reading": "x τὸν διδάσκαλον, i. e. John. In the τρόπον τοῦ καθαρμοῦ. The Cat. has\" pnr-"
+      "reading": "x τὸν διδάσκαλον, i. e. John. In the τρόπον τοῦ καθαρμοῦ. The Cat. has\" præ-"
     },
     {
       "leaf": 26,
@@ -5797,7 +5748,7 @@
       "leaf": 124,
       "page": null,
       "ocr": "him who believed not, except that he is condemned. Yetc. 12.",
-      "reading": "him who believed not, except that he is condemned. Yetc."
+      "reading": "him who believed not, except that he is condemned. Yet c."
     },
     {
       "leaf": 125,
@@ -7627,7 +7578,7 @@
       "leaf": 199,
       "page": null,
       "ocr": "it erb'this present transitory life so intent on its welfare, that when",
-      "reading": "erb'this present transitory life so intent on its welfare, that when"
+      "reading": "Verb. this present transitory life so intent on its welfare, that when"
     },
     {
       "leaf": 200,
@@ -10705,7 +10656,7 @@
       "leaf": 325,
       "page": null,
       "ocr": "lv# i. I have told you thish on account of the honour which 1 have",
-      "reading": "i. I have told you thish on account of the honour which 1 have"
+      "reading": "i. I have told you this ʰ on account of the honour which 1 have"
     },
     {
       "leaf": 326,
@@ -11677,7 +11628,7 @@
       "leaf": 364,
       "page": null,
       "ocr": "any thing new was called encaenia. Chrys. It was the feast Chrys.",
-      "reading": "any thing new was called encaenia. Chrys. It was the feast"
+      "reading": "any thing new was called encænia. Chrys. It was the feast"
     },
     {
       "leaf": 364,
@@ -11924,13 +11875,43 @@
       "page": null,
       "ocr": "by the candle to the day. John is the candle, and gave c. 12.",
       "reading": "by the candle to the day. John is the candle, and gave c."
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "consideration to His hearer; but the fruit of the Passion Hexxv^2.",
+      "reading": "consideration to His hearer; but the fruit of the Passion xxvii. 2."
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "And the Jews mam lied, saying, How knoweth this Man",
+      "reading": "And the Jews marvelled, lied, saying, How knoweth this Man"
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "xxxiv*. chaeans suppose the sun of the natural world to be our Lord",
+      "reading": "xxxiv*. chæans suppose the sun of the natural world to be our Lord"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "means it as an answer to those who were constantly saying thatjjj?\"]",
+      "reading": "means it as an answer to those who were constantly saying that liii. 2.”]"
+    },
+    {
+      "leaf": 259,
+      "page": null,
+      "ocr": ". .r*1, a devil: the bodyb is here named after its head. Chrys.",
+      "reading": ". .r*1, a devil: the body ᵇ is here named after its head. Chrys."
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 151979,
-    "unknown": 237,
-    "readRate": 0.9984,
+    "words": 151983,
+    "unknown": 228,
+    "readRate": 0.9985,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -12048,8 +12029,8 @@
           370,
           371
         ],
-        "outputWords": 151979,
-        "ratio": 0.9524,
+        "outputWords": 151983,
+        "ratio": 0.9525,
         "leavesMissingRuns": [
           49,
           50,
@@ -12072,9 +12053,9 @@
     },
     "scripts": {
       "latin": {
-        "words": 151939,
-        "unread": 237,
-        "readRate": 0.9984
+        "words": 151943,
+        "unread": 228,
+        "readRate": 0.9985
       },
       "grc": {
         "words": 40,
@@ -12088,10 +12069,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 151923,
-        "unread": 237,
+        "words": 151927,
+        "unread": 228,
         "readByList": 0,
-        "readRate": 0.9984
+        "readRate": 0.9985
       },
       "la": {
         "name": "Latin",
@@ -12130,7 +12111,7 @@
       373
     ],
     "omitted": [],
-    "handFixes": 1727,
+    "handFixes": 1732,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

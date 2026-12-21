@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1091 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (1015 of 15348 lines).",
-  "words": 155119,
-  "unknownWords": 243,
-  "readRate": 0.9984,
-  "flaggedBlocks": 144,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1096 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (1015 of 15348 lines).",
+  "words": 155123,
+  "unknownWords": 239,
+  "readRate": 0.9985,
+  "flaggedBlocks": 140,
   "flagged": [
     {
       "block": 16,
@@ -123,7 +123,7 @@
     {
       "block": 32,
       "words": [
-        "Grajcus,"
+        "Græcus,"
       ]
     },
     {
@@ -334,12 +334,6 @@
       ]
     },
     {
-      "block": 268,
-      "words": [
-        "phildren"
-      ]
-    },
-    {
       "block": 270,
       "words": [
         "lifegiving"
@@ -396,12 +390,6 @@
       "block": 308,
       "words": [
         "beheard"
-      ]
-    },
-    {
-      "block": 327,
-      "words": [
-        "doubtalso"
       ]
     },
     {
@@ -582,12 +570,6 @@
       ]
     },
     {
-      "block": 464,
-      "words": [
-        "takmghim"
-      ]
-    },
-    {
       "block": 465,
       "words": [
         "hvXsla"
@@ -609,12 +591,6 @@
       "block": 480,
       "words": [
         "congregatio."
-      ]
-    },
-    {
-      "block": 486,
-      "words": [
-        "lightandthe"
       ]
     },
     {
@@ -1947,7 +1923,7 @@
     }
   ],
   "text": "data/texts/ia-a6788682p103thomuoft.txt",
-  "sha256": "0c4a1f43d8fd70aeeecb62bbb5691245916be14435036e4302e635c35710928c",
+  "sha256": "9e8941d70799d84c8d8a934919bc9c60f2482778ce44e46952e7538d5cafacb7",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -8495,13 +8471,43 @@
       "page": null,
       "ocr": "'' c. 18.",
       "reading": "'' c."
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "than Grajcus, almost all have been found in the a-vmywy^",
+      "reading": "than Græcus, almost all have been found in the a-vmywy^"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "that the Virp;in Mary had other phildren at Rome A. D. .S80.",
+      "reading": "that the Virp;in Mary had other children at Rome A. D. .S80."
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "doubtalso causes sorrow, yet does not kill; for it is not fastened",
+      "reading": "doubt also causes sorrow, yet does not kill; for it is not fastened"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "the devil takmghim up. Greg. What marvel that He permitted Greg.",
+      "reading": "the devil taking him up. Greg. What marvel that He permitted Greg."
+    },
+    {
+      "leaf": 175,
+      "page": null,
+      "ocr": "' * nightanddarkness,butof lightandthe day. For they who one",
+      "reading": "' * nightanddarkness,butof light and the day. For they who one"
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 155119,
-    "unknown": 243,
-    "readRate": 0.9984,
+    "words": 155123,
+    "unknown": 239,
+    "readRate": 0.9985,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -8586,7 +8592,7 @@
           394,
           399
         ],
-        "outputWords": 155119,
+        "outputWords": 155123,
         "ratio": 0.7673,
         "leavesMissingRuns": [
           13,
@@ -8600,9 +8606,9 @@
     },
     "scripts": {
       "latin": {
-        "words": 155111,
-        "unread": 243,
-        "readRate": 0.9984
+        "words": 155115,
+        "unread": 239,
+        "readRate": 0.9985
       },
       "grc": {
         "words": 8,
@@ -8616,10 +8622,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 155113,
-        "unread": 243,
+        "words": 155117,
+        "unread": 239,
         "readByList": 0,
-        "readRate": 0.9984
+        "readRate": 0.9985
       }
     },
     "languageLists": [
@@ -8644,7 +8650,7 @@
       401
     ],
     "omitted": [],
-    "handFixes": 1091,
+    "handFixes": 1096,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

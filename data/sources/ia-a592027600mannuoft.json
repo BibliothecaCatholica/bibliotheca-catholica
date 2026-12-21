@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. The publisher advertisements after the last page are left out.",
-  "words": 52784,
-  "unknownWords": 195,
-  "readRate": 0.9963,
-  "flaggedBlocks": 103,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 7 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. Footnotes are left out, cut by page position and checked by eye on sample pages.",
+  "words": 51116,
+  "unknownWords": 179,
+  "readRate": 0.9965,
+  "flaggedBlocks": 93,
   "flagged": [
     {
       "block": 0,
@@ -62,7 +62,6 @@
     {
       "block": 13,
       "words": [
-        "i8th.",
         "Strossmayer."
       ]
     },
@@ -82,13 +81,7 @@
       ]
     },
     {
-      "block": 41,
-      "words": [
-        "Cecconi,"
-      ]
-    },
-    {
-      "block": 44,
+      "block": 47,
       "words": [
         "Patrizi,",
         "Reisach,",
@@ -98,37 +91,31 @@
       ]
     },
     {
-      "block": 45,
+      "block": 48,
       "words": [
         "Giannelli,"
       ]
     },
     {
-      "block": 48,
+      "block": 51,
       "words": [
         "docens"
       ]
     },
     {
-      "block": 56,
-      "words": [
-        "Initia"
-      ]
-    },
-    {
-      "block": 76,
+      "block": 77,
       "words": [
         "Eugubium."
       ]
     },
     {
-      "block": 82,
+      "block": 83,
       "words": [
         "solemnitate"
       ]
     },
     {
-      "block": 83,
+      "block": 84,
       "words": [
         "catechismus",
         "catechismus",
@@ -136,7 +123,7 @@
       ]
     },
     {
-      "block": 89,
+      "block": 90,
       "words": [
         "eirfawffos",
         "Espen,",
@@ -145,32 +132,26 @@
       ]
     },
     {
-      "block": 93,
+      "block": 94,
       "words": [
         "Ricasoli"
       ]
     },
     {
-      "block": 95,
-      "words": [
-        "Cecconi,"
-      ]
-    },
-    {
-      "block": 115,
+      "block": 112,
       "words": [
         "mandatory,",
         "diffusa"
       ]
     },
     {
-      "block": 118,
+      "block": 114,
       "words": [
         "subtil"
       ]
     },
     {
-      "block": 125,
+      "block": 120,
       "words": [
         "Kalocsa,",
         "Franchi),",
@@ -179,7 +160,7 @@
       ]
     },
     {
-      "block": 144,
+      "block": 137,
       "words": [
         "Qth",
         "Hohenlohe,",
@@ -190,13 +171,13 @@
       ]
     },
     {
-      "block": 148,
+      "block": 141,
       "words": [
         "Barnabite,"
       ]
     },
     {
-      "block": 150,
+      "block": 143,
       "words": [
         "admissibility",
         "cecumenicity",
@@ -205,92 +186,92 @@
       ]
     },
     {
-      "block": 168,
+      "block": 161,
       "words": [
         "schemata,"
       ]
     },
     {
-      "block": 169,
+      "block": 162,
       "words": [
         "schemata",
         "schemata"
       ]
     },
     {
-      "block": 170,
+      "block": 163,
       "words": [
         "schemata"
       ]
     },
     {
-      "block": 171,
+      "block": 164,
       "words": [
         "schemata"
       ]
     },
     {
-      "block": 172,
+      "block": 165,
       "words": [
         "schema,"
       ]
     },
     {
-      "block": 174,
+      "block": 167,
       "words": [
         "schema"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "schema"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Schema"
       ]
     },
     {
       "block": 176,
       "words": [
-        "schema"
+        "Schema"
       ]
     },
     {
       "block": 177,
       "words": [
-        "schema"
+        "Schema"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Schema"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Schema"
       ]
     },
     {
       "block": 181,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 182,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 183,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 184,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 185,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 186,
-      "words": [
-        "Schema"
-      ]
-    },
-    {
-      "block": 188,
       "words": [
         "schema",
         "commissionis",
@@ -299,13 +280,13 @@
       ]
     },
     {
-      "block": 189,
+      "block": 182,
       "words": [
         "schemata."
       ]
     },
     {
-      "block": 195,
+      "block": 188,
       "words": [
         "Polten,",
         "Fessler,",
@@ -314,14 +295,14 @@
       ]
     },
     {
-      "block": 200,
+      "block": 195,
       "words": [
         "Reisach,",
         "Reisach"
       ]
     },
     {
-      "block": 202,
+      "block": 197,
       "words": [
         "Patrizi,",
         "Barili,",
@@ -333,7 +314,7 @@
       ]
     },
     {
-      "block": 206,
+      "block": 201,
       "words": [
         "Calvi",
         "Jaen",
@@ -341,13 +322,13 @@
       ]
     },
     {
-      "block": 208,
+      "block": 203,
       "words": [
         "Clifton."
       ]
     },
     {
-      "block": 213,
+      "block": 207,
       "words": [
         "schema,",
         "schema",
@@ -355,101 +336,90 @@
       ]
     },
     {
-      "block": 214,
+      "block": 208,
       "words": [
         "schema",
         "schema"
       ]
     },
     {
-      "block": 215,
+      "block": 209,
       "words": [
         "schema"
       ]
     },
     {
-      "block": 218,
+      "block": 212,
       "words": [
         "schema"
       ]
     },
     {
-      "block": 223,
+      "block": 217,
       "words": [
         "schema"
       ]
     },
     {
-      "block": 226,
+      "block": 220,
       "words": [
         "schemata"
       ]
     },
     {
-      "block": 227,
+      "block": 221,
       "words": [
         "schema",
         "schema."
       ]
     },
     {
-      "block": 229,
+      "block": 223,
       "words": [
         "Schema",
         "schemata,"
       ]
     },
     {
-      "block": 230,
+      "block": 224,
       "words": [
         "schema."
       ]
     },
     {
-      "block": 236,
+      "block": 230,
       "words": [
         "schemata"
       ]
     },
     {
-      "block": 264,
+      "block": 261,
       "words": [
         "utilities"
       ]
     },
     {
-      "block": 269,
+      "block": 266,
       "words": [
         "tacet,"
       ]
     },
     {
-      "block": 279,
+      "block": 276,
       "words": [
         "clandestinity."
       ]
     },
     {
-      "block": 281,
-      "words": [
-        "irreformable."
-      ]
-    },
-    {
-      "block": 294,
+      "block": 295,
       "words": [
         "Geissel,"
       ]
     },
     {
-      "block": 295,
-      "words": [
-        "Schwarzenberg"
-      ]
-    },
-    {
       "block": 296,
       "words": [
+        "Schwarzenberg",
         "Kalocza,"
       ]
     },
@@ -482,7 +452,7 @@
       "block": 321,
       "words": [
         "schema",
-        "scJiema"
+        "schema"
       ]
     },
     {
@@ -513,58 +483,40 @@
       ]
     },
     {
-      "block": 337,
+      "block": 336,
       "words": [
         "Schema"
       ]
     },
     {
-      "block": 340,
+      "block": 339,
       "words": [
         "Baldacchino"
       ]
     },
     {
-      "block": 343,
+      "block": 341,
       "words": [
-        "schema"
-      ]
-    },
-    {
-      "block": 344,
-      "words": [
+        "schema",
         "schemata,",
         "schemata",
         "Hohenlohe,"
       ]
     },
     {
-      "block": 345,
-      "words": [
-        "Friederich's"
-      ]
-    },
-    {
-      "block": 346,
+      "block": 342,
       "words": [
         "Daru,"
       ]
     },
     {
-      "block": 348,
+      "block": 344,
       "words": [
         "Pomponio"
       ]
     },
     {
-      "block": 349,
-      "words": [
-        "Ketteler",
-        "schemata"
-      ]
-    },
-    {
-      "block": 353,
+      "block": 347,
       "words": [
         "sdiemata",
         "schema",
@@ -572,7 +524,7 @@
       ]
     },
     {
-      "block": 355,
+      "block": 349,
       "words": [
         "Pomponio",
         "Pomponio",
@@ -582,64 +534,52 @@
       ]
     },
     {
-      "block": 356,
-      "words": [
-        "Pomponio",
-        "Pomponio"
-      ]
-    },
-    {
-      "block": 357,
-      "words": [
-        "Pomponio",
-        "Pomponio"
-      ]
-    },
-    {
-      "block": 358,
+      "block": 350,
       "words": [
         "Pomponio"
       ]
     },
     {
-      "block": 359,
+      "block": 351,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Pomponio"
+      ]
+    },
+    {
+      "block": 354,
       "words": [
         "Strossmayer,",
         "apostrophise",
-        "apostro-",
-        "Theiner,",
-        "genuina",
-        "Tridentini,"
-      ]
-    },
-    {
-      "block": 360,
-      "words": [
-        "phised.",
         "Strossmayer"
       ]
     },
     {
-      "block": 380,
+      "block": 367,
       "words": [
         "Infallibilitate",
         "Magisterio"
       ]
     },
     {
-      "block": 386,
+      "block": 373,
       "words": [
         "truncating"
       ]
     },
     {
-      "block": 388,
+      "block": 375,
       "words": [
         "CEcumenical"
       ]
     },
     {
-      "block": 396,
+      "block": 381,
       "words": [
         "charisma",
         "charisma",
@@ -647,63 +587,63 @@
       ]
     },
     {
-      "block": 397,
+      "block": 382,
       "words": [
         "irreformable"
       ]
     },
     {
-      "block": 405,
+      "block": 388,
       "words": [
         "interpretari."
       ]
     },
     {
-      "block": 407,
+      "block": 390,
       "words": [
         "Ultramontane"
       ]
     },
     {
-      "block": 410,
+      "block": 393,
       "words": [
         "discens",
         "docens,"
       ]
     },
     {
-      "block": 411,
+      "block": 394,
       "words": [
         "schema",
         "schema",
         "schema",
         "schema",
         "schema",
-        "scJiema",
+        "schema",
         "schema",
         "schema"
       ]
     },
     {
-      "block": 413,
+      "block": 396,
       "words": [
         "schema"
       ]
     },
     {
-      "block": 415,
+      "block": 398,
       "words": [
         "schema"
       ]
     },
     {
-      "block": 419,
+      "block": 402,
       "words": [
         "Tenterden"
       ]
     },
     {
-      "block": 420,
+      "block": 403,
       "words": [
         "Lasker",
         "Chiesa",
@@ -712,13 +652,7 @@
       ]
     },
     {
-      "block": 421,
-      "words": [
-        "Geff"
-      ]
-    },
-    {
-      "block": 422,
+      "block": 404,
       "words": [
         "teneam",
         "mutantem",
@@ -727,7 +661,7 @@
       ]
     },
     {
-      "block": 424,
+      "block": 406,
       "words": [
         "subtil",
         "Friedbergh",
@@ -735,7 +669,7 @@
       ]
     },
     {
-      "block": 430,
+      "block": 412,
       "words": [
         "rescriptus",
         "commenta",
@@ -765,13 +699,57 @@
     }
   ],
   "text": "data/texts/ia-a592027600mannuoft.txt",
-  "sha256": "9e086ae7a14cf2ed46249340dc37d4200db56d23bae9c4b387a479ff4c7d9480",
+  "sha256": "caf738257df0d902690ea990b0e31276eb119b57fcc30b74509f535712434933",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "Cardinal Presidents. — Fourth Public Session, July i8th. —",
+      "reading": "Cardinal Presidents. — Fourth Public Session, July 18th. —"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "sent in petitions of th^ir own to the same effect.",
+      "reading": "sent in petitions of their own to the same effect."
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "^defining matters of faith and morals, cannot err.'",
+      "reading": "defining matters of faith and morals, cannot err.'"
+    },
+    {
+      "leaf": 147,
+      "page": null,
+      "ocr": "scJiema consisted of an introduction and four chapters,",
+      "reading": "schema consisted of an introduction and four chapters,"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "Review^ which, with a candour that stands alone, inserted in its first",
+      "reading": "Review, which, with a candour that stands alone, inserted in its first"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "by its judgment.!}: Finally, the Council of Florence defined :§",
+      "reading": "by its judgment.‡ Finally, the Council of Florence defined:§"
+    },
+    {
+      "leaf": 202,
+      "page": null,
+      "ocr": "the first scJiema on Catholic faith had been set aside,",
+      "reading": "the first schema on Catholic faith had been set aside,"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 52784,
-    "unknown": 195,
-    "readRate": 0.9963,
+    "words": 51116,
+    "unknown": 179,
+    "readRate": 0.9965,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -786,17 +764,14 @@
       "completeness": {
         "ocr2Words": 53135,
         "shortLeaves": [],
-        "leavesLostText": [],
-        "outputWords": 52784,
-        "ratio": 0.9934,
-        "leavesMissingRuns": []
+        "leavesLostText": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 52784,
-        "unread": 195,
-        "readRate": 0.9963
+        "words": 51116,
+        "unread": 179,
+        "readRate": 0.9965
       }
     },
     "scriptGate": "each",
@@ -804,10 +779,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 52763,
-        "unread": 193,
+        "words": 51095,
+        "unread": 177,
         "readByList": 0,
-        "readRate": 0.9963
+        "readRate": 0.9965
       },
       "fr": {
         "name": "French",
@@ -846,11 +821,11 @@
       217
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 7,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"
   },
-  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out",
+  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out; footnotes are left out, cut by page position (found from type size and note marks, checked by eye on sample pages)",
   "printing": "Henry S. King & Co., London, 1877"
 }

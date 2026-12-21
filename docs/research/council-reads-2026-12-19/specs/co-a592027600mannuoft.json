@@ -16,6 +16,87 @@
   "edition": "ia-a592027600mannuoft",
   "firstLeaf": 8,
   "lastLeaf": 217,
-  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out"
+  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out; footnotes are left out, cut by page position (found from type size and note marks, checked by eye on sample pages)",
+  "canonsOnly": {
+   "regions": [
+    {
+     "leaves": [
+      8,
+      217
+     ]
+    }
+   ],
+   "cutBelow": {
+    "22": 3066,
+    "26": 3060,
+    "28": 3036,
+    "50": 3013,
+    "55": 2953,
+    "58": 2910,
+    "62": 3017,
+    "67": 2982,
+    "73": 2956,
+    "102": 2965,
+    "129": 3105,
+    "156": 3058,
+    "157": 3127,
+    "162": 940,
+    "163": 735,
+    "172": 1297,
+    "175": 3085,
+    "179": 2540,
+    "180": 2518,
+    "189": 2287,
+    "191": 3140,
+    "197": 2978,
+    "208": 2550,
+    "216": 3009,
+    "217": 1440
+   }
+  },
+  "handFixes": [
+   {
+    "leaf": 11,
+    "page": null,
+    "ocr": "Cardinal Presidents. — Fourth Public Session, July i8th. —",
+    "reading": "Cardinal Presidents. — Fourth Public Session, July 18th. —"
+   },
+   {
+    "leaf": 132,
+    "page": null,
+    "ocr": "sent in petitions of th^ir own to the same effect.",
+    "reading": "sent in petitions of their own to the same effect."
+   },
+   {
+    "leaf": 132,
+    "page": null,
+    "ocr": "^defining matters of faith and morals, cannot err.'",
+    "reading": "defining matters of faith and morals, cannot err.'"
+   },
+   {
+    "leaf": 147,
+    "page": null,
+    "ocr": "scJiema consisted of an introduction and four chapters,",
+    "reading": "schema consisted of an introduction and four chapters,"
+   },
+   {
+    "leaf": 172,
+    "page": null,
+    "ocr": "Review^ which, with a candour that stands alone, inserted in its first",
+    "reading": "Review, which, with a candour that stands alone, inserted in its first"
+   },
+   {
+    "leaf": 179,
+    "page": null,
+    "ocr": "by its judgment.!}: Finally, the Council of Florence defined :§",
+    "reading": "by its judgment.‡ Finally, the Council of Florence defined:§"
+   },
+   {
+    "leaf": 202,
+    "page": null,
+    "ocr": "the first scJiema on Catholic faith had been set aside,",
+    "reading": "the first schema on Catholic faith had been set aside,"
+   }
+  ]
  }
 ]

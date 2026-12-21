@@ -2207,6 +2207,8 @@ main .rb-chip{font:500 18px var(--serif)}
 .ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark){text-indent:0}
 .ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
 @media(max-width:600px){.reading-text p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3}}
+/* a non-English original carries lang on its text (tools/lang_codes.py), so the browser may hyphenate it by that language's rules */
+.reading-text[lang] p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3}
 @media print{.reading-text p.reading-note{font-size:9.5pt}.reading-text p.reading-caps{break-after:avoid}}
 /* ==== Fresh-eyes review, December 20, 2026: serif for card and table labels, quiet rights notes in dark, lining figures in Timeline headings, level link rows, the site's own + marker and dark checkboxes ==== */
 main .rare-m{font:15px/1.4 var(--serif)}

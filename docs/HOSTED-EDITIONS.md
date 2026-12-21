@@ -342,3 +342,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 5. Compare the result with Orthodoxy on desktop and phone, in both themes. Include screenshots in the PR.
 6. EPUBs are published for every edition with a structure file (owner decision, November 15, 2026). Never mark a text "proofread" without the owner's approval.
 7. Transcribing from a scan (`tools/transcribe_scan.py`): its second OCR (`secondOcr`) needs Tesseract with the Latin, Italian, French, and German packs. Cloud containers do not keep it between sessions, so run `bash tools/setup-ocr.sh` first (it installs them with apt and checks each pack), or have it in the environment's setup script.
+
+## Language of a hosted text
+
+An edition's `language` in `data/library.json` (English when absent) maps to a BCP-47 code in `tools/lang_codes.py` (the reader keeps the same map in `scripts/library.js`). A non-English original gets `lang` on its text (reader and chapter pages), `dc:language` and `lang` in its EPUB, `lang` in its PDF, and its own Pagefind language index in the Study search (`pagefind/lang-<code>/`, merged by `assets/study/study.js`). In a translation's reader the English column stays `en` and the original's column takes the original's code. Add a language to both maps before hosting an edition in it; `tests/test_edition_lang.py` fails otherwise.

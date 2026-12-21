@@ -15,6 +15,8 @@ import argparse, html, json, re, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+from lang_codes import lang_code  # noqa: E402
 E = html.escape
 CSS = """
 @page{size:148mm 210mm;margin:20mm 17mm 22mm}
@@ -91,7 +93,8 @@ def build(edition, out_dir, full_notice=False):
     m = json.loads((ROOT / 'data/epubs.json').read_text())['epubs'][edition]
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == m['work'])
-    text_file = next(e['text'] for e in w['editions'] if e['id'] == edition)
+    ed = next(e for e in w['editions'] if e['id'] == edition)
+    text_file = ed['text']
     z = zipfile.ZipFile(ROOT / m['path'])
     title = html.unescape(re.search(r'<dc:title>(.*?)</dc:title>', z.read('OEBPS/content.opf').decode('utf-8')).group(1))  # the work's title; a part of the Summa names its part
     files = spine(z)
@@ -117,7 +120,7 @@ def build(edition, out_dir, full_notice=False):
     css = CSS.replace('FONTS', (ROOT / 'fonts').as_uri())
     if edition in VERSE:
         css += 'p{white-space:pre-line;text-align:left;hyphens:manual}'
-    head = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (E(title), css)
+    head = '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"/><title>%s</title><style>%s</style></head><body>' % (lang_code(ed) or 'en', E(title), css)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     import subprocess

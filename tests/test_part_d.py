@@ -21,6 +21,7 @@ class PartD(unittest.TestCase):
         # Orthodoxy pilot, batch 1 (Story of a Soul, the four Father Brown collections), and batch 2 (ten editions), November 15, 2026
         self.assertEqual(set(BTP.PART_D), {'seven-ecumenical-councils',  # December 13, 2026
                                            'disciplinary-decrees-of-the-general-councils',  # December 19, 2026
+                                           'disciplinary-decrees-with-history-and-commentary',  # December 21, 2026
                                            'dogmatic-constitutions-of-the-first-vatican-council',  # December 19, 2026
                                            'orthodoxy', 'story-of-a-soul', 'innocence-father-brown', 'wisdom-father-brown',
                                            'secret-father-brown', 'incredulity-father-brown', 'heretics', 'ball-and-cross',

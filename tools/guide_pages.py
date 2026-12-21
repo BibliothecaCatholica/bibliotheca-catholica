@@ -244,6 +244,13 @@ def aquinas_prayer_html():
      '<li><a href="/prayers/">Prayers and Devotions</a> (traditional Catholic prayers with Latin toggles).</li>'
      '</ul>'
      '</section></div>')
+def _article_ld(slug, title, desc):
+    url='https://bibliothecacatholica.com/guides/'+slug+'/'
+    return [
+        {'@context':'https://schema.org','@type':'Article','headline':title[:110],'name':title,'description':desc,'url':url,'mainEntityOfPage':url,'inLanguage':'en','isAccessibleForFree':True,
+         'author':{'@type':'Organization','name':'Bibliotheca Catholica','url':'https://bibliothecacatholica.com/','@id':'https://bibliothecacatholica.com/#organization'},
+         'publisher':{'@id':'https://bibliothecacatholica.com/#organization'}},
+    ]
 def _article_faq_ld(slug, title, desc, faqs):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -286,52 +293,40 @@ PAGES={
   'title':'Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts',
   'desc':'A practical guide checking commonly misattributed St. Augustine quotes against verified public-domain primary texts and provenance records.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'misattributed-st-augustine-quotes',
    'Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts',
-   'A practical guide checking commonly misattributed St. Augustine quotes against verified public-domain primary texts and provenance records.',
-   [
-    ('How can I tell if a St. Augustine quote is genuine?','Search the exact wording in a primary text such as Confessions or our Reading Room, inspect the surrounding paragraph, and confirm the edition, translator, and chapter before sharing.'),
-   ]
+   'A practical guide checking commonly misattributed St. Augustine quotes against verified public-domain primary texts and provenance records.'
   ),
  },
  'aquinas-on-the-eucharist':{
   'title':'St. Thomas Aquinas on the Eucharist: A Guided Summa Reading',
-  'desc':'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence.',
+  'desc':'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence of Christ.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'aquinas-on-the-eucharist',
    'St. Thomas Aquinas on the Eucharist: A Guided Summa Reading',
-   'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence.',
-   [
-    ('Where does Aquinas explain the Real Presence in the Summa Theologiae?','Read Part III, question 73 on the sacrament in general and question 75 on the change of bread and wine into the Body and Blood of Christ.'),
-   ]
+   'A guided reading path through Summa Theologiae III, q. 73 and q. 75 on the Sacrament of the Eucharist and the Real Presence of Christ.'
   ),
  },
  'aquinas-on-natural-law':{
   'title':'St. Thomas Aquinas on Natural Law: A Guided Summa Reading',
-  'desc':'A clear entry into Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.',
+  'desc':'A clear entry into St. Thomas Aquinas’s Treatise on Law in Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'aquinas-on-natural-law',
    'St. Thomas Aquinas on Natural Law: A Guided Summa Reading',
-   'A clear entry into Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.',
-   [
-    ('Where is St. Thomas Aquinas’s Treatise on Law in the Summa?','It begins in Part I-II, question 90 (essence of law), with natural law specifically covered in Part I-II, question 94.'),
-   ]
+   'A clear entry into St. Thomas Aquinas’s Treatise on Law in Summa Theologiae I-II, q. 90 and q. 94 on the essence of law and natural law.'
   ),
  },
  'aquinas-on-prayer':{
   'title':'St. Thomas Aquinas on Prayer: A Guided Summa Reading',
-  'desc':'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace.',
+  'desc':'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace every day.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'aquinas-on-prayer',
    'St. Thomas Aquinas on Prayer: A Guided Summa Reading',
-   'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace.',
-   [
-    ('Why does Aquinas say we pray if God already knows what we need?','In Summa Theologiae II-II, q. 83, Aquinas explains that we do not pray to inform God or change His eternal plan, but to obtain through our cooperation what God has arranged to grant through prayer.'),
-   ]
+   'A guided reading of Summa Theologiae II-II, q. 83 explaining why Christians pray and how prayer aligns us with God’s grace every day.'
   ),
  },
 }

@@ -170,7 +170,9 @@ def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
     s=sub(r'<title>.*?</title>','<title>'+t+'</title>',s)
     s=sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="'+d+'">',s)
     s=sub(r'<link rel="canonical" href="[^"]*">','<link rel="canonical" href="'+url+'">',s)
-    if noindex:s=s.replace('<meta name="robots" content="index,follow">','<meta name="robots" content="noindex,follow">',1)
+    if noindex:  # a noindex page carries no canonical (December 21, 2026): the two signals would contradict each other
+        s=s.replace('<meta name="robots" content="index,follow">','<meta name="robots" content="noindex,follow">',1)
+        s=re.sub(r'<link rel="canonical" href="[^"]*">\n?','',s,count=1)
     cm=re.match(r'work/([a-z0-9-]+)(/|$)',route)
     if cm and cm.group(1) in COVER_OG:  # a hosted work's pages share its cover as the social image (design C, 2026-11-15)
         ed,alt=COVER_OG[cm.group(1)]
@@ -181,7 +183,7 @@ def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
         s=sub(r'<meta property="%s" content="[^"]*">'%prop,'<meta property="%s" content="%s">'%(prop,val),s)
     for nm,val in (('twitter:title',t),('twitter:description',d)):
         s=sub(r'<meta name="%s" content="[^"]*">'%nm,'<meta name="%s" content="%s">'%(nm,val),s)
-    body=one_disclosure(body)
+    body=site_copy.apply_season(one_disclosure(body))
     s=sub(r'<main id="main" tabindex="-1">.*?</main>','<main id="main" tabindex="-1"><div class="static-prerender">'+body+'</div></main>',s)
     s=re.sub(r'<script (?:defer )?src="data/data\.js(\?[^"]*)?"></script>',lambda m:'<script>window.BC_BOOT='+json.dumps(route)+'</script>\n'+m.group(0),s,count=1)
     assert 'window.BC_BOOT' in s,'data/data.js script tag not found in index.html'
@@ -244,6 +246,9 @@ def write_home(tpl,counts,snapshot):
     home='<!-- static-home:start --><div class="static-prerender">'+hero+'<div class="home-body">'+paths+study_partner.ask_block('home')+'</div></div><!-- static-home:end -->'
     s=tpl
     assert '<!-- static-home:start -->' in s,'index.html <main> must contain the static-home markers'
+    # The footer's newsletter slot comes from site_copy.footer_newsletter() (seasonal: Advent, then the Lent 2027 EPUB waitlist)
+    s=re.sub(r'<!-- footer-newsletter:start -->.*?<!-- footer-newsletter:end -->',lambda m:'<!-- footer-newsletter:start -->'+site_copy.footer_newsletter(site_copy.SUBSCRIBE)+'<!-- footer-newsletter:end -->',s,count=1,flags=re.S)
+    assert '<!-- footer-newsletter:start -->' in s,'index.html footer must contain the footer-newsletter markers'
     s=HOME_RE.sub(lambda m:home,s,count=1)
     s=re.sub(r'<title>.*?</title>',lambda m:'<title>'+E(HOME_TITLE)+'</title>',s,count=1,flags=re.S)
     s=re.sub(r'<meta name="description" content="[^"]*">',lambda m:'<meta name="description" content="'+E(HOME_DESC)+'">',s,count=1)
@@ -253,7 +258,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -261,7 +266,7 @@ def write_home(tpl,counts,snapshot):
     s=re.sub(r'data/print-editions\.js\?v=[0-9a-f]*','data/print-editions.js?v='+hashlib.sha256((ROOT/'data/print-editions.js').read_bytes()).hexdigest()[:10],s)  # affiliate preview: content token
     s=content_tokens(s)  # every local script and stylesheet: a token from its bytes (Search Console fix, December 20, 2026)
     s=re.sub(r'window\.BOOKS_COUNT=\d+;window\.BOOKS_LANGS=\d+',lambda m:'window.BOOKS_COUNT=%d;window.BOOKS_LANGS=%d'%(counts['books'],counts['langs']),s,count=1)
-    (ROOT/'index.html').write_text(build_info.stamp(s,snapshot))
+    (ROOT/'index.html').write_text(build_info.stamp(site_copy.apply_season(s),snapshot))
 # --- Affiliate links (owner-approved preview 2026-11-09): data/print-editions.json from tools/build_print_editions.py
 def print_editions():return json.loads((ROOT/'data/print-editions.json').read_text())
 def ftc_text():
@@ -291,7 +296,7 @@ def plan_day_html(d):
 def plan_html(P):
     return (crumb_html(('Reading Lists','reading/'),(P['t'],''))+'<div class="page-head plan-head"><div class="eyebrow">Reading plan · '+E(PLAN_SPAN(P))+'</div><h1>'+E(P['t'])+'</h1><p class="lede">'+E(P['intro'])+'</p></div>'
       '<ol class="plan-days">'+''.join(plan_day_html(d) for d in P['days'])+'</ol>'
-      '<p class="small plan-foot">Every reading opens in the on-site reader at the start of the passage. The editions are public domain in the United States ('+a('/rights/','how rights are determined')+'). '+a('/reading/','All reading lists')+'.</p>'+(site_copy.novena_card()+site_copy.newsletter_box() if P['id']=='advent-2026' else study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=P['t'])))
+      '<p class="small plan-foot">Every reading opens in the on-site reader at the start of the passage. The editions are public domain in the United States ('+a('/rights/','how rights are determined')+'). '+a('/reading/','All reading lists')+'.</p>'+(site_copy.advent_closeout()+site_copy.newsletter_box()+site_copy.novena_card() if P['id']=='advent-2026' else study_partner.contextual_cta('reading_guide_box',prompt_kind='reading',subject=P['t'])))
 def list_item_title(i,gid,libw):
     """A reading-list entry's title: its edition guide, else its reading-room works (Phase A: the 14 entries
     that carry only `workIds` rendered as ": description"), else its own title and author. Never empty."""
@@ -735,6 +740,7 @@ def main():
     saints_by_author={x['author_id']:x for x in saints if x['tier']==1 and x.get('author_id')}
     libw={w['id']:w for w in lib['works']}
     auth_ids={x['id'] for x in hub['authors'] if x['id'] not in skip_auth}
+    HUBQ={x['id']:x for x in hub['authors']}  # Book JSON-LD: the author's Wikidata item
     # Phase A item 3: onward links between work, author, edition-guide, reading-list, and saint pages (all from existing data)
     gid={e['id']:e for e in guide['editions']}
     guides_for,lists_for,saints_for={}, {}, {}
@@ -790,7 +796,7 @@ def main():
     # Counts in prose come from the data, never typed in (P0, November 29, 2026): /, /about/, /library/, and the
     # Isidore and saints descriptions all read this one dict; hosted = editions with a text, not retired (tools/hosted_counts.py).
     nb,nl=build_info.books_counts()
-    counts={'authors':len(authors),'saints':len(saints),'books':nb,'langs':nl,'works':len(lib['works']),'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))}
+    counts={'authors':len(authors),'saints':len(saints),'books':nb,'langs':nl,'works':len(lib['works']),'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired')),'editions':sum(len(w['editions']) for w in lib['works']),'hosted_works':sum(1 for w in lib['works'] if any(e.get('text') and not e.get('retired') for e in w['editions']))}
     SECTIONS['saints']=(SECTIONS['saints'][0],'A sourced guide to %d saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'%counts['saints'])
     SECTIONS['isidore']=(SECTIONS['isidore'][0],'A searchable index of more than %s books in the St. Isidore e-book library (isidore.co), with formats, rights badges, and links to isidore.co.'%format(nb//100*100,','))
     # Phase A item 2: authors with no hosted work get tools/author_pages.py sections instead of the Wikipedia excerpt
@@ -909,6 +915,7 @@ def main():
         body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
         book={'@context':'https://schema.org','@type':'Book','name':w['title'],'url':SITE+'work/'+w['id']+'/','author':{'@type':'Person','name':w['author']},'description':d,'genre':w['category']}
         if w.get('authorId') in auth_ids:book['author']['url']=SITE+'author/'+w['authorId']+'/'
+        if (HUBQ.get(w.get('authorId')) or {}).get('qid'):book['author']['sameAs']=['https://www.wikidata.org/wiki/'+HUBQ[w['authorId']]['qid']]  # the person's Wikidata item, verified via the enwiki sitelink (open data authors.csv)
         elif w['id'] in RA:book['author']['url']=SITE+'author/'+RA[w['id']]['id']+'/'
         langs=sorted({e['language'] for e in w['editions'] if e.get('language')})
         if langs:book['inLanguage']=langs[0] if len(langs)==1 else langs
@@ -1009,7 +1016,7 @@ def main():
         if k=='libraries':
             from library_desk import desk_html
             extra=desk_html()+extra
-        if k=='magisterium':extra+=study_partner.panel('magisterium')  # below the free resources (rule 7, 2026-11-19)
+        if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
         if k=='timeline':
             extra='<p>Authors are placed by their principal-work century; additional saints use sourced life dates. Undated and legendary figures remain outside the dated sequence. Writings by a person and biographies about them are listed separately in the interactive timeline.</p><p>'+a('/saints/','Saints & Hagiography')+' · '+a('/library/','Reading room')+'</p>'
             for au in sorted(authors,key=lambda x:(x.get('century') or 999,x['name'])):
@@ -1033,6 +1040,19 @@ def main():
         if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro
         if k=='magisterium':intro=councils_page.MAGISTERIUM_LINK+intro  # the councils, first on the page (2026-11-17)
         out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,d))+intro+extra,[crumbs((t,k+'/'))])
+    # /data/: a Dataset record for the CC0 open data (December 21, 2026), from data/open/manifest.json, so search engines
+    # can list the downloads; the page itself stays the same.
+    om=ROOT/'data/open/manifest.json'
+    if om.exists() and 'data' in out:
+        M=json.loads(om.read_text());dist=[]
+        for x in M.get('datasets',[]):
+            for fmt,mime in (('json','application/json'),('csv','text/csv')):
+                if x.get(fmt):dist.append({'@type':'DataDownload','name':x['name']+'.'+fmt,'encodingFormat':mime,'contentUrl':SITE+x[fmt]})
+        dset={'@context':'https://schema.org','@type':'Dataset','name':M.get('title','Bibliotheca Catholica open data'),'description':INTRO['data'],
+              'url':SITE+'data/','license':'https://creativecommons.org/publicdomain/zero/1.0/','isAccessibleForFree':True,
+              'creator':{'@id':SITE+'#organization'},'publisher':{'@id':SITE+'#organization'},'distribution':dist}
+        if M.get('generated'):dset['dateModified']=M['generated']
+        t,d,b,lds=out['data'][:4];out['data']=(t,d,b,list(lds)+[dset])+tuple(out['data'][4:])
     if flags.get('policy_html'):
         out['policy']=('Fidelity & Editorial Policy · Bibliotheca Catholica','Bibliotheca Catholica is faithful to the Magisterium. Listing is not endorsement; flagged records carry calm context notes. Privacy and how to report a concern.',flags['policy_html'],[crumbs(('Fidelity & Editorial Policy','policy/'))])
     # v16 rights pages: same HTML as the app (data/rights-pages.js, written by tools/build_rights.py from tools/rights_pages.py)

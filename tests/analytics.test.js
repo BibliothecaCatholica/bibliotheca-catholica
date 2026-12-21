@@ -9,7 +9,7 @@ function load(withGtag,throwing,hostname){const calls=[];const ctx={URL,location
  vm.runInNewContext(SRC,ctx);return {A:ctx.BCAnalytics,calls,ctx}}
 test('event names are the agreed GA4 set',()=>{
  const {A}=load(false);
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied','bundle_interest_click'].sort());
 });
 test('track is a no-op without gtag and never throws',()=>{
  const {A}=load(false);assert.equal(A.track('search',{search_term:'x'}),false);
@@ -215,7 +215,7 @@ test('2026-11-09: the hash fallback is the existing landing page_view, not a new
  assert.equal(ev[0][2].page_location,'https://bibliothecacatholica.com/library/?utm_source=x&utm_medium=social');assert.equal(ev[0][2].page_path,'/library/');
  assert.deepEqual([...seen],['/#/library']);assert.equal(ctx.location.hash,'#/library');
  assert.deepEqual(calls[0],['set',{page_title:'Bibliotheca Catholica',page_location:'https://bibliothecacatholica.com/library/'}]);
- assert.equal(A.EVENTS.length,14);  // 12 plus magisterium_affiliate_click and study_prompt_copied (owner-approved, December 9, 2026)
+ assert.equal(A.EVENTS.length,15);  // 12 plus magisterium_affiliate_click and study_prompt_copied, and bundle_interest_click (December 21, 2026); (owner-approved, December 9, 2026)
  const APP=fs.readFileSync('app.js','utf8');assert.match(APP,/if\(landing&&A\.stripHashUtm&&A\.stripHashUtm\(\)\)gaLast=location\.pathname\+location\.hash/);
 });
 
@@ -239,7 +239,7 @@ test('affiliate preview 2026-11-09: lddy.no (TAN Books referral) and magisterium
   assert.deepEqual(ev[ev.length-1][2],{link_domain:d,link_kind:k});assert.ok(kinds.includes(k));
  }
  // no new event names
- assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied'].sort());
+ assert.deepEqual(Array.from(A.EVENTS).sort(),['filter_use','listen_complete','listen_play','open_text','outbound_click','page_view','reader_section','listen_open','saint_open','search','support_click','theme_toggle','magisterium_affiliate_click','study_prompt_copied','bundle_interest_click'].sort());
 });
 
 test('2026-11-09: pages.dev hostname makes track() a no-op (no page_view, no outbound_click)',()=>{
@@ -380,4 +380,15 @@ test('2026-11-21: gaPageView ignores plain-anchor hash changes, so /policy/#priv
  assert.match(m[0],/raw=location\.pathname\+hash/);
  // a policy (or study, or credits) in-page anchor does not appear as a path
  assert.doesNotMatch(m[0],/creditsAnchor\(\)\?'':location\.hash/);
+});
+test('December 21, 2026: a Lent 2027 EPUB Pilot waitlist link sends bundle_interest_click, then the usual outbound_click',()=>{
+ const {A,calls,ctx}=load(true);ctx.location.hash='#/reading/advent-2026';
+ const href='https://bibliothecacatholica.substack.com/?utm_source=site&utm_medium=banner&utm_campaign=lent_2027_epub';
+ const at={'data-bundle-interest':'lent-2027-epub-pilot','data-cta-position':'advent_closeout','data-cta-variant':'advent_closeout',href};
+ const a={hasAttribute:x=>x in at,getAttribute:x=>at[x]==null?null:at[x],closest:sel=>(sel==='a[href]'||sel==='[data-bundle-interest]')?a:null};
+ A.onClick({target:a});
+ const ev=calls.filter(c=>c[0]==='event');
+ assert.deepEqual(ev.map(c=>c[1]),['bundle_interest_click','outbound_click']);
+ assert.deepEqual(ev[0][2],{page_path:'/reading/advent-2026/',bundle_id:'lent-2027-epub-pilot',cta_position:'advent_closeout',cta_variant:'advent_closeout'});
+ assert.deepEqual(ev[1][2],{link_domain:'bibliothecacatholica.substack.com',link_kind:'substack'});
 });

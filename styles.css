@@ -1461,6 +1461,8 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
 .people-gallery .bk{font-size:var(--t-sm);margin-top:var(--s-2)}
 .people-gallery .bk a{position:relative;z-index:1}
 .home-all{margin:var(--s-6) 0 0;text-align:center;font:600 var(--t-md) var(--serif)}
+.home-guides{margin:var(--s-5) 0 0;text-align:center;font-size:var(--t-md)}
+.home-guides .k{font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);margin-right:var(--s-1)}
 .study-partner.study-home{max-width:44rem;margin:var(--s-8) auto 0;text-align:center}
 .study-home .btn.study-partner-link{display:inline-flex;font:600 16px var(--sans);text-decoration:none;padding:12px 20px;border-radius:6px;min-height:44px;margin-top:var(--s-1)}
 @media(max-width:720px){
@@ -1588,9 +1590,9 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
   .pd-foot .pd-print-link{display:inline}
 }
 .pd-print-link{display:none;font-size:12px;color:#000;word-break:break-all}
-.novena-card{margin:var(--s-5) 0 0;padding:var(--s-4) var(--s-5);border:1px solid var(--line);border-left:4px solid var(--rubric);border-radius:var(--r);background:var(--card)}
-.novena-card h2{margin:0 0 var(--s-2);font-size:var(--t-lg)}
-.novena-card p{margin:0 0 var(--s-3)}.novena-card p:last-child{margin-bottom:0}
+.novena-card,.closeout-card{margin:var(--s-5) 0 0;padding:var(--s-4) var(--s-5);border:1px solid var(--line);border-left:4px solid var(--rubric);border-radius:var(--r);background:var(--card)}
+.novena-card h2,.closeout-card h2{margin:0 0 var(--s-2);font-size:var(--t-lg)}
+.novena-card p,.closeout-card p{margin:0 0 var(--s-3)}.novena-card p:last-child,.closeout-card p:last-child{margin-bottom:0}
 
 /* ==== system ==== */
 /* The late system layer (docs/DESIGN.md). It folds three files into one, in their old cascade order: the libraries desk, the calm layer, and the polish layer. Screen blocks are kept as they were. */
@@ -1621,9 +1623,9 @@ a:hover{color:color-mix(in srgb,var(--rubric2) 55%,var(--bronze));text-decoratio
 /* eyebrows: one kicker per page head; none above inner sections */
 main .eyebrow:not(.page-head .eyebrow):not(.au-head .eyebrow):not(.detail-head .eyebrow){display:none}
 /* boxes, shadows, and stripes become hairlines */
-.panel,.sup-card,.rcard,details.prayer,.ro-set,.ro-set.today,.plan-day,.plan-day.has-marker,.plan-day.is-today,.novena-card,.sec-card,.ed-card,.saint-panel,.study-partner,.continue,.rl-card,.detail-main,.rec,.sscard,.featured,.tl-method,.tl-person,.cal-m,.rmap,.rights-page .notice,.rights-page .placeholder,.saint-hist,.study-prompt-box,.toolbar,.ef-box{
+.panel,.sup-card,.rcard,details.prayer,.ro-set,.ro-set.today,.plan-day,.plan-day.has-marker,.plan-day.is-today,.novena-card,.closeout-card,.sec-card,.ed-card,.saint-panel,.study-partner,.continue,.rl-card,.detail-main,.rec,.sscard,.featured,.tl-method,.tl-person,.cal-m,.rmap,.rights-page .notice,.rights-page .placeholder,.saint-hist,.study-prompt-box,.toolbar,.ef-box{
   background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none}
-.panel,.sup-card,.rcard,.novena-card,.detail-main,.ed-card,.rec,.sscard,.tl-method,.cal-m,.rmap,.rights-page .notice,.rights-page .placeholder,.saint-hist,.ef-box{padding:var(--s-5) 0 var(--s-4)}
+.panel,.sup-card,.rcard,.novena-card,.closeout-card,.detail-main,.ed-card,.rec,.sscard,.tl-method,.cal-m,.rmap,.rights-page .notice,.rights-page .placeholder,.saint-hist,.ef-box{padding:var(--s-5) 0 var(--s-4)}
 .tl-person{padding:0}
 .tl-person-body{border-top:1px solid var(--line);padding:0 0 var(--s-4);font:17px/1.65 var(--serif)}
 .tl-person-body h3,.tl-person-body h4{font-family:var(--display);font-size:20px}
@@ -1987,7 +1989,7 @@ main a:hover{text-decoration:none}
 @media print{
 body,main{background:#fff!important;color:#000!important}
 .hero,.hero *,.hero-title,.hero-trans,.hero-credit,.hero-credit *,.page-head,.page-head *{color:#000!important;text-shadow:none!important;-webkit-text-fill-color:#000!important}
-.hero-cta,.hero-credit .hero-link,.hero-orb,.page-art,.hero-art,.novena-card .btn,.btn.ghost,.btn,.pill,.chips,.tab-row,.rl-tabs{display:none!important}
+.hero-cta,.hero-credit .hero-link,.hero-orb,.page-art,.hero-art,.novena-card .btn,.closeout-card .btn,.btn.ghost,.btn,.pill,.chips,.tab-row,.rl-tabs{display:none!important}
 .page-head h1::after{display:none!important}
 *{box-shadow:none!important}
 .bookd .cover,.b-cover,.ed-card img{box-shadow:none!important}

@@ -3,13 +3,28 @@ import pathlib, re, unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
+import sys
+sys.path.insert(0, str(ROOT / 'tools'))
+import site_copy
+
+LIVE = site_copy.season_today() <= site_copy.HOME_NOVENA_UNTIL  # retired from the static page after December 24 (December 21, 2026)
+
+
 class NovenaCard(unittest.TestCase):
+    def test_gone_after_its_date(self):
+        page = (ROOT / 'reading/advent-2026/index.html').read_text()
+        if not LIVE:
+            self.assertNotIn('novena-card', page)
+
     def card(self):
+        if not LIVE:
+            self.skipTest('retired after December 24, 2026')
         page = (ROOT / 'reading/advent-2026/index.html').read_text()
         m = re.search(r'<aside class="novena-card".*?</aside>', page, re.S)
         self.assertTrue(m, 'the Advent page carries the novena card')
         self.assertLess(page.index('class="plan-foot"') if 'class="plan-foot"' in page else page.index('plan-foot'), m.start())
-        self.assertLess(m.start(), page.index('newsletter-box'), 'the card sits before the newsletter box')
+        self.assertLess(page.index('newsletter-box'), m.start(), 'our own newsletter sign-up comes first (owner, December 21, 2026)')
+        self.assertIn('data-show-until="2026-12-24"', m.group(0))
         return m.group(0)
 
     def test_credit_source_and_one_plain_link(self):

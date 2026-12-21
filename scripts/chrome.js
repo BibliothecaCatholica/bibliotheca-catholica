@@ -16,6 +16,10 @@
   document.addEventListener('focusout',function(e){var g=e.target.closest&&e.target.closest('.nav-g');if(g&&!g.contains(e.relatedTarget))g.classList.remove('nav-shut')});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-g'),function(g){g.addEventListener('mouseleave',function(){g.classList.remove('nav-shut')})});
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.nav-sub a'),g=a&&a.closest('.nav-g');if(g)g.classList.add('nav-shut')});
+  /* Seasonal blocks in the shared footer: the same rule as BCSeason() in scripts/boot.js, which /study/ does not load. */
+  (function(){var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+   Array.prototype.forEach.call(document.querySelectorAll('[data-show-until],[data-show-from]'),function(e){var u=e.getAttribute('data-show-until'),f=e.getAttribute('data-show-from');
+    if(u&&t>u){e.parentNode.removeChild(e);return}if(f&&t>=f)e.hidden=false})})();
   var k=window.BC_BOOT;if(k)Array.prototype.forEach.call(document.querySelectorAll('.nav-gl[data-nav]'),function(a){if((' '+a.getAttribute('data-nav')+' ').indexOf(' '+k+' ')>=0)a.classList.add('on')});
 })();
 /* Study desk (polish pass 7, December 10, 2026): with JavaScript, one tool shows at a time under the tool menu; without it, every section stays on the page. */

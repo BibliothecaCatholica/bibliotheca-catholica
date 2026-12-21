@@ -5,7 +5,7 @@ static-home markers), into /about/, and into data/site-copy.js (window.SITE_COPY
 same text on #/ and #/about.  Plain facts only: every count comes from the data files; no rankings,
 reviews, or claims we cannot check.  Oxford commas; follow the money rules in AGENTS.md.
 """
-import html
+import datetime,html,os,re
 E=html.escape
 from rights_rule import RULE_SENTENCE
 import study_partner
@@ -34,6 +34,80 @@ SECTION_LINKS=[
 INFO_LINKS=[('/about/','About the library'),('/policy/','Fidelity & Editorial Policy'),('/rights/','Rights & Permissions'),('/takedown/','Takedown requests'),('/support/','Support the Library')]
 LICENSING_URL='/licensing/'
 def a(href,label):return '<a href="'+E(href)+'">'+E(label)+'</a>'
+# The two research guides under /guides/ (tools/guide_pages.py). Until December 21, 2026 no page linked to them, so they
+# were reachable only through the sitemap. One list of links, used on the home page, /about/, /magisterium/ (static page and
+# app, SITE_COPY.guidesLine), and in the footer's Study tools (tools/templates/index.html).
+GUIDES=[('/guides/verify-church-father-quotes-with-ai/','How to verify Church Father quotes with AI'),
+        ('/guides/magisterium-ai-vs-chatgpt-catholic-research/','Magisterium AI vs. ChatGPT for Catholic research')]
+GUIDE_LINKS=' and '.join(a(h,l) for h,l in GUIDES)
+GUIDES_LINE=('<p class="home-guides"><span class="k">Guides</span> '+' · '.join(a(h,l) for h,l in GUIDES)+'</p>')
+
+# --- Seasonal blocks (December 21, 2026). A block that belongs to a season is wrapped as
+#   <!-- season from=YYYY-MM-DD until=YYYY-MM-DD --> <tag data-show-from=… data-show-until=… [hidden]> … <!-- /season -->
+# (either date may be absent). Dates are inclusive and read in the library's time zone (America/Chicago).
+# The static build (apply_season, every page) drops a block whose until date has passed and shows one whose from date has
+# come, so crawlers and readers without JavaScript see the right season from the next deploy on. With JavaScript,
+# BCSeason() in scripts/boot.js (and scripts/chrome.js on /study/) does the same in the reader's own date, so a block flips
+# on its day even before the next deploy. Committed data (data/site-copy.js, data/guide.js) keeps every block, unpruned,
+# so builds stay reproducible. BC_TODAY=YYYY-MM-DD in the environment overrides the date, for previews and tests.
+SEASON_RE=re.compile(r'<!-- season(?: from=(\d{4}-\d{2}-\d{2}))?(?: until=(\d{4}-\d{2}-\d{2}))? -->(.*?)<!-- /season -->',re.S)
+def season_today():
+    v=os.environ.get('BC_TODAY','').strip()
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}',v):return v
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo('America/Chicago')).date().isoformat()
+    except Exception:
+        return datetime.date.today().isoformat()
+def in_season(frm,until,today=None):
+    t=today or season_today()
+    return (not frm or t>=frm) and (not until or t<=until)
+def seasonal(frm,until,tag,attrs,inner):
+    """One seasonal block: the wrapper element carries its dates, and is hidden until its from date."""
+    d=(' data-show-from="'+frm+'"' if frm else '')+(' data-show-until="'+until+'"' if until else '')
+    return ('<!-- season'+(' from='+frm if frm else '')+(' until='+until if until else '')+' -->'
+            '<'+tag+attrs+d+(' hidden' if frm else '')+'>'+inner+'</'+tag+'><!-- /season -->')
+def apply_season(s,today=None):
+    """Static pages: keep the blocks in season (shown), drop the ones that are over, keep future ones hidden."""
+    t=today or season_today()
+    def one(m):
+        frm,until,inner=m.group(1),m.group(2),m.group(3)
+        if until and t>until:return ''
+        if frm and t>=frm:inner=re.sub(r'^(<[a-z][^>]*?) hidden>',r'\1>',inner,count=1)
+        return m.group(0)[:m.start(3)-m.start(0)]+inner+'<!-- /season -->'
+    return SEASON_RE.sub(one,s)
+
+# Lent 2027 EPUB Pilot waitlist (owner request, December 21, 2026). Live from December 25, 2026 (the day after the Advent plan
+# ends) to Ash Wednesday, February 10, 2027. One Substack URL with the owner's campaign tags; each link carries
+# data-bundle-interest, so scripts/analytics.js sends bundle_interest_click (docs/ANALYTICS.md) beside the usual outbound_click.
+ADVENT_UNTIL='2026-12-24'
+LENT_FROM='2026-12-25'
+LENT_UNTIL='2027-02-10'
+LENT_URL='https://bibliothecacatholica.substack.com/?utm_source=site&utm_medium=banner&utm_campaign=lent_2027_epub'
+LENT_LINE='The Lent 2027 EPUB Pilot is free for newsletter readers. Join on Substack before Ash Wednesday, February 10.'
+AFTER_LENT_LINE='News of new texts, guides, and features from the library, by email. Free.'
+def lent_link(label,position,cls='',variant='waitlist_link'):
+    return ('<a'+(' class="'+cls+'"' if cls else '')+' href="'+E(LENT_URL)+'" target="_blank" rel="noopener" data-bundle-interest="lent-2027-epub-pilot" '
+            'data-cta-position="'+E(position)+'" data-cta-variant="'+E(variant)+'">'+E(label)+'</a>')
+def footer_newsletter(subscribe):
+    """The footer's newsletter slot on every page (tools/templates/index.html): the Advent line through December 24, the Lent
+    waitlist from December 25 to February 10, then a plain line. Exactly one is shown at a time."""
+    return ('<div class="footer-newsletter">'
+     +seasonal('',ADVENT_UNTIL,'div',' class="nl-season"','<p class="nl-line">'+E(NEWSLETTER_LINE)+'</p><a class="nl-btn" href="'+subscribe+'" target="_blank" rel="noopener">Subscribe to the newsletter</a>')
+     +seasonal(LENT_FROM,LENT_UNTIL,'div',' class="nl-season"','<p class="nl-line">'+E(LENT_LINE)+'</p>'+lent_link('Join for the free Lent EPUB','footer','nl-btn','site_banner'))
+     +seasonal('2027-02-11','','div',' class="nl-season"','<p class="nl-line">'+E(AFTER_LENT_LINE)+'</p><a class="nl-btn" href="'+subscribe+'" target="_blank" rel="noopener">Subscribe to the newsletter</a>')
+     +'</div>')
+def newsletter_line(today=None):
+    """The footer line in season on a given day (tests)."""
+    t=today or season_today()
+    return NEWSLETTER_LINE if t<=ADVENT_UNTIL else LENT_LINE if t<=LENT_UNTIL else AFTER_LENT_LINE
+def advent_closeout():
+    """The closing card at the end of /reading/advent-2026/ (owner's wording, December 21, 2026), from December 25."""
+    return seasonal(LENT_FROM,LENT_UNTIL,'aside',' class="closeout-card" aria-labelledby="closeout-h"',
+     '<h2 id="closeout-h">Finished Advent with the Fathers?</h2>'
+     '<p>Join our Substack for the free Lent 2027 EPUB Pilot before Ash Wednesday (February 10).</p>'
+     '<p>'+lent_link('Join on Substack','advent_closeout','btn ghost','advent_closeout')+'</p>'
+     '<p class="small nl-fine">Signing up happens on Substack under its own <a href="https://substack.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>')
 # Design part 2 (owner-approved brief, November 12, 2026): a calm home. One search (the header), a hero with one
 # filled button and one text link, three plain links, a one-line Today (filled in by app.js), and two sentences about
 # the library. Budget: at most 25 links before the footer.
@@ -109,17 +183,17 @@ def home_novena():
     """December 10, 2026 (owner): the Manualist Press Christmas Novena is featured at the front of the home page for Advent, one
     quiet block under the hero. The words are the same as novena_card(); one link, to their page only. It hides itself after
     HOME_NOVENA_UNTIL (app.js, in the reader's own date); to take it down for good, delete this function and its use in home_paths()."""
-    return ('<section class="home-novena" id="home-novena" data-until="'+HOME_NOVENA_UNTIL+'" aria-labelledby="home-novena-h"><p class="k">Advent</p>'
+    return ('<!-- season until='+HOME_NOVENA_UNTIL+' --><section class="home-novena" id="home-novena" data-until="'+HOME_NOVENA_UNTIL+'" data-show-until="'+HOME_NOVENA_UNTIL+'" aria-labelledby="home-novena-h"><p class="k">Advent</p>'
      '<h2 id="home-novena-h">A Christmas Novena for the last nine days of Advent</h2>'
      '<p>Manualist Press, a small Catholic publisher, transcribed this novena from the 1878 <cite>Raccolta</cite> (December 16 to 24) and offers free daily email reminders, '
      'so you can pray all nine days. The reminder signup is on their site, so your email goes to Manualist Press, not to us.</p>'
-     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></section>')
+     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></section><!-- /season -->')
 def home_paths(n,people=()):
     """people: [(id, name, dates, work id, work title)] with self-hosted portraits; the work is the book to start with."""
     gallery=''.join(home_person(*p) for p in people)
     return (home_novena()+HOME_TODAY
      +'<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Four saints to begin with</h2><ul class="people-gallery">'+gallery+'</ul>'
-     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>')
+     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>'+GUIDES_LINE)
 def home_person(i,nm,d,w,t):
     return ('<li><span class="arch"><img src="/assets/home-portraits/'+E(i)+'.webp" width="600" height="840" loading="lazy" decoding="async" alt="Portrait of '+E(nm)+'"></span>'
             '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+home_dates(d)+'</p>'
@@ -146,10 +220,12 @@ def about_page(n):
     return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
      '<p class="lede">A free Catholic library of libraries: a selected reading room and a curated resource index, with links to original Church sources and digital libraries. Coverage is selective, not exhaustive.</p></div>'
      '<section class="panel policy"><h2>What is here</h2>'
-     '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' classic texts you can read on this site. '
+     '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
+     'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
      'The '+a('/isidore/','Isidore Index')+' catalogues '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
      'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
+     '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
      '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalogue record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
      +E(RULE_SENTENCE)+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
@@ -183,10 +259,10 @@ def novena_card():
     uploads, 'Implementation plan: sharing Manualist Press's Christmas Novena'). We link out; we do not host or copy their page.
     Name them, say where the text comes from in their words, say the email reminders and the signup are theirs, and link only
     this page (no UTM tags, no Amazon, Etsy, or Ko-fi). The owner decides whether it comes down after December 24."""
-    return ('<aside class="novena-card" aria-labelledby="novena-h"><h2 id="novena-h">A Christmas Novena for the last nine days of Advent</h2>'
+    return ('<!-- season until='+HOME_NOVENA_UNTIL+' --><aside class="novena-card" data-show-until="'+HOME_NOVENA_UNTIL+'" aria-labelledby="novena-h"><h2 id="novena-h">A Christmas Novena for the last nine days of Advent</h2>'
      '<p>Manualist Press, a small Catholic publisher, transcribed this novena from the 1878 <cite>Raccolta</cite> (December 16 to 24) and offers free daily email reminders, '
      'so you can pray all nine days. The reminder signup is on their site, so your email goes to Manualist Press, not to us.</p>'
-     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></aside>')
+     '<p><a class="btn ghost" href="'+NOVENA_URL+'" rel="noopener">Visit the Christmas Novena at Manualist Press</a></p></aside><!-- /season -->')
 def newsletter_box():
     """The Substack embed, now only on the Advent reading plan (static page and scripts/plans.js)."""
     return ('<section class="newsletter-box" aria-label="Newsletter sign-up"><div class="eyebrow">The newsletter</div>'

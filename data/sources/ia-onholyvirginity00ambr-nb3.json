@@ -14,7 +14,7 @@
       "ocr": "onholyvirginity00ambr_djvu.xml",
       "ocrSha256": "98e3eefdbf159ae2b9213127b7560d7239042b81bec03964d1bddea5bc53c10f",
       "leaves": [
-        0,
+        8,
         119
       ],
       "secondOcr": {
@@ -22,57 +22,57 @@
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 2862,
+          "archive.org": 2861,
           "tesseract": 146
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 10 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (146 of 3008 lines).",
-  "words": 24464,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 18 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (146 of 3007 lines).",
+  "words": 24463,
   "unknownWords": 68,
   "readRate": 0.9972,
   "flaggedBlocks": 39,
   "flagged": [
     {
-      "block": 26,
+      "block": 25,
       "words": [
         "Tingitana.)"
       ]
     },
     {
-      "block": 40,
+      "block": 39,
       "words": [
         "Syagrius"
       ]
     },
     {
-      "block": 41,
+      "block": 40,
       "words": [
         "Excessu"
       ]
     },
     {
-      "block": 44,
+      "block": 43,
       "words": [
         "Casul.]"
       ]
     },
     {
-      "block": 46,
+      "block": 45,
       "words": [
         "Dongalus,",
         "Aneminius,"
       ]
     },
     {
-      "block": 47,
+      "block": 46,
       "words": [
         "Excessu"
       ]
     },
     {
-      "block": 48,
+      "block": 47,
       "words": [
         "(ineunt.)",
         "Didym.",
@@ -80,13 +80,13 @@
       ]
     },
     {
-      "block": 49,
+      "block": 48,
       "words": [
         "Ascholius,"
       ]
     },
     {
-      "block": 50,
+      "block": 49,
       "words": [
         "Saragoza",
         "Aquil.",
@@ -94,19 +94,19 @@
       ]
     },
     {
-      "block": 51,
+      "block": 50,
       "words": [
         "Mansi"
       ]
     },
     {
-      "block": 54,
+      "block": 53,
       "words": [
         "Portian,"
       ]
     },
     {
-      "block": 60,
+      "block": 59,
       "words": [
         "Bishopf.",
         "Portian",
@@ -115,20 +115,20 @@
       ]
     },
     {
-      "block": 63,
+      "block": 62,
       "words": [
         "Cortina."
       ]
     },
     {
-      "block": 65,
+      "block": 64,
       "words": [
         "responsorial",
         "Portian"
       ]
     },
     {
-      "block": 66,
+      "block": 65,
       "words": [
         "tradendis.",
         "Thdt.",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "block": 69,
+      "block": 68,
       "words": [
         "Botheric,",
         "Agricolat:",
@@ -146,20 +146,20 @@
       ]
     },
     {
-      "block": 71,
+      "block": 70,
       "words": [
         "Mansi",
         "Thdt."
       ]
     },
     {
-      "block": 72,
+      "block": 71,
       "words": [
         "Thdt."
       ]
     },
     {
-      "block": 73,
+      "block": 72,
       "words": [
         "Theodos.",
         "Ponderibus,",
@@ -167,25 +167,25 @@
       ]
     },
     {
-      "block": 75,
+      "block": 74,
       "words": [
         "Theodosii,"
       ]
     },
     {
-      "block": 77,
+      "block": 76,
       "words": [
         "Vercellae"
       ]
     },
     {
-      "block": 80,
+      "block": 79,
       "words": [
         "Horontianus."
       ]
     },
     {
-      "block": 81,
+      "block": 80,
       "words": [
         "Maffellus",
         "(faultily)",
@@ -197,55 +197,55 @@
       ]
     },
     {
-      "block": 87,
+      "block": 86,
       "words": [
         "wombb,"
       ]
     },
     {
-      "block": 113,
+      "block": 112,
       "words": [
         "Bolo"
       ]
     },
     {
-      "block": 159,
+      "block": 158,
       "words": [
         "Y'itainítp."
       ]
     },
     {
-      "block": 172,
+      "block": 171,
       "words": [
         "ceeded"
       ]
     },
     {
-      "block": 252,
+      "block": 253,
       "words": [
         "laverP"
       ]
     },
     {
-      "block": 262,
+      "block": 263,
       "words": [
         "penetrateth"
       ]
     },
     {
-      "block": 266,
+      "block": 267,
       "words": [
         "resemblest"
       ]
     },
     {
-      "block": 267,
+      "block": 268,
       "words": [
         "slumberest;"
       ]
     },
     {
-      "block": 269,
+      "block": 270,
       "words": [
         "allayeth",
         "cooleth",
@@ -254,31 +254,31 @@
       ]
     },
     {
-      "block": 272,
+      "block": 273,
       "words": [
         "offf;"
       ]
     },
     {
-      "block": 276,
+      "block": 277,
       "words": [
         "openedst"
       ]
     },
     {
-      "block": 297,
+      "block": 298,
       "words": [
         "LifeK"
       ]
     },
     {
-      "block": 304,
+      "block": 305,
       "words": [
         "Isaacf;"
       ]
     },
     {
-      "block": 312,
+      "block": 314,
       "words": [
         "Amminadab",
         "Amminadab",
@@ -286,13 +286,13 @@
       ]
     },
     {
-      "block": 333,
+      "block": 336,
       "words": [
         "fection,"
       ]
     },
     {
-      "block": 372,
+      "block": 375,
       "words": [
         "Haseley"
       ]
@@ -318,7 +318,7 @@
     }
   ],
   "text": "data/texts/ia-onholyvirginity00ambr-nb3.txt",
-  "sha256": "4e80170e84ddb2962293ae4901cf4b958e965e77a3019e54fc21d1d91d354c59",
+  "sha256": "61e524a81399fdfa9fb0e61161dfd333d69144896428c7fc9ebd0e07003ffe91",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -349,7 +349,7 @@
       "leaf": 88,
       "page": null,
       "ocr": "HUoNesiy and confidence needful for the Virgin.",
-      "reading": "honey and confidence needful for the Virgin."
+      "reading": "Modesty and confidence needful for the Virgin."
     },
     {
       "leaf": 89,
@@ -380,17 +380,65 @@
       "page": null,
       "ocr": "Cranberry Township, PA 16066",
       "reading": "Township, PA 16066"
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "CHAP. IX.",
+      "reading": "CHAP. IX."
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "From whom the Virgin must seek Christ—mbat she must",
+      "reading": "From whom the Virgin must seek Christ—what she must be that He may seek her."
+    },
+    {
+      "leaf": 63,
+      "page": null,
+      "ocr": "be that Be map seek Der.",
+      "reading": ""
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "CHAP. X.",
+      "reading": "CHAP. X."
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "Che Virgin must put off the flesh, that Be man seek Der.",
+      "reading": "The Virgin must put off the flesh, that He may seek her."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "CHAP. XV.",
+      "reading": "CHAP. XV."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Her Lord shall guide the affections of the Virgin's soul.",
+      "reading": "Her Lord shall guide the affections of the Virgin's soul."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "CHAP. XVI.",
+      "reading": "CHAP. XVI."
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 24464,
+    "words": 24463,
     "unknown": 68,
     "readRate": 0.9972,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 2862,
+      "archive.org": 2861,
       "tesseract": 146
     },
     "thirdOcr": {
@@ -399,20 +447,17 @@
         "unlimited-ocr": 40
       },
       "completeness": {
-        "ocr2Words": 24498,
+        "ocr2Words": 24479,
         "shortLeaves": [],
-        "leavesLostText": [
-          0,
-          1
-        ],
-        "outputWords": 24464,
-        "ratio": 0.9986,
+        "leavesLostText": [],
+        "outputWords": 24463,
+        "ratio": 0.9993,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 24464,
+        "words": 24463,
         "unread": 68,
         "readRate": 0.9972
       }
@@ -422,7 +467,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 24447,
+        "words": 24446,
         "unread": 68,
         "readByList": 0,
         "readRate": 0.9972
@@ -453,11 +498,11 @@
       "hunspell-pt"
     ],
     "leavesScored": [
-      0,
+      8,
       119
     ],
     "omitted": [],
-    "handFixes": 10,
+    "handFixes": 18,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

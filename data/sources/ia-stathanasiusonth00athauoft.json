@@ -1,0 +1,746 @@
+{
+  "id": "ia-stathanasiusonth00athauoft",
+  "kind": "ocr-transcription",
+  "title": "St. Athanasius on the incarnation",
+  "author": "Athanasius of Alexandria",
+  "rights": "Public domain in the USA. First published 318; the scanned printing is of 1891.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stathanasiusonth00athauoft",
+      "url": "https://archive.org/details/stathanasiusonth00athauoft",
+      "year": 1891,
+      "publisher": "David Nutt",
+      "ocr": "stathanasiusonth00athauoft_djvu.xml",
+      "ocrSha256": "c909c900aba6c84fe5fc0d61c23e99233233f75c250e0b9cd6a67f0325da0021",
+      "leaves": [
+        6,
+        130
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3676,
+          "tesseract": 138
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 30 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (138 of 3814 lines).",
+  "words": 34981,
+  "unknownWords": 86,
+  "readRate": 0.9975,
+  "flaggedBlocks": 58,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "redundancies"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "paranomasia",
+        "\\oyiKog"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "calami"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "originative"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "soteriological"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Dogmengesch.",
+        "sq.)"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "soteriology",
+        "(avaxriaai)"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Gwatkin,",
+        "Atzberger's",
+        "Logoslehre",
+        "Lehre"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Lehre",
+        "soteriology"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Apollinaristas",
+        "Caspari,",
+        "Ungedruckte",
+        "Quellen,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Kara",
+        "pi'i;",
+        "Kara"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Treviri",
+        "Constantino:"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "traduce",
+        "seemliness;"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "(Mardpte)"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "\"derstand"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "condemna-"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "rupt;"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "protasis,",
+        "dè"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Ixxxii.",
+        "sq.]"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Araus.",
+        "displicet.”"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "tq."
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "rationalem"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "dimittitur",
+        "impunitum,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "papel"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "engrossment"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "sq.]"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Quodcunque",
+        "induerit"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "gq."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "disobedi-",
+        "ence"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Lc."
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "fireproof"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "predicative"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Lc."
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Tharra,",
+        "Ameram?",
+        "Elkana,",
+        "Chelchias,",
+        "Buzi?"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Senacherim,"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "recompenseth"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "phet,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Variorum"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Bamp."
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "ériBeBnxéva,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "everywhither."
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "(esp."
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "princi"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Bamp."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Coulanges,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Bceotia2"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "'Trophonius.?"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Cronos"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Euhemerism"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Asclepius,",
+        "Heracles,"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Asclepius",
+        "Heracles"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Thucy."
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "perseveraret....",
+        "daciuoniorum,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "demum",
+        "sublevat"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Dogmg."
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "usward."
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "witb",
+      "reading": "with"
+    },
+    {
+      "ocr": "Gentcs",
+      "reading": "Gentes"
+    },
+    {
+      "ocr": "oniit",
+      "reading": "omit"
+    },
+    {
+      "ocr": "hiil",
+      "reading": "hill"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "Cabiri",
+      "reading": "Cabin"
+    },
+    {
+      "ocr": "Cabiri",
+      "reading": "Cabin"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    }
+  ],
+  "text": "data/texts/ia-stathanasiusonth00athauoft.txt",
+  "sha256": "4deb124622e7676022c924bee9151decf4b78831d9185f2b7304b0ae70a6fe79",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "able to do justice to the parauomasia of Ao-yoc and",
+      "reading": "able to do justice to the paranomasia of Ao-yoc and"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "grace 8iiperndded to it by the Creator (17 rou KUT tlndva.",
+      "reading": "grace superadded to it by the Creator (ἡ τοῦ κατ᾽ εἰκόνα"
+    },
+    {
+      "leaf": 22,
+      "page": null,
+      "ocr": "with the above, by Harnack, Doymcnyesch. ii. 146 sq.)",
+      "reading": "with the above, by Harnack, Dogmengesch. ii. 146 sq.)"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "Atzberger's Loyoslehre des h. Athanasins and Voigt's",
+      "reading": "Atzberger's Logoslehre des h. Athanasins and Voigt's"
+    },
+    {
+      "leaf": 25,
+      "page": null,
+      "ocr": "Erlosung (1888) is a conscientious reproduction,",
+      "reading": "Erlösung (1888) is a conscientious reproduction,"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "Apottinaristas (translated in Blight's Later Treatises",
+      "reading": "Apollinaristas (translated in Blight's Later Treatises"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "i ; Ivii. 3, KOI rd. Of these the two first-",
+      "reading": "i ; lvii. 3, KOI rd. Of these the two first-"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "xli.-xlv. 1. — From principlet admitted Ixj (Item —",
+      "reading": "xli.-xlv. 1. — From principles admitted by (Item —"
+    },
+    {
+      "leaf": 31,
+      "page": null,
+      "ocr": "/ Athanasius at Treyiri 336-337",
+      "reading": "/ Athanasius at Treviri 336-337"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "faciunt, non Dei, quando id agunt quod Deo displicct.\"",
+      "reading": "faciunt, non Dei, quando id agunt quod Deo displicet.”"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "idea of Athan. \" Si peccatum sic dimittitur iuipimitum, similiter",
+      "reading": "idea of Athan. \" Si peccatum sic dimittitur impunitum, similiter"
+    },
+    {
+      "leaf": 61,
+      "page": null,
+      "ocr": "In Symb. Apost. 12 ; Tertull., Adv. Marc. iii. 10, \" Quodcunquc",
+      "reading": "In Symb. Apost. 12 ; Tertull., Adv. Marc. iii. 10, \" Quodcunque"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "1 C'f. Lc. iv. 34, and Me. v. 7.",
+      "reading": "1 Cf. Lc. iv. 34, and Me. v. 7."
+    },
+    {
+      "leaf": 120,
+      "page": null,
+      "ocr": "1 Of. Thucv. i. 5, 6 : \" wayo. ykp i) \"E\\\\as",
+      "reading": "' Cf. Thucy. i. 5, 6: “πᾶσα γὰρ ἡ Ἕλλας"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "ab inito dii facti sumus, sed primo quidem homines, tune dcmutu",
+      "reading": "ab inito dii facti sumus, sed primo quidem homines, tune demum"
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "references in Harnack Dogmy. ii. 46, note. See also Bp. West-",
+      "reading": "references in Harnack Dogmg. ii. 46, note. See also Bp. West-"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "had incurred (TO irapa. iravrdjv o^»£/Ao^utvov), die in",
+      "reading": "had incurred (τὸ παρὰ πάντων ὀφειλόμενον), die in"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "TO SiaXvOtvTae fjiivuv Iv Tip flavor^ KCL\\ ry <j>0opa)",
+      "reading": "τὸ διαλυθέντας μένειν ἐν τῷ θανάτῳ καὶ τῇ φθόρᾳ)"
+    },
+    {
+      "leaf": 65,
+      "page": null,
+      "ocr": "1 avrofar/, see c. Gent. xl. xlvi. and Orat. iv. 2.",
+      "reading": "1 αὐτοζωή, see c. Gent. xl. xlvi, and Orat. iv. 2."
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "9 ^ir//3a(m compare iiripaivtiv, xliii. 4, etc. * Cf. x. 4, above.",
+      "reading": "2 ἐπίβασις compare ἐπιβαίνειν, xliii, 4, etc, 3. Cf, x. 4, above."
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "Stvrtpaiov. The literal sense is perhaps [had the Resurrection",
+      "reading": "δευτεραίου. The literal sense is perhaps [had the Resurrection"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "- rrjv irn-tp avrov Si'vafuv. The Ben. version simplifies this",
+      "reading": "᾿ τὴν ὑπὲρ αὐτοῦ δύναμιν. The Ben. version simplifies this"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "to me that the true reading may be {/irepdvKov for virtp avrov",
+      "reading": "to me that the true reading may be ὑπεράῦλον for ὑπὲρ αὐτοῦ"
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "(i (pavraffioKOTTfiv. The Benedictine text has tpavraffioffKoirfiv, a",
+      "reading": "6 φαντασιοκοπεῖν. The Benedictine text has φαντασιοσκοπεῖν, a"
+    },
+    {
+      "leaf": 20,
+      "page": null,
+      "ocr": "(in iv. 5, where kevwOijvac rov eva agi is explained by",
+      "reading": "(in iv. 5, where κενωθῆναι τοῦ εἶναι ἀεί is explained by"
+    },
+    {
+      "leaf": 76,
+      "page": null,
+      "ocr": "same day (2, above), (b) the third day (iv rptra/y SiaffTrinaTt)",
+      "reading": "same day (2, above), (b) the third day (ἐν τριταίῳ διαστήματι)"
+    },
+    {
+      "leaf": 51,
+      "page": null,
+      "ocr": "3 See c. Gent. xxv. τὰ ὅμοια τοῖς ὁμοίοις. Or the text may mean",
+      "reading": "3 See c. Gent. xxv. τὰ ὅμοια τοῖς [Greek]. Or the text may mean"
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "1 i.e., suggested as ἐνδόξον (§ 1); a reading παρ' ἐαυτοῦ has been",
+      "reading": "1 i.e., suggested as [Greek] (§ 1); a reading παρ' ἐαυτοῦ has been"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "viii. 1, ὑπεραύλως in Philo). I would add the suggestion",
+      "reading": "viii. 1, [Greek] in Philo). I would add the suggestion"
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "that αὐτοῦ stood after ὑπεράιλον, and that the similarity of",
+      "reading": "that αὐτοῦ stood after [Greek], and that the similarity of"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 34981,
+    "unknown": 86,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3676,
+      "tesseract": 138
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 115
+      },
+      "completeness": {
+        "ocr2Words": 34569,
+        "shortLeaves": [],
+        "leavesLostText": [
+          30,
+          120
+        ],
+        "outputWords": 34981,
+        "ratio": 1.0119,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 34912,
+        "unread": 86,
+        "readRate": 0.9975
+      },
+      "grc": {
+        "words": 69,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 34880,
+        "unread": 86,
+        "readByList": 0,
+        "readRate": 0.9975
+      },
+      "la": {
+        "name": "Latin",
+        "words": 22,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "de": {
+        "name": "German",
+        "words": 10,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      130
+    ],
+    "omitted": [
+      {
+        "what": "the scripture and subject indexes",
+        "leaves": [
+          132,
+          139
+        ],
+        "pages": "101-108"
+      }
+    ],
+    "handFixes": 30,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  },
+  "omitted": [
+    {
+      "what": "the scripture and subject indexes",
+      "leaves": [
+        132,
+        139
+      ],
+      "pages": "101-108"
+    }
+  ]
+}

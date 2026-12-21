@@ -35,6 +35,7 @@ BUILT_ROOT_FILES = (
     'opensearch.xml',
     'manifest.webmanifest',
     'robots.txt',
+    'llms-full.txt',
     'build.json',
     'docs/static-pages.txt',
 )
@@ -59,6 +60,7 @@ REQUIRED_DIST_FILES = (
     'opensearch.xml',
     'manifest.webmanifest',
     'robots.txt',
+    'llms-full.txt',
     '404.html',
     'build.json',
     'index.html',
@@ -73,7 +75,7 @@ REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/
              'SECURITY.md', 'LICENSING.md', 'LICENSE', 'package.json', 'package-lock.json', '.gitattributes', '.gitignore')
 # Root files that ship: the site shell, crawl files, and host and verification files.
 PUBLIC_ROOT_FILES = frozenset({
-    'index.html', '404.html', 'app.js', 'styles.css', 'sitemap.xml', 'robots.txt', 'build.json',
+    'index.html', '404.html', 'app.js', 'styles.css', 'sitemap.xml', 'robots.txt', 'llms-full.txt', 'build.json',
     'feed.xml', 'opds.xml', 'opensearch.xml', 'manifest.webmanifest', 'sw.js', 'llms.txt',
     'CNAME', '.nojekyll', '_headers', '_redirects', 'google3b007babfa8923a4.html',
 })

@@ -14,9 +14,26 @@
 - [Scripture](https://bibliothecacatholica.com/scripture/): Curated directory of Catholic Bible texts, commentaries, and daily readings.
 - [Prayers & Devotions](https://bibliothecacatholica.com/prayers/): Traditional prayers with Latin toggles and Rosary guide.
 
-## Verification, Provenance & Citation
+## Full Machine-Readable Catalog
+
+- [Full Markdown Catalog (/llms-full.txt)](https://bibliothecacatholica.com/llms-full.txt): Flat Markdown index of every hosted work, translator, language, provenance JSON URL, Summa treatise, Ecumenical Council, reading list, edition guide, and study guide.
+
+## Guides & Topic Hubs
 
 - [How to Verify Church Father Quotes with AI](https://bibliothecacatholica.com/guides/verify-church-father-quotes-with-ai/): Step-by-step workflow for checking AI-generated quotes against primary sources.
+- [Did St. Augustine Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-augustine-quotes/): Checking famous St. Augustine quotes against primary texts and provenance records.
+- [Magisterium AI vs. ChatGPT for Catholic Research](https://bibliothecacatholica.com/guides/magisterium-ai-vs-chatgpt-catholic-research/): Comparison of citation accuracy, Patristic grounding, and anti-hallucination.
+- [How to Read the Church Fathers](https://bibliothecacatholica.com/guides/church-fathers-reading-order/): A practical four-step primary-source reading order.
+- [St. Thomas Aquinas on the Eucharist](https://bibliothecacatholica.com/guides/aquinas-on-the-eucharist/): Guided reading through Summa Theologiae III, q. 73 and q. 75.
+- [St. Thomas Aquinas on Natural Law](https://bibliothecacatholica.com/guides/aquinas-on-natural-law/): Guided reading through Summa Theologiae I-II, q. 90 and q. 94.
+- [St. Thomas Aquinas on Prayer](https://bibliothecacatholica.com/guides/aquinas-on-prayer/): Guided reading through Summa Theologiae II-II, q. 83.
+- [OCIA Primary-Source Reading Guide](https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/): Starter packet of hosted primary texts for OCIA.
+- [OCIA Study Guide: Sin, Grace, Repentance, and Confession](https://bibliothecacatholica.com/guides/ocia-sin-grace-and-confession/): Primary-source guide on sin, grace, and confession.
+- [Classical Catholic Homeschool Reading Companion](https://bibliothecacatholica.com/guides/classical-catholic-homeschool-reading-companion/): Age-grouped public-domain Catholic reading paths.
+- [Read an EPUB on Your Device](https://bibliothecacatholica.com/guides/epub-on-your-device/): Setup instructions for Kindle, Kobo, iPhone, iPad, Android, and desktop.
+
+## Verification, Provenance & Citation
+
 - [Sources & Credits](https://bibliothecacatholica.com/credits/): Full edition-specific rights basis, source URL, collation or read-rate notes, provenance JSON links, and SHA-256 checksums for every hosted edition.
 - Provenance JSON records: `https://texts.bibliothecacatholica.com/provenance/<edition-id>.json`
 - [Fidelity & Editorial Policy](https://bibliothecacatholica.com/policy/): Editorial standards, fail-closed rights policy, and privacy policy.

@@ -122,7 +122,7 @@ class Crawlers(unittest.TestCase):
         self.assertEqual(data[0]['license'], 'https://creativecommons.org/publicdomain/zero/1.0/')
         self.assertTrue(any(d['contentUrl'].endswith('data/open/authors.csv') for d in data[0]['distribution']))
         book = [x for x in ld(page('work/confessions')) if x.get('@type') == 'Book'][0]
-        self.assertEqual(book['author']['sameAs'], ['https://www.wikidata.org/wiki/Q8018'])
+        self.assertEqual(book['author']['sameAs'], ['https://www.wikidata.org/wiki/Q8018', 'https://en.wikipedia.org/wiki/Augustine_of_Hippo'])
 
     def test_about_counts_say_what_they_count(self):
         lib = json.loads((ROOT / 'data/library.json').read_text())['works']

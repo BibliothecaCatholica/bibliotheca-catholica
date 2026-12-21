@@ -728,6 +728,16 @@ def sitemap_urls(root=ROOT):
     top=locs('sitemap.xml')
     if '<sitemapindex' not in (root/'sitemap.xml').read_text(encoding='utf-8'):return top
     return [u for f in top for u in locs(f.rsplit('/',1)[1])]
+def author_same_as(au):
+    """Deduplicated Wikidata and English Wikipedia URLs for Person.sameAs JSON-LD."""
+    if not au:return []
+    out=[]
+    if au.get('qid'):out.append('https://www.wikidata.org/wiki/'+au['qid'])
+    for l in au.get('links') or []:
+        u=(l.get('url') or '').strip()
+        if u.startswith('https://en.wikipedia.org/wiki/') and u not in out:
+            out.append(u)
+    return out
 def main():
     tpl=(HOME_TEMPLATE if HOME_TEMPLATE.exists() else ROOT/'index.html').read_text();global GA_TAG;GA_TAG=ga_tag(tpl);hub=json.loads((ROOT/'data/catholic-hub.json').read_text())
     lib=json.loads((ROOT/'data/library.json').read_text());guide=jsvar('data/guide.js','GUIDE_DATA')
@@ -878,7 +888,8 @@ def main():
         if role:person['description']=role
         if iso_year(au.get('born')):person['birthDate']=iso_year(au['born'])
         if iso_year(au.get('died')):person['deathDate']=iso_year(au['died'])
-        if au.get('qid'):person['sameAs']=['https://www.wikidata.org/wiki/'+au['qid']]
+        same=author_same_as(au)
+        if same:person['sameAs']=same
         out['author/'+au['id']]=(au['name']+' · Bibliotheca Catholica',d,body,[person,crumbs(('Authors','authors/'),(au['name'],'author/'+au['id']+'/'))])
     def work_related(w):
         r=[]
@@ -913,10 +924,35 @@ def main():
         by=byline(w)
         WAYS=reading_actions(w,PE,TPD.get(w['id'],{}).get('partD'))
         ra=RA.get(w['id']);ra_note=ra_note_html(ra,libw,True) if ra and w['id'] in ra.get('noteWorks',[]) else ''
-        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
+        live_hosted=[e for e in live_eds if e.get('text')]
+        trans_names=[]
+        for e in live_hosted:
+            for c in e.get('contributors',[]):
+                if c.get('role')=='translator' and c.get('name'):
+                    tn=re.sub(r'\s+',' ',c['name']).replace('\u2014',', ').replace('\u2013','-').strip()
+                    if tn and tn not in trans_names:trans_names.append(tn)
+        has_epub=any(e['id'] in EPUBS for e in live_hosted)
+        has_latin=any((ROOT/'data/parallel'/(e['id']+'.json')).exists() for e in live_hosted) or (any(e.get('language')=='Latin' for e in live_hosted) and any(e.get('language')=='English' for e in live_hosted))
+        answer_html=''
+        if hosted:
+            e0=live_hosted[0]
+            clean_desc=re.sub(r'\s+',' ',d).replace('\u2014',', ').replace('\u2013','-').strip()
+            ed_label=re.sub(r'\s+',' ',e0.get('label') or e0['id']).replace('\u2014',', ').replace('\u2013','-').strip()
+            lead=w['title']+' by '+w['author']+' is available to read free online at Bibliotheca Catholica in a verified public-domain edition ('+ed_label+')'
+            if trans_names:lead+=', translated by '+oxford(trans_names)
+            bits=[lead+'.']
+            extras=[]
+            if has_latin:extras.append('parallel Latin')
+            if has_epub:extras.append('free EPUB download')
+            if extras:bits.append('Includes '+oxford(extras)+'.')
+            if clean_desc and clean_desc!=w['title']:bits.append(clean_desc.rstrip('.')+'.')
+            answer_html='<p class="answer-summary">'+E(' '.join(bits))+'</p>'
+        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+answer_html+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
         book={'@context':'https://schema.org','@type':'Book','name':w['title'],'url':SITE+'work/'+w['id']+'/','author':{'@type':'Person','name':w['author']},'description':d,'genre':w['category']}
         if w.get('authorId') in auth_ids:book['author']['url']=SITE+'author/'+w['authorId']+'/'
-        if (HUBQ.get(w.get('authorId')) or {}).get('qid'):book['author']['sameAs']=['https://www.wikidata.org/wiki/'+HUBQ[w['authorId']]['qid']]  # the person's Wikidata item, verified via the enwiki sitelink (open data authors.csv)
+        au_same=author_same_as(HUBQ.get(w.get('authorId')))
+        if au_same:book['author']['sameAs']=au_same  # Wikidata item + English Wikipedia URL where recorded
+        if trans_names:book['translator']={'@type':'Person','name':trans_names[0]} if len(trans_names)==1 else [{'@type':'Person','name':t} for t in trans_names]
         elif w['id'] in RA:book['author']['url']=SITE+'author/'+RA[w['id']]['id']+'/'
         langs=sorted({e['language'] for e in w['editions'] if e.get('language')})
         if langs:book['inLanguage']=langs[0] if len(langs)==1 else langs
@@ -926,7 +962,15 @@ def main():
             body=body.replace('<h2>Reading editions &amp; sources</h2>',
                 '<p>The Latin edition is the prologue only. No English translation published before 1931 is known. The second edition is an English translation made for this site with a language model; no person has reviewed it, so read it against the Latin beside it. The line <i lang="la">ignoratio Scripturarum, ignoratio Christi est</i> has a stable page at '+a('/work/jerome-isaiah-prologue/ignoratio-scripturarum/','/work/jerome-isaiah-prologue/ignoratio-scripturarum/')+'.</p>'
                 +'<h2>Reading editions &amp; sources</h2>')
-        out['work/'+w['id']]=(w['title']+' · Bibliotheca Catholica',md,body,[book,crumbs(('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/'))])
+        if hosted:
+            if has_latin and has_epub:w_tag='(Free Online, Parallel Latin & EPUB)'
+            elif has_latin:w_tag='(Free Online, Parallel Latin)'
+            elif has_epub:w_tag='(Free Online & EPUB)'
+            else:w_tag='(Free Online)'
+            w_title=w['title']+' by '+w['author']+' '+w_tag+' · Bibliotheca Catholica'
+        else:
+            w_title=w['title']+' · Bibliotheca Catholica'
+        out['work/'+w['id']]=(w_title,md,body,[book,crumbs(('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/'))])
     # Original-scan pages (R2, Round 8 Job B3): books not yet transcribed whose scan is uploaded and verified; none while the bucket is empty
     for it in R2L.scan_pages():
         sr=R2L.scan_page(it,'/work/'+it['workId']+'/' if it.get('workId') in libw else None)
@@ -1133,6 +1177,8 @@ def main():
     write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'
+        '# LLM index: '+SITE+'llms.txt\n'
+        '# Full LLM index: '+SITE+'llms-full.txt\n\n'
         'User-agent: OAI-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
         'User-agent: Claude-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
         'User-agent: Claude-User\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
@@ -1148,6 +1194,7 @@ if(p&&/^[A-Za-z0-9._~%\\/-]+$/.test(p)){location.replace('/#/'+p+location.search
 <body><p>Page not found. <a href="/">Go to Bibliotheca Catholica</a>.</p></body></html>
 ''')
     print(len(out),'pages;',len(urls),'sitemap URLs')
+    import build_llms_full;build_llms_full.build(ROOT)
     import build_drafts;build_drafts.build()
     import build_feeds;build_feeds.main()  # feed.xml, opds.xml, opensearch.xml, manifest.webmanifest
 if __name__=='__main__':main()

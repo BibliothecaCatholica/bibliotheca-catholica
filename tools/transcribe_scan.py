@@ -1108,6 +1108,7 @@ def build(e, cache, V, unlimited=None):
                 ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
             if e.get('dropScanStamps'):
                 ls = drop_scan_stamps(ls)
+            ls = explode_newlines(ls)  # a handFix reading with a newline restores a printed line the OCR lost (a numeral above a title)
             if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
                 ls, notes = canons(leaf_at(e, n_page), ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:

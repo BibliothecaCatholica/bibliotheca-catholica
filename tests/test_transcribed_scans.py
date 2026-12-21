@@ -139,6 +139,21 @@ class Layout(unittest.TestCase):
         with self.assertRaises(AssertionError):  # dropping part of a line is not allowed
             T.apply_hand_fixes(pages, {'edition': 'x', 'firstLeaf': 5, 'handFixes': [{'leaf': 5, 'ocr': 'victim', 'reading': ''}]})
 
+    def test_hand_fix_newline_restores_separate_lines_in_prose_and_verse(self):
+        # December 21, 2026 (Athanasius, Catena): a numeral the OCR lost above a section's first line is put back by a
+        # handFix whose reading has a newline. The two printed lines must stay two lines in the prose layout, as they
+        # already did in the verse layout.
+        import inspect
+        L = lambda t, y: {'x': 100, 'y': y, 'h': 30, 'text': t, 'paraStart': False, 'para': 0}
+        pages = [(3000, [L('as the Word was made flesh', 300)])]
+        T.apply_hand_fixes(pages, {'edition': 'x', 'firstLeaf': 5, 'handFixes': [
+            {'leaf': 5, 'page': 'p. 9', 'ocr': 'as the Word was made flesh', 'reading': 'IX.\nas the Word was made flesh', 'heading': False}]})
+        out = T.explode_newlines(pages[0][1])
+        self.assertEqual([l['text'] for l in out], ['IX.', 'as the Word was made flesh'])
+        self.assertLess(out[0]['y'], out[1]['y'])
+        self.assertEqual(T.explode_newlines(out), out)  # lines without a newline pass through unchanged
+        self.assertIn('explode_newlines(ls)', inspect.getsource(T), 'the prose layout must split handFix newlines')
+
     def test_keep_mark_holds_a_line_as_body_text(self):
         # November 23, 2026 (Walsh -r2): a hand fix whose reading equals the OCR is a keep mark. It changes no word,
         # marks the line as checked on the page image, and stops split_notes from starting a footnote there (the

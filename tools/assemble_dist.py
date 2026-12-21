@@ -74,7 +74,7 @@ REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/
 # Root files that ship: the site shell, crawl files, and host and verification files.
 PUBLIC_ROOT_FILES = frozenset({
     'index.html', '404.html', 'app.js', 'styles.css', 'sitemap.xml', 'robots.txt', 'build.json',
-    'feed.xml', 'opds.xml', 'opensearch.xml', 'manifest.webmanifest', 'sw.js',
+    'feed.xml', 'opds.xml', 'opensearch.xml', 'manifest.webmanifest', 'sw.js', 'llms.txt',
     'CNAME', '.nojekyll', '_headers', '_redirects', 'google3b007babfa8923a4.html',
 })
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study

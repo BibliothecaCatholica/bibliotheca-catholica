@@ -6,7 +6,7 @@ library holds or can source, with its rights basis and a priority rank for uploa
 
 ## Totals
 
-- **364 items, 3.13 GB** in all, against the **10 GB** free tier (31%). Held in git now: 137.4 MB.
+- **364 items, 3.14 GB** in all, against the **10 GB** free tier (31%). Held in git now: 137.5 MB.
 - Waiting on the owner's review of a non-renewal scan: 2 items, 0.07 GB.
 - Excluded (no clean basis or no public file): 3.
 - The page images behind these scans (JP2) come to 73.81 GB: too large for the free tier, so the site serves the scan PDF and
@@ -290,12 +290,12 @@ Batch 1 is what pairs with or was built from hosted texts; batch 2, near-gate bo
 | 262 | Divine Comedy, Dante Alighieri (`pg-1004-r2`) | 1867 | pd-date | hosted | `epub/divine-comedy-pg-1004-r2.d99ccbd2eddd.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 263 | Apologia pro vita sua, John Henry Newman (`pg-19690-r2`) | 1913 | pd-date | hosted | `epub/apologia-pg-19690-r2.c5c2319dbcf8.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 264 | The Writings of the Apostolic Fathers, Clement of Rome, Ignatius of Antioch, Po (`pg-77576`) | pre-1931 | pd-date | hosted | `epub/apostolic-fathers-pg-77576.849391f87b0e.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 265 | Of the Love of God, Francis de Sales (`ia-oftheloveofgod-nb-ocr2`) | 1888 | pd-date | hosted | `epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2.44f5b6070796.epub` | 1.1 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 266 | The Life and Legends of Saint Francis of Assisi, Candide Chalippe, O.F.M. (`pg-6367-r2`) | 1918 | pd-date | hosted | `epub/life-legends-francis-pg-6367-r2.2f0ad8ca5558.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 267 | Life of St. Francis of Assisi, Paul Sabatier (`pg-18787`) | pre-1931 | pd-date | hosted | `epub/sabatier-francis-pg-18787.83e36692dd3b.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 268 | C, Maurice Baring (`pga-0500731`) | 1924 | pd-date | hosted | `epub/baring-c-pga-0500731.7c2fc9114936.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 269 | The Great Encyclical Letters of Pope Leo XIII, Leo XIII (`ia-greatencyclicall00cath`) | pre-1931 | pd-date | hosted | `epub/great-encyclical-letters-leo-xiii-ia-greatencyclicall00cath.9e1549b32623.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 270 | The Lives of the Saints: July, Alban Butler (`pg-49604`) | 1756 | pd-date | hosted | `epub/butler-lives-july-pg-49604.0d28feca91fc.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 265 | The Life and Legends of Saint Francis of Assisi, Candide Chalippe, O.F.M. (`pg-6367-r2`) | 1918 | pd-date | hosted | `epub/life-legends-francis-pg-6367-r2.2f0ad8ca5558.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 266 | Life of St. Francis of Assisi, Paul Sabatier (`pg-18787`) | pre-1931 | pd-date | hosted | `epub/sabatier-francis-pg-18787.83e36692dd3b.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 267 | C, Maurice Baring (`pga-0500731`) | 1924 | pd-date | hosted | `epub/baring-c-pga-0500731.7c2fc9114936.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 268 | The Great Encyclical Letters of Pope Leo XIII, Leo XIII (`ia-greatencyclicall00cath`) | pre-1931 | pd-date | hosted | `epub/great-encyclical-letters-leo-xiii-ia-greatencyclicall00cath.9e1549b32623.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 269 | The Lives of the Saints: July, Alban Butler (`pg-49604`) | 1756 | pd-date | hosted | `epub/butler-lives-july-pg-49604.0d28feca91fc.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 270 | Of the Love of God, Francis de Sales (`ia-oftheloveofgod-nb-ocr2`) | 1888 | pd-date | hosted | `epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2.715c7e811edc.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 271 | Ecclesiastical History of the English People, Bede the Venerable (`pg-38326`) | pre-1931 | pd-date | hosted | `epub/bede-ecclesiastical-history-pg-38326.4166afdb0bdb.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 272 | The Betrothed, Alessandro Manzoni (`pg-35155-r2`) | 1834 | pd-date | hosted | `epub/betrothed-pg-35155-r2.b10ee93c0f9a.epub` | 1.2 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 273 | The Idea of a University, John Henry Newman (`pg-24526-r2`) | 1905 | pd-date | hosted | `epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |

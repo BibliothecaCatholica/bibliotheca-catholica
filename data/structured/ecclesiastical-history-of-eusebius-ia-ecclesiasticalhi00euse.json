@@ -5,12 +5,12 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-ecclesiasticalhi00euse.txt",
-  "sha256": "ffdd7b1ca7014ae0bed92a73cb3b6be97fd7a267066c73f11c9f13f97985ff24",
-  "blocks": 1512,
+  "sha256": "5297d37995c419deec804937320581da7fdce65f94d694131dd484fde444da38",
+  "blocks": 1521,
   "bodyStart": 5,
-  "bodyEnd": 1510
+  "bodyEnd": 1519
  },
- "source": "chapter map (tools/text_pages.py), 266 chapters",
+ "source": "chapter map (tools/text_pages.py), 267 chapters",
  "blocks": [
   {
    "block": 20,
@@ -2149,19 +2149,23 @@
    "role": "heading"
   },
   {
-   "block": 1383,
+   "block": 1265,
    "role": "chapter"
   },
   {
-   "block": 1384,
+   "block": 1392,
+   "role": "chapter"
+  },
+  {
+   "block": 1393,
    "role": "heading"
   },
   {
-   "block": 1448,
+   "block": 1457,
    "role": "chapter"
   },
   {
-   "block": 1449,
+   "block": 1458,
    "role": "heading"
   }
  ],
@@ -4294,23 +4298,31 @@
    "title": "Poetical Index to the study of Roman history",
    "heading": 1225,
    "start": 1228,
-   "end": 1382,
-   "words": 1187
+   "end": 1264,
+   "words": 814
+  },
+  {
+   "num": "Tabular view",
+   "title": "Tabular view of the episcopal succession in the prominent dioceses",
+   "heading": 1265,
+   "start": 1266,
+   "end": 1391,
+   "words": 299
   },
   {
    "num": "Historical View",
    "title": "An Historical View of the Council of Nice, by Isaac Boyle",
-   "heading": 1383,
-   "start": 1385,
-   "end": 1447,
+   "heading": 1392,
+   "start": 1394,
+   "end": 1456,
    "words": 10496
   },
   {
    "num": "Documents",
    "title": "Documents relating to the Council of Nice",
-   "heading": 1448,
-   "start": 1450,
-   "end": 1510,
+   "heading": 1457,
+   "start": 1459,
+   "end": 1519,
    "words": 10233
   }
  ],
@@ -4318,7 +4330,7 @@
  "formatting": null,
  "gate": {
   "mode": "map",
-  "headings": 266,
+  "headings": 267,
   "wordChanges": 0,
   "passed": true
  }

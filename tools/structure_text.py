@@ -134,8 +134,6 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Schroeder, councils 8 to 18 (December 19, 2026)
                   ('disciplinary-decrees-of-the-general-councils', 'ia-disciplinarycouncils'),
                   ('dogmatic-constitutions-of-the-first-vatican-council', 'ia-cu31924029359332-vatican-i-english'),
-                  ('true-story-of-the-vatican-council', 'ia-a592027600mannuoft'),
-                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft'),
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)

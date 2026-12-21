@@ -53705,6 +53705,265 @@
     "em": []
    }
   },
+  "disciplinary-decrees-with-history-and-commentary": {
+   "partD": {
+    "about": "Internet Archive scan transcription of H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder Book Co., 1937), the fuller edition: for each council from the Fourth Council of Constantinople to the Fifth Lateran, his history, summaries, canons and decrees in his English translation, and his comments. Footnotes, bibliographies, and the Latin and Greek text at the back are left out. The section titles are this site’s own. No words were changed.",
+    "words": 146362,
+    "minutes": 636
+   },
+   "edition": "ia-disciplinarycouncils-full",
+   "kind": "ch",
+   "editionLine": "Internet Archive scan transcription of H. J. Schroeder, Disciplinary Decrees of the General Councils (1937), with his history of each council, his summaries, and his comments.",
+   "noun": "Section",
+   "nouns": "Sections",
+   "sha256": "2a2542c72360a9dc56007b191817c943ab1390e78cb5ac1dd1c3062cf79bd3e6",
+   "blocks": 1317,
+   "items": [
+    {
+     "slug": "01-fourth-council-of-constantinople",
+     "num": "1",
+     "title": "Fourth Council of Constantinople (869 to 870)",
+     "heading": 5,
+     "start": 6,
+     "end": 109,
+     "section": 0,
+     "words": 7665,
+     "firstWords": "History. The Eighth General Council was held in 869-70 at Constantinople to"
+    },
+    {
+     "slug": "02-first-lateran-council",
+     "num": "2",
+     "title": "First Lateran Council (1123)",
+     "heading": 110,
+     "start": 112,
+     "end": 203,
+     "section": 3,
+     "words": 6536,
+     "firstWords": "History. The chief historical significance of the reign of Pope Callistus Pope",
+     "titleBlocks": [
+      111
+     ]
+    },
+    {
+     "slug": "03-second-lateran-council",
+     "num": "3",
+     "title": "Second Lateran Council (1139)",
+     "heading": 204,
+     "start": 206,
+     "end": 314,
+     "section": 5,
+     "words": 6779,
+     "firstWords": "History. The day that witnessed the election of Innocent II (February 14,",
+     "titleBlocks": [
+      205
+     ]
+    },
+    {
+     "slug": "04-third-lateran-council",
+     "num": "4",
+     "title": "Third Lateran Council (1179)",
+     "heading": 315,
+     "start": 317,
+     "end": 414,
+     "section": 9,
+     "words": 9188,
+     "firstWords": "History. The defeat of Frederick Barbarossa in the battle of Legnano (May",
+     "titleBlocks": [
+      316
+     ]
+    },
+    {
+     "slug": "05-fourth-lateran-council",
+     "num": "5",
+     "title": "Fourth Lateran Council (1215)",
+     "heading": 415,
+     "start": 417,
+     "end": 686,
+     "section": 11,
+     "words": 26430,
+     "firstWords": "History. The Fourth Lateran Council was by far the most important ecclesiastical",
+     "titleBlocks": [
+      416
+     ]
+    },
+    {
+     "slug": "06-first-council-of-lyons",
+     "num": "6",
+     "title": "First Council of Lyons (1245)",
+     "heading": 687,
+     "start": 689,
+     "end": 792,
+     "section": 19,
+     "words": 12032,
+     "firstWords": "History. The conflict between Frederick II and Innocent IV was one for",
+     "titleBlocks": [
+      688
+     ]
+    },
+    {
+     "slug": "07-second-council-of-lyons",
+     "num": "7",
+     "title": "Second Council of Lyons (1274)",
+     "heading": 793,
+     "start": 795,
+     "end": 926,
+     "section": 22,
+     "words": 17477,
+     "firstWords": "History. Gregory X had scarcely ascended the papal throne (March 27, 1272),",
+     "titleBlocks": [
+      794
+     ]
+    },
+    {
+     "slug": "08-council-of-vienne",
+     "num": "8",
+     "title": "Council of Vienne (1311 to 1312)",
+     "heading": 927,
+     "start": 929,
+     "end": 1139,
+     "section": 26,
+     "words": 32644,
+     "firstWords": "History. The first and foremost reason for the convocation of this council",
+     "titleBlocks": [
+      928
+     ]
+    },
+    {
+     "slug": "09-council-of-constance",
+     "num": "9",
+     "title": "Council of Constance (1414 to 1418)",
+     "heading": 1140,
+     "start": 1142,
+     "end": 1166,
+     "section": 32,
+     "words": 4803,
+     "firstWords": "History. The Council of Pisa (1409), in its efforts to put an",
+     "titleBlocks": [
+      1141
+     ]
+    },
+    {
+     "slug": "10-council-of-basel",
+     "num": "10",
+     "title": "Council of Basel (1431 to 1449)",
+     "heading": 1167,
+     "start": 1169,
+     "end": 1217,
+     "section": 33,
+     "words": 9698,
+     "firstWords": "History. The success of the Council of Constance in ending the schism,",
+     "titleBlocks": [
+      1168
+     ]
+    },
+    {
+     "slug": "11-fifth-lateran-council",
+     "num": "11",
+     "title": "Fifth Lateran Council (1512 to 1517)",
+     "heading": 1218,
+     "start": 1220,
+     "end": 1315,
+     "section": 34,
+     "words": 13110,
+     "firstWords": "History. In a pre-election agreement among the cardinals in conclave, Pope Julius",
+     "titleBlocks": [
+      1219
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "2a2542c72360a9dc56007b191817c943ab1390e78cb5ac1dd1c3062cf79bd3e6",
+    "source": "data/structured/disciplinary-decrees-with-history-and-commentary-ia-disciplinarycouncils-full.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      110,
+      "chapter"
+     ],
+     [
+      111,
+      "heading"
+     ],
+     [
+      204,
+      "chapter"
+     ],
+     [
+      205,
+      "heading"
+     ],
+     [
+      315,
+      "chapter"
+     ],
+     [
+      316,
+      "heading"
+     ],
+     [
+      415,
+      "chapter"
+     ],
+     [
+      416,
+      "heading"
+     ],
+     [
+      687,
+      "chapter"
+     ],
+     [
+      688,
+      "heading"
+     ],
+     [
+      793,
+      "chapter"
+     ],
+     [
+      794,
+      "heading"
+     ],
+     [
+      927,
+      "chapter"
+     ],
+     [
+      928,
+      "heading"
+     ],
+     [
+      1140,
+      "chapter"
+     ],
+     [
+      1141,
+      "heading"
+     ],
+     [
+      1167,
+      "chapter"
+     ],
+     [
+      1168,
+      "heading"
+     ],
+     [
+      1218,
+      "chapter"
+     ],
+     [
+      1219,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
+  },
   "dogmatic-constitutions-of-the-first-vatican-council": {
    "partD": {
     "about": "Internet Archive scan transcription of the English translation of Dei Filius and Pastor Aeternus printed in Henry Edward Manning, The Vatican Council and Its Definitions (London: Longmans, Green, and Co., 1870), Appendix IV. One section for each constitution, headed as the book prints it. The Latin text and Manning’s footnotes are left out. The section titles are this site’s own. No words were changed.",

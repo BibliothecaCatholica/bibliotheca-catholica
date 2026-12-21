@@ -133,6 +133,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('seven-ecumenical-councils', 'ia-sevenecumenicalc00perc'),
                   # Schroeder, councils 8 to 18 (December 19, 2026)
                   ('disciplinary-decrees-of-the-general-councils', 'ia-disciplinarycouncils'),
+                  ('disciplinary-decrees-with-history-and-commentary', 'ia-disciplinarycouncils-full'),
                   ('dogmatic-constitutions-of-the-first-vatican-council', 'ia-cu31924029359332-vatican-i-english'),
                   ('true-story-of-the-vatican-council', 'ia-a592027600mannuoft'),
                   ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft'),

@@ -28,7 +28,7 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 7 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. Footnotes are left out, cut by page position and checked by eye on sample pages.",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 8 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. Footnotes are left out, cut by page position and checked by eye on sample pages.",
   "words": 51116,
   "unknownWords": 179,
   "readRate": 0.9965,
@@ -699,7 +699,7 @@
     }
   ],
   "text": "data/texts/ia-a592027600mannuoft.txt",
-  "sha256": "caf738257df0d902690ea990b0e31276eb119b57fcc30b74509f535712434933",
+  "sha256": "3140bf3962f93ea21da1943e7a378c43b81fd792425e1153ea213ed63000e9fa",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -743,6 +743,12 @@
       "page": null,
       "ocr": "the first scJiema on Catholic faith had been set aside,",
       "reading": "the first schema on Catholic faith had been set aside,"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "discussion^",
+      "reading": "discussions"
     }
   ],
   "readGate": {
@@ -821,7 +827,7 @@
       217
     ],
     "omitted": [],
-    "handFixes": 7,
+    "handFixes": 8,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

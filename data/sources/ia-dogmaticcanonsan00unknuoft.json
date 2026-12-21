@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 18 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (48 of 6226 lines). Title page checked on the scan: no author is named; the preface names the translators. Footnotes are left out, cut by page position and checked by eye on sample pages.",
-  "words": 40831,
-  "unknownWords": 82,
-  "readRate": 0.998,
-  "flaggedBlocks": 56,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 29 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (48 of 6226 lines). Title page checked on the scan: no author is named; the preface names the translators. Footnotes are left out, cut by page position and checked by eye on sample pages.",
+  "words": 40833,
+  "unknownWords": 79,
+  "readRate": 0.9981,
+  "flaggedBlocks": 54,
   "flagged": [
     {
       "block": 49,
@@ -59,13 +59,6 @@
       ]
     },
     {
-      "block": 169,
-      "words": [
-        "impossi*",
-        "ble,"
-      ]
-    },
-    {
       "block": 202,
       "words": [
         "tolic"
@@ -81,12 +74,6 @@
       "block": 257,
       "words": [
         "perfector"
-      ]
-    },
-    {
-      "block": 261,
-      "words": [
-        "mony"
       ]
     },
     {
@@ -397,7 +384,7 @@
       ]
     }
   ],
-  "corrections": 17,
+  "corrections": 16,
   "correctionList": [
     {
       "ocr": "consubstaritial",
@@ -436,10 +423,6 @@
       "reading": "ties"
     },
     {
-      "ocr": "mafri",
-      "reading": "matri"
-    },
-    {
       "ocr": "cannof",
       "reading": "cannot"
     },
@@ -469,7 +452,7 @@
     }
   ],
   "text": "data/texts/ia-dogmaticcanonsan00unknuoft.txt",
-  "sha256": "8ceda89121e728ab6361d7bbacf438a1db069c74d6bf4a3f6c7ac7a2452e847f",
+  "sha256": "2553dc2a8300f265d08abb482fff78b765cfe050bb7eb865a6549beb68cddfdf",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -579,13 +562,79 @@
       "page": null,
       "ocr": "state of marriage over~tEar~of virginity.",
       "reading": "state of marriage over that of virginity."
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "ened usage of so many_ages, has been ap-",
+      "reading": "ened usage of so many ages, has been ap-"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "restrained by thej^iudrtiesjajLla^and crthers.",
+      "reading": "restrained by the penalties of law and others"
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "..ofJbeiiLpwn Appointment.",
+      "reading": "of their own appointment."
+    },
+    {
+      "leaf": 57,
+      "page": null,
+      "ocr": "fend 10° (can. xxiii) ,",
+      "reading": "fend (can. xxiii),"
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "infidelity ;*",
+      "reading": "infidelity;"
+    },
+    {
+      "leaf": 107,
+      "page": null,
+      "ocr": "is impossi*",
+      "reading": "is impossi-"
+    },
+    {
+      "leaf": 150,
+      "page": null,
+      "ocr": "them,'°",
+      "reading": "them,"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "SESSION IV; |",
+      "reading": "SESSION IV"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "COUN*",
+      "reading": "COUN-"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "that:'®",
+      "reading": "that:"
+    },
+    {
+      "leaf": 171,
+      "page": null,
+      "ocr": "are set down in Leviticus can hinder mafri*",
+      "reading": "are set down in Leviticus can hinder matri-"
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 40831,
-    "unknown": 82,
-    "readRate": 0.998,
+    "words": 40833,
+    "unknown": 79,
+    "readRate": 0.9981,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -608,9 +657,9 @@
     },
     "scripts": {
       "latin": {
-        "words": 40831,
-        "unread": 82,
-        "readRate": 0.998
+        "words": 40833,
+        "unread": 79,
+        "readRate": 0.9981
       }
     },
     "scriptGate": "each",
@@ -618,10 +667,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 40827,
-        "unread": 82,
+        "words": 40829,
+        "unread": 79,
         "readByList": 0,
-        "readRate": 0.998
+        "readRate": 0.9981
       },
       "la": {
         "name": "Latin",
@@ -653,7 +702,7 @@
       267
     ],
     "omitted": [],
-    "handFixes": 18,
+    "handFixes": 29,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

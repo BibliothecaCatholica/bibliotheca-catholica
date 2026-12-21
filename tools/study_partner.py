@@ -329,7 +329,7 @@ def support_note():
             '<a href="/magisterium/">Church Documents</a>, <a href="/councils/">Ecumenical Councils</a>, <a href="/summa/">Summa</a>, '
             '<a href="/study/">Study desk</a>, and <a href="/saints/calendar/">Saints calendar</a> pages, and in short Ask prompts on other section pages. A Pro subscription is paid to '+E(name)+' and is not a donation to the library; '
             'if you subscribe through our link, we earn a commission (<a href="/disclosure/">details</a>). '
-            'The only way to donate is PayPal, above. '+a_why()+'</p>')
+            'You can donate through PayPal or Buy Me a Coffee, above. '+a_why()+'</p>')
 def a_why():
     return '<a href="'+E(WHY_HREF)+'">'+E(WHY_LABEL)+'</a>.'
 def calendar_mention():

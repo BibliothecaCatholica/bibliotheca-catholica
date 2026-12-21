@@ -1,0 +1,446 @@
+{
+  "id": "ia-dialogueofseraph00cath",
+  "kind": "ocr-transcription",
+  "title": "The dialogue of the seraphic virgin, Catherine of Siena",
+  "author": "Catherine of Siena",
+  "rights": "Public domain in the USA. First published 1378; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "dialogueofseraph00cath",
+      "url": "https://archive.org/details/dialogueofseraph00cath",
+      "year": 1907,
+      "publisher": "Kegan Paul, Trench, Trubner & Co.",
+      "ocr": "dialogueofseraph00cath_djvu.xml",
+      "ocrSha256": "b6bd61d2272c07eb82aece17913701b0198fb1b6180c1435d552cf3e33135e49",
+      "leaves": [
+        6,
+        357
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11092,
+          "tesseract": 25
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 3 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 11117 lines).",
+  "words": 90905,
+  "unknownWords": 65,
+  "readRate": 0.9993,
+  "flaggedBlocks": 43,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "Arindelensis,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "narrandum"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "uniformities"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "crenellated"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Guelf",
+        "pinchbeck",
+        "Prefettura.",
+        "enwrap"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Sponsae",
+        "Xti",
+        "Katerinae"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Mucio",
+        "Piagenti,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "victima",
+        "Grex",
+        "immolatorum",
+        "coronis",
+        "luditis!"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Premonstratensian,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Piatta,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Avignonese",
+        "papaliter",
+        "poco",
+        "religioso,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Donnino,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Popolana"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "parasitic,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Platonician.",
+        "objets",
+        "Dialogo"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Gigli,",
+        "cinquecento"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "nee"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "dolour"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "pardonest"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "procreated"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "owedst"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "exaltatus"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "temperest",
+        "suffocates"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "underway"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Lolla,",
+        "Lolla"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "askedst"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "prescinding"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "askedst,"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "askedst"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "beggest"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Satisfier"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "umbilical"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "stoodst",
+        "sawedst",
+        "sawedst"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "prelacies,"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "prelacies"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "prelacies,"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "voyagest",
+        "boardest"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "rigged"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "concealest",
+        "fliest"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "proisme,"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "satisfiest"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Alessia"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "roil",
+      "reading": "roll"
+    },
+    {
+      "ocr": "nght",
+      "reading": "right"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    }
+  ],
+  "text": "data/texts/ia-dialogueofseraph00cath.txt",
+  "sha256": "89bddffb6377510a7fe80353471dff18bff50f19e3002538842c4182b6ac9030",
+  "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "fcRIGHAM YOUNG U IV~3SIT¥",
+      "reading": "YOUNG U IV~3SIT¥"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "For history, written solely ad narrandum^ is not",
+      "reading": "For history, written solely ad narrandum is not"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "Ruysbrock’s Ornement des Noces spirituelles, that",
+      "reading": "Ruysbrock’s des Noces spirituelles, that"
+    }
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 90905,
+    "unknown": 65,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11092,
+      "tesseract": 25
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 7
+      },
+      "completeness": {
+        "ocr2Words": 91108,
+        "shortLeaves": [
+          9
+        ],
+        "leavesLostText": [
+          9
+        ],
+        "outputWords": 90905,
+        "ratio": 0.9978,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 90905,
+        "unread": 65,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 90895,
+        "unread": 65,
+        "readByList": 0,
+        "readRate": 0.9993
+      },
+      "fr": {
+        "name": "French",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      357
+    ],
+    "omitted": [],
+    "handFixes": 3,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-21"
+  }
+}

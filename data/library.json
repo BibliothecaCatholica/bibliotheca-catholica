@@ -8226,7 +8226,7 @@
       "authorId": "catherine-of-siena",
       "category": "Spiritual life",
       "tradition": "Catholic tradition",
-      "description": "Catherine's mystical dialogue between God the Father and a soul, on discretion, prayer, providence, and obedience, in Algar Thorold's translation. Read at the Internet Archive.",
+      "description": "Catherine's mystical dialogue between God the Father and a soul, on discretion, prayer, providence, and obedience, in Algar Thorold's translation. The abridged 1907 edition is read here; the complete 1896 edition is at the Internet Archive.",
       "reviewStatus": "source-checked",
       "date": "1378 (this translation 1896)",
       "editions": [
@@ -8248,19 +8248,24 @@
         },
         {
           "id": "ia-dialogueofseraph00cath",
-          "label": "Internet Archive scan, abridged (London: Kegan Paul, 1907)",
+          "label": "Transcription of the Internet Archive scan, abridged (London: Kegan Paul, 1907)",
           "source": "https://archive.org/details/dialogueofseraph00cath",
           "language": "English",
           "contributors": [
             {
               "role": "translator",
-              "name": "Thorold, Algar Labouchere, 1866-1936"
+              "name": "Algar Thorold"
             }
           ],
-          "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
-          "checked": "2026-10-25",
-          "note": "Thorold's new and abridged edition, Kegan Paul, Trench, Trübner, London, 1907.",
-          "access": "full-text"
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dialogue of the seraphic virgin, Catherine of Siena",
+          "text": "data/texts/ia-dialogueofseraph00cath.txt",
+          "sha256": "89bddffb6377510a7fe80353471dff18bff50f19e3002538842c4182b6ac9030",
+          "note": "Algar Thorold's new and abridged edition, London: Kegan Paul, Trench, Trubner and Co., 1907, with his introduction and an account of her death by an eye-witness. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 90,905 words, 99.93% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Catherine of Siena, The Dialogue, translated by Algar Thorold, new and abridged edition (London: Kegan Paul, Trench, Trubner and Co., 1907)"
         }
       ]
     },
@@ -13207,6 +13212,284 @@
           "sha256": "28ac72a2ebda5669201981d1ddd565133efa28af7c6a0000626dda0f55d116af",
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856)"
+        }
+      ]
+    },
+    {
+      "id": "explanation-baltimore-catechism",
+      "title": "An Explanation of the Baltimore Catechism of Christian Doctrine",
+      "author": "Thomas L. Kinkead",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "Father Kinkead's question-by-question commentary on the Baltimore Catechism, written for Sunday-school teachers and advanced classes, with a letter of commendation from Cardinal Gibbons.",
+      "reviewStatus": "source-checked",
+      "date": "1891 (this printing 1921)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-explanationofbal00kink",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921)",
+          "source": "https://archive.org/details/explanationofbal00kink",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "An explanation of the Baltimore catechism of Christian doctrine : for the use of Sunday-school teachers and advanced classes",
+          "text": "data/texts/ia-explanationofbal00kink.txt",
+          "sha256": "6e84f501045bcad0e82bddc7b17a4d1176162b8ea7391694ec391ae1aad5cc82",
+          "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921)"
+        }
+      ]
+    },
+    {
+      "id": "great-encyclical-letters-leo-xiii",
+      "title": "The Great Encyclical Letters of Pope Leo XIII",
+      "author": "Leo XIII",
+      "authorId": "pope-leo-xiii",
+      "category": "Magisterium",
+      "tradition": "Catholic tradition",
+      "description": "Leo XIII's principal encyclicals in one volume, in English translation from approved sources, with a preface by Father John J. Wynne, S.J.",
+      "reviewStatus": "source-checked",
+      "date": "1878 to 1902 (this printing 1908)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-greatencyclicall00cath",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1908)",
+          "source": "https://archive.org/details/greatencyclicall00cath",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "John J. Wynne, S.J. (preface)"
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The great encyclical letters of Pope Leo XIII",
+          "text": "data/texts/ia-greatencyclicall00cath.txt",
+          "sha256": "1e7bda1ec5b797bd198c5042a52e54856966ba04f6a9b2c14f4b4d2c9d8cac08",
+          "note": "Translations from approved sources, with a preface by John J. Wynne, S.J.; New York: Benziger Brothers, with the imprimatur of August 4, 1908. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 193,858 words, 99.89% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Leo XIII, The Great Encyclical Letters of Pope Leo XIII (New York: Benziger Brothers, 1908)"
+        }
+      ]
+    },
+    {
+      "id": "life-of-saint-francis-bonaventure",
+      "title": "The Life of Saint Francis",
+      "author": "Bonaventure",
+      "authorId": "bonaventure",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Saint Bonaventure's Legenda Major, the life of Francis of Assisi written for the Franciscan Order in 1263, in the Temple Classics edition.",
+      "reviewStatus": "source-checked",
+      "date": "1263 (this printing 1904)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-lifesaintfranci02bonagoog",
+          "label": "Transcription of the Internet Archive scan (London: J. M. Dent, 1904)",
+          "source": "https://archive.org/details/lifesaintfranci02bonagoog",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of Saint Francis",
+          "text": "data/texts/ia-lifesaintfranci02bonagoog.txt",
+          "sha256": "b376ab1c89848d955b3533439b6d23f22574d157c6060c97dc88e3f88f73ea49",
+          "note": "First written 1263; the Temple Classics volume, London: J. M. Dent and Co., 1904, published under the auspices of the International Society of Franciscan Studies (British Branch). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,793 words, 99.81% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Bonaventure, The Life of Saint Francis (London: J. M. Dent, 1904)"
+        }
+      ]
+    },
+    {
+      "id": "decrees-of-the-vatican-council",
+      "title": "The Decrees of the Vatican Council",
+      "author": "First Vatican Council",
+      "category": "Magisterium",
+      "tradition": "Catholic tradition",
+      "description": "The decrees of the First Vatican Council in English, edited with an introduction by Father Vincent McNabb, O.P.",
+      "reviewStatus": "source-checked",
+      "date": "1870 (this printing 1907)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-thedecreesofthe00unknuoft",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1907)",
+          "source": "https://archive.org/details/thedecreesofthe00unknuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Vincent McNabb, O.P."
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Decrees of the Vatican Council",
+          "text": "data/texts/ia-thedecreesofthe00unknuoft.txt",
+          "sha256": "c7161749a06541c27a8306fd2958b502c6e93f0e8422e461f3e3a7c7cc41c92b",
+          "note": "Edited with an introduction by Vincent McNabb, O.P.; London: Burns and Oates, 1907. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 9,042 words, 99.76% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Decrees of the Vatican Council, edited by Vincent McNabb, O.P. (London: Burns and Oates, 1907)"
+        }
+      ]
+    },
+    {
+      "id": "parochial-plain-sermons-vii",
+      "title": "Parochial and Plain Sermons, Volume VII",
+      "author": "John Henry Newman",
+      "authorId": "john-henry-newman",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "The seventh of Newman's eight volumes of sermons preached at St. Mary's, Oxford, in the new edition of 1882.",
+      "reviewStatus": "source-checked",
+      "date": "1842 (this printing 1882)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-parochialplainse07newm",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1882)",
+          "source": "https://archive.org/details/parochialplainse07newm",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Parochial and plain sermons, Vol. VII",
+          "text": "data/texts/ia-parochialplainse07newm.txt",
+          "sha256": "cd4235b91ff63ee011167bf47d36509f461d148fdd0259b938e81474c1022609",
+          "note": "First published 1842; this is volume VII of the new edition in eight volumes, London: Rivingtons, 1882. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 66,135 words, 99.97% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from John Henry Newman, Parochial and Plain Sermons, Volume VII (London: Rivingtons, 1882)"
+        }
+      ]
+    },
+    {
+      "id": "how-the-reformation-happened",
+      "title": "How the Reformation Happened",
+      "author": "Hilaire Belloc",
+      "authorId": "hilaire-belloc",
+      "category": "History",
+      "tradition": "Catholic tradition",
+      "description": "Belloc's account of the causes and course of the sixteenth-century break with Rome, with chapters on the English accident, the German princes, and the Calvinist reaction.",
+      "reviewStatus": "source-checked",
+      "date": "1928",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-howreformationha0000bell",
+          "label": "Transcription of the Internet Archive scan (New York: Robert M. McBride, 1929)",
+          "source": "https://archive.org/details/howreformationha0000bell",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "How the reformation happened",
+          "text": "data/texts/ia-howreformationha0000bell.txt",
+          "sha256": "43ddbc7b2609b124ea59e603faac554d41988f78cb6f56a2a0d5c08e0e3b79c7",
+          "note": "First published 1928; the scanned copy is a later printing, New York: Robert M. McBride and Company, whose title page is dated 1929. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 65,220 words, 99.77% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Hilaire Belloc, How the Reformation Happened (New York: Robert M. McBride and Company, 1929)"
+        }
+      ]
+    },
+    {
+      "id": "catena-aurea-luke",
+      "title": "Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I)",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Scripture",
+      "tradition": "Catholic tradition",
+      "description": "Thomas Aquinas's continuous commentary on the Gospel of Luke, gathered verse by verse from the Fathers of the Church, in the Oxford translation (Vol. III, Part I).",
+      "reviewStatus": "source-checked",
+      "date": "1264 (this printing 1843)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-a6788682p103thomuoft",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843)",
+          "source": "https://archive.org/details/a6788682p103thomuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the works of the fathers (Vol. III, Part I: St. Luke)",
+          "text": "data/texts/ia-a6788682p103thomuoft.txt",
+          "sha256": "9e8941d70799d84c8d8a934919bc9c60f2482778ce44e46952e7538d5cafacb7",
+          "note": "First compiled about 1264; the Oxford translation, Vol. III, Part I: Luke, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 155,123 words, 99.85% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (Oxford: John Henry Parker, 1843)"
+        }
+      ]
+    },
+    {
+      "id": "catena-aurea-john-part-2",
+      "title": "Catena Aurea: Commentary on the Four Gospels (St. John, Part II)",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Scripture",
+      "tradition": "Catholic tradition",
+      "description": "Thomas Aquinas's continuous commentary on the Gospel of John, gathered verse by verse from the Fathers of the Church, in the Oxford translation (Vol. IV, Part II).",
+      "reviewStatus": "source-checked",
+      "date": "1264 (this printing 1845)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-p2catenaaureacomme04thom",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845)",
+          "source": "https://archive.org/details/p2catenaaureacomme04thom",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part II: St. John)",
+          "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
+          "sha256": "d3ed174b2828a808d0b451b02eb2bf42e432152c0a20d35d12543f061e6a9309",
+          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part II: John, Part II, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 106,087 words, 99.89% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part II) (Oxford: John Henry Parker, 1845)"
+        }
+      ]
+    },
+    {
+      "id": "catena-aurea-john-part-1",
+      "title": "Catena Aurea: Commentary on the Four Gospels (St. John, Part I)",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Scripture",
+      "tradition": "Catholic tradition",
+      "description": "Thomas Aquinas's continuous commentary on the Gospel of John, gathered verse by verse from the Fathers of the Church, in the Oxford translation (Vol. IV, Part I).",
+      "reviewStatus": "source-checked",
+      "date": "1264 (this printing 1845)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-p1catenaaureacomme04thom",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845)",
+          "source": "https://archive.org/details/p1catenaaureacomme04thom",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part I: St. John)",
+          "text": "data/texts/ia-p1catenaaureacomme04thom.txt",
+          "sha256": "4bb7e833ce32d07606159479bca7cba2eb37150eacacb240e608b3ed37ecc481",
+          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part I: John, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 151,972 words, 99.85% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (Oxford: John Henry Parker, 1845)"
         }
       ]
     }

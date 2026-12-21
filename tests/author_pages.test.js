@@ -22,7 +22,7 @@ const ERA={};hub.eras.forEach(e=>{ERA[e.id]=e.label});
 const BY={};R.books.forEach(b=>{if(flags.books[String(b[0])])return;b[2].forEach(i=>{const h=R.authors[i][1];if(h)BY[h]=(BY[h]||0)+1})});
 const skip=new Set(flags.hubAuthors||[]);
 const noHosted=hub.authors.filter(a=>!skip.has(a.id)&&!ctx.auHosted(a.id));
-test('439 authors have no hosted work; 37 do (Eusebius, 2026-12-21; Knox added 2026-11-15; Maurice Baring, C, 2026-11-20; Prudentius and Jerome, 2026-11-21; Anselm, 2026-12-11; three more authors, 2026-12-19; six saints whose hosted books gained their author link, 2026-12-20)',()=>{assert.equal(noHosted.length,439)});
+test('437 authors have no hosted work; 39 do (Leo XIII and Bonaventure, 2026-12-21; Eusebius, 2026-12-21; Knox added 2026-11-15; Maurice Baring, C, 2026-11-20; Prudentius and Jerome, 2026-11-21; Anselm, 2026-12-11; three more authors, 2026-12-19; six saints whose hosted books gained their author link, 2026-12-20)',()=>{assert.equal(noHosted.length,437)});
 test('auIntro() matches the static intro on every page without a hosted work',()=>{
  for(const a of noHosted){
   const html=fs.readFileSync('author/'+a.id+'/index.html','utf8');

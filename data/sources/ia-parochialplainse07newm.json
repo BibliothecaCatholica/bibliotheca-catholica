@@ -3,13 +3,13 @@
   "kind": "ocr-transcription",
   "title": "Parochial and plain sermons, Vol. VII",
   "author": "John Henry Newman",
-  "rights": "Public domain in the USA. First published 1842; the scanned printing is of 1881.",
+  "rights": "Public domain in the USA. First published 1842; the scanned printing is of 1882.",
   "rightsBasis": "pd-date",
   "volumes": [
     {
       "identifier": "parochialplainse07newm",
       "url": "https://archive.org/details/parochialplainse07newm",
-      "year": 1881,
+      "year": 1882,
       "publisher": "Rivingtons",
       "ocr": "parochialplainse07newm_djvu.xml",
       "ocrSha256": "d324ffdff5ee9a5155d848409feb696365d3b69f099c5b5545b6880d7a45896a",
@@ -239,7 +239,7 @@
     }
   ],
   "text": "data/texts/ia-parochialplainse07newm.txt",
-  "sha256": "8ad3e8da80668b2a7e01e5fcf1af32f6a89ed0b7a90e4a382457fe483e5aaf2d",
+  "sha256": "52917bb6b68dea1a8f9f7a1a767ed0bfe6465f30ac88e45156a49296963cb188",
   "checked": "2026-12-21",
   "readGate": {
     "gate": 0.995,
@@ -314,5 +314,6 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"
-  }
+  },
+  "note": "The title page of this scan is dated 1882; the archive.org catalogue date differs."
 }

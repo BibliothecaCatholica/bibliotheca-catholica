@@ -3,13 +3,13 @@
   "kind": "ocr-transcription",
   "title": "How the reformation happened",
   "author": "Hilaire Belloc",
-  "rights": "Public domain in the USA. First published 1928; the scanned printing is of 1928.",
+  "rights": "Public domain in the USA. First published 1928; the scanned printing is of 1929.",
   "rightsBasis": "pd-date",
   "volumes": [
     {
       "identifier": "howreformationha0000bell",
       "url": "https://archive.org/details/howreformationha0000bell",
-      "year": 1928,
+      "year": 1929,
       "publisher": "Robert M. McBride & Company",
       "ocr": "howreformationha0000bell_djvu.xml",
       "ocrSha256": "cf865ee56ddb8bbab06bf4eab62e40d72436e8de4b988f78a2220df25c4aabac",
@@ -776,7 +776,7 @@
     }
   ],
   "text": "data/texts/ia-howreformationha0000bell.txt",
-  "sha256": "10989c22e1b2563a86bffb6c0ad565e9af12ff1c5a2dc444ad72cf8a7298ae81",
+  "sha256": "13499b4ae52b823b8a857cdd0fa6c3db30061204c7a2adef39ae57f76fa1a2e5",
   "checked": "2026-12-21",
   "readGate": {
     "gate": 0.995,
@@ -866,5 +866,6 @@
       ],
       "pages": "269-290"
     }
-  ]
+  ],
+  "note": "The title page of this scan is dated 1929; the archive.org catalogue date differs."
 }

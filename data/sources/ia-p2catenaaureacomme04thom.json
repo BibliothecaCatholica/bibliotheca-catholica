@@ -3,13 +3,13 @@
   "kind": "ocr-transcription",
   "title": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part II: St. John)",
   "author": "Thomas Aquinas",
-  "rights": "Public domain in the USA. First published 1264; the scanned printing is of 1864.",
+  "rights": "Public domain in the USA. First published 1264; the scanned printing is of 1845.",
   "rightsBasis": "pd-date",
   "volumes": [
     {
       "identifier": "p2catenaaureacomme04thom",
       "url": "https://archive.org/details/p2catenaaureacomme04thom",
-      "year": 1864,
+      "year": 1845,
       "publisher": "John Henry and James Parker",
       "ocr": "p2catenaaureacomme04thom_djvu.xml",
       "ocrSha256": "157645c63f2b990682bd6e309afde99d697967d87b949749fe6a1b3dc8a71cec",
@@ -1184,7 +1184,7 @@
     }
   ],
   "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
-  "sha256": "d0a39a225fa1bd60d1c00efad495606be594c8dfbfef98299986e5a9b3825d9f",
+  "sha256": "5be90c97b970f805b56f7302767f31cb10f676df715a3fbf8dc7bd5875c41d74",
   "checked": "2026-12-21",
   "readGate": {
     "gate": 0.995,
@@ -1343,5 +1343,6 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"
-  }
+  },
+  "note": "The title page of this scan is dated 1845; the archive.org catalogue date differs."
 }

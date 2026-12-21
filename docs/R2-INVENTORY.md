@@ -6,7 +6,7 @@ library holds or can source, with its rights basis and a priority rank for uploa
 
 ## Totals
 
-- **365 items, 3.14 GB** in all, against the **10 GB** free tier (31%). Held in git now: 138.4 MB.
+- **365 items, 3.14 GB** in all, against the **10 GB** free tier (31%). Held in git now: 138.5 MB.
 - Waiting on the owner's review of a non-renewal scan: 2 items, 0.07 GB.
 - Excluded (no clean basis or no public file): 3.
 - The page images behind these scans (JP2) come to 73.81 GB: too large for the free tier, so the site serves the scan PDF and
@@ -302,10 +302,10 @@ Batch 1 is what pairs with or was built from hosted texts; batch 2, near-gate bo
 | 274 | The Idea of a University, John Henry Newman (`pg-24526-r2`) | 1905 | pd-date | hosted | `epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 275 | The Lives of the Saints: February, Sabine Baring-Gould (`pg-45604-r2`) | 1897 | pd-date | hosted | `epub/baring-gould-lives-february-pg-45604-r2.1070976a9b3b.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 276 | The Life of Saint Teresa of Jesus, Teresa of Ávila (`pg-8120`) | pre-1931 | pd-date | hosted | `epub/life-of-teresa-pg-8120.a9153ee651b2.epub` | 1.3 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 277 | The Ecclesiastical History of Eusebius Pamphilus, Eusebius of Caesarea (`ia-ecclesiasticalhi00euse`) | pre-1931 | pd-date | hosted | `epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 278 | The Glories of Mary, Alphonsus Liguori (`pg-72411`) | pre-1931 | pd-date | hosted | `epub/glories-of-mary-pg-72411.d58e766e5833.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 279 | The Lives of the Saints: March, Sabine Baring-Gould (`pg-48395-r2`) | 1897 | pd-date | hosted | `epub/baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
-| 280 | The Lives of the Saints: January, Sabine Baring-Gould (`pg-46947-r2`) | 1897 | pd-date | hosted | `epub/baring-gould-lives-january-pg-46947-r2.76c777cf94fd.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 277 | The Glories of Mary, Alphonsus Liguori (`pg-72411`) | pre-1931 | pd-date | hosted | `epub/glories-of-mary-pg-72411.d58e766e5833.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 278 | The Lives of the Saints: March, Sabine Baring-Gould (`pg-48395-r2`) | 1897 | pd-date | hosted | `epub/baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 279 | The Lives of the Saints: January, Sabine Baring-Gould (`pg-46947-r2`) | 1897 | pd-date | hosted | `epub/baring-gould-lives-january-pg-46947-r2.76c777cf94fd.epub` | 1.4 MB | batch-1 | already built from a hosted text; moves the file out of git |
+| 280 | The Ecclesiastical History of Eusebius Pamphilus, Eusebius of Caesarea (`ia-ecclesiasticalhi00euse`) | pre-1931 | pd-date | hosted | `epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub` | 1.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 281 | Against Heresies, Irenaeus of Lyons (`ia-fivebooksofsiren42iren`) | pre-1931 | pd-date | hosted | `epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0.epub` | 1.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 282 | The Catechism of the Council of Trent, Catholic Church (`ia-thecatechismofth00donouoft`) | pre-1931 | pd-date | hosted | `epub/catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.99a798a7c19a.epub` | 1.5 MB | batch-1 | already built from a hosted text; moves the file out of git |
 | 283 | The Seven Ecumenical Councils, Henry R. Percival (`ia-sevenecumenicalc00perc`) | 1900 | pd-date | hosted | `epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.352c1d340dd9.epub` | 1.6 MB | batch-1 | already built from a hosted text; moves the file out of git |

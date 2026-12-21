@@ -11749,48 +11749,6 @@
   {
    "source": {
     "kind": "epub",
-    "id": "ia-ecclesiasticalhi00euse",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub"
-   },
-   "fringe": false,
-   "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02",
-   "title": "The Ecclesiastical History of Eusebius Pamphilus",
-   "author": "Eusebius of Caesarea",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-ecclesiasticalhi00euse (data/library.json)",
-   "readGate": "hosted",
-   "workId": "ecclesiastical-history-of-eusebius",
-   "editionId": "ia-ecclesiasticalhi00euse",
-   "hostedEditionId": "ia-ecclesiasticalhi00euse",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub",
-     "bytes": 1351837,
-     "sha256": "5990d34f5b02e3ae461ba1ee4699b4d5fbdfac4c9c3bda166ec075e50b7aaad2",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub",
-     "upload": {
-      "at": "2026-12-21",
-      "batch": "batch-1",
-      "bytes": 1351837,
-      "sha256": "5990d34f5b02e3ae461ba1ee4699b4d5fbdfac4c9c3bda166ec075e50b7aaad2",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 277,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
     "id": "pg-72411",
     "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411.d58e766e5833.epub"
    },
@@ -11827,7 +11785,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 278,
+   "priority": 277,
    "batch": "batch-1"
   },
   {
@@ -11869,7 +11827,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 279,
+   "priority": 278,
    "batch": "batch-1"
   },
   {
@@ -11905,6 +11863,48 @@
       "batch": "batch-1",
       "bytes": 1406104,
       "sha256": "76c777cf94fdb65e73c2d1ad624a36955666e815567cdac74b07bd8e84816102",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 279,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-ecclesiasticalhi00euse",
+    "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub"
+   },
+   "fringe": false,
+   "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8",
+   "title": "The Ecclesiastical History of Eusebius Pamphilus",
+   "author": "Eusebius of Caesarea",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-ecclesiasticalhi00euse (data/library.json)",
+   "readGate": "hosted",
+   "workId": "ecclesiastical-history-of-eusebius",
+   "editionId": "ia-ecclesiasticalhi00euse",
+   "hostedEditionId": "ia-ecclesiasticalhi00euse",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "bytes": 1497060,
+     "sha256": "1c381d0e36b8cc0238bd20f30cdbb63efe24963ffdbcb954956e97001ea560c3",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "upload": {
+      "at": "2026-12-21",
+      "batch": "batch-1",
+      "bytes": 1497060,
+      "sha256": "1c381d0e36b8cc0238bd20f30cdbb63efe24963ffdbcb954956e97001ea560c3",
       "verified": true
      }
     }
@@ -15976,10 +15976,10 @@
     "idea-university-pg-24526-r2.7de5a4e4fc27",
     "baring-gould-lives-february-pg-45604-r2.1070976a9b3b",
     "life-of-teresa-pg-8120.a9153ee651b2",
-    "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02",
     "glories-of-mary-pg-72411.d58e766e5833",
     "baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b",
     "baring-gould-lives-january-pg-46947-r2.76c777cf94fd",
+    "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8",
     "irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0",
     "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.99a798a7c19a",
     "seven-ecumenical-councils-ia-sevenecumenicalc00perc.352c1d340dd9",
@@ -16021,7 +16021,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1726617598
+   "bytes": 1726762821
   },
   "batch-2": {
    "items": [

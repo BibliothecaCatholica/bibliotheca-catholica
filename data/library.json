@@ -13135,6 +13135,45 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Dogmatic Canons and Decrees (New York: The Devin-Adair Company, 1912)"
         }
       ]
+    },
+    {
+      "id": "ecclesiastical-history-of-eusebius",
+      "title": "The Ecclesiastical History of Eusebius Pamphilus",
+      "author": "Eusebius of Caesarea",
+      "authorId": "eusebius-of-caesarea",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Eusebius of Caesarea's history of the Church from the apostles to the Council of Nicaea, with the first record of the martyrs, the bishops' successions, and the books of the New Testament as the early Church received them.",
+      "reviewStatus": "source-checked",
+      "date": "325",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-ecclesiasticalhi00euse",
+          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856)",
+          "source": "https://archive.org/details/ecclesiasticalhi00euse",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Christian Frederick Cruse"
+            },
+            {
+              "role": "other",
+              "name": "Isaac Boyle (An Historical View of the Council of Nice)"
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The ecclesiastical history of Eusebius Pamphilus, bishop of Cesarea, in Palestine",
+          "text": "data/texts/ia-ecclesiasticalhi00euse.txt",
+          "sha256": "ffdd7b1ca7014ae0bed92a73cb3b6be97fd7a267066c73f11c9f13f97985ff24",
+          "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856)"
+        }
+      ]
     }
   ],
   "series": [

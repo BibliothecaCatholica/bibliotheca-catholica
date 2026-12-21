@@ -1086,11 +1086,12 @@ def build(e, cache, V, unlimited=None):
         paras = bounded(prose_paras(raw_pages, e['firstLeaf']), e)
         kinds = [False] * len(paras)
     out = []
+    hint = read_languages.hint_language(e)
 
     def score_line(line, bad):
         toks = []
         parts = line.split(' ')
-        langs = read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts])  # the language of each word, by its neighbours
+        langs = read_languages.assign([re.sub(f"[^{LETTERS}]", '', t) or '_' for t in parts], default=hint)  # the language of each word, by its neighbours; the spec's ocrHints language where none wins
         for t, lang in zip(parts, langs):
             stem = re.sub(r"^[^\w]+|[^\w]+$", '', t)
             nwords = len(WORD.findall(t))
@@ -1267,6 +1268,7 @@ def read_gate_record(e, words, unknown, info):
             'scriptGate': SCRIPT_GATE, 'scorerVersion': SCORER_VERSION,
             **({'languages': language_rates(info['languages'])} if info.get('languages') else {}),
             **({'languageLists': list(LANG_SOURCES)} if LANG_SOURCES else {}),
+            **({'ocrHints': e['ocrHints']} if e.get('ocrHints') else {}),
             'leavesScored': [e['firstLeaf'], e['lastLeaf']],
             **({'leafRanges': e['leafRanges']} if e.get('leafRanges') else {}),
             **({'scanStamps': info['scanStamps']} if info.get('scanStamps') else {}),

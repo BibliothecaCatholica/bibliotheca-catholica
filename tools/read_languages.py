@@ -58,9 +58,11 @@ def cue_score(w):
     return out
 
 
-def assign(words, radius=4):
+def assign(words, radius=4, default="en"):
     """A language code for each word of `words` (a list of strings): the language with the most stopword and spelling hits among
-    the word and the `radius` words either side, if it has at least 3 hits and beats English; otherwise 'en'."""
+    the word and the `radius` words either side, if it has at least 3 hits and beats English; otherwise 'en', or `default` (the
+    language the book's spec gives in `ocrHints`) when English has fewer than 3 hits too: a passage with no clear language is read as
+    the book's own language, not as English."""
     f = [fold(w) for w in words]
     hits = [{l: (1 if x in WORDSET[l] else 0) for l in LANGS} for x in f]
     for i, x in enumerate(f):
@@ -74,7 +76,7 @@ def assign(words, radius=4):
                 tot[l] += hits[j][l]
         best = max(LANGS[1:], key=lambda l: tot[l])
         # the word itself must be a stopword or carry a cue, or have a strong neighbourhood, so one French "le" does not paint a sentence
-        out.append(best if tot[best] >= 3 and tot[best] > tot['en'] else 'en')
+        out.append(best if tot[best] >= 3 and tot[best] > tot['en'] else ('en' if tot['en'] >= 3 else default))
     return out
 
 
@@ -82,3 +84,13 @@ def detect_text(text):
     """[(word, language)] for the letter-words of a paragraph."""
     ws = re.findall(r"[^\W\d_][\w'’]*", text)
     return list(zip(ws, assign(ws)))
+
+
+HINT_CODES = {'eng': 'en', 'fra': 'fr', 'fre': 'fr', 'deu': 'de', 'ger': 'de', 'ita': 'it', 'spa': 'es', 'por': 'pt', 'lat': 'la'}
+
+
+def hint_language(e):
+    """The language a spec states in `ocrHints` ({"lang": "spa", "year": 1911, "script": "antiqua"}) as a code of LANGS; 'en' if none."""
+    h = ((e or {}).get('ocrHints') or {}).get('lang', '')
+    h = HINT_CODES.get(h, h)
+    return h if h in LANGS else 'en'

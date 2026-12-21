@@ -619,6 +619,16 @@ class Languages(unittest.TestCase):
         self.assertEqual({l for w, l in read_languages_detect('Dixit Dominus quod non est ergo sed per omnia') if w == 'Dominus'}, {'la'})
         self.assertIn('es', {l for w, l in read_languages_detect('El niño está en la casa del señor, y no hay más para los que son') if w == 'niño'})
 
+    def test_a_passage_with_no_clear_language_takes_the_specs_ocr_hint_not_english(self):
+        import read_languages as RL
+        words = ['cual', 'aunque', 'tiene', 'decir', 'pues', 'tal']      # no stopword of any language: was read as English
+        self.assertEqual(set(RL.assign(words)), {'en'})
+        self.assertEqual(set(RL.assign(words, default='es')), {'es'})
+        self.assertEqual(set(RL.assign('of the church of Rome and the council said that it was not the end of the thing'.split(), default='es')), {'en'})  # English stays English
+        self.assertEqual(RL.hint_language({'ocrHints': {'lang': 'spa', 'year': 1911}}), 'es')
+        self.assertEqual(RL.hint_language({'ocrHints': {'lang': 'xx'}}), 'en')
+        self.assertEqual(RL.hint_language({}), 'en')
+
     def test_language_lists_make_a_word_read_only_in_a_passage_of_that_language(self):
         import tempfile
         old = (dict(T.LANG_WORDS), dict(T.LANG_CHECK), list(T.LANG_SOURCES))

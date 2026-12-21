@@ -53,8 +53,8 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 762 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 662 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (306 of 15124 lines).",
-  "words": 145546,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 895 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 662 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (306 of 15124 lines).",
+  "words": 145551,
   "unknownWords": 65,
   "readRate": 0.9996,
   "flaggedBlocks": 50,
@@ -827,7 +827,7 @@
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils-full.txt",
-  "sha256": "fc7d46eb5817173b8d32cc729ef3c3a79d4b090f4179fd882a2dcc7486a62ec8",
+  "sha256": "2a2542c72360a9dc56007b191817c943ab1390e78cb5ac1dd1c3062cf79bd3e6",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -5401,6 +5401,804 @@
       "page": null,
       "ocr": "FIFTH PLATERAN COUNCIL 495",
       "reading": "and contained in our bull under date of our coronation, they retain."
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": ".exclusive of thkee\\parriarchs. After exhibiting their credentials, the legates",
+      "reading": ".exclusive of three patriarchs. After exhibiting their credentials, the legates"
+    },
+    {
+      "leaf": 165,
+      "page": null,
+      "ocr": "4 Mansi, XVI; Hefele-Leclercq, Hist. des Conciles, IV, 481-573; Hergenrother, Il,",
+      "reading": "4 Mansi, XVI; Hefele-Leclercq, Hist. des Conciles, IV, 481-573; Hergenrother, II,"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "was discarded also and the council was looked upon merely à$ a local",
+      "reading": "was discarded also and the council was looked upon merely as a local"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "Text, All synodal decrees of Pope Nicholas and Pope Adrian deal-",
+      "reading": "Text. All synodal decrees of Pope Nicholas and Pope Adrian deal-"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "referred to Hergenrother, op. cit., Il, 63-75.",
+      "reading": "referred to Hergenrother, op. cit., II, 63-75."
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "5 The acts of this synod are given by Hergenrother, Il, 449-528; Hefele-Leclercg, IV,",
+      "reading": "5 The acts of this synod are given by Hergenrother, II, 449-528; Hefele-Leclercg, IV,"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "Summary. \\n all promotions to ecclesiastical orders the interstices must be observed.",
+      "reading": "Summary. In all promotions to ecclesiastical orders the interstices must be observed."
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "Constantinople.?* It is extremely doubtful whether this letter was ever",
+      "reading": "Constantinople. It is extremely doubtful whether this letter was ever"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "canon.?”",
+      "reading": "canon.”"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "11 Hergenrother, Ill, 444 ff. This canon formed the subject of no little discussion dur-",
+      "reading": "Denzinger, no. 338. Hergenröther, III, 444 ff. This canon formed the subject of no little discussion dur-"
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "Il granted implicitly what Leo I had denied explicitly to Anatolius. We",
+      "reading": "that Adrian II granted implicitly what Leo I had denied explicitly to Anatolius. We"
+    },
+    {
+      "leaf": 183,
+      "page": null,
+      "ocr": "Text, We decree that the customary signs or marks (liturgical",
+      "reading": "Text. We decree that the customary signs or marks (liturgical"
+    },
+    {
+      "leaf": 184,
+      "page": null,
+      "ocr": "Il (1119-24) is his settlement of that long and bitter investiture quarrel.",
+      "reading": "Pope Callistus II (1119-24) is his settlement of that long and bitter investiture quarrel."
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "is that given by Mansi.?",
+      "reading": "is that given by Mansi."
+    },
+    {
+      "leaf": 185,
+      "page": null,
+      "ocr": "Calixte Il, Paris, 1891; Dict. de théol. cath., VIII, 2628-37.",
+      "reading": "Calixte II, Paris, 1891; Dict. de théol. cath., VIII, 2628-37."
+    },
+    {
+      "leaf": 193,
+      "page": null,
+      "ocr": "Text, With the advice of our brethren and of the entire Curia, as",
+      "reading": "Text. With the advice of our brethren and of the entire Curia, as"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "had been monks.?? In the following canon the synod went so far as to",
+      "reading": "had been monks. In the following canon the synod went so far as to"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "11 Lib. Il, epist. V ad episcopos Francorum, Mansi, XX, 129 ff. The writings of Greg-",
+      "reading": "11 Lib. II, epist. V ad episcopos Francorum, Mansi, XX, 129 ff. The writings of Greg-"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "ander Ill; Perels, Die kirchl Zebnten im karoling. Reiche, Berlin, 1904; Stutz, “Das",
+      "reading": "Beneficialwesens bis Alexander III; Perels, Die kirchl Zebnten im karoling. Reiche, Berlin, 1904; Stutz, “Das"
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "the bishop.?* In consequence, however, of episcopal oppression which fre-",
+      "reading": "the bishop. In consequence, however, of episcopal oppression which fre-"
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "astique,” in Histoire des conciles, Il, 1321-48, where an abundant literature on the sub-",
+      "reading": "astique,” in Histoire des conciles, II, 1321–48, where an abundant literature on the sub-"
+    },
+    {
+      "leaf": 203,
+      "page": null,
+      "ocr": "biicher d. deut. Geschichte unter Konrad Il, 1, Miinchen, 1883, p. 156). Cf. also Wurm,",
+      "reading": "biicher d. deut. Geschichte unter Konrad III, I, München, 1883, p. 156). Cf. also Wurm,"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "Text, We decree that the same be observed with regard to nuns if,",
+      "reading": "Text. We decree that the same be observed with regard to nuns if,"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "Text, We decree that the truce of God be strictly observed by all",
+      "reading": "Text. We decree that the truce of God be strictly observed by all"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "ordinary.?* The terms cleric and monk in the canon must be understood",
+      "reading": "ordinary. The terms cleric and monk in the canon must be understood"
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "absolution from their ordinary.?’ The penalty of the canon was incurred",
+      "reading": "absolution from their ordinary. The penalty of the canon was incurred"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "identical and which Innocent here renews.”? Arson was one of the crying",
+      "reading": "identical and which Innocent here renews.” Arson was one of the crying"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "Text, We decree that the sons of priests must be debarred from",
+      "reading": "Text. We decree that the sons of priests must be debarred from"
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "dunt.” Historia, lib. Il, c.31.",
+      "reading": "dunt.” Historia, lib. II, c.31."
+    },
+    {
+      "leaf": 224,
+      "page": null,
+      "ocr": "be replaced by others.? Clerics who should elect someone not possessing",
+      "reading": "be replaced by others. Clerics who should elect someone not possessing"
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "Lateran Council (canon 23). Thomassin, Vetus et nova ecclesiae disciplina, Il, lib. 1,",
+      "reading": "Lateran Council (canon 23). Thomassin, Vetus et nova ecclesiae disciplina, II, lib. 1,"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "Summary. \\t is simoniacal to exact fees for the installation of bishops, abbots, etc.;",
+      "reading": "Summary. It is simoniacal to exact fees for the installation of bishops, abbots, etc.;"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "Text, Since in the Church all things ought to be done ex caritate,",
+      "reading": "Text. Since in the Church all things ought to be done ex caritate,"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "Text, No ecclesiastical ministries, benefices, or churches shall be",
+      "reading": "Text. No ecclesiastical ministries, benefices, or churches shall be"
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "15 Cf. IV Lateran Council, canon 11. Post, Alexander Ill, the “Licentia Docendi,” and",
+      "reading": "15 Cf. IV Lateran Council, canon 11. Post, Alexander III, the “Licentia Docendi,” and"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "Summary, Christians giving aid to the Saracens are excommunicated, their posses-",
+      "reading": "Summary. Christians giving aid to the Saracens are excommunicated, their posses-"
+    },
+    {
+      "leaf": 239,
+      "page": null,
+      "ocr": "Text, Savage cupidity has taken possession of some to such an ex-",
+      "reading": "Text. Savage cupidity has taken possession of some to such an ex-"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Text, Since almost everywhere the crime of usury has developed",
+      "reading": "Text. Since almost everywhere the crime of usury has developed"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "1 Mansi, XX, 954 ff.; Hefele-Leclercq, V, 1316-98, and Appendix Ill; Hergenréther,",
+      "reading": "1 Mansi, XX, 954 ff.; Hefele-Leclercq, V, 1316-98, and Appendix III; Hergenréther,"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "Handbuch d. allg. Kirchengeschichte, ll, 5th ed., 475-82; Brischar, Papst Innocenz Ill",
+      "reading": "Handbuch d. allg. Kirchengeschichte, II, 5th ed., 475-82; Brischar, Papst Innocenz III"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "u. seine Zeit, Freiburg, 1883; Giitschow, Innocenz Ill u. England, Miinchen, 1904; Gas-",
+      "reading": "u. seine Zeit, Freiburg, 1883; Giitschow, Innocenz III u. England, Miinchen, 1904; Gas-"
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "4Gietl, Die Sentenzen Rolands, nachmals Papstes Alexander Ill, Freiburg, 1891.",
+      "reading": "4Gietl, Die Sentenzen Rolands, nachmals Papstes Alexander III, Freiburg, 1891."
+    },
+    {
+      "leaf": 257,
+      "page": null,
+      "ocr": "Text, Since in many places within the same city and diocese there",
+      "reading": "Text. Since in many places within the same city and diocese there"
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "Text, In every ecclesiastical province there shall be held every",
+      "reading": "Text. In every ecclesiastical province there shall be held every"
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "qui parochialem habet ecclesiam.?? They must confess all their sins, omnia",
+      "reading": "qui parochialem habet ecclesiam. They must confess all their sins, omnia"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "Text, Since bodily infirmity is sometimes caused by sin, the Lord",
+      "reading": "Text. Since bodily infirmity is sometimes caused by sin, the Lord"
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "Summary. lf those to whom it pertains neglect to elect a bishop for a cathedral",
+      "reading": "Summary. If those to whom it pertains neglect to elect a bishop for a cathedral"
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "\\ of chapter and other prudent men the widowed church with a",
+      "reading": "the advice of chapter and other prudent men the widowed church with a"
+    },
+    {
+      "leaf": 271,
+      "page": null,
+      "ocr": "38 Martène, Thesaurus novus anecdotorum, Il, 1457.",
+      "reading": "38 Martène, Thesaurus novus anecdotorum, II, 1457."
+    },
+    {
+      "leaf": 272,
+      "page": null,
+      "ocr": "peded and cannot come, in which case, if nedd~be, let him declare",
+      "reading": "peded and cannot come, in which case, if need be, let him declare"
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "Text, Nothing is more injurious to the Church of God than the",
+      "reading": "Text. Nothing is more injurious to the Church of God than the"
+    },
+    {
+      "leaf": 276,
+      "page": null,
+      "ocr": "Text, In some localities a vice has grown up, namely, that patrons",
+      "reading": "Text. In some localities a vice has grown up, namely, that patrons"
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": "Text, When an ordinary or delegated judge has pronounced a",
+      "reading": "Text. When an ordinary or delegated judge has pronounced a"
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "Text, As desirous as we are that laymen do not usurp the rights",
+      "reading": "Text. As desirous as we are that laymen do not usurp the rights"
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "Text, In some provinces patrons, vicegerents, and advocates of",
+      "reading": "Text. In some provinces patrons, vicegerents, and advocates of"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "Text, Lately the abbots of the Cistercian order in general chapter",
+      "reading": "Text. Lately the abbots of the Cistercian order in general chapter"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "to have been Gregory VII. Later, Paschal Il exempted monks and canons regular from",
+      "reading": "to have been Gregory VII. Later, Paschal II exempted monks and canons regular from"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Text, Since in matters of law indefiniteness is to be avoided, we",
+      "reading": "Text. Since in matters of law indefiniteness is to be avoided, we"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Kampf swischen Kaisertum u. Papsttum zur Zeit d. Hobenstaufers Friedrich Il, Ber-",
+      "reading": "Kampf swischen Kaisertum u. Papsttum zur Zeit d. Hobenstaufers Friedrich II, Ber-"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "lin, 1903; Knebel, Kaiser Friedrich Il u. Papst Honorius Il in ibren gegenseitigen Bezie-",
+      "reading": "lin, 1903; Knebel, Kaiser Friedrich II u. Papst Honorius III in ibren gegenseitigen Bezie-"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Friedrich Il bis zur Flucht d. Papstes nach Lyon, Berlin, 1900; Folz, Kaiser Friedrich",
+      "reading": "Friedrich II bis zur Flucht d. Papstes nach Lyon, Berlin, 1900; Folz, Kaiser Friedrich"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "Keiser-Friedrich Il u. die romischen Kardinile in den Jabren 1227~1239, Berlin, 1901;",
+      "reading": "Fehling, Kaiser Friedrich II u. die romischen Kardinile in den Jahren 1227-1239, Berlin, 1901;"
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "Summary, A delegated judge with no special authority cannot compel either party",
+      "reading": "Summary. A delegated judge with no special authority cannot compel either party"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "Text, A plaintiff who does not appear at the time for which he",
+      "reading": "Text. A plaintiff who does not appear at the time for which he"
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "Text, Wishing to restrict as much as possible the expenses con-",
+      "reading": "Text. Wishing to restrict as much as possible the expenses con-"
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "Summary, In case of an ecclesiastical benefice, possession may not be taken because",
+      "reading": "Summary. In case of an ecclesiastical benefice, possession may not be taken because"
+    },
+    {
+      "leaf": 315,
+      "page": null,
+      "ocr": "Text, Our mind, occupied with arduous matters and distracted by",
+      "reading": "Text. Our mind, occupied with arduous matters and distracted by"
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "Text, Descending from heaven to earth and suffering death, Jesus",
+      "reading": "Text. Descending from heaven to earth and suffering death, Jesus"
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "cight- months after the dissolution of the council.?”",
+      "reading": "cight- months after the dissolution of the council.”"
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "\\ .",
+      "reading": ""
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "\\ i l",
+      "reading": ""
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "1,000 prelates of inferior rank and procurators.? In attendance were also",
+      "reading": "1,000 prelates of inferior rank and procurators. In attendance were also"
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "some prelates, chapters, collegiate institutions, and monasteries.? In the",
+      "reading": "some prelates, chapters, collegiate institutions, and monasteries. In the"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "former is given by Crabbe, Concilia omnia, Il (Coloniae, 1551), 967-1003, the latter by",
+      "reading": "former is given by Crabbe, Concilia omnia, II (Coloniae, 1551), 967-1003, the latter by"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "d. Kgl. bayer. Akademie d. Wissenschaften, IV Bd., Il Abt. (Miinchen, 1846), 18-28;",
+      "reading": "d. Kgl. bayer. Akademie d. Wissenschaften, IV Bd., III Abt. (Miinchen, 1846), 18-28;"
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "d. M-A. (Freiburg i. Br., 1924), pp. 28 ff. Cf. also Lexikon fiir Theologie u. Kirche, Ill,",
+      "reading": "d. M-A. (Freiburg i. Br., 1924), pp. 28 ff. Cf. also Lexikon fiir Theologie u. Kirche, III, 497."
+    },
+    {
+      "leaf": 343,
+      "page": null,
+      "ocr": "Text, That we may, so far as possible, put an end to malice in the",
+      "reading": "Text. That we may, so far as possible, put an end to malice in the"
+    },
+    {
+      "leaf": 346,
+      "page": null,
+      "ocr": "Text, If at times it should happen in a divided election that one",
+      "reading": "Text. If at times it should happen in a divided election that one"
+    },
+    {
+      "leaf": 347,
+      "page": null,
+      "ocr": "Summary. f among the objections lodged against one to be promoted there is",
+      "reading": "Summary. If among the objections lodged against one to be promoted there is"
+    },
+    {
+      "leaf": 360,
+      "page": null,
+      "ocr": "%C,1, VI° (§.5), De cens., Il, 20.",
+      "reading": "%C,1, VI° (§.5), De cens., III, 20."
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "C. 3, VI°, De cens., III, 20. Cf. also c. un., Extrav. comm., De cens. Ill, 10.",
+      "reading": "C. 3, VI°, De cens., III, 20. Cf. also c. un., Extrav. comm., De cens., III, 10."
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "Thomassin, Vetus et nova ecclesiae disciplina, III, lib. Il, c. 32 £. Goller, Die Em-",
+      "reading": "Thomassin, Vetus et nova ecclesiae disciplina, III, lib. II, c. 32 £. Goller, Die Em-"
+    },
+    {
+      "leaf": 363,
+      "page": null,
+      "ocr": "reside therein. If, however, they be laymen, omn1 privilegio cessante,",
+      "reading": "reside therein. If, however, they be laymen, omni privilegio cessante,"
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "Text, Whoever, because the sentence of excommunication, sus-",
+      "reading": "Text. Whoever, because the sentence of excommunication, sus-"
+    },
+    {
+      "leaf": 379,
+      "page": null,
+      "ocr": "the disputes within his order.?? These twenty-one decrees we shall deal",
+      "reading": "the disputes within his order. These twenty-one decrees we shall deal"
+    },
+    {
+      "leaf": 379,
+      "page": null,
+      "ocr": "20C, un., De sequest, poss. et fruct., Il, 6.",
+      "reading": "20C, un., De sequest, poss. et fruct., II, 6."
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "to a decision in favor of either one (IV Sent, dist. 4,c. 7). So also does Pope Innocent Il",
+      "reading": "to a decision in favor of either one (IV Sent, dist. 4,c. 7). So also does Pope Innocent III in a"
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "to be buried elsewhere. Bull. Ord. Praed., Il, 67, no. 36.",
+      "reading": "to be buried elsewhere. Bull. Ord. Praed., II, 67, no. 36."
+    },
+    {
+      "leaf": 393,
+      "page": null,
+      "ocr": "Jahrh.,” in Kirchengeschl. Abbandl., Ill (Breslau, 1905), 199-241; VI (1908), 75-139;",
+      "reading": "Jahrh.,” in Kirchengeschl. Abhandl., III (Breslau, 1905), 199-241; VI (1908), 75-139;"
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "Text, Cherishing the desire that the Catholic faith should prosper",
+      "reading": "Text. Cherishing the desire that the Catholic faith should prosper"
+    },
+    {
+      "leaf": 398,
+      "page": null,
+      "ocr": "10 Archiv, Il, 616 ff.",
+      "reading": "10 Archiv, II, 616 ff."
+    },
+    {
+      "leaf": 400,
+      "page": null,
+      "ocr": "12 Suscepti regiminis of Clement IV, c.1, VI°, De praeb., Ill, 4.",
+      "reading": "12 Suscepti regiminis of Clement IV, c.1, VI°, De praeb., III, 4."
+    },
+    {
+      "leaf": 402,
+      "page": null,
+      "ocr": "Text, With the approval of the holy council we grant to clerics,",
+      "reading": "Text. With the approval of the holy council we grant to clerics,"
+    },
+    {
+      "leaf": 403,
+      "page": null,
+      "ocr": "Chartul., Il, no. 695, note 1). Positive proof to this effect we have in a letter of",
+      "reading": "Chartul., II, no. 695, note 1). Positive proof to this effect we have in a letter of"
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "Text, Abbots and other religious holding major ecclesiastical of-",
+      "reading": "Text. Abbots and other religious holding major ecclesiastical of-"
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "Friedberg, Corpus Jur. Can., Il, 1130.",
+      "reading": "Friedberg, Corpus Jur. Can., II, 1130."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "96 Dict. de théol. catholique, Il, 796 f.",
+      "reading": "96 Dict. de théol. catholique, II, 796 f."
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "Text, That those who hold or in the future will hold offices in",
+      "reading": "Text. That those who hold or in the future will hold offices in"
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "Text, Desiring to restrict the harmful prolongation of disputes",
+      "reading": "Text. Desiring to restrict the harmful prolongation of disputes"
+    },
+    {
+      "leaf": 425,
+      "page": null,
+      "ocr": "ter of ecclesiastical benefices. This is confirmed by the Munich \\MS.",
+      "reading": "ter of ecclesiastical benefices. This is confirmed by the Munich MS."
+    },
+    {
+      "leaf": 429,
+      "page": null,
+      "ocr": "118 Finke, Papsttum u. Untergang d. Templerordens, Il, 232, 279- -",
+      "reading": "118 Finke, Papsttum u. Untergang d. Templerordens, II, 232, 279- -"
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "taken verbatim into the decree.!2?",
+      "reading": "taken verbatim into the decree."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "of a constitutio Clementis V11.131",
+      "reading": "of a constitutio Clementis VII."
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "at times unlawfully sequester their properties. \\Those who make",
+      "reading": "at times unlawfully sequester their properties. Those who make"
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "religious, or to administer the sacraments to the people of the parish.\\",
+      "reading": "religious, or to administer the sacraments to the people of the parish."
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "things in which they are under no obligation to obey.\\Moreover, in",
+      "reading": "things in which they are under no obligation to obey. Moreover, in"
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "to them, the prelates exceed all reasonable measures.\\Contrary to",
+      "reading": "to them, the prelates exceed all reasonable measures. Contrary to"
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "tus with new taxes and undue obligations.\\Just legal judgments or",
+      "reading": "tus with new taxes and undue obligations. Just legal judgments or"
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "and aid in legal matters of the religious.\\When superiors of exempt",
+      "reading": "and aid in legal matters of the religious. When superiors of exempt"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "ingly of .the prelates, \\ or to lure their people away from their",
+      "reading": "ingly of .the prelates, or to lure their people away from their"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "churches;\\{o publish false or fraudulent indulgences,\\in the execu-",
+      "reading": "their churches; to publish false or fraudulent indulgences, in the execu-"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "churches legacies or what is due them in the way of restitution \\to",
+      "reading": "churches legacies or what is due them in the way of restitution to"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "delegated by us\\and to bring no one before a court in several places",
+      "reading": "delegated by us and to bring no one before a court in several places"
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "or before such a$ are too distantly located. Those who presume to",
+      "reading": "or before such as are too distantly located. Those who presume to"
+    },
+    {
+      "leaf": 446,
+      "page": null,
+      "ocr": "is a decree that was reworked and enlarged after the council.?*",
+      "reading": "is a decree that was reworked and enlarged after the council."
+    },
+    {
+      "leaf": 447,
+      "page": null,
+      "ocr": "that those bold violators of the constitution '\"’ which forbids re-",
+      "reading": "that those bold violators of the constitution which forbids re-"
+    },
+    {
+      "leaf": 455,
+      "page": null,
+      "ocr": "Church i7 capite et curia Romana to be undertaken by the new pop. It",
+      "reading": "Church in capite et curia Romana to be undertaken by the new pop. It"
+    },
+    {
+      "leaf": 458,
+      "page": null,
+      "ocr": "was pronounced against its author.? In the forty-fifth and last session ( April",
+      "reading": "was pronounced against its author. In the forty-fifth and last session ( April"
+    },
+    {
+      "leaf": 459,
+      "page": null,
+      "ocr": "sessions that have been approved.’?",
+      "reading": "sessions that have been approved.’"
+    },
+    {
+      "leaf": 464,
+      "page": null,
+      "ocr": "among the nations of Europe, and the reformation of the Church i7 capite",
+      "reading": "among the nations of Europe, and the reformation of the Church in capite"
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "all the decrees it had enacted against him and his cardinals, is here omitted.?",
+      "reading": "all the decrees it had enacted against him and his cardinals, is here omitted."
+    },
+    {
+      "leaf": 476,
+      "page": null,
+      "ocr": "to reach an agreement in matters of doctrine.? Owing to the outbreak of",
+      "reading": "to reach an agreement in matters of doctrine. Owing to the outbreak of"
+    },
+    {
+      "leaf": 478,
+      "page": null,
+      "ocr": "by s00 armed men, the members retired to Lausanne. Here in the second",
+      "reading": "by 500 armed men, the members retired to Lausanne. Here in the second"
+    },
+    {
+      "leaf": 479,
+      "page": null,
+      "ocr": "and honors Basle as a general council in its first twenty-five sessions,’? 1s",
+      "reading": "and honors Basle as a general council in its first twenty-five sessions,’ 1s"
+    },
+    {
+      "leaf": 479,
+      "page": null,
+      "ocr": "741; “Amédéé VIII de Savoie,” in Dict. d’bist. et de géographie ecclés., Il, 1166-745",
+      "reading": "741; “Amédéé VIII de Savoie,” in Dict. d’bist. et de géographie ecclés., II, 1166-745"
+    },
+    {
+      "leaf": 479,
+      "page": null,
+      "ocr": "chengeschichte, Il, 285-89.",
+      "reading": "chengeschichte, II, 285-89."
+    },
+    {
+      "leaf": 482,
+      "page": null,
+      "ocr": "issued by Martin sacro approbante concilio. \\t was in the first place an indult granted",
+      "reading": "issued by Martin sacro approbante concilio. It was in the first place an indult granted"
+    },
+    {
+      "leaf": 487,
+      "page": null,
+      "ocr": "one at Lyons (July 6, 1512).?",
+      "reading": "one at Lyons (July 6, 1512)."
+    },
+    {
+      "leaf": 490,
+      "page": null,
+      "ocr": "be true in theology, and vice versa.? The second, Ad omnipotentis, dealt",
+      "reading": "be true in theology, and vice versa. The second, Ad omnipotentis, dealt"
+    },
+    {
+      "leaf": 493,
+      "page": null,
+      "ocr": "in some measure curtailed.?5",
+      "reading": "in some measure curtailed."
+    },
+    {
+      "leaf": 505,
+      "page": null,
+      "ocr": "10. That all false and fictitious Christians of whatever race or n2-",
+      "reading": "10. That all false and fictitious Christians of whatever race or na-"
+    },
+    {
+      "leaf": 507,
+      "page": null,
+      "ocr": "be committed were it not for the exemptions that they enJoy; ex-",
+      "reading": "be committed were it not for the exemptions that they enjoy; ex-"
+    },
+    {
+      "leaf": 512,
+      "page": null,
+      "ocr": "From the bull Supernae majestatis praesidio (session X1, December 19,",
+      "reading": "From the bull Supernae majestatis praesidio (session XI, December 19,"
     }
   ],
   "verifiedWords": [
@@ -6051,7 +6849,7 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 145546,
+    "words": 145551,
     "unknown": 65,
     "readRate": 0.9996,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -6093,7 +6891,7 @@
     },
     "scripts": {
       "latin": {
-        "words": 145543,
+        "words": 145548,
         "unread": 65,
         "readRate": 0.9996
       },
@@ -6109,7 +6907,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 145244,
+        "words": 145249,
         "unread": 63,
         "readByList": 0,
         "readRate": 0.9996
@@ -6164,7 +6962,7 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 762,
+    "handFixes": 895,
     "verifiedWords": 662,
     "foreignWords": {},
     "measured": "2026-12-21"

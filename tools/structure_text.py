@@ -185,6 +185,20 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('city-of-god', 'pg-45304-45305-r2'),
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
                   ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse'),
+                  # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
+                  ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
+                  # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.
+                  ('life-of-saint-francis-bonaventure', 'ia-lifesaintfranci02bonagoog'),
+                  # auto_map draft (December 21, 2026): The Dialogue of St. Catherine of Siena (ia-dialogueofseraph00cath), 5 parts.
+                  ('catherine-dialogue', 'ia-dialogueofseraph00cath'),
+                  # auto_map draft (December 21, 2026): Parochial and Plain Sermons, Volume VII (ia-parochialplainse07newm), 17 parts.
+                  ('parochial-plain-sermons-vii', 'ia-parochialplainse07newm'),
+                  # auto_map draft (December 21, 2026): An Explanation of the Baltimore Catechism of Christian Doctrine (ia-explanationofbal00kink), 48 parts.
+                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink'),
+                  # auto_map draft (December 21, 2026): The Decrees of the Vatican Council (ia-thedecreesofthe00unknuoft), 4 parts.
+                  ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft'),
+                  # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.
+                  ('how-the-reformation-happened', 'ia-howreformationha0000bell'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

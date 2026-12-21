@@ -45,11 +45,20 @@ S=[
 # no analytics attributes. Nothing is posted yet, so the text promises nothing that already exists.
 OWN=dict(name='Bibliotheca Catholica',url='https://bibliothecacatholica.substack.com/',
   subscribe='https://bibliothecacatholica.substack.com/subscribe',
-  desc='The library’s own free newsletter. This Advent it brings Advent with the Fathers, a short reading from the Church Fathers each day, Nov 29 to Dec 24, along with news of new texts, guides, and features.')
+  desc='The library’s own free newsletter. This Advent it brings Advent with the Fathers, a short reading from the Church Fathers each day, Nov 29 to Dec 24, along with news of new texts, guides, and features.',
+  # December 21, 2026: the Advent sentence and button are seasonal (tools/site_copy.py seasonal blocks, through December 24); from
+  # December 25 to Ash Wednesday the Lent 2027 EPUB Pilot waitlist takes their place, beside the plain description.
+  base='The library’s own free newsletter, with news of new texts, guides, and features.')
 def own_html(o=OWN):
     import html
+    import site_copy as S
     E=html.escape
     return ('<section class="featured own-substack" aria-label="Our newsletter"><div class="feat-l"><div class="eyebrow">Our newsletter</div>'
       '<h2><a href="'+E(o['url'])+'" target="_blank" rel="noopener">'+E(o['name'])+'</a></h2><div class="host">'+E(o['url'].split('//')[1].rstrip('/'))+'</div>'
-      '<p>'+E(o['desc'])+'</p><div class="hero-cta"><a class="btn" href="'+E(o['subscribe'])+'" target="_blank" rel="noopener">Subscribe (free)</a>'
-      '<a class="btn ghost" href="/reading/advent-2026/">Advent with the Fathers</a></div></div></section>')
+      +S.seasonal('',S.ADVENT_UNTIL,'p','',E(o['desc']))
+      +S.seasonal(S.LENT_FROM,'','p','',E(o['base']))
+      +S.seasonal(S.LENT_FROM,S.LENT_UNTIL,'p','','Newsletter readers get the free Lent 2027 EPUB Pilot. Join before Ash Wednesday, February 10.')
+      +'<div class="hero-cta"><a class="btn" href="'+E(o['subscribe'])+'" target="_blank" rel="noopener">Subscribe (free)</a>'
+      +S.seasonal('',S.ADVENT_UNTIL,'span','','<a class="btn ghost" href="/reading/advent-2026/">Advent with the Fathers</a>')
+      +S.seasonal(S.LENT_FROM,S.LENT_UNTIL,'span','',S.lent_link('Join the Lent EPUB waitlist','substacks','btn ghost','substacks_featured'))
+      +'</div></div></section>')

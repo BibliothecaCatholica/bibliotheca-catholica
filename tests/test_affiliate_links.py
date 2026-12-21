@@ -155,9 +155,13 @@ class AffiliateLinkTests(unittest.TestCase):
             self.assertIn('<a href="/disclosure/">Affiliate disclosure</a>', foot, name)
             # design pass (owner-approved 2026-11-12): the FTC line sits only beside affiliate links, not in the footer
             self.assertNotIn(FTC, foot, name)
-            self.assertIn('<a class="nl-btn" href="' + SUBSCRIBE + '"', foot, name)
-            self.assertEqual(html.count(LINE), 1, name)  # the newsletter pitch appears once per page
-            self.assertIn(LINE, foot, name)
+            # the footer's newsletter slot is seasonal (December 21, 2026): the line and button in season on the build date
+            import sys; sys.path.insert(0, str(ROOT / 'tools')); import site_copy
+            line, t = site_copy.newsletter_line(), site_copy.season_today()
+            btn = html_escape(site_copy.LENT_URL) if site_copy.in_season(site_copy.LENT_FROM, site_copy.LENT_UNTIL, t) else SUBSCRIBE
+            self.assertIn('<a class="nl-btn" href="' + btn + '"', foot, name)
+            self.assertEqual(html.count(line), 1, name)  # the newsletter pitch appears once per page
+            self.assertIn(line, foot, name)
             self.assertIn('data-support="footer"', foot, name)  # donation link
             self.assertIn('href="/support/"', foot, name)
 

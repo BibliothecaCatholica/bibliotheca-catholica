@@ -168,7 +168,9 @@ def verify_quotes_html():
 def _article_faq_ld(slug, title, desc, faqs):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
-        {'@context':'https://schema.org','@type':'Article','headline':title[:110],'name':title,'description':desc,'url':url,'inLanguage':'en','publisher':{'@id':'https://bibliothecacatholica.com/#organization'}},
+        {'@context':'https://schema.org','@type':'Article','headline':title[:110],'name':title,'description':desc,'url':url,'mainEntityOfPage':url,'inLanguage':'en','isAccessibleForFree':True,
+         'author':{'@type':'Organization','name':'Bibliotheca Catholica','url':'https://bibliothecacatholica.com/','@id':'https://bibliothecacatholica.com/#organization'},
+         'publisher':{'@id':'https://bibliothecacatholica.com/#organization'}},
         {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faqs]},
     ]
 PAGES={

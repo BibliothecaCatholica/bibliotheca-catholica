@@ -100,8 +100,9 @@ class SEO(unittest.TestCase):
         self.assertNotRegex(nav,r'href="#/');self.assertIn('href="/authors/"',nav)
     def test_site_copy_matches_static_home(self):
         js=(ROOT/'data/site-copy.js').read_text();c=json.loads(js[len('window.SITE_COPY='):].rstrip().rstrip(';'))
-        s=(ROOT/'index.html').read_text();self.assertIn(c['hero'],s);self.assertIn(c['paths'],s);self.assertIn(c['studyAsks']['home'],s);self.assertIn('<title>'+c['homeTitle']+'</title>',s)
-        self.assertIn(c['about'],(ROOT/'about/index.html').read_text())
+        sys.path.insert(0,str(ROOT/'tools'));import site_copy;sea=site_copy.apply_season  # seasonal blocks are pruned for the build date in the pages, not in site-copy.js (December 21, 2026)
+        s=(ROOT/'index.html').read_text();self.assertIn(sea(c['hero']),s);self.assertIn(sea(c['paths']),s);self.assertIn(sea(c['studyAsks']['home']),s);self.assertIn('<title>'+c['homeTitle']+'</title>',s)
+        self.assertIn(sea(c['about']),(ROOT/'about/index.html').read_text())
     def test_copy_rules(self):
         for f in('index.html','about/index.html','data/site-copy.js','tools/site_copy.py'):
             t=(ROOT/f).read_text().lower();self.assertNotIn('tax-deductible',t);self.assertNotIn('tax deductible',t);self.assertNotIn('amazon.',t)

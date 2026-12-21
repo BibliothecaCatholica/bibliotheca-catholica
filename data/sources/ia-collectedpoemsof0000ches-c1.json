@@ -14,290 +14,278 @@
       "ocr": "collectedpoemsof0000ches_djvu.xml",
       "ocrSha256": "8c280d00061eb7fcc05aadaf2b414727ad519c2935ab52b9d0aa4da341e890d8",
       "leaves": [
-        0,
-        385
+        6,
+        379
       ],
       "secondOcr": {
         "engine": "tesseract 5.5.0",
         "langs": "eng",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 12224,
+          "archive.org": 12096,
           "tesseract": 311
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 24 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (311 of 12535 lines).",
-  "words": 70141,
-  "unknownWords": 71,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (311 of 12407 lines).",
+  "words": 70027,
+  "unknownWords": 69,
   "readRate": 0.999,
-  "flaggedBlocks": 62,
+  "flaggedBlocks": 60,
   "flagged": [
     {
-      "block": 8,
-      "words": [
-        "vl_.."
-      ]
-    },
-    {
-      "block": 12,
-      "words": [
-        "rf.."
-      ]
-    },
-    {
-      "block": 54,
+      "block": 41,
       "words": [
         "Grassland",
         "grainland"
       ]
     },
     {
-      "block": 56,
+      "block": 43,
       "words": [
         "herbless"
       ]
     },
     {
-      "block": 69,
+      "block": 56,
       "words": [
         "watchfire"
       ]
     },
     {
-      "block": 94,
+      "block": 81,
       "words": [
         "unvenerably"
       ]
     },
     {
-      "block": 98,
+      "block": 85,
       "words": [
         "lolls"
       ]
     },
     {
-      "block": 103,
+      "block": 90,
       "words": [
         "pandar,"
       ]
     },
     {
-      "block": 128,
+      "block": 115,
       "words": [
         "Vangelt"
       ]
     },
     {
-      "block": 139,
+      "block": 126,
       "words": [
         "Ardahan."
       ]
     },
     {
-      "block": 159,
+      "block": 146,
       "words": [
         "Dardanelles."
       ]
     },
     {
-      "block": 167,
+      "block": 154,
       "words": [
         "Kossovo"
       ]
     },
     {
-      "block": 185,
+      "block": 172,
       "words": [
         "befouls"
       ]
     },
     {
-      "block": 186,
+      "block": 173,
       "words": [
         "Fatty",
         "Arbuckle,"
       ]
     },
     {
-      "block": 199,
+      "block": 186,
       "words": [
         "pringlish,"
       ]
     },
     {
-      "block": 223,
+      "block": 210,
       "words": [
         "Bishopsgate"
       ]
     },
     {
-      "block": 279,
+      "block": 266,
       "words": [
         "arbelast."
       ]
     },
     {
-      "block": 340,
+      "block": 327,
       "words": [
         "Monkeyville"
       ]
     },
     {
-      "block": 342,
+      "block": 329,
       "words": [
         "Firmamentalist."
       ]
     },
     {
-      "block": 344,
+      "block": 331,
       "words": [
         "Unscaleable,"
       ]
     },
     {
-      "block": 346,
+      "block": 333,
       "words": [
         "funky,"
       ]
     },
     {
-      "block": 350,
+      "block": 337,
       "words": [
         "Malvoisie"
       ]
     },
     {
-      "block": 354,
+      "block": 341,
       "words": [
         "Oporto"
       ]
     },
     {
-      "block": 355,
+      "block": 342,
       "words": [
         "Hugginburg"
       ]
     },
     {
-      "block": 376,
+      "block": 363,
       "words": [
         "Glum"
       ]
     },
     {
-      "block": 388,
+      "block": 375,
       "words": [
         "Jix,"
       ]
     },
     {
-      "block": 390,
+      "block": 377,
       "words": [
         "Jix"
       ]
     },
     {
-      "block": 401,
+      "block": 388,
       "words": [
         "handily"
       ]
     },
     {
-      "block": 403,
+      "block": 390,
       "words": [
         "Scheherazade"
       ]
     },
     {
-      "block": 405,
+      "block": 392,
       "words": [
         "buckshot,"
       ]
     },
     {
-      "block": 446,
+      "block": 433,
       "words": [
         "Maenads"
       ]
     },
     {
-      "block": 452,
+      "block": 439,
       "words": [
         "gambol"
       ]
     },
     {
-      "block": 456,
+      "block": 443,
       "words": [
         "Bettany)"
       ]
     },
     {
-      "block": 487,
+      "block": 474,
       "words": [
         "Lovelace"
       ]
     },
     {
-      "block": 489,
+      "block": 476,
       "words": [
         "Emathian"
       ]
     },
     {
-      "block": 493,
+      "block": 480,
       "words": [
         "Grrrr"
       ]
     },
     {
-      "block": 499,
+      "block": 486,
       "words": [
         "zi;",
         "Grrrr"
       ]
     },
     {
-      "block": 504,
+      "block": 491,
       "words": [
         "Priapean"
       ]
     },
     {
-      "block": 532,
+      "block": 519,
       "words": [
         "slangiest"
       ]
     },
     {
-      "block": 543,
+      "block": 530,
       "words": [
         "wassail"
       ]
     },
     {
-      "block": 548,
+      "block": 535,
       "words": [
         "Stradivarii",
         "Cremonæ;"
       ]
     },
     {
-      "block": 549,
+      "block": 536,
       "words": [
         "stockfish"
       ]
     },
     {
-      "block": 551,
+      "block": 538,
       "words": [
         "bawl"
       ]
     },
     {
-      "block": 553,
+      "block": 540,
       "words": [
         "clairvoyant,",
         "camarado,",
@@ -306,117 +294,117 @@
       ]
     },
     {
-      "block": 577,
+      "block": 564,
       "words": [
         "loiter",
         "malinger,"
       ]
     },
     {
-      "block": 582,
+      "block": 569,
       "words": [
         "nattier",
         "Dreiser"
       ]
     },
     {
-      "block": 590,
+      "block": 577,
       "words": [
         "spank."
       ]
     },
     {
-      "block": 613,
+      "block": 600,
       "words": [
         "slick,"
       ]
     },
     {
-      "block": 1883,
+      "block": 1870,
       "words": [
         "Comyn"
       ]
     },
     {
-      "block": 2132,
+      "block": 2119,
       "words": [
         "Albeura"
       ]
     },
     {
-      "block": 2191,
+      "block": 2178,
       "words": [
         "Papef;"
       ]
     },
     {
-      "block": 3452,
+      "block": 3439,
       "words": [
         "Arcuum,"
       ]
     },
     {
-      "block": 3797,
+      "block": 3784,
       "words": [
         "pagants"
       ]
     },
     {
-      "block": 4421,
+      "block": 4408,
       "words": [
         "Pharoah"
       ]
     },
     {
-      "block": 4450,
+      "block": 4437,
       "words": [
         "droppd"
       ]
     },
     {
-      "block": 4713,
+      "block": 4700,
       "words": [
         "zz"
       ]
     },
     {
-      "block": 4782,
+      "block": 4769,
       "words": [
         "rm."
       ]
     },
     {
-      "block": 4783,
+      "block": 4770,
       "words": [
         "\"\"^•I't."
       ]
     },
     {
-      "block": 4784,
+      "block": 4771,
       "words": [
         "•-‘'if'u.'■■"
       ]
     },
     {
-      "block": 4792,
+      "block": 4779,
       "words": [
         "Verminous"
       ]
     },
     {
-      "block": 4797,
+      "block": 4784,
       "words": [
         "Desecrators,"
       ]
     },
     {
-      "block": 4837,
+      "block": 4824,
       "words": [
         "Creche"
       ]
     }
   ],
-  "corrections": 36,
+  "corrections": 35,
   "correctionList": [
     {
       "ocr": "Eise",
@@ -557,70 +545,12 @@
     {
       "ocr": "gloiy",
       "reading": "glory"
-    },
-    {
-      "ocr": "prjnted",
-      "reading": "printed"
     }
   ],
   "text": "data/texts/ia-collectedpoemsof0000ches-c1.txt",
-  "sha256": "df6b5e237738de4840e549dd4d4745a7d5a8e2ceb8617ebe40522e6b8dd2b3be",
+  "sha256": "213addcd9670a5912bdc41bafe2dd73de04c68052c838042e33918f68b8d8f01",
   "checked": "2026-12-21",
   "handFixes": [
-    {
-      "leaf": 0,
-      "page": null,
-      "ocr": "'**>% '«* wvi'Ck",
-      "reading": "'**>% '«*"
-    },
-    {
-      "leaf": 0,
-      "page": null,
-      "ocr": "'*>' tTo",
-      "reading": "'*>'"
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": ". . vl_. . iTr '",
-      "reading": ". . vl_. . '"
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "'fc",
-      "reading": ""
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "r -4 Jif • *♦ f 4 '",
-      "reading": "r -4 • *♦ f 4 '"
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "V, '■ ■ ivV • ^",
-      "reading": "V, '■ ■ • ^"
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "’.'tf",
-      "reading": ""
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "Kv'--. \\ ^ ,. . >p ■'",
-      "reading": "\\ ^ ,. . >p ■'"
-    },
-    {
-      "leaf": 3,
-      "page": null,
-      "ocr": "^r- V YY?\"' ' Y : .',_/ --yj 7",
-      "reading": "^r- V YY?\"' ' Y : .',_/ 7"
-    },
     {
       "leaf": 7,
       "page": null,
@@ -700,27 +630,33 @@
       "reading": "To Edmund Clerihew Bentley"
     },
     {
-      "leaf": 381,
+      "leaf": 7,
       "page": null,
-      "ocr": "“SiEij",
+      "ocr": "in 2019 with funding from",
       "reading": ""
     },
     {
-      "leaf": 381,
+      "leaf": 7,
       "page": null,
-      "ocr": "Bf\\ Jg/",
+      "ocr": "Kahle/Austin Foundation",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "https ;//archive.org/details/collectedpoemsofOOOOches",
       "reading": ""
     }
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 70141,
-    "unknown": 71,
+    "words": 70027,
+    "unknown": 69,
     "readRate": 0.999,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 12224,
+      "archive.org": 12096,
       "tesseract": 311
     },
     "thirdOcr": {
@@ -729,18 +665,18 @@
         "unlimited-ocr": 29
       },
       "completeness": {
-        "ocr2Words": 69664,
+        "ocr2Words": 69642,
         "shortLeaves": [],
         "leavesLostText": [],
-        "outputWords": 70141,
-        "ratio": 1.0068,
+        "outputWords": 70027,
+        "ratio": 1.0055,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 70141,
-        "unread": 71,
+        "words": 70027,
+        "unread": 69,
         "readRate": 0.999
       }
     },
@@ -749,8 +685,8 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 70141,
-        "unread": 71,
+        "words": 70027,
+        "unread": 69,
         "readByList": 0,
         "readRate": 0.999
       }
@@ -773,11 +709,11 @@
       "hunspell-pt"
     ],
     "leavesScored": [
-      0,
-      385
+      6,
+      379
     ],
     "omitted": [],
-    "handFixes": 24,
+    "handFixes": 16,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

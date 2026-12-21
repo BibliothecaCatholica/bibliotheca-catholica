@@ -14,7 +14,7 @@
       "ocr": "catechismofsumma00pegu_djvu.xml",
       "ocrSha256": "74cb2b7e169803f278bad2000b4c34047784ca955236fa6b9b6916508047ca44",
       "leaves": [
-        0,
+        4,
         345
       ],
       "secondOcr": {
@@ -22,174 +22,186 @@
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "tesseract": 196,
-          "archive.org": 11560
+          "archive.org": 11557,
+          "tesseract": 195
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (196 of 11756 lines).",
-  "words": 91770,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 16 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (195 of 11752 lines).",
+  "words": 91762,
   "unknownWords": 37,
   "readRate": 0.9996,
   "flaggedBlocks": 34,
   "flagged": [
     {
-      "block": 17,
+      "block": 15,
       "words": [
         "Deriventur"
       ]
     },
     {
-      "block": 22,
+      "block": 20,
       "words": [
         "Pegues"
       ]
     },
     {
-      "block": 31,
+      "block": 29,
       "words": [
         "insistency"
       ]
     },
     {
-      "block": 556,
+      "block": 554,
       "words": [
         "denaturalize"
       ]
     },
     {
-      "block": 734,
+      "block": 732,
       "words": [
         "ascen"
       ]
     },
     {
-      "block": 1029,
+      "block": 1027,
       "words": [
         "inscrutability"
       ]
     },
     {
-      "block": 1697,
+      "block": 1695,
       "words": [
         "divinize"
       ]
     },
     {
-      "block": 1880,
+      "block": 1878,
       "words": [
         "hebetude"
       ]
     },
     {
-      "block": 2034,
+      "block": 2032,
       "words": [
         "divinizes"
       ]
     },
     {
-      "block": 2063,
+      "block": 2061,
       "words": [
         "outbalances"
       ]
     },
     {
-      "block": 2395,
+      "block": 2393,
       "words": [
         "torpidity"
       ]
     },
     {
-      "block": 2715,
+      "block": 2713,
       "words": [
         "acquittance"
       ]
     },
     {
-      "block": 2802,
+      "block": 2800,
       "words": [
         "genuflexion,"
       ]
     },
     {
-      "block": 2820,
+      "block": 2818,
       "words": [
         "utilize"
       ]
     },
     {
-      "block": 2956,
+      "block": 2954,
       "words": [
         "acquittance"
       ]
     },
     {
-      "block": 3092,
+      "block": 3090,
       "words": [
         "begrudge"
       ]
     },
     {
-      "block": 3242,
+      "block": 3240,
       "words": [
         "avengement,",
         "avengement"
       ]
     },
     {
-      "block": 3461,
+      "block": 3459,
       "words": [
         "transcendency"
       ]
     },
     {
-      "block": 3598,
+      "block": 3596,
       "words": [
         "superexalted"
       ]
     },
     {
-      "block": 3948,
+      "block": 3946,
       "words": [
         "permanency"
       ]
     },
     {
-      "block": 4017,
+      "block": 4015,
       "words": [
         "defrocked"
       ]
     },
     {
-      "block": 4030,
+      "block": 4028,
       "words": [
         "confected"
       ]
     },
     {
-      "block": 4267,
+      "block": 4265,
       "words": [
         "prohibitory",
         "diriment"
       ]
     },
     {
-      "block": 4268,
+      "block": 4266,
       "words": [
         "prohibitory"
       ]
     },
     {
-      "block": 4274,
+      "block": 4272,
       "words": [
+        "diriment"
+      ]
+    },
+    {
+      "block": 4273,
+      "words": [
+        "impotency",
         "diriment"
       ]
     },
     {
       "block": 4275,
       "words": [
-        "impotency",
+        "diriment"
+      ]
+    },
+    {
+      "block": 4276,
+      "words": [
         "diriment"
       ]
     },
@@ -202,41 +214,29 @@
     {
       "block": 4278,
       "words": [
-        "diriment"
+        "clandestinity."
       ]
     },
     {
       "block": 4279,
       "words": [
-        "diriment"
-      ]
-    },
-    {
-      "block": 4280,
-      "words": [
-        "clandestinity."
-      ]
-    },
-    {
-      "block": 4281,
-      "words": [
         "clandestinity?"
       ]
     },
     {
-      "block": 4456,
+      "block": 4454,
       "words": [
         "spiritualise"
       ]
     },
     {
-      "block": 4467,
+      "block": 4465,
       "words": [
         "aeriform,"
       ]
     },
     {
-      "block": 4575,
+      "block": 4573,
       "words": [
         "perpetuum"
       ]
@@ -310,7 +310,7 @@
     }
   ],
   "text": "data/texts/ia-catechismofsumma00pegu-nb3.txt",
-  "sha256": "62cae13b5893257cadaee1da3110a0a8794980f1792ac4033807dcae08ee7494",
+  "sha256": "f008be8c04e219672d27ffe2a2dc360a6c203d646b0d4f94a88039157921d0a8",
   "checked": "2026-12-21",
   "handFixes": [
     {
@@ -412,14 +412,14 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 91770,
+    "words": 91762,
     "unknown": 37,
     "readRate": 0.9996,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "tesseract": 196,
-      "archive.org": 11560
+      "archive.org": 11557,
+      "tesseract": 195
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
@@ -427,21 +427,21 @@
         "unlimited-ocr": 12
       },
       "completeness": {
-        "ocr2Words": 98669,
+        "ocr2Words": 98658,
         "shortLeaves": [
           335
         ],
         "leavesLostText": [
           335
         ],
-        "outputWords": 91770,
+        "outputWords": 91762,
         "ratio": 0.9301,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 91770,
+        "words": 91762,
         "unread": 37,
         "readRate": 0.9996
       }
@@ -451,7 +451,7 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 91770,
+        "words": 91762,
         "unread": 37,
         "readByList": 0,
         "readRate": 0.9996
@@ -475,7 +475,7 @@
       "hunspell-pt"
     ],
     "leavesScored": [
-      0,
+      4,
       345
     ],
     "omitted": [],

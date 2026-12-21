@@ -659,8 +659,14 @@ class CommittedLists(unittest.TestCase):
     def test_every_list_is_in_the_sources_file_and_the_manifest(self):
         man = json.loads((self.LANG / 'manifest.json').read_text(encoding='utf-8'))
         sources = (self.LANG / 'SOURCES.md').read_text(encoding='utf-8')
-        files = sorted(p.name for p in self.LANG.glob('*.txt'))
+        files = sorted(p.name for p in self.LANG.glob('*.txt') if not p.name.endswith('-period.txt'))
         self.assertEqual(files, ['grc-lxx-swete.txt', 'grc-sblgnt.txt', 'heb-wlc.txt', 'la-vulgate.txt', 'la-whitaker.txt'])  # no share-alike or Hunspell list
+        period = json.loads((self.LANG / 'period-manifest.json').read_text(encoding='utf-8'))  # tools/build_period_vocab.py
+        self.assertEqual(sorted(p.name for p in self.LANG.glob('*-period.txt')), [f'{l}-period.txt' for l in sorted(period)])
+        for l, m in period.items():
+            words = (self.LANG / f'{l}-period.txt').read_text(encoding='utf-8').split('\n')[:-1]
+            self.assertEqual((len(words), words), (m['forms'], sorted(set(words))), l)
+        self.assertIn('-period.txt', sources)
         for f in files:
             self.assertIn(f, sources)
             words = (self.LANG / f).read_text(encoding='utf-8').split('\n')[:-1]
@@ -685,7 +691,7 @@ class CommittedLists(unittest.TestCase):
         self.assertFalse(T.script_read('πειρονδῶς', V, set()))          # an OCR misread no list has
         self.assertIn('vulgate', ' '.join(T.LANG_SOURCES))
         self.assertTrue(T.read_in_language('Dominus', 'la'))
-        self.assertFalse(T.read_in_language('Dominus', 'fr'))           # only in a passage of that language
+        self.assertFalse(T.read_in_language('Dominus', 'en'))           # English passages use no list (the period lists hold some Latin quoted in books)
 
 
 def read_languages_detect(text):

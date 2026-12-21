@@ -281,13 +281,13 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn('Magisterium AI', note)
         self.assertNotIn(MAG, note); self.assertNotIn('sponsored', note)  # no referral link on /support/
         self.assertIn('not a donation to the library', note)
-        self.assertIn('The only way to donate is PayPal', note)
+        self.assertIn('You can donate through PayPal or Buy Me a Coffee', note)
         app = (ROOT / 'app.js').read_text(encoding='utf-8')
         sup = app[app.index('function support()'):app.index("render(h,'support')}")]
         self.assertLess(sup.index('Donate with PayPal'), sup.index('SC.supportTools'))
         self.assertLess(sup.index('Other ways to help'), sup.index('SC.supportTools'))
-        self.assertEqual(re.findall(r"var SUPPORT=\{([a-z]+):", app), ['paypal'])  # PayPal stays the only donation option
-        self.assertNotIn('buymeacoffee', app.lower())
+        self.assertEqual(re.findall(r"var SUPPORT=\{([a-z]+):.*?,([a-z]+):", app)[0], ('paypal', 'bmc'))  # PayPal and Buy Me a Coffee are the donation options
+        self.assertIn('https://buymeacoffee.com/bibliothecacatholica', app)
 
     def test_disclosure_lists_every_magisterium_page(self):
         html = main_of(self.pages['disclosure/index.html'])

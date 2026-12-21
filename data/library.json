@@ -13457,9 +13457,39 @@
           "rightsBasis": "pd-date",
           "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part II: St. John)",
           "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
-          "sha256": "60f69aecdf176a769d65989d1f5f6d40c4a043edf967b0790597017775d305e0",
-          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part II: John, Part II, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 106,097 words, 99.89% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "sha256": "d3ed174b2828a808d0b451b02eb2bf42e432152c0a20d35d12543f061e6a9309",
+          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part II: John, Part II, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 106,087 words, 99.89% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part II) (Oxford: John Henry Parker, 1845)"
+        }
+      ]
+    },
+    {
+      "id": "catena-aurea-john-part-1",
+      "title": "Catena Aurea: Commentary on the Four Gospels (St. John, Part I)",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Scripture",
+      "tradition": "Catholic tradition",
+      "description": "Thomas Aquinas's continuous commentary on the Gospel of John, gathered verse by verse from the Fathers of the Church, in the Oxford translation (Vol. IV, Part I).",
+      "reviewStatus": "source-checked",
+      "date": "1264 (this printing 1845)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-p1catenaaureacomme04thom",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1845)",
+          "source": "https://archive.org/details/p1catenaaureacomme04thom",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the Fathers (Vol. IV, Part I: St. John)",
+          "text": "data/texts/ia-p1catenaaureacomme04thom.txt",
+          "sha256": "4bb7e833ce32d07606159479bca7cba2eb37150eacacb240e608b3ed37ecc481",
+          "note": "First compiled about 1264; the Oxford translation, Vol. IV, Part I: John, Part I, Oxford: John Henry Parker, and London: J. G. F. and J. Rivington, 1845. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 151,972 words, 99.85% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (Oxford: John Henry Parker, 1845)"
         }
       ]
     }

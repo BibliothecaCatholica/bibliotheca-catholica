@@ -132,7 +132,30 @@ def read_set(e):
     return {x for w in out for x in (w, norm_word(w))}
 
 
-def vocabulary():
+def _vocab_digest():
+    h = hashlib.sha256()
+    files = [Path(f) for f in sorted(glob.glob(str(ROOT / 'data/texts/*.txt'))) if not Path(f).name.startswith('ia-')]
+    if COMMITTED_LISTS.is_dir():
+        files.extend(sorted(COMMITTED_LISTS.glob('*.txt')))
+    for p in files:
+        st = p.stat()
+        h.update(f'{p.name}:{st.st_size}:{st.st_mtime_ns}\n'.encode('utf-8'))
+    return h.hexdigest()[:16]
+
+
+def vocabulary(cache=None):
+    if cache:
+        import pickle
+        cp = Path(cache) / f'vocab-{_vocab_digest()}.pkl'
+        if cp.exists():
+            try:
+                V, lw, ls = pickle.loads(cp.read_bytes())
+                for k, ws in lw.items():
+                    LANG_WORDS.setdefault(k, set()).update(ws)
+                LANG_SOURCES.extend(u for u in ls if u not in LANG_SOURCES)
+                return V
+            except Exception:
+                pass
     c = collections.Counter()
     # Proofread texts only: earlier OCR transcriptions (ia-*) are left out so their flagged words never become known.
     for f in glob.glob(str(ROOT / 'data/texts/*.txt')):
@@ -144,6 +167,14 @@ def vocabulary():
     V = add_script_forms(dict(c))
     if COMMITTED_LISTS.is_dir():  # the repository's own word lists (tools/lang/SOURCES.md): the only lists CI uses
         load_lang_vocab(COMMITTED_LISTS, V)
+    if cache:
+        import pickle
+        cp = Path(cache) / f'vocab-{_vocab_digest()}.pkl'
+        try:
+            cp.parent.mkdir(parents=True, exist_ok=True)
+            write_whole(cp, pickle.dumps((V, LANG_WORDS, list(LANG_SOURCES)), protocol=pickle.HIGHEST_PROTOCOL))
+        except Exception:
+            pass
     return V
 
 
@@ -190,14 +221,25 @@ def load_lang_vocab(path, V):
 HUNSPELL = {'fr': 'fr_FR/dictionaries/fr', 'de': 'de/de_DE_frami', 'it': 'it_IT/it_IT', 'es': 'es/es_ES', 'pt': 'pt_PT/pt_PT'}
 
 
+def _lazy_hunspell(prefix):
+    dic = None
+    def lookup(word):
+        nonlocal dic
+        if dic is None:
+            from spylls.hunspell import Dictionary
+            dic = Dictionary.from_files(prefix)
+        return dic.lookup(word)
+    return lookup
+
+
 def load_hunspell(root):
     """Hunspell dictionaries (LibreOffice's, MPL/LGPL/GPL: read in place on the owner's PC, never copied into the repository or CI),
-    through `spylls` (pure Python). Needs the optional package; returns the languages loaded."""
-    from spylls.hunspell import Dictionary
+    through `spylls` (pure Python). Needs the optional package; returns the languages loaded. Loaded lazily on first lookup per language."""
+    import spylls.hunspell  # fail fast if spylls is missing, matching eager behavior
     got = []
     for lang, rel in HUNSPELL.items():
         if (Path(root) / (rel + '.dic')).exists():
-            LANG_CHECK[lang] = [Dictionary.from_files(str(Path(root) / rel)).lookup]
+            LANG_CHECK[lang] = [_lazy_hunspell(str(Path(root) / rel))]
             got.append(lang)
     LANG_SOURCES.extend(f'hunspell-{x}' for x in got)
     return got
@@ -831,52 +873,94 @@ def second_ocr(e, objs, raw_pages, cache, V, verified):
     return {'engine': tesseract_version(), 'langs': langs, 'scale': scale, 'lineChoices': dict(counts)}
 
 
+_THIRD_CTX = None
+
+
+def _third_ocr_page(task):
+    from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, lost_runs, take_blocks, page_lines as uocr_lines, parse as uocr_parse
+    e, V, verified = _THIRD_CTX
+    leaf, raw_path_s, width, obj_h, height, ls = task
+    raw = Path(raw_path_s).read_text(encoding='utf-8')
+    pages = uocr_parse(raw)
+    lines = uocr_lines(pages[0] if pages else [], width, obj_h)
+    if e.get('dropScanStamps'):
+        lines = drop_scan_stamps(lines)
+    inserts, read_all = [], lines
+    there = 0
+    ltext = None
+    kept_d = (0, 0, 0)
+    not_blank = leaf not in e.get('blankLeaves', [])
+    if not_blank:
+        there = sum(count_words(l['text']) for l in lines if l.get('label') not in RUNNING)
+        ltext = (leaf, words_key(' '.join(l['text'] for l in lines if l.get('label') not in RUNNING)))
+        if e.get('keepOcr2Only'):
+            missing = blocks_missing_text(ls, lines)
+            stay, inserts = take_blocks(ls, lines, missing)
+            if inserts:
+                kept_d = (len(missing), len(ls) - len(stay),
+                          sum(len(WORD.findall(l['text'])) for _, new in inserts for l in new)
+                          - sum(len(WORD.findall(l['text'])) for l in ls) + sum(len(WORD.findall(l['text'])) for l in stay))
+                ls, lines = stay, [l for l in lines if l['block'] not in missing]
+    chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr')
+    for at, new in reversed(inserts):  # from the end, so earlier positions stay right
+        chosen[at:at] = new
+    is_short = False
+    is_lost = False
+    if not_blank:
+        have = sum(count_words(l['text']) for l in chosen)
+        if there - have >= 20 and have < 0.9 * there:
+            is_short = True
+        if lost_runs(chosen, read_all):
+            is_lost = True
+    return height, chosen, c.get('unlimited-ocr', 0), kept_d, there, ltext, is_short, is_lost
+
+
 def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
     """Optional third engine, off by default: Baidu's Unlimited-OCR-2 served by SGLang at `endpoint`
     (tools/ocr/unlimited/), chosen per line by the same rule as Tesseract (choose_lines). Runs only when the command line
     gives --unlimited-ocr and --unlimited-endpoint; never in validate, build, or CI. Each leaf's page image is sent as a
     one-page request and the raw layout output is cached; each block is cut back into the printed lines it covers. Like every engine,
     its readings still need page-image verification before anything is hosted."""
-    from ocr.unlimited.postprocess import RUNNING, blocks_missing_text, lost_runs, take_blocks, page_lines as uocr_lines, parse as uocr_parse
+    global _THIRD_CTX
+    import multiprocessing
+    from concurrent.futures import ProcessPoolExecutor
     client = client or ocr2_client(endpoint)
     read_pages(e, objs, cache, client)
-    counts = collections.Counter()
-    kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
+    tasks = []
     for i, o in enumerate(objs):
         leaf = e.get('firstLeaf', 0) + i
         img = page_image(e['ia'], o, cache, 1)
         raw_path = Path(cache) / 'uocr' / e['ia'] / (img.stem + '.txt')
-        raw = raw_path.read_text(encoding='utf-8')
-        pages = uocr_parse(raw)
-        lines = uocr_lines(pages[0] if pages else [], int(o.get('width')), int(o.get('height') or 3000))
-        if e.get('dropScanStamps'):
-            lines = drop_scan_stamps(lines)
         height, ls = raw_pages[i]
-        inserts, read_all = [], lines
-        if leaf not in e.get('blankLeaves', []):
-            there = sum(count_words(l['text']) for l in lines if l.get('label') not in RUNNING)
-            total += there
-            leaf_text.append((leaf, words_key(' '.join(l['text'] for l in lines if l.get('label') not in RUNNING))))
-            if e.get('keepOcr2Only'):
-                missing = blocks_missing_text(ls, lines)
-                stay, inserts = take_blocks(ls, lines, missing)
-                if inserts:
-                    kept['blocks'] += len(missing)
-                    kept['linesReplaced'] += len(ls) - len(stay)
-                    kept['wordsAdded'] += (sum(len(WORD.findall(l['text'])) for _, new in inserts for l in new)
-                                           - sum(len(WORD.findall(l['text'])) for l in ls) + sum(len(WORD.findall(l['text'])) for l in stay))
-                    ls, lines = stay, [l for l in lines if l['block'] not in missing]
-        chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr')
-        for at, new in reversed(inserts):  # from the end, so earlier positions stay right
-            chosen[at:at] = new
-        if leaf not in e.get('blankLeaves', []):
-            have = sum(count_words(l['text']) for l in chosen)
-            if there - have >= 20 and have < 0.9 * there:
-                short.append(leaf)
-            if lost_runs(chosen, read_all):
-                lost_text.append(leaf)
+        tasks.append((leaf, str(raw_path), int(o.get('width')), int(o.get('height') or 3000), height, ls))
+    _THIRD_CTX = (e, V, verified)
+    try:
+        workers = min(12, os.cpu_count() or 4)
+        if len(tasks) >= 8 and workers > 1 and 'fork' in multiprocessing.get_all_start_methods():
+            ctx = multiprocessing.get_context('fork')
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+                results = list(pool.map(_third_ocr_page, tasks, chunksize=max(1, len(tasks) // (workers * 4))))
+        else:
+            results = [_third_ocr_page(t) for t in tasks]
+    finally:
+        _THIRD_CTX = None
+    counts = collections.Counter()
+    kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
+    for i, (height, chosen, u_cnt, kept_d, there, ltext, is_short, is_lost) in enumerate(results):
+        leaf = e.get('firstLeaf', 0) + i
         raw_pages[i] = (height, chosen)
-        counts['unlimited-ocr'] += c.get('unlimited-ocr', 0)
+        counts['unlimited-ocr'] += u_cnt
+        if kept_d != (0, 0, 0):
+            kept['blocks'] += kept_d[0]
+            kept['linesReplaced'] += kept_d[1]
+            kept['wordsAdded'] += kept_d[2]
+        if ltext is not None:
+            total += there
+            leaf_text.append(ltext)
+        if is_short:
+            short.append(leaf)
+        if is_lost:
+            lost_text.append(leaf)
     return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
             **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
             'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leavesLostText': lost_text, 'leafText': leaf_text}}
@@ -891,12 +975,13 @@ def words_key(text):
     return [k for k in (re.sub(r'[^a-z0-9]', '', w.lower()) for w in text.split()) if k]
 
 
-def lost_words(leaf_words, output_key, window=30):
+def lost_words(leaf_words, output_key, window=30, trigrams=None):
     """The most words of any stretch of `window` words of a leaf that the output does not have (a word counts as present
     when it stands in the output with its neighbours, three in a row)."""
     there = [False] * len(leaf_words)
     for i in range(len(leaf_words) - 2):
-        if ''.join(leaf_words[i:i + 3]) in output_key:
+        tri = ''.join(leaf_words[i:i + 3])
+        if (trigrams is not None and tri in trigrams) or tri in output_key:
             there[i:i + 3] = [True] * 3
     return max((there[i:i + window].count(False) for i in range(max(1, len(there) - window + 1))), default=0)
 
@@ -908,8 +993,10 @@ def completeness(e, words, report, out=()):
     if any(e.get(k) for k in ('startsWith', 'endsWith', 'canonsOnly')) or not report['ocr2Words']:
         return
     ratio = round(words / report['ocr2Words'], 4)
-    key = ''.join(words_key(' '.join(out)))
-    lost = [leaf for leaf, text in leaves if lost_words(text, key) >= 20]  # a passage gone, however full the rest is
+    out_words = words_key(' '.join(out))
+    key = ''.join(out_words)
+    trigrams = {a + b + c for a, b, c in zip(out_words, out_words[1:], out_words[2:])}
+    lost = [leaf for leaf, text in leaves if len(text) >= 20 and lost_words(text, key, trigrams=trigrams) >= 20]  # a passage gone, however full the rest is
     report.update(outputWords=words, ratio=ratio, leavesMissingRuns=lost)
     if ratio < 0.97 or report['shortLeaves'] or lost or report.get('leavesLostText'):
         print(f"WARNING {e['edition']}: the output has {words} words, OCR-2 read {report['ocr2Words']} ({ratio:.1%}); "
@@ -1359,7 +1446,7 @@ def omitted_sentence(e):
 
 
 def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=None):
-    V = vocabulary()
+    V = vocabulary(cache)
     if lang_vocab:
         load_lang_vocab(lang_vocab, V)
     if hunspell:
@@ -1500,7 +1587,7 @@ if __name__ == '__main__':
         ap.error('--unlimited-ocr and --unlimited-endpoint go together')
     Path(a.cache).mkdir(parents=True, exist_ok=True)
     if a.rescore:
-        V = vocabulary()
+        V = vocabulary(a.cache)
         if a.lang_vocab:
             load_lang_vocab(a.lang_vocab, V)
         if a.hunspell:

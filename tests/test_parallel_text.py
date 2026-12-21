@@ -448,3 +448,24 @@ class OwnTranslation(unittest.TestCase):
             pt.build_translation(self.EID, cfg, cut)
         with self.assertRaises(SystemExit):  # an unreviewed translation without its label
             pt.build_translation(self.EID, cfg, self.en_raw.replace(b'not human-reviewed', b'reviewed'))
+
+
+class ChapterPairing(unittest.TestCase):
+    """The chapter pairing for own Latin with numbered chapters (Bernard on the Love of God waits on a passing text)."""
+    LA = ('=== leaf 1 ===\nS. BERNARDI\nCAPUT I.\nQuare et quomodo\n1. ' + 'a' * 90 + '\n'
+          'CAQUT II.\nTitulus\n1. ' + 'b' * 40 + '\n2. ' + 'c' * 60 + '\n=== leaf 2 ===\nCAPUTIII.\nNon sectum ' + 'd' * 80 + '\n')
+
+    def test_chapters_are_taken_in_order_even_when_a_heading_is_misread(self):
+        ch = pt.parse_chapters(self.LA)
+        self.assertEqual([t for t, _ in ch], ['Quare et quomodo', 'Titulus', ''])
+        self.assertEqual([len(s) for _, s in ch], [1, 2, 1])
+        self.assertTrue(ch[2][1][0].startswith('Non sectum'))
+
+    def test_groups_fit_the_length_rule_or_go_to_review(self):
+        en = [[0], [1, 2], [3]]
+        el = {0: 100, 1: 45, 2: 65, 3: 300}
+        la = [[10], [11, 12], [13]]
+        ll = {10: 95, 11: 44, 12: 63, 13: 90}
+        shown, review = pt.pair_chapters(en, la, el.get, ll.get)
+        self.assertEqual(shown, [[[0], [10]], [[1], [11]], [[2], [12]]])
+        self.assertEqual(review, [[[3], [13], 0.3]])

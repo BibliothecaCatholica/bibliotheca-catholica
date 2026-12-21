@@ -1160,6 +1160,56 @@ def build_dialogue(eid, cfg, en_raw):
     return txt, rec, groups, review, None, left
 
 
+# ---------------------------------------------------------------- chapter pairing (own Latin with numbered chapters)
+
+CHAPTER_RATIO = (0.7, 1.15)  # Latin/English length of a shown group inside a chapter
+LA_CHAPTER = re.compile(r'CA[A-Z]UT ?[IVXLHU]+\.?$')  # the PC keeps a misread heading as the page prints it: taken in order
+LA_SECTION = re.compile(r'\d+\. ')
+
+
+def parse_chapters(raw_text, heading=LA_CHAPTER):
+    """[(title lines, [section texts])] from a transcription: chapters open at heading lines (taken in order, so a misread
+    numeral does not shift them); the printing's numbered sections are the blocks, or the whole chapter when it has none."""
+    chapters, cur = [], None
+    for l in (l.strip() for l in LEAF.sub('\n', raw_text).split('\n')):
+        if not l:
+            continue
+        if heading.match(l):
+            cur = []
+            chapters.append(cur)
+        elif cur is not None:
+            cur.append(l)
+    out = []
+    for ch in chapters:
+        secs, title = [], []
+        for l in ch:
+            if LA_SECTION.match(l):
+                secs.append([LA_SECTION.sub('', l, 1)])
+            elif secs:
+                secs[-1].append(l)
+            else:
+                title.append(l)
+        if not secs:
+            secs, title = [title], []
+        out.append((' '.join(title), [' '.join(x) for x in secs]))
+    return out
+
+
+def pair_chapters(en_chapters, la_chapters, elen, llen):
+    """Chapter n pairs with chapter n; inside, blocks are aligned by length. (shown, review) groups of [english, latin]
+    indexes into the texts; en_chapters / la_chapters hold those indexes, elen / llen their lengths."""
+    shown, review = [], []
+    for E, L in zip(en_chapters, la_chapters):
+        for ea, lab in align([elen(i) for i in E], [llen(i) for i in L]):
+            g = [[E[x] for x in ea], [L[y] for y in lab]]
+            if not g[0] or not g[1]:
+                review.append(g + [None])
+                continue
+            r = round(sum(llen(y) for y in g[1]) / sum(elen(x) for x in g[0]), 3)
+            (shown if CHAPTER_RATIO[0] <= r <= CHAPTER_RATIO[1] else review).append(g if CHAPTER_RATIO[0] <= r <= CHAPTER_RATIO[1] else g + [r])
+    return shown, review
+
+
 def pin_own(rid, final, verified):
     """Pin a transcription pushed by the home machine: deterministic gzip, checksum, checked forms and read gate in the record."""
     sys.path.insert(0, str(ROOT / 'tools'))

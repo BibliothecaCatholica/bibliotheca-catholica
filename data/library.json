@@ -13135,6 +13135,41 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Dogmatic Canons and Decrees (New York: The Devin-Adair Company, 1912)"
         }
       ]
+    },
+    {
+      "id": "disciplinary-decrees-with-history-and-commentary",
+      "title": "Disciplinary Decrees of the General Councils, with History and Commentary",
+      "author": "H. J. Schroeder",
+      "category": "Magisterium",
+      "tradition": "Catholic",
+      "description": "H. J. Schroeder's 1937 volume on the disciplinary canons and decrees of the eighth to the eighteenth general councils, from the Fourth Council of Constantinople (869 to 870) to the Fifth Lateran Council (1512 to 1517): his history of each council, his summaries, the canons in his English translation, and his comments. A canons-only edition is also hosted.",
+      "reviewStatus": "source-checked",
+      "date": "1937",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-disciplinarycouncils-full",
+          "label": "Schroeder's history, summaries, canons, and comments, transcription of the Internet Archive scan (St. Louis: B. Herder Book Co., 1937)",
+          "source": "https://archive.org/details/DisciplinaryCouncils",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Schroeder, H. J."
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "First published in 1937 as Disciplinary Decrees of the General Councils: Text, Translation, and Commentary, by H. J. Schroeder, O.P. This is the fuller edition: for each of the eighth to the eighteenth general councils it holds Schroeder's history of the council, his summaries, the canons and decrees in his English translation, and his comments, each council under its printed title. Footnotes and bibliographies are left out, and so is the Latin and Greek text printed at the back of the volume; see the scan. Printed footnote reference marks remain in the text. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, 762 lines corrected against the page images, and passages the scan's text layer skipped restored from a second OCR and checked against the images (99.96% of words read). Not a manual proofread. Public domain in the USA because its copyright was not renewed.",
+          "rightsBasis": "pd-nonrenewal",
+          "rightsEvidence": "First published in St. Louis by B. Herder Book Co., 1937 (copyright page: Copyright 1937 B. Herder Book Co.; Printed in U.S.A.). No renewal was found in the Stanford Copyright Renewal Database (checked 2026-12-19) or in NYPL's renewal data for 1963 to 1966 (checked 2026-11-19). Imprint names St. Louis and B. Herder's London office; the copyright page says Printed in U.S.A. No earlier London edition is indicated, so US publication was at least simultaneous, which excludes URAA restoration (17 USC 104A(h)(6)(D)). The searches are recorded in data/sources/ia-disciplinarycouncils.json.",
+          "sourceTitle": "Disciplinary Decrees of the General Councils",
+          "text": "data/texts/ia-disciplinarycouncils-full.txt",
+          "sha256": "fc7d46eb5817173b8d32cc729ef3c3a79d4b090f4179fd882a2dcc7486a62ec8",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder Book Co., 1937)"
+        }
+      ]
     }
   ],
   "series": [

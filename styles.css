@@ -45,7 +45,7 @@ a:hover{color:var(--rubric2)}
 .iconbtn.search-btn{display:none}
 @media(max-width:600px){html.js .iconbtn.search-btn{display:grid}html.js .topbar-inner{flex-wrap:nowrap;gap:8px;padding-left:12px;padding-right:12px}html.js .topbar:not(.search-open) .searchwrap{display:none}
  html.js .topbar.search-open .topbar-inner{flex-wrap:wrap}html.js .topbar.search-open .searchwrap{order:3;flex-basis:100%}html.js .topbar.search-open .search-btn{color:var(--rubric)}
- html.js .brand{min-width:0;gap:8px}html.js .brand-mark{width:28px;height:28px}html.js .brand-name{font-size:18px}html.js .top-actions{gap:4px;margin-left:auto}html.js .top-actions .iconbtn{width:36px;height:36px}}
+ html.js .brand{min-width:0;gap:8px}html.js .brand-mark{width:28px;height:28px}html.js .brand-name{font-size:18px}html.js .top-actions{gap:4px;margin-left:auto}html.js .top-actions .iconbtn{width:44px;height:44px}}
 @media(max-width:360px){html.js .brand-name{font-size:16px}}
 .pill{font:600 13px var(--sans);padding:7px 12px;border-radius:999px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card);white-space:nowrap}
 .pill:hover{border-color:var(--rubric);color:var(--rubric)}

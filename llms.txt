@@ -1,0 +1,28 @@
+# Bibliotheca Catholica
+
+> A free, independent digital Catholic reading room and curated resource index hosting verified public-domain editions of classic Catholic works, Church documents, the Summa Theologiae, Ecumenical Councils, and open bibliographic datasets. Not officially affiliated with the Vatican or any diocese.
+
+## Core Canonical Hubs
+
+- [Reading Room](https://bibliothecacatholica.com/library/): Cataloged works with hosted browser editions, EPUB/PDF/TXT downloads, and parallel Latin on supported texts.
+- [Summa Theologiae](https://bibliothecacatholica.com/summa/): Full structured index of St. Thomas Aquinas's Summa Theologiae across parts 1, 1-2, 2-2, 3, and Supplement.
+- [Ecumenical Councils](https://bibliothecacatholica.com/councils/): Chronological guide to the 21 Ecumenical Councils from Nicaea to Vatican II, linking to hosted texts where available.
+- [Authors](https://bibliothecacatholica.com/authors/): Biographies, Doctors of the Church, and linked primary works.
+- [Saints & Calendar](https://bibliothecacatholica.com/saints/): Saints guide and liturgical feast calendar (`/saints/calendar/`).
+- [Reading Lists](https://bibliothecacatholica.com/reading/): Curated reading paths including seasonal plans such as Advent with the Fathers (`/reading/advent-2026/`).
+- [Isidore Index](https://bibliothecacatholica.com/isidore/): Normalized catalog of the St. Isidore e-book library with explicit rights badges.
+- [Scripture](https://bibliothecacatholica.com/scripture/): Curated directory of Catholic Bible texts, commentaries, and daily readings.
+- [Prayers & Devotions](https://bibliothecacatholica.com/prayers/): Traditional prayers with Latin toggles and Rosary guide.
+
+## Verification, Provenance & Citation
+
+- [How to Verify Church Father Quotes with AI](https://bibliothecacatholica.com/guides/verify-church-father-quotes-with-ai/): Step-by-step workflow for checking AI-generated quotes against primary sources.
+- [Sources & Credits](https://bibliothecacatholica.com/credits/): Full edition-specific rights basis, source URL, collation or read-rate notes, provenance JSON links, and SHA-256 checksums for every hosted edition.
+- Provenance JSON records: `https://texts.bibliothecacatholica.com/provenance/<edition-id>.json`
+- [Fidelity & Editorial Policy](https://bibliothecacatholica.com/policy/): Editorial standards, fail-closed rights policy, and privacy policy.
+
+## Open Data (CC0 1.0)
+
+- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets released under CC0 1.0 (Isidore Index, authors, editions, Doctors free texts, rare works, and projects).
+- Master catalog JSON: `https://bibliothecacatholica.com/data/library.json`
+- [Licensing](https://bibliothecacatholica.com/licensing/): Clear separation of code (MIT), open data (CC0), site writing (CC BY 4.0), hosted texts (public domain in the USA), and Wikipedia excerpts (CC BY-SA 4.0).

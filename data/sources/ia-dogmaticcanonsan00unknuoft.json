@@ -18,21 +18,21 @@
         267
       ],
       "secondOcr": {
-        "engine": "tesseract 5.3.4",
+        "engine": "tesseract 5.5.0",
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 6179,
-          "tesseract": 47
+          "archive.org": 6178,
+          "tesseract": 48
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (47 of 6226 lines).",
-  "words": 42180,
-  "unknownWords": 105,
-  "readRate": 0.9975,
-  "flaggedBlocks": 75,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (48 of 6226 lines). Title page checked on the scan: no author is named; the preface names the translators. Footnote blocks are left out, cut at the positions the OCR marked; the cut has not been checked against every page.",
+  "words": 41268,
+  "unknownWords": 92,
+  "readRate": 0.9978,
+  "flaggedBlocks": 65,
   "flagged": [
     {
       "block": 25,
@@ -60,259 +60,209 @@
       ]
     },
     {
-      "block": 57,
+      "block": 52,
       "words": [
         "Ixiv."
       ]
     },
     {
-      "block": 64,
+      "block": 58,
       "words": [
         "cation"
       ]
     },
     {
-      "block": 68,
+      "block": 61,
       "words": [
         "uZach."
       ]
     },
     {
-      "block": 84,
-      "words": [
-        "Ixxxiii."
-      ]
-    },
-    {
-      "block": 99,
+      "block": 77,
       "words": [
         "abso"
       ]
     },
     {
-      "block": 111,
+      "block": 89,
       "words": [
         "MMatt."
       ]
     },
     {
-      "block": 114,
-      "words": [
-        "Coelest.",
-        "Coelest."
-      ]
-    },
-    {
-      "block": 123,
+      "block": 99,
       "words": [
         "permissibly"
       ]
     },
     {
-      "block": 145,
-      "words": [
-        "Infidelitatis,"
-      ]
-    },
-    {
-      "block": 208,
-      "words": [
-        "wpg"
-      ]
-    },
-    {
-      "block": 210,
-      "words": [
-        "Rhem.",
-        "Agathens."
-      ]
-    },
-    {
-      "block": 241,
+      "block": 206,
       "words": [
         "tition"
       ]
     },
     {
-      "block": 250,
+      "block": 210,
       "words": [
         "impossi*",
         "ble,"
       ]
     },
     {
-      "block": 267,
-      "words": [
-        "ishments"
-      ]
-    },
-    {
-      "block": 303,
+      "block": 247,
       "words": [
         "tolic"
       ]
     },
     {
-      "block": 308,
+      "block": 249,
       "words": [
         "Apos-"
       ]
     },
     {
-      "block": 322,
+      "block": 263,
       "words": [
         "tolic"
       ]
     },
     {
-      "block": 336,
-      "words": [
-        "Quinisext."
-      ]
-    },
-    {
-      "block": 384,
+      "block": 309,
       "words": [
         "perfector"
       ]
     },
     {
-      "block": 389,
+      "block": 313,
       "words": [
         "mony"
       ]
     },
     {
-      "block": 393,
-      "words": [
-        "Affectatam,"
-      ]
-    },
-    {
-      "block": 398,
+      "block": 321,
       "words": [
         "cer"
       ]
     },
     {
-      "block": 415,
+      "block": 336,
       "words": [
         "revelings"
       ]
     },
     {
-      "block": 445,
+      "block": 363,
       "words": [
         "\"Ineffabllis"
       ]
     },
     {
-      "block": 467,
+      "block": 385,
       "words": [
         "Giinther,",
         "mediocri,\""
       ]
     },
     {
-      "block": 470,
+      "block": 388,
       "words": [
         "Damnatio",
         "\"Multiplices"
       ]
     },
     {
-      "block": 472,
+      "block": 390,
       "words": [
         "conficiamur,\""
       ]
     },
     {
-      "block": 477,
+      "block": 395,
       "words": [
         "quantisque,\"",
         "conficiamur,\""
       ]
     },
     {
-      "block": 481,
+      "block": 399,
       "words": [
         "Allocu",
         "\"Meminit"
       ]
     },
     {
-      "block": 482,
+      "block": 400,
       "words": [
         "Damnatio"
       ]
     },
     {
-      "block": 484,
+      "block": 402,
       "words": [
         "Damnatio",
         "\"Multiplices"
       ]
     },
     {
-      "block": 487,
+      "block": 405,
       "words": [
         "\"Incredibili\""
       ]
     },
     {
-      "block": 491,
+      "block": 409,
       "words": [
         "Damnatio"
       ]
     },
     {
-      "block": 493,
+      "block": 411,
       "words": [
         "nobisque\""
       ]
     },
     {
-      "block": 498,
+      "block": 416,
       "words": [
         "Allo",
         "gravibusque,”"
       ]
     },
     {
-      "block": 501,
+      "block": 422,
       "words": [
         "Allo"
       ]
     },
     {
-      "block": 502,
+      "block": 423,
       "words": [
         "ffQui",
         "quantisque,”"
       ]
     },
     {
-      "block": 503,
+      "block": 424,
       "words": [
         "eocsequatur,",
         "appellatio"
       ]
     },
     {
-      "block": 505,
+      "block": 426,
       "words": [
         "gravibusque\"",
         "consistoriali\""
       ]
     },
     {
-      "block": 506,
+      "block": 427,
       "words": [
         "consistoriali\""
       ]
     },
     {
-      "block": 507,
+      "block": 428,
       "words": [
         "Allo",
         "luctuosissimis,”",
@@ -320,7 +270,7 @@
       ]
     },
     {
-      "block": 513,
+      "block": 434,
       "words": [
         "Acerbissinmm\"",
         "Damnatio",
@@ -328,77 +278,77 @@
       ]
     },
     {
-      "block": 515,
+      "block": 436,
       "words": [
         "memineritis,\""
       ]
     },
     {
-      "block": 516,
+      "block": 437,
       "words": [
         "Damnatio",
         "\"Multiplices"
       ]
     },
     {
-      "block": 517,
+      "block": 438,
       "words": [
         "\"Acerbissimum\""
       ]
     },
     {
-      "block": 523,
+      "block": 444,
       "words": [
         "confidamur\""
       ]
     },
     {
-      "block": 527,
+      "block": 448,
       "words": [
         "\"lamdudum",
         "cernimus\""
       ]
     },
     {
-      "block": 530,
+      "block": 451,
       "words": [
         "quantisque\""
       ]
     },
     {
-      "block": 534,
+      "block": 455,
       "words": [
         "sists"
       ]
     },
     {
-      "block": 536,
+      "block": 457,
       "words": [
         "diriment",
         "Damnatio"
       ]
     },
     {
-      "block": 537,
+      "block": 458,
       "words": [
         "diriment"
       ]
     },
     {
-      "block": 538,
+      "block": 459,
       "words": [
         "diriment"
       ]
     },
     {
-      "block": 541,
+      "block": 462,
       "words": [
         "\"Acerbissimum,\"",
         "gravibusque,\""
       ]
     },
     {
-      "block": 542,
+      "block": 463,
       "words": [
         "natio",
         "cfAd",
@@ -406,25 +356,25 @@
       ]
     },
     {
-      "block": 543,
+      "block": 464,
       "words": [
         "\"Multiplices"
       ]
     },
     {
-      "block": 546,
+      "block": 467,
       "words": [
         "Apostolicce\""
       ]
     },
     {
-      "block": 547,
+      "block": 468,
       "words": [
         "quantisque\""
       ]
     },
     {
-      "block": 548,
+      "block": 469,
       "words": [
         "quantisque,\"",
         "\"lamdudum",
@@ -432,57 +382,51 @@
       ]
     },
     {
-      "block": 552,
+      "block": 473,
       "words": [
         "Allo",
         "“Acerbissimum,”"
       ]
     },
     {
-      "block": 553,
+      "block": 474,
       "words": [
         "indirTerentism."
       ]
     },
     {
-      "block": 554,
+      "block": 475,
       "words": [
         "\"lamdudum",
         "cernimus\""
       ]
     },
     {
-      "block": 570,
+      "block": 491,
       "words": [
         "deprave"
       ]
     },
     {
-      "block": 584,
+      "block": 503,
       "words": [
         "tation"
       ]
     },
     {
-      "block": 595,
+      "block": 511,
       "words": [
         "(magisterio)"
       ]
     },
     {
-      "block": 602,
+      "block": 516,
       "words": [
         "regiminis,\""
       ]
     },
     {
-      "block": 647,
-      "words": [
-        "Ballerini,"
-      ]
-    },
-    {
-      "block": 651,
+      "block": 562,
       "words": [
         "(dispositio",
         "accepta",
@@ -490,32 +434,25 @@
       ]
     },
     {
-      "block": 655,
+      "block": 566,
       "words": [
         "Apos"
       ]
     },
     {
-      "block": 662,
+      "block": 573,
       "words": [
-        "soliditate,"
+        "(magisterii)"
       ]
     },
     {
-      "block": 668,
-      "words": [
-        "(magisterii)",
-        "Apos"
-      ]
-    },
-    {
-      "block": 681,
+      "block": 580,
       "words": [
         "irreformable.23//"
       ]
     }
   ],
-  "corrections": 19,
+  "corrections": 17,
   "correctionList": [
     {
       "ocr": "consubstaritial",
@@ -524,10 +461,6 @@
     {
       "ocr": "siri",
       "reading": "sin"
-    },
-    {
-      "ocr": "dence",
-      "reading": "deuce"
     },
     {
       "ocr": "tence",
@@ -588,30 +521,26 @@
     {
       "ocr": "coun",
       "reading": "conn"
-    },
-    {
-      "ocr": "tolie",
-      "reading": "tolle"
     }
   ],
   "text": "data/texts/ia-dogmaticcanonsan00unknuoft.txt",
-  "sha256": "7182857127d2871dc655cd7cc45b2a31af118296b441654742ad003ee3aa43e5",
-  "checked": "2026-12-20",
+  "sha256": "2931e94060e3152133010f50dcc5b18348be208690f8a590d1b061b3b6e93c9c",
+  "checked": "2026-12-21",
   "readGate": {
     "gate": 0.995,
-    "words": 42180,
-    "unknown": 105,
-    "readRate": 0.9975,
+    "words": 41268,
+    "unknown": 92,
+    "readRate": 0.9978,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
-    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 6179,
-      "tesseract": 47
+      "archive.org": 6178,
+      "tesseract": 48
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 423
+        "unlimited-ocr": 422
       },
       "completeness": {
         "ocr2Words": 42220,
@@ -619,17 +548,14 @@
         "leavesLostText": [
           16,
           45
-        ],
-        "outputWords": 42180,
-        "ratio": 0.9991,
-        "leavesMissingRuns": []
+        ]
       }
     },
     "scripts": {
       "latin": {
-        "words": 42180,
-        "unread": 105,
-        "readRate": 0.9975
+        "words": 41268,
+        "unread": 92,
+        "readRate": 0.9978
       }
     },
     "scriptGate": "each",
@@ -637,10 +563,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 42176,
-        "unread": 105,
+        "words": 41264,
+        "unread": 92,
         "readByList": 0,
-        "readRate": 0.9975
+        "readRate": 0.9978
       },
       "la": {
         "name": "Latin",
@@ -651,11 +577,21 @@
       }
     },
     "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
       "grc-lxx-swete.txt",
       "grc-sblgnt.txt",
       "heb-wlc.txt",
+      "it-period.txt",
       "la-vulgate.txt",
-      "la-whitaker.txt"
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
     ],
     "leavesScored": [
       6,
@@ -665,7 +601,13 @@
     "handFixes": 0,
     "verifiedWords": 0,
     "foreignWords": {},
-    "measured": "2026-12-20"
+    "measured": "2026-12-21"
   },
-  "note": "council histories and commentaries, December 19; leaf range from the scan front matter, check before hosting"
+  "note": "title page checked on the scan (leaf 4): The Devin-Adair Company, New York, 1912; no author named; translations by Waterworth (Trent), Manning (Vatican Council) and Cardinal McCabe (Syllabus), per the preface; footnote blocks cut at the positions OCR-2 marked",
+  "printing": "The Devin-Adair Company, New York, 1912",
+  "translators": [
+    "Canon Waterworth (Council of Trent)",
+    "Cardinal Manning (Vatican Council)",
+    "Cardinal McCabe (Syllabus)"
+  ]
 }

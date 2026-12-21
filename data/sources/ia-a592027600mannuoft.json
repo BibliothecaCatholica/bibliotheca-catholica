@@ -15,24 +15,24 @@
       "ocrSha256": "ec80c96cfb43ed4ce3b1fa57dc2fd07d5275d7d977c82cc8a138bd90913e85c1",
       "leaves": [
         8,
-        225
+        217
       ],
       "secondOcr": {
-        "engine": "tesseract 5.3.4",
+        "engine": "tesseract 5.5.0",
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 6706,
-          "tesseract": 78
+          "archive.org": 6053,
+          "tesseract": 59
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (78 of 6784 lines).",
-  "words": 55877,
-  "unknownWords": 235,
-  "readRate": 0.9958,
-  "flaggedBlocks": 134,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (59 of 6112 lines). Title page checked on the scan: by Henry Edward, Cardinal Archbishop of Westminster. The publisher advertisements after the last page are left out.",
+  "words": 52784,
+  "unknownWords": 195,
+  "readRate": 0.9963,
+  "flaggedBlocks": 103,
   "flagged": [
     {
       "block": 0,
@@ -743,201 +743,6 @@
         "Caelum",
         "praeteribunt.\""
       ]
-    },
-    {
-      "block": 462,
-      "words": [
-        "bevelled"
-      ]
-    },
-    {
-      "block": 465,
-      "words": [
-        "Mysore",
-        "Coorg.",
-        "Mysore",
-        "Coorg.",
-        "tJicnaeum."
-      ]
-    },
-    {
-      "block": 472,
-      "words": [
-        "(Hakayit)."
-      ]
-    },
-    {
-      "block": 473,
-      "words": [
-        "Malay",
-        "Munshi."
-      ]
-    },
-    {
-      "block": 502,
-      "words": [
-        "Shyre."
-      ]
-    },
-    {
-      "block": 512,
-      "words": [
-        "Camperdown's"
-      ]
-    },
-    {
-      "block": 516,
-      "words": [
-        "Newdigate."
-      ]
-    },
-    {
-      "block": 538,
-      "words": [
-        "MindandBody:"
-      ]
-    },
-    {
-      "block": 540,
-      "words": [
-        "(Capt."
-      ]
-    },
-    {
-      "block": 546,
-      "words": [
-        "Epimkian"
-      ]
-    },
-    {
-      "block": 547,
-      "words": [
-        "Maulbronn."
-      ]
-    },
-    {
-      "block": 592,
-      "words": [
-        "(Capt."
-      ]
-    },
-    {
-      "block": 596,
-      "words": [
-        "Bushranger"
-      ]
-    },
-    {
-      "block": 605,
-      "words": [
-        "Bowring.",
-        "Lewin",
-        "Bowring."
-      ]
-    },
-    {
-      "block": 618,
-      "words": [
-        "Empson,"
-      ]
-    },
-    {
-      "block": 621,
-      "words": [
-        "Southall."
-      ]
-    },
-    {
-      "block": 634,
-      "words": [
-        "Denison"
-      ]
-    },
-    {
-      "block": 641,
-      "words": [
-        "Trevandrum",
-        "Malley."
-      ]
-    },
-    {
-      "block": 646,
-      "words": [
-        "Croumbie),"
-      ]
-    },
-    {
-      "block": 647,
-      "words": [
-        "Reboisement"
-      ]
-    },
-    {
-      "block": 648,
-      "words": [
-        "Hydrology"
-      ]
-    },
-    {
-      "block": 673,
-      "words": [
-        "MacCarthy."
-      ]
-    },
-    {
-      "block": 694,
-      "words": [
-        "Rae,"
-      ]
-    },
-    {
-      "block": 696,
-      "words": [
-        "Rae,"
-      ]
-    },
-    {
-      "block": 701,
-      "words": [
-        "Nas.",
-        "Khalifahs."
-      ]
-    },
-    {
-      "block": 702,
-      "words": [
-        "Capt."
-      ]
-    },
-    {
-      "block": 716,
-      "words": [
-        "Phantasmion."
-      ]
-    },
-    {
-      "block": 723,
-      "words": [
-        "Clarice."
-      ]
-    },
-    {
-      "block": 724,
-      "words": [
-        "Silchester's"
-      ]
-    },
-    {
-      "block": 741,
-      "words": [
-        "(Ansley)."
-      ]
-    },
-    {
-      "block": 742,
-      "words": [
-        "Chesterleigh."
-      ]
     }
   ],
   "corrections": 4,
@@ -960,38 +765,38 @@
     }
   ],
   "text": "data/texts/ia-a592027600mannuoft.txt",
-  "sha256": "bc5cc3c93afd9949b7109414b9981ba175f51e7804a8d4b245f5d71a10dbf814",
-  "checked": "2026-12-20",
+  "sha256": "9e086ae7a14cf2ed46249340dc37d4200db56d23bae9c4b387a479ff4c7d9480",
+  "checked": "2026-12-21",
   "readGate": {
     "gate": 0.995,
-    "words": 55877,
-    "unknown": 235,
-    "readRate": 0.9958,
+    "words": 52784,
+    "unknown": 195,
+    "readRate": 0.9963,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
-    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 6706,
-      "tesseract": 78
+      "archive.org": 6053,
+      "tesseract": 59
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 45
+        "unlimited-ocr": 36
       },
       "completeness": {
-        "ocr2Words": 56317,
+        "ocr2Words": 53135,
         "shortLeaves": [],
         "leavesLostText": [],
-        "outputWords": 55877,
-        "ratio": 0.9922,
+        "outputWords": 52784,
+        "ratio": 0.9934,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 55877,
-        "unread": 235,
-        "readRate": 0.9958
+        "words": 52784,
+        "unread": 195,
+        "readRate": 0.9963
       }
     },
     "scriptGate": "each",
@@ -999,10 +804,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 55856,
-        "unread": 233,
+        "words": 52763,
+        "unread": 193,
         "readByList": 0,
-        "readRate": 0.9958
+        "readRate": 0.9963
       },
       "fr": {
         "name": "French",
@@ -1020,21 +825,32 @@
       }
     },
     "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
       "grc-lxx-swete.txt",
       "grc-sblgnt.txt",
       "heb-wlc.txt",
+      "it-period.txt",
       "la-vulgate.txt",
-      "la-whitaker.txt"
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
     ],
     "leavesScored": [
       8,
-      225
+      217
     ],
     "omitted": [],
     "handFixes": 0,
     "verifiedWords": 0,
     "foreignWords": {},
-    "measured": "2026-12-20"
+    "measured": "2026-12-21"
   },
-  "note": "council histories and commentaries, December 19; leaf range from the scan front matter, check before hosting"
+  "note": "title page checked on the scan (leaf 6): Henry S. King & Co., London, 1877, by Henry Edward, Cardinal Archbishop of Westminster; publisher advertisements from leaf 218 are left out",
+  "printing": "Henry S. King & Co., London, 1877"
 }

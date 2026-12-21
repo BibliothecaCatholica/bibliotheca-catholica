@@ -43,1056 +43,69 @@
         ]
       ],
       "secondOcr": {
-        "engine": "tesseract 5.3.4",
+        "engine": "tesseract 5.5.0",
         "langs": "eng+lat+ita",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 14831,
-          "tesseract": 293
+          "archive.org": 14818,
+          "tesseract": 306
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 277 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (293 of 15124 lines).",
-  "words": 144852,
-  "unknownWords": 984,
-  "readRate": 0.9932,
-  "flaggedBlocks": 345,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 302 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 662 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (306 of 15124 lines).",
+  "words": 144851,
+  "unknownWords": 62,
+  "readRate": 0.9996,
+  "flaggedBlocks": 49,
   "flagged": [
-    {
-      "block": 2,
-      "words": [
-        "Photian",
-        "Bosporus.",
-        "lectorate",
-        "Asbestas,",
-        "interned"
-      ]
-    },
-    {
-      "block": 4,
-      "words": [
-        "Acacian",
-        "conciliabulum",
-        "Bosporus.",
-        "longstanding",
-        "nullified",
-        "Pseudosynodus",
-        "Photiana,",
-        "ecumenicity"
-      ]
-    },
-    {
-      "block": 12,
-      "words": [
-        "Photian"
-      ]
-    },
-    {
-      "block": 16,
-      "words": [
-        "adorare)"
-      ]
-    },
-    {
-      "block": 23,
-      "words": [
-        "lectorate"
-      ]
-    },
-    {
-      "block": 24,
-      "words": [
-        "lectorate,"
-      ]
-    },
-    {
-      "block": 28,
-      "words": [
-        "perversive",
-        "conciliabulum"
-      ]
-    },
-    {
-      "block": 30,
-      "words": [
-        "condemnatus"
-      ]
-    },
-    {
-      "block": 38,
-      "words": [
-        "Eudokia,"
-      ]
-    },
     {
       "block": 49,
       "words": [
-        "(édov",
-        "Yuyis",
-        "odparos",
-        "ovvecrds).",
-        "antagonize"
-      ]
-    },
-    {
-      "block": 70,
-      "words": [
-        "perosum",
-        "legistis",
-        "antecessores",
-        "synodalibus",
-        "conventibus",
-        "interfuisse,",
-        "sacerdotibus",
-        "eveniunt."
-      ]
-    },
-    {
-      "block": 78,
-      "words": [
-        "emphyteusis,"
-      ]
-    },
-    {
-      "block": 81,
-      "words": [
-        "libelous"
-      ]
-    },
-    {
-      "block": 82,
-      "words": [
-        "libelous",
-        "Dioscurus."
-      ]
-    },
-    {
-      "block": 97,
-      "words": [
-        "ecumenial"
-      ]
-    },
-    {
-      "block": 107,
-      "words": [
-        "Pactum",
-        "Callixtinum,"
-      ]
-    },
-    {
-      "block": 110,
-      "words": [
-        "Mansi.?"
-      ]
-    },
-    {
-      "block": 114,
-      "words": [
-        "mitered"
-      ]
-    },
-    {
-      "block": 126,
-      "words": [
-        "patronatus,",
-        "praesentandi"
-      ]
-    },
-    {
-      "block": 130,
-      "words": [
-        "diriment",
-        "impedient",
-        "diriment."
-      ]
-    },
-    {
-      "block": 132,
-      "words": [
-        "Burdinus"
-      ]
-    },
-    {
-      "block": 133,
-      "words": [
-        "Burdinus"
-      ]
-    },
-    {
-      "block": 134,
-      "words": [
-        "Burdinus,"
-      ]
-    },
-    {
-      "block": 138,
-      "words": [
-        "Christianization",
-        "oratoria,",
-        "(titwli",
-        "archipresbyterate",
-        "archidiaconal",
-        "archidiaconate",
-        "praepositus"
-      ]
-    },
-    {
-      "block": 156,
-      "words": [
-        "porticani"
-      ]
-    },
-    {
-      "block": 157,
-      "words": [
-        "porticani,",
-        "porticani",
-        "porticani"
-      ]
-    },
-    {
-      "block": 158,
-      "words": [
-        "porticani,",
-        "scholae",
-        "porticani",
-        "Burdinus"
-      ]
-    },
-    {
-      "block": 162,
-      "words": [
-        "(treuga"
-      ]
-    },
-    {
-      "block": 163,
-      "words": [
-        "persolvat",
-        "octavam",
-        "Epipbaniae",
-        "octavam",
-        "praeterea,",
-        "occasu"
+        "(édov"
       ]
     },
     {
       "block": 173,
       "words": [
-        "pestilentiae",
-        "repleti,",
-        "horrenda",
-        "facinora",
-        "multoties",
-        "nemine",
-        "impellente",
-        "committunt;"
-      ],
-      "n": 26
-    },
-    {
-      "block": 178,
-      "words": [
-        "lectorate."
-      ]
-    },
-    {
-      "block": 182,
-      "words": [
-        "praesentandi.",
-        "susceperit",
-        "benefictum,",
-        "separetur",
-        "secularization"
-      ]
-    },
-    {
-      "block": 189,
-      "words": [
-        "(conversi),"
-      ]
-    },
-    {
-      "block": 201,
-      "words": [
-        "Pierleone",
-        "Frangipani,"
-      ]
-    },
-    {
-      "block": 202,
-      "words": [
-        "Auch,",
-        "Petrobrusians",
-        "Bruys"
-      ]
-    },
-    {
-      "block": 210,
-      "words": [
-        "dedicandis",
-        "dandis",
-        "balsamo",
-        "luminaribus",
-        "emendis,",
-        "chrisma",
-        "accepturi",
-        "facultatibus"
-      ],
-      "n": 15
-    },
-    {
-      "block": 212,
-      "words": [
-        "accepistis,"
+        "musquam",
+        "propinqui"
       ]
     },
     {
       "block": 216,
       "words": [
-        "excomtmunicatio",
-        "excommunicatio",
-        "excommunicatio",
-        "excommunicati",
-        "vitandi",
-        "tolerati",
-        "evitanda",
-        "scandala,"
-      ],
-      "n": 11
-    },
-    {
-      "block": 228,
-      "words": [
-        "(conversi)"
-      ]
-    },
-    {
-      "block": 235,
-      "words": [
-        "impudicus",
-        "impudici",
-        "nuntius,"
-      ]
-    },
-    {
-      "block": 254,
-      "words": [
-        "urgente"
-      ]
-    },
-    {
-      "block": 255,
-      "words": [
-        "canonis.",
-        "anticlerical"
-      ]
-    },
-    {
-      "block": 256,
-      "words": [
-        "extradition"
-      ]
-    },
-    {
-      "block": 260,
-      "words": [
-        "venality"
-      ]
-    },
-    {
-      "block": 275,
-      "words": [
-        "maledictum."
-      ]
-    },
-    {
-      "block": 276,
-      "words": [
-        "defectu",
-        "natalium",
-        "prelacies."
+        "notorii"
       ]
     },
     {
       "block": 279,
       "words": [
-        "confréres",
-        "curial"
-      ]
-    },
-    {
-      "block": 280,
-      "words": [
-        "Melfi"
-      ]
-    },
-    {
-      "block": 284,
-      "words": [
-        "Petrobrusians,",
-        "Bruys,",
-        "Petrobrusians."
-      ]
-    },
-    {
-      "block": 293,
-      "words": [
-        "(receptacula)"
-      ]
-    },
-    {
-      "block": 294,
-      "words": [
-        "canonicae"
-      ]
-    },
-    {
-      "block": 301,
-      "words": [
-        "religiosos"
-      ]
-    },
-    {
-      "block": 308,
-      "words": [
-        "(Pierleone,"
-      ]
-    },
-    {
-      "block": 311,
-      "words": [
-        "Sepulcher."
-      ]
-    },
-    {
-      "block": 314,
-      "words": [
-        "ultimis;"
-      ]
-    },
-    {
-      "block": 316,
-      "words": [
-        "extremis."
-      ]
-    },
-    {
-      "block": 319,
-      "words": [
-        "Crema,",
-        "Struma"
-      ]
-    },
-    {
-      "block": 320,
-      "words": [
-        "Crema,",
-        "Struma",
-        "Struma",
-        "Sitino,"
-      ]
-    },
-    {
-      "block": 323,
-      "words": [
-        "archdeaconries,"
-      ]
-    },
-    {
-      "block": 324,
-      "words": [
-        "illegitimacy"
-      ]
-    },
-    {
-      "block": 328,
-      "words": [
-        "procuratio",
-        "procuratio",
-        "procuratio",
-        "procuratio"
-      ]
-    },
-    {
-      "block": 334,
-      "words": [
-        "appellate"
-      ]
-    },
-    {
-      "block": 338,
-      "words": [
-        "caritate,",
-        "venality"
-      ]
-    },
-    {
-      "block": 344,
-      "words": [
-        "pleno"
-      ]
-    },
-    {
-      "block": 345,
-      "words": [
-        "pleno"
-      ]
-    },
-    {
-      "block": 347,
-      "words": [
-        "extremis"
-      ]
-    },
-    {
-      "block": 348,
-      "words": [
-        "extremis"
-      ]
-    },
-    {
-      "block": 353,
-      "words": [
-        "justiciary"
-      ]
-    },
-    {
-      "block": 374,
-      "words": [
-        "praesentandi",
-        "Tribur"
-      ]
-    },
-    {
-      "block": 378,
-      "words": [
-        "“canonicate”"
-      ]
-    },
-    {
-      "block": 381,
-      "words": [
-        "(angariis)"
-      ]
-    },
-    {
-      "block": 407,
-      "words": [
-        "Gascogne,",
-        "Publicani",
-        "(Pauliciani?),"
-      ]
-    },
-    {
-      "block": 408,
-      "words": [
-        "Brabantians,",
-        "Aragonians,"
-      ]
-    },
-    {
-      "block": 411,
-      "words": [
-        "Catholicos",
-        "commoditatem",
-        "temporalem,",
-        "liberationem",
-        "principaliter",
-        "praecipue",
-        "Concilium",
-        "convocavi.”"
-      ]
-    },
-    {
-      "block": 414,
-      "words": [
-        "essense,"
-      ]
-    },
-    {
-      "block": 416,
-      "words": [
-        "(transsubstantiatis)"
-      ]
-    },
-    {
-      "block": 420,
-      "words": [
-        "Transsubstantiatis",
-        "accepi",
-        "transsubstantiavi."
-      ]
-    },
-    {
-      "block": 424,
-      "words": [
-        "(Almaricus,",
-        "Amalricus)"
+        "confrères"
       ]
     },
     {
       "block": 425,
       "words": [
-        "amitate",
-        "quaedam",
-        "similitudinaria,"
-      ]
-    },
-    {
-      "block": 426,
-      "words": [
-        "Amalric"
-      ]
-    },
-    {
-      "block": 429,
-      "words": [
-        "intestable,"
-      ]
-    },
-    {
-      "block": 430,
-      "words": [
-        "nullified"
-      ]
-    },
-    {
-      "block": 435,
-      "words": [
-        "Praeclara",
-        "gratulationis,",
-        "Anthimos",
-        "azyme",
-        "epiklesis,"
-      ]
-    },
-    {
-      "block": 447,
-      "words": [
-        "suspensivum,",
-        "(cessatio"
-      ]
-    },
-    {
-      "block": 451,
-      "words": [
-        "incrimination",
-        "diminutio",
-        "praecedat",
-        "inscriptio.",
-        "degradatio",
-        "replications",
-        "blameworthiness",
-        "inscriptio,"
-      ],
-      "n": 11
-    },
-    {
-      "block": 452,
-      "words": [
-        "inscriptio,",
-        "caritativa"
-      ]
-    },
-    {
-      "block": 457,
-      "words": [
-        "synodo",
-        "dioecesano,",
-        "Uniate"
-      ]
-    },
-    {
-      "block": 472,
-      "words": [
-        "issuance"
-      ]
-    },
-    {
-      "block": 480,
-      "words": [
-        "outdrinks"
-      ]
-    },
-    {
-      "block": 484,
-      "words": [
-        "cappas"
-      ]
-    },
-    {
-      "block": 490,
-      "words": [
-        "statuti)",
-        "chanceries",
-        "Rottarii,\""
-      ]
-    },
-    {
-      "block": 497,
-      "words": [
-        "prohibitory"
-      ]
-    },
-    {
-      "block": 502,
-      "words": [
-        "proprius)",
-        "proprius",
-        "proprius,",
-        "(proprius",
-        "proprius,",
-        "parochialem",
-        "proprius."
-      ]
-    },
-    {
-      "block": 503,
-      "words": [
-        "alieno",
-        "postulet",
-        "proprius."
-      ]
-    },
-    {
-      "block": 504,
-      "words": [
-        "parochiae",
-        "huicce",
-        "constitutioni",
-        "parochiarum",
-        "parochianos",
-        "alienos",
-        "curati",
-        "trahebant,"
-      ],
-      "n": 18
-    },
-    {
-      "block": 507,
-      "words": [
-        "(arceatur)"
-      ]
-    },
-    {
-      "block": 508,
-      "words": [
-        "constitutione",
-        "contenta,"
-      ]
-    },
-    {
-      "block": 510,
-      "words": [
-        "malpractices,"
-      ]
-    },
-    {
-      "block": 517,
-      "words": [
-        "scrutineers"
-      ]
-    },
-    {
-      "block": 523,
-      "words": [
-        "(dispensative),"
-      ]
-    },
-    {
-      "block": 533,
-      "words": [
-        "(personatus),"
-      ]
-    },
-    {
-      "block": 541,
-      "words": [
-        "congruens"
-      ]
-    },
-    {
-      "block": 542,
-      "words": [
-        "quartae,"
-      ]
-    },
-    {
-      "block": 543,
-      "words": [
-        "congruens",
-        "(proprius"
-      ]
-    },
-    {
-      "block": 546,
-      "words": [
-        "procurationes"
-      ]
-    },
-    {
-      "block": 553,
-      "words": [
-        "causae"
-      ]
-    },
-    {
-      "block": 563,
-      "words": [
-        "interlocutions,"
-      ]
-    },
-    {
-      "block": 569,
-      "words": [
-        "(contumacia,"
-      ]
-    },
-    {
-      "block": 583,
-      "words": [
-        "(confictionibus)",
-        "mortuaries"
-      ]
-    },
-    {
-      "block": 586,
-      "words": [
-        "vicegerency,"
-      ]
-    },
-    {
-      "block": 592,
-      "words": [
-        "excommunicator",
-        "excommunicator"
-      ]
-    },
-    {
-      "block": 600,
-      "words": [
-        "excommunicator"
-      ]
-    },
-    {
-      "block": 603,
-      "words": [
-        "affinitatis"
-      ]
-    },
-    {
-      "block": 604,
-      "words": [
-        "quaternary",
-        "perpetuum,"
-      ]
-    },
-    {
-      "block": 610,
-      "words": [
-        "gubernatorial"
+        "unitate"
       ]
     },
     {
       "block": 625,
       "words": [
-        "confréres)",
-        "denarii,"
-      ]
-    },
-    {
-      "block": 629,
-      "words": [
-        "injected"
-      ]
-    },
-    {
-      "block": 637,
-      "words": [
-        "pleno"
-      ]
-    },
-    {
-      "block": 638,
-      "words": [
-        "pleno"
-      ]
-    },
-    {
-      "block": 641,
-      "words": [
-        "venerationis",
-        "(quaestores)"
+        "confrères)"
       ]
     },
     {
       "block": 642,
       "words": [
-        "litterarum",
-        "praedicatorum",
-        "stabimus",
-        "recepturi",
-        "gessimus,",
-        "messionis",
-        "extremae",
-        "misericordiae"
-      ],
-      "n": 30
-    },
-    {
-      "block": 650,
-      "words": [
-        "dispensationis"
-      ]
-    },
-    {
-      "block": 682,
-      "words": [
-        "Behaim,",
-        "Enzio"
-      ]
-    },
-    {
-      "block": 683,
-      "words": [
-        "Sinibaldo",
-        "Fieschi",
-        "Sinibaldo",
-        "Frangipani",
-        "Tatars,",
-        "Suessa",
-        "Tatar",
-        "Suessa"
-      ],
-      "n": 9
-    },
-    {
-      "block": 685,
-      "words": [
-        "Batatzes,",
-        "Tatars"
-      ]
-    },
-    {
-      "block": 691,
-      "words": [
-        "Conquestus",
-        "injuriantur.",
-        "vocandis,",
-        "decernas.",
-        "narrativa",
-        "Conquestus",
-        "Injuriantur....",
-        "praesentiam"
-      ],
-      "n": 12
-    },
-    {
-      "block": 694,
-      "words": [
-        "(causae)"
-      ]
-    },
-    {
-      "block": 698,
-      "words": [
-        "ballotings",
-        "recidente,"
+        "injungimus"
       ]
     },
     {
       "block": 702,
       "words": [
-        "maneant,",
-        "Wiirzburg",
-        "personis",
-        "exemtis",
-        "Pontificem",
-        "legatos",
-        "missos"
-      ]
-    },
-    {
-      "block": 705,
-      "words": [
-        "(juramentum"
-      ]
-    },
-    {
-      "block": 708,
-      "words": [
-        "delegant"
-      ]
-    },
-    {
-      "block": 716,
-      "words": [
-        "litis"
-      ]
-    },
-    {
-      "block": 717,
-      "words": [
-        "servandae,",
-        "litis",
-        "contestatio"
-      ]
-    },
-    {
-      "block": 727,
-      "words": [
-        "(excommunicatione",
-        "damnato.",
-        "(excommunicatione"
-      ]
-    },
-    {
-      "block": 730,
-      "words": [
-        "delapidated"
-      ]
-    },
-    {
-      "block": 747,
-      "words": [
-        "revelings"
-      ]
-    },
-    {
-      "block": 755,
-      "words": [
-        "Mansi"
-      ]
-    },
-    {
-      "block": 759,
-      "words": [
-        "dignitatibus,",
-        "personatibus,"
-      ]
-    },
-    {
-      "block": 761,
-      "words": [
-        "spolii,",
-        "exceptione",
-        "obstante."
-      ]
-    },
-    {
-      "block": 762,
-      "words": [
-        "spolii",
-        "spolii",
-        "spolii."
-      ]
-    },
-    {
-      "block": 764,
-      "words": [
-        "excommunicator;"
+        "Würzburg"
       ]
     },
     {
@@ -1102,319 +115,33 @@
       ]
     },
     {
-      "block": 771,
-      "words": [
-        "litigant."
-      ]
-    },
-    {
       "block": 773,
       "words": [
         "‘terles"
       ]
     },
     {
-      "block": 776,
-      "words": [
-        "excommuunicator"
-      ]
-    },
-    {
-      "block": 777,
-      "words": [
-        "excommunicator"
-      ]
-    },
-    {
-      "block": 779,
-      "words": [
-        "cautelam,",
-        "probatione",
-        "evitabitur,"
-      ]
-    },
-    {
-      "block": 780,
-      "words": [
-        "cautelam"
-      ]
-    },
-    {
-      "block": 781,
-      "words": [
-        "cautelam,"
-      ]
-    },
-    {
-      "block": 789,
-      "words": [
-        "Tatars.",
-        "unmitered"
-      ]
-    },
-    {
-      "block": 790,
-      "words": [
-        "Georgius",
-        "Acropolites",
-        "Moerbeke"
-      ]
-    },
-    {
       "block": 791,
       "words": [
-        "Wiirzburg,"
+        "Würzburg,"
       ]
     },
     {
       "block": 792,
       "words": [
-        "tripartitum",
-        "Humibertus",
-        "Relatio",
-        "scandalis"
-      ]
-    },
-    {
-      "block": 793,
-      "words": [
-        "Finke",
-        "Mansi,",
-        "Lugdunensi",
-        "duximus",
-        "promulgandas,?",
-        "concilium",
-        "Lugdunense.",
-        "Lugdunensi"
-      ],
-      "n": 24
-    },
-    {
-      "block": 794,
-      "words": [
-        "Allocutione",
-        "latae",
-        "Kaltenbrunner",
-        "Finke,",
-        "Konzilienstudien"
+        "Humbertus"
       ]
     },
     {
       "block": 798,
       "words": [
-        "Finke",
-        "rubricated",
-        "sptratione",
-        "individua",
-        "Cantate"
-      ]
-    },
-    {
-      "block": 803,
-      "words": [
-        "cessante",
-        "cassate",
-        "vinculum"
-      ]
-    },
-    {
-      "block": 805,
-      "words": [
-        "clerus"
+        "spiratione"
       ]
     },
     {
       "block": 806,
       "words": [
-        "oppo",
-        "pfovisions",
-        "Duranti,",
-        "quaedam",
-        "(scil.,",
-        "constitutionibus)",
-        "celebratum",
-        "concilium"
-      ],
-      "n": 10
-    },
-    {
-      "block": 810,
-      "words": [
-        "electo",
-        "objicitur",
-        "qualitatibus",
-        "circumstantiis,",
-        "electus"
-      ]
-    },
-    {
-      "block": 817,
-      "words": [
-        "Ceterum,",
-        "commode"
-      ]
-    },
-    {
-      "block": 831,
-      "words": [
-        "causae",
-        "interveniente",
-        "pravitate"
-      ]
-    },
-    {
-      "block": 834,
-      "words": [
-        "evidens"
-      ]
-    },
-    {
-      "block": 841,
-      "words": [
-        "(Jocorum),"
-      ]
-    },
-    {
-      "block": 842,
-      "words": [
-        "regaliae,",
-        "Regalienrecht)"
-      ]
-    },
-    {
-      "block": 846,
-      "words": [
-        "amplifies"
-      ]
-    },
-    {
-      "block": 853,
-      "words": [
-        "ordinandi,"
-      ]
-    },
-    {
-      "block": 860,
-      "words": [
-        "cessatio",
-        "cessatio",
-        "papae",
-        "concessione",
-        "constitutione",
-        "synodali",
-        "cessatio"
-      ]
-    },
-    {
-      "block": 863,
-      "words": [
-        "justo",
-        "impedimento",
-        "cessante,"
-      ]
-    },
-    {
-      "block": 867,
-      "words": [
-        "Turonenses)."
-      ]
-    },
-    {
-      "block": 877,
-      "words": [
-        "emphyteusis,",
-        "perpetuum",
-        "perceptio",
-        "beneficiorum"
-      ]
-    },
-    {
-      "block": 878,
-      "words": [
-        "directum",
-        "usufructuary"
-      ]
-    },
-    {
-      "block": 882,
-      "words": [
-        "antedate"
-      ]
-    },
-    {
-      "block": 883,
-      "words": [
-        "concedimus,",
-        "volumus"
-      ]
-    },
-    {
-      "block": 888,
-      "words": [
-        "procuratio",
-        "maledictio"
-      ]
-    },
-    {
-      "block": 894,
-      "words": [
-        "cessante,"
-      ]
-    },
-    {
-      "block": 902,
-      "words": [
-        "exigitur,",
-        "appellatur",
-        "represalia;",
-        "treugae",
-        "delinquat",
-        "accipiendi",
-        "reprisal"
-      ]
-    },
-    {
-      "block": 907,
-      "words": [
-        "cautelam"
-      ]
-    },
-    {
-      "block": 908,
-      "words": [
-        "cautelam"
-      ]
-    },
-    {
-      "block": 916,
-      "words": [
-        "denarius",
-        "valorem",
-        "Turonensis",
-        "sterlingi"
-      ]
-    },
-    {
-      "block": 923,
-      "words": [
-        "conscienceless",
-        "conscienceless",
-        "henchmen.",
-        "utilize,"
-      ]
-    },
-    {
-      "block": 925,
-      "words": [
-        "Goller",
-        "Mollat"
-      ]
-    },
-    {
-      "block": 927,
-      "words": [
-        "ordinationis",
-        "excelso,"
+        "oppo"
       ]
     },
     {
@@ -1424,449 +151,48 @@
       ]
     },
     {
-      "block": 929,
-      "words": [
-        "longstanding",
-        "approbante"
-      ]
-    },
-    {
-      "block": 931,
-      "words": [
-        "multe",
-        "edite;",
-        "suspenso",
-        "Monteux,",
-        "Carpentras,"
-      ]
-    },
-    {
-      "block": 934,
-      "words": [
-        "Viennensi,"
-      ]
-    },
-    {
-      "block": 935,
-      "words": [
-        "Exivi"
-      ]
-    },
-    {
-      "block": 937,
-      "words": [
-        "informans"
-      ]
-    },
-    {
-      "block": 938,
-      "words": [
-        "unitatem",
-        "responderet."
-      ]
-    },
-    {
-      "block": 940,
-      "words": [
-        "informans"
-      ]
-    },
-    {
-      "block": 941,
-      "words": [
-        "Olivi,"
-      ]
-    },
-    {
-      "block": 942,
-      "words": [
-        "scientiati,"
-      ]
-    },
-    {
       "block": 943,
       "words": [
-        "arctus,",
-        "Olivi",
-        "Olivi.",
-        "excised",
-        "Olivi",
-        "informans:",
-        "Olivi",
-        "catholicae"
-      ],
-      "n": 24
-    },
-    {
-      "block": 944,
-      "words": [
-        "intellectiva,",
-        "sensitiva,",
-        "sensitivam,",
-        "sensitivam,",
-        "Olivi",
-        "intellectiva",
-        "Olivi",
-        "intellectivam"
-      ],
-      "n": 22
-    },
-    {
-      "block": 949,
-      "words": [
-        "clericalis.",
-        "generalia,"
-      ]
-    },
-    {
-      "block": 950,
-      "words": [
-        "putaverint,"
-      ]
-    },
-    {
-      "block": 954,
-      "words": [
-        "cathedram,",
-        "cathedram"
-      ]
-    },
-    {
-      "block": 955,
-      "words": [
-        "iniqua",
-        "prava"
-      ]
-    },
-    {
-      "block": 956,
-      "words": [
-        "insolitum",
-        "uberes"
-      ]
-    },
-    {
-      "block": 958,
-      "words": [
-        "obstante."
-      ]
-    },
-    {
-      "block": 961,
-      "words": [
-        "(canonicae",
-        "saeculares)"
-      ]
-    },
-    {
-      "block": 964,
-      "words": [
-        "Beguinage"
-      ]
-    },
-    {
-      "block": 967,
-      "words": [
-        "obligates"
-      ]
-    },
-    {
-      "block": 968,
-      "words": [
-        "Beghard"
-      ]
-    },
-    {
-      "block": 971,
-      "words": [
-        "beneficiuwm"
-      ]
-    },
-    {
-      "block": 973,
-      "words": [
-        "beneficium,"
-      ]
-    },
-    {
-      "block": 974,
-      "words": [
-        "hostelries",
-        "(hospitalia)"
-      ]
-    },
-    {
-      "block": 975,
-      "words": [
-        "hostelries"
-      ]
-    },
-    {
-      "block": 978,
-      "words": [
-        "exemptorum",
-        "praesentationem",
-        "praesentantes",
-        "praesentantes",
-        "poenam",
-        "praesentantium."
-      ]
-    },
-    {
-      "block": 980,
-      "words": [
-        "diurnum",
-        "nocturnum"
-      ]
-    },
-    {
-      "block": 981,
-      "words": [
-        "diurnum",
-        "nocturnum"
-      ]
-    },
-    {
-      "block": 987,
-      "words": [
-        "diligenti",
-        "studiosa",
-        "diligentia."
-      ]
-    },
-    {
-      "block": 988,
-      "words": [
-        "issuance"
-      ]
-    },
-    {
-      "block": 997,
-      "words": [
-        "episcopali",
-        "vacante,",
-        "vacante,"
-      ]
-    },
-    {
-      "block": 999,
-      "words": [
-        "vacante,",
-        "vacante,"
+        "eewwnnm",
+        "meee"
       ]
     },
     {
       "block": 1004,
       "words": [
-        "pactis,",
-        "remissionibus",
-        "valituris."
-      ]
-    },
-    {
-      "block": 1006,
-      "words": [
-        "juramenta",
-        "quandoque"
-      ]
-    },
-    {
-      "block": 1011,
-      "words": [
-        "pontificalibus",
-        "pontificalibus,"
-      ]
-    },
-    {
-      "block": 1016,
-      "words": [
-        "Pudence"
-      ]
-    },
-    {
-      "block": 1023,
-      "words": [
-        "aforsaid"
-      ]
-    },
-    {
-      "block": 1026,
-      "words": [
-        "eleemosynaries"
-      ]
-    },
-    {
-      "block": 1028,
-      "words": [
-        "Exivi",
-        "seminat"
-      ]
-    },
-    {
-      "block": 1030,
-      "words": [
-        "obligatoriis,",
-        "accepta,",
-        "praecise"
-      ]
-    },
-    {
-      "block": 1031,
-      "words": [
-        "imperativi",
-        "capuche",
-        "capuche,",
-        "obligatoria."
-      ]
-    },
-    {
-      "block": 1032,
-      "words": [
-        "eleemosynae."
-      ]
-    },
-    {
-      "block": 1033,
-      "words": [
-        "Quadragesima",
-        "interpositam,"
-      ]
-    },
-    {
-      "block": 1034,
-      "words": [
-        "immobilia."
+        "pactis,"
       ]
     },
     {
       "block": 1035,
       "words": [
-        "perantiae,",
-        "arctos",
-        "obligationis"
-      ]
-    },
-    {
-      "block": 1036,
-      "words": [
-        "perpetuum,",
-        "signif.,"
-      ]
-    },
-    {
-      "block": 1037,
-      "words": [
-        "Ewald",
-        "Staatsbibliothek",
-        "antedates",
-        "redaction"
-      ]
-    },
-    {
-      "block": 1043,
-      "words": [
-        "forane"
+        "perantiae,"
       ]
     },
     {
       "block": 1044,
       "words": [
-        "Andreae,",
-        "cetero",
-        "compilatione",
-        "concilii.",
-        "Bertrandi,®®",
         "misi",
-        "concilium",
-        "Viennense"
-      ],
-      "n": 12
+        "conunnissae"
+      ]
     },
     {
       "block": 1045,
       "words": [
-        "dicas,",
-        "papre.",
-        "primac",
-        "piublicationis.””"
-      ]
-    },
-    {
-      "block": 1049,
-      "words": [
-        "Andreae,",
-        "cetero"
-      ]
-    },
-    {
-      "block": 1052,
-      "words": [
-        "prelatorum,",
-        "neglig.",
-        "praelat.,"
-      ]
-    },
-    {
-      "block": 1053,
-      "words": [
-        "Andreae",
-        "Duranti",
-        "Duranti"
+        "primae",
+        "publicationis.””"
       ]
     },
     {
       "block": 1055,
       "words": [
-        "Sunmnary.",
         "whi"
-      ]
-    },
-    {
-      "block": 1056,
-      "words": [
-        "dignitates,",
-        "personatus,"
-      ]
-    },
-    {
-      "block": 1057,
-      "words": [
-        "aetat.",
-        "qualit.",
-        "praefic.,"
-      ]
-    },
-    {
-      "block": 1061,
-      "words": [
-        "dignitates,",
-        "personatus,",
-        "canonicates,"
-      ]
-    },
-    {
-      "block": 1063,
-      "words": [
-        "Duranti"
-      ]
-    },
-    {
-      "block": 1066,
-      "words": [
-        "ordinarius",
-        "competenti,"
       ]
     },
     {
       "block": 1067,
       "words": [
         "Andreac"
-      ]
-    },
-    {
-      "block": 1068,
-      "words": [
-        "approbante"
       ]
     },
     {
@@ -1877,99 +203,9 @@
       ]
     },
     {
-      "block": 1076,
-      "words": [
-        "conjugati",
-        "conjugati",
-        "Duranti",
-        "conjugati",
-        "conjugati"
-      ]
-    },
-    {
-      "block": 1079,
-      "words": [
-        "personatus",
-        "headcover,"
-      ]
-    },
-    {
-      "block": 1081,
-      "words": [
-        "Duranti",
-        "antedate"
-      ]
-    },
-    {
-      "block": 1089,
-      "words": [
-        "headcover",
-        "Capuche",
-        "capuche",
-        "accouterments.",
-        "cuculia",
-        "cuculla"
-      ]
-    },
-    {
-      "block": 1092,
-      "words": [
-        "claustralis.’*~"
-      ]
-    },
-    {
-      "block": 1096,
-      "words": [
-        "monachalis."
-      ]
-    },
-    {
-      "block": 1098,
-      "words": [
-        "Duranti,"
-      ]
-    },
-    {
-      "block": 1099,
-      "words": [
-        "constitutio",
-        "Clementis"
-      ]
-    },
-    {
       "block": 1102,
       "words": [
         "€mptions,"
-      ]
-    },
-    {
-      "block": 1103,
-      "words": [
-        "quocienscumque",
-        "visitaverit",
-        "provinciam",
-        "procuracionem",
-        "dyocesi",
-        "Archiepiscopo,'**"
-      ]
-    },
-    {
-      "block": 1107,
-      "words": [
-        "Quamquam"
-      ]
-    },
-    {
-      "block": 1110,
-      "words": [
-        "penalize"
-      ]
-    },
-    {
-      "block": 1111,
-      "words": [
-        "firmam",
-        "perpetuum"
       ]
     },
     {
@@ -1979,513 +215,111 @@
       ]
     },
     {
-      "block": 1113,
-      "words": [
-        "praelat.,"
-      ]
-    },
-    {
-      "block": 1114,
-      "words": [
-        "prelatorum.'**",
-        "excessibus",
-        "prelatorum",
-        "molestare",
-        "impedire.®°",
-        "approbante"
-      ]
-    },
-    {
       "block": 1115,
       "words": [
         "Quocirca",
-        "praenotatis",
-        "desistatis,",
-        "arctius",
         "compescendo.141"
-      ]
-    },
-    {
-      "block": 1119,
-      "words": [
-        "privileg."
       ]
     },
     {
       "block": 1120,
       "words": [
-        "(scil.,",
-        "remissio",
-        "solenmia",
-        "confessi,",
-        "Collemaggio",
-        "pocnitcntibus",
-        "largiorem,",
-        "plenissimam"
-      ],
-      "n": 14
+        "solemnia",
+        "poenitentibus"
+      ]
     },
     {
       "block": 1121,
       "words": [
-        "Litterae",
-        "indulgentiales,",
-        "confessionalia.",
-        "excessibus",
-        "religiosorum.’**",
-        "amicorum",
-        "commrunicent",
-        "inungant"
-      ],
-      "n": 14
-    },
-    {
-      "block": 1124,
-      "words": [
-        "Quadragesima,"
+        "communicent"
       ]
     },
     {
       "block": 1126,
       "words": [
-        "antedates",
-        "Monteux",
-        "Discretiom"
-      ]
-    },
-    {
-      "block": 1129,
-      "words": [
-        "consures",
-        "excomm.,"
-      ]
-    },
-    {
-      "block": 1131,
-      "words": [
-        "tercia",
-        "admiserint",
-        "exconmmunicati,",
-        "locorum,",
-        "funguntur",
-        "absolvendi.",
-        "frequentibus,"
+        "Discretioni"
       ]
     },
     {
       "block": 1134,
       "words": [
-        "Cossa",
-        "Ladislaus",
         "Pire,",
-        "ee",
-        "Pfalz",
-        "Teck,"
-      ]
-    },
-    {
-      "block": 1135,
-      "words": [
-        "hostler",
-        "Schaffhausen,"
-      ]
-    },
-    {
-      "block": 1136,
-      "words": [
-        "irreformable.!",
-        "Schaffhausen",
-        "Laufenburg,",
-        "Breisgau,"
-      ]
-    },
-    {
-      "block": 1137,
-      "words": [
-        "Cossa"
+        "ee"
       ]
     },
     {
       "block": 1140,
       "words": [
-        "curial",
-        "lly",
-        "Frequens,",
-        "abbreviate"
-      ]
-    },
-    {
-      "block": 1141,
-      "words": [
-        "annates",
-        "(servitia",
-        "gratiae",
-        "exspectativae,"
-      ]
-    },
-    {
-      "block": 1144,
-      "words": [
-        "Falkenberg",
-        "conciliariter,",
-        "Falkenberg",
-        "praejudicio"
+        "lly"
       ]
     },
     {
       "block": 1147,
       "words": [
-        "exemptionts"
-      ]
-    },
-    {
-      "block": 1154,
-      "words": [
-        "archdiaconate,"
-      ]
-    },
-    {
-      "block": 1156,
-      "words": [
-        "generaliter"
-      ]
-    },
-    {
-      "block": 1161,
-      "words": [
-        "Frequens,",
-        "antagonize",
-        "Frequens",
-        "issuance",
-        "Cesarini",
-        "Wyclifites"
+        "exemptionis"
       ]
     },
     {
       "block": 1162,
       "words": [
-        "Cesarini,",
-        "Palomar",
-        "Fregzens.",
-        "concilium",
-        "stabilitum",
-        "firmatum",
-        "Cesarini",
-        "Beaupére,"
-      ],
-      "n": 11
+        "Beaupère,",
+        "Beaupère,"
+      ]
     },
     {
       "block": 1163,
       "words": [
-        "Beaupere,",
-        "Cesarini"
-      ]
-    },
-    {
-      "block": 1164,
-      "words": [
-        "Cesarini"
-      ]
-    },
-    {
-      "block": 1166,
-      "words": [
-        "deputatio",
-        "reformationis,",
-        "deputatio"
-      ]
-    },
-    {
-      "block": 1168,
-      "words": [
-        "Cesarini"
-      ]
-    },
-    {
-      "block": 1170,
-      "words": [
-        "Iglau"
+        "Beaupère,"
       ]
     },
     {
       "block": 1171,
       "words": [
-        "Fugene",
-        "declaranms,"
-      ]
-    },
-    {
-      "block": 1172,
-      "words": [
-        "annates",
-        "annates",
-        "rata"
+        "declaramus,"
       ]
     },
     {
       "block": 1174,
       "words": [
-        "Savoyapi"
+        "Savoyan"
       ]
     },
     {
       "block": 1175,
       "words": [
-        "Doctoris",
-        "Doctoris",
-        "Cesarini",
-        "Albergati",
-        "azyme",
-        "Fugenicus,",
-        "Eugenicus",
-        "Epiklesis,"
-      ],
-      "n": 12
-    },
-    {
-      "block": 1176,
-      "words": [
-        "annates",
-        "Sarzano,"
-      ]
-    },
-    {
-      "block": 1177,
-      "words": [
-        "Roncaglia,",
-        "ecumenicity"
-      ]
-    },
-    {
-      "block": 1180,
-      "words": [
-        "concubinarius,",
-        "concubinarius",
-        "concubinarii",
-        "concubinarius",
-        "concubinarii"
-      ]
-    },
-    {
-      "block": 1181,
-      "words": [
-        "suffragio)"
-      ]
-    },
-    {
-      "block": 1186,
-      "words": [
-        "appellate"
-      ]
-    },
-    {
-      "block": 1188,
-      "words": [
-        "annates,",
-        "minuta",
-        "servitia,"
-      ]
-    },
-    {
-      "block": 1192,
-      "words": [
-        "tibiae"
-      ]
-    },
-    {
-      "block": 1194,
-      "words": [
-        "consuetudinibus."
-      ]
-    },
-    {
-      "block": 1196,
-      "words": [
-        "mumble",
-        "abbreviate"
-      ]
-    },
-    {
-      "block": 1206,
-      "words": [
-        "quotidianae,"
-      ]
-    },
-    {
-      "block": 1211,
-      "words": [
-        "Sacrosanctae",
-        "Carvajal,",
-        "Briconnet,"
+        "Fugenicus,"
       ]
     },
     {
       "block": 1212,
       "words": [
-        "Pragmatic",
         "opifex.¹"
-      ]
-    },
-    {
-      "block": 1213,
-      "words": [
-        "curial",
-        "Pragmatic"
       ]
     },
     {
       "block": 1214,
       "words": [
-        "Apostolici",
-        "Pomponatius",
-        "(Pomponazzi,",
-        "Averroists",
         "apostolici",
-        "culminis,11",
-        "prothonotaries",
-        "camerae,"
-      ],
-      "n": 17
-    },
-    {
-      "block": 1215,
-      "words": [
-        "Pragmatic"
-      ]
-    },
-    {
-      "block": 1216,
-      "words": [
-        "Pragmatic",
-        "antipapal"
+        "culminis,11"
       ]
     },
     {
       "block": 1217,
       "words": [
-        "Supernae",
-        "praesidio",
-        "Servance",
-        "aeternus,",
-        "Pragmatic",
-        "latae",
-        "Pragmatic"
-      ]
-    },
-    {
-      "block": 1220,
-      "words": [
-        "Pragmatic"
-      ]
-    },
-    {
-      "block": 1222,
-      "words": [
-        "Apostolici",
-        "regiminis"
-      ]
-    },
-    {
-      "block": 1224,
-      "words": [
-        "Supernae",
-        "dispositionis"
+        "Servance"
       ]
     },
     {
       "block": 1225,
       "words": [
-        "(curialitatis",
         "(oculata"
       ]
     },
     {
       "block": 1228,
       "words": [
-        "translationibus",
-        "transferuntur,",
-        "plerumque",
-        "gravibus",
         "elatl",
-        "libertates",
-        "translationis",
-        "formidine"
-      ],
-      "n": 21
-    },
-    {
-      "block": 1231,
-      "words": [
-        "dignitates,",
-        "qualitatibus",
-        "resignantium",
-        "Exsecrabilis"
-      ]
-    },
-    {
-      "block": 1236,
-      "words": [
-        "tituli"
-      ]
-    },
-    {
-      "block": 1241,
-      "words": [
-        "capuche"
-      ]
-    },
-    {
-      "block": 1242,
-      "words": [
-        "parafrenarii"
-      ]
-    },
-    {
-      "block": 1244,
-      "words": [
-        "beneficiati,"
-      ]
-    },
-    {
-      "block": 1245,
-      "words": [
-        "optimorum"
-      ]
-    },
-    {
-      "block": 1248,
-      "words": [
-        "allegatis"
-      ]
-    },
-    {
-      "block": 1249,
-      "words": [
-        "congistory,",
-        "Jatae",
-        "extremis,"
-      ]
-    },
-    {
-      "block": 1252,
-      "words": [
-        "(mitra",
-        "infamiae)",
-        "conscientiae"
-      ]
-    },
-    {
-      "block": 1253,
-      "words": [
-        "Concubinarii,",
-        "Aegidii"
-      ]
-    },
-    {
-      "block": 1255,
-      "words": [
-        "reiterative"
+        "resignationis"
       ]
     },
     {
@@ -2495,61 +329,15 @@
       ]
     },
     {
-      "block": 1257,
-      "words": [
-        "/atae"
-      ]
-    },
-    {
-      "block": 1261,
-      "words": [
-        "multiplices"
-      ]
-    },
-    {
-      "block": 1265,
-      "words": [
-        "gratuiti,",
-        "latae"
-      ]
-    },
-    {
-      "block": 1266,
-      "words": [
-        "Regimini"
-      ]
-    },
-    {
-      "block": 1271,
-      "words": [
-        "continui",
-        "recreationis"
-      ]
-    },
-    {
       "block": 1272,
       "words": [
         "notwith-"
       ]
     },
     {
-      "block": 1273,
-      "words": [
-        "semiplene",
-        "litigate"
-      ]
-    },
-    {
       "block": 1274,
       "words": [
-        "coloratus,",
         "tands,"
-      ]
-    },
-    {
-      "block": 1275,
-      "words": [
-        "devastators"
       ]
     },
     {
@@ -2557,25 +345,6 @@
       "words": [
         "Provin-",
         "Cial"
-      ]
-    },
-    {
-      "block": 1277,
-      "words": [
-        "plerisque,"
-      ]
-    },
-    {
-      "block": 1278,
-      "words": [
-        "sollicitudines"
-      ]
-    },
-    {
-      "block": 1281,
-      "words": [
-        "Supernae",
-        "praesidio"
       ]
     },
     {
@@ -2592,38 +361,9 @@
       ]
     },
     {
-      "block": 1285,
-      "words": [
-        "servato,"
-      ]
-    },
-    {
       "block": 1293,
       "words": [
-        "sententiis",
-        "latis."
-      ]
-    },
-    {
-      "block": 1294,
-      "words": [
-        "proprius"
-      ]
-    },
-    {
-      "block": 1307,
-      "words": [
-        "mantellati,",
-        "pizochatae,",
-        "chordellati",
-        "sacerdote"
-      ]
-    },
-    {
-      "block": 1308,
-      "words": [
-        "(collegialiter)",
-        "expresso"
+        "sententiis"
       ]
     }
   ],
@@ -3079,8 +819,8 @@
     }
   ],
   "text": "data/texts/ia-disciplinarycouncils-full.txt",
-  "sha256": "460bb76140f8212755d466c401190968fbffcaed95255715b37615fd3a757d00",
-  "checked": "2026-12-19",
+  "sha256": "ba29bedf6cca1d95823c303d81c854070dbc145aaf517557afd031cdce790ae5",
+  "checked": "2026-12-21",
   "handFixes": [
     {
       "leaf": 166,
@@ -3827,12 +1567,6 @@
       "reading": "satisfaction for the remainder. All religious and others who dare\nin contravention of this constitution to admit notorious usurers to"
     },
     {
-      "leaf": 480,
-      "page": 473,
-      "ocr": "tion in the cathedral churches is still a notorious concuDinarius, shall",
-      "reading": "tion in the cathedral churches is still a notorious concubinarius, shall"
-    },
-    {
       "leaf": 484,
       "page": 477,
       "ocr": "&ressors shall be punished according to the degree of their guilt.",
@@ -3841,26 +1575,8 @@
     {
       "leaf": 491,
       "page": 484,
-      "ocr": "against them in the future incurred excommunication /atae sententiae.”",
-      "reading": "against them in the future incurred excommunication latae sententiae.\""
-    },
-    {
-      "leaf": 491,
-      "page": 484,
       "ocr": "Inter sollicitudines,° which prohibited under penalty of excommunication",
       "reading": "Inter sollicitudines, which prohibited under penalty of excommunication"
-    },
-    {
-      "leaf": 492,
-      "page": 485,
-      "ocr": "Jatae sententiae, absolution from which was reserved to the pope, the",
-      "reading": "latae sententiae, absolution from which was reserved to the pope, the"
-    },
-    {
-      "leaf": 494,
-      "page": 487,
-      "ocr": "From the bull Aposrolici regiminis (session VHT, December 19,1513):",
-      "reading": "From the bull Apostolici regiminis (session VIII, December 19, 1513):"
     },
     {
       "leaf": 495,
@@ -3887,22 +1603,10 @@
       "reading": "ares), in which case they may be given in commendam to the cardinals,"
     },
     {
-      "leaf": 507,
-      "page": 500,
-      "ocr": "incur the penalty of excommunication /atae sententiae, privileges of",
-      "reading": "incur the penalty of excommunication latae sententiae, privileges of"
-    },
-    {
       "leaf": 508,
       "page": 501,
       "ocr": "Manding ordinaries to visit annually the convents and monasteries",
       "reading": "manding ordinaries to visit annually the convents and monasteries"
-    },
-    {
-      "leaf": 512,
-      "page": 505,
-      "ocr": "From the bull Supernæ majestatis praesidio (session XI, December 19,",
-      "reading": "From the bull Supernae majestatis praesidio (session XI, December 19,"
     },
     {
       "leaf": 513,
@@ -4743,23 +2447,873 @@
       "page": 257,
       "ocr": "me top and neither too short nor too long. They are not to use red",
       "reading": "the top and neither too short nor too long. They are not to use red"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "a soul (édov é Yuyis Kal odparos ovvecrds). It seems highly probable that his",
+      "reading": "a soul (édov é ψυχῆς Kal σώματος συνεστός). It seems highly probable that his"
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "propingui fratres, etiam alii alios propter cupiditatem capiunt, et omnia",
+      "reading": "propinqui fratres, etiam alii alios propter cupiditatem capiunt, et omnia"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "ful communication to the notorti clericorum percussores and to those",
+      "reading": "ful communication to the notorii clericorum percussores and to those"
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "the Church, namely, false penance, we admonish our confréres (that",
+      "reading": "the Church, namely, false penance, we admonish our confrères (that"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "demns his treatise de amitate seu essentia Trinitatis, directed against Peter",
+      "reading": "demns his treatise de unitate seu essentia Trinitatis, directed against Peter"
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "own churches for burial, if they (the deceased confréres) were not",
+      "reading": "own churches for burial, if they (the deceased confrères) were not"
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "atque in remissionem vobis inJungimus peccatorum, quatenus de",
+      "reading": "atque in remissionem vobis injungimus peccatorum, quatenus de"
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "national synod held in Wiirzburg (1287) in canon 39 has these words:",
+      "reading": "national synod held in Würzburg (1287) in canon 39 has these words:"
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "them to lay aside their wickedness. The bishops of Liege, Wiirzburg, and",
+      "reading": "them to lay aside their wickedness. The bishops of Liege, Würzburg, and"
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "tripartitum of the Dominican Humibertus de Romanis,’ the Relatio of",
+      "reading": "tripartitum of the Dominican Humbertus de Romanis,’ the Relatio of"
+    },
+    {
+      "leaf": 338,
+      "page": null,
+      "ocr": "tanquam ex uno principio et una sptratione procedit. The title is given in",
+      "reading": "tanquam ex uno principio et una spiratione procedit. The title is given in"
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "pfovisions too stringent. ”",
+      "reading": "provisions too stringent. ”"
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": ": nature in Christ. That t Signincance of Olivi’s error 1s not merely a",
+      "reading": ": nature in Christ. That t significance of Olivi’s error 1s not merely a"
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "Unde per hoe dicas, ipsas ligare a tempore missionis domini Joannis papre.",
+      "reading": "Unde per hoe dicas, ipsas ligare a tempore missionis domini Joannis papae."
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "non a tempore primac piublicationis.”” These words of the two canonists",
+      "reading": "non a tempore primae publicationis.”” These words of the two canonists"
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "Sunmnary. Anyone not a subdeacon has no voice in the c",
+      "reading": "Summary. Anyone not a subdeacon has no voice in the c"
+    },
+    {
+      "leaf": 444,
+      "page": null,
+      "ocr": "documents. In the bull Inter sanctorum solenmia of September 29, 1294,",
+      "reading": "documents. In the bull Inter sanctorum solemnia of September 29, 1294,"
+    },
+    {
+      "leaf": 444,
+      "page": null,
+      "ocr": "a plenary indulgence in the following form: vere pocnitcntibus et",
+      "reading": "a plenary indulgence in the following form: vere poenitentibus et"
+    },
+    {
+      "leaf": 445,
+      "page": null,
+      "ocr": "traneum vel familiarem amicorum commrunicent aut inungant nisi familiam",
+      "reading": "traneum vel familiarem amicorum communicent aut inungant nisi familiam"
+    },
+    {
+      "leaf": 447,
+      "page": null,
+      "ocr": "the text of the Munich MS and also from the constitution Discretiom ©",
+      "reading": "the text of the Munich MS and also from the constitution Discretioni ©"
+    },
+    {
+      "leaf": 448,
+      "page": null,
+      "ocr": "in suis ecclesiis admiserint ad divina, mox sunt exconmmunicati, non per",
+      "reading": "in suis ecclesiis admiserint ad divina, mox sunt excommunicati, non per"
+    },
+    {
+      "leaf": 460,
+      "page": null,
+      "ocr": "founded before the aforesaid time sub exemptionts conditione, to uni-",
+      "reading": "founded before the aforesaid time sub exemptionis conditione, to uni-"
+    },
+    {
+      "leaf": 465,
+      "page": null,
+      "ocr": "with papal instructions sent John Beaupére, canon of Besancon, to Rome",
+      "reading": "with papal instructions sent John Beaupère, canon of Besancon, to Rome"
+    },
+    {
+      "leaf": 465,
+      "page": null,
+      "ocr": "report of Beaupére, that the period of seven years prescribed by the decree",
+      "reading": "report of Beaupère, that the period of seven years prescribed by the decree"
+    },
+    {
+      "leaf": 466,
+      "page": null,
+      "ocr": "een months later at Bologna. Besides the report of Beaupere, the reasons",
+      "reading": "een months later at Bologna. Besides the report of Beaupère, the reasons"
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "the council. The Emperor appealed to Fugene for some further conces-",
+      "reading": "the council. The Emperor appealed to Eugene for some further conces-"
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "et declaranms, withdrew the bull of dissolution, recognized the council as",
+      "reading": "et declaramus, withdrew the bull of dissolution, recognized the council as"
+    },
+    {
+      "leaf": 473,
+      "page": null,
+      "ocr": "Basle, or Avignon, or at least in a Savoyapi city. This was rejected by the:",
+      "reading": "Basle, or Avignon, or at least in a Savoyan city. This was rejected by the:"
+    },
+    {
+      "leaf": 491,
+      "page": null,
+      "ocr": "constitution {unter mrultiplices, ** which dealt with certain aspects of the",
+      "reading": "constitution {unter multiplices, ** which dealt with certain aspects of the"
+    },
+    {
+      "leaf": 496,
+      "page": null,
+      "ocr": "episcoporum et superiorum translationes, absque magna ct rationabili causa, quae",
+      "reading": "episcoporum et superiorum translationes, absque magna et rationabili causa, quae"
+    },
+    {
+      "leaf": 502,
+      "page": null,
+      "ocr": "cast in congistory,",
+      "reading": "cast in consistory,"
     }
+  ],
+  "verifiedWords": [
+    "Abusionibus",
+    "Acacian",
+    "Acropolites",
+    "Aegidii",
+    "Albergati",
+    "Alioquin",
+    "Allocutione",
+    "Almaricus",
+    "Amalric",
+    "Amalricus",
+    "Amanatis",
+    "Andreae",
+    "Anthimos",
+    "Anthropologia",
+    "Apostolici",
+    "Aragonians",
+    "Archiepiscopo",
+    "Armenis",
+    "Asbestas",
+    "Auch",
+    "Averroists",
+    "Batatzes",
+    "Beghard",
+    "Beguinage",
+    "Behaim",
+    "Bertrandi",
+    "Bosnians",
+    "Bosporus",
+    "Brabantians",
+    "Breisgau",
+    "Briconnet",
+    "Bruys",
+    "Burdinus",
+    "Callixtinum",
+    "Cantate",
+    "Capuche",
+    "Carpentras",
+    "Carvajal",
+    "Catholicos",
+    "Cesarini",
+    "Ceterum",
+    "Christianization",
+    "Clementis",
+    "Collemaggio",
+    "Concilium",
+    "Concubinarii",
+    "Conquestus",
+    "Cossa",
+    "Crema",
+    "Dioscurus",
+    "Doctoris",
+    "Duranti",
+    "Enzio",
+    "Epiklesis",
+    "Epipbaniae",
+    "Eudokia",
+    "Eugenicus",
+    "Ewald",
+    "Exivi",
+    "Exsecrabilis",
+    "Falkenberg",
+    "Fieschi",
+    "Finke",
+    "Frangipani",
+    "Frequens",
+    "Gascogne",
+    "Georgius",
+    "Goller",
+    "Iglau",
+    "Jacobitis",
+    "Jansen",
+    "Jarraux",
+    "Kaltenbrunner",
+    "Konzilienstudien",
+    "Ladislaus",
+    "Laetentur",
+    "Laufenburg",
+    "Litterae",
+    "Lugdunense",
+    "Lugdunensi",
+    "Mansi",
+    "Melfi",
+    "Moerbeke",
+    "Mollat",
+    "Monteux",
+    "Olivi",
+    "Pactum",
+    "Palmieri",
+    "Palomar",
+    "Paschate",
+    "Pauliciani",
+    "Petrobrusians",
+    "Pfalz",
+    "Photian",
+    "Photiana",
+    "Pierleone",
+    "Pomponatius",
+    "Pomponazzi",
+    "Pontificem",
+    "Praeclara",
+    "Pragmatic",
+    "Pseudosynodus",
+    "Publicani",
+    "Pudence",
+    "Quadragesima",
+    "Quamquam",
+    "Regalienrecht",
+    "Regimini",
+    "Relatio",
+    "Roncaglia",
+    "Rottarii",
+    "Sacrosanctae",
+    "Sarzano",
+    "Schaffhausen",
+    "Sepulcher",
+    "Sinibaldo",
+    "Sitino",
+    "Staatsbibliothek",
+    "Struma",
+    "Suessa",
+    "Supernae",
+    "Tatar",
+    "Tatars",
+    "Teck",
+    "Transsubstantiatis",
+    "Tribur",
+    "Turonenses",
+    "Turonensis",
+    "Uniate",
+    "Viennense",
+    "Viennensi",
+    "Wyclifites",
+    "Zigliara",
+    "abbreviate",
+    "absolvendi",
+    "accepi",
+    "accepistis",
+    "accepta",
+    "accepturi",
+    "accipiendi",
+    "accouterments",
+    "acrioribus",
+    "additus",
+    "admiserint",
+    "adorare",
+    "aetat",
+    "aeternorum",
+    "aeternus",
+    "afficientes",
+    "affinitatis",
+    "aforsaid",
+    "alieno",
+    "alienos",
+    "allegatis",
+    "amicorum",
+    "amplifies",
+    "angariis",
+    "annates",
+    "antagonize",
+    "antecessores",
+    "antedate",
+    "antedates",
+    "anticlerical",
+    "antipapal",
+    "appellate",
+    "appellatur",
+    "apponere",
+    "approbante",
+    "arceatur",
+    "archdeaconries",
+    "archdiaconate",
+    "archidiaconal",
+    "archidiaconate",
+    "archipresbyterate",
+    "arctius",
+    "arctos",
+    "arctus",
+    "attendunt",
+    "augerentur",
+    "avaritiae",
+    "azyme",
+    "ballotings",
+    "balsamo",
+    "balsamum",
+    "beneficiati",
+    "beneficiorum",
+    "beneficium",
+    "blameworthiness",
+    "camerae",
+    "canonicae",
+    "canonicate",
+    "canonicates",
+    "canonis",
+    "capientes",
+    "capiunt",
+    "cappas",
+    "capuche",
+    "cardinalium",
+    "caritate",
+    "caritativa",
+    "cassate",
+    "cathedram",
+    "catholicae",
+    "causae",
+    "cautelam",
+    "celebratum",
+    "cessante",
+    "cessatio",
+    "cetero",
+    "chanceries",
+    "chordellati",
+    "chorepiscopi",
+    "chrisma",
+    "circumstantiis",
+    "clamosa",
+    "claustralis",
+    "clericalis",
+    "clerus",
+    "cognita",
+    "collatis",
+    "collegialiter",
+    "coloratus",
+    "commendatarii",
+    "committunt",
+    "commode",
+    "commoditatem",
+    "competenti",
+    "compilatione",
+    "concedemus",
+    "concedimus",
+    "concessione",
+    "conciliabulum",
+    "conciliariter",
+    "concilii",
+    "concilium",
+    "concinnanda",
+    "concubinarii",
+    "concubinarius",
+    "condemnatus",
+    "confessi",
+    "confessionalia",
+    "confictionibus",
+    "congruens",
+    "conjugati",
+    "conscienceless",
+    "conscientiae",
+    "constitutio",
+    "constitutione",
+    "constitutioni",
+    "constitutionibus",
+    "consuetudinibus",
+    "consulatur",
+    "consures",
+    "contenta",
+    "contestatio",
+    "continui",
+    "contumacia",
+    "conventibus",
+    "conversi",
+    "convocavi",
+    "convoces",
+    "cottidianam",
+    "cuculla",
+    "curati",
+    "curial",
+    "curialitatis",
+    "damnato",
+    "dandis",
+    "decernas",
+    "dedicandis",
+    "defectu",
+    "degradatio",
+    "delapidated",
+    "delegant",
+    "delinquat",
+    "denarii",
+    "denarius",
+    "deputatio",
+    "desistatis",
+    "devastators",
+    "dicas",
+    "dictus",
+    "diffamatio",
+    "dignitates",
+    "dignitatibus",
+    "diligenti",
+    "diligentia",
+    "diminutio",
+    "dioecesano",
+    "directum",
+    "diriment",
+    "dispensationis",
+    "dispensative",
+    "dispositionis",
+    "diurnum",
+    "ducunt",
+    "duxerit",
+    "duximus",
+    "dyocesi",
+    "ecumenial",
+    "ecumenicity",
+    "edite",
+    "electo",
+    "electus",
+    "eleemosynae",
+    "eleemosynaries",
+    "emant",
+    "emendis",
+    "emphyteusis",
+    "epiklesis",
+    "episcopali",
+    "erogatis",
+    "essense",
+    "eveniunt",
+    "evidens",
+    "evitabitur",
+    "evitanda",
+    "excelso",
+    "exceptione",
+    "excessibus",
+    "excised",
+    "excomm",
+    "excommunicati",
+    "excommunicatio",
+    "excommunicatione",
+    "excommunicator",
+    "exemptorum",
+    "exemtis",
+    "exhortamur",
+    "exigitur",
+    "exigunt",
+    "existentem",
+    "expresso",
+    "exspectativae",
+    "extorquentes",
+    "extradition",
+    "extrema",
+    "extremae",
+    "extremis",
+    "facinora",
+    "facultates",
+    "facultatibus",
+    "ferendae",
+    "fiduciamque",
+    "finire",
+    "firmam",
+    "firmatum",
+    "forane",
+    "formidine",
+    "forsan",
+    "fraudentur",
+    "frequentibus",
+    "fundamento",
+    "funguntur",
+    "generalia",
+    "generaliter",
+    "genitum",
+    "gessimus",
+    "gratiae",
+    "gratuiti",
+    "gratulationis",
+    "gravibus",
+    "gubernatorial",
+    "headcover",
+    "henchmen",
+    "horrenda",
+    "hospitalia",
+    "hostelries",
+    "hostler",
+    "huicce",
+    "illegitimacy",
+    "immobilia",
+    "impedient",
+    "impedimento",
+    "impedire",
+    "impellente",
+    "imperativi",
+    "impudici",
+    "impudicus",
+    "impulsu",
+    "incestum",
+    "incidunt",
+    "inclinetur",
+    "incrimination",
+    "individua",
+    "indulgentiales",
+    "infamiae",
+    "informans",
+    "informantem",
+    "iniqua",
+    "injected",
+    "injuriantur",
+    "inscriptio",
+    "insolitum",
+    "intellectiva",
+    "intellectivam",
+    "interfuisse",
+    "interlocutions",
+    "interned",
+    "interpositam",
+    "interveniente",
+    "intestable",
+    "inungant",
+    "invitorum",
+    "irreformable",
+    "issuance",
+    "istae",
+    "juramenta",
+    "juramentum",
+    "justiciary",
+    "justo",
+    "largiorem",
+    "latae",
+    "latis",
+    "lectorate",
+    "legatos",
+    "legistis",
+    "libelous",
+    "liberationem",
+    "libertates",
+    "litigant",
+    "litigate",
+    "litis",
+    "litterarum",
+    "locorum",
+    "longstanding",
+    "luminaribus",
+    "maledictio",
+    "maledictum",
+    "malpractices",
+    "maneant",
+    "mantellati",
+    "messionis",
+    "metet",
+    "minuta",
+    "misericordiae",
+    "missos",
+    "mitered",
+    "mitra",
+    "molestare",
+    "monachalis",
+    "monemus",
+    "mortuaries",
+    "multe",
+    "multiplicato",
+    "multiplices",
+    "multoties",
+    "mumble",
+    "narrativa",
+    "natalium",
+    "neglig",
+    "negotiorum",
+    "nemine",
+    "nescius",
+    "nocturnum",
+    "nominandos",
+    "nullified",
+    "nuntius",
+    "objicitur",
+    "obligates",
+    "obligationis",
+    "obligatoria",
+    "obligatoriis",
+    "obstante",
+    "occasu",
+    "octavam",
+    "opportunum",
+    "optimorum",
+    "oratoria",
+    "ordinandi",
+    "ordinarius",
+    "ordinationem",
+    "ordinationis",
+    "outdrinks",
+    "paganus",
+    "papae",
+    "parafrenarii",
+    "parochiae",
+    "parochialem",
+    "parochialium",
+    "parochianos",
+    "parochiarum",
+    "passibile",
+    "patronatus",
+    "penalize",
+    "perceptio",
+    "percussores",
+    "perosum",
+    "perpetrare",
+    "perpetuum",
+    "persolvat",
+    "personatibus",
+    "personatus",
+    "personis",
+    "pervenire",
+    "perversive",
+    "pestilentiae",
+    "pizochatae",
+    "plenissimam",
+    "pleno",
+    "plerisque",
+    "plerumque",
+    "poenam",
+    "pontificalibus",
+    "porticani",
+    "possitis",
+    "postulet",
+    "praecedat",
+    "praecipue",
+    "praecise",
+    "praedicatorum",
+    "praefic",
+    "praejudicio",
+    "praelat",
+    "praenotatis",
+    "praepositus",
+    "praesentandi",
+    "praesentantes",
+    "praesentantium",
+    "praesentationem",
+    "praesentiam",
+    "praesentibus",
+    "praesidio",
+    "praeterea",
+    "prava",
+    "pravitate",
+    "prelacies",
+    "prelatorum",
+    "prelatos",
+    "principaliter",
+    "privileg",
+    "probatione",
+    "procuracionem",
+    "procuratio",
+    "procurationes",
+    "prohibitory",
+    "promulgandas",
+    "promulgatae",
+    "propriae",
+    "proprius",
+    "prothonotaries",
+    "provideant",
+    "provinciam",
+    "putaverint",
+    "quaedam",
+    "quaestores",
+    "qualit",
+    "qualitatibus",
+    "quandoque",
+    "quartae",
+    "quaternary",
+    "quocienscumque",
+    "quomodocumque",
+    "quotidianae",
+    "rata",
+    "rationalem",
+    "receptacula",
+    "recepturi",
+    "recidente",
+    "recreationis",
+    "rectorum",
+    "redaction",
+    "reddente",
+    "reformandae",
+    "reformationis",
+    "regaliae",
+    "regiminis",
+    "reiterative",
+    "religiosorum",
+    "religiosos",
+    "remissio",
+    "remissionibus",
+    "repleti",
+    "replications",
+    "represalia",
+    "reprisal",
+    "resignantium",
+    "respectu",
+    "responderet",
+    "revelings",
+    "rubricated",
+    "sacerdote",
+    "sacerdotibus",
+    "sacrilega",
+    "saeculares",
+    "scandala",
+    "scandalis",
+    "scholae",
+    "scientiati",
+    "scil",
+    "scrutineers",
+    "secularization",
+    "seminare",
+    "seminat",
+    "semiplene",
+    "sensitiva",
+    "sensitivam",
+    "sentenciam",
+    "separetur",
+    "sepultura",
+    "servandae",
+    "servato",
+    "servitia",
+    "signif",
+    "similitudinaria",
+    "solerter",
+    "sollicitudines",
+    "solvebant",
+    "spolii",
+    "stabilitum",
+    "stabimus",
+    "statuti",
+    "sterlingi",
+    "studiosa",
+    "suffragio",
+    "superiorum",
+    "suppetant",
+    "susceperant",
+    "susceperit",
+    "suspensivum",
+    "suspenso",
+    "sustentationem",
+    "synodali",
+    "synodalibus",
+    "synodo",
+    "temporalem",
+    "tercia",
+    "thalamo",
+    "tibiae",
+    "tituli",
+    "tolerati",
+    "trahebant",
+    "transferuntur",
+    "translationibus",
+    "translationis",
+    "transsubstantiatis",
+    "transsubstantiavi",
+    "treuga",
+    "treugae",
+    "tripartitum",
+    "trudunt",
+    "uberes",
+    "ultimis",
+    "unitatem",
+    "universitatem",
+    "unmitered",
+    "urgente",
+    "usufructuary",
+    "utilize",
+    "vacante",
+    "valituris",
+    "valorem",
+    "venality",
+    "venerationis",
+    "veritati",
+    "vicegerency",
+    "vinculum",
+    "visitaverit",
+    "vitandi",
+    "vocandis",
+    "vocata",
+    "volumus"
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 144852,
-    "unknown": 984,
-    "readRate": 0.9932,
+    "words": 144851,
+    "unknown": 62,
+    "readRate": 0.9996,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
-    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 14831,
-      "tesseract": 293
+      "archive.org": 14818,
+      "tesseract": 306
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 332
+        "unlimited-ocr": 338
       },
       "completeness": {
         "ocr2Words": 162039,
@@ -4789,9 +3343,15 @@
     },
     "scripts": {
       "latin": {
-        "words": 144852,
-        "unread": 984,
-        "readRate": 0.9932
+        "words": 144848,
+        "unread": 62,
+        "readRate": 0.9996
+      },
+      "grc": {
+        "words": 3,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
       }
     },
     "scriptGate": "each",
@@ -4799,24 +3359,24 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 144546,
-        "unread": 971,
+        "words": 144540,
+        "unread": 60,
         "readByList": 0,
-        "readRate": 0.9933
+        "readRate": 0.9996
       },
       "la": {
         "name": "Latin",
-        "words": 275,
-        "unread": 9,
-        "readByList": 31,
-        "readRate": 0.9673
+        "words": 277,
+        "unread": 2,
+        "readByList": 28,
+        "readRate": 0.9928
       },
       "fr": {
         "name": "French",
         "words": 26,
-        "unread": 4,
+        "unread": 0,
         "readByList": 0,
-        "readRate": 0.8462
+        "readRate": 1.0
       },
       "it": {
         "name": "Italian",
@@ -4827,11 +3387,21 @@
       }
     },
     "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
       "grc-lxx-swete.txt",
       "grc-sblgnt.txt",
       "heb-wlc.txt",
+      "it-period.txt",
       "la-vulgate.txt",
-      "la-whitaker.txt"
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
     ],
     "leavesScored": [
       164,
@@ -4844,9 +3414,9 @@
       ]
     ],
     "omitted": [],
-    "handFixes": 277,
-    "verifiedWords": 0,
+    "handFixes": 302,
+    "verifiedWords": 662,
     "foreignWords": {},
-    "measured": "2026-12-19"
+    "measured": "2026-12-21"
   }
 }

@@ -294,6 +294,13 @@ def church_fathers_order_html():
      '</ul>'
      '<p>Explore more authors and editions in the <a href="/library/">Reading Room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
      '</section></div>')
+def _article_ld(slug, title, desc):
+    url='https://bibliothecacatholica.com/guides/'+slug+'/'
+    return [
+        {'@context':'https://schema.org','@type':'Article','headline':title[:110],'name':title,'description':desc,'url':url,'mainEntityOfPage':url,'inLanguage':'en','isAccessibleForFree':True,
+         'author':{'@type':'Organization','name':'Bibliotheca Catholica','url':'https://bibliothecacatholica.com/','@id':'https://bibliothecacatholica.com/#organization'},
+         'publisher':{'@id':'https://bibliothecacatholica.com/#organization'}},
+    ]
 def _article_faq_ld(slug, title, desc, faqs):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -334,56 +341,42 @@ PAGES={
  },
  'ocia-sin-grace-and-confession':{
   'title':'OCIA Study Guide: Sin, Grace, Repentance, and Confession',
-  'desc':'A source-grounded, printable OCIA class handout on sin, mortal and venial distinctions, grace, the three parts of Penance, examination of conscience, and Confession.',
+  'desc':'A printable OCIA class handout on sin, mortal and venial distinctions, grace, Penance, examination of conscience, and Confession with primary sources.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'ocia-sin-grace-and-confession',
    'OCIA Study Guide: Sin, Grace, Repentance, and Confession',
-   'A source-grounded, printable OCIA class handout on sin, mortal and venial distinctions, grace, the three parts of Penance, examination of conscience, and Confession.',
-   [
-    ('What are the three conditions for a mortal sin in Catholic teaching?','All three conditions must be present at the same time: grave matter, full knowledge that the action is seriously sinful, and deliberate consent of the will.'),
-    ('What are the three parts of the Sacrament of Penance?','Contrition (sorrow for sin and firm purpose of amendment), Confession (telling sins plainly to a priest), and Satisfaction (completing the penance given by the priest).'),
-   ]
+   'A printable OCIA class handout on sin, mortal and venial distinctions, grace, Penance, examination of conscience, and Confession with primary sources.'
   ),
  },
  'ocia-primary-source-starter-packet':{
   'title':'OCIA Primary-Source Reading Guide',
-  'desc':'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs.',
+  'desc':'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs for any e-reader.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'ocia-primary-source-starter-packet',
    'OCIA Primary-Source Reading Guide',
-   'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs.',
-   [
-    ('Which classic Catholic books should an OCIA student read first?','Start with Orthodoxy by Chesterton or Apologia pro vita sua by Newman, then read St. Ignatius of Antioch in The Apostolic Fathers, St. Augustine’s Confessions, and Introduction to the Devout Life.'),
-    ('Can I read these books for free on a phone or Kindle?','Yes. Every hosted edition opens free in a phone browser with no account required, and public-domain EPUB downloads can be sent to Kindle or Kobo.'),
-   ]
+   'A four-stage, twelve-week OCIA reading roadmap into classic Catholic primary sources, free to read online or download as EPUBs for any e-reader.'
   ),
  },
  'classical-catholic-homeschool-reading-companion':{
   'title':'Classical Catholic Homeschool Reading Companion',
   'desc':'A free index mapping classic Catholic primary sources commonly assigned in classical homeschool curricula to ad-free browser editions and EPUBs.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'classical-catholic-homeschool-reading-companion',
    'Classical Catholic Homeschool Reading Companion',
-   'A free index mapping classic Catholic primary sources commonly assigned in classical homeschool curricula to ad-free browser editions and EPUBs.',
-   [
-    ('Which classic Catholic primary sources are free to read here for homeschoolers?','Bibliotheca Catholica hosts the Apostolic Fathers, St. Augustine’s Confessions (with parallel Latin), St. Thomas Aquinas’s Summa Theologiae, The Imitation of Christ, Introduction to the Devout Life, The Interior Castle, Orthodoxy, and Apologia pro vita sua.'),
-   ]
+   'A free index mapping classic Catholic primary sources commonly assigned in classical homeschool curricula to ad-free browser editions and EPUBs.'
   ),
  },
  'church-fathers-reading-order':{
   'title':'How to Read the Church Fathers: A Practical Primary-Source Order',
   'desc':'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.',
   'html':None,
-  'jsonld':_article_faq_ld(
+  'jsonld':_article_ld(
    'church-fathers-reading-order',
    'How to Read the Church Fathers: A Practical Primary-Source Order',
-   'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.',
-   [
-    ('What is the best order to read the Early Church Fathers?','Start with the short letters of the Apostolic Fathers such as St. Ignatius of Antioch, move to St. Augustine’s Confessions, anchor doctrinal study in the Ecumenical Councils, and trace later synthesis in the Summa Theologiae.'),
-   ]
+   'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.'
   ),
  },
 }

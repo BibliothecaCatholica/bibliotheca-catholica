@@ -205,6 +205,18 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('catena-aurea-john-part-2', 'ia-p2catenaaureacomme04thom'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (ia-p1catenaaureacomme04thom), 10 parts.
                   ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom'),
+                  # auto_map draft (December 21, 2026): Catechism of the Summa Theologica (ia-catechismofsumma00pegu-nb3), 3 parts.
+                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-nb3'),
+                  # auto_map draft (December 21, 2026): The Wit and Wisdom of G. K. Chesterton (ia-witwisdomofgkche00ches-c1), 10 parts.
+                  ('chesterton-wit-and-wisdom', 'ia-witwisdomofgkche00ches-c1'),
+                  # auto_map draft (December 21, 2026): The Collected Poems of G. K. Chesterton (ia-collectedpoemsof0000ches-c1), 3 parts.
+                  ('chesterton-collected-poems-1927', 'ia-collectedpoemsof0000ches-c1'),
+                  # auto_map draft (December 21, 2026): The Enchiridion (ia-onchristiandoctr00augu), 3 parts.
+                  ('enchiridion-augustine', 'ia-onchristiandoctr00augu'),
+                  # auto_map draft (December 21, 2026): On Holy Virginity (ia-onholyvirginity00ambr-nb3), 16 parts.
+                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3'),
+                  # auto_map draft (December 21, 2026): A Shilling for My Thoughts (ia-shilling191600chesuoft-c1), 26 parts.
+                  ('chesterton-shilling-for-my-thoughts', 'ia-shilling191600chesuoft-c1'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

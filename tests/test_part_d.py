@@ -23,6 +23,7 @@ class PartD(unittest.TestCase):
                                            'disciplinary-decrees-of-the-general-councils',  # December 19, 2026
                                            'disciplinary-decrees-with-history-and-commentary',  # December 21, 2026
                                            'dogmatic-constitutions-of-the-first-vatican-council',  # December 19, 2026
+                                           'true-story-of-the-vatican-council', 'dogmatic-canons-and-decrees',  # December 21, 2026
                                            'orthodoxy', 'story-of-a-soul', 'innocence-father-brown', 'wisdom-father-brown',
                                            'secret-father-brown', 'incredulity-father-brown', 'heretics', 'ball-and-cross',
                                            'man-thursday', 'chesterton-francis', 'grammar-assent', 'development-doctrine',

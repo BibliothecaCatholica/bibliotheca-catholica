@@ -135,6 +135,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('disciplinary-decrees-of-the-general-councils', 'ia-disciplinarycouncils'),
                   ('disciplinary-decrees-with-history-and-commentary', 'ia-disciplinarycouncils-full'),
                   ('dogmatic-constitutions-of-the-first-vatican-council', 'ia-cu31924029359332-vatican-i-english'),
+                  ('true-story-of-the-vatican-council', 'ia-a592027600mannuoft'),
+                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft'),
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)

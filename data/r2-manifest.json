@@ -11287,6 +11287,48 @@
   {
    "source": {
     "kind": "epub",
+    "id": "ia-ecclesiasticalhi00euse",
+    "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596.epub"
+   },
+   "fringe": false,
+   "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596",
+   "title": "The Ecclesiastical History of Eusebius Pamphilus",
+   "author": "Eusebius of Caesarea",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-ecclesiasticalhi00euse (data/library.json)",
+   "readGate": "hosted",
+   "workId": "ecclesiastical-history-of-eusebius",
+   "editionId": "ia-ecclesiasticalhi00euse",
+   "hostedEditionId": "ia-ecclesiasticalhi00euse",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596.epub",
+     "bytes": 1351739,
+     "sha256": "ee96f69715967c87d6281d6a03c1dc990c1be0c774621172fe52805a8291994d",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596.epub",
+     "upload": {
+      "at": "2026-12-21",
+      "batch": "batch-1",
+      "bytes": 1351739,
+      "sha256": "ee96f69715967c87d6281d6a03c1dc990c1be0c774621172fe52805a8291994d",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 266,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-72411",
     "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411.d58e766e5833.epub"
    },
@@ -11323,7 +11365,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 266,
+   "priority": 267,
    "batch": "batch-1"
   },
   {
@@ -11365,7 +11407,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 267,
+   "priority": 268,
    "batch": "batch-1"
   },
   {
@@ -11407,7 +11449,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 268,
+   "priority": 269,
    "batch": "batch-1"
   },
   {
@@ -11449,7 +11491,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 269,
+   "priority": 270,
    "batch": "batch-1"
   },
   {
@@ -11491,7 +11533,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 270,
+   "priority": 271,
    "batch": "batch-1"
   },
   {
@@ -11533,7 +11575,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 271,
+   "priority": 272,
    "batch": "batch-1"
   },
   {
@@ -11575,7 +11617,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 272,
+   "priority": 273,
    "batch": "batch-1"
   },
   {
@@ -11617,7 +11659,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 273,
+   "priority": 274,
    "batch": "batch-1"
   },
   {
@@ -11659,7 +11701,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 274,
+   "priority": 275,
    "batch": "batch-1"
   },
   {
@@ -11701,7 +11743,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 275,
+   "priority": 276,
    "batch": "batch-1"
   },
   {
@@ -11743,7 +11785,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 276,
+   "priority": 277,
    "batch": "batch-1"
   },
   {
@@ -11785,7 +11827,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 277,
+   "priority": 278,
    "batch": "batch-1"
   },
   {
@@ -11827,7 +11869,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 278,
+   "priority": 279,
    "batch": "batch-1"
   },
   {
@@ -11869,7 +11911,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 279,
+   "priority": 280,
    "batch": "batch-1"
   },
   {
@@ -11917,7 +11959,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 280,
+   "priority": 281,
    "batch": "batch-1"
   },
   {
@@ -11965,7 +12007,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 281,
+   "priority": 282,
    "batch": "batch-1"
   },
   {
@@ -12013,7 +12055,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 282,
+   "priority": 283,
    "batch": "batch-1"
   },
   {
@@ -12061,7 +12103,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 283,
+   "priority": 284,
    "batch": "batch-1"
   },
   {
@@ -12109,7 +12151,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 284,
+   "priority": 285,
    "batch": "batch-1"
   },
   {
@@ -12157,7 +12199,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 285,
+   "priority": 286,
    "batch": "batch-1"
   },
   {
@@ -12205,7 +12247,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 286,
+   "priority": 287,
    "batch": "batch-1"
   },
   {
@@ -12253,7 +12295,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 287,
+   "priority": 288,
    "batch": "batch-1"
   },
   {
@@ -12301,7 +12343,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 288,
+   "priority": 289,
    "batch": "batch-1"
   },
   {
@@ -12349,7 +12391,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 289,
+   "priority": 290,
    "batch": "batch-1"
   },
   {
@@ -12397,7 +12439,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 290,
+   "priority": 291,
    "batch": "batch-1"
   },
   {
@@ -12445,7 +12487,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 291,
+   "priority": 292,
    "batch": "batch-1"
   },
   {
@@ -12493,7 +12535,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 292,
+   "priority": 293,
    "batch": "batch-1"
   },
   {
@@ -12541,7 +12583,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 293,
+   "priority": 294,
    "batch": "batch-1"
   },
   {
@@ -12589,7 +12631,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 294,
+   "priority": 295,
    "batch": "batch-1"
   },
   {
@@ -12637,7 +12679,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 295,
+   "priority": 296,
    "batch": "batch-1"
   },
   {
@@ -12685,7 +12727,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 296,
+   "priority": 297,
    "batch": "batch-1"
   },
   {
@@ -12733,7 +12775,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 297,
+   "priority": 298,
    "batch": "batch-1"
   },
   {
@@ -12781,7 +12823,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 298,
+   "priority": 299,
    "batch": "batch-1"
   },
   {
@@ -12829,7 +12871,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 299,
+   "priority": 300,
    "batch": "batch-1"
   },
   {
@@ -12877,7 +12919,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 300,
+   "priority": 301,
    "batch": "batch-1"
   },
   {
@@ -12925,7 +12967,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 301,
+   "priority": 302,
    "batch": "batch-1"
   },
   {
@@ -12973,7 +13015,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 302,
+   "priority": 303,
    "batch": "batch-1"
   },
   {
@@ -13021,7 +13063,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 303,
+   "priority": 304,
    "batch": "batch-1"
   },
   {
@@ -13069,7 +13111,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 304,
+   "priority": 305,
    "batch": "batch-1"
   },
   {
@@ -13117,7 +13159,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 305,
+   "priority": 306,
    "batch": "batch-1"
   },
   {
@@ -13166,7 +13208,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 306,
+   "priority": 307,
    "batch": "batch-1"
   },
   {
@@ -13215,7 +13257,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 307,
+   "priority": 308,
    "batch": "batch-1"
   },
   {
@@ -13260,7 +13302,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 308
+   "priority": 309
   },
   {
    "source": {
@@ -13304,7 +13346,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 309
+   "priority": 310
   },
   {
    "source": {
@@ -13345,7 +13387,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 310,
+   "priority": 311,
    "batch": "batch-2"
   },
   {
@@ -13387,7 +13429,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 311,
+   "priority": 312,
    "batch": "batch-2"
   },
   {
@@ -13429,7 +13471,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 312,
+   "priority": 313,
    "batch": "batch-2"
   },
   {
@@ -13471,7 +13513,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 313,
+   "priority": 314,
    "batch": "batch-2"
   },
   {
@@ -13513,7 +13555,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 314,
+   "priority": 315,
    "batch": "batch-2"
   },
   {
@@ -13555,7 +13597,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 315,
+   "priority": 316,
    "batch": "batch-2"
   },
   {
@@ -13597,7 +13639,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 316,
+   "priority": 317,
    "batch": "batch-2"
   },
   {
@@ -13638,7 +13680,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 317,
+   "priority": 318,
    "batch": "batch-2"
   },
   {
@@ -13680,7 +13722,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 318,
+   "priority": 319,
    "batch": "batch-2"
   },
   {
@@ -13722,7 +13764,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 319,
+   "priority": 320,
    "batch": "batch-2"
   },
   {
@@ -13764,7 +13806,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 320,
+   "priority": 321,
    "batch": "batch-2"
   },
   {
@@ -13806,7 +13848,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 321,
+   "priority": 322,
    "batch": "batch-2"
   },
   {
@@ -13848,7 +13890,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 322,
+   "priority": 323,
    "batch": "batch-2"
   },
   {
@@ -13890,7 +13932,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 323,
+   "priority": 324,
    "batch": "batch-2"
   },
   {
@@ -13932,7 +13974,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 324,
+   "priority": 325,
    "batch": "batch-2"
   },
   {
@@ -13974,7 +14016,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 325,
+   "priority": 326,
    "batch": "batch-2"
   },
   {
@@ -14016,7 +14058,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 326,
+   "priority": 327,
    "batch": "batch-2"
   },
   {
@@ -14058,7 +14100,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 327,
+   "priority": 328,
    "batch": "batch-2"
   },
   {
@@ -14100,7 +14142,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 328,
+   "priority": 329,
    "batch": "batch-2"
   },
   {
@@ -14142,7 +14184,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 329,
+   "priority": 330,
    "batch": "batch-2"
   },
   {
@@ -14184,7 +14226,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 330,
+   "priority": 331,
    "batch": "batch-2"
   },
   {
@@ -14226,7 +14268,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 331,
+   "priority": 332,
    "batch": "batch-2"
   },
   {
@@ -14268,7 +14310,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 332,
+   "priority": 333,
    "batch": "batch-2"
   },
   {
@@ -14310,7 +14352,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 333,
+   "priority": 334,
    "batch": "batch-2"
   },
   {
@@ -14352,7 +14394,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 334,
+   "priority": 335,
    "batch": "batch-2"
   },
   {
@@ -14394,7 +14436,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 335,
+   "priority": 336,
    "batch": "batch-2"
   },
   {
@@ -14436,7 +14478,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 336,
+   "priority": 337,
    "batch": "batch-2"
   },
   {
@@ -14478,7 +14520,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 337,
+   "priority": 338,
    "batch": "batch-2"
   },
   {
@@ -14520,7 +14562,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 338,
+   "priority": 339,
    "batch": "batch-2"
   },
   {
@@ -14562,7 +14604,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 339,
+   "priority": 340,
    "batch": "batch-2"
   },
   {
@@ -14604,7 +14646,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 340,
+   "priority": 341,
    "batch": "batch-2"
   },
   {
@@ -14646,7 +14688,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 341,
+   "priority": 342,
    "batch": "batch-2"
   },
   {
@@ -14688,7 +14730,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 342,
+   "priority": 343,
    "batch": "batch-2"
   },
   {
@@ -14730,7 +14772,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 343,
+   "priority": 344,
    "batch": "batch-3"
   },
   {
@@ -14772,7 +14814,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 344,
+   "priority": 345,
    "batch": "batch-3"
   },
   {
@@ -14814,7 +14856,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 345,
+   "priority": 346,
    "batch": "batch-3"
   },
   {
@@ -14856,7 +14898,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 346,
+   "priority": 347,
    "batch": "batch-3"
   },
   {
@@ -14898,7 +14940,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 347,
+   "priority": 348,
    "batch": "batch-3"
   },
   {
@@ -14940,7 +14982,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 348,
+   "priority": 349,
    "batch": "batch-3"
   },
   {
@@ -14982,7 +15024,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 349,
+   "priority": 350,
    "batch": "batch-3"
   },
   {
@@ -15024,7 +15066,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 350,
+   "priority": 351,
    "batch": "batch-3"
   },
   {
@@ -15066,7 +15108,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 351,
+   "priority": 352,
    "batch": "batch-3"
   },
   {
@@ -15108,7 +15150,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 352,
+   "priority": 353,
    "batch": "batch-3"
   },
   {
@@ -15150,7 +15192,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 353,
+   "priority": 354,
    "batch": "batch-3"
   },
   {
@@ -15193,7 +15235,7 @@
    "large": true,
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 354,
+   "priority": 355,
    "batch": "batch-3"
   }
  ],
@@ -15503,6 +15545,7 @@
     "idea-university-pg-24526-r2.7de5a4e4fc27",
     "baring-gould-lives-february-pg-45604-r2.1070976a9b3b",
     "life-of-teresa-pg-8120.a9153ee651b2",
+    "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.ee96f6971596",
     "glories-of-mary-pg-72411.d58e766e5833",
     "baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b",
     "baring-gould-lives-january-pg-46947-r2.76c777cf94fd",
@@ -15546,7 +15589,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1681396357
+   "bytes": 1682748096
   },
   "batch-2": {
    "items": [

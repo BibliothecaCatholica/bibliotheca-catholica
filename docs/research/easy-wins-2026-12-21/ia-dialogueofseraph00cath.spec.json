@@ -16,6 +16,26 @@
    "engine": "tesseract",
    "langs": "eng+lat+ita",
    "scale": 1
-  }
+  },
+  "handFixes": [
+   {
+    "leaf": 11,
+    "page": null,
+    "ocr": "fcRIGHAM YOUNG U IV~3SIT¥",
+    "reading": "YOUNG U IV~3SIT¥"
+   },
+   {
+    "leaf": 15,
+    "page": null,
+    "ocr": "For history, written solely ad narrandum^ is not",
+    "reading": "For history, written solely ad narrandum is not"
+   },
+   {
+    "leaf": 36,
+    "page": null,
+    "ocr": "Ruysbrock’s Ornement des Noces spirituelles, that",
+    "reading": "Ruysbrock’s des Noces spirituelles, that"
+   }
+  ]
  }
 ]

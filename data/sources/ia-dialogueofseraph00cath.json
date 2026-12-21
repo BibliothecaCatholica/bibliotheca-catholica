@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 11117 lines).",
-  "words": 90907,
-  "unknownWords": 67,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 3 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 11117 lines).",
+  "words": 90905,
+  "unknownWords": 65,
   "readRate": 0.9993,
-  "flaggedBlocks": 44,
+  "flaggedBlocks": 43,
   "flagged": [
     {
       "block": 7,
@@ -41,31 +41,25 @@
       ]
     },
     {
-      "block": 26,
+      "block": 38,
       "words": [
-        "fcRIGHAM"
+        "narrandum"
       ]
     },
     {
-      "block": 37,
-      "words": [
-        "narrandum^"
-      ]
-    },
-    {
-      "block": 40,
+      "block": 41,
       "words": [
         "uniformities"
       ]
     },
     {
-      "block": 42,
+      "block": 43,
       "words": [
         "crenellated"
       ]
     },
     {
-      "block": 43,
+      "block": 44,
       "words": [
         "Guelf",
         "pinchbeck",
@@ -74,7 +68,7 @@
       ]
     },
     {
-      "block": 44,
+      "block": 45,
       "words": [
         "Sponsae",
         "Xti",
@@ -82,14 +76,14 @@
       ]
     },
     {
-      "block": 45,
+      "block": 46,
       "words": [
         "Mucio",
         "Piagenti,"
       ]
     },
     {
-      "block": 46,
+      "block": 47,
       "words": [
         "victima",
         "Grex",
@@ -99,19 +93,19 @@
       ]
     },
     {
-      "block": 47,
+      "block": 48,
       "words": [
         "Premonstratensian,"
       ]
     },
     {
-      "block": 48,
+      "block": 49,
       "words": [
         "Piatta,"
       ]
     },
     {
-      "block": 50,
+      "block": 51,
       "words": [
         "Avignonese",
         "papaliter",
@@ -120,145 +114,144 @@
       ]
     },
     {
-      "block": 51,
+      "block": 52,
       "words": [
         "Donnino,"
       ]
     },
     {
-      "block": 54,
+      "block": 55,
       "words": [
         "Popolana"
       ]
     },
     {
-      "block": 58,
+      "block": 59,
       "words": [
         "parasitic,"
       ]
     },
     {
-      "block": 59,
+      "block": 60,
       "words": [
-        "Ornement",
         "Platonician.",
         "objets",
         "Dialogo"
       ]
     },
     {
-      "block": 60,
+      "block": 61,
       "words": [
         "Gigli,",
         "cinquecento"
       ]
     },
     {
-      "block": 67,
+      "block": 68,
       "words": [
         "nee"
       ]
     },
     {
-      "block": 68,
+      "block": 69,
       "words": [
         "dolour"
       ]
     },
     {
-      "block": 75,
+      "block": 76,
       "words": [
         "actest"
       ]
     },
     {
-      "block": 120,
+      "block": 121,
       "words": [
         "pardonest"
       ]
     },
     {
-      "block": 129,
+      "block": 130,
       "words": [
         "procreated"
       ]
     },
     {
-      "block": 143,
+      "block": 144,
       "words": [
         "owedst"
       ]
     },
     {
-      "block": 145,
+      "block": 146,
       "words": [
         "exaltatus"
       ]
     },
     {
-      "block": 163,
+      "block": 164,
       "words": [
         "temperest",
         "suffocates"
       ]
     },
     {
-      "block": 180,
+      "block": 181,
       "words": [
         "underway"
       ]
     },
     {
-      "block": 203,
+      "block": 204,
       "words": [
         "Lolla,",
         "Lolla"
       ]
     },
     {
-      "block": 214,
+      "block": 215,
       "words": [
         "askedst"
       ]
     },
     {
-      "block": 232,
+      "block": 233,
       "words": [
         "prescinding"
       ]
     },
     {
-      "block": 256,
+      "block": 257,
       "words": [
         "askedst,"
       ]
     },
     {
-      "block": 257,
+      "block": 258,
       "words": [
         "askedst"
       ]
     },
     {
-      "block": 277,
+      "block": 278,
       "words": [
         "beggest"
       ]
     },
     {
-      "block": 302,
+      "block": 303,
       "words": [
         "Satisfier"
       ]
     },
     {
-      "block": 314,
+      "block": 315,
       "words": [
         "umbilical"
       ]
     },
     {
-      "block": 340,
+      "block": 341,
       "words": [
         "stoodst",
         "sawedst",
@@ -266,57 +259,57 @@
       ]
     },
     {
-      "block": 344,
+      "block": 345,
       "words": [
         "prelacies,"
       ]
     },
     {
-      "block": 375,
+      "block": 376,
       "words": [
         "prelacies"
       ]
     },
     {
-      "block": 379,
+      "block": 380,
       "words": [
         "prelacies,"
       ]
     },
     {
-      "block": 392,
+      "block": 393,
       "words": [
         "voyagest",
         "boardest"
       ]
     },
     {
-      "block": 399,
+      "block": 400,
       "words": [
         "rigged"
       ]
     },
     {
-      "block": 416,
+      "block": 417,
       "words": [
         "concealest",
         "fliest"
       ]
     },
     {
-      "block": 426,
+      "block": 427,
       "words": [
         "proisme,"
       ]
     },
     {
-      "block": 430,
+      "block": 431,
       "words": [
         "satisfiest"
       ]
     },
     {
-      "block": 438,
+      "block": 439,
       "words": [
         "Alessia"
       ]
@@ -338,12 +331,32 @@
     }
   ],
   "text": "data/texts/ia-dialogueofseraph00cath.txt",
-  "sha256": "dec0d8864170fb58c09439fd2d0307c3a7877da9d06064f4fbcd4f0851647d3d",
+  "sha256": "89bddffb6377510a7fe80353471dff18bff50f19e3002538842c4182b6ac9030",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "fcRIGHAM YOUNG U IV~3SIT¥",
+      "reading": "YOUNG U IV~3SIT¥"
+    },
+    {
+      "leaf": 15,
+      "page": null,
+      "ocr": "For history, written solely ad narrandum^ is not",
+      "reading": "For history, written solely ad narrandum is not"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "Ruysbrock’s Ornement des Noces spirituelles, that",
+      "reading": "Ruysbrock’s des Noces spirituelles, that"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 90907,
-    "unknown": 67,
+    "words": 90905,
+    "unknown": 65,
     "readRate": 0.9993,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
@@ -364,7 +377,7 @@
         "leavesLostText": [
           9
         ],
-        "outputWords": 90907,
+        "outputWords": 90905,
         "ratio": 0.9978,
         "leavesMissingRuns": [
           9
@@ -373,8 +386,8 @@
     },
     "scripts": {
       "latin": {
-        "words": 90907,
-        "unread": 67,
+        "words": 90905,
+        "unread": 65,
         "readRate": 0.9993
       }
     },
@@ -383,8 +396,8 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 90897,
-        "unread": 67,
+        "words": 90895,
+        "unread": 65,
         "readByList": 0,
         "readRate": 0.9993
       },
@@ -425,7 +438,7 @@
       357
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 3,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

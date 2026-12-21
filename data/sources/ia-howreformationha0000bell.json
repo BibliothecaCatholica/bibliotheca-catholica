@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (66 of 8320 lines).",
-  "words": 65234,
-  "unknownWords": 159,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 22 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (66 of 8320 lines).",
+  "words": 65232,
+  "unknownWords": 154,
   "readRate": 0.9976,
-  "flaggedBlocks": 114,
+  "flaggedBlocks": 109,
   "flagged": [
     {
       "block": 7,
@@ -116,12 +116,6 @@
       ]
     },
     {
-      "block": 194,
-      "words": [
-        "cdhception"
-      ]
-    },
-    {
       "block": 204,
       "words": [
         "polarises,"
@@ -142,7 +136,7 @@
     {
       "block": 214,
       "words": [
-        "insuflSciencies"
+        "insufficiencies"
       ]
     },
     {
@@ -190,7 +184,7 @@
     {
       "block": 257,
       "words": [
-        "Mohacs"
+        "Mohács"
       ]
     },
     {
@@ -202,57 +196,57 @@
     {
       "block": 262,
       "words": [
-        "Mohacs",
-        "Mohacs",
-        "Mohacs"
+        "Mohács",
+        "Mohács",
+        "Mohács"
       ]
     },
     {
       "block": 264,
       "words": [
-        "Mohacs,"
+        "Mohács,"
       ]
     },
     {
       "block": 269,
       "words": [
-        "Mohacs"
+        "Mohács"
       ]
     },
     {
       "block": 270,
       "words": [
         "Solyman",
-        "Mohacs,",
+        "Mohács,",
         "Budapest,"
       ]
     },
     {
       "block": 273,
       "words": [
-        "Mohacs,",
-        "Mohacs.",
+        "Mohács,",
+        "Mohács.",
         "Solyman",
-        "Mohacs"
+        "Mohács"
       ]
     },
     {
       "block": 274,
       "words": [
-        "Mohacs",
+        "Mohács",
         "Solyman"
       ]
     },
     {
       "block": 275,
       "words": [
-        "Mohacs"
+        "Mohács"
       ]
     },
     {
       "block": 276,
       "words": [
-        "Mohacs",
+        "Mohács",
         "Zwinglian,"
       ]
     },
@@ -273,12 +267,6 @@
       "block": 290,
       "words": [
         "lordlings."
-      ]
-    },
-    {
-      "block": 294,
-      "words": [
-        "VIIFs"
       ]
     },
     {
@@ -338,107 +326,95 @@
       ]
     },
     {
-      "block": 328,
-      "words": [
-        "loj"
-      ]
-    },
-    {
-      "block": 339,
+      "block": 340,
       "words": [
         "\"crystallisation”",
         "tenens."
       ]
     },
     {
-      "block": 344,
+      "block": 345,
       "words": [
         "assessing"
       ]
     },
     {
-      "block": 359,
+      "block": 360,
       "words": [
         "dissolu¬",
         "Cauvin."
       ]
     },
     {
-      "block": 366,
+      "block": 367,
       "words": [
         "\"Ananke.”"
       ]
     },
     {
-      "block": 373,
+      "block": 374,
       "words": [
         "Cauvin.®"
       ]
     },
     {
-      "block": 375,
+      "block": 376,
       "words": [
         "Cauvin",
         "“Baldhead”)",
-        "\"Cahinus.”"
+        "“Calvinus.”"
       ]
     },
     {
-      "block": 388,
+      "block": 389,
       "words": [
         "acuity."
       ]
     },
     {
-      "block": 390,
+      "block": 391,
       "words": [
         "pacy."
       ]
     },
     {
-      "block": 393,
+      "block": 394,
       "words": [
-        "Lefevre"
+        "Lefèvre"
       ]
     },
     {
-      "block": 411,
+      "block": 412,
       "words": [
         "Zwinglian"
       ]
     },
     {
-      "block": 415,
-      "words": [
-        "ypu"
-      ]
-    },
-    {
-      "block": 421,
+      "block": 422,
       "words": [
         "foci,"
       ]
     },
     {
-      "block": 422,
+      "block": 423,
       "words": [
         "Staffwork"
       ]
     },
     {
-      "block": 439,
+      "block": 440,
       "words": [
         "Wyatt"
       ]
     },
     {
-      "block": 469,
+      "block": 470,
       "words": [
         "Genevan"
       ]
     },
     {
-      "block": 470,
+      "block": 471,
       "words": [
         "Coligny",
         "Colignys",
@@ -448,38 +424,38 @@
       ]
     },
     {
-      "block": 471,
+      "block": 472,
       "words": [
         "Coligny"
       ]
     },
     {
-      "block": 479,
+      "block": 480,
       "words": [
         "sectors.",
         "sector"
       ]
     },
     {
-      "block": 480,
+      "block": 481,
       "words": [
         "sectors"
       ]
     },
     {
-      "block": 481,
+      "block": 482,
       "words": [
         "Sector"
       ]
     },
     {
-      "block": 488,
+      "block": 489,
       "words": [
         "Amboise."
       ]
     },
     {
-      "block": 490,
+      "block": 491,
       "words": [
         "vacillates.",
         "Coligny",
@@ -488,13 +464,13 @@
       ]
     },
     {
-      "block": 491,
+      "block": 492,
       "words": [
         "Albret,"
       ]
     },
     {
-      "block": 494,
+      "block": 495,
       "words": [
         "Coligny",
         "Coligny",
@@ -502,70 +478,64 @@
       ]
     },
     {
-      "block": 496,
+      "block": 497,
       "words": [
         "Coligny,"
       ]
     },
     {
-      "block": 497,
+      "block": 498,
       "words": [
         "Coligny;"
       ]
     },
     {
-      "block": 507,
+      "block": 508,
       "words": [
         "Burghley,"
       ]
     },
     {
-      "block": 523,
+      "block": 524,
       "words": [
         "ual",
         "Burghley,"
       ]
     },
     {
-      "block": 529,
+      "block": 530,
       "words": [
         "Sector"
       ]
     },
     {
-      "block": 543,
+      "block": 544,
       "words": [
         "Decatholicising"
       ]
     },
     {
-      "block": 545,
+      "block": 546,
       "words": [
         "Kelso,"
       ]
     },
     {
-      "block": 552,
+      "block": 553,
       "words": [
-        "aflSance"
+        "affiance"
       ]
     },
     {
-      "block": 554,
+      "block": 555,
       "words": [
         "camarilla"
       ]
     },
     {
-      "block": 559,
+      "block": 560,
       "words": [
         "Darnley"
-      ]
-    },
-    {
-      "block": 561,
-      "words": [
-        "Darnley,"
       ]
     },
     {
@@ -575,87 +545,93 @@
       ]
     },
     {
-      "block": 569,
+      "block": 563,
       "words": [
-        "Burghley,"
+        "Darnley,"
       ]
     },
     {
       "block": 570,
       "words": [
-        "whenceforward"
+        "Burghley,"
       ]
     },
     {
       "block": 571,
       "words": [
+        "whenceforward"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
         "Sector"
       ]
     },
     {
-      "block": 576,
+      "block": 577,
       "words": [
         "Netherland"
       ]
     },
     {
-      "block": 580,
+      "block": 581,
       "words": [
         "Dunkirk,",
         "Gelderland"
       ]
     },
     {
-      "block": 581,
+      "block": 582,
       "words": [
         "Netherland"
       ]
     },
     {
-      "block": 596,
+      "block": 597,
       "words": [
         "Haarlem"
       ]
     },
     {
-      "block": 599,
+      "block": 600,
       "words": [
         "Netherland",
         "Haarlem.]"
       ]
     },
     {
-      "block": 604,
+      "block": 605,
       "words": [
         "Gueux.”"
       ]
     },
     {
-      "block": 611,
+      "block": 612,
       "words": [
         "Dunkirk,"
       ]
     },
     {
-      "block": 613,
+      "block": 614,
       "words": [
         "Zeeland."
       ]
     },
     {
-      "block": 614,
+      "block": 615,
       "words": [
         "Brielle"
       ]
     },
     {
-      "block": 615,
+      "block": 616,
       "words": [
         "Zeeland"
       ]
     },
     {
-      "block": 616,
+      "block": 617,
       "words": [
         "Zeeland",
         "Zuyder",
@@ -664,76 +640,64 @@
       ]
     },
     {
-      "block": 649,
+      "block": 650,
       "words": [
         "Bulletin."
       ]
     },
     {
-      "block": 656,
+      "block": 657,
       "words": [
         "monarchic"
       ]
     },
     {
-      "block": 668,
+      "block": 669,
       "words": [
         "flict"
       ]
     },
     {
-      "block": 681,
+      "block": 682,
       "words": [
         "Coutras",
         "disembowelling"
       ]
     },
     {
-      "block": 690,
+      "block": 691,
       "words": [
         "Burghley,"
       ]
     },
     {
-      "block": 708,
+      "block": 709,
       "words": [
         "decatholicising"
       ]
     },
     {
-      "block": 711,
-      "words": [
-        "i6o$"
-      ]
-    },
-    {
-      "block": 714,
+      "block": 715,
       "words": [
         "Burghley,"
       ]
     },
     {
-      "block": 719,
+      "block": 720,
       "words": [
         "Requesens,"
       ]
     },
     {
-      "block": 720,
+      "block": 721,
       "words": [
         "Requesens’"
       ]
     },
     {
-      "block": 739,
+      "block": 740,
       "words": [
         "ture"
-      ]
-    },
-    {
-      "block": 747,
-      "words": [
-        "Gustavus"
       ]
     },
     {
@@ -743,7 +707,13 @@
       ]
     },
     {
-      "block": 753,
+      "block": 749,
+      "words": [
+        "Gustavus"
+      ]
+    },
+    {
+      "block": 754,
       "words": [
         "eral",
         "tabu¬",
@@ -751,13 +721,13 @@
       ]
     },
     {
-      "block": 765,
+      "block": 766,
       "words": [
         "Cauvin"
       ]
     },
     {
-      "block": 780,
+      "block": 781,
       "words": [
         "Tycho",
         "Brahe"
@@ -776,12 +746,146 @@
     }
   ],
   "text": "data/texts/ia-howreformationha0000bell.txt",
-  "sha256": "13499b4ae52b823b8a857cdd0fa6c3db30061204c7a2adef39ae57f76fa1a2e5",
+  "sha256": "c959fdbb4eeaf5c639650ee5efbe125588433ad9521d942f61fc8d317e5f0c30",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "out altogether — usually because he has no cdhception",
+      "reading": "out altogether — usually because he has no conception"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "insuflSciencies had long been tolerated.",
+      "reading": "insufficiencies had long been tolerated."
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": "Mohacs Field and the subsequent advance of the",
+      "reading": "Mohács Field and the subsequent advance of the"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "crown had not the fatal day of Mohacs intervened.",
+      "reading": "crown had not the fatal day of Mohács intervened."
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "It was to the borders of Austria that Mohacs brought",
+      "reading": "It was to the borders of Austria that Mohács brought"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "capital of Austria, Vienna, that Mohacs inevitably",
+      "reading": "capital of Austria, Vienna, that Mohács inevitably"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "At first, even before Mohacs, the action of the Im¬",
+      "reading": "At first, even before Mohács, the action of the Im¬"
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "decisive catastrophe of Mohacs Field.",
+      "reading": "decisive catastrophe of Mohács Field."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "town of Mohacs, on the Danube, rather more than",
+      "reading": "town of Mohács, on the Danube, rather more than"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "The Turks, after Mohacs, did not rule from Buda¬",
+      "reading": "The Turks, after Mohács, did not rule from Buda¬"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Mohacs. Solyman returned — driving 100,000 Chris¬",
+      "reading": "Mohács. Solyman returned — driving 100,000 Chris¬"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Mohacs made the Archduke of Austria, Charles Y’s",
+      "reading": "Mohács made the Archduke of Austria, Charles Y’s"
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Mohacs made the Hapsburgs realise what they",
+      "reading": "Mohács made the Hapsburgs realise what they"
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "Europe, and Mohacs was its manifestation.",
+      "reading": "Europe, and Mohács was its manifestation."
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "The effect of Mohacs upon the new religious chaos",
+      "reading": "The effect of Mohács upon the new religious chaos"
+    },
+    {
+      "leaf": 93,
+      "page": null,
+      "ocr": "act — Henry VIIFs breach with the Papacy — an acci-",
+      "reading": "act — Henry VIII’s breach with the Papacy — an acci-"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "[ loj ]",
+      "reading": "[ ]"
+    },
+    {
+      "leaf": 125,
+      "page": null,
+      "ocr": "(which means “Baldhead”) was Latinised into \"Cahinus.” The Germans so",
+      "reading": "(which means “Baldhead”) was Latinised into “Calvinus.” The Germans so"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "orthodox. Men like Lefevre of Etaples, and the",
+      "reading": "orthodox. Men like Lefèvre of Etaples, and the"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "Europe was still — by 1549 — in favour; anything ypu",
+      "reading": "Europe was still — by 1549 — in favour; anything you"
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "The first proposition was to aflSance the Baby Mary",
+      "reading": "The first proposition was to affiance the Baby Mary"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "menace of this kind, and from that moment — i6o$ —",
+      "reading": "menace of this kind, and from that moment — 1605— —"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 65234,
-    "unknown": 159,
+    "words": 65232,
+    "unknown": 154,
     "readRate": 0.9976,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
@@ -798,15 +902,15 @@
         "ocr2Words": 65798,
         "shortLeaves": [],
         "leavesLostText": [],
-        "outputWords": 65234,
+        "outputWords": 65232,
         "ratio": 0.9914,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 65234,
-        "unread": 159,
+        "words": 65232,
+        "unread": 154,
         "readRate": 0.9976
       }
     },
@@ -815,8 +919,8 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 65234,
-        "unread": 159,
+        "words": 65232,
+        "unread": 154,
         "readByList": 0,
         "readRate": 0.9976
       }
@@ -852,7 +956,7 @@
         "pages": "269-290"
       }
     ],
-    "handFixes": 0,
+    "handFixes": 22,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

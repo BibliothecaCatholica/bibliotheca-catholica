@@ -28,160 +28,115 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 7206 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 8 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 7206 lines).",
   "words": 66135,
-  "unknownWords": 32,
-  "readRate": 0.9995,
-  "flaggedBlocks": 24,
+  "unknownWords": 22,
+  "readRate": 0.9997,
+  "flaggedBlocks": 17,
   "flagged": [
     {
-      "block": 19,
+      "block": 26,
       "words": [
-        "Eelt'ston",
-        "WLtSLXxwm",
-        "tfje"
-      ]
-    },
-    {
-      "block": 25,
-      "words": [
-        "jftnu",
         "Wt*."
       ]
     },
     {
-      "block": 26,
-      "words": [
-        "^ofcantaps."
-      ]
-    },
-    {
-      "block": 53,
+      "block": 54,
       "words": [
         "Weligion",
         "Leligiona,"
       ]
     },
     {
-      "block": 60,
-      "words": [
-        "CJurrfj."
-      ]
-    },
-    {
-      "block": 89,
+      "block": 90,
       "words": [
         "elegancies"
       ]
     },
     {
-      "block": 149,
+      "block": 150,
       "words": [
         "aggrandizing"
       ]
     },
     {
-      "block": 161,
+      "block": 162,
       "words": [
         "rightminded",
         "Milcom,"
       ]
     },
     {
-      "block": 181,
+      "block": 182,
       "words": [
         "waterflood,",
         "acob"
       ]
     },
     {
-      "block": 235,
+      "block": 236,
       "words": [
         "g*irdedst",
         "walkedst"
       ]
     },
     {
-      "block": 236,
+      "block": 237,
       "words": [
         "reli-"
       ]
     },
     {
-      "block": 237,
+      "block": 238,
       "words": [
         "gion,"
       ]
     },
     {
-      "block": 250,
-      "words": [
-        "CJrttt*"
-      ]
-    },
-    {
-      "block": 253,
+      "block": 255,
       "words": [
         "oondage"
       ]
     },
     {
-      "block": 274,
-      "words": [
-        "Cmctfunom"
-      ]
-    },
-    {
-      "block": 318,
+      "block": 321,
       "words": [
         "wno"
       ]
     },
     {
-      "block": 344,
+      "block": 347,
       "words": [
         "Jezreel.",
         "Jezreel"
       ]
     },
     {
-      "block": 345,
+      "block": 348,
       "words": [
         "Shittim"
       ]
     },
     {
-      "block": 353,
+      "block": 356,
       "words": [
         "Frov."
       ]
     },
     {
-      "block": 379,
+      "block": 382,
       "words": [
         "danceth"
       ]
     },
     {
-      "block": 450,
-      "words": [
-        "xim."
-      ]
-    },
-    {
-      "block": 470,
-      "words": [
-        "yovir"
-      ]
-    },
-    {
-      "block": 487,
+      "block": 490,
       "words": [
         "Balak,"
       ]
     },
     {
-      "block": 490,
+      "block": 493,
       "words": [
         "MaUv-4"
       ]
@@ -239,13 +194,63 @@
     }
   ],
   "text": "data/texts/ia-parochialplainse07newm.txt",
-  "sha256": "52917bb6b68dea1a8f9f7a1a767ed0bfe6465f30ac88e45156a49296963cb188",
+  "sha256": "cd4235b91ff63ee011167bf47d36509f461d148fdd0259b938e81474c1022609",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "Eelt'ston a WLtSLXxwm to tfje Natural plan.",
+      "reading": "Religion a Weariness to the Natural plan."
+    },
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "E%z ^um of jftnu",
+      "reading": "E%z ^um of Men."
+    },
+    {
+      "leaf": 9,
+      "page": null,
+      "ocr": "temporal ^ofcantaps.",
+      "reading": "temporal Advantages."
+    },
+    {
+      "leaf": 11,
+      "page": null,
+      "ocr": "E\\)t Units of tit CJurrfj.",
+      "reading": "E\\)t Units of tit Church."
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "<$m$ tI)C %y$z of CJrttt*",
+      "reading": "<$m$ tI)C %y$z of Christ."
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "Cmctfunom",
+      "reading": "Crucifixion."
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "1 1 xim. iii. 15. 2 Easter and Whitsuntide",
+      "reading": "1 1 Tim. iii. 15. 2 Easter and Whitsuntide"
+    },
+    {
+      "leaf": 256,
+      "page": null,
+      "ocr": "J or yovir souls. ' ' — J er. v i. 1 6.",
+      "reading": "J or your souls. ' ' — J er. v i. 1 6."
+    }
+  ],
   "readGate": {
     "gate": 0.995,
     "words": 66135,
-    "unknown": 32,
-    "readRate": 0.9995,
+    "unknown": 22,
+    "readRate": 0.9997,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -273,8 +278,8 @@
     "scripts": {
       "latin": {
         "words": 66135,
-        "unread": 32,
-        "readRate": 0.9995
+        "unread": 22,
+        "readRate": 0.9997
       }
     },
     "scriptGate": "each",
@@ -283,9 +288,9 @@
       "en": {
         "name": "English",
         "words": 66135,
-        "unread": 32,
+        "unread": 22,
         "readByList": 0,
-        "readRate": 0.9995
+        "readRate": 0.9997
       }
     },
     "languageLists": [
@@ -310,7 +315,7 @@
       270
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 8,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

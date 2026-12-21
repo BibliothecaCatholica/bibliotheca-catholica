@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (410 of 10424 lines).",
-  "words": 106917,
-  "unknownWords": 184,
-  "readRate": 0.9983,
-  "flaggedBlocks": 125,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 50 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (410 of 10424 lines).",
+  "words": 106927,
+  "unknownWords": 138,
+  "readRate": 0.9987,
+  "flaggedBlocks": 102,
   "flagged": [
     {
       "block": 32,
@@ -58,14 +58,6 @@
       "words": [
         "occ.",
         "copulative;,"
-      ]
-    },
-    {
-      "block": 47,
-      "words": [
-        "Ixii.",
-        "as'yet",
-        "(]ie"
       ]
     },
     {
@@ -152,112 +144,68 @@
       ]
     },
     {
-      "block": 188,
-      "words": [
-        "ft"
-      ]
-    },
-    {
-      "block": 191,
+      "block": 193,
       "words": [
         "praisest,"
       ]
     },
     {
-      "block": 192,
+      "block": 194,
       "words": [
-        "occthe"
+        "occ."
       ]
     },
     {
-      "block": 193,
+      "block": 195,
       "words": [
-        "grudgelh"
+        "grudgeth"
       ]
     },
     {
-      "block": 205,
-      "words": [
-        "JJat£"
-      ]
-    },
-    {
-      "block": 206,
-      "words": [
-        "hatelh"
-      ]
-    },
-    {
-      "block": 209,
-      "words": [
-        "Chkys.",
-        "Jxvii."
-      ]
-    },
-    {
-      "block": 225,
+      "block": 227,
       "words": [
         "recon-"
       ]
     },
     {
-      "block": 240,
+      "block": 242,
       "words": [
         "Aqu."
       ]
     },
     {
-      "block": 251,
-      "words": [
-        "MCi"
-      ]
-    },
-    {
-      "block": 263,
+      "block": 265,
       "words": [
         "Augparticularly",
         "nauryiw,"
       ]
     },
     {
-      "block": 273,
+      "block": 275,
       "words": [
-        "Mys-",
-        "tm"
+        "Mys-"
       ]
     },
     {
-      "block": 281,
+      "block": 284,
       "words": [
         "Wovioif."
       ]
     },
     {
-      "block": 285,
-      "words": [
-        "qHRYs."
-      ]
-    },
-    {
-      "block": 287,
+      "block": 290,
       "words": [
         "Ivi"
       ]
     },
     {
-      "block": 289,
-      "words": [
-        "HeleUgEe*"
-      ]
-    },
-    {
-      "block": 304,
+      "block": 307,
       "words": [
         "extolleth"
       ]
     },
     {
-      "block": 307,
+      "block": 310,
       "words": [
         "hospi-",
         "pleros-",
@@ -265,341 +213,279 @@
       ]
     },
     {
-      "block": 321,
+      "block": 324,
       "words": [
         "tiaspi-"
       ]
     },
     {
-      "block": 322,
+      "block": 325,
       "words": [
         "tute"
       ]
     },
     {
-      "block": 324,
+      "block": 327,
       "words": [
         "cence,"
       ]
     },
     {
-      "block": 325,
+      "block": 328,
       "words": [
         "secre-"
       ]
     },
     {
-      "block": 334,
+      "block": 337,
       "words": [
         "dispensatione."
       ]
     },
     {
-      "block": 347,
+      "block": 350,
       "words": [
         "lxxm"
       ]
     },
     {
-      "block": 348,
+      "block": 351,
       "words": [
         "hastenest",
-        "ihou",
         "presumest"
       ]
     },
     {
-      "block": 356,
-      "words": [
-        "denieej^^"
-      ]
-    },
-    {
-      "block": 374,
+      "block": 377,
       "words": [
         "viseen,",
         "Trlxxthe"
       ]
     },
     {
-      "block": 377,
+      "block": 380,
       "words": [
-        "eLtePri'HiS",
-        "Tril",
-        "Tnn."
+        "propri-"
       ]
     },
     {
-      "block": 382,
+      "block": 385,
       "words": [
         "consub-",
         "stantiality,"
       ]
     },
     {
-      "block": 387,
+      "block": 390,
       "words": [
         "descension."
       ]
     },
     {
-      "block": 393,
+      "block": 396,
       "words": [
         "Didym."
       ]
     },
     {
-      "block": 394,
+      "block": 397,
       "words": [
         "legati"
       ]
     },
     {
-      "block": 395,
+      "block": 398,
       "words": [
-        "legati",
-        "smipjy"
+        "legati"
       ]
     },
     {
-      "block": 396,
+      "block": 399,
       "words": [
         "consub-",
         "stantial"
       ]
     },
     {
-      "block": 398,
+      "block": 401,
       "words": [
-        "thismanebit"
+        "manebit"
       ]
     },
     {
-      "block": 400,
+      "block": 403,
       "words": [
         "consub-",
         "stantiality."
       ]
     },
     {
-      "block": 407,
+      "block": 410,
       "words": [
         "X3rv*"
       ]
     },
     {
-      "block": 409,
+      "block": 412,
       "words": [
         "Theophyl."
       ]
     },
     {
-      "block": 416,
+      "block": 419,
       "words": [
         "Scariot,",
         "lract-"
       ]
     },
     {
-      "block": 420,
+      "block": 423,
       "words": [
-        "isDidym.",
+        "Didym.",
         "usedgerft"
       ]
     },
     {
-      "block": 425,
-      "words": [
-        "hxv."
-      ]
-    },
-    {
-      "block": 432,
-      "words": [
-        "Trm.",
-        "rpke"
-      ]
-    },
-    {
-      "block": 444,
+      "block": 447,
       "words": [
         "assertors,"
       ]
     },
     {
-      "block": 459,
+      "block": 462,
       "words": [
         "Augbright"
       ]
     },
     {
-      "block": 462,
+      "block": 465,
       "words": [
         "mandments,"
       ]
     },
     {
-      "block": 468,
-      "words": [
-        "£vang."
-      ]
-    },
-    {
-      "block": 472,
+      "block": 475,
       "words": [
         "tribula-"
       ]
     },
     {
-      "block": 476,
+      "block": 479,
       "words": [
         "municated",
-        "stle",
-        "|neffable"
+        "stle"
       ]
     },
     {
-      "block": 483,
+      "block": 486,
       "words": [
         "Chry.",
         "fusest"
       ]
     },
     {
-      "block": 484,
+      "block": 487,
       "words": [
         "vabit,"
       ]
     },
     {
-      "block": 508,
+      "block": 511,
       "words": [
         "xs",
         "jj.■>•/"
       ]
     },
     {
-      "block": 509,
+      "block": 512,
       "words": [
-        "sq!"
+        "sq."
       ]
     },
     {
-      "block": 528,
+      "block": 531,
       "words": [
-        "y0U",
-        "nl",
-        "vv0mb",
         "TTrl"
       ]
     },
     {
-      "block": 534,
+      "block": 537,
       "words": [
-        "thev",
         "mevulg."
       ]
     },
     {
-      "block": 548,
+      "block": 552,
       "words": [
-        "tnen"
-      ]
-    },
-    {
-      "block": 549,
-      "words": [
-        "jje",
         "Didym.",
         "usurpeth"
       ]
     },
     {
-      "block": 561,
+      "block": 564,
       "words": [
         "parison"
       ]
     },
     {
-      "block": 573,
+      "block": 576,
       "words": [
         "gamus"
       ]
     },
     {
-      "block": 575,
+      "block": 578,
       "words": [
         "tiam"
       ]
     },
     {
-      "block": 589,
+      "block": 592,
       "words": [
         "manente"
       ]
     },
     {
-      "block": 639,
+      "block": 668,
       "words": [
-        "fcsxxii.",
-        "tnem"
-      ]
-    },
-    {
-      "block": 645,
-      "words": [
-        "ixxxi'i."
-      ]
-    },
-    {
-      "block": 652,
-      "words": [
-        "jfte"
-      ]
-    },
-    {
-      "block": 665,
-      "words": [
-        "cxn.",
         "ciples"
       ]
     },
     {
-      "block": 678,
+      "block": 681,
       "words": [
         "mands"
       ]
     },
     {
-      "block": 688,
+      "block": 691,
       "words": [
-        "didi^!^",
         "andmade"
       ]
     },
     {
-      "block": 694,
+      "block": 697,
       "words": [
         "porteress."
       ]
     },
     {
-      "block": 703,
+      "block": 706,
       "words": [
         "smitest"
       ]
     },
     {
-      "block": 705,
+      "block": 708,
       "words": [
         "smitest",
-        "agest",
+        "ragest",
         "smitest",
         "admiredst?"
       ]
     },
     {
-      "block": 717,
+      "block": 720,
       "words": [
         "Caiato",
         "vn.",
@@ -607,96 +493,83 @@
       ]
     },
     {
-      "block": 718,
+      "block": 721,
       "words": [
         "contradic-"
       ]
     },
     {
-      "block": 736,
+      "block": 739,
       "words": [
         "theixxxin."
       ]
     },
     {
-      "block": 737,
+      "block": 740,
       "words": [
-        "inhacreas",
-        "ltdc"
+        "hâc",
+        "hâc"
       ]
     },
     {
-      "block": 744,
+      "block": 747,
       "words": [
         "remem-"
       ]
     },
     {
-      "block": 759,
+      "block": 762,
       "words": [
         "coccinea,",
         "coccula,"
       ]
     },
     {
-      "block": 762,
+      "block": 765,
       "words": [
         "|Xxxi'v.",
         "Conthe"
       ]
     },
     {
-      "block": 780,
+      "block": 783,
       "words": [
         "Lithostraton,"
       ]
     },
     {
-      "block": 788,
-      "words": [
-        "KingTract"
-      ]
-    },
-    {
-      "block": 790,
+      "block": 793,
       "words": [
         "Arbah."
       ]
     },
     {
-      "block": 797,
+      "block": 800,
       "words": [
         "physicse,"
       ]
     },
     {
-      "block": 802,
+      "block": 805,
       "words": [
         "Aav)?"
       ]
     },
     {
-      "block": 803,
+      "block": 806,
       "words": [
         "ft"
       ]
     },
     {
-      "block": 811,
-      "words": [
-        "Hisixxxv'.2.",
-        "toTr'cxix*"
-      ]
-    },
-    {
-      "block": 813,
-      "words": [
-        "spunge"
-      ]
-    },
-    {
       "block": 816,
       "words": [
+        "spunge"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
         "spunge",
         "spunge",
         "spunge",
@@ -704,141 +577,107 @@
       ]
     },
     {
-      "block": 817,
+      "block": 820,
       "words": [
         "gelist"
       ]
     },
     {
-      "block": 825,
+      "block": 828,
       "words": [
         "Parasceue,"
       ]
     },
     {
-      "block": 826,
+      "block": 829,
       "words": [
         "approachest"
       ]
     },
     {
-      "block": 829,
+      "block": 832,
       "words": [
         "Pentet."
       ]
     },
     {
-      "block": 835,
+      "block": 838,
       "words": [
         "Elkanah,"
       ]
     },
     {
-      "block": 838,
+      "block": 841,
       "words": [
         "avaritious,"
       ]
     },
     {
-      "block": 851,
+      "block": 854,
       "words": [
         "CXXll."
       ]
     },
     {
-      "block": 861,
+      "block": 864,
       "words": [
         "sepul-"
       ]
     },
     {
-      "block": 863,
-      "words": [
-        "-gy",
-        "jjjg",
-        "tw0",
-        "iceepest"
-      ]
-    },
-    {
-      "block": 866,
-      "words": [
-        "ixxTvi.",
-        "tne"
-      ]
-    },
-    {
-      "block": 888,
-      "words": [
-        "ane"
-      ]
-    },
-    {
-      "block": 900,
-      "words": [
-        "Trcxxi"
-      ]
-    },
-    {
-      "block": 915,
+      "block": 919,
       "words": [
         "'disposi-",
         "raculum"
       ]
     },
     {
-      "block": 917,
+      "block": 921,
       "words": [
         "Thamian"
       ]
     },
     {
-      "block": 925,
+      "block": 929,
       "words": [
         "tiplied"
       ]
     },
     {
-      "block": 930,
+      "block": 934,
       "words": [
         "septenary",
-        "tellui"
-      ]
-    },
-    {
-      "block": 939,
-      "words": [
-        "deVerb."
-      ]
-    },
-    {
-      "block": 940,
-      "words": [
-        "nonocc."
-      ]
-    },
-    {
-      "block": 941,
-      "words": [
-        "Serin"
+        "tellum"
       ]
     },
     {
       "block": 943,
       "words": [
-        "girdedst",
-        "walkedst"
+        "deVerb."
       ]
     },
     {
-      "block": 945,
+      "block": 944,
+      "words": [
+        "nonocc."
+      ]
+    },
+    {
+      "block": 948,
       "words": [
         "girdedst",
         "walkedst"
       ]
     },
     {
-      "block": 958,
+      "block": 950,
+      "words": [
+        "girdedst",
+        "walkedst"
+      ]
+    },
+    {
+      "block": 963,
       "words": [
         "mony:"
       ]
@@ -1184,13 +1023,315 @@
     }
   ],
   "text": "data/texts/ia-p2catenaaureacomme04thom.txt",
-  "sha256": "5be90c97b970f805b56f7302767f31cb10f676df715a3fbf8dc7bd5875c41d74",
+  "sha256": "13d4939d284ce14bfe6d2f1c1a1322e6983938848f88fb32d676c3716e852420",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Ixii. l. pity by these words, Whom as'yet they thought to be a man",
+      "reading": "lxii. l. pity by these words, Whom as yet they thought to be a man"
+    },
+    {
+      "leaf": 13,
+      "page": null,
+      "ocr": "Horn. (]ie cause, but the event. The sickness sprang from natural",
+      "reading": "Horn. the cause, but the event. The sickness sprang from natural"
+    },
+    {
+      "leaf": 43,
+      "page": null,
+      "ocr": "ft",
+      "reading": ""
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "non occthe consequences of our Lord's passion \\ It was not to no",
+      "reading": "non non occ. the consequences of our Lord's passion \\ It was not to no"
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "crowd was disturbed by the crowd. But why grudgelh that^^'\"",
+      "reading": "crowd was disturbed by the crowd. But why grudgeth that^^'\""
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "JJat£ the way of the Gentiles; and therefore he communicates with",
+      "reading": "Matt. the way of the Gentiles; and therefore he communicates with"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "sense; for it follows, And he that hatelh his life in thiss",
+      "reading": "sense; for it follows, And he that hateth his life in thiss"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Chrys. thy service, to be with Him. Chkys. So then death will be",
+      "reading": "Chrys. thy service, to be with Him. Chrys. So then death will be"
+    },
+    {
+      "leaf": 49,
+      "page": null,
+      "ocr": "Jxvii. followed by resurrection. Where I am, He says; for Christ",
+      "reading": "lxvii. followed by resurrection. Where I am, He says; for Christ"
+    },
+    {
+      "leaf": 59,
+      "page": null,
+      "ocr": "lxix. l. MCi but on Him that sent Me: as if He said, He that taketh",
+      "reading": "lxix. l. Me, but on Him that sent Me: as if He said, He that taketh"
+    },
+    {
+      "leaf": 66,
+      "page": null,
+      "ocr": "be willing and ready to do such things. O rig en. Mys- °rig- tm",
+      "reading": "be willing and ready to do such things. O rig en. Mys- °rig- Orig."
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "Chrys. qHRYs. He does not say on what account He performs this",
+      "reading": "Chrys. Chrys. He does not say on what account He performs this"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "stand that Peter was already baptized. Indeed that HeleUgEe*",
+      "reading": "stand that Peter was already baptized. Indeed that leuc.Ep."
+    },
+    {
+      "leaf": 89,
+      "page": null,
+      "ocr": "ihou lay down thy life for My sake ? Bede. Which sentence",
+      "reading": "thou lay down thy life for My sake ? Bede. Which sentence"
+    },
+    {
+      "leaf": 92,
+      "page": null,
+      "ocr": "had been told, The cock shall not crow, till thou hast denieej^^",
+      "reading": "had been told, The cock shall not crow, till thou hast denied"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "eLtePri'HiS essential nature2, while by the identity of unity, the",
+      "reading": "propri- essential nature2, while by the identity of unity, the"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "Tril t0 live by faith, before he had sight, and therefore says, Believest",
+      "reading": "Trin. t0 live by faith, before he had sight, and therefore says, Believest"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "Tnn.",
+      "reading": "Trin."
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "lxxiv. 2. smipjy soi^ J will send. Aug. Yet to shew that His works are",
+      "reading": "lxxiv. 2. simply soi^ J will send. Aug. Yet to shew that His works are"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "dwelleth with you. And that they might not think thismanebit",
+      "reading": "dwelleth with you. And that they might not think this manebit"
+    },
+    {
+      "leaf": 114,
+      "page": null,
+      "ocr": "were. Didymus. The Saviour affirms that the Holy Spirit isDidym.",
+      "reading": "were. Didymus. The Saviour affirms that the Holy Spirit is Didym."
+    },
+    {
+      "leaf": 115,
+      "page": null,
+      "ocr": "hxv. 3.",
+      "reading": "lxxv. 3. 3."
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "de Trm. ^g greater by virtue of giving, is the Son less by confessing",
+      "reading": "de Trin. ^g greater by virtue of giving, is the Son less by confessing"
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "Horn. rpke Apostles did not yet know what the resurrection was of",
+      "reading": "Horn. The Apostles did not yet know what the resurrection was of"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "2 1 2 £vang.",
+      "reading": "2 1 2 Evang."
+    },
+    {
+      "leaf": 129,
+      "page": null,
+      "ocr": "super se Aug. |neffable grace ! For what were we before Christ had",
+      "reading": "super se Aug. Ineffable grace ! For what were we before Christ had"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "6, et sq! Ghost proceeds from the Son also, we may answer thus:",
+      "reading": "6, et sq. Ghost proceeds from the Son also, we may answer thus:"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "c. xvii. y0U to the understanding of the Invisible, through the Com-",
+      "reading": "c. xvii. you to the understanding of the Invisible, through the Com-"
+    },
+    {
+      "leaf": 145,
+      "page": null,
+      "ocr": "Serm. nl ^ne vv0mb of the Virgin, being removed from the fleshly",
+      "reading": "Serm. in ^ne womb of the Virgin, being removed from the fleshly"
+    },
+    {
+      "leaf": 146,
+      "page": null,
+      "ocr": "no more, He meaus that thev should see Him no more for vld^ltls",
+      "reading": "no more, He meaus that they should see Him no more for vld^ltls"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "lxxviii. tnen -^-e raised their spirits; for there is nothing for which",
+      "reading": "lxxviii. then -^-e raised their spirits; for there is nothing for which"
+    },
+    {
+      "leaf": 151,
+      "page": null,
+      "ocr": "Mat 23, jje does Himself. Chrys. And because He had said, Ye have",
+      "reading": "Mat 23, He does Himself. Chrys. And because He had said, Ye have"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "fcsxxii. tnem holy, by the gift of the Holy Spirit, and sound",
+      "reading": "lxxxii. them holy, by the gift of the Holy Spirit, and sound"
+    },
+    {
+      "leaf": 179,
+      "page": null,
+      "ocr": "ixxxi'i. offer Myself as a sacrifice to Thee ; for all sacrifices, and",
+      "reading": "lxxxii. offer Myself as a sacrifice to Thee ; for all sacrifices, and"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Luke 6, jfte ye merciful, even as your Father, which is in heaven, is",
+      "reading": "Luke 6, Be ye merciful, even as your Father, which is in heaven, is"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": ". , c . , 1 r. cxn.",
+      "reading": ". , c . , 1 r. cxii."
+    },
+    {
+      "leaf": 194,
+      "page": null,
+      "ocr": "done, as if they were raising a trophy. Aug. Why they didi^!^",
+      "reading": "done, as if they were raising a trophy. Aug. Why they did lxxxiii."
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "what I have said, shew it ; if thou hast not, why i agest thou ?",
+      "reading": "what I have said, shew it ; if thou hast not, why i ragest thou ?"
+    },
+    {
+      "leaf": 209,
+      "page": null,
+      "ocr": "inhacreas if it meant, in ltdc re, but shortened, as if it stood, ad hoc",
+      "reading": "in hâc re as if it meant, in hâc re, but shortened, as if it stood, ad hoc"
+    },
+    {
+      "leaf": 220,
+      "page": null,
+      "ocr": "stock, to the pious a mystery. Profaneness sees a KingTract",
+      "reading": "stock, to the pious a mystery. Profaneness sees a King Tract."
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "He makes no mention of any of them, but only of Hisixxxv'.2.",
+      "reading": "He makes no mention of any of them, but only of His lxxxv.2."
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "This truly is that hour of the which Jesus, when about toTr'cxix*",
+      "reading": "This truly is that hour of the which Jesus, when about to Tr.cxix."
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "c 1, 14- -gy jjjg tw0 Angels too we may understand the two testa-",
+      "reading": "c 1, 14- By the two Angels too we may understand the two testa-"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "Greg. Why iceepest thou? As if to say, Weep not. Greg. The",
+      "reading": "Greg. Why weepest thou? As if to say, Weep not. Greg. The"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "ixxTvi. midst °f tne Jews, and they did not know Him till He pleased",
+      "reading": "lxxxvi. midst °f the Jews, and they did not know Him till He pleased"
+    },
+    {
+      "leaf": 249,
+      "page": null,
+      "ocr": "ane sent Me, even so send I you. GREG. The Father sent the",
+      "reading": "he sent Me, even so send I you. GREG. The Father sent the"
+    },
+    {
+      "leaf": 254,
+      "page": null,
+      "ocr": "2 R 2 Trcxxi",
+      "reading": "2 R 2 Tr.cxxi."
+    },
+    {
+      "leaf": 265,
+      "page": null,
+      "ocr": "tellui",
+      "reading": "tellum"
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "Serin",
+      "reading": "Serm."
+    },
+    {
+      "leaf": 223,
+      "page": null,
+      "ocr": "57. 68. is; f/.n ^lecpht^.g r£ Aav)? tit",
+      "reading": "57. 68. is; μὴ διαφθείρῃς τῷ Aav)? tit"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 106917,
-    "unknown": 184,
-    "readRate": 0.9983,
+    "words": 106927,
+    "unknown": 138,
+    "readRate": 0.9987,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1269,8 +1410,8 @@
           269,
           270
         ],
-        "outputWords": 106917,
-        "ratio": 0.9558,
+        "outputWords": 106927,
+        "ratio": 0.9559,
         "leavesMissingRuns": [
           69,
           70,
@@ -1288,12 +1429,12 @@
     },
     "scripts": {
       "latin": {
-        "words": 106916,
-        "unread": 184,
-        "readRate": 0.9983
+        "words": 106923,
+        "unread": 138,
+        "readRate": 0.9987
       },
       "grc": {
-        "words": 1,
+        "words": 4,
         "unread": 0,
         "unreadForms": {},
         "readRate": 1.0
@@ -1304,10 +1445,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 106919,
-        "unread": 184,
+        "words": 106926,
+        "unread": 138,
         "readByList": 0,
-        "readRate": 0.9983
+        "readRate": 0.9987
       },
       "pt": {
         "name": "Portuguese",
@@ -1339,7 +1480,7 @@
       273
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 50,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

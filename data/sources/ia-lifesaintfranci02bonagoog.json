@@ -28,18 +28,12 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (605 of 7219 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 22 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (605 of 7219 lines).",
   "words": 59793,
-  "unknownWords": 129,
-  "readRate": 0.9978,
-  "flaggedBlocks": 96,
+  "unknownWords": 112,
+  "readRate": 0.9981,
+  "flaggedBlocks": 86,
   "flagged": [
-    {
-      "block": 38,
-      "words": [
-        "Cnnst"
-      ]
-    },
     {
       "block": 41,
       "words": [
@@ -56,13 +50,6 @@
       "block": 70,
       "words": [
         "neediest,"
-      ]
-    },
-    {
-      "block": 74,
-      "words": [
-        "xcept",
-        "hristy"
       ]
     },
     {
@@ -125,7 +112,7 @@
     {
       "block": 119,
       "words": [
-        "heroatetfa"
+        "routeth"
       ]
     },
     {
@@ -192,19 +179,13 @@
     {
       "block": 154,
       "words": [
-        "Junda."
+        "funda."
       ]
     },
     {
       "block": 157,
       "words": [
         "Campiglio"
-      ]
-    },
-    {
-      "block": 158,
-      "words": [
-        "PoTerty"
       ]
     },
     {
@@ -222,12 +203,6 @@
       ]
     },
     {
-      "block": 172,
-      "words": [
-        "EfUHunple"
-      ]
-    },
-    {
       "block": 173,
       "words": [
         "inciteth"
@@ -236,7 +211,7 @@
     {
       "block": 179,
       "words": [
-        "nwdier",
+        "needier",
         "whenas"
       ]
     },
@@ -262,13 +237,6 @@
       "block": 201,
       "words": [
         "streameth"
-      ]
-    },
-    {
-      "block": 204,
-      "words": [
-        "ofiering",
-        "ioM"
       ]
     },
     {
@@ -298,7 +266,7 @@
     {
       "block": 241,
       "words": [
-        "shameBistness,"
+        "shamefastness,"
       ]
     },
     {
@@ -310,7 +278,7 @@
     {
       "block": 253,
       "words": [
-        "descenfiipn^"
+        "descension"
       ]
     },
     {
@@ -369,33 +337,15 @@
       ]
     },
     {
-      "block": 307,
-      "words": [
-        "^qow"
-      ]
-    },
-    {
       "block": 314,
       "words": [
         "lation"
       ]
     },
     {
-      "block": 326,
-      "words": [
-        "whcHn"
-      ]
-    },
-    {
       "block": 327,
       "words": [
         "recog-"
-      ]
-    },
-    {
-      "block": 328,
-      "words": [
-        "Sch,"
       ]
     },
     {
@@ -414,13 +364,7 @@
       "block": 334,
       "words": [
         "Pamarco,",
-        "befwailest,"
-      ]
-    },
-    {
-      "block": 336,
-      "words": [
-        "Ridildrhis"
+        "bewailest,"
       ]
     },
     {
@@ -438,10 +382,7 @@
     {
       "block": 340,
       "words": [
-        "Gerlandino,",
-        "hnmense",
-        "stcmes,",
-        "widi"
+        "Gerlandino,"
       ]
     },
     {
@@ -461,13 +402,6 @@
       "block": 348,
       "words": [
         "Whileas"
-      ]
-    },
-    {
-      "block": 350,
-      "words": [
-        "Delmr-",
-        "ound^"
       ]
     },
     {
@@ -506,7 +440,6 @@
       "words": [
         "Guidolotto",
         "Gimignano",
-        "Yocacy",
         "Podesta"
       ]
     },
@@ -545,7 +478,7 @@
       "words": [
         "Sticano,",
         "Fora,",
-        "Cistema,"
+        "Cisterna,"
       ]
     },
     {
@@ -619,7 +552,7 @@
     {
       "block": 404,
       "words": [
-        "Amitemo",
+        "Amiterno",
         "Interdoco",
         "Montolmo,"
       ]
@@ -1048,13 +981,147 @@
     }
   ],
   "text": "data/texts/ia-lifesaintfranci02bonagoog.txt",
-  "sha256": "a602ae2997266ff7b10c36dfe8284f5d3325402c0c65250f89973b79edf9a627",
+  "sha256": "b376ab1c89848d955b3533439b6d23f22574d157c6060c97dc88e3f88f73ea49",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 17,
+      "page": null,
+      "ocr": "further confirmed, with unanswerable witness unto ^^ Cnnst",
+      "reading": "further confirmed, with unanswerable witness unto ^^ Christ"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "Damian s e xcept C hristy His mercy was now further vouch-",
+      "reading": "Damian s e except C Christ, His mercy was now further vouch-"
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "heroatetfa in the world whom God would not spare, should",
+      "reading": "he routeth in the world whom God would not spare, should"
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "common speech is called Junda. The poor man",
+      "reading": "common speech is called funda. The poor man"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "PoTerty companion : \" This man's destitution hath brought",
+      "reading": "Poverty companion : \" This man's destitution hath brought"
+    },
+    {
+      "leaf": 95,
+      "page": null,
+      "ocr": "he maintained was more acceptable unto the Father EfUHunple",
+      "reading": "he maintained was more acceptable unto the Father Ensample"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "meet a nwdier person, so that he might do so",
+      "reading": "meet a needier person, so that he might do so"
+    },
+    {
+      "leaf": 111,
+      "page": null,
+      "ocr": "made an ofiering of his body, and through the pa sa ioM",
+      "reading": "made an offering of his body, and through the pa sa passion"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "with shameBistness, nor daring to lay the matter",
+      "reading": "with shamefastness, nor daring to lay the matter"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "or to descenfiipn^ toward men and fiving among them",
+      "reading": "or to descension toward men and fiving among them"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "complexion had tended toward swarthiness, — ^qow",
+      "reading": "complexion had tended toward swarthiness, — now"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "Gregory the Ninth, of blessed memory — of whcHn",
+      "reading": "Gregory the Ninth, of blessed memory — of whom"
+    },
+    {
+      "leaf": 181,
+      "page": null,
+      "ocr": "Sch, doubting, some evil hesitation entered once again A .",
+      "reading": "such doubting, some evil hesitation entered once again A ."
+    },
+    {
+      "leaf": 186,
+      "page": null,
+      "ocr": "befwailest, shall be restored unto thee 1^ my",
+      "reading": "bewailest, shall be restored unto thee 1^ my"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "Ridildrhis mother was going unto the church of Saint",
+      "reading": "Raising mother was going unto the church of Saint"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "a sudden, some hnmense stcmes, — the wooden",
+      "reading": "a sudden, some immense stones, — the wooden"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "si:q>ports collq>sing, — crashed upon his head widi",
+      "reading": "si:q>ports collq>sing, — crashed upon his head with"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "Delmr- this Nicholas had cried with a loud voice, so soon",
+      "reading": "Deliver- this Nicholas had cried with a loud voice, so soon"
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "ound^ Francis, succour me ! Saint Francis, aid me ! **",
+      "reading": "wounded Francis, succour me ! Saint Francis, aid me ! **"
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "Yocacy of the Blessed Francis, that he might An inno*",
+      "reading": "vocacy of the Blessed Francis, that he might An inno*"
+    },
+    {
+      "leaf": 217,
+      "page": null,
+      "ocr": "a certain citizen of Pisa, and another of Cistema,",
+      "reading": "a certain citizen of Pisa, and another of Cisterna,"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "when a man of Amitemo had a beast of burden",
+      "reading": "when a man of Amiterno had a beast of burden"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
     "words": 59793,
-    "unknown": 129,
-    "readRate": 0.9978,
+    "unknown": 112,
+    "readRate": 0.9981,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1087,8 +1154,8 @@
     "scripts": {
       "latin": {
         "words": 59793,
-        "unread": 129,
-        "readRate": 0.9978
+        "unread": 112,
+        "readRate": 0.9981
       }
     },
     "scriptGate": "each",
@@ -1097,9 +1164,9 @@
       "en": {
         "name": "English",
         "words": 59793,
-        "unread": 129,
+        "unread": 112,
         "readByList": 0,
-        "readRate": 0.9978
+        "readRate": 0.9981
       }
     },
     "languageLists": [
@@ -1124,7 +1191,7 @@
       233
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 22,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

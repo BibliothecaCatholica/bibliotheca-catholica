@@ -28,132 +28,117 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 1138 lines).",
-  "words": 9047,
-  "unknownWords": 27,
-  "readRate": 0.997,
-  "flaggedBlocks": 19,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 10 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (25 of 1138 lines).",
+  "words": 9042,
+  "unknownWords": 22,
+  "readRate": 0.9976,
+  "flaggedBlocks": 17,
   "flagged": [
     {
-      "block": 2,
-      "words": [
-        "iru"
-      ]
-    },
-    {
-      "block": 19,
+      "block": 18,
       "words": [
         "Provincialis"
       ]
     },
     {
-      "block": 21,
+      "block": 20,
       "words": [
-        "Arindelensh"
+        "Arindelensis"
       ]
     },
     {
-      "block": 22,
+      "block": 21,
       "words": [
         "vj"
       ]
     },
     {
-      "block": 33,
+      "block": 32,
       "words": [
         "Aterni"
       ]
     },
     {
-      "block": 50,
+      "block": 49,
       "words": [
         "deprave"
       ]
     },
     {
-      "block": 66,
+      "block": 65,
       "words": [
         "Denzinger's",
         "Enchiri",
-        "Symbolorum,^."
+        "Symbolorum,"
       ]
     },
     {
-      "block": 68,
+      "block": 67,
       "words": [
         "(magisterio)"
       ]
     },
     {
-      "block": 74,
+      "block": 73,
       "words": [
-        "rcgiminis,\""
+        "regiminis,”"
       ]
     },
     {
-      "block": 91,
+      "block": 90,
       "words": [
         "(magisterio)"
       ]
     },
     {
-      "block": 110,
+      "block": 109,
       "words": [
         "Ballerini,"
       ]
     },
     {
-      "block": 117,
+      "block": 116,
       "words": [
         "(dispositio",
         "accepta",
-        "erans],"
+        "erans),"
       ]
     },
     {
-      "block": 118,
+      "block": 117,
       "words": [
         "Ro-"
       ]
     },
     {
-      "block": 119,
+      "block": 118,
       "words": [
         "leia,"
       ]
     },
     {
+      "block": 124,
+      "words": [
+        "soliditate,"
+      ]
+    },
+    {
       "block": 125,
       "words": [
-        "soliditate.,"
+        "(magisterii)"
       ]
     },
     {
-      "block": 126,
-      "words": [
-        "(inagisteri'i]"
-      ]
-    },
-    {
-      "block": 129,
+      "block": 128,
       "words": [
         "dox",
         "apo"
       ]
     },
     {
-      "block": 136,
+      "block": 135,
       "words": [
         "irreformable.*"
-      ]
-    },
-    {
-      "block": 144,
-      "words": [
-        "ican",
-        "Counc",
-        "Counc",
-        "(mcab)"
       ]
     }
   ],
@@ -189,13 +174,75 @@
     }
   ],
   "text": "data/texts/ia-thedecreesofthe00unknuoft.txt",
-  "sha256": "743314413211827cc24cbb2a788464cf0136c4f25d9612cd357cde0507429407",
+  "sha256": "c7161749a06541c27a8306fd2958b502c6e93f0e8422e461f3e3a7c7cc41c92b",
   "checked": "2026-12-21",
+  "handFixes": [
+    {
+      "leaf": 0,
+      "page": null,
+      "ocr": "iru",
+      "reading": ""
+    },
+    {
+      "leaf": 7,
+      "page": null,
+      "ocr": "Episcopus Arindelensh",
+      "reading": "Episcopus Arindelensis"
+    },
+    {
+      "leaf": 26,
+      "page": null,
+      "ocr": "dion Symbolorum,^. 50, Wurzburg, 1854.",
+      "reading": "dion Symbolorum, 50, Wurzburg, 1854."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "* From the Bull of Pope Leo X, \"Apostolic! rcgiminis,\" read",
+      "reading": "* From the Bull of Pope Leo X, \"Apostolic! regiminis,” read"
+    },
+    {
+      "leaf": 42,
+      "page": null,
+      "ocr": "dlne petr<e perse']) erans], has not abandoned the di-",
+      "reading": "dlne petr<e perse']) erans), has not abandoned the di-"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "* From a Brief of Pius VI, Super soliditate., of November 28, I 786.",
+      "reading": "* From a Brief of Pius VI, Super soliditate, of November 28, I 786."
+    },
+    {
+      "leaf": 46,
+      "page": null,
+      "ocr": "(inagisteri'i] is also included in the apostolic",
+      "reading": "(magisterii) is also included in the apostolic"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Vat ican Counc 1 1 (1st",
+      "reading": "Vat 1 1 (1st"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "Vat i can Counc i 1 /",
+      "reading": "Vat i can i 1 /"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "AKD-4256 (mcab)",
+      "reading": "AKD-4256"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 9047,
-    "unknown": 27,
-    "readRate": 0.997,
+    "words": 9042,
+    "unknown": 22,
+    "readRate": 0.9976,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -213,16 +260,16 @@
         "leavesLostText": [
           12
         ],
-        "outputWords": 9047,
-        "ratio": 1.0141,
+        "outputWords": 9042,
+        "ratio": 1.0136,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 9047,
-        "unread": 27,
-        "readRate": 0.997
+        "words": 9042,
+        "unread": 22,
+        "readRate": 0.9976
       }
     },
     "scriptGate": "each",
@@ -230,10 +277,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 9047,
-        "unread": 27,
+        "words": 9042,
+        "unread": 22,
         "readByList": 0,
-        "readRate": 0.997
+        "readRate": 0.9976
       }
     },
     "languageLists": [
@@ -258,7 +305,7 @@
       55
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 10,
     "verifiedWords": 0,
     "foreignWords": {},
     "measured": "2026-12-21"

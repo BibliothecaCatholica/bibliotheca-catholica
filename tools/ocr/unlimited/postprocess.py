@@ -129,7 +129,9 @@ def _cut(lines: list[str], text: str) -> list[str]:
     each of those is taken from."""
     at = [i for i, c in enumerate(text) if c.isalnum()]  # where each letter of _key(text) stands in text
     keys = [_key(l) for l in lines]
-    ops = SequenceMatcher(None, ''.join(keys), _key(text), autojunk=False).get_opcodes()
+    s_base, s_read = ''.join(keys), _key(text)
+    ops = ([('equal', 0, len(s_base), 0, len(s_read))] if s_base == s_read and s_base
+           else SequenceMatcher(None, s_base, s_read, autojunk=False).get_opcodes())
 
     def letter(p):
         for tag, i1, i2, j1, j2 in ops:
@@ -187,7 +189,16 @@ def lines_along(base: list[dict], read: list[dict], similar: float = 0.6) -> lis
             continue
         pieces = _cut([base[i]['text'] for i in idx], ' '.join(' '.join(whole[n]['text']).split()))
         for i, piece in zip(idx, pieces):
-            if piece and SequenceMatcher(None, _key(base[i]['text']), _key(piece), autojunk=False).ratio() >= similar:
+            if piece:
+                ka, kb = _key(base[i]['text']), _key(piece)
+                if ka == kb:
+                    ok = True
+                else:
+                    sm = SequenceMatcher(None, ka, kb, autojunk=False)
+                    ok = sm.real_quick_ratio() >= similar and sm.quick_ratio() >= similar and sm.ratio() >= similar
+            else:
+                ok = False
+            if ok:
                 out[i] = dict(base[i], text=piece)
     return out
 
@@ -252,7 +263,10 @@ def _runs(base: list[dict], words: list[str], min_words: int):
     page = ''.join(_key(a['text']) for a in base)
     keys = [_key(w) for w in words]
     match: list[int | None] = [None] * sum(map(len, keys))
-    for tag, i1, i2, j1, j2 in SequenceMatcher(None, page, ''.join(keys), autojunk=False).get_opcodes():
+    s_keys = ''.join(keys)
+    run_ops = ([('equal', 0, len(page), 0, len(s_keys))] if page == s_keys and page
+               else SequenceMatcher(None, page, s_keys, autojunk=False).get_opcodes())
+    for tag, i1, i2, j1, j2 in run_ops:
         if tag == 'equal':
             match[j1:j2] = range(i1, i2)
     hits, p = [], 0

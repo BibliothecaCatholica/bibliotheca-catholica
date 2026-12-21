@@ -40,7 +40,7 @@ class CreditsPage(unittest.TestCase):
                     if e.get('rightsEvidence'):
                         self.assertIn('<dt>Evidence</dt>', rec)
                     if e.get('retired'):
-                        self.assertIn('href="#ed-' + e['retired']['replacedBy'] + '"', rec)
+                        self.assertIn('href="/credits/#ed-' + e['retired']['replacedBy'] + '"', rec)
 
     def test_every_book_ends_with_its_colophon(self):
         tp = json.loads(R('data/text-pages.json'))['works']
@@ -101,6 +101,12 @@ class CreditsPage(unittest.TestCase):
         text = re.sub(r'<[^>]+>', ' ', main(PAGE))
         self.assertEqual(re.findall(r'(?<![\d,.])1 (?:OCR confusions|paragraphs|misreadings|words)\b', text), [])
         self.assertIn('1 OCR confusion repaired', text)
+
+    def test_in_page_links_survive_base_href(self):
+        # /credits/ declares <base href="/">, so bare href="#..." resolves to the site root and triggers Page not found.
+        self.assertEqual(re.findall(r'href="#[^"]*"', CREDITS), [])
+        for anchor in ('#books', '#portraits', '#wikipedia', '#images'):
+            self.assertIn('href="/credits/' + anchor + '"', CREDITS)
 
 if __name__ == '__main__':
     unittest.main()

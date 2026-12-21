@@ -134,6 +134,8 @@ def read_set(e):
 
 def _vocab_digest():
     h = hashlib.sha256()
+    for code in (Path(__file__), Path(read_languages.__file__)):  # the rules that build the vocabulary are part of its key
+        h.update(code.read_bytes())
     files = [Path(f) for f in sorted(glob.glob(str(ROOT / 'data/texts/*.txt'))) if not Path(f).name.startswith('ia-')]
     if COMMITTED_LISTS.is_dir():
         files.extend(sorted(COMMITTED_LISTS.glob('*.txt')))

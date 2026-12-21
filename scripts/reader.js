@@ -111,7 +111,23 @@ function mergeBackup(cur,bk){
  Object.keys(bk.progress||{}).forEach(function(k){if(!(k in res.progress)&&Number.isInteger(bk.progress[k]))res.progress[k]=bk.progress[k]});
  return res;
 }
-var core={sectionText:sectionText,paraStarts:paraStarts,makeAnchor:makeAnchor,resolveAnchor:resolveAnchor,isTypingTarget:isTypingTarget,shortcutAction:shortcutAction,progress:progress,recentUpsert:recentUpsert,shortName:shortName,editionLine:editionLine,notesToMarkdown:notesToMarkdown,notesToText:notesToText,mergeBackup:mergeBackup,NOTES_PREFIX:NOTES_PREFIX,RECENT_KEY:RECENT_KEY};
+function notesToObsidian(w,e,items,url){
+ var ed=editionLine(w,e).replace(/"/g,'\\"'),title=String(w.title||'').replace(/"/g,'\\"'),author=String(w.author||'').replace(/"/g,'\\"');
+ var out=['---','title: "'+title+'"','author: "'+author+'"','edition: "'+ed+'"'];
+ if(url)out.push('source: "'+url+'"');
+ out.push('exported: "'+new Date().toISOString().slice(0,10)+'"','tags:','  - catholic','  - reading-notes','---','','# '+w.title,'');
+ var last=null;
+ sortedItems(items).forEach(function(it){
+  if(it.s!==last){out.push('## Section '+(it.s+1)+(url?' ([Open section]('+url+'/'+it.s+'))':''),'');last=it.s}
+  out.push('> [!quote] Section '+(it.s+1));
+  it.a.exact.split(/\n/).forEach(function(l){out.push('> '+l)});
+  out.push('');
+  if(it.n)out.push('**Note:** '+it.n,'');
+ });
+ if(!items.length)out.push('No highlights or notes yet.','');
+ return out.join('\n');
+}
+var core={sectionText:sectionText,paraStarts:paraStarts,makeAnchor:makeAnchor,resolveAnchor:resolveAnchor,isTypingTarget:isTypingTarget,shortcutAction:shortcutAction,progress:progress,recentUpsert:recentUpsert,shortName:shortName,editionLine:editionLine,notesToMarkdown:notesToMarkdown,notesToObsidian:notesToObsidian,notesToText:notesToText,mergeBackup:mergeBackup,NOTES_PREFIX:NOTES_PREFIX,RECENT_KEY:RECENT_KEY};
 W.BCReader={core:core,enhance:function(){},continueRow:function(){return ''}};
 if(typeof document==='undefined'||!document.addEventListener)return;
 
@@ -279,7 +295,7 @@ function panel(){
  if(UI.panel)return UI.panel;
  var p=document.createElement('aside');p.id='bc-notes';p.className='notes-panel';p.setAttribute('role','dialog');p.setAttribute('aria-modal','false');p.setAttribute('aria-labelledby','np-h');p.hidden=true;
  p.innerHTML='<div class="np-head"><h2 id="np-h" tabindex="-1">My notes</h2><button type="button" class="np-close" aria-label="Close my notes">×</button></div><p class="small np-privacy">Your highlights and notes are saved only in this browser’s local storage. Nothing leaves this device.</p><p class="small np-how">Select text in the reading to highlight it in a color or add a note.</p><ol class="np-list"></ol>'+
-  '<div class="np-tools"><h3>Export &amp; backup</h3><div class="np-row"><button type="button" class="btn ghost" data-np="md">Notes as Markdown</button><button type="button" class="btn ghost" data-np="txt">Notes as plain text</button></div><div class="np-row"><button type="button" class="btn ghost" data-np="backup">Back up everything (JSON)</button><label class="btn ghost np-import">Restore a backup<input type="file" accept="application/json,.json" data-np="import"></label></div><p class="small np-status" role="status"></p></div>';
+  '<div class="np-tools"><h3>Export &amp; backup</h3><p class="small np-privacy">Export clean cited Markdown for Obsidian or Readwise. Zero account, zero cloud.</p><div class="np-row"><button type="button" class="btn ghost" data-np="obsidian">Obsidian Markdown</button><button type="button" class="btn ghost" data-np="md">Notes as Markdown</button><button type="button" class="btn ghost" data-np="txt">Notes as plain text</button></div><div class="np-row"><button type="button" class="btn ghost" data-np="backup">Back up everything (JSON)</button><label class="btn ghost np-import">Restore a backup<input type="file" accept="application/json,.json" data-np="import"></label></div><p class="small np-status" role="status"></p></div>';
  p.querySelector('.np-close').onclick=function(){hidePanel(true)};
  p.addEventListener('click',onPanelClick);
  p.querySelector('input[data-np="import"]').onchange=function(ev){var f=ev.target.files[0];if(!f)return;f.text().then(function(t){importBackup(JSON.parse(t))}).catch(function(err){status(err&&err.message&&/backup/.test(err.message)?err.message:'That file could not be read as a backup.')});ev.target.value=''};
@@ -296,6 +312,7 @@ function refreshPanel(){
 }
 function onPanelClick(ev){
  var b=ev.target.closest('button[data-np]');if(!b)return;var k=b.getAttribute('data-np'),li=b.closest('.np-item'),id=li&&li.getAttribute('data-id');
+ if(k==='obsidian')return download(R.w.id+'-obsidian-notes.md',notesToObsidian(R.w,R.e,R.items,location.origin+'/'+R.base),'text/markdown');
  if(k==='md')return download(R.w.id+'-notes.md',notesToMarkdown(R.w,R.e,R.items,location.origin+'/'+R.base),'text/markdown');
  if(k==='txt')return download(R.w.id+'-notes.txt',notesToText(R.w,R.e,R.items,location.origin+'/'+R.base),'text/plain');
  if(k==='backup')return download('bibliotheca-catholica-reader-backup-'+new Date().toISOString().slice(0,10)+'.json',JSON.stringify(collectBackup(),null,1),'application/json');

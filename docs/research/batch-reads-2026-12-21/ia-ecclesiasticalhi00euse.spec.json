@@ -110,6 +110,4661 @@
    "superadd",
    "superadds",
    "tetrarchy"
+  ],
+  "leafRanges": [
+   [
+    8,
+    45
+   ],
+   [
+    50,
+    158
+   ],
+   [
+    161,
+    478
+   ],
+   [
+    492,
+    558
+   ]
+  ],
+  "keepRepeatedCapitals": true,
+  "handFixes": [
+   {
+    "leaf": 50,
+    "page": null,
+    "ocr": "BOOK I.",
+    "reading": "BOOK I.",
+    "heading": true
+   },
+   {
+    "leaf": 50,
+    "page": null,
+    "ocr": "CHAPTER L",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 52,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 58,
+    "page": null,
+    "ocr": "CHAPTER in.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 62,
+    "page": null,
+    "ocr": "CHAPTER IV",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 65,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 66,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 68,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 72,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 75,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 76,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 78,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 79,
+    "page": null,
+    "ocr": "CHAPTER XII.",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 80,
+    "page": null,
+    "ocr": "CHAPTER XIIL",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 85,
+    "page": null,
+    "ocr": "BOOK IT.",
+    "reading": "BOOK II.",
+    "heading": true
+   },
+   {
+    "leaf": 85,
+    "page": null,
+    "ocr": "CHAPTER L",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 88,
+    "page": null,
+    "ocr": "CHAPTER IL",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 89,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 90,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 91,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 92,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 94,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 94,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 95,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 96,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 98,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 98,
+    "page": null,
+    "ocr": "CHAPTER XII.",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 99,
+    "page": null,
+    "ocr": "CHAPTER XIII.",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 100,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 101,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 102,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 103,
+    "page": null,
+    "ocr": "CHAPTER XVII.",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 107,
+    "page": null,
+    "ocr": "CHAPTER VIL:",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 109,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 109,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 110,
+    "page": null,
+    "ocr": "CHAPTER XXL",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 111,
+    "page": null,
+    "ocr": "CHAPTER XXIL",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 112,
+    "page": null,
+    "ocr": "CHAPTER XXIIL",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 116,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 116,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 118,
+    "page": null,
+    "ocr": "CHAPTER XXVL",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 119,
+    "page": null,
+    "ocr": "BOOK IIL",
+    "reading": "BOOK III.",
+    "heading": true
+   },
+   {
+    "leaf": 119,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 119,
+    "page": null,
+    "ocr": "CHAPTER II.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 120,
+    "page": null,
+    "ocr": "CHAPTER in.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 121,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 122,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 124,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 129,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 131,
+    "page": null,
+    "ocr": "CHAPTER VIIL",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 133,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 134,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 136,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 136,
+    "page": null,
+    "ocr": "CHAPTER XIL",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "CHAPTER XIIL",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "CHAPTER AVEL",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "CHAPTER XVIII.",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 139,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 139,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "CHAPTER XXI.",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "CHAPTER XXII.",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "CHAPTER XXIIL",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 144,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 147,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 148,
+    "page": null,
+    "ocr": "CHAPTER XXVL",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 149,
+    "page": null,
+    "ocr": "CHAPTER XXYII.",
+    "reading": "CHAPTER XXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 150,
+    "page": null,
+    "ocr": "CHAPTER XXVIII.",
+    "reading": "CHAPTER XXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 151,
+    "page": null,
+    "ocr": "CHAPTER XXIX.",
+    "reading": "CHAPTER XXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 152,
+    "page": null,
+    "ocr": "CHAPTER XXX.",
+    "reading": "CHAPTER XXX.",
+    "heading": true
+   },
+   {
+    "leaf": 153,
+    "page": null,
+    "ocr": "CHAPTER XXXL",
+    "reading": "CHAPTER XXXI.",
+    "heading": true
+   },
+   {
+    "leaf": 154,
+    "page": null,
+    "ocr": "CHAPTER XXXII.",
+    "reading": "CHAPTER XXXII.",
+    "heading": true
+   },
+   {
+    "leaf": 156,
+    "page": null,
+    "ocr": "CHAPTER XXXIII.",
+    "reading": "CHAPTER XXXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "CHAPTER XXXIV.",
+    "reading": "CHAPTER XXXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "CHAPTER XXXV.",
+    "reading": "CHAPTER XXXV.",
+    "heading": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "CHAPTER XXXVI.",
+    "reading": "CHAPTER XXXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 162,
+    "page": null,
+    "ocr": "CHAPTER XXXVII.",
+    "reading": "CHAPTER XXXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 163,
+    "page": null,
+    "ocr": "CHAPTER XXXVIIL",
+    "reading": "CHAPTER XXXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 163,
+    "page": null,
+    "ocr": "CHAPTER XXXIX.",
+    "reading": "CHAPTER XXXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 167,
+    "page": null,
+    "ocr": "BOOK IV",
+    "reading": "BOOK IV.",
+    "heading": true
+   },
+   {
+    "leaf": 167,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 167,
+    "page": null,
+    "ocr": "CHAPTER 11.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 168,
+    "page": null,
+    "ocr": "CHAPTER IIL",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 169,
+    "page": null,
+    "ocr": "CHAPTER IV",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 169,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 170,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 171,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 174,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 175,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 176,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 176,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 178,
+    "page": null,
+    "ocr": "CHAPTER XII.",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 179,
+    "page": null,
+    "ocr": "CHAPTER XIII.",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 180,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 182,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 189,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 191,
+    "page": null,
+    "ocr": "CHAPTER XVIII.",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 193,
+    "page": null,
+    "ocr": "CHAPTER XVIIL",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "CHAPTER XXI. ^",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 196,
+    "page": null,
+    "ocr": "CHAPTER XXIL",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 197,
+    "page": null,
+    "ocr": "CHAPTER XXIII.",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 200,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 200,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 201,
+    "page": null,
+    "ocr": "CHAPTER XXVL",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "CHAPTER XXVIL",
+    "reading": "CHAPTER XXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "CHAPTER XXVIIL",
+    "reading": "CHAPTER XXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "CHAPTER XXIX.",
+    "reading": "CHAPTER XXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 206,
+    "page": null,
+    "ocr": "CHAPTER XXX.",
+    "reading": "CHAPTER XXX.",
+    "heading": true
+   },
+   {
+    "leaf": 207,
+    "page": null,
+    "ocr": "BOOK V.",
+    "reading": "BOOK V.",
+    "heading": true
+   },
+   {
+    "leaf": 208,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 219,
+    "page": null,
+    "ocr": "CHAPTER II.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 221,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 222,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 223,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 224,
+    "page": null,
+    "ocr": "CHAPTER VL",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 225,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 226,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 229,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 229,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 230,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 231,
+    "page": null,
+    "ocr": "CHAPTER XIL",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 231,
+    "page": null,
+    "ocr": "CHAPTER XIIL",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 233,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 233,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 234,
+    "page": null,
+    "ocr": "CHAPTER XVL",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 238,
+    "page": null,
+    "ocr": "CHAPTER XVII.",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 239,
+    "page": null,
+    "ocr": "CHAPTER XVIII.",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 242,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 242,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 244,
+    "page": null,
+    "ocr": "CHAPTER XXI.",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 245,
+    "page": null,
+    "ocr": "CHAPTER XXII.",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 246,
+    "page": null,
+    "ocr": "CHAPTER XXIII.",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 247,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 250,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 251,
+    "page": null,
+    "ocr": "CHAPTER XXVL",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 251,
+    "page": null,
+    "ocr": "CHAPTER XXVII.",
+    "reading": "CHAPTER XXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 252,
+    "page": null,
+    "ocr": "CHAPTER XXVIII.",
+    "reading": "CHAPTER XXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "BOOK VI.",
+    "reading": "BOOK VI.",
+    "heading": true
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "CHAPTER II.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 259,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 262,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 262,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 265,
+    "page": null,
+    "ocr": "CHAPTER VIIL",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 266,
+    "page": null,
+    "ocr": "CH CPUTER Ex.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 268,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 268,
+    "page": null,
+    "ocr": "CPIAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 270,
+    "page": null,
+    "ocr": "CHAPTER XIL",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 271,
+    "page": null,
+    "ocr": "CHAPTER XIII.",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 272,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 274,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 274,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 275,
+    "page": null,
+    "ocr": "CHAPTER XVII.",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 276,
+    "page": null,
+    "ocr": "CHAPTER XVIIl.",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 276,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 280,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 281,
+    "page": null,
+    "ocr": "CHAPTER XXL",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 281,
+    "page": null,
+    "ocr": "CHAPTER XXIL",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 282,
+    "page": null,
+    "ocr": "CHAPTER XXIII.",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 283,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 283,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 286,
+    "page": null,
+    "ocr": "CHAPTER XXVI.",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 286,
+    "page": null,
+    "ocr": "CHAPTER XXVII.",
+    "reading": "CHAPTER XXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 287,
+    "page": null,
+    "ocr": "CHAPTER XXVIIL",
+    "reading": "CHAPTER XXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 287,
+    "page": null,
+    "ocr": "CHAPTER XXIX.",
+    "reading": "CHAPTER XXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 288,
+    "page": null,
+    "ocr": "CHAPTER XXX.",
+    "reading": "CHAPTER XXX.",
+    "heading": true
+   },
+   {
+    "leaf": 289,
+    "page": null,
+    "ocr": "CHAPTER XXXL",
+    "reading": "CHAPTER XXXI.",
+    "heading": true
+   },
+   {
+    "leaf": 289,
+    "page": null,
+    "ocr": "CHAPTEU XXXII.",
+    "reading": "CHAPTER XXXII.",
+    "heading": true
+   },
+   {
+    "leaf": 290,
+    "page": null,
+    "ocr": "CHAPTER XXXIII.",
+    "reading": "CHAPTER XXXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 291,
+    "page": null,
+    "ocr": "CHAPTER XXXIV.",
+    "reading": "CHAPTER XXXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 291,
+    "page": null,
+    "ocr": "CHAPTER XXXV.",
+    "reading": "CHAPTER XXXV.",
+    "heading": true
+   },
+   {
+    "leaf": 292,
+    "page": null,
+    "ocr": "CHAPTER XXXVL",
+    "reading": "CHAPTER XXXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 292,
+    "page": null,
+    "ocr": "CHAPTER XXXVIL",
+    "reading": "CHAPTER XXXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 293,
+    "page": null,
+    "ocr": "CHAPTER XXXVIIL",
+    "reading": "CHAPTER XXXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 293,
+    "page": null,
+    "ocr": "CHAPTER XXXIX.",
+    "reading": "CHAPTER XXXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 294,
+    "page": null,
+    "ocr": "CHAPTER XL.",
+    "reading": "CHAPTER XL.",
+    "heading": true
+   },
+   {
+    "leaf": 296,
+    "page": null,
+    "ocr": "CHAPTER XLI.",
+    "reading": "CHAPTER XLI.",
+    "heading": true
+   },
+   {
+    "leaf": 300,
+    "page": null,
+    "ocr": "CHAPTER XLIE",
+    "reading": "CHAPTER XLII.",
+    "heading": true
+   },
+   {
+    "leaf": 302,
+    "page": null,
+    "ocr": "CHAPTER XLIIL",
+    "reading": "CHAPTER XLIII.",
+    "heading": true
+   },
+   {
+    "leaf": 306,
+    "page": null,
+    "ocr": "CHAPTER XLIV.",
+    "reading": "CHAPTER XLIV.",
+    "heading": true
+   },
+   {
+    "leaf": 307,
+    "page": null,
+    "ocr": "CHAPTER XLV.",
+    "reading": "CHAPTER XLV.",
+    "heading": true
+   },
+   {
+    "leaf": 308,
+    "page": null,
+    "ocr": "CHAPTER XLVI.",
+    "reading": "CHAPTER XLVI.",
+    "heading": true
+   },
+   {
+    "leaf": 310,
+    "page": null,
+    "ocr": "BOOK VII.",
+    "reading": "BOOK VII.",
+    "heading": true
+   },
+   {
+    "leaf": 310,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 310,
+    "page": null,
+    "ocr": "CHAPTER 11.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 312,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 313,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 313,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 315,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 315,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 317,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 319,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 324,
+    "page": null,
+    "ocr": "CHAPTER XIL",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 324,
+    "page": null,
+    "ocr": "CHAPTER XIIL",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 325,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 325,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 326,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 327,
+    "page": null,
+    "ocr": "CHAPTER XVII.",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 327,
+    "page": null,
+    "ocr": "CHAPTER XVIII.",
+    "reading": "CHAPTER XVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 328,
+    "page": null,
+    "ocr": "CHAPTER XIX.",
+    "reading": "CHAPTER XIX.",
+    "heading": true
+   },
+   {
+    "leaf": 329,
+    "page": null,
+    "ocr": "CHAPTER XX.",
+    "reading": "CHAPTER XX.",
+    "heading": true
+   },
+   {
+    "leaf": 329,
+    "page": null,
+    "ocr": "CHAPTER XXI.",
+    "reading": "CHAPTER XXI.",
+    "heading": true
+   },
+   {
+    "leaf": 331,
+    "page": null,
+    "ocr": "CHAPTER XXII.",
+    "reading": "CHAPTER XXII.",
+    "heading": true
+   },
+   {
+    "leaf": 333,
+    "page": null,
+    "ocr": "CHAPTER XXIII.",
+    "reading": "CHAPTER XXIII.",
+    "heading": true
+   },
+   {
+    "leaf": 334,
+    "page": null,
+    "ocr": "CHAPTER XXIV.",
+    "reading": "CHAPTER XXIV.",
+    "heading": true
+   },
+   {
+    "leaf": 336,
+    "page": null,
+    "ocr": "CHAPTER XXV.",
+    "reading": "CHAPTER XXV.",
+    "heading": true
+   },
+   {
+    "leaf": 340,
+    "page": null,
+    "ocr": "CHAPTER XXVI.",
+    "reading": "CHAPTER XXVI.",
+    "heading": true
+   },
+   {
+    "leaf": 341,
+    "page": null,
+    "ocr": "CHAPTER XXVII.",
+    "reading": "CHAPTER XXVII.",
+    "heading": true
+   },
+   {
+    "leaf": 341,
+    "page": null,
+    "ocr": "CHAPTER XXVIII.",
+    "reading": "CHAPTER XXVIII.",
+    "heading": true
+   },
+   {
+    "leaf": 342,
+    "page": null,
+    "ocr": "CHAPTER XXIX.",
+    "reading": "CHAPTER XXIX.",
+    "heading": true
+   },
+   {
+    "leaf": 343,
+    "page": null,
+    "ocr": "CHAPTER XXX.",
+    "reading": "CHAPTER XXX.",
+    "heading": true
+   },
+   {
+    "leaf": 348,
+    "page": null,
+    "ocr": "CHAPTER XXXL",
+    "reading": "CHAPTER XXXI.",
+    "heading": true
+   },
+   {
+    "leaf": 349,
+    "page": null,
+    "ocr": "CHAPTER XXXIL",
+    "reading": "CHAPTER XXXII.",
+    "heading": true
+   },
+   {
+    "leaf": 356,
+    "page": null,
+    "ocr": "BOOK VIII.",
+    "reading": "BOOK VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 356,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 358,
+    "page": null,
+    "ocr": "CHAPTER IL",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 359,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 360,
+    "page": null,
+    "ocr": "CHAPTEP^ IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 361,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 362,
+    "page": null,
+    "ocr": "CHAPTER VL",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 364,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 366,
+    "page": null,
+    "ocr": "CHAPTEP^ VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 366,
+    "page": null,
+    "ocr": "CHARTER EX",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 368,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 371,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 372,
+    "page": null,
+    "ocr": "CHAPTER Ath",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 374,
+    "page": null,
+    "ocr": "CHAPTER XIII.",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 378,
+    "page": null,
+    "ocr": "CHAPTER XIV.",
+    "reading": "CHAPTER XIV.",
+    "heading": true
+   },
+   {
+    "leaf": 381,
+    "page": null,
+    "ocr": "CHAPTER XV.",
+    "reading": "CHAPTER XV.",
+    "heading": true
+   },
+   {
+    "leaf": 382,
+    "page": null,
+    "ocr": "CHAPTER XVI.",
+    "reading": "CHAPTER XVI.",
+    "heading": true
+   },
+   {
+    "leaf": 383,
+    "page": null,
+    "ocr": "CHAPTER XVII.",
+    "reading": "CHAPTER XVII.",
+    "heading": true
+   },
+   {
+    "leaf": 388,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 389,
+    "page": null,
+    "ocr": "CHAPTER II.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 391,
+    "page": null,
+    "ocr": "CHAPTER IIL",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 392,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 396,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 397,
+    "page": null,
+    "ocr": "CHAPTER VL",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 398,
+    "page": null,
+    "ocr": "CHAPTER VIL",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 400,
+    "page": null,
+    "ocr": "CHAPTER VIIL",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 403,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 406,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 407,
+    "page": null,
+    "ocr": "CHAPTER XL",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 413,
+    "page": null,
+    "ocr": "CHAPTER XII.",
+    "reading": "CHAPTER XII.",
+    "heading": true
+   },
+   {
+    "leaf": 414,
+    "page": null,
+    "ocr": "CHAPTER XIIL",
+    "reading": "CHAPTER XIII.",
+    "heading": true
+   },
+   {
+    "leaf": 418,
+    "page": null,
+    "ocr": "BOOK IX.",
+    "reading": "BOOK IX.",
+    "heading": true
+   },
+   {
+    "leaf": 418,
+    "page": null,
+    "ocr": "CHAPTER L",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 421,
+    "page": null,
+    "ocr": "CHAPTER 11.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 421,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 422,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 423,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 423,
+    "page": null,
+    "ocr": "CHAPTER VL",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 424,
+    "page": null,
+    "ocr": "CHAPTER VIL",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 428,
+    "page": null,
+    "ocr": "CHAPTER VOL",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 430,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 436,
+    "page": null,
+    "ocr": "CHAPTER X.",
+    "reading": "CHAPTER X.",
+    "heading": true
+   },
+   {
+    "leaf": 440,
+    "page": null,
+    "ocr": "CHAPTER, XI,",
+    "reading": "CHAPTER XI.",
+    "heading": true
+   },
+   {
+    "leaf": 442,
+    "page": null,
+    "ocr": "BOOK X.",
+    "reading": "BOOK X.",
+    "heading": true
+   },
+   {
+    "leaf": 442,
+    "page": null,
+    "ocr": "CHAPTER I.",
+    "reading": "CHAPTER I.",
+    "heading": true
+   },
+   {
+    "leaf": 443,
+    "page": null,
+    "ocr": "CHAPTER 11.",
+    "reading": "CHAPTER II.",
+    "heading": true
+   },
+   {
+    "leaf": 444,
+    "page": null,
+    "ocr": "CHAPTER III.",
+    "reading": "CHAPTER III.",
+    "heading": true
+   },
+   {
+    "leaf": 445,
+    "page": null,
+    "ocr": "CHAPTER IV.",
+    "reading": "CHAPTER IV.",
+    "heading": true
+   },
+   {
+    "leaf": 465,
+    "page": null,
+    "ocr": "CHAPTER V.",
+    "reading": "CHAPTER V.",
+    "heading": true
+   },
+   {
+    "leaf": 470,
+    "page": null,
+    "ocr": "CHAPTER VI.",
+    "reading": "CHAPTER VI.",
+    "heading": true
+   },
+   {
+    "leaf": 471,
+    "page": null,
+    "ocr": "CHAPTER VII.",
+    "reading": "CHAPTER VII.",
+    "heading": true
+   },
+   {
+    "leaf": 472,
+    "page": null,
+    "ocr": "CHAPTER VIII.",
+    "reading": "CHAPTER VIII.",
+    "heading": true
+   },
+   {
+    "leaf": 476,
+    "page": null,
+    "ocr": "CHAPTER IX.",
+    "reading": "CHAPTER IX.",
+    "heading": true
+   },
+   {
+    "leaf": 162,
+    "page": null,
+    "ocr": "13=^",
+    "reading": ""
+   },
+   {
+    "leaf": 222,
+    "page": null,
+    "ocr": "18=^",
+    "reading": ""
+   },
+   {
+    "leaf": 224,
+    "page": null,
+    "ocr": "2 A",
+    "reading": ""
+   },
+   {
+    "leaf": 232,
+    "page": null,
+    "ocr": "2B",
+    "reading": ""
+   },
+   {
+    "leaf": 240,
+    "page": null,
+    "ocr": "2C",
+    "reading": ""
+   },
+   {
+    "leaf": 248,
+    "page": null,
+    "ocr": "2D",
+    "reading": ""
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "2E 217",
+    "reading": ""
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "2F",
+    "reading": ""
+   },
+   {
+    "leaf": 272,
+    "page": null,
+    "ocr": "2G",
+    "reading": ""
+   },
+   {
+    "leaf": 280,
+    "page": null,
+    "ocr": "2H",
+    "reading": ""
+   },
+   {
+    "leaf": 282,
+    "page": null,
+    "ocr": "•23^",
+    "reading": ""
+   },
+   {
+    "leaf": 296,
+    "page": null,
+    "ocr": "2K",
+    "reading": ""
+   },
+   {
+    "leaf": 304,
+    "page": null,
+    "ocr": "2L",
+    "reading": ""
+   },
+   {
+    "leaf": 312,
+    "page": null,
+    "ocr": "2M",
+    "reading": ""
+   },
+   {
+    "leaf": 320,
+    "page": null,
+    "ocr": "2N",
+    "reading": ""
+   },
+   {
+    "leaf": 336,
+    "page": null,
+    "ocr": "2P",
+    "reading": ""
+   },
+   {
+    "leaf": 342,
+    "page": null,
+    "ocr": "28=^",
+    "reading": ""
+   },
+   {
+    "leaf": 352,
+    "page": null,
+    "ocr": "2R",
+    "reading": ""
+   },
+   {
+    "leaf": 354,
+    "page": null,
+    "ocr": "29=^",
+    "reading": ""
+   },
+   {
+    "leaf": 360,
+    "page": null,
+    "ocr": "2S",
+    "reading": ""
+   },
+   {
+    "leaf": 368,
+    "page": null,
+    "ocr": "2T",
+    "reading": ""
+   },
+   {
+    "leaf": 376,
+    "page": null,
+    "ocr": "2U",
+    "reading": ""
+   },
+   {
+    "leaf": 384,
+    "page": null,
+    "ocr": "2X",
+    "reading": ""
+   },
+   {
+    "leaf": 390,
+    "page": null,
+    "ocr": "32=^=",
+    "reading": ""
+   },
+   {
+    "leaf": 392,
+    "page": null,
+    "ocr": "2 Y",
+    "reading": ""
+   },
+   {
+    "leaf": 400,
+    "page": null,
+    "ocr": "2Z",
+    "reading": ""
+   },
+   {
+    "leaf": 416,
+    "page": null,
+    "ocr": "3B",
+    "reading": ""
+   },
+   {
+    "leaf": 432,
+    "page": null,
+    "ocr": "3D",
+    "reading": ""
+   },
+   {
+    "leaf": 440,
+    "page": null,
+    "ocr": "3E",
+    "reading": ""
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "EY",
+    "reading": "BY"
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "KY ISAAC BOYLE, D.D.",
+    "reading": "BY ISAAC BOYLE, D.D."
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "1850.",
+    "reading": "1856."
+   },
+   {
+    "leaf": 9,
+    "page": null,
+    "ocr": "UL.^",
+    "reading": ""
+   },
+   {
+    "leaf": 9,
+    "page": null,
+    "ocr": "i^ci",
+    "reading": ""
+   },
+   {
+    "leaf": 9,
+    "page": null,
+    "ocr": "Pennsylvania. /^ •",
+    "reading": ""
+   },
+   {
+    "leaf": 10,
+    "page": null,
+    "ocr": "ECCLESIASTICAL HISTORY OF EUSEBIFS-",
+    "reading": "ECCLESIASTICAL HISTORY OF EUSEBIUS."
+   },
+   {
+    "leaf": 10,
+    "page": null,
+    "ocr": "Note — In Part T. of the following Introduction, the references show the Book and",
+    "reading": "Note — In Part I. of the following Introduction, the references show the Book and"
+   },
+   {
+    "leaf": 500,
+    "page": null,
+    "ocr": "THOMAS N. STANFORD, 687 BROADWAY.",
+    "reading": "THOMAS N. STANFORD, 637 BROADWAY."
+   },
+   {
+    "leaf": 501,
+    "page": null,
+    "ocr": "Entered according to Act of Congress, m the year 1836, by the Rev. R. Davis",
+    "reading": "Entered according to Act of Congress, in the year 1836, by the Rev. R. Davis"
+   },
+   {
+    "leaf": 501,
+    "page": null,
+    "ocr": "Brother, in the Clerk's Office of the District Court of Massachusetts.",
+    "reading": "& Brother, in the Clerk's Office of the District Court of Massachusetts."
+   },
+   {
+    "leaf": 502,
+    "page": null,
+    "ocr": "O ' CD CD",
+    "reading": ""
+   },
+   {
+    "leaf": 68,
+    "page": null,
+    "ocr": "Un the discrepancy which is supposed to exist in the Gospels, 1e",
+    "reading": "On the discrepancy which is supposed to exist in the Gospels, respecting the genealogy of Christ.",
+    "heading": true
+   },
+   {
+    "leaf": 103,
+    "page": null,
+    "ocr": "77/e account given by Philo respecting the Ascetics of Egypt.",
+    "reading": "The account given by Philo respecting the Ascetics of Egypt.",
+    "heading": true
+   },
+   {
+    "leaf": 282,
+    "page": null,
+    "ocr": "Origen's zeal, and his elevation to Vie priesthood.",
+    "reading": "Origen's zeal, and his elevation to the priesthood.",
+    "heading": true
+   },
+   {
+    "leaf": 362,
+    "page": null,
+    "ocr": "Tho^e that were in the palace.",
+    "reading": "Those that were in the palace.",
+    "heading": true
+   },
+   {
+    "leaf": 451,
+    "page": null,
+    "ocr": "Paulino, dum ei 7% «ez 2:o7:52:2, tanquam equali et college Christi adscribit ;",
+    "reading": "Paulino, dum ei ισα δευτεραια, tanquam equali et college Christi adscribit ;"
+   },
+   {
+    "leaf": 50,
+    "page": null,
+    "ocr": "Subject of the present work.",
+    "reading": "Subject of the present work.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 52,
+    "page": null,
+    "ocr": "Summary view of the pre-existence and Divinity of our Lord and",
+    "reading": "Summary view of the pre-existence and Divinity of our Lord and Saviour Jesus Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 52,
+    "page": null,
+    "ocr": "Saviour Jesus Christ.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 58,
+    "page": null,
+    "ocr": "The name Jesus, as also that of Christ, was both known and ho-",
+    "reading": "The name Jesus, as also that of Christ, was both known and honoured from ancient times, by the inspired prophets.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 58,
+    "page": null,
+    "ocr": "noured from ancient times, by the inspired prophets.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 62,
+    "page": null,
+    "ocr": "The religion announced by Christ among all nations. was neither",
+    "reading": "The religion announced by Christ among all nations, was neither unexpected nor strange.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 62,
+    "page": null,
+    "ocr": "unexpected nor strange.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 65,
+    "page": null,
+    "ocr": "The times of our Saviour''s manifestation among men.",
+    "reading": "The times of our Saviour's manifestation among men.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 66,
+    "page": null,
+    "ocr": "About the time of our Lord, agreeably to prophecy, those rulers",
+    "reading": "About the time of our Lord, agreeably to prophecy, those rulers ceased that had formerly governed the nation of the Jews by regular succession, and Herod was the first foreigner that reigned over them.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 66,
+    "page": null,
+    "ocr": "ceased that had formerly governed the nation of the Jews by re-",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 66,
+    "page": null,
+    "ocr": "gidar succession, and Herod was the first foreigner that reigned",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 66,
+    "page": null,
+    "ocr": "over them.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 72,
+    "page": null,
+    "ocr": "Herod's cruelty against the infants, and his wretched end.",
+    "reading": "Herod's cruelty against the infants, and his wretched end.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 75,
+    "page": null,
+    "ocr": "Of the times of Pilate.",
+    "reading": "Of the times of Pilate.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 76,
+    "page": null,
+    "ocr": "The high priests of the Jews, under whom Christ promulgated his",
+    "reading": "The high priests of the Jews, under whom Christ promulgated his doctrines.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 76,
+    "page": null,
+    "ocr": "doctrines.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 78,
+    "page": null,
+    "ocr": "The testimonies respecting John the Baptist and Christ.",
+    "reading": "The testimonies respecting John the Baptist and Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 79,
+    "page": null,
+    "ocr": "Of the disciples of our Lord.",
+    "reading": "Of the disciples of our Lord.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 80,
+    "page": null,
+    "ocr": "Narrative respecting the prince of Edessa.",
+    "reading": "Narrative respecting the prince of Edessa.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 85,
+    "page": null,
+    "ocr": "The course pursued by the Apostles after the ascension of Christ.",
+    "reading": "The course pursued by the Apostles after the ascension of Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 88,
+    "page": null,
+    "ocr": "Haw Tiberius was affected, when informed by Pilate respecting",
+    "reading": "How Tiberius was affected, when informed by Pilate respecting",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 89,
+    "page": null,
+    "ocr": "How the Christian doctrine soon spread throughout the whole world.",
+    "reading": "How the Christian doctrine soon spread throughout the whole world.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 90,
+    "page": null,
+    "ocr": "Caius (Caligula) after the death of Tiberius, appoints Agrippa",
+    "reading": "Caius (Caligula) after the death of Tiberius, appoints Agrippa king of the Jews, after punishing Herod with perpetual exile.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 90,
+    "page": null,
+    "ocr": "king of Vie Jews, after punishing Herod with perpetual exile.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 91,
+    "page": null,
+    "ocr": "Philo was sent on an embassy to Caius, in behalf of the Jews.",
+    "reading": "Philo was sent on an embassy to Caius, in behalf of the Jews.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 92,
+    "page": null,
+    "ocr": "What evils overwhelmed the Jews, after their presumption against",
+    "reading": "What evils overwhelmed the Jews, after their presumption against Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 92,
+    "page": null,
+    "ocr": "Christ",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 94,
+    "page": null,
+    "ocr": "How Pilate destroyed himself.",
+    "reading": "How Pilate destroyed himself.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 94,
+    "page": null,
+    "ocr": "The famine that happened in the reign of Claudius.",
+    "reading": "The famine that happened in the reign of Claudius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 96,
+    "page": null,
+    "ocr": "Herod Agrippa persecuting the Apostles, immediately experienced",
+    "reading": "Herod Agrippa persecuting the Apostles, immediately experienced the divine judgment.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 96,
+    "page": null,
+    "ocr": "the divine judgment.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 98,
+    "page": null,
+    "ocr": "Concerning the impostor Theudas and his followers.",
+    "reading": "Concerning the impostor Theudas and his followers.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 98,
+    "page": null,
+    "ocr": "Helen, queen of the Osrhoenians.",
+    "reading": "Helen, queen of the Osrhoenians.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 99,
+    "page": null,
+    "ocr": "Simon Magus",
+    "reading": "Simon Magus",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 100,
+    "page": null,
+    "ocr": "The preaching of Peter in the city of Rome.",
+    "reading": "The preaching of Peter in the city of Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 102,
+    "page": null,
+    "ocr": "Mai^k first proclaimed Christianity to the inhabitants of Egypt",
+    "reading": "Mark first proclaimed Christianity to the inhabitants of Egypt.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 107,
+    "page": null,
+    "ocr": "The books of Philo that have come down to us.",
+    "reading": "The books of Philo that have come down to us.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 109,
+    "page": null,
+    "ocr": "The calamity which befel the Jews at Jerusalem, on the day of the",
+    "reading": "The calamity which befell the Jews at Jerusalem, on the day of the Passover.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 109,
+    "page": null,
+    "ocr": "Passover,",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 109,
+    "page": null,
+    "ocr": "The deeds done at Jerusalem in the reign of Nero.",
+    "reading": "The deeds done at Jerusalem in the reign of Nero.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 110,
+    "page": null,
+    "ocr": "The Egyptian mentioned in the Acts of the Apostles.",
+    "reading": "The Egyptian mentioned in the Acts of the Apostles.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 111,
+    "page": null,
+    "ocr": "Paul, being sent prisoner from Judea to Rome, after his defence,",
+    "reading": "Paul, being sent prisoner from Judea to Rome, after his defence, was absolved from all crime.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 111,
+    "page": null,
+    "ocr": "was absolved from all crime.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 112,
+    "page": null,
+    "ocr": "The martyrdom of James ^ who was called the brother of the Lm^d,",
+    "reading": "The martyrdom of James, who was called the brother of the Lord.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 116,
+    "page": null,
+    "ocr": "Annianus was appointed the first bishop of Alexandria after Mark.",
+    "reading": "Anianus was appointed the first bishop of Alexandria after Mark.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 116,
+    "page": null,
+    "ocr": "The persecution under Nero, in which Paul and Peter were ho-",
+    "reading": "The persecution under Nero, in which Paul and Peter were honoured with martyrdom in the cause of religion at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 116,
+    "page": null,
+    "ocr": "noured with martyrdom in the cause of religion at Rome.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 118,
+    "page": null,
+    "ocr": "The Jews were afflicted with innumerable evils, and finally com-",
+    "reading": "The Jews were afflicted with innumerable evils, and finally commenced a war with the Romans.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 118,
+    "page": null,
+    "ocr": "menced a war with the Romans.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 119,
+    "page": null,
+    "ocr": "The parts of the world where Christ was PREACHED by the Apostles.",
+    "reading": "The parts of the world where Christ was preached by the Apostles.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 119,
+    "page": null,
+    "ocr": "The first that presided over the church at Rome.",
+    "reading": "The first that presided over the church at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 121,
+    "page": null,
+    "ocr": "The first successors of the Apostles,",
+    "reading": "The first successors of the Apostles.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 122,
+    "page": null,
+    "ocr": "The last siege of the Jews after Christ.",
+    "reading": "The last siege of the Jews after Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 124,
+    "page": null,
+    "ocr": "The famine which oppressed the Jews.",
+    "reading": "The famine which oppressed the Jews.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 129,
+    "page": null,
+    "ocr": "The Predictions of Christ.",
+    "reading": "The Predictions of Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 131,
+    "page": null,
+    "ocr": "The signs that preceded the tear.",
+    "reading": "The signs that preceded the war.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 133,
+    "page": null,
+    "ocr": "Of Josephus and the works he has left.",
+    "reading": "Of Josephus and the works he has left.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 134,
+    "page": null,
+    "ocr": "The manner in which Josephus mentions the Holy Scriptures.",
+    "reading": "The manner in which Josephus mentions the Holy Scriptures.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 136,
+    "page": null,
+    "ocr": "Simeon ruled the church of Jerusalem after James.",
+    "reading": "Simeon ruled the church of Jerusalem after James.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 136,
+    "page": null,
+    "ocr": "Vespasian commands the descendants of David to he sought.",
+    "reading": "Vespasian commands the descendants of David to be sought.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "Anencletus, the second bishop of Rome.",
+    "reading": "Annelectus, the second bishop of Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "Avilius, the second bishop of Alexandria,",
+    "reading": "Avilius, the second bishop of Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 137,
+    "page": null,
+    "ocr": "Clement, the third bishop of Rome.",
+    "reading": "Clement, the third bishop of Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "The persecution of the Christians under Domitian.",
+    "reading": "The persecution of the Christians under Domitian.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "Of John the Apostle, and the Revelation,",
+    "reading": "Of John the Apostle, and the Revelation.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 139,
+    "page": null,
+    "ocr": "Domitian commands the posterity of David to be slain.",
+    "reading": "Domitian commands the posterity of David to be slain.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 139,
+    "page": null,
+    "ocr": "Of the relatives of our Lord,",
+    "reading": "Of the relatives of our Lord.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "Cerdon, the third bishop of Alexandria.",
+    "reading": "Cerdon, the third bishop of Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "Ignatius, the second bishop of Antioch.",
+    "reading": "Ignatius, the second bishop of Antioch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 141,
+    "page": null,
+    "ocr": "Narrative respecting the Apostle John.",
+    "reading": "Narrative respecting the Apostle John.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 147,
+    "page": null,
+    "ocr": "The sacred Scriptures acknowledged as genuine, and those that",
+    "reading": "The sacred Scriptures acknowledged as genuine, and those that are not.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 147,
+    "page": null,
+    "ocr": "are not.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 148,
+    "page": null,
+    "ocr": "Menander the imj)ostcn\\",
+    "reading": "Menander the impostor.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 149,
+    "page": null,
+    "ocr": "The Heresy of the Ebionites.",
+    "reading": "The Heresy of the Ebionites.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 151,
+    "page": null,
+    "ocr": "Nicolaus and his followers.",
+    "reading": "Nicolaus and his followers.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 152,
+    "page": null,
+    "ocr": "Tlie apostles that lived in marriage.",
+    "reading": "The apostles that lived in marriage.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 153,
+    "page": null,
+    "ocr": "The death of John and Philip,",
+    "reading": "The death of John and Philip.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 154,
+    "page": null,
+    "ocr": "The martyrdom of Simeon, bishop of Jerusalem,",
+    "reading": "The martyrdom of Simeon, bishop of Jerusalem.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 156,
+    "page": null,
+    "ocr": "Trajan forbids the Christians to he sought after.",
+    "reading": "Trajan forbids the Christians to be sought after.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "Euarestus, the fourth bishop of the church at Rome.",
+    "reading": "Euarestus, the fourth bishop of the church at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "Justus, the third bishop of Jerusalem.",
+    "reading": "Justus, the third bishop of Jerusalem.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 157,
+    "page": null,
+    "ocr": "The epistles of Ignatius.",
+    "reading": "The epistles of Ignatius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 162,
+    "page": null,
+    "ocr": "The preaching evangelists that were yet living in that age.",
+    "reading": "The preaching evangelists that were yet living in that age.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 163,
+    "page": null,
+    "ocr": "The Epistle of Clement, and those that are falsely ascribed to him.",
+    "reading": "The Epistle of Clement, and those that are falsely ascribed to him.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 163,
+    "page": null,
+    "ocr": "The writings of Papias.",
+    "reading": "The writings of Papias.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 167,
+    "page": null,
+    "ocr": "The bishops of Rome and Alexandria^ in the reign of Trajan,",
+    "reading": "The bishops of Rome and Alexandria, in the reign of Trajan.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 167,
+    "page": null,
+    "ocr": "The calamities of the Jews about this time.",
+    "reading": "The calamities of the Jews about this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 168,
+    "page": null,
+    "ocr": "The authors that wrote in the defence of the faith, in the reign of",
+    "reading": "The authors that wrote in the defence of the faith, in the reign of Adrian.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 168,
+    "page": null,
+    "ocr": "Adrian.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 169,
+    "page": null,
+    "ocr": "The bishops of Alexandria and Rome, under the same emperor.",
+    "reading": "The bishops of Alexandria and Rome, under the same emperor.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 169,
+    "page": null,
+    "ocr": "The bishops of Jerusalem, from the period of our Saviour until",
+    "reading": "The bishops of Jerusalem, from the period of our Saviour until these times.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 169,
+    "page": null,
+    "ocr": "these times.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 170,
+    "page": null,
+    "ocr": "The last siege of the Jews, under Adrian.",
+    "reading": "The last siege of the Jews, under Adrian.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 171,
+    "page": null,
+    "ocr": "Those who were considered leaders in false doctrine at this time.",
+    "reading": "Those who were considered leaders in false doctrine at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 174,
+    "page": null,
+    "ocr": "The ecclesiastical writers then flourishing.",
+    "reading": "The ecclesiastical writers then flourishing.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 175,
+    "page": null,
+    "ocr": "The epistle of Hadrian, forbidding the Christians to he punished",
+    "reading": "The epistle of Hadrian, forbidding the Christians to be punished without trial.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 175,
+    "page": null,
+    "ocr": "without trial. |",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 176,
+    "page": null,
+    "ocr": "The bishops of Rome and Alexandria, in the reign of Antonine.",
+    "reading": "The bishops of Rome and Alexandria, in the reign of Antonine.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 176,
+    "page": null,
+    "ocr": "The heresiarchs of these times.",
+    "reading": "The heresiarchs of these times.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 178,
+    "page": null,
+    "ocr": "The Apology of Justin, addressed to Antoninus.",
+    "reading": "The Apology of Justin, addressed to Antoninus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 179,
+    "page": null,
+    "ocr": "The Epistle of Antonine, to the assembly of Asia^ respecting our",
+    "reading": "The Epistle of Antonine, to the assembly of Asia, respecting our doctrine.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 179,
+    "page": null,
+    "ocr": "doctrine.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 180,
+    "page": null,
+    "ocr": "Circumstances related of Polycarp, an apostolic man.",
+    "reading": "Circumstances related of Polycarp, an apostolic man.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 182,
+    "page": null,
+    "ocr": "The martyrdom of Polycarp, with others at Smyrna*",
+    "reading": "The martyrdom of Polycarp, with others at Smyrna.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 189,
+    "page": null,
+    "ocr": "How Justin, the philosopher, suffered martyrdom, asserting the",
+    "reading": "How Justin, the philosopher, suffered martyrdom, asserting the doctrine of Christ.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 189,
+    "page": null,
+    "ocr": "doctrine of Christ.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 191,
+    "page": null,
+    "ocr": "The martyrs mentioned by Justin in his books.",
+    "reading": "The martyrs mentioned by Justin in his books.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 193,
+    "page": null,
+    "ocr": "The books of Justin that have come down to us.",
+    "reading": "The books of Justin that have come down to us.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "Those that presided over the churches of Rome and Alexandria,",
+    "reading": "Those that presided over the churches of Rome and Alexandria, in the reign of Verus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "in the reign of Vents.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "The bishops of Antioch,",
+    "reading": "The bishops of Antioch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 195,
+    "page": null,
+    "ocr": "The ecclesiastical writers that flourished in these times.",
+    "reading": "The ecclesiastical writers that flourished in these times.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 196,
+    "page": null,
+    "ocr": "Of Hegesippus, and those whom he mentions.",
+    "reading": "Of Hegesippus, and those whom he mentions.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 197,
+    "page": null,
+    "ocr": "Of Dionysius, bishop of Corinth, and his epistles.",
+    "reading": "Of Dionysius, bishop of Corinth, and his epistles.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 200,
+    "page": null,
+    "ocr": "Of Theophilus, bishop of Antioch.",
+    "reading": "Of Theophilus, bishop of Antioch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 201,
+    "page": null,
+    "ocr": "Of Melito, and the circumstances he records.",
+    "reading": "Of Melito, and the circumstances he records.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "Of Apollinaris bishop of Hierapolis.",
+    "reading": "Of Apollinaris bishop of Hierapolis.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "Of Musanus and his works.",
+    "reading": "Of Musanus and his works.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 204,
+    "page": null,
+    "ocr": "The heresy of Tatianus.",
+    "reading": "The heresy of Tatianus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 206,
+    "page": null,
+    "ocr": "Of Bardesanes, the Syrian, and the works of his extant.",
+    "reading": "Of Bardesanes, the Syrian, and the works of his extant.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 208,
+    "page": null,
+    "ocr": "The numher and sufferings of those that suffered for the faith in",
+    "reading": "The number and sufferings of those that suffered for the faith in Gaul.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 208,
+    "page": null,
+    "ocr": "* Gaul",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 219,
+    "page": null,
+    "ocr": "Those that had fallen away, kindly restored, by the pious martyi^s.",
+    "reading": "Those that had fallen away, kindly restored, by the pious martyrs.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 221,
+    "page": null,
+    "ocr": "The vision that appeared to Attains the martyr, in a dream.",
+    "reading": "The vision that appeared to Attalus the martyr, in a dream.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 222,
+    "page": null,
+    "ocr": "The martyrs commend Irenæus in their epistle.",
+    "reading": "The martyrs commend Irenæus in their epistle.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 223,
+    "page": null,
+    "ocr": "God sent rain from heaven to Marcus Aurelius, the emperor, at the",
+    "reading": "God sent rain from heaven to Marcus Aurelius, the emperor, at the prayers of our brethren.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 223,
+    "page": null,
+    "ocr": "prayers of our brethren.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 225,
+    "page": null,
+    "ocr": "Miracles were performed in those times by the believers.",
+    "reading": "Miracles were performed in those times by the believers.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 226,
+    "page": null,
+    "ocr": "The statement of Irenæus respecting the sacred Scriptures.",
+    "reading": "The statement of Irenæus respecting the sacred Scriptures.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 229,
+    "page": null,
+    "ocr": "The bishops under Commodus.",
+    "reading": "The bishops under Commodus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 229,
+    "page": null,
+    "ocr": "Of Pantenus the philosopher.",
+    "reading": "Of Pantænus the philosopher.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 231,
+    "page": null,
+    "ocr": "The bishops of Jerusalem.",
+    "reading": "The bishops of Jerusalem.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 231,
+    "page": null,
+    "ocr": "Of Rhodo, and the dissension occasioned hy Marcion^ which he",
+    "reading": "Of Rhodo, and the dissension occasioned by Marcion, which he records.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 231,
+    "page": null,
+    "ocr": "records.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 233,
+    "page": null,
+    "ocr": "The false 'prophets of the Phrygians.",
+    "reading": "The false prophets of the Phrygians.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 233,
+    "page": null,
+    "ocr": "Of the schism of Blastus, at Rome.",
+    "reading": "Of the schism of Blastus, at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 234,
+    "page": null,
+    "ocr": "The affairs of Montanus, and his false prophets.",
+    "reading": "The affairs of Montanus, and his false prophets.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 238,
+    "page": null,
+    "ocr": "Of Miltiades and his works.",
+    "reading": "Of Militades and his works.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 239,
+    "page": null,
+    "ocr": "Apollonius also refutes the Phrygian heresy, and those whom he",
+    "reading": "Apollonius also refutes the Phrygian heresy, and those whom he has mentioned.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 239,
+    "page": null,
+    "ocr": "has mentioned.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 242,
+    "page": null,
+    "ocr": "The opinion of Serapion respecting the heresy of the Phrygians.",
+    "reading": "The opinion of Serapion respecting the heresy of the Phrygians.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 242,
+    "page": null,
+    "ocr": "The writings of Ireneus against the schismatics at Rome.",
+    "reading": "The writings of Irenæus against the schismatics at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 244,
+    "page": null,
+    "ocr": "The martyrdom of ApoUonius, at Rome.",
+    "reading": "The martyrdom of Apollonius, at Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 245,
+    "page": null,
+    "ocr": "The bishops that flourished at this time.",
+    "reading": "The bishops that flourished at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 246,
+    "page": null,
+    "ocr": "The question then agitated respecting the passover.*",
+    "reading": "The question then agitated respecting the passover.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 247,
+    "page": null,
+    "ocr": "Tke dissension of the churches in Asia,",
+    "reading": "The dissension of the churches in Asia.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 250,
+    "page": null,
+    "ocr": "All agree to one opinion respecting the passover.",
+    "reading": "All agree to one opinion respecting the passover.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 251,
+    "page": null,
+    "ocr": "The elegant works of Irenæus that have come down to us.",
+    "reading": "The elegant works of Irenæus that have come down to us.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 251,
+    "page": null,
+    "ocr": "The works of others that flourished at the time.",
+    "reading": "The works of others that flourished at the time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 252,
+    "page": null,
+    "ocr": "Those that followed the heresy of Artemon, in the beginning.",
+    "reading": "Those that followed the heresy of Artenon, in the beginning. Their character and conduct; and their attempt at corrupting the Scriptures.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 252,
+    "page": null,
+    "ocr": "Their character and conduct; and their attempt at corrupting",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 252,
+    "page": null,
+    "ocr": "the Scriptures,",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "The persecution under Severus.",
+    "reading": "The persecution under Severus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 256,
+    "page": null,
+    "ocr": "The education of Origen, from his earliest youth.",
+    "reading": "The education of Origen, from his earliest youth.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 259,
+    "page": null,
+    "ocr": "fV/ieji a very young man he preached the Gospel",
+    "reading": "When a very young man he preached the Gospel.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 262,
+    "page": null,
+    "ocr": "The number of his catechumens that suffered martyrdom.",
+    "reading": "The number of his catechumens that suffered martyrdom.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 262,
+    "page": null,
+    "ocr": "Of Potamicena.",
+    "reading": "Of Potamicaena.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "Clement of Alexandria.",
+    "reading": "Clement of Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 264,
+    "page": null,
+    "ocr": "The historian Judas.",
+    "reading": "The historian Judas.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 265,
+    "page": null,
+    "ocr": "The resolute act of Origen,",
+    "reading": "The resolute act of Origen.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 268,
+    "page": null,
+    "ocr": "The bishops in Jerusalem.",
+    "reading": "The bishops in Jerusalem.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 268,
+    "page": null,
+    "ocr": "Of Alexander.",
+    "reading": "Of Alexander.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 270,
+    "page": null,
+    "ocr": "Serapion, and the writings ascribed to him.",
+    "reading": "Serapion, and the writings ascribed to him.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 271,
+    "page": null,
+    "ocr": "The works of Clement.",
+    "reading": "The works of Clement.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 272,
+    "page": null,
+    "ocr": "The books that Clement mentions.",
+    "reading": "The books that Clement mentions.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 274,
+    "page": null,
+    "ocr": "Of Heraclas.",
+    "reading": "Of Heraclas.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 274,
+    "page": null,
+    "ocr": "The great study which Origen devoted to the holy Scriptures.",
+    "reading": "The great study which Origen devoted to the holy Scriptures.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 275,
+    "page": null,
+    "ocr": "Of the tt^anslator Symmachus.",
+    "reading": "Of the translator Symmachus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 276,
+    "page": null,
+    "ocr": "The accounts given of Origen by others.",
+    "reading": "The accounts given of Origen by others.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 280,
+    "page": null,
+    "ocr": "The works of the writers of the day still extant.",
+    "reading": "The works of the writers of the day still extant.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 281,
+    "page": null,
+    "ocr": "The bishops that were noted at this time.",
+    "reading": "The bishops that were noted at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 281,
+    "page": null,
+    "ocr": "The works of Hippolytus, that have reached us.",
+    "reading": "The works of Hippolytus, that have reached us.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 283,
+    "page": null,
+    "ocr": "The expositions he gave at Alexandria.",
+    "reading": "The expositions he gave at Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 283,
+    "page": null,
+    "ocr": "His review of the collective Scriptures.",
+    "reading": "His review of the collective Scriptures.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 286,
+    "page": null,
+    "ocr": "Heraclas succeeds to the episcopate of Alexandna,",
+    "reading": "Heraclas succeeds to the episcopate of Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 286,
+    "page": null,
+    "ocr": "How the bishops regarded him.",
+    "reading": "How the bishops regarded him.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 287,
+    "page": null,
+    "ocr": "The persecution under Maximinus.",
+    "reading": "The persecution under Maximinus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 287,
+    "page": null,
+    "ocr": "Of Fabianus, who was remarkably appointed bishop of Rome by a",
+    "reading": "Of Fabianus, who was remarkably appointed bishop of Rome by a divine communication.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 287,
+    "page": null,
+    "ocr": "divine communication.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 289,
+    "page": null,
+    "ocr": "The Commentaries that Origen wrote in Palestine",
+    "reading": "The Commentaries that Origen wrote in Palestine",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 290,
+    "page": null,
+    "ocr": "The error of Beryllus.",
+    "reading": "The error of Beryllus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 291,
+    "page": null,
+    "ocr": "Of Philip Cesar.",
+    "reading": "Of Philip Cesar.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 291,
+    "page": null,
+    "ocr": "Dionysius succeeds Heraclas in the episcopate.",
+    "reading": "Dionysius succeeds Heraclas in the episcopate.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 292,
+    "page": null,
+    "ocr": "Other works written by Origen.",
+    "reading": "Other works written by Origen.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 293,
+    "page": null,
+    "ocr": "The heresy of the Helcesaites.",
+    "reading": "The heresy of the Helcesaites.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 293,
+    "page": null,
+    "ocr": "The persecution of Decius.",
+    "reading": "The persecution of Decius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 296,
+    "page": null,
+    "ocr": "Of those who suffered martyrdom at Alexandria.",
+    "reading": "Of those who suffered martyrdom at Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 300,
+    "page": null,
+    "ocr": "Other accounts given by Dionysius.",
+    "reading": "Other accounts given by Dionysius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 302,
+    "page": null,
+    "ocr": "Of Novatus, his manners and habits, and his heresy.",
+    "reading": "Of Novatus, his manners and habits, and his heresy.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 306,
+    "page": null,
+    "ocr": "Dionysius's account of Serapion.",
+    "reading": "Dionysius's account of Serapion.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 307,
+    "page": null,
+    "ocr": "The epistle of Dionysius to Novatus.",
+    "reading": "The epistle of Dionysius to Novatus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 308,
+    "page": null,
+    "ocr": "Other epistles of Dionysius.",
+    "reading": "Other epistles of Dionysius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 310,
+    "page": null,
+    "ocr": "The great wickedness of Decius and Gallus.",
+    "reading": "The great wickedness of Decius and Gallus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 310,
+    "page": null,
+    "ocr": "The bishops of Rome at this time.",
+    "reading": "The bishops of Rome at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "Cyprian, and the bishops connected with him, maintained, that",
+    "reading": "Cyprian, and the bishops connected with him, maintained, that those who had turned from heretical error, should be baptized again.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "those who had turned from heretical error, should be baptized",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "again,",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 311,
+    "page": null,
+    "ocr": "The epistles that Dionysius wrote on this subject.",
+    "reading": "The epistles that Dionysius wrote on this subject.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 312,
+    "page": null,
+    "ocr": "The peace after the persecution.",
+    "reading": "The peace after the persecution.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 313,
+    "page": null,
+    "ocr": "The heresy of Sabellius.",
+    "reading": "The heresy of Sabellius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 313,
+    "page": null,
+    "ocr": "The execrable error of the heretics, the divine vision of Dionysius,",
+    "reading": "The execrable error of the heretics, the divine vision of Dionysius, and the ecclesiastical canon given to him.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 313,
+    "page": null,
+    "ocr": "and the ecclesiastical canon given to him.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 317,
+    "page": null,
+    "ocr": "Valerian, and the persecution raised hy him,",
+    "reading": "Valerian, and the persecution raised by him.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 319,
+    "page": null,
+    "ocr": "The siifferings of Dionysius, and those in Egypt",
+    "reading": "The sufferings of Dionysius, and those in Egypt.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 324,
+    "page": null,
+    "ocr": "The martyrs at Cesarea of Palestine.",
+    "reading": "The martyrs at Cesarea of Palestine.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 324,
+    "page": null,
+    "ocr": "The peace after Gallienus.",
+    "reading": "The peace after Gallienus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 325,
+    "page": null,
+    "ocr": "The bishops that flourished at this time.",
+    "reading": "The bishops that flourished at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 325,
+    "page": null,
+    "ocr": "The martyrdom of Marinus at Cesarea.",
+    "reading": "The martyrdom of Marinus at Cesarea.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 326,
+    "page": null,
+    "ocr": "Some account of Astyrius.",
+    "reading": "Some account of Astyrius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 327,
+    "page": null,
+    "ocr": "The miracles of our Saviour at Paneas.",
+    "reading": "The miracles of our Saviour at Paneas.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 327,
+    "page": null,
+    "ocr": "The statue erected by the woman having an hemorrhage.",
+    "reading": "The statue erected by the woman having an hemorrhage.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 329,
+    "page": null,
+    "ocr": "The epistles of Dionysius, on festivals, in which he gives the",
+    "reading": "The epistles of Dionysius, on festivals, in which he gives the canon on the Passover.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 329,
+    "page": null,
+    "ocr": "canon on the Passover.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 329,
+    "page": null,
+    "ocr": "The events that occurred at Alexandria.",
+    "reading": "The events that occurred at Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 331,
+    "page": null,
+    "ocr": "The pestilence which then prevailed.",
+    "reading": "The pestilence which then prevailed.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 333,
+    "page": null,
+    "ocr": "The reign of Gallienus.",
+    "reading": "The reign of Gallienus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 334,
+    "page": null,
+    "ocr": "Of Nepos, and his schism.",
+    "reading": "Of Nepos, and his schism.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 340,
+    "page": null,
+    "ocr": "The epistles of Dionysius.",
+    "reading": "The epistles of Dionysius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 341,
+    "page": null,
+    "ocr": "Paul of Samosata, and the heresy introduced hy him at Antioch,",
+    "reading": "Paul of Samosata, and the heresy introduced by him at Antioch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 341,
+    "page": null,
+    "ocr": "The different bishops then distinguished.",
+    "reading": "The different bishops then distinguished.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 342,
+    "page": null,
+    "ocr": "Paul refuted by a certain Malchion, one of the presbyters who had",
+    "reading": "Paul refuted by a certain Malchion, one of the presbyters who had been a sophist, was deposed.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 342,
+    "page": null,
+    "ocr": "been a sophist, was deposed.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 343,
+    "page": null,
+    "ocr": "The epistle of the council against Paul.",
+    "reading": "The epistle of the council against Paul.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 348,
+    "page": null,
+    "ocr": "The error of the Manichees, which commenced at this time.",
+    "reading": "The error of the Manichees, which commenced at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 349,
+    "page": null,
+    "ocr": "Of those distinguished ecclesiastical writers of our own day, and",
+    "reading": "Of those distinguished ecclesiastical writers of our own day, and which of them survived until the destruction of the churches.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 349,
+    "page": null,
+    "ocr": "which of them survived until the destruction of the churches.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 356,
+    "page": null,
+    "ocr": "The events that preceded the 'persecution in our times.",
+    "reading": "The events that preceded the persecution in our times.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 358,
+    "page": null,
+    "ocr": "The demolition of the churches.",
+    "reading": "The demolition of the churches.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 359,
+    "page": null,
+    "ocr": "The nature of the conflicts endured by the martyrs, in the pen",
+    "reading": "The nature of the conflicts endured by the martyrs, in the per- secution.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 359,
+    "page": null,
+    "ocr": "secution.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 360,
+    "page": null,
+    "ocr": "The illustrious martyrs of God, who filled every 'place with the",
+    "reading": "The illustrious martyrs of God, who filled every place with the celebrity of their name, and obtained various crowns of martyrdom for their piety.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 360,
+    "page": null,
+    "ocr": "celebrity of their name, and obtained various crowns of mar-",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 360,
+    "page": null,
+    "ocr": "tyrdom for their piety.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 361,
+    "page": null,
+    "ocr": "The affairs of Nicomedia.",
+    "reading": "The affairs of Nicomedia.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 364,
+    "page": null,
+    "ocr": "The Egyptians that suffered in Phenice.",
+    "reading": "The Egyptians that suffered in Phænice.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 366,
+    "page": null,
+    "ocr": "Those who suffered in Egypt.",
+    "reading": "Those who suffered in Egypt.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 366,
+    "page": null,
+    "ocr": "Of those in Thehais.",
+    "reading": "Of those in Thehais.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 368,
+    "page": null,
+    "ocr": "The writings of Phileas, which give an account of the martyrs of",
+    "reading": "The writings of Phileas, which give an account of the martyrs of Alexandria.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 368,
+    "page": null,
+    "ocr": "Alexandria.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 372,
+    "page": null,
+    "ocr": "Of many others, both men and women, who suffered in different",
+    "reading": "Of many others, both men and women, who suffered in different ways.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 372,
+    "page": null,
+    "ocr": "ways.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 374,
+    "page": null,
+    "ocr": "Those prelates that evinced the reality of the religion they 'pro-",
+    "reading": "Those prelates that evinced the reality of the religion they proclaimed with their blood.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 374,
+    "page": null,
+    "ocr": "claimed with their blood.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 378,
+    "page": null,
+    "ocr": "The morals of the persecutors.",
+    "reading": "The morals of the persecutors.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 381,
+    "page": null,
+    "ocr": "The events that happened to the heathen.",
+    "reading": "The events that happened to the heathen.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 382,
+    "page": null,
+    "ocr": "The change of affairs for the better.",
+    "reading": "The change of affairs for the better.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 383,
+    "page": null,
+    "ocr": "The revocation of the emperors.",
+    "reading": "The revocation of the emperors.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 388,
+    "page": null,
+    "ocr": "Procopius, Alpheus, and Zaccheus.",
+    "reading": "Procopius, Alpheus, and Zaccheus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 389,
+    "page": null,
+    "ocr": "The martyr Romanus.",
+    "reading": "The martyr Romanus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 391,
+    "page": null,
+    "ocr": "Timotheus, Agapius, Thecla, and eight others.",
+    "reading": "Timotheus, Agapius, Thecla, and eight others.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 392,
+    "page": null,
+    "ocr": "Apphianus.",
+    "reading": "Apphianus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 396,
+    "page": null,
+    "ocr": "The martyrs Ulpian and JEdeshis.",
+    "reading": "The martyrs Ulpian and Edesius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 398,
+    "page": null,
+    "ocr": "The martyrs Theodosia, Domninus, and Auxentius.",
+    "reading": "The martyrs Theodosia, Dominus, and Auxentius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 400,
+    "page": null,
+    "ocr": "Other confessors; also Valentina and Paulus.",
+    "reading": "Other confessors; also Valentina and Paulus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 403,
+    "page": null,
+    "ocr": "The renewal of the persecution with greater violence. Antoninus,",
+    "reading": "The renewal of the persecution with greater violence. Antoninus, Zebina, Germanus, and others.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 403,
+    "page": null,
+    "ocr": "Zebina, Ge/ynanus, and others.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 406,
+    "page": null,
+    "ocr": "Petrus Ascetes, Asclepius the Marcionite, and other martyrs.",
+    "reading": "Petrus Ascetes, Asclepius the Marcionite, and other martyrs.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 414,
+    "page": null,
+    "ocr": "Silvarius and John, and thirty more other martyrs.",
+    "reading": "Silvanus and John, and thirty more other martyrs.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 418,
+    "page": null,
+    "ocr": "The pretended relaxation.",
+    "reading": "The pretended relaxation.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 421,
+    "page": null,
+    "ocr": "The subsequent reverse.",
+    "reading": "The subsequent reverse.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 421,
+    "page": null,
+    "ocr": "The new statue erected at Antioch.",
+    "reading": "The new statue erected at Antioch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 422,
+    "page": null,
+    "ocr": "The decrees against us.",
+    "reading": "The decrees against us.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 423,
+    "page": null,
+    "ocr": "The false acts.",
+    "reading": "The false acts.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 423,
+    "page": null,
+    "ocr": "Those who suffered martyrdom at this time.",
+    "reading": "Those who suffered martyrdom at this time.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 424,
+    "page": null,
+    "ocr": "The measures decreed against us, and engraved on pillars.",
+    "reading": "The measures decreed against us, and engraved on pillars.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 428,
+    "page": null,
+    "ocr": "The events that occurred after these ; famine, pestilence, and war.",
+    "reading": "The events that occurred after these ; famine, pestilence, and war.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 430,
+    "page": null,
+    "ocr": "The death of the tyrants, and their expressions before their end.",
+    "reading": "The death of the tyrants, and their expressions before their end.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 436,
+    "page": null,
+    "ocr": "The victory of the 'pious emperors.",
+    "reading": "The victory of the pious emperors.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 440,
+    "page": null,
+    "ocr": "The total destruction of the enemies of religion.",
+    "reading": "The total destruction of the enemies of religion.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 442,
+    "page": null,
+    "ocr": "The peace which was granted us by divine interposition.",
+    "reading": "The peace which was granted us by divine interposition.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 443,
+    "page": null,
+    "ocr": "The restoration of the churches.",
+    "reading": "The restoration of the churches.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 444,
+    "page": null,
+    "ocr": "The dedications of the churches in all places.",
+    "reading": "The dedications of the churches in all places.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 465,
+    "page": null,
+    "ocr": "Copies of the imperial decrees.",
+    "reading": "Copies of the imperial decrees.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 470,
+    "page": null,
+    "ocr": "Of the property belonging to the Christians.",
+    "reading": "Of the property belonging to the Christians.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 471,
+    "page": null,
+    "ocr": "The privileges and immunities of the clergy.",
+    "reading": "The privileges and immunities of the clergy.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 472,
+    "page": null,
+    "ocr": "The wickedness which Licinius afterwards exhibited, and his",
+    "reading": "The wickedness which Licinius afterwards exhibited, and his death.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 472,
+    "page": null,
+    "ocr": "death.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 476,
+    "page": null,
+    "ocr": "The victory of Constantine, and the blessings which under him",
+    "reading": "The victory of Constantine, and the blessings which under him accrued to the whole Roman world.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 476,
+    "page": null,
+    "ocr": "accrued to the whole Roman world.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 68,
+    "page": null,
+    "ocr": "specting the genealogy of Christ.",
+    "reading": "",
+    "title": true
+   },
+   {
+    "leaf": 95,
+    "page": null,
+    "ocr": "The martyrdom of the Apostle James.",
+    "reading": "The martyrdom of the Apostle James.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 101,
+    "page": null,
+    "ocr": "The Gospel according to Mark.",
+    "reading": "The Gospel according to Mark.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 120,
+    "page": null,
+    "ocr": "Of the Epistles of the Apostles.",
+    "reading": "Of the Epistles of the Apostles.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 144,
+    "page": null,
+    "ocr": "The order of the Gospels.",
+    "reading": "The order of the Gospels.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 150,
+    "page": null,
+    "ocr": "Cerinthus the Heresiarch.",
+    "reading": "Cerinthus the Heresiarch.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 200,
+    "page": null,
+    "ocr": "Of Philip and Modestus.",
+    "reading": "Of Philip and Modestus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 224,
+    "page": null,
+    "ocr": "Catalogue of the bishops of Rome.",
+    "reading": "Catalogue of the bishops of Rome.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 230,
+    "page": null,
+    "ocr": "Clement of Alexandria,",
+    "reading": "Clement of Alexandria,",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 266,
+    "page": null,
+    "ocr": "The miracle of Narcissus.",
+    "reading": "The miracle of Narcissus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 288,
+    "page": null,
+    "ocr": "The pupils of Origen.",
+    "reading": "The pupils of Origen.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 289,
+    "page": null,
+    "ocr": "Of Africanus.",
+    "reading": "Of Africanus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 292,
+    "page": null,
+    "ocr": "The dissension of the Arabians.",
+    "reading": "The dissension of the Arabians.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 294,
+    "page": null,
+    "ocr": "What happened to Dionysius.",
+    "reading": "What happened to Dionysius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 315,
+    "page": null,
+    "ocr": "The heterodoxy of Novatus.",
+    "reading": "The heterodoxy of Novatus.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 315,
+    "page": null,
+    "ocr": "The ungodly baptism of heretics.",
+    "reading": "The ungodly baptism of heretics.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 328,
+    "page": null,
+    "ocr": "The episcopal seat of James,",
+    "reading": "The episcopal seat of James,",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 336,
+    "page": null,
+    "ocr": "The apocalypse of John,",
+    "reading": "The apocalypse of John,",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 371,
+    "page": null,
+    "ocr": "The events in Phrygia.",
+    "reading": "The events in Phrygia.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 397,
+    "page": null,
+    "ocr": "The martyr Agapius.",
+    "reading": "The martyr Agapius.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 407,
+    "page": null,
+    "ocr": "Pamphilus and others.",
+    "reading": "Pamphilus and others.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 413,
+    "page": null,
+    "ocr": "The prelates of the cl lurch.",
+    "reading": "The prelates of the church.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 445,
+    "page": null,
+    "ocr": "Panegyric on the splendour of our affairs.",
+    "reading": "Panegyric on the splendour of our affairs.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 138,
+    "page": null,
+    "ocr": "The Epistle of Clement",
+    "reading": "The Epistle of Clement.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 276,
+    "page": null,
+    "ocr": "Of Ambrose-",
+    "reading": "Of Ambrose.",
+    "heading": true,
+    "title": true
+   },
+   {
+    "leaf": 493,
+    "page": null,
+    "ocr": "478",
+    "reading": ""
+   },
+   {
+    "leaf": 493,
+    "page": null,
+    "ocr": "CHRONOLOGICAL TABLE.",
+    "reading": ""
+   },
+   {
+    "leaf": 495,
+    "page": null,
+    "ocr": "478",
+    "reading": ""
+   },
+   {
+    "leaf": 495,
+    "page": null,
+    "ocr": "A. D.",
+    "reading": ""
+   },
+   {
+    "leaf": 495,
+    "page": null,
+    "ocr": "CHRONOLOGICAL TABLE.",
+    "reading": ""
+   },
+   {
+    "leaf": 478,
+    "page": null,
+    "ocr": "Thus, then, after all the tyranny had been purged av/ay, the",
+    "reading": "Thus, then, after all the tyranny had been purged away, the"
+   },
+   {
+    "leaf": 478,
+    "page": null,
+    "ocr": "last borders of the dechning day. All fear, therefore, of those who",
+    "reading": "last borders of the declining day. All fear, therefore, of those who"
+   },
+   {
+    "leaf": 477,
+    "page": null,
+    "ocr": "for a short time at the entreaties of his v/ife, Constantine's sister.",
+    "reading": "for a short time at the entreaties of his wife, Constantine's sister."
+   }
   ]
  }
 ]

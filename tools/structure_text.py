@@ -199,6 +199,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft'),
                   # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.
                   ('how-the-reformation-happened', 'ia-howreformationha0000bell'),
+                  # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (ia-a6788682p103thomuoft), 10 parts.
+                  ('catena-aurea-luke', 'ia-a6788682p103thomuoft'),
+                  # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part II) (ia-p2catenaaureacomme04thom), 6 parts.
+                  ('catena-aurea-john-part-2', 'ia-p2catenaaureacomme04thom'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

@@ -181,6 +181,7 @@ function enhance(ctx){
  if(pr.section===1)col.insertBefore((function(){var a=document.createElement('a');a.className='reader-cover';a.href='#/work/'+w.id;a.setAttribute('aria-label','About '+w.title);a.innerHTML=cvImg('reader-cover-img',320);return a})(),banner.nextSibling);
  banner.querySelector('.rb-chip').onclick=function(){var o=banner.classList.toggle('expanded');this.setAttribute('aria-expanded',o?'true':'false')};
  banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');if(d)d.open=false;act(b.getAttribute('data-act'),b)});
+ Array.prototype.forEach.call(banner.querySelectorAll('details'),function(d){d.addEventListener('toggle',function(){if(!d.open)return;closeMenus(d);if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false)})});
  // Pagination a11y
  Array.prototype.forEach.call(col.querySelectorAll('.reader-pagination a'),function(a){a.setAttribute('aria-label',/Previous/.test(a.textContent)?'Previous section':'Next section');a.setAttribute('rel',/Previous/.test(a.textContent)?'prev':'next')});
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
@@ -348,15 +349,16 @@ function openHelp(){
 function closeHelp(){if(!UI.help||UI.help.hidden)return false;UI.help.hidden=true;if(UI.helpOpener&&document.body.contains(UI.helpOpener))UI.helpOpener.focus();return true}
 // ---------- actions ----------
 function go(delta){var n=R.page+delta;if(n<0||n>=R.total)return;location.hash=R.base+'/'+n}
-function openFind(){var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;setExpanded('find',true);if(i){i.focus();i.scrollIntoView({block:'center'})}}
+function closeMenus(except){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(d!==except)d.open=false})}
+function openFind(){closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false);var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;setExpanded('find',true);if(i){i.focus();i.scrollIntoView({block:'center'})}}
 // close an open toolbar menu (Aa, Print) when the reader clicks elsewhere
 document.addEventListener('click',function(ev){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(!d.contains(ev.target))d.open=false})});
 function act(a,opener){
  if(!inReader())return;
  if(a==='prev')go(-1);else if(a==='next')go(1);
  else if(a==='find')openFind();
- else if(a==='toc'){if(wide()){if(document.body.classList.contains('toc-collapsed'))openToc();else closeToc(true)}else{if(document.body.classList.contains('toc-open'))closeToc(true);else openToc()}}
- else if(a==='notes'){if(UI.panel&&!UI.panel.hidden)hidePanel(true);else openPanel(opener)}
+ else if(a==='toc'){if(wide()){if(document.body.classList.contains('toc-collapsed')){closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);openToc()}else closeToc(true)}else{if(document.body.classList.contains('toc-open'))closeToc(true);else{closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);openToc()}}}
+ else if(a==='notes'){if(UI.panel&&!UI.panel.hidden)hidePanel(true);else{closeMenus();if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false);openPanel(opener)}}
  else if(a==='help')openHelp();
  else if(a==='print-section')printNow(false);
  else if(a==='print-work')printNow(true);

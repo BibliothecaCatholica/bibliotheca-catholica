@@ -373,6 +373,156 @@ def church_fathers_order_html():
      '</ul>'
      '<p>Explore more authors and editions in the <a href="/library/">Reading Room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
      '</section></div>')
+
+def eucharist_early_church_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>The Eucharist in the Early Church: Church Fathers, Councils, and Aquinas</h1>'
+     '<p class="lede">From the first-century Apostolic Fathers to St. Thomas Aquinas and the Council of Trent, Catholic primary sources consistently treat the Eucharist as the real Body and Blood of Christ. This hub links directly to verified, free public-domain texts on the Real Presence, Eucharistic worship, and the sacrifice of the Mass.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Apostolic and Early Patristic Witness</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: Read <a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch</a> (Epistle to the Smyrnaeans, ch. 6 to 7; Ephesians, ch. 20) and the Didache on the early Christian Eucharist and the unity of the Church around the bishop.</li>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by <a href="/author/irenaeus-of-lyons/">St. Irenaeus of Lyons</a>: Book IV, ch. 18 and Book V, ch. 2 present the Eucharist as a true sacrifice and link it directly to the resurrection of the body.</li>'
+     '<li><a href="/work/city-of-god/">The City of God</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Book X discusses the sacrifice of Christ and the Church in the Eucharist.</li>'
+     '<li><a href="/work/on-the-priesthood/">On the Priesthood</a> by <a href="/author/john-chrysostom/">St. John Chrysostom</a>: Book III reflects with awe on the priest’s ministry at the Eucharistic altar.</li>'
+     '</ul>'
+     '<h2>2. Conciliar Definitions and Catechism</h2>'
+     '<ul>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session XIII defines the Real Presence and transubstantiation; Session XXII teaches on the sacrifice of the Mass.</li>'
+     '<li><a href="/work/catechism-of-the-council-of-trent/">The Catechism of the Council of Trent</a>: Provides a clear pastoral exposition of the sacrament of the Eucharist, its institution, effects, and proper reception.</li>'
+     '<li><a href="/councils/">Ecumenical Councils Hub</a>: Browse all 21 ecumenical councils chronologically, linking to hosted decrees where available.</li>'
+     '</ul>'
+     '<h2>3. Aquinas and Gospel Commentaries</h2>'
+     '<ul>'
+     '<li><a href="/summa/3/q73/">Summa Theologiae III, q. 73</a> and <a href="/summa/3/q75/">q. 75</a> by <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a>: Explore the institution, necessity, and substantial change of the bread and wine.</li>'
+     '<li><a href="/guides/aquinas-on-the-eucharist/">St. Thomas Aquinas on the Eucharist: A Guided Summa Reading</a>: Our step-by-step guide through III, q. 73 and q. 75.</li>'
+     '<li><a href="/work/catena-aurea-john-part-1/">Catena Aurea on St. John (Part I)</a>: Patristic commentary gathered by Aquinas on John 6 and the Bread of Life discourse.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/church-fathers-reading-order/">How to Read the Church Fathers: A Practical Primary-Source Order</a></li>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def baptism_church_fathers_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>Baptism in the Church Fathers: Primary Texts on Regeneration and Grace</h1>'
+     '<p class="lede">Early Christian writers viewed baptism as the sacrament of spiritual rebirth, entry into the Church, and the forgiveness of sins. This topic hub connects you directly to free public-domain texts from the Apostolic Fathers, St. Augustine, St. Thomas Aquinas, and the Council of Trent on baptismal grace and practice.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Early Patristic Witness</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: Includes the Didache (ch. 7) on baptismal form and preparation, plus the Epistle of Barnabas and the Shepherd of Hermas on cleansing from sin.</li>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by <a href="/author/irenaeus-of-lyons/">St. Irenaeus of Lyons</a>: Book I, ch. 21 and Book II, ch. 22 witness to baptism as regeneration and the inclusion of infants and children in the saving work of Christ.</li>'
+     '<li><a href="/work/confessions/">Confessions</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Book I recounts his childhood illness and deferred baptism, while Book IX narrates his own baptism at Milan by St. Ambrose.</li>'
+     '<li><a href="/work/on-christian-doctrine/">On Christian Doctrine</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Explains sacramental signs in the context of Christian teaching and Scripture.</li>'
+     '</ul>'
+     '<h2>2. Conciliar and Catechetical Sources</h2>'
+     '<ul>'
+     '<li><a href="/work/seven-ecumenical-councils/">The Seven Ecumenical Councils</a>: Contains the Nicene-Constantinopolitan Creed confessing “one baptism for the remission of sins” and related early disciplinary canons.</li>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session VII sets forth the Church’s canons on the sacraments in general and baptism in particular.</li>'
+     '<li><a href="/work/catechism-of-the-council-of-trent/">The Catechism of the Council of Trent</a>: Offers detailed instruction on the matter, form, minister, and effects of baptism.</li>'
+     '</ul>'
+     '<h2>3. Aquinas on Baptism</h2>'
+     '<ul>'
+     '<li><a href="/summa/3/q66/">Summa Theologiae III, q. 66</a>: The sacrament of baptism itself, including water, Trinitarian form, and necessity.</li>'
+     '<li><a href="/summa/3/q68/">Summa Theologiae III, q. 68</a>: Those who receive baptism, including the question of infant baptism and baptism of desire.</li>'
+     '<li><a href="/summa/3/q69/">Summa Theologiae III, q. 69</a>: The effects of baptism, including the remission of sin and incorporation into Christ.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a></li>'
+     '<li><a href="/guides/ocia-primary-source-starter-packet/">OCIA Primary-Source Reading Guide</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def mary_early_church_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>Mary in the Early Church: Theotokos, Virginity, and Patristic Witness</h1>'
+     '<p class="lede">Catholic devotion and doctrine concerning Mary rest on early Patristic typology of the New Eve, the Christological confession of Mary as Theotokos (Mother of God) at Ephesus, and centuries of reflection by Doctors of the Church. Explore verified public-domain primary texts on Marian doctrine below.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Early Fathers: The New Eve and the Incarnation</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: <a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch</a> (Ephesians, ch. 18 to 19) explicitly names Mary in confessing the virginal conception and true birth of Jesus Christ.</li>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by <a href="/author/irenaeus-of-lyons/">St. Irenaeus of Lyons</a>: Book III, ch. 22 and Book V, ch. 19 present the famous parallel contrasting Eve’s disobedience with Mary’s obedient “fiat” as the untying of the knot.</li>'
+     '<li><a href="/work/city-of-god/">The City of God</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Reflects on the virgin birth within salvation history and the fulfilment of prophecy.</li>'
+     '</ul>'
+     '<h2>2. Ephesus and the Title Theotokos</h2>'
+     '<ul>'
+     '<li><a href="/work/seven-ecumenical-councils/">The Seven Ecumenical Councils</a>: Read the acts and dogmatic letters of the Third Ecumenical Council (Ephesus, 431) and Chalcedon (451), affirming that Mary is truly Mother of God because her Son is one divine Person in two natures.</li>'
+     '<li><a href="/councils/">Ecumenical Councils Hub</a>: Survey the historical context from Nicaea (325) through Constantinople II (553) and beyond.</li>'
+     '</ul>'
+     '<h2>3. Aquinas, Newman, and St. Alphonsus</h2>'
+     '<ul>'
+     '<li><a href="/summa/3/q27/">Summa Theologiae III, q. 27</a> and <a href="/summa/3/q28/">q. 28</a>: <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a> examines the sanctification and perpetual virginity of the Mother of God, followed by Christ’s birth in <a href="/summa/3/q35/">q. 35</a>.</li>'
+     '<li><a href="/work/development-doctrine/">An Essay on the Development of Christian Doctrine</a> by <a href="/author/john-henry-newman/">St. John Henry Newman</a>: Explores how early Patristic seeds of Christology and Marian reverence matured coherently in Church teaching.</li>'
+     '<li><a href="/work/glories-of-mary/">The Glories of Mary</a> by <a href="/author/alphonsus-liguori/">St. Alphonsus Liguori</a>: A classic devotional treatise drawing heavily on Patristic and medieval sermons.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/church-fathers-reading-order/">How to Read the Church Fathers: A Practical Primary-Source Order</a></li>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def papacy_succession_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>The Papacy and Apostolic Succession in the Early Church</h1>'
+     '<p class="lede">From the late first century, Christian bishops looked to apostolic succession and the church at Rome as concrete safeguards of authentic teaching and visible unity. This guide links directly to free primary texts from Clement of Rome, Ignatius of Antioch, Irenaeus, the Ecumenical Councils, and Vatican I.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Apostolic Fathers and Early Succession Lists</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: Read <a href="/author/clement-of-rome/">St. Clement of Rome</a> (First Epistle to the Corinthians, ch. 42 to 44) on the apostles appointing successors, and <a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch</a> (Romans, greeting) addressing the Roman church as presiding in love.</li>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by <a href="/author/irenaeus-of-lyons/">St. Irenaeus of Lyons</a>: Book III, ch. 3 lists the bishops of Rome from Peter and Paul down to his own day as the benchmark for apostolic faith against Gnostic innovation.</li>'
+     '<li><a href="/work/dialogues-of-saint-gregory/">The Dialogues of Saint Gregory</a> by <a href="/author/gregory-the-great/">St. Gregory the Great</a>: Sixth-century pastoral witness from the Bishop of Rome on sanctity, church life, and doctrine.</li>'
+     '</ul>'
+     '<h2>2. Councils and Papal Definitions</h2>'
+     '<ul>'
+     '<li><a href="/work/seven-ecumenical-councils/">The Seven Ecumenical Councils</a>: Includes the Tome of Pope St. Leo the Great at Chalcedon (451), the decrees of Constantinople III (680 to 681), and Nicaea II (787) showing Rome’s role in resolving doctrinal disputes.</li>'
+     '<li><a href="/work/dogmatic-constitutions-of-the-first-vatican-council/">The Dogmatic Constitutions of the First Vatican Council</a>: Read <em>Pastor Aeternus</em> (1870) on the primacy and infallibility of the Roman Pontiff.</li>'
+     '<li><a href="/work/great-encyclical-letters-leo-xiii/">The Great Encyclical Letters of Pope Leo XIII</a>: Nineteenth-century teaching on the unity of the Church, Scripture, and Christian society.</li>'
+     '</ul>'
+     '<h2>3. Historical Development and Faith</h2>'
+     '<ul>'
+     '<li><a href="/work/development-doctrine/">An Essay on the Development of Christian Doctrine</a> by <a href="/author/john-henry-newman/">St. John Henry Newman</a>: Traces the continuity of the early episcopate and Roman primacy across the first centuries.</li>'
+     '<li><a href="/summa/2-2/q1/">Summa Theologiae II-II, q. 1</a>: <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a> discusses the role of the Supreme Pontiff in drawing up and guarding the articles of faith.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/eucharist-in-the-early-church/">The Eucharist in the Early Church</a></li>'
+     '<li><a href="/guides/scripture-and-tradition/">Scripture and Tradition in the Church Fathers and Councils</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def scripture_tradition_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Patristics</div>'
+     '<h1>Scripture and Tradition in the Church Fathers and Councils</h1>'
+     '<p class="lede">For the Early Church Fathers, sacred Scripture was never read in isolation from the living rule of faith handed down through the apostles and discerned by the Church. This hub links directly to primary texts by Irenaeus, Jerome, Augustine, Aquinas, and the Councils of Trent and Vatican I.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Early Fathers on the Rule of Faith and Interpretation</h2>'
+     '<ul>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by <a href="/author/irenaeus-of-lyons/">St. Irenaeus of Lyons</a>: Books I to III appeal to the apostolic rule of truth and the canon of the four Gospels as a unified defense against private misinterpretation.</li>'
+     '<li><a href="/work/on-christian-doctrine/">On Christian Doctrine</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Augustine’s foundational treatise on interpreting Scripture, distinguishing literal and figurative senses, and reading every passage in the light of charity and the Church’s rule of faith.</li>'
+     '<li><a href="/work/jerome-isaiah-prologue/">Commentary on Isaiah, Prologue</a> by <a href="/author/jerome/">St. Jerome</a>: Includes the classic maxim “ignorance of the Scriptures is ignorance of Christ” in parallel Latin and English.</li>'
+     '</ul>'
+     '<h2>2. Conciliar Decrees on Scripture and Tradition</h2>'
+     '<ul>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session IV defines the canon of sacred Scripture and affirms that the Gospel is handed down in both written books and unwritten apostolic traditions.</li>'
+     '<li><a href="/work/dogmatic-constitutions-of-the-first-vatican-council/">The Dogmatic Constitutions of the First Vatican Council</a>: Read <em>Dei Filius</em> (1870) on divine revelation, Scripture, faith, and reason.</li>'
+     '<li><a href="/councils/">Ecumenical Councils Hub</a>: Chronological index to all 21 ecumenical councils.</li>'
+     '</ul>'
+     '<h2>3. Aquinas on Sacred Doctrine and the Fathers</h2>'
+     '<ul>'
+     '<li><a href="/summa/1/q1/">Summa Theologiae I, q. 1</a>: <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a> opens the Summa by explaining sacred doctrine, the authority of Scripture, and the multiple senses of the biblical text.</li>'
+     '<li><a href="/work/catena-aurea-luke/">Catena Aurea on St. Luke (Part I)</a> and <a href="/work/catena-aurea-john-part-2/">St. John (Part II)</a>: Verse-by-verse Patristic commentaries showing how the Fathers read the Gospels together.</li>'
+     '<li><a href="/summa/2-2/q11/">Summa Theologiae II-II, q. 11</a>: Clarifies how the Church guards the deposit of faith from heresy.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/church-fathers-reading-order/">How to Read the Church Fathers: A Practical Primary-Source Order</a></li>'
+     '<li><a href="/guides/misattributed-st-augustine-quotes/">Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts</a></li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -498,6 +648,56 @@ PAGES={
    'A four-step order for reading the Early Church Fathers from the Apostolic Fathers and St. Ignatius through St. Augustine and the Ecumenical Councils.'
   ),
  },
+ 'eucharist-in-the-early-church':{
+  'title':'The Eucharist in the Early Church: Church Fathers, Councils, and Aquinas',
+  'desc':'Primary texts on the Eucharist from Ignatius of Antioch, Irenaeus, Augustine, Chrysostom, Aquinas, and the Council of Trent, all free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'eucharist-in-the-early-church',
+   'The Eucharist in the Early Church: Church Fathers, Councils, and Aquinas',
+   'Primary texts on the Eucharist from Ignatius of Antioch, Irenaeus, Augustine, Chrysostom, Aquinas, and the Council of Trent, all free online.'
+  ),
+ },
+ 'baptism-in-the-church-fathers':{
+  'title':'Baptism in the Church Fathers: Primary Texts on Regeneration and Grace',
+  'desc':'Read verified public-domain texts on baptism from the Apostolic Fathers, Irenaeus, Augustine, Aquinas, and the Council of Trent free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'baptism-in-the-church-fathers',
+   'Baptism in the Church Fathers: Primary Texts on Regeneration and Grace',
+   'Read verified public-domain texts on baptism from the Apostolic Fathers, Irenaeus, Augustine, Aquinas, and the Council of Trent free online.'
+  ),
+ },
+ 'mary-in-the-early-church':{
+  'title':'Mary in the Early Church: Theotokos, Virginity, and Patristic Witness',
+  'desc':'Explore primary texts on Mary as New Eve and Theotokos from Ignatius, Irenaeus, Ephesus, Aquinas, Newman, and St. Alphonsus, all free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'mary-in-the-early-church',
+   'Mary in the Early Church: Theotokos, Virginity, and Patristic Witness',
+   'Explore primary texts on Mary as New Eve and Theotokos from Ignatius, Irenaeus, Ephesus, Aquinas, Newman, and St. Alphonsus, all free online.'
+  ),
+ },
+ 'papacy-and-apostolic-succession':{
+  'title':'The Papacy and Apostolic Succession in the Early Church',
+  'desc':'Primary-source hub on the papacy and apostolic succession from Clement of Rome, Ignatius, Irenaeus, Chalcedon, Newman, and Vatican I, free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'papacy-and-apostolic-succession',
+   'The Papacy and Apostolic Succession in the Early Church',
+   'Primary-source hub on the papacy and apostolic succession from Clement of Rome, Ignatius, Irenaeus, Chalcedon, Newman, and Vatican I, free online.'
+  ),
+ },
+ 'scripture-and-tradition':{
+  'title':'Scripture and Tradition in the Church Fathers and Councils',
+  'desc':'Read primary texts on Scripture, the rule of faith, and apostolic tradition from Irenaeus, Jerome, Augustine, Aquinas, Trent, and Vatican I.',
+  'html':None,
+  'jsonld':_article_ld(
+   'scripture-and-tradition',
+   'Scripture and Tradition in the Church Fathers and Councils',
+   'Read primary texts on Scripture, the rule of faith, and apostolic tradition from Irenaeus, Jerome, Augustine, Aquinas, Trent, and Vatican I.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -511,4 +711,9 @@ def pages():
     PAGES['ocia-primary-source-starter-packet']['html']=ocia_starter_html()
     PAGES['classical-catholic-homeschool-reading-companion']['html']=homeschool_companion_html()
     PAGES['church-fathers-reading-order']['html']=church_fathers_order_html()
+    PAGES['eucharist-in-the-early-church']['html']=eucharist_early_church_html()
+    PAGES['baptism-in-the-church-fathers']['html']=baptism_church_fathers_html()
+    PAGES['mary-in-the-early-church']['html']=mary_early_church_html()
+    PAGES['papacy-and-apostolic-succession']['html']=papacy_succession_html()
+    PAGES['scripture-and-tradition']['html']=scripture_tradition_html()
     return PAGES

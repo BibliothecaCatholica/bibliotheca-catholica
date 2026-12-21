@@ -217,6 +217,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3'),
                   # auto_map draft (December 21, 2026): A Shilling for My Thoughts (ia-shilling191600chesuoft-c1), 26 parts.
                   ('chesterton-shilling-for-my-thoughts', 'ia-shilling191600chesuoft-c1'),
+                  # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Mark) (ia-catenaaureacomm02thom), 17 parts.
+                  ('catena-aurea-mark', 'ia-catenaaureacomm02thom'),
+                  # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
+                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft'),
+                  # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
+                  ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
+                  # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
+                  ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

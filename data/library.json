@@ -88,6 +88,41 @@
       ]
     },
     {
+      "id": "on-christian-doctrine-shaw-1873",
+      "title": "On Christian Doctrine (Shaw, 1873 printing)",
+      "author": "Augustine of Hippo",
+      "authorId": "augustine-of-hippo",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Augustine's guide to interpreting Scripture and teaching its meaning, in J. F. Shaw's translation, transcribed from the 1873 Edinburgh printing: things and signs, figurative language, and Christian eloquence, in four books (De Doctrina Christiana).",
+      "reviewStatus": "source-checked",
+      "date": "397 (this printing 1873)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-onchristiandoctr00augu-cd",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "J. F. Shaw"
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian doctrine ; The enchiridion",
+          "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
+          "sha256": "09dc543b3eb3ce6fe1fed7971c2ddfa8552d8bc915ea4382593507d9a07a9cf1",
+          "note": "Augustine's On Christian Doctrine in the Shaw translation; Edinburgh: T. & T. Clark, 1873, leaves 14 to 184 of the volume that also holds the Enchiridion. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 69,398 words, 99.94% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)"
+        }
+      ]
+    },
+    {
       "id": "rule-of-benedict",
       "title": "Rule of Saint Benedict",
       "author": "Benedict of Nursia",
@@ -2972,6 +3007,27 @@
       "description": "Athanasius explains the Incarnation, the cross, and resurrection in relation to creation, human corruption, and salvation.",
       "reviewStatus": "source-checked",
       "editions": [
+        {
+          "id": "ia-stathanasiusonth00athauoft",
+          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891)",
+          "source": "https://archive.org/details/stathanasiusonth00athauoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Archibald Robertson"
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Athanasius on the incarnation",
+          "text": "data/texts/ia-stathanasiusonth00athauoft.txt",
+          "sha256": "212fa1c92d40c253200d6d0a547aafcffa78f8592fdf3c8cdd3f5ae9c0d81f7b",
+          "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891)"
+        },
         {
           "id": "athanasius-of-alexandria-on-the-incarnation-of-the-word-newadvent",
           "label": "New Advent reading edition",
@@ -13679,6 +13735,71 @@
           "sha256": "6b454410f5056a4701a4880392846681d70540b5034f3f9b2224a429b8d2d3b1",
           "note": "First published 1911; New York: Dodd, Mead and Company, 1911. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 18,463 words, 99.98% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from G. K. Chesterton, The Wit and Wisdom of G. K. Chesterton (New York: Dodd, Mead and Company, 1911)"
+        }
+      ]
+    },
+    {
+      "id": "catena-aurea-mark",
+      "title": "Catena Aurea: Commentary on the Four Gospels (St. Mark)",
+      "author": "Thomas Aquinas",
+      "authorId": "thomas-aquinas",
+      "category": "Scripture",
+      "tradition": "Catholic tradition",
+      "description": "Thomas Aquinas's continuous commentary on the Gospel of Mark, gathered verse by verse from the Fathers of the Church, in the Oxford translation (Vol. II).",
+      "reviewStatus": "source-checked",
+      "date": "1264 (this printing 1864)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-catenaaureacomm02thom",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry and James Parker, 1864)",
+          "source": "https://archive.org/details/catenaaureacomm02thom",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the works of the Fathers (Vol. II: St. Mark)",
+          "text": "data/texts/ia-catenaaureacomm02thom.txt",
+          "sha256": "ba3452d4bae17959bbb400511a2cb52874bac3458ee3243d838179888c6467da",
+          "note": "First compiled about 1264; the Oxford translation, Vol. II: St. Mark, Oxford: John Henry and James Parker, 1864. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 138,825 words, 99.84% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Aquinas, Catena Aurea: Commentary on the Four Gospels (St. Mark) (Oxford: John Henry and James Parker, 1864)"
+        }
+      ]
+    },
+    {
+      "id": "catholic-controversy-francis-de-sales",
+      "title": "The Catholic Controversy",
+      "author": "Francis de Sales",
+      "authorId": "francis-de-sales",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Francis de Sales's defence of the Catholic faith against the Calvinists of the Chablais: the missionary's tracts on the rule of faith, the Church, and the sacraments, in Part I to III.",
+      "reviewStatus": "source-checked",
+      "date": "1672 (this printing 1909)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-libraryofstfranc03fran_0",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1909)",
+          "source": "https://archive.org/details/libraryofstfranc03fran_0",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Henry Benedict Mackey, O.S.B."
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Library of St. Francis de Sales : Works of this doctor of the church translated into English (Vol. 3: The Catholic Controversy)",
+          "text": "data/texts/ia-libraryofstfranc03fran_0.txt",
+          "sha256": "a9929bfbc89b04f9b9997bec57836c6ade671cb5d726e0c5513940175d24582f",
+          "note": "First published 1672; translated by Henry Benedict Mackey, O.S.B., Library of St. Francis de Sales, Vol. III; London: Burns and Oates, 1909. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 124,154 words, 99.70% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Francis de Sales, The Catholic Controversy, translated by Henry Benedict Mackey, O.S.B. (London: Burns and Oates, 1909)"
         }
       ]
     }

@@ -30,6 +30,7 @@ from reader_formatting import reading_block, with_auto_layout, with_structure  #
 import structure_text as ST  # noqa: E402
 import auto_layout as AL  # noqa: E402
 from notices import PG_LINE, SE_NOTICE  # noqa: E402
+from lang_codes import lang_code  # noqa: E402
 
 E = html.escape
 STAMP = (2026, 11, 14, 0, 0, 0)
@@ -62,7 +63,11 @@ p{margin:0 0 .9em;text-indent:0}
 """ + (DISPLAY_CSS if DISPLAY else '')
 
 
-def xhtml(title, body, lang='en'):
+LANG = 'en'  # the edition's BCP-47 code, set by build()
+
+
+def xhtml(title, body, lang=None):
+    lang = lang or LANG
     return ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n'
             '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="%s" xml:lang="%s">'
             '<head><meta charset="utf-8"/><title>%s</title><link rel="stylesheet" type="text/css" href="style.css"/></head>'
@@ -135,6 +140,8 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == work)
     e = with_structure(next(x for x in w['editions'] if x['id'] == edition))
+    global LANG
+    LANG = lang_code(e) or 'en'
     if DISPLAY: e = with_auto_layout(e)
     S = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text())
     raw = (ROOT / e['text']).read_bytes()
@@ -228,10 +235,10 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     navdoc = xhtml('Contents', nav)
     ET.fromstring(navdoc.encode('utf-8'))
     uid = 'urn:bibliotheca-catholica:%s:%s:%s' % (work, edition, e['sha256'][:12])
-    opf = ('<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="en">'
+    opf = ('<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="' + LANG + '">'
            '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">'
            '<dc:identifier id="uid">' + uid + '</dc:identifier><dc:title>' + E(book) + '</dc:title>'
-           '<dc:creator>' + E(w['author']) + '</dc:creator><dc:language>en</dc:language>'
+           '<dc:creator>' + E(w['author']) + '</dc:creator><dc:language>' + LANG + '</dc:language>'
            '<dc:source>' + E(e['source']) + '</dc:source><dc:rights>' + E(e['rights']) + '</dc:rights>'
            '<dc:publisher>Bibliotheca Catholica</dc:publisher>' + extra_metadata(w, e) +
            '<meta property="dcterms:modified">2026-11-14T00:00:00Z</meta></metadata><manifest>'

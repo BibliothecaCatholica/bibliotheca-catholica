@@ -20,7 +20,8 @@
   });
  }
  try{
-  if(window.PagefindUI){new PagefindUI({element:'#passage-search',showSubResults:false,processResult:function(result){
+  if(window.PagefindUI){var pfLangs=[];try{pfLangs=await fetch('/pagefind/languages.json').then(function(r){return r.ok?r.json():[]})}catch(err){}  // non-English editions are indexed under their own language (tools/build_study.mjs)
+  new PagefindUI({element:'#passage-search',showSubResults:false,mergeIndex:pfLangs,processResult:function(result){
     result.url=result.meta.reader || result.url;
     for(const section of result.sub_results || []) section.url=result.url;
     delete result.meta.reader;

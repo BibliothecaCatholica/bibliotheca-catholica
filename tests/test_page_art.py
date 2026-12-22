@@ -20,7 +20,7 @@ class PageArt(unittest.TestCase):
         self.assertIn('Göttliche Komödie', credits)
         for rel, key in (('councils/index.html', 'councils'), ('magisterium/index.html', 'magisterium')):
             html = (ROOT / rel).read_text()
-            caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
+            caps = re.findall(r'<figcaption class="art-credit">(.*?)</figcaption>', html)
             self.assertEqual(len(caps), 1, rel)
             self.assertEqual(caps[0], '<a href="/credits/#art-' + key + '">Image credits</a>', rel)
             self.assertNotIn('Göttliche Komödie', caps[0])

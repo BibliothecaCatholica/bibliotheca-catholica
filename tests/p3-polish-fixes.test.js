@@ -80,7 +80,7 @@ test('retired editions are folded into .retired-editions without a Read here act
  assert.ok(edRowFn.includes('e.retired.reason'));
  assert.ok(workFn.includes('retired-editions'));
  const trent=fs.readFileSync('work/council-of-trent/index.html','utf8');
- assert.ok(trent.includes('<details class="ed-details retired-editions"><summary>Earlier retired edition</summary>'));
+ assert.ok(trent.includes('<details class="ed-details retired-editions"><summary>Earlier retired editions</summary>'));
  const retBlock=trent.slice(trent.indexOf('retired-editions'),trent.indexOf('</details>',trent.indexOf('retired-editions')));
  assert.ok(!retBlock.includes('Read here'),'retired static edition row has no Read here link');
  assert.ok(retBlock.includes('Thirty-four transcription typos'),'retired static edition row explains retirement');

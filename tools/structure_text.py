@@ -84,7 +84,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Orthodoxy flow batch 4 (November 20, 2026)
                   ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411-r2'),
                   # Councils Part 3 (November 20, 2026)
-                  ('council-of-trent', 'peo-trent-1848-r2'),
+                  ('council-of-trent', 'ia-thecanonsanddecrees-trent-dolman'),
                   # Chesterton polish batch 1 (November 21, 2026)
                   ('everlasting-man', 'pg-65688-r2'), ('tremendous-trifles', 'pg-8092-r2'), ('new-jerusalem', 'pg-13468'),
                   # Chesterton polish batch 2 (November 21, 2026)
@@ -124,7 +124,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
-                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
+                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'ia-coward00bens-0'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),

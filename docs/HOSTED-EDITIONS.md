@@ -225,7 +225,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-bookofloverbelov00lluluoft-nb3 | The Book of the Lover and the Beloved | 0% | map | yes | yes | yes |
 | ebible-dra-tobias | The Book of Tobias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-wisdom | The Book of Wisdom (Douay-Rheims) | 0% | map | yes | yes | yes |
-| peo-trent-1848-r2 | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
+| ia-thecanonsanddecrees-trent-dolman | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
 | ebible-dra-canticle | The Canticle of Canticles (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-thecatechismofth00donouoft | The Catechism of the Council of Trent | 0% | map | yes | yes | yes |
 | pg-76305-r2 | The Catholic Church and Conversion | 84% | map | yes | yes | yes |
@@ -239,7 +239,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-collectedpoemsof0000ches-c1 | The Collected Poems of G. K. Chesterton | 0% | map | yes | yes | yes |
 | ia-confessionsofaco00bensuoft-nb | The Confessions of a Convert | 0% | map | yes | yes | yes |
 | pg-14328-r2 | The Consolation of Philosophy | 65% | map | yes | yes | yes |
-| fp-20170322 | The Coward | 100% | map | yes | yes | yes |
+| ia-coward00bens-0 | The Coward | 0% | map | yes | yes | yes |
 | pg-11554-r2 | The Crimes of England | 88% | map | yes | yes | yes |
 | ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | map | yes | yes | yes |
 | ia-thedecreesofthe00unknuoft | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |

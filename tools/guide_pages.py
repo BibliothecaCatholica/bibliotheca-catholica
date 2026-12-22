@@ -15,8 +15,9 @@ import json as _json
 from pathlib import Path as _Path
 
 def _work_count():
-    # live count of hosted works, so guide copy never goes stale
-    return len(_json.load(open(_Path(__file__).resolve().parent.parent/'data'/'library.json'))['works'])
+    # Rounded down to the nearest 50 ("more than 250"), so the generated data/guides.js does not change with every hosted book.
+    n=len(_json.load(open(_Path(__file__).resolve().parent.parent/'data'/'library.json'))['works'])
+    return 'more than %d'%(n//50*50)
 CHECKED='2026-11-03'
 SOURCES={
  'stk':('Amazon Help: Send PDF, EPUB and Other Files to Your Kindle','https://www.amazon.com/gp/help/customer/display.html?nodeId=G5WYD9SAF7PGXRNA'),

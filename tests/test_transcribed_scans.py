@@ -57,6 +57,21 @@ class NoNotesLeaves(unittest.TestCase):
         self.assertFalse(T.notes_off({'noNotesLeaves': [418]}, 417))
         self.assertTrue(T.notes_off({'noNotesLeaves': [418]}, 418))
 
+class DroppedBodyLines(unittest.TestCase):
+    """A first text line of a page taken out as a running head is flagged (Regole della vita matrimoniale, December 22, 2026)."""
+    def test_a_text_line_is_body_and_a_head_or_number_is_not(self):
+        self.assertTrue(T.looks_like_body('vargli, nettargli e procurargli; e fa'))
+        self.assertFalse(T.looks_like_body('REGOLA DI VITA MATRIMONIALE'))
+        self.assertFalse(T.looks_like_body('30'))
+        self.assertFalse(T.looks_like_body('PRAYER, THE GIFT OF INTELLECT. 46'))
+
+    def test_only_a_dropped_body_line_is_reported(self):
+        L = lambda t: {'text': t}
+        a, b, c = L('30'), L('vargli, nettargli e procurargli; e fa'), L('come se gli fusse madre.')
+        self.assertEqual(T.dropped_body_lines([a, b, c], [c], set()), ['vargli, nettargli e procurargli; e fa'])
+        self.assertEqual(T.dropped_body_lines([a, b, c], [b, c], set()), [])
+        self.assertEqual(T.dropped_body_lines([a, b, c], [c], {T.norm_head(b['text'])}), [])  # a repeated head
+
 
 class Repair(unittest.TestCase):
     def test_repairs_only_a_clearly_commoner_known_word(self):

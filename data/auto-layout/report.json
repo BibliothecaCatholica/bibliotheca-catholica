@@ -88,6 +88,21 @@
     "short line": 10
    }
   },
+  "pg-8120-r2": {
+   "work": "The Life of Saint Teresa of Jesus",
+   "multiLineBlocks": 1704,
+   "reflowed": 1682,
+   "kept": 22,
+   "share": 0.987,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 2,
+    "indented line": 1,
+    "run of spaces": 2,
+    "short line": 17
+   }
+  },
   "pg-8120": {
    "work": "The Life of Saint Teresa of Jesus",
    "multiLineBlocks": 1704,
@@ -1066,6 +1081,21 @@
    "keptBecause": {
     "indented line": 373,
     "short line": 59
+   }
+  },
+  "pg-72411-r2": {
+   "work": "The Glories of Mary",
+   "multiLineBlocks": 2020,
+   "reflowed": 1959,
+   "kept": 61,
+   "share": 0.97,
+   "emphasisSpans": 132,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 7,
+    "indented line": 43,
+    "run of spaces": 6,
+    "short line": 5
    }
   },
   "pg-72411": {
@@ -4473,84 +4503,84 @@
  },
  "spotCheck": [
   {
-   "edition": "fp-20241220",
-   "block": 521
-  },
-  {
-   "edition": "pg-1695-r2",
-   "block": 746
-  },
-  {
-   "edition": "pg-17611",
-   "block": 1364
+   "edition": "pg-1696",
+   "block": 778
   },
   {
    "edition": "pg-18755-r2",
-   "block": 2882
+   "block": 6356
   },
   {
    "edition": "pg-18755-r2",
-   "block": 8655
+   "block": 7956
   },
   {
-   "edition": "pg-18755-r2",
-   "block": 10306
+   "edition": "pg-19950-r2",
+   "block": 6468
   },
   {
-   "edition": "pg-223-r2",
-   "block": 306
+   "edition": "pg-204",
+   "block": 24
   },
   {
-   "edition": "pg-24574-r2",
-   "block": 1794
+   "edition": "pg-20450",
+   "block": 1171
   },
   {
-   "edition": "pg-45304-r2",
-   "block": 137
+   "edition": "pg-22112",
+   "block": 759
   },
   {
-   "edition": "pg-45604-r2",
-   "block": 330
+   "edition": "pg-22295",
+   "block": 1110
   },
   {
-   "edition": "pg-48395-r2",
-   "block": 834
+   "edition": "pg-38326",
+   "block": 154
   },
   {
-   "edition": "pg-49604",
-   "block": 1168
+   "edition": "pg-46947-r2",
+   "block": 1376
   },
   {
-   "edition": "pg-52057-r2",
-   "block": 448
-  },
-  {
-   "edition": "pg-52958",
-   "block": 831
-  },
-  {
-   "edition": "pg-62254",
-   "block": 2648
+   "edition": "pg-5265-r2",
+   "block": 1251
   },
   {
    "edition": "pg-62254-r2",
-   "block": 2541
+   "block": 542
   },
   {
    "edition": "pg-6367",
-   "block": 413
+   "block": 136
   },
   {
-   "edition": "pg-64074-r2",
-   "block": 124
+   "edition": "pg-70790",
+   "block": 229
   },
   {
-   "edition": "pg-7403",
-   "block": 133
+   "edition": "pg-70790-r2",
+   "block": 553
+  },
+  {
+   "edition": "pg-72411",
+   "block": 1125
+  },
+  {
+   "edition": "pg-78085-r2",
+   "block": 149
   },
   {
    "edition": "pg-9656",
-   "block": 299
+   "block": 151
+  },
+  {
+   "edition": "pga-0500731",
+   "block": 145
+  },
+  {
+   "edition": "pga-0900401",
+   "block": 554
   }
  ]
 }

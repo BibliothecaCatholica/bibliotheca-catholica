@@ -1,24 +1,54 @@
 {
  "edition": "pg-72411",
  "title": "The Glories of Mary",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.8362,
+ "wordCoverage": {
+  "sourceWordsFoundInScan": 0.961,
+  "scanWordsFoundInSource": 0.98,
+  "method": "multiset of lower-case words, order ignored"
+ },
+ "sourceWords": 213063,
+ "scans": [
   {
    "identifier": "gloriesofmary00ligu",
-   "agreement": 0.8359,
-   "year": 1852
-  },
-  {
-   "identifier": "gloriesofmary0000ligu_w2k8",
-   "agreement": 0.8237,
-   "year": 1853
-  },
-  {
-   "identifier": "gloriesofmary0000stal",
-   "agreement": 0.8202,
-   "year": 1888
+   "url": "https://archive.org/details/gloriesofmary00ligu",
+   "ocrSha256": "56675da6c2b88de7c86a2fd1d71051170d8afdde29c19fceb0a90a8c0c8e0e1d",
+   "ocrNote": "SHA-256 of our own second reading of this scan, data/texts/ia-gloriesofmary00ligu-h1b.txt on branch local/easy-wins-2026-12-21 (99.8% or better of words read, page-checked by the home PC)."
   }
- ]
+ ],
+ "titlePageLeaf": 10,
+ "method": "Cloud run, 2026-12-22: ordered word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against our own second reading of the scan, plus an order-free word count in both directions.",
+ "editionEvidence": {
+  "printing": "New York: Edward Dunigan and Brother, 1852. Title page: \"translated from the Italian of St. Alphonsus Liguori\", second American edition; approbation dated New York, 21 January 1852. The Gutenberg text carries the same title page and approbation.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22); the coordinator saw no objection on the evidence below",
+  "yearBasis": "title page of the scan (read by the home PC, page-checked), identical to the Gutenberg title page",
+  "note": "The ordered score (83.6%) is under 95% because Gutenberg moves the footnotes to chapter ends and keeps matter the scan read leaves out (indexes, contents), not because the printing differs: the title page and approbation are identical and 96.1% of Gutenberg's words are found in the scan, 98.0% of the scan's words in Gutenberg. Raw archive.org OCR gave 0.8359 ordered."
+ },
+ "previously": {
+  "checked": "2026-12-13",
+  "status": "not found",
+  "closest": [
+   {
+    "identifier": "gloriesofmary00ligu",
+    "agreement": 0.8359,
+    "year": 1852
+   },
+   {
+    "identifier": "gloriesofmary0000ligu_w2k8",
+    "agreement": 0.8237,
+    "year": 1853
+   },
+   {
+    "identifier": "gloriesofmary0000stal",
+    "agreement": 0.8202,
+    "year": 1888
+   }
+  ]
+ }
 }

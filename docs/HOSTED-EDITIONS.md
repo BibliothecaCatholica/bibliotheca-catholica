@@ -273,7 +273,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | fp-20090501 | The Footsteps at the Lock | 99% | map | yes | yes | yes |
 | ebible-dra-kings-4 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-friendshipofchri00bens-nb | The Friendship of Christ | 0% | map | yes | yes | yes |
-| pg-72411 | The Glories of Mary | 97% | map | yes | yes | yes |
+| pg-72411-r2 | The Glories of Mary | 97% | map | yes | yes | yes |
 | ebible-dra-john | The Gospel According to St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-luke | The Gospel According to St. Luke (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-mark | The Gospel According to St. Mark (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -289,7 +289,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | map | yes | yes | yes |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
 | ia-lifesaintfranci02bonagoog | The Life of Saint Francis | 0% | map | yes | yes | yes |
-| pg-8120 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
+| pg-8120-r2 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | map | yes | yes | yes |
 | pg-45604-r2 | The Lives of the Saints: February | 85% | map | yes | yes | yes |
 | pg-46947-r2 | The Lives of the Saints: January | 86% | map | yes | yes | yes |

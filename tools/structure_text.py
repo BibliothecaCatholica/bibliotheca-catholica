@@ -69,7 +69,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # editions batch 2 (November 15, 2026)
                   ('heretics', 'pg-470-r2'), ('ball-and-cross', 'pg-5265-r2'), ('man-thursday', 'pg-1695-r2'),
                   ('chesterton-francis', 'pg-63084-r2'), ('grammar-assent', 'pg-34022-r2'), ('development-doctrine', 'pg-35110'),
-                  ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120'), ('apologia', 'pg-19690-r2'),
+                  ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120-r2'), ('apologia', 'pg-19690-r2'),
                   ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
                   ('catholic-church-conversion', 'pg-76305-r2'), ('ballad-white-horse', 'pg-1719-r2'), ('whats-wrong-world', 'pg-1717-r2'),
@@ -82,7 +82,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Orthodoxy flow batch 3 (November 20, 2026)
                   ('catherine-letters', 'pg-7403-r2'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442-r2'),
                   # Orthodoxy flow batch 4 (November 20, 2026)
-                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411'),
+                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411-r2'),
                   # Councils Part 3 (November 20, 2026)
                   ('council-of-trent', 'peo-trent-1848-r2'),
                   # Chesterton polish batch 1 (November 21, 2026)

@@ -251,7 +251,7 @@ WORKS = {
    ('10-the-seven-words', 'X', 'The Seven Words', ('X', 'THE SEVEN WORDS'), 'THE "THREE HOURS"', 'through His Mercy, rest in Him!'),
    ('11-life-and-death', 'XI', 'Life and Death', ('XI', 'LIFE AND DEATH'), '_As dying, and behold we live_.--II COR. VI. 9.', 'and the vindication of them both.'),
   ]),
- 'life-of-teresa': dict(edition='pg-8120', kind='ch', noun='Chapter', nouns='Chapters',
+ 'life-of-teresa': dict(edition='pg-8120-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='Prologue.',
   end_before='The\nRelations or Manifestations\nof Her\nSpiritual State\nWhich\nSt. Teresa Submitted to Her Confessors.',
   parts=[
@@ -888,7 +888,7 @@ WORKS = {
   ]),
  # The Glories of Mary (Liguori): Part First's ten chapters on the Salve Regina, Part Second's nine discourses, and
  # the devotions that follow; the opening prayers and the footnotes stay in the reader.
- 'glories-of-mary': dict(edition='pg-72411', kind='ch', noun='Part', nouns='Parts',
+ 'glories-of-mary': dict(edition='pg-72411-r2', kind='ch', noun='Part', nouns='Parts',
   start_after='Oh Mary, sweet refuge of miserable sinners, at the moment when my soul\ndeparts from this world, my sweetest mother, by the grief that thou didst\nendure when thou wast present at the death of thy Son upon the cross,\nthen assist me with thy mercy. Keep far from me my infernal enemies, and\ncome thyself to take my soul and present it to my eternal Judge. Do not\nabandon me, oh my queen. Thou, next to Jesus, must be my comfort in that\ndreadful moment. Entreat thy Son that in his goodness, he will grant me\nthe favor to die clasping thy feet, and to breathe out my soul in his\nsacred wounds, saying, Jesus and Mary, I give you my heart and my soul.',
   end_before='FOOTNOTES',
   divisions=['THE GLORIES OF MARY.', 'PART SECOND:', 'Which treats of her principal Festivals; of her dolors in general, and of\neach of her seven dolors in particular; of her virtues; and lastly, of\ndevotions to be practised in her honor.', 'DISCOURSES ON THE SEVEN PRINCIPAL FEASTS OF MARY, AND ON HER DOLORS.'],

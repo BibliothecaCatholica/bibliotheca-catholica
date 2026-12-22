@@ -1,0 +1,33 @@
+[
+ {
+  "edition": "ia-p2catenaaureacom03thomuoft",
+  "ia": "p2catenaaureacom03thomuoft",
+  "title": "CATENA AUREA: COMMENTARY ON THE FOUR GOSPELS (ST. LUKE, PART II)",
+  "sourceTitle": "Catena aurea : commentary on the four Gospels, collected out of the works of the Fathers (Vol. III, Part II: St. Luke)",
+  "author": "Thomas Aquinas",
+  "year": 1843,
+  "firstPublished": "1264",
+  "rightsBasis": "pd-date",
+  "publisher": "Oxford: John Henry Parker",
+  "firstLeaf": 8,
+  "lastLeaf": 418,
+  "omitted": [],
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "verifiedWords": [
+   "πάγος"
+  ],
+  "note": "Title page (leaf 4): Catena Aurea, commentary on the four Gospels collected out of the works of the Fathers by S. Thomas Aquinas, vol. III, part II, St. Luke chapters XI to XXIV, Oxford: John Henry Parker, MDCCCXLIII (1843). The Internet Archive catalogue dates the scan differently; the printed year is used. The text runs from Luke XI to the end of the Gospel (leaves 8 to 418); the advertisement, the errata lists and the library label are left out.",
+  "handFixes": [
+   {
+    "leaf": 23,
+    "page": null,
+    "ocr": "devil, and it was dumb.* THEOPHYL. Now he is called *χωφὸς*,",
+    "reading": "devil, and it was dumb.* THEOPHYL. Now he is called *κωφὸς*,"
+   }
+  ]
+ }
+]

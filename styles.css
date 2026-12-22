@@ -1028,6 +1028,10 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
  .reading-text.parallel>*{grid-column:1/-1}
  .reading-text.parallel>.la-has{grid-column:1}
  .reading-text.parallel>.la-line{grid-column:2;margin-top:0;align-self:start}
+ .reading-text.parallel.cols-3{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:1.6em}
+ .reading-text.parallel.cols-4{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:1.2em}
+ .reading-text.parallel>.la-line[data-col="3"]{grid-column:3}
+ .reading-text.parallel>.la-line[data-col="4"]{grid-column:4}
 }
 /* Paragraph links and citations (scripts/cite.js). The control holds no text, so a paragraph's textContent is unchanged. */
 .reading-text p:target{background:color-mix(in srgb,var(--hl-yellow) 55%,transparent);border-radius:4px;box-shadow:0 0 0 .3em color-mix(in srgb,var(--hl-yellow) 55%,transparent)}

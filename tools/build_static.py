@@ -1129,8 +1129,7 @@ def main():
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
         body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
-        d=x['name']+': '+s_facts(x)[0].lower()+s_facts(x)[1:]+' Sources, feast days, and where to read more.'
-        d=fit([d],DESC_EXTRA)
+        d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw])
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[j for j in (saint_ld(x),crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))) if j])
     sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
     out['saints/books']=('The hagiography shelf · Saints · Bibliotheca Catholica','Public-domain lives of the saints, with editions and rights checked: Butler, Baring-Gould, the Golden Legend, the Little Flowers of St. Francis, and more.',head('Saints & Hagiography','The hagiography shelf','Public-domain lives of the saints, each with its edition, imprint, and rights evidence.')+'<ul>'+sh+'</ul>'+site_copy.acta_source()+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('The hagiography shelf','saints/books/'))])

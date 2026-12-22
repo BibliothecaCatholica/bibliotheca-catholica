@@ -120,7 +120,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 1 (December 10, 2026)
                   ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'ia-jesuitmartyrsofc0000devi'),
                   # Chapter maps batch 2 (December 10, 2026)
-                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605-r2'),
+                  ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254-r2'), ('appetite-of-tyranny', 'pg-11605-r2'),
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
@@ -153,7 +153,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('butler-eulalia-merida', 'ia-butler-1842-eulalia'),
                   # Chapter maps batch 14 (December 18, 2026)
-                  ('servile-state', 'pg-64882'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
+                  ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
                   ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
@@ -245,6 +245,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r2'),
+                  # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.
+                  ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

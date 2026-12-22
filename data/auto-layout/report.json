@@ -655,6 +655,18 @@
     "indented line": 15
    }
   },
+  "pg-64882-r2": {
+   "work": "The Servile State",
+   "multiLineBlocks": 484,
+   "reflowed": 466,
+   "kept": 18,
+   "share": 0.963,
+   "emphasisSpans": 193,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "short line": 18
+   }
+  },
   "pg-64882": {
    "work": "The Servile State",
    "multiLineBlocks": 484,
@@ -2214,6 +2226,20 @@
     "indented line": 77,
     "run of spaces": 6,
     "short line": 4
+   }
+  },
+  "pg-62254-r2": {
+   "work": "Fabiola; or, The Church of the Catacombs",
+   "multiLineBlocks": 2140,
+   "reflowed": 2064,
+   "kept": 76,
+   "share": 0.964,
+   "emphasisSpans": 361,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 47,
+    "indented line": 28,
+    "short line": 1
    }
   },
   "pg-62254": {
@@ -4443,6 +4469,28 @@
    "keptBecause": {
     "all-capitals line": 1
    }
+  },
+  "ia-regoledellavitam00cheruoft-ne": {
+   "work": "Regole della vita matrimoniale",
+   "multiLineBlocks": 1,
+   "reflowed": 0,
+   "kept": 1,
+   "share": 0.0,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1
+   }
+  },
+  "ia-regoledellavitam00cheruoft-ne-en": {
+   "work": "Regole della vita matrimoniale",
+   "multiLineBlocks": 0,
+   "reflowed": 0,
+   "kept": 0,
+   "share": 0.0,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {}
   }
  },
  "excluded": {
@@ -4461,68 +4509,52 @@
  },
  "spotCheck": [
   {
-   "edition": "fp-20090501",
-   "block": 728
-  },
-  {
-   "edition": "pg-14328-r2",
-   "block": 70
+   "edition": "fp-20241220",
+   "block": 521
   },
   {
    "edition": "pg-1695-r2",
    "block": 746
   },
   {
-   "edition": "pg-1718",
-   "block": 64
-  },
-  {
    "edition": "pg-17611",
-   "block": 2012
+   "block": 1364
   },
   {
    "edition": "pg-18755-r2",
-   "block": 3533
+   "block": 2882
   },
   {
    "edition": "pg-18755-r2",
-   "block": 9305
+   "block": 8655
   },
   {
    "edition": "pg-18755-r2",
-   "block": 10920
-  },
-  {
-   "edition": "pg-20897",
-   "block": 177
+   "block": 10306
   },
   {
    "edition": "pg-223-r2",
    "block": 306
   },
   {
-   "edition": "pg-24574",
-   "block": 334
+   "edition": "pg-24574-r2",
+   "block": 1794
   },
   {
    "edition": "pg-45304-r2",
-   "block": 1087
+   "block": 137
   },
   {
    "edition": "pg-45604-r2",
-   "block": 1028
-  },
-  {
-   "edition": "pg-45811",
-   "block": 1104
-  },
-  {
-   "edition": "pg-46947-r2",
-   "block": 863
+   "block": 330
   },
   {
    "edition": "pg-48395-r2",
-   "block": 1571
+   "block": 834
+  },
+  {
+   "edition": "pg-49604",
+   "block": 1168
   },
   {
    "edition": "pg-52057-r2",
@@ -4533,12 +4565,28 @@
    "block": 831
   },
   {
-   "edition": "pg-60057-r2",
-   "block": 55
+   "edition": "pg-62254",
+   "block": 2648
+  },
+  {
+   "edition": "pg-62254-r2",
+   "block": 2541
   },
   {
    "edition": "pg-6367",
-   "block": 882
+   "block": 413
+  },
+  {
+   "edition": "pg-64074-r2",
+   "block": 124
+  },
+  {
+   "edition": "pg-7403",
+   "block": 133
+  },
+  {
+   "edition": "pg-9656",
+   "block": 299
   }
  ]
 }

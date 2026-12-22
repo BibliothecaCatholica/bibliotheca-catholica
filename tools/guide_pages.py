@@ -11,6 +11,12 @@ Rules for this file (tests/test_epub_guide.py checks them):
 - Do not favor EPUB over the reading room: the guide opens by saying the reading room needs no download.
 CHECKED is the date the vendor pages were last read."""
 from html import escape as E
+import json as _json
+from pathlib import Path as _Path
+
+def _work_count():
+    # live count of hosted works, so guide copy never goes stale
+    return len(_json.load(open(_Path(__file__).resolve().parent.parent/'data'/'library.json'))['works'])
 CHECKED='2026-11-03'
 SOURCES={
  'stk':('Amazon Help: Send PDF, EPUB and Other Files to Your Kindle','https://www.amazon.com/gp/help/customer/display.html?nodeId=G5WYD9SAF7PGXRNA'),
@@ -553,9 +559,9 @@ def misattributed_aquinas_html():
      '<h2>1. “To one who has faith, no explanation is necessary...”</h2>'
      '<p><strong>Verdict: Misattributed paraphrase.</strong> This sentence does not appear in the <em>Summa Theologiae</em> or Aquinas’s major treatises. Aquinas did not dismiss rational inquiry for believers; on the contrary, he opens the Summa by defending sacred doctrine as a true science that engages reason (<a href="/summa/1/q1/">Summa Theologiae I, q. 1</a>) and harmonizes faith and reason throughout <a href="/summa/2-2/q1/">II-II, q. 1</a>.</p>'
      '<h2>2. “Beware the man of a single book.” (<em>Timeo hominem unius libri</em>)</h2>'
-     '<p><strong>Verdict: Unverified later attribution.</strong> Although widely credited to Aquinas, this Latin aphorism has not been found in his authentic surviving works. It reflects a later reputation for Aquinas’s deep mastery of Aristotle and Scripture, not a verbatim citation you should attribute to a specific Summa article.</p>'
+     '<p><strong>Verdict: Unverified later attribution.</strong> Although widely credited to Aquinas, this Latin aphorism has not been found in his authentic surviving works. It is first attached to him in the 17th century (by the English bishop Jeremy Taylor, who gave no source). It reflects a later reputation for Aquinas’s deep mastery of Aristotle and Scripture, not a verbatim citation you should attribute to a specific Summa article.</p>'
      '<h2>3. “Three things are necessary for the salvation of man...”</h2>'
-     '<p><strong>Verdict: Close to his words, but from a different work.</strong> The summary (“to know what he ought to believe, to know what he ought to desire, and to know what he ought to do”) is a faithful paraphrase of Aquinas’s opening line in his Lenten sermon on the Apostles’ Creed (<em>Collationes in Symbolum Apostolorum</em>), though modern memes frequently drop the context and cite the wrong work.</p>'
+     '<p><strong>Verdict: Close to his words, but from a different work.</strong> The summary (“to know what he ought to believe, to know what he ought to desire, and to know what he ought to do”) is a faithful paraphrase of the opening line of the prologue to Aquinas’s Lenten sermons on the Ten Commandments and the two precepts of charity (<em>Collationes in decem praeceptis</em>, c. 1273), where he goes on to say the three kinds of knowledge are taught by the Creed, the Our Father, and the Law. Modern memes frequently drop the context or cite the wrong work.</p>'
      '<h2>How to Verify Any Aquinas Quote</h2>'
      '<ul>'
      '<li>Check the exact question and article directly in our <a href="/summa/">Summa Theologiae index</a> or on the <a href="/work/summa-theologiae/">work page</a>.</li>'
@@ -596,7 +602,7 @@ def misattributed_francis_html():
      '<p class="lede">Two of the most beloved quotations linked to St. Francis of Assisi, the “Peace Prayer” and “Preach the Gospel at all times,” do not come from his surviving medieval writings. This guide records their real historical status and points you to authentic Franciscan primary sources hosted free online.</p></div>'
      '<section class="guide-section">'
      '<h2>1. “Lord, make me an instrument of your peace...” (The Prayer of St. Francis)</h2>'
-     '<p><strong>Verdict: Not written by St. Francis.</strong> The prayer is deeply Catholic and spiritually rich, but it first appeared anonymously in French in 1912 in the devotional magazine <em>La Clochette</em>, seven centuries after St. Francis’s death. It began to be attributed to him on holy cards during the First World War.</p>'
+     '<p><strong>Verdict: Not written by St. Francis.</strong> The prayer is deeply Catholic and spiritually rich, but it first appeared anonymously in French in 1912 in the devotional magazine <em>La Clochette</em>, seven centuries after St. Francis’s death. It was attributed to him only later, and by the 1920s the attribution was common.</p>'
      '<h2>2. “Preach the Gospel at all times; if necessary, use words.”</h2>'
      '<p><strong>Verdict: Not in St. Francis’s writings.</strong> We have found no medieval source that attributes this exact sentence to St. Francis. It is a modern paraphrase inspired by Chapter XVII of the <em>Earlier Rule</em> (1221), where St. Francis urges the friars to preach by their deeds and example while still honoring the spoken proclamation of the Gospel.</p>'
      '<h2>Where to Read Authentic Franciscan Sources</h2>'
@@ -912,7 +918,7 @@ def parish_ocia_kit_html():
      '<h2>2. Ready-to-Copy HTML Link Snippet</h2>'
      '<pre><code>&lt;li&gt;&lt;a href="https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/"&gt;Bibliotheca Catholica: Free OCIA Primary-Source Reading Guide&lt;/a&gt; (ad-free Catholic classics, Church Fathers, Summa Theologiae, and EPUB downloads)&lt;/li&gt;</code></pre>'
      '<h2>3. Ready-to-Copy Markdown Link Snippet</h2>'
-     '<pre><code>- [Bibliotheca Catholica: Free Catholic Reading Room &amp; Primary Sources](https://bibliothecacatholica.com/) ($0, ad-free, 256+ verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
+     '<pre><code>- [Bibliotheca Catholica: Free Catholic Reading Room &amp; Primary Sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
      '<h2>4. Why Librarians and Pastors Trust These Editions</h2>'
      '<p>Every hosted text follows our <a href="/guides/verified-edition-standard/">Verified Edition Standard</a>: recorded US public-domain rights basis, SHA-256 checksums, and open CC0 bibliographic data on <a href="/data/">/data/</a>. Independent project; not officially affiliated with any diocese or the Vatican.</p>'
      '</section></div>')
@@ -924,10 +930,10 @@ def best_church_fathers_sites_html():
      '<section class="guide-section">'
      '<h2>Quick Comparison (Checked December 2026)</h2>'
      '<ul>'
-     '<li><strong>Bibliotheca Catholica ($0, no ads, no account):</strong> Mobile-first reader hosting 256+ verified public-domain texts including <a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, <a href="/work/irenaeus-against-heresies/">Against Heresies</a>, and <a href="/work/confessions/">Confessions</a>. Includes EPUBCheck-validated EPUBs, parallel Latin on supported works, Obsidian Markdown export, PNG quote cards, and SHA-256 provenance JSON.</li>'
-     '<li><strong>New Advent ($0, ads present):</strong> Massive 1990s archive of the Schaff NPNF/ANF series and Catholic Encyclopedia. Best when you need a single obscure volume not yet hosted elsewhere, though cramped on phones and lacking EPUB downloads.</li>'
-     '<li><strong>CCEL ($0, optional donations):</strong> Broad Christian digital library spanning Catholic and Protestant classics with multiple download formats, though minimal Catholic curation or edition-level rights badges.</li>'
-     '<li><strong>ChurchFathers.org ($0, topic excerpts):</strong> Clean apologetics-oriented topic excerpts organized by doctrine, best for quick quote lookups rather than reading whole books in context.</li>'
+     '<li><strong>Bibliotheca Catholica ($0, no ads, no account):</strong> Mobile-first reader hosting '+str(_work_count())+' verified public-domain texts including <a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, <a href="/work/irenaeus-against-heresies/">Against Heresies</a>, and <a href="/work/confessions/">Confessions</a>. Includes EPUBCheck-validated EPUBs, parallel Latin on supported works, Obsidian Markdown export, PNG quote cards, and SHA-256 provenance JSON.</li>'
+     '<li><strong>New Advent ($0):</strong> Long-running online archive including the Church Fathers series and the Catholic Encyclopedia.</li>'
+     '<li><strong>CCEL ($0):</strong> Broad Christian digital library spanning Catholic and Protestant classics, with multiple download formats.</li>'
+     '<li><strong>ChurchFathers.org ($0):</strong> Topic-organized excerpts from the Church Fathers.</li>'
      '</ul>'
      '<h2>Start Reading Now</h2>'
      '<ul>'
@@ -940,14 +946,14 @@ def best_church_fathers_sites_html():
 def new_advent_alternatives_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Comparison</div>'
      '<h1>Best New Advent Alternatives for Reading the Summa and Church Fathers on Mobile</h1>'
-     '<p class="lede">Every alternative listed here is $0 (free online, no account required, checked December 2026). If you love New Advent’s primary sources but want clean mobile typography, ad-free reading, EPUB downloads, or citation tools for the Summa Theologiae and Church Fathers, here are the strongest free options.</p></div>'
+     '<p class="lede">Every alternative listed here is $0 (free online, no account required, checked December 2026). If you use New Advent for primary sources and also want mobile-first typography, EPUB downloads, or citation tools for the Summa Theologiae and Church Fathers, here are other free options.</p></div>'
      '<section class="guide-section">'
      '<h2>Top Free Alternatives (Checked December 2026)</h2>'
      '<ul>'
-     '<li><strong>Bibliotheca Catholica ($0, ad-free, mobile-first):</strong> Dedicated clean page for every question and article in the <a href="/summa/">Summa Theologiae</a>, full-text search across 256+ works, local browser highlights, Obsidian Markdown export, one-click Chicago/MLA citations, and parchment PNG quote cards.</li>'
-     '<li><strong>Aquinas.cc ($0, bilingual Latin/English):</strong> Excellent parallel Latin and English layout specifically for works of St. Thomas Aquinas.</li>'
-     '<li><strong>Corpus Thomisticum ($0, Latin scholarly archive):</strong> The authoritative scholarly portal for complete Latin texts and index tools of St. Thomas Aquinas.</li>'
-     '<li><strong>CCEL ($0, multi-format):</strong> Large archive of public-domain theological classics useful for older English editions outside the Catholic canon.</li>'
+     '<li><strong>Bibliotheca Catholica ($0, ad-free, mobile-first):</strong> Dedicated clean page for every question and article in the <a href="/summa/">Summa Theologiae</a>, full-text search across '+str(_work_count())+' works, local browser highlights, Obsidian Markdown export, one-click Chicago/MLA citations, and parchment PNG quote cards.</li>'
+     '<li><strong>Aquinas.cc ($0, bilingual Latin/English):</strong> Parallel Latin and English layout for works of St. Thomas Aquinas.</li>'
+     '<li><strong>Corpus Thomisticum ($0, Latin scholarly archive):</strong> Scholarly portal for the Latin texts and index tools of St. Thomas Aquinas.</li>'
+     '<li><strong>CCEL ($0, multi-format):</strong> Large archive of public-domain theological classics.</li>'
      '</ul>'
      '<h2>Recommended Next Steps</h2>'
      '<ul>'
@@ -964,7 +970,7 @@ def best_catholic_ebooks_html():
      '<section class="guide-section">'
      '<h2>Best Free Catholic Ebook Libraries (Checked December 2026)</h2>'
      '<ul>'
-     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with 256+ verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">Reading Room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
+     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with '+str(_work_count())+' verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">Reading Room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
      '<li><strong>Standard Ebooks ($0, painstaking typography):</strong> Small catalog of immaculately typeset public-domain literature including several classic Catholic novels and essays.</li>'
      '<li><strong>Catholic eBooks Project ($0, curated blog):</strong> Long-running, faithful Catholic curation of free ebooks and reliable external repositories.</li>'
      '<li><strong>Project Gutenberg &amp; Internet Archive ($0, massive raw archives):</strong> Huge breadth of scans and plain-text books, though formatting quality varies widely and requires manual verification.</li>'

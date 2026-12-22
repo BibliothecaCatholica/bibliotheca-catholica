@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 207 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (561 of 6669 lines).",
-  "words": 69370,
-  "unknownWords": 21,
-  "readRate": 0.9997,
-  "flaggedBlocks": 17,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 208 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (561 of 6669 lines).",
+  "words": 69372,
+  "unknownWords": 44,
+  "readRate": 0.9994,
+  "flaggedBlocks": 37,
   "flagged": [
     {
       "block": 57,
@@ -41,9 +41,51 @@
       ]
     },
     {
+      "block": 72,
+      "words": [
+        "tinclian.c^e-able"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "gi-eat"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "some-tliing"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "liuno-er,"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "capa-cious.does"
+      ]
+    },
+    {
       "block": 193,
       "words": [
         "Adulterine"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "tln-ee"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "an-ived,"
       ]
     },
     {
@@ -56,6 +98,18 @@
       "block": 260,
       "words": [
         "gmctliliaci,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "unchange-ahle"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "gi-eatness"
       ]
     },
     {
@@ -81,63 +135,132 @@
       ]
     },
     {
+      "block": 337,
+      "words": [
+        "figm-atively"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "gi-ant,"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "chikh-en,"
+      ]
+    },
+    {
       "block": 411,
       "words": [
         "^Kev."
       ]
     },
     {
-      "block": 439,
+      "block": 424,
+      "words": [
+        "post-Augnstnn",
+        "swimmiug-poud,"
+      ]
+    },
+    {
+      "block": 440,
       "words": [
         "Eoin."
       ]
     },
     {
-      "block": 454,
+      "block": 455,
       "words": [
         "Bev."
       ]
     },
     {
-      "block": 500,
+      "block": 501,
       "words": [
         "irepioho^;^"
       ]
     },
     {
-      "block": 506,
+      "block": 507,
       "words": [
         "{cccsum)"
       ]
     },
     {
-      "block": 507,
+      "block": 508,
       "words": [
         "casum."
       ]
     },
     {
-      "block": 514,
+      "block": 515,
       "words": [
+        "oj^pres-sion,",
         "tliiixl"
       ]
     },
     {
-      "block": 533,
+      "block": 534,
       "words": [
         "victoriae.”"
       ]
     },
     {
-      "block": 581,
+      "block": 538,
+      "words": [
+        "stub-born-minded"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "loug-suftering"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "convei-sation,"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "Melchize-tures,"
+      ]
+    },
+    {
+      "block": 582,
       "words": [
         "Caecilium,"
       ]
     },
     {
-      "block": 616,
+      "block": 589,
+      "words": [
+        "hei-self."
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "jn-ompter",
+        "sucli-like"
+      ]
+    },
+    {
+      "block": 617,
       "words": [
         "Jcr."
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Wliat-soever"
       ]
     }
   ],
@@ -1641,8 +1764,8 @@
     }
   ],
   "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
-  "sha256": "77ff675ee8f6ce1343875052ba1d69bc01ea1fa83b21c4ccd1926800fbe3e41e",
-  "checked": "2026-12-21",
+  "sha256": "557c6062d135979e72dc0d567a07e1bb490054dbc04ff037f417eb6ae9786019",
+  "checked": "2026-12-22",
   "handFixes": [
     {
       "leaf": 20,
@@ -2885,6 +3008,12 @@
       "page": null,
       "ocr": "CHAP. XXXI.—Apology for the length of the work.",
       "reading": "CHAP. XXXI.—Apology for the length of the work."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "[book III.",
+      "reading": "BOOK III."
     }
   ],
   "verifiedWords": [
@@ -2892,9 +3021,9 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 69370,
-    "unknown": 21,
-    "readRate": 0.9997,
+    "words": 69372,
+    "unknown": 44,
+    "readRate": 0.9994,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -2919,16 +3048,16 @@
           170,
           181
         ],
-        "outputWords": 69370,
+        "outputWords": 69372,
         "ratio": 1.0042,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 69364,
-        "unread": 21,
-        "readRate": 0.9997
+        "words": 69366,
+        "unread": 44,
+        "readRate": 0.9994
       },
       "grc": {
         "words": 6,
@@ -2942,10 +3071,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 69282,
-        "unread": 21,
+        "words": 69284,
+        "unread": 44,
         "readByList": 0,
-        "readRate": 0.9997
+        "readRate": 0.9994
       },
       "la": {
         "name": "Latin",
@@ -2984,10 +3113,13 @@
       184
     ],
     "omitted": [],
-    "handFixes": 207,
+    "handFixes": 208,
     "verifiedWords": 1,
     "foreignWords": {},
-    "measured": "2026-12-21"
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
   },
   "note": "Same scan as the Enchiridion edition (T. & T. Clark, 1873, translated by Professor J. F. Shaw); this edition is the first work of that volume, On Christian Doctrine, leaves 14 to 184."
 }

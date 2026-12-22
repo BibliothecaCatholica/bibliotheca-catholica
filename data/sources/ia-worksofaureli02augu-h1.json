@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (551 of 21652 lines).",
-  "words": 223426,
-  "unknownWords": 69,
-  "readRate": 0.9997,
-  "flaggedBlocks": 49,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (551 of 21652 lines).",
+  "words": 223428,
+  "unknownWords": 84,
+  "readRate": 0.9996,
+  "flaggedBlocks": 62,
   "flagged": [
     {
       "block": 68,
@@ -80,6 +80,18 @@
       ]
     },
     {
+      "block": 305,
+      "words": [
+        "pro-i^phetic"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "well-ascer-tained"
+      ]
+    },
+    {
       "block": 372,
       "words": [
         "evavTLov"
@@ -95,6 +107,12 @@
       "block": 453,
       "words": [
         "sceculum,"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "self-in-terrogation;"
       ]
     },
     {
@@ -114,6 +132,12 @@
       "block": 679,
       "words": [
         "Bataeus;"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Homo-g)Tus,"
       ]
     },
     {
@@ -147,6 +171,7 @@
     {
       "block": 727,
       "words": [
+        "luj>a-naria),",
         "\\jEneid,"
       ]
     },
@@ -176,6 +201,12 @@
       ]
     },
     {
+      "block": 779,
+      "words": [
+        "eter-malas"
+      ]
+    },
+    {
       "block": 798,
       "words": [
         "Pom."
@@ -185,6 +216,12 @@
       "block": 813,
       "words": [
         "yy"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "advan-age"
       ]
     },
     {
@@ -229,6 +266,7 @@
       "block": 970,
       "words": [
         "Wtt",
+        "<rKo-ros,",
         "possumtfs"
       ]
     },
@@ -246,104 +284,146 @@
       ]
     },
     {
-      "block": 1009,
+      "block": 1002,
       "words": [
-        "conse-"
+        "follo-sving"
       ]
     },
     {
       "block": 1010,
       "words": [
-        "quently,"
+        "conse-"
       ]
     },
     {
-      "block": 1035,
+      "block": 1011,
       "words": [
-        "accom-"
+        "quently,"
       ]
     },
     {
       "block": 1036,
       "words": [
+        "accom-"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
         "plished"
       ]
     },
     {
-      "block": 1090,
+      "block": 1091,
       "words": [
         "ptev>"
       ]
     },
     {
-      "block": 1143,
+      "block": 1144,
       "words": [
         "surrcction"
       ]
     },
     {
-      "block": 1146,
+      "block": 1147,
       "words": [
         "Idcean"
       ]
     },
     {
-      "block": 1149,
+      "block": 1150,
       "words": [
         "jEneid,"
       ]
     },
     {
-      "block": 1201,
+      "block": 1151,
+      "words": [
+        "Judo-e."
+      ]
+    },
+    {
+      "block": 1202,
       "words": [
         "JEmid,"
       ]
     },
     {
-      "block": 1205,
+      "block": 1206,
       "words": [
         "Dioscoiides"
       ]
     },
     {
-      "block": 1268,
+      "block": 1225,
       "words": [
-        "immor-"
+        "hwu-n,"
       ]
     },
     {
       "block": 1269,
       "words": [
+        "immor-"
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
         "tality,"
       ]
     },
     {
-      "block": 1305,
+      "block": 1276,
+      "words": [
+        "ao-es;"
+      ]
+    },
+    {
+      "block": 1289,
+      "words": [
+        "alins-decds"
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "long-con-tinued"
+      ]
+    },
+    {
+      "block": 1306,
       "words": [
         "fi"
       ]
     },
     {
-      "block": 1306,
+      "block": 1307,
       "words": [
         "reclemp-",
         "Jolm"
       ]
     },
     {
-      "block": 1324,
+      "block": 1325,
       "words": [
         "xxy."
       ]
     },
     {
-      "block": 1360,
+      "block": 1361,
       "words": [
         "Ixv."
       ]
     },
     {
-      "block": 1373,
+      "block": 1372,
+      "words": [
+        "in-sinuatincr"
+      ]
+    },
+    {
+      "block": 1374,
       "words": [
         "fistulae,"
       ]
@@ -629,13 +709,21 @@
     }
   ],
   "text": "data/texts/ia-worksofaureli02augu-h1.txt",
-  "sha256": "cd6f3d2ce6162f4371b9334709b42a27c9fe039a450fa7928b52ee2bfef519dd",
+  "sha256": "4774e583df07eb19fba4e728184384b8a91936c113c949353d4a9cd8e4143bd5",
   "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 355,
+      "page": null,
+      "ocr": "[BOOK XIX.",
+      "reading": "BOOK XIX."
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 223426,
-    "unknown": 69,
-    "readRate": 0.9997,
+    "words": 223428,
+    "unknown": 84,
+    "readRate": 0.9996,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -658,16 +746,16 @@
           355,
           414
         ],
-        "outputWords": 223426,
-        "ratio": 1.002,
+        "outputWords": 223428,
+        "ratio": 1.0021,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 223413,
-        "unread": 69,
-        "readRate": 0.9997
+        "words": 223415,
+        "unread": 84,
+        "readRate": 0.9996
       },
       "grc": {
         "words": 13,
@@ -681,10 +769,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 223363,
-        "unread": 69,
+        "words": 223365,
+        "unread": 84,
         "readByList": 0,
-        "readRate": 0.9997
+        "readRate": 0.9996
       },
       "la": {
         "name": "Latin",
@@ -723,9 +811,12 @@
       556
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 1,
     "verifiedWords": 0,
     "foreignWords": {},
+    "droppedBodyLines": 7,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
     "measured": "2026-12-22"
   },
   "note": "Title page (leaf 6): The Works of Aurelius Augustine, vol. II, The City of God vol. II, translated by Marcus Dods, Edinburgh: T. & T. Clark, MDCCCLXXI (1871). The indexes and the publisher's advertisements are left out."

@@ -14206,6 +14206,63 @@
       ]
     },
     {
+      "id": "regole-della-vita-matrimoniale",
+      "title": "Regole della vita matrimoniale",
+      "author": "Cherubino da Siena",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "A fifteenth-century Franciscan's rules for Christian marriage, in Italian: what the husband owes the wife and the wife the husband, the rules for the marriage act, and nine theological conclusions on impediments. Read here in Italian from the 1888 Bologna reprint, with an English translation beside it once hosted.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-22",
+      "date": "15th century (this text from the Bologna reprint of 1888)",
+      "editions": [
+        {
+          "id": "ia-regoledellavitam00cheruoft-ne",
+          "label": "Transcription of the Internet Archive scan (Bologna: Fava e Garagnani, 1888), in Italian",
+          "source": "https://archive.org/details/regoledellavitam00cheruoft",
+          "language": "Italian",
+          "contributors": [],
+          "checked": "2026-12-22",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "REGOLE DELLA VITA MATRIMONIALE",
+          "text": "data/texts/ia-regoledellavitam00cheruoft-ne.txt",
+          "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+          "note": "Cherubino da Siena, Regole della vita matrimoniale, reprinted by Francesco Zambrini and Carlo Negroni (Bologna: Fava e Garagnani, 1888, 202 numbered copies), a fifteenth-century text with the editors' preface. Italian original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, lines with an unread form checked against the page images, printed archaic spellings kept (truovo, provedere, fragilitade). 18,725 words, 99.99% of them known words or checked forms; the read gate is a floor and not proofreading. Not a manual proofread: about six words split before an elided l' keep their hyphen, and the Latin heading on leaf 28 is left out.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)"
+        },
+        {
+          "id": "ia-regoledellavitam00cheruoft-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-22",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-regoledellavitam00cheruoft-ne (Bologna, 1888, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Italian text alone, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the Italian, but no person has reviewed it. The Italian is shown beside it in the reader. The Italian has OCR faults the translation reads through; unreadable places are marked.",
+          "sourceTitle": "Rules of Married Life, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)",
+          "translation": {
+            "of": "ia-regoledellavitam00cheruoft-ne",
+            "model": "Claude Sonnet 5.5",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en.txt",
+          "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b"
+        }
+      ]
+    },
+    {
       "id": "lapide-matthew-chapters-10-21",
       "title": "The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI",
       "author": "Cornelius a Lapide",

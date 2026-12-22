@@ -43,6 +43,36 @@ class HyphenCheck(unittest.TestCase):
             T.read_in_language = orig
 
 
+class NoNotesLeaves(unittest.TestCase):
+    """noNotesLeaves keeps the smaller-type lower part of a listed leaf as body text; no other leaf changes."""
+    def page(self):
+        big = [{'text': f'a line of the body text number {i} of the page', 'y': 100 + 40 * i, 'h': 30} for i in range(6)]
+        small = [{'text': f'and a line of smaller type number {i} of the page', 'y': 400 + 30 * i, 'h': 20} for i in range(4)]
+        return big + small
+
+    def test_the_smaller_part_is_taken_as_a_note_unless_the_leaf_is_listed(self):
+        body, notes = T.split_notes(self.page(), 1000)
+        self.assertTrue(notes)  # the default: a lower block in smaller type is a footnote
+        self.assertFalse(T.notes_off({}, 418))
+        self.assertFalse(T.notes_off({'noNotesLeaves': [418]}, 417))
+        self.assertTrue(T.notes_off({'noNotesLeaves': [418]}, 418))
+
+class DroppedBodyLines(unittest.TestCase):
+    """A first text line of a page taken out as a running head is flagged (Regole della vita matrimoniale, December 22, 2026)."""
+    def test_a_text_line_is_body_and_a_head_or_number_is_not(self):
+        self.assertTrue(T.looks_like_body('vargli, nettargli e procurargli; e fa'))
+        self.assertFalse(T.looks_like_body('REGOLA DI VITA MATRIMONIALE'))
+        self.assertFalse(T.looks_like_body('30'))
+        self.assertFalse(T.looks_like_body('PRAYER, THE GIFT OF INTELLECT. 46'))
+
+    def test_only_a_dropped_body_line_is_reported(self):
+        L = lambda t: {'text': t}
+        a, b, c = L('30'), L('vargli, nettargli e procurargli; e fa'), L('come se gli fusse madre.')
+        self.assertEqual(T.dropped_body_lines([a, b, c], [c], set()), ['vargli, nettargli e procurargli; e fa'])
+        self.assertEqual(T.dropped_body_lines([a, b, c], [b, c], set()), [])
+        self.assertEqual(T.dropped_body_lines([a, b, c], [c], {T.norm_head(b['text'])}), [])  # a repeated head
+
+
 class Repair(unittest.TestCase):
     def test_repairs_only_a_clearly_commoner_known_word(self):
         self.assertEqual(T.repair('Grod', V)[0], 'God')            # 'God' is far commoner than 'Grad'

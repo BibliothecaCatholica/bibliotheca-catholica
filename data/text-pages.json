@@ -136063,1077 +136063,160 @@
     "em": []
    }
   },
-  "on-the-trinity-augustine": {
+  "regole-della-vita-matrimoniale": {
    "partD": {
-    "about": "Augustine's On the Trinity in the Haddan translation (Edinburgh: T. and T. Clark, 1873): the translator's preface, the contents, and the fifteen books, each its own page. The heading for Book IV is missing from the scan's transcription, so that book opens at its subject line. The indexes are left out. No words were changed.",
-    "words": 193829,
-    "minutes": 843
+    "about": "Cherubino da Siena's rules for Christian marriage, in Italian: what the husband owes the wife and the wife the husband, the four rules of the marriage act, and nine theological conclusions on impediments. The preface of the editors and the index of the 1888 reprint are left in the reader and not mapped.",
+    "words": 16118,
+    "minutes": 70
    },
-   "edition": "ia-worksofaureliusa07augu",
+   "edition": "ia-regoledellavitam00cheruoft-ne",
    "kind": "ch",
    "editionLine": "",
-   "noun": "Book",
-   "nouns": "Books",
-   "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
-   "blocks": 1165,
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+   "blocks": 116,
    "items": [
     {
-     "slug": "01-translators-preface",
+     "slug": "01-capitolo-primo",
      "num": "1",
-     "title": "Translator's Preface",
-     "heading": 28,
-     "start": 29,
-     "end": 34,
+     "title": "Capitolo primo: le cose che il marito deve alla moglie",
+     "heading": 13,
+     "start": 17,
+     "end": 23,
      "section": 0,
-     "words": 1638,
-     "firstWords": "THE history of St. Augustine's treatise on the Trinity, as gathered by"
-    },
-    {
-     "slug": "02-contents",
-     "num": "2",
-     "title": "Contents",
-     "heading": 35,
-     "start": 36,
-     "end": 71,
-     "section": 1,
-     "words": 809,
-     "firstWords": "BOOK I."
-    },
-    {
-     "slug": "03-book-i",
-     "num": "I",
-     "title": "Book I",
-     "heading": 72,
-     "start": 74,
-     "end": 179,
-     "section": 2,
-     "words": 18213,
-     "firstWords": "IN WHICH THE TJNITY AND EQUALITY OF THE SUPEEME TRINITY IS ESTABLISHED",
+     "words": 2152,
+     "firstWords": "Sciat unusquisque suum vas possidere in sanctificatione et honore. Considerando, e con",
      "titleBlocks": [
-      73
+      14,
+      15,
+      16
      ]
     },
     {
-     "slug": "04-book-ii",
-     "num": "II",
-     "title": "Book II",
-     "heading": 180,
-     "start": 181,
-     "end": 280,
-     "section": 5,
-     "words": 16201,
-     "firstWords": "AUGUSTINE PURSUES HIS DEFENCE OF THE EQUALITY OF THE TRINITY; AND IN"
+     "slug": "02-capitolo-secondo",
+     "num": "2",
+     "title": "Capitolo secondo: le cose che la moglie deve al marito",
+     "heading": 24,
+     "start": 25,
+     "end": 29,
+     "section": 0,
+     "words": 1037,
+     "firstWords": "La prima cosa, la quale è tenuta la mogliera al suo marito,"
     },
     {
-     "slug": "05-book-iii",
-     "num": "III",
-     "title": "Book III",
-     "heading": 281,
-     "start": 282,
-     "end": 355,
-     "section": 8,
-     "words": 12196,
-     "firstWords": "THE QUESTION IS DISCUSSED WITH EESPECT TO THE APPEARANCES OF GOD SPOKEN"
+     "slug": "03-capitolo-terzo",
+     "num": "3",
+     "title": "Capitolo terzo: le cose dovute dall'uno e dall'altra",
+     "heading": 30,
+     "start": 31,
+     "end": 39,
+     "section": 0,
+     "words": 2378,
+     "firstWords": "La prima cosa, la quale tu, marito, se' tenuto alla moglie tua,"
     },
     {
-     "slug": "06-book-iv",
-     "num": "IV",
-     "title": "Book IV",
-     "heading": 356,
-     "start": 357,
-     "end": 454,
-     "section": 10,
-     "words": 16360,
-     "firstWords": "PREFACE.— The knowledge of God is to be sought from God."
+     "slug": "04-nota-anima",
+     "num": "4",
+     "title": "Nota, anima, e sensazione",
+     "heading": 40,
+     "start": 41,
+     "end": 43,
+     "section": 1,
+     "words": 552,
+     "firstWords": "Questo domandare e rendere lo debito coniugale e matrimoniale, cioè questa copula"
     },
     {
-     "slug": "07-book-v",
-     "num": "V",
-     "title": "Book V",
-     "heading": 455,
-     "start": 456,
-     "end": 517,
-     "section": 13,
-     "words": 8656,
-     "firstWords": "PP.OCEEDS TO TREAT OF THE ARGUMENTS PUT FORWARD BY THE HERETICS, NOT"
+     "slug": "05-prima-regola",
+     "num": "5",
+     "title": "Prima regola, intenzionale",
+     "heading": 44,
+     "start": 45,
+     "end": 49,
+     "section": 1,
+     "words": 588,
+     "firstWords": "La prima regola è chiamata intenzionale; la quale insegna per che cagione"
     },
     {
-     "slug": "08-book-vi",
-     "num": "VI",
-     "title": "Book VI",
-     "heading": 518,
-     "start": 519,
-     "end": 556,
-     "section": 14,
-     "words": 6047,
-     "firstWords": "THE QUESTION IS PROPOSED, HOW THE APOSTLE CALLS CHRIST *€« THE POWER"
+     "slug": "06-quattro-cagioni",
+     "num": "6",
+     "title": "Le quattro cagioni per le quali l'atto coniugale è peccato",
+     "heading": 50,
+     "start": 51,
+     "end": 67,
+     "section": 1,
+     "words": 3984,
+     "firstWords": "Come quattro cagioni sono quelle per le quali lo atto conjugale e"
     },
     {
-     "slug": "09-book-vii",
-     "num": "VII",
-     "title": "Book VII",
-     "heading": 557,
-     "start": 558,
-     "end": 598,
-     "section": 15,
-     "words": 9758,
-     "firstWords": "THE QUESTION IS EXPLAINED, WHICH HAD BEEN DEFERRED IN THE PREVIOUS BOOK,"
+     "slug": "07-quarta-regola",
+     "num": "7",
+     "title": "Quarta e ultima regola, modale",
+     "heading": 68,
+     "start": 69,
+     "end": 87,
+     "section": 1,
+     "words": 3980,
+     "firstWords": "La quarta e ultima regola, la quale le persone conjugate nell’ atto"
     },
     {
-     "slug": "10-book-viii",
-     "num": "VIII",
-     "title": "Book VIII",
-     "heading": 599,
-     "start": 600,
-     "end": 650,
-     "section": 17,
-     "words": 9413,
-     "firstWords": "EXPLAINS AND PROVES THAT NOT ONLY THE FATHER IS NOT GREATER THAN"
-    },
-    {
-     "slug": "11-book-ix",
-     "num": "IX",
-     "title": "Book IX",
-     "heading": 651,
-     "start": 652,
-     "end": 698,
-     "section": 18,
-     "words": 7990,
-     "firstWords": "THAT A KIND OF TRINITY EXISTS IN MAN, WHO IS THE IMAGE"
-    },
-    {
-     "slug": "12-book-x",
-     "num": "X",
-     "title": "Book X",
-     "heading": 699,
-     "start": 700,
-     "end": 745,
-     "section": 19,
-     "words": 8802,
-     "firstWords": "IX WHICH THERE IS SHOWN TO BE ANOTHER TRINITY IN THE MIND"
-    },
-    {
-     "slug": "13-book-xi",
-     "num": "XI",
-     "title": "Book XI",
-     "heading": 746,
-     "start": 747,
-     "end": 784,
-     "section": 21,
-     "words": 9949,
-     "firstWords": "A KIND OF IMAGE OF THE TRINITY IS POINTED OUT, EVEN IN"
-    },
-    {
-     "slug": "14-book-xii",
-     "num": "XII",
-     "title": "Book XII",
-     "heading": 785,
-     "start": 786,
-     "end": 846,
-     "section": 22,
-     "words": 9613,
-     "firstWords": "COMMENCING WITH A DISTINCTION BETWEEN WISDOM AND KNOWLEDGE, POINTS"
-    },
-    {
-     "slug": "15-book-xiii",
-     "num": "XIII",
-     "title": "Book XIII",
-     "heading": 847,
-     "start": 848,
-     "end": 927,
-     "section": 24,
-     "words": 15882,
-     "firstWords": "THE INQUIRY IS TEOSECUTED RESPECTING KNOWLEDGE, IN WHICH, AS DISTIN-"
-    },
-    {
-     "slug": "16-book-xiv",
-     "num": "XIV",
-     "title": "Book XIV",
-     "heading": 928,
-     "start": 929,
-     "end": 1013,
-     "section": 26,
-     "words": 14180,
-     "firstWords": "THE TRUE WISDOM OF MAN IS TREATED OF; AND IT IS SHOWN"
-    },
-    {
-     "slug": "17-book-xv",
-     "num": "XV",
-     "title": "Book XV",
-     "heading": 1014,
-     "start": 1015,
-     "end": 1163,
-     "section": 28,
-     "words": 28122,
-     "firstWords": "BEGINS BY SETTING FORTH BRIEFLY AND IN SUM THE CONTENTS OF THE"
+     "slug": "08-conclusioni-teologiche",
+     "num": "8",
+     "title": "Le nove conclusioni teologiche",
+     "heading": 88,
+     "start": 89,
+     "end": 107,
+     "section": 2,
+     "words": 1447,
+     "firstWords": "La prima conclusione è questa. Se uno uomo uccide la sua moglie,"
     }
    ],
    "structure": {
-    "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
-    "source": "data/structured/on-the-trinity-augustine-ia-worksofaureliusa07augu.json",
+    "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+    "source": "data/structured/regole-della-vita-matrimoniale-ia-regoledellavitam00cheruoft-ne.json",
     "roles": [
      [
-      28,
+      13,
       "chapter"
      ],
      [
-      35,
-      "chapter"
-     ],
-     [
-      72,
-      "chapter"
-     ],
-     [
-      73,
+      14,
       "heading"
      ],
      [
-      180,
+      15,
+      "heading"
+     ],
+     [
+      16,
+      "heading"
+     ],
+     [
+      24,
       "chapter"
      ],
      [
-      281,
+      30,
       "chapter"
      ],
      [
-      356,
+      40,
       "chapter"
      ],
      [
-      455,
+      44,
       "chapter"
      ],
      [
-      518,
+      50,
       "chapter"
      ],
      [
-      557,
+      68,
       "chapter"
      ],
      [
-      599,
-      "chapter"
-     ],
-     [
-      651,
-      "chapter"
-     ],
-     [
-      699,
-      "chapter"
-     ],
-     [
-      746,
-      "chapter"
-     ],
-     [
-      785,
-      "chapter"
-     ],
-     [
-      847,
-      "chapter"
-     ],
-     [
-      928,
-      "chapter"
-     ],
-     [
-      1014,
-      "chapter"
-     ]
-    ],
-    "front": [],
-    "em": []
-   }
-  },
-  "lapide-matthew-chapters-10-21": {
-   "partD": {
-    "about": "Lapide's commentary on Matthew X to XXI in Mossman's translation (third edition, 1889): the translator's preface and each of the twelve chapters its own page. No words were changed.",
-    "words": 176999,
-    "minutes": 770
-   },
-   "edition": "ia-thegreatcomment02lapiuoft",
-   "kind": "ch",
-   "editionLine": "",
-   "noun": "Chapter",
-   "nouns": "Chapters",
-   "sha256": "e057b334bb987e83242cc07ba17eab3e8b09a44b819bbf90ea7407a724264130",
-   "blocks": 1788,
-   "items": [
-    {
-     "slug": "01-preface",
-     "num": "1",
-     "title": "Preface",
-     "heading": 18,
-     "start": 19,
-     "end": 28,
-     "section": 0,
-     "words": 610,
-     "firstWords": "IN presenting to the reader the Second Volume of this Translation of"
-    },
-    {
-     "slug": "02-chapter-x",
-     "num": "X",
-     "title": "Chapter X",
-     "heading": 29,
-     "start": 30,
-     "end": 233,
-     "section": 0,
-     "words": 18829,
-     "firstWords": "The Apostles are sent to do Miracles, and to preach."
-    },
-    {
-     "slug": "03-chapter-xi",
-     "num": "XI",
-     "title": "Chapter XI",
-     "heading": 234,
-     "start": 235,
-     "end": 376,
-     "section": 6,
-     "words": 13677,
-     "firstWords": "2 John sendeth his disciples to Christ. 7 Christ's testimony concerning John."
-    },
-    {
-     "slug": "04-chapter-xii",
-     "num": "XII",
-     "title": "Chapter XII",
-     "heading": 377,
-     "start": 378,
-     "end": 538,
-     "section": 10,
-     "words": 15636,
-     "firstWords": "I Christ reproveth the blindness of the Pharisees concerning the breach of"
-    },
-    {
-     "slug": "05-chapter-xiii",
-     "num": "XIII",
-     "title": "Chapter XIII",
-     "heading": 539,
-     "start": 540,
-     "end": 726,
-     "section": 15,
-     "words": 17545,
-     "firstWords": "3 The parable of the sower and the seed è 18 The"
-    },
-    {
-     "slug": "06-chapter-xiv",
-     "num": "XIV",
-     "title": "Chapter XIV",
-     "heading": 727,
-     "start": 728,
-     "end": 825,
-     "section": 20,
-     "words": 6992,
-     "firstWords": "I Herod's opinion of Christ. 15 The Miracle of the five Loaves,"
-    },
-    {
-     "slug": "07-chapter-xv",
-     "num": "XV",
-     "title": "Chapter XV",
-     "heading": 826,
-     "start": 827,
-     "end": 927,
-     "section": 23,
-     "words": 8560,
-     "firstWords": "3 Christ reproveth the Scribes and Pharisees for transgressing God's commandments through"
-    },
-    {
-     "slug": "08-chapter-xvi",
-     "num": "XVI",
-     "title": "Chapter XVI",
-     "heading": 928,
-     "start": 929,
-     "end": 1073,
-     "section": 26,
-     "words": 17368,
-     "firstWords": "4 The Sign of Jonas. 5 The Leaven of the Pharisees and"
-    },
-    {
-     "slug": "09-chapter-xvii",
-     "num": "XVII",
-     "title": "Chapter XVII",
-     "heading": 1074,
-     "start": 1075,
-     "end": 1200,
-     "section": 30,
-     "words": 14000,
-     "firstWords": "1. The transfiguration of Christ. 14 He healeth the lunatic, 22 foretelleth"
-    },
-    {
-     "slug": "10-chapter-xviii",
-     "num": "XVIII",
-     "title": "Chapter XVIII",
-     "heading": 1201,
-     "start": 1202,
-     "end": 1339,
-     "section": 34,
-     "words": 16224,
-     "firstWords": "I Christ -warmth his disciples to be humble and harmless: 7 to"
-    },
-    {
-     "slug": "11-chapter-xix",
-     "num": "XIX",
-     "title": "Chapter XIX",
-     "heading": 1340,
-     "start": 1341,
-     "end": 1477,
-     "section": 38,
-     "words": 19873,
-     "firstWords": "2 Christ healeth the sick: 3 answereth the Pharisees concerning divorcement:"
-    },
-    {
-     "slug": "12-chapter-xx",
-     "num": "XX",
-     "title": "Chapter XX",
-     "heading": 1478,
-     "start": 1479,
-     "end": 1616,
-     "section": 42,
-     "words": 10910,
-     "firstWords": "I Christ by the similitude of the labourers in the vineyard, sheweth"
-    },
-    {
-     "slug": "13-chapter-xxi",
-     "num": "XXI",
-     "title": "Chapter XXI",
-     "heading": 1617,
-     "start": 1618,
-     "end": 1786,
-     "section": 46,
-     "words": 16775,
-     "firstWords": "I Christ rideth into Jerusalem upon an ass. 12 Driveth the buyers"
-    }
-   ],
-   "structure": {
-    "sha256": "e057b334bb987e83242cc07ba17eab3e8b09a44b819bbf90ea7407a724264130",
-    "source": "data/structured/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.json",
-    "roles": [
-     [
-      18,
-      "chapter"
-     ],
-     [
-      29,
-      "chapter"
-     ],
-     [
-      234,
-      "chapter"
-     ],
-     [
-      377,
-      "chapter"
-     ],
-     [
-      539,
-      "chapter"
-     ],
-     [
-      727,
-      "chapter"
-     ],
-     [
-      826,
-      "chapter"
-     ],
-     [
-      928,
-      "chapter"
-     ],
-     [
-      1074,
-      "chapter"
-     ],
-     [
-      1201,
-      "chapter"
-     ],
-     [
-      1340,
-      "chapter"
-     ],
-     [
-      1478,
-      "chapter"
-     ],
-     [
-      1617,
-      "chapter"
-     ]
-    ],
-    "front": [],
-    "em": []
-   }
-  },
-  "lapide-luke": {
-   "partD": {
-    "about": "Lapide's commentary on S. Luke's Gospel in Mossman's translation (1892): each of the twenty-four chapters its own page. No words were changed.",
-    "words": 214189,
-    "minutes": 931
-   },
-   "edition": "ia-thegreatcommenta04lapiuoft",
-   "kind": "ch",
-   "editionLine": "",
-   "noun": "Chapter",
-   "nouns": "Chapters",
-   "sha256": "a065362eccdc3a510d78fa25c7e8245300276e49b917341ed78305cb0f1405ba",
-   "blocks": 3240,
-   "items": [
-    {
-     "slug": "01-chapter-i",
-     "num": "I",
-     "title": "Chapter I",
-     "heading": 36,
-     "start": 37,
-     "end": 369,
-     "section": 1,
-     "words": 29258,
-     "firstWords": "I The preface of Luke to his whole gospel. 5 The conception"
-    },
-    {
-     "slug": "02-chapter-ii",
-     "num": "II",
-     "title": "Chapter II",
-     "heading": 370,
-     "start": 371,
-     "end": 659,
-     "section": 10,
-     "words": 26806,
-     "firstWords": "Y Augustus taxetn all the Roman empire. 6 The nativity of Christ:"
-    },
-    {
-     "slug": "03-chapter-iii",
-     "num": "III",
-     "title": "Chapter III",
-     "heading": 660,
-     "start": 661,
-     "end": 775,
-     "section": 18,
-     "words": 6297,
-     "firstWords": "I The preaching and baptism of John. 15 His testimony of Christ."
-    },
-    {
-     "slug": "04-chapter-iv",
-     "num": "IV",
-     "title": "Chapter IV",
-     "heading": 776,
-     "start": 777,
-     "end": 859,
-     "section": 22,
-     "words": 5906,
-     "firstWords": "I The temptation and fasting of Christ. 13 He overcometh the devil:"
-    },
-    {
-     "slug": "05-chapter-v",
-     "num": "V",
-     "title": "Chapter V",
-     "heading": 860,
-     "start": 861,
-     "end": 908,
-     "section": 24,
-     "words": 1697,
-     "firstWords": "I Christ teacheth the people out of Peter's ship. 4 In a"
-    },
-    {
-     "slug": "06-chapter-vi",
-     "num": "VI",
-     "title": "Chapter VI",
-     "heading": 909,
-     "start": 910,
-     "end": 1028,
-     "section": 25,
-     "words": 5434,
-     "firstWords": "I Christ reproveth the Pharisees' blindness about the observation of the sabbath,"
-    },
-    {
-     "slug": "07-chapter-vii",
-     "num": "VII",
-     "title": "Chapter VII",
-     "heading": 1029,
-     "start": 1030,
-     "end": 1209,
-     "section": 29,
-     "words": 11332,
-     "firstWords": "I Christ findeth a greater faith in the centurion, a Gentile, than"
-    },
-    {
-     "slug": "08-chapter-viii",
-     "num": "VIII",
-     "title": "Chapter VIII",
-     "heading": 1210,
-     "start": 1211,
-     "end": 1323,
-     "section": 34,
-     "words": 5459,
-     "firstWords": "3 Women minister unto Christ of their substance. 4 Christ, after he"
-    },
-    {
-     "slug": "09-chapter-ix",
-     "num": "IX",
-     "title": "Chapter IX",
-     "heading": 1324,
-     "start": 1325,
-     "end": 1429,
-     "section": 37,
-     "words": 5097,
-     "firstWords": "1 Christ sendeth his apostles to work miracles, and to preach. 9"
-    },
-    {
-     "slug": "10-chapter-x",
-     "num": "X",
-     "title": "Chapter X",
-     "heading": 1430,
-     "start": 1431,
-     "end": 1639,
-     "section": 40,
-     "words": 12818,
-     "firstWords": "I Christ sendeth out at once seventy disciples to work miracles, and"
-    },
-    {
-     "slug": "11-chapter-xi",
-     "num": "XI",
-     "title": "Chapter XI",
-     "heading": 1640,
-     "start": 1641,
-     "end": 1746,
-     "section": 46,
-     "words": 5010,
-     "firstWords": "I Christ teacheth to pray, and that instantly. 1 1 Assuring that"
-    },
-    {
-     "slug": "12-chapter-xii",
-     "num": "XII",
-     "title": "Chapter XII",
-     "heading": 1747,
-     "start": 1748,
-     "end": 1921,
-     "section": 49,
-     "words": 17734,
-     "firstWords": "1 Christ preacheth to his disciples to avoid hypocrisy, and fearfulness in"
-    },
-    {
-     "slug": "13-chapter-xiii",
-     "num": "XIII",
-     "title": "Chapter XIII",
-     "heading": 1922,
-     "start": 1923,
-     "end": 2016,
-     "section": 54,
-     "words": 7229,
-     "firstWords": "I. Christ preacheth repentance upon the punishment of the Galileans, and others."
-    },
-    {
-     "slug": "14-chapter-xiv",
-     "num": "XIV",
-     "title": "Chapter XIV",
-     "heading": 2017,
-     "start": 2018,
-     "end": 2145,
-     "section": 57,
-     "words": 7460,
-     "firstWords": "2 Christ healeth the dropsy on the sabbath: ^ teacheth humility: 12"
-    },
-    {
-     "slug": "15-chapter-xv",
-     "num": "XV",
-     "title": "Chapter XV",
-     "heading": 2146,
-     "start": 2147,
-     "end": 2301,
-     "section": 61,
-     "words": 9821,
-     "firstWords": "I The parable of the lost sheep: 8 of the piece of"
-    },
-    {
-     "slug": "16-chapter-xvi",
-     "num": "XVI",
-     "title": "Chapter XVI",
-     "heading": 2302,
-     "start": 2303,
-     "end": 2489,
-     "section": 65,
-     "words": 11301,
-     "firstWords": "I The parable of the unjust steward. 14 Christ reproveth the hypocrisy"
-    },
-    {
-     "slug": "17-chapter-xvii",
-     "num": "XVII",
-     "title": "Chapter XVII",
-     "heading": 2490,
-     "start": 2491,
-     "end": 2581,
-     "section": 71,
-     "words": 6655,
-     "firstWords": "I Christ teacheth to avoid occasions of offence: 3 one to forgive"
-    },
-    {
-     "slug": "18-chapter-xviii",
-     "num": "XVIII",
-     "title": "Chapter XVIII",
-     "heading": 2582,
-     "start": 2583,
-     "end": 2661,
-     "section": 73,
-     "words": 5885,
-     "firstWords": "3 Of the importunate widow. 9 Of the Pharisee and the publican."
-    },
-    {
-     "slug": "19-chapter-xix",
-     "num": "XIX",
-     "title": "Chapter XIX",
-     "heading": 2662,
-     "start": 2663,
-     "end": 2762,
-     "section": 76,
-     "words": 7961,
-     "firstWords": "1 Of Zaccheus a publican. 11 The ten pieces of money. 28"
-    },
-    {
-     "slug": "20-chapter-xx",
-     "num": "XX",
-     "title": "Chapter XX",
-     "heading": 2763,
-     "start": 2764,
-     "end": 2812,
-     "section": 78,
-     "words": 1410,
-     "firstWords": "I Christ avoucheth his authority by a question of John’s baptism. 9"
-    },
-    {
-     "slug": "21-chapter-xxi",
-     "num": "XXI",
-     "title": "Chapter XXI",
-     "heading": 2813,
-     "start": 2814,
-     "end": 2864,
-     "section": 80,
-     "words": 2254,
-     "firstWords": "& Christ commendeth the poor widow. 5 He foretelleth the destruction of"
-    },
-    {
-     "slug": "22-chapter-xxii",
-     "num": "XXII",
-     "title": "Chapter XXII",
-     "heading": 2865,
-     "start": 2866,
-     "end": 2967,
-     "section": 81,
-     "words": 5735,
-     "firstWords": "I The Jews conspire against Christ. 3 Satan prepareth Judas to betray"
-    },
-    {
-     "slug": "23-chapter-xxiii",
-     "num": "XXIII",
-     "title": "Chapter XXIII",
-     "heading": 2968,
-     "start": 2969,
-     "end": 3053,
-     "section": 84,
-     "words": 6509,
-     "firstWords": "I Jesus is accused before Pilate, and sent to Herod. 8 Herod"
-    },
-    {
-     "slug": "24-chapter-xxiv",
-     "num": "XXIV",
-     "title": "Chapter XXIV",
-     "heading": 3054,
-     "start": 3055,
-     "end": 3238,
-     "section": 87,
-     "words": 9121,
-     "firstWords": "I Christ's resurrection is declared by two angels to the women that"
-    }
-   ],
-   "structure": {
-    "sha256": "a065362eccdc3a510d78fa25c7e8245300276e49b917341ed78305cb0f1405ba",
-    "source": "data/structured/lapide-luke-ia-thegreatcommenta04lapiuoft.json",
-    "roles": [
-     [
-      36,
-      "chapter"
-     ],
-     [
-      370,
-      "chapter"
-     ],
-     [
-      660,
-      "chapter"
-     ],
-     [
-      776,
-      "chapter"
-     ],
-     [
-      860,
-      "chapter"
-     ],
-     [
-      909,
-      "chapter"
-     ],
-     [
-      1029,
-      "chapter"
-     ],
-     [
-      1210,
-      "chapter"
-     ],
-     [
-      1324,
-      "chapter"
-     ],
-     [
-      1430,
-      "chapter"
-     ],
-     [
-      1640,
-      "chapter"
-     ],
-     [
-      1747,
-      "chapter"
-     ],
-     [
-      1922,
-      "chapter"
-     ],
-     [
-      2017,
-      "chapter"
-     ],
-     [
-      2146,
-      "chapter"
-     ],
-     [
-      2302,
-      "chapter"
-     ],
-     [
-      2490,
-      "chapter"
-     ],
-     [
-      2582,
-      "chapter"
-     ],
-     [
-      2662,
-      "chapter"
-     ],
-     [
-      2763,
-      "chapter"
-     ],
-     [
-      2813,
-      "chapter"
-     ],
-     [
-      2865,
-      "chapter"
-     ],
-     [
-      2968,
-      "chapter"
-     ],
-     [
-      3054,
-      "chapter"
-     ]
-    ],
-    "front": [],
-    "em": []
-   }
-  },
-  "lapide-john-chapters-1-11": {
-   "partD": {
-    "about": "Lapide's commentary on S. John's Gospel, chapters I to XI, in Mossman's translation (1887): each chapter its own page. No words were changed.",
-    "words": 163874,
-    "minutes": 712
-   },
-   "edition": "ia-thegreatcommenta05lapiuoft",
-   "kind": "ch",
-   "editionLine": "",
-   "noun": "Chapter",
-   "nouns": "Chapters",
-   "sha256": "96301f83e6971c2d01a7fb01eafecf3747ade9a30e9bdac82fb3b2debe60977f",
-   "blocks": 2017,
-   "items": [
-    {
-     "slug": "01-chapter-i",
-     "num": "I",
-     "title": "Chapter I",
-     "heading": 74,
-     "start": 75,
-     "end": 361,
-     "section": 2,
-     "words": 25234,
-     "firstWords": "\\ I The Divinity, Humanity ', and Office of Jesus Christ. 15"
-    },
-    {
-     "slug": "02-chapter-ii",
-     "num": "II",
-     "title": "Chapter II",
-     "heading": 362,
-     "start": 363,
-     "end": 452,
-     "section": 10,
-     "words": 7839,
-     "firstWords": "I Christ turneth water into wine: 12 departeth into Capernaum, and to"
-    },
-    {
-     "slug": "03-chapter-iii",
-     "num": "III",
-     "title": "Chapter III",
-     "heading": 453,
-     "start": 454,
-     "end": 601,
-     "section": 12,
-     "words": 12357,
-     "firstWords": "I Christ teacheth Nicodemus the necessity of regeneration. 14 Of faith in"
-    },
-    {
-     "slug": "04-chapter-iv",
-     "num": "IV",
-     "title": "Chapter IV",
-     "heading": 602,
-     "start": 603,
-     "end": 783,
-     "section": 17,
-     "words": 12586,
-     "firstWords": "I Christ talketh with a \"woman of Samaria. 27 His disciples marvel."
-    },
-    {
-     "slug": "05-chapter-v",
-     "num": "V",
-     "title": "Chapter V",
-     "heading": 784,
-     "start": 785,
-     "end": 966,
-     "section": 22,
-     "words": 14729,
-     "firstWords": "I Jesus on the sabbath day cureth him that was diseased eight"
-    },
-    {
-     "slug": "06-chapter-vi",
-     "num": "VI",
-     "title": "Chapter VI",
-     "heading": 967,
-     "start": 968,
-     "end": 1220,
-     "section": 27,
-     "words": 28108,
-     "firstWords": "I. Christ feedeth five thousand men with five loaves and two fishes."
-    },
-    {
-     "slug": "07-chapter-vii",
-     "num": "VII",
-     "title": "Chapter VII",
-     "heading": 1221,
-     "start": 1222,
-     "end": 1365,
-     "section": 34,
-     "words": 10495,
-     "firstWords": "I Christ goes up to Jerusalem from Galilee. 12 Answered the Jews"
-    },
-    {
-     "slug": "08-chapter-viii",
-     "num": "VIII",
-     "title": "Chapter VIII",
-     "heading": 1366,
-     "start": 1367,
-     "end": 1576,
-     "section": 39,
-     "words": 18858,
-     "firstWords": "1 Jesus absolved the woman taken in adultery. 12 Proclaims Himself to"
-    },
-    {
-     "slug": "09-chapter-ix",
-     "num": "IX",
-     "title": "Chapter IX",
-     "heading": 1577,
-     "start": 1578,
-     "end": 1683,
-     "section": 45,
-     "words": 7746,
-     "firstWords": "I Christ on the Sabbath day heals the man who was born"
-    },
-    {
-     "slug": "10-chapter-x",
-     "num": "X",
-     "title": "Chapter X",
-     "heading": 1684,
-     "start": 1685,
-     "end": 1818,
-     "section": 48,
-     "words": 11811,
-     "firstWords": "(i.) Christ utters two parables concerning Himself, one of the door, the"
-    },
-    {
-     "slug": "11-chapter-xi",
-     "num": "XI",
-     "title": "Chapter XI",
-     "heading": 1819,
-     "start": 1820,
-     "end": 2015,
-     "section": 51,
-     "words": 14111,
-     "firstWords": "I Christ raiseth Lazarus, four days buried. 45 Many Jews believe. 47"
-    }
-   ],
-   "structure": {
-    "sha256": "96301f83e6971c2d01a7fb01eafecf3747ade9a30e9bdac82fb3b2debe60977f",
-    "source": "data/structured/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.json",
-    "roles": [
-     [
-      74,
-      "chapter"
-     ],
-     [
-      362,
-      "chapter"
-     ],
-     [
-      453,
-      "chapter"
-     ],
-     [
-      602,
-      "chapter"
-     ],
-     [
-      784,
-      "chapter"
-     ],
-     [
-      967,
-      "chapter"
-     ],
-     [
-      1221,
-      "chapter"
-     ],
-     [
-      1366,
-      "chapter"
-     ],
-     [
-      1577,
-      "chapter"
-     ],
-     [
-      1684,
-      "chapter"
-     ],
-     [
-      1819,
+      88,
       "chapter"
      ]
     ],

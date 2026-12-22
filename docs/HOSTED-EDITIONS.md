@@ -142,8 +142,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-61758-r2 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne | La vie intellectuelle | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne-en | La vie intellectuelle | 0% | · | · | yes | · |
+| ia-lavieintellectue00sert-ne-r2 | La vie intellectuelle | 0% | map | yes | yes | yes |
+| ia-lavieintellectue00sert-ne-r2-en | La vie intellectuelle | 0% | · | · | yes | · |
 | pg-12047-r2 | Legends of the Madonna | 91% | map | yes | yes | yes |
 | pg-62045 | Leo Tolstoy (Bookman Booklets) | 76% | map | yes | yes | yes |
 | pg-18787 | Life of St. Francis of Assisi | 89% | map | yes | yes | yes |

@@ -1,25 +1,25 @@
 {
-  "id": "ia-lavieintellectue00sert-ne-en",
+  "id": "ia-lavieintellectue00sert-ne-r2-en",
   "kind": "machine-translation",
   "workId": "la-vie-intellectuelle-sertillanges",
   "title": "The Intellectual Life, English translation by Bibliotheca Catholica (2026)",
-  "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-en",
+  "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r2-en",
   "language": "English",
   "year": 2026,
   "rightsBasis": "open-license",
   "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
-  "sha256": "2c157caa79c2f7000ca87b38ea87afbccfa88f7fc70b87cb638d504a949076e0",
-  "text": "data/texts/ia-lavieintellectue00sert-ne-en.txt",
+  "sha256": "deaf4b912a3f52a2eea1f7d67adeaccb355b251dd81212c202717fd1113babee",
+  "text": "data/texts/ia-lavieintellectue00sert-ne-r2-en.txt",
   "checked": "2026-12-22",
   "translation": {
-    "original": "ia-lavieintellectue00sert-ne",
-    "originalSha256": "9b72971742c53986db46b8d2cf134c50d7dad43e16227c0737977ff66ee188b3",
+    "original": "ia-lavieintellectue00sert-ne-r2",
+    "originalSha256": "fddfc7807d95bd0de0809710b7e506fccd6baff98c4577996f2c8c987e70efb7",
     "originalPrinting": "A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
     "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
     "drafted": "2026-12-22",
-    "method": "Drafted in 41 batches of whole blocks by Claude Sonnet 5.5 subagents from the hosted French text alone, one English block for each French block. A working copy of the French with line-end hyphen breaks mechanically rejoined (tools/translate_batches.py --dehyphenate, French word list) was given to the model; the hosted French is unchanged. No other English translation (including any earlier published one) was consulted. Where the transcription was too damaged to read, the model gave the legible sense and marked the block uncertain; one block of pure noise reads \"[illegible in the scan]\".",
+    "method": "Drafted in 41 batches of whole blocks by Claude Sonnet 5.5 subagents from the hosted French text alone, one English block for each French block. A working copy of the French with line-end hyphen breaks mechanically rejoined (tools/translate_batches.py --dehyphenate, French word list) was given to the model; the hosted French is unchanged. No other English translation (including any earlier published one) was consulted. Where the transcription was too damaged to read, the model gave the legible sense and marked the block uncertain; one block of pure noise reads \"[illegible in the scan]\". On December 22 the French was replaced by a corrected read (-r2); 62 blocks differ in more than a line-end join, and the English was checked against each: one passage was corrected (block 379, \"bienfai-ir\" read as benefactor), the rest were already read through the noise.",
     "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
     "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
     "humanReview": null,
@@ -42,8 +42,8 @@
       "tool": "tools/translation_checks.py",
       "date": "2026-12-22",
       "blockCount": "938 and 938",
-      "note": "The checker flagged 134 blocks; the 140 flags that remain after the names map are listed in clearedFlags with the reasons in clearedFlagsWhy.",
-      "flagsCleared": 140,
+      "note": "The checker flagged 128 blocks; the 133 flags that remain after the names map are listed in clearedFlags with the reasons in clearedFlagsWhy.",
+      "flagsCleared": 133,
       "flags": []
     },
     "uncertain": [
@@ -191,11 +191,6 @@
         "block": 42,
         "check": "names",
         "detail": "not in translation: royaume"
-      },
-      {
-        "block": 47,
-        "check": "names",
-        "detail": "not in translation: tindi"
       },
       {
         "block": 49,
@@ -355,12 +350,7 @@
       {
         "block": 223,
         "check": "length",
-        "detail": "ratio 0.77"
-      },
-      {
-        "block": 235,
-        "check": "names",
-        "detail": "not in translation: tintelli"
+        "detail": "ratio 0.78"
       },
       {
         "block": 249,
@@ -428,11 +418,6 @@
         "detail": "not in translation: sauveur"
       },
       {
-        "block": 369,
-        "check": "names",
-        "detail": "not in translation: thar"
-      },
-      {
         "block": 388,
         "check": "numbers",
         "detail": "original {'3': 1} missing, translation adds {}"
@@ -450,7 +435,7 @@
       {
         "block": 398,
         "check": "names",
-        "detail": "not in translation: corne"
+        "detail": "not in translation: corne, norvege"
       },
       {
         "block": 407,
@@ -513,11 +498,6 @@
         "detail": "not in translation: tin"
       },
       {
-        "block": 466,
-        "check": "names",
-        "detail": "not in translation: teparpille"
-      },
-      {
         "block": 478,
         "check": "names",
         "detail": "not in translation: esprit"
@@ -561,11 +541,6 @@
         "block": 547,
         "check": "names",
         "detail": "not in translation: les"
-      },
-      {
-        "block": 553,
-        "check": "length",
-        "detail": "ratio 0.80"
       },
       {
         "block": 562,
@@ -630,7 +605,7 @@
       {
         "block": 631,
         "check": "names",
-        "detail": "not in translation: indica"
+        "detail": "not in translation: indicateur"
       },
       {
         "block": 649,
@@ -715,7 +690,7 @@
       {
         "block": 772,
         "check": "numbers",
-        "detail": "original {'7': 1, '0': 1} missing, translation adds {}"
+        "detail": "original {'7': 1} missing, translation adds {}"
       },
       {
         "block": 772,
@@ -763,14 +738,9 @@
         "detail": "not in translation: seize"
       },
       {
-        "block": 826,
-        "check": "length",
-        "detail": "ratio 0.77"
-      },
-      {
         "block": 841,
         "check": "length",
-        "detail": "ratio 0.77"
+        "detail": "ratio 0.76"
       },
       {
         "block": 847,
@@ -861,11 +831,6 @@
         "block": 920,
         "check": "length",
         "detail": "ratio 0.80"
-      },
-      {
-        "block": 922,
-        "check": "names",
-        "detail": "not in translation: tety"
       },
       {
         "block": 926,

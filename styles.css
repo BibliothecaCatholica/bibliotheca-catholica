@@ -2304,7 +2304,7 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .qf-passage mark{color:var(--ink);background:var(--hl-yellow);border-radius:.15em}
 .qf-where,.qf-ed,.qf-acts{padding-inline-start:calc(1rem + 2px);max-width:66ch;box-sizing:border-box}
 .qf-where{margin:0;font:500 1.05rem/1.4 var(--serif)}
-.qf-where a{color:var(--rubric);text-decoration:none;border:0;background:none;padding:0;font-style:italic}
+.qf-where a{color:var(--rubric);text-decoration:none;border:0;background:none!important;box-shadow:none!important;padding:0;font-style:italic}
 .qf-where a:is(:hover,:focus-visible){text-decoration:underline}
 .qf-ed{margin:.15rem 0 .6rem;font:.9rem/1.4 var(--serif);color:var(--muted)}
 .qf-acts{margin:0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}

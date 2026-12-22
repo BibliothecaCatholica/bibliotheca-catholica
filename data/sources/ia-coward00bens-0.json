@@ -1,0 +1,192 @@
+{
+  "id": "ia-coward00bens-0",
+  "kind": "ocr-transcription",
+  "title": "The Coward",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "coward00bens_0",
+      "url": "https://archive.org/details/coward00bens_0",
+      "year": 1912,
+      "publisher": "St. Louis, Mo., B. Herder",
+      "ocr": "coward00bens_0_djvu.xml",
+      "ocrSha256": "7d59debfd274f5de830a4e5a56e2a042a717c555dd2a69fc8991380a23b7000d",
+      "leaves": [
+        4,
+        479
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13191,
+          "tesseract": 35
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 13226 lines).",
+  "words": 100307,
+  "unknownWords": 15,
+  "readRate": 0.9999,
+  "flaggedBlocks": 14,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "d'hote",
+        "d'hote"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "d'hote,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "indentify"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "orwarts!"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "d'hote;"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "glasscase"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "sb£"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Poppsea"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "casion"
+      ]
+    },
+    {
+      "block": 1375,
+      "words": [
+        "hackf..."
+      ]
+    },
+    {
+      "block": 2004,
+      "words": [
+        "shubbery"
+      ]
+    },
+    {
+      "block": 2010,
+      "words": [
+        "nounced"
+      ]
+    },
+    {
+      "block": 2371,
+      "words": [
+        "fete."
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "anus",
+      "reading": "arius"
+    },
+    {
+      "ocr": "volu*minous",
+      "reading": "voluminous"
+    }
+  ],
+  "text": "data/texts/ia-coward00bens-0.txt",
+  "sha256": "8f0b5cdba237f66dc9dec4c9eb28849b2ce6535c3297a24214f0c1af1673ea58",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 100307,
+    "unknown": 15,
+    "readRate": 0.9999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13191,
+      "tesseract": 35
+    },
+    "scripts": {
+      "latin": {
+        "words": 100307,
+        "unread": 15,
+        "readRate": 0.9999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 100308,
+        "unread": 15,
+        "readByList": 0,
+        "readRate": 0.9999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      4,
+      479
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  }
+}

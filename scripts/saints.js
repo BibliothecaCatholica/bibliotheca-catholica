@@ -25,7 +25,7 @@
       if((f.vatican_news||[]).some(function(v){return v.date===md}))vn.push(s);
       else if(((f.other_wikidata||{}).dates||[]).indexOf(md)>=0)other.push(s)});
     return {vn:vn.sort(byName),other:other.sort(byName)}}
-  function href(s){return s.tier===1&&s.author_id?'#/author/'+s.author_id:'#/saints/'+s.id}
+  function href(s){return s.tier===1&&s.author_id&&!s.art?'#/author/'+s.author_id:'#/saints/'+s.id}
   function statusLabel(s){var v=(s.status||{}).value;return v==='archangel'?'Archangel':v==='saint'?'Saint':v==='blessed'?'Blessed':v==='venerable'?'Venerable':'Status not recorded'}
   function years(s){if(s.years_display)return s.years_display;var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year,d=s.died&&s.died.year;
     if(b!=null&&d!=null)return (d<1000?'c. ':'')+f(b)+' – '+f(d);if(d!=null)return 'd. '+(d<1000?'c. ':'')+f(d);if(b!=null)return 'b. '+f(b);return ''}
@@ -174,13 +174,61 @@
   function wordsBlock(s){var w=s.words;if(!w)return '';var wk=work(w.work);if(!wk)return '';
     var e=wk.editions.find(function(x){return x.id===w.edition}),tr=e&&(e.contributors||[]).filter(function(c){return c.role==='translator'}).map(function(c){return c.name.split(',')[0]}).slice(0,2).join(' and ');
     return '<section class="saint-words" aria-label="In their own words"><h2>In their own words</h2><blockquote><p>“'+esc(w.quote)+'”</p><footer><cite>'+esc(wk.title)+'</cite>'+(tr?', translated by '+esc(tr):'')+' · <a href="'+readerHref(w)+'">Read it in the text</a></footer></blockquote></section>'}
+  function opened(s){track('saint_open',{saint_id:s.id,saint_tier:s.tier})}
   function profile(render,id){var s=D.byId[id];if(!s){render('<div class="empty"><h2>Saint not found</h2><p><a href="#/saints/az">Browse saints A–Z</a></p></div>','saints');return}
+    if(s.art){render(pageV2(s)+(s.tier===1&&s.author_id?'<p class="v2-more"><a href="#/author/'+esc(s.author_id)+'">'+esc(s.name)+' as an author: all writings and commentary</a></p>':''),'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';opened(s);return}
     if(s.tier===1&&s.author_id){location.replace('#/author/'+s.author_id);return}
     var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+factsBlock(s)+linkChips(s)+'</header>'+wordsBlock(s)+
       '<section class="panel"><h2>Feast days</h2>'+feastBlock(s)+'<p class="small muted">'+esc(VN_NOTE)+' <a href="#/saints/about">How dates are labelled</a></p></section>'+
       (worksBlock(s)||livesBlock(s)?'<section class="panel">'+worksBlock(s)+livesBlock(s)+'</section>':'')+
       (s.aliases.length?'<p class="small muted saint-aka">Also known as: '+esc(s.aliases.join(' · '))+' (<a href="'+esc(s.aliases_source||s.wikidata)+'" target="_blank" rel="noopener">Wikidata</a>)</p>':'')+'</article>';
-    render(h,'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';track('saint_open',{saint_id:s.id,saint_tier:s.tier})}
+    render(h,'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';opened(s)}
+
+  /* ---------- Saint page, version 2 (preview at #/saints/preview/<id>; not linked from anywhere until the owner chooses it) ----------
+     One template with two looks: the painted hero (a dark single-figure museum painting, data/saints-art.json) and a simple light
+     hero for a saint without one. A part with no data is left out, never shown empty. Facts are labelled with where they come from. */
+  function srcTag(t){return '<span class="v2-src">'+esc(t)+'</span>'}
+  function lifeYears(s){var f=function(y){return y<0?(-y)+' BC':String(y)},b=s.born&&s.born.year,d=s.died&&s.died.year;return b!=null&&d!=null?f(b)+' to '+f(d):d!=null?'died '+f(d):''}
+  function v2Books(s){var out=[],seen={};function add(id,rel){var w=work(id),e=hosted(w);if(!w||!e||seen[id])return;seen[id]=1;out.push({w:w,e:e,rel:rel})}
+    (s.reading_room_works||[]).forEach(function(id){add(id,'By '+s.name.split(' ')[0])});
+    if(s.tier===1&&s.author_id)lib().forEach(function(w){if(w.authorId===s.author_id)add(w.id,'By '+s.name.split(' ')[0])});
+    (s.lives_about||[]).forEach(function(bid){var b=D.shelf.find(function(x){return x.id===bid});if(b&&b.work_id)add(b.work_id,'About')});
+    (s.works_about||[]).forEach(function(id){add(id,'About')});return out.slice(0,8)}
+  function v2Glance(s){var p=s.pf||{},w=s.wd||{},R=[];function row(k,v,src){if(v&&v.length)R.push('<div><dt>'+k+'</dt><dd>'+v+(src?srcTag(src):'')+'</dd></div>')}
+    var names=(s.aliases||[]).filter(function(a){return key(a)!==key(s.name)}).slice(0,8);row('Other names',esc(names.join(', ')),'Wikidata');
+    var days=(((s.feasts||{}).vatican_news)||[]).map(function(v){return v.date});(p.days||[]).forEach(function(d){if(days.indexOf(d)<0)days.push(d)});
+    row('Feast days',esc(days.sort().map(fmtDate).join(' · ')),'Vatican News, saints calendar');
+    row('Born',esc(p.born||[years(s)&&'']),p.born?'Saints calendar':'');
+    if(!p.born&&w.birth_place)row('Born',esc('at '+w.birth_place[0]),'Wikidata');
+    row('Died',esc(p.died||''),p.died?'Saints calendar':'');
+    if(!p.died&&w.death_place)row('Died',esc('at '+w.death_place[0]),'Wikidata');
+    row('Cause of death',esc((w.cause_of_death||[]).join(', ')),'Wikidata');
+    row('Beatified',esc(p.beatified||''),'Saints calendar');row('Canonized',esc(p.canonized||''),'Saints calendar');
+    row('Religious order',esc((w.order||[]).join(', ')),'Wikidata');
+    row('Known as',esc((w.occupations||[]).join(', ')),'Wikidata');
+    row('Places',esc(((w.work_places||[]).concat(w.residences||[])).filter(function(x,i,a){return a.indexOf(x)===i}).join(', ')),'Wikidata');
+    var fam=[['father','Father'],['mother','Mother'],['siblings','Siblings'],['spouse','Spouse'],['children','Children'],['relatives','Relatives']].map(function(k){return w[k[0]]?k[1]+': '+w[k[0]].join(', '):''}).filter(Boolean);
+    row('Family',esc(fam.join(' · ')),'Wikidata');
+    row('Teachers and pupils',esc([w.teachers?'Teachers: '+w.teachers.join(', '):'',w.pupils?'Companions and pupils: '+w.pupils.join(', '):''].filter(Boolean).join(' · ')),'Wikidata');
+    row('Buried',esc((w.burial||[]).join('; ')),'Wikidata');
+    var ws=v2Books(s).filter(function(b){return b.rel.indexOf('By')===0});row('Writings in our library',ws.map(function(b){return '<a href="#/read/'+b.w.id+'/'+b.e.id+'">'+esc(b.w.title)+'</a>'}).join(' · '),'Our library');
+    return R.length?'<section class="v2-glance"><h2>At a glance</h2><dl>'+R.join('')+'</dl></section>':''}
+  function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
+    var facts=[['Feast',(((s.feasts||{}).vatican_news||[])[0]||{}).date?fmtDate(s.feasts.vatican_news[0].date):((p.days||[])[0]?fmtDate(p.days[0]):'')],['Born',p.born],['Died',p.died],['Canonized',p.canonized],['Beatified',p.beatified]].filter(function(x){return x[1]});
+    var fig=A?'<figure class="v2-fig"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="400" height="560"><figcaption>'+A.caption+'</figcaption></figure>':'';
+    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'"><div class="v2-in">'+fig+'<div><div class="eyebrow">'+esc(statusLabel(s))+(lifeYears(s)?' · '+esc(lifeYears(s)):'')+'</div><h1>'+esc(s.name)+'</h1>'+
+      (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+
+      (p.patron&&p.patron.length?'<ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')+'</div></div></header><div class="v2-body"><div>';
+    if(W){var wk=work(W.work);if(wk)h+='<section><h2>In their own words</h2><blockquote class="v2-q"><p>“'+esc(W.quote)+'”</p><footer><cite>'+esc(wk.title)+'</cite> · <a href="'+readerHref(W)+'">Read it in the text</a></footer></blockquote></section>'}
+    if(L){var lw=work(L.work);h+='<section><h2>A short life</h2><p class="v2-life">'+esc(L.text)+'</p><small class="cr">'+esc(L.printing)+'. '+(L.note?esc(L.note)+' ':'')+'<a href="'+readerHref(L)+'">Read the full entry</a></small></section>'}
+    if(sa){var w2=work(sa.work),e2=hosted(w2);if(w2&&e2)h+='<section><h2>Start here</h2><a class="v2-start" href="#/read/'+w2.id+'/'+e2.id+'"><img src="/assets/covers/'+esc(e2.id)+'.webp" alt="" width="72" height="108"><div><b>'+esc(w2.title)+'</b><span>'+esc(sa.why)+'</span></div></a></section>'}
+    var bk=v2Books(s);if(bk.length)h+='<section><h2>Read here</h2><div class="v2-books">'+bk.map(function(b){return '<a class="v2-b" href="#/read/'+b.w.id+'/'+b.e.id+'"><img src="/assets/covers/'+esc(b.e.id)+'.webp" alt="" loading="lazy" width="104" height="156"><b>'+esc(b.w.title)+'</b>'+esc(b.rel)+'</a>'}).join('')+'</div></section>';
+    if((s.related||[]).length)h+='<section><h2>Related saints</h2><div class="v2-rel">'+s.related.map(function(r){var o=D.byId[r.id];return o?'<a href="'+href(o)+'">'+esc(o.name)+'<small>'+esc(r.label)+'</small></a>':''}).join('')+'</div></section>';
+    var cd=(p.days||[])[0]||(((s.feasts||{}).vatican_news||[])[0]||{}).date;if(cd)h+='<p class="v2-feast">Keep the feast: <a href="'+dayHref(D,cd)+'">'+esc(fmtDate(cd))+' in the saints calendar</a></p>';
+    h+=v2Glance(s)+'</div>';
+    h+=(A&&A.card)?'<aside class="v2-side"><div class="v2-pcard"><span class="k">Prayer card</span><p>'+esc(A.card.prayer)+'</p><span class="by">'+esc(A.card.by)+'</span></div></aside>':'<aside class="v2-side"></aside>';
+    h+='</div><details class="v2-fold"><summary>Sources and where dates differ</summary>'+(p.disagree?'<p>'+esc(p.disagree)+'</p>':'')+'<p>'+esc(VN_NOTE)+' Dates and patronage come from the saints calendar credited on the <a href="/references/">Resources</a> page; other facts are labelled with their source. <a href="#/saints/about">How the guide is built</a>.</p></details></div>';
+    return h}
   /* Saint panel on a writer's author page (tier 1). Returns HTML or ''. */
   function authorPanel(aid){if(!D)return '';var s=D.byId[aid];if(!s||s.tier!==1)return '';
     return '<section class="saint-panel" aria-label="Saint"><div class="eyebrow">Saint · <a href="#/saints">Saints &amp; Hagiography</a></div>'+statusLine(s)+histBox(s)+factsBlock(s)+wordsBlock(s)+feastBlock(s)+
@@ -190,7 +238,7 @@
   function searchRows(norm){if(!D)return [];return D.saints.map(function(s){var f=(s.feasts.vatican_news||[]).map(function(v){return fmtDate(v.date)}).join(', ');
     return {type:'Saint',t:s.name,s:statusLabel(s)+(years(s)?' · '+years(s):'')+(f?' · Vatican News: '+f:'')+(flagLabel(s)?' · '+flagLabel(s):''),h:href(s),x:norm(s.name+' '+s.aliases.join(' ')+' saint saints'),w:3.2}})}
   function view(render,p){load(function(){if(!D){render('<div class="empty"><h2>The saints guide could not load</h2><p><a href="#/">Return home</a></p></div>','saints');return}
-    var a=p[0]||'';if(!a)landing(render);else if(a==='az')az(render,p[1]);else if(a==='calendar'){if(p[1])day(render,p[1]);else calendar(render)}else if(a==='writers')writers(render);else if(a==='legend')legend(render);else if(a==='books')books(render);else if(a==='about')about(render);else profile(render,a)})}
+    var a=p[0]||'';if(!a)landing(render);else if(a==='az')az(render,p[1]);else if(a==='calendar'){if(p[1])day(render,p[1]);else calendar(render)}else if(a==='writers')writers(render);else if(a==='legend')legend(render);else if(a==='preview'&&D.byId[p[1]]){render(pageV2(D.byId[p[1]]),'saints');document.title=D.byId[p[1]].name+' · Saints · Bibliotheca Catholica'}else if(a==='preview'){location.replace('#/saints')}else if(a==='books')books(render);else if(a==='about')about(render);else profile(render,a)})}
   /* Saints a work is about or by (the static page's "Saint:" links, tools/build_static.py saints_for), minus the saint who is the work's own author. */
   function forWork(wid,authorId){if(!D)return [];var out=[],seen={};function add(x){if(x&&!seen[x.id]&&!(x.tier===1&&x.author_id&&x.author_id===authorId)){seen[x.id]=1;out.push(x)}}
     D.saints.forEach(function(x){if((x.reading_room_works||[]).indexOf(wid)>=0||(x.works_about||[]).indexOf(wid)>=0)add(x)});

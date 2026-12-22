@@ -55,6 +55,7 @@ def facts(doc,guide,sid):
     r={}
     for k,name in(('Born','born'),('Died','died'),('Canonized','canonized'),('Beatified','beatified')):
         v=next((p[k] for p in P if p.get(k)),None)
+        if v and k=='Born' and re.match(r'c\.?\s*1(?!\d)',v):v=None  # "c.1": a placeholder year, not a source's claim
         if v:r[name]=short(v)
     pat=[]
     for p in P:
@@ -87,3 +88,35 @@ if __name__=='__main__':
     G=json.loads((ROOT/'data/saints.json').read_text())['saints']
     for sid in('augustine-of-hippo','basil-the-great','kateri-tekakwitha','peter-of-alexandria','monica'):
         print(sid,json.dumps(facts(doc,G,sid),ensure_ascii=False))
+
+REL_LABEL={'father':'Father','mother':'Mother','siblings':'Sibling','spouse':'Spouse','children':'Child','relatives':'Relative','teachers':'Teacher','pupils':'Pupil'}
+def related(sid,guide,wd,curated=None):
+    """[{'id','label','source'}]: guide saints named in this saint's Wikidata family, teachers, and pupils (exact guide names only,
+    so a Latin alias never links the wrong saint), then hand-sourced relations. Every entry carries its source."""
+    exact={}
+    for g in guide:exact.setdefault(g['name'],g['id'])
+    out=[];seen={sid}
+    for k,label in REL_LABEL.items():
+        for n in (wd.get(sid) or {}).get(k,[]):
+            g=exact.get(n)
+            if g and g not in seen:seen.add(g);out.append({'id':g,'label':label,'source':'wikidata'})
+    # the inverse: a guide saint whose own Wikidata record names this one
+    inv={'father':'Child','mother':'Child','children':'Parent','teachers':'Pupil','pupils':'Teacher','siblings':'Sibling','spouse':'Spouse'}
+    me=next(x['name'] for x in guide if x['id']==sid)
+    for g in guide:
+        if g['id'] in seen:continue
+        for k,label in inv.items():
+            if me in (wd.get(g['id']) or {}).get(k,[]):seen.add(g['id']);out.append({'id':g['id'],'label':label,'source':'wikidata'});break
+    for x in (curated or {}).get(sid,[]):
+        if x['with'] not in seen:seen.add(x['with']);out.append({'id':x['with'],'label':x['label'],'source':'hosted'})
+    return out
+def check_related(curated,guide):
+    import saints_words as W
+    ids={g['id'] for g in guide};bad=[]
+    for sid,L in curated.items():
+        if sid.startswith('_'):continue
+        for x in L:
+            if sid not in ids or x['with'] not in ids:bad.append('%s/%s: not in the guide'%(sid,x['with']));continue
+            B,w,e=W.blocks(x['edition'])
+            if x['contains'] not in ' '.join(B[x['block']].split()):bad.append('%s/%s: "%s" not in block %d'%(sid,x['with'],x['contains'],x['block']))
+    return bad

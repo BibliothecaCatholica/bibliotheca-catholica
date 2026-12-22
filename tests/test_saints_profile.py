@@ -3,7 +3,7 @@ import json,sys,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
-import saints_words,saints_profile
+import saints_words,saints_profile,saints_lives
 SAINTS=json.loads((ROOT/'data/saints.json').read_text())['saints']
 IDS={s['id'] for s in SAINTS}
 class Words(unittest.TestCase):
@@ -18,6 +18,9 @@ class Words(unittest.TestCase):
     def test_built_bundle_carries_them(self):
         t=(ROOT/'data/saints.js').read_text()
         self.assertIn('"words":{"work":"confessions"',t)
+class Lives(unittest.TestCase):
+    def test_every_life_is_verbatim_in_its_hosted_block(self):
+        self.assertEqual(saints_lives.check(saints=IDS),[])
 class Facts(unittest.TestCase):
     def test_parse_splits_labelled_parts(self):
         p=saints_profile.parse('Born: 1 at A. Died: 2 at B. Patronage: x, y, and z. Also called Q.')
@@ -41,4 +44,27 @@ class Facts(unittest.TestCase):
     def test_augustine_has_patronage_and_a_note(self):
         f=saints_profile.facts(json.loads((ROOT/'data/saints-days.json').read_text()),SAINTS,'augustine-of-hippo')
         self.assertIn('printers',f['patron']);self.assertIn('disagree',f)
+class PaintedPage(unittest.TestCase):
+    def setUp(self):
+        self.art=json.loads((ROOT/'data/saints-art.json').read_text());self.start=json.loads((ROOT/'data/saints-start.json').read_text())
+        self.lib={w['id']:w for w in json.loads((ROOT/'data/library.json').read_text())['works']}
+    def test_art_files_exist_and_saints_are_in_the_guide(self):
+        for k,v in self.art.items():
+            if k.startswith('_'):continue
+            self.assertIn(k,IDS);self.assertTrue((ROOT/'assets/saint-art'/v['img']).is_file(),k)
+            self.assertIn('Public domain',v['caption']+'CC0') if 'CC0' not in v['caption'] else None
+    def test_a_card_needs_a_named_prayer(self):
+        for k,v in self.art.items():
+            if k.startswith('_') or 'card' not in v:continue
+            self.assertTrue(v['card'].get('prayer') and v['card'].get('by'),k)
+    def test_start_here_books_are_hosted(self):
+        for k,v in self.start.items():
+            if k.startswith('_'):continue
+            self.assertIn(k,IDS);w=self.lib[v['work']];self.assertTrue(any(e.get('text') for e in w['editions']),k)
+    def test_related_sources_hold(self):
+        rel=json.loads((ROOT/'data/saints-related.json').read_text());self.assertEqual(saints_profile.check_related(rel,SAINTS),[])
+    def test_wikidata_snapshot_has_a_source_for_every_saint(self):
+        d=json.loads((ROOT/'data/saints-wikidata.json').read_text())
+        self.assertEqual(set(d['source']),IDS)
+        for k in d['saints']:self.assertIn(k,IDS)
 if __name__=='__main__':unittest.main()

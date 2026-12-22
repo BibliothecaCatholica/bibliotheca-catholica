@@ -1041,7 +1041,7 @@ def main():
     for P in plans:
         out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('Reading Lists','reading/'),(P['t'],'reading/'+P['id']+'/'))])
     for x in saints:
-        if x['tier']==1:continue  # writers' pages are their author pages
+        if x['tier']==1 and x['id'] not in json.loads((ROOT/'data/saints-art.json').read_text()):continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
         L=[]
         if x.get('catholic_encyclopedia'):L.append(a(x['catholic_encyclopedia']['url'],'Catholic Encyclopedia (New Advent)',True))
         if x['feasts']['vatican_news']:L.append(a(x['feasts']['vatican_news'][0]['source_url'],'Vatican News',True))

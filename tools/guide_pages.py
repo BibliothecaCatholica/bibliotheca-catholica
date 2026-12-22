@@ -734,6 +734,91 @@ def aquinas_five_ways_html():
      '<li><a href="/guides/aquinas-on-the-eucharist/">St. Thomas Aquinas on the Eucharist (III, q. 73 and q. 75)</a></li>'
      '</ul>'
      '</section></div>')
+
+def confessions_translations_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Editions</div>'
+     '<h1>Best Free Translations of St. Augustine’s Confessions (Compared)</h1>'
+     '<p class="lede">Looking for a readable, trustworthy English translation of St. Augustine’s Confessions without paying for a new paperback or fighting cluttered scans? This guide compares the best free public-domain translations, explains why our hosted E. B. Pusey edition is the cleanest place to read, and points to modern print options.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Read E. B. Pusey (1838) Free Here</h2>'
+     '<p>Our hosted edition of <a href="/work/confessions/">Confessions</a> uses Edward Bouverie Pusey’s classic 1838 Oxford translation. Pusey keeps closely to Augustine’s Latin cadence and Scripture echoes, which makes it ideal for study, prayer, and quotation verification. Every edition includes a recorded rights basis, SHA-256 checksum, and clean mobile formatting.</p>'
+     '<h2>2. How Free Public-Domain Translations Compare</h2>'
+     '<ul>'
+     '<li><strong>E. B. Pusey (1838):</strong> Close to the Latin, slightly elevated English, widely quoted in theology and liturgy. Best for free reading online with stable paragraph links.</li>'
+     '<li><strong>J. G. Pilkington (1876, NPNF Series I, Vol. I):</strong> Clear Victorian prose with helpful historical notes, often encountered on older reference websites.</li>'
+     '<li><strong>William Watts (1631):</strong> Vivid early modern prose; rewarding for literary readers, though less suited to first-time study.</li>'
+     '</ul>'
+     '<h2>3. When to Consider a Modern Print Translation</h2>'
+     '<p>If you prefer contemporary English idiom in print, compare our recommended modern editions on the <a href="/editions/confessions/">Confessions Edition Guide</a>. Otherwise, read the complete thirteen books free right now in your browser.</p>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions by St. Augustine of Hippo</a> (free online and EPUB)</li>'
+     '<li><a href="/author/augustine-of-hippo/">St. Augustine of Hippo author page</a></li>'
+     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def kindle_kobo_epubs_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · EPUB</div>'
+     '<h1>Free Catholic Classics for Kindle and Kobo (Clean Public-Domain EPUBs)</h1>'
+     '<p class="lede">Many free Catholic e-books on the web suffer from broken line wraps, missing chapters, and garbled OCR. Bibliotheca Catholica builds clean, EPUBCheck-validated EPUBs from verified public-domain editions so you can load classic Catholic books onto Kindle, Kobo, Apple Books, or Android in minutes.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Start with These Hosted Classics</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a> by St. Augustine of Hippo</li>'
+     '<li><a href="/work/city-of-god/">The City of God</a> by St. Augustine of Hippo</li>'
+     '<li><a href="/work/imitation-of-christ/">The Imitation of Christ</a> by Thomas a Kempis</li>'
+     '<li><a href="/work/story-of-a-soul/">Story of a Soul</a> by St. Therese of Lisieux</li>'
+     '<li><a href="/work/orthodoxy/">Orthodoxy</a> and <a href="/work/everlasting-man/">The Everlasting Man</a> by G. K. Chesterton</li>'
+     '<li><a href="/work/summa-theologiae/">Summa Theologiae</a> by St. Thomas Aquinas (one clean book per part)</li>'
+     '</ul>'
+     '<h2>2. How to Send Any EPUB to Your Device</h2>'
+     '<p>Download the EPUB from any hosted work page, then follow our step-by-step setup instructions in <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> covering Kindle, Kobo, iPhone, iPad, Android, and desktop computers.</p>'
+     '<h2>3. Why These Files Are Cleaner Than Raw Scans</h2>'
+     '<p>Every EPUB we publish is checked with EPUBCheck 5.1.0, carries a recorded public-domain rights basis, and includes clear edition and translator credits. Browse the full catalog in the <a href="/library/">Reading Room</a> or inspect our pipeline in <a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>.</p>'
+     '</section></div>')
+
+def read_summa_online_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Summa Theologiae</div>'
+     '<h1>How to Read the Summa Theologiae Free Online (Mobile and Study Guide)</h1>'
+     '<p class="lede">The Summa Theologiae looks intimidating on legacy desktop sites built in the 1990s. Bibliotheca Catholica gives every question and article its own clean, mobile-friendly page so you can read St. Thomas Aquinas smoothly on your phone, cite any article directly, and follow guided topic paths.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. How Every Summa Article Works</h2>'
+     '<ol>'
+     '<li><strong>Question:</strong> The overarching topic (for example, “The Existence of God” in I, q. 2).</li>'
+     '<li><strong>Objections:</strong> Arguments against the position Aquinas is about to defend.</li>'
+     '<li><strong>On the contrary (Sed contra):</strong> A short authority, usually Scripture or a Church Father, framing the traditional view.</li>'
+     '<li><strong>I answer that (Respondeo):</strong> Aquinas’s core teaching and reasoning.</li>'
+     '<li><strong>Replies to the objections:</strong> How each initial objection is resolved in light of the Respondeo.</li>'
+     '</ol>'
+     '<h2>2. Four Best Starting Points</h2>'
+     '<ul>'
+     '<li><a href="/guides/aquinas-five-ways/">The Five Ways (I, q. 2)</a>: Proofs for the existence of God.</li>'
+     '<li><a href="/guides/aquinas-on-natural-law/">Natural Law (I-II, q. 90 and q. 94)</a>: The essence of law and moral order.</li>'
+     '<li><a href="/guides/aquinas-on-prayer/">Prayer (II-II, q. 83)</a>: Why we pray and how prayer aligns us with grace.</li>'
+     '<li><a href="/guides/aquinas-on-the-eucharist/">The Eucharist (III, q. 73 and q. 75)</a>: The Sacrament and the Real Presence.</li>'
+     '</ul>'
+     '<h2>3. Open the Full Index</h2>'
+     '<p>Browse every part, treatise, question, and article in the <a href="/summa/">Summa Theologiae index</a>, or download parts as EPUB and plain text from the <a href="/work/summa-theologiae/">work page</a>.</p>'
+     '</section></div>')
+
+def obsidian_study_workflow_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Study Tools</div>'
+     '<h1>Free Catholic Study Workflow: Browser Reader, Parallel Latin, and Obsidian Notes</h1>'
+     '<p class="lede">You do not need an expensive subscription or desktop lock-in to study Catholic primary sources seriously. Bibliotheca Catholica combines a distraction-free browser reader, parallel Latin on supported texts, full-text search, PNG quote cards, and one-click Obsidian Markdown export with zero account and zero cloud.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Read, Highlight, and Keep Notes Locally</h2>'
+     '<p>Open any hosted book in the <a href="/library/">Reading Room</a>. Select any passage to highlight it in color or attach a study note. Everything stays inside your browser’s local storage: no sign-up, no tracking, no sync subscription.</p>'
+     '<h2>2. Export Clean Cited Markdown Straight to Obsidian</h2>'
+     '<p>Open <strong>My notes</strong> inside the reader and choose <strong>Obsidian Markdown</strong>. You get a clean <code>.md</code> file with YAML frontmatter (title, author, edition, source URL, export date, and tags), <code>&gt; [!quote]</code> callouts, your notes, and direct section links ready to drop straight into your Obsidian vault.</p>'
+     '<h2>3. Verify Quotes, Search Texts, and Share Cards</h2>'
+     '<ul>'
+     '<li>Click the small paragraph button next to any passage to copy a deep link, Chicago or MLA citation, verified quote, or a clean parchment <strong>PNG quote card</strong>.</li>'
+     '<li>Search words or exact phrases across every hosted edition in <a href="/search-texts/">Search inside the texts</a>.</li>'
+     '<li>Compare parallel Latin and English on supported works such as <a href="/work/jerome-isaiah-prologue/">St. Jerome’s Commentary on Isaiah, Prologue</a>.</li>'
+     '<li>Reuse our CC0 bibliographic catalogs from the <a href="/data/">Open Data hub</a>, or pair primary texts with <a href="/study/">Study tools</a>.</li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -999,6 +1084,46 @@ PAGES={
    'A clear, mobile-friendly guide to St. Thomas Aquinas’s Five Ways for God’s existence in Summa Theologiae I, q. 2, with direct links to the text.'
   ),
  },
+ 'best-free-translations-of-augustine-confessions':{
+  'title':'Best Free Translations of St. Augustine’s Confessions (Compared)',
+  'desc':'Compare E. B. Pusey, Pilkington, and Watts translations of St. Augustine’s Confessions and read the cleanest verified public-domain edition free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'best-free-translations-of-augustine-confessions',
+   'Best Free Translations of St. Augustine’s Confessions (Compared)',
+   'Compare E. B. Pusey, Pilkington, and Watts translations of St. Augustine’s Confessions and read the cleanest verified public-domain edition free online.'
+  ),
+ },
+ 'free-catholic-classics-for-kindle-and-kobo':{
+  'title':'Free Catholic Classics for Kindle and Kobo (Clean Public-Domain EPUBs)',
+  'desc':'Download EPUBCheck-validated Catholic classics for Kindle, Kobo, iPhone, and Android, including Augustine, Aquinas, Chesterton, and St. Therese.',
+  'html':None,
+  'jsonld':_article_ld(
+   'free-catholic-classics-for-kindle-and-kobo',
+   'Free Catholic Classics for Kindle and Kobo (Clean Public-Domain EPUBs)',
+   'Download EPUBCheck-validated Catholic classics for Kindle, Kobo, iPhone, and Android, including Augustine, Aquinas, Chesterton, and St. Therese.'
+  ),
+ },
+ 'how-to-read-summa-theologiae-free-online':{
+  'title':'How to Read the Summa Theologiae Free Online (Mobile and Study Guide)',
+  'desc':'Learn how every Summa Theologiae article works and read St. Thomas Aquinas free on your phone with clean navigation, citations, and guided paths.',
+  'html':None,
+  'jsonld':_article_ld(
+   'how-to-read-summa-theologiae-free-online',
+   'How to Read the Summa Theologiae Free Online (Mobile and Study Guide)',
+   'Learn how every Summa Theologiae article works and read St. Thomas Aquinas free on your phone with clean navigation, citations, and guided paths.'
+  ),
+ },
+ 'free-catholic-study-workflow-obsidian':{
+  'title':'Free Catholic Study Workflow: Browser Reader, Parallel Latin, and Obsidian Notes',
+  'desc':'Highlight Catholic classics in your browser, copy Chicago or MLA citations, download PNG quote cards, and export clean cited Markdown to Obsidian.',
+  'html':None,
+  'jsonld':_article_ld(
+   'free-catholic-study-workflow-obsidian',
+   'Free Catholic Study Workflow: Browser Reader, Parallel Latin, and Obsidian Notes',
+   'Highlight Catholic classics in your browser, copy Chicago or MLA citations, download PNG quote cards, and export clean cited Markdown to Obsidian.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -1026,4 +1151,8 @@ def pages():
     PAGES['faith-works-and-grace']['html']=faith_works_grace_html()
     PAGES['intercession-of-the-saints-in-the-early-church']['html']=intercession_saints_html()
     PAGES['aquinas-five-ways']['html']=aquinas_five_ways_html()
+    PAGES['best-free-translations-of-augustine-confessions']['html']=confessions_translations_html()
+    PAGES['free-catholic-classics-for-kindle-and-kobo']['html']=kindle_kobo_epubs_html()
+    PAGES['how-to-read-summa-theologiae-free-online']['html']=read_summa_online_html()
+    PAGES['free-catholic-study-workflow-obsidian']['html']=obsidian_study_workflow_html()
     return PAGES

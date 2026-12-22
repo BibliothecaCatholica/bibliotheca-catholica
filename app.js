@@ -368,6 +368,10 @@ function reading(arg){
      rlRow('/guides/faith-works-and-grace/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Faith, Works, and Grace','Justification in Augustine, Summa I-II, and the Council of Trent.','Apologetics')+
      rlRow('/guides/intercession-of-the-saints-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','The Intercession of the Saints','Martyrdom of Polycarp, Augustine, Nicaea II, Aquinas, and Trent.','Apologetics')+
      rlRow('/guides/aquinas-five-ways/',RL_ICONS.start,'Summa','The Five Ways of St. Thomas Aquinas','Guided reading of Summa Theologiae I, q. 2 on God’s existence.','Summa')+
+     rlRow('/guides/best-free-translations-of-augustine-confessions/',RL_ICONS.start,'Editions','Best Free Translations of Confessions','Compare Pusey, Pilkington, and Watts translations of St. Augustine.','Editions')+
+     rlRow('/guides/free-catholic-classics-for-kindle-and-kobo/',RL_ICONS.start,'EPUB','Free Catholic Classics for Kindle and Kobo','Clean, EPUBCheck-validated public-domain Catholic EPUBs.','EPUB')+
+     rlRow('/guides/how-to-read-summa-theologiae-free-online/',RL_ICONS.start,'Summa','How to Read the Summa Free Online','Mobile-friendly guide to Aquinas’s Question and Article structure.','Summa')+
+     rlRow('/guides/free-catholic-study-workflow-obsidian/',RL_ICONS.start,'Study','Free Catholic Study Workflow (Obsidian)','Browser highlights, PNG quote cards, parallel Latin, and Obsidian Markdown export.','Study')+
      '</section>';
     $('#rl-out').innerHTML='<div class="rl-shelves">'+out+'</div>';return}
    var count=L.reduce(function(n,x){return n+x.items.length},0);$('#rl-meta').textContent=count+' reading-list entries'+(filtering?' match your filters':' · suggested starting points below')+(arg&&!cur?' · Unknown path; showing available lists':'');

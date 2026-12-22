@@ -1,0 +1,523 @@
+{
+  "id": "ia-rodrootflower00patm",
+  "kind": "ocr-transcription",
+  "title": "The Rod, the Root and the Flower",
+  "author": "Coventry Patmore",
+  "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "rodrootflower00patm",
+      "url": "https://archive.org/details/rodrootflower00patm",
+      "year": 1895,
+      "publisher": "London : G. Bell",
+      "ocr": "rodrootflower00patm_djvu.xml",
+      "ocrSha256": "0f3382a040e6302b7d7cb7a3bfe251cf3960333a14d5ad8643be68b4c91d3b47",
+      "leaves": [
+        6,
+        217
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3313,
+          "tesseract": 88
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (88 of 3401 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23249,
+  "unknownWords": 52,
+  "readRate": 0.9978,
+  "flaggedBlocks": 38,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Ugh,",
+        "ugh!"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Fuseli"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "walk'd"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "immeasure-ably"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "condense"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "dogmata"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "naturaliter"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Aiisfotlc.",
+        "hfe"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "inoculation"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "concupiscet"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "pi-oportion"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "jnigillo",
+        "pugillo"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "conjoin"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "DeHcise"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Con-dron",
+        "reciprocate"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "exultaverunt",
+        "DelicitC"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "\"afifirma-tion,",
+        "lifc-afTecting."
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "unintelligibilities",
+        "skimmed"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "subaqueous"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "/facgons"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Babylonis",
+        "scientiuin"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Alcniena,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "“Écrasez",
+        "nauseate",
+        "Colei-idge",
+        "Boehme"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "chrysalis,",
+        "laarabolic"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "dualities",
+        "reciprocities"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Balfe"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "calyx"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "tJiis"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "(Concupiscet"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "educing"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "high-ljred"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "chrysalid,",
+        "cathartic"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "chrysalids,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "agglutination,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "bondmaid"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Jiidgiiicni-Seat"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Meyncll."
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Victima.\""
+      ]
+    }
+  ],
+  "corrections": 35,
+  "correctionList": [
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "easement",
+      "reading": "casement"
+    },
+    {
+      "ocr": "feehngs",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "httle",
+      "reading": "little"
+    },
+    {
+      "ocr": "Cceli",
+      "reading": "Cccli"
+    },
+    {
+      "ocr": "LlII",
+      "reading": "LiII"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "wliom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "Rationahsm",
+      "reading": "Rationalism"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "infaUible",
+      "reading": "infallible"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "simphcity",
+      "reading": "simplicity"
+    },
+    {
+      "ocr": "apphes",
+      "reading": "applies"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "eftrontery",
+      "reading": "effrontery"
+    },
+    {
+      "ocr": "Swcdenborg",
+      "reading": "Swedenborg"
+    },
+    {
+      "ocr": "Churcli",
+      "reading": "Church"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "fehcity",
+      "reading": "felicity"
+    },
+    {
+      "ocr": "riglit",
+      "reading": "right"
+    },
+    {
+      "ocr": "tliere",
+      "reading": "there"
+    },
+    {
+      "ocr": "wlio",
+      "reading": "who"
+    },
+    {
+      "ocr": "dehcate",
+      "reading": "delicate"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "lihes",
+      "reading": "lilies"
+    },
+    {
+      "ocr": "fehcity",
+      "reading": "felicity"
+    },
+    {
+      "ocr": "Sucli",
+      "reading": "Such"
+    },
+    {
+      "ocr": "oppositcs",
+      "reading": "opposites"
+    },
+    {
+      "ocr": "hkeness",
+      "reading": "likeness"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "info",
+      "reading": "into"
+    }
+  ],
+  "text": "data/texts/ia-rodrootflower00patm.txt",
+  "sha256": "3d793a01b485c0d2e1a0ba7c5523b2b57c817e7fcbf3023dfca9464ea8bd6621",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23249,
+    "unknown": 52,
+    "readRate": 0.9978,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3313,
+      "tesseract": 88
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "keptOnly": {
+        "blocks": 0,
+        "linesReplaced": 0,
+        "wordsAdded": 0
+      },
+      "completeness": {
+        "ocr2Words": 23393,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 23249,
+        "ratio": 0.9938,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23249,
+        "unread": 52,
+        "readRate": 0.9978
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23238,
+        "unread": 52,
+        "readByList": 0,
+        "readRate": 0.9978
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      217
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E024: London: George Bell and Sons, 1895; confirm on the title page"
+}

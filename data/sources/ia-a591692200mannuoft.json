@@ -1,0 +1,245 @@
+{
+  "id": "ia-a591692200mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Love of Jesus to Penitents",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1872; the scanned printing is of 1872.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591692200mannuoft",
+      "url": "https://archive.org/details/a591692200mannuoft",
+      "year": 1872,
+      "publisher": "London : Burns, Oates",
+      "ocr": "a591692200mannuoft_djvu.xml",
+      "ocrSha256": "c9e059c966a4466ed6e2009ccdbb28e293ac45a415f98ddb9ae72c50ea6dd0e6",
+      "leaves": [
+        4,
+        131
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3049,
+          "tesseract": 8
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (8 of 3057 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 3 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 4 words (keepOcr2Only).",
+  "words": 21931,
+  "unknownWords": 23,
+  "readRate": 0.999,
+  "flaggedBlocks": 17,
+  "flagged": [
+    {
+      "block": 52,
+      "words": [
+        "Baptismus",
+        "laboriosus,\""
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "tardier"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "dimittit,\"*"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "self-com-placency."
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Sordet",
+        "fulget",
+        "opeantis,\""
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Mechtildis:"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Selectz",
+        "Mechtildis,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "sanc-tificationof"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "devo-"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "coeno"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Capistrano"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "delicata",
+        "undulates"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "facinations,"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Contritionem",
+        "pracedit"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Cochin"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Sa-cramerit"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "jection:"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "Sarictus",
+      "reading": "Sanctus"
+    },
+    {
+      "ocr": "sirifulness",
+      "reading": "sinfulness"
+    }
+  ],
+  "text": "data/texts/ia-a591692200mannuoft.txt",
+  "sha256": "bffb31ab196dd429e6b3f6eb651507a41117e9465d3bb8039b30b5ccc7e1b380",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 21931,
+    "unknown": 23,
+    "readRate": 0.999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3049,
+      "tesseract": 8
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 5
+      },
+      "keptOnly": {
+        "blocks": 3,
+        "linesReplaced": 1,
+        "wordsAdded": 4
+      },
+      "completeness": {
+        "ocr2Words": 21903,
+        "shortLeaves": [],
+        "leavesLostText": [
+          26
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 21931,
+        "ratio": 1.0013,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 21931,
+        "unread": 23,
+        "readRate": 0.999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 21931,
+        "unread": 23,
+        "readByList": 0,
+        "readRate": 0.999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      131
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E055: London: Burns, Oates, 1872 (catalog record, unchecked); read the title page before using the credit"
+}

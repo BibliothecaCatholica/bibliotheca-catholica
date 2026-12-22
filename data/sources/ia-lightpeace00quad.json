@@ -1,0 +1,516 @@
+{
+  "id": "ia-lightpeace00quad",
+  "kind": "ocr-transcription",
+  "title": "Light and Peace",
+  "author": "Carlo Giuseppe Quadrupani",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lightpeace00quad",
+      "url": "https://archive.org/details/lightpeace00quad",
+      "year": 1907,
+      "publisher": "St. Louis",
+      "ocr": "lightpeace00quad_djvu.xml",
+      "ocrSha256": "dad809007c58755d865d7e45b05852f66a72a28576392cd1e4f5b9eeeafbd86b",
+      "leaves": [
+        2,
+        201
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5034,
+          "tesseract": 76
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (76 of 5110 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 36052,
+  "unknownWords": 45,
+  "readRate": 0.9988,
+  "flaggedBlocks": 34,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "^V'vWC-",
+        "Barnabite,"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Ludovici."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Eecktold",
+        "Mfg."
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Barnabite,",
+        "Quadru-pani."
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Quadrupani"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Bamabite."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Chambon",
+        "M6silliac,"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "pastilles,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Climachus,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Rozaven,",
+        "Rozaven",
+        "Appolonia,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Peccavi"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "self-complac-ency."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Janin"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "anathamatized"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Margottet,",
+        "guage",
+        "lahoratis",
+        "onerati"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Timoth.,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Cuper-tino,"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "ecstacies",
+        "ecstacies."
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "sane-tity,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "fool-isli"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "insiduous",
+        "Cupertino:"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Scupoli."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "sue-cumb"
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "amarissima."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "ruption"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "guage"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "communiter."
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "etes,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "physiognomies;"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "ac-complisli"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "IVth"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "individ-uall,"
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "benumb"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "andlvllof"
+      ]
+    }
+  ],
+  "corrections": 40,
+  "correctionList": [
+    {
+      "ocr": "NiHii",
+      "reading": "NiHil"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "mucli",
+      "reading": "much"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hlood",
+      "reading": "blood"
+    },
+    {
+      "ocr": "Tliis",
+      "reading": "This"
+    },
+    {
+      "ocr": "yonr",
+      "reading": "your"
+    },
+    {
+      "ocr": "bondwomau",
+      "reading": "bondwoman"
+    },
+    {
+      "ocr": "Wiiy",
+      "reading": "Wiry"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "thorouglily",
+      "reading": "thoroughly"
+    },
+    {
+      "ocr": "banisli",
+      "reading": "banish"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "upriglit",
+      "reading": "upright"
+    },
+    {
+      "ocr": "lahor",
+      "reading": "labor"
+    },
+    {
+      "ocr": "Chnrch",
+      "reading": "Church"
+    },
+    {
+      "ocr": "nourisliment",
+      "reading": "nourishment"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "heait",
+      "reading": "heat"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "ohey",
+      "reading": "obey"
+    },
+    {
+      "ocr": "accomplisbing",
+      "reading": "accomplishing"
+    },
+    {
+      "ocr": "hitterness",
+      "reading": "bitterness"
+    },
+    {
+      "ocr": "hitter",
+      "reading": "bitter"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "althougli",
+      "reading": "although"
+    },
+    {
+      "ocr": "thouglits",
+      "reading": "thoughts"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "enongh",
+      "reading": "enough"
+    },
+    {
+      "ocr": "Dominiim",
+      "reading": "Dominum"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    }
+  ],
+  "text": "data/texts/ia-lightpeace00quad.txt",
+  "sha256": "8e6f084147535f0de9b43bf3be04f7b5b3e7205cf05a814c40c5d387b9552d67",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 36052,
+    "unknown": 45,
+    "readRate": 0.9988,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5034,
+      "tesseract": 76
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 12
+      },
+      "keptOnly": {
+        "blocks": 0,
+        "linesReplaced": 0,
+        "wordsAdded": 0
+      },
+      "completeness": {
+        "ocr2Words": 36079,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 36052,
+        "ratio": 0.9993,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 36052,
+        "unread": 45,
+        "readRate": 0.9988
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 36043,
+        "unread": 44,
+        "readByList": 0,
+        "readRate": 0.9988
+      },
+      "la": {
+        "name": "Latin",
+        "words": 5,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8
+      },
+      "fr": {
+        "name": "French",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      2,
+      201
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E063: St. Louis, 1907 (catalog record, unchecked); read the title page before using the credit"
+}

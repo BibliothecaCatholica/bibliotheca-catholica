@@ -1,0 +1,369 @@
+{
+  "id": "ia-spiritualletters00bensuoft",
+  "kind": "ocr-transcription",
+  "title": "Spiritual Letters of Monsignor R. Hugh Benson to One of His Converts",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1915; the scanned printing is of 1915.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "spiritualletters00bensuoft",
+      "url": "https://archive.org/details/spiritualletters00bensuoft",
+      "year": 1915,
+      "publisher": "London : Longmans",
+      "ocr": "spiritualletters00bensuoft_djvu.xml",
+      "ocrSha256": "61806ff9040db04a1f3e42e3d65095015207702221c735a0659c9101106e6a8b",
+      "leaves": [
+        8,
+        167
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4338,
+          "tesseract": 9
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (9 of 4347 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 33520,
+  "unknownWords": 44,
+  "readRate": 0.9987,
+  "flaggedBlocks": 38,
+  "flagged": [
+    {
+      "block": 17,
+      "words": [
+        "frankest"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "be-lieve—he"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "tary"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Blosian"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Grou"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Quletists."
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Blosian",
+        "Blosian.",
+        "Blosian"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Blosian."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "\"Blosian\""
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Mirfield."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Mirfield,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Woodchester,",
+        "Cotswold"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Littledale."
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "amentum"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Mallock"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Eirenikon"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Eirenikon",
+        "Littledale,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Mallock's"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "(faultily)"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Evvivd",
+        "Evvivd"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "apos-tacies,"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Organis",
+        "Cantantibus,'"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Uniat"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Woodchester"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Pallottini"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Mirfield"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "spiritualise"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "oscillate"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "japonica"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "busiest"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Oddsfish,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "focusses"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "oscillate;"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "tantalisations,"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Tremans."
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "accidie,"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "mous",
+      "reading": "mons"
+    },
+    {
+      "ocr": "fundamentaUy",
+      "reading": "fundamentally"
+    }
+  ],
+  "text": "data/texts/ia-spiritualletters00bensuoft.txt",
+  "sha256": "78fe84f8f3680e54494c49a33c91a6dca2748f65d31efd277076fe56e1919105",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 33520,
+    "unknown": 44,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4338,
+      "tesseract": 9
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 123
+      },
+      "keptOnly": {
+        "blocks": 0,
+        "linesReplaced": 0,
+        "wordsAdded": 0
+      },
+      "completeness": {
+        "ocr2Words": 33615,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 33520,
+        "ratio": 0.9972,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 33520,
+        "unread": 44,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 33520,
+        "unread": 44,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      8,
+      167
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E059: London: Longmans, 1915 (catalog record, unchecked); read the title page before using the credit"
+}

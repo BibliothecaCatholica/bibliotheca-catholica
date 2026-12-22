@@ -112,6 +112,11 @@ def main():
     (ROOT/'data/saints-aliases.json').write_text(json.dumps(A,ensure_ascii=False,indent=1,sort_keys=True)+'\n')
     # compact browser copy: drop fields the UI does not need (sources stay)
     rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'novels':D.get('novels',[]),'aliases':table,'collisions':coll}
+    # prayer cards (tools/prayer_cards.py): validated here, and the fields the in-app saint pages draw are copied in
+    import prayer_cards
+    libw={w['id']:w for w in json.loads((ROOT/'data/library.json').read_text())['works']}
+    prayer_cards.validate({s['id'] for s in D['saints']},libw)
+    rt['cards']=prayer_cards.js_fields()
     # full-year calendar (facts only, optional): validate data/saints-days.json and add merged per-day counts only
     import saints_calendar
     cal=saints_calendar.load(ROOT)

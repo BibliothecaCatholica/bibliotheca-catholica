@@ -937,6 +937,12 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 .cr-list .bc-bar{margin-top:4px}
 .cr-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;border-radius:50%}.cr-x:hover{color:var(--rubric)}
 .cr-note{margin:10px 0 0;color:var(--muted)}
+/* Save a book for offline (scripts/offline.js): quiet text controls, no cards */
+.off-box{font:15px/1.5 var(--serif);color:var(--ink2)}.off-box p{margin:0 0 8px}.off-box .muted{color:var(--muted)}.off-err{color:var(--rubric);font-style:italic}
+.off-link{font:italic 16px var(--serif);min-height:44px;padding:6px 0;border:0;background:none;color:var(--rubric);cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--gold-ink,var(--gold));text-underline-offset:3px}.off-link:hover{text-decoration-thickness:2px}
+.rb-off-menu{min-width:260px;max-width:min(340px,86vw);padding:12px;white-space:normal}.rb-off-menu .off-link{font-size:16px}.rb-off-menu button.off-link:hover{background:none}
+.off-list{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.off-list li{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.off-list a{display:flex;flex-direction:column;gap:3px;padding:12px 0 0;color:var(--ink);text-decoration:none}.off-list a:hover b{color:var(--rubric)}.off-list b{font:700 20px/1.2 var(--display)}.off-list a span{font:14px var(--sans);color:var(--ink2)}.off-list .cr-pos{color:var(--muted);font-size:13px}
 /* mobile reader bar */
 .reader-bar{display:none}
 @media(max-width:760px){
@@ -2291,6 +2297,70 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .colophon-hash{word-break:break-all;font-size:12px}
 
 
+
+/* Quote finder (/quote-finder/): rows on hairlines, status as small tracked text, never a colored pill. Serif for reading, sans only on the controls. */
+.qf-form textarea{display:block;width:100%;max-width:66ch;box-sizing:border-box;padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:1.08rem/1.5 var(--serif);resize:vertical}
+.qf-form textarea:focus-visible{outline:2px solid var(--gold-ink);outline-offset:2px}
+.qf-list .qf-hit{padding:1rem 0 1.1rem}
+.qf-line{margin:0 0 .4rem;font:500 .85rem/1.3 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.1em;color:var(--muted)}
+.qf-tag-exact{color:var(--rubric)}
+.qf-score{letter-spacing:0;margin-inline-start:.4rem;font-variant-caps:normal;font-style:italic}
+.qf-passage{margin:0 0 .7rem;padding:0 0 0 1rem;border-inline-start:2px solid var(--gold-ink);font:1.12rem/1.6 var(--serif);max-width:66ch}
+.qf-close .qf-passage{border-inline-start-color:var(--line)}
+.qf-passage mark{color:var(--ink);background:var(--hl-yellow);border-radius:.15em}
+.qf-where,.qf-ed,.qf-acts{padding-inline-start:calc(1rem + 2px);max-width:66ch;box-sizing:border-box}
+.qf-where{margin:0;font:500 1.05rem/1.4 var(--serif)}
+.qf-where a{color:var(--rubric);text-decoration:none;border:0;background:none!important;box-shadow:none!important;padding:0;font-style:italic}
+.qf-where a:is(:hover,:focus-visible){text-decoration:underline}
+.qf-ed{margin:.15rem 0 .6rem;font:.9rem/1.4 var(--serif);color:var(--muted)}
+.qf-acts{margin:0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.qf-acts .btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:44px;padding-block:0;margin:0;line-height:1.2;text-decoration:none}
+.qf-status{font-family:var(--serif)}
+#qf-ask{margin-top:var(--s-5)}
+@media(max-width:560px){.qf-acts .btn{flex:1 1 100%}.qf-passage{font-size:1.05rem}}
+.cite-hint{margin:0 0 var(--s-3);color:var(--muted);font-style:italic}
+@media print{.cite-hint{display:none!important}}
+/* Saint profile additions (docs/SAINTS.md): facts line, patronage, and one line in the saint's own words */
+.saint-facts-line{margin:10px 0 4px;font-family:var(--sans);font-size:14.5px;color:var(--ink2)}
+.saint-facts-line p{margin:3px 0}
+.saint-factline span+span{margin-left:2px}
+.saint-factline b,.saint-patron b{font-weight:600;color:var(--ink2);margin-right:4px}
+.saint-disagree{font-style:italic}
+.saint-words{margin:22px 0}
+.saint-words h2{margin:0 0 10px}
+.saint-words blockquote{margin:0;padding:2px 0 2px 18px;border-left:2px solid var(--gold)}
+.saint-words blockquote p{margin:0 0 6px;font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);text-wrap:balance}
+.saint-words footer{font-family:var(--sans);font-size:14px;color:var(--ink2)}
+.saint-words cite{font-style:italic}
+/* Saint page, version 2 (preview route #/saints/preview/<id>): a painted hero or a simple light hero, the serif for facts, captions, and labels */
+.v2{margin:0 calc(50% - 50vw)}
+.v2 *{box-sizing:border-box}
+.v2-hero{--v2-ground:#171210;--v2-text:#efe6d2;--v2-muted:#b9ad92;--v2-gold:#c9a24d;--v2-glow:0 0 60px rgba(201,162,77,.18);--v2-hairline:0 0 0 1px rgba(201,162,77,.35);background:var(--v2-ground);color:var(--v2-text);padding:40px 24px 36px}
+.v2-hero.light{background:var(--bg2);color:var(--ink)}
+.v2-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:48px;align-items:center}
+.v2-hero.light .v2-in{grid-template-columns:1fr}
+.v2-fig{margin:0}.v2-fig img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:3px;box-shadow:var(--v2-glow),var(--v2-hairline)}
+.v2-fig figcaption{font:italic 13px/1.5 var(--serif);color:var(--v2-muted);margin-top:10px}
+.v2 .eyebrow{font-family:var(--serif);letter-spacing:.14em;color:var(--v2-gold,#c9a24d)}.v2-hero.light .eyebrow{color:var(--gold-ink)}
+.v2 h1{font-family:var(--serif);font-weight:500;font-size:58px;line-height:1.02;margin:8px 0 14px;color:inherit}
+.v2-facts{font:19px/1.6 var(--serif);margin:0}.v2-facts div{display:flex;gap:12px}.v2-facts dt{width:92px;flex:none;font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--v2-gold,#c9a24d);font-size:17px}.v2-hero.light .v2-facts dt{color:var(--gold-ink)}.v2-facts dd{margin:0}
+.v2-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}.v2-chips li{font:15px var(--serif);padding:3px 13px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,162,77,.5)}
+.v2-body{max-width:1080px;margin:0 auto;padding:6px 24px 30px;display:grid;grid-template-columns:1fr 250px;gap:56px}
+.v2-body section{margin:34px 0}
+.v2-body h2{font:500 18px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.09em;color:var(--gold-ink);margin:0 0 12px}
+.v2-q{margin:0;border-left:2px solid var(--gold);padding:2px 0 2px 24px}.v2-q p{font:30px/1.42 var(--serif);margin:0 0 8px;text-wrap:balance}.v2-q footer{font:italic 16px var(--serif);color:var(--ink2)}
+.v2-life{font:21px/1.65 var(--serif);max-width:660px;margin:0}.v2 small.cr{display:block;font:italic 14.5px var(--serif);color:var(--ink2);margin-top:8px}
+.v2-start{display:flex;gap:18px;align-items:center;padding:16px 18px;border-radius:6px;background:var(--bg2);text-decoration:none;color:inherit}
+.v2-start img{width:72px;height:108px;object-fit:cover;border-radius:3px;outline:1px solid var(--line);flex:none}.v2-start b{display:block;font:600 21px var(--serif);color:var(--rubric)}.v2-start span{font:17px/1.5 var(--serif);color:var(--ink2)}
+.v2-books{display:flex;gap:18px;flex-wrap:wrap}.v2-b{width:104px;text-decoration:none;color:var(--ink2);font:14px/1.35 var(--serif)}.v2-b img{width:104px;height:156px;object-fit:cover;border-radius:3px;outline:1px solid var(--line);display:block;margin-bottom:6px}.v2-b b{display:block;color:var(--ink);font-weight:600}
+.v2-rel{display:flex;gap:10px;flex-wrap:wrap}.v2-rel a{font:17px var(--serif);padding:7px 14px;border-radius:6px;box-shadow:inset 0 0 0 1px var(--line);text-decoration:none}.v2-rel small{display:block;font:italic 13.5px var(--serif);color:var(--ink2)}
+.v2-feast{font:18px var(--serif);margin:22px 0 0}
+.v2-glance dl{margin:0;font:17px/1.55 var(--serif)}.v2-glance dl>div{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:9px 0;border-top:1px solid var(--line)}.v2-glance dt{font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--gold-ink)}.v2-glance dd{margin:0}
+.v2-src{display:block;font:italic 13px var(--serif);color:var(--ink2);margin-top:1px}
+.v2-side{padding-top:34px}.v2-pcard{background:#f6eedb;border:1px solid var(--line);border-radius:5px;padding:20px 18px;text-align:center;box-shadow:0 6px 22px rgba(60,40,10,.12)}.v2-pcard .k{display:block;font:11px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}.v2-pcard p{font:italic 20px/1.4 var(--serif);margin:14px 0}.v2-pcard .by{font:13px var(--serif);color:var(--ink2)}
+details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6 var(--serif);color:var(--ink2)}details.v2-fold summary{cursor:pointer;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:760px){.v2-in{grid-template-columns:1fr;gap:22px}.v2 h1{font-size:40px}.v2-body{grid-template-columns:1fr;gap:0}.v2-q p{font-size:23px}.v2-side{padding-top:0}.v2-hero{padding:24px 18px}.v2-fig img{max-height:380px}.v2-glance dl>div{grid-template-columns:1fr}}
+.v2-more{max-width:1080px;margin:0 auto;padding:0 24px 20px;font:17px var(--serif)}
 /* Museum Editions preview (tools/museum_editions.py): a second cover from a museum work, drawn in CSS */
 .mcover{display:flex;aspect-ratio:2/3;width:100%;max-width:300px;background:#5c1a24;box-shadow:0 1px 2px rgba(42,33,24,.2),0 10px 26px rgba(42,33,24,.16);overflow:hidden}
 .mc-spine{flex:0 0 25%;position:relative;background:linear-gradient(90deg,#4a1219,#5c1a24 60%,#541821);border-right:2px solid #b8892d;color:#f3e2b3;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6% 0}
@@ -2321,6 +2391,7 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .kc-back{background:#f7f0e2;border:1px solid #e1d6c0;padding:28px 22px;display:flex;flex-direction:column;text-align:center;font-family:"Cormorant Garamond",serif;color:#2a1a1a}
 .kc-quote{font-style:italic;font-size:1.5rem;line-height:1.25;margin:0 0 12px}.kc-by,.kc-la{font-size:.9rem;margin:0 0 4px}.kc-credit{margin:auto 0 0;padding-top:12px;border-top:1px solid #d9c9a6;font-family:"EB Garamond",serif;font-size:.68rem;line-height:1.4}
 @media print{header,footer,.site-header,.site-footer,nav,.skip,.museum-page>:not(.keepsake),.keepsake>:not(.kc-pair){display:none!important}.keepsake{margin:0}.kc-pair{display:block}.kc-face{width:100mm;height:140mm;margin:0 auto;box-shadow:none;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.v2-eye{font:15px var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--v2-gold,#c9a24d);margin-bottom:4px}.v2-hero.light .v2-eye{color:var(--gold-ink)}.v2-else p{font:18px/1.7 var(--serif);margin:0}
 
 /* Saint prayer cards (tools/prayer_cards.py): painting front, prayer back, printed from the browser */
 .pc-actions{margin:18px 0 6px}.pc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:48px 28px;margin:26px 0}

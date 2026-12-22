@@ -225,6 +225,24 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
                   # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
                   ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
+                  # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
+                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell'),
+                  # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
+                  ('chesterton-five-types', 'ia-30081003676057-c1'),
+                  # auto_map draft (December 22, 2026): The Art of Thinking Well (ia-theartofthinking00balmuoft), 21 parts.
+                  ('balmes-art-of-thinking-well', 'ia-theartofthinking00balmuoft'),
+                  # auto_map draft (December 22, 2026): The Divine Motherhood (ia-thedivinemotherh00voniuoft-nb3), 13 parts.
+                  ('vonier-divine-motherhood', 'ia-thedivinemotherh00voniuoft-nb3'),
+                  # auto_map draft (December 22, 2026): The Divine Eucharist: The Eucharist and Christian Perfection (ia-divineeuchariste00eyma), 15 parts.
+                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma'),
+                  # auto_map draft (December 22, 2026): The Collected Poems of Alice Meynell (ia-collectedpoemsof00meyniala-nb2), 9 parts.
+                  ('meynell-collected-poems-1914', 'ia-collectedpoemsof00meyniala-nb2'),
+                  # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
+                  ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
+                  # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
+                  # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
+                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r2'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.

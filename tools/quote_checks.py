@@ -222,7 +222,8 @@ def passage(h, ws=None):
             '<p class="qf-where"><a href="' + E(h['href']) + '">' + E(h['title']) + '</a> by ' + E(h['author'])
             + (' \u00b7 ' + E(h['part']) if h['part'] else '') + '</p>'
             '<p class="qf-ed small">' + E(h['credit']) + '</p>'
-            '<p class="qf-acts"><a class="btn ghost" href="' + E(h['href']) + '">Read it in the book</a></p>')
+            '<p class="qf-acts"><a class="btn ghost" href="' + E(h['href']) + '">Read it in the book</a>'
+            ' <a class="btn ghost" href="/work/' + E(h['work']) + '/">About this book</a></p>')
 
 
 def verdict_text(status):

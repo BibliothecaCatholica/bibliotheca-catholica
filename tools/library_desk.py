@@ -27,6 +27,6 @@ def magisterium_html():
  return ('<section class="library-affiliate" aria-labelledby="magisterium-aff-h"><h2 id="magisterium-aff-h">'+E(name)+'</h2>'
   '<p>'+E(name)+' is a search tool for Church documents and other Catholic sources. '
   '<a href="'+E(url)+'" target="_blank" rel="noopener sponsored">Try Magisterium AI Pro</a>. '
-  'Readers who subscribe to Pro through this link get 25% off.</p>'+disclosure_line()+'</section>')
+  'Readers who subscribe to Pro through this link get up to 25% off.</p>'+disclosure_line()+'</section>')
 if __name__=='__main__':
  (ROOT/'data/library-desk.js').write_text('window.LIBRARY_DESK='+json.dumps({'html':desk_html()},ensure_ascii=False)+';\n')

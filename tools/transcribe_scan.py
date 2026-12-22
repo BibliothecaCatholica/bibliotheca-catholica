@@ -501,6 +501,13 @@ def norm_head(t):
     return re.sub(r'[^a-z]', '', t.lower())
 
 
+def notes_off(e, leaf):
+    """Spec key `noNotesLeaves` ([leaf, ...], off by default): the lower part of these leaves is body text, set in smaller
+    type than the first lines but not a footnote, so split_notes must not take it (Trent, Dolman 1848, leaf 418: a whole
+    chapter of the decrees read as a note, and its heading with it)."""
+    return leaf in set(e.get('noNotesLeaves') or [])
+
+
 NOTE_MARK = re.compile(r'^[*°†‡§]|^\d{1,2}\.?\s+\S')  # "5 Moral." or "10. Cf."
 
 
@@ -1121,7 +1128,9 @@ def build(e, cache, V, unlimited=None):
             if e.get('dropScanStamps'):
                 ls = drop_scan_stamps(ls)
             ls = explode_newlines(ls)  # a handFix reading with a newline restores a printed line the OCR lost (a numeral above a title)
-            if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
+            if notes_off(e, leaf_at(e, n_page)):  # a decree set in smaller type is not a footnote (Trent, Session XXI, chapter VI)
+                ls, notes = ls, []
+            elif canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
                 ls, notes = canons(leaf_at(e, n_page), ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:
                 ls, notes = split_notes(ls, height)

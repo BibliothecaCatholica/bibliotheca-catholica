@@ -43,6 +43,21 @@ class HyphenCheck(unittest.TestCase):
             T.read_in_language = orig
 
 
+class NoNotesLeaves(unittest.TestCase):
+    """noNotesLeaves keeps the smaller-type lower part of a listed leaf as body text; no other leaf changes."""
+    def page(self):
+        big = [{'text': f'a line of the body text number {i} of the page', 'y': 100 + 40 * i, 'h': 30} for i in range(6)]
+        small = [{'text': f'and a line of smaller type number {i} of the page', 'y': 400 + 30 * i, 'h': 20} for i in range(4)]
+        return big + small
+
+    def test_the_smaller_part_is_taken_as_a_note_unless_the_leaf_is_listed(self):
+        body, notes = T.split_notes(self.page(), 1000)
+        self.assertTrue(notes)  # the default: a lower block in smaller type is a footnote
+        self.assertFalse(T.notes_off({}, 418))
+        self.assertFalse(T.notes_off({'noNotesLeaves': [418]}, 417))
+        self.assertTrue(T.notes_off({'noNotesLeaves': [418]}, 418))
+
+
 class Repair(unittest.TestCase):
     def test_repairs_only_a_clearly_commoner_known_word(self):
         self.assertEqual(T.repair('Grod', V)[0], 'God')            # 'God' is far commoner than 'Grad'

@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (220 of 10659 lines).",
-  "words": 95016,
-  "unknownWords": 244,
-  "readRate": 0.9974,
-  "flaggedBlocks": 166,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 206 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (220 of 10659 lines).",
+  "words": 95631,
+  "unknownWords": 212,
+  "readRate": 0.9978,
+  "flaggedBlocks": 146,
   "flagged": [
     {
       "block": 7,
@@ -43,6 +43,7 @@
     {
       "block": 8,
       "words": [
+        "No-vember.(f)",
         "Digitized"
       ]
     },
@@ -53,6 +54,12 @@
       ]
     },
     {
+      "block": 11,
+      "words": [
+        "comm&nd-ing"
+      ]
+    },
+    {
       "block": 12,
       "words": [
         "Constantiense,",
@@ -60,225 +67,211 @@
       ]
     },
     {
-      "block": 14,
-      "words": [
-        "dttempt"
-      ]
-    },
-    {
-      "block": 16,
-      "words": [
-        "Jeb."
-      ]
-    },
-    {
-      "block": 21,
-      "words": [
-        "mdxlv."
-      ]
-    },
-    {
-      "block": 45,
+      "block": 48,
       "words": [
         "Tolet."
       ]
     },
     {
-      "block": 47,
+      "block": 50,
       "words": [
-        "Hippen,",
-        "Coxcil."
-      ]
-    },
-    {
-      "block": 48,
-      "words": [
-        "Ixetare"
+        "Hippen."
       ]
     },
     {
       "block": 52,
       "words": [
-        "HisPown"
+        "Ixetare"
       ]
     },
     {
-      "block": 53,
+      "block": 56,
       "words": [
-        "Davidicum,"
+        "Ecde-siasticus,"
       ]
     },
     {
       "block": 57,
       "words": [
+        "Davidicum,"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
         "Pnesidiis.]"
       ]
     },
     {
-      "block": 74,
+      "block": 79,
       "words": [
         "Radi,"
       ]
     },
     {
-      "block": 78,
+      "block": 85,
       "words": [
         "Fomitem.",
         "agonem,",
         "Extravag.",
         "precexcelsa,",
         "Reliq.",
-        "Inncc.",
         "Cabilon."
       ]
     },
     {
-      "block": 82,
+      "block": 86,
+      "words": [
+        "bene-fice,—the"
+      ]
+    },
+    {
+      "block": 89,
       "words": [
         "capitulari,",
         "Tel"
       ]
     },
     {
-      "block": 86,
+      "block": 94,
       "words": [
         "contcmpserit."
       ]
     },
     {
-      "block": 87,
+      "block": 95,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 103,
+      "block": 114,
       "words": [
         "Itcbv."
       ]
     },
     {
-      "block": 108,
+      "block": 121,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 116,
+      "block": 131,
+      "words": [
+        "hear-ing,(h)"
+      ]
+    },
+    {
+      "block": 132,
       "words": [
         "PrcTcniri.",
         "Digitized"
       ]
     },
     {
-      "block": 122,
+      "block": 139,
       "words": [
         "Otiosa,"
       ]
     },
     {
-      "block": 131,
+      "block": 150,
       "words": [
         "Hobr."
       ]
     },
     {
-      "block": 135,
+      "block": 155,
       "words": [
         "subesse",
         "falsum."
       ]
     },
     {
-      "block": 138,
+      "block": 158,
+      "words": [
+        "command-ments,(w)",
+        "cast-away.tj)"
+      ]
+    },
+    {
+      "block": 159,
       "words": [
         "blandiri"
       ]
     },
     {
-      "block": 151,
+      "block": 179,
       "words": [
         "influat.",
         "Digitized"
       ]
     },
     {
-      "block": 156,
+      "block": 184,
       "words": [
         "Coe"
       ]
     },
     {
-      "block": 157,
+      "block": 185,
       "words": [
         "CtElest."
       ]
     },
     {
-      "block": 165,
-      "words": [
-        "Uem",
-        "ttre"
-      ]
-    },
-    {
-      "block": 170,
+      "block": 198,
       "words": [
         "cial."
       ]
     },
     {
-      "block": 187,
+      "block": 215,
       "words": [
         "Infidelitatis,"
       ]
     },
     {
-      "block": 188,
+      "block": 216,
       "words": [
         "Reatus"
       ]
     },
     {
-      "block": 189,
+      "block": 217,
       "words": [
         "Reatus"
       ]
     },
     {
-      "block": 197,
+      "block": 227,
       "words": [
         "Pallaviciui.",
         "Istor."
       ]
     },
     {
-      "block": 199,
+      "block": 230,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 212,
+      "block": 248,
       "words": [
         "Pontificalia."
       ]
     },
     {
-      "block": 227,
+      "block": 263,
       "words": [
         "Conficiunt,",
         "Conficiendum."
       ]
     },
     {
-      "block": 259,
-      "words": [
-        "be*n"
-      ]
-    },
-    {
-      "block": 272,
+      "block": 322,
       "words": [
         "Ordinandi",
         "Arctatus.",
@@ -286,7 +279,7 @@
       ]
     },
     {
-      "block": 276,
+      "block": 328,
       "words": [
         "civilibus",
         "mercedum,",
@@ -294,44 +287,25 @@
       ]
     },
     {
-      "block": 322,
+      "block": 378,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 323,
-      "words": [
-        "prxcipue"
-      ]
-    },
-    {
-      "block": 336,
+      "block": 397,
       "words": [
         "Catholio"
       ]
     },
     {
-      "block": 337,
+      "block": 398,
       "words": [
         "Conversionem"
       ]
     },
     {
-      "block": 338,
-      "words": [
-        "Sacranffjit."
-      ]
-    },
-    {
-      "block": 339,
-      "words": [
-        "CSlhoKv",
-        "doivn,"
-      ]
-    },
-    {
-      "block": 341,
+      "block": 403,
       "words": [
         "exhibeant.",
         "Digitized",
@@ -339,7 +313,7 @@
       ]
     },
     {
-      "block": 346,
+      "block": 410,
       "words": [
         "sacrario,",
         "Rhem.",
@@ -347,25 +321,13 @@
       ]
     },
     {
-      "block": 349,
+      "block": 414,
       "words": [
         "ssepe;"
       ]
     },
     {
-      "block": 357,
-      "words": [
-        "eten"
-      ]
-    },
-    {
-      "block": 360,
-      "words": [
-        "bobnd,"
-      ]
-    },
-    {
-      "block": 361,
+      "block": 426,
       "words": [
         "Proponendum,",
         "sacrario.",
@@ -373,52 +335,26 @@
       ]
     },
     {
-      "block": 367,
+      "block": 433,
       "words": [
         "-locutory"
       ]
     },
     {
-      "block": 368,
+      "block": 452,
       "words": [
-        "Titua"
+        "Digitized"
       ]
     },
     {
-      "block": 372,
-      "words": [
-        "qf"
-      ]
-    },
-    {
-      "block": 381,
+      "block": 462,
       "words": [
         "Digitized",
-        "buhop,"
+        "oq"
       ]
     },
     {
-      "block": 389,
-      "words": [
-        "Digitized",
-        "oq",
-        "Chinch"
-      ]
-    },
-    {
-      "block": 392,
-      "words": [
-        "tp"
-      ]
-    },
-    {
-      "block": 402,
-      "words": [
-        "thd"
-      ]
-    },
-    {
-      "block": 408,
+      "block": 486,
       "words": [
         "detestatio",
         "commisso,",
@@ -426,93 +362,75 @@
       ]
     },
     {
-      "block": 414,
+      "block": 493,
       "words": [
         "Beferantur,"
       ]
     },
     {
-      "block": 416,
+      "block": 495,
       "words": [
         "mfiversum.",
         "xriii."
       ]
     },
     {
-      "block": 419,
+      "block": 500,
       "words": [
         "blandiri,",
         "flatlet"
       ]
     },
     {
-      "block": 421,
-      "words": [
-        "bej"
-      ]
-    },
-    {
-      "block": 436,
-      "words": [
-        "Scuteutiam.]"
-      ]
-    },
-    {
-      "block": 445,
+      "block": 533,
       "words": [
         "Conceptam,"
       ]
     },
     {
-      "block": 451,
-      "words": [
-        "utriusquc."
-      ]
-    },
-    {
-      "block": 460,
+      "block": 548,
       "words": [
         "apprehendunt,"
       ]
     },
     {
-      "block": 461,
+      "block": 549,
       "words": [
         "Alleviare,"
       ]
     },
     {
-      "block": 474,
+      "block": 565,
       "words": [
         "episcopalem"
       ]
     },
     {
-      "block": 480,
+      "block": 574,
       "words": [
         "Procuratoribus,"
       ]
     },
     {
-      "block": 489,
+      "block": 585,
       "words": [
         "Edictum."
       ]
     },
     {
-      "block": 516,
+      "block": 613,
       "words": [
-        "cecumenical"
+        "SAFE-CONDtJCT"
       ]
     },
     {
-      "block": 521,
+      "block": 625,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 530,
+      "block": 635,
       "words": [
         "Proponentibus",
         "pnesidentibua.",
@@ -520,37 +438,31 @@
       ]
     },
     {
-      "block": 537,
-      "words": [
-        "shccour"
-      ]
-    },
-    {
-      "block": 538,
+      "block": 643,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 541,
+      "block": 646,
       "words": [
         "Apostolio"
       ]
     },
     {
-      "block": 545,
+      "block": 650,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 546,
+      "block": 651,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 564,
+      "block": 671,
       "words": [
         "Constantiens*.",
         "conficicntea.",
@@ -558,206 +470,200 @@
       ]
     },
     {
-      "block": 568,
+      "block": 676,
       "words": [
         "Statuto,"
       ]
     },
     {
-      "block": 575,
+      "block": 685,
       "words": [
         "tiense"
       ]
     },
     {
-      "block": 585,
+      "block": 695,
       "words": [
         "Probabilem."
       ]
     },
     {
-      "block": 616,
+      "block": 738,
       "words": [
+        "Mel-chisedech,(c)",
         "immoated"
       ]
     },
     {
-      "block": 624,
+      "block": 749,
       "words": [
         "Pccuis,"
       ]
     },
     {
-      "block": 629,
+      "block": 756,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 631,
-      "words": [
-        "<Jn"
-      ]
-    },
-    {
-      "block": 635,
+      "block": 764,
       "words": [
         "Qnini",
         "Sezt."
       ]
     },
     {
-      "block": 655,
+      "block": 785,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 657,
+      "block": 787,
       "words": [
         "Quarumdam",
         "Digitized"
       ]
     },
     {
-      "block": 665,
+      "block": 799,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 674,
+      "block": 814,
       "words": [
-        "bonfratemities"
+        "monts-de-piit6,"
       ]
     },
     {
-      "block": 676,
+      "block": 817,
       "words": [
         "Dispositionum,"
       ]
     },
     {
-      "block": 701,
+      "block": 850,
       "words": [
         "hierar"
       ]
     },
     {
-      "block": 713,
+      "block": 862,
       "words": [
         "tendatur."
       ]
     },
     {
-      "block": 714,
+      "block": 863,
       "words": [
         "ordinatione",
         "institutam."
       ]
     },
     {
-      "block": 719,
+      "block": 869,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 739,
+      "block": 898,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 741,
+      "block": 901,
       "words": [
         "ucceed"
       ]
     },
     {
-      "block": 742,
+      "block": 902,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 745,
+      "block": 908,
       "words": [
         "initietur,"
       ]
     },
     {
-      "block": 750,
+      "block": 915,
       "words": [
         "probati,"
       ]
     },
     {
-      "block": 754,
+      "block": 920,
       "words": [
         "muneri",
         "satisfaciant."
       ]
     },
     {
-      "block": 761,
+      "block": 931,
       "words": [
         "Alere,"
       ]
     },
     {
-      "block": 764,
+      "block": 934,
       "words": [
         "episcopalis."
       ]
     },
     {
-      "block": 765,
+      "block": 935,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 768,
+      "block": 938,
       "words": [
         "Scholesterias.",
         "Scholasteria."
       ]
     },
     {
-      "block": 770,
+      "block": 940,
       "words": [
         "Antiquioribus."
       ]
     },
     {
-      "block": 790,
+      "block": 962,
       "words": [
         "Affectatam,"
       ]
     },
     {
-      "block": 796,
+      "block": 968,
       "words": [
-        "ih",
         "beurritecTm",
         "himJbe"
       ]
     },
     {
-      "block": 797,
+      "block": 969,
       "words": [
         "Anteponendum,"
       ]
     },
     {
-      "block": 802,
+      "block": 975,
       "words": [
         "Rata."
       ]
     },
     {
-      "block": 805,
+      "block": 978,
       "words": [
         "Quitus",
         "denuntiationibus",
@@ -765,7 +671,7 @@
       ]
     },
     {
-      "block": 810,
+      "block": 983,
       "words": [
         "parochie",
         "matrimonio",
@@ -774,60 +680,51 @@
       ]
     },
     {
-      "block": 816,
+      "block": 990,
       "words": [
         "Acoedat."
       ]
     },
     {
-      "block": 822,
+      "block": 998,
       "words": [
-        "Justiti®",
-        "houestatis",
         "impedimentum."
       ]
     },
     {
-      "block": 825,
-      "words": [
-        "experi-'",
-        "ence"
-      ]
-    },
-    {
-      "block": 827,
+      "block": 1005,
       "words": [
         "raptorem",
         "raptam,"
       ]
     },
     {
-      "block": 833,
+      "block": 1013,
       "words": [
         "Docentor.]"
       ]
     },
     {
-      "block": 841,
+      "block": 1025,
       "words": [
         "cogant."
       ]
     },
     {
-      "block": 844,
+      "block": 1028,
       "words": [
         "Ambientium,"
       ]
     },
     {
-      "block": 856,
+      "block": 1042,
       "words": [
         "Debeant.",
         "Debeant.]"
       ]
     },
     {
-      "block": 862,
+      "block": 1048,
       "words": [
         "Victualibus.",
         "stabilia.",
@@ -835,39 +732,32 @@
       ]
     },
     {
-      "block": 865,
-      "words": [
-        "Praedicationis",
-        "prsecipuum"
-      ]
-    },
-    {
-      "block": 875,
+      "block": 1065,
       "words": [
         "conscientis.",
         "Digitized"
       ]
     },
     {
-      "block": 878,
+      "block": 1069,
       "words": [
         "solemnia."
       ]
     },
     {
-      "block": 883,
+      "block": 1076,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 885,
+      "block": 1081,
       "words": [
         "Versatus."
       ]
     },
     {
-      "block": 894,
+      "block": 1092,
       "words": [
         "Perquisites",
         "Hebdomadarius",
@@ -875,37 +765,31 @@
       ]
     },
     {
-      "block": 899,
+      "block": 1099,
       "words": [
         "Officialera."
       ]
     },
     {
-      "block": 904,
+      "block": 1106,
       "words": [
         "Receptivis."
       ]
     },
     {
-      "block": 912,
+      "block": 1115,
       "words": [
         "Kxpcctativic:"
       ]
     },
     {
-      "block": 914,
-      "words": [
-        "Ihe"
-      ]
-    },
-    {
-      "block": 916,
+      "block": 1120,
       "words": [
         "Digi"
       ]
     },
     {
-      "block": 919,
+      "block": 1123,
       "words": [
         "nee",
         "teilin",
@@ -913,87 +797,72 @@
       ]
     },
     {
-      "block": 923,
+      "block": 1128,
       "words": [
-        "Digitized",
-        "Goog[<"
+        "Digitized"
       ]
     },
     {
-      "block": 927,
-      "words": [
-        "oj"
-      ]
-    },
-    {
-      "block": 931,
+      "block": 1137,
       "words": [
         "Juvari,"
       ]
     },
     {
-      "block": 935,
+      "block": 1141,
       "words": [
         "Rudem.",
         "falsi"
       ]
     },
     {
-      "block": 937,
+      "block": 1143,
       "words": [
         "Habendas.",
         "Colendic.]"
       ]
     },
     {
-      "block": 942,
+      "block": 1148,
       "words": [
         "Indoita:",
         "plebi,"
       ]
     },
     {
-      "block": 950,
+      "block": 1164,
       "words": [
-        "notomit"
-      ]
-    },
-    {
-      "block": 956,
-      "words": [
-        "apostolio",
         "Usumfrnctum.",
         "immobilia."
       ]
     },
     {
-      "block": 969,
+      "block": 1183,
       "words": [
         "cancellorum",
         "fenestellam."
       ]
     },
     {
-      "block": 973,
+      "block": 1188,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 976,
+      "block": 1194,
       "words": [
-        "whi'eh",
         "Debeat"
       ]
     },
     {
-      "block": 989,
+      "block": 1212,
       "words": [
         "Pallavicini:"
       ]
     },
     {
-      "block": 990,
+      "block": 1213,
       "words": [
         "pioibire",
         "Giesft",
@@ -1001,39 +870,44 @@
       ]
     },
     {
-      "block": 997,
+      "block": 1216,
+      "words": [
+        "ex-pense,—has"
+      ]
+    },
+    {
+      "block": 1223,
       "words": [
         "Convertitas."
       ]
     },
     {
-      "block": 1005,
+      "block": 1233,
       "words": [
         "chiamano",
         "figliuoli"
       ]
     },
     {
-      "block": 1011,
+      "block": 1242,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 1018,
+      "block": 1251,
       "words": [
-        "edictum,",
-        "Nefas"
+        "edictum,"
       ]
     },
     {
-      "block": 1021,
+      "block": 1256,
       "words": [
         "Familinritatem,"
       ]
     },
     {
-      "block": 1025,
+      "block": 1262,
       "words": [
         "Praebendis",
         "theologalibus,",
@@ -1042,68 +916,62 @@
       ]
     },
     {
-      "block": 1027,
+      "block": 1264,
       "words": [
         "funzioni."
       ]
     },
     {
-      "block": 1031,
+      "block": 1269,
       "words": [
         "Vota",
         "exquirat,"
       ]
     },
     {
-      "block": 1045,
+      "block": 1286,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 1064,
+      "block": 1313,
       "words": [
         "Regulis."
       ]
     },
     {
-      "block": 1069,
+      "block": 1320,
       "words": [
         "gravitatem."
       ]
     },
     {
-      "block": 1073,
+      "block": 1325,
       "words": [
         "Proscriptionis,"
       ]
     },
     {
-      "block": 1074,
+      "block": 1326,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 1076,
+      "block": 1328,
       "words": [
         "Domieellis."
       ]
     },
     {
-      "block": 1097,
+      "block": 1350,
       "words": [
         "Digitized"
       ]
     },
     {
-      "block": 1125,
-      "words": [
-        "ceoumenical"
-      ]
-    },
-    {
-      "block": 1138,
+      "block": 1391,
       "words": [
         "Pamphilcs,"
       ]
@@ -1297,24 +1165,1285 @@
     }
   ],
   "text": "data/texts/ia-thecanonsanddecrees-trent-dolman.txt",
-  "sha256": "838872fa8dd1b486dc924d4b44390402d3d70988bdbed9b24197fa2f5b83dcbb",
+  "sha256": "d213c9cdfb7d107113fc66757d50c2be00474dd582c4e8fddd48aec48fc13db8",
   "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "SESSION THE SIXTH,",
+      "reading": "SESSION THE SIXTH,"
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "SESSION THE TENTH,",
+      "reading": "SESSION THE TENTH,"
+    },
+    {
+      "leaf": 345,
+      "page": null,
+      "ocr": "SESSION THE THIRTEENTH,",
+      "reading": "SESSION THE THIRTEENTH,"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "SESSION THE FOURTEENTH,",
+      "reading": "SESSION THE FOURTEENTH,"
+    },
+    {
+      "leaf": 396,
+      "page": null,
+      "ocr": "SESSION THE SIXTEENTH,",
+      "reading": "SESSION THE SIXTEENTH,"
+    },
+    {
+      "leaf": 402,
+      "page": null,
+      "ocr": "SESSION THE SEVENTEENTH,",
+      "reading": "SESSION THE SEVENTEENTH,"
+    },
+    {
+      "leaf": 410,
+      "page": null,
+      "ocr": "SESSION THE TWENTY-FIRST,",
+      "reading": "SESSION THE TWENTY-FIRST,"
+    },
+    {
+      "leaf": 463,
+      "page": null,
+      "ocr": "SESSION THE TWENTY-FOURTH,",
+      "reading": "SESSION THE TWENTY-FOURTH,"
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 300,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 302,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 306,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 307,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 309,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 311,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 319,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 321,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 322,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 328,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 329,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 330,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 330,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 346,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 347,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 349,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 350,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 350,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 351,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 357,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 357,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 359,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 364,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 365,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 365,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 371,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 375,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 375,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 382,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 385,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 387,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 410,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 411,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 412,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 412,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 414,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 415,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 417,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 418,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 419,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 420,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 421,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 423,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 424,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 425,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 425,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 426,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 426,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 427,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 428,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 432,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 433,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 434,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 435,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 435,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 437,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 437,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 438,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 440,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 441,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 442,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 445,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 449,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 449,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 449,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 450,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 451,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 451,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 452,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 453,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 453,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 454,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 454,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 455,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 456,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 456,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 457,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 466,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 469,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 470,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 471,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 471,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 472,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 472,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 473,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 474,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 474,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 477,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 478,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 481,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 482,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 483,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 483,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 484,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 485,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 485,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 486,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 487,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 489,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 491,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 492,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 493,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 494,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 495,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 498,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 499,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 501,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 507,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 508,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 510,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 511,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 511,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 512,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 513,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 514,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 514,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 515,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 515,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 516,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 516,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 517,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 518,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 519,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 519,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 521,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 522,
+      "page": null,
+      "ocr": "CHAPTER XXII.",
+      "reading": "CHAPTER XXII."
+    },
+    {
+      "leaf": 523,
+      "page": null,
+      "ocr": "CHAPTER I.",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 525,
+      "page": null,
+      "ocr": "CHAPTER II.",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 526,
+      "page": null,
+      "ocr": "CHAPTER III.",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 528,
+      "page": null,
+      "ocr": "CHAPTER IV.",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 529,
+      "page": null,
+      "ocr": "CHAPTER V.",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 529,
+      "page": null,
+      "ocr": "CHAPTER VI.",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 531,
+      "page": null,
+      "ocr": "CHAPTER VII.",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 532,
+      "page": null,
+      "ocr": "CHAPTER VIII.",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 534,
+      "page": null,
+      "ocr": "CHAPTER IX.",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 537,
+      "page": null,
+      "ocr": "CHAPTER X.",
+      "reading": "CHAPTER X."
+    },
+    {
+      "leaf": 538,
+      "page": null,
+      "ocr": "CHAPTER XI.",
+      "reading": "CHAPTER XI."
+    },
+    {
+      "leaf": 539,
+      "page": null,
+      "ocr": "CHAPTER XII.",
+      "reading": "CHAPTER XII."
+    },
+    {
+      "leaf": 539,
+      "page": null,
+      "ocr": "CHAPTER XIII.",
+      "reading": "CHAPTER XIII."
+    },
+    {
+      "leaf": 540,
+      "page": null,
+      "ocr": "CHAPTER XIV.",
+      "reading": "CHAPTER XIV."
+    },
+    {
+      "leaf": 542,
+      "page": null,
+      "ocr": "CHAPTER XV.",
+      "reading": "CHAPTER XV."
+    },
+    {
+      "leaf": 542,
+      "page": null,
+      "ocr": "CHAPTER XVI.",
+      "reading": "CHAPTER XVI."
+    },
+    {
+      "leaf": 543,
+      "page": null,
+      "ocr": "CHAPTER XVII.",
+      "reading": "CHAPTER XVII."
+    },
+    {
+      "leaf": 544,
+      "page": null,
+      "ocr": "CHAPTER XVIII.",
+      "reading": "CHAPTER XVIII."
+    },
+    {
+      "leaf": 544,
+      "page": null,
+      "ocr": "CHAPTER XIX.",
+      "reading": "CHAPTER XIX."
+    },
+    {
+      "leaf": 545,
+      "page": null,
+      "ocr": "CHAPTER XX.",
+      "reading": "CHAPTER XX."
+    },
+    {
+      "leaf": 547,
+      "page": null,
+      "ocr": "CHAPTER XXI.",
+      "reading": "CHAPTER XXI."
+    },
+    {
+      "leaf": 449,
+      "page": null,
+      "ocr": "Bishops , except in case of illness, shall confer Orders in person.",
+      "reading": "Bishops, except in case of illness, shall confer Orders in person."
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 95016,
-    "unknown": 244,
-    "readRate": 0.9974,
+    "words": 95631,
+    "unknown": 212,
+    "readRate": 0.9978,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
       "archive.org": 10439,
       "tesseract": 220
     },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 77
+      },
+      "completeness": {
+        "ocr2Words": 96181,
+        "shortLeaves": [],
+        "leavesLostText": [
+          310,
+          311
+        ],
+        "outputWords": 95631,
+        "ratio": 0.9943,
+        "leavesMissingRuns": []
+      }
+    },
     "scripts": {
       "latin": {
-        "words": 95016,
-        "unread": 244,
-        "readRate": 0.9974
+        "words": 95630,
+        "unread": 212,
+        "readRate": 0.9978
+      },
+      "grc": {
+        "words": 1,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
       }
     },
     "scriptGate": "each",
@@ -1322,10 +2451,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 94980,
-        "unread": 242,
+        "words": 95587,
+        "unread": 210,
         "readByList": 0,
-        "readRate": 0.9975
+        "readRate": 0.9978
       },
       "it": {
         "name": "Italian",
@@ -1336,10 +2465,10 @@
       },
       "fr": {
         "name": "French",
-        "words": 5,
+        "words": 12,
         "unread": 1,
         "readByList": 0,
-        "readRate": 0.8
+        "readRate": 0.9167
       },
       "la": {
         "name": "Latin",
@@ -1359,16 +2488,23 @@
       "it-period.txt",
       "la-vulgate.txt",
       "la-whitaker.txt",
-      "pt-period.txt"
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
     ],
     "leavesScored": [
       271,
       559
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 206,
     "verifiedWords": 0,
     "foreignWords": {},
+    "droppedBodyLines": 2,
+    "hyphenCheck": true,
     "measured": "2026-12-22"
   }
 }

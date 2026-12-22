@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 13226 lines).",
-  "words": 100307,
-  "unknownWords": 15,
-  "readRate": 0.9999,
-  "flaggedBlocks": 14,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 26 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 13226 lines).",
+  "words": 100353,
+  "unknownWords": 21,
+  "readRate": 0.9998,
+  "flaggedBlocks": 20,
   "flagged": [
     {
       "block": 5,
@@ -41,82 +41,118 @@
       ]
     },
     {
-      "block": 318,
+      "block": 14,
+      "words": [
+        "nou-veanx"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "orpan-pipes"
+      ]
+    },
+    {
+      "block": 323,
       "words": [
         "d'hote",
         "d'hote"
       ]
     },
     {
-      "block": 330,
+      "block": 335,
       "words": [
         "d'hote,"
       ]
     },
     {
-      "block": 404,
+      "block": 361,
+      "words": [
+        "table-d’hote"
+      ]
+    },
+    {
+      "block": 410,
       "words": [
         "indentify"
       ]
     },
     {
-      "block": 672,
+      "block": 680,
       "words": [
         "orwarts!"
       ]
     },
     {
-      "block": 738,
+      "block": 746,
       "words": [
         "d'hote;"
       ]
     },
     {
-      "block": 874,
+      "block": 882,
       "words": [
         "glasscase"
       ]
     },
     {
-      "block": 1082,
-      "words": [
-        "sb£"
-      ]
-    },
-    {
-      "block": 1167,
+      "block": 1180,
       "words": [
         "Poppsea"
       ]
     },
     {
-      "block": 1214,
+      "block": 1535,
       "words": [
-        "casion"
+        "ciga-rette-box"
       ]
     },
     {
-      "block": 1375,
+      "block": 1680,
       "words": [
-        "hackf..."
+        "nine-four-teen"
       ]
     },
     {
-      "block": 2004,
+      "block": 1924,
+      "words": [
+        "mid-dle-aged"
+      ]
+    },
+    {
+      "block": 1987,
+      "words": [
+        "billiarcl-room."
+      ]
+    },
+    {
+      "block": 2024,
       "words": [
         "shubbery"
       ]
     },
     {
-      "block": 2010,
+      "block": 2031,
       "words": [
         "nounced"
       ]
     },
     {
-      "block": 2371,
+      "block": 2243,
       "words": [
-        "fete."
+        "Kur-haus"
+      ]
+    },
+    {
+      "block": 2272,
+      "words": [
+        "sys-terns"
+      ]
+    },
+    {
+      "block": 2411,
+      "words": [
+        "smok-ing-room"
       ]
     }
   ],
@@ -136,24 +172,198 @@
     }
   ],
   "text": "data/texts/ia-coward00bens-0.txt",
-  "sha256": "8f0b5cdba237f66dc9dec4c9eb28849b2ce6535c3297a24214f0c1af1673ea58",
+  "sha256": "55287e6f6f1002b7db4f08b1849c286ae1e3abcbef65dffd900c136a90bbb75f",
   "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 8,
+      "page": null,
+      "ocr": "CHAPTER I",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "CHAPTER II",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "CHAPTER III",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 67,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "CHAPTER V",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 113,
+      "page": null,
+      "ocr": "CHAPTER VI",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "CHAPTER VII",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 155,
+      "page": null,
+      "ocr": "CHAPTER VIII",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "CHAPTER I",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "CHAPTER II",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 207,
+      "page": null,
+      "ocr": "CHAPTER III",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 216,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "CHAPTER V",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "CHAPTER VI",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "CHAPTER VII",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "CHAPTER VIII",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "CHAPTER IX",
+      "reading": "CHAPTER IX."
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "CHAPTER I",
+      "reading": "CHAPTER I."
+    },
+    {
+      "leaf": 341,
+      "page": null,
+      "ocr": "CHAPTER II",
+      "reading": "CHAPTER II."
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "CHAPTER III",
+      "reading": "CHAPTER III."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "CHAPTER IV",
+      "reading": "CHAPTER IV."
+    },
+    {
+      "leaf": 389,
+      "page": null,
+      "ocr": "CHAPTER V",
+      "reading": "CHAPTER V."
+    },
+    {
+      "leaf": 409,
+      "page": null,
+      "ocr": "CHAPTER VI",
+      "reading": "CHAPTER VI."
+    },
+    {
+      "leaf": 422,
+      "page": null,
+      "ocr": "CHAPTER VII",
+      "reading": "CHAPTER VII."
+    },
+    {
+      "leaf": 436,
+      "page": null,
+      "ocr": "CHAPTER VIII",
+      "reading": "CHAPTER VIII."
+    },
+    {
+      "leaf": 455,
+      "page": null,
+      "ocr": "CHAPTER IX",
+      "reading": "CHAPTER IX."
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 100307,
-    "unknown": 15,
-    "readRate": 0.9999,
+    "words": 100353,
+    "unknown": 21,
+    "readRate": 0.9998,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
       "archive.org": 13191,
       "tesseract": 35
     },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 4
+      },
+      "completeness": {
+        "ocr2Words": 99510,
+        "shortLeaves": [],
+        "leavesLostText": [
+          113
+        ],
+        "outputWords": 100353,
+        "ratio": 1.0085,
+        "leavesMissingRuns": []
+      }
+    },
     "scripts": {
       "latin": {
-        "words": 100307,
-        "unread": 15,
-        "readRate": 0.9999
+        "words": 100353,
+        "unread": 21,
+        "readRate": 0.9998
       }
     },
     "scriptGate": "each",
@@ -161,10 +371,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 100308,
-        "unread": 15,
+        "words": 100354,
+        "unread": 21,
         "readByList": 0,
-        "readRate": 0.9999
+        "readRate": 0.9998
       }
     },
     "languageLists": [
@@ -177,16 +387,23 @@
       "it-period.txt",
       "la-vulgate.txt",
       "la-whitaker.txt",
-      "pt-period.txt"
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
     ],
     "leavesScored": [
       4,
       479
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 26,
     "verifiedWords": 0,
     "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
     "measured": "2026-12-22"
   }
 }

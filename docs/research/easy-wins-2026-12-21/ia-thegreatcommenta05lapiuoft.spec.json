@@ -1,0 +1,48 @@
+[
+ {
+  "edition": "ia-thegreatcommenta05lapiuoft",
+  "ia": "thegreatcommenta05lapiuoft",
+  "title": "THE GREAT COMMENTARY OF CORNELIUS À LAPIDE",
+  "sourceTitle": "The Great commentary of Cornelius à Lapide",
+  "author": "Cornelius a Lapide",
+  "year": 1887,
+  "firstPublished": "1887",
+  "rightsBasis": "pd-date",
+  "publisher": "London: John Hodges",
+  "firstLeaf": 10,
+  "lastLeaf": 431,
+  "omitted": [],
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "note": "Title page: The Great Commentary of Cornelius a Lapide, translated by Thomas W. Mossman, 1887 (S. John's Gospel). Series advertisements before the title page and library stamps after the last page are left out.",
+  "handFixes": [
+   {
+    "leaf": 62,
+    "page": null,
+    "ocr": "does not suit the meaning of the Greek ἀντι, which signifies succession,",
+    "reading": "does not suit the meaning of the Greek ἀντὶ, which signifies succession,"
+   },
+   {
+    "leaf": 108,
+    "page": null,
+    "ocr": "north ἄρχιρος, for the south μεσημβρία, which four letters form Adam’s",
+    "reading": "north ἄρκτος, for the south μεσημβρία, which four letters form Adam’s"
+   },
+   {
+    "leaf": 147,
+    "page": null,
+    "ocr": "Thou perchance wouldst have asked, Greek, σὺ ἄν ἡπησας αὐτον, i.e.,",
+    "reading": "Thou perchance wouldst have asked, Greek, σὺ ἄν ἤτησας αὐτον, i.e.,"
+   },
+   {
+    "leaf": 265,
+    "page": null,
+    "ocr": "Ver. 62.—Jesus knowing in Himself, Greek, ἐν ἐαυτῷ, Syriac, in",
+    "reading": "Ver. 62.—Jesus knowing in Himself, Greek, ἐν ἑαυτῷ, Syriac, in"
+   }
+  ]
+ }
+]

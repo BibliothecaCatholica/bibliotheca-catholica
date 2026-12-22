@@ -1,0 +1,6 @@
+{
+ "_note": "Hand-sourced relations between guide saints that Wikidata does not carry. Each needs a hosted block that names both: `contains` must appear in that block (tools/saints_profile.py checks it).",
+ "francis-of-assisi": [
+  {"with": "clare-of-assisi", "label": "Founded the order of women with him", "work": "life-legends-francis", "edition": "pg-6367-r2", "block": 267, "contains": "Clare made profession of the same poverty"}
+ ]
+}

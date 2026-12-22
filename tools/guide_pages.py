@@ -119,35 +119,23 @@ def _mag_link(text, pos, variant):
 def magisterium_vs_chatgpt_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides</div>'
      '<h1>Magisterium AI vs. ChatGPT for Catholic Research</h1>'
-     '<p class="lede">A head-to-head comparison of citation accuracy, conciliar and Patristic grounding, and hallucination risk for serious Catholic study.</p>'
+     '<p class="lede">The short answer: use Magisterium AI to find what the Church has taught and where, use a general assistant for drafting and language help, and check every citation against the text itself.</p>'
      +_mag_discl()+'</div>'
      '<section class="panel policy">'
-     '<h2>Which AI tool is more accurate for Catholic theology and Church documents?</h2>'
-     '<p>Magisterium AI is more accurate for Catholic theology and Church documents because it retrieves answers from a curated corpus of encyclicals, councils, canon law, and the Catechism with inline citations. General ChatGPT relies on broad web training data, which frequently blends Catholic teaching with commentary or invents plausible-sounding citations.</p>'
-     '<h2>How do Magisterium AI and ChatGPT compare side by side?</h2>'
-     '<p>For quick brainstorming or grammar help, ChatGPT is flexible and free to start. For verifying what a council, pope, or Church Father actually wrote, Magisterium AI provides direct document references you can check against primary sources in our <a href="/library/">Reading Room</a> or <a href="/magisterium/">Church Documents</a> index.</p>'
-     '<table><thead><tr><th>Feature</th><th>Magisterium AI</th><th>ChatGPT (General)</th></tr></thead><tbody>'
-     '<tr><td>Primary source corpus</td><td>Curated Magisterial documents, Catechism, canon law, and Fathers</td><td>Broad internet crawl with mixed theological quality</td></tr>'
-     '<tr><td>Inline document citations</td><td>Included with section and paragraph numbers</td><td>Inconsistent unless prompted; sometimes fabricated</td></tr>'
-     '<tr><td>Risk of doctrinal drift</td><td>Low, grounded in official Catholic texts</td><td>Moderate to high on subtle distinctions</td></tr>'
-     '<tr><td>Best role in study</td><td>Finding exact Church teachings and cross-references</td><td>Drafting outlines, summaries, or language help</td></tr>'
-     '<tr><td>Access</td><td>'+_mag_link('Try Magisterium AI Pro','comparison_table','vs_chatgpt_table')+'</td><td>Free tier and paid plans</td></tr>'
+     '<h2>Which tool should you use for Catholic theology and Church documents?</h2>'
+     '<p>For finding what the Church has taught, start with '+_mag_link('Magisterium AI','guide_inline','vs_chatgpt_top')+'. It is built to answer from a library of Church documents, including encyclicals, council texts, the Catechism, and canon law, and it shows the passages behind each answer. A general assistant such as ChatGPT draws on broad training data, so it can be a good helper for outlines and wording, but nothing ties its answer to a particular Church document. Either way, an AI answer is a lead, not a source.</p>'
+     '<h2>How do they compare side by side?</h2>'
+     '<table><thead><tr><th>Feature</th><th>Magisterium AI</th><th>ChatGPT (general)</th></tr></thead><tbody>'
+     '<tr><td>Built for</td><td>Questions about Catholic teaching, answered from Church documents</td><td>General conversation, writing, and analysis</td></tr>'
+     '<tr><td>Citations</td><td>Shows the sources behind an answer</td><td>Depends on the request; references can be wrong, so check each one</td></tr>'
+     '<tr><td>Good for</td><td>Finding where the Church taught on a subject, and which documents to read</td><td>Drafting outlines, summaries, and language help</td></tr>'
+     '<tr><td>Cost</td><td>Free to start; a Pro subscription is available, and readers using our link may get a discount of up to 25%</td><td>Free tier and paid plans</td></tr>'
+     '<tr><td>Try it</td><td>'+_mag_link('Magisterium AI','comparison_table','vs_chatgpt_table')+'</td><td>From OpenAI</td></tr>'
      '</tbody></table>'
-     '<h2>Can ChatGPT invent Summa Theologiae or council citations?</h2>'
-     '<p>Yes, general-purpose models regularly fabricate article numbers, council canons, and exact Latin or English quotes when asked for specific references from memory. Always verify any citation against the actual text in our <a href="/summa/">Summa Theologiae</a> reader or <a href="/councils/">Ecumenical Councils</a> collection before quoting it.</p>'
-     '<h2>Side-by-side prompt test results (add your own tests)</h2>'
-     '<p>Use the structured slots below to record two or three real prompt tests comparing both tools on identical Catholic questions.</p>'
-     '<div class="callout"><b>Prompt Test 1: [Paste question, e.g., Trent on justification]</b>'
-     '<p><strong>Magisterium AI result:</strong> [Paste response summary, cited canon/chapter, and accuracy check].</p>'
-     '<p><strong>ChatGPT result:</strong> [Paste response summary, cited sources, and any errors found].</p></div>'
-     '<div class="callout"><b>Prompt Test 2: [Paste question, e.g., Aquinas on the Eucharist in ST III]</b>'
-     '<p><strong>Magisterium AI result:</strong> [Paste response summary and Summa citation].</p>'
-     '<p><strong>ChatGPT result:</strong> [Paste response summary and accuracy check].</p></div>'
-     '<div class="callout"><b>Prompt Test 3: [Paste question, e.g., Patristic quote verification]</b>'
-     '<p><strong>Magisterium AI result:</strong> [Paste response summary and source link].</p>'
-     '<p><strong>ChatGPT result:</strong> [Paste response summary and accuracy check].</p></div>'
-     '<h2>Where should you start your Catholic study workflow?</h2>'
-     '<p>Start with primary texts in Bibliotheca Catholica, such as <a href="/reading/advent-2026/">Advent with the Fathers</a>, the <a href="/summa/">Summa Theologiae</a>, or our <a href="/authors/">Catholic authors</a> index. Use '+_mag_link('Magisterium AI','guide_inline','vs_chatgpt_bottom')+' to locate cross-references, then confirm every passage in the full original work.</p>'
+     '<h2>Can an AI tool get a Summa or council citation wrong?</h2>'
+     '<p>Yes. Any AI tool can misquote a passage or give a wrong article number or canon, and general-purpose assistants are especially prone to this when asked for exact references from memory. Open the passage in our <a href="/summa/">Summa Theologiae</a> reader or the <a href="/councils/">Ecumenical Councils</a> collection and read it before you quote it.</p>'
+     '<h2>Where should you start your study workflow?</h2>'
+     '<p>Start with primary texts in Bibliotheca Catholica, such as <a href="/summa/">Summa Theologiae</a>, the <a href="/councils/">councils</a>, or our <a href="/authors/">Catholic authors</a> index. Use an AI tool to locate cross-references, then confirm every passage in the full original work. To trace a quotation, see <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI, OpenAI, or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</section></div>')
 def verify_quotes_html():
@@ -897,6 +885,7 @@ def quote_verification_hub_html():
      '</ul>'
      '<h2>Tools and Verification Standards</h2>'
      '<ul>'
+     '<li><a href="/quote-finder/">Quote finder</a>: Paste a line to see whether it appears word for word in our hosted texts, with the edition and a link to the paragraph.</li>'
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
      '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Fail-closed rights checks, OCR review, SHA-256 checksums, and provenance JSON records.</li>'
      '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'
@@ -1001,15 +990,15 @@ PAGES={
  'epub-on-your-device':{'title':'Read an EPUB on your device','desc':'How to put a free EPUB from this library on a Kindle, Kobo, iPhone, iPad, Android device, or computer, with steps checked against each company’s help pages.','html':None},
  'magisterium-ai-vs-chatgpt-catholic-research':{
   'title':'Magisterium AI vs. ChatGPT for Catholic Research',
-  'desc':'A head-to-head comparison of Magisterium AI and ChatGPT on citation accuracy, Patristic and conciliar grounding, and anti-hallucination for Catholic study.',
+  'desc':'How Magisterium AI and ChatGPT differ for Catholic research, which to use for what, and why every citation still needs checking against the text.',
   'html':None,
   'jsonld':_article_faq_ld(
    'magisterium-ai-vs-chatgpt-catholic-research',
    'Magisterium AI vs. ChatGPT for Catholic Research',
-   'A head-to-head comparison of Magisterium AI and ChatGPT on citation accuracy, Patristic and conciliar grounding, and anti-hallucination for Catholic study.',
+   'How Magisterium AI and ChatGPT differ for Catholic research, which to use for what, and why every citation still needs checking against the text.',
    [
-    ('Which AI tool is more accurate for Catholic theology and Church documents?','Magisterium AI is more accurate for Catholic theology and Church documents because it retrieves answers from a curated corpus of encyclicals, councils, canon law, and the Catechism with inline citations.'),
-    ('Can ChatGPT invent Summa Theologiae or council citations?','Yes. General-purpose models regularly fabricate article numbers, council canons, and quotes when asked for specific references from memory. Always verify citations against primary texts.'),
+    ('Which tool should you use for Catholic theology and Church documents?','For finding what the Church has taught, start with Magisterium AI, which is built to answer from Church documents and shows the passages behind each answer. A general assistant such as ChatGPT can help with outlines and wording. Either way, an AI answer is a lead, not a source.'),
+    ('Can an AI tool get a Summa or council citation wrong?','Yes. Any AI tool can misquote a passage or give a wrong article number or canon, especially general-purpose assistants asked for exact references from memory. Read the passage in the text before you quote it.'),
    ]
   ),
  },
@@ -1368,6 +1357,17 @@ PAGES={
   ),
  },
 }
+QUOTE_GUIDES=('misattributed-st-augustine-quotes','misattributed-thomas-aquinas-quotes','misattributed-chesterton-quotes','misattributed-st-francis-quotes',
+              'misattributed-st-teresa-of-avila-quotes','misattributed-st-jerome-quotes','misattributed-st-ignatius-of-antioch-quotes','catholic-quote-verification-hub')
+def _quote_help(slug):
+    """A quiet note at the end of each quote-audit page (December 22, 2026): where a reader who has a quote to check wants a finding aid.
+    One disclosure line, the independence line, and a link to the verification workflow; the referral link carries the click-tracking attributes."""
+    return ('<aside class="notice quote-help" aria-label="Tracing a quote">'
+     '<p><b>Have a different quote to check?</b> '+_mag_link('Magisterium AI','guide_end','quote_audit_'+slug)+' can suggest the author, work, and chapter a line may come from, with citations. '
+     'Treat that as a lead, then confirm the wording in a text you can read, using <a href="/guides/verify-church-father-quotes-with-ai/">our verification steps</a> and <a href="/search-texts/">search inside the texts</a>.</p>'
+     +_mag_discl()+
+     '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
+     '</aside>')
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
@@ -1406,4 +1406,7 @@ def pages():
     PAGES['best-free-catholic-websites-to-read-church-fathers']['html']=best_church_fathers_sites_html()
     PAGES['new-advent-alternatives-for-mobile-reading']['html']=new_advent_alternatives_html()
     PAGES['best-free-catholic-ebooks-and-epubs']['html']=best_catholic_ebooks_html()
+    for slug in QUOTE_GUIDES:
+        h=PAGES[slug]['html'];assert h.endswith('</section></div>'),slug
+        PAGES[slug]['html']=h[:-len('</section></div>')]+_quote_help(slug)+'</section></div>'
     return PAGES

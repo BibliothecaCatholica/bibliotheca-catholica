@@ -7,7 +7,7 @@
  *              tan.url is TAN Books' LeadDyno referral link; it redirects to tanbooks.com (checked 2026-11-09).
  *              Shown only as a general "Browse TAN Books" link (tools/build_print_editions.py).
  *              magisterium.url is the Magisterium AI Pro referral (https://www.magisterium.com/pro/micah,
- *              which redirects to /pro?via=micah; 25% off Pro, 10% commission; checked 2026-11-19).
+ *              which redirects to /pro?via=micah; up to 25% off Pro, 10% commission; checked 2026-11-19).
  *              Shown in Ask Magisterium AI prompts and buttons on the home page, /scripture/, /saints/,
  *              /doctors/, /prayers/, /libraries/, /magisterium/, /councils/, the /summa/ landing page, /study/,
  *              /about/magisterium-ai/, /saints/calendar/, and selected work pages. It does not appear on author, chapter, or

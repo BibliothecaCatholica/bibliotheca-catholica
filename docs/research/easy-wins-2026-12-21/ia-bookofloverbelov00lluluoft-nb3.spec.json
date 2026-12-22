@@ -1,0 +1,49 @@
+[
+ {
+  "ia": "bookofloverbelov00lluluoft",
+  "title": "BOOK OF THE LOVER AND THE BELOVED",
+  "sourceTitle": "BOOK OF THE LOVER AND THE BELOVED",
+  "author": "Ramon Llull, tr. E. Allison Peers",
+  "year": 1923,
+  "firstPublished": "1923",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-bookofloverbelov00lluluoft-nb3",
+  "firstLeaf": 8,
+  "lastLeaf": 117,
+  "note": "Translated from the Catalan with an introductory essay by E. Allison Peers. Title page: 1923.",
+  "publisher": "London: Society for Promoting Christian Knowledge; New York: The Macmillan Company",
+  "handFixes": [
+   {
+    "leaf": 9,
+    "page": null,
+    "ocr": "BV",
+    "reading": ""
+   },
+   {
+    "leaf": 9,
+    "page": null,
+    "ocr": "50K>",
+    "reading": ""
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "THE BOOK OF THE LOVER",
+    "reading": "THE BOOK OF THE LOVER",
+    "heading": true
+   },
+   {
+    "leaf": 8,
+    "page": null,
+    "ocr": "AND THE BELOVED",
+    "reading": "AND THE BELOVED",
+    "heading": true
+   }
+  ]
+ }
+]

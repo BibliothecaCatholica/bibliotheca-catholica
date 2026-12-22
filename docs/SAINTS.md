@@ -22,7 +22,7 @@ python3 tools/build_static.py                                        # /saints/ 
 
 `data/saints.js` is about 310 KB, so it is lazy-loaded by `BCSaints.load()` rather than included as a script tag (a change from the spec's suggestion).
 
-Every claim carries a `source_url`. Fields deliberately left out: emblems and patronages (phase 4), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
+Every claim carries a `source_url`. Fields deliberately left out: emblems (phase 4; patronage now comes from the calendar, see "Profile additions"), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
 
 ## Saints and their books
 
@@ -33,6 +33,13 @@ Each saint record links to the reading room three ways (`data/saints.json`, vali
 - `works_about`: other library works about the saint (work ids): a life, a named chapter, or a novel in which the saint is a character. Add a link only when the title, a chapter title, or the text itself shows it. Novels are also listed in the top-level `novels` array and are labelled.
 
 Saint profiles and the Saint panel on author pages show these under "Read about this saint"; work pages link back ("Saint:" or "Saints in this book:"), and the timeline lists them. When a hosted book by a saint arrives, set its `authorId`; when a book about a saint arrives, add it to `works_about`.
+
+## Profile additions (December 22, 2026)
+
+Two additions on every profile and every writer-saint's Saint panel, both built by `tools/build_saints.py` into `data/saints.js` and written into the static pages by `tools/build_static.py`:
+
+- **In their own words** (`data/saints-words.json`, 27 saints with a hosted text): one short line copied exactly from the first hosted edition of a work the saint wrote, linked to its paragraph in the reader (`#/read/<work>/<edition>/<section>/<block>`). It must be the saint's own voice: never an editor, translator, compiler, or another speaker, and nothing from an adapted edition (Ignatius of Loyola's Principle and Foundation is left out because the only hosted edition is Coppens' adaptation; Catena Aurea is not used for Aquinas). A hard line wrap in the TXT counts as one space. `python3 tools/saints_words.py check` (also run by the build and `tests/test_saints_profile.py`) fails if a line is not verbatim in the named block, if the work is not the one the reader opens first, or if the saint is not in the guide. Helpers: `find <edition> <regex>` and `block <edition> <n>`. Not yet covered: Jerome (the hosted edition is Latin, so a line needs the labelled English beside it).
+- **Patronage and a short facts line** (born, died, beatified, canonized, patronage) from `data/saints-days.json`, the facts-only calendar the owner approved on November 9, 2026 for "the existing saints and calendar features" (see [SAINTS-CALENDAR](SAINTS-CALENDAR.md)). Same data, same source credit (a "Facts from the calendar credited on the Resources page" line, no per-saint CatholicSaints.Info link), nothing new fetched. Only the first sentence of each fact is kept, parentheticals are dropped, and a patronage entry that is a bare count ("7 dioceses") is left out. Where the calendar's sources disagree (different days, or different birth or death details) the profile says so in the calendar's own neutral wording. `tools/saints_profile.py` builds both.
 
 ## Labels
 
@@ -63,7 +70,7 @@ See [SAINTS-CALENDAR](SAINTS-CALENDAR.md): one merged, facts-only list for every
 
 ## Deferred
 
-- Phase 4: emblems and patronages.
+- Phase 4: emblems in art.
 - Further profile growth beyond the pilot. The full-year facts calendar and Hodie feature already exist; see [SAINTS-CALENDAR](SAINTS-CALENDAR.md).
 - General Roman Calendar dates and ranks (Roman Missal check), and Dicastery for the Causes of Saints status checks.
 - Roman Martyrology dates per saint, images, and short original biographies.

@@ -120,6 +120,16 @@ def main():
         except saints_calendar.CalendarError as e:fail('data/saints-days.json: '+str(e))
         rt['cal']=saints_calendar.browser_summary(cal,D['saints'])
         print('calendar:',rt['cal']['total'],'entries on',len(rt['cal']['n']),'days (merged with the guide)')
+    # profile additions (docs/SAINTS.md): patronage and facts from the same facts-only calendar, and the "In their own words" line
+    import saints_profile,saints_words
+    rt['saints']=[dict(x) for x in rt['saints']]
+    bad=saints_words.check(saints={x['id'] for x in rt['saints']})
+    if bad:fail('data/saints-words.json: '+'; '.join(bad))
+    for x in rt['saints']:
+        pf=saints_profile.facts(cal,rt['saints'],x['id']) if cal is not None else None
+        if pf:x['pf']=pf
+        w=saints_profile.words(x['id'])
+        if w:x['words']={k:w[k] for k in('work','edition','block','quote')}
     (ROOT/'data/saints.js').write_text('window.SAINTS_DATA='+json.dumps(rt,ensure_ascii=False,separators=(',',':'))+';\n')
     print(len(D['saints']),'saints;',len(table),'alias keys;',len(coll),'collisions;',len(D['shelf']),'shelf books')
 if __name__=='__main__':main()

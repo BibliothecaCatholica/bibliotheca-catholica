@@ -2291,3 +2291,15 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .colophon-hash{word-break:break-all;font-size:12px}
 
 
+/* Saint profile additions (docs/SAINTS.md): facts line, patronage, and one line in the saint's own words */
+.saint-facts-line{margin:10px 0 4px;font-family:var(--sans);font-size:14.5px;color:var(--ink2)}
+.saint-facts-line p{margin:3px 0}
+.saint-factline span+span{margin-left:2px}
+.saint-factline b,.saint-patron b{font-weight:600;color:var(--ink2);margin-right:4px}
+.saint-disagree{font-style:italic}
+.saint-words{margin:22px 0}
+.saint-words h2{margin:0 0 10px}
+.saint-words blockquote{margin:0;padding:2px 0 2px 18px;border-left:2px solid var(--gold)}
+.saint-words blockquote p{margin:0 0 6px;font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);text-wrap:balance}
+.saint-words footer{font-family:var(--sans);font-size:14px;color:var(--ink2)}
+.saint-words cite{font-style:italic}

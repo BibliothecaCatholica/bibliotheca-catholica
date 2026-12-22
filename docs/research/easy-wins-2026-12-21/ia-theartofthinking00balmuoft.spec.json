@@ -1,0 +1,44 @@
+[
+ {
+  "ia": "theartofthinking00balmuoft",
+  "title": "THE ART OF THINKING WELL",
+  "sourceTitle": "The Art of Thinking Well",
+  "author": "James Balmes, tr. William McDonald",
+  "year": 1882,
+  "firstPublished": "1882",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat",
+   "scale": 1
+  },
+  "edition": "ia-theartofthinking00balmuoft",
+  "firstLeaf": 2,
+  "lastLeaf": 377,
+  "note": "Redeemer Library, Windsor. Title page: Dublin, M. H. Gill & Son, 1882; preceded by a life of Balmes. The scan ends on page 389, partway through the Notes, with a library label covering the page; the text here stops at the end of chapter XXI (page 376) and leaves the incomplete Notes out.",
+  "publisher": "Dublin: M. H. Gill & Son",
+  "handFixes": [
+   {
+    "leaf": 2,
+    "page": null,
+    "ocr": "THE",
+    "reading": "THE",
+    "heading": true
+   },
+   {
+    "leaf": 2,
+    "page": null,
+    "ocr": "ART OF THINKING WELL",
+    "reading": "ART OF THINKING WELL",
+    "heading": true
+   },
+   {
+    "leaf": 2,
+    "page": null,
+    "ocr": "REV. JAMES BALMES,",
+    "reading": "REV. JAMES BALMES,",
+    "heading": true
+   }
+  ]
+ }
+]

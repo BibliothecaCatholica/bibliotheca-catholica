@@ -1,0 +1,556 @@
+{
+  "id": "ia-regoledellavitam00cheruoft-ne-en",
+  "kind": "machine-translation",
+  "workId": "regole-della-vita-matrimoniale",
+  "title": "Rules of Married Life, English translation by Bibliotheca Catholica (2026)",
+  "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en",
+  "language": "English",
+  "year": 2026,
+  "rightsBasis": "open-license",
+  "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b",
+  "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en.txt",
+  "checked": "2026-12-22",
+  "translation": {
+    "original": "ia-regoledellavitam00cheruoft-ne",
+    "originalSha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+    "originalPrinting": "Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+    "drafted": "2026-12-22",
+    "method": "Drafted in 15 batches of whole blocks by Claude Sonnet 5.5 subagents from the hosted Italian text alone, one English block for each Italian block (111, including the editors' preface and the printed index). A working copy with line-end hyphen breaks mechanically rejoined was given to the model; the hosted Italian is unchanged. No other English translation was consulted. Archaic Italian forms were read as printed; where the transcription was too damaged to read, the model gave the legible sense and marked the block uncertain.",
+    "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+    "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)",
+    "humanReview": null,
+    "blocks": 111,
+    "names": {
+      "dio": "God",
+      "iddio": "God",
+      "cristo": "Christ",
+      "chiesa": "Church",
+      "firenze": "Florence",
+      "venezia": "Venice",
+      "padova": "Padua",
+      "tommaso": "Thomas",
+      "buonaventura": "Bonaventure",
+      "ieronimo": "Jerome",
+      "angustino": "Augustine",
+      "alessandro": "Alexander",
+      "leone": "Leo",
+      "boezio": "Boethius",
+      "moises": "Moses",
+      "nicolao": "Nicholas",
+      "eva": "Eve",
+      "gesu": "Jesus",
+      "iesu": "Jesus",
+      "piero": "Peter",
+      "ales": "Alexander",
+      "magno": "Great",
+      "beato": "Blessed"
+    },
+    "checks": {
+      "tool": "tools/translation_checks.py",
+      "date": "2026-12-22",
+      "blockCount": "111 and 111",
+      "flags": [],
+      "flagsCleared": 85,
+      "note": "The checker flagged 66 blocks; the 85 flags that remain after the names map are listed in clearedFlags with the reasons in clearedFlagsWhy."
+    },
+    "clearedFlags": [
+      {
+        "block": 1,
+        "check": "numbers",
+        "detail": "original {'0': 1, 'XV': 1, 'XVI': 1} missing, translation adds {}"
+      },
+      {
+        "block": 1,
+        "check": "names",
+        "detail": "not in translation: accademici, frate, guei, regole"
+      },
+      {
+        "block": 2,
+        "check": "numbers",
+        "detail": "original {'XV': 1} missing, translation adds {}"
+      },
+      {
+        "block": 2,
+        "check": "names",
+        "detail": "not in translation: accademici, esopiane, esopo, fede, frate, ordinis, tavola, vita"
+      },
+      {
+        "block": 3,
+        "check": "names",
+        "detail": "not in translation: biblioteca, voi"
+      },
+      {
+        "block": 4,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 4,
+        "check": "names",
+        "detail": "not in translation: scelta, vita"
+      },
+      {
+        "block": 5,
+        "check": "names",
+        "detail": "not in translation: frate, tebaide"
+      },
+      {
+        "block": 6,
+        "check": "names",
+        "detail": "not in translation: fisica, frate"
+      },
+      {
+        "block": 7,
+        "check": "numbers",
+        "detail": "original {'XV': 1} missing, translation adds {}"
+      },
+      {
+        "block": 7,
+        "check": "names",
+        "detail": "not in translation: comuni, frate"
+      },
+      {
+        "block": 8,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 8,
+        "check": "names",
+        "detail": "not in translation: frate, voi"
+      },
+      {
+        "block": 9,
+        "check": "numbers",
+        "detail": "original {'XX': 1, 'MDCCCLXXX': 1, 'VIII': 1} missing, translation adds {'20': 1, '1888': 1}"
+      },
+      {
+        "block": 10,
+        "check": "length",
+        "detail": "ratio 0.67"
+      },
+      {
+        "block": 11,
+        "check": "numbers",
+        "detail": "original {'DI': 1} missing, translation adds {}"
+      },
+      {
+        "block": 13,
+        "check": "length",
+        "detail": "ratio 0.69"
+      },
+      {
+        "block": 14,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 14,
+        "check": "names",
+        "detail": "not in translation: santo"
+      },
+      {
+        "block": 16,
+        "check": "names",
+        "detail": "not in translation: ave, credo, maria"
+      },
+      {
+        "block": 17,
+        "check": "numbers",
+        "detail": "original {'0': 1, '1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 17,
+        "check": "names",
+        "detail": "not in translation: arcivescovo, evangelio, ordine, regola, trattato"
+      },
+      {
+        "block": 18,
+        "check": "numbers",
+        "detail": "original {'1': 2, '0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 18,
+        "check": "names",
+        "detail": "not in translation: santa, santo"
+      },
+      {
+        "block": 19,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 22,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 22,
+        "check": "names",
+        "detail": "not in translation: santi, santo"
+      },
+      {
+        "block": 24,
+        "check": "numbers",
+        "detail": "original {'1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 25,
+        "check": "numbers",
+        "detail": "original {'1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 28,
+        "check": "numbers",
+        "detail": "original {'1': 1, '0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 29,
+        "check": "numbers",
+        "detail": "original {'1': 5} missing, translation adds {}"
+      },
+      {
+        "block": 29,
+        "check": "names",
+        "detail": "not in translation: santa"
+      },
+      {
+        "block": 30,
+        "check": "names",
+        "detail": "not in translation: piccolino"
+      },
+      {
+        "block": 32,
+        "check": "numbers",
+        "detail": "original {'1': 3} missing, translation adds {}"
+      },
+      {
+        "block": 33,
+        "check": "numbers",
+        "detail": "original {'1': 5} missing, translation adds {}"
+      },
+      {
+        "block": 35,
+        "check": "numbers",
+        "detail": "original {'1': 4, '0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 35,
+        "check": "names",
+        "detail": "not in translation: santa, scherebbe"
+      },
+      {
+        "block": 36,
+        "check": "numbers",
+        "detail": "original {'1': 3} missing, translation adds {}"
+      },
+      {
+        "block": 38,
+        "check": "numbers",
+        "detail": "original {'2': 1} missing, translation adds {}"
+      },
+      {
+        "block": 40,
+        "check": "numbers",
+        "detail": "original {'1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 40,
+        "check": "names",
+        "detail": "not in translation: dottore"
+      },
+      {
+        "block": 45,
+        "check": "numbers",
+        "detail": "original {'0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 46,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 49,
+        "check": "names",
+        "detail": "not in translation: dottore"
+      },
+      {
+        "block": 51,
+        "check": "names",
+        "detail": "not in translation: dottori"
+      },
+      {
+        "block": 52,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 52,
+        "check": "names",
+        "detail": "not in translation: santo"
+      },
+      {
+        "block": 53,
+        "check": "names",
+        "detail": "not in translation: dottori, santa, santi"
+      },
+      {
+        "block": 54,
+        "check": "names",
+        "detail": "not in translation: dottore, papa, toscano"
+      },
+      {
+        "block": 55,
+        "check": "numbers",
+        "detail": "original {'0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 55,
+        "check": "names",
+        "detail": "not in translation: cristiani, dottori, santa, santi"
+      },
+      {
+        "block": 56,
+        "check": "names",
+        "detail": "not in translation: cristiani"
+      },
+      {
+        "block": 57,
+        "check": "names",
+        "detail": "not in translation: dottore"
+      },
+      {
+        "block": 58,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 60,
+        "check": "names",
+        "detail": "not in translation: lira"
+      },
+      {
+        "block": 61,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 62,
+        "check": "numbers",
+        "detail": "original {'0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 62,
+        "check": "names",
+        "detail": "not in translation: santo, vero"
+      },
+      {
+        "block": 63,
+        "check": "numbers",
+        "detail": "original {'1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 63,
+        "check": "names",
+        "detail": "not in translation: santo"
+      },
+      {
+        "block": 64,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 66,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 66,
+        "check": "names",
+        "detail": "not in translation: sole"
+      },
+      {
+        "block": 69,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {}"
+      },
+      {
+        "block": 70,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 71,
+        "check": "names",
+        "detail": "not in translation: sapienzia"
+      },
+      {
+        "block": 73,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 75,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 77,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 79,
+        "check": "numbers",
+        "detail": "original {'0': 4, '1': 2} missing, translation adds {}"
+      },
+      {
+        "block": 79,
+        "check": "names",
+        "detail": "not in translation: santo"
+      },
+      {
+        "block": 81,
+        "check": "numbers",
+        "detail": "original {'0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 82,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 88,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 90,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 94,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 98,
+        "check": "numbers",
+        "detail": "original {'1': 1, '0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 102,
+        "check": "numbers",
+        "detail": "original {'0': 1} missing, translation adds {}"
+      },
+      {
+        "block": 103,
+        "check": "numbers",
+        "detail": "original {'0': 2} missing, translation adds {}"
+      },
+      {
+        "block": 103,
+        "check": "names",
+        "detail": "not in translation: cristianesimo, dottori, regola, santa, sia"
+      },
+      {
+        "block": 105,
+        "check": "names",
+        "detail": "not in translation: capitolo, regola"
+      },
+      {
+        "block": 106,
+        "check": "names",
+        "detail": "not in translation: belli, escusazione, estrinseca, inonesta, nota, prima"
+      },
+      {
+        "block": 107,
+        "check": "names",
+        "detail": "not in translation: quarta"
+      },
+      {
+        "block": 109,
+        "check": "names",
+        "detail": "not in translation: settima"
+      },
+      {
+        "block": 111,
+        "check": "names",
+        "detail": "not in translation: fine"
+      }
+    ],
+    "clearedFlagsWhy": {
+      "names": "Italian capitalised words that are common nouns, titles or section words in the 1888 printing (Dottore, Santo, Chiesa where rendered as Holy Church, Nota, Prima, Quarta), forms of the saints' names spelled in the archaic Italian that the English renders by their usual forms, and OCR fragments; read in the list, none is a person or place left out.",
+      "numbers": "Footnote marks, page numbers and index page numbers the OCR left as digits in the Italian (and the editor's date in Roman numerals, which the English gives as 20 and 1888); the cases with real citations were read.",
+      "length": "Two short blocks where the Italian carries OCR noise."
+    },
+    "backTranslation": {
+      "by": "the model that read the drafts back, in the same session (not an independent reader)",
+      "date": "2026-12-22",
+      "sample": [
+        {
+          "english": "The first thing which the wife is bound to give to her husband is called reverence (timorazione)",
+          "back": "La prima cosa che la moglie è tenuta dare al suo marito si chiama timorazione, cioè riverenza",
+          "italian": "La prima cosa, la quale è tenuta la mogliera al suo marito, si chiama timorazione",
+          "finding": "agrees"
+        },
+        {
+          "english": "the husband, when he falls into sin with a person other than his wife, immediately loses the jurisdiction he had over his wife to demand the marital debt of her",
+          "back": "lo marito, quando cade in peccato con altra persona che con la moglie, subito perde la giurisdizione che aveva sopra la moglie di domandarle il debito matrimoniale",
+          "italian": "lo marito, quando casca in peccato con altra persona che con la moglie, subito perde la jurisdizione, che aveva sopra la moglie, di domandare a lei lo debito matrimoniale",
+          "finding": "agrees"
+        },
+        {
+          "english": "the days of Lent, the vigils of obligation, and the four Ember seasons",
+          "back": "i giorni della quaresima, le vigilie comandate, le quattro tempora",
+          "italian": "li giorni della quadragesima, le vigilie comandate, le quattro tempora",
+          "finding": "agrees"
+        }
+      ]
+    },
+    "sampleRead": {
+      "by": "the model that read the drafts back, in the same session (not an independent reader)",
+      "date": "2026-12-22",
+      "scope": "eight blocks (21, 28, 40, 54, 64, 81, 95, 103) read against the Italian",
+      "findings": [
+        "No omissions or additions found. \"illibazione\" (block 28) is rendered \"inviolability of the marriage bed\", a reading from context; \"timorazione\" is kept in Italian beside its English. A human reader versed in Quattrocento Italian should check the passages marked uncertain."
+      ]
+    },
+    "uncertain": [
+      {
+        "block": 24,
+        "reason": "OCR 'metti in terzo e religiosi' read as 'metti in mezzo i religiosi'; 'abbilo in buona opinione' ambiguous (hold him in good opinion / have them held in good esteem)"
+      },
+      {
+        "block": 38,
+        "reason": "OCR fragment \"E sensazione\" unclear; possibly a stray heading"
+      },
+      {
+        "block": 56,
+        "reason": "'consunzione matrimoniale' read as 'consumazione' (marriage consummation); OCR/word uncertain"
+      },
+      {
+        "block": 61,
+        "reason": "'tanto è il forte, quanto sia affermato il matrimonio' and 'sarebbe meno male che tale congiunzione fosse naturale' are obscure; sense rendered tentatively"
+      },
+      {
+        "block": 97,
+        "reason": "Relationship terms (comare/compare/santolo/nonno) are garbled and partly inconsistent in the OCR; sense rendered as best possible (e.g. 'nonno' where 'godfather/godson' may be intended)"
+      },
+      {
+        "block": 104,
+        "reason": "OCR table of contents; 'ion è tenuto' read as 'non è tenuto/sono tenuti'; sense of chapter-three title uncertain"
+      },
+      {
+        "block": 105,
+        "reason": "OCR table of contents: 'illibazione' read as violation/defilement (uncertain); some page numbers misprinted (e.g. '11' after modal rule, likely 77); 'Belli sentimenti' read as 'Delli sentimenti'"
+      }
+    ]
+  },
+  "originalScan": "https://archive.org/details/regoledellavitam00cheruoft"
+}

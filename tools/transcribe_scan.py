@@ -501,6 +501,26 @@ def norm_head(t):
     return re.sub(r'[^a-z]', '', t.lower())
 
 
+def notes_off(e, leaf):
+    """Spec key `noNotesLeaves` ([leaf, ...], off by default): the lower part of these leaves is body text, set in smaller
+    type than the first lines but not a footnote, so split_notes must not take it (Trent, Dolman 1848, leaf 418: a whole
+    chapter of the decrees read as a note, and its heading with it)."""
+    return leaf in set(e.get('noNotesLeaves') or [])
+
+
+def looks_like_body(text):
+    """A line that is text, not a running head or a page number: four or more words, mostly lowercase letters."""
+    letters = [c for c in text if c.isalpha()]
+    return len(text.split()) >= 4 and len(letters) >= 12 and sum(c.islower() for c in letters) / len(letters) > 0.6
+
+
+def dropped_body_lines(all_ls, kept, heads):
+    """The lines body() took out that look like body text (a first line after the page number was once dropped as a head:
+    Regole della vita matrimoniale, December 22, 2026). A repeated running head is not one."""
+    return [l['text'] for l in all_ls if not any(l is k for k in kept) and not l.get('hand')
+            and looks_like_body(l['text']) and norm_head(l['text']) not in heads]
+
+
 NOTE_MARK = re.compile(r'^[*°†‡§]|^\d{1,2}\.?\s+\S')  # "5 Moral." or "10. Cf."
 
 
@@ -1112,16 +1132,21 @@ def build(e, cache, V, unlimited=None):
             paras.append(par)
             while pending:  # a page's footnotes follow the paragraph that was running on that page
                 paras.append([note_text(pending.pop(0))])
+        dropped_body = info.setdefault('droppedBodyLines', [])
         for n_page, (height, ls) in enumerate(pages):
             ls = [l for l in ls if not is_stamp(l['text'], stamps)]
             all_ls = ls
             ls = body(ls, height, heads, V)
+            for gone in dropped_body_lines(all_ls, ls, heads):
+                dropped_body.append([leaf_at(e, n_page), gone[:70]])
             if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
                 ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
             if e.get('dropScanStamps'):
                 ls = drop_scan_stamps(ls)
             ls = explode_newlines(ls)  # a handFix reading with a newline restores a printed line the OCR lost (a numeral above a title)
-            if canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
+            if notes_off(e, leaf_at(e, n_page)):  # a decree set in smaller type is not a footnote (Trent, Session XXI, chapter VI)
+                ls, notes = ls, []
+            elif canons:  # canons and decrees only: the history, commentary, summaries, and footnotes are not part of this text
                 ls, notes = canons(leaf_at(e, n_page), ls, height), []  # split_notes would take a canon set in smaller type for notes
             else:
                 ls, notes = split_notes(ls, height)
@@ -1254,6 +1279,11 @@ def build(e, cache, V, unlimited=None):
         completeness(e, words, info['thirdOcr']['completeness'], out)
     unknown = sum(f.get('n', len(f['words'])) for f in flagged)
     info['scripts'] = script_report(out, V, verified, e.get('disclosedUncertain'))
+    gone = info.get('droppedBodyLines', [])
+    if gone:
+        print(f"WARNING {e['edition']}: {len(gone)} lines that look like body text were taken out as a running head or page number, "
+              f"on leaves {sorted({x[0] for x in gone})[:40]} (first: {gone[0][1]!r}). Check them against the scan; a line that is text "
+              f"is put back with a handFix whose reading equals its ocr.", file=sys.stderr)
     return out, corrections, flagged, words, unknown, meta, xml, info
 
 
@@ -1390,6 +1420,7 @@ def read_gate_record(e, words, unknown, info):
             **({'disclosedUncertain': len(e['disclosedUncertain'])} if e.get('disclosedUncertain') else {}),
             'foreignWords': {k: {x: v[x] for x in ('sampleSize', 'wrong', 'result')} | {'forms': len(v['forms'])}
                              for k, v in info.get('foreignWords', {}).items()},
+            'droppedBodyLines': len(info.get('droppedBodyLines', [])),  # lines that look like text and were taken out as a running head or number; listed in the warning
             'hyphenCheck': e.get('checkHyphens', True),  # true: a word with a hyphen inside was checked part by part; absent on records made before 22 December 2026
             'measured': time.strftime('%Y-%m-%d')}
 

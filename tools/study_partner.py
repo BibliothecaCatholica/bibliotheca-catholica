@@ -353,7 +353,7 @@ def placement_files():
     files={r+'/index.html' for r in PAGES}
     files.add('index.html')  # the home page
     files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
-    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'})
+    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html','quote-finder/index.html'})
     sp=ROOT/'docs/static-pages.txt'
     import seasonal_paths  # the seasonal reading paths carry no referral (December 20, 2026): quiet pages, and no new placement without the owner
     quiet={'reading/advent-2026/index.html'}|{'reading/'+sid+'/index.html' for sid in seasonal_paths.ORDER}

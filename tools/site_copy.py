@@ -193,7 +193,8 @@ def home_paths(n,people=()):
     gallery=''.join(home_person(*p) for p in people)
     return (home_novena()+HOME_TODAY
      +'<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Four saints to begin with</h2><ul class="people-gallery">'+gallery+'</ul>'
-     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>'+GUIDES_LINE)
+     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>'+GUIDES_LINE+HOME_QUOTE)
+HOME_QUOTE='<p class="home-today home-quote"><span class="k">Seen a quotation?</span> '+a('/quote-finder/','Find it in our books')+'</p>'
 def home_person(i,nm,d,w,t):
     return ('<li><span class="arch"><img src="/assets/home-portraits/'+E(i)+'.webp" width="600" height="840" loading="lazy" decoding="async" alt="Portrait of '+E(nm)+'"></span>'
             '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+home_dates(d)+'</p>'

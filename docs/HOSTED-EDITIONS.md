@@ -225,7 +225,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-bookofloverbelov00lluluoft-nb3 | The Book of the Lover and the Beloved | 0% | map | yes | yes | yes |
 | ebible-dra-tobias | The Book of Tobias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-wisdom | The Book of Wisdom (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ia-thecanonsanddecrees-trent-dolman | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
+| peo-trent-1848-r2 | The Canons and Decrees of the Council of Trent | 0% | map | yes | yes | yes |
 | ebible-dra-canticle | The Canticle of Canticles (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-thecatechismofth00donouoft | The Catechism of the Council of Trent | 0% | map | yes | yes | yes |
 | pg-76305-r2 | The Catholic Church and Conversion | 84% | map | yes | yes | yes |

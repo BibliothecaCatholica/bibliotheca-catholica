@@ -3256,29 +3256,8 @@
       "date": "1545-1563",
       "editions": [
         {
-          "id": "ia-thecanonsanddecrees-trent-dolman",
-          "label": "Bibliotheca Catholica edition (Waterworth translation, London: C. Dolman, 1848)",
-          "source": "https://archive.org/details/TheCanonsAndDecrees",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "translator",
-              "name": "Waterworth, J."
-            }
-          ],
-          "rights": "Public domain in the USA. First published 1848; the scanned printing is of 1848.",
-          "checked": "2026-12-22",
-          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1848 printing (London: C. Dolman, 1848), translated by the Rev. J. Waterworth. Read rate 99.78% (95,633 words, 212 unread words kept as printed).",
-          "sourceTitle": "The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: C. Dolman, 1848)",
-          "access": "full-text",
-          "text": "data/texts/ia-thecanonsanddecrees-trent-dolman.txt",
-          "rightsBasis": "pd-date",
-          "translationYear": 1848,
-          "sha256": "173e2b1690cd67bee805b5ec89fb48a090445e0b31e9dc9163cecf7322b7c614"
-        },
-        {
           "id": "peo-trent-1848-r2",
-          "label": "Waterworth translation (London: C. Dolman, 1848), Hanover Historical Texts transcription, corrected (retired; replaced by the Bibliotheca Catholica transcription)",
+          "label": "Waterworth translation (London: C. Dolman, 1848), Hanover Historical Texts transcription, corrected",
           "source": "https://www.papalencyclicals.net/councils/trent.htm",
           "language": "English",
           "contributors": [
@@ -3295,12 +3274,7 @@
           "text": "data/texts/peo-trent-1848-r2.txt",
           "sha256": "a276393839a4f271e5f68ffa756229b2819b4bce4cc077d6e7c68446d5cf65af",
           "rightsBasis": "pd-date",
-          "translationYear": 1848,
-          "retired": {
-            "date": "2026-12-22",
-            "replacedBy": "ia-thecanonsanddecrees-trent-dolman",
-            "reason": "Replaced by the Bibliotheca Catholica scan transcription of the 1848 C. Dolman printing. Kept so that earlier links and reader notes still open it."
-          }
+          "translationYear": 1848
         },
         {
           "id": "peo-trent-1848",
@@ -3324,7 +3298,7 @@
           "translationYear": 1848,
           "retired": {
             "date": "2026-11-20",
-            "replacedBy": "ia-thecanonsanddecrees-trent-dolman",
+            "replacedBy": "peo-trent-1848-r2",
             "reason": "Thirty-four transcription typos, corrected in the new edition where the 1848 printing confirms the spelling. Kept so that earlier links and reader notes still open it."
           }
         }

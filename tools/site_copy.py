@@ -118,18 +118,21 @@ HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
-HERO_IMG=('<img class="hero-art" src="/assets/hero/dore-paradiso-31-640.webp" srcset="/assets/hero/dore-paradiso-31-360.webp 360w, /assets/hero/dore-paradiso-31-640.webp 640w" '
-     'sizes="(max-width: 720px) 250px, 380px" width="640" height="710" fetchpriority="high" decoding="async" '
-     'alt="Engraving: Dante and Beatrice look up at the highest heaven, a vast rose of light ringed with angels.">')
-HERO_CREDIT=('Gustave Doré, <cite>The Empyrean</cite> (Paradiso, Canto XXXI), from the 1892 Cassell <cite>Divine Comedy</cite>. Public domain, via '
-     '<a href="https://commons.wikimedia.org/wiki/File:Paradiso_Canto_31.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+# Painted look (owner's pick, December 22, 2026): the home hero is an original Bibliotheca Catholica painting made with AI in the manner of
+# Baroque tenebrism (Saint Matthew and the angel), baked onto the oxblood ground so its dark edges fade into the page. Records and
+# checksums: data/painted-art.json.
+HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
+     '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
+     'sizes="(max-width: 900px) 100vw, 54vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
+     'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
+HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
 # into five section heads. Each plate is cropped from the 1871 Berlin Göttliche Komödie scan on Wikimedia Commons (public
 # domain) and credited under its own band and on /credits/. Keys are the page keys used by both renderers.
 _PDP = 'https://commons.wikimedia.org/wiki/File:'
 PAGE_ART = {
- 'library': ('dore-paradiso-14', 'Paradiso, Canto XIV', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199950%29.jpg', 1206, 1509,
-             'Engraving: Beatrice stands on a cloud above Dante as a host of spirits streams across the sky.'),
+ 'library': ('reading-room-preti', 'Saint John the Baptist Preaching', 'https://www.metmuseum.org/art/collection/search/438824', 1596, 2256,
+             'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
  'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
              'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
  'councils': ('dore-paradiso-03', 'Paradiso, Canto III', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199779%29.jpg', 1220, 1524,
@@ -150,13 +153,23 @@ PAGE_ART = {
  'reading': ('dore-paradiso-16', 'Paradiso, Canto XVI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200021%29.jpg', 816, 1017,
              'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
 }
+PAINTED_ART={'library'}  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
+ 'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
 def art_credit(key):
     f, canto, url, w, h, alt = PAGE_ART[key]
+    if key in PAINTED_ART:
+        return PAINTED_CREDIT[key]
     return ('Gustave Doré, <cite>' + E(canto) + '</cite>, from the 1871 Berlin <cite>Göttliche Komödie</cite>. Public domain, via '
             '<a href="' + E(url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 def art_figure(key):
-    """The engraving and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
+    """The engraving (or painting) and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
     f, canto, url, w, h, alt = PAGE_ART[key]
+    if key in PAINTED_ART:
+        return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
+                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 54vw" width="' + str(w)
+                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
+                '<p class="art-credit painted-credit">' + E(canto) + ', Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0. <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
@@ -167,14 +180,15 @@ def with_art(key, html_):
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)
 HERO_LINE='Take up and read: two thousand years of Catholic books, free to read here.'
 def home_hero():
-    # Redesign (December 9, 2026): a burgundy gradient band with Doré's Empyrean (Paradiso, Canto XXXI; public domain, source in
-    # data/hero.json) cropped to a circle with a gold glow, "Tolle Lege", one line, one gold button, one text link. The h1 keeps
-    # the site name for search engines and screen readers (visually hidden); the credit line stays under the circle.
-    return ('<section class="home-hero"><div class="hero-inner"><figure class="hero-orb">'+HERO_IMG+'</figure>'
-     '<div class="hero-text"><h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
+    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and a tall original painting of Saint Matthew at the right,
+    # the same picture at every size (above the title on a phone). One gold button, one text link. The h1 keeps the site name for
+    # search engines and screen readers (visually hidden); the credit line sits under the button on a phone and under the painting on a wide screen.
+    return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'
+     '<h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
      '<p class="hero-trans">'+E(HERO_LINE)+'</p>'
-     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div></div>'
-     '<p class="hero-credit">'+HERO_CREDIT+'</p></section>')
+     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div>'
+     '<figure class="hero-orb">'+HERO_IMG+'</figure>'
+     '<p class="hero-credit">'+HERO_CREDIT+'</p></div></section>')
 def home_dates(d):
     """Our own copy writes a range as "354 to 430" (AGENTS.md rule 5); the data keeps its en-dash."""
     return E(d.replace('\u2013',' to '))

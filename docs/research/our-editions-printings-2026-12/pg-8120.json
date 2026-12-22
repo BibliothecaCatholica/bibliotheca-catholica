@@ -1,24 +1,54 @@
 {
  "edition": "pg-8120",
- "title": "The Life of Saint Teresa of Jesus",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "title": "The Life of St. Teresa of Jesus",
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.8865,
+ "wordCoverage": {
+  "sourceWordsFoundInScan": 0.967,
+  "scanWordsFoundInSource": 0.988,
+  "method": "multiset of lower-case words, order ignored"
+ },
+ "sourceWords": 205191,
+ "scans": [
   {
    "identifier": "lifeofteresajesu00tereuoft",
-   "agreement": 0.9186,
-   "year": 1904
-  },
-  {
-   "identifier": "lifeofstteresaof00tere",
-   "agreement": 0.9159,
-   "year": 1904
-  },
-  {
-   "identifier": "lifeofstteresaof00tere_0",
-   "agreement": 0.9087,
-   "year": 1904
+   "url": "https://archive.org/details/lifeofteresajesu00tereuoft",
+   "ocrSha256": "a6299926b5836aa59f16444366d0f3ac096891d380017d8432236566bd90cfba",
+   "ocrNote": "SHA-256 of our own second reading of this scan, data/texts/ia-lifeofteresajesu00tereuoft-h1.txt on branch local/easy-wins-2026-12-21 (99.8% or better of words read, page-checked by the home PC)."
   }
- ]
+ ],
+ "titlePageLeaf": 6,
+ "method": "Cloud run, 2026-12-22: ordered word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against our own second reading of the scan, plus an order-free word count in both directions.",
+ "editionEvidence": {
+  "printing": "London: Thomas Baker; New York: Benziger Bros., 1904. Title page: \"Translated from the Spanish by David Lewis. Third Edition Enlarged. With additional Notes and an Introduction by Rev. Fr. Benedict Zimmerman, O.C.D.\", MCMIV; re-imprimatur 27 September 1904. The Gutenberg text carries the same title page.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22); the coordinator saw no objection on the evidence below",
+  "yearBasis": "title page of the scan (read by the home PC, page-checked), identical to the Gutenberg title page",
+  "note": "The ordered score (88.6%) is under 95% because Gutenberg moves the footnotes to chapter ends and keeps matter the scan read leaves out (indexes, contents), not because the printing differs: the title page and approbation are identical and 96.7% of Gutenberg's words are found in the scan, 98.8% of the scan's words in Gutenberg. Raw archive.org OCR gave 0.9186 ordered."
+ },
+ "previously": {
+  "checked": "2026-12-13",
+  "status": "not found",
+  "closest": [
+   {
+    "identifier": "lifeofteresajesu00tereuoft",
+    "agreement": 0.9186,
+    "year": 1904
+   },
+   {
+    "identifier": "lifeofstteresaof00tere",
+    "agreement": 0.9159,
+    "year": 1904
+   },
+   {
+    "identifier": "lifeofstteresaof00tere_0",
+    "agreement": 0.9087,
+    "year": 1904
+   }
+  ]
+ }
 }

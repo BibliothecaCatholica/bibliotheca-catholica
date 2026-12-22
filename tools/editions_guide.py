@@ -16,8 +16,7 @@ EID = 'ia-darknightofsoul00sain'
 SLUG = 'how-we-make-our-editions'
 URL = '/guides/' + SLUG + '/'
 TITLE = 'How We Make Our Editions'
-DESC = ('How one hosted book goes from a named old printing to the page you read: the scan, our transcription, the page check, corrections, '
-        'the credit, the cover, and the free downloads, with one real page shown beside our text.')
+DESC = 'How one hosted book goes from a named old printing to the page you read: scan, transcription, page check, credit, and downloads, with a real page shown.'
 LEDE_LINK = '<a href="' + URL + '">How we make our editions</a>'
 
 

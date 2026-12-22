@@ -239,6 +239,10 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('meynell-collected-poems-1914', 'ia-collectedpoemsof00meyniala-nb2'),
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
                   ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
+                  # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
+                  # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
+                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

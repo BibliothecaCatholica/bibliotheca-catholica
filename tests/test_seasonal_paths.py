@@ -61,16 +61,16 @@ class Paths(unittest.TestCase):
     def test_a_coming_book_joins_its_path_at_its_place_once_hosted(self):
         base=SP.hosted_works()
         before=[i['workIds'][0] for i in next(L for L in SP.build(base) if L['id']=='lent')['items']]
-        self.assertNotIn('bellarmine-seven-words',before)
-        new=base+[fake('bellarmine-seven-words','The Seven Words Spoken by Christ on the Cross','Robert Bellarmine'),
+        self.assertNotIn('liguori-passion-and-death',before)
+        new=base+[fake('liguori-passion-and-death','The Passion and the Death of Jesus Christ','Alphonsus Liguori'),
                   fake('emmerich-dolorous-passion','The Dolorous Passion of Our Lord Jesus Christ: From the Meditations of Anne Catherine Emmerich','Anne Catherine Emmerich'),
-                  fake('other','The Seven Words Spoken by Christ on the Cross','Someone Else')]
+                  fake('other','The Passion and the Death of Jesus Christ','Someone Else')]
         after=[i['workIds'][0] for i in next(L for L in SP.build(new) if L['id']=='lent')['items']]
         self.assertEqual([x for x in after if x in before],before)
-        self.assertEqual(after.index('bellarmine-seven-words'),after.index('spiritual-combat')+1)
+        self.assertEqual(after.index('liguori-passion-and-death'),after.index('seven-words-bellarmine')+1)
         self.assertLess(after.index('emmerich-dolorous-passion'),after.index('dark-night-of-the-soul'))
         self.assertNotIn('other',after)
-        self.assertNotIn(('lent','The Seven Words Spoken by Christ on the Cross','Bellarmine'),SP.coming(new))
+        self.assertNotIn(('lent','The Passion and the Death of Jesus Christ','Liguori'),SP.coming(new))
     def test_two_matches_fail_the_build(self):
         twice=[fake('a','Lent and Holy Week','Herbert Thurston'),fake('b','Lent and Holy Week','Herbert Thurston')]
         with self.assertRaises(AssertionError):SP.build(SP.hosted_works()+twice)

@@ -1,0 +1,50 @@
+[
+ {
+  "ia": "livesoffathersma0001reva",
+  "title": "BUTLER'S LIVES OF THE SAINTS VOL. 1",
+  "sourceTitle": "BUTLER'S LIVES OF THE SAINTS VOL. 1",
+  "author": "Alban Butler",
+  "year": 1895,
+  "firstPublished": "1895",
+  "rightsBasis": "pd-date",
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "edition": "ia-livesoffathersma0001reva-h1b",
+  "firstLeaf": 10,
+  "lastLeaf": 690,
+  "note": "Title page (leaf 6): The Lives of the Fathers, Martyrs, and Other Principal Saints, compiled from original monuments by the Rev. Alban Butler, vol. I, with the approbation of Archbishop Corrigan, New York: P. J. Kenedy & Sons; imprimatur 28 June 1895 (leaf 8). Text runs from the publisher's advertisement to the end of 31 March (leaves 10 to 690); the Hathi-style library stamps are left out.",
+  "verifiedWords": [
+   "αυτωι"
+  ],
+  "publisher": "New York: P. J. Kenedy & Sons",
+  "handFixes": [
+   {
+    "leaf": 106,
+    "page": null,
+    "ocr": "τὰ ἀποκείμενα αυτωὶ for οἱ ἀπόκειται. Both which falsifications St. Justin Martyr charges upon Aquila,",
+    "reading": "τὰ ἀποκείμενα αυτωι for ωι ἀπόκειται. Both which falsifications St. Justin Martyr charges upon Aquila,"
+   },
+   {
+    "leaf": 106,
+    "page": null,
+    "ocr": "the edition of Lucian came nearest to the κοινό or common edition of the seventy, and was the purest of",
+    "reading": "the edition of Lucian came nearest to the κοινὴ or common edition of the seventy, and was the purest of"
+   },
+   {
+    "leaf": 233,
+    "page": null,
+    "ocr": "$ l\\pi' $ ἀρισερᾶ, on the left side; which some transcriber blundered into",
+    "reading": "ἐπ᾿ ἀριςερᾷ, on the left side; which some transcriber blundered into"
+   },
+   {
+    "leaf": 620,
+    "page": null,
+    "ocr": "in a word, in every action by παντή πραγματία.\" (Cat. 4, p. 58.) And again, \"when thou art",
+    "reading": "in a word, in every action ἐν παντι πραγματι.\" (Cat. 4, p. 58.) And again, \"when thou art"
+   }
+  ]
+ }
+]

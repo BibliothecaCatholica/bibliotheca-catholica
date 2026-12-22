@@ -1,0 +1,732 @@
+{
+  "id": "ia-worksofaureli02augu-h1",
+  "kind": "ocr-transcription",
+  "title": "The works of Aurelius Augustine, Bishop of Hippo : a new translation",
+  "author": "Augustine, Saint, Bishop of Hippo",
+  "rights": "Public domain in the USA. First published 1871; the scanned printing is of 1871.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "worksofaureli02augu",
+      "url": "https://archive.org/details/worksofaureli02augu",
+      "year": 1871,
+      "publisher": "Edinburgh: T. & T. Clark",
+      "ocr": "worksofaureli02augu_djvu.xml",
+      "ocrSha256": "9799f6edbd3729a33ba69762427e3173e66ce6444d1ad3ddc43a7f995e0d3f86",
+      "leaves": [
+        6,
+        556
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 21101,
+          "tesseract": 551
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (551 of 21652 lines).",
+  "words": 223426,
+  "unknownWords": 69,
+  "readRate": 0.9997,
+  "flaggedBlocks": 49,
+  "flagged": [
+    {
+      "block": 68,
+      "words": [
+        "jEneid,"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "constanticc,",
+        "eviaGeiat,"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "JZneid,",
+        "jEnekl,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "exal-"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "tation"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "jugated."
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "uEneid,",
+        "jEneid,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "evavTLov"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "JEJneid,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "sceculum,"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "cepts,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "(qiicerit)",
+        "qucestus."
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "Bataeus;"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "\"Apns",
+        "Tuyos."
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "(Eta,",
+        "^Ooov"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "(Edipus,",
+        "Danae"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Khcetian",
+        "Ehcetia."
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "\\jEneid,"
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "'Irjcroi?",
+        "Xpcarbs",
+        "Geov",
+        "vlbs",
+        "acorijp,"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "'Itjctovs",
+        "Xpiarbs",
+        "Qeov",
+        "awTrjp,"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Erythreean"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Pom."
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "yy"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "ij.-3."
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "tilings"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "opfxr],"
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "Kafcos,",
+        "sEneid,"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "\\arpeia,"
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "crKoirelv,",
+        "iirLaKoirelp"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Wtt",
+        "possumtfs"
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "Xoyiojv",
+        "(piXocrocpLa^,"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "lotted"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "conse-"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "quently,"
+      ]
+    },
+    {
+      "block": 1035,
+      "words": [
+        "accom-"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "plished"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "ptev>"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "surrcction"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "Idcean"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "jEneid,"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "JEmid,"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "Dioscoiides"
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "immor-"
+      ]
+    },
+    {
+      "block": 1269,
+      "words": [
+        "tality,"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "fi"
+      ]
+    },
+    {
+      "block": 1306,
+      "words": [
+        "reclemp-",
+        "Jolm"
+      ]
+    },
+    {
+      "block": 1324,
+      "words": [
+        "xxy."
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "Ixv."
+      ]
+    },
+    {
+      "block": 1373,
+      "words": [
+        "fistulae,"
+      ]
+    }
+  ],
+  "corrections": 69,
+  "correctionList": [
+    {
+      "ocr": "clilectio",
+      "reading": "dilectio"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Ecclns",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "elosest",
+      "reading": "closest"
+    },
+    {
+      "ocr": "Cynies",
+      "reading": "Cynics"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Sheni",
+      "reading": "Shem"
+    },
+    {
+      "ocr": "thns",
+      "reading": "thus"
+    },
+    {
+      "ocr": "hini",
+      "reading": "him"
+    },
+    {
+      "ocr": "Eclom",
+      "reading": "Edom"
+    },
+    {
+      "ocr": "Gocl",
+      "reading": "God"
+    },
+    {
+      "ocr": "thiugs",
+      "reading": "things"
+    },
+    {
+      "ocr": "Wliether",
+      "reading": "Whether"
+    },
+    {
+      "ocr": "exxvii",
+      "reading": "cxxvii"
+    },
+    {
+      "ocr": "ioth",
+      "reading": "loth"
+    },
+    {
+      "ocr": "sball",
+      "reading": "shall"
+    },
+    {
+      "ocr": "faulf",
+      "reading": "fault"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Juclah",
+      "reading": "Judah"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "Clialdees",
+      "reading": "Chaldees"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Tremhling",
+      "reading": "Trembling"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "Tarqulnius",
+      "reading": "Tarquinius"
+    },
+    {
+      "ocr": "Aliaz",
+      "reading": "Ahaz"
+    },
+    {
+      "ocr": "Aliaz",
+      "reading": "Ahaz"
+    },
+    {
+      "ocr": "Mlcah",
+      "reading": "Micah"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Zepli",
+      "reading": "Zeph"
+    },
+    {
+      "ocr": "Maccabecs",
+      "reading": "Maccabees"
+    },
+    {
+      "ocr": "Jnde",
+      "reading": "Jude"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "Tliess",
+      "reading": "Thess"
+    },
+    {
+      "ocr": "tliemselves",
+      "reading": "themselves"
+    },
+    {
+      "ocr": "ahode",
+      "reading": "abode"
+    },
+    {
+      "ocr": "tliem",
+      "reading": "them"
+    },
+    {
+      "ocr": "slavc",
+      "reading": "slave"
+    },
+    {
+      "ocr": "botli",
+      "reading": "both"
+    },
+    {
+      "ocr": "Ecdes",
+      "reading": "Eccles"
+    },
+    {
+      "ocr": "explauation",
+      "reading": "explanation"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "eartli",
+      "reading": "earth"
+    },
+    {
+      "ocr": "tish",
+      "reading": "fish"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    },
+    {
+      "ocr": "spokeri",
+      "reading": "spoken"
+    },
+    {
+      "ocr": "fiax",
+      "reading": "flax"
+    },
+    {
+      "ocr": "sonl",
+      "reading": "soul"
+    },
+    {
+      "ocr": "niiracles",
+      "reading": "miracles"
+    },
+    {
+      "ocr": "Garamantz",
+      "reading": "Garamantæ"
+    },
+    {
+      "ocr": "nnconsumed",
+      "reading": "unconsumed"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thougli",
+      "reading": "though"
+    },
+    {
+      "ocr": "iliis",
+      "reading": "illis"
+    },
+    {
+      "ocr": "dwelletli",
+      "reading": "dwelleth"
+    },
+    {
+      "ocr": "lovetli",
+      "reading": "loveth"
+    },
+    {
+      "ocr": "lovetli",
+      "reading": "loveth"
+    },
+    {
+      "ocr": "Clirist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "ohey",
+      "reading": "obey"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hnng",
+      "reading": "hung"
+    },
+    {
+      "ocr": "Eeclus",
+      "reading": "Ecclus"
+    },
+    {
+      "ocr": "understandiug",
+      "reading": "understanding"
+    }
+  ],
+  "text": "data/texts/ia-worksofaureli02augu-h1.txt",
+  "sha256": "cd6f3d2ce6162f4371b9334709b42a27c9fe039a450fa7928b52ee2bfef519dd",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 223426,
+    "unknown": 69,
+    "readRate": 0.9997,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 21101,
+      "tesseract": 551
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 89
+      },
+      "completeness": {
+        "ocr2Words": 222970,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9,
+          10,
+          28,
+          293,
+          355,
+          414
+        ],
+        "outputWords": 223426,
+        "ratio": 1.002,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 223413,
+        "unread": 69,
+        "readRate": 0.9997
+      },
+      "grc": {
+        "words": 13,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 223363,
+        "unread": 69,
+        "readByList": 0,
+        "readRate": 0.9997
+      },
+      "la": {
+        "name": "Latin",
+        "words": 49,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      556
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page (leaf 6): The Works of Aurelius Augustine, vol. II, The City of God vol. II, translated by Marcus Dods, Edinburgh: T. & T. Clark, MDCCCLXXI (1871). The indexes and the publisher's advertisements are left out."
+}

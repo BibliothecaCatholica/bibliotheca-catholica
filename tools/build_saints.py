@@ -125,6 +125,34 @@ def main():
         except saints_calendar.CalendarError as e:fail('data/saints-days.json: '+str(e))
         rt['cal']=saints_calendar.browser_summary(cal,D['saints'])
         print('calendar:',rt['cal']['total'],'entries on',len(rt['cal']['n']),'days (merged with the guide)')
+    # profile additions (docs/SAINTS.md): patronage and facts from the same facts-only calendar, and the "In their own words" line
+    import saints_profile,saints_words
+    rt['saints']=[dict(x) for x in rt['saints']]
+    import saints_lives
+    LIVES=json.loads((ROOT/'data/saints-lives.json').read_text());REL=json.loads((ROOT/'data/saints-related.json').read_text())
+    ART=json.loads((ROOT/'data/saints-art.json').read_text());START=json.loads((ROOT/'data/saints-start.json').read_text())
+    WD=json.loads((ROOT/'data/saints-wikidata.json').read_text())['saints']
+    bad=saints_lives.check(saints={x['id'] for x in rt['saints']})+saints_profile.check_related(REL,rt['saints'])
+    if bad:fail('lives or related: '+'; '.join(bad))
+    bad=saints_words.check(saints={x['id'] for x in rt['saints']})
+    if bad:fail('data/saints-words.json: '+'; '.join(bad))
+    for x in rt['saints']:
+        pf=saints_profile.facts(cal,rt['saints'],x['id']) if cal is not None else None
+        if pf:x['pf']=pf
+        w=saints_profile.words(x['id'])
+        if w:x['words']={k:w[k] for k in('work','edition','block','quote')}
+        if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}
+        if WD.get(x['id']):x['wd']=WD[x['id']]
+        if x['id'] in ART:x['art']=ART[x['id']]
+        if x['id'] in START:x['start']=START[x['id']]
+        rel=saints_profile.related(x['id'],rt['saints'],WD,REL)
+        if rel:x['related']=rel
     (ROOT/'data/saints.js').write_text('window.SAINTS_DATA='+json.dumps(rt,ensure_ascii=False,separators=(',',':'))+';\n')
+    # The lazy loader asks for data/saints.js?v=VER, and the edge keeps whatever it first served for that URL, so VER in
+    # scripts/saints.js is the hash of the file's bytes (a test fails if they drift).
+    import hashlib,re
+    ver=hashlib.sha256((ROOT/'data/saints.js').read_bytes()).hexdigest()[:10]
+    sj=ROOT/'scripts/saints.js';t=sj.read_text(encoding='utf-8');t2=re.sub(r"var VER='[^']*';","var VER='%s';"%ver,t,count=1)
+    if t2!=t:sj.write_text(t2,encoding='utf-8')
     print(len(D['saints']),'saints;',len(table),'alias keys;',len(coll),'collisions;',len(D['shelf']),'shelf books')
 if __name__=='__main__':main()

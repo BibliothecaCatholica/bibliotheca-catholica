@@ -427,6 +427,7 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
+QUOTE_FINDER_V='20261222-qf1'  # bump when scripts/quote-finder.js changes
 TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
@@ -792,6 +793,21 @@ def main():
         x=next((y for y in saints if y['id']==saint_id),None)
         days=SC.guide_days(CAL,x) if CAL and x else []
         return '<p>Saints calendar: '+', '.join(a('/saints/calendar/'+d+'/',SC.fmt_day(d)) for d in days)+'.</p>' if days else ''
+    import saints_profile as SPF
+    def profile_extra(x):
+        """Patronage and facts (from the facts-only calendar) and the "In their own words" line, as in scripts/saints.js."""
+        out=''
+        f=SPF.facts(CAL,saints,x['id']) if CAL else None
+        if f:
+            bits=[k.capitalize()+' '+f[k] for k in('born','died','beatified','canonized') if f.get(k)]
+            if bits:out+='<p>'+E(' · '.join(bits))+'</p>'
+            if f.get('patron'):out+='<p>Patronage: '+E(', '.join(f['patron']))+'</p>'
+            if f.get('disagree'):out+='<p>'+E(f['disagree'])+'</p>'
+            if bits or f.get('patron'):out+='<p>Facts from the calendar credited on the '+a('/references/','Resources')+' page.</p>'
+        w=SPF.words(x['id'])
+        if w and w['work'] in libw:
+            out+='<h2>In their own words</h2><blockquote><p>“'+E(w['quote'])+'”</p></blockquote><p>'+E(libw[w['work']]['title'])+' · '+a('/'+SPF.reader_href(w),'Read it in the text')+'</p>'
+        return out
     shelf_works={b['work_id'] for b in SD['shelf'] if b.get('work_id') in libw}
     def same_author(w):
         k=w.get('authorId') or w['author']
@@ -866,7 +882,7 @@ def main():
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
         sa=saints_by_author.get(au['id'])
-        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+cal_line(sa['id'])+prayer_cards.saint_block(sa['id'],'h3')+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
+        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+profile_extra(sa)+cal_line(sa['id'])+prayer_cards.saint_block(sa['id'],'h3')+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
         # v17: facts already in the data (era, century, vocations from tags, Doctor of the Church) and the curated links
         era=eras.get(au.get('era'));tags=[TAGL[t] for t in au.get('tags',[]) if t in TAGL]
         facts=[]
@@ -1026,7 +1042,7 @@ def main():
     for P in plans:
         out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('Reading Lists','reading/'),(P['t'],'reading/'+P['id']+'/'))])
     for x in saints:
-        if x['tier']==1:continue  # writers' pages are their author pages
+        if x['tier']==1 and x['id'] not in json.loads((ROOT/'data/saints-art.json').read_text()):continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
         L=[]
         if x.get('catholic_encyclopedia'):L.append(a(x['catholic_encyclopedia']['url'],'Catholic Encyclopedia (New Advent)',True))
         if x['feasts']['vatican_news']:L.append(a(x['feasts']['vatican_news'][0]['source_url'],'Vatican News',True))
@@ -1034,7 +1050,7 @@ def main():
         L.append(a(x['wikidata'],'Wikidata '+x['qid'],True))
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
-        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
+        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
         d=x['name']+': '+s_facts(x)[0].lower()+s_facts(x)[1:]+' Sources, feast days, and where to read more.'
         d=fit([d],DESC_EXTRA)
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))])
@@ -1165,7 +1181,19 @@ def main():
         +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script>')
     out['search-texts']=('Search inside the texts · Bibliotheca Catholica','Search the full text of every edition hosted at Bibliotheca Catholica for a word or phrase, with a snippet and a link to the exact paragraph.',
                          crumb_html(('Search and browse','search/'),('Search inside the texts',''))+ts,[crumbs(('Search and browse','search/'),('Search inside the texts','search-texts/'))])
-    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions.</p><h2>Selected reading editions</h2>',1)
+    # Quote finder (scripts/quote-finder.js): paste a line, see the exact paragraph, a close match marked as such, or nothing.
+    qf=(head('Search the reading room','Quote finder','Paste a line you have seen quoted. We look for it, word for word, in the '+str(n_ed)+' editions hosted here, and link the exact paragraph.')
+        +'<form class="ts-form qf-form" id="qf-form" role="search" action="/quote-finder/" method="get"><label for="qf-q">The line</label>'
+        +'<textarea id="qf-q" name="q" rows="3" maxlength="500" spellcheck="false"></textarea><p><button class="btn" type="submit">Find this line</button></p></form>'
+        +'<noscript><p class="callout">The quote finder needs JavaScript. Without it, try '+a('/search-texts/','Search inside the texts')+' and put the line in quotation marks.</p></noscript>'
+        +'<p class="result-meta" id="qf-meta" role="status" aria-live="polite"></p><ol class="ts-list qf-list" id="qf-out"></ol>'
+        +'<div id="qf-ask" hidden>'+study_partner.contextual_cta('search_helper')+'</div>'
+        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. Nothing you type leaves your browser.</p>'
+        +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it.</p></details>'
+        +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script><script defer src="/scripts/cite.js?v='+hashlib.sha256((ROOT/'scripts/cite.js').read_bytes()).hexdigest()[:10]+'"></script><script defer src="/scripts/quote-finder.js?v='+QUOTE_FINDER_V+'"></script>')
+    out['quote-finder']=('Quote finder · Bibliotheca Catholica','Paste a quotation and see if it appears word for word in our hosted texts, with the edition and a link to the paragraph. Close matches are marked as such.',
+                         crumb_html(('Search and browse','search/'),('Quote finder',''))+qf,[crumbs(('Search and browse','search/'),('Quote finder','quote-finder/'))])
+    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions. '+a('/quote-finder/','Quote finder')+': paste a line to see where it appears.</p><h2>Selected reading editions</h2>',1)
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
     extra_pages=ROOT/'tools/static_extra.json'
     if extra_pages.exists():

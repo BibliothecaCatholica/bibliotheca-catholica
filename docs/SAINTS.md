@@ -22,7 +22,7 @@ python3 tools/build_static.py                                        # /saints/ 
 
 `data/saints.js` is about 310 KB, so it is lazy-loaded by `BCSaints.load()` rather than included as a script tag (a change from the spec's suggestion).
 
-Every claim carries a `source_url`. Fields deliberately left out: emblems and patronages (phase 4), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
+Every claim carries a `source_url`. Fields deliberately left out: emblems (phase 4; patronage now comes from the calendar, see "Profile additions"), the CatholicSaints.Info cross-check dates, and the 30 tier 2 and 3 name-match-only CatholicSaints.Info links. Wikidata birth years that fall after the death year (century-precision values) are dropped.
 
 ## Saints and their books
 
@@ -33,6 +33,21 @@ Each saint record links to the reading room three ways (`data/saints.json`, vali
 - `works_about`: other library works about the saint (work ids): a life, a named chapter, or a novel in which the saint is a character. Add a link only when the title, a chapter title, or the text itself shows it. Novels are also listed in the top-level `novels` array and are labelled.
 
 Saint profiles and the Saint panel on author pages show these under "Read about this saint"; work pages link back ("Saint:" or "Saints in this book:"), and the timeline lists them. When a hosted book by a saint arrives, set its `authorId`; when a book about a saint arrives, add it to `works_about`.
+
+## Profile additions (December 22, 2026)
+
+Two additions on every profile and every writer-saint's Saint panel, both built by `tools/build_saints.py` into `data/saints.js` and written into the static pages by `tools/build_static.py`:
+
+- **In their own words** (`data/saints-words.json`, 27 saints with a hosted text): one short line copied exactly from the first hosted edition of a work the saint wrote, linked to its paragraph in the reader (`#/read/<work>/<edition>/<section>/<block>`). It must be the saint's own voice: never an editor, translator, compiler, or another speaker, and nothing from an adapted edition (Ignatius of Loyola's Principle and Foundation is left out because the only hosted edition is Coppens' adaptation; Catena Aurea is not used for Aquinas). A hard line wrap in the TXT counts as one space. `python3 tools/saints_words.py check` (also run by the build and `tests/test_saints_profile.py`) fails if a line is not verbatim in the named block, if the work is not the one the reader opens first, or if the saint is not in the guide. Helpers: `find <edition> <regex>` and `block <edition> <n>`. Not yet covered: Jerome (the hosted edition is Latin, so a line needs the labelled English beside it).
+- **Patronage and a short facts line** (born, died, beatified, canonized, patronage) from `data/saints-days.json`, the facts-only calendar the owner approved on November 9, 2026 for "the existing saints and calendar features" (see [SAINTS-CALENDAR](SAINTS-CALENDAR.md)). Same data, same source credit (a "Facts from the calendar credited on the Resources page" line, no per-saint CatholicSaints.Info link), nothing new fetched. Only the first sentence of each fact is kept, parentheticals are dropped, and a patronage entry that is a bare count ("7 dioceses") is left out. Where the calendar's sources disagree (different days, or different birth or death details) the profile says so in the calendar's own neutral wording. `tools/saints_profile.py` builds both.
+
+## The painted saint page (December 22, 2026)
+
+Approved by the owner on December 22 ("much MUCH better"; "so far yes it looks good"). One template, `pageV2()` in `scripts/saints.js`, with two looks: a **painted** hero (a dark single-figure museum painting from `data/saints-art.json`, files in `assets/saint-art/`, caption and credit beside it) and a **simple** light hero for every saint without one. A part with no data is left out, never shown empty. Today the painted look is Peter (Ribera, Art Institute of Chicago 1993.60), Francis (Rubens, Chicago 1983.372), and Mary Magdalene (La Tour, Met 1978.517, canvas edge cropped); each opens at `#/saints/<id>` (`/saints/<id>/` static), and Francis keeps his author page behind an "as an author" link. A saint opens the simple look at `#/saints/preview/<id>` until the owner chooses it for everyone.
+
+Parts, in order: hero (feast, born, died, canonized, beatified, patronage chips), In their own words (`data/saints-words.json`), A short life (`data/saints-lives.json`, one passage of a hosted pre-1931 life copied exactly, with its named printing and a note where the source's view needs one; `tools/saints_lives.py` checks it like the own-words lines), Start here (`data/saints-start.json`, one hosted book and one factual sentence about it), Read here (covers of hosted works by and about the saint), Related saints (`related` in the bundle: guide saints named in the saint's Wikidata family, teachers, and pupils by exact guide name, plus `data/saints-related.json`, each with a hosted block that names both), Keep the feast (a calendar link), At a glance, and a folded "Sources and where dates differ". The prayer card shows only where the prayer cards work has a named hosted prayer (`card` in the art data); a saint without one shows no card.
+
+**At a glance** labels every fact with its source. From the saints calendar: born, died, beatified, canonized (date and pope), patronage. From Wikidata (CC0, one snapshot of 2026-12-22 in `data/saints-wikidata.json`, folded in by `tools/import_saints_wikidata.py` from two SPARQL result files; Wikidata's query service allows one request a minute): religious order, occupations, places of work and residence, family, teachers and pupils, burial place, cause of death, places of birth and death. From the Vatican News list: feast days. Wikidata's patron-of back-links are not used (they name chapels and parishes). Nothing is filled from memory, and where a source is silent the row is simply absent. The Book of Saints (1921) is the planned source for the short lives still missing, once the PC has read it; see the lives plan in the project files.
 
 ## Labels
 
@@ -63,7 +78,7 @@ See [SAINTS-CALENDAR](SAINTS-CALENDAR.md): one merged, facts-only list for every
 
 ## Deferred
 
-- Phase 4: emblems and patronages.
+- Phase 4: emblems in art.
 - Further profile growth beyond the pilot. The full-year facts calendar and Hodie feature already exist; see [SAINTS-CALENDAR](SAINTS-CALENDAR.md).
 - General Roman Calendar dates and ranks (Roman Missal check), and Dicastery for the Causes of Saints status checks.
 - Roman Martyrology dates per saint, images, and short original biographies.

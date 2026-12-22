@@ -30,7 +30,7 @@ class TextArchiveTests(unittest.TestCase):
                 if record.get('kind') == 'ocr-transcription':  # the Summa Supplement, transcribed from public-domain scans
                     self.assertTrue(record['rights'].startswith('Public domain in the USA.'))
                     if record.get('rightsBasis', 'pd-date') == 'pd-date':
-                        self.assertTrue(all(pd_by_date(v['year']) for v in record['volumes']))
+                        self.assertTrue(all(pd_by_date(min(v['year'], record.get('firstPublicationYear', v['year']))) for v in record['volumes']))  # the rule runs on first publication, not on a later printing (the 1933 printing of the 1926 Queen of Seven Swords)
                     else:
                         self.assertEqual(nonrenewal_problems(record.get('nonRenewal')), [])
                     self.assertEqual(record['sha256'], entry['sha256'])

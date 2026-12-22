@@ -69,7 +69,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # editions batch 2 (November 15, 2026)
                   ('heretics', 'pg-470-r2'), ('ball-and-cross', 'pg-5265-r2'), ('man-thursday', 'pg-1695-r2'),
                   ('chesterton-francis', 'pg-63084-r2'), ('grammar-assent', 'pg-34022-r2'), ('development-doctrine', 'pg-35110'),
-                  ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120'), ('apologia', 'pg-19690-r2'),
+                  ('paradoxes-catholicism', 'pg-16309-r2'), ('life-of-teresa', 'pg-8120-r2'), ('apologia', 'pg-19690-r2'),
                   ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
                   ('catholic-church-conversion', 'pg-76305-r2'), ('ballad-white-horse', 'pg-1719-r2'), ('whats-wrong-world', 'pg-1717-r2'),
@@ -82,7 +82,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Orthodoxy flow batch 3 (November 20, 2026)
                   ('catherine-letters', 'pg-7403-r2'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442-r2'),
                   # Orthodoxy flow batch 4 (November 20, 2026)
-                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411'),
+                  ('idea-university', 'pg-24526-r2'), ('aquinas-prayer-contemplative', 'pg-22295-r2'), ('glories-of-mary', 'pg-72411-r2'),
                   # Councils Part 3 (November 20, 2026)
                   ('council-of-trent', 'peo-trent-1848-r2'),
                   # Chesterton polish batch 1 (November 21, 2026)
@@ -118,7 +118,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
                   ('what-i-saw-america', 'pg-27250'),
                   # Chapter maps batch 1 (December 10, 2026)
-                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
+                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'ia-jesuitmartyrsofc0000devi'),
                   # Chapter maps batch 2 (December 10, 2026)
                   ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254-r2'), ('appetite-of-tyranny', 'pg-11605-r2'),
                   # Chapter maps batch 3 (December 10, 2026)
@@ -140,7 +140,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
-                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'fp-20241220'),
+                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'ia-dli-ernet-476361-essays'),
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
@@ -160,7 +160,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   # Chapter maps batch 17 (December 19, 2026)
-                  ('queen-of-seven-swords', 'fp-20200364'), ('sword-of-wood', 'pga-0900731'),
+                  ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
                   ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb'),
                   # Chapter maps batch 19 (December 19, 2026)

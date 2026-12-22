@@ -261,8 +261,28 @@
       ],
       "editions": [
         {
+          "id": "pg-8120-r2",
+          "label": "Bibliotheca Catholica edition (London: Thomas Baker; New York: Benziger Bros., 1904)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-8120-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lewis, David, 1814-1895"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "The autobiography, not The Interior Castle. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Life of St. Teresa of Jesus, of the Order of Our Lady of Carmel",
+          "access": "full-text",
+          "text": "data/texts/pg-8120-r2.txt",
+          "sha256": "a3b8b9730eca7b34fcc5cc1505dacf317398c99261a96fe26315327118132495",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Thomas Baker; New York: Benziger Bros., 1904)"
+        },
+        {
           "id": "pg-8120",
-          "label": "Project Gutenberg #8120",
+          "label": "Project Gutenberg #8120 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/8120",
           "language": "English",
           "contributors": [
@@ -278,7 +298,12 @@
           "digitalRelease": "May 1, 2005",
           "access": "full-text",
           "text": "data/texts/pg-8120.txt",
-          "sha256": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc"
+          "sha256": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-8120-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -2573,8 +2598,23 @@
       "date": "1750",
       "editions": [
         {
+          "id": "pg-72411-r2",
+          "label": "Bibliotheca Catholica edition (New York: Edward Dunigan and Brother, 1852)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-72411-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "Second American edition, New York: Edward Dunigan and Brother, 1852, approved by Archbishop John Hughes of New York. The translator is not named. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The glories of Mary",
+          "access": "full-text",
+          "text": "data/texts/pg-72411-r2.txt",
+          "sha256": "563bd9692fe60b835a4fd328e5c928ce6f8b71e055165a060261984b4a05c719",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Edward Dunigan and Brother, 1852)"
+        },
+        {
           "id": "pg-72411",
-          "label": "Project Gutenberg #72411",
+          "label": "Project Gutenberg #72411 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/72411",
           "language": "English",
           "contributors": [],
@@ -2585,7 +2625,12 @@
           "digitalRelease": "Dec 14, 2023",
           "access": "full-text",
           "text": "data/texts/pg-72411.txt",
-          "sha256": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f"
+          "sha256": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-72411-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10676,8 +10721,23 @@
       "date": "1926",
       "editions": [
         {
+          "id": "ia-queenofsevenswor0000ches",
+          "label": "Bibliotheca Catholica edition (1933 Sheed & Ward printing of 1926 text)",
+          "source": "https://archive.org/details/queenofsevenswor0000ches",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1926; scanned from the 1933 printing.",
+          "checked": "2026-12-22",
+          "note": "Bibliotheca Catholica edition, transcribed from the 1933 printing (London and New York: Sheed & Ward, MCMXXXIII) of the 1926 first edition. The 1933 printing adds no new preface, notes, or poems; the contents match the 25 poems of the 1926 book. Read rate 99.99% (6,930 words, 1 unread word kept as printed).",
+          "sourceTitle": "The Queen of Seven Swords",
+          "access": "full-text",
+          "text": "data/texts/ia-queenofsevenswor0000ches.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "9cff6b69408f1289e364620bfc22e12b43b980653c02af9ff9b75f1b81ab87ec"
+        },
+        {
           "id": "fp-20200364",
-          "label": "Faded Page #20200364",
+          "label": "Faded Page #20200364 (retired; replaced by the Bibliotheca Catholica transcription)",
           "source": "https://www.fadedpage.com/showbook.php?pid=20200364",
           "language": "English",
           "contributors": [],
@@ -10689,7 +10749,12 @@
           "access": "full-text",
           "text": "data/texts/fp-20200364.txt",
           "sha256": "ad3e68ca93026dba0fb1fef02237d59216c3116c0fd7b25ce33e8b04de32f9ea",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-queenofsevenswor0000ches",
+            "reason": "Replaced by the Bibliotheca Catholica scan transcription (1933 printing of the 1926 text). Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10734,8 +10799,23 @@
       "date": "1921",
       "editions": [
         {
+          "id": "ia-dli-ernet-476361-essays",
+          "label": "Bibliotheca Catholica edition (1921 text, 1949 Dent reprint scan)",
+          "source": "https://archive.org/details/dli.ernet.476361",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1921; scanned copy is the 1949 Dent reprint of the same 1921 text.",
+          "checked": "2026-12-22",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the J. M. Dent reprint (first published 1921, last reprinted 1949; London: J. M. Dent & Sons Ltd.; New York: E. P. Dutton & Co. Inc.). Read rate 99.91% (118,848 words, 111 unread words kept as printed). Context: von Hügel was a friend of figures in the Modernist controversy but was never censured, and he submitted this book to the judgment of the Catholic Church. Essay 5, \"The Apocalyptic Element in the Teaching of Jesus\", reflects the biblical criticism of his day and is best read alongside the Church's later teaching on Scripture.",
+          "sourceTitle": "Essays and Addresses on the Philosophy of Religion (First Series)",
+          "access": "full-text",
+          "text": "data/texts/ia-dli-ernet-476361-essays.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "ba8372dd78d4fb8ba66a73db85a793fbf9911e6712f143ae84b444ac55a57428"
+        },
+        {
           "id": "fp-20241220",
-          "label": "Faded Page #20241220",
+          "label": "Faded Page #20241220 (retired; replaced by the Bibliotheca Catholica transcription)",
           "source": "https://www.fadedpage.com/showbook.php?pid=20241220",
           "language": "English",
           "contributors": [],
@@ -10747,7 +10827,12 @@
           "access": "full-text",
           "text": "data/texts/fp-20241220.txt",
           "sha256": "72914540ca2a7c3b9928eae5b594ab9bb8ce7f023e88a5e930013feb4cf2de68",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-dli-ernet-476361-essays",
+            "reason": "Replaced by the Bibliotheca Catholica scan transcription of the 1921 text (1949 Dent reprint scan). Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -11287,8 +11372,23 @@
       "date": "1925",
       "editions": [
         {
+          "id": "ia-jesuitmartyrsofc0000devi",
+          "label": "Bibliotheca Catholica edition (1925 Canadian Messenger printing)",
+          "source": "https://archive.org/details/jesuitmartyrsofc0000devi",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1925; scanned from the 1925 third edition.",
+          "checked": "2026-12-22",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1925 printing (Toronto: The Canadian Messenger, third edition, revised and augmented, 1925; Imprimatur October 5, 1925). Read rate 99.76% (58,197 words, 140 unread words kept as printed).",
+          "sourceTitle": "The Jesuit Martyrs of Canada; Together with the Martyrs Slain in the Mohawk Valley",
+          "access": "full-text",
+          "text": "data/texts/ia-jesuitmartyrsofc0000devi.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "4af0ed736533341660c6c733f4a31b16947c45fd67d353e95d1f80c9c037477e"
+        },
+        {
           "id": "fp-20240310",
-          "label": "Faded Page #20240310",
+          "label": "Faded Page #20240310 (retired; replaced by the Bibliotheca Catholica transcription)",
           "source": "https://www.fadedpage.com/showbook.php?pid=20240310",
           "language": "English",
           "contributors": [],
@@ -11299,7 +11399,12 @@
           "access": "full-text",
           "text": "data/texts/fp-20240310.txt",
           "sha256": "7581841808cfef4628415e3d97059b79873bd25b251d5f0f5d3c0bb4e8ab991d",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-jesuitmartyrsofc0000devi",
+            "reason": "Replaced by the Bibliotheca Catholica scan transcription of the 1925 printing. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

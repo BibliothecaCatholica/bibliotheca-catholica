@@ -545,6 +545,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue',
         'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
     },
+    'ia-lavieintellectue00sert-ne-r2-en': {
+        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r2',
+        'la_label': 'Éditions de la Revue des Jeunes, Paris, 1921',
+    },
 }
 
 
@@ -1232,12 +1236,14 @@ def pin_own(rid, final, verified):
 
 
 MARKS = ('*** START OF THE HOSTED TEXT ***', '*** END OF THE HOSTED TEXT ***')
+MARK_PAIRS = (MARKS, ('*** START OF THE TRANSCRIPTION ***', '*** END OF THE TRANSCRIPTION ***'))  # ours: hosted text, or our own transcription of a scan
 
 
 def hosted_body(text, eid):
     """(index among the file's blocks of the first block of the text, the text's blocks without the START and END lines).
     A START or END line may stand alone or be joined to the first or last block, as in the files hosted before rule 13."""
-    if text.count(MARKS[0]) != 1 or text.count(MARKS[1]) != 1:
+    MARKS = next((m for m in MARK_PAIRS if text.count(m[0]) == 1 and text.count(m[1]) == 1), None)
+    if MARKS is None:
         raise SystemExit('%s: the hosted text needs one START and one END line' % eid)
     whole = blocks(text)
     a = next(i for i, b in enumerate(whole) if MARKS[0] in b)
@@ -1278,6 +1284,10 @@ def build_translation(eid, cfg, en_raw):
     if tr.get('humanReview') is None and translation_checks.LABEL not in en_text:
         raise SystemExit('%s: an unreviewed translation carries the label in its header' % eid)
     flags = translation_checks.check('\n\n'.join(lb), '\n\n'.join(ebk), names_map=tr.get('names'), glossary=tr.get('glossary'))
+    # A flag the drafter or a reader has looked at and cleared is listed in the record with the reason (an OCR footnote mark or a
+    # French common word that the original capitalises is not a name or a number); any other flag still stops the build.
+    cleared = {(c['block'], c['check'], c['detail']) for c in tr.get('clearedFlags', [])}
+    flags = [f for f in flags if (f['block'], f['check'], f['detail']) not in cleared]
     if flags:
         raise SystemExit('%s: translation checks flag %s' % (eid, json.dumps(flags, ensure_ascii=False)))
     groups = [[[en0 + i], [la0 + i]] for i in range(len(lb))]

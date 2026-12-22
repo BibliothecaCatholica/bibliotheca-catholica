@@ -8011,6 +8011,42 @@
   {
    "source": {
     "kind": "epub",
+    "id": "ia-lavieintellectue00sert-ne-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd.epub"
+   },
+   "fringe": false,
+   "slug": "la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd",
+   "title": "La vie intellectuelle",
+   "author": "A.-D. Sertillanges",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-lavieintellectue00sert-ne-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "la-vie-intellectuelle-sertillanges",
+   "editionId": "ia-lavieintellectue00sert-ne-r2",
+   "hostedEditionId": "ia-lavieintellectue00sert-ne-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd.epub",
+     "bytes": 430184,
+     "sha256": "45b81562d8cd4d4ebb71628e540ef698820807386d73eda217f2d6c7fac2184c",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 188,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-68682-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/charles-dickens-critical-study-pg-68682-r2.73ff2a133a21.epub"
    },
@@ -8043,42 +8079,6 @@
       "sha256": "73ff2a133a211f376678becb1d3f27027668622276ef2422af476b82cc4a39dc",
       "verified": true
      }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 188,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "ia-lavieintellectue00sert-ne",
-    "url": "https://bibliothecacatholica.com/downloads/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2.epub"
-   },
-   "fringe": false,
-   "slug": "la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2",
-   "title": "La vie intellectuelle",
-   "author": "A.-D. Sertillanges",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition ia-lavieintellectue00sert-ne (data/library.json)",
-   "readGate": "hosted",
-   "workId": "la-vie-intellectuelle-sertillanges",
-   "editionId": "ia-lavieintellectue00sert-ne",
-   "hostedEditionId": "ia-lavieintellectue00sert-ne",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2.epub",
-     "bytes": 431205,
-     "sha256": "649ed85151a28901df792b104e45bab25eec98b6e2c9d07c65732626850e7fa5",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2.epub",
-     "upload": null
     }
    ],
    "tier": 2,
@@ -16343,8 +16343,8 @@
     "all-things-considered-pg-11505.ac3fadac522c",
     "parochial-plain-sermons-vii-ia-parochialplainse07newm.825de64b1167",
     "man-who-knew-too-much-pg-1720.60ac50f83c18",
+    "la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne-r2.45b81562d8cd",
     "charles-dickens-critical-study-pg-68682-r2.73ff2a133a21",
-    "la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.649ed85151a2",
     "tales-long-bow-pg-69185.4fa8037d4932",
     "poet-and-lunatics-pga-0900711.afe28ed154e7",
     "how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4",
@@ -16491,7 +16491,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1768171575
+   "bytes": 1768170554
   },
   "batch-2": {
    "items": [

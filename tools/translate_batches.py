@@ -17,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
-MARKS = ('*** START OF THE HOSTED TEXT ***', '*** END OF THE HOSTED TEXT ***')
+MARKS = _MARKS = ('*** START OF THE HOSTED TEXT ***', '*** END OF THE HOSTED TEXT ***')
+_MARKS_T = ('*** START OF THE TRANSCRIPTION ***', '*** END OF THE TRANSCRIPTION ***')
 INSTRUCTIONS = ('Translate each block into English, one English block for each block, in order, nothing merged, split or left out. '
                 'Keep numerals, scripture citations and proper names as the original prints them; use the glossary forms; '
                 'do not explain, soften or add. Return {"translations": [{"i": <block index>, "text": <English>}, ...]}.')
@@ -28,8 +29,10 @@ def blocks(raw):
 
 
 def body(raw):
-    """The blocks between the START and END lines (a marker may stand alone or be joined to the first or last block)."""
-    if raw.count(MARKS[0]) != 1 or raw.count(MARKS[1]) != 1:
+    """The blocks between the START and END lines (a marker may stand alone or be joined to the first or last block).
+    Our own transcriptions use TRANSCRIPTION in place of HOSTED TEXT."""
+    MARKS = next((m for m in (_MARKS, _MARKS_T) if raw.count(m[0]) == 1 and raw.count(m[1]) == 1), None)
+    if MARKS is None:
         raise SystemExit('the text needs one START and one END line')
     out = [b.replace(MARKS[0], '').replace(MARKS[1], '').strip() for b in blocks(raw)]
     a = next(i for i, b in enumerate(blocks(raw)) if MARKS[0] in b)
@@ -41,9 +44,29 @@ def body(raw):
     return part
 
 
-def split(orig, workdir, words=1200, glossary=None):
+KEEP = {'ci', 'là', 'la', 'le', 'les', 'même', 'mêmes', 'il', 'ils', 'elle', 'elles', 'on', 'je', 'tu', 'nous', 'vous', 'moi', 'toi',
+        'lui', 'y', 'en', 't', 'ce', 'dire', 'être', 'dessus', 'dessous', 'delà', 'haut', 'bas', 'mi', 'quatre', 'vingt'}
+
+
+def dehyphenate(text, words):
+    """A working copy for the translator only: a word the printer broke at a line end and the transcription kept ('pen-sée')
+    is joined when the joined form is in the word list, the second part is not a pronoun or particle that French joins by hyphen
+    (-ci, -là, -même, -il...), and the first part is not capitalised. peut-être and Jésus-Christ stay."""
+    def fix(m):
+        a, b = m.group(1), m.group(2)
+        j = (a + b).lower()
+        if j in words and b.lower() not in KEEP and a[0].islower():
+            return a + b
+        return m.group(0)
+    return re.sub(r"(?<![\w-])([^\W\d_]+)-([^\W\d_]+)(?![\w-])", fix, text)
+
+
+def split(orig, workdir, words=1200, glossary=None, wordlist=None):
     raw = Path(orig).read_text(encoding='utf-8-sig')
     bs = body(raw)
+    if wordlist:
+        wl = {w.strip().lower() for w in Path(wordlist).read_text(encoding='utf-8').splitlines() if w.strip()}
+        bs = [dehyphenate(b, wl) for b in bs]
     out = Path(workdir)
     out.mkdir(parents=True, exist_ok=True)
     groups, cur, n = [], [], 0
@@ -103,12 +126,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = ap.add_subparsers(dest='cmd', required=True)
     s = sub.add_parser('split'); s.add_argument('original'); s.add_argument('workdir')
-    s.add_argument('--words', type=int, default=1200); s.add_argument('--glossary')
+    s.add_argument('--words', type=int, default=1200); s.add_argument('--glossary'); s.add_argument('--dehyphenate', metavar='WORDLIST')
     a_ = sub.add_parser('assemble'); a_.add_argument('workdir'); a_.add_argument('header'); a_.add_argument('out')
     a_.add_argument('--names'); a_.add_argument('--glossary')
     a = ap.parse_args(argv)
     if a.cmd == 'split':
-        n, k = split(a.original, a.workdir, a.words, a.glossary)
+        n, k = split(a.original, a.workdir, a.words, a.glossary, a.dehyphenate)
         print('%d blocks in %d batches' % (n, k))
         return 0
     rep = assemble(a.workdir, a.header, a.out, a.names, a.glossary)

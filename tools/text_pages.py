@@ -8266,8 +8266,8 @@ WORKS = {
    ('30-b4-the-preacher-should-commence-his-discourse-with-prayer', '30', 'The preacher should commence his discourse with prayer to God', 'CHAP. XXX.—The preacher should commence his discourse with prayer to God.', 'Go. r.ut whether a man is going to address', 'both we and our words." ^'),
    ('31-b4-apology-for-the-length-of-the-work', '31', 'Apology for the length of the work', 'CHAP. XXXI.—Apology for the length of the work.', '64. This book has extended to a greater length', '16 (LXX.). 3 Wisd. vii. 16.'),
   ]),
- # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne), 10 parts.
- 'la-vie-intellectuelle-sertillanges': dict(edition='ia-lavieintellectue00sert-ne', kind='ch', noun='Chapter', nouns='Chapters',
+ # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
+ 'la-vie-intellectuelle-sertillanges': dict(edition='ia-lavieintellectue00sert-ne-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE TRANSCRIPTION ***\nOn trouve parmi les œuvres de saint Thomas une lettre à un certain frère Jean, où sont énumérés Seize',
   parts=[
    ('01-avant-propos', '1', 'Avant-propos', 'PRÉCEPTES POUR ACQUÉRIR LE TRÉSOR DE LA', 'Science. Cette lettre, authentique ou no', 'CHANDOLIN, 15 AOUT 1920.'),

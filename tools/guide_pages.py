@@ -1148,12 +1148,12 @@ PAGES={
  },
  'verified-edition-standard':{
   'title':'The Verified Edition Standard: What We Check in Our Editions',
-  'desc':'What Bibliotheca Catholica checks before it hosts an edition: US public-domain rights, a named printing, a read score for texts we transcribe, SHA-256 checksums, and provenance records, and what those checks do not prove.',
+  'desc':'What we check before hosting an edition: US public-domain rights, a named printing, a read score for our transcriptions, checksums, and what those do not prove.',
   'html':None,
   'jsonld':_article_ld(
    'verified-edition-standard',
    'The Verified Edition Standard: What We Check in Our Editions',
-   'What Bibliotheca Catholica checks before it hosts an edition: US public-domain rights, a named printing, a read score for texts we transcribe, SHA-256 checksums, and provenance records, and what those checks do not prove.'
+   'What we check before hosting an edition: US public-domain rights, a named printing, a read score for our transcriptions, checksums, and what those do not prove.'
   ),
  },
  'misattributed-thomas-aquinas-quotes':{

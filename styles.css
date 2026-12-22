@@ -937,6 +937,12 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 .cr-list .bc-bar{margin-top:4px}
 .cr-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;border-radius:50%}.cr-x:hover{color:var(--rubric)}
 .cr-note{margin:10px 0 0;color:var(--muted)}
+/* Save a book for offline (scripts/offline.js): quiet text controls, no cards */
+.off-box{font:15px/1.5 var(--serif);color:var(--ink2)}.off-box p{margin:0 0 8px}.off-box .muted{color:var(--muted)}.off-err{color:var(--rubric);font-style:italic}
+.off-link{font:italic 16px var(--serif);min-height:44px;padding:6px 0;border:0;background:none;color:var(--rubric);cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--gold-ink,var(--gold));text-underline-offset:3px}.off-link:hover{text-decoration-thickness:2px}
+.rb-off-menu{min-width:260px;max-width:min(340px,86vw);padding:12px;white-space:normal}.rb-off-menu .off-link{font-size:16px}.rb-off-menu button.off-link:hover{background:none}
+.off-list{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.off-list li{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.off-list a{display:flex;flex-direction:column;gap:3px;padding:12px 0 0;color:var(--ink);text-decoration:none}.off-list a:hover b{color:var(--rubric)}.off-list b{font:700 20px/1.2 var(--display)}.off-list a span{font:14px var(--sans);color:var(--ink2)}.off-list .cr-pos{color:var(--muted);font-size:13px}
 /* mobile reader bar */
 .reader-bar{display:none}
 @media(max-width:760px){

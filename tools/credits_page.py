@@ -152,7 +152,7 @@ ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), 
 
 
 def page_html(lib, hub, hero_credit):
-    import site_copy, prayer_cards
+    import site_copy, museum_editions, prayer_cards
     libw = {w['id']: w for w in lib['works']}
     books = [(w, e) for w in sorted(lib['works'], key=lambda w: (w['title'].lower(), w['id'])) for e in w['editions'] if e.get('text')]
     P = portrait_entries(hub)
@@ -172,6 +172,7 @@ def page_html(lib, hub, hero_credit):
             'not covered by the site’s own licences.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
             + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page engraving: ' + hero_credit + '</li>'
             + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
+            + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'
             + ''.join('<li id="cover-' + k + '">Cover of ' + html.escape(next((w['title'] for w, e in books if e['id'] == k), k)) + ' (' + html.escape(k) + '): ' + html.escape(v['credit']) + '</li>' for k, v in sorted(OWNER_ART.items())) + '</ul>')

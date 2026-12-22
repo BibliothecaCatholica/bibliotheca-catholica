@@ -13965,8 +13965,52 @@
       "date": "1921 (this text from the Paris printing of 1921)",
       "editions": [
         {
-          "id": "ia-lavieintellectue00sert-ne-r2",
+          "id": "ia-lavieintellectue00sert-ne-r3",
           "label": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French",
+          "source": "https://archive.org/details/lavieintellectue00sert",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-22",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "LA VIE INTELLECTUELLE",
+          "text": "data/texts/ia-lavieintellectue00sert-ne-r3.txt",
+          "sha256": "656c7c3487aa0a0a6066309d203420e61f35ea34415230b7618034de701a1a46",
+          "note": "Corrected edition of ia-lavieintellectue00sert-ne-r2 (December 22, 2026): fourteen split or misread words (such as \"labo-reuses\", \"commer-cants\", \"sim-pKfier\") settled against the page images. Before that, the -r2 read rejoined line-end hyphens with the French dictionary and corrected misreads. A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes. The title page carries no date; the imprimatur of 9 March 1921 and the line \"Copyright by Revue des Jeunes 1921\" on the next leaf date it to 1921. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, unread words and 177 lines checked against the page images. 59,960 words, 99.98% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread: one smudged word on leaf 218 is left as read and a few split words may remain. An English translation of this text made for this site is listed as its own edition once it is hosted.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)"
+        },
+        {
+          "id": "ia-lavieintellectue00sert-ne-r3-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r3-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-22",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-lavieintellectue00sert-ne-r3 (Paris, 1921, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted French text alone, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. The French is shown beside it in the reader. The French has OCR faults the translation reads through; unreadable places are marked. Corrected edition of ia-lavieintellectue00sert-ne-r2-en: same English, now beside the corrected French (-r3).",
+          "sourceTitle": "The Intellectual Life, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+          "translation": {
+            "of": "ia-lavieintellectue00sert-ne-r3",
+            "model": "Claude Sonnet 5.5",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-lavieintellectue00sert-ne-r3-en.txt",
+          "sha256": "de3efd355085d8253659491453313923e135727b990ba0acf426091078143e78"
+        },
+        {
+          "id": "ia-lavieintellectue00sert-ne-r2",
+          "label": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French (retired; replaced by the corrected read)",
           "source": "https://archive.org/details/lavieintellectue00sert",
           "language": "French",
           "contributors": [],
@@ -13978,11 +14022,16 @@
           "text": "data/texts/ia-lavieintellectue00sert-ne-r2.txt",
           "sha256": "fddfc7807d95bd0de0809710b7e506fccd6baff98c4577996f2c8c987e70efb7",
           "note": "Corrected edition of ia-lavieintellectue00sert-ne (December 22, 2026): line-end hyphens rejoined with the French dictionary, hyphenated words checked, and misreads corrected against the page images. A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes. The title page carries no date; the imprimatur of 9 March 1921 and the line \"Copyright by Revue des Jeunes 1921\" on the next leaf date it to 1921. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, unread words and 177 lines checked against the page images. 59,960 words, 99.98% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread: about thirty line-end splits remain (both halves are real words, such as \"labo-reuses\"). An English translation of this text made for this site is listed as its own edition once it is hosted.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r3",
+            "reason": "Replaced by a corrected edition: fourteen split or misread words settled against the page images. Kept so that earlier links still open it."
+          }
         },
         {
           "id": "ia-lavieintellectue00sert-ne-r2-en",
-          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921) (retired; replaced by the corrected read)",
           "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r2-en",
           "language": "English",
           "contributors": [
@@ -14006,7 +14055,12 @@
             "humanReviewed": false
           },
           "text": "data/texts/ia-lavieintellectue00sert-ne-r2-en.txt",
-          "sha256": "deaf4b912a3f52a2eea1f7d67adeaccb355b251dd81212c202717fd1113babee"
+          "sha256": "deaf4b912a3f52a2eea1f7d67adeaccb355b251dd81212c202717fd1113babee",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r3-en",
+            "reason": "Replaced by a corrected edition: fourteen split or misread words settled against the page images. Kept so that earlier links still open it."
+          }
         },
         {
           "id": "ia-lavieintellectue00sert-ne",
@@ -14025,7 +14079,7 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
           "retired": {
             "date": "2026-12-22",
-            "replacedBy": "ia-lavieintellectue00sert-ne-r2",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r3",
             "reason": "Replaced by a corrected read: line-end hyphens rejoined with the French dictionary, hyphenated words checked, and misreads corrected against the page images. Kept so that earlier links still open it."
           }
         }

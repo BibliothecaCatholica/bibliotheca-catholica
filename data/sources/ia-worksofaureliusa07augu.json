@@ -28,11 +28,11 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (809 of 17571 lines).",
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (809 of 17571 lines).",
   "words": 190063,
-  "unknownWords": 163,
-  "readRate": 0.9991,
-  "flaggedBlocks": 126,
+  "unknownWords": 186,
+  "readRate": 0.999,
+  "flaggedBlocks": 144,
   "flagged": [
     {
       "block": 25,
@@ -40,8 +40,15 @@
         "Consentium,",
         "Evodium,",
         "Marcellinum,",
+        "forty-sLx",
         "nonum",
         "prematur"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "T-jj^^"
       ]
     },
     {
@@ -101,6 +108,12 @@
         "Similitudines.?",
         "recubitu.",
         "seeLXX."
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "in-timated,—namely,"
       ]
     },
     {
@@ -177,6 +190,12 @@
       ]
     },
     {
+      "block": 255,
+      "words": [
+        "wei-e"
+      ]
+    },
+    {
       "block": 257,
       "words": [
         "Spelunca"
@@ -223,6 +242,12 @@
       "block": 291,
       "words": [
         "thincrs"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "far-reachinoj"
       ]
     },
     {
@@ -384,6 +409,18 @@
       ]
     },
     {
+      "block": 468,
+      "words": [
+        "ovo-iq,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "a^wpto-ra,"
+      ]
+    },
+    {
       "block": 477,
       "words": [
         "equalities,"
@@ -422,6 +459,24 @@
       ]
     },
     {
+      "block": 520,
+      "words": [
+        "co-eval"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "areu-ment"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "beo-at:"
+      ]
+    },
+    {
       "block": 528,
       "words": [
         "interchangeably"
@@ -452,9 +507,33 @@
       ]
     },
     {
+      "block": 585,
+      "words": [
+        "sub-sist—(For"
+      ]
+    },
+    {
       "block": 594,
       "words": [
         "vd."
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "ofu-hat"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "neitl-ier"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "seo-Gixl,"
       ]
     },
     {
@@ -523,6 +602,7 @@
     {
       "block": 702,
       "words": [
+        "teme-tum^",
         "trisyllabic"
       ]
     },
@@ -595,9 +675,16 @@
       ]
     },
     {
+      "block": 773,
+      "words": [
+        "sonie-thing"
+      ]
+    },
+    {
       "block": 795,
       "words": [
-        "bable"
+        "bable",
+        "bu-ths."
       ]
     },
     {
@@ -619,6 +706,18 @@
       ]
     },
     {
+      "block": 808,
+      "words": [
+        "ti-ue"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Oeoai-jSeta."
+      ]
+    },
+    {
       "block": 837,
       "words": [
         "posited"
@@ -628,6 +727,7 @@
       "block": 853,
       "words": [
         "bisyllabic",
+        "quadri-syllable",
         "crediderunt",
         "crediderunt"
       ]
@@ -674,7 +774,8 @@
     {
       "block": 898,
       "words": [
-        "^cts"
+        "^cts",
+        "IG-IS."
       ]
     },
     {
@@ -702,6 +803,12 @@
       ]
     },
     {
+      "block": 963,
+      "words": [
+        "know-leclge"
+      ]
+    },
+    {
       "block": 972,
       "words": [
         "jEneid,"
@@ -717,6 +824,12 @@
       "block": 1025,
       "words": [
         "js.^_"
+      ]
+    },
+    {
+      "block": 1042,
+      "words": [
+        "u-hich"
       ]
     },
     {
@@ -828,7 +941,7 @@
       ]
     }
   ],
-  "corrections": 255,
+  "corrections": 252,
   "correctionList": [
     {
       "ocr": "adliering",
@@ -849,18 +962,6 @@
     {
       "ocr": "tlie",
       "reading": "the"
-    },
-    {
-      "ocr": "leclge",
-      "reading": "ledge"
-    },
-    {
-      "ocr": "commeuded",
-      "reading": "commended"
-    },
-    {
-      "ocr": "baloes",
-      "reading": "haloes"
     },
     {
       "ocr": "johu",
@@ -1852,13 +1953,21 @@
     }
   ],
   "text": "data/texts/ia-worksofaureliusa07augu.txt",
-  "sha256": "c816bf331af6647ce89190b3c7218701ce4b1b17f7441f6b09ac84138b1cefa6",
+  "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
   "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "leclge ; \" ^ and yet lias commeuded Him to us, as to baloes in",
+      "reading": "ledge;\"¹ and yet has commended Him to us, as to babes in"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
     "words": 190063,
-    "unknown": 163,
-    "readRate": 0.9991,
+    "unknown": 186,
+    "readRate": 0.999,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1908,8 +2017,8 @@
     "scripts": {
       "latin": {
         "words": 190053,
-        "unread": 163,
-        "readRate": 0.9991
+        "unread": 186,
+        "readRate": 0.999
       },
       "grc": {
         "words": 10,
@@ -1924,9 +2033,9 @@
       "en": {
         "name": "English",
         "words": 190049,
-        "unread": 163,
+        "unread": 186,
         "readByList": 0,
-        "readRate": 0.9991
+        "readRate": 0.999
       },
       "pt": {
         "name": "Portuguese",
@@ -1974,9 +2083,10 @@
         "pages": "441-448"
       }
     ],
-    "handFixes": 0,
+    "handFixes": 1,
     "verifiedWords": 0,
     "foreignWords": {},
+    "hyphenCheck": true,
     "measured": "2026-12-22"
   },
   "omitted": [

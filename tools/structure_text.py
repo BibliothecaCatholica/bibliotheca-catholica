@@ -227,6 +227,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r2'),
+                  # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.
+                  ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

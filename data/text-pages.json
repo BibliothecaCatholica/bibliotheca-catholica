@@ -130490,6 +130490,167 @@
     "front": [],
     "em": []
    }
+  },
+  "regole-della-vita-matrimoniale": {
+   "partD": {
+    "about": "Cherubino da Siena's rules for Christian marriage, in Italian: what the husband owes the wife and the wife the husband, the four rules of the marriage act, and nine theological conclusions on impediments. The preface of the editors and the index of the 1888 reprint are left in the reader and not mapped.",
+    "words": 16118,
+    "minutes": 70
+   },
+   "edition": "ia-regoledellavitam00cheruoft-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+   "blocks": 116,
+   "items": [
+    {
+     "slug": "01-capitolo-primo",
+     "num": "1",
+     "title": "Capitolo primo: le cose che il marito deve alla moglie",
+     "heading": 13,
+     "start": 17,
+     "end": 23,
+     "section": 0,
+     "words": 2152,
+     "firstWords": "Sciat unusquisque suum vas possidere in sanctificatione et honore. Considerando, e con",
+     "titleBlocks": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "slug": "02-capitolo-secondo",
+     "num": "2",
+     "title": "Capitolo secondo: le cose che la moglie deve al marito",
+     "heading": 24,
+     "start": 25,
+     "end": 29,
+     "section": 0,
+     "words": 1037,
+     "firstWords": "La prima cosa, la quale è tenuta la mogliera al suo marito,"
+    },
+    {
+     "slug": "03-capitolo-terzo",
+     "num": "3",
+     "title": "Capitolo terzo: le cose dovute dall'uno e dall'altra",
+     "heading": 30,
+     "start": 31,
+     "end": 39,
+     "section": 0,
+     "words": 2378,
+     "firstWords": "La prima cosa, la quale tu, marito, se' tenuto alla moglie tua,"
+    },
+    {
+     "slug": "04-nota-anima",
+     "num": "4",
+     "title": "Nota, anima, e sensazione",
+     "heading": 40,
+     "start": 41,
+     "end": 43,
+     "section": 1,
+     "words": 552,
+     "firstWords": "Questo domandare e rendere lo debito coniugale e matrimoniale, cioè questa copula"
+    },
+    {
+     "slug": "05-prima-regola",
+     "num": "5",
+     "title": "Prima regola, intenzionale",
+     "heading": 44,
+     "start": 45,
+     "end": 49,
+     "section": 1,
+     "words": 588,
+     "firstWords": "La prima regola è chiamata intenzionale; la quale insegna per che cagione"
+    },
+    {
+     "slug": "06-quattro-cagioni",
+     "num": "6",
+     "title": "Le quattro cagioni per le quali l'atto coniugale è peccato",
+     "heading": 50,
+     "start": 51,
+     "end": 67,
+     "section": 1,
+     "words": 3984,
+     "firstWords": "Come quattro cagioni sono quelle per le quali lo atto conjugale e"
+    },
+    {
+     "slug": "07-quarta-regola",
+     "num": "7",
+     "title": "Quarta e ultima regola, modale",
+     "heading": 68,
+     "start": 69,
+     "end": 87,
+     "section": 1,
+     "words": 3980,
+     "firstWords": "La quarta e ultima regola, la quale le persone conjugate nell’ atto"
+    },
+    {
+     "slug": "08-conclusioni-teologiche",
+     "num": "8",
+     "title": "Le nove conclusioni teologiche",
+     "heading": 88,
+     "start": 89,
+     "end": 107,
+     "section": 2,
+     "words": 1447,
+     "firstWords": "La prima conclusione è questa. Se uno uomo uccide la sua moglie,"
+    }
+   ],
+   "structure": {
+    "sha256": "bea300f6c74bf143421bb1c444896903c9bd3f9b538af76604440b33825b93bb",
+    "source": "data/structured/regole-della-vita-matrimoniale-ia-regoledellavitam00cheruoft-ne.json",
+    "roles": [
+     [
+      13,
+      "chapter"
+     ],
+     [
+      14,
+      "heading"
+     ],
+     [
+      15,
+      "heading"
+     ],
+     [
+      16,
+      "heading"
+     ],
+     [
+      24,
+      "chapter"
+     ],
+     [
+      30,
+      "chapter"
+     ],
+     [
+      40,
+      "chapter"
+     ],
+     [
+      44,
+      "chapter"
+     ],
+     [
+      50,
+      "chapter"
+     ],
+     [
+      68,
+      "chapter"
+     ],
+     [
+      88,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

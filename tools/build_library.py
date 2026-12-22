@@ -140,7 +140,7 @@ def validate(catalog):
                     tr = source['translation']
                     orig = next(x for x in work['editions'] if x['id'] == tr['original'])
                     assert ids_here.index(orig['id']) < ids_here.index(edition['id']), edition['id']
-                    assert orig.get('text') and not orig.get('retired') and orig['sha256'] == tr['originalSha256'], edition['id']
+                    assert orig.get('text') and (edition.get('retired') or not orig.get('retired')) and orig['sha256'] == tr['originalSha256'], edition['id']  # a retired translation may name the retired original it was made from
                     assert orig.get('language') and orig['language'] != 'English' and edition.get('language') == 'English', edition['id']
                     assert source['sha256'] == edition['sha256'] and source['title'] == edition['sourceTitle'], edition['id']
                     assert edition.get('rightsBasis') == 'open-license' and edition['rights'].startswith('Open license: CC BY 4.0'), edition['id']

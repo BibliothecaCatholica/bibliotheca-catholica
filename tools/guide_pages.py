@@ -533,13 +533,14 @@ def scripture_tradition_html():
 
 def verified_edition_standard_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
-     '<h1>The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text</h1>'
-     '<p class="lede">Every hosted book in Bibliotheca Catholica passes a strict, fail-closed pipeline before publication: edition-specific US public-domain rights verification, two-model OCR comparison with human spot-checks, structural validation, and published SHA-256 checksums. Here is how our editions differ from raw Archive.org scans and unverified copies.</p></div>'
+     '<h1>The Verified Edition Standard: What We Check in Our Editions</h1>'
+     '<p class="lede">Every hosted edition is held to recorded checks before publication: an edition-specific US public-domain rights basis, a named printing, a published SHA-256 checksum, and a provenance record. Texts we transcribe ourselves also get a read score. The checks are not the same for every edition, and none of them is a proofreading.</p></div>'
      '<section class="guide-section">'
      '<h2>1. Fail-Closed Public-Domain Rights Check</h2>'
      '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in 1930 or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. Unknown rights fail closed. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
-     '<h2>2. Two-Model OCR Verification and Read Gate</h2>'
-     '<p>Raw automated scans of 19th-century books frequently drop Latin accents, garble footnotes, or skip lines. During digitization and cleanup, we retain original source bytes, cross-check readings against page images, and log disclosed uncertainties in editor footnotes so readers know exactly where a scan is unclear.</p>'
+     '<h2>2. The Read Score for Texts We Transcribe</h2>'
+     '<p>For an edition we transcribe from a page scan, OCR engines read the pages and the text must reach a read score of 99.5% to be hosted. The score is the share of words that are known words, or that were checked against the page image. Misreadings are corrected against the page image and recorded in the edition’s source record, and a local vision model may propose readings from page crops that are kept only if the image shows them. A sample of the kept readings is then spot-checked. Some passages cannot be settled from the scan, and those carry an editor’s footnote saying so.</p>'
+     '<p>The score is a floor, not a proofreading: it cannot see a misreading that spells another real word. Editions that Bibliotheca Catholica prepared from another text, such as a Project Gutenberg file, have no read score. Where their credit says “checked against” a printing, the text was compared word by word with a dated scan of that printing and agreed at 95% or better. Machine-assisted translations are labelled as drafts that no person has reviewed.</p>'
      '<h2>3. SHA-256 Checksums and Provenance Records</h2>'
      '<p>Every hosted edition publishes its SHA-256 checksum, source URL, translator credits, and rights basis on the <a href="/credits/">Sources and credits</a> page, inside the reader colophon, and as machine-readable provenance JSON under <code>https://texts.bibliothecacatholica.com/provenance/</code>. If a byte ever changes, the checksum catches it immediately.</p>'
      '<h2>4. Open Bibliographic Data (CC0)</h2>'
@@ -1158,13 +1159,13 @@ PAGES={
   ),
  },
  'verified-edition-standard':{
-  'title':'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
-  'desc':'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.',
+  'title':'The Verified Edition Standard: What We Check in Our Editions',
+  'desc':'What Bibliotheca Catholica checks before it hosts an edition: US public-domain rights, a named printing, a read score for texts we transcribe, SHA-256 checksums, and provenance records, and what those checks do not prove.',
   'html':None,
   'jsonld':_article_ld(
    'verified-edition-standard',
-   'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
-   'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.'
+   'The Verified Edition Standard: What We Check in Our Editions',
+   'What Bibliotheca Catholica checks before it hosts an edition: US public-domain rights, a named printing, a read score for texts we transcribe, SHA-256 checksums, and provenance records, and what those checks do not prove.'
   ),
  },
  'misattributed-thomas-aquinas-quotes':{

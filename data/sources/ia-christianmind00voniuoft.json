@@ -1,0 +1,536 @@
+{
+  "id": "ia-christianmind00voniuoft",
+  "kind": "ocr-transcription",
+  "title": "The Christian Mind",
+  "author": "Anscar Vonier",
+  "rights": "Public domain in the USA. First published 1920; the scanned printing is of 1920.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "christianmind00voniuoft",
+      "url": "https://archive.org/details/christianmind00voniuoft",
+      "year": 1920,
+      "publisher": "St. Louis : Herder",
+      "ocr": "christianmind00voniuoft_djvu.xml",
+      "ocrSha256": "c6e0600d27797ef518c72d387973f05e616207f215dc0cfa7a510662ca671ffd",
+      "leaves": [
+        0,
+        229
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5366,
+          "tesseract": 104
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (104 of 5470 lines).",
+  "words": 42697,
+  "unknownWords": 68,
+  "readRate": 0.9984,
+  "flaggedBlocks": 55,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Digitized",
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "attestatione",
+        "censoris",
+        "deputati,",
+        "Buckfastriensi,",
+        "Anschario",
+        "Vonier",
+        "exaratum,",
+        "permittimus,"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Sublaci,"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "sigilli."
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Vic."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Frihurgi",
+        "Brisgoviac,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Vic."
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Buckfast"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "fullgrown"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "tellect"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "vitalities,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "supercreation,",
+        "incomprehensibly"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "vitalities"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "etherial"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "containment"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "rabbinic"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "wholeheartedly."
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "all-suffi-ciency"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "bilateral",
+        "unilateral"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "bilateral"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "unilateral"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "noire,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "eminentiae\"."
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "xzicrc;"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "xzimq"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "causa-tive"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "{xTiafxa)"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Pleroma,"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "mutualities"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "dition",
+        "survivance."
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "selfconsciousness"
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "selfconscious"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "spiritistic"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "osculo"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "spiritistic"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "permanency"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "tritmiphans."
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "militans,",
+        "triiimphans,"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "illtreated"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "assessorial"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "specialissinia."
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "specia-lissinia"
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "antinominian"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "vzscerzbus"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "“Divisus"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "apostrophy:"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "baptizati"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "vaingloryings"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "lubri-cities"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "coigne"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "lifegiving"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "enthronisation"
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "iiii",
+      "reading": "liii"
+    },
+    {
+      "ocr": "TertuUian",
+      "reading": "Tertullian"
+    },
+    {
+      "ocr": "hked",
+      "reading": "liked"
+    },
+    {
+      "ocr": "hehold",
+      "reading": "behold"
+    },
+    {
+      "ocr": "inimediate",
+      "reading": "immediate"
+    },
+    {
+      "ocr": "dehberate",
+      "reading": "deliberate"
+    },
+    {
+      "ocr": "livetli",
+      "reading": "liveth"
+    },
+    {
+      "ocr": "dehver",
+      "reading": "deliver"
+    },
+    {
+      "ocr": "reahty",
+      "reading": "reality"
+    },
+    {
+      "ocr": "mortahty",
+      "reading": "mortality"
+    },
+    {
+      "ocr": "Ecclesla",
+      "reading": "Ecclesia"
+    },
+    {
+      "ocr": "Ecclcsia",
+      "reading": "Ecclesia"
+    },
+    {
+      "ocr": "tlirough",
+      "reading": "through"
+    },
+    {
+      "ocr": "hghtness",
+      "reading": "lightness"
+    },
+    {
+      "ocr": "tought",
+      "reading": "fought"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "dehver",
+      "reading": "deliver"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    }
+  ],
+  "text": "data/texts/ia-christianmind00voniuoft.txt",
+  "sha256": "26f69188281cb14e7d7c45653b9ab3dd951aec5dc3f0ffe197c20031689f9a7d",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 42697,
+    "unknown": 68,
+    "readRate": 0.9984,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5366,
+      "tesseract": 104
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 42738,
+        "shortLeaves": [
+          2
+        ],
+        "leavesLostText": [
+          2
+        ],
+        "outputWords": 42697,
+        "ratio": 0.999,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 42697,
+        "unread": 68,
+        "readRate": 0.9984
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 42697,
+        "unread": 68,
+        "readByList": 0,
+        "readRate": 0.9984
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      229
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E066: St. Louis: Herder, 1920 (catalog record, unchecked); read the title page before using the credit"
+}

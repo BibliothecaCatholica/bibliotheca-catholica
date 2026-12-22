@@ -1,0 +1,1345 @@
+{
+  "id": "ia-letterstoyoungme00lacoiala",
+  "kind": "ocr-transcription",
+  "title": "Letters to Young Men",
+  "author": "Henri-Dominique Lacordaire",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "letterstoyoungme00lacoiala",
+      "url": "https://archive.org/details/letterstoyoungme00lacoiala",
+      "year": 1902,
+      "publisher": "London : Art & Book Co.",
+      "ocr": "letterstoyoungme00lacoiala_djvu.xml",
+      "ocrSha256": "b40e705eaeb72f3df4113c3c687da072e7216233f9e897637fb3ab727669a21e",
+      "leaves": [
+        0,
+        267
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8584,
+          "tesseract": 27
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (27 of 8611 lines).",
+  "words": 68280,
+  "unknownWords": 269,
+  "readRate": 0.9961,
+  "flaggedBlocks": 188,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Birminghamiensis"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Perreyve,",
+        "Trenor",
+        "Trenor"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Loi",
+        "Falloux",
+        "\"Avenir\"",
+        "Lamennais"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "\"Avenir\"",
+        "sous-prefet"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Chocarne,",
+        "Drane.]"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Drane's",
+        "Chocarne's"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "\"Avenir\""
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "\"Avenir\"",
+        "Lamennais",
+        "Lamennais's"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Lamennais"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Lamennais's"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Quercia:"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Lamennais............"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Lamennais",
+        "Lamennais",
+        "Soreze—",
+        "Moderatioh",
+        "Sorfeze",
+        "Soreze",
+        "Soreze",
+        "Soreze..."
+      ],
+      "n": 11
+    },
+    {
+      "block": 68,
+      "words": [
+        "amenity"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Quadragesima.\""
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "irreformable"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "concerningfaith"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Quercia:",
+        "Quercia,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Quercia^",
+        "Chesnaie.",
+        "Quercia."
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Quercia,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Joad:"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "obedienti®."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Jandel,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "harrassed"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "crucifies"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Lamennaisians,"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Chalais,"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Nescis"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "'prenticeship."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Soreze.]"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "self-sacri-fice,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Chevreuse,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "pacta",
+        "conventa,"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Chalais;",
+        "Chalais"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Aescula-pius"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Kolsim,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Hinckley,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Hinckley"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Multiformis"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Hinckley,",
+        "Cheadle"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "dilapidation,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Chalais"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Biarritz"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "legendo,",
+        "scrtbendoy",
+        "medttando,"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Condren,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "conversati",
+        "sinceritate"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Chalais,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Draguignan,"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Chalais,",
+        "mistral"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Oullins",
+        "Chalais.",
+        "Oullins",
+        "Chalais",
+        "Sappey,",
+        "Chalais",
+        "Mattaincourt,",
+        "Fourier,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Dictionnaire"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Chalais,"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Oullins,"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "notabi-lities",
+        "artichokes,",
+        "artichokes"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "interlining:"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Lamennais"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Meudon."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Chesnaie,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Lamennais.)"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Lamennais",
+        "Chesnaie,"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Chesnaie"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "juste-mtlteUy"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Chesnaie"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Lamennais.)"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Oullins,"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Oullins,"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "*mâtre-d'étude*,",
+        "*maître-d'étude*,"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Soreze."
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Soreze."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Soreze",
+        "Soreze"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Oullins,"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Vauvenargues,"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "Correspondant.\""
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Malade,"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Correspondant.\""
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Correspondant"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Soreze",
+        "Soreze"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Chocarnefc"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "Cercle",
+        "Catholique,\""
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Chocarne"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Correspondant"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Nunciature,"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "s'entr'ouvrit;",
+        "^perdu",
+        "clarte\"",
+        "nue",
+        "L'Enfer",
+        "meme",
+        "vainqueur,"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Tonnell£,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "Vicomte",
+        "Jouffroy,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Soreze",
+        "Soreze."
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Correspondant,\""
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Modicse",
+        "dubitasti"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "jfr",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Tityrus",
+        "Melibseus."
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Soreze"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "indigetes"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Falloux,",
+        "Villemain"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "nolle",
+        "demum"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "Esteban",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Esteban",
+        "Manobel,"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Soreze",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "*m-maculatum"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "jfr",
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Senses---“Oppor-tunity"
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "federated,"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Soreze;"
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "skipper"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Soreze,"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "Tocqueville",
+        "lodestar"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Tocqueville"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "re-ligion—which"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Harpe"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "followingworks,",
+        "includingthose"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Espagnole;"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "1'Indiffe'rence."
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "touchant"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "Theodicee."
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "Aisy-le-Duc,"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "creans"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "Aisy-le-Duc",
+        "(C6te-d'Or)."
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "Deschamps"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "lycee"
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "Iyc6e",
+        "Normale",
+        "Delahaye,"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "Delahaye"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "Riambourg,",
+        "Guillemin,",
+        "avocat",
+        "conseil.",
+        "Guillemin,"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "Riambourg",
+        "Guillemin",
+        "Gerbet,",
+        "Bureaux",
+        "Aumonerie,",
+        "Fraysin-nous"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "ennoblement."
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "perience"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "humain",
+      "reading": "human"
+    }
+  ],
+  "text": "data/texts/ia-letterstoyoungme00lacoiala.txt",
+  "sha256": "e89c7e3bd4e13d503a3adc9b719cc80a58e9160abd767b8758a90faa30cd5477",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 68280,
+    "unknown": 269,
+    "readRate": 0.9961,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8584,
+      "tesseract": 27
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 21
+      },
+      "completeness": {
+        "ocr2Words": 67534,
+        "shortLeaves": [],
+        "leavesLostText": [
+          3
+        ],
+        "outputWords": 68280,
+        "ratio": 1.011,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 68280,
+        "unread": 269,
+        "readRate": 0.9961
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 68144,
+        "unread": 269,
+        "readByList": 0,
+        "readRate": 0.9961
+      },
+      "fr": {
+        "name": "French",
+        "words": 136,
+        "unread": 0,
+        "readByList": 22,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      267
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 72,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-W108: London: Art & Book Co, 1902 (catalog record, unchecked); read the title page before using the credit"
+}

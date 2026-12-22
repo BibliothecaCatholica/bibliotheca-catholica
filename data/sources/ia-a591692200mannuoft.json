@@ -1,0 +1,414 @@
+{
+  "id": "ia-a591692200mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Love of Jesus to Penitents",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1872; the scanned printing is of 1872.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591692200mannuoft",
+      "url": "https://archive.org/details/a591692200mannuoft",
+      "year": 1872,
+      "publisher": "London : Burns, Oates",
+      "ocr": "a591692200mannuoft_djvu.xml",
+      "ocrSha256": "c9e059c966a4466ed6e2009ccdbb28e293ac45a415f98ddb9ae72c50ea6dd0e6",
+      "leaves": [
+        0,
+        147
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3365,
+          "tesseract": 95
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (95 of 3460 lines).",
+  "words": 24879,
+  "unknownWords": 62,
+  "readRate": 0.9975,
+  "flaggedBlocks": 40,
+  "flagged": [
+    {
+      "block": 52,
+      "words": [
+        "Baptismus",
+        "laboriosus,\""
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "tardier"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "dimittit,\"*"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "self-com-placency."
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Sordet",
+        "fulget",
+        "opeantis,\""
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Mechtildis:"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Selectz",
+        "Mechtildis,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "sanc-tificationof"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "devo-"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "coeno"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Capistrano"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "delicata",
+        "undulates"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "facinations,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Contritionem",
+        "pracedit"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Cochin"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Sa-cramerit"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "jection:"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Marie-Eustelle",
+        "Harpain,"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Taigi,",
+        "Lataste,"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Lateau"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "pompe,"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "\"Di\"r-n-».T<M",
+        "rn-r-i^"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Emmerich",
+        "Fander:"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Redemptorist",
+        "roan,"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Mechtilde."
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Quaranf"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "roan,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Roan,"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Roan,"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Liturgica:",
+        "Raccolta"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Eii",
+        "Harpain.",
+        "Wylteliam,",
+        "Olier"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Swetehine."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Rosalie",
+        "Mdlle.",
+        "La-mourous."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Darras’"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Quito.",
+        "Soyecourt."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Abulchar",
+        "Bisciarah."
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Seton."
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "d'Andreis.",
+        "Philomena.",
+        "Flaget.",
+        "Maginn."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Corean"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "MonseigneurBerneuM,"
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "Sarictus",
+      "reading": "Sanctus"
+    },
+    {
+      "ocr": "sirifulness",
+      "reading": "sinfulness"
+    },
+    {
+      "ocr": "Eestasies",
+      "reading": "Ecstasies"
+    },
+    {
+      "ocr": "ruine",
+      "reading": "rhine"
+    },
+    {
+      "ocr": "Catliolic",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Epliraim",
+      "reading": "Ephraim"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    }
+  ],
+  "text": "data/texts/ia-a591692200mannuoft.txt",
+  "sha256": "107b7f841b431b96c8fc235695d9e036a7b6b5fd045b96d6957ba3a531b892ed",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 24879,
+    "unknown": 62,
+    "readRate": 0.9975,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3365,
+      "tesseract": 95
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 24884,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          26
+        ],
+        "outputWords": 24879,
+        "ratio": 0.9998,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 24879,
+        "unread": 62,
+        "readRate": 0.9975
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24879,
+        "unread": 62,
+        "readByList": 0,
+        "readRate": 0.9975
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      147
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E055: London: Burns, Oates, 1872 (catalog record, unchecked); read the title page before using the credit"
+}

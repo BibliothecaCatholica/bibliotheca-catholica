@@ -1,0 +1,518 @@
+{
+  "id": "ia-stignatiusautobi00ignauoft",
+  "kind": "ocr-transcription",
+  "title": "The Autobiography of St. Ignatius",
+  "author": "Ignatius of Loyola, ed. J. F. X. O'Conor",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stignatiusautobi00ignauoft",
+      "url": "https://archive.org/details/stignatiusautobi00ignauoft",
+      "year": 1900,
+      "publisher": "New York : Benziger Brothers",
+      "ocr": "stignatiusautobi00ignauoft_djvu.xml",
+      "ocrSha256": "2f8a8b4d09a62ec3b9f441f88544adf0f2f2cf81ae02fec725c7191531e02ad4",
+      "leaves": [
+        0,
+        193
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3599,
+          "tesseract": 9
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (9 of 3608 lines).",
+  "words": 23144,
+  "unknownWords": 116,
+  "readRate": 0.995,
+  "flaggedBlocks": 54,
+  "flagged": [
+    {
+      "block": 13,
+      "words": [
+        "Provincialis",
+        "Marylandite",
+        "Nco-Eboractnut."
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Stimmen",
+        "Laach,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Codretto,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Ogna,",
+        "Aruncuz.",
+        "Ogna"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "fellow-trav",
+        "eler,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "byway"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Faria.",
+        "grayish"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "ating"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Chizoa"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Salinae,",
+        "Minez,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Can-tabrian,",
+        "Dorea,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Guya,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Legati"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Cardena,"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Jaen."
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Giruellus,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Calisto,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Calisto."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Calisto"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Calisto"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "subprior",
+        "Calisto"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Peralta,",
+        "Cantabrian"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Peralta",
+        "Peralta"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Calisto,",
+        "Caceres,",
+        "Artiaga,",
+        "Leonora",
+        "Mascarenas",
+        "Calisto,",
+        "burses",
+        "burse."
+      ],
+      "n": 13
+    },
+    {
+      "block": 239,
+      "words": [
+        "Caceres",
+        "Peralta,"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Fragus"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Fragus",
+        "Fragus"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Almazonus,",
+        "Siguensa"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Contarenus,",
+        "Rozes",
+        "Hozes,",
+        "Hozes"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Ortiz",
+        "Verallus."
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Codurus"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Bassanum.",
+        "Bassanum,"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Ortiz,",
+        "Hozes",
+        "Sixtine",
+        "Mindarra",
+        "Berrera,"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Babadilla."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Codura,"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Peltier,"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Pallavicini;"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Poree"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Sommervogel,",
+        "Pachtler."
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Curley,",
+        "Sestini."
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Hagen,",
+        "Algue."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Garucci,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Harvas,",
+        "Gheyn."
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Franzelin."
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Cominbricenses,"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Busenbaum,",
+        "Gury,",
+        "Ballerini,",
+        "Lehmkuhl,",
+        "Genicot."
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Scaramelli,",
+        "Grou."
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Watragan"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Dillengen,",
+        "Gratz,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Malucca,",
+        "Spokane",
+        "Spokane."
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "insti"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Cuba,"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Mangalore",
+        "Mu-",
+        "Manila",
+        "nicipal",
+        "Athe-neum,",
+        "Cuba,",
+        "Havana,",
+        "Cienfue-gos,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 336,
+      "words": [
+        "Clongoes",
+        "Mangalore,",
+        "Alabama;",
+        "Georgetown"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "Nibil",
+      "reading": "Nihil"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "lona",
+      "reading": "iona"
+    },
+    {
+      "ocr": "lona",
+      "reading": "iona"
+    },
+    {
+      "ocr": "fidel",
+      "reading": "fidei"
+    }
+  ],
+  "text": "data/texts/ia-stignatiusautobi00ignauoft.txt",
+  "sha256": "a4a66e002b5e950f43fe3be32ac23d34ad0684e0e8fd90d496bee521485a219b",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23144,
+    "unknown": 116,
+    "readRate": 0.995,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3599,
+      "tesseract": 9
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 169
+      },
+      "completeness": {
+        "ocr2Words": 22803,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0
+        ],
+        "outputWords": 23144,
+        "ratio": 1.015,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23144,
+        "unread": 116,
+        "readRate": 0.995
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23144,
+        "unread": 116,
+        "readByList": 0,
+        "readRate": 0.995
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      193
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 41,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E117: New York: Benziger Brothers, 1900 (catalog record, unchecked); read the title page before using the credit"
+}

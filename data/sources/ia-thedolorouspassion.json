@@ -1,0 +1,1662 @@
+{
+  "id": "ia-thedolorouspassion",
+  "kind": "ocr-transcription",
+  "title": "The Dolorous Passion of Our Lord Jesus Christ",
+  "author": "Anne Catherine Emmerich",
+  "rights": "Public domain in the USA. First published 1862; the scanned printing is of 1862.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheDolorousPassion",
+      "url": "https://archive.org/details/TheDolorousPassion",
+      "year": 1862,
+      "publisher": "London, Burns & Lambert",
+      "ocr": "TheDolorousPassion_djvu.xml",
+      "ocrSha256": "02373b1816344e64fe52678a9db2dac1421f732e453378b3613c27d80cf105bf",
+      "leaves": [
+        0,
+        367
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 13968,
+          "tesseract": 410
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (410 of 14378 lines).",
+  "words": 126307,
+  "unknownWords": 338,
+  "readRate": 0.9973,
+  "flaggedBlocks": 192,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Agnetenberg,",
+        "Dulmen,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Emmerich,\""
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "G-ospel;",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "ecstacies"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Discretione"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "cognoscetis"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Emmerich,",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "firentano,",
+        "hich",
+        "Digitized",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "workcd-up"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "itwould",
+        "bewell",
+        "bestowupon",
+        "Ratisbonne,",
+        "Wittman."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Stolberg.*",
+        "Katisbonne,",
+        "\"Wittman.*"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Stolberg",
+        "Ratisbonne,"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Wittinan"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Agnetenberg,",
+        "Dulmen,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Flamske,",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Garzias",
+        "Barthelemi,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Sibyllina"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Borken,"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Pasithea",
+        "Crogis,",
+        "Dulmen"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Agnetenberg,",
+        "Dulmen."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "ex-iate",
+        "Flamske",
+        "kindhearted",
+        "Cazales.)"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Dulmen,"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Extaticas",
+        "del'Escobar,",
+        "Bichieri,",
+        "Falconieri,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Plaga",
+        "Capu-chiness,",
+        "Schanolt,",
+        "Hadamar",
+        "Serra,",
+        "Capuchiness",
+        "Ozieri",
+        "Kurai,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 86,
+      "words": [
+        "Liduvina",
+        "Schiedam,",
+        "Druffel,",
+        "Salzbourg"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "deStolberg",
+        "Stolberg,",
+        "Galitzin"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Stol-berg,",
+        "Stolberg's,",
+        "Sondermuhlen"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "nim:",
+        "Stolberg's."
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Mechtilda,",
+        "Schiedam,",
+        "Vanini,",
+        "Bartholemew,",
+        "Villana,",
+        "Buonomi,",
+        "d'Escobar,",
+        "Crescentia"
+      ],
+      "n": 12
+    },
+    {
+      "block": 100,
+      "words": [
+        "Schie-am."
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Schiedam;"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "almanack,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "expectoration,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Emmerich",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Liboire,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "gangrened,",
+        "gangrened",
+        "ossified"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "retching,",
+        "gangrene"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "\"Welde,",
+        "Dernekamp."
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Kerz.",
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "immortalize"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Emmerich",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Supper-Koom."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Themein,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "dark-com-plexioned"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Seraphia"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Seraphia,"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "azymous"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "azymous"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "azymous"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "tribu-lation.”—Jmit."
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Emmerich",
+        "Emmerich.",
+        "Thirza,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "G-ethsemani."
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Grergesa"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Gergesa"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Thirza?"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Corner-Stone^of"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "iriests,",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "ac-cepted-with"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "G-ethsemani."
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Millo"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Sadduceans"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Dolmen.*"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Dulmen",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Millo,"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Con-tusion",
+        "Councilforthe",
+        "Thirza,",
+        "Gabara,",
+        "Jotapata,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "Susannah,",
+        "Seraphia,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "manacled,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "vocife-l",
+        "Saducees,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Sephoris,"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Essenians"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Digitized",
+        "malignancy,"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "IJcnow"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Hronom.",
+        "Barsabeas,"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "exelaraned",
+        "Feter,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "JiS6^",
+        "BurPriae:"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Hinnom"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Nico-enini"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Hinnom:",
+        "sacri-iiced"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Cenacle"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Cenacle,"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Zadock,",
+        "first-eousin"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Essenians."
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "todieincreased"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "vociferate"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "appearest",
+        "Thirza,"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "erhi-bition?"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Emmerich,",
+        "toconstruct"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Marcherunt.",
+        "Emmerich",
+        "Emmerich."
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "execu*"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Emmerich,",
+        "Heliachim."
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Themni"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Emmerich",
+        "exe-eutioner,"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 625,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "JEcce"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "manacled,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "blueish"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Seraphia",
+        "Seraphia",
+        "Seraphia",
+        "Seraphia"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Seraphia,"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Seraphia",
+        "Seraphia",
+        "Seraphia,",
+        "Seraphia,",
+        "Essenians,"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Seraphia",
+        "Susannah,",
+        "Seraphia",
+        "Seraphia"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Seraphia"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "northerly"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "sus-"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "vociferate,"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Gesmas,",
+        "Gesmas."
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "Abenadar,",
+        "Saducees,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Gtesmas",
+        "Abenadar.",
+        "Gesmas"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Gesmas,"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "JSloi,",
+        "Digitized"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Abenadar,"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Abenadar,"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Abenadar",
+        "Gesmas.",
+        "Abenadar;"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "Abenadar",
+        "Abenadar",
+        "Hinnon,",
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "northerly"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Abenadar,",
+        "Abenadar",
+        "Abenadar,"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "Macherus."
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "Gismas"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "Emmerich",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "tenaculum."
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Emmerich",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "botkarmSybut"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Abenadar,"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "Emmerich",
+        "Emmerich",
+        "Emmerich",
+        "Nazarean"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "bluish-whi^e"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Abanadar",
+        "Marone",
+        "Samaritamess,",
+        "Suphanitess,"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "chest*or"
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "Abenadar",
+        "Suphan,*"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "Emmerich,",
+        "Emmerich,",
+        "Marcheswan",
+        "Elind,",
+        "Chasaluth,"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Bupper-room,",
+        "ambuscade"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Emmerich",
+        "Suphan",
+        "Suphan,",
+        "Chélion,",
+        "Emmerich",
+        "Elud",
+        "Ainon,",
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Essenian"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Sadoch,",
+        "Sadoch",
+        "Essenians:"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Thirza,",
+        "Genazareth.",
+        "Tarichea,",
+        "Gergesa",
+        "Gergesa,",
+        "Gerasa,"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Paneas."
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "Macherus,"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "Gergesa,"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Thamus",
+        "Thramus."
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "Cenaculum,"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "Genaculum"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Cenaculum,",
+        "Cenacu-lum,"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "sulphureous"
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "Cenaculum,"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Digitized"
+      ]
+    },
+    {
+      "block": 992,
+      "words": [
+        "Cenaculum,"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "G-olgotha."
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "G-alilee,"
+      ]
+    },
+    {
+      "block": 1007,
+      "words": [
+        "Cenaculum."
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "disap-eared,"
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "Cenaculum,"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "Cenaculum,"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "Emmerich"
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "Emmerich",
+        "Abenader,",
+        "Abenadar's",
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "Abenadar"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "Vergui,",
+        "Sulei",
+        "Suleii.",
+        "Intalecius,",
+        "Hesicius,",
+        "Euphra-si",
+        "Sulima,",
+        "Sulensis,"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "juh"
+      ]
+    },
+    {
+      "block": 1053,
+      "words": [
+        "Emmerich,"
+      ]
+    }
+  ],
+  "corrections": 58,
+  "correctionList": [
+    {
+      "ocr": "diviue",
+      "reading": "divine"
+    },
+    {
+      "ocr": "devotiug",
+      "reading": "devoting"
+    },
+    {
+      "ocr": "sanctitication",
+      "reading": "sanctification"
+    },
+    {
+      "ocr": "eharitable",
+      "reading": "charitable"
+    },
+    {
+      "ocr": "Muuster",
+      "reading": "Munster"
+    },
+    {
+      "ocr": "Sain",
+      "reading": "San"
+    },
+    {
+      "ocr": "lodgiug",
+      "reading": "lodging"
+    },
+    {
+      "ocr": "niuch",
+      "reading": "much"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "eonvey",
+      "reading": "convey"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "nsed",
+      "reading": "used"
+    },
+    {
+      "ocr": "unctiou",
+      "reading": "unction"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eame",
+      "reading": "came"
+    },
+    {
+      "ocr": "lani",
+      "reading": "lam"
+    },
+    {
+      "ocr": "door*ways",
+      "reading": "doorways"
+    },
+    {
+      "ocr": "tlian",
+      "reading": "than"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "poreh",
+      "reading": "porch"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "sueh",
+      "reading": "such"
+    },
+    {
+      "ocr": "stieks",
+      "reading": "sticks"
+    },
+    {
+      "ocr": "eaeh",
+      "reading": "each"
+    },
+    {
+      "ocr": "Nieodemus",
+      "reading": "Nicodemus"
+    },
+    {
+      "ocr": "eourt",
+      "reading": "court"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "deeeit",
+      "reading": "deceit"
+    },
+    {
+      "ocr": "iends",
+      "reading": "lends"
+    },
+    {
+      "ocr": "Tbey",
+      "reading": "They"
+    },
+    {
+      "ocr": "miglit",
+      "reading": "might"
+    },
+    {
+      "ocr": "rouncl",
+      "reading": "round"
+    },
+    {
+      "ocr": "ticle",
+      "reading": "tide"
+    },
+    {
+      "ocr": "liquicl",
+      "reading": "liquid"
+    },
+    {
+      "ocr": "thiugs",
+      "reading": "things"
+    },
+    {
+      "ocr": "tliieves",
+      "reading": "thieves"
+    },
+    {
+      "ocr": "bouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "XXXVlI",
+      "reading": "XXXViI"
+    },
+    {
+      "ocr": "Cleopbas",
+      "reading": "Cleophas"
+    },
+    {
+      "ocr": "stretehed",
+      "reading": "stretched"
+    },
+    {
+      "ocr": "hlood",
+      "reading": "blood"
+    },
+    {
+      "ocr": "directiou",
+      "reading": "direction"
+    },
+    {
+      "ocr": "earried",
+      "reading": "carried"
+    },
+    {
+      "ocr": "centnrion",
+      "reading": "centurion"
+    },
+    {
+      "ocr": "Tbey",
+      "reading": "They"
+    },
+    {
+      "ocr": "tbey",
+      "reading": "they"
+    },
+    {
+      "ocr": "Jesns",
+      "reading": "Jesus"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "nieee",
+      "reading": "niece"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "tliey",
+      "reading": "they"
+    },
+    {
+      "ocr": "ahle",
+      "reading": "able"
+    },
+    {
+      "ocr": "bo*dy",
+      "reading": "body"
+    }
+  ],
+  "text": "data/texts/ia-thedolorouspassion.txt",
+  "sha256": "33741a469a9a742f62450518b1020c9353836320ad1c33977776950b61570dd0",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 126307,
+    "unknown": 338,
+    "readRate": 0.9973,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 13968,
+      "tesseract": 410
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 257
+      },
+      "completeness": {
+        "ocr2Words": 126855,
+        "shortLeaves": [],
+        "leavesLostText": [
+          32,
+          68,
+          160,
+          178,
+          252,
+          339,
+          361,
+          362
+        ],
+        "outputWords": 126307,
+        "ratio": 0.9957,
+        "leavesMissingRuns": [
+          362
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 126307,
+        "unread": 338,
+        "readRate": 0.9973
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 126304,
+        "unread": 338,
+        "readByList": 0,
+        "readRate": 0.9973
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 5,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      367
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-D009: London: Burns & Lambert, 1862; confirm on the title page"
+}

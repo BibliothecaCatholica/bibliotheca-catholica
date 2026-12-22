@@ -1,0 +1,180 @@
+{
+  "id": "ia-onunionwithgod00albeuoft",
+  "kind": "ocr-transcription",
+  "title": "On Union with God",
+  "author": "Albert the Great",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onunionwithgod00albeuoft",
+      "url": "https://archive.org/details/onunionwithgod00albeuoft",
+      "year": 1911,
+      "publisher": "London : R. & T. Washbourne",
+      "ocr": "onunionwithgod00albeuoft_djvu.xml",
+      "ocrSha256": "d22efb783b3e9aaf456c401ce7e43225dd403c140a39a67029b09e3a5ceb8bff",
+      "leaves": [
+        0,
+        123
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2576,
+          "tesseract": 5
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (5 of 2581 lines).",
+  "words": 13621,
+  "unknownWords": 12,
+  "readRate": 0.9991,
+  "flaggedBlocks": 8,
+  "flagged": [
+    {
+      "block": 13,
+      "words": [
+        "(Dbetat."
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Bngelus"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Bollstadt,",
+        "Lauin-gen"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Ixxii."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "sedendo"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "separatest"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "clingest",
+        "preferrest"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Thisdistinction",
+        "belost",
+        "sightof"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    }
+  ],
+  "text": "data/texts/ia-onunionwithgod00albeuoft.txt",
+  "sha256": "6097384ed0599d9201ffedc294d00af0f125be3719e87814c0902434151aeb94",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 13621,
+    "unknown": 12,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2576,
+      "tesseract": 5
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 72
+      },
+      "completeness": {
+        "ocr2Words": 13741,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          2
+        ],
+        "outputWords": 13621,
+        "ratio": 0.9913,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 13621,
+        "unread": 12,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 13621,
+        "unread": 12,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      123
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 5,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E007: London: R. & T. Washbourne, 1911; confirm on the title page"
+}

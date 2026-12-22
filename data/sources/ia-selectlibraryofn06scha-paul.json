@@ -1,0 +1,160 @@
+{
+  "id": "ia-selectlibraryofn06scha-paul",
+  "kind": "ocr-transcription",
+  "title": "Life of Paulus the First Hermit",
+  "author": "Jerome",
+  "rights": "Public domain in the USA. First published 1893; the scanned printing is of 1893.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "selectlibraryofn06scha",
+      "url": "https://archive.org/details/selectlibraryofn06scha",
+      "year": 1893,
+      "publisher": "New York : Christian Literature Co.",
+      "ocr": "selectlibraryofn06scha_djvu.xml",
+      "ocrSha256": "e65c5672bc739fc29390f2784b39091096194d3fec50a28897df42ad0f400cd3",
+      "leaves": [
+        340,
+        344
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 574,
+          "tesseract": 3
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (3 of 577 lines).",
+  "words": 4654,
+  "unknownWords": 7,
+  "readRate": 0.9985,
+  "flaggedBlocks": 7,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Gubba)"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Holloa!"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "mannikin"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "lagged"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "tradi-"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Thabatha,"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-selectlibraryofn06scha-paul.txt",
+  "sha256": "fb970caa1d89a6b75e428cfb5f8ec779d37a6cacfee93e2cff696db8444455c4",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 4654,
+    "unknown": 7,
+    "readRate": 0.9985,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 574,
+      "tesseract": 3
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 0
+      },
+      "completeness": {
+        "ocr2Words": 4634,
+        "shortLeaves": [],
+        "leavesLostText": [
+          342
+        ],
+        "outputWords": 4654,
+        "ratio": 1.0043,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 4654,
+        "unread": 7,
+        "readRate": 0.9985
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 4654,
+        "unread": 7,
+        "readByList": 0,
+        "readRate": 0.9985
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      340,
+      344
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "Life of Paulus the First Hermit, pp. 299 to the top of 303 only; from NPNF 2nd series vol. VI, New York: Christian Literature Co., 1893. Leaf 344 also carries the start of the Life of S. Hilarion, to be cut by hand."
+}

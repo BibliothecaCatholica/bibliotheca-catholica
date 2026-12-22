@@ -1,0 +1,154 @@
+{
+  "id": "ia-a591624300mannuoft",
+  "kind": "ocr-transcription",
+  "title": "The Blessed Sacrament the Centre of Immutable Truth",
+  "author": "Henry Edward Manning",
+  "rights": "Public domain in the USA. First published 1864; the scanned printing is of 1864.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a591624300mannuoft",
+      "url": "https://archive.org/details/a591624300mannuoft",
+      "year": 1864,
+      "publisher": "London : Longman, Green, Longman, Roberts & Green",
+      "ocr": "a591624300mannuoft_djvu.xml",
+      "ocrSha256": "f854a49dd720bbb75173ddc02e01cf2c8996bc98ad7c271e43ff8a429cf8a9ba",
+      "leaves": [
+        0,
+        47
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 938,
+          "tesseract": 7
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (7 of 945 lines).",
+  "words": 8030,
+  "unknownWords": 7,
+  "readRate": 0.9991,
+  "flaggedBlocks": 5,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "flWlillW^"
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "PKO-CATHEDKAL"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "recoverable,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "NEW-STBEET"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "«iaiMWf||",
+        "tea*?f-W",
+        "Ml"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-a591624300mannuoft.txt",
+  "sha256": "1824832ba5279274f788a6b29085dde85a417658d90962fe6b7d5e2a8a8364d3",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 8030,
+    "unknown": 7,
+    "readRate": 0.9991,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 938,
+      "tesseract": 7
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 2
+      },
+      "completeness": {
+        "ocr2Words": 13294,
+        "shortLeaves": [
+          9
+        ],
+        "leavesLostText": [
+          9
+        ],
+        "outputWords": 8030,
+        "ratio": 0.604,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 8030,
+        "unread": 7,
+        "readRate": 0.9991
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 8030,
+        "unread": 7,
+        "readByList": 0,
+        "readRate": 0.9991
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      47
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E048: London: Longman, Green, Longman, Roberts & Green, 1864 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,314 @@
+{
+  "id": "ia-spiritualexercis00ignauoft",
+  "kind": "ocr-transcription",
+  "title": "The Spiritual Exercises of St. Ignatius of Loyola (literal translation)",
+  "author": "Ignatius of Loyola, tr. Elder Mullan",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "spiritualexercis00ignauoft",
+      "url": "https://archive.org/details/spiritualexercis00ignauoft",
+      "year": 1914,
+      "publisher": "New York : Kennedy",
+      "ocr": "spiritualexercis00ignauoft_djvu.xml",
+      "ocrSha256": "a640040dc65b07ac5022e1941a0af3375be36a8277a06f85f2e4a1232ebd85c3",
+      "leaves": [
+        0,
+        235
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4967,
+          "tesseract": 56
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (56 of 5023 lines).",
+  "words": 32213,
+  "unknownWords": 41,
+  "readRate": 0.9987,
+  "flaggedBlocks": 20,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "Facultatem",
+        "concedimus",
+        "Mullan,",
+        "typis",
+        "edatur,",
+        "spectat"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Praepositus"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "Lafort,",
+        "Neo-Eboracensis,",
+        "Neo-Eboraci"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Lepidi,"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Ceppetelli,",
+        "Patriarcha"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Vicesgerens"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Saluciae,",
+        "Aegid-ius",
+        "Foscararius,"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Rodeles",
+        "Wernz",
+        "phototyped,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "elegancies"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Venturi",
+        "Jennesseaux"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Abad,",
+        "Gerste",
+        "Mariano",
+        "Lecina,",
+        "Ignatiana",
+        "Cusick,",
+        "Noonan",
+        "Frumveller"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Cruzadas"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "utilities",
+        "utilities"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "templated,"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Ehz-abeth"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "perfector"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Cruzadas,"
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "Cruzadas"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "Loy"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "(awsk)"
+      ]
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "Itahan",
+      "reading": "Italian"
+    },
+    {
+      "ocr": "Ahern",
+      "reading": "Ahem"
+    },
+    {
+      "ocr": "itahcs",
+      "reading": "italics"
+    },
+    {
+      "ocr": "feehngs",
+      "reading": "feelings"
+    },
+    {
+      "ocr": "abihty",
+      "reading": "ability"
+    },
+    {
+      "ocr": "enhghtenment",
+      "reading": "enlightenment"
+    },
+    {
+      "ocr": "feehng",
+      "reading": "feeling"
+    },
+    {
+      "ocr": "Fhght",
+      "reading": "Flight"
+    },
+    {
+      "ocr": "Humihty",
+      "reading": "Humility"
+    },
+    {
+      "ocr": "Gahlee",
+      "reading": "Galilee"
+    },
+    {
+      "ocr": "Phihp",
+      "reading": "Philip"
+    },
+    {
+      "ocr": "Ohvet",
+      "reading": "Olivet"
+    },
+    {
+      "ocr": "rehcs",
+      "reading": "relics"
+    }
+  ],
+  "text": "data/texts/ia-spiritualexercis00ignauoft.txt",
+  "sha256": "2253c53a1697abcd6b12e9718325d0456da960fc740238ff02e21d4073e64544",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 32213,
+    "unknown": 41,
+    "readRate": 0.9987,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4967,
+      "tesseract": 56
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 15
+      },
+      "completeness": {
+        "ocr2Words": 32064,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3,
+          46
+        ],
+        "outputWords": 32213,
+        "ratio": 1.0046,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 32213,
+        "unread": 41,
+        "readRate": 0.9987
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 32213,
+        "unread": 41,
+        "readByList": 0,
+        "readRate": 0.9987
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      235
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E026: New York: P. J. Kenedy & Sons, 1914 (tr. Elder Mullan, S.J.); confirm on the title page"
+}

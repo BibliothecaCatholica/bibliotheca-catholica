@@ -67,4 +67,18 @@ class PaintedPage(unittest.TestCase):
         d=json.loads((ROOT/'data/saints-wikidata.json').read_text())
         self.assertEqual(set(d['source']),IDS)
         for k in d['saints']:self.assertIn(k,IDS)
-if __name__=='__main__':unittest.main()
+
+class DatesOverrides(unittest.TestCase):
+    def test_overrides_have_a_named_source_and_clean_text(self):
+        import json
+        d=json.loads((ROOT/'data/saints-dates.json').read_text())
+        ids={x['id'] for x in json.loads((ROOT/'data/saints.json').read_text())['saints']}
+        for k,v in d.items():
+            if k.startswith('_'):continue
+            self.assertIn(k,ids)
+            self.assertTrue(v['source'] and v['source_url'].startswith('https://'),k)
+            for f in('born','died'):self.assertNotRegex(v[f],'[\u2013\u2014]',k)
+
+
+if __name__=='__main__':
+    unittest.main()

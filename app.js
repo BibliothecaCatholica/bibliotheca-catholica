@@ -363,6 +363,11 @@ function reading(arg){
      rlRow('/guides/misattributed-thomas-aquinas-quotes/',RL_ICONS.start,'Audit','Did St. Thomas Aquinas Really Say That?','Check famous Aquinas quotes against the Summa Theologiae.','Verification')+
      rlRow('/guides/misattributed-chesterton-quotes/',RL_ICONS.start,'Audit','Did G. K. Chesterton Really Say That?','Check viral Chesterton attributions against hosted editions.','Verification')+
      rlRow('/guides/misattributed-st-francis-quotes/',RL_ICONS.start,'Audit','Did St. Francis Really Say That?','Check the Peace Prayer and famous quotes against early Franciscan texts.','Verification')+
+     rlRow('/guides/confession-and-penance-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Confession and Penance in the Early Church','Fathers, Chrysostom, Aquinas, and Trent on absolution and penance.','Apologetics')+
+     rlRow('/guides/purgatory-and-praying-for-the-dead/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Purgatory and Praying for the Dead','Augustine, Gregory the Great, Aquinas, and Trent on the faithful departed.','Apologetics')+
+     rlRow('/guides/faith-works-and-grace/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Faith, Works, and Grace','Justification in Augustine, Summa I-II, and the Council of Trent.','Apologetics')+
+     rlRow('/guides/intercession-of-the-saints-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','The Intercession of the Saints','Martyrdom of Polycarp, Augustine, Nicaea II, Aquinas, and Trent.','Apologetics')+
+     rlRow('/guides/aquinas-five-ways/',RL_ICONS.start,'Summa','The Five Ways of St. Thomas Aquinas','Guided reading of Summa Theologiae I, q. 2 on God’s existence.','Summa')+
      '</section>';
     $('#rl-out').innerHTML='<div class="rl-shelves">'+out+'</div>';return}
    var count=L.reduce(function(n,x){return n+x.items.length},0);$('#rl-meta').textContent=count+' reading-list entries'+(filtering?' match your filters':' · suggested starting points below')+(arg&&!cur?' · Unknown path; showing available lists':'');

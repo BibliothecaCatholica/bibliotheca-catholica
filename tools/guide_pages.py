@@ -606,6 +606,134 @@ def misattributed_francis_html():
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow for checking viral religious quotes.</li>'
      '</ul>'
      '</section></div>')
+
+def confession_penance_early_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Apologetics</div>'
+     '<h1>Confession and Penance in the Early Church: Fathers, Councils, and Aquinas</h1>'
+     '<p class="lede">From the first-century Apostolic Fathers through St. John Chrysostom, St. Thomas Aquinas, and the Council of Trent, Catholic primary sources treat confession of sins and priestly absolution as Christ’s gift for restoring baptismal grace. This hub links directly to verified public-domain texts on penance and reconciliation.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Early Patristic Witness</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: Read the Didache (ch. 4 and 14) on confessing transgressions before breaking bread, and <a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch</a> (Philadelphians, ch. 8) on forgiveness for all who repent in union with the bishop.</li>'
+     '<li><a href="/work/on-the-priesthood/">On the Priesthood</a> by <a href="/author/john-chrysostom/">St. John Chrysostom</a>: Book III speaks directly of the authority Christ entrusted to priests to remit sins and heal the soul.</li>'
+     '<li><a href="/work/confessions/">Confessions</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: A classic personal model of honest confession, contrition, and reliance on God’s mercy.</li>'
+     '</ul>'
+     '<h2>2. Conciliar Teaching and Catechism</h2>'
+     '<ul>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session XIV sets out the Church’s teaching on the sacrament of Penance, contrition, confession, satisfaction, and absolution.</li>'
+     '<li><a href="/work/catechism-of-the-council-of-trent/">The Catechism of the Council of Trent</a>: Clear pastoral instruction on how to make a good confession and examine one’s conscience.</li>'
+     '</ul>'
+     '<h2>3. Aquinas on Penance</h2>'
+     '<ul>'
+     '<li><a href="/summa/3/q84/">Summa Theologiae III, q. 84</a>: Explains why Penance is a true sacrament instituted by Christ for sins committed after baptism.</li>'
+     '<li><a href="/summa/3/q86/">Summa Theologiae III, q. 86</a>: Examines the effect of Penance in forgiving mortal sin and restoring grace.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a></li>'
+     '<li><a href="/guides/baptism-in-the-church-fathers/">Baptism in the Church Fathers</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def purgatory_praying_dead_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Apologetics</div>'
+     '<h1>Purgatory and Praying for the Dead in the Church Fathers</h1>'
+     '<p class="lede">Early Christians prayed at the altar for their departed loved ones in the hope of God’s purifying mercy. This topic hub connects you directly to verified public-domain passages from St. Augustine, St. Gregory the Great, St. Thomas Aquinas, and the Council of Trent on purgatory and prayer for the dead.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Patristic Witness</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: In Book IX, ch. 11 to 13, St. Monica asks Augustine to remember her at the altar of the Lord, and Augustine pours out prayers for her soul after her death.</li>'
+     '<li><a href="/work/city-of-god/">The City of God</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Book XXI, ch. 13 and 24 discuss purifying pains after death and why the Church prays for some of the faithful departed.</li>'
+     '<li><a href="/work/dialogues-of-saint-gregory/">The Dialogues of Saint Gregory</a> by <a href="/author/gregory-the-great/">St. Gregory the Great</a>: Book IV reflects on the cleansing fire after death and the offering of the Mass for departed souls.</li>'
+     '</ul>'
+     '<h2>2. Councils and Scholastic Synthesis</h2>'
+     '<ul>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session XXV issues the concise Decree on Purgatory affirming that there is a purgatory and that the souls detained there are helped by the prayers of the faithful, especially the sacrifice of the Mass.</li>'
+     '<li><a href="/summa/supp/q71/">Summa Theologiae, Supplement q. 71</a>: <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a> carefully explains how prayers, alms, and Masses assist the souls of the faithful departed.</li>'
+     '<li><a href="/councils/">Ecumenical Councils Hub</a>: Survey the doctrinal timeline of all 21 ecumenical councils.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/intercession-of-the-saints-in-the-early-church/">The Intercession of the Saints in the Early Church</a></li>'
+     '<li><a href="/guides/eucharist-in-the-early-church/">The Eucharist in the Early Church</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def faith_works_grace_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Apologetics</div>'
+     '<h1>Faith, Works, and Grace: Augustine, Aquinas, and the Council of Trent</h1>'
+     '<p class="lede">Catholic teaching holds that salvation is wholly a free gift of God’s grace, never earned by unaided human effort, yet genuine faith works through love in cooperation with grace. Read the primary texts from St. Augustine, St. Thomas Aquinas, and the Council of Trent on justification below.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. St. Augustine on Grace and Healing</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Book X contains the classic prayer, “Give what You command, and command what You will,” framing Christian obedience entirely inside God’s prior grace.</li>'
+     '<li><a href="/work/on-christian-doctrine/">On Christian Doctrine</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Shows how faith, hope, and charity form the heart of all biblical teaching and Christian action.</li>'
+     '</ul>'
+     '<h2>2. St. Thomas Aquinas on Grace and Justification</h2>'
+     '<ul>'
+     '<li><a href="/summa/1-2/q109/">Summa Theologiae I-II, q. 109</a>: Explains why fallen human nature needs grace to know and do the good.</li>'
+     '<li><a href="/summa/1-2/q110/">Summa Theologiae I-II, q. 110</a>: Examines the essence of grace as a gift infused into the soul.</li>'
+     '<li><a href="/summa/1-2/q113/">Summa Theologiae I-II, q. 113</a>: Details the justification of the ungodly as the free work of God’s mercy transforming the sinner from within.</li>'
+     '</ul>'
+     '<h2>3. The Council of Trent on Justification</h2>'
+     '<ul>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session VI presents the Church’s full Decree on Justification, balancing the utter gratuity of grace with real interior renewal and cooperation.</li>'
+     '<li><a href="/work/catechism-of-the-council-of-trent/">The Catechism of the Council of Trent</a>: Applies these teachings directly to Christian faith, hope, charity, and the sacraments.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/confession-and-penance-in-the-early-church/">Confession and Penance in the Early Church</a></li>'
+     '<li><a href="/guides/scripture-and-tradition/">Scripture and Tradition in the Church Fathers and Councils</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def intercession_saints_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Apologetics</div>'
+     '<h1>The Intercession of the Saints in the Early Church</h1>'
+     '<p class="lede">From the earliest martyr narratives to St. Augustine and the Seventh Ecumenical Council, Christians honored the saints and asked for their prayers while reserving divine worship (latria) for God alone. Explore verified primary texts on the communion and intercession of the saints below.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Early Fathers and Martyrs</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: The Martyrdom of Polycarp (ch. 17 to 18) carefully distinguishes divine worship offered to Christ from the love and reverence shown to martyrs.</li>'
+     '<li><a href="/work/city-of-god/">The City of God</a> by <a href="/author/augustine-of-hippo/">St. Augustine of Hippo</a>: Book VIII, ch. 27 and Book XXII, ch. 10 explain that Christians do not offer sacrifice to martyrs, but to God at their memorials, honoring them as friends of Christ.</li>'
+     '</ul>'
+     '<h2>2. Councils and Scholastic Theology</h2>'
+     '<ul>'
+     '<li><a href="/work/seven-ecumenical-councils/">The Seven Ecumenical Councils</a>: The decrees of Nicaea II (787) distinguish the veneration shown to icons and saints from the adoration due to God alone.</li>'
+     '<li><a href="/work/council-of-trent/">Canons and Decrees of the Council of Trent</a>: Session XXV reaffirms the invocation of the saints and the proper honor paid to their relics and images.</li>'
+     '<li><a href="/summa/supp/q72/">Summa Theologiae, Supplement q. 72</a>: <a href="/author/thomas-aquinas/">St. Thomas Aquinas</a> answers objections about whether the saints know our prayers and how their intercession fits within Christ’s one mediation.</li>'
+     '</ul>'
+     '<h2>Explore the Saints</h2>'
+     '<ul>'
+     '<li><a href="/saints/">Saints and Hagiography Guide</a>: Feast days, sourced profiles, and links to saints’ own writings.</li>'
+     '<li><a href="/guides/mary-in-the-early-church/">Mary in the Early Church</a></li>'
+     '<li><a href="/guides/purgatory-and-praying-for-the-dead/">Purgatory and Praying for the Dead in the Church Fathers</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def aquinas_five_ways_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Summa Theologiae</div>'
+     '<h1>The Five Ways of St. Thomas Aquinas: A Guided Reading of Summa I, q. 2</h1>'
+     '<p class="lede">In Question 2, Article 3 of the First Part of the Summa Theologiae, St. Thomas Aquinas offers five concise philosophical proofs for the existence of God. This guided reading helps you navigate each argument directly inside our free, mobile-friendly edition of the Summa.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Read the Primary Text First</h2>'
+     '<p>Open <a href="/summa/1/q2/">Summa Theologiae I, q. 2</a> directly in your browser. Start with Articles 1 and 2 (whether God’s existence is self-evident and whether it can be demonstrated), then read Article 3 alongside the two classic objections Aquinas answers at the end.</p>'
+     '<h2>Overview of the Five Ways</h2>'
+     '<ol>'
+     '<li><strong>The First Way (Motion / Change):</strong> Things change from potential to actual; there cannot be an infinite regress of moved movers, so there must be a First Unmoved Mover.</li>'
+     '<li><strong>The Second Way (Efficient Causality):</strong> Nothing causes itself to exist in an ordered series of causes; there must be a First Efficient Cause.</li>'
+     '<li><strong>The Third Way (Contingency and Necessity):</strong> Contingent things can exist or not exist; there must be a Necessary Being whose existence does not depend on another.</li>'
+     '<li><strong>The Fourth Way (Degrees of Perfection):</strong> Gradations of goodness, truth, and nobility imply a maximum standard that causes all lower degrees.</li>'
+     '<li><strong>The Fifth Way (Finality / Governance):</strong> Unintelligent natural bodies consistently act toward ends, pointing to an Intelligent Orderer directing all things.</li>'
+     '</ol>'
+     '<h2>Continue Reading in the Summa</h2>'
+     '<ul>'
+     '<li><a href="/work/summa-theologiae/">Summa Theologiae work page</a> (all parts, downloads, and provenance)</li>'
+     '<li><a href="/guides/aquinas-on-natural-law/">St. Thomas Aquinas on Natural Law (I-II, q. 90 and q. 94)</a></li>'
+     '<li><a href="/guides/aquinas-on-prayer/">St. Thomas Aquinas on Prayer (II-II, q. 83)</a></li>'
+     '<li><a href="/guides/aquinas-on-the-eucharist/">St. Thomas Aquinas on the Eucharist (III, q. 73 and q. 75)</a></li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -821,6 +949,56 @@ PAGES={
    'Check the origins of the Prayer of St. Francis and Preach the Gospel at all times against authentic early Franciscan primary texts hosted online.'
   ),
  },
+ 'confession-and-penance-in-the-early-church':{
+  'title':'Confession and Penance in the Early Church: Fathers, Councils, and Aquinas',
+  'desc':'Read verified primary texts on confession and penance from the Apostolic Fathers, St. John Chrysostom, St. Thomas Aquinas, and the Council of Trent.',
+  'html':None,
+  'jsonld':_article_ld(
+   'confession-and-penance-in-the-early-church',
+   'Confession and Penance in the Early Church: Fathers, Councils, and Aquinas',
+   'Read verified primary texts on confession and penance from the Apostolic Fathers, St. John Chrysostom, St. Thomas Aquinas, and the Council of Trent.'
+  ),
+ },
+ 'purgatory-and-praying-for-the-dead':{
+  'title':'Purgatory and Praying for the Dead in the Church Fathers',
+  'desc':'Explore primary texts on purgatory and praying for the dead from St. Augustine, St. Gregory the Great, St. Thomas Aquinas, and the Council of Trent.',
+  'html':None,
+  'jsonld':_article_ld(
+   'purgatory-and-praying-for-the-dead',
+   'Purgatory and Praying for the Dead in the Church Fathers',
+   'Explore primary texts on purgatory and praying for the dead from St. Augustine, St. Gregory the Great, St. Thomas Aquinas, and the Council of Trent.'
+  ),
+ },
+ 'faith-works-and-grace':{
+  'title':'Faith, Works, and Grace: Augustine, Aquinas, and the Council of Trent',
+  'desc':'Primary-source hub on justification, faith, works, and grace drawing on St. Augustine, Summa Theologiae I-II, and the Council of Trent free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'faith-works-and-grace',
+   'Faith, Works, and Grace: Augustine, Aquinas, and the Council of Trent',
+   'Primary-source hub on justification, faith, works, and grace drawing on St. Augustine, Summa Theologiae I-II, and the Council of Trent free online.'
+  ),
+ },
+ 'intercession-of-the-saints-in-the-early-church':{
+  'title':'The Intercession of the Saints in the Early Church',
+  'desc':'Read Early Church texts on the intercession of the saints from the Apostolic Fathers, Augustine, Nicaea II, Aquinas, and Trent, all free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'intercession-of-the-saints-in-the-early-church',
+   'The Intercession of the Saints in the Early Church',
+   'Read Early Church texts on the intercession of the saints from the Apostolic Fathers, Augustine, Nicaea II, Aquinas, and Trent, all free online.'
+  ),
+ },
+ 'aquinas-five-ways':{
+  'title':'The Five Ways of St. Thomas Aquinas: A Guided Reading of Summa I, q. 2',
+  'desc':'A clear, mobile-friendly guide to St. Thomas Aquinas’s Five Ways for God’s existence in Summa Theologiae I, q. 2, with direct links to the text.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-five-ways',
+   'The Five Ways of St. Thomas Aquinas: A Guided Reading of Summa I, q. 2',
+   'A clear, mobile-friendly guide to St. Thomas Aquinas’s Five Ways for God’s existence in Summa Theologiae I, q. 2, with direct links to the text.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -843,4 +1021,9 @@ def pages():
     PAGES['misattributed-thomas-aquinas-quotes']['html']=misattributed_aquinas_html()
     PAGES['misattributed-chesterton-quotes']['html']=misattributed_chesterton_html()
     PAGES['misattributed-st-francis-quotes']['html']=misattributed_francis_html()
+    PAGES['confession-and-penance-in-the-early-church']['html']=confession_penance_early_html()
+    PAGES['purgatory-and-praying-for-the-dead']['html']=purgatory_praying_dead_html()
+    PAGES['faith-works-and-grace']['html']=faith_works_grace_html()
+    PAGES['intercession-of-the-saints-in-the-early-church']['html']=intercession_saints_html()
+    PAGES['aquinas-five-ways']['html']=aquinas_five_ways_html()
     return PAGES

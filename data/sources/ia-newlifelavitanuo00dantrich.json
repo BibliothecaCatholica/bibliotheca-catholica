@@ -1,0 +1,564 @@
+{
+  "id": "ia-newlifelavitanuo00dantrich",
+  "kind": "ocr-transcription",
+  "title": "The Vita Nuova",
+  "author": "Dante Alighieri, tr. D. G. Rossetti",
+  "rights": "Public domain in the USA. First published 1899; the scanned printing is of 1899.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "newlifelavitanuo00dantrich",
+      "url": "https://archive.org/details/newlifelavitanuo00dantrich",
+      "year": 1899,
+      "publisher": "London : Ellis and Elvey",
+      "ocr": "newlifelavitanuo00dantrich_djvu.xml",
+      "ocrSha256": "acc19dffa98ec4d5b846a258920adf769ea156a5eb6aa3249b70a85c21d4c0eb",
+      "leaves": [
+        4,
+        165
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2908,
+          "tesseract": 120
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (120 of 3028 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 24640,
+  "unknownWords": 92,
+  "readRate": 0.9963,
+  "flaggedBlocks": 59,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Convito"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "juvenilities,"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "literality",
+        "literality",
+        "literality"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "literality,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Camoens,",
+        "Scartazzini's"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "tal"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "lovelike,",
+        "compass'd"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "chiamata",
+        "molti",
+        "sapeano",
+        "chiamare.\""
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "secretest",
+        "Portinari,",
+        "Alighiero"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "veniens",
+        "dominabitur",
+        "impeditus",
+        "éQket",
+        "'AvÓpós",
+        "Ovytod",
+        "eupevar,",
+        "Oecoto."
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "beheld'st"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "sirvent>"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "ne'ertheless"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "tow'rds"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "secona",
+        "oftenwhiles"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "prcetermittantur",
+        "simulata",
+        "centrum",
+        "circumferentice"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "journeyedst"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "mak'st"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "com'st"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "consequentia"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "weddingfeast"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Bardi."
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "mockest"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "resign'd."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "display'd,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "chanceth"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Forsure,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Whomso"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "canzone"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "enshrin'd"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "greeteth"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "oftenwhiles."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "greeteth.\""
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "vveigh'd"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Bovv'd"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "aswoon,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "afeard;"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "wax'd"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Possess'd",
+        "shriek'd"
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Meseem'd"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "ask'd"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "phantasies"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Primavcra",
+        "Parate"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Primavera"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Mandetta."
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "oco"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "jussa",
+        "capessere",
+        "Dardanidce",
+        "civilibus",
+        "armis.",
+        "Remediis",
+        "parantur,"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "aforegone:"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Tismim,"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "produceth"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Portinari"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "lowlihead"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "shent"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "stayest"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "flow'd"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "beheldst"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Gemma",
+        "Gemma"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "sazia",
+        "mostra:",
+        "verace,",
+        "sembianza",
+        "vostra?\""
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "gazeth"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "Nnova",
+      "reading": "Nuova"
+    },
+    {
+      "ocr": "tunm",
+      "reading": "tuum"
+    },
+    {
+      "ocr": "aiitem",
+      "reading": "autem"
+    },
+    {
+      "ocr": "encoiirage",
+      "reading": "encourage"
+    },
+    {
+      "ocr": "grievoiis",
+      "reading": "grievous"
+    },
+    {
+      "ocr": "prodiiced",
+      "reading": "produced"
+    },
+    {
+      "ocr": "beaiity",
+      "reading": "beauty"
+    },
+    {
+      "ocr": "duri",
+      "reading": "dun"
+    },
+    {
+      "ocr": "faciilties",
+      "reading": "faculties"
+    }
+  ],
+  "text": "data/texts/ia-newlifelavitanuo00dantrich.txt",
+  "sha256": "52cbe8f132b33b0ce77f244c8a49186ed69a192f4914dc837472a9bb67079408",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 24640,
+    "unknown": 92,
+    "readRate": 0.9963,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2908,
+      "tesseract": 120
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 9
+      },
+      "keptOnly": {
+        "blocks": 0,
+        "linesReplaced": 0,
+        "wordsAdded": 0
+      },
+      "completeness": {
+        "ocr2Words": 24635,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [],
+        "outputWords": 24640,
+        "ratio": 1.0002,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 24640,
+        "unread": 92,
+        "readRate": 0.9963
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 24590,
+        "unread": 92,
+        "readByList": 0,
+        "readRate": 0.9963
+      },
+      "it": {
+        "name": "Italian",
+        "words": 33,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 17,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      4,
+      165
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  },
+  "note": "backlog bl-E016: London: Ellis and Elvey, 1899; confirm on the title page"
+}

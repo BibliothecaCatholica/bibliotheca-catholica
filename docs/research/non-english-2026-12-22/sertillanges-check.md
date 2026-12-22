@@ -1,11 +1,20 @@
-# Sertillanges, La vie intellectuelle (ia-lavieintellectue00sert-ne): French read check, 22 December 2026
+# Sertillanges, La vie intellectuelle: corrected read (ia-lavieintellectue00sert-ne-r2), 22 December 2026
 
-Scan lavieintellectue00sert, body leaves 10 to 255. Title page (leaf 8): A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses methodes, Editions de la Revue des Jeunes, Paris. No date on the title page; leaf 9 gives the imprimatur of 9 March 1921 and "Copyright by Revue des Jeunes 1921". Year 1921.
+Scan lavieintellectue00sert, body leaves 10 to 255. Title page (leaf 8): A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses methodes, Editions de la Revue des Jeunes, Paris; no date on the title page; imprimatur 9 March 1921 and "Copyright by Revue des Jeunes 1921" on leaf 9.
 
-Read gate: 99.98% (60,008 words, 13 unread), above the 99.5% gate. The words come from the two OCR engines; no hosted model supplied any word.
+## Why the first version (-ne, 99.98%) overstated its quality
+Two gaps in tools/transcribe_scan.py, both found on 22 December 2026:
+1. Line-end hyphens were rejoined only when the joined word was in the English-based word list, and accents were stripped first. For French almost nothing rejoined: about 690 split words ("con-dense", "vé-rité") stayed hyphenated.
+2. A word with a hyphen inside was never checked at all (the token pattern does not match it), so a misread split such as "Tindi-vidualisme" or "pos-jsible" counted as read.
+The dictionary-valid-but-wrong words (Ton for l'on) were a third effect, found in the first line check.
+Five words recorded as verified in the first version were forms that no longer appear in the text.
 
-What this pass did. The earlier build still had 403 places where the two engines disagreed and both readings were dictionary words, or only the second engine's reading was. For each of the 339 page lines involved, the local vision model (gemma4:12b, run on the home PC) read the cropped line image. A change was made only when the model's reading of the line matched the second engine's form better than the build's form. Result: 177 lines changed, for example Ton to l'on, Faction to l'action, Contrat to Contraint, besicles to bésicles, pardonnes to pardonnés, oeuvre to œuvre. Lines where the model did not favour the second engine, where the form was not unique in the line, or where only the build's form was a word were left as built. Running heads left in the body by the earlier build were dropped (about 190 lines). Footnote lines whose only difference was capital letters were left alone.
+## What the corrected read changes
+- Two opt-in spec keys in the scorer: rejoinLanguage (the language's dictionary decides the line-end rejoin, accents kept, elided l', d' prefix dropped) and checkHyphens (each part of a hyphenated word must be a known word, a word checked on the page or a word of the language). Both are off by default so pinned texts do not change.
+- With them the honest first score was 99.84% (93 unread forms); after correcting the real misreads from the Tesseract French engine read on full-width line crops (for example Tindi- became l'indi-, grait became girait, itrécit became trécit, chevétrées became chevêtrées, acconmio- became accommo-, jsible became sible), the score is 99.98% with 12 unread forms.
+- Remaining unread forms: sim-pKfier (page: plifier), poir, rafrai-chie (page: rafraîchie), ju-gez-en, -bilité, s'entrainer, Philosophica, ticipant, mai-trisée (page: maîtrisée), enti:•, Qu'oppo-serai-je, hu-miliez-vous. Several are real words the scorer cannot join; the accents are lost in the OCR layer.
+- Known weaker spots the checks still pass, because both halves of a split word are words: about twenty splits such as labo-reuses, commer-cants (commerçants), réflé-r, for-cat, do-ant. Not corrected.
 
-Not done: line-end hyphen fragments such as "ré pandre" were not rejoined beyond what the scorer already does, and a manual proofread has not been made; the hosted text says "Not a manual proofread".
+Earlier in the day: 177 lines were changed where the local vision model's reading of the line image matched the second engine's form (Ton to l'on, Faction to l'action, Contrat to Contraint and so on), and about 190 stray running heads were removed.
 
-Files: sertillanges-line-reads.json (the local model's line readings, key leaf:line), sertillanges-line-changes.json (build line and changed line).
+Not a manual proofread.

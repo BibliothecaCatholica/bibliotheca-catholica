@@ -6608,7 +6608,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 294321,
+      "sha256": "9af4cca10e8fae7a3e996dec4c1301e3cac8a215a88aa3e15bdeb0d2c900f33b",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -12062,7 +12068,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1001201,
+      "sha256": "d422c9f96b5c8ae4cdf8c7762f6f45aa325c805189d043d7b872c160129d78f7",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -12661,6 +12673,42 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-8120-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/life-of-teresa-pg-8120-r2.b9221dafa8ad.epub"
+   },
+   "fringe": false,
+   "slug": "life-of-teresa-pg-8120-r2.b9221dafa8ad",
+   "title": "The Life of Saint Teresa of Jesus",
+   "author": "Teresa of Ávila",
+   "year": 1904,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-8120-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "life-of-teresa",
+   "editionId": "pg-8120-r2",
+   "hostedEditionId": "pg-8120-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/life-of-teresa-pg-8120-r2.b9221dafa8ad.epub",
+     "bytes": 1263375,
+     "sha256": "b9221dafa8ad901eddfbc7efaa514501f263a659f5d0139dfdf6fbf29d88d52c",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/life-of-teresa-pg-8120-r2.b9221dafa8ad.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/life-of-teresa-pg-8120-r2.b9221dafa8ad.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 299,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-45604-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-february-pg-45604-r2.1070976a9b3b.epub"
    },
@@ -12697,86 +12745,38 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 299,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-8120",
-    "url": "https://bibliothecacatholica.com/downloads/epub/life-of-teresa-pg-8120.a9153ee651b2.epub"
-   },
-   "fringe": false,
-   "slug": "life-of-teresa-pg-8120.a9153ee651b2",
-   "title": "The Life of Saint Teresa of Jesus",
-   "author": "Teresa of Ávila",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-8120 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "life-of-teresa",
-   "editionId": "pg-8120",
-   "hostedEditionId": "pg-8120",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/life-of-teresa-pg-8120.a9153ee651b2.epub",
-     "bytes": 1283110,
-     "sha256": "a9153ee651b21e922a769e3cbe0772bf5fd660a7de86bc028e8f4d28d94f8b38",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/life-of-teresa-pg-8120.a9153ee651b2.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/life-of-teresa-pg-8120.a9153ee651b2.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 1283110,
-      "sha256": "a9153ee651b21e922a769e3cbe0772bf5fd660a7de86bc028e8f4d28d94f8b38",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
    "priority": 300,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
-    "id": "pg-72411",
-    "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411.d58e766e5833.epub"
+    "id": "pg-72411-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411-r2.279093e68397.epub"
    },
    "fringe": false,
-   "slug": "glories-of-mary-pg-72411.d58e766e5833",
+   "slug": "glories-of-mary-pg-72411-r2.279093e68397",
    "title": "The Glories of Mary",
    "author": "Alphonsus Liguori",
-   "year": null,
+   "year": 1852,
    "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-72411 (data/library.json)",
+   "rightsEvidence": "the hosted edition pg-72411-r2 (data/library.json)",
    "readGate": "hosted",
    "workId": "glories-of-mary",
-   "editionId": "pg-72411",
-   "hostedEditionId": "pg-72411",
+   "editionId": "pg-72411-r2",
+   "hostedEditionId": "pg-72411-r2",
    "files": [
     {
      "kind": "epub",
-     "key": "epub/glories-of-mary-pg-72411.d58e766e5833.epub",
-     "bytes": 1372942,
-     "sha256": "d58e766e58338c15c571262f77b2a7500bf9a52b4942c35e97697ebabcebdbcc",
+     "key": "epub/glories-of-mary-pg-72411-r2.279093e68397.epub",
+     "bytes": 1353236,
+     "sha256": "279093e68397270373e7cebf5ef094e71a88da71d59f2096e2130cafee2116d8",
      "sourceUrl": null,
-     "localPath": "downloads/epub/glories-of-mary-pg-72411.d58e766e5833.epub",
+     "localPath": "downloads/epub/glories-of-mary-pg-72411-r2.279093e68397.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/glories-of-mary-pg-72411.d58e766e5833.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 1372942,
-      "sha256": "d58e766e58338c15c571262f77b2a7500bf9a52b4942c35e97697ebabcebdbcc",
-      "verified": true
-     }
+     "url": "https://files.bibliothecacatholica.com/epub/glories-of-mary-pg-72411-r2.279093e68397.epub",
+     "upload": null
     }
    ],
    "tier": 2,
@@ -16826,9 +16826,9 @@
     "bede-ecclesiastical-history-pg-38326.4166afdb0bdb",
     "betrothed-pg-35155-r2.b10ee93c0f9a",
     "idea-university-pg-24526-r2.7de5a4e4fc27",
+    "life-of-teresa-pg-8120-r2.b9221dafa8ad",
     "baring-gould-lives-february-pg-45604-r2.1070976a9b3b",
-    "life-of-teresa-pg-8120.a9153ee651b2",
-    "glories-of-mary-pg-72411.d58e766e5833",
+    "glories-of-mary-pg-72411-r2.279093e68397",
     "baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b",
     "baring-gould-lives-january-pg-46947-r2.76c777cf94fd",
     "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8",
@@ -16873,7 +16873,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1774126631
+   "bytes": 1774087190
   },
   "batch-2": {
    "items": [

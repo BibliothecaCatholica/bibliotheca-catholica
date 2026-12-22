@@ -1,0 +1,609 @@
+{
+  "id": "ia-a599953500newmuoft-h1",
+  "kind": "ocr-transcription",
+  "title": "An essay on the development of Christian doctrine",
+  "author": "Newman, John Henry, 1801-1890",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "a599953500newmuoft",
+      "url": "https://archive.org/details/a599953500newmuoft",
+      "year": 1914,
+      "publisher": "London: Longmans, Green and Co.",
+      "ocr": "a599953500newmuoft_djvu.xml",
+      "ocrSha256": "cd55c2261550f3093c71fec3d0c41314743034cb8697de24e55ca4986e84d62e",
+      "leaves": [
+        6,
+        464
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 15062,
+          "tesseract": 279
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng) was run on the scan's page images and its reading taken for a line only where it read more words (279 of 15341 lines).",
+  "words": 135284,
+  "unknownWords": 94,
+  "readRate": 0.9993,
+  "flaggedBlocks": 51,
+  "flagged": [
+    {
+      "block": 58,
+      "words": [
+        "Homoiision......"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "<rx*fibv",
+        "rauTTjo\"!",
+        "vvv",
+        "rrjs",
+        "(caret",
+        "*Av6'",
+        "wowov",
+        "ovTos"
+      ],
+      "n": 12
+    },
+    {
+      "block": 317,
+      "words": [
+        "cathedrd,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "yap",
+        "viv",
+        "KayxOés,"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "tus"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "ffomousion."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "celum,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "fyns",
+        "\\<apiov"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "iip."
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Dfillinger,"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "Hetcerice"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "hetaria;"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "agyrta"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Selder"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "MammaBa,"
+      ]
+    },
+    {
+      "block": 729,
+      "words": [
+        "Prsescr."
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "magiet"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "Praenestinse",
+        "Maecenas",
+        "Hetcerias"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "&\\oyov",
+        "irajxk",
+        "vtvojjufffjLeva",
+        "iroiw,",
+        "rhs",
+        "virep"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "(adorandce);"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "prcestigiatores\""
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Prophyry,"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Acephalii,"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "hcereticorum"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "Aerians,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Yalentinians,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "ignorantiA",
+        "gratiw",
+        "seternam",
+        "seternis",
+        "voluntariae"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "impudicitiffl"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "ascen-"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "dency"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "(Grceculus)"
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Seleucidae,"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "Prep."
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "Barmenians,",
+        "Ixxvi."
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "tus,"
+      ]
+    },
+    {
+      "block": 946,
+      "words": [
+        "Homoiision"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Orshoene,"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "fceont."
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Bfi]"
+      ]
+    },
+    {
+      "block": 1069,
+      "words": [
+        "Salrneron,"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "Hoinoiision,"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "peni-"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Therapeutse."
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "(UTjAoiTTjs,"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "Potamisena"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "continentice"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "^Kflvov",
+        "irap'",
+        "owroO",
+        "vibv",
+        "ical",
+        "rbv",
+        "&\\\\<ov",
+        "tiropevtav"
+      ],
+      "n": 18
+    },
+    {
+      "block": 1271,
+      "words": [
+        "-pret"
+      ]
+    },
+    {
+      "block": 1272,
+      "words": [
+        "AsEve,\""
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "deg?"
+      ]
+    },
+    {
+      "block": 1354,
+      "words": [
+        "Catho~"
+      ]
+    }
+  ],
+  "corrections": 29,
+  "correctionList": [
+    {
+      "ocr": "LlTTLEMORE",
+      "reading": "LiTTLEMORE"
+    },
+    {
+      "ocr": "sliould",
+      "reading": "should"
+    },
+    {
+      "ocr": "xevi",
+      "reading": "xcvi"
+    },
+    {
+      "ocr": "depeudence",
+      "reading": "dependence"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "anthor",
+      "reading": "author"
+    },
+    {
+      "ocr": "feit",
+      "reading": "felt"
+    },
+    {
+      "ocr": "mauy",
+      "reading": "many"
+    },
+    {
+      "ocr": "Banipton",
+      "reading": "Bampton"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "dreadfnl",
+      "reading": "dreadful"
+    },
+    {
+      "ocr": "heing",
+      "reading": "being"
+    },
+    {
+      "ocr": "diffiised",
+      "reading": "diffused"
+    },
+    {
+      "ocr": "eommentator",
+      "reading": "commentator"
+    },
+    {
+      "ocr": "Eruest",
+      "reading": "Ernest"
+    },
+    {
+      "ocr": "introdnced",
+      "reading": "introduced"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "yeai",
+      "reading": "yea"
+    },
+    {
+      "ocr": "ixvii",
+      "reading": "lxvii"
+    },
+    {
+      "ocr": "Flenry",
+      "reading": "Fleury"
+    },
+    {
+      "ocr": "helieve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hlame",
+      "reading": "blame"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "Ruiuart",
+      "reading": "Ruinart"
+    },
+    {
+      "ocr": "tanght",
+      "reading": "taught"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-a599953500newmuoft-h1.txt",
+  "sha256": "2e78793ec93f740daae47d9a8ea0e5c957a09576eac59338f8a2546ab3cd53b5",
+  "checked": "2026-12-22",
+  "verifiedWords": [
+    "στρατὸν"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 135284,
+    "unknown": 94,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 15062,
+      "tesseract": 279
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 90
+      },
+      "completeness": {
+        "ocr2Words": 134920,
+        "shortLeaves": [],
+        "leavesLostText": [
+          7,
+          15,
+          334
+        ],
+        "outputWords": 135284,
+        "ratio": 1.0027,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 135279,
+        "unread": 94,
+        "readRate": 0.9993
+      },
+      "grc": {
+        "words": 5,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 135132,
+        "unread": 93,
+        "readByList": 0,
+        "readRate": 0.9993
+      },
+      "la": {
+        "name": "Latin",
+        "words": 132,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9924
+      },
+      "fr": {
+        "name": "French",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 6,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      6,
+      464
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 1,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "Title page (leaf 6): An Essay on the Development of Christian Doctrine, John Henry Cardinal Newman, fifteenth impression, Longmans, Green and Co., 1914. The list of Roman Catholic works at the back is left out."
+}

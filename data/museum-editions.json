@@ -1,0 +1,47 @@
+{
+  "_note": "Museum Editions: a second cover and plate page for a hosted work, made from open-access museum art. Preview only until the owner approves. Add a title by adding an entry here and its two images under assets/museum/ (<workId>-cover-art.webp, 800x1600, and <workId>-plate.webp, about 1500 px long edge). Order below is display order; the first entry leads.",
+  "editions": [
+    {
+      "workId": "jerome-isaiah-prologue",
+      "editionId": "cc-pl24-1845-isaiah-prologue-en",
+      "spineTitle": "Commentary on Isaiah, Prologue",
+      "tier": "niche",
+      "line": "Ignorance of the Scriptures is ignorance of Christ.",
+      "lineLatin": "ignoratio Scripturarum, ignoratio Christi est",
+      "note": "The English beside the Latin is a machine-assisted translation made for this site and not reviewed by a person. The Latin is Migne's 1845 text.",
+      "art": {
+        "title": "Saint Jerome",
+        "artist": "Jusepe de Ribera",
+        "date": "about 1638 to 1640",
+        "medium": "painting",
+        "holder": "Cleveland Museum of Art",
+        "accession": "1961.219",
+        "license": "CC0 (Cleveland Museum of Art Open Access)",
+        "url": "https://clevelandart.org/art/1961.219",
+        "alt": "Saint Jerome, an old man in a red cloak, holds a skull and a small cross.",
+        "fit": "Jerome with the skull, the cross and the pen."
+      }
+    },
+    {
+      "workId": "ambrose-on-holy-virginity",
+      "editionId": "ia-onholyvirginity00ambr-nb3",
+      "spineTitle": "On Holy Virginity",
+      "tier": "niche",
+      "line": "",
+      "lineLatin": "",
+      "note": "",
+      "art": {
+        "title": "Saint Ambrose",
+        "artist": "Francisco de Goya",
+        "date": "about 1796 to 1799",
+        "medium": "painting",
+        "holder": "Cleveland Museum of Art",
+        "accession": "1969.23",
+        "license": "CC0 (Cleveland Museum of Art Open Access)",
+        "url": "https://clevelandart.org/art/1969.23",
+        "alt": "Saint Ambrose, a bishop in a white mitre and robes, sits against a dark ground with a book.",
+        "fit": "Ambrose of Milan writing, in the dark manner of the Spanish masters."
+      }
+    }
+  ]
+}

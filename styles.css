@@ -2291,3 +2291,22 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .colophon-hash{word-break:break-all;font-size:12px}
 
 
+/* Museum Editions preview (tools/museum_editions.py): a second cover from a museum work, drawn in CSS */
+.mcover{display:flex;aspect-ratio:2/3;width:100%;max-width:300px;background:#5c1a24;box-shadow:0 1px 2px rgba(42,33,24,.2),0 10px 26px rgba(42,33,24,.16);overflow:hidden}
+.mc-spine{flex:0 0 25%;position:relative;background:linear-gradient(90deg,#4a1219,#5c1a24 60%,#541821);border-right:2px solid #b8892d;color:#f3e2b3;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6% 0}
+.mc-title{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.09em;text-transform:uppercase;font-size:clamp(11px,3.4cqw,20px);line-height:1.05;white-space:nowrap;flex:1;display:flex;align-items:center}
+.mc-author{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:11px;text-align:center;padding:0 4px;color:#f3e2b3}
+.mc-art{flex:1 1 75%;width:75%;height:100%;object-fit:cover;display:block}
+.mc-small{max-width:180px}
+.mcover{container-type:inline-size}
+.museum-grid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:start;margin:24px 0}
+.museum-cap,.museum-small{font-size:.86rem;line-height:1.4;color:var(--muted,#5c4a3a)}
+.museum-quote{margin:0 0 18px;padding:0 0 0 18px;border-left:2px solid #b8892d;font-family:"Cormorant Garamond",serif;font-size:1.5rem;line-height:1.3}
+.museum-quote footer{font-size:1rem;margin-top:6px}
+.museum-plate{margin:12px 0;max-width:560px}.museum-plate img{width:100%;height:auto;display:block}.museum-plate figcaption{font-size:.86rem;line-height:1.4;margin-top:8px}
+.museum-title-page{max-width:420px;margin:12px 0 24px;padding:48px 28px;text-align:center;background:#fbf8f1;border:1px solid #e1d6c0;font-family:"Cormorant Garamond",serif}
+.mt-kicker{letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:#7a5a14;margin:0}.mt-title{font-size:2rem;margin:28px 0 6px}.mt-author{font-style:italic;margin:0}.mt-rule{width:64px;margin:24px auto;border-top:2px solid #b8892d}.mt-note{font-size:.9rem;margin:0}
+.museum-list{list-style:none;display:flex;flex-wrap:wrap;gap:32px;padding:0;margin:24px 0}
+.museum-card a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}.mc-name{font-family:"Cormorant Garamond",serif;font-size:1.2rem}.mc-by{font-size:.9rem;font-style:italic}
+.museum-line{font-size:.92rem;margin:10px 0}
+@media(max-width:700px){.museum-grid{grid-template-columns:1fr}.mcover{max-width:240px}}

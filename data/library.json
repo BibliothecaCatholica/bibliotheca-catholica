@@ -261,8 +261,28 @@
       ],
       "editions": [
         {
+          "id": "pg-8120-r2",
+          "label": "Bibliotheca Catholica edition (London: Thomas Baker; New York: Benziger Bros., 1904)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-8120-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lewis, David, 1814-1895"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "The autobiography, not The Interior Castle. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Life of St. Teresa of Jesus, of the Order of Our Lady of Carmel",
+          "access": "full-text",
+          "text": "data/texts/pg-8120-r2.txt",
+          "sha256": "a3b8b9730eca7b34fcc5cc1505dacf317398c99261a96fe26315327118132495",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Thomas Baker; New York: Benziger Bros., 1904)"
+        },
+        {
           "id": "pg-8120",
-          "label": "Project Gutenberg #8120",
+          "label": "Project Gutenberg #8120 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/8120",
           "language": "English",
           "contributors": [
@@ -278,7 +298,12 @@
           "digitalRelease": "May 1, 2005",
           "access": "full-text",
           "text": "data/texts/pg-8120.txt",
-          "sha256": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc"
+          "sha256": "3420485ba9b861cc44ac80833e3d9864683784e93e0f68f6ba5fc44c407a33bc",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-8120-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -2553,8 +2578,23 @@
       "date": "1750",
       "editions": [
         {
+          "id": "pg-72411-r2",
+          "label": "Bibliotheca Catholica edition (New York: Edward Dunigan and Brother, 1852)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-72411-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "Second American edition, New York: Edward Dunigan and Brother, 1852, approved by Archbishop John Hughes of New York. The translator is not named. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The glories of Mary",
+          "access": "full-text",
+          "text": "data/texts/pg-72411-r2.txt",
+          "sha256": "563bd9692fe60b835a4fd328e5c928ce6f8b71e055165a060261984b4a05c719",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Edward Dunigan and Brother, 1852)"
+        },
+        {
           "id": "pg-72411",
-          "label": "Project Gutenberg #72411",
+          "label": "Project Gutenberg #72411 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/72411",
           "language": "English",
           "contributors": [],
@@ -2565,7 +2605,12 @@
           "digitalRelease": "Dec 14, 2023",
           "access": "full-text",
           "text": "data/texts/pg-72411.txt",
-          "sha256": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f"
+          "sha256": "18684ebb448fe34ec152f2a0645c1d8bd85cd0d1b2281929467833036e74352f",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-72411-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

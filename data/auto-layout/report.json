@@ -88,6 +88,21 @@
     "short line": 10
    }
   },
+  "pg-8120-r2": {
+   "work": "The Life of Saint Teresa of Jesus",
+   "multiLineBlocks": 1704,
+   "reflowed": 1682,
+   "kept": 22,
+   "share": 0.987,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 2,
+    "indented line": 1,
+    "run of spaces": 2,
+    "short line": 17
+   }
+  },
   "pg-8120": {
    "work": "The Life of Saint Teresa of Jesus",
    "multiLineBlocks": 1704,
@@ -1054,6 +1069,21 @@
    "keptBecause": {
     "indented line": 373,
     "short line": 59
+   }
+  },
+  "pg-72411-r2": {
+   "work": "The Glories of Mary",
+   "multiLineBlocks": 2020,
+   "reflowed": 1959,
+   "kept": 61,
+   "share": 0.97,
+   "emphasisSpans": 132,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 7,
+    "indented line": 43,
+    "run of spaces": 6,
+    "short line": 5
    }
   },
   "pg-72411": {
@@ -4425,84 +4455,84 @@
  },
  "spotCheck": [
   {
-   "edition": "fp-20090501",
-   "block": 728
+   "edition": "fp-20170322",
+   "block": 1322
   },
   {
-   "edition": "pg-14328-r2",
-   "block": 70
-  },
-  {
-   "edition": "pg-1695-r2",
-   "block": 746
-  },
-  {
-   "edition": "pg-1718",
-   "block": 64
-  },
-  {
-   "edition": "pg-17611",
-   "block": 2012
+   "edition": "ia-collectedpoemsof00meyniala-nb2",
+   "block": 125
   },
   {
    "edition": "pg-18755-r2",
-   "block": 3533
+   "block": 6975
   },
   {
    "edition": "pg-18755-r2",
-   "block": 9305
+   "block": 8618
   },
   {
-   "edition": "pg-18755-r2",
-   "block": 10920
+   "edition": "pg-18787",
+   "block": 436
   },
   {
-   "edition": "pg-20897",
-   "block": 177
+   "edition": "pg-19950-r2",
+   "block": 7055
   },
   {
-   "edition": "pg-223-r2",
-   "block": 306
+   "edition": "pg-204",
+   "block": 24
   },
   {
-   "edition": "pg-24574",
-   "block": 334
+   "edition": "pg-20450",
+   "block": 2226
   },
   {
-   "edition": "pg-45304-r2",
-   "block": 1087
+   "edition": "pg-24574-r2",
+   "block": 213
   },
   {
-   "edition": "pg-45604-r2",
-   "block": 1028
+   "edition": "pg-38326",
+   "block": 646
+  },
+  {
+   "edition": "pg-45304-45305-r2",
+   "block": 681
   },
   {
    "edition": "pg-45811",
-   "block": 1104
+   "block": 704
   },
   {
-   "edition": "pg-46947-r2",
-   "block": 863
+   "edition": "pg-46947",
+   "block": 273
   },
   {
-   "edition": "pg-48395-r2",
-   "block": 1571
+   "edition": "pg-5265-r2",
+   "block": 1251
   },
   {
-   "edition": "pg-52057-r2",
-   "block": 448
-  },
-  {
-   "edition": "pg-52958",
-   "block": 831
-  },
-  {
-   "edition": "pg-60057-r2",
-   "block": 55
+   "edition": "pg-62254",
+   "block": 1159
   },
   {
    "edition": "pg-6367",
-   "block": 882
+   "block": 605
+  },
+  {
+   "edition": "pg-70790",
+   "block": 229
+  },
+  {
+   "edition": "pg-70790-r2",
+   "block": 553
+  },
+  {
+   "edition": "pg-72411",
+   "block": 1906
+  },
+  {
+   "edition": "pg-8092-r2",
+   "block": 170
   }
  ]
 }

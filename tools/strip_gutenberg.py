@@ -85,6 +85,8 @@ def build(ed, lib, check):
     T = title.upper()
     first = (json.loads((ROOT / ('data/sources/%s.json' % ed)).read_text()).get('editionEvidence') or {}).get('firstPublished')
     pct = '%.1f%%' % (100 * run['agreement'])
+    if run['agreement'] < 0.95 and run.get('wordCoverage'):  # layout differs (footnotes moved, indexes kept): say both figures
+        pct = '%s in order and %.1f%% word for word, the footnotes and indexes being placed differently' % (pct, 100 * run['wordCoverage']['sourceWordsFoundInScan'])
     head = [T, '', 'By ' + author, '',
             (('First published %s. ' % first) if first else '') + 'Public domain in the USA.', '',
             'Bibliotheca Catholica edition. The words were compared with the printing (%s) in the Internet Archive scan %s, '
@@ -114,7 +116,7 @@ def build(ed, lib, check):
                          'ocrSha256': scan['ocrSha256'], 'titlePageLeaf': run.get('titlePageLeaf'),
                          'printingNote': run['editionEvidence']['printing']},
            'collation': {'agreement': run['agreement'], 'agreementHyphensJoined': run.get('agreementHyphensJoined'),
-                         'sourceWords': run.get('sourceWords'), 'runRecord': 'docs/research/our-editions-printings-2026-12/%s.json' % ed},
+                         'sourceWords': run.get('sourceWords'), 'wordCoverage': run.get('wordCoverage'), 'runRecord': 'docs/research/our-editions-printings-2026-12/%s.json' % ed},
            'sourceNotice': body.strip('\n')[:1500],
            'removedFromBody': removed,
            'sha256': sha, 'bytes': len(data), 'checked': time.strftime('%Y-%m-%d')}

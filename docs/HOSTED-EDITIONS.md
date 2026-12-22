@@ -123,7 +123,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-38326 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
-| fp-20241220 | Essays and Addresses on the Philosophy of Religion (First Series) | 90% | map | yes | yes | yes |
+| ia-dli-ernet-476361-essays | Essays and Addresses on the Philosophy of Religion (First Series) | 0% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
 | pg-62254-r2 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
@@ -284,7 +284,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | se-incredulity-father-brown | The Incredulity of Father Brown | 0% | map | yes | yes | yes |
 | pg-204-r2 | The Innocence of Father Brown | 98% | map | yes | yes | yes |
 | ia-interiorcastleor00tere | The Interior Castle; or, The Mansions | 0% | map | yes | yes | yes |
-| fp-20240310 | The Jesuit Martyrs of Canada | 96% | map | yes | yes | yes |
+| ia-jesuitmartyrsofc0000devi | The Jesuit Martyrs of Canada | 0% | map | yes | yes | yes |
 | ebible-dra-lamentations | The Lamentations of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | map | yes | yes | yes |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
@@ -323,7 +323,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-osee | The Prophecy of Osee (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-sophonias | The Prophecy of Sophonias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-zacharias | The Prophecy of Zacharias (Douay-Rheims) | 0% | map | yes | yes | yes |
-| fp-20200364 | The Queen of Seven Swords | 3% | map | yes | yes | yes |
+| ia-queenofsevenswor0000ches | The Queen of Seven Swords | 0% | map | yes | yes | yes |
 | ia-resurrectionofro0000gilb-r2-ocr2 | The Resurrection of Rome | 0% | map | yes | yes | yes |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
 | ia-scaleorladderofp00hilt | The Scale of Perfection | 0% | map | yes | yes | yes |

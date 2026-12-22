@@ -2314,6 +2314,47 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 @media(max-width:560px){.qf-acts .btn{flex:1 1 100%}.qf-passage{font-size:1.05rem}}
 .cite-hint{margin:0 0 var(--s-3);color:var(--muted);font-style:italic}
 @media print{.cite-hint{display:none!important}}
+/* Saint profile additions (docs/SAINTS.md): facts line, patronage, and one line in the saint's own words */
+.saint-facts-line{margin:10px 0 4px;font-family:var(--sans);font-size:14.5px;color:var(--ink2)}
+.saint-facts-line p{margin:3px 0}
+.saint-factline span+span{margin-left:2px}
+.saint-factline b,.saint-patron b{font-weight:600;color:var(--ink2);margin-right:4px}
+.saint-disagree{font-style:italic}
+.saint-words{margin:22px 0}
+.saint-words h2{margin:0 0 10px}
+.saint-words blockquote{margin:0;padding:2px 0 2px 18px;border-left:2px solid var(--gold)}
+.saint-words blockquote p{margin:0 0 6px;font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink);text-wrap:balance}
+.saint-words footer{font-family:var(--sans);font-size:14px;color:var(--ink2)}
+.saint-words cite{font-style:italic}
+/* Saint page, version 2 (preview route #/saints/preview/<id>): a painted hero or a simple light hero, the serif for facts, captions, and labels */
+.v2{margin:0 calc(50% - 50vw)}
+.v2 *{box-sizing:border-box}
+.v2-hero{--v2-ground:#171210;--v2-text:#efe6d2;--v2-muted:#b9ad92;--v2-gold:#c9a24d;--v2-glow:0 0 60px rgba(201,162,77,.18);--v2-hairline:0 0 0 1px rgba(201,162,77,.35);background:var(--v2-ground);color:var(--v2-text);padding:40px 24px 36px}
+.v2-hero.light{background:var(--bg2);color:var(--ink)}
+.v2-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:48px;align-items:center}
+.v2-hero.light .v2-in{grid-template-columns:1fr}
+.v2-fig{margin:0}.v2-fig img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:3px;box-shadow:var(--v2-glow),var(--v2-hairline)}
+.v2-fig figcaption{font:italic 13px/1.5 var(--serif);color:var(--v2-muted);margin-top:10px}
+.v2 .eyebrow{font-family:var(--serif);letter-spacing:.14em;color:var(--v2-gold,#c9a24d)}.v2-hero.light .eyebrow{color:var(--gold-ink)}
+.v2 h1{font-family:var(--serif);font-weight:500;font-size:58px;line-height:1.02;margin:8px 0 14px;color:inherit}
+.v2-facts{font:19px/1.6 var(--serif);margin:0}.v2-facts div{display:flex;gap:12px}.v2-facts dt{width:92px;flex:none;font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--v2-gold,#c9a24d);font-size:17px}.v2-hero.light .v2-facts dt{color:var(--gold-ink)}.v2-facts dd{margin:0}
+.v2-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}.v2-chips li{font:15px var(--serif);padding:3px 13px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,162,77,.5)}
+.v2-body{max-width:1080px;margin:0 auto;padding:6px 24px 30px;display:grid;grid-template-columns:1fr 250px;gap:56px}
+.v2-body section{margin:34px 0}
+.v2-body h2{font:500 18px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.09em;color:var(--gold-ink);margin:0 0 12px}
+.v2-q{margin:0;border-left:2px solid var(--gold);padding:2px 0 2px 24px}.v2-q p{font:30px/1.42 var(--serif);margin:0 0 8px;text-wrap:balance}.v2-q footer{font:italic 16px var(--serif);color:var(--ink2)}
+.v2-life{font:21px/1.65 var(--serif);max-width:660px;margin:0}.v2 small.cr{display:block;font:italic 14.5px var(--serif);color:var(--ink2);margin-top:8px}
+.v2-start{display:flex;gap:18px;align-items:center;padding:16px 18px;border-radius:6px;background:var(--bg2);text-decoration:none;color:inherit}
+.v2-start img{width:72px;height:108px;object-fit:cover;border-radius:3px;outline:1px solid var(--line);flex:none}.v2-start b{display:block;font:600 21px var(--serif);color:var(--rubric)}.v2-start span{font:17px/1.5 var(--serif);color:var(--ink2)}
+.v2-books{display:flex;gap:18px;flex-wrap:wrap}.v2-b{width:104px;text-decoration:none;color:var(--ink2);font:14px/1.35 var(--serif)}.v2-b img{width:104px;height:156px;object-fit:cover;border-radius:3px;outline:1px solid var(--line);display:block;margin-bottom:6px}.v2-b b{display:block;color:var(--ink);font-weight:600}
+.v2-rel{display:flex;gap:10px;flex-wrap:wrap}.v2-rel a{font:17px var(--serif);padding:7px 14px;border-radius:6px;box-shadow:inset 0 0 0 1px var(--line);text-decoration:none}.v2-rel small{display:block;font:italic 13.5px var(--serif);color:var(--ink2)}
+.v2-feast{font:18px var(--serif);margin:22px 0 0}
+.v2-glance dl{margin:0;font:17px/1.55 var(--serif)}.v2-glance dl>div{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;padding:9px 0;border-top:1px solid var(--line)}.v2-glance dt{font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--gold-ink)}.v2-glance dd{margin:0}
+.v2-src{display:block;font:italic 13px var(--serif);color:var(--ink2);margin-top:1px}
+.v2-side{padding-top:34px}.v2-pcard{background:#f6eedb;border:1px solid var(--line);border-radius:5px;padding:20px 18px;text-align:center;box-shadow:0 6px 22px rgba(60,40,10,.12)}.v2-pcard .k{display:block;font:11px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}.v2-pcard p{font:italic 20px/1.4 var(--serif);margin:14px 0}.v2-pcard .by{font:13px var(--serif);color:var(--ink2)}
+details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6 var(--serif);color:var(--ink2)}details.v2-fold summary{cursor:pointer;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:760px){.v2-in{grid-template-columns:1fr;gap:22px}.v2 h1{font-size:40px}.v2-body{grid-template-columns:1fr;gap:0}.v2-q p{font-size:23px}.v2-side{padding-top:0}.v2-hero{padding:24px 18px}.v2-fig img{max-height:380px}.v2-glance dl>div{grid-template-columns:1fr}}
+.v2-more{max-width:1080px;margin:0 auto;padding:0 24px 20px;font:17px var(--serif)}
 /* Museum Editions preview (tools/museum_editions.py): a second cover from a museum work, drawn in CSS */
 .mcover{display:flex;aspect-ratio:2/3;width:100%;max-width:300px;background:#5c1a24;box-shadow:0 1px 2px rgba(42,33,24,.2),0 10px 26px rgba(42,33,24,.16);overflow:hidden}
 .mc-spine{flex:0 0 25%;position:relative;background:linear-gradient(90deg,#4a1219,#5c1a24 60%,#541821);border-right:2px solid #b8892d;color:#f3e2b3;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6% 0}
@@ -2344,3 +2385,57 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .kc-back{background:#f7f0e2;border:1px solid #e1d6c0;padding:28px 22px;display:flex;flex-direction:column;text-align:center;font-family:"Cormorant Garamond",serif;color:#2a1a1a}
 .kc-quote{font-style:italic;font-size:1.5rem;line-height:1.25;margin:0 0 12px}.kc-by,.kc-la{font-size:.9rem;margin:0 0 4px}.kc-credit{margin:auto 0 0;padding-top:12px;border-top:1px solid #d9c9a6;font-family:"EB Garamond",serif;font-size:.68rem;line-height:1.4}
 @media print{header,footer,.site-header,.site-footer,nav,.skip,.museum-page>:not(.keepsake),.keepsake>:not(.kc-pair){display:none!important}.keepsake{margin:0}.kc-pair{display:block}.kc-face{width:100mm;height:140mm;margin:0 auto;box-shadow:none;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.v2-eye{font:15px var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--v2-gold,#c9a24d);margin-bottom:4px}.v2-hero.light .v2-eye{color:var(--gold-ink)}.v2-else p{font:18px/1.7 var(--serif);margin:0}
+
+/* Saint prayer cards (tools/prayer_cards.py): painting front, prayer back, printed from the browser */
+.pc-actions{margin:18px 0 6px}.pc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:48px 28px;margin:26px 0}
+.pc-tile h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.7rem;margin:0 0 10px}
+.pc-pair{display:flex;flex-direction:column;gap:18px;max-width:300px}
+.pc-face{width:100%;aspect-ratio:5/7;position:relative;overflow:hidden;box-shadow:0 1px 2px rgba(42,33,24,.18),0 8px 24px rgba(42,33,24,.16)}
+.pc-front{background:#0d0a09}.pc-front img{width:100%;height:100%;object-fit:cover;display:block}
+.pc-cap{position:absolute;left:0;right:0;bottom:0;padding:38px 0 14px;text-align:center;font-family:"Cormorant Garamond",serif;letter-spacing:.26em;font-size:.82rem;color:#f3e2b3;background:linear-gradient(transparent,rgba(12,9,8,.82))}
+.pc-back{background:#f7f0e2;border:1px solid #e1d6c0;padding:26px 22px 16px;display:flex;flex-direction:column;text-align:center;font-family:"Cormorant Garamond",serif;color:#2a1a1a}
+.pc-kind{margin:0;font-family:"EB Garamond",serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:#8a6a1e}
+.pc-text{margin:auto 0;font-style:italic;font-size:1.45rem;line-height:1.3;padding:14px 0}
+.pc-long .pc-text{font-size:1.08rem;line-height:1.34}
+.pc-verse span{display:block}
+.pc-source{margin:0 0 8px;padding-top:9px;border-top:1px solid #d9c9a6;font-family:"EB Garamond",serif;font-size:.8rem;line-height:1.35}
+.pc-credit{margin:0;font-family:"EB Garamond",serif;font-size:.62rem;line-height:1.35;color:#5d5871}
+.pc-note,.pc-art,.pc-small{font-size:.86rem;line-height:1.45;color:var(--muted,#5c4a3a)}
+.pc-links{margin:6px 0}
+.pc-block{margin:26px 0}.pc-block-row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:26px;align-items:start}
+.pc-block .pc-text{margin:6px 0;padding:0;font-size:1.35rem}.pc-block .pc-source{border-top:0;padding-top:0;color:var(--muted,#5c4a3a)}
+.pc-block-text .pc-kind{margin-bottom:4px}
+@media(max-width:560px){.pc-block-row{grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:16px}.pc-block .pc-text{font-size:1.15rem}}
+@media print{header,footer,.site-header,.site-footer,nav,.skip,.pc-note,.pc-links,.pc-art,.pc-small,.pc-actions,.page-head,.crumbs,.breadcrumb,.pc-tile h2{display:none!important}
+ body.pc-one .pc-tile:not([data-pc-on]){display:none!important}
+ .pc-grid{display:block;margin:0}.pc-pair{display:block;max-width:none}.pc-face{width:105mm;height:147mm;margin:0 auto;box-shadow:none;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ @page{size:A6;margin:0}}
+.pc-longtile{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px;align-items:start;grid-column:1/-1}
+.pc-longtile .pc-pair{max-width:300px}.pc-prayer h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.9rem;margin:4px 0 2px}
+.pc-attr{margin:0 0 14px;font-style:italic;color:var(--muted,#5c4a3a)}
+.pc-paras{font-family:"EB Garamond",serif;font-style:normal;font-size:1.15rem;line-height:1.55;max-width:38em}.pc-paras p{margin:0 0 .8em}
+.pc-prayer .pc-source{border-top:0;padding-top:0}
+.pc-block-row+.pc-block-row{margin-top:20px}
+@media(max-width:700px){.pc-longtile{grid-template-columns:1fr}}
+@media print{.pc-longtile .pc-prayer{display:none!important}}
+
+/* Prayers of the saints (tools/saint_prayers.py) */
+.sp-hero{display:flex;gap:40px;align-items:center;margin:0 calc(50% - 50vw);padding:48px max(24px,calc(50vw - 560px));background:linear-gradient(135deg,#120c0b,#2a0a12 70%,#561826);color:#f3e2b3}
+.sp-hero-cards{display:flex;flex:0 0 auto}.sp-hero-cards img{width:190px;height:auto;aspect-ratio:5/7;object-fit:cover;box-shadow:0 12px 36px rgba(0,0,0,.6)}.sp-hero-cards img+img{margin-left:-46px;margin-top:34px}
+.sp-hero-t{max-width:34em}.sp-hero h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:3rem;color:#faf6ec;margin:4px 0 12px}
+.sp-hero .eyebrow{color:#f4d58a}.sp-hero .lede{color:#e9ddc4;font-size:1.2rem;line-height:1.55}.sp-go{font-style:italic;color:#f4d58a;border-bottom:1px solid #f4d58a;text-decoration:none;font-size:1.15rem}
+.sp-nav{margin:22px 0 8px;font-size:1rem;line-height:1.9}
+.sp-group{margin:40px 0}.sp-group>h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.8rem;border-bottom:1px solid #e1d6c0;padding-bottom:6px;margin:0 0 14px}
+.sp-item{display:flex;gap:40px;padding:36px 0;border-bottom:1px solid #eee4cd}.sp-card{flex:0 0 190px}.sp-card .pc-face{width:190px}
+.sp-main{flex:1;min-width:0;max-width:40em}.sp-main h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.5rem;margin:0 0 4px}
+.sp-meta{margin:0 0 10px;font-size:.95rem;color:#5d5871;line-height:1.5}.sp-saint{font-variant-caps:all-small-caps;letter-spacing:.06em;font-size:1.05rem;color:#7a5a14;font-weight:600;margin-right:8px}
+.sp-lv{font-variant-caps:all-small-caps;letter-spacing:.06em;font-size:1rem;color:#8b1e2d;margin-right:8px}.sp-own{color:#7a5a14}
+.sp-main blockquote.sp-text{margin:0;padding:0;border:0;background:none}.sp-text p{font-size:1.2rem;line-height:1.65;margin:0 0 .9em;font-style:italic}
+.sp-fold{margin-top:6px}.sp-fold summary{font-size:1.1rem;color:#8b1e2d;cursor:pointer;margin:0 0 12px;padding:10px 0;min-height:24px}
+.sp-src{font-size:.9rem;color:#5d5871;margin:8px 0}.sp-acts{margin:10px 0 0;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.sp-acts a,.sp-act{font-family:"EB Garamond",serif;font-style:italic;font-size:1.1rem;color:#8b1e2d;background:none;border:0;border-bottom:1px solid #c9a0a6;padding:6px 0;cursor:pointer;text-decoration:none}
+.sp-notthem p{max-width:44em;font-size:1.05rem}
+@media(max-width:600px){.sp-hero{flex-direction:column;padding:32px 24px}.sp-hero h1{font-size:2.2rem}.sp-item{flex-direction:column;gap:20px}.sp-card{flex:none}}
+@media print{body.sp-one .sp-item:not([data-sp-on]),body.sp-one .sp-group>h2,body.sp-one .sp-hero,body.sp-one .sp-nav,body.sp-one .sp-notthem,body.sp-one .sp-acts,body.sp-one .sp-card{display:none!important}
+ body.sp-one .sp-group{margin:0}body.sp-one .sp-item{display:block;border:0;padding:0}body.sp-one .sp-text p{font-size:13pt}}

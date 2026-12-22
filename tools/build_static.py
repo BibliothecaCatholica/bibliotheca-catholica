@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import museum_editions,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 from lang_codes import lang_attr
@@ -748,7 +748,7 @@ def main():
     skip_auth=set(flags.get('hubAuthors',[]))
     eras={e['id']:e['label'] for e in hub['eras']}
     out={}  # route -> html
-    SD=json.loads((ROOT/'data/saints.json').read_text());saints=SD['saints']
+    SD=json.loads((ROOT/'data/saints.json').read_text());saints=SD['saints'];prayer_cards.set_saints(saints)
     saints_by_author={x['author_id']:x for x in saints if x['tier']==1 and x.get('author_id')}
     libw={w['id']:w for w in lib['works']}
     auth_ids={x['id'] for x in hub['authors'] if x['id'] not in skip_auth}
@@ -793,6 +793,21 @@ def main():
         x=next((y for y in saints if y['id']==saint_id),None)
         days=SC.guide_days(CAL,x) if CAL and x else []
         return '<p>Saints calendar: '+', '.join(a('/saints/calendar/'+d+'/',SC.fmt_day(d)) for d in days)+'.</p>' if days else ''
+    import saints_profile as SPF
+    def profile_extra(x):
+        """Patronage and facts (from the facts-only calendar) and the "In their own words" line, as in scripts/saints.js."""
+        out=''
+        f=SPF.facts(CAL,saints,x['id']) if CAL else None
+        if f:
+            bits=[k.capitalize()+' '+f[k] for k in('born','died','beatified','canonized') if f.get(k)]
+            if bits:out+='<p>'+E(' · '.join(bits))+'</p>'
+            if f.get('patron'):out+='<p>Patronage: '+E(', '.join(f['patron']))+'</p>'
+            if f.get('disagree'):out+='<p>'+E(f['disagree'])+'</p>'
+            if bits or f.get('patron'):out+='<p>Facts from the calendar credited on the '+a('/references/','Resources')+' page.</p>'
+        w=SPF.words(x['id'])
+        if w and w['work'] in libw:
+            out+='<h2>In their own words</h2><blockquote><p>“'+E(w['quote'])+'”</p></blockquote><p>'+E(libw[w['work']]['title'])+' · '+a('/'+SPF.reader_href(w),'Read it in the text')+'</p>'
+        return out
     shelf_works={b['work_id'] for b in SD['shelf'] if b.get('work_id') in libw}
     def same_author(w):
         k=w.get('authorId') or w['author']
@@ -867,7 +882,7 @@ def main():
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
         sa=saints_by_author.get(au['id'])
-        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+cal_line(sa['id'])+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
+        if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+profile_extra(sa)+cal_line(sa['id'])+prayer_cards.saint_block(sa['id'],'h3')+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
         # v17: facts already in the data (era, century, vocations from tags, Doctor of the Church) and the curated links
         era=eras.get(au.get('era'));tags=[TAGL[t] for t in au.get('tags',[]) if t in TAGL]
         facts=[]
@@ -1027,7 +1042,7 @@ def main():
     for P in plans:
         out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('Reading Lists','reading/'),(P['t'],'reading/'+P['id']+'/'))])
     for x in saints:
-        if x['tier']==1:continue  # writers' pages are their author pages
+        if x['tier']==1 and x['id'] not in json.loads((ROOT/'data/saints-art.json').read_text()):continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
         L=[]
         if x.get('catholic_encyclopedia'):L.append(a(x['catholic_encyclopedia']['url'],'Catholic Encyclopedia (New Advent)',True))
         if x['feasts']['vatican_news']:L.append(a(x['feasts']['vatican_news'][0]['source_url'],'Vatican News',True))
@@ -1035,7 +1050,7 @@ def main():
         L.append(a(x['wikidata'],'Wikidata '+x['qid'],True))
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
-        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
+        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
         d=x['name']+': '+s_facts(x)[0].lower()+s_facts(x)[1:]+' Sources, feast days, and where to read more.'
         d=fit([d],DESC_EXTRA)
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))])
@@ -1057,6 +1072,7 @@ def main():
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
+            if k=='prayers':extra=saint_prayers.LANDING+extra
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
         if k=='libraries':
@@ -1084,7 +1100,7 @@ def main():
         elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
         elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
-        elif k=='saints':extra=site_copy.SAINTS_TODAY+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
+        elif k=='saints':extra=site_copy.SAINTS_TODAY+prayer_cards.LANDING_LINE+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
         elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
@@ -1126,6 +1142,12 @@ def main():
                 mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
                 mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
             out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
+    # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
+    if prayer_cards.load():
+        out['prayer-cards']=('Prayer cards: pray with the saints · Bibliotheca Catholica','Free printable prayer cards for the saints: a museum painting on the front and a short prayer, copied exactly from a named source, on the back.',prayer_cards.index_page({w['id']:w for w in lib['works']}),[crumbs(('Prayer cards','prayer-cards/'))])
+    if saint_prayers.load():
+        saint_prayers.validate({w['id']:w for w in lib['works']},{c['id'] for c in prayer_cards.load()})
+        out['prayers-of-the-saints']=('Prayers of the saints, by the moment you need them · Bibliotheca Catholica','Prayers of the saints gathered by the moment you need them, each copied exactly from a named printing, with an honest note on whether the saint wrote it.',saint_prayers.index_page(prayer_cards.load()),[crumbs(('Prayers of the saints','prayers-of-the-saints/'))])
     out['licensing']=('Licensing & credits · Bibliotheca Catholica','How Bibliotheca Catholica is licensed: code AGPL, open data CC0, site writing CC BY 4.0, texts public domain in the US, plus Wikipedia and portrait credits.',rp['licensing'],[crumbs(('Licensing & credits','licensing/'))])
     # Steering C (2026-11-03) help guides: same HTML as the app (data/guides.js, written by tools/build_guides.py from tools/guide_pages.py)
     gj=json.loads((ROOT/'data/guides.js').read_text().strip()[len('window.GUIDES='):-1]);sys.path.insert(0,str(ROOT/'tools'));import guide_pages

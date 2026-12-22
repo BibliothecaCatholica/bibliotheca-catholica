@@ -112,6 +112,11 @@ def main():
     (ROOT/'data/saints-aliases.json').write_text(json.dumps(A,ensure_ascii=False,indent=1,sort_keys=True)+'\n')
     # compact browser copy: drop fields the UI does not need (sources stay)
     rt={'generated':D['generated'],'shelf_groups':D['shelf_groups'],'saints':D['saints'],'shelf':D['shelf'],'novels':D.get('novels',[]),'aliases':table,'collisions':coll}
+    # prayer cards (tools/prayer_cards.py): validated here, and the fields the in-app saint pages draw are copied in
+    import prayer_cards
+    libw={w['id']:w for w in json.loads((ROOT/'data/library.json').read_text())['works']}
+    prayer_cards.validate({s['id'] for s in D['saints']},libw)
+    rt['cards']=prayer_cards.js_fields()
     # full-year calendar (facts only, optional): validate data/saints-days.json and add merged per-day counts only
     import saints_calendar
     cal=saints_calendar.load(ROOT)
@@ -120,6 +125,28 @@ def main():
         except saints_calendar.CalendarError as e:fail('data/saints-days.json: '+str(e))
         rt['cal']=saints_calendar.browser_summary(cal,D['saints'])
         print('calendar:',rt['cal']['total'],'entries on',len(rt['cal']['n']),'days (merged with the guide)')
+    # profile additions (docs/SAINTS.md): patronage and facts from the same facts-only calendar, and the "In their own words" line
+    import saints_profile,saints_words
+    rt['saints']=[dict(x) for x in rt['saints']]
+    import saints_lives
+    LIVES=json.loads((ROOT/'data/saints-lives.json').read_text());REL=json.loads((ROOT/'data/saints-related.json').read_text())
+    ART=json.loads((ROOT/'data/saints-art.json').read_text());START=json.loads((ROOT/'data/saints-start.json').read_text())
+    WD=json.loads((ROOT/'data/saints-wikidata.json').read_text())['saints']
+    bad=saints_lives.check(saints={x['id'] for x in rt['saints']})+saints_profile.check_related(REL,rt['saints'])
+    if bad:fail('lives or related: '+'; '.join(bad))
+    bad=saints_words.check(saints={x['id'] for x in rt['saints']})
+    if bad:fail('data/saints-words.json: '+'; '.join(bad))
+    for x in rt['saints']:
+        pf=saints_profile.facts(cal,rt['saints'],x['id']) if cal is not None else None
+        if pf:x['pf']=pf
+        w=saints_profile.words(x['id'])
+        if w:x['words']={k:w[k] for k in('work','edition','block','quote')}
+        if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}
+        if WD.get(x['id']):x['wd']=WD[x['id']]
+        if x['id'] in ART:x['art']=ART[x['id']]
+        if x['id'] in START:x['start']=START[x['id']]
+        rel=saints_profile.related(x['id'],rt['saints'],WD,REL)
+        if rel:x['related']=rel
     (ROOT/'data/saints.js').write_text('window.SAINTS_DATA='+json.dumps(rt,ensure_ascii=False,separators=(',',':'))+';\n')
     print(len(D['saints']),'saints;',len(table),'alias keys;',len(coll),'collisions;',len(D['shelf']),'shelf books')
 if __name__=='__main__':main()

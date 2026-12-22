@@ -243,6 +243,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
+                  # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
+                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
+                  ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Luke's Gospel (ia-thegreatcommenta04lapiuoft), 24 parts.
+                  ('lapide-luke', 'ia-thegreatcommenta04lapiuoft'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
+                  ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r3), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.

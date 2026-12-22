@@ -819,6 +819,82 @@ def obsidian_study_workflow_html():
      '<li>Reuse our CC0 bibliographic catalogs from the <a href="/data/">Open Data hub</a>, or pair primary texts with <a href="/study/">Study tools</a>.</li>'
      '</ul>'
      '</section></div>')
+
+def misattributed_teresa_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Teresa of Ávila Really Say That? Checking Famous Quotes Against Primary Texts</h1>'
+     '<p class="lede">Several of the most shared prayers attributed to St. Teresa of Ávila online do not appear in her surviving Spanish works, while others are authentic lines lifted from her breviary notes. This audit checks two famous Teresa attributions and links to her verified writings hosted free online.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “Christ has no body now on earth but yours...”</h2>'
+     '<p><strong>Verdict: Not written by St. Teresa of Ávila.</strong> Despite appearing on countless posters and bulletins, this moving reflection does not occur anywhere in St. Teresa’s authenticated writings (such as <a href="/work/life-of-teresa/">The Life of Saint Teresa of Jesus</a> or <em>The Interior Castle</em>). Its earliest known appearances date to the 20th century, often linked to devotional talks or later poems.</p>'
+     '<h2>2. “Let nothing disturb you, let nothing frighten you...” (<em>Nada te turbe</em>)</h2>'
+     '<p><strong>Verdict: Authentic bookmark poem.</strong> This short poem was discovered in St. Teresa’s breviary after her death in 1582 and is widely recognized as her personal prayer of trust: “Whoever has God lacks nothing; God alone suffices.”</p>'
+     '<h2>Read Authentic Works of St. Teresa</h2>'
+     '<ul>'
+     '<li><a href="/work/life-of-teresa/">The Life of Saint Teresa of Jesus</a> (free online)</li>'
+     '<li><a href="/author/teresa-of-avila/">St. Teresa of Ávila author page</a> (biography, sources, and more works)</li>'
+     '<li><a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a> (all 7 saint and Father audits)</li>'
+     '</ul>'
+     '</section></div>')
+
+def misattributed_jerome_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Jerome Really Say That? Checking Famous Quotes Against Primary Texts</h1>'
+     '<p class="lede">St. Jerome is rightly famous for his love of sacred Scripture, yet modern quote graphics mix his authentic Latin lines with 19th-century rhymes he never wrote. This audit verifies two popular attributions and links straight to our parallel Latin and English edition of his Isaiah Prologue.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “Ignorance of Scripture is ignorance of Christ.”</h2>'
+     '<p><strong>Verdict: Authentic!</strong> The Latin reads <em lang="la">ignoratio Scripturarum, ignoratio Christi est</em>, from the prologue to St. Jerome’s <em>Commentary on Isaiah</em>. Read it in full context on our dedicated page <a href="/work/jerome-isaiah-prologue/ignoratio-scripturarum/">ignoratio Scripturarum, ignoratio Christi est</a> or inside the <a href="/work/jerome-isaiah-prologue/">Commentary on Isaiah, Prologue</a> (parallel Latin and English).</p>'
+     '<h2>2. “Good, better, best. Never let it rest...”</h2>'
+     '<p><strong>Verdict: Not written by St. Jerome.</strong> This English schoolroom rhyme has no connection to the 4th-century Latin Church Father. It began circulating in late 19th-century and early 20th-century English-language periodicals and was later misattributed to St. Jerome by modern quote aggregators.</p>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/author/jerome/">St. Jerome author page</a></li>'
+     '<li><a href="/guides/scripture-and-tradition/">Scripture and Tradition in the Church Fathers and Councils</a></li>'
+     '<li><a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def misattributed_ignatius_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Ignatius of Antioch Really Say That? Checking Early Church Quotes Against Primary Texts</h1>'
+     '<p class="lede">St. Ignatius of Antioch wrote seven authentic letters around AD 107 while being marched to Rome for martyrdom. Because those letters are short and frequently quoted in debates on the Eucharist and the bishop, viral graphics often paraphrase them loosely. Check his real words directly against our hosted text below.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “Wherever Jesus Christ is, there is the Catholic Church.”</h2>'
+     '<p><strong>Verdict: Authentic!</strong> Found in <em>Epistle to the Smyrnaeans</em>, ch. 8, which is also the earliest surviving written use of the phrase “Catholic Church.” Read it directly in our hosted <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
+     '<h2>2. “The medicine of immortality” (Eucharist)</h2>'
+     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote to prevent us from dying, but that we should live for ever in Jesus Christ.”</p>'
+     '<h2>3. Always Check Spurious vs. Authentic Letters</h2>'
+     '<p>Several longer medieval letters circulate under Ignatius’s name (the “spurious epistles”). When verifying any Ignatius quotation, confirm that it comes from one of the seven authentic letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, or Polycarp) inside our <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/author/ignatius-of-antioch/">St. Ignatius of Antioch author page</a></li>'
+     '<li><a href="/guides/eucharist-in-the-early-church/">The Eucharist in the Early Church</a></li>'
+     '<li><a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def quote_verification_hub_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Catholic Quote Verification Hub: Checking Viral Saint and Father Quotes</h1>'
+     '<p class="lede">Quote-aggregator websites and AI chatbots regularly fabricate or misattribute lines to Catholic saints and Church Fathers. This master verification hub brings together all seven of our primary-source quote audits, our AI verification workflow, and our full-text search so you can check any viral quote in seconds.</p></div>'
+     '<section class="guide-section">'
+     '<h2>All Seven Quote Audits</h2>'
+     '<ul>'
+     '<li><a href="/guides/misattributed-st-augustine-quotes/">Did St. Augustine Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-thomas-aquinas-quotes/">Did St. Thomas Aquinas Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-chesterton-quotes/">Did G. K. Chesterton Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-st-francis-quotes/">Did St. Francis of Assisi Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-st-teresa-of-avila-quotes/">Did St. Teresa of Ávila Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-st-jerome-quotes/">Did St. Jerome Really Say That?</a></li>'
+     '<li><a href="/guides/misattributed-st-ignatius-of-antioch-quotes/">Did St. Ignatius of Antioch Really Say That?</a></li>'
+     '</ul>'
+     '<h2>Tools and Verification Standards</h2>'
+     '<ul>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
+     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Fail-closed rights checks, OCR review, SHA-256 checksums, and provenance JSON records.</li>'
+     '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -1124,6 +1200,46 @@ PAGES={
    'Highlight Catholic classics in your browser, copy Chicago or MLA citations, download PNG quote cards, and export clean cited Markdown to Obsidian.'
   ),
  },
+ 'misattributed-st-teresa-of-avila-quotes':{
+  'title':'Did St. Teresa of Ávila Really Say That? Checking Famous Quotes Against Primary Texts',
+  'desc':'Audit viral St. Teresa of Ávila quotes, including Christ has no body and Nada te turbe, against verified primary texts hosted free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-st-teresa-of-avila-quotes',
+   'Did St. Teresa of Ávila Really Say That? Checking Famous Quotes Against Primary Texts',
+   'Audit viral St. Teresa of Ávila quotes, including Christ has no body and Nada te turbe, against verified primary texts hosted free online.'
+  ),
+ },
+ 'misattributed-st-jerome-quotes':{
+  'title':'Did St. Jerome Really Say That? Checking Famous Quotes Against Primary Texts',
+  'desc':'Check St. Jerome quotes including Ignorance of Scripture is ignorance of Christ directly against our parallel Latin and English Isaiah Prologue.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-st-jerome-quotes',
+   'Did St. Jerome Really Say That? Checking Famous Quotes Against Primary Texts',
+   'Check St. Jerome quotes including Ignorance of Scripture is ignorance of Christ directly against our parallel Latin and English Isaiah Prologue.'
+  ),
+ },
+ 'misattributed-st-ignatius-of-antioch-quotes':{
+  'title':'Did St. Ignatius of Antioch Really Say That? Checking Early Church Quotes Against Primary Texts',
+  'desc':'Verify authentic St. Ignatius of Antioch quotes on the Eucharist and the Catholic Church against our hosted Writings of the Apostolic Fathers.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-st-ignatius-of-antioch-quotes',
+   'Did St. Ignatius of Antioch Really Say That? Checking Early Church Quotes Against Primary Texts',
+   'Verify authentic St. Ignatius of Antioch quotes on the Eucharist and the Catholic Church against our hosted Writings of the Apostolic Fathers.'
+  ),
+ },
+ 'catholic-quote-verification-hub':{
+  'title':'Catholic Quote Verification Hub: Checking Viral Saint and Father Quotes',
+  'desc':'Master index of seven primary-source quote audits covering Augustine, Aquinas, Chesterton, Francis, Teresa of Ávila, Jerome, and Ignatius.',
+  'html':None,
+  'jsonld':_article_ld(
+   'catholic-quote-verification-hub',
+   'Catholic Quote Verification Hub: Checking Viral Saint and Father Quotes',
+   'Master index of seven primary-source quote audits covering Augustine, Aquinas, Chesterton, Francis, Teresa of Ávila, Jerome, and Ignatius.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -1155,4 +1271,8 @@ def pages():
     PAGES['free-catholic-classics-for-kindle-and-kobo']['html']=kindle_kobo_epubs_html()
     PAGES['how-to-read-summa-theologiae-free-online']['html']=read_summa_online_html()
     PAGES['free-catholic-study-workflow-obsidian']['html']=obsidian_study_workflow_html()
+    PAGES['misattributed-st-teresa-of-avila-quotes']['html']=misattributed_teresa_html()
+    PAGES['misattributed-st-jerome-quotes']['html']=misattributed_jerome_html()
+    PAGES['misattributed-st-ignatius-of-antioch-quotes']['html']=misattributed_ignatius_html()
+    PAGES['catholic-quote-verification-hub']['html']=quote_verification_hub_html()
     return PAGES

@@ -130118,6 +130118,378 @@
     "front": [],
     "em": []
    }
+  },
+  "la-vie-intellectuelle-sertillanges": {
+   "partD": {
+    "about": "Sertillanges's guide to the intellectual life, in French: nine chapters on the vocation of the scholar, the virtues and discipline it asks, the organization of time and of study, reading, memory and notes, writing, and the cost and joy of the work. The title page carries no date; the imprimatur and copyright line give 1921. The English translation, once hosted, is a machine-assisted draft made for this site.",
+    "words": 58669,
+    "minutes": 255
+   },
+   "edition": "ia-lavieintellectue00sert-ne",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "9b72971742c53986db46b8d2cf134c50d7dad43e16227c0737977ff66ee188b3",
+   "blocks": 943,
+   "items": [
+    {
+     "slug": "01-avant-propos",
+     "num": "1",
+     "title": "Avant-propos",
+     "heading": 5,
+     "start": 6,
+     "end": 14,
+     "section": 0,
+     "words": 292,
+     "firstWords": "Science. Cette lettre, authentique ou non, veut être envisagée en elle-même; elle"
+    },
+    {
+     "slug": "02-la-vocation-intellectuelle",
+     "num": "2",
+     "title": "La vocation intellectuelle",
+     "heading": 15,
+     "start": 19,
+     "end": 63,
+     "section": 0,
+     "words": 3092,
+     "firstWords": "Parler de vocation, c'est désigner ceux qui enten-dent faire du travail intellectuel",
+     "titleBlocks": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "slug": "03-les-vertus-dun-intellectuel-chretien",
+     "num": "3",
+     "title": "Les vertus d'un intellectuel chrétien",
+     "heading": 64,
+     "start": 69,
+     "end": 159,
+     "section": 1,
+     "words": 5466,
+     "firstWords": "Je pourrais dire: La vertu contient l'intellectualité en puissance, car, nous menant",
+     "titleBlocks": [
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "slug": "04-lorganisation-de-la-vie",
+     "num": "4",
+     "title": "L'organisation de la vie",
+     "heading": 160,
+     "start": 166,
+     "end": 271,
+     "section": 4,
+     "words": 6568,
+     "firstWords": "Pour que tout en vous s'oriente vers le travail, il ne suffit",
+     "titleBlocks": [
+      161,
+      162,
+      163,
+      164,
+      165
+     ]
+    },
+    {
+     "slug": "05-le-temps-du-travail",
+     "num": "5",
+     "title": "Le temps du travail",
+     "heading": 272,
+     "start": 276,
+     "end": 384,
+     "section": 7,
+     "words": 7638,
+     "firstWords": "De bien des façons nous avons dû qualifier déjà le labour intellectuel;",
+     "titleBlocks": [
+      273,
+      274,
+      275
+     ]
+    },
+    {
+     "slug": "06-le-champ-du-travail",
+     "num": "6",
+     "title": "Le champ du travail",
+     "heading": 385,
+     "start": 389,
+     "end": 453,
+     "section": 11,
+     "words": 4555,
+     "firstWords": "On ne peut donner de conseil bien précis sur ce qu'il convient",
+     "titleBlocks": [
+      386,
+      387,
+      388
+     ]
+    },
+    {
+     "slug": "07-lesprit-du-travail",
+     "num": "7",
+     "title": "L'esprit du travail",
+     "heading": 454,
+     "start": 458,
+     "end": 519,
+     "section": 12,
+     "words": 4773,
+     "firstWords": "Le champ du travail déterminé, il est bon de mar-quer l'esprit qui",
+     "titleBlocks": [
+      455,
+      456,
+      457
+     ]
+    },
+    {
+     "slug": "08-la-preparation-du-travail",
+     "num": "8",
+     "title": "La préparation du travail",
+     "heading": 520,
+     "start": 529,
+     "end": 715,
+     "section": 14,
+     "words": 12499,
+     "firstWords": "Travailler signifie apprendre et signifie produire: dans les deux cas il y",
+     "titleBlocks": [
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528
+     ]
+    },
+    {
+     "slug": "09-le-travail-createur",
+     "num": "9",
+     "title": "Le travail créateur",
+     "heading": 716,
+     "start": 721,
+     "end": 835,
+     "section": 20,
+     "words": 7739,
+     "firstWords": "Vous voici donc au moment de réaliser. On ne peut toujours apprendre",
+     "titleBlocks": [
+      717,
+      718,
+      719,
+      720
+     ]
+    },
+    {
+     "slug": "10-le-travailleur-et-lhomme",
+     "num": "10",
+     "title": "Le travailleur et l'homme",
+     "heading": 836,
+     "start": 840,
+     "end": 941,
+     "section": 23,
+     "words": 6047,
+     "firstWords": "Après avoir tant demandé et, en apparence, forgé tant de chaînes, sera-ce",
+     "titleBlocks": [
+      837,
+      838,
+      839
+     ]
+    }
+   ],
+   "structure": {
+    "sha256": "9b72971742c53986db46b8d2cf134c50d7dad43e16227c0737977ff66ee188b3",
+    "source": "data/structured/la-vie-intellectuelle-sertillanges-ia-lavieintellectue00sert-ne.json",
+    "roles": [
+     [
+      5,
+      "chapter"
+     ],
+     [
+      15,
+      "chapter"
+     ],
+     [
+      16,
+      "heading"
+     ],
+     [
+      17,
+      "heading"
+     ],
+     [
+      18,
+      "heading"
+     ],
+     [
+      64,
+      "chapter"
+     ],
+     [
+      65,
+      "heading"
+     ],
+     [
+      66,
+      "heading"
+     ],
+     [
+      67,
+      "heading"
+     ],
+     [
+      68,
+      "heading"
+     ],
+     [
+      160,
+      "chapter"
+     ],
+     [
+      161,
+      "heading"
+     ],
+     [
+      162,
+      "heading"
+     ],
+     [
+      163,
+      "heading"
+     ],
+     [
+      164,
+      "heading"
+     ],
+     [
+      165,
+      "heading"
+     ],
+     [
+      272,
+      "chapter"
+     ],
+     [
+      273,
+      "heading"
+     ],
+     [
+      274,
+      "heading"
+     ],
+     [
+      275,
+      "heading"
+     ],
+     [
+      385,
+      "chapter"
+     ],
+     [
+      386,
+      "heading"
+     ],
+     [
+      387,
+      "heading"
+     ],
+     [
+      388,
+      "heading"
+     ],
+     [
+      454,
+      "chapter"
+     ],
+     [
+      455,
+      "heading"
+     ],
+     [
+      456,
+      "heading"
+     ],
+     [
+      457,
+      "heading"
+     ],
+     [
+      520,
+      "chapter"
+     ],
+     [
+      521,
+      "heading"
+     ],
+     [
+      522,
+      "heading"
+     ],
+     [
+      523,
+      "heading"
+     ],
+     [
+      524,
+      "heading"
+     ],
+     [
+      525,
+      "heading"
+     ],
+     [
+      526,
+      "heading"
+     ],
+     [
+      527,
+      "heading"
+     ],
+     [
+      528,
+      "heading"
+     ],
+     [
+      716,
+      "chapter"
+     ],
+     [
+      717,
+      "heading"
+     ],
+     [
+      718,
+      "heading"
+     ],
+     [
+      719,
+      "heading"
+     ],
+     [
+      720,
+      "heading"
+     ],
+     [
+      836,
+      "chapter"
+     ],
+     [
+      837,
+      "heading"
+     ],
+     [
+      838,
+      "heading"
+     ],
+     [
+      839,
+      "heading"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

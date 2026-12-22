@@ -990,6 +990,10 @@ class DisclosedUncertain(unittest.TestCase):
 
 
 class Records(unittest.TestCase):
+    @staticmethod
+    def sum_unflagged(r):
+        return sum(f.get('n', len(f['words'])) for f in r['flagged'])
+
     def test_every_transcription_is_pinned_flagged_and_dated(self):
         for r in RECORDS:
             raw = (ROOT / r['text']).read_bytes()
@@ -1008,6 +1012,15 @@ class Records(unittest.TestCase):
             if r.get('omitted'):
                 self.assertIn('Left out of this text:', text, r['id'])
             self.assertEqual(r['flaggedBlocks'], len(r['flagged']), r['id'])
+            if r.get('readGate', {}).get('ocrHints', {}).get('lang', 'eng') not in ('eng', 'en') and any(str(x).startswith('hunspell-') for x in r.get('readGate', {}).get('languageLists', [])):
+                # Read on the owner's PC with Hunspell dictionaries that never enter the repository or CI (rule 13): CI cannot
+                # score the text again, so it checks the figures the record carries, which the lines above tie to the pinned text.
+                rg = r['readGate']
+                self.assertTrue(rg['scorerVersion'] >= 2 and rg['unknown'] == r['unknownWords'], r['id'])
+                self.assertTrue(all(d['readRate'] >= rg['gate'] for d in rg['scripts'].values()), r['id'])
+                self.assertTrue(all(d['readRate'] >= rg['gate'] for d in rg['languages'].values()), r['id'])
+                self.assertEqual(self.sum_unflagged(r), r['unknownWords'], r['id'])
+                continue
             rs = T.rescore_record(r, HOSTED_V)  # Greek and Hebrew counted: each script, and the whole text, reaches the gate
             if r['id'] in BELOW_GATE_V2:  # the owner decides these (docs/research/greek-hebrew-gate-2026-12/); the list must stay true
                 self.assertFalse(rs['passes'], (r['id'], 'now passes: remove it from BELOW_GATE_V2'))

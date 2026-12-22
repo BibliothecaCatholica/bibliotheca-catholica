@@ -73,6 +73,24 @@ class DroppedBodyLines(unittest.TestCase):
         self.assertEqual(T.dropped_body_lines([a, b, c], [c], {T.norm_head(b['text'])}), [])  # a repeated head
 
 
+class DroppedHeadings(unittest.TestCase):
+    """A division heading taken out as a running head is flagged (The Coward, Trent: December 22, 2026)."""
+    def test_a_division_heading_is_recognised_and_a_sentence_is_not(self):
+        for t in ('CHAPTER III.', 'CHAPTER  VIII', 'SESSION VI.', '. CHAPTER X.', 'Book 2', 'PART II'):
+            self.assertTrue(T.DIVISION_HEAD.match(t.strip()), t)
+        for t in ('CHAPTER III. Of the soul', 'The chapter ends', 'SESSION THE SIXTH,', 'ON JUSTIFICATION.'):
+            self.assertFalse(T.DIVISION_HEAD.match(t.strip()), t)
+
+    def test_only_a_dropped_heading_is_reported(self):
+        a, b, c = {'text': 'CHAPTER III.'}, {'text': 'SESSION VI.'}, {'text': 'some text of the page here'}
+        self.assertEqual(T.dropped_division_heads([a, b, c], [c]), ['CHAPTER III.', 'SESSION VI.'])
+        self.assertEqual(T.dropped_division_heads([a, b, c], [a, c]), ['SESSION VI.'])
+
+    def test_a_running_head_on_neighbouring_leaves_is_not_reported(self):
+        g = [[10, 'BOOK II.'], [12, 'BOOK II.'], [40, 'CHAPTER III.'], [41, 'CHAPTER IV.'], [90, 'BOOK II.']]
+        self.assertEqual(T.not_running_heads(g), [[40, 'CHAPTER III.'], [41, 'CHAPTER IV.'], [90, 'BOOK II.']])
+
+
 class Repair(unittest.TestCase):
     def test_repairs_only_a_clearly_commoner_known_word(self):
         self.assertEqual(T.repair('Grod', V)[0], 'God')            # 'God' is far commoner than 'Grad'

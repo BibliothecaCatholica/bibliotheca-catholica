@@ -15,24 +15,24 @@
       "ocrSha256": "09eed2491160f053c58eab6707b66702c45fbfd897c9d18dd1bffcdf7ef9384d",
       "leaves": [
         0,
-        117
+        85
       ],
       "secondOcr": {
         "engine": "tesseract 5.5.0",
         "langs": "fra+lat",
         "scale": 1,
         "lineChoices": {
-          "archive.org": 3603,
-          "tesseract": 256
+          "archive.org": 2172,
+          "tesseract": 175
         }
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (256 of 3859 lines).",
-  "words": 24338,
-  "unknownWords": 540,
-  "readRate": 0.9778,
-  "flaggedBlocks": 224,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 1 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (175 of 2347 lines).",
+  "words": 16857,
+  "unknownWords": 308,
+  "readRate": 0.9817,
+  "flaggedBlocks": 112,
   "flagged": [
     {
       "block": 3,
@@ -398,29 +398,37 @@
       "words": [
         "linfh=",
         "l'hérisie.",
-        "sourdementet",
+        "sourdementet"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
         "diffi-",
         "pci",
         "prècheur",
         "füt",
-        "Diégo"
+        "Diégo",
+        "lépats",
+        "jeù-",
+        "trefois"
       ],
-      "n": 12
+      "n": 9
     },
     {
-      "block": 124,
+      "block": 125,
       "words": [
         "l'éloquénce"
       ]
     },
     {
-      "block": 127,
+      "block": 128,
       "words": [
         "menca"
       ]
     },
     {
-      "block": 128,
+      "block": 129,
       "words": [
         "eflet,",
         "Jègue.",
@@ -430,7 +438,7 @@
       ]
     },
     {
-      "block": 129,
+      "block": 130,
       "words": [
         "craignaït",
         "rieure",
@@ -439,7 +447,7 @@
       ]
     },
     {
-      "block": 130,
+      "block": 131,
       "words": [
         "truire",
         "lÉglise",
@@ -450,21 +458,21 @@
       ]
     },
     {
-      "block": 131,
+      "block": 132,
       "words": [
         "puissanté",
         "versel"
       ]
     },
     {
-      "block": 132,
+      "block": 133,
       "words": [
         "Nolasque?",
         "nélui"
       ]
     },
     {
-      "block": 134,
+      "block": 135,
       "words": [
         "siin-signe",
         "Nolasque",
@@ -472,51 +480,51 @@
       ]
     },
     {
-      "block": 139,
+      "block": 140,
       "words": [
         "naïent"
       ]
     },
     {
-      "block": 141,
+      "block": 142,
       "words": [
         "décrélales",
         "wolu-me,"
       ]
     },
     {
-      "block": 144,
+      "block": 145,
       "words": [
         "géné-"
       ]
     },
     {
-      "block": 145,
+      "block": 146,
       "words": [
         "aussi-üdele."
       ]
     },
     {
-      "block": 148,
+      "block": 149,
       "words": [
         "désignè-="
       ]
     },
     {
-      "block": 149,
+      "block": 150,
       "words": [
         "craïgnait"
       ]
     },
     {
-      "block": 150,
+      "block": 151,
       "words": [
         "àmes",
         "püt"
       ]
     },
     {
-      "block": 151,
+      "block": 152,
       "words": [
         "rèvés",
         "orai=",
@@ -524,32 +532,32 @@
       ]
     },
     {
-      "block": 152,
+      "block": 153,
       "words": [
         "püt"
       ]
     },
     {
-      "block": 154,
+      "block": 155,
       "words": [
         "nr"
       ]
     },
     {
-      "block": 156,
+      "block": 157,
       "words": [
         "deduxit"
       ]
     },
     {
-      "block": 159,
+      "block": 160,
       "words": [
         "iernement",
         "verent"
       ]
     },
     {
-      "block": 160,
+      "block": 161,
       "words": [
         "çais",
         "semblée.",
@@ -558,7 +566,7 @@
       ]
     },
     {
-      "block": 162,
+      "block": 163,
       "words": [
         "Barce-",
         "Nolasque;",
@@ -572,7 +580,7 @@
       "n": 11
     },
     {
-      "block": 164,
+      "block": 165,
       "words": [
         "ee",
         "glise.",
@@ -582,26 +590,26 @@
       ]
     },
     {
-      "block": 165,
+      "block": 166,
       "words": [
         "Frère-Prècheur"
       ]
     },
     {
-      "block": 166,
+      "block": 167,
       "words": [
         "Nolasque"
       ]
     },
     {
-      "block": 168,
+      "block": 169,
       "words": [
         "Funiculus",
         "rumpe"
       ]
     },
     {
-      "block": 169,
+      "block": 170,
       "words": [
         "Nolasque",
         "vitrendu",
@@ -613,7 +621,7 @@
       ]
     },
     {
-      "block": 170,
+      "block": 171,
       "words": [
         "véné-",
         "rable",
@@ -621,13 +629,13 @@
       ]
     },
     {
-      "block": 171,
+      "block": 172,
       "words": [
         "prète"
       ]
     },
     {
-      "block": 173,
+      "block": 174,
       "words": [
         "lassiezpas",
         "restàt",
@@ -635,7 +643,7 @@
       ]
     },
     {
-      "block": 175,
+      "block": 176,
       "words": [
         "_vironne.",
         "auquelon",
@@ -646,20 +654,20 @@
       ]
     },
     {
-      "block": 180,
+      "block": 181,
       "words": [
         "püt"
       ]
     },
     {
-      "block": 181,
+      "block": 182,
       "words": [
         "d’hé-roisme",
         "jeünes"
       ]
     },
     {
-      "block": 184,
+      "block": 185,
       "words": [
         "Nolasque,",
         "magnifi=",
@@ -670,20 +678,20 @@
       ]
     },
     {
-      "block": 186,
+      "block": 187,
       "words": [
         "Mn"
       ]
     },
     {
-      "block": 187,
+      "block": 188,
       "words": [
         "L'OUs",
         "dessté-moignages"
       ]
     },
     {
-      "block": 190,
+      "block": 191,
       "words": [
         "avaïent",
         "faHait,",
@@ -692,25 +700,25 @@
       ]
     },
     {
-      "block": 192,
+      "block": 193,
       "words": [
         "nt"
       ]
     },
     {
-      "block": 199,
+      "block": 200,
       "words": [
         "achevèque"
       ]
     },
     {
-      "block": 200,
+      "block": 201,
       "words": [
         "yeut"
       ]
     },
     {
-      "block": 201,
+      "block": 202,
       "words": [
         "purunoraate",
         "nellement",
@@ -718,32 +726,32 @@
       ]
     },
     {
-      "block": 203,
+      "block": 204,
       "words": [
         "nomMde"
       ]
     },
     {
-      "block": 204,
+      "block": 205,
       "words": [
         "Ximénès.",
         "ünrent'si"
       ]
     },
     {
-      "block": 205,
+      "block": 206,
       "words": [
         "gon,"
       ]
     },
     {
-      "block": 206,
+      "block": 207,
       "words": [
         "toutela"
       ]
     },
     {
-      "block": 207,
+      "block": 208,
       "words": [
         "lobligeait",
         "par-tageajent",
@@ -753,21 +761,21 @@
       ]
     },
     {
-      "block": 211,
+      "block": 212,
       "words": [
         "diraït",
         "nullepart"
       ]
     },
     {
-      "block": 212,
+      "block": 213,
       "words": [
         "limputation",
         "signaléde"
       ]
     },
     {
-      "block": 214,
+      "block": 215,
       "words": [
         "qe",
         "nn",
@@ -775,21 +783,21 @@
       ]
     },
     {
-      "block": 216,
+      "block": 217,
       "words": [
         "eneffet,",
         "_quisser"
       ]
     },
     {
-      "block": 217,
+      "block": 218,
       "words": [
         "sibilité",
         "béchérs:?"
       ]
     },
     {
-      "block": 221,
+      "block": 222,
       "words": [
         "accablantsde",
         "convoitaitles",
@@ -798,14 +806,14 @@
       ]
     },
     {
-      "block": 222,
+      "block": 223,
       "words": [
         "ètles",
         "trigue"
       ]
     },
     {
-      "block": 223,
+      "block": 224,
       "words": [
         "persé-",
         "_eution.",
@@ -813,7 +821,7 @@
       ]
     },
     {
-      "block": 224,
+      "block": 225,
       "words": [
         "vintenta-cher",
         "eùtétéde",
@@ -822,38 +830,38 @@
       ]
     },
     {
-      "block": 225,
+      "block": 226,
       "words": [
         "sence"
       ]
     },
     {
-      "block": 226,
+      "block": 227,
       "words": [
         "senta,"
       ]
     },
     {
-      "block": 227,
+      "block": 228,
       "words": [
         "hardiPuis"
       ]
     },
     {
-      "block": 229,
+      "block": 230,
       "words": [
         "diéparatt"
       ]
     },
     {
-      "block": 230,
+      "block": 231,
       "words": [
         "cendit;",
         "s'ar-rèter,"
       ]
     },
     {
-      "block": 231,
+      "block": 232,
       "words": [
         "illard:",
         "loute",
@@ -867,7 +875,7 @@
       "n": 9
     },
     {
-      "block": 232,
+      "block": 233,
       "words": [
         "dehat",
         "prièresà",
@@ -881,812 +889,15 @@
       "n": 9
     },
     {
-      "block": 235,
+      "block": 236,
       "words": [
         "ilyade",
         "incsses",
         "humiliat"
       ]
-    },
-    {
-      "block": 237,
-      "words": [
-        "célone",
-        "stér,",
-        "Cnéré."
-      ]
-    },
-    {
-      "block": 240,
-      "words": [
-        "mpagnement",
-        "Benedicité",
-        "rincipaux",
-        "ls",
-        "_saluls",
-        "Gavme.",
-        "édi-mryen,",
-        "clésiastiques."
-      ],
-      "n": 9
-    },
-    {
-      "block": 241,
-      "words": [
-        "£atéchisme"
-      ]
-    },
-    {
-      "block": 244,
-      "words": [
-        "2'V0l",
-        "Prôcheurs."
-      ]
-    },
-    {
-      "block": 245,
-      "words": [
-        "oule"
-      ]
-    },
-    {
-      "block": 246,
-      "words": [
-        "lar-chevêque"
-      ]
-    },
-    {
-      "block": 247,
-      "words": [
-        "Jé-glise"
-      ]
-    },
-    {
-      "block": 251,
-      "words": [
-        "palement"
-      ]
-    },
-    {
-      "block": 253,
-      "words": [
-        "charistie."
-      ]
-    },
-    {
-      "block": 254,
-      "words": [
-        "plication",
-        "(lj;",
-        "Dvolofn-12,",
-        "archevèques",
-        "LyonetdeSens.",
-        "l'Antichristianisme,"
-      ]
-    },
-    {
-      "block": 258,
-      "words": [
-        "xrre"
-      ]
-    },
-    {
-      "block": 262,
-      "words": [
-        "P.Larrvr-manT,"
-      ]
-    },
-    {
-      "block": 265,
-      "words": [
-        "compagnée",
-        "méthodi="
-      ]
-    },
-    {
-      "block": 267,
-      "words": [
-        "VMépreset",
-        "rss."
-      ]
-    },
-    {
-      "block": 269,
-      "words": [
-        "ee",
-        "Jéans",
-        "Êm."
-      ]
-    },
-    {
-      "block": 271,
-      "words": [
-        "l'orai-",
-        "dialo-",
-        "théo-..",
-        "égénération"
-      ]
-    },
-    {
-      "block": 274,
-      "words": [
-        "gra-",
-        "vures"
-      ]
-    },
-    {
-      "block": 277,
-      "words": [
-        "Lifre"
-      ]
-    },
-    {
-      "block": 289,
-      "words": [
-        "maroq."
-      ]
-    },
-    {
-      "block": 291,
-      "words": [
-        "prétre"
-      ]
-    },
-    {
-      "block": 293,
-      "words": [
-        "Ffères",
-        "nn"
-      ]
-    },
-    {
-      "block": 296,
-      "words": [
-        "sissntnenssessonsese"
-      ]
-    },
-    {
-      "block": 300,
-      "words": [
-        "caract.",
-        "Vaticanum",
-        "adjungitur",
-        "l'Officium"
-      ]
-    },
-    {
-      "block": 302,
-      "words": [
-        "ex-cerptum.",
-        "Pellerin",
-        "Pellerin.:.:4...."
-      ]
-    },
-    {
-      "block": 304,
-      "words": [
-        "BEAUFRAN-mHaT"
-      ]
-    },
-    {
-      "block": 309,
-      "words": [
-        "Busson.",
-        "Vèê-pres",
-        "Russic",
-        "l'Églisevet",
-        "Bién-Être,"
-      ]
-    },
-    {
-      "block": 310,
-      "words": [
-        "tères.«{"
-      ]
-    },
-    {
-      "block": 311,
-      "words": [
-        "teurs"
-      ]
-    },
-    {
-      "block": 313,
-      "words": [
-        "Persé-",
-        "vérance,",
-        "apos-",
-        "tolique."
-      ]
-    },
-    {
-      "block": 314,
-      "words": [
-        "Rour-",
-        "Ga-universelle"
-      ]
-    },
-    {
-      "block": 315,
-      "words": [
-        "‘“chevêque"
-      ]
-    },
-    {
-      "block": 317,
-      "words": [
-        "msn."
-      ]
-    },
-    {
-      "block": 320,
-      "words": [
-        "erviteur",
-        "nuel",
-        "l'archevèque"
-      ]
-    },
-    {
-      "block": 322,
-      "words": [
-        "Gauwe."
-      ]
-    },
-    {
-      "block": 324,
-      "words": [
-        "raité"
-      ]
-    },
-    {
-      "block": 328,
-      "words": [
-        "briel"
-      ]
-    },
-    {
-      "block": 330,
-      "words": [
-        "nn"
-      ]
-    },
-    {
-      "block": 331,
-      "words": [
-        "tTAES"
-      ]
-    },
-    {
-      "block": 334,
-      "words": [
-        "Onuscrit",
-        "XIVesupérieur|",
-        "Selme;",
-        "prélim",
-        "traiteieResss",
-        "Vte",
-        "PLaDŸs,",
-        "gro"
-      ],
-      "n": 9
-    },
-    {
-      "block": 339,
-      "words": [
-        "Sd"
-      ]
-    },
-    {
-      "block": 343,
-      "words": [
-        "oppor-",
-        "zallicanisme,",
-        "daus",
-        "fidéles"
-      ]
-    },
-    {
-      "block": 345,
-      "words": [
-        "l'Abba:"
-      ]
-    },
-    {
-      "block": 350,
-      "words": [
-        "persévéramnt",
-        "fisance",
-        "Crété."
-      ]
-    },
-    {
-      "block": 355,
-      "words": [
-        "Lecimetièreetle"
-      ]
-    },
-    {
-      "block": 357,
-      "words": [
-        "Catecismo",
-        "cristiana."
-      ]
-    },
-    {
-      "block": 358,
-      "words": [
-        "OdvO",
-        "complétes."
-      ]
-    },
-    {
-      "block": 359,
-      "words": [
-        "eee"
-      ]
-    },
-    {
-      "block": 365,
-      "words": [
-        "dla;"
-      ]
-    },
-    {
-      "block": 366,
-      "words": [
-        "ène",
-        "Ÿe"
-      ]
-    },
-    {
-      "block": 372,
-      "words": [
-        "Ïn-8,,...4"
-      ]
-    },
-    {
-      "block": 386,
-      "words": [
-        "surl'Oraisonmen-",
-        "yol."
-      ]
-    },
-    {
-      "block": 388,
-      "words": [
-        "sje",
-        "Catecismo",
-        "perseverancia.",
-        "Gatecismo",
-        "Catacie",
-        "abréviado"
-      ]
-    },
-    {
-      "block": 389,
-      "words": [
-        "aproxima.",
-        "Evangélisation"
-      ]
-    },
-    {
-      "block": 390,
-      "words": [
-        "Tiempo",
-        "nidad."
-      ]
-    },
-    {
-      "block": 400,
-      "words": [
-        "encyclop."
-      ]
-    },
-    {
-      "block": 401,
-      "words": [
-        "sHAtNelee",
-        "minicale."
-      ]
-    },
-    {
-      "block": 430,
-      "words": [
-        "methodica"
-      ]
-    },
-    {
-      "block": 431,
-      "words": [
-        "Eee",
-        "Constitutionis"
-      ]
-    },
-    {
-      "block": 432,
-      "words": [
-        "oinDerin-125."
-      ]
-    },
-    {
-      "block": 433,
-      "words": [
-        "tt",
-        "Chesnard."
-      ]
-    },
-    {
-      "block": 434,
-      "words": [
-        "minia-"
-      ]
-    },
-    {
-      "block": 436,
-      "words": [
-        "darote"
-      ]
-    },
-    {
-      "block": 437,
-      "words": [
-        "Liguorio."
-      ]
-    },
-    {
-      "block": 439,
-      "words": [
-        "Prælectiones",
-        "Theologicæ."
-      ]
-    },
-    {
-      "block": 440,
-      "words": [
-        "Cief",
-        "Elise."
-      ]
-    },
-    {
-      "block": 441,
-      "words": [
-        "eee",
-        "sde",
-        "uen",
-        "sacramen-"
-      ]
-    },
-    {
-      "block": 454,
-      "words": [
-        "4/vol'in-127."
-      ]
-    },
-    {
-      "block": 455,
-      "words": [
-        "dansl'Éducation."
-      ]
-    },
-    {
-      "block": 456,
-      "words": [
-        "FYantichristianisme.",
-        "ue",
-        "loi"
-      ]
-    },
-    {
-      "block": 466,
-      "words": [
-        "sriemmuæemGI",
-        "Gésü."
-      ]
-    },
-    {
-      "block": 468,
-      "words": [
-        "Jr",
-        "ee"
-      ]
-    },
-    {
-      "block": 472,
-      "words": [
-        "2Wol",
-        "Busson."
-      ]
-    },
-    {
-      "block": 473,
-      "words": [
-        "Chevriaux."
-      ]
-    },
-    {
-      "block": 475,
-      "words": [
-        "Vieira,"
-      ]
-    },
-    {
-      "block": 476,
-      "words": [
-        "huït"
-      ]
-    },
-    {
-      "block": 477,
-      "words": [
-        "XVIIT-siècle."
-      ]
-    },
-    {
-      "block": 482,
-      "words": [
-        "poto",
-        "ee",
-        "lc"
-      ]
-    },
-    {
-      "block": 492,
-      "words": [
-        "ee",
-        "Droles"
-      ]
-    },
-    {
-      "block": 494,
-      "words": [
-        "tn"
-      ]
-    },
-    {
-      "block": 496,
-      "words": [
-        "l'Equitation"
-      ]
-    },
-    {
-      "block": 501,
-      "words": [
-        "IOLLET-LE-DUC.",
-        "AtlABS."
-      ]
-    },
-    {
-      "block": 510,
-      "words": [
-        "Rohrbacher.",
-        "Rolié...,",
-        "Dommartimet"
-      ]
-    },
-    {
-      "block": 514,
-      "words": [
-        "ee",
-        "Lapett",
-        "généralede",
-        "universellede",
-        "Rohrbacher.",
-        "ee"
-      ]
-    },
-    {
-      "block": 515,
-      "words": [
-        "chré-",
-        "ANVOlLEMESTS"
-      ]
-    },
-    {
-      "block": 517,
-      "words": [
-        "1;:v0h",
-        "ee",
-        "4890:1850:tv0k",
-        "douz."
-      ]
-    },
-    {
-      "block": 519,
-      "words": [
-        "AUvoRe",
-        "2/volhin-19,::......1%...%42",
-        "élém.)."
-      ]
-    },
-    {
-      "block": 520,
-      "words": [
-        "Perrou",
-        "Servières",
-        "Zanguebar."
-      ]
-    },
-    {
-      "block": 522,
-      "words": [
-        "MAHRa",
-        "Rohrbacher."
-      ]
-    },
-    {
-      "block": 524,
-      "words": [
-        "eoe",
-        "biols",
-        "ue"
-      ]
-    },
-    {
-      "block": 536,
-      "words": [
-        "Cte"
-      ]
-    },
-    {
-      "block": 537,
-      "words": [
-        "ternité.",
-        "wol.",
-        "éléme"
-      ]
-    },
-    {
-      "block": 538,
-      "words": [
-        "saperetee",
-        "omplète."
-      ]
-    },
-    {
-      "block": 540,
-      "words": [
-        "Ghassanget",
-        "x1n8,",
-        "rRtene",
-        "Jusrdenées",
-        "Kervon.",
-        "anglai:"
-      ]
-    },
-    {
-      "block": 541,
-      "words": [
-        "dispo"
-      ]
-    },
-    {
-      "block": 542,
-      "words": [
-        "Jaume",
-        "etL"
-      ]
-    },
-    {
-      "block": 544,
-      "words": [
-        "Suéma."
-      ]
-    },
-    {
-      "block": 545,
-      "words": [
-        "ruyère."
-      ]
-    },
-    {
-      "block": 549,
-      "words": [
-        "(Vtesse"
-      ]
-    },
-    {
-      "block": 559,
-      "words": [
-        "secon-datr6"
-      ]
-    },
-    {
-      "block": 561,
-      "words": [
-        "ee"
-      ]
-    },
-    {
-      "block": 563,
-      "words": [
-        "Surian,"
-      ]
-    },
-    {
-      "block": 564,
-      "words": [
-        "Iale",
-        "aiotionnaire",
-        "Mde)",
-        "contempo-raiñs."
-      ]
-    },
-    {
-      "block": 565,
-      "words": [
-        "vôle"
-      ]
-    },
-    {
-      "block": 566,
-      "words": [
-        "-gue"
-      ]
-    },
-    {
-      "block": 572,
-      "words": [
-        "fle"
-      ]
-    },
-    {
-      "block": 573,
-      "words": [
-        "ROUX-LAVERGNE.",
-        "€ea-tholique."
-      ]
-    },
-    {
-      "block": 580,
-      "words": [
-        "A'Jl'Anglais,"
-      ]
-    },
-    {
-      "block": 583,
-      "words": [
-        "accom-.",
-        "pagnées"
-      ]
-    },
-    {
-      "block": 588,
-      "words": [
-        "mn.",
-        "làs:"
-      ]
-    },
-    {
-      "block": 589,
-      "words": [
-        "Testamentam"
-      ]
-    },
-    {
-      "block": 598,
-      "words": [
-        "CnanrrRez,",
-        "tièrement",
-        "Gaurier,",
-        "Durour.",
-        "Nnpérial",
-        "hatman."
-      ]
-    },
-    {
-      "block": 601,
-      "words": [
-        "stér."
-      ]
-    },
-    {
-      "block": 616,
-      "words": [
-        "Crété."
-      ]
     }
   ],
-  "corrections": 15,
+  "corrections": 10,
   "correctionList": [
     {
       "ocr": "sance",
@@ -1727,53 +938,40 @@
     {
       "ocr": "j",
       "reading": ";"
-    },
-    {
-      "ocr": "Raymoud",
-      "reading": "Raymond"
-    },
-    {
-      "ocr": "logie",
-      "reading": "logic"
-    },
-    {
-      "ocr": "Abhé",
-      "reading": "Abbé"
-    },
-    {
-      "ocr": "Linie",
-      "reading": "Lime"
-    },
-    {
-      "ocr": "niet",
-      "reading": "met"
     }
   ],
   "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
-  "sha256": "b23b80c4e9c33e8cebcad26605699411972c5294b64d6f0a14f81e5e4473fcae",
+  "sha256": "006589017d8c8460e2b0be0f60e107065510d461772acecb3b185bf7dfa4bd5c",
   "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "Il y avait done, de toutes parts, bien du mal",
+      "reading": "Il y avait done, de toutes parts, bien du mal"
+    }
+  ],
   "readGate": {
     "gate": 0.995,
-    "words": 24338,
-    "unknown": 540,
-    "readRate": 0.9778,
+    "words": 16857,
+    "unknown": 308,
+    "readRate": 0.9817,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (fra+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
-      "archive.org": 3603,
-      "tesseract": 256
+      "archive.org": 2172,
+      "tesseract": 175
     },
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 220
+        "unlimited-ocr": 120
       },
       "completeness": {
-        "ocr2Words": 23048,
+        "ocr2Words": 16409,
         "shortLeaves": [
           20,
-          85,
-          99
+          85
         ],
         "leavesLostText": [
           4,
@@ -1790,39 +988,24 @@
           78,
           82,
           84,
-          85,
-          86,
-          97,
-          99,
-          100,
-          101,
-          102,
-          104,
-          106,
-          107,
-          108,
-          111,
-          113
+          85
         ],
-        "outputWords": 24338,
-        "ratio": 1.056,
+        "outputWords": 16857,
+        "ratio": 1.0273,
         "leavesMissingRuns": [
           20,
           26,
           61,
           84,
-          85,
-          99,
-          102,
-          113
+          85
         ]
       }
     },
     "scripts": {
       "latin": {
-        "words": 24338,
-        "unread": 540,
-        "readRate": 0.9778
+        "words": 16857,
+        "unread": 308,
+        "readRate": 0.9817
       }
     },
     "scriptGate": "each",
@@ -1830,24 +1013,24 @@
     "languages": {
       "fr": {
         "name": "French",
-        "words": 24308,
-        "unread": 537,
-        "readByList": 4274,
-        "readRate": 0.9779
-      },
-      "es": {
-        "name": "Spanish",
-        "words": 19,
-        "unread": 2,
-        "readByList": 0,
-        "readRate": 0.8947
+        "words": 16843,
+        "unread": 307,
+        "readByList": 3195,
+        "readRate": 0.9818
       },
       "it": {
         "name": "Italian",
-        "words": 8,
+        "words": 7,
         "unread": 1,
         "readByList": 1,
-        "readRate": 0.875
+        "readRate": 0.8571
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 4,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
       },
       "la": {
         "name": "Latin",
@@ -1880,15 +1063,15 @@
     },
     "leavesScored": [
       0,
-      117
+      85
     ],
     "omitted": [],
-    "handFixes": 0,
+    "handFixes": 1,
     "verifiedWords": 0,
     "foreignWords": {},
-    "droppedBodyLines": 8,
+    "droppedBodyLines": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },
-  "note": "Paris: Gaume, 1888 (J. Constant, O.P.; from the coordinator's request, first book for the Fable translations; title page to be checked)"
+  "note": "Paris: Gaume, 1888 (J. Constant, O.P.; from the coordinator's request, first book for the Fable translations; title page to be checked) Body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out."
 }

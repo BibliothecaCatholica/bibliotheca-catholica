@@ -14,12 +14,20 @@
   },
   "edition": "ia-viedesaintraymon0000cons-ne",
   "firstLeaf": 0,
-  "lastLeaf": 117,
+  "lastLeaf": 85,
   "ocrHints": {
    "lang": "fra",
    "year": 1888
   },
-  "note": "Paris: Gaume, 1888 (J. Constant, O.P.; from the coordinator's request, first book for the Fable translations; title page to be checked)",
-  "rejoinLanguage": "fr"
+  "note": "Paris: Gaume, 1888 (J. Constant, O.P.; from the coordinator's request, first book for the Fable translations; title page to be checked) Body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out.",
+  "rejoinLanguage": "fr",
+  "handFixes": [
+   {
+    "leaf": 44,
+    "page": null,
+    "ocr": "Il y avait done, de toutes parts, bien du mal",
+    "reading": "Il y avait done, de toutes parts, bien du mal"
+   }
+  ]
  }
 ]

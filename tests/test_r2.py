@@ -13,7 +13,9 @@ import r2_inventory as I  # noqa: E402
 import r2_upload as U  # noqa: E402
 from rights_rule import pd_by_date  # noqa: E402
 
-MANIFEST = json.loads((ROOT / 'data/r2-manifest.json').read_text())
+import published  # noqa: E402
+
+MANIFEST = published.load_manifest()
 
 
 class FakeClient:

@@ -501,6 +501,22 @@ def norm_head(t):
     return re.sub(r'[^a-z]', '', t.lower())
 
 
+DIVISION_HEAD = re.compile(r"^\W{0,3}(?:CHAPTER|CHAP\.?|BOOK|PART|SESSION|SECTION|SECT\.|ARTICLE|CANON|HOMILY|SERMON|LECTURE|LETTER)\s+[IVXLC\d]{1,8}\W{0,2}$", re.I)
+
+
+def not_running_heads(gone):
+    """[[leaf, text], ...] without the running heads: one repeats on the pages next to it (the same text one or two leaves
+    away); a chapter heading does not."""
+    return [x for x in gone if not any(y is not x and y[1] == x[1] and 0 < abs(y[0] - x[0]) <= 2 for y in gone)]
+
+
+def dropped_division_heads(raw_ls, kept):
+    """Lines that read as a division heading ("CHAPTER III.", "SESSION VI.") and are not in the page's kept lines: a heading
+    that repeats through the book is taken for a running head or a library stamp and dropped (The Coward, Trent: December 22,
+    2026). The repeat is the cause, so the heading goes by unseen in the score."""
+    return [l['text'] for l in raw_ls if DIVISION_HEAD.match(l['text'].strip()) and not any(l is k for k in kept)]
+
+
 def notes_off(e, leaf):
     """Spec key `noNotesLeaves` ([leaf, ...], off by default): the lower part of these leaves is body text, set in smaller
     type than the first lines but not a footnote, so split_notes must not take it (Trent, Dolman 1848, leaf 418: a whole
@@ -1133,10 +1149,14 @@ def build(e, cache, V, unlimited=None):
             while pending:  # a page's footnotes follow the paragraph that was running on that page
                 paras.append([note_text(pending.pop(0))])
         dropped_body = info.setdefault('droppedBodyLines', [])
+        dropped_heads = info.setdefault('droppedHeadings', [])
         for n_page, (height, ls) in enumerate(pages):
+            raw_ls = ls
             ls = [l for l in ls if not is_stamp(l['text'], stamps)]
             all_ls = ls
             ls = body(ls, height, heads, V)
+            for gone in dropped_division_heads(raw_ls, ls):
+                dropped_heads.append([leaf_at(e, n_page), gone.strip()[:40]])
             for gone in dropped_body_lines(all_ls, ls, heads):
                 dropped_body.append([leaf_at(e, n_page), gone[:70]])
             if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
@@ -1284,6 +1304,14 @@ def build(e, cache, V, unlimited=None):
         print(f"WARNING {e['edition']}: {len(gone)} lines that look like body text were taken out as a running head or page number, "
               f"on leaves {sorted({x[0] for x in gone})[:40]} (first: {gone[0][1]!r}). Check them against the scan; a line that is text "
               f"is put back with a handFix whose reading equals its ocr.", file=sys.stderr)
+    gone = info.get('droppedHeadings', [])
+    gone = not_running_heads(gone)
+    info['droppedHeadings'] = gone
+    if gone:
+        print(f"WARNING {e['edition']}: {len(gone)} lines that read as a division heading (e.g. {gone[0][1]!r}) were taken out as a running "
+              f"head or library stamp, on leaves {sorted({x[0] for x in gone})[:40]}. A heading that repeats through the book is dropped "
+              f"this way. Check the scan: a heading that is printed is kept with a handFix (heading: true, reading equal to its ocr) and "
+              f"the spec key keepRepeatedCapitals.", file=sys.stderr)
     return out, corrections, flagged, words, unknown, meta, xml, info
 
 
@@ -1421,6 +1449,7 @@ def read_gate_record(e, words, unknown, info):
             'foreignWords': {k: {x: v[x] for x in ('sampleSize', 'wrong', 'result')} | {'forms': len(v['forms'])}
                              for k, v in info.get('foreignWords', {}).items()},
             'droppedBodyLines': len(info.get('droppedBodyLines', [])),  # lines that look like text and were taken out as a running head or number; listed in the warning
+            'droppedHeadings': len(info.get('droppedHeadings', [])),  # division headings taken out as a running head or stamp; listed in the warning
             'hyphenCheck': e.get('checkHyphens', True),  # true: a word with a hyphen inside was checked part by part; absent on records made before 22 December 2026
             'measured': time.strftime('%Y-%m-%d')}
 

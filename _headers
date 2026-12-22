@@ -21,13 +21,13 @@ https://:version.:project.pages.dev/*
   Cache-Control: public, max-age=604800
 
 /scripts/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, s-maxage=300
 
 /styles/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, s-maxage=300
 
 /data/*.js
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=86400, s-maxage=300
 
 /*
   X-Content-Type-Options: nosniff

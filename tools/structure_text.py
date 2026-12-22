@@ -225,6 +225,20 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
                   # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
                   ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
+                  # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
+                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell'),
+                  # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
+                  ('chesterton-five-types', 'ia-30081003676057-c1'),
+                  # auto_map draft (December 22, 2026): The Art of Thinking Well (ia-theartofthinking00balmuoft), 21 parts.
+                  ('balmes-art-of-thinking-well', 'ia-theartofthinking00balmuoft'),
+                  # auto_map draft (December 22, 2026): The Divine Motherhood (ia-thedivinemotherh00voniuoft-nb3), 13 parts.
+                  ('vonier-divine-motherhood', 'ia-thedivinemotherh00voniuoft-nb3'),
+                  # auto_map draft (December 22, 2026): The Divine Eucharist: The Eucharist and Christian Perfection (ia-divineeuchariste00eyma), 15 parts.
+                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma'),
+                  # auto_map draft (December 22, 2026): The Collected Poems of Alice Meynell (ia-collectedpoemsof00meyniala-nb2), 9 parts.
+                  ('meynell-collected-poems-1914', 'ia-collectedpoemsof00meyniala-nb2'),
+                  # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
+                  ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

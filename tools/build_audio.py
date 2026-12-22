@@ -26,6 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import published  # noqa: E402
 FILES = 'https://files.bibliothecacatholica.com/'
 VOICES = {  # voice id -> (name shown, Kokoro language code): every British Kokoro voice, so the narrators can change
     'bm_fable': ('Fable', 'b'), 'bm_daniel': ('Daniel', 'b'), 'bm_george': ('George', 'b'), 'bm_lewis': ('Lewis', 'b'),
@@ -230,7 +231,7 @@ def main(argv=None):
     client = None
     if a.upload:
         import r2_upload
-        client = r2_upload.client_from_env(json.loads((ROOT / 'data/r2-manifest.json').read_text()))
+        client = r2_upload.client_from_env(published.load_manifest())
     if a.script:
         lines = []
         for i, (title, body) in enumerate(secs, 1):

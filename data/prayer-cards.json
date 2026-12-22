@@ -1,0 +1,71 @@
+{
+  "_note": "Saint prayer cards: a museum painting on the front, a short prayer on the back, printed free from the browser. Rules: open-license museum art (CC0 or public domain), one large figure in the dark Spanish and Dutch manner, and a prayer copied exactly from a named source, never composed. Add a card with an entry here and its image at assets/prayer-cards/<saintId>.webp (900x1260, 5:7). Order is display order. Optional prayer fields: workId (a hosted work the words come from), note.",
+  "cards": [
+    {
+      "saintId": "peter-the-apostle",
+      "name": "Peter",
+      "art": {
+        "title": "Penitent Saint Peter",
+        "artist": "Jusepe de Ribera",
+        "date": "about 1630",
+        "medium": "painting",
+        "holder": "Art Institute of Chicago",
+        "accession": "1993.60",
+        "license": "Public domain",
+        "url": "https://www.artic.edu/artworks/120172",
+        "alt": "Saint Peter, an old man in an ochre cloak, looks up with clasped hands against a black ground."
+      },
+      "prayer": {
+        "kind": "Words of the saint",
+        "lines": ["Lord, thou knowest all things: thou knowest that I love thee."],
+        "source": "Gospel of John 21:17, Douay-Rheims",
+        "workId": "gospel-of-john-douay-rheims",
+        "note": "Peter's answer to Christ, in the Douay-Rheims text hosted here. It is his own words, not a formal prayer."
+      }
+    },
+    {
+      "saintId": "paul-the-apostle",
+      "name": "Paul",
+      "art": {
+        "title": "Saint Paul the Apostle",
+        "artist": "Attributed to Govaert Flinck",
+        "date": "date unknown",
+        "medium": "painting",
+        "holder": "Art Institute of Chicago",
+        "accession": "1970.1004",
+        "license": "Public domain",
+        "url": "https://www.artic.edu/artworks/35161",
+        "alt": "Saint Paul, white bearded, sits with a pen over an open book against a dark ground."
+      },
+      "prayer": {
+        "kind": "A prayer of the saint",
+        "lines": ["For this cause I bow my knees to the Father of our Lord Jesus Christ, of whom all paternity in heaven and earth is named, that he would grant you, according to the riches of his glory, to be strengthened by his Spirit with might unto the inward man, that Christ may dwell by faith in your hearts."],
+        "source": "Letter to the Ephesians 3:14 to 17, in part, Douay-Rheims",
+        "workId": "ephesians-douay-rheims",
+        "note": "Paul's prayer for the Ephesians, in the Douay-Rheims text hosted here. The card stops partway through verse 17."
+      }
+    },
+    {
+      "saintId": "francis-of-assisi",
+      "name": "Francis",
+      "art": {
+        "title": "Saint Francis",
+        "artist": "Peter Paul Rubens",
+        "date": "about 1615",
+        "medium": "painting",
+        "holder": "Art Institute of Chicago",
+        "accession": "1983.372",
+        "license": "Public domain",
+        "url": "https://www.artic.edu/artworks/100342",
+        "alt": "Saint Francis in a grey habit holds a small crucifix to his breast, with a stormy sky behind him."
+      },
+      "prayer": {
+        "kind": "His own prayer",
+        "lines": ["Most high, omnipotent, good Lord,", "To Thee be praise, glory, honour and benediction,", "To thee alone, most Highest, are they due;", "There is no man who worthily may name Thee."],
+        "source": "The Praise of Creatures, first stanza, in The Mirror of Perfection (1902 translation)",
+        "workId": "mirror-of-perfection",
+        "note": "The hosted Mirror of Perfection prints the canticle as running text; the line breaks here are added and the words are unchanged. The book is ascribed to Brother Leo."
+      }
+    }
+  ]
+}

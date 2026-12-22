@@ -1368,6 +1368,7 @@ def _quote_help(slug):
      +_mag_discl()+
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</aside>')
+import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py); also run at the end of pages(), because build_static reads PAGES without calling pages()
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
@@ -1409,4 +1410,5 @@ def pages():
     for slug in QUOTE_GUIDES:
         h=PAGES[slug]['html'];assert h.endswith('</section></div>'),slug
         PAGES[slug]['html']=h[:-len('</section></div>')]+_quote_help(slug)+'</section></div>'
+    import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py)
     return PAGES

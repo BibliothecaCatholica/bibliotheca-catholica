@@ -376,6 +376,10 @@ function reading(arg){
      rlRow('/guides/misattributed-st-jerome-quotes/',RL_ICONS.start,'Audit','Did St. Jerome Really Say That?','Verify Ignorance of Scripture in parallel Latin and English.','Verification')+
      rlRow('/guides/misattributed-st-ignatius-of-antioch-quotes/',RL_ICONS.start,'Audit','Did St. Ignatius Really Say That?','Check Eucharist and Catholic Church quotes against the Apostolic Fathers.','Verification')+
      rlRow('/guides/catholic-quote-verification-hub/',RL_ICONS.start,'Hub','Catholic Quote Verification Hub','Master index uniting all 7 saint and Church Father quote audits.','Verification')+
+     rlRow('/guides/parish-ocia-and-educator-kit/',RL_ICONS.start,'Kit','Parish, OCIA, and Educator Resource Kit','Printable handouts plus copy-paste HTML and Markdown link snippets.','OCIA')+
+     rlRow('/guides/best-free-catholic-websites-to-read-church-fathers/',RL_ICONS.start,'Compare','Best Free Websites for the Church Fathers','2026 comparison of Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org.','Patristics')+
+     rlRow('/guides/new-advent-alternatives-for-mobile-reading/',RL_ICONS.start,'Compare','Best New Advent Alternatives (Mobile)','Free mobile-first alternatives for the Summa Theologiae and Church Fathers.','Summa')+
+     rlRow('/guides/best-free-catholic-ebooks-and-epubs/',RL_ICONS.start,'Compare','Best Free Catholic Ebooks & Clean EPUBs','2026 comparison of clean, verified public-domain Catholic EPUB sources.','EPUB')+
      '</section>';
     $('#rl-out').innerHTML='<div class="rl-shelves">'+out+'</div>';return}
    var count=L.reduce(function(n,x){return n+x.items.length},0);$('#rl-meta').textContent=count+' reading-list entries'+(filtering?' match your filters':' · suggested starting points below')+(arg&&!cur?' · Unknown path; showing available lists':'');

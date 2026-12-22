@@ -118,7 +118,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
                   ('what-i-saw-america', 'pg-27250'),
                   # Chapter maps batch 1 (December 10, 2026)
-                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'fp-20240310'),
+                  ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'ia-jesuitmartyrsofc0000devi'),
                   # Chapter maps batch 2 (December 10, 2026)
                   ('footsteps-at-the-lock', 'fp-20090501'), ('fabiola', 'pg-62254'), ('appetite-of-tyranny', 'pg-11605-r2'),
                   # Chapter maps batch 3 (December 10, 2026)
@@ -140,7 +140,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
-                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'fp-20241220'),
+                  ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'ia-dli-ernet-476361-essays'),
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
@@ -160,7 +160,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   # Chapter maps batch 17 (December 19, 2026)
-                  ('queen-of-seven-swords', 'fp-20200364'), ('sword-of-wood', 'pga-0900731'),
+                  ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
                   ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb'),
                   # Chapter maps batch 19 (December 19, 2026)

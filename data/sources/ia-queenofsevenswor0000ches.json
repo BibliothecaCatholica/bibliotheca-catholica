@@ -1,0 +1,102 @@
+{
+  "id": "ia-queenofsevenswor0000ches",
+  "kind": "ocr-transcription",
+  "title": "The Queen of Seven Swords",
+  "author": "G. K. Chesterton",
+  "rights": "Public domain in the USA. First published 1926; the scanned printing is of 1933.",
+  "rightsBasis": "pd-date",
+  "firstPublicationYear": 1926,
+  "volumes": [
+    {
+      "identifier": "queenofsevenswor0000ches",
+      "url": "https://archive.org/details/queenofsevenswor0000ches",
+      "year": 1933,
+      "publisher": "London, Sheed & Ward",
+      "ocr": "queenofsevenswor0000ches_djvu.xml",
+      "ocrSha256": "21e2de005c51496676b5700d869ddf1741fb184f85a49e4d101c1d0629bc756f",
+      "leaves": [
+        4,
+        53
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1147,
+          "tesseract": 4
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (4 of 1151 lines).",
+  "words": 6930,
+  "unknownWords": 1,
+  "readRate": 0.9999,
+  "flaggedBlocks": 1,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "jg"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-queenofsevenswor0000ches.txt",
+  "sha256": "9cff6b69408f1289e364620bfc22e12b43b980653c02af9ff9b75f1b81ab87ec",
+  "checked": "2026-12-22",
+  "readGate": {
+    "gate": 0.995,
+    "words": 6930,
+    "unknown": 1,
+    "readRate": 0.9999,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1147,
+      "tesseract": 4
+    },
+    "scripts": {
+      "latin": {
+        "words": 6930,
+        "unread": 1,
+        "readRate": 0.9999
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 6930,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.9999
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      4,
+      53
+    ],
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "measured": "2026-12-22"
+  },
+  "note": "1933 printing (Sheed & Ward, London and New York, MCMXXXIII) of the 1926 first edition. Visually checked against title page (leaf 6), imprint (leaf 7), and contents (leaf 8): 25 poems, no added preface, notes, or poems."
+}

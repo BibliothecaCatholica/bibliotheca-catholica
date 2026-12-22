@@ -6619,6 +6619,42 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-64882-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub"
+   },
+   "fringe": false,
+   "slug": "servile-state-pg-64882-r2.9af4cca10e8f",
+   "title": "The Servile State",
+   "author": "Hilaire Belloc",
+   "year": 1912,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-64882-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "servile-state",
+   "editionId": "pg-64882-r2",
+   "hostedEditionId": "pg-64882-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+     "bytes": 294321,
+     "sha256": "9af4cca10e8fae7a3e996dec4c1301e3cac8a215a88aa3e15bdeb0d2c900f33b",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 155,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-14203",
     "url": "https://bibliothecacatholica.com/downloads/epub/varied-types-pg-14203.5729f2d063b9.epub"
    },
@@ -6655,7 +6691,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 155,
+   "priority": 156,
    "batch": "batch-1"
   },
   {
@@ -6697,7 +6733,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 156,
+   "priority": 157,
    "batch": "batch-1"
   },
   {
@@ -6739,7 +6775,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 157,
+   "priority": 158,
    "batch": "batch-1"
   },
   {
@@ -6781,7 +6817,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 158,
+   "priority": 159,
    "batch": "batch-1"
   },
   {
@@ -6823,7 +6859,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 159,
+   "priority": 160,
    "batch": "batch-1"
   },
   {
@@ -6859,48 +6895,6 @@
       "batch": "batch-1",
       "bytes": 308720,
       "sha256": "bad695fa1f9254c06e78a91da34f4cd854c290d81554dd0671c66541de4317e2",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 160,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-64882",
-    "url": "https://bibliothecacatholica.com/downloads/epub/servile-state-pg-64882.5eb152cd5217.epub"
-   },
-   "fringe": false,
-   "slug": "servile-state-pg-64882.5eb152cd5217",
-   "title": "The Servile State",
-   "author": "Hilaire Belloc",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-64882 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "servile-state",
-   "editionId": "pg-64882",
-   "hostedEditionId": "pg-64882",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/servile-state-pg-64882.5eb152cd5217.epub",
-     "bytes": 313916,
-     "sha256": "5eb152cd521773de5b6cd0de87c5b05483c53321ab7da9ae50335e293b190ec5",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/servile-state-pg-64882.5eb152cd5217.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/servile-state-pg-64882.5eb152cd5217.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 313916,
-      "sha256": "5eb152cd521773de5b6cd0de87c5b05483c53321ab7da9ae50335e293b190ec5",
       "verified": true
      }
     }
@@ -12079,6 +12073,42 @@
   {
    "source": {
     "kind": "epub",
+    "id": "pg-62254-r2",
+    "url": "https://bibliothecacatholica.com/downloads/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub"
+   },
+   "fringe": false,
+   "slug": "fabiola-pg-62254-r2.d422c9f96b5c",
+   "title": "Fabiola; or, The Church of the Catacombs",
+   "author": "Nicholas Wiseman",
+   "year": 1886,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition pg-62254-r2 (data/library.json)",
+   "readGate": "hosted",
+   "workId": "fabiola",
+   "editionId": "pg-62254-r2",
+   "hostedEditionId": "pg-62254-r2",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+     "bytes": 1001201,
+     "sha256": "d422c9f96b5c8ae4cdf8c7762f6f45aa325c805189d043d7b872c160129d78f7",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+     "upload": null
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 285,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
     "id": "pg-15992-r2",
     "url": "https://bibliothecacatholica.com/downloads/epub/come-rack-pg-15992-r2.ac95625b9ca0.epub"
    },
@@ -12109,48 +12139,6 @@
       "batch": "batch-1",
       "bytes": 1014811,
       "sha256": "ac95625b9ca0ed13b110bd8fd85ff6f11ae49f16ec462a443cd9e21f87111e09",
-      "verified": true
-     }
-    }
-   ],
-   "tier": 2,
-   "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 285,
-   "batch": "batch-1"
-  },
-  {
-   "source": {
-    "kind": "epub",
-    "id": "pg-62254",
-    "url": "https://bibliothecacatholica.com/downloads/epub/fabiola-pg-62254.1369d4a419d4.epub"
-   },
-   "fringe": false,
-   "slug": "fabiola-pg-62254.1369d4a419d4",
-   "title": "Fabiola; or, The Church of the Catacombs",
-   "author": "Nicholas Wiseman",
-   "year": null,
-   "rightsBasis": "pd-date",
-   "rightsEvidence": "the hosted edition pg-62254 (data/library.json)",
-   "readGate": "hosted",
-   "workId": "fabiola",
-   "editionId": "pg-62254",
-   "hostedEditionId": "pg-62254",
-   "files": [
-    {
-     "kind": "epub",
-     "key": "epub/fabiola-pg-62254.1369d4a419d4.epub",
-     "bytes": 1021208,
-     "sha256": "1369d4a419d4e13f79116e2fb7c6345bf37e81e1e098a34317e8f2189e4c86ea",
-     "sourceUrl": null,
-     "localPath": "downloads/epub/fabiola-pg-62254.1369d4a419d4.epub",
-     "contentType": "application/epub+zip",
-     "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254.1369d4a419d4.epub",
-     "upload": {
-      "at": "2026-12-20",
-      "batch": "batch-1",
-      "bytes": 1021208,
-      "sha256": "1369d4a419d4e13f79116e2fb7c6345bf37e81e1e098a34317e8f2189e4c86ea",
       "verified": true
      }
     }
@@ -16730,13 +16718,13 @@
     "prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel.dda1a4170fa6",
     "hopkins-poems-pg-22403.a4dae2901cbe",
     "robert-louis-stevenson-1927-pga-0900631.1c56c9e3acc1",
+    "servile-state-pg-64882-r2.9af4cca10e8f",
     "varied-types-pg-14203.5729f2d063b9",
     "ballad-white-horse-pg-1719-r2.afa5c84a0ea3",
     "william-cobbett-pga-0900441.5f2f74397e21",
     "dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft.e332a3d401a6",
     "victorian-age-literature-pg-18639-r2.19d8964ad282",
     "prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias.bad695fa1f92",
-    "servile-state-pg-64882.5eb152cd5217",
     "club-queer-trades-pg-1696.a4ed5ee79a07",
     "eugenics-other-evils-pg-25308-r2.5f54e335d7fe",
     "catholic-church-conversion-pg-76305-r2.8c92da4c431b",
@@ -16860,8 +16848,8 @@
     "disciplinary-decrees-with-history-and-commentary-ia-disciplinarycouncils-full.592be4009f1a",
     "ancient-lives-saint-patrick-pg-18482-r2.fe24a9c8e1de",
     "grammar-assent-pg-34022-r2.ee6f493b9428",
+    "fabiola-pg-62254-r2.d422c9f96b5c",
     "come-rack-pg-15992-r2.ac95625b9ca0",
-    "fabiola-pg-62254.1369d4a419d4",
     "sacred-legendary-art-pg-69581.a7fae73bd3f4",
     "divine-comedy-pg-1004-r2.d99ccbd2eddd",
     "apologia-pg-19690-r2.c5c2319dbcf8",
@@ -16922,7 +16910,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1774327330
+   "bytes": 1774287728
   },
   "batch-2": {
    "items": [

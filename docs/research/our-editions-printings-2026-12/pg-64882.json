@@ -1,24 +1,33 @@
 {
  "edition": "pg-64882",
  "title": "The Servile State",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9706,
+ "sourceWords": 38808,
+ "scans": [
   {
    "identifier": "servilestate00belluoft",
-   "agreement": 0.9475,
-   "year": 1912
-  },
-  {
-   "identifier": "servilestate00belliala",
-   "agreement": 0.9466,
-   "year": 1912
-  },
-  {
-   "identifier": "cu31924013586031",
-   "agreement": 0.9405,
-   "year": 1913
+   "url": "https://archive.org/details/servilestate00belluoft",
+   "ocrSha256": "1238c074fb4d297eacc3840eaeabc4255ce063503a6ae544a3109fc3714886d7",
+   "ocrNote": "SHA-256 of our own second reading of this scan, data/texts/ia-servilestate00belluoft-h1.txt on branch local/easy-wins-2026-12-21 (99.7% or better of words read, page-checked by the home PC). Agreement against archive.org raw OCR alone was 0.9475."
   }
- ]
+ ],
+ "titlePageLeaf": 8,
+ "method": "Cloud run, 2026-12-22: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against our own second reading of the scan (the home PC read, gate 99.5%).",
+ "editionEvidence": {
+  "printing": "London and Edinburgh: T. N. Foulis, 1912. Title page: \"The Servile State, Hilaire Belloc, T. N. Foulis, London and Edinburgh, 1912\"; the Gutenberg text carries the same imprint.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request to host the Tier 3 reads as our own editions",
+  "yearBasis": "title page of the scan, read by the home PC (page-checked) and matching the Gutenberg imprint",
+  "note": "Accepted at 95% or better against our own read of the scan. The Gutenberg text is kept (proofread, with its chapter map) rather than replaced by the machine read, so chapter pages and links stay."
+ },
+ "previously": {
+  "checked": "2026-12-13",
+  "status": "not found",
+  "note": "Raw archive.org OCR agreement was 0.9475, under 95%; accepted now against our own second reading of the same scan, which reads the scan better."
+ }
 }

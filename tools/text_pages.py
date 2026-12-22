@@ -3304,7 +3304,7 @@ WORKS = {
    ('24-backed-both-ways', 'XXIV', 'Backed Both Ways', ('CHAPTER XXIV', 'BACKED BOTH WAYS'), 'Angela came in before anybody had time to add', "corpse by the third of September.'"),
    ('25-a-postscript', 'XXV', 'A Postscript', ('CHAPTER XXV', 'A POSTSCRIPT'), '_September 6th._', "'NIGEL BURTELL.'"),
   ]),
- 'fabiola': dict(edition='pg-62254', kind='ch', noun='Chapter', nouns='Chapters',
+ 'fabiola': dict(edition='pg-62254-r2', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('01-the-christian-house', 'Part First: Peace'), ('20-diogenes', 'Part Second: Conflict'), ('54-the-stranger-from-the-east', 'Part Third: Victory')],
   start_after='LIST OF ILLUSTRATIONS                                               xiii',
   divisions=['Part First.--Peace.', 'Part Second.--Conflict.', 'Part Third.--Victory.'],
@@ -5157,8 +5157,8 @@ WORKS = {
   parts=[
    ('01-st-eulalia-virgin-and-martyr', 'I', 'St. Eulalia, Virgin and Martyr', 'ST. EULALIA, V. M.', 'PRUDENTIUS¹ has celebrated the triumph of this holy', 'jurisdiction. Leg. 12 et 13. de officio Procons.]'),
   ]),
- 'servile-state': dict(edition='pg-64882', kind='ch', noun='Section', nouns='Sections',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK THE SERVILE STATE ***',
+ 'servile-state': dict(edition='pg-64882-r2', kind='ch', noun='Section', nouns='Sections',
+  start_after='*** START OF THE HOSTED TEXT: THE SERVILE STATE ***\nThe Servile State',
   parts=[
    ('01-the-subject-of-this-book', 'Introduction', 'The Subject of This Book', 'Introduction\nThe Subject of This Book', 'This book is written to maintain and prove', 'is the scheme I design for this book.'),
    ('02-definitions', 'Section 1', 'Definitions', 'Section One\nDefinitions', 'Man, like every other organism, can only live', 'how it changed into what we know to-day.'),

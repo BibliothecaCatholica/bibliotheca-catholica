@@ -1,0 +1,15 @@
+# The Dark Night of the Soul, -r2: numeral and footnote-mark corrections (Dec 22, 2026)
+
+Edition `ia-darknightofsoul00sain-r2` (scan `darknightofsoul00sain`, Thomas Baker, 1908), built from `spec-r2.json`: the same spec as the hosted edition plus 171 new `handFixes` lines (73 leaves). Read rate 99.94% (31 unread forms in 47,723 words), Latin-script gate passes. The hosted text is untouched.
+
+## What was fixed
+- **Nine paragraph numerals** read as letters, each read on the page image and by two engines: leaf 53 "g." is 9; leaf 109 "g." is 9 (page 82); leaf 113 "0." is 6; leaves 115, 122, 175, 193, 202 "lo." are 10; leaf 194 "II." is 11. (Tesseract and the local vision model agreed on every one; leaf 113's printed 6 is slightly broken, Tesseract read 6, the vision model read b.)
+- **Footnote marks:** dagger and double dagger read as t, f, j, +, I, J, X, !, or lost. Each marked page was checked this way: the archive.org text found where the mark sits; the local vision model (gemma4) read the whole printed line from the page crop; a mark was changed only where the model's dagger sequence matched, and a sample of crops was viewed. Symbol rule used: the marks on a page run `*`, dagger, double dagger, section sign, parallels, pilcrow in order, and the page shows each. Six marks the OCR lost entirely were inserted where the vision model read them and the crop showed them: note lines on leaves 114, 181, 187 and 194, body marks on leaves 58 and 206. Not changed: "§" signs inside references, and quote marks the OCR read as "*" near a mark (leaf 172 "he * durst", leaf 124 "CHAP. VIII.]").
+- Unfixed and noted: leaf 146 "† P- 7-" is "Ps. xi. 7." on the page; the Greek on leaf 106 stays unread.
+
+## Why a scorer change is in this branch
+A line that ends in a closing straight quote and then a dagger ("...possession.'†") was no longer seen as the end of a sentence, so the next numbered paragraph was glued on and its footnote text ended up in the middle of the page. `sentence_end` (two places) now also accepts a straight quote after `.` `!` or `?`. With it, paragraphs 3, 6, 8, 10 and others that were glued to the paragraph before them in the hosted text come out separate again (1,311 text lines against 1,233).
+
+## Slip patterns in the hosted texts (main, Dec 22)
+Letter standing where a paragraph number belongs, between two numbered paragraphs that fit: 16 editions, 23 lines. Dark Night 1; ia-a592027600mannuoft 6; Ascent of Mount Carmel 2; Interior Castle 2; Disciplinary councils 2 (two copies); Laynez 1; ia-lifesaintfranci02bonagoog 1; Minor Works of St Teresa -nb 1; Way of Perfection 2 (plain and -ocr2); Chesterton, The Thing 3 (plain, -r2, -r2-ocr2); pg-22295 and -r2 1 each (a false hit: "S." starts a sentence).
+Dagger read as t, f or j before a Bible reference in a note: Dark Night 39 lines; Ascent of Mount Carmel 17; Seven Words Spoken 7; Summa supplement 4; Ambrose On Holy Virginity -nb3 3; Library of St Francis 2; Catena Aurea 2; Spiritual Letters -nb, Scale or Ladder, Five Books of Irenaeus, On the Priesthood (two copies) 1 each. Marks inside running text (".'t") are not counted.

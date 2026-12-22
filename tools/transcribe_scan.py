@@ -1187,7 +1187,7 @@ def build(e, cache, V, unlimited=None):
                 if col_top:
                     left = min(x['x'] for x in ls if abs(x['x'] - l['x']) < 120)
                     indent = l['x'] > left + 25 and not prev_end.endswith('-')
-                    sentence_end = bool(re.search(r'[.!?:;"”’)]\s*[\d*°†‡§]{0,2}$', prev_end))
+                    sentence_end = bool(re.search(r'(?:[.!?:;"”’)]|[.!?]\x27)\s*[\d*°†‡§]{0,2}$', prev_end))
                     heading = l['text'].isupper() and len(l['text'].split()) <= 10 and not prev_end.endswith('-')
                     if cur and (heading or (indent and sentence_end)):
                         close(cur); cur = []
@@ -1196,7 +1196,7 @@ def build(e, cache, V, unlimited=None):
                 # on a two-column page the indent is measured from the line's own column
                 left = min(x['x'] for x in ls if abs(x['x'] - l['x']) < 120) if two_col else margin
                 indent = l['x'] > left + 25 and not prev_end.endswith('-')
-                sentence_end = bool(re.search(r'[.!?:;"”’)]\s*[\d*°†‡§]{0,2}$', prev_end))  # a note mark may follow
+                sentence_end = bool(re.search(r'(?:[.!?:;"”’)]|[.!?]\x27)\s*[\d*°†‡§]{0,2}$', prev_end))  # a note mark may follow
                 heading = l['text'].isupper() and len(l['text'].split()) <= 10 and not prev_end.endswith('-')
                 # a chapter numeral or an ornament row restored by hand stands alone, as printed
                 solo = l.get('hand') and alone(l['text'])

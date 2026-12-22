@@ -162,20 +162,25 @@ def hit(ix, k, b, score):
 def compute(item, ix):
     """The verdict for one item: {'status', 'hits', 'hosted': [hit per `hosted` wording]}."""
     kind, got = search(ix, item['saying'], work=item.get('work'))
+    if kind == 'exact' and item.get('work'):
+        got = [g for g in got if ix.man['eds'][g[0]]['w'] == item['work']]   # a quotation inside another author's book is not the credited work
+        kind = 'exact' if got else None
     if kind == 'exact':
         return {'status': 'found', 'hits': [hit(ix, *g) for g in got], 'hosted': []}
     hosted, lines = [], []
     for line in item.get('hosted', []):
-        k2, g2 = search(ix, line, want_close=False, limit=2, work=item.get('work'))
+        k2, g2 = search(ix, line, want_close=False, limit=20, work=item.get('work'))
         if k2 != 'exact':
             raise SystemExit('quote-checks: hosted wording of %s is not in the hosted texts: %r' % (item['id'], line))
+        if item.get('work'):
+            g2 = [g for g in g2 if ix.man['eds'][g[0]]['w'] == item['work']]
+            if not g2:
+                raise SystemExit('quote-checks: hosted wording of %s is not in its credited work %s: %r' % (item['id'], item['work'], line))
         hosted += [hit(ix, *g) for g in g2]
         lines += [line] * len(g2)
     if hosted:
         return {'status': 'found-translation', 'hits': [], 'hosted': hosted, 'lines': lines}
-    if kind == 'close':
-        return {'status': 'close', 'hits': [hit(ix, *g) for g in got[:2]], 'hosted': []}
-    return {'status': 'none', 'hits': [], 'hosted': []}
+    return {'status': 'none', 'hits': [], 'hosted': []}   # a near passage is not shown on a verdict page: three verdicts only
 
 
 def compute_all(ix=None):
@@ -187,8 +192,9 @@ def compute_all(ix=None):
 # ---- pages ----------------------------------------------------------------------------------------------------------
 E = html.escape
 SITE = 'https://bibliothecacatholica.com'
-LABEL = {'found': 'Found word for word', 'found-translation': 'Found in the hosted wording', 'close': 'Not word for word',
+LABEL = {'found': 'Found in our books, word for word', 'found-translation': 'Found in our books, in different wording',
          'none': 'Not found in the books we host'}
+MARK = {'found': '\u2713', 'found-translation': '\u2248', 'none': '\u25cb'}   # check, approximately equal, empty circle: the shape says it too
 
 
 def marked(text, ws, ctx_before=260, ctx_after=700):
@@ -222,8 +228,7 @@ def passage(h, ws=None):
 def verdict_text(status):
     return {
         'found': 'The words are in a book hosted here, word for word.',
-        'found-translation': 'The saying as shared is not word for word in the books we host, but a wording of it is. Compare the two.',
-        'close': 'The saying as shared is not word for word in the books we host. The closest passage is below; the wording differs.',
+        'found-translation': 'The saying as shared is not word for word in the books we host, but the same thought is, in different words. Compare the two.',
         'none': 'Nothing close to it is in the books we host. This shows only what these texts contain.',
     }[status]
 
@@ -246,16 +251,22 @@ def description(item, status):
 def quote_page(item, res, n_ed, audit_title=None):
     """The body of /quotes/<id>/."""
     st = res['status']
+    who = ('<a href="/author/' + E(item['author']) + '/">' + E(item['name']) + '</a>') if item.get('author') else E(item['name'])
     h = '<div class="page-head"><div class="eyebrow">Quotations checked</div><h1>\u201c' + E(item['saying']) + '\u201d</h1>'
-    h += '<p class="lede">Credited to ' + '<a href="/author/' + E(item['author']) + '/">' + E(item['name']) + '</a>.</p></div>'
-    h += '<section class="qc-verdict"><p class="qf-line"><span class="qf-tag qf-tag-' + ('exact' if st.startswith('found') else 'close') + '">' + E(LABEL[st]) + '</span></p>'
+    h += '<p class="lede">Credited to ' + who + '.</p></div>'
+    h += ('<section class="qc-verdict"><p class="qf-line"><span class="qf-tag qf-tag-' + ('exact' if st.startswith('found') else 'close') + '">'
+          '<span class="qc-mark" aria-hidden="true">' + MARK[st] + '</span> ' + E(LABEL[st]) + '</span></p>')
     h += '<p>' + E(verdict_text(st)) + '</p>'
+    if st == 'none' and item.get('history'):   # where it comes from comes first, when there is something sourced to say
+        h += '<p class="qc-origin">' + E(item['history']) + '</p>'
+        if item.get('audit'):
+            h += '<p class="small"><a href="/guides/' + E(item['audit']) + '/">Read the full audit of ' + E(item['name']) + ' quotations</a></p>'
     for x in res['hits']:
         h += '<div class="qf-hit">' + passage(x, all_words(item['saying']) if st == 'found' else None) + '</div>'
     for x, line in zip(res['hosted'], res.get('lines', [])):
         h += '<div class="qf-hit">' + passage(x, all_words(line)) + '</div>'
     h += '<p class="small">This checks the ' + str(n_ed) + ' editions hosted here and nothing else. It shows what these texts contain; it does not by itself show who first said a line.</p></section>'
-    if item.get('history'):
+    if item.get('history') and st != 'none':
         h += '<section><h2>What we know about it</h2><p>' + E(item['history']) + '</p>'
         if item.get('audit'):
             h += '<p><a href="/guides/' + E(item['audit']) + '/">Read the full audit of ' + E(item['name']) + ' quotations</a></p>'
@@ -274,10 +285,10 @@ def index_page(items_res, n_ed):
     for it, res in items_res:
         by.setdefault((it['author'], it['name']), []).append((it, res))
     for (aid, name), rows in by.items():
-        h += '<section><h2><a href="/author/' + E(aid) + '/">' + E(name) + '</a></h2><ul class="qc-list">'
+        h += '<section><h2>' + (('<a href="/author/' + E(aid) + '/">' + E(name) + '</a>') if aid else E(name)) + '</h2><ul class="qc-list">'
         for it, res in rows:
             h += ('<li><a href="/quotes/' + E(it['id']) + '/">\u201c' + E(it['saying']) + '\u201d</a> '
-                  '<span class="small qc-status">' + E(LABEL[res['status']]) + '</span></li>')
+                  '<span class="small qc-status"><span aria-hidden="true">' + MARK[res['status']] + '</span> ' + E(LABEL[res['status']]) + '</span></li>')
         h += '</ul></section>'
     h += '<p>Have a line of your own? <a href="/quote-finder/">Use the quote finder</a>.</p>'
     return h

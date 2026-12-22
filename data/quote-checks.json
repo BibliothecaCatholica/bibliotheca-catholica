@@ -200,6 +200,150 @@
    "work": "development-doctrine",
    "where": "An Essay on the Development of Christian Doctrine",
    "history": "The line is usually shared without the word \"a\"; the book has \"a Protestant\"."
+  },
+  {
+   "id": "augustine-take-up-and-read",
+   "author": "augustine-of-hippo",
+   "name": "St. Augustine",
+   "saying": "Take up and read; take up and read.",
+   "work": "confessions",
+   "history": "From the conversion scene in Book VIII of the Confessions, where Augustine hears a child's voice."
+  },
+  {
+   "id": "augustine-love-and-do-what-you-will",
+   "author": "augustine-of-hippo",
+   "name": "St. Augustine",
+   "saying": "Love, and do what you will.",
+   "history": "This one is Augustine's, but from a book we do not host: his homilies on the First Letter of John, homily 7, section 8 (\"Dilige, et quod vis fac\"). \"Not found in the books we host\" does not mean it is not his."
+  },
+  {
+   "id": "augustine-he-who-sings-prays-twice",
+   "author": "augustine-of-hippo",
+   "name": "St. Augustine",
+   "saying": "He who sings prays twice.",
+   "also": [
+    "Whoever sings prays twice",
+    "He who sings well prays twice"
+   ],
+   "history": "Often credited to Augustine. We have not traced it to his works, and we do not claim to know where it began."
+  },
+  {
+   "id": "chesterton-angels-can-fly",
+   "author": "g-k-chesterton",
+   "name": "G. K. Chesterton",
+   "saying": "Angels can fly because they can take themselves lightly.",
+   "work": "orthodoxy",
+   "history": "From Orthodoxy."
+  },
+  {
+   "id": "chesterton-dead-thing-stream",
+   "author": "g-k-chesterton",
+   "name": "G. K. Chesterton",
+   "saying": "A dead thing can go with the stream, but only a living thing can go against it.",
+   "work": "everlasting-man",
+   "history": "From The Everlasting Man."
+  },
+  {
+   "id": "chesterton-democracy-of-the-dead",
+   "author": "g-k-chesterton",
+   "name": "G. K. Chesterton",
+   "saying": "Tradition means giving a vote to the most obscure of all classes, our ancestors. It is the democracy of the dead.",
+   "hosted": [
+    "Tradition means giving votes to the most obscure of all classes, our ancestors. It is the democracy of the dead."
+   ],
+   "work": "orthodoxy",
+   "history": "From Orthodoxy. The book says \"votes\", not \"a vote\"."
+  },
+  {
+   "id": "chesterton-religion-love-affair",
+   "author": "g-k-chesterton",
+   "name": "G. K. Chesterton",
+   "saying": "Let your religion be less of a theory and more of a love affair.",
+   "history": "Widely credited to Chesterton. We have not traced it to his works."
+  },
+  {
+   "id": "newman-to-live-is-to-change",
+   "author": "john-henry-newman",
+   "name": "St. John Henry Newman",
+   "saying": "To live is to change, and to be perfect is to have changed often.",
+   "work": "development-doctrine",
+   "history": "From the Essay on the Development of Christian Doctrine."
+  },
+  {
+   "id": "newman-lead-kindly-light",
+   "author": "john-henry-newman",
+   "name": "St. John Henry Newman",
+   "saying": "Lead, kindly Light, amid the encircling gloom.",
+   "work": "dream-gerontius",
+   "history": "The first line of Newman's poem, found in the hosted collection."
+  },
+  {
+   "id": "newman-growth-evidence-of-life",
+   "author": "john-henry-newman",
+   "name": "St. John Henry Newman",
+   "saying": "Growth is the only evidence of life.",
+   "work": "apologia",
+   "history": "From the Apologia pro Vita Sua."
+  },
+  {
+   "id": "irenaeus-glory-of-god",
+   "author": "irenaeus-of-lyons",
+   "name": "St. Irenaeus",
+   "saying": "The glory of God is man fully alive.",
+   "hosted": [
+    "The glory of God is a living man"
+   ],
+   "work": "irenaeus-against-heresies",
+   "history": "The line as shared is a modern rewording. In the translation hosted here, Irenaeus (Against Heresies, Book IV) writes \"a living man\"."
+  },
+  {
+   "id": "psalms-sing-to-the-lord",
+   "author": null,
+   "name": "The Psalms",
+   "saying": "Sing to the Lord a new song.",
+   "hosted": [
+    "Sing ye to the Lord a new canticle"
+   ],
+   "work": "book-of-psalms-douay-rheims",
+   "history": "The Douay-Rheims Psalms hosted here say \"canticle\" where modern translations say \"song\"."
+  },
+  {
+   "id": "kempis-man-proposes-god-disposes",
+   "author": "thomas-a-kempis",
+   "name": "Thomas a Kempis",
+   "saying": "Man proposes, but God disposes.",
+   "hosted": [
+    "For man proposeth, but God disposeth"
+   ],
+   "work": "imitation-of-christ",
+   "history": "From The Imitation of Christ, Book I. The hosted translation uses the older verb endings."
+  },
+  {
+   "id": "francis-in-giving-we-receive",
+   "author": "francis-of-assisi",
+   "name": "St. Francis of Assisi",
+   "saying": "It is in giving that we receive.",
+   "history": "These words come from the Peace Prayer, which our Francis audit says first appeared in French in 1912, not from Francis's own writings.",
+   "audit": "misattributed-st-francis-quotes"
+  },
+  {
+   "id": "francis-start-by-doing-what-is-necessary",
+   "author": "francis-of-assisi",
+   "name": "St. Francis of Assisi",
+   "saying": "Start by doing what is necessary, then do what is possible, and suddenly you are doing the impossible.",
+   "history": "Widely credited to Francis. We have not found it in the Franciscan sources we host."
+  },
+  {
+   "id": "teresa-let-nothing-disturb-you",
+   "author": "teresa-of-avila",
+   "name": "St. Teresa of Avila",
+   "saying": "Let nothing disturb you, let nothing frighten you; all things pass away; God never changes.",
+   "also": [
+    "Nothing can trouble, nothing can frighten",
+    "Let nothing trouble you, let nothing frighten you",
+    "Nada te turbe, nada te espante"
+   ],
+   "history": "This is the poem that begins \"Nada te turbe\" in Spanish. We have not audited its origin, so check an edition of Teresa's poems before citing it."
   }
  ]
 }

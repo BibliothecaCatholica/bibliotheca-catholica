@@ -99,7 +99,7 @@ function sentences(q){
 }
 /* Is the pasted line one of the sayings in data/quote-checks.json (the saying as shared, or a hosted wording of it)? */
 function sameSaying(qw,item){
- return [item.saying].concat(item.hosted||[]).some(function(t){var sw=W(t);if(!sw.length||!qw.length)return false;
+ return [item.saying].concat(item.hosted||[],item.also||[]).some(function(t){var sw=W(t);if(!sw.length||!qw.length)return false;
   return lcs(qw,sw).len/Math.max(qw.length,sw.length)>=0.8});
 }
 /* The matched words as they stand in the paragraph (for the picture card). */

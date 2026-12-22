@@ -857,7 +857,7 @@ def misattributed_ignatius_html():
      '<h2>1. “Wherever Jesus Christ is, there is the Catholic Church.”</h2>'
      '<p><strong>Verdict: Authentic!</strong> Found in <em>Epistle to the Smyrnaeans</em>, ch. 8, which is widely regarded as the earliest surviving written use of the phrase “Catholic Church.” Read it directly in our hosted <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>2. “The medicine of immortality” (Eucharist)</h2>'
-     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote to prevent us from dying, but that we should live for ever in Jesus Christ.”</p>'
+     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.” That is the wording of the translation hosted here; other translations word it differently.</p>'
      '<h2>3. Always Check Spurious vs. Authentic Letters</h2>'
      '<p>Several further letters circulate under Ignatius’s name (the “spurious epistles”), and the seven genuine letters also survive in an expanded, interpolated “longer recension”; both are later additions, not the work of Ignatius himself. When verifying any Ignatius quotation, confirm that it comes from one of the seven authentic letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, or Polycarp) inside our <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>Continue Reading</h2>'

@@ -28,26 +28,26 @@
       }
     }
   ],
-  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 206 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (175 of 2347 lines).",
-  "words": 16823,
-  "unknownWords": 75,
-  "readRate": 0.9955,
-  "flaggedBlocks": 51,
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 206 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (175 of 2347 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 24 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 355 words (keepOcr2Only).",
+  "words": 16994,
+  "unknownWords": 70,
+  "readRate": 0.9959,
+  "flaggedBlocks": 45,
   "flagged": [
     {
-      "block": 31,
+      "block": 33,
       "words": [
         "nr"
       ]
     },
     {
-      "block": 48,
+      "block": 47,
       "words": [
         "intellec-du"
       ]
     },
     {
-      "block": 54,
+      "block": 53,
       "words": [
         "rosité",
         "ceptait",
@@ -55,77 +55,60 @@
       ]
     },
     {
-      "block": 55,
+      "block": 54,
       "words": [
         "quiatti-rent"
       ]
     },
     {
-      "block": 67,
+      "block": 66,
       "words": [
         "nirent",
         "bolonaise.",
-        "pres-mn."
+        "mn."
       ]
     },
     {
-      "block": 68,
-      "words": [
-        "natu-"
-      ]
-    },
-    {
-      "block": 70,
+      "block": 69,
       "words": [
         "expi-"
       ]
     },
     {
-      "block": 71,
+      "block": 70,
       "words": [
         "bénédic-ns"
       ]
     },
     {
-      "block": 73,
-      "words": [
-        "frai-chement"
-      ]
-    },
-    {
-      "block": 83,
+      "block": 79,
       "words": [
         "nou-d'aller"
       ]
     },
     {
-      "block": 86,
+      "block": 82,
       "words": [
         "béné-",
         "qu'é-"
       ]
     },
     {
-      "block": 88,
+      "block": 84,
       "words": [
-        "mé-js"
+        "rrecueillir"
       ]
     },
     {
-      "block": 89,
+      "block": 85,
       "words": [
+        "js",
         "malheu-",
-        "consti-"
-      ]
-    },
-    {
-      "block": 92,
-      "words": [
         "lap-prochait"
       ]
     },
     {
-      "block": 108,
+      "block": 96,
       "words": [
         "Hilarem",
         "datorem",
@@ -133,259 +116,225 @@
       ]
     },
     {
-      "block": 113,
+      "block": 98,
       "words": [
         "quipré-para,",
         "gouvernalepre-mier."
       ]
     },
     {
-      "block": 115,
+      "block": 100,
       "words": [
         "néreuse"
       ]
     },
     {
-      "block": 118,
+      "block": 101,
       "words": [
         "commen-",
         "arro-\""
       ]
     },
     {
-      "block": 123,
+      "block": 106,
       "words": [
-        "Diégo",
-        "jeù-"
+        "Diégo"
       ]
     },
     {
-      "block": 127,
+      "block": 109,
       "words": [
         "mença"
       ]
     },
     {
-      "block": 128,
+      "block": 110,
       "words": [
         "d'admi-",
         "pa-eillement"
       ]
     },
     {
-      "block": 129,
+      "block": 111,
       "words": [
         "rieure"
       ]
     },
     {
-      "block": 130,
+      "block": 112,
       "words": [
         "équi-"
       ]
     },
     {
-      "block": 134,
+      "block": 117,
       "words": [
         "siin-signe"
       ]
     },
     {
-      "block": 139,
-      "words": [
-        "naient"
-      ]
-    },
-    {
-      "block": 141,
+      "block": 121,
       "words": [
         "wolu-me,"
       ]
     },
     {
-      "block": 144,
+      "block": 124,
       "words": [
         "géné-"
       ]
     },
     {
-      "block": 148,
+      "block": 128,
       "words": [
         "désignè-="
       ]
     },
     {
-      "block": 154,
+      "block": 134,
       "words": [
         "nr"
       ]
     },
     {
-      "block": 162,
+      "block": 142,
       "words": [
         "Barce-",
-        "ralat"
-      ]
-    },
-    {
-      "block": 164,
-      "words": [
         "dissipantes"
       ]
     },
     {
-      "block": 168,
+      "block": 146,
       "words": [
         "Funiculus",
         "rumpi-tur."
       ]
     },
     {
-      "block": 169,
+      "block": 147,
       "words": [
         "assu-",
         "_cipes"
       ]
     },
     {
-      "block": 175,
+      "block": 151,
       "words": [
         "_vironne.",
         "infli-."
       ]
     },
     {
-      "block": 181,
+      "block": 155,
       "words": [
         "d’hé-roisme"
       ]
     },
     {
-      "block": 184,
+      "block": 158,
       "words": [
         "tamé",
-        "Monçon",
+        "Mn",
+        "Monçon"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
         "atten-k"
       ]
     },
     {
-      "block": 186,
-      "words": [
-        "Mn"
-      ]
-    },
-    {
-      "block": 187,
+      "block": 162,
       "words": [
         "L'OUs",
         "dessté-moignages"
       ]
     },
     {
-      "block": 190,
+      "block": 165,
       "words": [
         "Cantabre"
       ]
     },
     {
-      "block": 192,
+      "block": 167,
       "words": [
+        "l'Évan-",
         "nt"
       ]
     },
     {
-      "block": 199,
+      "block": 169,
       "words": [
         "achevêque"
       ]
     },
     {
-      "block": 201,
+      "block": 171,
       "words": [
         "chré-:"
       ]
     },
     {
-      "block": 204,
+      "block": 174,
       "words": [
         "Ximénès."
       ]
     },
     {
-      "block": 207,
+      "block": 177,
       "words": [
         "par-tageajent",
         "étran-."
       ]
     },
     {
-      "block": 214,
+      "block": 182,
       "words": [
         "qe",
         "nn",
-        "rs"
-      ]
-    },
-    {
-      "block": 216,
-      "words": [
+        "rs",
         "_quisser"
       ]
     },
     {
-      "block": 217,
+      "block": 183,
       "words": [
         "goùt"
       ]
     },
     {
-      "block": 224,
+      "block": 188,
       "words": [
         "vintenta-cher"
       ]
     },
     {
-      "block": 230,
-      "words": [
-        "s'ar-rèter,"
-      ]
-    },
-    {
-      "block": 231,
+      "block": 191,
       "words": [
         "rene.",
         "distte"
       ]
     },
     {
-      "block": 233,
+      "block": 192,
       "words": [
-        "pèleri-",
-        "éter-"
+        "s'ar-rèter,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "l'Éipiphanie,"
       ]
     }
   ],
-  "corrections": 9,
+  "corrections": 5,
   "correctionList": [
-    {
-      "ocr": "sance",
-      "reading": "sauce"
-    },
-    {
-      "ocr": "cout",
-      "reading": "cont"
-    },
-    {
-      "ocr": "diri",
-      "reading": "din"
-    },
     {
       "ocr": "Jemiui",
       "reading": "Jemini"
-    },
-    {
-      "ocr": "irige",
-      "reading": "inge"
     },
     {
       "ocr": "corri",
@@ -405,7 +354,7 @@
     }
   ],
   "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
-  "sha256": "fafeda7b30c50561a8fc7d385ddc6df219130e74a686bc9f927403cb227b2f0b",
+  "sha256": "1bc7fddf14b48d468df59492e8c45f515c665aff31bc33d20de32210aa9566f6",
   "checked": "2026-12-22",
   "handFixes": [
     {
@@ -1681,9 +1630,9 @@
   ],
   "readGate": {
     "gate": 0.995,
-    "words": 16823,
-    "unknown": 75,
-    "readRate": 0.9955,
+    "words": 16994,
+    "unknown": 70,
+    "readRate": 0.9959,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (fra+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1693,46 +1642,27 @@
     "thirdOcr": {
       "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
       "lineChoices": {
-        "unlimited-ocr": 119
+        "unlimited-ocr": 109
+      },
+      "keptOnly": {
+        "blocks": 24,
+        "linesReplaced": 196,
+        "wordsAdded": 355
       },
       "completeness": {
         "ocr2Words": 16409,
-        "shortLeaves": [
-          20,
-          85
-        ],
-        "leavesLostText": [
-          4,
-          5,
-          20,
-          22,
-          26,
-          34,
-          44,
-          46,
-          48,
-          61,
-          70,
-          78,
-          82,
-          84,
-          85
-        ],
-        "outputWords": 16823,
-        "ratio": 1.0252,
-        "leavesMissingRuns": [
-          20,
-          26,
-          84,
-          85
-        ]
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "outputWords": 16994,
+        "ratio": 1.0357,
+        "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 16823,
-        "unread": 75,
-        "readRate": 0.9955
+        "words": 16994,
+        "unread": 70,
+        "readRate": 0.9959
       }
     },
     "scriptGate": "each",
@@ -1740,10 +1670,10 @@
     "languages": {
       "fr": {
         "name": "French",
-        "words": 16809,
-        "unread": 75,
-        "readByList": 3382,
-        "readRate": 0.9955
+        "words": 16980,
+        "unread": 70,
+        "readByList": 3481,
+        "readRate": 0.9959
       },
       "it": {
         "name": "Italian",
@@ -1792,11 +1722,15 @@
       0,
       85
     ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
     "omitted": [],
     "handFixes": 206,
     "verifiedWords": 32,
     "foreignWords": {},
-    "droppedBodyLines": 0,
+    "droppedBodyLines": 1,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

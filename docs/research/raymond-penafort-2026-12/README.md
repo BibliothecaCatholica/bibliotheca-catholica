@@ -1,3 +1,6 @@
-# Vie de Saint Raymond de Pennafort (J. Constant, O.P., Paris: Gaume, 1888): accepted read
+# Vie de Saint Raymond de Pennafort (J. Constant, O.P., Paris: Gaume, 1888): rebuilt read
 
-Scan: archive.org viedesaintraymon0000cons (open). Read rate 99.55% (75 unread of 16,823 words), French Hunspell gate 99.5%, with French hyphen rejoining, the body ending on leaf 85 (FIN), 206 line corrections (two readers who had not seen the OCR or each other read each line crop; corrected only where both agreed) and 32 checked names. Leaf 52 '?idele' left as the OCR has it (a blemish hides a letter). Files: text.txt, source.json, spec.json.
+Scan: archive.org viedesaintraymon0000cons (open). Read rate 99.59% (72 unread of 16,993 words), French Hunspell gate 99.5%.
+Built with: French hyphen rejoining; the body ends on leaf 85 (printed p. 82, which reads clearly in the scan, not smudged); OCR-2 text filled in where archive.org skipped a block (keepOcr2Only); lines kept in page order and the scan stamp dropped (BIB_SORT_Y in the scorer copy used); 206 two-reader line corrections (176 applied to archive.org lines; the 30 that sit on lines replaced by OCR-2 text could not be applied, and 27 of those already read as the corrected wording; the rest are listed in unmatched-fixes.txt); 32 checked names; running heads and noise lines listed in drop.json left out; two single-word corrections in subs.json (jusque-la, imposa).
+Known left: OCR-2 misreads inside the replaced lines (for example "n'y mn. Le, laissait" on leaf 20, "Eipiphanie" on leaf 84); the last paragraph (Ce fut Clement VIII ...) is printed as a note by the scorer's footnote rule although it is body text on the page.
+Files: text.txt, source.json, spec.json, drop.json, subs.json, unmatched-fixes.txt.

@@ -2445,3 +2445,9 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 @media(max-width:600px){.sp-hero{flex-direction:column;padding:32px 24px}.sp-hero h1{font-size:2.2rem}.sp-item{flex-direction:column;gap:20px}.sp-card{flex:none}}
 @media print{body.sp-one .sp-item:not([data-sp-on]),body.sp-one .sp-group>h2,body.sp-one .sp-hero,body.sp-one .sp-nav,body.sp-one .sp-notthem,body.sp-one .sp-acts,body.sp-one .sp-card{display:none!important}
  body.sp-one .sp-group{margin:0}body.sp-one .sp-item{display:block;border:0;padding:0}body.sp-one .sp-text p{font-size:13pt}}
+.canon-index{max-width:36rem;margin:var(--s-4,1.2rem) 0 var(--s-5,1.6rem);font-family:var(--sans)}
+.canon-index h2{font-size:1rem;margin:0 0 .4rem}
+.canon-index h3{font-size:.82rem;font-weight:600;margin:.7rem 0 .25rem;color:var(--ink2);letter-spacing:.03em}
+.canon-index ul{display:flex;flex-wrap:wrap;gap:.3rem .9rem;list-style:none;margin:0;padding:0;font-size:.9rem}
+.canon-anchor{scroll-margin-top:5rem}
+p:has(>.canon-anchor){scroll-margin-top:5rem}

@@ -254,19 +254,23 @@ def quote_page(item, res, n_ed, audit_title=None):
     who = ('<a href="/author/' + E(item['author']) + '/">' + E(item['name']) + '</a>') if item.get('author') else E(item['name'])
     h = '<div class="page-head"><div class="eyebrow">Quotations checked</div><h1>\u201c' + E(item['saying']) + '\u201d</h1>'
     h += '<p class="lede">Credited to ' + who + '.</p></div>'
-    h += ('<section class="qc-verdict"><p class="qf-line"><span class="qf-tag qf-tag-' + ('exact' if st.startswith('found') else 'close') + '">'
+    lead = st == 'none' and item.get('lead')   # a sourced origin leads; "not found in the books we host" is then the detail
+    h += '<section class="qc-verdict">'
+    if lead:
+        h += '<p class="qc-lead">' + E(item['lead']) + '</p>'
+    h += ('<p class="qf-line"><span class="qf-tag qf-tag-' + ('exact' if st.startswith('found') else 'close') + '">'
           '<span class="qc-mark" aria-hidden="true">' + MARK[st] + '</span> ' + E(LABEL[st]) + '</span></p>')
     h += '<p>' + E(verdict_text(st)) + '</p>'
-    if st == 'none' and item.get('history'):   # where it comes from comes first, when there is something sourced to say
+    if st == 'none' and item.get('history') and not lead:   # a note with no sourced origin comes under the verdict
         h += '<p class="qc-origin">' + E(item['history']) + '</p>'
-        if item.get('audit'):
-            h += '<p class="small"><a href="/guides/' + E(item['audit']) + '/">Read the full audit of ' + E(item['name']) + ' quotations</a></p>'
+    if st == 'none' and item.get('audit'):
+        h += '<p class="small"><a href="/guides/' + E(item['audit']) + '/">Read the full audit of ' + E(item['name']) + ' quotations</a></p>'
     for x in res['hits']:
         h += '<div class="qf-hit">' + passage(x, all_words(item['saying']) if st == 'found' else None) + '</div>'
     for x, line in zip(res['hosted'], res.get('lines', [])):
         h += '<div class="qf-hit">' + passage(x, all_words(line)) + '</div>'
     h += '<p class="small">This checks the ' + str(n_ed) + ' editions hosted here and nothing else. It shows what these texts contain; it does not by itself show who first said a line.</p></section>'
-    if item.get('history') and st != 'none':
+    if item.get('history') and (st != 'none' or lead):
         h += '<section><h2>What we know about it</h2><p>' + E(item['history']) + '</p>'
         if item.get('audit'):
             h += '<p><a href="/guides/' + E(item['audit']) + '/">Read the full audit of ' + E(item['name']) + ' quotations</a></p>'

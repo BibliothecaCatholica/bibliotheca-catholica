@@ -98,7 +98,7 @@ One flow, one source per question. Rules: [AGENTS](../AGENTS.md). Handoff, decis
 | Catalogue, provenance, source records | This repo: `data/library.json`, `data/sources/`, `docs/research/` run records | Source of truth; generated bundles are rebuilt, never hand-edited |
 | Original hosted text bytes | This repo: `data/texts/` | Never altered; checksums recorded |
 | Site code and generated pages | This repo, deployed from `main` by Cloudflare Pages (project `bibliotheca-catholica`) | Change generators, then regenerate |
-| Delivered text copy | `bibliotheca-texts`, exported by `tools/build_text_archive.py`, served at texts. by its own Pages project | Never edit by hand; re-export from here |
+| Delivered text copy | `bibliotheca-texts`, exported by `tools/build_text_archive.py`, served at texts. by its own Pages project | Never edit by hand; re-export from here. After hosting books, run `python3 tools/check_text_archive_sync.py` to list editions not yet exported (exit 1 if any), then export them |
 | Large scans, PDFs, EPUB downloads | R2 bucket `bibliotheca-files`, served at files. (empty on December 10, 2026) | Upload only an owner-approved batch with `tools/r2_upload.py`; keys are immutable |
 | Private editorial roster and approvals | Private, outside this repository | Never copy into this repo |
 | OCR runs, local-model hand passes, downloaded reference sources, kids and illustrated EPUBs, the Aquinas tool | The owner's home PC (Paladin) and the separate `aquinas` repository | Only checked results come here: a run record in `docs/research/` or a `local/` branch. Raw downloads and model files stay off this repo |

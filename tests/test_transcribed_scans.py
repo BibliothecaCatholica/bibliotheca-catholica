@@ -12,6 +12,37 @@ RECORDS = [json.loads(p.read_text()) for p in (ROOT / 'data/sources').glob('*.js
 RECORDS = [r for r in RECORDS if r.get('kind') == 'ocr-transcription' and r.get('method', '').startswith('tools/transcribe_scan.py')]
 
 
+class HyphenCheck(unittest.TestCase):
+    """A word with a hyphen inside is checked part by part (22 December 2026): a misread line-end split used to count as read."""
+    def test_split_with_a_misread_part_fails(self):
+        self.assertFalse(T.hyphen_parts_ok('grad-fgod', V, set(), 'en'))
+        self.assertFalse(T.hyphen_parts_ok('uni-vexsal', V, set(), 'en'))
+
+    def test_hyphenated_words_of_known_parts_pass(self):
+        self.assertTrue(T.hyphen_parts_ok('well-found', V, set(), 'en'))
+        self.assertTrue(T.hyphen_parts_ok('God-born,', V, set(), 'en'))
+
+    def test_a_part_checked_on_the_page_passes(self):
+        self.assertTrue(T.hyphen_parts_ok('well-Xyzzy', V, {'Xyzzy'}, 'en'))
+
+    def test_elided_prefix_is_dropped(self):
+        self.assertTrue(T.hyphen_parts_ok("l'god-born", V, set(), 'en'))
+
+    def test_record_default_and_switch(self):
+        self.assertTrue(T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0}, 10, 0, {})['hyphenCheck'])
+        self.assertFalse(T.read_gate_record({'firstLeaf': 0, 'lastLeaf': 0, 'checkHyphens': False}, 10, 0, {})['hyphenCheck'])
+
+    def test_rejoin_uses_the_language_word_list_with_accents(self):
+        orig = T.read_in_language
+        try:
+            T.read_in_language = lambda w, lang: lang == 'fr' and w in ('intelligence', 'vérité')
+            self.assertEqual(T.join_lines(["l'intel-", 'ligence est'], V, 'fr'), "l'intelligence est")
+            self.assertEqual(T.join_lines(['la vé-', 'rité est'], V, 'fr'), 'la vérité est')
+            self.assertEqual(T.join_lines(['la vé-', 'rité est'], V), 'la vé-rité est')  # without the switch the English list decides
+        finally:
+            T.read_in_language = orig
+
+
 class Repair(unittest.TestCase):
     def test_repairs_only_a_clearly_commoner_known_word(self):
         self.assertEqual(T.repair('Grod', V)[0], 'God')            # 'God' is far commoner than 'Grad'

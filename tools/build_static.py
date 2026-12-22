@@ -1188,12 +1188,12 @@ def main():
         '# Bibliotheca Catholica\n'
         '# LLM index: '+SITE+'llms.txt\n'
         '# Full LLM index: '+SITE+'llms-full.txt\n\n'
-        'User-agent: OAI-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
-        'User-agent: Claude-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
-        'User-agent: Claude-User\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
-        'User-agent: PerplexityBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
-        'User-agent: Googlebot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
-        'User-agent: *\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\n\n'
+        'User-agent: OAI-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
+        'User-agent: Claude-SearchBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
+        'User-agent: Claude-User\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
+        'User-agent: PerplexityBot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
+        'User-agent: Googlebot\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
+        'User-agent: *\nAllow: /\nDisallow: /data/texts/\nDisallow: /drafts/\nDisallow: /cdn-cgi/\n\n'
         'Sitemap: '+SITE+'sitemap.xml\n'
     )
     (ROOT/'404.html').write_text('''<!doctype html><html lang="en"><head>

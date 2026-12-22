@@ -895,6 +895,86 @@ def quote_verification_hub_html():
      '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'
      '</ul>'
      '</section></div>')
+
+def parish_ocia_kit_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Parishes &amp; Educators</div>'
+     '<h1>Parish, OCIA, and Educator Resource Kit: Free Catholic Primary Sources</h1>'
+     '<p class="lede">Cost: $0, free for all parishes, Newman Centers, schools, and homeschool co-ops, with no accounts, ads, or paywalls (checked December 2026). This kit gathers our printable 1-page OCIA and homeschool handouts alongside ready-to-copy HTML and Markdown links so webmasters can share verified Catholic primary sources in 30 seconds.</p>'
+     '<p class="guide-actions"><button type="button" class="btn ghost guide-print" onclick="window.print()">Print or save as PDF</button></p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Printable 1-Page Handouts</h2>'
+     '<ul>'
+     '<li><a href="/guides/ocia-primary-source-starter-packet/">OCIA Primary-Source Reading Guide</a>: Twelve-week roadmap into classic Catholic texts, free online and EPUB.</li>'
+     '<li><a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>: Printable class sheet with examination of conscience.</li>'
+     '<li><a href="/guides/classical-catholic-homeschool-reading-companion/">Classical Catholic Homeschool Reading Companion</a>: Maps commonly assigned texts to ad-free browser editions.</li>'
+     '<li><a href="/guides/church-fathers-reading-order/">How to Read the Church Fathers: A Practical Primary-Source Order</a>: Four-step entry point for study groups.</li>'
+     '</ul>'
+     '<h2>2. Ready-to-Copy HTML Link Snippet</h2>'
+     '<pre><code>&lt;li&gt;&lt;a href="https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/"&gt;Bibliotheca Catholica: Free OCIA Primary-Source Reading Guide&lt;/a&gt; (ad-free Catholic classics, Church Fathers, Summa Theologiae, and EPUB downloads)&lt;/li&gt;</code></pre>'
+     '<h2>3. Ready-to-Copy Markdown Link Snippet</h2>'
+     '<pre><code>- [Bibliotheca Catholica: Free Catholic Reading Room &amp; Primary Sources](https://bibliothecacatholica.com/) ($0, ad-free, 256+ verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
+     '<h2>4. Why Librarians and Pastors Trust These Editions</h2>'
+     '<p>Every hosted text follows our <a href="/guides/verified-edition-standard/">Verified Edition Standard</a>: recorded US public-domain rights basis, SHA-256 checksums, and open CC0 bibliographic data on <a href="/data/">/data/</a>. Independent project; not officially affiliated with any diocese or the Vatican.</p>'
+     '</section></div>')
+
+def best_church_fathers_sites_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Comparison</div>'
+     '<h1>Best Free Websites to Read the Church Fathers Online (2026 Comparison)</h1>'
+     '<p class="lede">All four sites compared below cost $0 (free, no login required, checked December 2026). This comparison breaks down mobile readability, EPUB downloads, edition transparency, and parallel Latin across Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org so you can pick the best free reader for patristic study.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Quick Comparison (Checked December 2026)</h2>'
+     '<ul>'
+     '<li><strong>Bibliotheca Catholica ($0, no ads, no account):</strong> Mobile-first reader hosting 256+ verified public-domain texts including <a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>, <a href="/work/irenaeus-against-heresies/">Against Heresies</a>, and <a href="/work/confessions/">Confessions</a>. Includes EPUBCheck-validated EPUBs, parallel Latin on supported works, Obsidian Markdown export, PNG quote cards, and SHA-256 provenance JSON.</li>'
+     '<li><strong>New Advent ($0, ads present):</strong> Massive 1990s archive of the Schaff NPNF/ANF series and Catholic Encyclopedia. Best when you need a single obscure volume not yet hosted elsewhere, though cramped on phones and lacking EPUB downloads.</li>'
+     '<li><strong>CCEL ($0, optional donations):</strong> Broad Christian digital library spanning Catholic and Protestant classics with multiple download formats, though minimal Catholic curation or edition-level rights badges.</li>'
+     '<li><strong>ChurchFathers.org ($0, topic excerpts):</strong> Clean apologetics-oriented topic excerpts organized by doctrine, best for quick quote lookups rather than reading whole books in context.</li>'
+     '</ul>'
+     '<h2>Start Reading Now</h2>'
+     '<ul>'
+     '<li><a href="/guides/church-fathers-reading-order/">How to Read the Church Fathers: A Practical Primary-Source Order</a></li>'
+     '<li><a href="/guides/eucharist-in-the-early-church/">The Eucharist in the Early Church</a></li>'
+     '<li><a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def new_advent_alternatives_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Comparison</div>'
+     '<h1>Best New Advent Alternatives for Reading the Summa and Church Fathers on Mobile</h1>'
+     '<p class="lede">Every alternative listed here is $0 (free online, no account required, checked December 2026). If you love New Advent’s primary sources but want clean mobile typography, ad-free reading, EPUB downloads, or citation tools for the Summa Theologiae and Church Fathers, here are the strongest free options.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Top Free Alternatives (Checked December 2026)</h2>'
+     '<ul>'
+     '<li><strong>Bibliotheca Catholica ($0, ad-free, mobile-first):</strong> Dedicated clean page for every question and article in the <a href="/summa/">Summa Theologiae</a>, full-text search across 256+ works, local browser highlights, Obsidian Markdown export, one-click Chicago/MLA citations, and parchment PNG quote cards.</li>'
+     '<li><strong>Aquinas.cc ($0, bilingual Latin/English):</strong> Excellent parallel Latin and English layout specifically for works of St. Thomas Aquinas.</li>'
+     '<li><strong>Corpus Thomisticum ($0, Latin scholarly archive):</strong> The authoritative scholarly portal for complete Latin texts and index tools of St. Thomas Aquinas.</li>'
+     '<li><strong>CCEL ($0, multi-format):</strong> Large archive of public-domain theological classics useful for older English editions outside the Catholic canon.</li>'
+     '</ul>'
+     '<h2>Recommended Next Steps</h2>'
+     '<ul>'
+     '<li><a href="/guides/how-to-read-summa-theologiae-free-online/">How to Read the Summa Theologiae Free Online (Mobile and Study Guide)</a></li>'
+     '<li><a href="/guides/aquinas-five-ways/">The Five Ways of St. Thomas Aquinas (Summa I, q. 2)</a></li>'
+     '<li><a href="/guides/free-catholic-study-workflow-obsidian/">Free Catholic Study Workflow: Browser Reader, Parallel Latin, and Obsidian Notes</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def best_catholic_ebooks_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Comparison</div>'
+     '<h1>Best Free Catholic Ebooks and Clean EPUBs Online (2026 Guide)</h1>'
+     '<p class="lede">Every library compared here costs $0 (free downloads, no paywall, checked December 2026). Many raw scans online suffer from broken formatting and garbled OCR; this guide highlights the cleanest free sources for verified Catholic EPUBs ready for Kindle, Kobo, Apple Books, and Android e-readers.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Best Free Catholic Ebook Libraries (Checked December 2026)</h2>'
+     '<ul>'
+     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with 256+ verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">Reading Room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
+     '<li><strong>Standard Ebooks ($0, painstaking typography):</strong> Small catalog of immaculately typeset public-domain literature including several classic Catholic novels and essays.</li>'
+     '<li><strong>Catholic eBooks Project ($0, curated blog):</strong> Long-running, faithful Catholic curation of free ebooks and reliable external repositories.</li>'
+     '<li><strong>Project Gutenberg &amp; Internet Archive ($0, massive raw archives):</strong> Huge breadth of scans and plain-text books, though formatting quality varies widely and requires manual verification.</li>'
+     '</ul>'
+     '<h2>Setup Help</h2>'
+     '<ul>'
+     '<li><a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> (Kindle, Kobo, iPhone, iPad, Android, desktop)</li>'
+     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a> (how we check OCR and rights)</li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -1240,6 +1320,46 @@ PAGES={
    'Master index of seven primary-source quote audits covering Augustine, Aquinas, Chesterton, Francis, Teresa of Ávila, Jerome, and Ignatius.'
   ),
  },
+ 'parish-ocia-and-educator-kit':{
+  'title':'Parish, OCIA, and Educator Resource Kit: Free Catholic Primary Sources',
+  'desc':'Free $0 resource kit for parishes, OCIA directors, Newman Centers, and homeschoolers with printable PDF handouts and copy-paste HTML/Markdown links.',
+  'html':None,
+  'jsonld':_article_ld(
+   'parish-ocia-and-educator-kit',
+   'Parish, OCIA, and Educator Resource Kit: Free Catholic Primary Sources',
+   'Free $0 resource kit for parishes, OCIA directors, Newman Centers, and homeschoolers with printable PDF handouts and copy-paste HTML/Markdown links.'
+  ),
+ },
+ 'best-free-catholic-websites-to-read-church-fathers':{
+  'title':'Best Free Websites to Read the Church Fathers Online (2026 Comparison)',
+  'desc':'Compare the best $0 websites to read the Church Fathers online in 2026: Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org.',
+  'html':None,
+  'jsonld':_article_ld(
+   'best-free-catholic-websites-to-read-church-fathers',
+   'Best Free Websites to Read the Church Fathers Online (2026 Comparison)',
+   'Compare the best $0 websites to read the Church Fathers online in 2026: Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org.'
+  ),
+ },
+ 'new-advent-alternatives-for-mobile-reading':{
+  'title':'Best New Advent Alternatives for Reading the Summa and Church Fathers on Mobile',
+  'desc':'Compare free $0 New Advent alternatives for mobile reading of the Summa Theologiae and Church Fathers, including EPUBs, citations, and Latin.',
+  'html':None,
+  'jsonld':_article_ld(
+   'new-advent-alternatives-for-mobile-reading',
+   'Best New Advent Alternatives for Reading the Summa and Church Fathers on Mobile',
+   'Compare free $0 New Advent alternatives for mobile reading of the Summa Theologiae and Church Fathers, including EPUBs, citations, and Latin.'
+  ),
+ },
+ 'best-free-catholic-ebooks-and-epubs':{
+  'title':'Best Free Catholic Ebooks and Clean EPUBs Online (2026 Guide)',
+  'desc':'Compare the best $0 libraries for clean Catholic EPUBs in 2026: Bibliotheca Catholica, Standard Ebooks, Catholic eBooks Project, and Gutenberg.',
+  'html':None,
+  'jsonld':_article_ld(
+   'best-free-catholic-ebooks-and-epubs',
+   'Best Free Catholic Ebooks and Clean EPUBs Online (2026 Guide)',
+   'Compare the best $0 libraries for clean Catholic EPUBs in 2026: Bibliotheca Catholica, Standard Ebooks, Catholic eBooks Project, and Gutenberg.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -1275,4 +1395,8 @@ def pages():
     PAGES['misattributed-st-jerome-quotes']['html']=misattributed_jerome_html()
     PAGES['misattributed-st-ignatius-of-antioch-quotes']['html']=misattributed_ignatius_html()
     PAGES['catholic-quote-verification-hub']['html']=quote_verification_hub_html()
+    PAGES['parish-ocia-and-educator-kit']['html']=parish_ocia_kit_html()
+    PAGES['best-free-catholic-websites-to-read-church-fathers']['html']=best_church_fathers_sites_html()
+    PAGES['new-advent-alternatives-for-mobile-reading']['html']=new_advent_alternatives_html()
+    PAGES['best-free-catholic-ebooks-and-epubs']['html']=best_catholic_ebooks_html()
     return PAGES

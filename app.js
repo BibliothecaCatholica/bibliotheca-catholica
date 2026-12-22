@@ -372,6 +372,10 @@ function reading(arg){
      rlRow('/guides/free-catholic-classics-for-kindle-and-kobo/',RL_ICONS.start,'EPUB','Free Catholic Classics for Kindle and Kobo','Clean, EPUBCheck-validated public-domain Catholic EPUBs.','EPUB')+
      rlRow('/guides/how-to-read-summa-theologiae-free-online/',RL_ICONS.start,'Summa','How to Read the Summa Free Online','Mobile-friendly guide to Aquinas’s Question and Article structure.','Summa')+
      rlRow('/guides/free-catholic-study-workflow-obsidian/',RL_ICONS.start,'Study','Free Catholic Study Workflow (Obsidian)','Browser highlights, PNG quote cards, parallel Latin, and Obsidian Markdown export.','Study')+
+     rlRow('/guides/misattributed-st-teresa-of-avila-quotes/',RL_ICONS.start,'Audit','Did St. Teresa of Ávila Really Say That?','Check Christ has no body and Nada te turbe against primary texts.','Verification')+
+     rlRow('/guides/misattributed-st-jerome-quotes/',RL_ICONS.start,'Audit','Did St. Jerome Really Say That?','Verify Ignorance of Scripture in parallel Latin and English.','Verification')+
+     rlRow('/guides/misattributed-st-ignatius-of-antioch-quotes/',RL_ICONS.start,'Audit','Did St. Ignatius Really Say That?','Check Eucharist and Catholic Church quotes against the Apostolic Fathers.','Verification')+
+     rlRow('/guides/catholic-quote-verification-hub/',RL_ICONS.start,'Hub','Catholic Quote Verification Hub','Master index uniting all 7 saint and Church Father quote audits.','Verification')+
      '</section>';
     $('#rl-out').innerHTML='<div class="rl-shelves">'+out+'</div>';return}
    var count=L.reduce(function(n,x){return n+x.items.length},0);$('#rl-meta').textContent=count+' reading-list entries'+(filtering?' match your filters':' · suggested starting points below')+(arg&&!cur?' · Unknown path; showing available lists':'');

@@ -215,7 +215,7 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  var libRow='<p><a href="https://search.worldcat.org/search?q='+q+'" target="_blank" rel="noopener">WorldCat</a> · <a href="https://openlibrary.org/search?q='+q+'" target="_blank" rel="noopener">Open Library</a></p>';
  var excerpt=(w.readingLinks||[]).length?w.readingLinks.map(function(item){return '<p>'+link(item.url,item.label)+(item.note?' <span class="small muted">'+esc(item.note)+'</span>':'')+'</p>'}).join(''):'';
  var others=full.filter(function(e){return e!==hosted&&e!==ext});
- var waysList=way('Excerpt',excerpt)+way('Listen',listenRow,'way-listen')+way('Download',dlRow)+way('Find in a library',libRow)+way('Buy in print',buy);
+ var waysList=way('Excerpt',excerpt)+way('Listen',listenRow,'way-listen')+way('Download',dlRow)+way('Read offline',hosted?'<div class="off-box" data-off-w="'+esc(w.id)+'" data-off-ed="'+esc(hosted.id)+'"></div>':'')+way('Find in a library',libRow)+way('Buy in print',buy);
 
  // Part D title page (Orthodoxy pilot): a facts line computed from the hosted text, three choices, and About this edition.
  var PD=hosted&&(window.TEXT_PAGES||{})[w.id]&&window.TEXT_PAGES[w.id].d,titlePage='';

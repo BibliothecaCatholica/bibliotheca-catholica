@@ -148,5 +148,11 @@ def main():
         rel=saints_profile.related(x['id'],rt['saints'],WD,REL)
         if rel:x['related']=rel
     (ROOT/'data/saints.js').write_text('window.SAINTS_DATA='+json.dumps(rt,ensure_ascii=False,separators=(',',':'))+';\n')
+    # The lazy loader asks for data/saints.js?v=VER, and the edge keeps whatever it first served for that URL, so VER in
+    # scripts/saints.js is the hash of the file's bytes (a test fails if they drift).
+    import hashlib,re
+    ver=hashlib.sha256((ROOT/'data/saints.js').read_bytes()).hexdigest()[:10]
+    sj=ROOT/'scripts/saints.js';t=sj.read_text(encoding='utf-8');t2=re.sub(r"var VER='[^']*';","var VER='%s';"%ver,t,count=1)
+    if t2!=t:sj.write_text(t2,encoding='utf-8')
     print(len(D['saints']),'saints;',len(table),'alias keys;',len(coll),'collisions;',len(D['shelf']),'shelf books')
 if __name__=='__main__':main()

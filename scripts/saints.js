@@ -221,9 +221,9 @@
     return R.length?'<section class="v2-glance"><h2>At a glance</h2><dl>'+R.join('')+'</dl></section>':''}
   function v2Facts(s){var p=s.pf||{};
     var facts=[['Feast',(((s.feasts||{}).vatican_news||[])[0]||{}).date?fmtDate(s.feasts.vatican_news[0].date):((p.days||[])[0]?fmtDate(p.days[0]):'')],['Born',p.born],['Died',p.died],['Canonized',p.canonized],['Beatified',p.beatified]].filter(function(x){return x[1]});
-    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null?'':(y<0?(-y)+' BC':String(y))};
-    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?'at '+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
-    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?'at '+wd.death_place[0]:''].filter(Boolean).join(' ')]);
+    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null||(y>=0&&y<2)?'':(y<0?(-y)+' BC':String(y))};  /* years 0 and 1 are placeholders in the guide, not dates */
+    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?(yr('born')?'at ':'')+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
+    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?(yr('died')?'at ':'')+wd.death_place[0]:''].filter(Boolean).join(' ')]);
     var ord={Feast:0,Born:1,Died:2,Canonized:3,Beatified:4};facts.sort(function(a,b){return ord[a[0]]-ord[b[0]]});
     return facts}
   function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;

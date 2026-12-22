@@ -12,22 +12,29 @@ E = html.escape
 
 
 def load():
-    return json.loads((ROOT / 'data/prayer-cards.json').read_text())['cards']
+    cards = json.loads((ROOT / 'data/prayer-cards.json').read_text())['cards']
+    for c in cards:
+        c.setdefault('id', c['saintId'])
+    return cards
 
 
 def by_saint():
-    return {c['saintId']: c for c in load()}
+    """saintId -> list of that saint's cards, in display order (Aquinas has two)."""
+    out = {}
+    for c in load():
+        out.setdefault(c['saintId'], []).append(c)
+    return out
 
 
 def validate(saints, libw):
     ids = set()
     for c in load():
-        i = c['saintId']
+        i = c['id']
         if i in ids:
             raise SystemExit('prayer_cards: duplicate ' + i)
         ids.add(i)
-        if i not in saints:
-            raise SystemExit('prayer_cards: unknown saint ' + i)
+        if c['saintId'] not in saints:
+            raise SystemExit('prayer_cards: unknown saint ' + c['saintId'])
         if not (ROOT / 'assets/prayer-cards' / (i + '.webp')).exists():
             raise SystemExit('prayer_cards: missing image for ' + i)
         a, p = c['art'], c['prayer']
@@ -55,14 +62,16 @@ def plain_credit(c):
 
 def prayer_html(c):
     L = c['prayer']['lines']
+    if c['prayer'].get('paragraphs'):
+        return '<div class="pc-text pc-paras">' + ''.join('<p>' + E(x) + '</p>' for x in L) + '</div>'
     if len(L) == 1:
         return '<p class="pc-text">\u201c' + E(L[0]) + '\u201d</p>'
     return '<p class="pc-text pc-verse">' + ''.join('<span>' + E(x) + '</span>' for x in L) + '</p>'
 
 
 def front(c, eager=False):
-    return ('<div class="pc-face pc-front"><img src="/assets/prayer-cards/' + E(c['saintId']) + '.webp" width="900" height="1260" alt="' + E(c['art']['alt'])
-            + '" decoding="async"' + ('' if eager else ' loading="lazy"') + '><span class="pc-cap">SAINT ' + E(c['name']).upper() + '</span></div>')
+    return ('<div class="pc-face pc-front"><img src="/assets/prayer-cards/' + E(c['id']) + '.webp" width="900" height="1260" alt="' + E(c['art']['alt'])
+            + '" decoding="async"' + ('' if eager else ' loading="lazy"') + '><span class="pc-cap">' + E(c.get('caption') or 'SAINT ' + c['name'].upper()) + '</span></div>')
 
 
 def back(c):
@@ -76,7 +85,20 @@ def pair(c, eager=False):
     return '<div class="pc-pair">' + front(c, eager) + back(c) + '</div>'
 
 
+def long_tile(c):
+    """A full-length prayer (Aquinas before and after Mass): the card front beside the whole prayer, and a print-ready PDF."""
+    p = c['prayer']
+    cid = c['id']
+    return ('<section class="pc-tile pc-longtile" id="' + E(cid) + '" aria-labelledby="pc-' + E(cid) + '"><div class="pc-pair">' + front(c) + '</div><div class="pc-prayer"><p class="pc-kind">' + E(p['kind']) + '</p>'
+            '<h2 id="pc-' + E(cid) + '">' + E(c['title']) + '</h2><p class="pc-attr">' + E(p['attribution']) + '</p>' + prayer_html(c)
+            + '<p class="pc-source">' + E(p['source']) + '</p><p class="pc-note">' + E(p.get('note', '')) + '</p>'
+            + '<p class="pc-links"><a href="' + saint_href(c['saintId']) + '">All about ' + E(c['name']) + '</a> \u00b7 <a class="btn ghost" href="' + E(c['pdf']) + '" download>Print-ready PDF (US Letter, both cards)</a></p>'
+            + '<p class="pc-art">' + credit_line(c) + '</p></div></section>')
+
+
 def tile(c, libw):
+    if c['prayer'].get('paragraphs'):
+        return long_tile(c)
     p = c['prayer']
     sid = c['saintId']
     src = ''
@@ -111,21 +133,30 @@ def index_page(libw):
 
 
 def saint_block(sid, h='h2'):
-    """A small block for a saint's page: the card beside a link to print it. '' when the saint has no card."""
-    c = by_saint().get(sid)
-    if not c:
+    """A small block for a saint's page: each card beside a link to print it. '' when the saint has no card."""
+    cs = by_saint().get(sid)
+    if not cs:
         return ''
-    p = c['prayer']
-    return ('<section class="pc-block" aria-label="Prayer card"><' + h + '>Pray with ' + E(c['name']) + '</' + h + '><div class="pc-block-row">' + front(c)
-            + '<div class="pc-block-text"><p class="pc-kind">' + E(p['kind']) + '</p>' + prayer_html(c) + '<p class="pc-source">' + E(p['source']) + '</p>'
-            '<p><a href="/prayer-cards/#' + E(sid) + '">See and print the card</a></p></div></div></section>')
+    rows = ''
+    for c in cs:
+        p = c['prayer']
+        text = (('<p class="pc-text">' + E(c['title']) + '</p>') if p.get('paragraphs') else prayer_html(c))
+        rows += ('<div class="pc-block-row">' + front(c) + '<div class="pc-block-text"><p class="pc-kind">' + E(p['kind']) + '</p>' + text
+                 + (('<p class="pc-attr">' + E(p['attribution']) + '</p>') if p.get('paragraphs') else '') + '<p class="pc-source">' + E(p['source']) + '</p>'
+                 '<p><a href="/prayer-cards/#' + E(c['id']) + '">' + ('Read the prayer and print the card' if p.get('paragraphs') else 'See and print the card') + '</a></p></div></div>')
+    return '<section class="pc-block" aria-label="Prayer cards"><' + h + '>Pray with ' + E(cs[0]['name']) + '</' + h + '>' + rows + '</section>'
 
 
 def credit_items(libw=None):
-    return ''.join('<li id="card-' + E(c['saintId']) + '">Prayer card of ' + E(c['name']) + ': ' + credit_line(c) + ' Prayer: ' + E(c['prayer']['source']) + '.</li>' for c in load())
+    return ''.join('<li id="card-' + E(c['id']) + '">Prayer card ' + ('' if c['id'] == c['saintId'] else '(' + E(c['prayer']['kind'].lower()) + ') ') + 'of ' + E(c['name']) + ': ' + credit_line(c) + ' Prayer: ' + E(c['prayer']['source']) + '.</li>' for c in load())
 
 
 def js_fields():
-    """Fields copied into data/saints.js so the in-app saint pages can draw the same block."""
-    return {c['saintId']: {'name': c['name'], 'kind': c['prayer']['kind'], 'lines': c['prayer']['lines'], 'source': c['prayer']['source'],
-                           'alt': c['art']['alt'], 'credit': plain_credit(c)} for c in load()}
+    """Fields copied into data/saints.js so the in-app saint pages can draw the same block: saintId -> list of cards."""
+    out = {}
+    for c in load():
+        p = c['prayer']
+        out.setdefault(c['saintId'], []).append({'id': c['id'], 'name': c['name'], 'kind': p['kind'], 'title': c.get('title', ''), 'attribution': p.get('attribution', ''),
+                                                 'long': bool(p.get('paragraphs')), 'caption': c.get('caption', ''), 'lines': [] if p.get('paragraphs') else p['lines'],
+                                                 'source': p['source'], 'alt': c['art']['alt'], 'credit': plain_credit(c)})
+    return out

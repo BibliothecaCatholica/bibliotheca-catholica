@@ -2316,3 +2316,11 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
  body.pc-one .pc-tile:not([data-pc-on]){display:none!important}
  .pc-grid{display:block;margin:0}.pc-pair{display:block;max-width:none}.pc-face{width:105mm;height:147mm;margin:0 auto;box-shadow:none;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
  @page{size:A6;margin:0}}
+.pc-longtile{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px;align-items:start;grid-column:1/-1}
+.pc-longtile .pc-pair{max-width:300px}.pc-prayer h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.9rem;margin:4px 0 2px}
+.pc-attr{margin:0 0 14px;font-style:italic;color:var(--muted,#5c4a3a)}
+.pc-paras{font-family:"EB Garamond",serif;font-style:normal;font-size:1.15rem;line-height:1.55;max-width:38em}.pc-paras p{margin:0 0 .8em}
+.pc-prayer .pc-source{border-top:0;padding-top:0}
+.pc-block-row+.pc-block-row{margin-top:20px}
+@media(max-width:700px){.pc-longtile{grid-template-columns:1fr}}
+@media print{.pc-longtile .pc-prayer{display:none!important}}

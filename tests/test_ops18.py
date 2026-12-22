@@ -97,7 +97,9 @@ class Ops18(unittest.TestCase):
             self.assertIn('src="%s?v=%s"'%(src,tok),html,'template '+src)
         for src,v in(('scripts/saints.js','20261220-calm4'),('scripts/timeline.js','20261210-calm8')):  # bumped in the December 10 polish pass 7; saints again December 17 (gallery link names) and December 19 (hagiography shelf covers)
             self.assertIn('src="%s?v=%s"'%(src,v),html,'template '+src)
-        self.assertIn("var VER='20261222-saints2'",(ROOT/'scripts/saints.js').read_text(encoding='utf-8'))
+        import hashlib,re
+        m=re.search(r"var VER='([^']*)'",(ROOT/'scripts/saints.js').read_text(encoding='utf-8'))
+        self.assertEqual(m.group(1),hashlib.sha256((ROOT/'data/saints.js').read_bytes()).hexdigest()[:10],'run tools/build_saints.py: scripts/saints.js VER must be the hash of data/saints.js')
         # Built pages carry content tokens (content_tokens() in tools/build_static.py, December 20, 2026), and generated
         # pages copy the home page's tokens.
         def ctok(f):return hashlib.sha256((ROOT/f).read_bytes()).hexdigest()[:10]

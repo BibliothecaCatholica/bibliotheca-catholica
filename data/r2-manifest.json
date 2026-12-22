@@ -6608,7 +6608,13 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 294321,
+      "sha256": "9af4cca10e8fae7a3e996dec4c1301e3cac8a215a88aa3e15bdeb0d2c900f33b",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
@@ -12062,12 +12068,60 @@
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
      "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
-     "upload": null
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1001201,
+      "sha256": "d422c9f96b5c8ae4cdf8c7762f6f45aa325c805189d043d7b872c160129d78f7",
+      "verified": true
+     }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
    "priority": 284,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-thegreatcommenta05lapiuoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5.epub"
+   },
+   "fringe": false,
+   "slug": "lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5",
+   "title": "The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI",
+   "author": "Cornelius a Lapide",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-thegreatcommenta05lapiuoft (data/library.json)",
+   "readGate": "hosted",
+   "workId": "lapide-john-chapters-1-11",
+   "editionId": "ia-thegreatcommenta05lapiuoft",
+   "hostedEditionId": "ia-thegreatcommenta05lapiuoft",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5.epub",
+     "bytes": 1014357,
+     "sha256": "ef85466043d59076005ebdae12616ae18d4278c4eed931f334137a88731a2ece",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5.epub",
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1014357,
+      "sha256": "ef85466043d59076005ebdae12616ae18d4278c4eed931f334137a88731a2ece",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 285,
    "batch": "batch-1"
   },
   {
@@ -12109,7 +12163,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 285,
+   "priority": 286,
    "batch": "batch-1"
   },
   {
@@ -12151,7 +12205,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 286,
+   "priority": 287,
    "batch": "batch-1"
   },
   {
@@ -12193,7 +12247,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 287,
+   "priority": 288,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-thegreatcomment02lapiuoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853.epub"
+   },
+   "fringe": false,
+   "slug": "lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853",
+   "title": "The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI",
+   "author": "Cornelius a Lapide",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-thegreatcomment02lapiuoft (data/library.json)",
+   "readGate": "hosted",
+   "workId": "lapide-matthew-chapters-10-21",
+   "editionId": "ia-thegreatcomment02lapiuoft",
+   "hostedEditionId": "ia-thegreatcomment02lapiuoft",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853.epub",
+     "bytes": 1071486,
+     "sha256": "9f251bbf5853f746c1d773fbc6975d71f243dc7f3312721f6a4e5bdb026b3489",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853.epub",
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1071486,
+      "sha256": "9f251bbf5853f746c1d773fbc6975d71f243dc7f3312721f6a4e5bdb026b3489",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 289,
    "batch": "batch-1"
   },
   {
@@ -12235,7 +12331,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 288,
+   "priority": 290,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-worksofaureliusa07augu",
+    "url": "https://bibliothecacatholica.com/downloads/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836.epub"
+   },
+   "fringe": false,
+   "slug": "on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836",
+   "title": "On the Trinity",
+   "author": "Augustine of Hippo",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-worksofaureliusa07augu (data/library.json)",
+   "readGate": "hosted",
+   "workId": "on-the-trinity-augustine",
+   "editionId": "ia-worksofaureliusa07augu",
+   "hostedEditionId": "ia-worksofaureliusa07augu",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836.epub",
+     "bytes": 1104911,
+     "sha256": "f4016ed21836b59867658edcad2db11210dc91af913609b49a3f1f4f47091dda",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836.epub",
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1104911,
+      "sha256": "f4016ed21836b59867658edcad2db11210dc91af913609b49a3f1f4f47091dda",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 291,
    "batch": "batch-1"
   },
   {
@@ -12277,7 +12415,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 289,
+   "priority": 292,
    "batch": "batch-1"
   },
   {
@@ -12319,7 +12457,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 290,
+   "priority": 293,
    "batch": "batch-1"
   },
   {
@@ -12361,7 +12499,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 291,
+   "priority": 294,
    "batch": "batch-1"
   },
   {
@@ -12403,7 +12541,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 292,
+   "priority": 295,
    "batch": "batch-1"
   },
   {
@@ -12445,7 +12583,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 293,
+   "priority": 296,
    "batch": "batch-1"
   },
   {
@@ -12487,7 +12625,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 294,
+   "priority": 297,
    "batch": "batch-1"
   },
   {
@@ -12529,7 +12667,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 295,
+   "priority": 298,
    "batch": "batch-1"
   },
   {
@@ -12571,7 +12709,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 296,
+   "priority": 299,
    "batch": "batch-1"
   },
   {
@@ -12613,7 +12751,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 297,
+   "priority": 300,
    "batch": "batch-1"
   },
   {
@@ -12655,7 +12793,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 298,
+   "priority": 301,
    "batch": "batch-1"
   },
   {
@@ -12697,7 +12835,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 299,
+   "priority": 302,
    "batch": "batch-1"
   },
   {
@@ -12739,7 +12877,49 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 300,
+   "priority": 303,
+   "batch": "batch-1"
+  },
+  {
+   "source": {
+    "kind": "epub",
+    "id": "ia-thegreatcommenta04lapiuoft",
+    "url": "https://bibliothecacatholica.com/downloads/epub/lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa.epub"
+   },
+   "fringe": false,
+   "slug": "lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa",
+   "title": "The Great Commentary of Cornelius a Lapide: S. Luke's Gospel",
+   "author": "Cornelius a Lapide",
+   "year": null,
+   "rightsBasis": "pd-date",
+   "rightsEvidence": "the hosted edition ia-thegreatcommenta04lapiuoft (data/library.json)",
+   "readGate": "hosted",
+   "workId": "lapide-luke",
+   "editionId": "ia-thegreatcommenta04lapiuoft",
+   "hostedEditionId": "ia-thegreatcommenta04lapiuoft",
+   "files": [
+    {
+     "kind": "epub",
+     "key": "epub/lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa.epub",
+     "bytes": 1307796,
+     "sha256": "0e86050850aab475ad4ba442b70063a3b64767d042c926ad00162d2d18505c63",
+     "sourceUrl": null,
+     "localPath": "downloads/epub/lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa.epub",
+     "contentType": "application/epub+zip",
+     "cacheControl": "public, max-age=31536000, immutable",
+     "url": "https://files.bibliothecacatholica.com/epub/lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa.epub",
+     "upload": {
+      "at": "2026-12-22",
+      "batch": "batch-1",
+      "bytes": 1307796,
+      "sha256": "0e86050850aab475ad4ba442b70063a3b64767d042c926ad00162d2d18505c63",
+      "verified": true
+     }
+    }
+   ],
+   "tier": 2,
+   "priorityReason": "already built from a hosted text; moves the file out of git",
+   "priority": 304,
    "batch": "batch-1"
   },
   {
@@ -12781,7 +12961,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 301,
+   "priority": 305,
    "batch": "batch-1"
   },
   {
@@ -12823,7 +13003,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 302,
+   "priority": 306,
    "batch": "batch-1"
   },
   {
@@ -12865,17 +13045,17 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 303,
+   "priority": 307,
    "batch": "batch-1"
   },
   {
    "source": {
     "kind": "epub",
     "id": "ia-ecclesiasticalhi00euse",
-    "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub"
+    "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1.epub"
    },
    "fringe": false,
-   "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8",
+   "slug": "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1",
    "title": "The Ecclesiastical History of Eusebius Pamphilus",
    "author": "Eusebius of Caesarea",
    "year": null,
@@ -12888,26 +13068,26 @@
    "files": [
     {
      "kind": "epub",
-     "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "key": "epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1.epub",
      "bytes": 1497060,
-     "sha256": "1c381d0e36b8cc0238bd20f30cdbb63efe24963ffdbcb954956e97001ea560c3",
+     "sha256": "388c9facadc16447713afd8166b84b53191b399233bbd96df62c947e1dce7962",
      "sourceUrl": null,
-     "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "localPath": "downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1.epub",
      "contentType": "application/epub+zip",
      "cacheControl": "public, max-age=31536000, immutable",
-     "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8.epub",
+     "url": "https://files.bibliothecacatholica.com/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1.epub",
      "upload": {
-      "at": "2026-12-21",
+      "at": "2026-12-22",
       "batch": "batch-1",
       "bytes": 1497060,
-      "sha256": "1c381d0e36b8cc0238bd20f30cdbb63efe24963ffdbcb954956e97001ea560c3",
+      "sha256": "388c9facadc16447713afd8166b84b53191b399233bbd96df62c947e1dce7962",
       "verified": true
      }
     }
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 304,
+   "priority": 308,
    "batch": "batch-1"
   },
   {
@@ -12949,7 +13129,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 305,
+   "priority": 309,
    "batch": "batch-1"
   },
   {
@@ -12991,7 +13171,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 306,
+   "priority": 310,
    "batch": "batch-1"
   },
   {
@@ -13033,7 +13213,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 307,
+   "priority": 311,
    "batch": "batch-1"
   },
   {
@@ -13075,7 +13255,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 308,
+   "priority": 312,
    "batch": "batch-1"
   },
   {
@@ -13117,7 +13297,7 @@
    ],
    "tier": 2,
    "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
-   "priority": 309,
+   "priority": 313,
    "batch": "batch-1"
   },
   {
@@ -13159,7 +13339,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 310,
+   "priority": 314,
    "batch": "batch-1"
   },
   {
@@ -13201,7 +13381,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 311,
+   "priority": 315,
    "batch": "batch-1"
   },
   {
@@ -13243,7 +13423,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 312,
+   "priority": 316,
    "batch": "batch-1"
   },
   {
@@ -13285,7 +13465,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 313,
+   "priority": 317,
    "batch": "batch-1"
   },
   {
@@ -13327,7 +13507,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 314,
+   "priority": 318,
    "batch": "batch-1"
   },
   {
@@ -13369,7 +13549,7 @@
    ],
    "tier": 2,
    "priorityReason": "already built from a hosted text; moves the file out of git",
-   "priority": 315,
+   "priority": 319,
    "batch": "batch-1"
   },
   {
@@ -13417,7 +13597,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 316,
+   "priority": 320,
    "batch": "batch-1"
   },
   {
@@ -13465,7 +13645,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 317,
+   "priority": 321,
    "batch": "batch-1"
   },
   {
@@ -13513,7 +13693,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 318,
+   "priority": 322,
    "batch": "batch-1"
   },
   {
@@ -13561,7 +13741,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 319,
+   "priority": 323,
    "batch": "batch-1"
   },
   {
@@ -13609,7 +13789,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 320,
+   "priority": 324,
    "batch": "batch-1"
   },
   {
@@ -13657,7 +13837,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 321,
+   "priority": 325,
    "batch": "batch-1"
   },
   {
@@ -13705,7 +13885,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 322,
+   "priority": 326,
    "batch": "batch-1"
   },
   {
@@ -13753,7 +13933,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 323,
+   "priority": 327,
    "batch": "batch-1"
   },
   {
@@ -13801,7 +13981,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 324,
+   "priority": 328,
    "batch": "batch-1"
   },
   {
@@ -13849,7 +14029,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 325,
+   "priority": 329,
    "batch": "batch-1"
   },
   {
@@ -13897,7 +14077,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 326,
+   "priority": 330,
    "batch": "batch-1"
   },
   {
@@ -13945,7 +14125,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 327,
+   "priority": 331,
    "batch": "batch-1"
   },
   {
@@ -13993,7 +14173,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 328,
+   "priority": 332,
    "batch": "batch-1"
   },
   {
@@ -14041,7 +14221,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 329,
+   "priority": 333,
    "batch": "batch-1"
   },
   {
@@ -14089,7 +14269,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 330,
+   "priority": 334,
    "batch": "batch-1"
   },
   {
@@ -14137,7 +14317,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 331,
+   "priority": 335,
    "batch": "batch-1"
   },
   {
@@ -14179,7 +14359,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 332,
+   "priority": 336,
    "batch": "batch-1"
   },
   {
@@ -14227,7 +14407,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 333,
+   "priority": 337,
    "batch": "batch-1"
   },
   {
@@ -14275,7 +14455,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 334,
+   "priority": 338,
    "batch": "batch-1"
   },
   {
@@ -14323,7 +14503,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 335,
+   "priority": 339,
    "batch": "batch-1"
   },
   {
@@ -14371,7 +14551,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 336,
+   "priority": 340,
    "batch": "batch-1"
   },
   {
@@ -14419,7 +14599,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 337,
+   "priority": 341,
    "batch": "batch-1"
   },
   {
@@ -14467,7 +14647,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 338,
+   "priority": 342,
    "batch": "batch-1"
   },
   {
@@ -14515,7 +14695,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 339,
+   "priority": 343,
    "batch": "batch-1"
   },
   {
@@ -14563,7 +14743,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 340,
+   "priority": 344,
    "batch": "batch-1"
   },
   {
@@ -14611,7 +14791,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 341,
+   "priority": 345,
    "batch": "batch-1"
   },
   {
@@ -14659,7 +14839,7 @@
    ],
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 342,
+   "priority": 346,
    "batch": "batch-1"
   },
   {
@@ -14708,7 +14888,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 343,
+   "priority": 347,
    "batch": "batch-1"
   },
   {
@@ -14757,7 +14937,7 @@
    "large": true,
    "tier": 3,
    "priorityReason": "the dated printing a hosted text was checked against",
-   "priority": 344,
+   "priority": 348,
    "batch": "batch-1"
   },
   {
@@ -14802,7 +14982,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 345
+   "priority": 349
   },
   {
    "source": {
@@ -14846,7 +15026,7 @@
    "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
    "tier": 4,
    "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
-   "priority": 346
+   "priority": 350
   },
   {
    "source": {
@@ -14887,7 +15067,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 347,
+   "priority": 351,
    "batch": "batch-2"
   },
   {
@@ -14929,7 +15109,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 348,
+   "priority": 352,
    "batch": "batch-2"
   },
   {
@@ -14971,7 +15151,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 349,
+   "priority": 353,
    "batch": "batch-2"
   },
   {
@@ -15013,7 +15193,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 350,
+   "priority": 354,
    "batch": "batch-2"
   },
   {
@@ -15055,7 +15235,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 351,
+   "priority": 355,
    "batch": "batch-2"
   },
   {
@@ -15097,7 +15277,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 352,
+   "priority": 356,
    "batch": "batch-2"
   },
   {
@@ -15139,7 +15319,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 353,
+   "priority": 357,
    "batch": "batch-2"
   },
   {
@@ -15180,7 +15360,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 354,
+   "priority": 358,
    "batch": "batch-2"
   },
   {
@@ -15222,7 +15402,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 355,
+   "priority": 359,
    "batch": "batch-2"
   },
   {
@@ -15264,7 +15444,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 356,
+   "priority": 360,
    "batch": "batch-2"
   },
   {
@@ -15306,7 +15486,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 357,
+   "priority": 361,
    "batch": "batch-2"
   },
   {
@@ -15348,7 +15528,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 358,
+   "priority": 362,
    "batch": "batch-2"
   },
   {
@@ -15390,7 +15570,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 359,
+   "priority": 363,
    "batch": "batch-2"
   },
   {
@@ -15432,7 +15612,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 360,
+   "priority": 364,
    "batch": "batch-2"
   },
   {
@@ -15474,7 +15654,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 361,
+   "priority": 365,
    "batch": "batch-2"
   },
   {
@@ -15516,7 +15696,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 362,
+   "priority": 366,
    "batch": "batch-2"
   },
   {
@@ -15558,7 +15738,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 363,
+   "priority": 367,
    "batch": "batch-2"
   },
   {
@@ -15600,7 +15780,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 364,
+   "priority": 368,
    "batch": "batch-2"
   },
   {
@@ -15642,7 +15822,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 365,
+   "priority": 369,
    "batch": "batch-2"
   },
   {
@@ -15684,7 +15864,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 366,
+   "priority": 370,
    "batch": "batch-2"
   },
   {
@@ -15726,7 +15906,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 367,
+   "priority": 371,
    "batch": "batch-2"
   },
   {
@@ -15768,7 +15948,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 368,
+   "priority": 372,
    "batch": "batch-2"
   },
   {
@@ -15810,7 +15990,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 369,
+   "priority": 373,
    "batch": "batch-2"
   },
   {
@@ -15852,7 +16032,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 370,
+   "priority": 374,
    "batch": "batch-2"
   },
   {
@@ -15894,7 +16074,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 371,
+   "priority": 375,
    "batch": "batch-2"
   },
   {
@@ -15936,7 +16116,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 372,
+   "priority": 376,
    "batch": "batch-2"
   },
   {
@@ -15978,7 +16158,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 373,
+   "priority": 377,
    "batch": "batch-2"
   },
   {
@@ -16020,7 +16200,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 374,
+   "priority": 378,
    "batch": "batch-2"
   },
   {
@@ -16062,7 +16242,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 375,
+   "priority": 379,
    "batch": "batch-2"
   },
   {
@@ -16104,7 +16284,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 376,
+   "priority": 380,
    "batch": "batch-2"
   },
   {
@@ -16146,7 +16326,7 @@
    ],
    "tier": 5,
    "priorityReason": "completes a series the library already lists",
-   "priority": 377,
+   "priority": 381,
    "batch": "batch-2"
   },
   {
@@ -16188,7 +16368,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 378,
+   "priority": 382,
    "batch": "batch-3"
   },
   {
@@ -16230,7 +16410,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 379,
+   "priority": 383,
    "batch": "batch-3"
   },
   {
@@ -16272,7 +16452,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 380,
+   "priority": 384,
    "batch": "batch-3"
   },
   {
@@ -16314,7 +16494,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 381,
+   "priority": 385,
    "batch": "batch-3"
   },
   {
@@ -16356,7 +16536,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 382,
+   "priority": 386,
    "batch": "batch-3"
   },
   {
@@ -16398,7 +16578,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 383,
+   "priority": 387,
    "batch": "batch-3"
   },
   {
@@ -16440,7 +16620,7 @@
    ],
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 384,
+   "priority": 388,
    "batch": "batch-3"
   },
   {
@@ -16483,7 +16663,7 @@
    "large": true,
    "tier": 6,
    "priorityReason": "a research candidate (HOLDS or a sourced list): original scan before any transcription",
-   "priority": 385,
+   "priority": 389,
    "batch": "batch-3"
   }
  ],
@@ -16812,10 +16992,13 @@
     "ancient-lives-saint-patrick-pg-18482-r2.fe24a9c8e1de",
     "grammar-assent-pg-34022-r2.ee6f493b9428",
     "fabiola-pg-62254-r2.d422c9f96b5c",
+    "lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft.ef85466043d5",
     "come-rack-pg-15992-r2.ac95625b9ca0",
     "sacred-legendary-art-pg-69581.a7fae73bd3f4",
     "divine-comedy-pg-1004-r2.d99ccbd2eddd",
+    "lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft.9f251bbf5853",
     "apologia-pg-19690-r2.c5c2319dbcf8",
+    "on-the-trinity-augustine-ia-worksofaureliusa07augu.f4016ed21836",
     "apostolic-fathers-pg-77576.849391f87b0e",
     "life-legends-francis-pg-6367-r2.2f0ad8ca5558",
     "sabatier-francis-pg-18787.83e36692dd3b",
@@ -16828,10 +17011,11 @@
     "idea-university-pg-24526-r2.7de5a4e4fc27",
     "baring-gould-lives-february-pg-45604-r2.1070976a9b3b",
     "life-of-teresa-pg-8120.a9153ee651b2",
+    "lapide-luke-ia-thegreatcommenta04lapiuoft.0e86050850aa",
     "glories-of-mary-pg-72411.d58e766e5833",
     "baring-gould-lives-march-pg-48395-r2.5ae779ab9d2b",
     "baring-gould-lives-january-pg-46947-r2.76c777cf94fd",
-    "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.1c381d0e36b8",
+    "ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.388c9facadc1",
     "irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0",
     "catechism-of-the-council-of-trent-ia-thecatechismofth00donouoft.99a798a7c19a",
     "seven-ecumenical-councils-ia-sevenecumenicalc00perc.352c1d340dd9",
@@ -16873,7 +17057,7 @@
     "ia-dli-ernet-531861",
     "ia-coward00bens-0"
    ],
-   "bytes": 1774126631
+   "bytes": 1778625181
   },
   "batch-2": {
    "items": [

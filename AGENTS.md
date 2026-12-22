@@ -19,6 +19,12 @@ Internal handoff and planning notes are kept privately outside this repository: 
 11. When an instruction file and the existing code disagree, follow the conventions in the code, and point out each mismatch in your final reply.
 12. Transcription text comes from OCR engines and, during hand passes, from readings a local vision model on Paladin proposes from page-image crops (owner decision, December 6, 2026). Every proposal is checked against the image before it is kept, and the run record names the model. Claude spot-checks a sample of the kept readings; it does not re-read every proposal. A frontier or other hosted model never supplies transcription text ([read gate](docs/PROJECT-RULES.md)). Translations are a separate matter: rule 13 of the detailed rules lets a model draft a labeled, machine-assisted translation of a hosted original.
 
+## Adding an edition after the shard change
+
+Hosting records live in one shard per edition, `data/published/<slug>.json` (plus `data/published/_meta.json`), so hosting PRs no longer conflict on shared files. `data/epubs.json`, `data/epubs.js`, `data/pdfs.json`, `data/r2-manifest.json`, and `docs/R2-INVENTORY.md` are git-ignored build outputs: never edit or commit them. `python3 tools/assemble_published.py` rebuilds the last three (`npm run build`, `tools/deploy_build.sh`, and CI run it first and fail if a shard is malformed, duplicated, or over a batch limit); `tools/build_epub.py --publish` writes `epubs.*`.
+
+A hosting PR adds or changes only `data/published/<slug>.json`, through the normal tools (`build_epub.py --publish`, `publish_pdfs.py`, `r2_inventory.py`, `r2_upload.py`), which read and write through `tools/published.py` and touch only the shards that changed. On a merge conflict in `data/published/`, take both sides: the files differ per edition. (`tools/batch_hosting.sh` needs nothing special; its rebuild reassembles.)
+
 ## Validate and hand off
 
 Use the [current validation procedure](docs/OPERATIONS.md#validation), matching `.github/workflows/validate.yml`: `npm run validate` runs it with a one-line result per step, and `npm run validate -- --drift` after committing checks for drift. After adding or removing a hosted book, `python3 tools/hosted_counts.py --write` refreshes every stated count. Report failures honestly. If a step fails twice, stop and report it rather than trying a third way.

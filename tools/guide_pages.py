@@ -1368,7 +1368,10 @@ PAGES={
   ),
  },
 }
+import editions_guide as _eg
+PAGES[_eg.SLUG]={'title':_eg.TITLE,'desc':_eg.DESC,'html':None}
 def pages():
+    PAGES[_eg.SLUG]['html']=_eg.html()
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
     PAGES['verify-church-father-quotes-with-ai']['html']=verify_quotes_html()

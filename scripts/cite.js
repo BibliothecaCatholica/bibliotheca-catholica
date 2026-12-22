@@ -16,6 +16,100 @@ function citation(info){
  return [stop(info.author),stop(info.title),info.translators&&info.translators.length?stop('Translated by '+oxford(info.translators)):'',
   stop(info.part),stop(info.edition),'Bibliotheca Catholica.',info.url].filter(Boolean).join(' ');
 }
+/* MLA-style citation string for a paragraph. */
+function citationMLA(info){
+ var parts=[];
+ if(info.author)parts.push(stop(info.author));
+ if(info.part)parts.push('"'+String(info.part).replace(/^"|"$/g,'').trim().replace(/\.$/,'')+'."');
+ var work=String(info.title||'').trim();
+ if(work){
+  var tail=work;
+  if(info.translators&&info.translators.length)tail+=', translated by '+oxford(info.translators);
+  if(info.edition)tail+=', '+String(info.edition).replace(/\.$/,'').trim();
+  tail+=', Bibliotheca Catholica';
+  if(info.url)tail+=', '+info.url;
+  parts.push(tail+'.');
+ }
+ return parts.filter(Boolean).join(' ');
+}
+/* Clean plain-text quote followed by Chicago-style citation. */
+function quoteWithCitation(quoteText,info){
+ var q=String(quoteText||'').replace(/\s+/g,' ').trim();
+ if(!q)return citation(info);
+ return '"'+q+'"\n\n'+citation(info);
+}
+/* Pure client-side HTML5 canvas PNG Quote Card generator (1200x675, serif parchment style, zero external deps). */
+function _wrapLines(ctx,text,maxWidth,maxLines){
+ var words=String(text||'').replace(/\s+/g,' ').trim().split(' ').filter(Boolean);
+ var lines=[],line='';
+ for(var i=0;i<words.length;i++){
+  var test=line?line+' '+words[i]:words[i];
+  if(ctx.measureText(test).width>maxWidth&&line){
+   lines.push(line);line=words[i];
+   if(maxLines&&lines.length===maxLines-1){
+    var rest=words.slice(i).join(' ');
+    if(ctx.measureText(rest).width>maxWidth){
+     var cut=line;
+     for(var j=i+1;j<words.length;j++){
+      var nxt=cut+' '+words[j];
+      if(ctx.measureText(nxt+'...').width<=maxWidth)cut=nxt;else break;
+     }
+     lines.push(cut.replace(/[,;:.\-]+$/,'')+'...');
+     return lines;
+    }
+    lines.push(rest);
+    return lines;
+   }
+  }else{line=test}
+ }
+ if(line)lines.push(line);
+ return lines;
+}
+function renderQuoteCard(quoteText,info){
+ if(typeof document==='undefined'||!document.createElement)return null;
+ var c=document.createElement('canvas');c.width=1200;c.height=675;
+ var ctx=c.getContext('2d');if(!ctx)return null;
+ // Warm parchment ground and subtle double rule
+ ctx.fillStyle='#FBF8F1';ctx.fillRect(0,0,1200,675);
+ ctx.strokeStyle='#D8CFC0';ctx.lineWidth=3;ctx.strokeRect(28,28,1144,619);
+ ctx.strokeStyle='#E6DFD2';ctx.lineWidth=1;ctx.strokeRect(38,38,1124,599);
+ // Header eyebrow
+ ctx.fillStyle='#7A6A55';ctx.font='600 18px Georgia, "Times New Roman", serif';
+ ctx.textBaseline='top';ctx.fillText('BIBLIOTHECA CATHOLICA',72,68);
+ // Quote excerpt
+ var cleanQ=String(quoteText||'').replace(/\s+/g,' ').trim();
+ if(cleanQ.length>340)cleanQ=cleanQ.slice(0,337).replace(/\s+\S*$/,'').replace(/[,;:.\-]+$/,'')+'...';
+ ctx.fillStyle='#241E17';ctx.font='italic 34px Georgia, "Times New Roman", serif';
+ var qLines=_wrapLines(ctx,'\u201C'+cleanQ+'\u201D',1056,8);
+ var y=132;
+ for(var i=0;i<qLines.length;i++){ctx.fillText(qLines[i],72,y);y+=50}
+ // Attribution
+ var attrY=Math.max(y+28,480);
+ ctx.strokeStyle='#C7B9A3';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(72,attrY-16);ctx.lineTo(220,attrY-16);ctx.stroke();
+ ctx.fillStyle='#241E17';ctx.font='700 24px Georgia, "Times New Roman", serif';
+ ctx.fillText(String(info.author||'').trim(),72,attrY);
+ var workLine=String(info.title||'').trim()+(info.part?', '+info.part:'');
+ ctx.fillStyle='#5C4E3C';ctx.font='20px Georgia, "Times New Roman", serif';
+ ctx.fillText(workLine,72,attrY+34);
+ // Bottom watermark bar with edition & canonical URL
+ ctx.fillStyle='#F2ECE0';ctx.fillRect(40,576,1120,60);
+ ctx.fillStyle='#6E604C';ctx.font='15px Georgia, "Times New Roman", serif';
+ var edText=String(info.edition||'Verified public-domain edition').trim();
+ if(edText.length>72)edText=edText.slice(0,69)+'...';
+ ctx.fillText(edText,72,598);
+ var urlText=String(info.url||SITE).replace(/^https?:\/\//,'');
+ if(urlText.length>62)urlText=urlText.slice(0,59)+'...';
+ var uw=ctx.measureText(urlText).width;
+ ctx.fillText(urlText,1128-uw,598);
+ var slug=String(info.workId||info.title||'quote').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'quote';
+ var fn=slug+(info.para!=null?'-p'+info.para:'')+'-quote.png';
+ try{
+  var dataUrl=c.toDataURL('image/png');
+  var a=document.createElement('a');a.href=dataUrl;a.download=fn;
+  document.body.appendChild(a);a.click();a.remove();
+  return dataUrl;
+ }catch(err){return null}
+}
 /* The paragraph's public link. A paragraph inside a designed edition's chapter (or story) page links to that page,
    which works without JavaScript; any other paragraph links to its place in the reader. */
 function paragraphUrl(wid,eid,n,parts,kind){
@@ -35,10 +129,13 @@ function copy(text){
 function menu(){
  if(UI.menu)return UI.menu;
  var m=document.createElement('div');m.className='pmenu';m.id='bc-pmenu';m.setAttribute('role','dialog');m.setAttribute('aria-label','Link or cite this paragraph');m.hidden=true;
- m.innerHTML='<div class="pmenu-row"><button type="button" class="btn ghost" data-k="link">Copy link</button><button type="button" class="btn ghost" data-k="cite">Copy citation</button></div>'+
+ m.innerHTML='<div class="pmenu-row"><button type="button" class="btn ghost" data-k="link">Copy link</button><button type="button" class="btn ghost" data-k="cite">Copy Chicago</button><button type="button" class="btn ghost" data-k="mla">Copy MLA</button><button type="button" class="btn ghost" data-k="quote">Copy quote</button><button type="button" class="btn ghost" data-k="card">Download PNG card</button></div>'+
   '<p class="pmenu-cite" tabindex="-1"></p><p class="pmenu-status small" role="status" aria-live="polite"></p>';
- m.addEventListener('click',function(ev){var b=ev.target.closest('button[data-k]');if(!b||!UI.info)return;var k=b.getAttribute('data-k'),t=k==='link'?UI.info.url:citation(UI.info),s=m.querySelector('.pmenu-status');
-  copy(t).then(function(){s.textContent=k==='link'?'Link copied.':'Citation copied.'},function(){s.textContent='Could not copy. Select the text above and copy it.';var c=m.querySelector('.pmenu-cite');c.textContent=t;c.focus();var r=document.createRange();r.selectNodeContents(c);var sel=getSelection();sel.removeAllRanges();sel.addRange(r)})});
+ m.addEventListener('click',function(ev){var b=ev.target.closest('button[data-k]');if(!b||!UI.info)return;var k=b.getAttribute('data-k'),s=m.querySelector('.pmenu-status');
+  if(k==='card'){var ok=renderQuoteCard(UI.info.quote,UI.info);s.textContent=ok?'PNG quote card downloaded.':'Could not create quote card in this browser.';return}
+  var t=k==='link'?UI.info.url:k==='mla'?citationMLA(UI.info):k==='quote'?quoteWithCitation(UI.info.quote,UI.info):citation(UI.info);
+  var msg=k==='link'?'Link copied.':k==='mla'?'MLA citation copied.':k==='quote'?'Verified quote and citation copied.':'Chicago citation copied.';
+  copy(t).then(function(){s.textContent=msg;m.querySelector('.pmenu-cite').textContent=t},function(){s.textContent='Could not copy. Select the text above and copy it.';var c=m.querySelector('.pmenu-cite');c.textContent=t;c.focus();var r=document.createRange();r.selectNodeContents(c);var sel=getSelection();sel.removeAllRanges();sel.addRange(r)})});
  m.addEventListener('keydown',function(ev){if(ev.key==='Escape'){ev.stopPropagation();close(true)}
   else if(ev.key==='Tab'){var f=Array.prototype.slice.call(m.querySelectorAll('button')),i=f.indexOf(document.activeElement);if(ev.shiftKey&&i===0){ev.preventDefault();f[f.length-1].focus()}else if(!ev.shiftKey&&i===f.length-1){ev.preventDefault();f[0].focus()}}});
  document.addEventListener('mousedown',function(ev){if(!m.hidden&&!m.contains(ev.target)&&ev.target!==UI.btn)close(false)});
@@ -64,7 +161,8 @@ function decorate(article,ctx){
   var n=Number(p.id.slice(10)),b=document.createElement('button');b.type='button';b.className='pmark';
   var lead=p.textContent.replace(/[_\[\]]/g,'').trim().split(/\s+/).slice(0,6).join(' ');
   b.setAttribute('aria-label','Link or cite the paragraph beginning “'+lead+'”');b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','bc-pmenu');
-  b.addEventListener('click',function(ev){ev.preventDefault();open(b,ctx.info(n))});p.appendChild(b);
+  var qText=p.textContent.replace(/[_\[\]]/g,'').replace(/\s+/g,' ').trim();
+  b.addEventListener('click',function(ev){ev.preventDefault();var info=ctx.info(n);if(info&&!info.quote)info.quote=qText;if(info&&info.para==null)info.para=n;open(b,info)});p.appendChild(b);
  });
 }
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
@@ -79,7 +177,7 @@ function reader(article,w,e){
  decorate(article,{info:function(n){var x=parts.filter(function(p){return n>=p[3]&&n<=p[4]})[0];
   return {author:w.author,title:w.title,translators:translators(e.contributors),part:partLabel(x,noun),edition:e.editionCredit||e.label,url:paragraphUrl(w.id,e.id,n,parts,kind)}}});
 }
-var api={citation:citation,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage};
+var api={citation:citation,citationMLA:citationMLA,quoteWithCitation:quoteWithCitation,renderQuoteCard:renderQuoteCard,paragraphUrl:paragraphUrl,translators:translators,partLabel:partLabel,decorate:decorate,reader:reader,staticPage:staticPage};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BCCite=api;
 if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',staticPage);else staticPage()}

@@ -83,3 +83,26 @@ test('the reader shows the work\'s cover in the contents and above the first sec
  assert.match(js,/\/assets\/covers\/'\+he\.id\+'\.webp/);assert.match(css,/\.reader-cover\{/);
  assert.ok(!/[←→]/.test(js.slice(js.indexOf('kb-list'),js.indexOf('kb-list')+400)),'keyboard help names keys in words, not arrows');
 });
+
+test('Obsidian Markdown export includes YAML frontmatter, callouts, and handles empty items',()=>{
+ const lib=JSON.parse(fs.readFileSync('data/library.json','utf8')),w=lib.works.find(x=>x.id==='confessions'),e=w.editions[0];
+ const items=[{id:'a',s:0,a:{exact:'Great art Thou',p:3,po:0},c:'yellow',n:'Opening praise'}];
+ const md=C.notesToObsidian(w,e,items,'https://bibliothecacatholica.com/#/read/confessions/pg-3296');
+ assert.ok(md.startsWith('---\ntitle: "Confessions"\n'));
+ assert.match(md,/tags:\n  - catholic\n  - reading-notes/);
+ assert.match(md,/> \[!quote\] Section 1\n> Great art Thou/);
+ assert.match(md,/\*\*Note:\*\* Opening praise/);
+ const empty=C.notesToObsidian(w,e,[],'');
+ assert.match(empty,/No highlights or notes yet\./);
+});
+test('BCCite exports MLA citations and quoteWithCitation',()=>{
+ const BCCite=require('../scripts/cite.js');
+ const info={author:'Augustine of Hippo',title:'Confessions',translators:['E. B. Pusey'],part:'Book I',edition:'Project Gutenberg #3296',url:'https://bibliothecacatholica.com/work/confessions/#reading-p-3'};
+ const mla=BCCite.citationMLA(info);
+ assert.match(mla,/Augustine of Hippo\./);
+ assert.match(mla,/Book I\./);
+ assert.match(mla,/translated by E\. B\. Pusey/);
+ const q=BCCite.quoteWithCitation('Thou hast made us for Thyself.',info);
+ assert.ok(q.startsWith('"Thou hast made us for Thyself."\n\n'));
+ assert.ok(q.includes(BCCite.citation(info)));
+});

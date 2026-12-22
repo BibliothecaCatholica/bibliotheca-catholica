@@ -8599,8 +8599,24 @@
       "date": "1917",
       "editions": [
         {
+          "id": "pg-20897-r2",
+          "label": "Bibliotheca Catholica edition (London: Chatto and Windus, 1917)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-20897-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1917. Transcribed from a Chatto & Windus, London printing scanned by the Internet Archive (ashorthistory00chesuoft); the file does not give that printing's year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "A Short History of England",
+          "access": "full-text",
+          "text": "data/texts/pg-20897-r2.txt",
+          "sha256": "fd515a6be16ee1c6dbdfd5ac65f34ad29a7616e4064ca0e6a2a22cba2cf09221",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Chatto and Windus, 1917)"
+        },
+        {
           "id": "pg-20897",
-          "label": "Project Gutenberg #20897",
+          "label": "Project Gutenberg #20897 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/20897",
           "language": "English",
           "contributors": [],
@@ -8612,7 +8628,12 @@
           "access": "full-text",
           "text": "data/texts/pg-20897.txt",
           "sha256": "c98dd2ed66cae95f60d7c3b62b8942143fa631e022e1f7310c4d873452bddf56",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-20897-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -8761,8 +8782,24 @@
       "date": "1922",
       "editions": [
         {
+          "id": "pg-27250-r2",
+          "label": "Bibliotheca Catholica edition (London: Hodder and Stoughton, 1922)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-27250-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1922. Transcribed from a Hodder and Stoughton, London printing scanned by the Internet Archive; the file does not give that printing's year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "What I Saw in America",
+          "access": "full-text",
+          "text": "data/texts/pg-27250-r2.txt",
+          "sha256": "a3661c81c5e5edf6f55494405c6c255f25e0a623757a75fe8daac40bc2a0eaa8",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Hodder and Stoughton, 1922)"
+        },
+        {
           "id": "pg-27250",
-          "label": "Project Gutenberg #27250",
+          "label": "Project Gutenberg #27250 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/27250",
           "language": "English",
           "contributors": [],
@@ -8774,7 +8811,12 @@
           "access": "full-text",
           "text": "data/texts/pg-27250.txt",
           "sha256": "ff9a27bf3d1b9a18467ad07cf1ca4938e1aa6b3fe839a5b8520030cfaa3873b8",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-27250-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9044,8 +9086,24 @@
       "date": "1901",
       "editions": [
         {
+          "id": "pg-12245-r2",
+          "label": "Bibliotheca Catholica edition (London: R. Brimley Johnson, 1902)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-12245-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1901. The title page names the second edition, R. Brimley Johnson, London, MDCCCCII. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Defendant",
+          "access": "full-text",
+          "text": "data/texts/pg-12245-r2.txt",
+          "sha256": "b2bb38cdade3f0dfc7514b6ccdcfc5c6868117a2fd0ef6b109398f52ab7efdbf",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. Brimley Johnson, 1902)"
+        },
+        {
           "id": "pg-12245",
-          "label": "Project Gutenberg #12245",
+          "label": "Project Gutenberg #12245 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/12245",
           "language": "English",
           "contributors": [],
@@ -9057,7 +9115,12 @@
           "access": "full-text",
           "text": "data/texts/pg-12245.txt",
           "sha256": "c20ae3d0c20b04c445d416766ba3f1211fb21bb279a0d647008d86cbef2f0e58",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-12245-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9125,8 +9188,24 @@
       "date": "1908",
       "editions": [
         {
+          "id": "pg-11505-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., 1915)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-11505-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1908. The transcribed copy is the ninth edition (November 1915); the file records the eighth edition at 1s. net, September 1915. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "All Things Considered",
+          "access": "full-text",
+          "text": "data/texts/pg-11505-r2.txt",
+          "sha256": "3820d4a7db70ca3ee90073c5b7cf9d6bcef38368b030e60dcd5faf9b6c50ab38",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., 1915)"
+        },
+        {
           "id": "pg-11505",
-          "label": "Project Gutenberg #11505",
+          "label": "Project Gutenberg #11505 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/11505",
           "language": "English",
           "contributors": [],
@@ -9138,7 +9217,12 @@
           "access": "full-text",
           "text": "data/texts/pg-11505.txt",
           "sha256": "b7c220b94c52d4e495b79551e5b604416899ca346490a03f32ac20d458850eef",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-11505-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9389,8 +9473,24 @@
       "date": "1909",
       "editions": [
         {
+          "id": "pg-19535-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1909)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-19535-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1909. The title page names the John Lane Company, New York, MCMIX, copyright 1909. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "George Bernard Shaw",
+          "access": "full-text",
+          "text": "data/texts/pg-19535-r2.txt",
+          "sha256": "b1be3c3206486a2d04b09ff199344056e84dccc3115438594ae4c3f417112411",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1909)"
+        },
+        {
           "id": "pg-19535",
-          "label": "Project Gutenberg #19535",
+          "label": "Project Gutenberg #19535 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/19535",
           "language": "English",
           "contributors": [],
@@ -9402,7 +9502,12 @@
           "access": "full-text",
           "text": "data/texts/pg-19535.txt",
           "sha256": "5d3ac4eaa2b22d3707b92a1d0363b7d13763afbfac320a2b31a7d8a1fa0e8aee",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-19535-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9667,8 +9772,24 @@
       "date": "1900",
       "editions": [
         {
+          "id": "pg-14706-r2",
+          "label": "Bibliotheca Catholica edition (London: R. Brimley Johnson, 1900)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14706-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1900. The title page names R. Brimley Johnson, London, 1900. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Greybeards at Play: Literature and Art for Old Gentlemen",
+          "access": "full-text",
+          "text": "data/texts/pg-14706-r2.txt",
+          "sha256": "2951b66be6bacdf965572f10aec15a99d4addb90f3580626adb363a70dd2cbfe",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. Brimley Johnson, 1900)"
+        },
+        {
           "id": "pg-14706",
-          "label": "Project Gutenberg #14706",
+          "label": "Project Gutenberg #14706 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14706",
           "language": "English",
           "contributors": [],
@@ -9680,7 +9801,12 @@
           "access": "full-text",
           "text": "data/texts/pg-14706.txt",
           "sha256": "40852637f5d0263b82db6ff7f24fec65ed367b6957682eaaabe908682194c880",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-14706-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9908,8 +10034,24 @@
       "date": "1915",
       "editions": [
         {
+          "id": "pg-31184-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1916)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-31184-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1915. The transcribed copy is the John Lane Company, New York printing of 1916. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Poems",
+          "access": "full-text",
+          "text": "data/texts/pg-31184-r2.txt",
+          "sha256": "17ce795e7a7ab0d5a1971e42f1a78804f1cd9c3be8f4ff865a7a3f7ea0b8ce68",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1916)"
+        },
+        {
           "id": "pg-31184",
-          "label": "Project Gutenberg #31184",
+          "label": "Project Gutenberg #31184 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/31184",
           "language": "English",
           "contributors": [],
@@ -9921,7 +10063,12 @@
           "access": "full-text",
           "text": "data/texts/pg-31184.txt",
           "sha256": "fae94330f05b87ea7f6af453bde13ebad351df7cdb2ca7bf003270cba7a7083c",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-31184-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10460,8 +10607,24 @@
       "date": "1903",
       "editions": [
         {
+          "id": "pg-14203-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1905)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14203-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1903. The transcribed copy is the Dodd, Mead and Company, New York printing; the file records publication in September 1905. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Varied Types",
+          "access": "full-text",
+          "text": "data/texts/pg-14203-r2.txt",
+          "sha256": "67167bbfdd6feedf6de70ff9aadb8937a2dd68a08b23adfe95906880e7a44049",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1905)"
+        },
+        {
           "id": "pg-14203",
-          "label": "Project Gutenberg #14203",
+          "label": "Project Gutenberg #14203 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14203",
           "language": "English",
           "contributors": [],
@@ -10473,7 +10636,12 @@
           "access": "full-text",
           "text": "data/texts/pg-14203.txt",
           "sha256": "2d46a2a05ef76332e784d4e3f8538bb3392dbed43b20605ca5db562f0227bb81",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-14203-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

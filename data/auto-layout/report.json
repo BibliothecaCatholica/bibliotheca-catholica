@@ -2298,6 +2298,20 @@
     "all-capitals line": 1
    }
   },
+  "pg-20897-r2": {
+   "work": "A Short History of England",
+   "multiLineBlocks": 187,
+   "reflowed": 182,
+   "kept": 5,
+   "share": 0.973,
+   "emphasisSpans": 44,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 2,
+    "indented line": 2,
+    "short line": 1
+   }
+  },
   "pg-20897": {
    "work": "A Short History of England",
    "multiLineBlocks": 189,
@@ -2373,6 +2387,18 @@
    "keptBecause": {
     "indented line": 1,
     "short line": 88
+   }
+  },
+  "pg-27250-r2": {
+   "work": "What I Saw in America",
+   "multiLineBlocks": 310,
+   "reflowed": 301,
+   "kept": 9,
+   "share": 0.971,
+   "emphasisSpans": 82,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 9
    }
   },
   "pg-27250": {
@@ -2507,6 +2533,18 @@
     "indented line": 1
    }
   },
+  "pg-12245-r2": {
+   "work": "The Defendant",
+   "multiLineBlocks": 141,
+   "reflowed": 134,
+   "kept": 7,
+   "share": 0.95,
+   "emphasisSpans": 13,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 7
+   }
+  },
   "pg-12245": {
    "work": "The Defendant",
    "multiLineBlocks": 141,
@@ -2543,6 +2581,20 @@
    "keptBecause": {
     "indented line": 20,
     "short line": 1
+   }
+  },
+  "pg-11505-r2": {
+   "work": "All Things Considered",
+   "multiLineBlocks": 252,
+   "reflowed": 246,
+   "kept": 6,
+   "share": 0.976,
+   "emphasisSpans": 64,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1,
+    "indented line": 3,
+    "short line": 2
    }
   },
   "pg-11505": {
@@ -2676,6 +2728,20 @@
     "indented line": 5
    }
   },
+  "pg-19535-r2": {
+   "work": "George Bernard Shaw",
+   "multiLineBlocks": 232,
+   "reflowed": 206,
+   "kept": 26,
+   "share": 0.888,
+   "emphasisSpans": 221,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 3,
+    "indented line": 19,
+    "short line": 4
+   }
+  },
   "pg-19535": {
    "work": "George Bernard Shaw",
    "multiLineBlocks": 233,
@@ -2805,6 +2871,19 @@
     "indented line": 2
    }
   },
+  "pg-14706-r2": {
+   "work": "Greybeards at Play",
+   "multiLineBlocks": 73,
+   "reflowed": 0,
+   "kept": 73,
+   "share": 0.0,
+   "emphasisSpans": 4,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 72,
+    "short line": 1
+   }
+  },
   "pg-14706": {
    "work": "Greybeards at Play",
    "multiLineBlocks": 74,
@@ -2906,6 +2985,20 @@
     "all-capitals line": 15,
     "indented line": 22,
     "short line": 6
+   }
+  },
+  "pg-31184-r2": {
+   "work": "Poems",
+   "multiLineBlocks": 314,
+   "reflowed": 2,
+   "kept": 312,
+   "share": 0.006,
+   "emphasisSpans": 44,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 7,
+    "indented line": 300,
+    "short line": 5
    }
   },
   "pg-31184": {
@@ -3159,6 +3252,19 @@
    "keptBecause": {
     "all-capitals line": 3,
     "indented line": 9
+   }
+  },
+  "pg-14203-r2": {
+   "work": "Varied Types",
+   "multiLineBlocks": 198,
+   "reflowed": 181,
+   "kept": 17,
+   "share": 0.914,
+   "emphasisSpans": 22,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 16,
+    "run of spaces": 1
    }
   },
   "pg-14203": {
@@ -4609,8 +4715,12 @@
  },
  "spotCheck": [
   {
+   "edition": "fp-20090501",
+   "block": 219
+  },
+  {
    "edition": "pg-1696",
-   "block": 778
+   "block": 132
   },
   {
    "edition": "pg-18755-r2",
@@ -4677,16 +4787,12 @@
    "block": 149
   },
   {
-   "edition": "pg-9656",
-   "block": 151
+   "edition": "pg-8092",
+   "block": 149
   },
   {
-   "edition": "pga-0500731",
-   "block": 145
-  },
-  {
-   "edition": "pga-0900401",
-   "block": 554
+   "edition": "pga-0900711",
+   "block": 30
   }
  ]
 }

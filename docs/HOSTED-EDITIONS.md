@@ -88,13 +88,13 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-22112-r2 | A Child's Book of Saints | 97% | map | yes | yes | yes |
 | pg-2015-r2 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | ia-shilling191600chesuoft-c1 | A Shilling for My Thoughts | 0% | map | yes | yes | yes |
-| pg-20897 | A Short History of England | 97% | map | yes | yes | yes |
+| pg-20897-r2 | A Short History of England | 97% | map | yes | yes | yes |
 | ia-bub_gb_OccCAAAAQAAJ-r2 | A Treatise on the True Devotion to the Blessed Virgin | 0% | map | yes | yes | yes |
 | pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 81% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | map | yes | yes | yes |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | map | yes | yes | yes |
 | pg-9656 | Alarms and Discursions | 96% | map | yes | yes | yes |
-| pg-11505 | All Things Considered | 98% | map | yes | yes | yes |
+| pg-11505-r2 | All Things Considered | 98% | map | yes | yes | yes |
 | pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 98% | map | yes | yes | yes |
 | pg-35110 | An Essay on the Development of Christian Doctrine | 94% | map | yes | yes | yes |
 | ia-explanationofbal00kink | An Explanation of the Baltimore Catechism of Christian Doctrine | 0% | map | yes | yes | yes |
@@ -134,8 +134,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-64074-r2 | G. F. Watts | 98% | map | yes | yes | yes |
 | ia-gkcasmcbeingcoll0000gkch | G.K.C. as M.C. | 0% | map | yes | yes | yes |
 | ia-generallyspeakin00ches-r2-ocr2 | Generally Speaking | 0% | map | yes | yes | yes |
-| pg-19535 | George Bernard Shaw | 89% | map | yes | yes | yes |
-| pg-14706 | Greybeards at Play | 0% | map | yes | yes | yes |
+| pg-19535-r2 | George Bernard Shaw | 89% | map | yes | yes | yes |
+| pg-14706-r2 | Greybeards at Play | 0% | map | yes | yes | yes |
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
 | ia-howreformationha0000bell | How the Reformation Happened | 0% | map | yes | yes | yes |
@@ -169,7 +169,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
 | ia-parochialplainse07newm | Parochial and Plain Sermons, Volume VII | 0% | map | yes | yes | yes |
-| pg-31184 | Poems | 1% | map | yes | yes | yes |
+| pg-31184-r2 | Poems | 1% | map | yes | yes | yes |
 | pg-22403 | Poems of Gerard Manley Hopkins | excluded (verse) | map | yes | yes | yes |
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-stanselmeproslog00anseuoft | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
@@ -243,7 +243,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-11554-r2 | The Crimes of England | 88% | map | yes | yes | yes |
 | ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | map | yes | yes | yes |
 | ia-thedecreesofthe00unknuoft | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |
-| pg-12245 | The Defendant | 95% | map | yes | yes | yes |
+| pg-12245-r2 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialogueofseraph00cath | The Dialogue of St. Catherine of Siena | 0% | map | yes | yes | yes |
 | ia-dialoguesofsaint00greg-ocr2 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
 | ia-divineeuchariste00eyma | The Divine Eucharist: The Eucharist and Christian Perfection | 0% | map | yes | yes | yes |
@@ -365,9 +365,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-8092-r2 | Tremendous Trifles | 95% | map | yes | yes | yes |
 | pg-12491-r2 | Twelve Types | 91% | map | yes | yes | yes |
 | pg-2134-r2 | Utopia of Usurers and Other Essays | 85% | map | yes | yes | yes |
-| pg-14203 | Varied Types | 91% | map | yes | yes | yes |
+| pg-14203-r2 | Varied Types | 91% | map | yes | yes | yes |
 | pg-53841-r2 | Virgin Saints and Martyrs | 97% | map | yes | yes | yes |
-| pg-27250 | What I Saw in America | 97% | map | yes | yes | yes |
+| pg-27250-r2 | What I Saw in America | 97% | map | yes | yes | yes |
 | pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |
 | pg-67639 | William Blake | 72% | map | yes | yes | yes |
 | pga-0900441 | William Cobbett | 97% | map | yes | yes | yes |

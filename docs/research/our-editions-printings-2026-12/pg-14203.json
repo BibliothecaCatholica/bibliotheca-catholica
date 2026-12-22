@@ -1,0 +1,29 @@
+{
+ "edition": "pg-14203",
+ "title": "Varied Types",
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9802,
+ "sourceWords": 39383,
+ "scans": [
+  {
+   "identifier": "variedtypes00chesiala",
+   "url": "https://archive.org/details/variedtypes00chesiala",
+   "ocrSha256": "2c0193845393e9b5246537779752e8b083f3b4487a43901bd16e13315f2ab23e",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 9,
+ "method": "Cloud run: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 22).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 9 (1-based); title page: Varied Types, G. K. Chesterton, New York: Dodd, Mead and Company 1905; verso of text records publication September 1903",
+ "editionEvidence": {
+  "printing": "New York: Dodd, Mead and Company, 1905. Title page reads 1905; the book was first published September 1903.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request, under rule 16",
+  "yearBasis": "title page on the page image",
+  "note": "Word agreement 95% or better and the title page confirmed on the page image (publisher, place, year), as PROJECT-RULES rule 16 asks. The Gutenberg text names the same printing."
+ }
+}

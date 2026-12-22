@@ -193,7 +193,8 @@ def home_paths(n,people=()):
     gallery=''.join(home_person(*p) for p in people)
     return (home_novena()+HOME_TODAY
      +'<section class="home-people" aria-labelledby="home-people-h"><h2 id="home-people-h">Four saints to begin with</h2><ul class="people-gallery">'+gallery+'</ul>'
-     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>'+GUIDES_LINE)
+     '<p class="home-all">'+a('/authors/','All saints and authors')+'</p></section>'+GUIDES_LINE+HOME_QUOTE)
+HOME_QUOTE='<p class="home-today home-quote"><span class="k">Seen a quotation?</span> '+a('/quote-finder/','Find it in our books')+'</p>'
 def home_person(i,nm,d,w,t):
     return ('<li><span class="arch"><img src="/assets/home-portraits/'+E(i)+'.webp" width="600" height="840" loading="lazy" decoding="async" alt="Portrait of '+E(nm)+'"></span>'
             '<p class="nm"><a href="/author/'+E(i)+'/">'+E(nm)+'</a></p><p class="dt">'+home_dates(d)+'</p>'
@@ -289,7 +290,7 @@ def disclosure_page(ftc):
      '<h2>TAN Books</h2>'
      '<p>Bibliotheca Catholica is a TAN Books affiliate. The “Browse TAN Books” link on classic Catholic works and their authors’ pages is a referral link (it passes through lddy.no, TAN Books’ referral service, and opens tanbooks.com). If you buy from TAN Books after following it, we may earn a small commission at no extra cost to you. The link opens TAN’s store, not a particular book, and does not mean TAN publishes that title.</p>'
      '<h2>Magisterium AI</h2>'
-     '<p>Bibliotheca Catholica is a participant in the Magisterium AI affiliate program. Links to Magisterium AI on this site, including “Ask Magisterium AI” buttons, use our referral address, '+E(study_partner.partner()[1])+', which opens Magisterium’s Pro page with our referral. Those links appear on these pages: '+study_partner.disclosure_pages_html(a)+'. Readers who subscribe to Magisterium AI through our links currently receive 25% off, and Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica. It is a subscription to their research tool, not a donation to the library. The referral does not appear on author pages, chapter or reading pages, or in the header or footer.</p>'
+     '<p>Bibliotheca Catholica is a participant in the Magisterium AI affiliate program. Links to Magisterium AI on this site, including “Ask Magisterium AI” buttons, use our referral address, '+E(study_partner.partner()[1])+', which opens Magisterium’s Pro page with our referral. Those links appear on these pages: '+study_partner.disclosure_pages_html(a)+'. Readers who subscribe to Magisterium AI through our links currently receive up to 25% off, and Bibliotheca Catholica earns a commission (currently 10%) on those subscriptions, at no extra cost to you. Magisterium AI does not endorse or control Bibliotheca Catholica. It is a subscription to their research tool, not a donation to the library. The referral does not appear on author pages, chapter or reading pages, or in the header or footer.</p>'
      '<p>Answers from Magisterium AI are AI-generated, should be checked against the sources they cite, and are not official Church teaching simply by appearing here. Free reading in this library always comes first. A short page on why we use the tool is at '+a('/about/magisterium-ai/','Why we use Magisterium AI')+'.</p>'
      '<h2>Other links</h2>'
      '<p>Links to other publishers, libraries, and bookstores, including the publisher searches in the edition guides, are ordinary links, and we earn nothing from them unless a program is added to this page. We do not use Amazon affiliate links.</p>'

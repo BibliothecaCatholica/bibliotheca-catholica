@@ -8,7 +8,7 @@ Owner-approved placements of 19 November 2026 remain: /libraries/ (its own wordi
 21 November 2026 adds Ask blocks on the home page, /scripture/, /saints/ (the index only), /doctors/, and
 /prayers/; Ask-about-this-book questions on selected work pages; Ask buttons beside vatican.va links on
 Church Documents; and /about/magisterium-ai/. A short mention appears on /saints/calendar/ only (owner option A,
-November 21, 2026); day pages stay facts-only. The Advent plan and data/advent-2026.json are left untouched
+November 21, 2026); day pages stay facts-only. The quote-audit guides (Augustine, Aquinas, Chesterton, Francis, Teresa, Jerome, Ignatius, and the hub) end with one quiet disclosed note (December 22, 2026). The Advent plan and data/advent-2026.json are left untouched
 until the freeze ends on 24 December 2026. The referral never appears in the header, the footer, author
 pages, or chapter or reading pages.
 
@@ -314,7 +314,7 @@ def why_page():
         '<h2>Affiliate disclosure</h2>'
         '<p>Bibliotheca Catholica is a participant in the Magisterium AI affiliate program. Links to Magisterium AI on this site, '
         'including Ask Magisterium AI buttons, use our referral address, '+E(url)+'. If you take out a paid Magisterium AI subscription '
-        'after following one of those links, you may receive a discount (the program currently advertises 25% off), and '
+        'after following one of those links, you may receive a discount (the program currently advertises up to 25% off), and '
         'Bibliotheca Catholica may receive a commission (currently 10% of qualifying subscription revenue). Those rates are set by '
         'Magisterium AI and may change. There is no extra cost to you. We recommend Magisterium AI because we use it and find it useful, '
         'not because of the commission. See also the <a href="/disclosure/">affiliate disclosure</a> for Bookshop.org, TAN Books, and Magisterium AI.</p>'
@@ -346,14 +346,17 @@ def disclosure_pages_html(a):
            ('/summa/','Summa Theologiae'),('/study/','Study desk'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
            ('/prayers/','Prayers & Devotions'),('/libraries/','Digital Libraries'),(WHY_HREF, WHY_LABEL)]
     links=[a(h,t) for h,t in names]
+    guides=a('/guides/magisterium-ai-vs-chatgpt-catholic-research/','Magisterium AI vs. ChatGPT')+', '+a('/guides/verify-church-father-quotes-with-ai/','How to Verify Church Father Quotes with AI')+', and the '+a('/guides/catholic-quote-verification-hub/','quote audits')
     works='selected work pages, including '+a('/work/confessions/','Confessions')+', '+a('/work/orthodoxy/','Orthodoxy')+', and the hosted council documents'
-    return ', '.join(links)+', and '+works
+    return ', '.join(links)+', '+guides+', and '+works
 def placement_files():
     """Static HTML paths that may carry the referral URL (the allowlist test uses this)."""
     files={r+'/index.html' for r in PAGES}
     files.add('index.html')  # the home page
     files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
-    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html'})
+    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html','quote-finder/index.html'})
+    import guide_pages
+    files.update('guides/'+g+'/index.html' for g in guide_pages.QUOTE_GUIDES)  # quote-audit pages (December 22, 2026)
     sp=ROOT/'docs/static-pages.txt'
     import seasonal_paths  # the seasonal reading paths carry no referral (December 20, 2026): quiet pages, and no new placement without the owner
     quiet={'reading/advent-2026/index.html'}|{'reading/'+sid+'/index.html' for sid in seasonal_paths.ORDER}

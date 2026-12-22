@@ -40,23 +40,38 @@ def work_line(m):
 def edition_page(m, w):
     a = m['art']
     wid = m['workId']
-    line = ''
+    main = m.get('titleMain') or w['title']
+    sub = m.get('titleSub') or ''
+    quote = ''
     if m.get('line'):
-        line = ('<blockquote class="museum-quote"><p>' + E(m['line']) + '</p>'
-                + ('<footer lang="la"><i>' + E(m['lineLatin']) + '</i></footer>' if m.get('lineLatin') else '') + '</blockquote>')
-    body = ('<div class="page-head"><div class="eyebrow">Museum edition</div><h1>' + E(w['title']) + '</h1><p class="lede">' + E(w['author'])
-            + '. The same text as the standard edition, with a cover and plate from a museum collection.</p></div>'
+        quote = ('<blockquote class="museum-quote"><p>' + E(m['line']) + '</p>'
+                 + ('<footer lang="la"><i>' + E(m['lineLatin']) + '</i></footer>' if m.get('lineLatin') else '') + '</blockquote>')
+    notes = ''
+    if m.get('workNote'):
+        notes += '<p><span class="mt-k">A note on the work</span> ' + E(m['workNote']) + '</p>'
+    if m.get('textSource'):
+        notes += '<p><span class="mt-k">Text</span> ' + E(m['textSource']) + '</p>'
+    back = ('<p class="kc-quote">\u201c' + E(m['line']) + '\u201d</p><p class="kc-by">' + E(w['author']) + ', ' + E(w['title']) + '</p>'
+            + ('<p class="kc-la" lang="la"><i>' + E(m['lineLatin']) + '</i></p>' if m.get('lineLatin') else '')
+            if m.get('line') else '<p class="kc-quote">' + E(main) + '</p><p class="kc-by">' + E(w['author']) + '</p>')
+    short = a['holder'].split(',')[0]
+    return ('<div class="museum-page"><div class="page-head"><div class="eyebrow">Museum edition</div><h1>' + E(w['title']) + '</h1><p class="lede">' + E(w['author'])
+            + '. The same text, with a museum cover.</p></div>'
             '<div class="museum-grid"><div>' + cover_html(m, w) + '<p class="museum-cap">' + credit_line(m) + '</p></div>'
-            '<div class="museum-text">' + line
-            + '<p>' + E(a.get('fit', '')) + ' Nothing in the book changes: the words, the checksum and the edition record are the standard ones. Only the cover is different.</p>'
-            + ('<p>' + E(m['note']) + '</p>' if m.get('note') else '')
-            + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> · <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a></p>'
+            '<div class="museum-text">' + quote
+            + '<p>' + E(a.get('fit', '')) + '</p>'
+            + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> \u00b7 <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a> \u00b7 <a href="#keepsake" class="museum-jump">Printable card</a></p>'
             '<p class="museum-small">Museum images are open-access works. The museum does not endorse this site. Credits are on the <a href="/credits/#museum-' + E(wid) + '">credits page</a>.</p></div></div>'
-            '<h2>Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'
-            '<figcaption>' + credit_line(m) + '</figcaption></figure>'
-            '<h2>Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica</p><p class="mt-title">' + E(w['title']) + '</p><p class="mt-author">' + E(w['author']) + '</p>'
-            '<p class="mt-rule"></p><p class="mt-note">Museum edition. Cover: ' + E(a['title']) + ', ' + E(a['artist']) + ', ' + E(a['holder'].split(',')[0]) + '.</p></div>')
-    return body
+            '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'
+            '<figcaption><cite>' + E(a['title']) + '</cite>, ' + E(a['artist']) + ', ' + E(a['date']) + '.<br>' + E(a.get('credit') or a['holder']) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.</figcaption></figure></section>'
+            '<section class="museum-title-sec" aria-labelledby="mt-h"><h2 id="mt-h" class="sr-only">Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica \u00b7 Museum edition</p>'
+            '<p class="mt-title">' + E(main) + '</p>' + ('<p class="mt-sub">' + E(sub) + '</p>' if sub else '') + '<p class="mt-mark" aria-hidden="true">\u2720</p><p class="mt-author">' + E(w['author']) + '</p>'
+            + ('<div class="mt-notes">' + notes + '</div>' if notes else '') + '</div></section>'
+            '<section class="keepsake" id="keepsake" aria-labelledby="kc-h"><h2 id="kc-h">Free printable card</h2>'
+            '<p class="kc-help">A keepsake to print, free. Use your browser\u2019s print command (or the button) and choose card or A6 size; the front and back print on separate sheets.</p>'
+            '<p class="kc-actions"><button type="button" class="btn ghost" data-print="1">Print the card</button></p>'
+            '<div class="kc-pair"><div class="kc-face kc-front"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="" decoding="async"><span class="kc-cap">' + E(a['title']).upper() + '</span></div>'
+            '<div class="kc-face kc-back">' + back + '<p class="kc-credit">' + E(a['title']) + ', ' + E(a['artist']) + ', ' + E(a['date']) + '. ' + E(short) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.<br>Free to read at bibliothecacatholica.com</p></div></div></section></div>')
 
 
 def index_page(libw):

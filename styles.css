@@ -2292,20 +2292,25 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 
 
 
-/* Quote finder (/quote-finder/): rows on hairlines, status as small tracked text, never a colored pill. */
+/* Quote finder (/quote-finder/): rows on hairlines, status as small tracked text, never a colored pill. Serif for reading, sans only on the controls. */
 .qf-form textarea{display:block;width:100%;max-width:66ch;box-sizing:border-box;padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:1.08rem/1.5 var(--serif);resize:vertical}
 .qf-form textarea:focus-visible{outline:2px solid var(--gold-ink);outline-offset:2px}
-.qf-list .qf-hit{padding:1rem .5rem 1.1rem}
-.qf-line{margin:0 0 .4rem;font:600 .78rem/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.qf-list .qf-hit{padding:1rem 0 1.1rem}
+.qf-line{margin:0 0 .4rem;font:500 .85rem/1.3 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.1em;color:var(--muted)}
 .qf-tag-exact{color:var(--rubric)}
-.qf-score{font-weight:400;letter-spacing:0;text-transform:none;margin-inline-start:.4rem}
-.qf-passage{margin:0 0 .6rem;padding:0 0 0 1rem;border-inline-start:2px solid var(--gold-ink);font:1.12rem/1.6 var(--serif);max-width:66ch}
+.qf-score{letter-spacing:0;margin-inline-start:.4rem;font-variant-caps:normal;font-style:italic}
+.qf-passage{margin:0 0 .7rem;padding:0 0 0 1rem;border-inline-start:2px solid var(--gold-ink);font:1.12rem/1.6 var(--serif);max-width:66ch}
 .qf-close .qf-passage{border-inline-start-color:var(--line)}
 .qf-passage mark{color:var(--ink);background:var(--hl-yellow);border-radius:.15em}
-.qf-where{margin:0;font:600 .95rem/1.4 var(--sans)}
-.qf-where a{color:var(--rubric)}
-.qf-ed{margin:.15rem 0 .5rem;color:var(--muted)}
+.qf-where,.qf-ed,.qf-acts{padding-inline-start:calc(1rem + 2px);max-width:66ch;box-sizing:border-box}
+.qf-where{margin:0;font:500 1.05rem/1.4 var(--serif)}
+.qf-where a{color:var(--rubric);text-decoration:none;border:0;background:none;padding:0;font-style:italic}
+.qf-where a:is(:hover,:focus-visible){text-decoration:underline}
+.qf-ed{margin:.15rem 0 .6rem;font:.9rem/1.4 var(--serif);color:var(--muted)}
 .qf-acts{margin:0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.qf-acts .btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:44px;padding-block:0;margin:0;line-height:1.2;text-decoration:none}
+.qf-status{font-family:var(--serif)}
 #qf-ask{margin-top:var(--s-5)}
+@media(max-width:560px){.qf-acts .btn{flex:1 1 100%}.qf-passage{font-size:1.05rem}}
 .cite-hint{margin:0 0 var(--s-3);color:var(--muted);font-style:italic}
 @media print{.cite-hint{display:none!important}}

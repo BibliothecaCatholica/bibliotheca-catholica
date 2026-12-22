@@ -2336,7 +2336,7 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .make-fig{margin:var(--s-4) 0 var(--s-4);clear:both}
 .make-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4);align-items:start}
 .make-scan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#f4ecd8}
-.make-text{font-size:var(--t-xs);line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:var(--s-3) var(--s-4)}
+.make-text{margin:0;font-size:var(--t-xs);line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:var(--s-3) var(--s-4)}
 .make-text p{margin:0 0 var(--s-2);font-variant-numeric:lining-nums}
 mark.slip{background:rgba(139,30,45,.16);color:inherit;padding:0 2px;border-radius:2px;box-shadow:0 0 0 1px var(--rubric)}
 [data-theme=dark] mark.slip{background:rgba(232,131,140,.22)}

@@ -67,7 +67,7 @@ def figure():
     return ('<figure class="make-fig"><div class="make-pair">'
             '<div class="make-scan"><img src="/assets/editions/dark-night-page-82.jpg" width="860" height="887" loading="lazy" '
             'alt="Part of page 82 of the 1908 printing: paragraph 8, and paragraph 9, which begins with a printed numeral 9."></div>'
-            '<div class="make-text" lang="en"><p>' + E(p8) + '</p><p>' + p9h + '</p></div></div>'
+            '<blockquote class="make-text" lang="en"><p>' + E(p8) + '</p><p>' + p9h + '</p></blockquote></div>'
             '<figcaption>Left: part of page 82 of the 1908 printing, from the Internet Archive scan. Right: the same lines as our text file holds them. '
             'The page number and running head are removed, and the footnotes follow the paragraph where the page ended. Two kinds of slip remain that we have not yet corrected: '
             'the printed numeral 9 reads as the letter g, and the dagger that marks a footnote reads as a t and a j. These are known, and a corrected edition is queued.</figcaption></figure>')
@@ -94,7 +94,7 @@ def html():
         '<h1>How we make our editions</h1>'
         '<p class="lede">Every book here starts as a named, dated, public domain printing. This page follows one of them, ' + E(w['title']) + ', from the old page to the page you read, and then says plainly where our other editions differ.</p></div>'
         '<section class="guide-section">'
-        '<figure class="make-cover"><img src="' + cover + '" width="320" height="480" alt="The painted cover of our edition of ' + E(w['title']) + '" loading="lazy">'
+        '<figure class="make-cover"><img src="' + cover + '" width="320" height="480" alt="The painted cover of our edition of ' + E(w['title']) + '." loading="lazy">'
         '<figcaption>' + E(w['title']) + ', ' + E(w['author']) + '. <a href="' + work + '">Open the book</a>.</figcaption></figure>'
         '<ol class="make-steps">'
         '<li><h2>The printing</h2><p>We begin by naming the exact printing: ' + E(w['title']) + ', translated by David Lewis, with an introductory essay by Benedict Zimmermann, O.C.D. '

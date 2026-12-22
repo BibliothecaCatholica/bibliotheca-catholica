@@ -71,7 +71,7 @@ def figure():
             '<div class="make-text" lang="en"><p>' + E(p8) + '</p><p>' + p9h + '</p></div></div>'
             '<figcaption>Left: part of page 82 of the 1908 printing, from the Internet Archive scan. Right: the same lines as our text file holds them. '
             'The page number and running head are removed, and the footnotes follow the paragraph where the page ended. Two kinds of slip remain that we have not yet corrected: '
-            'the printed numeral 9 reads as the letter g, and the dagger that marks a footnote reads as a t and a j.</figcaption></figure>')
+            'the printed numeral 9 reads as the letter g, and the dagger that marks a footnote reads as a t and a j. These are known, and a corrected edition is queued.</figcaption></figure>')
 
 
 def html():

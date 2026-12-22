@@ -758,15 +758,26 @@ def bounded(paras, e):
     return paras[a:b + 1]
 
 
-def join_lines(p, V):
-    """One paragraph's OCR lines as one string: line-end hyphens and lost hyphens resolved by the vocabulary."""
+def hyphen_parts_ok(t, V, verified, lang):
+    """A word with a hyphen inside is read only when every part is a word: a known word, a form checked on the page, or a word of the
+    language (an elided l'/d' prefix is dropped). A line-end split that did not join ("Tindi-vidualisme") fails."""
+    for x in t.split('-'):
+        x = re.split("['\u2019]", re.sub(f"[^{LETTERS}'\u2019]", '', x))[-1]
+        if not (len(x) < 2 or x in verified or known(x, V) or read_in_language(x, lang)):
+            return False
+    return True
+
+
+def join_lines(p, V, lang=None):
+    """One paragraph's OCR lines as one string: line-end hyphens and lost hyphens resolved by the vocabulary.
+    Spec key rejoinLanguage (a language code): a joined word of that language also counts, accents kept."""
     text = ''
     for line in p:
         head = text.rsplit(' ', 1)[-1] if text else ''
         tail = line.split(' ', 1)[0]
         if text.endswith(HYPHENS) and line[:1].islower():
-            joined = re.sub(r'[^A-Za-zæœ]', '', head + tail)
-            text = text[:-1] + line if known(joined, V) else text[:-1] + '-' + line
+            joined = re.sub(r'[\W\d_]', '', re.split("['\u2019]", head)[-1] + tail) if lang else re.sub(r'[^A-Za-zæœ]', '', head + tail)
+            text = text[:-1] + line if known(joined, V) or (lang and read_in_language(joined, lang)) else text[:-1] + '-' + line
         elif (head.isalpha() and (tc := re.sub(r"[^A-Za-z]+$", '', tail)).isalpha() and tc[:1].islower()
               and (not known(head, V) and not known(tc, V) and known(head + tc, V)
                    or V.get((head + tc).lower(), 0) >= 3 and (not known(head, V) or not known(tc, V)))):
@@ -1063,6 +1074,7 @@ def build(e, cache, V, unlimited=None):
     stamps_found = {'dropped': [], 'cut': []}
     foreign, foreign_rec = foreign_read(e)
     verified = set(e.get('verifiedWords', [])) | foreign | read_set(e)  # a hand fix's Greek or Hebrew reading was checked on the image
+    hyphen_check = e.get('checkHyphens', True)  # on for new reads; false reproduces the scores made before 22 December 2026
     verified |= {norm_word(w) for w in verified if SCRIPT_ANY.search(w)}
     # the graphics card reads ahead while the processor runs Tesseract; third_ocr() then finds the pages cached
     ahead = None
@@ -1194,6 +1206,16 @@ def build(e, cache, V, unlimited=None):
                 if not script_read(w, V, verified):
                     bad.append(w)
                     info['unread'][w] += 1
+            if hyphen_check and re.search(f"[{LETTERS}]-[{LETTERS}]", t):
+                # a word with a hyphen inside is checked part by part (new reads; spec key checkHyphens false keeps the old rule)
+                if not hyphen_parts_ok(t, V, verified, e.get('rejoinLanguage') or lang):
+                    form = re.sub(r"^[^\w]+|[^\w]+$", '', t)
+                    bad.append(t)
+                    info['unread'][form] += 1
+                    L['unread'] += 1
+                    L['forms'][form] += 1
+                toks.append(t)
+                continue
             m = re.match(f"^[^{LETTERS}]*([{LETTERS}][{LETTERS}0-9'*]*?)[^{LETTERS}]*$", t)
             if m and not known(m.group(1), V) and read_in_language(m.group(1), lang):
                 L['readByList'] += 1
@@ -1219,7 +1241,7 @@ def build(e, cache, V, unlimited=None):
         if verse:
             out.append('\n'.join(score_line(line, bad) for line in p))
         else:
-            text = join_lines(p, VJ)
+            text = join_lines(p, VJ, e.get('rejoinLanguage'))
             text = re.sub(r'\s+([,;:.!?])', r'\1', re.sub(r'\s+', ' ', text))
             text, nj = re.subn(r'(?<=[A-Za-z]) j(?= [a-z])', ';', text)  # a semicolon the OCR read as a lone "j"
             corrections.extend({'ocr': 'j', 'reading': ';'} for _ in range(nj))
@@ -1368,6 +1390,7 @@ def read_gate_record(e, words, unknown, info):
             **({'disclosedUncertain': len(e['disclosedUncertain'])} if e.get('disclosedUncertain') else {}),
             'foreignWords': {k: {x: v[x] for x in ('sampleSize', 'wrong', 'result')} | {'forms': len(v['forms'])}
                              for k, v in info.get('foreignWords', {}).items()},
+            'hyphenCheck': e.get('checkHyphens', True),  # true: a word with a hyphen inside was checked part by part; absent on records made before 22 December 2026
             'measured': time.strftime('%Y-%m-%d')}
 
 
@@ -1507,6 +1530,7 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
         data = ('\n'.join(head) + '\n\n'.join(paras) + '\n\n' + END + '\n').encode('utf-8')
         out_path.write_bytes(data)
         sha = hashlib.sha256(data).hexdigest()
+        body_text = '\n\n'.join(paras)
         rec = {'id': e['edition'], 'kind': 'ocr-transcription', 'title': e['sourceTitle'], 'author': e['author'],
                'rights': (f"Public domain in the USA. First published {e['firstPublished']}; the scanned printing is of {year}."
                           if basis == 'pd-date' else f"Public domain in the USA. First published in the United States in "
@@ -1532,9 +1556,10 @@ def main(spec, cache, measure=None, unlimited=None, lang_vocab=None, hunspell=No
             rec['handFixes'] = [{k: f[k] for k in ('leaf', 'page', 'ocr', 'reading')} for f in e['handFixes']]
             rec['method'] += (f" {len(e['handFixes'])} misreadings corrected by hand against the page images of this "
                               f"scan, each listed in handFixes; no wording was taken from another edition.")
-        if e.get('verifiedWords'):
-            rec['verifiedWords'] = e['verifiedWords']
-            rec['method'] += (f" {len(e['verifiedWords'])} words the vocabulary does not know (names, Latin, and foreign "
+        used = [w for w in e.get('verifiedWords', []) if w in body_text]  # a form that is not in the final text (a cut leaf, a fixed line) is not listed
+        if used:
+            rec['verifiedWords'] = used
+            rec['method'] += (f" {len(used)} words the vocabulary does not know (names, Latin, and foreign "
                               f"titles) were checked by hand against the page images and are listed in verifiedWords.")
         if e.get('disclosedUncertain'):
             rec['disclosedUncertain'] = e['disclosedUncertain']

@@ -208,6 +208,7 @@ def main(argv=None):
     ap.add_argument('--model', help='Piper voice .onnx')
     ap.add_argument('--speaker')
     ap.add_argument('--limit', type=int, help='only the first N sections (to listen before running a whole book)')
+    ap.add_argument('--skip-sections', type=int, default=0, help='leave out the first N sections (an editor\'s introduction that is not the text)')
     ap.add_argument('--out', default=os.path.join(tempfile.gettempdir(), 'bc-audio-build'))
     ap.add_argument('--resume', action='store_true', help='keep chapters whose MP3 already exists in --out (a stopped run continues)')
     ap.add_argument('--from-dir', action='store_true', help='make no audio: take the NN.mp3 files already in --out/<work>, upload them, and record (for MP3s rendered on another machine)')
@@ -226,7 +227,7 @@ def main(argv=None):
         a.voice = voice_for(work)
     text_pages = json.loads((ROOT / 'data/text-pages.json').read_text())
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
-    secs = sections(a.work, ed, blocks, text_pages)[:a.limit]
+    secs = sections(a.work, ed, blocks, text_pages)[a.skip_sections:][:a.limit]
     vocab, verse = vocabulary(blocks), work.get('category') == 'Scripture'
     name = VOICES.get(a.voice, (a.voice, ''))[0]
     engine = None
@@ -276,7 +277,7 @@ def main(argv=None):
     if a.record:
         if not client:
             sys.exit('--record needs --upload: the playlist must point at files that are on R2')
-        if len(tracks) < len(sections(a.work, ed, blocks, text_pages)):
+        if len(tracks) < len(sections(a.work, ed, blocks, text_pages)[a.skip_sections:]):
             sys.exit('--record needs the whole book (no --limit)')
         record(rec, playlist)
         print('recorded', rid, rec['time'])

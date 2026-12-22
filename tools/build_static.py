@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import museum_editions,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 from lang_codes import lang_attr
@@ -947,7 +947,7 @@ def main():
             if extras:bits.append('Includes '+oxford(extras)+'.')
             if clean_desc and clean_desc!=w['title']:bits.append(clean_desc.rstrip('.')+'.')
             answer_html='<p class="answer-summary">'+E(' '.join(bits))+'</p>'
-        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+answer_html+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
+        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+answer_html+(museum_editions.work_line(museum_editions.by_work()[w['id']]) if w['id'] in museum_editions.by_work() else '')+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
         book={'@context':'https://schema.org','@type':'Book','name':w['title'],'url':SITE+'work/'+w['id']+'/','author':{'@type':'Person','name':w['author']},'description':d,'genre':w['category']}
         if w.get('authorId') in auth_ids:book['author']['url']=SITE+'author/'+w['authorId']+'/'
         au_same=author_same_as(HUBQ.get(w.get('authorId')))
@@ -1114,6 +1114,17 @@ def main():
     out['rights']=('Rights & Permissions · Bibliotheca Catholica','What the five Bibliotheca Catholica rights badges mean, how each status is decided, and when downloads are shown. Not legal advice.',rp['rights'],[crumbs(('Rights & Permissions','rights/'))])
     out['takedown']=('Takedown requests · Bibliotheca Catholica','How a rights holder can ask Bibliotheca Catholica to remove a text, a link, or a record’s file links, and how to send a counter-notice. Not legal advice.',rp['takedown'],[crumbs(('Takedown requests','takedown/'))])
     out['credits']=('Sources and credits · Bibliotheca Catholica','Where every hosted book, portrait, and Wikipedia excerpt at Bibliotheca Catholica comes from: rights basis, evidence, source records, checksums, and credits.',credits_page.page_html(lib,hub,site_copy.HERO_CREDIT),[crumbs(('Sources and credits','credits/'))])
+    # Museum Editions preview (tools/museum_editions.py, data/museum-editions.json): static pages only
+    mlibw={w['id']:w for w in lib['works']}
+    if museum_editions.load():
+        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from an open-access museum painting, a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
+        for m in museum_editions.load():
+            mw=mlibw[m['workId']]
+            ah=m['art']['holder'].split(',')[0]
+            mdesc=next((c for c in (mw['title']+' by '+mw['author']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
+                mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
+                mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+            out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     out['licensing']=('Licensing & credits · Bibliotheca Catholica','How Bibliotheca Catholica is licensed: code AGPL, open data CC0, site writing CC BY 4.0, texts public domain in the US, plus Wikipedia and portrait credits.',rp['licensing'],[crumbs(('Licensing & credits','licensing/'))])
     # Steering C (2026-11-03) help guides: same HTML as the app (data/guides.js, written by tools/build_guides.py from tools/guide_pages.py)
     gj=json.loads((ROOT/'data/guides.js').read_text().strip()[len('window.GUIDES='):-1]);sys.path.insert(0,str(ROOT/'tools'));import guide_pages

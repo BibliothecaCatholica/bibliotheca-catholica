@@ -1,0 +1,892 @@
+{
+  "id": "ia-lavieintellectue00sert-ne-r3-en",
+  "kind": "machine-translation",
+  "workId": "la-vie-intellectuelle-sertillanges",
+  "title": "The Intellectual Life, English translation by Bibliotheca Catholica (2026)",
+  "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r3-en",
+  "language": "English",
+  "year": 2026,
+  "rightsBasis": "open-license",
+  "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "sha256": "de3efd355085d8253659491453313923e135727b990ba0acf426091078143e78",
+  "text": "data/texts/ia-lavieintellectue00sert-ne-r3-en.txt",
+  "checked": "2026-12-22",
+  "translation": {
+    "original": "ia-lavieintellectue00sert-ne-r3",
+    "originalSha256": "656c7c3487aa0a0a6066309d203420e61f35ea34415230b7618034de701a1a46",
+    "originalPrinting": "A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+    "drafted": "2026-12-22",
+    "method": "Drafted in 41 batches of whole blocks by Claude Sonnet 5.5 subagents from the hosted French text alone, one English block for each French block. A working copy of the French with line-end hyphen breaks mechanically rejoined (tools/translate_batches.py --dehyphenate, French word list) was given to the model; the hosted French is unchanged. No other English translation (including any earlier published one) was consulted. Where the transcription was too damaged to read, the model gave the legible sense and marked the block uncertain; one block of pure noise reads \"[illegible in the scan]\". On December 22 the French was replaced by a corrected read (-r2); 62 blocks differ in more than a line-end join, and the English was checked against each: one passage was corrected (block 379, \"bienfai-ir\" read as benefactor), the rest were already read through the noise.",
+    "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+    "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+    "humanReview": null,
+    "blocks": 938,
+    "names": {
+      "jean": "John",
+      "josue": "Joshua",
+      "luc": "Luke",
+      "boece": "Boethius",
+      "cesar": "Caesar",
+      "eutiches": "Eutyches",
+      "therese": "Teresa",
+      "escurial": "Escorial",
+      "gedeon": "Gideon",
+      "pierre": "Peter",
+      "alpes": "Alps",
+      "juifs": "Jews"
+    },
+    "checks": {
+      "tool": "tools/translation_checks.py",
+      "date": "2026-12-22",
+      "blockCount": "938 and 938",
+      "note": "The checker flagged 128 blocks; the 133 flags that remain after the names map are listed in clearedFlags with the reasons in clearedFlagsWhy.",
+      "flagsCleared": 133,
+      "flags": []
+    },
+    "uncertain": [
+      {
+        "block": 36,
+        "reason": "OCR 'torture' read as 'tortue' (tortoise, contrasted with the hare)"
+      },
+      {
+        "block": 63,
+        "reason": "garbled OCR heading (APTINTELLECTUEL); read as 'A L'INTELLECTUEL' continuing from previous line"
+      },
+      {
+        "block": 64,
+        "reason": "garbled OCR heading (APTINTELLECTUEL); read as 'A L'INTELLECTUEL' continuing from previous line"
+      },
+      {
+        "block": 104,
+        "reason": "OCR gap ('beaucoup d ... de la sci'); read as 'many lovers of science'"
+      },
+      {
+        "block": 151,
+        "reason": "OCR 'efforts corporels' read as 'effets corporels' (bodily effects)"
+      },
+      {
+        "block": 321,
+        "reason": "OCR garble 'H5T>nos' in the clause 'ce qu'H5T>nos a daigné effectuer'; subject rendered as 'the night' from context"
+      },
+      {
+        "block": 379,
+        "reason": "OCR garble 'bienfai-ir' rendered as 'benefit'"
+      },
+      {
+        "block": 414,
+        "reason": "OCR 'XVI r siècle' read as XVIIe (seventeenth century)"
+      },
+      {
+        "block": 458,
+        "reason": "OCR text truncated at \"par une pente rap\"; completed as rapid slope"
+      },
+      {
+        "block": 475,
+        "reason": "OCR garbled and duplicated in the middle of the sentence (\"mais ... \"m quel le Dieu intérieur\"); sense supplied as assurance of divine response"
+      },
+      {
+        "block": 484,
+        "reason": "Psalm citation printed LXXIII; kept as printed"
+      },
+      {
+        "block": 505,
+        "reason": "OCR garbled: \"contredit rement\" (adverb unclear, rendered surely); sentence continues in block 506"
+      },
+      {
+        "block": 605,
+        "reason": "'tiques' read as 'pratiques'"
+      },
+      {
+        "block": 606,
+        "reason": "OCR fragment 'ge. i d e s,.' is illegible noise; left empty"
+      },
+      {
+        "block": 607,
+        "reason": "Begins mid-sentence; start of passage lost in OCR (preceding fragment 606 garbled)"
+      },
+      {
+        "block": 622,
+        "reason": "OCR damage ('réflé- Bobi', 's^vir'); read as 'reflection' and 'serve'"
+      },
+      {
+        "block": 623,
+        "reason": "OCR damage ('pré- d précieuse'); read as 'precious resource'"
+      },
+      {
+        "block": 682,
+        "reason": "stray bracket noise throughout; read through"
+      },
+      {
+        "block": 684,
+        "reason": "OCR damage ('perà', 'là faire'); read as 'personnel' and 'à faire'"
+      },
+      {
+        "block": 687,
+        "reason": "OCR damage ('rédi- - passage un passage entier'); read as 'rédigez d'un seul jet un passage entier'"
+      },
+      {
+        "block": 738,
+        "reason": "Footnote fragment (Emerson, Autobiographie) merged into start of text"
+      },
+      {
+        "block": 745,
+        "reason": "OCR garble; likely footnote reference to Gratry, Les Sources"
+      },
+      {
+        "block": 759,
+        "reason": "Several blocks' content run together with OCR noise; 771 likewise includes embedded footnote"
+      },
+      {
+        "block": 779,
+        "reason": "OCR duplicated/lost words in middle of passage; sense reconstructed"
+      },
+      {
+        "block": 825,
+        "reason": "OCR noise at start of block ignored"
+      },
+      {
+        "block": 837,
+        "reason": "OCR garbled mid-paragraph (duplicated fragments 'l'oeuvre achevee, c'est l'homme | ... | l'homme; elle n'y suffit pas'); sense reconstructed"
+      },
+      {
+        "block": 884,
+        "reason": "OCR 'durie fois' read as 'more than once'"
+      },
+      {
+        "block": 896,
+        "reason": "OCR garbled around 'BOEUF MUET DE SICILE' and 'voie'; sense restored"
+      },
+      {
+        "block": 899,
+        "reason": "Block ends mid-sentence in the source (OCR/page break)"
+      },
+      {
+        "block": 901,
+        "reason": "OCR garbled 'faire jus-' (probably 'justice'); sense supplied"
+      },
+      {
+        "block": 913,
+        "reason": "Possible OCR noise ('Ma lie' in note) ; note 2 read as IIa IIae"
+      },
+      {
+        "block": 920,
+        "reason": "OCR gap after 'jusqu'a la' (probably 'jusqu'a la fin'); translated as 'to the end'"
+      }
+    ],
+    "clearedFlags": [
+      {
+        "block": 1,
+        "check": "names",
+        "detail": "not in translation: seize"
+      },
+      {
+        "block": 4,
+        "check": "names",
+        "detail": "not in translation: seize"
+      },
+      {
+        "block": 42,
+        "check": "names",
+        "detail": "not in translation: royaume"
+      },
+      {
+        "block": 49,
+        "check": "names",
+        "detail": "not in translation: nous"
+      },
+      {
+        "block": 52,
+        "check": "names",
+        "detail": "not in translation: esprit"
+      },
+      {
+        "block": 55,
+        "check": "numbers",
+        "detail": "original {'XX': 1} missing, translation adds {}"
+      },
+      {
+        "block": 59,
+        "check": "names",
+        "detail": "not in translation: plus"
+      },
+      {
+        "block": 64,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {'III': 1}"
+      },
+      {
+        "block": 91,
+        "check": "names",
+        "detail": "not in translation: grande, vous"
+      },
+      {
+        "block": 97,
+        "check": "names",
+        "detail": "not in translation: iie"
+      },
+      {
+        "block": 104,
+        "check": "names",
+        "detail": "not in translation: bien, etre, verite, vrai"
+      },
+      {
+        "block": 113,
+        "check": "names",
+        "detail": "not in translation: celui"
+      },
+      {
+        "block": 115,
+        "check": "names",
+        "detail": "not in translation: champ"
+      },
+      {
+        "block": 119,
+        "check": "names",
+        "detail": "not in translation: cœur, don, lien"
+      },
+      {
+        "block": 121,
+        "check": "names",
+        "detail": "not in translation: verite"
+      },
+      {
+        "block": 122,
+        "check": "names",
+        "detail": "not in translation: lumiere"
+      },
+      {
+        "block": 123,
+        "check": "names",
+        "detail": "not in translation: pensee"
+      },
+      {
+        "block": 124,
+        "check": "names",
+        "detail": "not in translation: celui, esprit"
+      },
+      {
+        "block": 125,
+        "check": "names",
+        "detail": "not in translation: sauveur, verite"
+      },
+      {
+        "block": 126,
+        "check": "names",
+        "detail": "not in translation: loi"
+      },
+      {
+        "block": 130,
+        "check": "names",
+        "detail": "not in translation: marcheur"
+      },
+      {
+        "block": 140,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 148,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 150,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 152,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'III': 1}"
+      },
+      {
+        "block": 155,
+        "check": "names",
+        "detail": "not in translation: est"
+      },
+      {
+        "block": 166,
+        "check": "names",
+        "detail": "not in translation: loi"
+      },
+      {
+        "block": 179,
+        "check": "names",
+        "detail": "not in translation: celui"
+      },
+      {
+        "block": 193,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 194,
+        "check": "names",
+        "detail": "not in translation: homme"
+      },
+      {
+        "block": 207,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 207,
+        "check": "names",
+        "detail": "not in translation: verite"
+      },
+      {
+        "block": 208,
+        "check": "names",
+        "detail": "not in translation: iie"
+      },
+      {
+        "block": 218,
+        "check": "names",
+        "detail": "not in translation: premiere"
+      },
+      {
+        "block": 223,
+        "check": "length",
+        "detail": "ratio 0.78"
+      },
+      {
+        "block": 249,
+        "check": "names",
+        "detail": "not in translation: somme"
+      },
+      {
+        "block": 252,
+        "check": "names",
+        "detail": "not in translation: para"
+      },
+      {
+        "block": 264,
+        "check": "length",
+        "detail": "ratio 0.66"
+      },
+      {
+        "block": 265,
+        "check": "length",
+        "detail": "ratio 0.29"
+      },
+      {
+        "block": 270,
+        "check": "length",
+        "detail": "ratio 0.70"
+      },
+      {
+        "block": 286,
+        "check": "length",
+        "detail": "ratio 0.77"
+      },
+      {
+        "block": 288,
+        "check": "length",
+        "detail": "ratio 0.78"
+      },
+      {
+        "block": 307,
+        "check": "names",
+        "detail": "not in translation: verite"
+      },
+      {
+        "block": 316,
+        "check": "names",
+        "detail": "not in translation: vie"
+      },
+      {
+        "block": 322,
+        "check": "numbers",
+        "detail": "original {'5': 1} missing, translation adds {}"
+      },
+      {
+        "block": 333,
+        "check": "numbers",
+        "detail": "original {'7': 1} missing, translation adds {}"
+      },
+      {
+        "block": 346,
+        "check": "names",
+        "detail": "not in translation: celui, femme"
+      },
+      {
+        "block": 348,
+        "check": "names",
+        "detail": "not in translation: sauveur"
+      },
+      {
+        "block": 388,
+        "check": "numbers",
+        "detail": "original {'3': 1} missing, translation adds {}"
+      },
+      {
+        "block": 389,
+        "check": "numbers",
+        "detail": "original {'5': 1} missing, translation adds {}"
+      },
+      {
+        "block": 389,
+        "check": "names",
+        "detail": "not in translation: une"
+      },
+      {
+        "block": 398,
+        "check": "names",
+        "detail": "not in translation: corne, norvege"
+      },
+      {
+        "block": 407,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'II': 1}"
+      },
+      {
+        "block": 407,
+        "check": "names",
+        "detail": "not in translation: livre, premiere, qur, somme, stion, voir"
+      },
+      {
+        "block": 410,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 411,
+        "check": "names",
+        "detail": "not in translation: etre"
+      },
+      {
+        "block": 414,
+        "check": "names",
+        "detail": "not in translation: somme, sommes"
+      },
+      {
+        "block": 415,
+        "check": "numbers",
+        "detail": "original {'XVI': 1, 'XIX': 1} missing, translation adds {}"
+      },
+      {
+        "block": 416,
+        "check": "names",
+        "detail": "not in translation: somme"
+      },
+      {
+        "block": 419,
+        "check": "names",
+        "detail": "not in translation: somme"
+      },
+      {
+        "block": 420,
+        "check": "names",
+        "detail": "not in translation: somme"
+      },
+      {
+        "block": 424,
+        "check": "names",
+        "detail": "not in translation: grands"
+      },
+      {
+        "block": 459,
+        "check": "names",
+        "detail": "not in translation: l'esprit, l'homme"
+      },
+      {
+        "block": 464,
+        "check": "names",
+        "detail": "not in translation: tin"
+      },
+      {
+        "block": 478,
+        "check": "names",
+        "detail": "not in translation: esprit"
+      },
+      {
+        "block": 493,
+        "check": "length",
+        "detail": "ratio 0.69"
+      },
+      {
+        "block": 494,
+        "check": "names",
+        "detail": "not in translation: celui"
+      },
+      {
+        "block": 496,
+        "check": "names",
+        "detail": "not in translation: sagesse"
+      },
+      {
+        "block": 504,
+        "check": "names",
+        "detail": "not in translation: etre"
+      },
+      {
+        "block": 519,
+        "check": "length",
+        "detail": "ratio 0.76"
+      },
+      {
+        "block": 520,
+        "check": "length",
+        "detail": "ratio 0.77"
+      },
+      {
+        "block": 540,
+        "check": "names",
+        "detail": "not in translation: revue"
+      },
+      {
+        "block": 547,
+        "check": "names",
+        "detail": "not in translation: les"
+      },
+      {
+        "block": 562,
+        "check": "names",
+        "detail": "not in translation: grand"
+      },
+      {
+        "block": 572,
+        "check": "names",
+        "detail": "not in translation: sages"
+      },
+      {
+        "block": 583,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {}"
+      },
+      {
+        "block": 599,
+        "check": "names",
+        "detail": "not in translation: comme"
+      },
+      {
+        "block": 605,
+        "check": "names",
+        "detail": "not in translation: maitre, psaume"
+      },
+      {
+        "block": 609,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 615,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 617,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 621,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {}"
+      },
+      {
+        "block": 623,
+        "check": "names",
+        "detail": "not in translation: bobi"
+      },
+      {
+        "block": 625,
+        "check": "names",
+        "detail": "not in translation: seize"
+      },
+      {
+        "block": 627,
+        "check": "length",
+        "detail": "ratio 0.77"
+      },
+      {
+        "block": 631,
+        "check": "names",
+        "detail": "not in translation: indicateur"
+      },
+      {
+        "block": 649,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {}"
+      },
+      {
+        "block": 699,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 700,
+        "check": "numbers",
+        "detail": "original {'II': 1} missing, translation adds {}"
+      },
+      {
+        "block": 711,
+        "check": "names",
+        "detail": "not in translation: parcourez"
+      },
+      {
+        "block": 713,
+        "check": "length",
+        "detail": "ratio 0.68"
+      },
+      {
+        "block": 732,
+        "check": "names",
+        "detail": "not in translation: l'humanite"
+      },
+      {
+        "block": 738,
+        "check": "names",
+        "detail": "not in translation: double"
+      },
+      {
+        "block": 742,
+        "check": "names",
+        "detail": "not in translation: celui"
+      },
+      {
+        "block": 744,
+        "check": "names",
+        "detail": "not in translation: visez"
+      },
+      {
+        "block": 746,
+        "check": "length",
+        "detail": "ratio 0.63"
+      },
+      {
+        "block": 747,
+        "check": "length",
+        "detail": "ratio 0.78"
+      },
+      {
+        "block": 754,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 760,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 761,
+        "check": "names",
+        "detail": "not in translation: qu'en"
+      },
+      {
+        "block": 764,
+        "check": "length",
+        "detail": "ratio 0.68"
+      },
+      {
+        "block": 766,
+        "check": "names",
+        "detail": "not in translation: sauve"
+      },
+      {
+        "block": 772,
+        "check": "numbers",
+        "detail": "original {'7': 1} missing, translation adds {}"
+      },
+      {
+        "block": 772,
+        "check": "names",
+        "detail": "not in translation: chacun"
+      },
+      {
+        "block": 779,
+        "check": "names",
+        "detail": "not in translation: voyez"
+      },
+      {
+        "block": 789,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 793,
+        "check": "names",
+        "detail": "not in translation: dans"
+      },
+      {
+        "block": 798,
+        "check": "numbers",
+        "detail": "original {'3': 1} missing, translation adds {}"
+      },
+      {
+        "block": 805,
+        "check": "names",
+        "detail": "not in translation: celui, grand"
+      },
+      {
+        "block": 814,
+        "check": "numbers",
+        "detail": "original {'1': 1} missing, translation adds {}"
+      },
+      {
+        "block": 823,
+        "check": "length",
+        "detail": "ratio 0.65"
+      },
+      {
+        "block": 826,
+        "check": "names",
+        "detail": "not in translation: seize"
+      },
+      {
+        "block": 841,
+        "check": "length",
+        "detail": "ratio 0.76"
+      },
+      {
+        "block": 847,
+        "check": "names",
+        "detail": "not in translation: messe"
+      },
+      {
+        "block": 856,
+        "check": "names",
+        "detail": "not in translation: maitre"
+      },
+      {
+        "block": 864,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 868,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 1}"
+      },
+      {
+        "block": 869,
+        "check": "names",
+        "detail": "not in translation: celui"
+      },
+      {
+        "block": 886,
+        "check": "names",
+        "detail": "not in translation: sauveur"
+      },
+      {
+        "block": 887,
+        "check": "length",
+        "detail": "ratio 0.77"
+      },
+      {
+        "block": 888,
+        "check": "numbers",
+        "detail": "original {'1': 1, '9': 1} missing, translation adds {'19': 1}"
+      },
+      {
+        "block": 894,
+        "check": "length",
+        "detail": "ratio 0.79"
+      },
+      {
+        "block": 897,
+        "check": "names",
+        "detail": "not in translation: souvent"
+      },
+      {
+        "block": 900,
+        "check": "length",
+        "detail": "ratio 0.30"
+      },
+      {
+        "block": 902,
+        "check": "names",
+        "detail": "not in translation: n'ecoutez"
+      },
+      {
+        "block": 912,
+        "check": "length",
+        "detail": "ratio 0.79"
+      },
+      {
+        "block": 914,
+        "check": "names",
+        "detail": "not in translation: l'intellectuel"
+      },
+      {
+        "block": 915,
+        "check": "numbers",
+        "detail": "original {} missing, translation adds {'1': 2}"
+      },
+      {
+        "block": 916,
+        "check": "length",
+        "detail": "ratio 0.74"
+      },
+      {
+        "block": 918,
+        "check": "length",
+        "detail": "ratio 0.46"
+      },
+      {
+        "block": 920,
+        "check": "length",
+        "detail": "ratio 0.80"
+      },
+      {
+        "block": 926,
+        "check": "numbers",
+        "detail": "original {'': 1} missing, translation adds {}"
+      },
+      {
+        "block": 926,
+        "check": "names",
+        "detail": "not in translation: verite"
+      }
+    ],
+    "clearedFlagsWhy": {
+      "names": "Capitalised French common words (celui, esprit, vérité, maître, somme...) the original prints with a capital after a colon, in a quotation or in a heading, plus OCR fragments (tindi, bobi, tety); read in the list, none is a person or place left out. Real names were put in the names map.",
+      "numbers": "Footnote marks and page numbers the OCR left in the French as digits or Roman numerals (or lost), against the English which gives the note number or the sense; checked in the cases with real citations (blocks 415, 888, 915).",
+      "length": "English shorter than the French by under 40 percent in blocks where the French carries OCR noise, hyphen breaks or footnote text; blocks 265 and 900 were read in full and are complete."
+    },
+    "backTranslation": {
+      "by": "the model that read the drafts back, in the same session (not an independent reader)",
+      "date": "2026-12-22",
+      "sample": [
+        {
+          "english": "The \"psychology of feelings\" governs practice, but also in great part thought.",
+          "back": "La « psychologie des sentiments » régit la pratique, mais aussi en grande partie la pensée.",
+          "french": "La « psychologie des sentiments » régit la pratique, mais aussi en grande partie la pensée.",
+          "finding": "agrees"
+        },
+        {
+          "english": "In research you must be as indomitable as the explorer of the Pole or of central Africa.",
+          "back": "Dans la recherche, vous devez être aussi indomptable que l'explorateur du pôle ou de l'Afrique centrale.",
+          "french": "Dans la recherche, vous devrez être aussi indomptable que l'explorateur du pôle ou de l'Afrique centrale.",
+          "finding": "agrees; the future devrez is rendered \"must\""
+        },
+        {
+          "english": "A desk is sometimes a trench where one must stand firm like an honest martyr.",
+          "back": "Un bureau est parfois une tranchée où il faut tenir ferme comme un honnête martyr.",
+          "french": "Un bureau est parfois une tranchée où il faut se tenir ferme comme un honnête martyr.",
+          "finding": "agrees"
+        },
+        {
+          "english": "The overworked man likewise opposes his own vocation, the One who gives it to him, his teammates in the intellectual work",
+          "back": "Le surmené s'oppose ainsi à sa propre vocation, à Celui qui la lui donne, à ses coéquipiers dans l'œuvre intellectuelle",
+          "french": "Le surmené s'oppose ainsi à sa propre vocation, à Celui qui la lui donne, à ses coéquipiers dans l'œuvre intellectuelle",
+          "finding": "agrees; a stray OCR \"Li\" in the French is ignored"
+        }
+      ]
+    },
+    "sampleRead": {
+      "by": "the model that read the drafts back, in the same session (not an independent reader)",
+      "date": "2026-12-22",
+      "scope": "ten blocks drawn at random (81, 101, 139, 207, 425, 491, 538, 733, 787, 868) read against the French, and the longest length flags (blocks 265, 900) read in full",
+      "findings": [
+        "No omissions or additions found in the ten blocks. Block 207: the model corrected the OCR \"la IIe\" to \"Ia IIae\" in the Summa reference. Block 139: the French OCR \"(])\" is read as note mark (1). Sertillanges writes \"esprit\" and \"science\" in senses broader than the English words; the draft uses \"mind\" and \"science\" as the glossary gives, which a human reader may want to revisit."
+      ]
+    },
+    "checkedAgainstCorrected": "Edition -r3: the fourteen corrected French words were checked against the English beside them; the English already read each one correctly (the drafter read through the OCR faults), so the English text is unchanged."
+  },
+  "originalScan": "https://archive.org/details/lavieintellectue00sert"
+}

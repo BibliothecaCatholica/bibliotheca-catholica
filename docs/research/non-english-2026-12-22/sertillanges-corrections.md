@@ -19,4 +19,19 @@ Not a new edition. These are the 12 forms the scorer still reports unread, settl
 
 Real text changes this settles: sim-plifier, rafraîchie, s'entraîner, and the lost first half of "participant" (169:21, to be read from the page). The others are split words that are right on the page and only fail because the joined form is not in the word list.
 
-The twenty splits where both halves are real words (labo-reuses, commer-cants, réflé-r, for-cat, do-ant and similar) are not yet settled; that needs the crops of about twenty lines and is next.
+Settled from the page crops (the engine read only the second half of each line, losing its first letters; the page shows the full word):
+
+| Split | Where | Page reading | Source |
+|---|---|---|---|
+| labo-reuses | 62:19-20 | "labo-" / "rieuses" (laborieuses; the page crop shows "rieuses") | crop |
+| commer-cants | 97:23-24 | "commer-" / "çants" (commerçants; the cedilla was lost) | crop, tesseract |
+| réflé-r | 138:26-27 | "réflé-" / "chir." (réfléchir) | crop, tesseract |
+| d'au-pui | 190:11-12 | "d'au-" / "trui" (d'autrui) | crop, tesseract |
+| per-à | 190:24-25 | "per-" / "sonnel," (personnel) | crop, tesseract |
+| per-je | 202:21-22 | "per-" / "sonne," (personne) | crop, tesseract |
+| là-che | 211:19-20 | "lâ-" / "che," (lâche; page has the circumflex) | crop |
+| ré-and | 214:11-12 | "ré-" / "pand" (répand) | crop, tesseract |
+| for-cat | 236:13-14 | "for-" / "çat" (forçat) | crop, tesseract |
+| do-ant | 236:19-20 | "do-" / "minant" (dominant; the line starts "minant ne cherche pas") | crop |
+
+The remaining hyphenated forms (eux-mê-mes, Etes-vous, Elevez-vous, humano-divin and the capitalised imperatives) are valid compounds or valid line splits. Every word here comes from an OCR engine's reading checked against the page image; none was supplied by me.

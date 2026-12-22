@@ -68,3 +68,7 @@ See [SAINTS-CALENDAR](SAINTS-CALENDAR.md): one merged, facts-only list for every
 - General Roman Calendar dates and ranks (Roman Missal check), and Dicastery for the Causes of Saints status checks.
 - Roman Martyrology dates per saint, images, and short original biographies.
 - CatholicSaints.Info links for tiers 2 and 3 remain unapproved; a hand check alone does not authorize publication.
+
+## Prayer cards
+
+`data/prayer-cards.json` holds the saints' prayer cards (a museum painting on the front, a short prayer on the back), rendered by `tools/prayer_cards.py` as the static page `/prayer-cards/` and as a "Pray with" block on the saint's profile or author page (the in-app pages read the same fields from `data/saints.js`, copied in by `tools/build_saints.py`). Rules: open-license art (CC0 or public domain) showing the right saint, one large figure in the dark Spanish and Dutch manner; the prayer copied exactly from a named printing, ideally a text we host, never composed; a doubtful attribution is labelled ("attributed to") or the prayer is left out. Add a card by adding an entry and `assets/prayer-cards/<saintId>.webp` (900x1260). Credits appear on `/credits/#images`.

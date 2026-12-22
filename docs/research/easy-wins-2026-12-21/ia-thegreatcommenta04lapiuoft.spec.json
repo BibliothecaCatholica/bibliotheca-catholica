@@ -1,0 +1,45 @@
+[
+ {
+  "edition": "ia-thegreatcommenta04lapiuoft",
+  "ia": "thegreatcommenta04lapiuoft",
+  "title": "THE GREAT COMMENTARY OF CORNELIUS À LAPIDE",
+  "sourceTitle": "The Great commentary of Cornelius à Lapide",
+  "author": "Cornelius a Lapide",
+  "year": 1892,
+  "firstPublished": "1887",
+  "rightsBasis": "pd-date",
+  "publisher": "London: John Hodges",
+  "firstLeaf": 6,
+  "lastLeaf": 541,
+  "omitted": [],
+  "secondOcr": {
+   "engine": "tesseract",
+   "langs": "eng+lat+ita",
+   "scale": 1
+  },
+  "verifiedWords": [
+   "ενόντα"
+  ],
+  "note": "Title page: The Great Commentary of Cornelius a Lapide, translated by Thomas W. Mossman, S. Luke's Gospel, John Hodges, 1892 (the printed date is partly blurred; the catalogue gives 1892). Library stamps after the last page are left out.",
+  "handFixes": [
+   {
+    "leaf": 92,
+    "page": null,
+    "ocr": "\"a bimatu\" [Greek ἀπὸ ὄστεῦς]. Thirdly, Christ must have been",
+    "reading": "\"a bimatu\" [Greek ἀπὸ διετοῦς]. Thirdly, Christ must have been"
+   },
+   {
+    "leaf": 234,
+    "page": null,
+    "ocr": "With patience, ἐν ὑπομονῆ, i.e. in the endurance of labour,",
+    "reading": "With patience, ἐν ὑπομονῇ, i.e. in the endurance of labour,"
+   },
+   {
+    "leaf": 526,
+    "page": null,
+    "ocr": "translate παροιχεῖς ἐν Ἰερουσαλῆμ by “Art thou (only) a dweller in",
+    "reading": "translate παροικεῖς ἐν Ἰερουσαλῆμ by “Art thou (only) a dweller in"
+   }
+  ]
+ }
+]

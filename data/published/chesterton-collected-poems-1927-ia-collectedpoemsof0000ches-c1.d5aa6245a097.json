@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-collectedpoemsof0000ches-c1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-collected-poems-1927-ia-collectedpoemsof0000ches-c1.d5aa6245a097.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-collected-poems-1927-ia-collectedpoemsof0000ches-c1.d5aa6245a097",
+  "title": "The Collected Poems of G. K. Chesterton",
+  "author": "G. K. Chesterton",
+  "year": 1927,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-collectedpoemsof0000ches-c1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-collected-poems-1927",
+  "editionId": "ia-collectedpoemsof0000ches-c1",
+  "hostedEditionId": "ia-collectedpoemsof0000ches-c1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-collected-poems-1927-ia-collectedpoemsof0000ches-c1.d5aa6245a097.epub",
+    "bytes": 454711,
+    "sha256": "d5aa6245a097241e32c50b96f3a0de36bb3fa1e310731d7dd78a1a59e0b21c1d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-collected-poems-1927-ia-collectedpoemsof0000ches-c1.d5aa6245a097.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-collected-poems-1927-ia-collectedpoemsof0000ches-c1.d5aa6245a097.epub",
+    "upload": {
+     "at": "2026-12-21",
+     "batch": "batch-1",
+     "bytes": 454711,
+     "sha256": "d5aa6245a097241e32c50b96f3a0de36bb3fa1e310731d7dd78a1a59e0b21c1d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 203,
+  "batch": "batch-1"
+ },
+ "seq": 202
+}

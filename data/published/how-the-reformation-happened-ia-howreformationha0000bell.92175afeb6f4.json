@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-howreformationha0000bell",
+   "url": "https://bibliothecacatholica.com/downloads/epub/how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4.epub"
+  },
+  "fringe": false,
+  "slug": "how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4",
+  "title": "How the Reformation Happened",
+  "author": "Hilaire Belloc",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-howreformationha0000bell (data/library.json)",
+  "readGate": "hosted",
+  "workId": "how-the-reformation-happened",
+  "editionId": "ia-howreformationha0000bell",
+  "hostedEditionId": "ia-howreformationha0000bell",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4.epub",
+    "bytes": 444434,
+    "sha256": "92175afeb6f44c919362ef49e24e5185e24af7313f23cebfd760c2b7a6e7c69d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/how-the-reformation-happened-ia-howreformationha0000bell.92175afeb6f4.epub",
+    "upload": {
+     "at": "2026-12-21",
+     "batch": "batch-1",
+     "bytes": 444434,
+     "sha256": "92175afeb6f44c919362ef49e24e5185e24af7313f23cebfd760c2b7a6e7c69d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 200,
+  "batch": "batch-1"
+ },
+ "seq": 199
+}

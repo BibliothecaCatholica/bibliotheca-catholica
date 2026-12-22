@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "translationsfro00thacgoog",
+   "url": "https://archive.org/details/translationsfro00thacgoog"
+  },
+  "fringe": false,
+  "slug": "ia-translationsfro00thacgoog",
+  "title": "St. Eulalia (Peristephanon III)",
+  "author": "Prudentius",
+  "year": 1890,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1890, before 1931",
+  "readGate": "hosted",
+  "workId": "prudentius-eulalia",
+  "editionId": "ia-thackeray-1890-eulalia",
+  "hostedEditionId": "ia-thackeray-1890-eulalia",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-translationsfro00thacgoog.pdf",
+    "bytes": 3799319,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/translationsfro00thacgoog/translationsfro00thacgoog.pdf",
+    "sourceSha1": "340e80c1d776f95b1d24c024a4b3813eefbacd25",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-translationsfro00thacgoog.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 3799319,
+     "sha256": "042448956c07125efbc7a60dc15be1daf5a88283370bb71b5d9e61438c3576a6",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 0,
+  "servers": [
+   "ia600909.us.archive.org",
+   "ia800909.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 5,
+  "batch": "batch-1"
+ },
+ "seq": 4
+}

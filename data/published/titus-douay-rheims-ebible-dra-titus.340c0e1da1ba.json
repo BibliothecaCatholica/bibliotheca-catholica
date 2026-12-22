@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-titus",
+   "url": "https://bibliothecacatholica.com/downloads/epub/titus-douay-rheims-ebible-dra-titus.340c0e1da1ba.epub"
+  },
+  "fringe": false,
+  "slug": "titus-douay-rheims-ebible-dra-titus.340c0e1da1ba",
+  "title": "The Epistle of St. Paul to Titus (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-titus (data/library.json)",
+  "readGate": "hosted",
+  "workId": "titus-douay-rheims",
+  "editionId": "ebible-dra-titus",
+  "hostedEditionId": "ebible-dra-titus",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/titus-douay-rheims-ebible-dra-titus.340c0e1da1ba.epub",
+    "bytes": 48662,
+    "sha256": "340c0e1da1baf8964339e40786a380511fa65d7a35f95eb5bc17989211d73cd4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/titus-douay-rheims-ebible-dra-titus.340c0e1da1ba.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/titus-douay-rheims-ebible-dra-titus.340c0e1da1ba.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 48662,
+     "sha256": "340c0e1da1baf8964339e40786a380511fa65d7a35f95eb5bc17989211d73cd4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 44,
+  "batch": "batch-1"
+ },
+ "seq": 43
+}

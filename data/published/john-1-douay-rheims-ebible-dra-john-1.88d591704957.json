@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-john-1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/john-1-douay-rheims-ebible-dra-john-1.88d591704957.epub"
+  },
+  "fringe": false,
+  "slug": "john-1-douay-rheims-ebible-dra-john-1.88d591704957",
+  "title": "The First Epistle of St. John (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-john-1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "john-1-douay-rheims",
+  "editionId": "ebible-dra-john-1",
+  "hostedEditionId": "ebible-dra-john-1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/john-1-douay-rheims-ebible-dra-john-1.88d591704957.epub",
+    "bytes": 57202,
+    "sha256": "88d59170495744df015501acd8b32a50e608c0c11e241ed68a52fdd977f50efc",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/john-1-douay-rheims-ebible-dra-john-1.88d591704957.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/john-1-douay-rheims-ebible-dra-john-1.88d591704957.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 57202,
+     "sha256": "88d59170495744df015501acd8b32a50e608c0c11e241ed68a52fdd977f50efc",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 52,
+  "batch": "batch-1"
+ },
+ "seq": 51
+}

@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 from lang_codes import lang_attr
@@ -1056,6 +1056,7 @@ def main():
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
+            if k=='prayers':extra=saint_prayers.LANDING+extra
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
         if k=='libraries':
@@ -1128,6 +1129,9 @@ def main():
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():
         out['prayer-cards']=('Prayer cards: pray with the saints · Bibliotheca Catholica','Free printable prayer cards for the saints: a museum painting on the front and a short prayer, copied exactly from a named source, on the back.',prayer_cards.index_page({w['id']:w for w in lib['works']}),[crumbs(('Prayer cards','prayer-cards/'))])
+    if saint_prayers.load():
+        saint_prayers.validate({w['id']:w for w in lib['works']},{c['id'] for c in prayer_cards.load()})
+        out['prayers-of-the-saints']=('Prayers of the saints, by the moment you need them · Bibliotheca Catholica','Prayers of the saints gathered by the moment you need them, each copied exactly from a named printing, with an honest note on whether the saint wrote it.',saint_prayers.index_page(prayer_cards.load()),[crumbs(('Prayers of the saints','prayers-of-the-saints/'))])
     out['licensing']=('Licensing & credits · Bibliotheca Catholica','How Bibliotheca Catholica is licensed: code AGPL, open data CC0, site writing CC BY 4.0, texts public domain in the US, plus Wikipedia and portrait credits.',rp['licensing'],[crumbs(('Licensing & credits','licensing/'))])
     # Steering C (2026-11-03) help guides: same HTML as the app (data/guides.js, written by tools/build_guides.py from tools/guide_pages.py)
     gj=json.loads((ROOT/'data/guides.js').read_text().strip()[len('window.GUIDES='):-1]);sys.path.insert(0,str(ROOT/'tools'));import guide_pages

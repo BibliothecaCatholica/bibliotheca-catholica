@@ -13829,6 +13829,34 @@
           "sha256": "9b72971742c53986db46b8d2cf134c50d7dad43e16227c0737977ff66ee188b3",
           "note": "A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes. The title page carries no date; the imprimatur of 9 March 1921 and the line \"Copyright by Revue des Jeunes 1921\" on the next leaf date it to 1921. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, unread words and 177 lines checked against the page images. 59,960 words, 99.98% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread: some line-end hyphen fragments (a word split across a line, such as \"rappe-lons\") remain as printed in the transcription. An English translation of this text made for this site is listed as its own edition once it is hosted.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)"
+        },
+        {
+          "id": "ia-lavieintellectue00sert-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-22",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-lavieintellectue00sert-ne (Paris, 1921, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted French text alone, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. The French is shown beside it in the reader. The French has OCR faults the translation reads through; unreadable places are marked.",
+          "sourceTitle": "The Intellectual Life, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+          "translation": {
+            "of": "ia-lavieintellectue00sert-ne",
+            "model": "Claude Sonnet 5.5",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-lavieintellectue00sert-ne-en.txt",
+          "sha256": "2c157caa79c2f7000ca87b38ea87afbccfa88f7fc70b87cb638d504a949076e0"
         }
       ]
     }

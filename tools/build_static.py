@@ -1117,10 +1117,14 @@ def main():
     # Museum Editions preview (tools/museum_editions.py, data/museum-editions.json): static pages only
     mlibw={w['id']:w for w in lib['works']}
     if museum_editions.load():
-        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small curated line of hosted texts with covers from open-access museum works.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
+        out['museum-editions']=('Museum Editions · Bibliotheca Catholica','A small, curated line of hosted Catholic texts, each with a cover from an open-access museum painting, a title page, and a free printable card.',museum_editions.index_page(mlibw),[crumbs(('Museum Editions','museum-editions/'))])
         for m in museum_editions.load():
             mw=mlibw[m['workId']]
-            out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',fit([mw['title']+' by '+mw['author']+', with a cover from '+m['art']['title']+' ('+m['art']['holder'].split(',')[0]+').'],(('The same text, with a museum cover.',),)) if False else (mw['title']+' by '+mw['author']+': the same text with a museum cover from '+m['art']['holder'].split(',')[0]+'.'),museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
+            ah=m['art']['holder'].split(',')[0]
+            mdesc=next((c for c in (mw['title']+' by '+mw['author']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
+                mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
+                mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+            out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     out['licensing']=('Licensing & credits · Bibliotheca Catholica','How Bibliotheca Catholica is licensed: code AGPL, open data CC0, site writing CC BY 4.0, texts public domain in the US, plus Wikipedia and portrait credits.',rp['licensing'],[crumbs(('Licensing & credits','licensing/'))])
     # Steering C (2026-11-03) help guides: same HTML as the app (data/guides.js, written by tools/build_guides.py from tools/guide_pages.py)
     gj=json.loads((ROOT/'data/guides.js').read_text().strip()[len('window.GUIDES='):-1]);sys.path.insert(0,str(ROOT/'tools'));import guide_pages

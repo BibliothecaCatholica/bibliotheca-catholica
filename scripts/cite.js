@@ -156,6 +156,9 @@ function open(btn,info){
 /* decorate(article, ctx): ctx.info(n) returns the citation info for paragraph n. */
 function decorate(article,ctx){
  if(!article||!document.createElement)return;
+ /* One quiet line says the marks exist; it sits outside the article, so no paragraph's text changes. */
+ if(article.parentNode&&!(article.previousElementSibling&&article.previousElementSibling.classList.contains('cite-hint'))){
+  var h=document.createElement('p');h.className='cite-hint small';h.textContent='Cite any paragraph: choose the \u00b6 mark beside it to copy its link or a citation.';article.parentNode.insertBefore(h,article)}
  Array.prototype.forEach.call(article.querySelectorAll('p[id^="reading-p-"]'),function(p){
   if(p.lastElementChild&&p.lastElementChild.classList.contains('pmark'))return;
   var n=Number(p.id.slice(10)),b=document.createElement('button');b.type='button';b.className='pmark';

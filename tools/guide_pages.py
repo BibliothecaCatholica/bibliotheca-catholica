@@ -247,7 +247,7 @@ def aquinas_prayer_html():
 def ocia_sin_grace_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
      '<h1>OCIA Study Guide: Sin, Grace, Repentance, and Confession</h1>'
-     '<p class="lede">A calm, source-grounded study sheet for Lenten OCIA sessions on sin, grace, and the Sacrament of Penance, ready to read on a phone or print for a parish class.</p></div>'
+     '<p class="lede">A calm, source-grounded study sheet for Lenten OCIA sessions on sin, grace, and the Sacrament of Penance, ready to read on a phone or print for a parish class.</p><p class="guide-actions"><button type="button" class="btn ghost guide-print" onclick="window.print()">Print or save as PDF</button></p></div>'
      '<section class="panel policy">'
      '<p class="notice"><b>Free parish handout:</b> Use your browser’s Print command (File, Print, Save as PDF) to print clean copies for any OCIA class, small group, or personal review. Every reading linked below is free, ad-free, and requires no account.</p>'
      '<h2>1. What sin is (and is not)</h2>'
@@ -300,7 +300,7 @@ def ocia_sin_grace_html():
 def ocia_starter_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · OCIA</div>'
      '<h1>OCIA Primary-Source Reading Guide</h1>'
-     '<p class="lede">A four-stage, twelve-week roadmap into classic Catholic books, all free to read in your browser or download as EPUBs for an e-reader.</p></div>'
+     '<p class="lede">A four-stage, twelve-week roadmap into classic Catholic books, all free to read in your browser or download as EPUBs for an e-reader.</p><p class="guide-actions"><button type="button" class="btn ghost guide-print" onclick="window.print()">Print or save as PDF</button></p></div>'
      '<section class="panel policy">'
      '<p class="notice"><b>Start with ten minutes a day.</b> Entering the Church is not only learning summaries; it is meeting the saints, martyrs, and thinkers in their own voice. Every link below opens a free, ad-free page in Bibliotheca Catholica.</p>'
      '<table><thead><tr><th>Stage</th><th>Core Primary Sources</th><th>What You Will Discover</th></tr></thead><tbody>'
@@ -321,7 +321,7 @@ def ocia_starter_html():
 def homeschool_companion_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Education</div>'
      '<h1>Classical Catholic Homeschool Reading Companion</h1>'
-     '<p class="lede">A free primary-source index organizing classic Catholic texts commonly assigned in classical curricula such as Kolbe Academy, Mother of Divine Grace, Seton Home Study, and TAN Academy.</p></div>'
+     '<p class="lede">A free primary-source index organizing classic Catholic texts commonly assigned in classical curricula such as Kolbe Academy, Mother of Divine Grace, Seton Home Study, and TAN Academy.</p><p class="guide-actions"><button type="button" class="btn ghost guide-print" onclick="window.print()">Print or save as PDF</button></p></div>'
      '<section class="panel policy">'
      '<p class="notice"><b>Independent companion:</b> Bibliotheca Catholica is not affiliated with or endorsed by any homeschool academy. This index simply pairs classic public-domain works with clean, ad-free browser editions, EPUBs, and reference tools.</p>'
      '<h2>Ancient and Patristic era</h2>'
@@ -523,6 +523,89 @@ def scripture_tradition_html():
      '<li><a href="/guides/misattributed-st-augustine-quotes/">Did St. Augustine Really Say That? Checking Famous Quotes Against Primary Texts</a></li>'
      '</ul>'
      '</section></div>')
+
+def verified_edition_standard_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text</h1>'
+     '<p class="lede">Every hosted book in Bibliotheca Catholica passes a strict, fail-closed pipeline before publication: edition-specific US public-domain rights verification, two-model OCR comparison with human spot-checks, structural validation, and published SHA-256 checksums. Here is how our editions differ from raw Archive.org scans and unverified copies.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. Fail-Closed Public-Domain Rights Check</h2>'
+     '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in 1930 or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. Unknown rights fail closed. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
+     '<h2>2. Two-Model OCR Verification and Read Gate</h2>'
+     '<p>Raw automated scans of 19th-century books frequently drop Latin accents, garble footnotes, or skip lines. During digitization and cleanup, we retain original source bytes, cross-check readings against page images, and log disclosed uncertainties in editor footnotes so readers know exactly where a scan is unclear.</p>'
+     '<h2>3. SHA-256 Checksums and Provenance Records</h2>'
+     '<p>Every hosted edition publishes its SHA-256 checksum, source URL, translator credits, and rights basis on the <a href="/credits/">Sources and credits</a> page, inside the reader colophon, and as machine-readable provenance JSON under <code>https://texts.bibliothecacatholica.com/provenance/</code>. If a byte ever changes, the checksum catches it immediately.</p>'
+     '<h2>4. Open Bibliographic Data (CC0)</h2>'
+     '<p>Our catalog metadata, author links, and verification records are released under CC0 1.0 on the <a href="/data/">Open Data hub</a> so scholars, developers, parishes, and AI search engines can cite stable URLs and audit every edition independently.</p>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/credits/">Sources and credits (every hosted edition and checksum)</a></li>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a></li>'
+     '<li><a href="/data/">Open Data (CC0 1.0)</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def misattributed_aquinas_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Thomas Aquinas Really Say That? Checking Famous Quotes Against the Summa</h1>'
+     '<p class="lede">Many viral quotes attributed to St. Thomas Aquinas online are modern paraphrases, loose summaries, or lines he never wrote. This audit checks three widely shared Aquinas quotes against our verified public-domain edition of the Summa Theologiae and explains how to cite the exact question and article.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “To one who has faith, no explanation is necessary...”</h2>'
+     '<p><strong>Verdict: Misattributed paraphrase.</strong> This sentence does not appear in the <em>Summa Theologiae</em> or Aquinas’s major treatises. Aquinas did not dismiss rational inquiry for believers; on the contrary, he opens the Summa by defending sacred doctrine as a true science that engages reason (<a href="/summa/1/q1/">Summa Theologiae I, q. 1</a>) and harmonizes faith and reason throughout <a href="/summa/2-2/q1/">II-II, q. 1</a>.</p>'
+     '<h2>2. “Beware the man of a single book.” (<em>Timeo hominem unius libri</em>)</h2>'
+     '<p><strong>Verdict: Unverified later attribution.</strong> Although widely credited to Aquinas since the 17th century, this Latin aphorism is not attested in his authentic surviving works. It reflects a later reputation for Aquinas’s deep mastery of Aristotle and Scripture, not a verbatim citation you should attribute to a specific Summa article.</p>'
+     '<h2>3. “Three things are necessary for the salvation of man...”</h2>'
+     '<p><strong>Verdict: Paraphrase of a Catechetical Sermon.</strong> The summary (“to know what he ought to believe, to know what he ought to desire, and to know what he ought to do”) is a faithful paraphrase of Aquinas’s opening line in his Lenten sermon on the Apostles’ Creed (<em>Collationes in Symbolum Apostolorum</em>), though modern memes frequently drop the context and cite the wrong work.</p>'
+     '<h2>How to Verify Any Aquinas Quote</h2>'
+     '<ul>'
+     '<li>Check the exact question and article directly in our <a href="/summa/">Summa Theologiae index</a> or on the <a href="/work/summa-theologiae/">work page</a>.</li>'
+     '<li>Compare Gospel citations in the <a href="/work/catena-aurea-luke/">Catena Aurea on St. Luke</a> and <a href="/work/catena-aurea-john-part-1/">St. John (Part I)</a>.</li>'
+     '<li>Follow our <a href="/guides/verify-church-father-quotes-with-ai/">quote-verification workflow</a> and always demand a book, question, and article number before sharing.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/misattributed-st-augustine-quotes/">Did St. Augustine Really Say That?</a></li>'
+     '<li><a href="/guides/aquinas-on-the-eucharist/">St. Thomas Aquinas on the Eucharist</a></li>'
+     '<li><a href="/guides/aquinas-on-prayer/">St. Thomas Aquinas on Prayer</a></li>'
+     '</ul>'
+     '</section></div>')
+
+def misattributed_chesterton_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did G. K. Chesterton Really Say That? Checking Famous Quotes Against Primary Texts</h1>'
+     '<p class="lede">G. K. Chesterton is one of the most misquoted Catholic writers on social media, often credited with crisp one-liners he paraphrased, reworked, or never wrote. This verification guide checks three famous Chesterton attributions directly against our hosted public-domain editions of his books.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “When men choose not to believe in God, they do not thereafter believe in nothing...”</h2>'
+     '<p><strong>Verdict: Unverified attribution.</strong> This famous sentence (“they then become capable of believing in anything”) is commonly credited to Chesterton, yet it does not appear verbatim in his major books such as <a href="/work/orthodoxy/">Orthodoxy</a> or <a href="/work/heretics/">Heretics</a>. It appears to be a later summary distilled from a similar line by Belgian writer Émile Cammaerts in his 1937 biography of Chesterton.</p>'
+     '<h2>2. “Christianity has not been tried and found wanting...”</h2>'
+     '<p><strong>Verdict: Authentic, from <em>What’s Wrong with the World</em>.</strong> The genuine line reads: “The Christian ideal has not been tried and found wanting. It has been found difficult; and left untried.” You can verify it directly in our hosted edition of <a href="/work/whats-wrong-world/">What’s Wrong with the World</a> (Part I, Chapter V).</p>'
+     '<h2>3. “Fairy tales do not tell children the dragons exist...”</h2>'
+     '<p><strong>Verdict: Authentic paraphrase of <em>Tremendous Trifles</em>.</strong> The exact phrasing often shared online slightly condenses Chesterton’s essay “The Red Angel” in <em>Tremendous Trifles</em> (1909), where he writes that fairy tales do not give the child the idea of the bogey, but give the child the first clear idea of the possible defeat of the bogey. Compare Chesterton’s full argument in <a href="/work/orthodoxy/">Orthodoxy</a> and <a href="/work/everlasting-man/">The Everlasting Man</a>.</p>'
+     '<h2>Browse Verified Chesterton Editions</h2>'
+     '<ul>'
+     '<li><a href="/author/g-k-chesterton/">G. K. Chesterton author page</a> (hosted books, dates, and sources)</li>'
+     '<li><a href="/work/orthodoxy/">Orthodoxy</a> (free online and EPUB)</li>'
+     '<li><a href="/work/whats-wrong-world/">What’s Wrong with the World</a> (free online)</li>'
+     '<li><a href="/work/everlasting-man/">The Everlasting Man</a> (free online and EPUB)</li>'
+     '</ul>'
+     '</section></div>')
+
+def misattributed_francis_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
+     '<h1>Did St. Francis of Assisi Really Say That? Checking the Peace Prayer and Famous Quotes</h1>'
+     '<p class="lede">Two of the most beloved quotations linked to St. Francis of Assisi, the “Peace Prayer” and “Preach the Gospel at all times,” do not come from his surviving medieval writings. This guide records their real historical status and points you to authentic Franciscan primary sources hosted free online.</p></div>'
+     '<section class="guide-section">'
+     '<h2>1. “Lord, make me an instrument of your peace...” (The Prayer of St. Francis)</h2>'
+     '<p><strong>Verdict: Not written by St. Francis.</strong> The prayer is deeply Catholic and spiritually rich, but it first appeared anonymously in French in 1912 in the devotional magazine <em>La Clochette</em>, seven centuries after St. Francis’s death. It began to be attributed to him on holy cards during the First World War.</p>'
+     '<h2>2. “Preach the Gospel at all times; if necessary, use words.”</h2>'
+     '<p><strong>Verdict: Not in St. Francis’s writings.</strong> No medieval witness attributes this exact sentence to St. Francis. It is a modern paraphrase inspired by Chapter XVII of the <em>Earlier Rule</em> (1221), where St. Francis urges the friars to preach by their deeds and example while still honoring the spoken proclamation of the Gospel.</p>'
+     '<h2>Where to Read Authentic Franciscan Sources</h2>'
+     '<ul>'
+     '<li><a href="/work/mirror-of-perfection/">The Mirror of Perfection</a> (ascribed to Brother Leo of Assisi): Early companion memoir of St. Francis’s life and sayings, hosted free online.</li>'
+     '<li><a href="/work/chesterton-francis/">Saint Francis of Assisi</a> by <a href="/author/g-k-chesterton/">G. K. Chesterton</a>: A classic 1923 biography free to read online.</li>'
+     '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow for checking viral religious quotes.</li>'
+     '</ul>'
+     '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
     return [
@@ -698,6 +781,46 @@ PAGES={
    'Read primary texts on Scripture, the rule of faith, and apostolic tradition from Irenaeus, Jerome, Augustine, Aquinas, Trent, and Vatican I.'
   ),
  },
+ 'verified-edition-standard':{
+  'title':'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
+  'desc':'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.',
+  'html':None,
+  'jsonld':_article_ld(
+   'verified-edition-standard',
+   'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
+   'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.'
+  ),
+ },
+ 'misattributed-thomas-aquinas-quotes':{
+  'title':'Did St. Thomas Aquinas Really Say That? Checking Famous Quotes Against the Summa',
+  'desc':'Audit three famous St. Thomas Aquinas quotes against the Summa Theologiae and learn how to verify any Thomistic citation by question and article.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-thomas-aquinas-quotes',
+   'Did St. Thomas Aquinas Really Say That? Checking Famous Quotes Against the Summa',
+   'Audit three famous St. Thomas Aquinas quotes against the Summa Theologiae and learn how to verify any Thomistic citation by question and article.'
+  ),
+ },
+ 'misattributed-chesterton-quotes':{
+  'title':'Did G. K. Chesterton Really Say That? Checking Famous Quotes Against Primary Texts',
+  'desc':'Check three viral G. K. Chesterton quotes against hosted public-domain editions of Orthodoxy, Heretics, and What’s Wrong with the World.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-chesterton-quotes',
+   'Did G. K. Chesterton Really Say That? Checking Famous Quotes Against Primary Texts',
+   'Check three viral G. K. Chesterton quotes against hosted public-domain editions of Orthodoxy, Heretics, and What’s Wrong with the World.'
+  ),
+ },
+ 'misattributed-st-francis-quotes':{
+  'title':'Did St. Francis of Assisi Really Say That? Checking the Peace Prayer and Famous Quotes',
+  'desc':'Check the origins of the Prayer of St. Francis and Preach the Gospel at all times against authentic early Franciscan primary texts hosted online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'misattributed-st-francis-quotes',
+   'Did St. Francis of Assisi Really Say That? Checking the Peace Prayer and Famous Quotes',
+   'Check the origins of the Prayer of St. Francis and Preach the Gospel at all times against authentic early Franciscan primary texts hosted online.'
+  ),
+ },
 }
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -716,4 +839,8 @@ def pages():
     PAGES['mary-in-the-early-church']['html']=mary_early_church_html()
     PAGES['papacy-and-apostolic-succession']['html']=papacy_succession_html()
     PAGES['scripture-and-tradition']['html']=scripture_tradition_html()
+    PAGES['verified-edition-standard']['html']=verified_edition_standard_html()
+    PAGES['misattributed-thomas-aquinas-quotes']['html']=misattributed_aquinas_html()
+    PAGES['misattributed-chesterton-quotes']['html']=misattributed_chesterton_html()
+    PAGES['misattributed-st-francis-quotes']['html']=misattributed_francis_html()
     return PAGES

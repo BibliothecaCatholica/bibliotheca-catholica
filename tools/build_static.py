@@ -1062,6 +1062,15 @@ def main():
             from library_desk import desk_html
             extra=desk_html()+extra
         if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
+        if k=='scripture':
+            extra=('<section class="panel"><h2>Hosted Patristic &amp; Classic Commentaries</h2><ul>'
+                +'<li>'+a('/work/catena-aurea-luke/','Catena Aurea on St. Luke (Part I)')+' by St. Thomas Aquinas</li>'
+                +'<li>'+a('/work/catena-aurea-john-part-1/','Catena Aurea on St. John (Part I)')+' and '+a('/work/catena-aurea-john-part-2/','Part II')+' by St. Thomas Aquinas</li>'
+                +'<li>'+a('/work/on-christian-doctrine/','On Christian Doctrine')+' by St. Augustine of Hippo</li>'
+                +'<li>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' by St. Jerome (parallel Latin and English)</li>'
+                +'<li>Douay-Rheims books hosted here: '+a('/work/book-of-wisdom-douay-rheims/','Wisdom')+', '+a('/work/ecclesiasticus-douay-rheims/','Ecclesiasticus')+', '+a('/work/book-of-job-douay-rheims/','Job')+', and '+a('/work/book-of-proverbs-douay-rheims/','Proverbs')+'</li>'
+                +'<li>'+a('/guides/scripture-and-tradition/','Scripture and Tradition in the Church Fathers and Councils')+' (topic hub)</li>'
+                +'</ul></section>')+extra
         if k=='timeline':
             extra='<p>Authors are placed by their principal-work century; additional saints use sourced life dates. Undated and legendary figures remain outside the dated sequence. Writings by a person and biographies about them are listed separately in the interactive timeline.</p><p>'+a('/saints/','Saints & Hagiography')+' · '+a('/library/','Reading room')+'</p>'
             for au in sorted(authors,key=lambda x:(x.get('century') or 999,x['name'])):

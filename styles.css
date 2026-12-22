@@ -1041,6 +1041,8 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 .pmenu-cite{margin:10px 0 0;font:15px/1.45 var(--serif);color:var(--ink2);white-space:normal;overflow-wrap:anywhere}
 .pmenu-status{margin:6px 0 0}.pmenu-status:empty{display:none}
 @media print{.reading-text .pmark,.pmenu{display:none!important}}
+/* Printable 1-page parish, OCIA, and homeschool handouts (.guide-page) */
+@media print{.guide-print,.guide-actions,.study-partner-card,.backlink{display:none!important}.guide-page{max-width:none;font-size:11pt;line-height:1.4}.guide-page h1{font-size:18pt;margin:0 0 8pt}.guide-page h2{font-size:13pt;margin:14pt 0 4pt;break-after:avoid}.guide-page ul,.guide-page ol{margin:4pt 0 8pt;padding-left:18pt}}
 /* Search inside the texts (/search-texts/, scripts/text-search.js) */
 .ts-form label{display:block;font:600 15px var(--sans);margin:0 0 8px}
 .ts-form .toolbar{margin-bottom:10px}

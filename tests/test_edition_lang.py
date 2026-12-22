@@ -31,7 +31,10 @@ class EditionLang(unittest.TestCase):
         got = dict(re.findall(r"(\w+):'([a-z]+)'", m.group(1)))
         self.assertEqual(got, LC.LANG_CODES)
         self.assertIn("id=\"reading-text\"'+langAttr(e)+'", js)
-        self.assertIn("p.lang=PAR.latin.lang||'la'", js)  # the original's column is in its own language
+        # the original's column is in its own language, and so is each extra layer's
+        self.assertIn("lang:PAR.latin.lang||'la'", js)
+        self.assertIn("lang:m.lang||'und'", js)
+        self.assertIn("p.lang=L.lang", js)
 
     def test_static_chapter_pages_and_css(self):
         self.assertIn('+lang_attr(e)+cite_attrs(w,e,d,x)', (ROOT / 'tools/build_static.py').read_text())

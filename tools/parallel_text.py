@@ -545,8 +545,8 @@ EDITIONS = {
         'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue',
         'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
     },
-    'ia-lavieintellectue00sert-ne-r2-en': {
-        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r2',
+    'ia-lavieintellectue00sert-ne-r3-en': {
+        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r3',
         'la_label': 'Éditions de la Revue des Jeunes, Paris, 1921',
     },
     'ia-regoledellavitam00cheruoft-ne-en': {

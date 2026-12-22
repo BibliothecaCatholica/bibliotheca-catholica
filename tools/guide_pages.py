@@ -886,6 +886,7 @@ def quote_verification_hub_html():
      '<h2>Tools and Verification Standards</h2>'
      '<ul>'
      '<li><a href="/quote-finder/">Quote finder</a>: Paste a line to see whether it appears word for word in our hosted texts, with the edition and a link to the paragraph.</li>'
+     '<li><a href="/quotes/">Quotations checked</a>: Well-known sayings and what our hosted books show for each, with a link to the passage.</li>'
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
      '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Fail-closed rights checks, OCR review, SHA-256 checksums, and provenance JSON records.</li>'
      '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'

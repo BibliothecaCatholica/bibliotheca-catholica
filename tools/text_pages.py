@@ -8610,8 +8610,8 @@ WORKS = {
    ('22-written-in-prospect-of-death-ii', '122', 'Written in Prospect of Death II', {'text': 'WRITTEN IN PROSPECT OF DEATH', 'occurrence': 2}, 'July 23, 1876 I WISH, with all my heart, to b', 'ceptical. [J. H. N., Feb. 13, 1881.]'),
    ('23-joannes-henricus-newman-ex-umbris-et-imaginibus-in-veri', '123', 'Joannes Henricus Newman Ex Umbris Et Imaginibus in Veritatem Die a. S. 18', ('JOANNES HENRICUS NEWMAN', 'EX UMBRIS ET IMAGINIBUS', 'IN VERITATEM', 'DIE A. S. 18'), 'Requiescat in pace My only difficulty is St.', 'ate in the evening of Aug, ii, 1890.'),
   ]),
- # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne), 10 parts.
- 'la-vie-intellectuelle-sertillanges': dict(edition='ia-lavieintellectue00sert-ne', kind='ch', noun='Chapter', nouns='Chapters',
+ # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
+ 'la-vie-intellectuelle-sertillanges': dict(edition='ia-lavieintellectue00sert-ne-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE TRANSCRIPTION ***\nOn trouve parmi les œuvres de saint Thomas une lettre à un certain frère Jean, où sont énumérés Seize',
   parts=[
    ('01-avant-propos', '1', 'Avant-propos', 'PRÉCEPTES POUR ACQUÉRIR LE TRÉSOR DE LA', 'Science. Cette lettre, authentique ou no', 'CHANDOLIN, 15 AOUT 1920.'),

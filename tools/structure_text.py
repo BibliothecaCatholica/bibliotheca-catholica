@@ -243,8 +243,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
-                  # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne), 10 parts.
-                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne'),
+                  # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r2), 10 parts.
+                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r2'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

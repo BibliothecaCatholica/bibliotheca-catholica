@@ -50,6 +50,10 @@ CITE_TAIL = re.compile(r"(?:\s+" + ONE_CITE + r")+\s*$")
 CITATION = re.compile(r"^[\W\dIM]{0,6}(?:[1-4I]{1,3} )?" + BOOKS + r"\b[.,]?,? ?(?:[ivxlcIVXLC]+|\d+)?[.:,]? ?(?:pp?[.\W]{1,3})?[\d\w]{0,4}(?:[-, ]+\d+)*\W{0,3}f?\.?$")
 
 
+REFS = re.compile(r"\s*\(\s*(?:(?:[ivxlc]{2,}|[ivxlc]+(?=\.)|\d{1,3}(?!\d))\.?,?(?:\s*[-\u2013,;]?\s*)?)+\)")       # '(xxx.-xxxiv.)', '(vii.)': a section reference
+REFLINE = re.compile(r"^[A-Z][A-Za-z. ]{2,40},? ?[ivxlc]+\.,? ?\d+[\d\u2013,. -]*$")   # 'De invent. Rhetor., ii. 53.'
+
+
 def spoken_case(m):
     """A RUN OF CAPITALS is read as words, not spelled out: 'SERVANT OF THE SERVANTS' -> 'Servant of the servants'."""
     t = m.group(0)
@@ -69,6 +73,7 @@ def speakable(block, vocab=None, verse=False):
         s = re.sub(r'^\s*\d+\s+(?=\S)', '', s)
     s = s.replace('\u2014', ', ').replace('\u2013', ' to ').replace('--', ', ')
     s = re.sub(r'\s+', ' ', s).strip()
+    s = REFS.sub('', s)
     s = CITE_TAIL.sub('', ' ' + s).strip()                                    # footnote references run on at a paragraph's end
     s = re.sub(r'(?<![\w.,])0(?= [A-Za-z])', 'O', s)                           # a scanned 'O Lord' read as zero
     s = re.sub(r'(?<=[.,;:!?\u201d"\u2019\'])\s?[1-9]\d?(?=\s+[A-Za-z]|$)', '', s)   # a footnote number after punctuation
@@ -81,7 +86,7 @@ def speakable(block, vocab=None, verse=False):
     s = re.sub(r'\b(chapter|book|part|letter|psalm|canon|session|discourse|prayer) ([IVXLC]+)(?=[.:,;]|$)', lambda m: m.group(1).capitalize() + ' ' + roman_to_int(m.group(2)), s, flags=re.I)
     s = re.sub(r'^[IVXLC]{1,7}\.?$', lambda m: roman_to_int(m.group(0).rstrip('.')) + '.', s)
     s = re.sub(r"\b[A-Z][A-Z'\u2019]+(?:[ ,;:-]+[A-Z][A-Z'\u2019]*)+\b", spoken_case, s)
-    if not re.search(r'[A-Za-z]{2}', s) or FURNITURE.match(s) or (len(s) < 60 and CITATION.match(s)):
+    if not re.search(r'[A-Za-z]{2}', s) or FURNITURE.match(s) or (len(s) < 60 and (CITATION.match(s) or REFLINE.match(s))):
         return ''
     return s
 

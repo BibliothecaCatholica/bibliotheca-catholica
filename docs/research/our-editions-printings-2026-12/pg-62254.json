@@ -1,24 +1,33 @@
 {
  "edition": "pg-62254",
  "title": "Fabiola; or, The Church of the Catacombs",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9518,
+ "sourceWords": 142588,
+ "scans": [
   {
    "identifier": "fabiola00wise",
-   "agreement": 0.9406,
-   "year": 1886
-  },
-  {
-   "identifier": "fabiola00wise_0",
-   "agreement": 0.9213,
-   "year": 1896
-  },
-  {
-   "identifier": "fabiolaorchurch02wisegoog",
-   "agreement": 0.8862,
-   "year": 1880
+   "url": "https://archive.org/details/fabiola00wise",
+   "ocrSha256": "b30e095086bbb58ed2d82b87feb25ded5baf80c251b780bf685ae9d487cb5d83",
+   "ocrNote": "SHA-256 of our own second reading of this scan, data/texts/ia-fabiola00wise-h1.txt on branch local/easy-wins-2026-12-21 (99.7% or better of words read, page-checked by the home PC). Agreement against archive.org raw OCR alone was 0.9406."
   }
- ]
+ ],
+ "titlePageLeaf": 8,
+ "method": "Cloud run, 2026-12-22: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against our own second reading of the scan (the home PC read, gate 99.5%).",
+ "editionEvidence": {
+  "printing": "New York: Benziger Brothers, 1886 (illustrated edition, copyright 1885). Title page of the scan reads: illustrated edition, dated 1886; the Gutenberg text names the same Benziger 1886 printing.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request to host the Tier 3 reads as our own editions",
+  "yearBasis": "title page of the scan, read by the home PC (page-checked) and matching the Gutenberg imprint",
+  "note": "Accepted at 95% or better against our own read of the scan. The Gutenberg text is kept (proofread, with its chapter map) rather than replaced by the machine read, so chapter pages and links stay."
+ },
+ "previously": {
+  "checked": "2026-12-13",
+  "status": "not found",
+  "note": "Raw archive.org OCR agreement was 0.9406, under 95%; accepted now against our own second reading of the same scan, which reads the scan better."
+ }
 }

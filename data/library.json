@@ -1666,8 +1666,23 @@
       "date": "1912",
       "editions": [
         {
+          "id": "pg-64882-r2",
+          "label": "Bibliotheca Catholica edition (London and Edinburgh: T. N. Foulis, 1912)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-64882-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "Transcribed from the first edition, T. N. Foulis, London and Edinburgh, 1912. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Servile State",
+          "access": "full-text",
+          "text": "data/texts/pg-64882-r2.txt",
+          "sha256": "32afa18ce6e753b54630c5c2c93b6ae8dfba009dbc607f8be745d031356c3e60",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London and Edinburgh: T. N. Foulis, 1912)"
+        },
+        {
           "id": "pg-64882",
-          "label": "Project Gutenberg #64882",
+          "label": "Project Gutenberg #64882 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/64882",
           "language": "English",
           "contributors": [],
@@ -1678,7 +1693,12 @@
           "digitalRelease": "Mar 20, 2021",
           "access": "full-text",
           "text": "data/texts/pg-64882.txt",
-          "sha256": "dd6eb9a2564ab426eb47e55b91f69eb0e786896eeb32abe165d326b71394aef1"
+          "sha256": "dd6eb9a2564ab426eb47e55b91f69eb0e786896eeb32abe165d326b71394aef1",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-64882-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -8084,8 +8104,28 @@
       "date": "1854 (this edition 1886)",
       "editions": [
         {
+          "id": "pg-62254-r2",
+          "label": "Bibliotheca Catholica edition (New York: Benziger Brothers, 1886)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-62254-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "author of introduction",
+              "name": "Brennan, Richard, 1833?-1893"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "Novel, first published 1854. Gutenberg's title page: illustrated edition, introduction by Richard Brennan, Benziger Brothers, New York, Cincinnati, and St. Louis, 1886 (“Copyright, 1885”). Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Fabiola; Or, The Church of the Catacombs",
+          "access": "full-text",
+          "text": "data/texts/pg-62254-r2.txt",
+          "sha256": "5f3bfa52428b717e3cc4dc226fb67b1d66006cad4e94140b25b7f38ac54f0a19",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Benziger Brothers, 1886)"
+        },
+        {
           "id": "pg-62254",
-          "label": "Project Gutenberg #62254",
+          "label": "Project Gutenberg #62254 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/62254",
           "language": "English",
           "contributors": [
@@ -8101,7 +8141,12 @@
           "digitalRelease": "May 28, 2020",
           "access": "full-text",
           "text": "data/texts/pg-62254.txt",
-          "sha256": "685d8c6b6efa50e89dfff95e9d6e427b63c060a32b0c12775baa6fd68f4bafb5"
+          "sha256": "685d8c6b6efa50e89dfff95e9d6e427b63c060a32b0c12775baa6fd68f4bafb5",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-62254-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

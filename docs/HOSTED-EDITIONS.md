@@ -126,7 +126,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | fp-20241220 | Essays and Addresses on the Philosophy of Religion (First Series) | 90% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
-| pg-62254 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
+| pg-62254-r2 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
 | pg-60164 | Fancies Versus Fads | 92% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | map | yes | yes | yes |
 | ia-30081003676057-c1 | Five Types | 0% | map | yes | yes | yes |
@@ -338,7 +338,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-timothy-2 | The Second Epistle of St. Paul to Timothy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-peter-2 | The Second Epistle of St. Peter (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-70175-r2 | The Secret of Father Brown | 99% | map | yes | yes | yes |
-| pg-64882 | The Servile State | 96% | map | yes | yes | yes |
+| pg-64882-r2 | The Servile State | 96% | map | yes | yes | yes |
 | ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | 0% | map | yes | yes | yes |
 | ia-sevenwordsspoken00bell | The Seven Words Spoken by Christ on the Cross | 0% | map | yes | yes | yes |
 | ia-thespiritualcombat-nb-ocr2 | The Spiritual Combat | 0% | map | yes | yes | yes |

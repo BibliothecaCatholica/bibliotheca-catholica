@@ -530,11 +530,25 @@ EDITIONS = {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
     },
-    'ia-stanselmeproslog00anseuoft': {
+    'ia-stanselmeproslog00anseuoft-r2': {
         'kind': 'dialogue', 'work': 'anselm-proslogium-monologium-cur-deus-homo',
         'source': 'sources/bc-anselm-cur-deus-homo-la.txt.gz',
         'la_label': 'Bibliotheca Catholica edition, transcribed from the Fritzsche printing, Zurich, 1886',
     },
+    'ia-saintbernardlove00bernuoft': {
+        'kind': 'chapters', 'work': 'bernard-on-the-love-of-god',
+        'source': 'sources/bc-bernard-de-diligendo-deo-la.txt.gz',
+        'la_label': 'Bibliotheca Catholica edition, transcribed from Migne, Patrologia Latina, volume 182, Paris',
+        'englishChapters': 11, 'latinChapters': 15, 'englishEnd': 'FRAGMENTS',
+        'latinTitle': 'S. BERNARDI ABBATIS\nDE DILIGENDO DEO\nLIBER SEU TRACTATUS',
+        'markTitle': 'DE DILIGENDO DEO',
+        'note': ("Latin original of On the Love of God (De diligendo Deo). A Bibliotheca Catholica edition, transcribed from Migne's "
+                 "Patrologia Latina, volume 182, from the scan at %s. The text was read from the page images by character recognition, "
+                 "and doubtful words were checked against the page image; the record of that work, with its known faults, is "
+                 "data/parallel/sources/%s.json. Left out of this reading text: the editor's admonitions and notes, the running heads, "
+                 "and the page numbers. The printing's chapter headings run CAPUT I. to CAPUT XV.; the English translation has the first "
+                 "eleven chapters. About one word in a hundred is still misread or not yet checked against the page, mostly in the "
+                 "Scripture references; these will be corrected in a later edition. Public domain.")},
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
         'la_label': 'Du Bois and Pusey, Oxford, 1838',
@@ -552,6 +566,10 @@ EDITIONS = {
     'ia-regoledellavitam00cheruoft-ne-en': {
         'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne',
         'la_label': 'Fava e Garagnani, Bologna, 1888',
+    },
+    'ia-viedesaintraymon0000cons-ne-en': {
+        'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne',
+        'la_label': 'Gaume et Cie, Paris, 1888',
     },
 }
 
@@ -1034,7 +1052,8 @@ def own_latin(rec, src):
     import latin_gate
     got = latin_gate.score(LEAF.sub(' ', src.decode('utf-8')), rec['verifiedForms'])
     gate = {k: got[k] for k in ('words', 'unread', 'readRate', 'gate', 'lists', 'verifiedForms', 'method')}
-    if got['readRate'] < got['gate']:
+    waiver = rec.get('gateWaiver')  # an owner decision to host below the gate: who, when, the lowest rate allowed, and why
+    if got['readRate'] < got['gate'] and not (waiver and got['readRate'] >= waiver['floor'] and waiver.get('by') and waiver.get('on')):
         raise SystemExit('%s: Latin read rate %.4f is below the gate' % (rec['id'], got['readRate']))
     if rec.get('readGate') != gate:
         raise SystemExit('%s: the recorded read gate is not what the pinned text yields (run --pin-own)' % rec['id'])
@@ -1300,8 +1319,54 @@ def build_translation(eid, cfg, en_raw):
     return la_text, {'id': cfg['original'], 'source': orig['source'], 'rights': orig['rights'], 'rightsBasis': orig['rightsBasis']}, groups, [], None, left
 
 
+def build_chapters(eid, cfg, en_raw):
+    """Our own Latin with numbered chapters (Bernard, On the Love of God): chapter n beside chapter n, blocks aligned by length."""
+    src = gzip.decompress((PAR / cfg['source']).read_bytes())
+    rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
+    if rec['sha256'] != sha(src):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    own_latin(rec, src)
+    la = parse_chapters(src.decode('utf-8'))
+    eb = blocks(en_raw.decode('utf-8-sig'))
+    heads = [i for i, b in enumerate(eb) if re.fullmatch(r'CHAPTER [IVXL]+\.', b)]
+    stop = next((i for i in range(heads[-1], len(eb)) if eb[i] == cfg['englishEnd']), len(eb))
+    en = [[i for i in range(a + 1, z) if not re.fullmatch(r"[A-Z][A-Z ,.'\u2019;:-]+", eb[i])] for a, z in zip(heads, heads[1:] + [stop])]
+    if len(en) != cfg['englishChapters'] or len(la) != cfg['latinChapters']:
+        raise SystemExit('%s: chapters differ from %s English and %s Latin (%d, %d)' % (
+            eid, cfg['englishChapters'], cfg['latinChapters'], len(en), len(la)))
+    roman = lambda n: ('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX')[n]
+    lines = [cfg['latinTitle'], '', cfg['note'] % (rec['source'], rec['id']), '', '*** START OF THE HOSTED TEXT: %s ***' % cfg['markTitle'], '']
+    lines += cfg['latinTitle'].split('\n') + ['']
+    marks = []  # (chapter, section) -> the section's text, in the order set down
+    num = 0
+    for c, (title, secs) in enumerate(la):
+        lines += ['CAPUT %s.' % roman(c), '']
+        if title:
+            lines += [title, '']
+        for t in secs:
+            num += 1
+            lines += ['%d. %s' % (num, t) if len(secs) > 1 or num > 1 else t, '']
+            marks.append((c, t))
+    lines += ['*** END OF THE HOSTED TEXT: %s ***' % cfg['markTitle'], '']
+    txt = '\n'.join(lines)
+    lb = blocks(txt)
+    cursor, L = 0, []
+    for c, (title, secs) in enumerate(la):
+        cursor = next(i for i in range(cursor, len(lb)) if lb[i] == 'CAPUT %s.' % roman(c)) + 1
+        idx = []
+        for t in secs:
+            cursor = next(i for i in range(cursor, len(lb)) if lb[i].endswith(t))
+            idx.append(cursor)
+            cursor += 1
+        L.append(idx)
+    shown, review = pair_chapters(en, L[:len(en)], lambda i: len(re.sub(r'\s+', ' ', eb[i])), lambda i: len(lb[i]))
+    left = {'chapters': len(la), 'chaptersPaired': len(en), 'groupsShown': len(shown), 'groupsForReview': len(review),
+            'readGate': rec['readGate']['readRate'], 'heads': {str(L[c][0]): 'CAPUT %s' % roman(c) for c in range(len(la))}}
+    return txt, rec, shown, review, None, left
+
+
 BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue,
-            'translation': build_translation}
+            'translation': build_translation, 'chapters': build_chapters}
 
 
 def check_groups(eid, en_raw, txt, groups, review):

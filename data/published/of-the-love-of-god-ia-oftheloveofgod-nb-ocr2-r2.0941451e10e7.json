@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-oftheloveofgod-nb-ocr2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub"
+  },
+  "fringe": false,
+  "slug": "of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7",
+  "title": "Of the Love of God",
+  "author": "Francis de Sales",
+  "year": 1888,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-oftheloveofgod-nb-ocr2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "of-the-love-of-god",
+  "editionId": "ia-oftheloveofgod-nb-ocr2-r2",
+  "hostedEditionId": "ia-oftheloveofgod-nb-ocr2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub",
+    "bytes": 1220982,
+    "sha256": "0941451e10e7a94202ba854544146ba2424a471fd14c2d21ff4ead7daa9f99c6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 1220982,
+     "sha256": "0941451e10e7a94202ba854544146ba2424a471fd14c2d21ff4ead7daa9f99c6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 422,
+  "batch": "batch-1"
+ },
+ "seq": 422
+}

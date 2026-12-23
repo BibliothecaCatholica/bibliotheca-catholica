@@ -45,7 +45,7 @@ def rule_sentence(today=None):
             f'United States by date is the usual basis: in {y + 1 + TERM}, that means first published in {y} or earlier, '
             f'and the line moves forward one year each January 1. A later edition is hosted only with written '
             f'evidence of another basis (no renewal, a defective notice, an open license, or the holder’s '
-            f'permission). Unknown rights fail closed.')
+            f'permission). When we cannot confirm a book’s rights, we do not host it.')
 
 
 RULE_SENTENCE = rule_sentence()

@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "2aeaa0e5509aa1116614d789345c79321829d95618cfcd3c4217f54966936916",
+  "key": "pdf/do-we-agree-ia-doweagree0000gkch.feb97d39a7da.pdf",
+  "sha256": "feb97d39a7dacb299de4833abf0a95eb70b27cb04ddd5d96467966583ecc8ad6",
+  "size": 473089,
+  "url": "https://files.bibliothecacatholica.com/pdf/do-we-agree-ia-doweagree0000gkch.feb97d39a7da.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "doweagree0000gkch",
+   "url": "https://archive.org/details/doweagree0000gkch"
+  },
+  "fringe": false,
+  "slug": "ia-doweagree0000gkch",
+  "title": "Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1928, before 1931",
+  "readGate": "hosted",
+  "workId": "do-we-agree",
+  "editionId": "ia-doweagree0000gkch",
+  "hostedEditionId": "ia-doweagree0000gkch",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-doweagree0000gkch.pdf",
+    "bytes": 3298570,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/doweagree0000gkch/doweagree0000gkch.pdf",
+    "sourceSha1": "8c1960195eccad60f3ff49e1ca60f1ae2b56ee27",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-doweagree0000gkch.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 3298570,
+     "sha256": "47ce6b1b03472c6194b6a72ec455b80c4bb30deb22e05b30480de3178020bae9",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 82004466,
+  "servers": [
+   "ia600100.us.archive.org",
+   "ia800100.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 4,
+  "batch": "batch-1"
+ },
+ "seq": 3
+}

@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "d85636bee7f5a48d810ee49ac500b1cd40d318bda1575e82189e230244b1c911",
+  "key": "pdf/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.a48e603e9552.pdf",
+  "sha256": "a48e603e9552d581c11530d3920ba5bc94c14f446ab2788f4f859eaaea5230a4",
+  "size": 1234479,
+  "url": "https://files.bibliothecacatholica.com/pdf/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.a48e603e9552.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "moldersofmedieva00cass",
+   "url": "https://archive.org/details/moldersofmedieva00cass"
+  },
+  "fringe": false,
+  "slug": "ia-moldersofmedieva00cass",
+  "title": "Molders of the Medieval Mind",
+  "author": "Francis P. Cassidy",
+  "year": 1944,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-moldersofmedieva00cass rightsEvidence",
+  "readGate": "hosted",
+  "workId": "cassidy-molders-of-the-medieval-mind",
+  "editionId": "ia-moldersofmedieva00cass",
+  "hostedEditionId": "ia-moldersofmedieva00cass",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-moldersofmedieva00cass.pdf",
+    "bytes": 12343181,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/moldersofmedieva00cass/moldersofmedieva00cass.pdf",
+    "sourceSha1": "6b940321c3c3d4b366615ea1a39d0b6d1299d2f4",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-moldersofmedieva00cass.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 12343181,
+     "sha256": "087463e81e9dddf5d58c33e984fd6cca88c5ced4de5a657e401859ddd6ecb458",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 488362366,
+  "servers": [
+   "ia600107.us.archive.org",
+   "ia800107.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 15,
+  "batch": "batch-1"
+ },
+ "seq": 14
+}

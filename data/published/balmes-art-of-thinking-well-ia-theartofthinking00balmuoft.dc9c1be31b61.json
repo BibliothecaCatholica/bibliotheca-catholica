@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-theartofthinking00balmuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/balmes-art-of-thinking-well-ia-theartofthinking00balmuoft.dc9c1be31b61.epub"
+  },
+  "fringe": false,
+  "slug": "balmes-art-of-thinking-well-ia-theartofthinking00balmuoft.dc9c1be31b61",
+  "title": "The Art of Thinking Well",
+  "author": "Jaime Balmes",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-theartofthinking00balmuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "balmes-art-of-thinking-well",
+  "editionId": "ia-theartofthinking00balmuoft",
+  "hostedEditionId": "ia-theartofthinking00balmuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/balmes-art-of-thinking-well-ia-theartofthinking00balmuoft.dc9c1be31b61.epub",
+    "bytes": 644422,
+    "sha256": "dc9c1be31b61d4003d4625a13ae4009fa1d49211252a3a534cf664ef469fa264",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/balmes-art-of-thinking-well-ia-theartofthinking00balmuoft.dc9c1be31b61.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/balmes-art-of-thinking-well-ia-theartofthinking00balmuoft.dc9c1be31b61.epub",
+    "upload": {
+     "at": "2026-12-22",
+     "batch": "batch-1",
+     "bytes": 644422,
+     "sha256": "dc9c1be31b61d4003d4625a13ae4009fa1d49211252a3a534cf664ef469fa264",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 244,
+  "batch": "batch-1"
+ },
+ "seq": 241
+}

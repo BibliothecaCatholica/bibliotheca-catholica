@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-doweagree0000gkch",
+   "url": "https://bibliothecacatholica.com/downloads/epub/do-we-agree-ia-doweagree0000gkch.2aeaa0e5509a.epub"
+  },
+  "fringe": false,
+  "slug": "do-we-agree-ia-doweagree0000gkch.2aeaa0e5509a",
+  "title": "Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-doweagree0000gkch (data/library.json)",
+  "readGate": "hosted",
+  "workId": "do-we-agree",
+  "editionId": "ia-doweagree0000gkch",
+  "hostedEditionId": "ia-doweagree0000gkch",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/do-we-agree-ia-doweagree0000gkch.2aeaa0e5509a.epub",
+    "bytes": 208053,
+    "sha256": "2aeaa0e5509aa1116614d789345c79321829d95618cfcd3c4217f54966936916",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/do-we-agree-ia-doweagree0000gkch.2aeaa0e5509a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/do-we-agree-ia-doweagree0000gkch.2aeaa0e5509a.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 208053,
+     "sha256": "2aeaa0e5509aa1116614d789345c79321829d95618cfcd3c4217f54966936916",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 133,
+  "batch": "batch-1"
+ },
+ "seq": 131
+}

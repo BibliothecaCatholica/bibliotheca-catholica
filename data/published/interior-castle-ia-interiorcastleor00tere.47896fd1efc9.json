@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-interiorcastleor00tere",
+   "url": "https://bibliothecacatholica.com/downloads/epub/interior-castle-ia-interiorcastleor00tere.47896fd1efc9.epub"
+  },
+  "fringe": false,
+  "slug": "interior-castle-ia-interiorcastleor00tere.47896fd1efc9",
+  "title": "The Interior Castle; or, The Mansions",
+  "author": "Teresa of Ávila",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-interiorcastleor00tere (data/library.json)",
+  "readGate": "hosted",
+  "workId": "interior-castle",
+  "editionId": "ia-interiorcastleor00tere",
+  "hostedEditionId": "ia-interiorcastleor00tere",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/interior-castle-ia-interiorcastleor00tere.47896fd1efc9.epub",
+    "bytes": 669899,
+    "sha256": "47896fd1efc9d364e20172fe334f02b1d3d2396a04e351023c140c338a406b61",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/interior-castle-ia-interiorcastleor00tere.47896fd1efc9.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/interior-castle-ia-interiorcastleor00tere.47896fd1efc9.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 669899,
+     "sha256": "47896fd1efc9d364e20172fe334f02b1d3d2396a04e351023c140c338a406b61",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 251,
+  "batch": "batch-1"
+ },
+ "seq": 249
+}

@@ -11,6 +11,7 @@ Rules for this file (tests/test_epub_guide.py checks them):
 - Do not favor EPUB over the reading room: the guide opens by saying the reading room needs no download.
 CHECKED is the date the vendor pages were last read."""
 from html import escape as E
+from site_copy import pd_year_copy
 import json as _json
 from pathlib import Path as _Path
 
@@ -40,7 +41,7 @@ def epub_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides</div><h1>Read an EPUB on your device</h1>'
      '<p class="lede">How to put a free EPUB file from this library on a Kindle, a Kobo, an iPhone or iPad, an Android phone or tablet, or a computer, in plain steps.</p></div>'
      '<section class="panel policy">'
-     '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">Reading Room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
+     '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">reading room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
      '<p>EPUB is a common ebook format. The EPUB files linked from this library come from the original digital libraries, such as Project Gutenberg, and are offered only for books that are in the public domain in the United States. These steps are for files without copy protection (DRM). Download the file first, then follow the steps for your device.</p>'
      '<p class="small">Sections: Kindle, Kobo, Apple Books on Mac, iPhone, and iPad, Android phones and tablets, reading apps with a catalog, Calibre on a computer, and PDF.</p>'
      '<h2 id="kindle">Kindle</h2>'
@@ -104,7 +105,7 @@ def epub_html():
      '<p class="small">Calibre does not convert books with copy protection (DRM).</p>'
      +src('calibre')+
      '<h2 id="pdf">Prefer a PDF?</h2>'
-     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some works also have a PDF edition: a work’s “Other formats” section points to the St. Isidore Library catalog in the <a href="/isidore/">Isidore Index</a>, and an Index record shows download buttons only when its rights badge allows them. You can always read a hosted text in the <a href="/library/">Reading Room</a> with no download.</p>'
+     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some works also have a PDF edition: a work’s “Other formats” section points to the St. Isidore Library catalog in the <a href="/isidore/">Isidore Index</a>, and an Index record shows download buttons only when its rights badge allows them. You can always read a hosted text in the <a href="/library/">reading room</a> with no download.</p>'
      '<p class="small">These steps come from each company’s own help pages, checked on '+CHECKED+'. Menus change from time to time; if a step does not match what you see, follow the linked help page. Bibliotheca Catholica is not affiliated with Amazon, Kobo, Apple, Google, Moon+ Reader, or calibre.</p>'
      '</section></div>')
 def _mag_url():
@@ -147,10 +148,10 @@ def verify_quotes_html():
      '<h2>Why do AI tools misquote the Church Fathers?</h2>'
      '<p>AI tools misquote the Church Fathers because popular blogs, social media posts, and unverified quote collections repeat paraphrases and false attributions across the web. When a language model predicts words from that noisy data, it often blends real Patristic ideas with invented wording or wrong treatise titles.</p>'
      '<h2>What is the fastest workflow to verify a Patristic quote?</h2>'
-     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">Reading Room</a> or <a href="/isidore/">Isidore Index</a> to confirm the wording in context.</p>'
+     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">reading room</a> or <a href="/isidore/">Isidore Index</a> to confirm the wording in context.</p>'
      '<table><thead><tr><th>Step</th><th>Tool to Use</th><th>What to Check</th></tr></thead><tbody>'
      '<tr><td>1. Locate the source</td><td>'+_mag_link('Magisterium AI','comparison_table','verify_workflow_table')+'</td><td>Ask for the exact author, treatise title, book, and chapter</td></tr>'
-     '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica Reading Room</a></td><td>Find the hosted public-domain English edition</td></tr>'
+     '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica reading room</a></td><td>Find the hosted public-domain English edition</td></tr>'
      '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/isidore/">Isidore Index</a></td><td>Confirm the sentence appears in the original work</td></tr>'
      '<tr><td>4. Read surrounding context</td><td><a href="/authors/">Author pages</a> and <a href="/reading/advent-2026/">Advent with the Fathers</a></td><td>Verify the Father’s argument is not taken out of context</td></tr>'
      '</tbody></table>'
@@ -169,7 +170,7 @@ def misattributed_augustine_html():
      '<h2>Commonly misattributed or unverified quotes</h2>'
      '<table><thead><tr><th>Popular Line</th><th>Status</th><th>How to Check It</th></tr></thead><tbody>'
      '<tr><td>“Pray as though everything depended on God; work as though everything depended on you.”</td><td>Not found in Augustine’s known writings (often linked to Ignatian tradition)</td><td>Check <a href="/work/confessions/">Confessions</a> and <a href="/guides/verify-church-father-quotes-with-ai/">our AI verification guide</a></td></tr>'
-     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">Reading Room</a> and <a href="/isidore/">Isidore Index</a></td></tr>'
+     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">reading room</a> and <a href="/isidore/">Isidore Index</a></td></tr>'
      '<tr><td>“To fall in love with God is the greatest romance.”</td><td>Widely misattributed; unverified in Augustine’s corpus</td><td>Search hosted works via <a href="/search/">Library Search</a> before citing</td></tr>'
      '<tr><td>“In essentials unity, in non-essentials liberty, in all things charity.”</td><td>Traced to seventeenth-century writers, not Augustine</td><td>Check edition dates and provenance in <a href="/credits/">Sources and credits</a></td></tr>'
      '</tbody></table>'
@@ -181,7 +182,7 @@ def misattributed_augustine_html():
      '</ul>'
      '<h2>Our three-step quote check</h2>'
      '<ol>'
-     '<li>Search for the exact phrase inside the <a href="/library/">Reading Room</a> or <a href="/search/">Library Search</a>.</li>'
+     '<li>Search for the exact phrase inside the <a href="/library/">reading room</a> or <a href="/search/">Library Search</a>.</li>'
      '<li>Confirm the surrounding paragraph so a Father’s objection or rhetorical question is not mistaken for his conclusion.</li>'
      '<li>Cite the translator, edition, and chapter using <a href="/study/">Study Desk</a> and verify source records in <a href="/credits/">Sources and credits</a>.</li>'
      '</ol>'
@@ -218,7 +219,7 @@ def aquinas_natural_law_html():
      '<h2>Continue exploring</h2>'
      '<ul>'
      '<li><a href="/summa/1-2/q71/">I-II, q. 71: Vice and Sin Considered in Themselves</a> and <a href="/summa/1-2/q88/">I-II, q. 88: Venial and Mortal Sin</a>.</li>'
-     '<li><a href="/timeline/">Timeline of Saints and Writers</a> and <a href="/library/">Reading Room</a>.</li>'
+     '<li><a href="/timeline/">Timeline of Saints and Writers</a> and <a href="/library/">reading room</a>.</li>'
      '</ul>'
      '</section></div>')
 def aquinas_prayer_html():
@@ -308,7 +309,7 @@ def ocia_starter_html():
      '<p>When your class covers sin, grace, and Confession, use our printable <a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>. For seasonal daily readings, see <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</p>'
      '<h2>How to read anywhere and verify quotes</h2>'
      '<ul>'
-     '<li>Open any hosted book on your phone from the <a href="/library/">Reading Room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
+     '<li>Open any hosted book on your phone from the <a href="/library/">reading room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
      '<li>Put public-domain books on a Kindle or Kobo using <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
      '<li>Check quotes found on social media or AI tools with <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'
@@ -366,7 +367,7 @@ def church_fathers_order_html():
      '<li>Trace how medieval theology synthesizes the Fathers in the <a href="/summa/">Summa Theologiae</a>.</li>'
      '<li>Always verify viral or AI-generated quotes against the hosted text using <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'
-     '<p>Explore more authors and editions in the <a href="/library/">Reading Room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
+     '<p>Explore more authors and editions in the <a href="/library/">reading room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
      '</section></div>')
 
 def eucharist_early_church_html():
@@ -521,13 +522,14 @@ def scripture_tradition_html():
 
 def verified_edition_standard_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Verification</div>'
-     '<h1>The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text</h1>'
-     '<p class="lede">Every hosted book in Bibliotheca Catholica passes a strict, fail-closed pipeline before publication: edition-specific US public-domain rights verification, two-model OCR comparison with human spot-checks, structural validation, and published SHA-256 checksums. Here is how our editions differ from raw Archive.org scans and unverified copies.</p></div>'
+     '<h1>The Verified Edition Standard: What We Check in Our Editions</h1>'
+     '<p class="lede">Every hosted edition is held to recorded checks before publication: an edition-specific US public-domain rights basis, a named printing, a published SHA-256 checksum, and a provenance record. Texts we transcribe ourselves also get a read score. The checks are not the same for every edition, and none of them is a proofreading.</p></div>'
      '<section class="guide-section">'
-     '<h2>1. Fail-Closed Public-Domain Rights Check</h2>'
-     '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in 1930 or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. Unknown rights fail closed. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
-     '<h2>2. Two-Model OCR Verification and Read Gate</h2>'
-     '<p>Raw automated scans of 19th-century books frequently drop Latin accents, garble footnotes, or skip lines. During digitization and cleanup, we retain original source bytes, cross-check readings against page images, and log disclosed uncertainties in editor footnotes so readers know exactly where a scan is unclear.</p>'
+     '<h2>1. Public-Domain Rights Check</h2>'
+     '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in '+pd_year_copy()+' or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. When we cannot confirm a book’s rights, we do not host it. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
+     '<h2>2. The Read Score for Texts We Transcribe</h2>'
+     '<p>For an edition we transcribe from a page scan, OCR engines read the pages and the text must reach a read score of 99.5% to be hosted. The score is the share of words that are known words, or that were checked against the page image. Misreadings are corrected against the page image and recorded in the edition’s source record, and a local vision model may propose readings from page crops that are kept only if the image shows them. A sample of the kept readings is then spot-checked. Some passages cannot be settled from the scan, and those carry an editor’s footnote saying so.</p>'
+     '<p>The score is a floor, not a proofreading: it cannot see a misreading that spells another real word. Editions that Bibliotheca Catholica prepared from another text, such as a Project Gutenberg file, have no read score. Where their credit says “checked against” a printing, the text was compared word by word with a dated scan of that printing and agreed at 95% or better. Machine-assisted translations are labelled as drafts that no person has reviewed.</p>'
      '<h2>3. SHA-256 Checksums and Provenance Records</h2>'
      '<p>Every hosted edition publishes its SHA-256 checksum, source URL, translator credits, and rights basis on the <a href="/credits/">Sources and credits</a> page, inside the reader colophon, and as machine-readable provenance JSON under <code>https://texts.bibliothecacatholica.com/provenance/</code>. If a byte ever changes, the checksum catches it immediately.</p>'
      '<h2>4. Open Bibliographic Data (CC0)</h2>'
@@ -770,7 +772,7 @@ def kindle_kobo_epubs_html():
      '<h2>2. How to Send Any EPUB to Your Device</h2>'
      '<p>Download the EPUB from any hosted work page, then follow our step-by-step setup instructions in <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> covering Kindle, Kobo, iPhone, iPad, Android, and desktop computers.</p>'
      '<h2>3. Why These Files Are Cleaner Than Raw Scans</h2>'
-     '<p>Every EPUB we publish is checked with EPUBCheck 5.1.0, carries a recorded public-domain rights basis, and includes clear edition and translator credits. Browse the full catalog in the <a href="/library/">Reading Room</a> or inspect our pipeline in <a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>.</p>'
+     '<p>Every EPUB we publish is checked with EPUBCheck 5.1.0, carries a recorded public-domain rights basis, and includes clear edition and translator credits. Browse the full catalog in the <a href="/library/">reading room</a> or inspect our pipeline in <a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>.</p>'
      '</section></div>')
 
 def read_summa_online_html():
@@ -803,7 +805,7 @@ def obsidian_study_workflow_html():
      '<p class="lede">You do not need an expensive subscription or desktop lock-in to study Catholic primary sources seriously. Bibliotheca Catholica combines a distraction-free browser reader, parallel Latin on supported texts, full-text search, PNG quote cards, and one-click Obsidian Markdown export with zero account and zero cloud.</p></div>'
      '<section class="guide-section">'
      '<h2>1. Read, Highlight, and Keep Notes Locally</h2>'
-     '<p>Open any hosted book in the <a href="/library/">Reading Room</a>. Select any passage to highlight it in color or attach a study note. Everything stays inside your browser’s local storage: no sign-up, no tracking, no sync subscription.</p>'
+     '<p>Open any hosted book in the <a href="/library/">reading room</a>. Select any passage to highlight it in color or attach a study note. Everything stays inside your browser’s local storage: no sign-up, no tracking, no sync subscription.</p>'
      '<h2>2. Export Clean Cited Markdown Straight to Obsidian</h2>'
      '<p>Open <strong>My notes</strong> inside the reader and choose <strong>Obsidian Markdown</strong>. You get a clean <code>.md</code> file with YAML frontmatter (title, author, edition, source URL, export date, and tags), <code>&gt; [!quote]</code> callouts, your notes, and direct section links ready to drop straight into your Obsidian vault.</p>'
      '<h2>3. Verify Quotes, Search Texts, and Share Cards</h2>'
@@ -857,7 +859,7 @@ def misattributed_ignatius_html():
      '<h2>1. “Wherever Jesus Christ is, there is the Catholic Church.”</h2>'
      '<p><strong>Verdict: Authentic!</strong> Found in <em>Epistle to the Smyrnaeans</em>, ch. 8, which is widely regarded as the earliest surviving written use of the phrase “Catholic Church.” Read it directly in our hosted <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>2. “The medicine of immortality” (Eucharist)</h2>'
-     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote to prevent us from dying, but that we should live for ever in Jesus Christ.”</p>'
+     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.” That is the wording of the translation hosted here; other translations word it differently.</p>'
      '<h2>3. Always Check Spurious vs. Authentic Letters</h2>'
      '<p>Several further letters circulate under Ignatius’s name (the “spurious epistles”), and the seven genuine letters also survive in an expanded, interpolated “longer recension”; both are later additions, not the work of Ignatius himself. When verifying any Ignatius quotation, confirm that it comes from one of the seven authentic letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, or Polycarp) inside our <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>Continue Reading</h2>'
@@ -885,8 +887,10 @@ def quote_verification_hub_html():
      '</ul>'
      '<h2>Tools and Verification Standards</h2>'
      '<ul>'
+     '<li><a href="/quote-finder/">Quote finder</a>: Paste a line to see whether it appears word for word in our hosted texts, with the edition and a link to the paragraph.</li>'
+     '<li><a href="/quotes/">Quotations checked</a>: Well-known sayings and what our hosted books show for each, with a link to the passage.</li>'
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
-     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Fail-closed rights checks, OCR review, SHA-256 checksums, and provenance JSON records.</li>'
+     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Rights checks, checks on scanned text, checksums, and source records.</li>'
      '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'
      '</ul>'
      '</section></div>')
@@ -907,7 +911,7 @@ def parish_ocia_kit_html():
      '<h2>2. Ready-to-Copy HTML Link Snippet</h2>'
      '<pre><code>&lt;li&gt;&lt;a href="https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/"&gt;Bibliotheca Catholica: Free OCIA Primary-Source Reading Guide&lt;/a&gt; (ad-free Catholic classics, Church Fathers, Summa Theologiae, and EPUB downloads)&lt;/li&gt;</code></pre>'
      '<h2>3. Ready-to-Copy Markdown Link Snippet</h2>'
-     '<pre><code>- [Bibliotheca Catholica: Free Catholic Reading Room &amp; Primary Sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
+     '<pre><code>- [Bibliotheca Catholica: Free Catholic reading room and primary sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
      '<h2>4. Why Librarians and Pastors Trust These Editions</h2>'
      '<p>Every hosted text follows our <a href="/guides/verified-edition-standard/">Verified Edition Standard</a>: recorded US public-domain rights basis, SHA-256 checksums, and open CC0 bibliographic data on <a href="/data/">/data/</a>. Independent project; not officially affiliated with any diocese or the Vatican.</p>'
      '</section></div>')
@@ -959,7 +963,7 @@ def best_catholic_ebooks_html():
      '<section class="guide-section">'
      '<h2>Best Free Catholic Ebook Libraries (Checked December 2026)</h2>'
      '<ul>'
-     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with '+str(_work_count())+' verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">Reading Room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
+     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with '+str(_work_count())+' verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">reading room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
      '<li><strong>Standard Ebooks ($0, painstaking typography):</strong> Small catalog of immaculately typeset public-domain literature including several classic Catholic novels and essays.</li>'
      '<li><strong>Catholic eBooks Project ($0, curated blog):</strong> Long-running, faithful Catholic curation of free ebooks and reliable external repositories.</li>'
      '<li><strong>Project Gutenberg &amp; Internet Archive ($0, massive raw archives):</strong> Huge breadth of scans and plain-text books, though formatting quality varies widely and requires manual verification.</li>'
@@ -1011,7 +1015,7 @@ PAGES={
    'A practical workflow pairing Bibliotheca Catholica’s public-domain primary texts with Magisterium AI to verify Patristic quotes, chapters, and context.',
    [
     ('Why do AI tools misquote the Church Fathers?','AI tools misquote the Church Fathers because popular blogs and quote collections repeat paraphrases and false attributions across the web, which general models reproduce.'),
-    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s Reading Room or Isidore Index to confirm the exact wording in context.'),
+    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s reading room or Isidore Index to confirm the exact wording in context.'),
    ]
   ),
  },
@@ -1146,13 +1150,13 @@ PAGES={
   ),
  },
  'verified-edition-standard':{
-  'title':'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
-  'desc':'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.',
+  'title':'The Verified Edition Standard: What We Check in Our Editions',
+  'desc':'What we check before hosting an edition: US public-domain rights, a named printing, a read score for our transcriptions, checksums, and what those do not prove.',
   'html':None,
   'jsonld':_article_ld(
    'verified-edition-standard',
-   'The Verified Edition Standard: How Bibliotheca Catholica Checks Every Text',
-   'How Bibliotheca Catholica verifies US public-domain rights, runs two-model OCR checks, publishes SHA-256 checksums, and tracks provenance JSON.'
+   'The Verified Edition Standard: What We Check in Our Editions',
+   'What we check before hosting an edition: US public-domain rights, a named printing, a read score for our transcriptions, checksums, and what those do not prove.'
   ),
  },
  'misattributed-thomas-aquinas-quotes':{
@@ -1367,6 +1371,7 @@ def _quote_help(slug):
      +_mag_discl()+
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</aside>')
+import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py); also run at the end of pages(), because build_static reads PAGES without calling pages()
 def pages():
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
@@ -1408,4 +1413,5 @@ def pages():
     for slug in QUOTE_GUIDES:
         h=PAGES[slug]['html'];assert h.endswith('</section></div>'),slug
         PAGES[slug]['html']=h[:-len('</section></div>')]+_quote_help(slug)+'</section></div>'
+    import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py)
     return PAGES

@@ -1,0 +1,16 @@
+{
+ "_note": "Hand-sourced relations between guide saints that Wikidata does not carry. Each needs a hosted block that names both: `contains` must appear in that block (tools/saints_profile.py checks it).",
+ "francis-of-assisi": [
+  {"with": "clare-of-assisi", "label": "Founded the order of women with him", "work": "life-legends-francis", "edition": "pg-6367-r2", "block": 267, "contains": "Clare made profession of the same poverty"}
+ ],
+ "thomas-aquinas": [
+  {"with": "albert-the-great", "label": "Taught at Cologne, where Thomas was taken", "work": "butler-lives-january-march", "edition": "pg-20450", "block": 1985, "contains": "Albertus Magnus teaching then at Cologne"},
+  {"with": "bonaventure", "label": "Called on him at his cell", "work": "butler-lives-july", "edition": "pg-49604", "block": 417, "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"}
+ ],
+ "bonaventure": [
+  {"with": "thomas-aquinas", "label": "Visited him", "work": "butler-lives-july", "edition": "pg-49604", "block": 417, "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"}
+ ],
+ "augustine-of-hippo": [
+  {"with": "ambrose-of-milan", "label": "Came to him at Milan", "work": "confessions", "edition": "pg-3296", "block": 150, "contains": "To Milan I came, to Ambrose the Bishop"}
+ ]
+}

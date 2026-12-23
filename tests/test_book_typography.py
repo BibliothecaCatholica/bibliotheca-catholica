@@ -56,7 +56,7 @@ class BlockKind(unittest.TestCase):
                         named = re.search(r'reading-(title|byline|heading|chapter|contents|verse)\b', head)
                         self.assertEqual('reading-' + k in head, not named, (ed, i, head))
                         seen.add(k)
-        self.assertEqual(seen, {'break', 'caps', 'note', 'para', 'quote'})
+        self.assertEqual(seen, {'argument', 'break', 'caps', 'note', 'para', 'quote', 'summary'})
 
     def test_browser_renderer_and_styles_carry_the_kinds(self):
         js = (ROOT / 'scripts/library.js').read_text()

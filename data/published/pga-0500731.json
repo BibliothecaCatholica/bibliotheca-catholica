@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "7c2fc91149367f88c4ae93f44e2665708018cdfc0f49838864f343451e292069",
+  "key": "pdf/baring-c-pga-0500731.8969d57f95b3.pdf",
+  "sha256": "8969d57f95b3b9309203bdba5a6eac08dd7daafb43f78436d050423b96f29d5c",
+  "size": 2823599,
+  "url": "https://files.bibliothecacatholica.com/pdf/baring-c-pga-0500731.8969d57f95b3.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "pdf-print",
+   "id": "pga-0500731",
+   "url": "https://gutenberg.net.au/ebooks05/0500731h.html"
+  },
+  "fringe": false,
+  "slug": "pga-0500731",
+  "title": "C",
+  "author": "Maurice Baring",
+  "year": 1924,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0500731 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "baring-c",
+  "editionId": "pga-0500731",
+  "hostedEditionId": "pga-0500731",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/pga-0500731.pdf",
+    "bytes": 2830467,
+    "sha256": "0bffc5d6787e3d7fe758880e286c20bf7db4d5a11029223d6672a7f67246350e",
+    "sourceUrl": null,
+    "localPath": "data/sources/pdf-prints/pga-0500731.pdf",
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/pga-0500731.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 2830467,
+     "sha256": "0bffc5d6787e3d7fe758880e286c20bf7db4d5a11029223d6672a7f67246350e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
+  "priority": 316,
+  "batch": "batch-1"
+ },
+ "seq": 314
+}

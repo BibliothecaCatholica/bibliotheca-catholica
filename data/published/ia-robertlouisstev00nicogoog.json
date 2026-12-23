@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "c408ec70ce47b65e0cbeb9e6a152678f6ac28a9d23dd028cb31e6b0d281ba3d1",
+  "key": "pdf/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.3cf95721dfdb.pdf",
+  "sha256": "3cf95721dfdbe662820a0b84d6d962a943f6d7d2316f2d177d914659c2895660",
+  "size": 525429,
+  "url": "https://files.bibliothecacatholica.com/pdf/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.3cf95721dfdb.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "robertlouisstev00nicogoog",
+   "url": "https://archive.org/details/robertlouisstev00nicogoog"
+  },
+  "fringe": false,
+  "slug": "ia-robertlouisstev00nicogoog",
+  "title": "Robert Louis Stevenson (Bookman Booklet)",
+  "author": "G. K. Chesterton and W. Robertson Nicoll",
+  "year": 1906,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1906, before 1931",
+  "readGate": "hosted",
+  "workId": "chesterton-robert-louis-stevenson",
+  "editionId": "ia-robertlouisstev00nicogoog",
+  "hostedEditionId": "ia-robertlouisstev00nicogoog",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-robertlouisstev00nicogoog.pdf",
+    "bytes": 559150,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/robertlouisstev00nicogoog/robertlouisstev00nicogoog.pdf",
+    "sourceSha1": "d227daf2e9a922dfb37db8f74f7d4fb9e3113780",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-robertlouisstev00nicogoog.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 559150,
+     "sha256": "2a54be7bc649e14cc8a5c33b5460eb21a4f641f3bfacc3c205ca37cee33cd1b9",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 6680934,
+  "servers": [
+   "ia600106.us.archive.org",
+   "ia800106.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 1,
+  "batch": "batch-1"
+ },
+ "seq": 0
+}

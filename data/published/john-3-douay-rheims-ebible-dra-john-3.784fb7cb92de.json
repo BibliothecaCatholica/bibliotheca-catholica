@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-john-3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/john-3-douay-rheims-ebible-dra-john-3.784fb7cb92de.epub"
+  },
+  "fringe": false,
+  "slug": "john-3-douay-rheims-ebible-dra-john-3.784fb7cb92de",
+  "title": "The Third Epistle of St. John (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-john-3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "john-3-douay-rheims",
+  "editionId": "ebible-dra-john-3",
+  "hostedEditionId": "ebible-dra-john-3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/john-3-douay-rheims-ebible-dra-john-3.784fb7cb92de.epub",
+    "bytes": 43020,
+    "sha256": "784fb7cb92deaa27da7b2a8a60b68f2e5ae5f021fcc6c75eb5c8826bfdd41c3f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/john-3-douay-rheims-ebible-dra-john-3.784fb7cb92de.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/john-3-douay-rheims-ebible-dra-john-3.784fb7cb92de.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 43020,
+     "sha256": "784fb7cb92deaa27da7b2a8a60b68f2e5ae5f021fcc6c75eb5c8826bfdd41c3f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 37,
+  "batch": "batch-1"
+ },
+ "seq": 35
+}

@@ -28,9 +28,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
+import published  # noqa: E402
 from rights_rule import pd_by_date, pd_last_year  # noqa: E402
 
-MANIFEST = ROOT / 'data/r2-manifest.json'
 SOURCES = ROOT / 'data/r2-sources.json'
 DOC = ROOT / 'docs/R2-INVENTORY.md'
 BUCKET = 'bibliotheca-files'
@@ -265,16 +265,35 @@ def build(snap, library, old):
              'files': [{'kind': 'pdf', 'key': f'pdf/{eid}.pdf', 'bytes': path.stat().st_size, 'sha256': sha256(path),
                         'sourceUrl': None, 'localPath': str(path.relative_to(ROOT))}]}, 'source-pdf')
 
-    items.sort(key=lambda it: (it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
-    for n, it in enumerate(items, 1):
+    # Items already in the manifest keep their place, priority and batch, so adding an edition changes only that edition's
+    # record (the per-edition files under data/published/ rely on this). New items follow in rank order (tier, size, slug)
+    # and take the next priority; priority is a stable rank, not a position. Compute any size or tier order from `tier` and
+    # the files where it is needed.
+    known = {it['slug']: (n, it) for n, it in enumerate(old.get('items', []))}
+    kept = sorted((it for it in items if it['slug'] in known), key=lambda it: known[it['slug']][0])
+    fresh = sorted((it for it in items if it['slug'] not in known),
+                   key=lambda it: (it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
+    top = max([o.get('priority', 0) for _, o in known.values()] or [0])
+    for it in kept:
+        it['priority'] = known[it['slug']][1].get('priority', top + 1)
+    for n, it in enumerate(fresh, top + 1):
         it['priority'] = n
+    items = kept + fresh
     sizes = {it['slug']: sum(f['bytes'] for f in it['files']) for it in items}
-    # Batches follow the ranking: 1, what pairs with or was built from hosted texts (tiers 1 to 3); 2, near-gate books and
-    # series completions (tiers 4 and 5); 3, research candidates (tier 6). A batch over BATCH_TARGET spills into the next.
-    # Non-renewal scans not yet approved for hosting join no batch until the owner reviews them.
+    # Batches: 1, what pairs with or was built from hosted texts (tiers 1 to 3); 2, near-gate books and series completions
+    # (tiers 4 and 5); 3, research candidates (tier 6). A new item joins the first batch from its group with room under
+    # BATCH_TARGET; an item already placed keeps its batch. Non-renewal scans not yet approved for hosting join no batch
+    # until the owner reviews them.
     groups = {1: 1, 2: 1, 3: 1, 4: 2, 5: 2, 6: 3}
     batches = {}
-    for it in items:
+    for it in kept:
+        if it.get('ownerReview'):
+            continue
+        ob = known[it['slug']][1].get('batch')
+        if ob:
+            batches.setdefault(ob, []).append(it['slug'])
+            it['batch'] = ob
+    for it in fresh:
         if it.get('ownerReview'):
             continue
         n = groups[it['tier']]
@@ -282,6 +301,12 @@ def build(snap, library, old):
             n += 1
         batches.setdefault(f'batch-{n}', []).append(it['slug'])
         it['batch'] = f'batch-{n}'
+    for it in kept:
+        if not it.get('ownerReview') and 'batch' not in it:
+            n = groups[it['tier']]
+            while sum(sizes[s] for s in batches.get(f'batch-{n}', [])) + sizes[it['slug']] > BATCH_TARGET:
+                n += 1
+            batches.setdefault(f'batch-{n}', []).append(it['slug']); it['batch'] = f'batch-{n}'
     batches = dict(sorted(batches.items(), key=lambda kv: int(kv[0].split('-')[1])))
     excluded.sort(key=lambda x: x['source']['id'])
     return {
@@ -302,7 +327,7 @@ def mb(n):
     return f'{n / 1e6:.1f} MB'
 
 
-def write_doc(m):
+def write_doc(m, path=None):
     items = m['items']
     total = sum(f['bytes'] for it in items for f in it['files'])
     held = sum(f['bytes'] for it in items for f in it['files'] if f['localPath'])
@@ -339,7 +364,7 @@ def write_doc(m):
     lines += ['', 'Fringe flags: no work in `data/library.json` is flagged in `data/editorial-flags.json` (its flags cover Isidore index',
               'records, which are never featured or pre-rendered), so every item here carries `fringe: false`. A flagged item would get',
               'an original-scan page with no featured placement.', '']
-    DOC.write_text('\n'.join(lines))
+    Path(path or DOC).write_text('\n'.join(lines))
 
 
 def main(argv=None):
@@ -352,19 +377,18 @@ def main(argv=None):
     if a.refresh:
         ids = set(snap.get('archiveOrg', {})) | set(catalogue_scans(library)) | set(witness_scans(library)) | set(snap.get('candidates', {}))
         snap = refresh(ids)
-    old = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    old = published.load_manifest()
     m = build(snap, library, old)
-    text = json.dumps(m, indent=1, ensure_ascii=False) + '\n'
     if a.check:
-        before = (MANIFEST.read_text() if MANIFEST.exists() else '', DOC.read_text() if DOC.exists() else '')
-        write_doc(m)
-        MANIFEST.write_text(text)
-        after = (MANIFEST.read_text(), DOC.read_text())
-        if before != after:
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            write_doc(m, Path(d) / 'doc.md')
+            doc = (Path(d) / 'doc.md').read_text()
+        if json.dumps(m, indent=1, ensure_ascii=False) != json.dumps(old, indent=1, ensure_ascii=False) or (DOC.exists() and DOC.read_text() != doc):
             print('r2 inventory is out of date: run python3 tools/r2_inventory.py')
             return 1
         return 0
-    MANIFEST.write_text(text)
+    published.save_manifest(m)
     write_doc(m)
     total = sum(f['bytes'] for it in m['items'] for f in it['files'])
     print(f"R2 inventory: {len(m['items'])} items, {gb(total)}; {len(m['excluded'])} excluded; batches: "

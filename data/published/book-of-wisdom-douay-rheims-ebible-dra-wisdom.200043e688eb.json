@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-wisdom",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-wisdom-douay-rheims-ebible-dra-wisdom.200043e688eb.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-wisdom-douay-rheims-ebible-dra-wisdom.200043e688eb",
+  "title": "The Book of Wisdom (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-wisdom (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-wisdom-douay-rheims",
+  "editionId": "ebible-dra-wisdom",
+  "hostedEditionId": "ebible-dra-wisdom",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-wisdom-douay-rheims-ebible-dra-wisdom.200043e688eb.epub",
+    "bytes": 111350,
+    "sha256": "200043e688ebe2839846ac47cde5afd8243f341eaf24bc4288b2998819bb9c25",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-wisdom-douay-rheims-ebible-dra-wisdom.200043e688eb.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-wisdom-douay-rheims-ebible-dra-wisdom.200043e688eb.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 111350,
+     "sha256": "200043e688ebe2839846ac47cde5afd8243f341eaf24bc4288b2998819bb9c25",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 89,
+  "batch": "batch-1"
+ },
+ "seq": 87
+}

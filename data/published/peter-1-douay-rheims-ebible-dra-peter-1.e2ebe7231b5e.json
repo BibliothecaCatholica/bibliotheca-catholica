@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-peter-1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/peter-1-douay-rheims-ebible-dra-peter-1.e2ebe7231b5e.epub"
+  },
+  "fringe": false,
+  "slug": "peter-1-douay-rheims-ebible-dra-peter-1.e2ebe7231b5e",
+  "title": "The First Epistle of St. Peter (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-peter-1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "peter-1-douay-rheims",
+  "editionId": "ebible-dra-peter-1",
+  "hostedEditionId": "ebible-dra-peter-1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/peter-1-douay-rheims-ebible-dra-peter-1.e2ebe7231b5e.epub",
+    "bytes": 58023,
+    "sha256": "e2ebe7231b5ebefe0ec3a9a2f1e8f87a95396c2f7ade089266ba0d15e5c2b567",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/peter-1-douay-rheims-ebible-dra-peter-1.e2ebe7231b5e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/peter-1-douay-rheims-ebible-dra-peter-1.e2ebe7231b5e.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 58023,
+     "sha256": "e2ebe7231b5ebefe0ec3a9a2f1e8f87a95396c2f7ade089266ba0d15e5c2b567",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 55,
+  "batch": "batch-1"
+ },
+ "seq": 53
+}

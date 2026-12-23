@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-ecclesiastes",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.4d7f07a11978.epub"
+  },
+  "fringe": false,
+  "slug": "ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.4d7f07a11978",
+  "title": "Ecclesiastes (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-ecclesiastes (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ecclesiastes-douay-rheims",
+  "editionId": "ebible-dra-ecclesiastes",
+  "hostedEditionId": "ebible-dra-ecclesiastes",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.4d7f07a11978.epub",
+    "bytes": 75900,
+    "sha256": "4d7f07a11978eb28d88374d9f0aab301fa1401bf93c667cb00f544cec939254a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.4d7f07a11978.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ecclesiastes-douay-rheims-ebible-dra-ecclesiastes.4d7f07a11978.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 75900,
+     "sha256": "4d7f07a11978eb28d88374d9f0aab301fa1401bf93c667cb00f544cec939254a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 72,
+  "batch": "batch-1"
+ },
+ "seq": 70
+}

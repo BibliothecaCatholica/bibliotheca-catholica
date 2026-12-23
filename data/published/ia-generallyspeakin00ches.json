@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "generallyspeakin00ches",
+   "url": "https://archive.org/details/generallyspeakin00ches"
+  },
+  "fringe": false,
+  "slug": "ia-generallyspeakin00ches",
+  "title": "Generally Speaking",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1928, before 1931",
+  "readGate": "hosted",
+  "workId": "generally-speaking",
+  "editionId": "ia-generallyspeakin00ches-r2-ocr2",
+  "hostedEditionId": "ia-generallyspeakin00ches-r2-ocr2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-generallyspeakin00ches.pdf",
+    "bytes": 13774785,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/generallyspeakin00ches/generallyspeakin00ches.pdf",
+    "sourceSha1": "1907d99b274a94dab4d49f84e83c44ce0979e6e4",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-generallyspeakin00ches.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 13774785,
+     "sha256": "94017fc8972dc16e2bb329d413d10135777c3451566259b9aad784cc13f454d8",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 351876919,
+  "servers": [
+   "ia601408.us.archive.org",
+   "ia801408.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 19,
+  "batch": "batch-1"
+ },
+ "seq": 18
+}

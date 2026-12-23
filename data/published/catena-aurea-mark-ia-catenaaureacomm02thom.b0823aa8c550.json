@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-catenaaureacomm02thom",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catena-aurea-mark-ia-catenaaureacomm02thom.b0823aa8c550.epub"
+  },
+  "fringe": false,
+  "slug": "catena-aurea-mark-ia-catenaaureacomm02thom.b0823aa8c550",
+  "title": "Catena Aurea: Commentary on the Four Gospels (St. Mark)",
+  "author": "Thomas Aquinas",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-catenaaureacomm02thom (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catena-aurea-mark",
+  "editionId": "ia-catenaaureacomm02thom",
+  "hostedEditionId": "ia-catenaaureacomm02thom",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catena-aurea-mark-ia-catenaaureacomm02thom.b0823aa8c550.epub",
+    "bytes": 844681,
+    "sha256": "b0823aa8c5501894faa80612a53ad576932e979a369f6a6644d0c659db1c1e11",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catena-aurea-mark-ia-catenaaureacomm02thom.b0823aa8c550.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catena-aurea-mark-ia-catenaaureacomm02thom.b0823aa8c550.epub",
+    "upload": {
+     "at": "2026-12-21",
+     "batch": "batch-1",
+     "bytes": 844681,
+     "sha256": "b0823aa8c5501894faa80612a53ad576932e979a369f6a6644d0c659db1c1e11",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 273,
+  "batch": "batch-1"
+ },
+ "seq": 271
+}

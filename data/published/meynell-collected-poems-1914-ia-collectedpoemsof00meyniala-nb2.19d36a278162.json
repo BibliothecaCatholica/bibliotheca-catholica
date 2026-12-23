@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-collectedpoemsof00meyniala-nb2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/meynell-collected-poems-1914-ia-collectedpoemsof00meyniala-nb2.19d36a278162.epub"
+  },
+  "fringe": false,
+  "slug": "meynell-collected-poems-1914-ia-collectedpoemsof00meyniala-nb2.19d36a278162",
+  "title": "The Collected Poems of Alice Meynell",
+  "author": "Alice Meynell",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-collectedpoemsof00meyniala-nb2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "meynell-collected-poems-1914",
+  "editionId": "ia-collectedpoemsof00meyniala-nb2",
+  "hostedEditionId": "ia-collectedpoemsof00meyniala-nb2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/meynell-collected-poems-1914-ia-collectedpoemsof00meyniala-nb2.19d36a278162.epub",
+    "bytes": 150536,
+    "sha256": "19d36a27816221c3820c10264cb4d21954d66684fc7687203717c6f9bfba8126",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/meynell-collected-poems-1914-ia-collectedpoemsof00meyniala-nb2.19d36a278162.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/meynell-collected-poems-1914-ia-collectedpoemsof00meyniala-nb2.19d36a278162.epub",
+    "upload": {
+     "at": "2026-12-22",
+     "batch": "batch-1",
+     "bytes": 150536,
+     "sha256": "19d36a27816221c3820c10264cb4d21954d66684fc7687203717c6f9bfba8126",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 103,
+  "batch": "batch-1"
+ },
+ "seq": 101
+}

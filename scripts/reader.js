@@ -191,6 +191,7 @@ function enhance(ctx){
   '<div class="rb-actions" role="toolbar" aria-label="Reader tools"><button type="button" class="rb-btn rb-toc" data-act="toc" aria-controls="reader-side" aria-expanded="true" aria-keyshortcuts="t">Contents</button>'+
   '<details class="rb-aa"><summary class="rb-btn" aria-label="Text settings: size, spacing, and section" title="Text settings">Aa</summary><div class="rb-menu rb-aa-menu"></div></details>'+
   '<button type="button" class="rb-btn" data-act="notes" aria-controls="bc-notes" aria-keyshortcuts="n">Notes <span class="rb-count">'+R.items.length+'</span></button><button type="button" class="rb-btn rb-find" data-act="find" aria-controls="reader-find-panel" aria-keyshortcuts="/">Find</button>'+
+  (e.text?'<details class="rb-print rb-off"><summary class="rb-btn" data-off-sum="'+esc(e.id)+'">Offline</summary><div class="rb-menu rb-off-menu"><div class="off-box" data-off-w="'+esc(w.id)+'" data-off-ed="'+esc(e.id)+'"></div></div></details>':'')+
   '<details class="rb-print"><summary class="rb-btn">Print</summary><div class="rb-menu"><button type="button" data-act="print-section">This section</button><button type="button" data-act="print-work">Whole work</button></div></details><button type="button" class="rb-btn rb-help" data-act="help" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button></div>'+
   '<div class="print-edition">'+esc(w.author)+'. Reading: '+esc(line)+'. Section '+pr.section+' of '+pr.total+'. bibliothecacatholica.com/'+esc(ctx.base)+'</div>';
  var head=col.querySelector('.page-head');col.insertBefore(banner,head?head.nextSibling:col.firstChild);
@@ -426,3 +427,4 @@ addEventListener('hashchange',function(){
 });
 W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;
 })();
+/* Offline menu (December 22, 2026): this line gives the file a new address after an edge cache kept an old copy under the first one. */

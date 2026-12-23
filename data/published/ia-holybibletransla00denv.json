@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "holybibletransla00denv",
+   "url": "https://archive.org/details/holybibletransla00denv"
+  },
+  "fringe": false,
+  "slug": "ia-holybibletransla00denv",
+  "title": "The Prophecy of Abdias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1899, before 1931",
+  "readGate": "hosted",
+  "workId": "prophecy-of-abdias-douay-rheims",
+  "editionId": null,
+  "hostedEditionId": "ebible-dra-abdias",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-holybibletransla00denv.pdf",
+    "bytes": 97815341,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/holybibletransla00denv/holybibletransla00denv.pdf",
+    "sourceSha1": "2c1788eaec490c5301fbcb36e339af316019f2e1",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-holybibletransla00denv.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 97815341,
+     "sha256": "e522bfec93b83a8fb12a1e496c183ca7c9fb901939da7ea0b6c136dfd254ebcd",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 2335412090,
+  "servers": [
+   "ia803108.us.archive.org",
+   "ia903108.us.archive.org"
+  ],
+  "tier": 3,
+  "priorityReason": "the dated printing a hosted text was checked against",
+  "priority": 346,
+  "batch": "batch-1"
+ },
+ "seq": 344
+}

@@ -497,16 +497,20 @@ def page_lines(obj):
                    if min(a['y'], b['y']) - max(a['top'], b['top']) > 0.5 * min(a['h'], b['h']) and (a['x2'] < b['x'] or b['x2'] < a['x'])) >= 4
         if cols:  # two real columns: each column read top to bottom, the left one first; a line across both stays where it is
             Wd = int(obj.get('width') or 0) or max(l['x2'] for l in out)
-            mid = Wd / 2
-            Lc = [l for l in out if l['x2'] <= mid * 1.08]; Rc = [l for l in out if l['x'] >= mid * 0.92]
-            ok = len(Lc) >= 6 and len(Rc) >= 6 and sum(l['x2'] - l['x'] for l in Lc) / len(Lc) > 0.25 * Wd * 0.5 and sum(l['x2'] - l['x'] for l in Rc) / len(Rc) > 0.25 * Wd * 0.5
+            # the gutter: the x in the middle of the page that the fewest lines cross (the columns need not be centred on the page width)
+            lo_, hi_ = min(l['x'] for l in out), max(l['x2'] for l in out)
+            cand_ = range(int(lo_ + 0.3 * (hi_ - lo_)), int(lo_ + 0.7 * (hi_ - lo_)) + 1, 4)
+            gx_ = min(cand_, key=lambda s_: (sum(1 for l in out if l['x'] < s_ < l['x2']), abs(s_ - (lo_ + hi_) / 2)))
+            mid = gx_ / 1.0
+            Lc = [l for l in out if l['x2'] <= gx_]; Rc = [l for l in out if l['x'] >= gx_]
+            ok = len(Lc) >= 6 and len(Rc) >= 6 and sum(l['x2'] - l['x'] for l in Lc) / len(Lc) > 0.125 * Wd and sum(l['x2'] - l['x'] for l in Rc) / len(Rc) > 0.125 * Wd
             if ok:
                 new_, seg = [], []
                 def flush():
-                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), l['x'] >= mid * 0.92, l['y']))  # a page number at the top stays first
+                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), l['x'] >= gx_, l['y']))  # a page number at the top stays first
                     new_.extend(seg); seg.clear()
                 for l in sorted(out, key=lambda l: l['y']):
-                    if l['x'] < mid * 0.92 and l['x2'] > mid * 1.08:
+                    if l['x'] < gx_ < l['x2']:
                         flush(); new_.append(l)
                     else:
                         seg.append(l)
@@ -1382,6 +1386,9 @@ def build(e, cache, V, unlimited=None):
             text = re.sub(r'\s+([,;:.!?])', r'\1', re.sub(r'\s+', ' ', text))
             text, nj = re.subn(r'(?<=[A-Za-z]) j(?= [a-z])', ';', text)  # a semicolon the OCR read as a lone "j"
             corrections.extend({'ocr': 'j', 'reading': ';'} for _ in range(nj))
+            if os.environ.get('BIB_SUBS'):  # the same per-book readings, applied after lines are joined (a word split in two pieces across a line end)
+                for old_, new_ in json.load(open(os.environ['BIB_SUBS'], encoding='utf-8')):
+                    text = text.replace(old_, new_)
             text = score_line(text, bad)
             out.append(text)
         if bad:  # the first 8 unread words are listed; n counts them all (a cap here once hid unread words)

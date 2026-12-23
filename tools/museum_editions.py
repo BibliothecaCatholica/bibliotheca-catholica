@@ -28,7 +28,8 @@ def corrected_note(a):
 def credit_line(m):
     a = m['art']
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.' + corrected_note(a) + (' ' + E(a['note']) if a.get('note') else ''))
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). '
+            + (('<a href="' + E(a['license_url']) + '" target="_blank" rel="noopener">' + E(a['license']) + '</a>') if a.get('license_url') else E(a['license'])) + '.' + corrected_note(a) + (' ' + E(a['note']) if a.get('note') else ''))
 
 
 def cover_html(m, w, cls='mcover'):

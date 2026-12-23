@@ -2708,3 +2708,9 @@ body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
   body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{position:absolute;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);top:auto;margin:0;padding:0;max-width:min(42vw,46rem);z-index:2;color:#e6d5c6;opacity:.9;text-shadow:none;filter:none}
 }
 @media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}
+.season-plate{position:relative;margin:var(--s-5,32px) 0;max-width:none}.season-plate img{display:block;width:100%;height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 38%;border-radius:4px;box-shadow:0 10px 30px rgba(40,10,15,.22)}.season-plate figcaption{margin-top:10px;font:italic 15px/1.4 var(--serif);color:var(--ink2)}.season-plate figcaption b{display:block;font-style:normal;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);font-size:18px}
+@media(min-width:901px){
+  body main .page-head.season-head.has-art:has(.page-art.painted){height:auto;min-height:clamp(640px,calc(100svh - 110px),820px)}
+  body main .page-head.season-head .page-art.painted{width:min(68vw,1400px)}
+  body main .page-head.season-head .page-art.painted img{object-position:50% 24%}
+}

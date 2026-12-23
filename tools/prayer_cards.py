@@ -70,7 +70,8 @@ def prayer_html(c):
     if c['prayer'].get('paragraphs'):
         return '<div class="pc-text pc-paras">' + ''.join('<p>' + E(x) + '</p>' for x in L) + '</div>'
     if len(L) == 1:
-        return '<p class="pc-text">\u201c' + E(L[0]) + '\u201d</p>'
+        t = L[0]
+        return '<p class="pc-text"><span class="pc-drop">' + E(t[:1]) + '</span>' + E(t[1:]) + '</p>'
     return '<p class="pc-text pc-verse">' + ''.join('<span>' + E(x) + '</span>' for x in L) + '</p>'
 
 
@@ -79,10 +80,17 @@ def front(c, eager=False):
             + '" decoding="async"' + ('' if eager else ' loading="lazy"') + '><span class="pc-cap">' + E(c.get('caption') or 'SAINT ' + c['name'].upper()) + '</span></div>')
 
 
+CROSS = '<svg class="pc-cross" viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M6 0h2v6h6v2H8v14H6V8H0V6h6z" fill="#b08a2e"/></svg>'
+
+
 def back(c):
     p = c['prayer']
-    long = ' pc-long' if sum(len(x) for x in p['lines']) > 150 else ''
-    return ('<div class="pc-face pc-back' + long + '"><p class="pc-kind">' + E(p['kind']) + '</p>' + prayer_html(c)
+    n = sum(len(x) for x in p['lines'])
+    long = ' pc-long' if n > 430 else ' pc-mid2' if n > 300 else ' pc-mid' if n > 190 else ''
+    lead = ''
+    if p.get('lead'):
+        lead = '<p class="pc-lead">\u201c' + E(p['lead']['text']) + '\u201d <span>' + E(p['lead']['source']) + '</span></p>'
+    return ('<div class="pc-face pc-back' + long + '">' + lead + CROSS + '<p class="pc-kind">' + E(p['kind']) + '</p>' + prayer_html(c)
             + '<p class="pc-source">' + E(p['source']) + '</p><p class="pc-credit">' + E(plain_credit(c)) + '<br>Free to read at bibliothecacatholica.com</p></div>')
 
 

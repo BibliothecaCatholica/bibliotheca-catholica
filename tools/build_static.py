@@ -1283,7 +1283,8 @@ def main():
             ah=m['art']['holder'].split(',')[0]
             mdesc=next((c for c in (mw['title']+' by '+mw['author']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
                 mw['title']+': the same text with a cover from '+m['art']['title']+' ('+ah+'), a title page, and a free printable card.',
-                mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
+                mw['title']+': the same text with a museum cover from '+ah+', a title page, and a free printable card.',
+                mw['title']+': the same text with a museum cover, a title page, and a free printable card.') if 120<=len(c)<=160),mw['title']+': the same text with a museum cover, a title page, and a free printable card from open-access art.')
             out['museum-editions/'+m['workId']]=(mw['title']+' (Museum edition) · Bibliotheca Catholica',mdesc,museum_editions.edition_page(m,mw),[crumbs(('Museum Editions','museum-editions/'),(mw['title'],'museum-editions/'+m['workId']+'/'))])
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():

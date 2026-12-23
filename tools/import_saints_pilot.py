@@ -22,7 +22,9 @@ def year(v):
     if not v:return None
     m=re.match(r'^([+-]?)(\d{1,4})-',v)
     if not m:return None
-    y=int(m.group(2));return -y if m.group(1)=='-' else y
+    y=int(m.group(2))
+    if y==0:return None  # there is no year 0; Wikidata's 0 means "1 BC or unknown", so show no year rather than "0"
+    return -y if m.group(1)=='-' else y
 def p841(vals):
     out=[]
     for v in vals:

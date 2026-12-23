@@ -144,6 +144,7 @@ def main():
     G_=D['saints']
     DOC={k:v for k,v in json.loads((ROOT/'data/saints-doctors.json').read_text()).items() if not k.startswith('_')}
     NOTES={k:v for k,v in json.loads((ROOT/'data/saints-notes.json').read_text()).items() if not k.startswith('_')}
+    HOLD={k:v for k,v in json.loads((ROOT/'data/saints-dates-hold.json').read_text()).items() if not k.startswith('_')}
     DATES={k:v for k,v in json.loads((ROOT/'data/saints-dates.json').read_text()).items() if not k.startswith('_')}
     bad=saints_lives.check(saints={x['id'] for x in rt['saints']})+saints_profile.check_related(REL,rt['saints'])
     if bad:fail('lives or related: '+'; '.join(bad))
@@ -159,6 +160,13 @@ def main():
             ov=DATES.get(x['id'])
             if ov:pf['born']=ov['born'];pf['died']=ov['died'];pf['dates_source']=ov['source'];pf['disagree']='Birth and death lines follow '+ov['source']+'. The saints calendar and Wikidata give other years, so they are not used for these two lines.'
             x['pf']=pf
+        if x['id'] in HOLD:
+            pf=x.get('pf') or {}
+            for k,v in HOLD[x['id']].items():pf[k]=v
+            if any('date not known' in v for v in HOLD[x['id']].values()):pf['disagree']='No birth or death year is shown where none is known from a source we can cite.'
+            else:pf.pop('disagree',None)
+            x['pf']=pf
+            if any('date not known' in v for v in HOLD[x['id']].values()):x['years_hidden']=True
         w=saints_profile.words(x['id'])
         if w:x['words']={k:w[k] for k in('work','edition','block','quote','by')}
         if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}

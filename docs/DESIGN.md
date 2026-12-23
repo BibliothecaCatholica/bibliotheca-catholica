@@ -84,6 +84,11 @@ Design refresh, owner's pick of November 17, 2026: "Masthead" ([design direction
 - Required notices (the FTC affiliate line beside affiliate links, Project Gutenberg notices, Wikipedia and portrait credits, rights badges, editorial context notes on flagged titles) are never removed; they are made small and placed beside what they concern. Wikipedia and portrait credits are kept in full on Sources and credits, with a small link beside what they concern.
 - Placement since the owner rule change of November 14, 2026 ([PROJECT-RULES](PROJECT-RULES.md) rules 2, 7, 10, and 11): the Gutenberg notice is the licence's own 1.E.1 sentence, verbatim, once per page after the text; quality labels only in the edition details; the affiliate line "Affiliate links: we may earn a commission. Details." once per page; rights badges only on a record's or edition's own page; the footer in two link columns with one line of credits.
 - Credits placement since the owner direction of November 15, 2026 (rules 2, 10, and 11): full credits and rights records live on one **Sources and credits** page (`/credits/`), generated from data with a stable anchor per entry. A book ends with a one-line colophon (rights basis, source, checked date, and a link to its record) after the source's notice; an author page shows a small "Image credit" or "Text credit" link instead of the credit text. The affiliate line, the Gutenberg sentence, context notes, and the takedown link are unchanged.
+- **Painting credits (December 23, 2026):** every painting shown at the top of a page is credited in the "Paintings" section of `/credits/`, driven by one list, `PAINTINGS` in `tools/credits_page.py`.
+  1. To credit a new painting, append ONE dict to `PAINTINGS` with `id` (anchor), `used` (page name), `href`, `title`, `artist`, `date`, `museum` (with accession or inventory number), `license` (license and source line), and optionally `source` (URL) and `note`.
+  2. Plain text only, no dashes or en-dashes; keep the existing anchors (`home-engraving`, `art-library`, `art-prayers`).
+  3. Record the files and checksums in `data/painted-art.json`; the short line under the picture comes from `PAINTED_SHORT` in `tools/site_copy.py`.
+  4. `tests/test_credits_page.py` fails if an entry lacks a field or is missing from `/credits/`.
 
 ## Editions
 

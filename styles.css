@@ -2754,3 +2754,23 @@ body{--hj-w:min(58vw,920px,calc((100svh - 40px) / 1.235 * 1.06));--hj-top:40px}
   body{--hj-w:clamp(390px,116vw,660px);--hj-top:52px}
   body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.82)}
 }
+
+/* How we make our editions (guide page, December 22, 2026): one book from old printing to reader, calm and plain */
+.make-page{max-width:46rem}
+.make-cover{float:right;margin:4px 0 16px 28px;width:min(34%,210px);text-align:center}
+.make-cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:var(--shadow)}
+.make-cover figcaption,.make-fig figcaption{font-size:var(--t-xs);line-height:1.45;color:var(--muted);margin-top:8px}
+.make-steps{list-style:none;margin:0;padding:0;counter-reset:mk;clear:none}
+.make-steps>li{counter-increment:mk;position:relative;padding:0 0 var(--s-5) 52px;margin:0 0 var(--s-5);border-bottom:1px solid var(--line)}
+.make-steps>li::before{content:counter(mk);position:absolute;left:0;top:2px;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font:500 17px/1 var(--display);color:var(--gold-ink)}
+.make-steps>li h2{margin:0 0 var(--s-2);font-size:var(--t-lg)}
+.make-steps>li p{margin:0 0 var(--s-3)}
+.make-steps .make-caution{border-left:2px solid var(--rubric);padding-left:var(--s-3);color:var(--ink2)}
+.make-fig{margin:var(--s-4) 0 var(--s-4);clear:both}
+.make-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4);align-items:start}
+.make-scan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#f4ecd8}
+.make-text{margin:0;font-size:var(--t-xs);line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:var(--s-3) var(--s-4)}
+.make-text p{margin:0 0 var(--s-2);font-variant-numeric:lining-nums}
+mark.slip{background:rgba(139,30,45,.16);color:inherit;padding:0 2px;border-radius:2px;box-shadow:0 0 0 1px var(--rubric)}
+[data-theme=dark] mark.slip{background:rgba(232,131,140,.22)}
+@media(max-width:640px){.make-pair{grid-template-columns:1fr}.make-cover{float:none;margin:0 auto var(--s-4);width:150px}.make-steps>li{padding-left:44px}}

@@ -1119,5 +1119,56 @@ class Records(unittest.TestCase):
                 self.assertRegex(v['ocrSha256'], r'^[0-9a-f]{64}$')
 
 
+class TwoColumnPages(unittest.TestCase):
+    """Percival, Seven Ecumenical Councils, Ephesus (leaves 236-252): two columns at x 50-990 and 1057-2006 on a 2217-wide page,
+    a full-width paragraph above them, and lines near the foot that the OCR ran across both columns as one line."""
+
+    @staticmethod
+    def _page(rows, width=2217, height=3300):
+        lines = ''
+        for x_left, top, words in rows:
+            xs = x_left; ws = ''
+            for w in words.split():
+                if w == '|':  # the right column starts here (a small gap, as when the columns sit close together)
+                    xs = 1060
+                    continue
+                x2 = xs + 30 + 22 * len(w)
+                ws += '<WORD coords="%d,%d,%d,%d">%s</WORD>' % (xs, top + 44, x2, top, w)
+                xs = x2 + 14
+            lines += '<LINE>%s</LINE>' % ws
+        import xml.etree.ElementTree as ET
+        return ET.fromstring('<OBJECT width="%d" height="%d"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH>%s</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT>' % (width, height, lines))
+
+    def test_columns_that_sit_close_together_are_read_one_after_the_other(self):
+        rows = [(53, 400, 'A paragraph that runs the whole width of the page and is not set in columns at all here')]
+        for i in range(12):  # left column, then right column, as archive.org lists them
+            rows.append((50, 1300 + 52 * i, 'left column line %02d of the text' % i))
+        for i in range(12):
+            rows.append((1060, 1300 + 52 * i, 'right column line %02d of the text' % i))
+        # two lines where the OCR read straight across both columns (the gap is an ordinary space)
+        for i, (a, b) in enumerate([('only to their profit this man as', 'over the words of holy Fathers'), ('or of the blind and needy and that', 'ourselves whether we be in the faith')]):
+            rows.append((60, 1700 + 60 * i, a + ' | ' + b))
+        got = [l['text'] for l in T.page_lines(self._page(rows))]
+        self.assertEqual(got[0].split()[0], 'A')
+        left = [i for i, t in enumerate(got) if t.startswith('left column')]
+        right = [i for i, t in enumerate(got) if t.startswith('right column')]
+        self.assertLess(max(left), min(right))  # the left column is finished before the right one starts
+        i_l = next(i for i, t in enumerate(got) if t.startswith('only to their profit'))
+        i_r = next(i for i, t in enumerate(got) if t.startswith('over the words'))
+        self.assertLess(i_l, got.index('or of the blind and needy and that'))
+        self.assertLess(got.index('or of the blind and needy and that'), i_r)  # left half of every crossing line, then the right halves
+        self.assertNotIn('only to their profit this man as over the words of holy Fathers', got)
+
+    def test_a_full_width_paragraph_between_columns_is_not_cut(self):
+        rows = []
+        for i in range(8):
+            rows.append((50, 300 + 52 * i, 'left column line %02d of the text' % i))
+        for i in range(8):
+            rows.append((1060, 300 + 52 * i, 'right column line %02d of the text' % i))
+        rows.append((53, 1100, 'THE WHOLE WIDTH OF THE PAGE SET AS ONE LINE OF ORDINARY PROSE WITH NO COLUMN AT ALL IN IT HERE'))
+        got = [l['text'] for l in T.page_lines(self._page(rows))]
+        self.assertIn('THE WHOLE WIDTH OF THE PAGE SET AS ONE LINE OF ORDINARY PROSE WITH NO COLUMN AT ALL IN IT HERE', got)
+
+
 if __name__ == '__main__':
     unittest.main()

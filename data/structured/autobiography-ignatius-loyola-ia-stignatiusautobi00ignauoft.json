@@ -5,10 +5,10 @@
  "decision": "Structure from the edition's chapter or story map; only the mapped headings get a role.",
  "txt": {
   "file": "data/texts/ia-stignatiusautobi00ignauoft.txt",
-  "sha256": "8071bb10223fa20fe50a6ab2c982562fcfd7e4e627bb9a33a893d76bd53615a7",
-  "blocks": 350,
+  "sha256": "8f35e063867e0749cd988c5fc2d6cd267f24dc3dffee99c1d3f55cd10e2a5b47",
+  "blocks": 351,
   "bodyStart": 5,
-  "bodyEnd": 348
+  "bodyEnd": 349
  },
  "source": "chapter map (tools/text_pages.py), 14 parts",
  "blocks": [
@@ -33,12 +33,8 @@
    "role": "heading"
   },
   {
-   "block": 77,
-   "role": "chapter"
-  },
-  {
    "block": 78,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 79,
@@ -61,12 +57,12 @@
    "role": "heading"
   },
   {
-   "block": 98,
-   "role": "chapter"
+   "block": 84,
+   "role": "heading"
   },
   {
    "block": 99,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 100,
@@ -77,36 +73,36 @@
    "role": "heading"
   },
   {
-   "block": 118,
-   "role": "chapter"
+   "block": 102,
+   "role": "heading"
   },
   {
    "block": 119,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 120,
    "role": "heading"
   },
   {
-   "block": 138,
-   "role": "chapter"
+   "block": 121,
+   "role": "heading"
   },
   {
    "block": 139,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 140,
    "role": "heading"
   },
   {
-   "block": 149,
-   "role": "chapter"
+   "block": 141,
+   "role": "heading"
   },
   {
    "block": 150,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 151,
@@ -121,28 +117,28 @@
    "role": "heading"
   },
   {
-   "block": 187,
-   "role": "chapter"
+   "block": 154,
+   "role": "heading"
   },
   {
    "block": 188,
-   "role": "heading"
+   "role": "chapter"
   },
   {
-   "block": 240,
-   "role": "chapter"
+   "block": 189,
+   "role": "heading"
   },
   {
    "block": 241,
-   "role": "heading"
-  },
-  {
-   "block": 259,
    "role": "chapter"
   },
   {
-   "block": 260,
+   "block": 242,
    "role": "heading"
+  },
+  {
+   "block": 260,
+   "role": "chapter"
   },
   {
    "block": 261,
@@ -161,27 +157,31 @@
    "role": "heading"
   },
   {
-   "block": 278,
-   "role": "chapter"
+   "block": 265,
+   "role": "heading"
   },
   {
    "block": 279,
-   "role": "heading"
+   "role": "chapter"
   },
   {
    "block": 280,
    "role": "heading"
   },
   {
-   "block": 306,
-   "role": "chapter"
+   "block": 281,
+   "role": "heading"
   },
   {
-   "block": 318,
+   "block": 307,
    "role": "chapter"
   },
   {
    "block": 319,
+   "role": "chapter"
+  },
+  {
+   "block": 320,
    "role": "heading"
   }
  ],
@@ -207,95 +207,95 @@
    "title": "Contents",
    "heading": 51,
    "start": 53,
-   "end": 76,
-   "words": 209
+   "end": 77,
+   "words": 210
   },
   {
    "num": "4",
    "title": "Chapter I: His Military Life",
-   "heading": 77,
-   "start": 84,
-   "end": 97,
+   "heading": 78,
+   "start": 85,
+   "end": 98,
    "words": 1454
   },
   {
    "num": "5",
    "title": "Chapter II: Ignatius Leaves His Native Land",
-   "heading": 98,
-   "start": 102,
-   "end": 117,
+   "heading": 99,
+   "start": 103,
+   "end": 118,
    "words": 2576
   },
   {
    "num": "6",
    "title": "Chapter III: Scruples",
-   "heading": 118,
-   "start": 121,
-   "end": 137,
+   "heading": 119,
+   "start": 122,
+   "end": 138,
    "words": 2897
   },
   {
    "num": "7",
    "title": "Chapter IV: His Journey to Rome, Venice, Jerusalem, and the Holy Land",
-   "heading": 138,
-   "start": 141,
-   "end": 148,
+   "heading": 139,
+   "start": 142,
+   "end": 149,
    "words": 1685
   },
   {
    "num": "8",
    "title": "Chapter V: His Arrival in Apulia, Venice, Ferrara, and Genoa",
-   "heading": 149,
-   "start": 154,
-   "end": 186,
+   "heading": 150,
+   "start": 155,
+   "end": 187,
    "words": 2167
   },
   {
    "num": "9",
    "title": "Chapter VI: The Prisons at Alcala and Salamanca",
-   "heading": 187,
-   "start": 189,
-   "end": 239,
+   "heading": 188,
+   "start": 190,
+   "end": 240,
    "words": 2442
   },
   {
    "num": "10",
    "title": "Chapter VII: His Studies in Paris, and Other Incidents of His Life",
-   "heading": 240,
-   "start": 242,
-   "end": 258,
+   "heading": 241,
+   "start": 243,
+   "end": 259,
    "words": 2748
   },
   {
    "num": "11",
    "title": "Chapter VIII: His Arrival in His Native Land and the Virtues Practised There",
-   "heading": 259,
-   "start": 265,
-   "end": 277,
+   "heading": 260,
+   "start": 266,
+   "end": 278,
    "words": 2256
   },
   {
    "num": "12",
    "title": "St. Ignatius and His Work for Education",
-   "heading": 278,
-   "start": 281,
-   "end": 305,
+   "heading": 279,
+   "start": 282,
+   "end": 306,
    "words": 1438
   },
   {
    "num": "13",
    "title": "Authors",
-   "heading": 306,
-   "start": 307,
-   "end": 317,
+   "heading": 307,
+   "start": 308,
+   "end": 318,
    "words": 145
   },
   {
    "num": "14",
    "title": "The Educational Plan of St. Ignatius",
-   "heading": 318,
-   "start": 320,
-   "end": 347,
+   "heading": 319,
+   "start": 321,
+   "end": 348,
    "words": 1514
   }
  ],

@@ -1,0 +1,746 @@
+{
+  "id": "ia-sevenecumenicalc00perc-colfix-236-252",
+  "kind": "ocr-transcription",
+  "title": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "sevenecumenicalc00perc",
+      "url": "https://archive.org/details/sevenecumenicalc00perc",
+      "year": 1900,
+      "publisher": "New York :, Oxford : Scribners, Parker",
+      "ocr": "sevenecumenicalc00perc_djvu.xml",
+      "ocrSha256": "2628eaae96b458541a1d5f5d498bf6cc04033a8256593f814bd2c3855a6b029d",
+      "leaves": [
+        236,
+        252
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1229,
+          "tesseract": 73
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 45 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 122 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (73 of 1302 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 11552,
+  "unknownWords": 37,
+  "readRate": 0.9968,
+  "flaggedBlocks": 27,
+  "flagged": [
+    {
+      "block": 14,
+      "words": [
+        "smirching"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "VEUsc",
+        "(Septiéme",
+        "calum-of"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "Intelligo"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Grcec,"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "ac-complisli",
+        "niators!"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "presby-ter-legate,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Grcec,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "felloAV-bishop"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Aj;"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Kevcoaiv),",
+        "felloAAT-ruler"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "rifices"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "connective"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "(&6ot6ko<;),"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Grrsec,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "anathematism",
+        "anathematism"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "anathematism",
+        "wom-"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "anathematism"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "canali-ter,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "anathematism"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Schrockh."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "propo-sition—each"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "(ck",
+        "©eoroKov",
+        "Beliquice",
+        "Sacrce."
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "com-manicatio"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "ueen",
+        "Iguat.,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "concreto"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Deigenitricem.\"1"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "lexico-graphical"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "rnea",
+      "reading": "mea"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Labbc",
+      "reading": "Labbe"
+    },
+    {
+      "ocr": "xvij",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "honoiired",
+      "reading": "honoured"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "xvij",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "xviij",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    }
+  ],
+  "text": "data/texts/ia-sevenecumenicalc00perc-colfix-236-252.txt",
+  "sha256": "bb0151c6336d055f49640c7ac85c3480f328ce15fdc00d29ad7eb297693a3416",
+  "checked": "2026-12-22",
+  "handFixes": [
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "Kara$Avapodo: peu, OS AKOVW, K. T. Ae",
+      "reading": "Καταφλυαροῦσι μὲν, ὡς ἀκούω, κ. τ. λ."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "EXTRACTS FROM THE ACTS.",
+      "reading": "EXTRACTS FROM THE ACTS."
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Tov SooTr/pos ijfiwv Xeyovros ivapycos, k.",
+      "reading": "Τοῦ Σωτῆρος ἡμῶν λέγοντος ἐναργῶς, κ."
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "t. X.",
+      "reading": "τ. λ."
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "EXTRACTS FROM THE ACTS.",
+      "reading": "EXTRACTS FROM THE ACTS."
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "us, nor place or standing (Xoyov) among the",
+      "reading": "us, nor place or standing (λόγον) among the"
+    },
+    {
+      "leaf": 242,
+      "page": null,
+      "ocr": "CYEIL TO",
+      "reading": "CYRIL TO"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "ing himself of no reputation (KaSeU kavrbv",
+      "reading": "ing himself of no reputation (καθεὶς ἑαυτὸν"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "eh Kevcoaiv), Avas incarnate and made man ;",
+      "reading": "εἰς κένωσιν), was incarnate and made man ;"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "equality (xarà cov (cov ev GUTO rpdrr0v).",
+      "reading": "equality (κατὰ τον ἴσον ἐν αὐτῷ τρόπον)."
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "(7rpo9 evcoaov (pvai/crjv). .Nor yet according",
+      "reading": "(πρὸς ἕνωσον φυσικήν). Nor yet according"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "the term of \"junction\" {o-vvafyeias) as not",
+      "reading": "the term of “junction” (συναφείας) as not"
+    },
+    {
+      "leaf": 244,
+      "page": null,
+      "ocr": "omitting one ©eric.",
+      "reading": "omitting one Θεόν."
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "double, although of two (é« 7o) and they",
+      "reading": "double, although of two (ἐκ δύο) and they"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "the divine to the same person (παρὰ ἐνὸς",
+      "reading": "the divine to the same person (παρ᾽ ἑνὸς"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "himself to a voluntary abasement (tcevaHriv)",
+      "reading": "himself to a voluntary abasement (κένωσιν)"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "elprjaSai).",
+      "reading": "εἰρῆσθαι)."
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "tence is turned into nonsense by making the words ko\\ -rr&kiv as a",
+      "reading": "tence is turned into nonsense by making the words kai πάλιν as a"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "Holy Virgin is the Mother of God (&6ot6ko<;), inasmuch as in the flesh she bore the",
+      "reading": "Holy Virgin is the Mother of God (Θεοτόκος), inasmuch as in the flesh she bore the"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "St. Cyril explains that by aapKiKws, carnali-",
+      "reading": "St. Cyril explains that by σαρκικῶς, canali-"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "Father was the parent of the same Son ^eucws8",
+      "reading": "Father was the parent of the same Son 9θεϊκῶς²"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "(divinely) as his mother was crup/aKius (after the",
+      "reading": "(divinely) as his mother was σαρκικῶς (after the"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "flesh). And the word (o-ap/aKu>s) in no degree",
+      "reading": "flesh). And the word (σαρκικῶς) in no degree"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "carnally (o-ap«u<uk), never wouldest thou have",
+      "reading": "carnally (σαρκικῶς), never wouldest thou have"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "EXCURSUS ON THE WORD ©eoro/cos.",
+      "reading": "EXCURSUS ON THE WORD Θεοτόκος."
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "2 This is a late form of flaws, but used only in its secondary",
+      "reading": "2 This is a late form of θείως, but used only in its secondary"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "THE XII. ANATHEMATISMS OF ST. CYRIL AGAINST",
+      "reading": "THE XII. ANATHEMATISMS OF ST. CYRIL AGAINST"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "Jesus himself regarded as a human individual existing I8ia, iSu<ws, ova fxipos— as Cyril repre-",
+      "reading": "Jesus himself regarded as a human individual existing ἰδίᾳ, ἰδικῶς, ἀνὰ μέρος—as Cyril repre-"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "the word ©eoro/cos cannot be exaggerated.",
+      "reading": "the word Θεοτόκος cannot be exaggerated."
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "Prince of Life,\" when in fact the being given up and being killed is a property (tStto^a = pred-",
+      "reading": "Prince of Life,\" when in fact the being given up and being killed is a property (ἰδίωμα = pred-"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "of Rome, for example, spoke of “the sufferings of God” (za3:5]kora cod) (1 Ad Cor. 2), Ignatius",
+      "reading": "of Rome, for example, spoke of “the sufferings of God” (παθήματα Θεοῦ) (1 Ad Cor. 2), Ignatius"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "of Antioch (Ad Ephes., c. 1, and Ad Rom., 6) of an αἰμα and πάθος Θεοῦ, Tatian of a Θεὸς",
+      "reading": "of Antioch (Ad Ephes., c. 1, and Ad Rom., 6) of an αἷμα and πάθος Θεοῦ, Tatian of a Θεὸς"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "szerov9às (Ad Grecos, c. 13) ; Barnabas teaches (c. 7) that “the Son of God could not suffer",
+      "reading": "πεπονθὼς (Ad Grecos, c. 13) ; Barnabas teaches (c. 7) that “the Son of God could not suffer"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "ἡ μήτηρ τοῦ Θεοῦ μον (Contr. Paul. Samos., Quæst. viij.); and among the Latins Mater Dei",
+      "reading": "ἡ μήτηρ τοῦ Θεοῦ μου (Contr. Paul. Samos., Quæst. viij.); and among the Latins Mater Dei"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "VOL. XIV. P",
+      "reading": ""
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "second that it would be an equally and, to my mind, more accurate translation of ©co^dpos",
+      "reading": "second that it would be an equally and, to my mind, more accurate translation of Θεοφόρος"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "than of ©eoTo'/cos.",
+      "reading": "than of Θεοτόκος."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "authority and power, and not rather by a coming together (avv68<p), which is made by",
+      "reading": "authority and power, and not rather by a coming together (συνόδῳ), which is made by"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "natural union (evaxnv <f)vcn/cr}v) : let him be anathema.",
+      "reading": "natural union (ἕνωσιν φυσικὴν): let him be anathema."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "nection of the two. The expression o-wa^eia,",
+      "reading": "nection of the two. The expression συνάφεια,"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "the term huxriv, which he elsewhere employs,",
+      "reading": "the term ἕνωσιν, which he elsewhere employs,"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "being derived from a-wair™ [to join together],",
+      "reading": "being derived from συνάπτω [to join together],"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "(c/jcova?) which are contained in the Evangelical and Apostolical writings, or which have",
+      "reading": "(φωνάς) which are contained in the Evangelical and Apostolical writings, or which have"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "by way of an economical appropriation (κατ'",
+      "reading": "by way of an economical appropriation (κατ᾽"
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "oketWtv olKovofiLK-qv), he made his own the",
+      "reading": "οἰκείωσιν οἰκονομικὴν), he made his own the"
+    }
+  ],
+  "verifiedWords": [
+    "Anathematism",
+    "Athanas",
+    "Candidian",
+    "Catholique",
+    "Chalc",
+    "Christotocos",
+    "Counc",
+    "Denziger",
+    "Epictet",
+    "Fath",
+    "Fuchs",
+    "Genetrix",
+    "Hef",
+    "Liddell",
+    "Mansi",
+    "Melit",
+    "Patav",
+    "Rohrbacher",
+    "Scr",
+    "Synodi",
+    "abstracto",
+    "accorda",
+    "adorat",
+    "adoratio",
+    "anaphoram",
+    "collatio",
+    "controv",
+    "esp",
+    "homousios",
+    "idiomatum",
+    "iij",
+    "ij",
+    "impassibilis",
+    "lexicographical",
+    "passibilis",
+    "scholion",
+    "vj",
+    "xij",
+    "Θεοτόκος",
+    "Θεοφόρος",
+    "Θεοῦ",
+    "Θεόν",
+    "Θεός",
+    "Θεὸν",
+    "Θεὸς",
+    "Καταφλυαροῦσι",
+    "Σωτῆρος",
+    "Τοῦ",
+    "αἷμα",
+    "αὐτῷ",
+    "δι",
+    "δύο",
+    "εἰ",
+    "εἰρῆσθαι",
+    "εἶναι",
+    "θείως",
+    "θεϊκῶς",
+    "ιν",
+    "κ",
+    "κένωσιν",
+    "καθεὶς",
+    "κατ",
+    "κατα",
+    "κατὰ",
+    "κατ᾽",
+    "λ",
+    "λέγοντος",
+    "λόγον",
+    "μέρος",
+    "μήτηρ",
+    "μεν",
+    "μου",
+    "μὲν",
+    "ν",
+    "οἰκείωσιν",
+    "οἰκονομικὴν",
+    "π",
+    "πάθος",
+    "πάλιν",
+    "παθήματα",
+    "παρ᾽",
+    "πεπονθὼς",
+    "πνευματικῶς",
+    "πρὸ",
+    "πρὸς",
+    "σάρκα",
+    "σαρκικῶς",
+    "συνάπτω",
+    "συνάφεια",
+    "συναφείας",
+    "τ",
+    "τίκτειν",
+    "τε",
+    "τι",
+    "τον",
+    "τοῦ",
+    "τρόπον",
+    "τὰ",
+    "τὸ",
+    "τὸν",
+    "τῷ",
+    "φυσικήν",
+    "φυσικὴν",
+    "φύσιν",
+    "ἀκούω",
+    "ἀνὰ",
+    "ἐκ",
+    "ἐν",
+    "ἐναργῶς",
+    "ἐσταυρώμενον",
+    "ἑαυτὸν",
+    "ἑνὸς",
+    "ἕν",
+    "ἕνωσιν",
+    "ἕνωσον",
+    "ἡ",
+    "ἡμῶν",
+    "ἰδίωμα",
+    "ἰδίᾳ",
+    "ἰδικῶς",
+    "ἴσον",
+    "ὡς"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 11552,
+    "unknown": 37,
+    "readRate": 0.9968,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1229,
+      "tesseract": 73
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 29
+      },
+      "completeness": {
+        "ocr2Words": 14812,
+        "shortLeaves": [
+          249
+        ],
+        "leavesLostText": [
+          247
+        ],
+        "leavesOutOfOrder": [
+          249
+        ],
+        "outputWords": 11552,
+        "ratio": 0.7799,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 11457,
+        "unread": 37,
+        "readRate": 0.9968
+      },
+      "grc": {
+        "words": 95,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 11457,
+        "unread": 37,
+        "readByList": 0,
+        "readRate": 0.9968
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      236,
+      252
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 45,
+    "verifiedWords": 1229,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-22"
+  }
+}

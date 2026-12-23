@@ -233,6 +233,37 @@ PAGES_LIST = [
   ],
   'edition_note': 'Text: The Great Encyclical Letters of Pope Leo XIII, ' + LEO + '.',
  },
+ {
+  'slug': 'nicene-creed-text-english',
+  'title': 'What Is the Nicene Creed? The Full Text in English',
+  'description': 'The full text of the Nicene Creed in English, “I believe in one God,” as Trent set it out, from Waterworth’s translation, and where to read more.',
+  'question': 'What is the Nicene Creed? The full text in English',
+  'eyebrow': 'Creeds',
+  'answer': ('The Nicene Creed is the profession of faith that begins “I believe in one God, the Father Almighty, maker of heaven and earth.” The hosted text printed below is the Symbol that the Council of Trent, in its Third Session, ordered to be set out in the same words in which it is read in all the churches. '
+             'It confesses one God, the Father, one Lord Jesus Christ, begotten not made and consubstantial with the Father, and the Holy Ghost, “the Lord, and the giver of life,” and it ends with one baptism and the resurrection of the dead.'),
+  'passages': [
+   {'work': 'The Canons and Decrees of the Council of Trent', 'edition_id': 'peo-trent-1848-r2', 'edition': TRENT, 'url': '/work/council-of-trent/ch/03-third-session/', 'loc': 'Third Session, Decree touching the Symbol of Faith (the introduction)',
+    'quote': 'be expressed in the very same words in which it is read in all the churches.'},
+   {'work': 'The Canons and Decrees of the Council of Trent', 'edition_id': 'peo-trent-1848-r2', 'edition': TRENT, 'url': '/work/council-of-trent/ch/03-third-session/', 'loc': 'Third Session, Decree touching the Symbol of Faith (the Symbol, first part)',
+    'quote': 'I believe in one God, the Father Almighty, maker of heaven and earth, of all things visible and invisible; and in one Lord Jesus Christ, the only-begotten Son of God, and born of the Father before all ages; God of God, light of light, true God of true God; begotten, not made, consubstantial with the Father, by whom all things were made: who for us men, and for our salvation, came down from the heavens, and was incarnate by the Holy Ghost of'},
+   {'work': 'The Canons and Decrees of the Council of Trent', 'edition_id': 'peo-trent-1848-r2', 'edition': TRENT, 'url': '/work/council-of-trent/ch/03-third-session/', 'loc': 'Third Session, Decree touching the Symbol of Faith (the Symbol, second part)',
+    'quote': 'the Virgin Mary, and was made man: crucified also for us under Pontius Pilate, he suffered and was buried; and he rose again on the third day, according to the Scriptures; and he ascended into heaven, sitteth at the right hand of the Father ; and again he will come with glory to judge the living and the dead; of whose kingdom there shall be no end: and in the Holy Ghost the Lord, and the giver of life, who proceedeth from the Father and the Son; who with the Father and the Son together is adored and glorified; who spoke by the prophets and one holy Catholic and Apostolic Church. I confess one baptism for the remission of sins; and I look for the resurrection of the dead, and the life of the world to come. Amen.'},
+  ],
+  'context': [
+   'This is the creed Catholics recite, and the hosted printing is the English of the Council of Trent’s Third Session as J. Waterworth translated it. The two long quotations are one continuous text, split only where the 1848 page break falls. The wording is Waterworth’s, so it differs in small ways from the translation read at Mass today, and this page does not claim that any other English version reads the same.',
+   'The text of Trent says the Holy Ghost “proceedeth from the Father and the Son.” The creed of the 150 Fathers at Constantinople, as Percival translates it, reads “who proceedeth from the Father,” and this site does not settle that difference here; the comparison page sets the two texts side by side. The hosted council chapters carry the history of the creed with Percival’s notes, and this page makes no claim about its origin or dates beyond them.',
+   'For the creed of Nicaea in 325 beside the creed of Constantinople in 381, see [the comparison of the two creeds](/guides/nicene-creed-325-and-constantinople-381-compared/), and for the acts of the first council, [what the Council of Nicaea decided](/guides/what-did-the-council-of-nicaea-decide/).',
+  ],
+  'keep_reading': [
+   {'label': 'The Nicene Creed of 325 and the creed of Constantinople in 381, compared', 'url': '/guides/nicene-creed-325-and-constantinople-381-compared/'},
+   {'label': 'What did the Council of Nicaea decide?', 'url': '/guides/what-did-the-council-of-nicaea-decide/'},
+   {'label': 'Trent, Third Session: the Symbol of Faith', 'url': '/work/council-of-trent/ch/03-third-session/'},
+   {'label': 'Nicaea: the creed', 'url': SEVEN + '02-first-nicaea-the-creed/'},
+   {'label': 'Constantinople I: the creed of the 150 Fathers', 'url': SEVEN + '17-first-constantinople-the-creed-of-the-150-fathers/'},
+   {'label': 'The ecumenical and general councils on Bibliotheca Catholica', 'url': '/councils/'},
+  ],
+  'edition_note': 'Text: The Canons and Decrees of the Council of Trent, J. Waterworth’s translation (London: C. Dolman, 1848), Hanover Historical Texts transcription as served by Papal Encyclicals Online, corrected edition (November 20, 2026).',
+ },
 ]
 
 # Held, not registered (answer_pages reads PAGES_LIST only): held until the hosted Percival chapter 24 is cleaned of scan errors.

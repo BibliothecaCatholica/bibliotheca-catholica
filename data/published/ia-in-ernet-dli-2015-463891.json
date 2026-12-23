@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "in.ernet.dli.2015.463891",
+   "url": "https://archive.org/details/in.ernet.dli.2015.463891"
+  },
+  "fringe": false,
+  "slug": "ia-in-ernet-dli-2015-463891",
+  "title": "The Incredulity of Father Brown",
+  "author": "G. K. Chesterton",
+  "year": 1926,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1926, before 1931",
+  "readGate": "hosted",
+  "workId": "incredulity-father-brown",
+  "editionId": null,
+  "hostedEditionId": "se-incredulity-father-brown",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-in-ernet-dli-2015-463891.pdf",
+    "bytes": 15769240,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/in.ernet.dli.2015.463891/2015.463891.The-Incredulity-Of-Father-Brown.pdf",
+    "sourceSha1": "d1d80f9276a7880cf463da5f070588f6ce5bc440",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-in-ernet-dli-2015-463891.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 15769240,
+     "sha256": "5efa8546be2e9876bb9cf108b452407f76691eb4e90c4cf8d48a591ba53b629c",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 239386419,
+  "servers": [
+   "ia601400.us.archive.org",
+   "ia801400.us.archive.org"
+  ],
+  "tier": 3,
+  "priorityReason": "the dated printing a hosted text was checked against",
+  "priority": 334,
+  "batch": "batch-1"
+ },
+ "seq": 333
+}

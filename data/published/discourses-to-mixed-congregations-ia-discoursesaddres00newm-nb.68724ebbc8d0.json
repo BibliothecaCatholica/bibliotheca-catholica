@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-discoursesaddres00newm-nb",
+   "url": "https://bibliothecacatholica.com/downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.68724ebbc8d0.epub"
+  },
+  "fringe": false,
+  "slug": "discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.68724ebbc8d0",
+  "title": "Discourses Addressed to Mixed Congregations",
+  "author": "John Henry Newman",
+  "year": 1849,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-discoursesaddres00newm-nb (data/library.json)",
+  "readGate": "hosted",
+  "workId": "discourses-to-mixed-congregations",
+  "editionId": "ia-discoursesaddres00newm-nb",
+  "hostedEditionId": "ia-discoursesaddres00newm-nb",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.68724ebbc8d0.epub",
+    "bytes": 923389,
+    "sha256": "68724ebbc8d090e29242884b7a8d6b8b54a26cbc52167a93d6ea53b03bf9be15",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.68724ebbc8d0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/discourses-to-mixed-congregations-ia-discoursesaddres00newm-nb.68724ebbc8d0.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 923389,
+     "sha256": "68724ebbc8d090e29242884b7a8d6b8b54a26cbc52167a93d6ea53b03bf9be15",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 278,
+  "batch": "batch-1"
+ },
+ "seq": 277
+}

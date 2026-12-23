@@ -1,0 +1,52 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "catholicencyclop0011vari_p3b3",
+   "url": "https://archive.org/details/catholicencyclop0011vari_p3b3"
+  },
+  "fringe": false,
+  "slug": "ia-catholicencyclop0011vari-p3b3",
+  "title": "O Antiphons (The Catholic Encyclopedia, 1911)",
+  "author": "H. T. Henry",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1911, before 1931",
+  "readGate": "hosted",
+  "workId": "catholic-encyclopedia-o-antiphons",
+  "editionId": "ia-cathencyc-1911-o-antiphons",
+  "hostedEditionId": "ia-cathencyc-1911-o-antiphons",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-catholicencyclop0011vari-p3b3.pdf",
+    "bytes": 116361370,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/catholicencyclop0011vari_p3b3/catholicencyclop0011vari_p3b3.pdf",
+    "sourceSha1": "0d5700614d760a084db77084c541bd1426f3b59d",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-catholicencyclop0011vari-p3b3.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 116361370,
+     "sha256": "795367a6043a143905f5afbc09f3b1b39c0df788eaca820a7782215a836a1ec9",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 2301153795,
+  "servers": [
+   "ia601601.us.archive.org",
+   "ia801601.us.archive.org"
+  ],
+  "large": true,
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 34,
+  "batch": "batch-1"
+ },
+ "seq": 33
+}

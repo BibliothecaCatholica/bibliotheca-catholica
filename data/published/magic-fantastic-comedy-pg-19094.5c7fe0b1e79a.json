@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-19094",
+   "url": "https://bibliothecacatholica.com/downloads/epub/magic-fantastic-comedy-pg-19094.5c7fe0b1e79a.epub"
+  },
+  "fringe": false,
+  "slug": "magic-fantastic-comedy-pg-19094.5c7fe0b1e79a",
+  "title": "Magic: A Fantastic Comedy",
+  "author": "G. K. Chesterton",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-19094 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "magic-fantastic-comedy",
+  "editionId": "pg-19094",
+  "hostedEditionId": "pg-19094",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/magic-fantastic-comedy-pg-19094.5c7fe0b1e79a.epub",
+    "bytes": 177225,
+    "sha256": "5c7fe0b1e79a9631a4849e1bd199c957115ac748119a6d1b2c4fac84a4e3a54c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/magic-fantastic-comedy-pg-19094.5c7fe0b1e79a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/magic-fantastic-comedy-pg-19094.5c7fe0b1e79a.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 177225,
+     "sha256": "5c7fe0b1e79a9631a4849e1bd199c957115ac748119a6d1b2c4fac84a4e3a54c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 120,
+  "batch": "batch-1"
+ },
+ "seq": 119
+}

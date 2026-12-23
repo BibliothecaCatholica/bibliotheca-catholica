@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-60057-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub"
+  },
+  "fringe": false,
+  "slug": "uses-of-diversity-pg-60057-r2.cb7547250c75",
+  "title": "The Uses of Diversity",
+  "author": "G. K. Chesterton",
+  "year": 1920,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-60057-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "uses-of-diversity",
+  "editionId": "pg-60057-r2",
+  "hostedEditionId": "pg-60057-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub",
+    "bytes": 381709,
+    "sha256": "cb7547250c75d752851a116523267d1003373371cdceb7c04c0e73c304265a72",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 381709,
+     "sha256": "cb7547250c75d752851a116523267d1003373371cdceb7c04c0e73c304265a72",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 172,
+  "batch": "batch-1"
+ },
+ "seq": 171
+}

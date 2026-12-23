@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "2869873711f32aaebfe745063bba0e35202e3c77da432ffd072371a5b5d22a65",
+  "key": "pdf/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.e69b2c18923c.pdf",
+  "sha256": "e69b2c18923c704acbd80b3e6fee149b085883e83837c295515970c7de981331",
+  "size": 1029851,
+  "url": "https://files.bibliothecacatholica.com/pdf/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.e69b2c18923c.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "jesuitmartyrsofc0000devi",
+   "url": "https://archive.org/details/jesuitmartyrsofc0000devi"
+  },
+  "fringe": false,
+  "slug": "ia-jesuitmartyrsofc0000devi",
+  "title": "The Jesuit Martyrs of Canada",
+  "author": "E. J. Devine, S.J.",
+  "year": 1925,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1925, before 1931",
+  "readGate": "hosted",
+  "workId": "jesuit-martyrs-of-canada",
+  "editionId": "ia-jesuitmartyrsofc0000devi",
+  "hostedEditionId": "ia-jesuitmartyrsofc0000devi",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-jesuitmartyrsofc0000devi.pdf",
+    "bytes": 10957812,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/jesuitmartyrsofc0000devi/jesuitmartyrsofc0000devi.pdf",
+    "sourceSha1": "730c53eb37a88a8d9d7fb05dbab538c9f86076e1",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-jesuitmartyrsofc0000devi.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 10957812,
+     "sha256": "de8767b830bcf6d4a322c659c2ffce57002922498c2f49f53a3c7f950f6b4fa6",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 841967156,
+  "servers": [
+   "ia600804.us.archive.org",
+   "ia800804.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 14,
+  "batch": "batch-1"
+ },
+ "seq": 13
+}

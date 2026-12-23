@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "summatheologi20thom",
+   "url": "https://archive.org/details/summatheologi20thom"
+  },
+  "fringe": false,
+  "slug": "ia-summatheologi20thom",
+  "title": "Summa Theologiae",
+  "author": "Thomas Aquinas",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1912, before 1931",
+  "readGate": "hosted",
+  "workId": "summa-theologiae",
+  "editionId": null,
+  "hostedEditionId": "ia-summa-supplement",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-summatheologi20thom.pdf",
+    "bytes": 22406180,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/summatheologi20thom/summatheologi20thom.pdf",
+    "sourceSha1": "82fc821ebde575b91141ac23ecb60b37e1963d14",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-summatheologi20thom.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 22406180,
+     "sha256": "51d722b0e16fda8b9b9aeccb27371d52489dd3f5bd6063442ce2b915094decb2",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 527757077,
+  "servers": [
+   "ia600409.us.archive.org",
+   "ia800409.us.archive.org"
+  ],
+  "tier": 3,
+  "priorityReason": "the dated printing a hosted text was checked against",
+  "priority": 337,
+  "batch": "batch-1"
+ },
+ "seq": 336
+}

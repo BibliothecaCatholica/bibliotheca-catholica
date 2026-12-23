@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-lamentations",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.d55bb5474124.epub"
+  },
+  "fringe": false,
+  "slug": "lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.d55bb5474124",
+  "title": "The Lamentations of Jeremias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-lamentations (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lamentations-of-jeremias-douay-rheims",
+  "editionId": "ebible-dra-lamentations",
+  "hostedEditionId": "ebible-dra-lamentations",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.d55bb5474124.epub",
+    "bytes": 65470,
+    "sha256": "d55bb5474124cd89bf71178bbe26afa96dd9e238d4a57f9f3b255fd67aa361e4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.d55bb5474124.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lamentations-of-jeremias-douay-rheims-ebible-dra-lamentations.d55bb5474124.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 65470,
+     "sha256": "d55bb5474124cd89bf71178bbe26afa96dd9e238d4a57f9f3b255fd67aa361e4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 63,
+  "batch": "batch-1"
+ },
+ "seq": 62
+}

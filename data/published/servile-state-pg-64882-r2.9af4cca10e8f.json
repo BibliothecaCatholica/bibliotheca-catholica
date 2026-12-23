@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-64882-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub"
+  },
+  "fringe": false,
+  "slug": "servile-state-pg-64882-r2.9af4cca10e8f",
+  "title": "The Servile State",
+  "author": "Hilaire Belloc",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-64882-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "servile-state",
+  "editionId": "pg-64882-r2",
+  "hostedEditionId": "pg-64882-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+    "bytes": 294321,
+    "sha256": "9af4cca10e8fae7a3e996dec4c1301e3cac8a215a88aa3e15bdeb0d2c900f33b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/servile-state-pg-64882-r2.9af4cca10e8f.epub",
+    "upload": {
+     "at": "2026-12-22",
+     "batch": "batch-1",
+     "bytes": 294321,
+     "sha256": "9af4cca10e8fae7a3e996dec4c1301e3cac8a215a88aa3e15bdeb0d2c900f33b",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 156,
+  "batch": "batch-1"
+ },
+ "seq": 155
+}

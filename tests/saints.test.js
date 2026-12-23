@@ -38,3 +38,17 @@ test('a work links back to the saints it is about (works_about), not to its own 
  assert.ok(by['agnes-of-rome'].works_about.includes('fabiola')&&raw.novels.includes('fabiola'));
  for(const s of raw.saints)for(const w of s.works_about||[])assert.ok(!(s.lives_about||[]).some(b=>(raw.shelf.find(x=>x.id===b)||{}).work_id===w),s.id+' repeats '+w);
 });
+
+test('the gold line under the name is read from the Born and Died rows, for every saint',()=>{
+ const bad=[];
+ for(const s of D.saints){
+  const facts=S.v2.facts(s),hero=S.v2.heroYears(facts);
+  const b=(facts.find(f=>f[0]==='Born')||[])[1]||'',d=(facts.find(f=>f[0]==='Died')||[])[1]||'';
+  const num=t=>{const m=/\bc\.\s*(\d{1,4})\b/i.exec(t)||/\b(\d{3,4})\b/.exec(t)||/\b(\d{1,2})\s*BC\b/.exec(t);return m?m[1]:null};
+  const years=hero.match(/\d+/g)||[];
+  if(JSON.stringify(years)!==JSON.stringify([num(b),num(d)].filter(Boolean)))bad.push(s.id+': '+hero+' / '+b+' / '+d);
+  if(/\bc\./i.test(b)&&!/^c\. /.test(hero))bad.push(s.id+' lost c. on birth: '+hero);
+  const order=facts.map(f=>f[0]);if(order.indexOf('Born')>=0&&order.indexOf('Died')>=0&&order.indexOf('Born')>order.indexOf('Died'))bad.push(s.id+' died before born');
+ }
+ assert.deepEqual(bad,[]);
+});

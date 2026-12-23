@@ -1,0 +1,160 @@
+{
+  "id": "ia-mainstreetpoem00klimrich",
+  "kind": "ocr-transcription",
+  "title": "Main Street and Other Poems",
+  "author": "Joyce Kilmer",
+  "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "mainstreetpoem00klimrich",
+      "url": "https://archive.org/details/mainstreetpoem00klimrich",
+      "year": 1917,
+      "publisher": "George H. Doran Company",
+      "ocr": "mainstreetpoem00klimrich_djvu.xml",
+      "ocrSha256": "1699debb31dce63d8672808b52ef907a4220b461a63cb91609a9b6a0a555ecdb",
+      "leaves": [
+        8,
+        83
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1296,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 37 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 1306 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 7158,
+  "unknownWords": 4,
+  "readRate": 0.9994,
+  "flaggedBlocks": 3,
+  "flagged": [
+    {
+      "block": 135,
+      "words": [
+        "r61e",
+        "r61e,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Garesche,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Bregy)"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-mainstreetpoem00klimrich.txt",
+  "sha256": "9859be706034643b586bd4753dc45fde86f304ad8a58996f83abcbfa641263b0",
+  "checked": "2026-12-23",
+  "verifiedWords": [
+    "Aeolian",
+    "Alden",
+    "Aline",
+    "Bellman",
+    "Brawne",
+    "Candescent",
+    "Daly",
+    "Delineator",
+    "Ferni",
+    "Guiney",
+    "Heaventown",
+    "Imogen",
+    "Interamna",
+    "McBride's",
+    "McDonough",
+    "Padraic",
+    "Pearse",
+    "Shaemas",
+    "Sheel",
+    "Snowman",
+    "Verhaeren",
+    "belch",
+    "blossomy",
+    "buggy",
+    "drest",
+    "drowsily",
+    "emulative",
+    "grovelleth",
+    "hostler",
+    "mittened",
+    "murkier",
+    "reverberate",
+    "sleighs",
+    "snowman",
+    "tennis-racquet",
+    "trireme",
+    "unappeasable"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 7158,
+    "unknown": 4,
+    "readRate": 0.9994,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1296,
+      "tesseract": 10
+    },
+    "scripts": {
+      "latin": {
+        "words": 7158,
+        "unread": 4,
+        "readRate": 0.9994
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 7158,
+        "unread": 4,
+        "readByList": 0,
+        "readRate": 0.9994
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      8,
+      83
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 37,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "Visually checked title page (leaf 8): New York, George H. Doran Company; copyright 1917 (leaf 9). Trimmed library plates and rear checkout slip (leaves 8 to 83)."
+}

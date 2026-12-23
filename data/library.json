@@ -8446,20 +8446,24 @@
       "authorId": null,
       "category": "Spiritual life",
       "tradition": "Catholic tradition",
-      "description": "Lenten meditations on the Passion, with a harmony of the Gospel accounts, by the Jesuit archbishop of Bombay. Read at the Internet Archive.",
+      "description": "Lenten meditations on the Passion, with a harmony of the Gospel accounts, by the Jesuit archbishop of Bombay.",
       "reviewStatus": "source-checked",
       "date": "1918 (this impression 1927)",
       "editions": [
         {
           "id": "ia-thecrownofsorrow00gooduoft",
-          "label": "Internet Archive scan (London: Burns Oates & Washbourne, third impression, 1927)",
+          "label": "Bibliotheca Catholica edition (Burns Oates & Washbourne, 1918)",
           "source": "https://archive.org/details/thecrownofsorrow00gooduoft",
           "language": "English",
           "contributors": [],
-          "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
-          "checked": "2026-10-25",
-          "note": "First published 1918; this scan is the third impression, 1927.",
-          "access": "full-text"
+          "rights": "Public domain in the USA. First published 1918; the scanned printing is the third impression (1927).",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Burns Oates & Washbourne Ltd; first published 1918). Read rate 99.89% (40,259 words, 44 unread words kept as printed).",
+          "sourceTitle": "The Crown of Sorrow",
+          "access": "full-text",
+          "text": "data/texts/ia-thecrownofsorrow00gooduoft.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "eec6f3e358c927a576ff4a3ae926b7cccee341b852287c6efec83a5dc0f130be"
         }
       ]
     },
@@ -14579,6 +14583,151 @@
           "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
           "note": "The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan and edited by Marcus Dods; Edinburgh: T. & T. Clark, 1873. The text runs to the end of the treatise; the scripture and subject indexes are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 190,063 words, 99.91% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods (Edinburgh: T. & T. Clark, 1873)"
+        }
+      ]
+    },
+    {
+      "id": "blessed-sacrament-immutable-truth",
+      "title": "The Blessed Sacrament the Centre of Immutable Truth",
+      "author": "Henry Edward Manning",
+      "authorId": "henry-edward-manning",
+      "category": "Theology",
+      "tradition": "Catholic tradition",
+      "description": "A sermon preached at the opening of the Pro-Cathedral of St. Wilfrid in York on the Blessed Sacrament as the centre of immutable truth.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1864",
+      "editions": [
+        {
+          "id": "ia-a591624300mannuoft",
+          "label": "Bibliotheca Catholica edition (1864 Longman printing)",
+          "source": "https://archive.org/details/a591624300mannuoft",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1864; the scanned printing is of 1864.",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Longman, Green, Longman, Roberts, & Green, 1864). Read rate 99.94% (8,014 words, 5 unread words kept as printed).",
+          "sourceTitle": "The Blessed Sacrament the Centre of Immutable Truth",
+          "access": "full-text",
+          "text": "data/texts/ia-a591624300mannuoft.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "2f209c261261cec6ad9d9abdb64c667078d3213a42be666fd19eef43ea9c6b73"
+        }
+      ]
+    },
+    {
+      "id": "sermons-advent-christmas-bernard",
+      "title": "Sermons of St. Bernard on Advent and Christmas",
+      "author": "Bernard of Clairvaux",
+      "authorId": "bernard-of-clairvaux",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Sermons on Advent, Christmas, and the Incarnation (\"Missus Est\"), compiled and translated at St. Mary's Convent, York, with an introduction by Bishop J. C. Hedley, O.S.B.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1909",
+      "editions": [
+        {
+          "id": "ia-sermonsofstberna00bernuoft",
+          "label": "Bibliotheca Catholica edition (1909 Washbourne printing)",
+          "source": "https://archive.org/details/sermonsofstberna00bernuoft",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: R. & T. Washbourne, Ltd.; New York: Benziger Bros., 1909). Read rate 99.92% (43,271 words, 36 unread words kept as printed).",
+          "sourceTitle": "Sermons of St. Bernard on Advent and Christmas",
+          "access": "full-text",
+          "text": "data/texts/ia-sermonsofstberna00bernuoft.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "9da677d4bea0a1305e28eee5f49fe4bff983e98a51a82b0ffe986161fac393b0"
+        }
+      ]
+    },
+    {
+      "id": "main-street-other-poems-kilmer",
+      "title": "Main Street and Other Poems",
+      "author": "Joyce Kilmer",
+      "authorId": "joyce-kilmer",
+      "category": "Poetry",
+      "tradition": "Catholic tradition",
+      "description": "A collection of lyric and devotional poems by Joyce Kilmer, first published in 1917.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1917",
+      "editions": [
+        {
+          "id": "ia-mainstreetpoem00klimrich",
+          "label": "Bibliotheca Catholica edition (1917 Doran printing)",
+          "source": "https://archive.org/details/mainstreetpoem00klimrich",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: George H. Doran Company, 1917). Read rate 99.94% (7,158 words, 4 unread words kept as printed).",
+          "sourceTitle": "Main Street and Other Poems",
+          "access": "full-text",
+          "text": "data/texts/ia-mainstreetpoem00klimrich.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "9859be706034643b586bd4753dc45fde86f304ad8a58996f83abcbfa641263b0"
+        }
+      ]
+    },
+    {
+      "id": "little-book-eternal-wisdom-suso",
+      "title": "Little Book of Eternal Wisdom",
+      "author": "Henry Suso",
+      "authorId": "henry-suso",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Blessed Henry Suso's classic fourteenth-century treatise on the Passion and spiritual union, accompanied by Walter Hilton's Parable of the Pilgrim.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1910",
+      "editions": [
+        {
+          "id": "ia-littlebookofeter00seusiala-nb2",
+          "label": "Bibliotheca Catholica edition (1910 Angelus Company printing)",
+          "source": "https://archive.org/details/littlebookofeter00seusiala",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1910; the scanned printing bears a 1910 imprimatur.",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Norwood, London: The Angelus Company, 1910). Read rate 99.93% (45,495 words, 34 unread words kept as printed).",
+          "sourceTitle": "Little Book of Eternal Wisdom",
+          "access": "full-text",
+          "text": "data/texts/ia-littlebookofeter00seusiala-nb2.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "ec7263828d42c2720483688f45b2d932cc994672cf2e5f808415273b01a60097"
+        }
+      ]
+    },
+    {
+      "id": "on-union-with-god-albert",
+      "title": "On Union with God",
+      "author": "Albert the Great",
+      "authorId": "albert-the-great",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "St. Albert the Great's classic short treatise on contemplative prayer and union with God, with notes by Rev. P. J. Berthier, O.P.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1911",
+      "editions": [
+        {
+          "id": "ia-onunionwithgod00albeuoft",
+          "label": "Bibliotheca Catholica edition (1911 Washbourne printing)",
+          "source": "https://archive.org/details/onunionwithgod00albeuoft",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+          "checked": "2026-12-23",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: R. & T. Washbourne, Ltd., 1911). Read rate 99.82% (13,434 words, 24 unread words kept as printed).",
+          "sourceTitle": "On Union with God",
+          "access": "full-text",
+          "text": "data/texts/ia-onunionwithgod00albeuoft.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "b7daf0f2608d5002f895310a607ddfe3e50d31287f9731f343a618f81a3b9d10"
         }
       ]
     }

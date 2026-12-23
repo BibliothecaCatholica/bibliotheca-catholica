@@ -87,7 +87,7 @@ def facts(doc,guide,sid):
     for k,label in(('born','birth'),('died','death')):
         # the guide's own life years come from Wikidata; say so when the calendar gives a different year
         g=(s.get(k) or {}).get('year');m=re.search(r'(?<!\d)(\d{3,4})(?!\d)',r.get(k,''))
-        if g and m and 'c.' not in r.get(k,'')[:m.start()+1] and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
+        if g and m and ('c.' not in r.get(k,'')[:m.start()+1] or abs(int(m.group(1))-g)>5) and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
             why.append('The year of the '+label+' differs between sources: %s in this calendar, %d in Wikidata.'%(m.group(1),g))
     if why:r['disagree']=' '.join(why)
     return r if len(r)>1 else None

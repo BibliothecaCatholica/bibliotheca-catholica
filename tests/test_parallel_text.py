@@ -27,7 +27,7 @@ class Common(unittest.TestCase):
             self.assertEqual(eds[0]['sha256'], hashlib.sha256(en_raw).hexdigest())
 
     def test_pinned_originals_match_records(self):
-        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz', 'bc-anselm-cur-deus-homo-la.txt.gz',
+        for src in ('ebible-latVUC-45-WIS.usfm.gz', 'ebible-latVUC-46-SIR.usfm.gz', 'pg-33849.txt.gz', 'pg-13316.txt.gz', 'bc-anselm-cur-deus-homo-la.txt.gz', 'bc-bernard-de-diligendo-deo-la.txt.gz',
                     *['ebible-latVUC-%s.usfm.gz' % c for c in ('09-RUT', '41-TOB', '42-JDT', '19-JOB', '21-PRO', '22-ECC', '23-SNG')]):
             rec = json.loads((ROOT / 'data/parallel/sources' / re.sub(r'\.(usfm|txt)\.gz$', '.json', src)).read_text())
             raw = gzip.decompress((ROOT / 'data/parallel/sources' / src).read_bytes())
@@ -332,6 +332,39 @@ class DouayBooks(unittest.TestCase):
         _, _, _, _, la = load('ebible-dra-job')
         v1 = next(b for b in la if b.startswith('1 Vir erat'))
         self.assertEqual(v1, '1 Vir erat in terra Hus, nomine Job: et erat vir ille simplex, et rectus, ac timens Deum, et recedens a malo.')
+
+
+class BernardOnTheLoveOfGod(unittest.TestCase):
+    """Our own Latin of De diligendo Deo: hosted below the read gate on the owner's waiver, so the waiver and the faults stay on record."""
+    def setUp(self):
+        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft')
+        self.rec = json.loads((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.json').read_text())
+        self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.txt.gz').read_bytes()).decode('utf-8')
+
+    def test_the_waiver_names_who_when_and_a_floor_the_text_clears(self):
+        w = self.rec['gateWaiver']
+        self.assertEqual((w['by'], w['on']), ('Micah', '2026-12-23'))
+        self.assertGreaterEqual(self.rec['readGate']['readRate'], w['floor'])
+        self.assertLess(self.rec['readGate']['readRate'], self.rec['readGate']['gate'])
+        self.assertIn('knownFaults', self.rec['transcription'])
+
+    def test_no_word_is_divided_and_no_running_head_is_left(self):
+        import latin_gate
+        self.assertEqual(latin_gate.unjoined(self.src), [])
+        self.assertEqual(latin_gate.fragments(self.src, self.rec['verifiedForms']), {})
+        self.assertNotIn('CLARÆ-VALLENSIS', self.src)
+        self.assertEqual(self.src.count('S. BERNARDI ABBATIS'), 1)
+
+    def test_fifteen_chapters_in_order_eleven_paired(self):
+        heads = self.align['heads']
+        self.assertEqual(len(heads), 15)
+        self.assertEqual([heads[k] for k in sorted(heads, key=int)][:3], ['CAPUT I', 'CAPUT II', 'CAPUT III'])
+        self.assertEqual(self.align['latin']['chaptersPaired'], 11)
+        self.assertGreaterEqual(len(self.align['pairs']), 20)
+        last_en = max(x for g in self.align['pairs'] for x in g[0])
+        self.assertLess(max(y for g in self.align['pairs'] for y in g[1]), int(sorted(heads, key=int)[11]))
+        self.assertIn('Bibliotheca Catholica edition', self.align['latin']['label'])
+        self.assertTrue(last_en > 0)
 
 
 class CurDeusHomo(unittest.TestCase):

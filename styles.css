@@ -2473,3 +2473,4 @@ main .page-head.has-art.sg-head{padding-right:48px;min-height:0}
 .sg-canons b,.sg-quote b{color:var(--rubric,#8b1e2d);font-weight:600;margin-right:.25em}.sg-quote{margin:0}
 .sg-more{margin-top:.3rem}.sg-more summary{cursor:pointer;color:var(--rubric,#8b1e2d);font-family:var(--sans);font-size:.9rem}.sg-more ol{list-style:none;margin:.3rem 0 0;padding:0}.sg-more li{margin:.1rem 0}
 .sg-note{margin-top:2rem}
+main .sg-body .sg-where a,main .sg-body .sg-canons a,main .sg-body .sg-quote a{border-bottom:0!important;background-image:none!important;text-decoration:none!important}

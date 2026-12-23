@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='81f11cbad1';
+  var VER='05862ea333';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -200,9 +200,9 @@
   function profile(render,id){var s=D.byId[id];if(!s){render('<div class="empty"><h2>Saint not found</h2><p><a href="#/saints/az">Browse saints A–Z</a></p></div>','saints');return}
     if(s.art){render(pageV2(s)+(s.tier===1&&s.author_id?'<p class="v2-more"><a href="#/author/'+esc(s.author_id)+'">'+esc(s.name)+' as an author: all writings and commentary</a></p>':''),'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';opened(s);return}
     if(s.tier===1&&s.author_id){location.replace('#/author/'+s.author_id);return}
-    var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+factsBlock(s)+linkChips(s)+'</header>'+wordsBlock(s)+
+    var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+factsBlock(s)+'</header>'+bioBlock(s)+wordsBlock(s)+linkChips(s)+
       '<section class="panel"><h2>Feast days</h2>'+feastBlock(s)+'<p class="small muted">'+esc(VN_NOTE)+' <a href="#/saints/about">How dates are labelled</a></p></section>'+
-      bioBlock(s)+cardBlock(s)+(worksBlock(s)||livesBlock(s)?'<section class="panel">'+worksBlock(s)+livesBlock(s)+'</section>':'')+
+      cardBlock(s)+(worksBlock(s)||livesBlock(s)?'<section class="panel">'+worksBlock(s)+livesBlock(s)+'</section>':'')+
       (s.aliases.length?'<p class="small muted saint-aka">Also known as: '+esc(s.aliases.join(' · '))+' (<a href="'+esc(s.aliases_source||s.wikidata)+'" target="_blank" rel="noopener">Wikidata</a>)</p>':'')+'</article>';
     render(h,'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';opened(s)}
 
@@ -267,8 +267,8 @@
     return h}
   /* Saint panel on a writer's author page (tier 1). Returns HTML or ''. */
   function authorPanel(aid){if(!D)return '';var s=D.byId[aid];if(!s||s.tier!==1)return '';
-    return '<section class="saint-panel" aria-label="Saint"><div class="eyebrow">Saint · <a href="#/saints">Saints &amp; Hagiography</a></div>'+statusLine(s)+histBox(s)+factsBlock(s)+wordsBlock(s)+feastBlock(s)+
-      '<div class="au-key saint-links">'+(s.catholic_encyclopedia?ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'):'')+(((s.feasts||{}).vatican_news||[])[0]?ext(s.feasts.vatican_news[0].source_url,'Vatican News'):'')+(s.catholicsaints&&s.catholicsaints.url?ext(s.catholicsaints.url,'CatholicSaints.Info')+(s.catholicsaints.wayback_url?ext(s.catholicsaints.wayback_url,'CatholicSaints.Info (archived copy)'):''):'')+'</div>'+bioBlock(s,'h2')+cardBlock(s,'h2')+sharedBlock(s)+livesBlock(s,'h2')+'</section>'}
+    return '<section class="saint-panel" aria-label="Saint"><div class="eyebrow">Saint · <a href="#/saints">Saints &amp; Hagiography</a></div>'+statusLine(s)+histBox(s)+factsBlock(s)+bioBlock(s,'h2')+wordsBlock(s)+feastBlock(s)+
+      '<div class="au-key saint-links">'+(s.catholic_encyclopedia?ext(s.catholic_encyclopedia.url,'Catholic Encyclopedia (New Advent)'):'')+(((s.feasts||{}).vatican_news||[])[0]?ext(s.feasts.vatican_news[0].source_url,'Vatican News'):'')+(s.catholicsaints&&s.catholicsaints.url?ext(s.catholicsaints.url,'CatholicSaints.Info')+(s.catholicsaints.wayback_url?ext(s.catholicsaints.wayback_url,'CatholicSaints.Info (archived copy)'):''):'')+'</div>'+cardBlock(s,'h2')+sharedBlock(s)+livesBlock(s,'h2')+'</section>'}
   function todayLine(){if(!D)return '';var md=mdOf(),t=onDay(D,md),cl=calLine(D,md);if(!t.vn.length)return cl?'<p class="hodie-saints"><span class="k">Saints today</span> '+cl+'</p>':'';
     return '<p class="hodie-saints"><span class="k">On this feast day</span> '+t.vn.map(function(s){return '<a href="'+href(s)+'">'+esc(s.name)+'</a>'}).join(', ')+' <span class="small muted">(as listed by Vatican News)</span> · '+(cl||'<a href="'+dayHref(D,md)+'">Saints’ calendar</a>')+'</p>'}
   function searchRows(norm){if(!D)return [];return D.saints.map(function(s){var f=(s.feasts.vatican_news||[]).map(function(v){return fmtDate(v.date)}).join(', ');

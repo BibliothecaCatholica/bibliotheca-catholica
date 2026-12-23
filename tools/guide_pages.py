@@ -887,6 +887,7 @@ def quote_verification_hub_html():
      '</ul>'
      '<h2>Tools and Verification Standards</h2>'
      '<ul>'
+     '<li><a href="/cite/">Citation and quote card generator</a>: Generate free Chicago, MLA, and Turabian citations plus 1200x675 parchment PNG quote cards for any hosted edition.</li>'
      '<li><a href="/quote-finder/">Quote finder</a>: Paste a line to see whether it appears word for word in our hosted texts, with the edition and a link to the paragraph.</li>'
      '<li><a href="/quotes/">Quotations checked</a>: Well-known sayings and what our hosted books show for each, with a link to the passage.</li>'
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
@@ -912,7 +913,11 @@ def parish_ocia_kit_html():
      '<pre><code>&lt;li&gt;&lt;a href="https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/"&gt;Bibliotheca Catholica: Free OCIA Primary-Source Reading Guide&lt;/a&gt; (ad-free Catholic classics, Church Fathers, Summa Theologiae, and EPUB downloads)&lt;/li&gt;</code></pre>'
      '<h2>3. Ready-to-Copy Markdown Link Snippet</h2>'
      '<pre><code>- [Bibliotheca Catholica: Free Catholic reading room and primary sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
-     '<h2>4. Why Librarians and Pastors Trust These Editions</h2>'
+     '<h2>4. Free Embeddable Saint of the Day Widget and Citation Tool</h2>'
+     '<p>Add today\'s liturgical feast directly to your parish, school, Newman Center, or blog sidebar with zero ads or tracking. Paste this snippet anywhere HTML is accepted:</p>'
+     '<pre><code>&lt;iframe src="https://bibliothecacatholica.com/widgets/saint-of-the-day/" title="Saint of the Day by Bibliotheca Catholica" width="100%" height="290" style="max-width:460px;border:0;border-radius:10px;overflow:hidden" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>'
+     '<p>Preview the live widget at <a href="/widgets/saint-of-the-day/">/widgets/saint-of-the-day/</a>. Need formatted Chicago, MLA, or Turabian citations or a parchment PNG quote card for bulletins and slides? Use our free <a href="/cite/">Catholic Citation and Quote Card Generator</a>.</p>'
+     '<h2>5. Why Librarians and Pastors Trust These Editions</h2>'
      '<p>Every hosted text follows our <a href="/guides/verified-edition-standard/">Verified Edition Standard</a>: recorded US public-domain rights basis, SHA-256 checksums, and open CC0 bibliographic data on <a href="/data/">/data/</a>. Independent project; not officially affiliated with any diocese or the Vatican.</p>'
      '</section></div>')
 

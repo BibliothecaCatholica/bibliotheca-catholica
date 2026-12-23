@@ -17,7 +17,7 @@ def page(id):return (ROOT/'author'/id/'index.html').read_text()
 def main(s):return s[s.find('<main'):s.find('</main>')]
 class AuthorPages(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(len(NOH),434);self.assertEqual(len(AUTH)-len(NOH),42)  # December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
+        self.assertEqual(len(NOH),433);self.assertEqual(len(AUTH)-len(NOH),43)  # December 23, 2026: six rebuilt reads hosted (Fulton Sheen's first hosted book moved one author to hosted); December 22, 2026: easy-wins Tier 2 batch A (Newman); December 21, 2026: easy-wins batch 2 (Ambrose, Francis de Sales, Chesterton already hosted) moved two more; Leo XIII and Bonaventure (easy-wins batch 1); Eusebius; December 20: six saints' hosted books gained their author link
     def test_intro_not_wikipedia_excerpt(self):
         for a in NOH:
             m=main(page(a['id']))
@@ -38,7 +38,7 @@ class AuthorPages(unittest.TestCase):
                     for h in re.findall(r'href="([^"]+)"',li):
                         self.assertRegex(h,r'^(https://isidore\.co/calibre/legacy/book/\d+/CalibreLibrary|/work/[a-z0-9-]+/|/rights/)$',a['id'])
             self.assertNotRegex(m,r'/get/|calibre/mobile|CalibreLibrary/[^"]|#book_id=|>Download|>Read here<',a['id'])
-        self.assertGreater(n,900)  # 973 after six well-stocked saints (Francis de Sales, John of the Cross, and others) moved to hosted pages, December 20, 2026
+        self.assertGreater(n,890)  # 900 after six rebuilt reads moved their works to hosted pages, December 23, 2026; 973 after six well-stocked saints (Francis de Sales, John of the Cross, and others) moved to hosted pages, December 20, 2026
     def test_flagged_books_never_listed(self):
         ids={k for k in FL['books']};allm=''.join(main(page(a['id'])) for a in NOH)
         for k in ids:self.assertNotIn('legacy/book/%s/CalibreLibrary'%k,allm)

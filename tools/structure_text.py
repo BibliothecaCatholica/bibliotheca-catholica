@@ -251,6 +251,12 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('lapide-luke', 'ia-thegreatcommenta04lapiuoft'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
                   ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft'),
+                  ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
+                  ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
+                  ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
+                  ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),
+                  ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox'),
+                  ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r3), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.

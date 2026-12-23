@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-stignatiusautobi00ignauoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/autobiography-ignatius-loyola-ia-stignatiusautobi00ignauoft.b899cc93733f.epub"
+  },
+  "fringe": false,
+  "slug": "autobiography-ignatius-loyola-ia-stignatiusautobi00ignauoft.b899cc93733f",
+  "title": "The Autobiography of St. Ignatius",
+  "author": "Ignatius of Loyola",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-stignatiusautobi00ignauoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "autobiography-ignatius-loyola",
+  "editionId": "ia-stignatiusautobi00ignauoft",
+  "hostedEditionId": "ia-stignatiusautobi00ignauoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/autobiography-ignatius-loyola-ia-stignatiusautobi00ignauoft.b899cc93733f.epub",
+    "bytes": 182846,
+    "sha256": "b899cc93733fc37220f5b811df073f5c9948ae2220ddab0270ed74400898f57e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/autobiography-ignatius-loyola-ia-stignatiusautobi00ignauoft.b899cc93733f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/autobiography-ignatius-loyola-ia-stignatiusautobi00ignauoft.b899cc93733f.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 125,
+  "batch": "batch-1"
+ },
+ "seq": 390
+}

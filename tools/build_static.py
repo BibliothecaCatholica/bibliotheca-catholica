@@ -1166,7 +1166,7 @@ def main():
             # Reading paths for the liturgical seasons (tools/seasonal_paths.py, docs/READING-GUIDES.md): hosted texts in a suggested
             # order, the season's next dates (this page is rebuilt on every deploy), where to begin, and the other seasons.
             wl=seasonal_paths.when_line(L)
-            body=(head('A reading path for the season',L['t'],L.get('sub','')).replace('<div class="page-head">','<div class="page-head season-head">',1)
+            body=(site_copy.with_art('season-'+L['id'],head('A reading path for the season',L['t'],L.get('sub',''))).replace('<div class="page-head">','<div class="page-head season-head">',1).replace('<div class="page-head has-art">','<div class="page-head has-art season-head">',1)
               +('<p class="season-when">'+E(wl)+'</p>' if wl else '')+'<p class="season-start">'+E(L['start'])+'</p>'
               +'<ol class="season-path">'+''.join('<li><span class="season-t">'+', '.join(a('/work/'+w['id']+'/',w['title'])+('' if w['author'].startswith('Douay-Rheims') else ', '+E(w['author'])) for w in [libw[x] for x in i['workIds']])+'</span>: <span class="season-b">'+E(i['b'])+'</span></li>' for i in L['items'])+'</ol>'
               +''.join('<p class="season-see">'+a('/'+r+'/',t)+'</p>' for r,t in L.get('see') or [])

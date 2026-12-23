@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='c5c62a12f1';
+  var VER='d631ebd16f';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -189,9 +189,9 @@
       (p.disagree?'<p class="small muted saint-disagree">'+esc(p.disagree)+'</p>':'')+
       '<p class="small muted">Facts from the calendar credited on the <a href="/references/">Resources</a> page.</p></div>'}
   /* A life in our own words (data/saints-bio.json): shown only once a separate reader has checked each sentence against its sources. */
-  var BIO_SRC={ce:'Catholic Encyclopedia (1913)',wd:'Wikidata',cal:'the saints calendar',hosted:'a hosted text in our library'};
+  var BIO_SRC={ce:'Catholic Encyclopedia (1913)',wd:'Wikidata',cal:'the saints calendar',hosted:'a hosted text in our library',vat:'the Holy See (vatican.va)'};
   function bioBlock(s,ht){var b=s.bio;if(!b)return '';var h=ht||'h2',names=b.src.map(function(k){return BIO_SRC[k]||k}).join(', ');
-    return '<section class="v2-bio"><'+h+'>Life in brief</'+h+'><p class="v2-life">'+esc(b.text)+'</p><small class="cr">Written by Bibliotheca Catholica from '+esc(names)+'.'+(b.ce?' <a href="'+esc(b.ce)+'" target="_blank" rel="noopener">Read the full Catholic Encyclopedia entry</a>.':'')+'</small></section>'}
+    return '<section class="v2-bio"><'+h+'>Life in brief</'+h+'><p class="v2-life">'+esc(b.text)+'</p><small class="cr">Written by Bibliotheca Catholica from '+esc(names)+'.'+(b.ce?' <a href="'+esc(b.ce)+'" target="_blank" rel="noopener">Read the full Catholic Encyclopedia entry</a>.':'')+((b.vat||[]).length?' Vatican pages: '+b.vat.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>'}).join(', ')+'.':'')+'</small></section>'}
   /* Emblems in art: one passage of Jameson's Sacred and Legendary Art (data/saints-emblems.json), verbatim, with the printing. */
   function emblemBlock(s){var e=s.emblem;if(!e)return '';return '<section class="v2-emblem"><h2>In art</h2><p class="v2-life">'+esc(e.text)+'</p><small class="cr">'+esc(e.by)+', <i>Sacred and Legendary Art</i> ('+esc(e.printing.replace(/^Jameson, Sacred and Legendary Art, /,''))+'). <a href="'+readerHref(e)+'">Read it in the book</a></small></section>'}
   function wordsBlock(s){var w=s.words;if(!w)return '';var wk=work(w.work);if(!wk)return '';

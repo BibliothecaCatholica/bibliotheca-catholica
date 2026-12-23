@@ -167,7 +167,7 @@ def main():
         if BIO.get(x['id'],{}).get('verified')=='checked':
             ce=(next((s for s in G_ if s['id']==x['id']),{}).get('catholic_encyclopedia') or {}).get('url','')
             srcs=sorted({r.split(':')[0] for s in BIO[x['id']]['sentences'] for r in s['src']})
-            x['bio']={'text':' '.join(s['t'] for s in BIO[x['id']]['sentences']),'src':srcs,'ce':ce,'hosted':sorted({r for s in BIO[x['id']]['sentences'] for r in s['src'] if r.startswith('hosted:')})}
+            x['bio']={'text':' '.join(s['t'] for s in BIO[x['id']]['sentences']),'src':srcs,'ce':ce,'hosted':sorted({r for s in BIO[x['id']]['sentences'] for r in s['src'] if r.startswith('hosted:')}),'vat':sorted({r[4:] for s in BIO[x['id']]['sentences'] for r in s['src'] if r.startswith('vat:')})}
         if x['id'] in DOC:x['doctor']=DOC[x['id']]
         if x['id'] in EMB:x['emblem']={k:EMB[x['id']][k] for k in('work','edition','block','text','printing','by')}
         rel=saints_profile.related(x['id'],rt['saints'],WD,REL)

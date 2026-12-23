@@ -80,7 +80,7 @@ test('retired editions are folded into .retired-editions without a Read here act
  assert.ok(edRowFn.includes('e.retired.reason'));
  assert.ok(workFn.includes('retired-editions'));
  const trent=fs.readFileSync('work/council-of-trent/index.html','utf8');
- assert.ok(trent.includes('<details class="ed-details retired-editions"><summary>Earlier retired edition</summary>'));
+ assert.ok(trent.includes('<details class="ed-details retired-editions"><summary>Earlier edition, kept for reference</summary>'));
  const retBlock=trent.slice(trent.indexOf('retired-editions'),trent.indexOf('</details>',trent.indexOf('retired-editions')));
  assert.ok(!retBlock.includes('Read here'),'retired static edition row has no Read here link');
  assert.ok(retBlock.includes('Thirty-four transcription typos'),'retired static edition row explains retirement');
@@ -90,7 +90,8 @@ test('retired editions are folded into .retired-editions without a Read here act
 test('navigation mapping covers councils, credits, disclosure, saints calendar days, and author pages in keepStatic',()=>{
  const html=fs.readFileSync('index.html','utf8');
  assert.match(html,/data-nav="[^"]*\bcouncils\b[^"]*">Read<\/a>/);assert.match(html,/data-nav="[^"]*\brelated\b[^"]*">Explore<\/a>/);
- const foot=html.slice(html.indexOf('<footer'));for(const p of ['/disclosure/','/credits/'])assert.ok(foot.includes('href="'+p+'"'),p);  // December 9, 2026: no About group; rights links live in the footer
+ const foot=html.slice(html.indexOf('<footer'));for(const p of ['/disclosure/','/licensing/'])assert.ok(foot.includes('href="'+p+'"'),p);  // December 9, 2026: no About group; rights links live in the footer
+ assert.ok(fs.readFileSync('licensing/index.html','utf8').includes('href="/credits/"'));  // December 22, 2026: one footer link for the pair; /credits/ is linked from /licensing/
  const ks=fn(APP,'keepStatic');
  assert.ok(ks.includes("path==='councils'?'councils'"));
  assert.ok(ks.includes("path==='credits'?'credits'"));

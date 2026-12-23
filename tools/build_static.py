@@ -80,7 +80,7 @@ DESC_EXTRA=(('Part of Bibliotheca Catholica, a free Catholic library.','From Bib
 def jsvar(path,var):
     s=(ROOT/path).read_text();p='window.%s='%var;return json.loads(s[s.index(p)+len(p):].rstrip().rstrip(';'))
 SECTIONS={
- 'library':('Discover & Read','Selected free reading editions of Catholic classics, with source editions, credits, and rights notes, readable here or downloadable.'),
+ 'library':('The reading room','Selected free reading editions of Catholic classics, with source editions, credits, and rights notes, readable here or downloadable.'),
  'related':('Related Christian writers','Christian writers outside the Catholic communion who are often read alongside the Catholic tradition, such as C. S. Lewis.'),
  'authors':('Catholic Authors','Hundreds of Catholic authors from the Apostolic Fathers to today, with dates, eras, short biographies, and links to their works online.'),
  'doctors':('Doctors of the Church','The Doctors of the Church, with their principal works and where to read them free online.'),
@@ -139,6 +139,33 @@ def s_facts(s):
     if s['feasts']['vatican_news']:t+='. Vatican News “Saint of the day”: '+s_vn(s)
     if s.get('historicity'):t+='. '+(s_flag(s)+': ' if s_flag(s) else '')+s['historicity']['note'].rstrip('.')
     return t+'.'
+def s_years_plain(s):
+    """The years as s_years() shows them, written for a sentence: a range reads "c. 291 to 304" (no dash in our copy)."""
+    return s_years(s).replace('–',' to ')
+def s_desc(s,works):
+    """Meta description of a saint page, from the structured fields only (status, years, Vatican News feast dates, the tradition
+    flag, and the hosted works the page links); no biography text, and nothing the page does not show."""
+    st=s_status(s).lower()
+    who=s['name']+(', '+st if st!='status not recorded' and st not in s['name'].lower() else '')
+    yrs=s_years_plain(s)
+    lead=who+(' ('+yrs+', '+s.get('years_source','Wikidata')+')' if yrs else '')+'.'
+    parts=[lead]
+    if s['feasts']['vatican_news']:
+        ds=[s_date(v['date']) for v in s['feasts']['vatican_news']]
+        parts.append('Feast '+('day' if len(ds)==1 else 'days')+' '+oxford(ds)+', as Vatican News lists '+('it' if len(ds)==1 else 'them')+'.')
+    if s_flag(s):parts.append(s_flag(s)+'.')
+    ex=[]
+    if works:ex.append(('Read here: '+oxford(works[:2])+'.','Read here: '+works[0]+'.'))
+    return fit(parts,tuple(ex)+(('Sources and links to read more.','Sources and links.'),)+DESC_EXTRA)
+def saint_ld(s):
+    """Person JSON-LD for a saint page. Dates only when the record has both years, after the Common Era, and the saint carries no
+    tradition flag; sameAs is the recorded Wikidata item. An archangel is not a Person, so it gets none."""
+    if s.get('kind')!='person':return None
+    j={'@context':'https://schema.org','@type':'Person','name':s['name'],'url':SITE+'saints/'+s['id']+'/'}
+    b,d=(s.get('born') or {}).get('year'),(s.get('died') or {}).get('year')
+    if not s_flag(s) and iso_year(b) and iso_year(d):j['birthDate']=iso_year(b);j['deathDate']=iso_year(d)
+    if s.get('wikidata'):j['sameAs']=[s['wikidata']]
+    return j
 def load_flags():
     p=ROOT/'data/editorial-flags.json'
     if not p.exists():return {'books':{},'hubAuthors':[]}
@@ -210,7 +237,34 @@ def years(au):
     b,d=au.get('born'),au.get('died')
     f=lambda y:(str(-y)+' BC' if y<0 else str(y)) if isinstance(y,int) else ''
     return ' ('+f(b)+'–'+f(d)+')' if (b or d) else ''
+def years_plain(au):
+    """years() for a sentence: a range reads "(1819 to 1883)" (no dash in our copy); a curated display keeps its own words."""
+    return re.sub(r'(?<=[0-9A-Za-z])\s*[–—-]\s*(?=[0-9])',' to ',years(au))
+def _name_key(t):
+    import unicodedata
+    t=unicodedata.normalize('NFKD',t);t=''.join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r'[^a-z0-9]+',' ',t.casefold()).strip()
+def name_variant(au):
+    """A second form of the name that the record carries: the title of the English Wikipedia article it links, when that differs
+    from the page name beyond accents, punctuation, and a trailing disambiguator ("Antonin Sertillanges" for Antonin-Dalmace
+    Sertillanges). None when the record holds no such form."""
+    wk=next((l['url'] for l in au.get('links') or [] if (l.get('url') or '').startswith('https://en.wikipedia.org/wiki/')),None)
+    if not wk:return None
+    t=urllib.parse.unquote(wk.split('/wiki/')[1].split('#')[0].split('?')[0]).replace('_',' ').strip()
+    t=re.sub(r'\s*\([^)]*\)$','',t)
+    if not t or _name_key(t)==_name_key(au['name']):return None
+    return t
 TAGL={'saint':'saint','theologian':'theologian','philosopher':'philosopher','convert':'convert','bishop':'bishop','mystic':'mystic','monastic':'monastic','spiritual':'spiritual writer','father':'Church Father','historian':'historian','poet':'poet','apologist':'apologist','founder':'founder','cardinal':'cardinal','novelist':'novelist','preacher':'preacher','martyr':'martyr','pope':'pope','scripture':'Scripture scholar','liturgist':'liturgist','scholar':'scholar','journalist':'journalist','scientist':'scientist','catechist':'catechist','biographer':'biographer','hagiographer':'hagiographer','canonist':'canonist','statesman':'statesman','publisher':'publisher'}
+def once_each(body):
+    """Each outside link once on an author page: a later one-link list row whose link already appears higher is dropped, and a
+    list left empty goes with its heading. Hosted "Read here" links are internal and never touched. Mirror: auDedupe() in app.js."""
+    seen=set()
+    def one(m):
+        key=re.sub(r'^https?://(www\.)?','',m.group('url'),flags=re.I).rstrip('/#')
+        if key not in seen:seen.add(key);return m.group(0)
+        return '' if m.group('row') else m.group(0)
+    body=re.sub(r'(?P<row><li>)?<a [^>]*?href="(?P<url>https?://[^"]+)"[^>]*>(?(row)[^<]*</a></li>)',one,body)
+    return re.sub(r'<h2>[^<]*</h2><ul></ul>','',body)
 def library_counts(n):
     """The one count line of the reading room, the same words as libraryCounts() in scripts/library.js."""
     return '%d works in the catalog, with %d editions to read on this site.'%(n['works'],n['hosted'])
@@ -231,6 +285,11 @@ def content_tokens(s):
         if not f.is_file():return m.group(0)
         return m.group(1)+m.group(2)+m.group(3)+'?v='+hashlib.sha256(f.read_bytes()).hexdigest()[:10]+m.group(4)
     return ASSET_RE.sub(tok,s)
+# Lazy data files app.js loads through lazy(file,...): each gets ?v= from its own bytes via SITE_COPY.dataV (December 22, 2026).
+# A hand token on data/guides.js let a cached older copy render four newer guides as "Not found". Keep in step with lazy() in app.js.
+LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-authors.js','library-desk.js','open.js','projects.js','rare.js','rights-pages.js']
+def lazy_data_tokens():
+    return {f:hashlib.sha256((ROOT/'data'/f).read_bytes()).hexdigest()[:10] for f in LAZY_DATA}
 def write_home(tpl,counts,snapshot):
     """v17: the home page IS index.html.  Rewrite only its marked regions (the crawlable landing content
     inside <main> and the WebSite/Organization JSON-LD) and data/site-copy.js, so hand edits elsewhere in
@@ -262,7 +321,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART}},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -337,6 +396,45 @@ def part_label(d,x,low=False):
     # the noun goes before a numeral only: "Chapter IV", but "Discourse I" or "Introduction" stands as the book prints it
     t=(d['noun']+' '+x['num']) if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) else x['num']
     return t[0].lower()+t[1:] if low else t
+def part_number(num):
+    """(style, value) for a part labelled with a numeral ("9", "IV"), else None (a preface, an index, an appendix)."""
+    if re.fullmatch(r'[0-9]+',num):return 'arabic',int(num)
+    if not re.fullmatch(r'[IVXLC]+',num):return None
+    v=[{'I':1,'V':5,'X':10,'L':50,'C':100}[c] for c in num]
+    return 'roman',sum(-n if i+1<len(v) and n<v[i+1] else n for i,n in enumerate(v))
+def part_of(d,x):
+    """" of M" after "<Noun> N": M is the last number in this part's run of like numerals (numbering that starts again,
+    book by book, is a new run). Empty for front and back matter, and for a run with more than two numbers missing
+    (a selection or a single volume: "of M" would not be true there)."""
+    me=part_number(x['num'])
+    if not me:return ''
+    run=[];mine=False
+    for y in d['items']:
+        v=part_number(y['num'])
+        if not v or v[0]!=me[0]:continue
+        if run and v[1]<=run[-1]:
+            if mine:break
+            run=[]
+        run.append(v[1]);mine=mine or y is x
+    return ' of '+str(run[-1]) if len(run)>1 and run[-1]-len(run)<=2 else ''
+TITLE_BUDGET=60  # characters, with the site name; a longer title is kept only when no shorter one is unique
+def part_title(w,d,x,seen):
+    """Page title (without the site name) of a chapter, book, or essay page. A part whose title only repeats its own number
+    ("Book I" in the Confessions) reads "Confessions, Book I"; a named part reads "The Tower of Bebel (Utopia of Usurers, essay
+    XXIII)". Shorter forms drop the edition tag in the work's name, then the label; the first one that fits the budget and has
+    not been used wins, else the first unused one in full."""
+    suffix=len(' · Bibliotheca Catholica');label=part_label(d,x);t=x['title'].strip();wt=w['title'];short=re.sub(r'\s*\([^)]*\)\s*$','',wt) or wt
+    norm=lambda v:re.sub(r'\s+',' ',v).casefold().strip(' .')
+    if norm(t)==norm(label):c=[wt+', '+label,short+', '+label,short+' '+label]
+    elif re.search(r'(?<![a-z0-9])'+re.escape(norm(label))+r'(?![a-z0-9])',norm(t)):c=[t+' ('+wt+')',t+' ('+short+')']  # the heading already carries its number ("Chapter XIII: ...")
+    else:c=[t+' ('+wt+', '+part_label(d,x,True)+')',t+' ('+short+', '+part_label(d,x,True)+')',t+' ('+short+')']
+    room=TITLE_BUDGET-suffix
+    cut=lambda v,n:v if len(v)<=n else v[:n-1].rsplit(' ',1)[0].rstrip(' ,;:.')+'…'
+    if norm(t)!=norm(label):  # a long chapter heading: cut it, after the work's name, only when at least 20 characters of it stay
+        if room-len(short)-2>=20:c.append(short+': '+cut(t,room-len(short)-2))
+    c=list(dict.fromkeys(c))
+    pick=next((v for v in c if len(v)+suffix<=TITLE_BUDGET and v not in seen),None) or next((v for v in c if v not in seen),c[0])
+    seen.add(pick);return pick
 def part_path(wid,d,x):return 'work/'+wid+'/'+d['kind']+'/'+x['slug']
 def toc_label(num,title):
     """A contents line: the part's number, then its title, unless the title already says the number
@@ -381,7 +479,7 @@ def related_authors(out,lib,ra_badge):
           +'<h2>More sources</h2><ul>'+''.join('<li>'+a(x['url'],x['label'],True)+'</li>' for x in ra['sources'])+'</ul>'
           +'<h2>At a glance</h2><p>'+E('Born '+str(ra['born'])+', died '+str(ra['died'])+'. '+ra['badge']+': '+ra['tradition']+'. Sources checked '+ra['checked']+'.')+'</p>'
           +study_partner.contextual_cta('text_inline',prompt_kind='author',subject=ra['name'])
-          +'<p>'+a('/related/','Related Christian writers')+' · '+a('/library/','Selected library')+'</p>')
+          +'<p>'+a('/related/','Related Christian writers')+' · '+a('/library/','The reading room')+'</p>')
         n=len(mine)
         d=fit([ra['desc']])
         assert 120<=len(d)<=160,(ra['id'],len(d))
@@ -426,7 +524,7 @@ def part_toc(wid,w,d,k):
     return ('<nav class="ch-toc" aria-label="'+E(d['nouns'])+' of '+E(w['title'])+'"><p class="ch-toc-bk">'+a('/work/'+wid+'/',w['title'])+'</p><p class="ch-toc-by">'+E(w['author'])+'</p>'
             '<details class="ch-toc-d" open><summary>Contents</summary><ol>'+li+'</ol></details>'
             '<script>if(matchMedia("(max-width: 860px)").matches)document.currentScript.previousElementSibling.open=false</script>'
-            '<p class="ch-toc-pos">'+E(part_label(d,x))+(' of '+str(n) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</p></nav>')
+            '<p class="ch-toc-pos">'+E(part_label(d,x))+(part_of(d,x) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</p></nav>')
 def colophon_html(w,e,pd):
     ep=EPUBS.get(e['id'])
     rows=[('Work',E(w['title'])+', by '+E(w['author'])+(' ('+E(w['date'])+')' if w.get('date') else '')+'.'),
@@ -449,13 +547,13 @@ def cite_attrs(w,e,d,x):
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',e.get('editionCredit') or e['label'])]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
 def part_pages(out,lib,by_html,author_ld):
-    TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']}
+    TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
         w=libw[wid];e=with_auto_layout(with_structure(next(x for x in w['editions'] if x['id']==d['edition'])));B=text_split(e['text']);n=len(d['items'])
         for k,x in enumerate(d['items']):
             route=part_path(wid,d,x);prev=d['items'][k-1] if k else None;nxt=d['items'][k+1] if k+1<n else None
             nav=('<nav class="reader-pagination" aria-label="'+E(d['nouns'])+'">'+(a('/'+part_path(wid,d,prev)+'/',''+prev['title']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if prev else '')
-                 +'<span>'+E(part_label(d,x))+(' of '+str(n) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</span>'+(a('/'+part_path(wid,d,nxt)+'/',nxt['title']+'').replace('<a ','<a class="btn" rel="next" ',1) if nxt else '')+'</nav>')
+                 +'<span>'+E(part_label(d,x))+(part_of(d,x) if d['kind']=='ch' else ' · '+str(k+1)+' of '+str(n))+'</span>'+(a('/'+part_path(wid,d,nxt)+'/',nxt['title']+'').replace('<a ','<a class="btn" rel="next" ',1) if nxt else '')+'</nav>')
             reader='/#/read/'+wid+'/'+e['id']+'/'+str(x['section'])+'/'+str(x['heading'])
             pd=d.get('partD')
             if pd:  # Part D chapter opener (Orthodoxy pilot): it replaces the page head and buttons above the text
@@ -464,7 +562,7 @@ def part_pages(out,lib,by_html,author_ld):
                            +'<p class="ch-orn" aria-hidden="true">❦</p></header>')
             else:
                 head_html=(''+'<div class="page-head"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
-                       +'<p class="lede">'+by_html(w)+', <cite>'+a('/work/'+wid+'/',w['title'])+'</cite>, '+E(part_label(d,x,True))+(' of '+str(sum(1 for y in d['items'] if y['num'][:1].isdigit() or d['kind']=='ch')) if x['num'][:1].isdigit() or d['kind']=='ch' else '')+'. About '+str(max(1,round(x['words']/200)))+' min.</p></div>'
+                       +'<p class="lede">'+by_html(w)+', <cite>'+a('/work/'+wid+'/',w['title'])+'</cite>, '+E(part_label(d,x,True))+(part_of(d,x) if x['num'][:1].isdigit() or d['kind']=='ch' else '')+'. About '+str(max(1,round(x['words']/200)))+' min.</p></div>'
                        +'<p class="dl-row"><a class="btn" href="'+E(reader)+'">Read in the reading room</a> '+a('/work/'+wid+'/','Work page and editions')+'</p>')
             cont=''
             if nxt:
@@ -472,7 +570,7 @@ def part_pages(out,lib,by_html,author_ld):
                 cont=('<a class="ch-next" rel="next" href="/'+part_path(wid,d,nxt)+'/"><span class="ch-next-k">Continue reading</span>'
                       '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
-            body=(crumb_html(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
+            body=(crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
               +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
@@ -485,18 +583,18 @@ def part_pages(out,lib,by_html,author_ld):
                   (formatting_note(e) if any(lo <= x['end'] and hi >= x['start'] for lo,hi in e.get('readerFormatting',{}).get('proseRanges',[])) else ''),
                   ('<p class="small text-auto-layout">'+E(AUTO_LABEL)+'</p>' if e.get('autoLayout') else ''),
                   '<p class="small">The reading room adds highlights, notes, find in work, and saved places. This page shows the same hosted text in one piece.</p>')
-              +'<p>'+a('/work/'+wid+'/',w['title'])+' · '+a('/library/','Selected library')+'</p></div></div>')
-            what='“'+x['title']+',” '+part_label(d,x,True)+' '+('of '+str(n)+' ' if d['kind']=='ch' else '')+'in '+w['title']+' by '+w['author']+'.'
+              +'<p>'+a('/work/'+wid+'/',w['title'])+' · '+a('/library/','The reading room')+'</p></div></div>')
+            what='“'+x['title']+',” '+part_label(d,x,True)+(part_of(d,x) if d['kind']=='ch' else '')+' in '+w['title']+' by '+w['author']+'.'
             md=fit([what],(('The full text on one page, free, with a link into the reading room for notes and highlights.','The full text on one page, with a link into the reading room.','The full text, free to read.'),)+DESC_EXTRA)
             ld_part={'@context':'https://schema.org','@type':'Chapter' if d['kind']=='ch' else 'ShortStory','name':x['title'],'url':SITE+route+'/','position':k+1,
                      'isPartOf':{'@type':'Book','name':w['title'],'url':SITE+'work/'+wid+'/','author':author_ld(w)},'isAccessibleForFree':True,'inLanguage':e.get('language') or 'English'}
-            ptitle=x['title']+' ('+w['title']+', '+part_label(d,x,True)+') · Bibliotheca Catholica'
+            ptitle=part_title(w,d,x,TITLES_SEEN)+' · Bibliotheca Catholica'
             if canons:  # a council page with canons: the title and description say what a reader would search for
                 cn=canon_anchors.search_title(x['title'],w['id'],canons)
                 if cn:
                     ptitle=cn[0]+' · Bibliotheca Catholica'
                     md=fit([cn[1]],(('Full English text, free, every canon with its own link.','Full English text, free.'),)+DESC_EXTRA)
-            out[route]=(ptitle,md,body,[ld_part,crumbs(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
+            out[route]=(ptitle,md,body,[ld_part,crumbs(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
     return TPD
 
 # Deep-link gaps 4 (2026-11-09): the Summa Theologiae by question and article (data/summa.json from tools/build_summa.py)
@@ -553,23 +651,23 @@ def summa_pages(out,lib):
     SUPP_LINE=('<p class="small supp-line">From the Supplement, compiled after Aquinas’s death from his Commentary on the Sentences and transcribed here from the 1917 to 1922 printings. '+a('/summa/supp/','About the Supplement')+'.</p>')
     def NOTICE(P):return '' if P['slug']=='supp' else pg_notice  # end of page; the Supplement's notice is a quality label (details only)
     def DETAILS(P,extra=''):return edition_details(edline(P),source(P),tr_notice if P['slug']=='supp' else '',extra,other)
-    C=[('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/')]
+    C=[('The reading room','library/'),(w['title'],'work/'+w['id']+'/')]
     flat=[(P,q,x) for P in S['parts'] for q in P['questions'] for x in q['articles']]
     qflat=[(P,q) for P in S['parts'] for q in P['questions']]
     total_a=len(flat);total_q=len(qflat)
     # /summa/
     parts_ul='<ul class="text-parts">'+''.join('<li>'+a('/summa/'+P['slug']+'/',P['name']+' ('+P['latin']+')')+': '+str(len(P['questions']))+' questions, '+str(sum(len(q['articles']) for q in P['questions']))+' articles</li>' for P in S['parts'])+'</ul>'
     body=(crumb_html(*C,('By question and article',''))+site_copy.with_art('summa','<div class="page-head"><div class="eyebrow">Thomas Aquinas · Theology</div><h1>Summa Theologiae</h1>'
-          +'<p class="lede">The whole Summa in English, one page for each of its '+str(total_q)+' questions and '+str(total_a)+' articles, from the four Project Gutenberg volumes in the reading room and a transcription of the Supplement.</p></div>')
+          +'<p class="lede">The whole Summa in English, one page for each of its '+str(total_q)+' questions and '+format(total_a,',')+' articles, from the four Project Gutenberg volumes in the reading room and a transcription of the Supplement.</p></div>')
           +'<p>Each article page has the objections, the reply “On the contrary,” the answer “I answer that,” and the replies to the objections, with a link into the reading room for notes and highlights. Choose a part below, then a question, then an article; for example '+a('/summa/1/q2/a3/','First Part, question 2, article 3')+', “Whether God Exists?”</p>'
           +'<h2>The four parts and the Supplement</h2>'+parts_ul
           +'<p class="small">Aquinas left the Third Part unfinished at question 90, where the Gutenberg files end. The '+a('/summa/supp/','Supplement')+', compiled from his earlier writings after his death, completes it here in '+str(len(SUPP['questions']))+' questions, transcribed from the 1917, 1921, and 1922 printings of the same translation.</p>'
-          +'<p class="small">About this text: the English Dominican translation, first printed 1911 to 1925. A sample check on 2026-11-09 against pre-1931 printings at the Internet Archive found that the article text matches, with no 1947 introduction, synopsis, or index; “From the Complete American Edition” in Gutenberg’s catalog titles is a provenance note only.</p>'
+          +'<p class="small">About this text: the English Dominican translation, first printed 1911 to 1925. A sample check on November 9, 2026, compared it with printings from before 1931 at the Internet Archive. The article text matched, and it has no 1947 introduction, synopsis, or index. Where a Gutenberg title says “From the Complete American Edition”, that only records which printing the file came from.</p>'
           +'<p class="dl-row"><a class="btn" href="/work/'+w['id']+'/">Work page and editions</a> '+a('/editions/summa/','Edition guide')+'</p>'
           +study_partner.panel('summa')  # the landing page only, never question or article pages (rule 7)
-          +pg_notice+edition_details(edline(S['parts'][0]),other,tr_notice)+'<p>'+a('/author/thomas-aquinas/','Thomas Aquinas')+' · '+a('/library/','Selected library')+'</p>')
+          +pg_notice+edition_details(edline(S['parts'][0]),other,tr_notice)+'<p>'+a('/author/thomas-aquinas/','Thomas Aquinas')+' · '+a('/library/','The reading room')+'</p>')
     out['summa']=('Summa Theologiae by Question and Article · Bibliotheca Catholica',
-        fit(['The Summa Theologiae of Thomas Aquinas in English, one free page for each of its %d questions and %d articles.'%(total_q,total_a)],(('Read in the reading room too.',''),)+DESC_EXTRA),
+        fit(['The Summa Theologiae of Thomas Aquinas in English, one free page for each of its %d questions and %s articles.'%(total_q,format(total_a,','))],(('Read in the reading room too.',''),)+DESC_EXTRA),
         body,[{'@context':'https://schema.org','@type':'Book','name':'Summa Theologiae','url':SITE+'summa/','author':ld_by,'isAccessibleForFree':True,'inLanguage':'English','hasPart':[{'@type':'Book','name':'Summa Theologiae, '+P['name'],'url':SITE+'summa/'+P['slug']+'/'} for P in S['parts']]},crumbs(*C,('By question and article','summa/'))])
     for pi,P in enumerate(S['parts']):
         B=blocks(P['edition']);CP=C+[('Summa',  'summa/'),(P['name'],'summa/'+P['slug']+'/')]
@@ -721,7 +819,9 @@ def reading_actions(w,PE,pd):
     rows='<ul class="rows ways">'+_way('Listen',listen)+_way('Download',download)+_way('Find in a library',library)+_way('Buy in print',buy)+'</ul>'
     if not e or w.get('status')=='not-yet-available':return '<section class="more-ways"><h2>Ways to read</h2>'+rows+'</section>',''
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
-    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'</div>','<section class="more-ways ways-open"><h2>Listen, download, and print copies</h2>'+rows+'</section>'
+    names=[n for n,v in (('Listen',listen),('download',download),('print copies',buy)) if v]  # the heading names only what is offered, as in work() in scripts/library.js
+    wh=oxford(names) if names else 'Ways to read'
+    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'</div>','<section class="more-ways ways-open"><h2>'+wh[0].upper()+wh[1:]+'</h2>'+rows+'</section>'
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'
@@ -873,7 +973,7 @@ def main():
         iso_link=('<p>'+a('/#/isidore/author='+urllib.parse.quote(iso_n,safe=''),'All their books in the Isidore Index')+' · '+a('/isidore/','Browse the Isidore Index')+'</p>') if iso_n else ''
         au_guides=[e for e in guide['editions'] if e.get('aid')==au['id']]
         if au_guides:iso_link=('<h2>Edition guides</h2><ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in au_guides)+'</ul>')+iso_link
-        official=[]
+        official=[];bks=[]
         if au['id'] not in hosted_auth:
             wiki_block=''  # no Wikipedia excerpt; the Wikipedia link stays in More sources
             bks=sorted(books_by.get(au['id'],[]),key=lambda b:(re.sub(r'^(the|a|an) ','',b[1].casefold()),b[0]))
@@ -907,24 +1007,35 @@ def main():
         if era:facts.append('Era: '+era+(' ('+ORDINAL(au['century'])+' century)' if isinstance(au.get('century'),int) and au['century']>0 and au.get('era')!=ORDINAL(au['century'])+'-century' else '')+'.')  # v18.2: the century once
         if tags:facts.append(oxford(tags)[0].upper()+oxford(tags)[1:]+'.')
         if au.get('doctor'):facts.append('Doctor of the Church.')
+        nv=name_variant(au)
+        if nv:facts.append('Also known as '+nv+'.')
         # never isidore.co folder listings or raw files (rights rule 10): book pages and outside sites only
         shown={u for t,u,k in official}
         more=[a(l['url'],l['label'],True) for l in au.get('links') or [] if l.get('url') and l['url'] not in shown and not re.search(r'isidore\.co/(CalibreLibrary/|get/|calibre/get)',l['url'])]
         if au.get('qid'):more.append(a('https://www.wikidata.org/wiki/'+au['qid'],'Wikidata '+au['qid'],True))
         extra=('<h2>At a glance</h2><p>'+E(' '.join(facts))+'</p>' if facts else '')+(('<h2>More sources</h2><ul>'+''.join('<li>'+x+'</li>' for x in more)+'</ul>') if more else '')
         body=body.replace('<p>'+a('/authors/','All authors')+'</p>',extra+study_partner.contextual_cta('text_inline',prompt_kind='author',subject=au['name'])+'<p>'+a('/authors/','All authors')+' · '+a('/timeline/','Timeline')+(' · '+a('/doctors/','Doctors of the Church') if au.get('doctor') else '')+'</p>')
-        body=crumb_html(('Authors','authors/'),(au['name'],''))+body
+        body=crumb_html(('Authors','authors/'),(au['name'],''))+once_each(body)
         role=desc or au.get('wikiDesc') or ''
-        d=fit([au['name']+years(au)+(', '+era if era else '')+':',(role.rstrip('.')+'.') if role else 'Catholic author.'],
-              ((('Biography, works online, and '+str(len(mine))+' books to read here.','Biography and '+str(len(mine))+' books to read here.') if len(mine)>1 else ('Biography, works online, and a book to read here.','Biography and a book to read here.')) if mine else ('Dates, a short biography, and links to read their works online.','Biography and links to read their works online.','Biography and works online.'),
-               (oxford(tags)[0].upper()+oxford(tags)[1:]+'.',) if tags else (),)+DESC_EXTRA)
+        # the page's own offer, in the words of what it shows: hosted titles, else the counts its intro lists (never invented)
+        mine_t=[w['title'] for w in mine] if au['id'] in hosted_auth else []
+        offer=()
+        if mine_t:offer=(('Read here: '+oxford(mine_t[:2])+('' if len(mine_t)<=2 else ', and '+str(len(mine_t)-2)+' more')+'.','Read here: '+oxford(mine_t[:2])+'.','Read here: '+mine_t[0]+'.'),)
+        else:
+            oc=[x for x in ((len(bks),'book in the Isidore Index','books in the Isidore Index'),(len(au_guides),'edition guide','edition guides'),(sum(1 for w in au.get('works') or [] if w.get('url')),'work to read at outside sources','works to read at outside sources')) if x[0]]
+            if oc:offer=(('Lists '+oxford([str(n)+' '+(o if n==1 else m) for n,o,m in oc])+'.','Lists '+str(oc[0][0])+' '+(oc[0][1] if oc[0][0]==1 else oc[0][2])+'.',str(oc[0][0])+' '+(oc[0][1] if oc[0][0]==1 else oc[0][2])+'.'),)
+        d=fit([au['name']+years_plain(au)+':',(role.rstrip('.')+'.') if role else 'Catholic author.'],
+              (('Also known as '+nv+'.',) if nv else ())+offer+(
+               ((era+('' if not tags else ', '+oxford(tags))+'.',) if era else ((oxford(tags)[0].upper()+oxford(tags)[1:]+'.',) if tags else ())),
+               ('Biography and links to read their works online.','Biography and works online.'))+DESC_EXTRA)
         person={'@context':'https://schema.org','@type':'Person','name':au['name'],'url':SITE+'author/'+au['id']+'/'}
         if role:person['description']=role
-        if iso_year(au.get('born')):person['birthDate']=iso_year(au['born'])
-        if iso_year(au.get('died')):person['deathDate']=iso_year(au['died'])
+        if iso_year(au.get('born')) and au.get('dshow')!='Anonymous work':person['birthDate']=iso_year(au['born'])
+        if iso_year(au.get('died')) and au.get('dshow')!='Anonymous work':person['deathDate']=iso_year(au['died'])
         same=author_same_as(au)
         if same:person['sameAs']=same
-        out['author/'+au['id']]=(au['name']+' · Bibliotheca Catholica',d,body,[person,crumbs(('Authors','authors/'),(au['name'],'author/'+au['id']+'/'))])
+        a_title=au['name']+(' ('+nv+')' if nv and len(au['name']+nv)<=50 else '')  # the second name form, when the title stays short
+        out['author/'+au['id']]=(a_title+' · Bibliotheca Catholica',d,body,[person,crumbs(('Authors','authors/'),(au['name'],'author/'+au['id']+'/'))])
     def work_related(w):
         r=[]
         for ed in guides_for.get(w['id'],[]):r.append('Edition guide: '+a('/editions/'+ed['id']+'/',ed['t']))
@@ -952,7 +1063,7 @@ def main():
     for w in lib['works']:
         ed_li=lambda e:'<li>'+E(e['label'])+''.join(' · '+E(c['role'])+': '+E(c['name']) for c in e.get('contributors',[]) if 'translat' in c['role'].lower())+((' · '+E(e['retired']['reason'])) if e.get('retired') else (' · '+a('/#/read/'+w['id']+'/'+e['id'],'Read here') if e.get('text') else ''))+(' · <a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB (this edition)</a>'+(' · <a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF (this edition)</a>' if EPUBS[e['id']].get('pdf') else '') if e['id'] in EPUBS else '')+R2L.edition_links(e['id'])+' · '+a(e['source'],'Source',True)+'</li>'
         live_eds=[e for e in w['editions'] if not e.get('retired')];ret_eds=[e for e in w['editions'] if e.get('retired')]
-        eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier retired '+('edition' if len(ret_eds)==1 else 'editions')+'</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
+        eds='<ul>'+''.join(ed_li(e) for e in live_eds)+'</ul>'+(('<details class="ed-details retired-editions"><summary>Earlier '+('edition' if len(ret_eds)==1 else 'editions')+', kept for reference</summary><ul>'+''.join(ed_li(e) for e in ret_eds)+'</ul></details>') if ret_eds else '')
         d=w.get('description') or (w['title']+' by '+w['author']+': free reading edition with source, credits, and rights notes.')
         hosted=any(e.get('text') and not e.get('retired') for e in w['editions'])
         by=byline(w)
@@ -981,7 +1092,7 @@ def main():
             if extras:bits.append('Includes '+oxford(extras)+'.')
             if clean_desc and clean_desc!=w['title']:bits.append(clean_desc.rstrip('.')+'.')
             answer_html='<p class="answer-summary">'+E(' '.join(bits))+'</p>'
-        body=crumb_html(('Discover & Read','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+answer_html+(museum_editions.work_line(museum_editions.by_work()[w['id']]) if w['id'] in museum_editions.by_work() else '')+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','Selected library')+' · '+a('/rights/','Rights badges')+'</p>'
+        body=crumb_html(('The reading room','library/'),(w['title'],''))+head(w['category']+' · '+w['tradition'],w['title'],w['author']+'. '+d).replace('<div class="page-head">','<div class="page-head work-head has-cover">'+cover_img(hosted_ed(w),'work-cover',220,False),1 if hosted else 0)+answer_html+(museum_editions.work_line(museum_editions.by_work()[w['id']]) if w['id'] in museum_editions.by_work() else '')+'<p>By '+by+'. '+('Not yet available online.' if w.get('status')=='not-yet-available' else E(str(len(live_eds))+(' edition' if len(live_eds)==1 else ' editions')+(', with a text you can read on this site.' if hosted else ', each linked at its source.')))+'</p>'+ra_note+work_about_html(w)+part_d_html(w,TPD.get(w['id'],{}).get('partD'),WAYS[0])+'<h2>Reading editions &amp; sources</h2>'+eds+WAYS[1]+(parts_list(w['id'],TPD[w['id']]) if w['id'] in TPD else '')+(summa_work_html(SUMMA) if SUMMA and w['id']==SUMMA['work'] else '')+series_html(w,lib,TPD)+work_related(w)+(study_partner.book_panel(w['id']) if w['id'] in study_partner.BOOK_WORKS else '')+'<p>'+a('/library/','The reading room')+' · '+a('/rights/','Rights badges')+'</p>'
         book={'@context':'https://schema.org','@type':'Book','name':w['title'],'url':SITE+'work/'+w['id']+'/','author':{'@type':'Person','name':w['author']},'description':d,'genre':w['category']}
         if w.get('authorId') in auth_ids:book['author']['url']=SITE+'author/'+w['authorId']+'/'
         au_same=author_same_as(HUBQ.get(w.get('authorId')))
@@ -1004,25 +1115,27 @@ def main():
             w_title=w['title']+' by '+w['author']+' '+w_tag+' · Bibliotheca Catholica'
         else:
             w_title=w['title']+' · Bibliotheca Catholica'
-        out['work/'+w['id']]=(w_title,md,body,[book,crumbs(('Discover & Read','library/'),(w['title'],'work/'+w['id']+'/'))])
+        out['work/'+w['id']]=(w_title,md,body,[book,crumbs(('The reading room','library/'),(w['title'],'work/'+w['id']+'/'))])
     # Original-scan pages (R2, Round 8 Job B3): books not yet transcribed whose scan is uploaded and verified; none while the bucket is empty
     for it in R2L.scan_pages():
         sr=R2L.scan_page(it,'/work/'+it['workId']+'/' if it.get('workId') in libw else None)
-        out[sr[0]]=(sr[1],sr[2],sr[3],[crumbs(('Discover & Read','library/'),(it['title'],sr[0]+'/'))],sr[5])
+        out[sr[0]]=(sr[1],sr[2],sr[3],[crumbs(('The reading room','library/'),(it['title'],sr[0]+'/'))],sr[5])
     # Stable Media URL for Jerome's line (a path, not a hash fragment: the app router would swallow a fragment).
     if 'jerome-isaiah-prologue' in libw:
         jw=libw['jerome-isaiah-prologue']; je=next(x for x in jw['editions'] if x.get('text'))
         quote='ignoratio Scripturarum, ignoratio Christi est'
         passage='Si enim juxta apostolum Paulum (II Cor. I, 24) Christus Dei virtus est, Deique sapientia; et qui nescit Scripturas, nescit Dei virtutem ejusque sapientiam: ignoratio Scripturarum, ignoratio Christi est.'
-        jbody=(crumb_html(('Discover & Read','library/'),(jw['title'],'work/jerome-isaiah-prologue/'),(quote,''))
+        jbody=(crumb_html(('The reading room','library/'),(jw['title'],'work/jerome-isaiah-prologue/'),(quote,''))
             +head('A line from Jerome',quote+'.','From the prologue to the Commentary on Isaiah, in the 1845 Migne Latin text.')
             +'<p>Jerome is writing to Eustochium at the opening of his commentary on Isaiah. After recalling Christ as the power and wisdom of God, he adds:</p>'
             +'<blockquote><p lang="la">'+E(passage)+'</p></blockquote>'
+            # The English words are the hosted translation's own rendering of the last clause (data/texts/cc-pl24-1845-isaiah-prologue-en.txt).
+            +'<p>In English, the last clause reads “Ignorance of the Scriptures is ignorance of Christ.” This is from the site’s machine-assisted translation, which no person has reviewed.</p>'
             +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'.</p>'
             +'<p>No English translation published before 1931 is known. An English translation made for this site with a language model, not reviewed by a person, can be '+a('/#/read/'+jw['id']+'/'+jw['editions'][-1]['id'],'read beside the Latin')+'.</p>'
-            +'<p>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' · '+a('/library/','Selected library')+'</p>')
+            +'<p>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' · '+a('/library/','The reading room')+'</p>')
         jd=fit([quote+".","A line from the prologue to Jerome's Commentary on Isaiah, in the 1845 Migne Latin text."],(("Read the Latin sentence in context, with a link to the full prologue.","The Latin sentence, with a link to the full prologue."),))
-        out['work/jerome-isaiah-prologue/ignoratio-scripturarum']=(quote+' · Bibliotheca Catholica',jd,jbody,[crumbs(('Discover & Read','library/'),(jw['title'],'work/jerome-isaiah-prologue/'),(quote,'work/jerome-isaiah-prologue/ignoratio-scripturarum/'))])
+        out['work/jerome-isaiah-prologue/ignoratio-scripturarum']=(quote+' · Bibliotheca Catholica',jd,jbody,[crumbs(('The reading room','library/'),(jw['title'],'work/jerome-isaiah-prologue/'),(quote,'work/jerome-isaiah-prologue/ignoratio-scripturarum/'))])
     def ed_related(ed):
         r=[]
         if ed.get('aid') in auth_ids:r.append('Author: '+a('/author/'+ed['aid']+'/',ed.get('a') or ed['aid']))
@@ -1030,11 +1143,20 @@ def main():
             if wid in libw:r.append('In the reading room: '+a('/work/'+wid+'/',libw[wid]['title']))
         for L in list_guides.get(ed['id'],[]):r.append('Reading list: '+a('/reading/'+L['id']+'/',L['t']))
         return ('<h2>Related</h2><ul>'+''.join('<li>'+x+'</li>' for x in r)+'</ul>') if r else ''
+    def ed_read_here(ed):
+        """Our own hosted copy first (mirrors guideCopies() in app.js): workIds and hostedIds works with a text, or the Scripture shelf."""
+        h=''
+        if ed.get('hostedShelf'):
+            h+='<p class="dl-row"><a class="btn" href="/#/library/'+urllib.parse.quote(ed['hostedShelf'])+'">Read here</a> Douay-Rheims Bible, each book listed on the '+E(ed['hostedShelf'])+' shelf</p>'
+        for wid in (ed.get('workIds') or [])+(ed.get('hostedIds') or []):
+            e=hosted_ed(libw[wid]) if wid in libw else None
+            if e:h+='<p class="dl-row"><a class="btn" href="/#/read/'+wid+'/'+e['id']+'">Read here</a> '+a('/work/'+wid+'/',libw[wid]['title'])+'</p>'
+        return h
     for ed in guide['editions']:
         # affiliate preview (2026-11-09): a Bookshop.org link for each pick with a verified ISBN-13 (never an ebook pick), then the disclosure
         bs=lambda p:p.get('access')!='ebook' and re.fullmatch(r'97[89]\d{10}',p.get('isbn') or '')
         picks=''.join('<li><b>'+E(p.get('lbl',''))+':</b> '+E(p.get('tr',''))+(' ('+E(p['pub'])+')' if p.get('pub') else '')+(' ISBN '+p['isbn']+'. <a class="buy-b bs" href="https://bookshop.org/a/'+BSID+'/'+p['isbn']+'" target="_blank" rel="noopener sponsored">Bookshop.org</a>' if bs(p) else '')+'</li>' for p in ed.get('picks',[]))
-        body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+'<ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
+        body=head('Editions & Translations · '+ed.get('cat',''),ed['t'],(ed.get('a')+'. ' if ed.get('a') else '')+ed.get('why',''))+ed_read_here(ed)+'<ol class="ed-picks">'+picks+'</ol>'+(PE['disclosure'] if any(bs(p) for p in ed.get('picks',[])) else '')+('<p>Also good: '+E(ed['alt'])+'</p>' if ed.get('alt') else '')+ed_related(ed)+'<p>'+a('/editions/','All edition guides')+'</p>'
         body=crumb_html(('Editions & Translations','editions/'),(ed['t'],''))+body
         md=fit(['Which edition of '+ed['t']+(' by '+ed['a'] if ed.get('a') else '')+' to read:',ed.get('why','').rstrip('.')+'.'],(('Recommended translations, free texts, and print copies.','Translations, free texts, and print copies.','Translations compared.'),('Compare translations at Bibliotheca Catholica.','At Bibliotheca Catholica.')))
         out['editions/'+ed['id']]=(ed['t']+': Editions & Translations · Bibliotheca Catholica',md,body,[crumbs(('Editions & Translations','editions/'),(ed['t'],'editions/'+ed['id']+'/'))])
@@ -1069,9 +1191,8 @@ def main():
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
         body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
-        d=x['name']+': '+s_facts(x)[0].lower()+s_facts(x)[1:]+' Sources, feast days, and where to read more.'
-        d=fit([d],DESC_EXTRA)
-        out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))])
+        d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw])
+        out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[j for j in (saint_ld(x),crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))) if j])
     sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
     out['saints/books']=('The hagiography shelf · Saints · Bibliotheca Catholica','Public-domain lives of the saints, with editions and rights checked: Butler, Baring-Gould, the Golden Legend, the Little Flowers of St. Francis, and more.',head('Saints & Hagiography','The hagiography shelf','Public-domain lives of the saints, each with its edition, imprint, and rights evidence.')+'<ul>'+sh+'</ul>'+site_copy.acta_source()+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('The hagiography shelf','saints/books/'))])
     out['saints/about']=('Saints: sources and method · Bibliotheca Catholica','Where the Bibliotheca Catholica saints guide gets its facts, how feast dates are labelled by source, and what the CatholicSaints.Info links mean.',head('Saints & Hagiography','Sources & method','Every fact links its source. Feast dates are labelled by where they come from: Vatican News “Saint of the day”, the General Roman Calendar where it has been checked against the Missal, and other calendars recorded in Wikidata.')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('Sources & method','saints/about/'))])
@@ -1094,8 +1215,9 @@ def main():
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
             if k=='references':extra+=site_copy.references_saints_credit()
         if k=='libraries':
-            from library_desk import desk_html
-            extra=desk_html()+extra
+            from library_desk import desk_html,magisterium_html
+            at=extra.index('</ul>')+len('</ul>')  # the partner block follows the list, ahead of any later disclosure line
+            extra=desk_html()+extra[:at]+magisterium_html()+extra[at:]
         if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
         if k=='scripture':
             extra=('<section class="panel"><h2>Hosted Patristic &amp; Classic Commentaries</h2><ul>'
@@ -1116,10 +1238,13 @@ def main():
             extra+='<h2>Additional saints and traditional figures</h2><ul>'+''.join('<li>'+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in saints if not x.get('author_id') and x['id'] not in skip_auth)+'</ul>'
         elif k=='related':extra='<h2>Writers with their own pages</h2><ul>'+''.join('<li>'+a('/author/'+ra['id']+'/',ra['name']+' ('+str(ra['born'])+'–'+str(ra['died'])+')')+' · '+E(ra['badge']+' · '+ra['tradition'])+'</li>' for ra in lib.get('relatedAuthors',[]))+'</ul>'
         elif k=='authors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors)+'</ul>'
-        elif k=='library':extra='<h2>Curated Catalog</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
+        elif k=='library':extra='<h2>All works in the reading room</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+' by '+E(w['author'])+(' <span class="small muted">· hosted here</span>' if any(e.get('text') and not e.get('retired') for e in w['editions']) else '')+'</li>' for w in lib['works'])+'</ul>'
         elif k=='editions':extra='<ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in guide['editions'])+'</ul>'
         elif k=='saints':extra=site_copy.SAINTS_TODAY+prayer_cards.LANDING_LINE+'<ul class="saint-list">'+''.join('<li class="saint-row">'+s_thumb(x)+a(s_href(x),x['name'])+', '+E(s_status(x))+(' · Vatican News: '+E(s_vn(x)) if x['feasts']['vatican_news'] else '')+(' · '+E(s_flag(x)) if s_flag(x) else '')+'</li>' for x in sorted(saints,key=s_sort))+'</ul>'+(SC.months_html(CAL_N,a) if CAL is not None else '')+'<p>'+a('/saints/books/','The hagiography shelf')+' · '+a('/saints/about/','Sources & method')+'</p>'
-        elif k=='reading':extra='<h2>Reading plans</h2><ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul><h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'
+        elif k=='reading':
+            # The Advent plan is listed first through December 24, 2026, then last as a past plan (dated blocks, tools/site_copy.py).
+            plan_ul='<ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul>'
+            extra=site_copy.seasonal('',site_copy.ADVENT_UNTIL,'section','','<h2>Reading plans</h2>'+plan_ul)+'<h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'+site_copy.seasonal(site_copy.LENT_FROM,'','section','','<h2>Past reading plans</h2>'+plan_ul)
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
         if k=='isidore':extra=(extra or '')+study_partner.contextual_cta('text_inline',prompt_kind='author')
@@ -1244,6 +1369,8 @@ def main():
         header='<a class="skip" href="#main">Skip to content</a>'+re.search(r'<header class="topbar">.*?</header>',home,re.S).group(0)  # the shared masthead, so /study/ matches every page (December 10, 2026; scripts/chrome.js runs it without app.js)
         study.write_text(re.sub(r'<!-- site-header:start -->.*?<!-- site-header:end -->',lambda m:'<!-- site-header:start -->'+header+'<!-- site-header:end -->',study.read_text(),flags=re.S))
         footer=re.search(r'<footer class="footer">.*?</footer>',home,re.S).group(0)
+        build=re.search(r'<meta name="build" content="[^"]*">',home).group(0)
+        study.write_text(re.sub(r'<meta name="build" content="[^"]*">',lambda m:build,study.read_text(),count=1))
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
         study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)

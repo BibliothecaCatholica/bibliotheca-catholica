@@ -17,6 +17,7 @@ ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/
 sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
+import canon_anchors
 from lang_codes import lang_attr
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
@@ -335,6 +336,14 @@ def part_label(d,x,low=False):
     t=(d['noun']+' '+x['num']) if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) else x['num']
     return t[0].lower()+t[1:] if low else t
 def part_path(wid,d,x):return 'work/'+wid+'/'+d['kind']+'/'+x['slug']
+def toc_label(num,title):
+    """A contents line: the part's number, then its title, unless the title already says the number
+    ("July 1. July 1", "1. Chapter 1", "Appendix. Appendix"). Mirror: tocLabel() in scripts/library.js."""
+    n,t=num.strip().lower(),title.strip().lower()
+    numeral=re.fullmatch(r'[0-9]+|[ivxlc]+',n)
+    if t==n or (numeral and re.fullmatch(r'[a-z]+ '+re.escape(n),t)) or (not numeral and re.search(r'(?<![a-z0-9])'+re.escape(n)+r'(?![a-z0-9])',t)):return title
+    return num+'. '+title
+
 def parts_list(wid,d):
     """The contents list a work page shows (static work page; the app mirrors it from data/text-pages.js)."""
     # a work that prints several books, parts or volumes names each one above its chapters (2026-12-19, owner request)
@@ -344,7 +353,7 @@ def parts_list(wid,d):
     for k,x in enumerate(d['items']):
         if x.get('group'):h+=('</ol>' if k else '')+'<h3>'+E(x['group'])+'</h3>'+ol
         elif not k:h+=ol
-        h+='<li>'+a('/'+part_path(wid,d,x)+'/',(x['num']+'. ' if d['kind']=='ch' else '')+x['title'])+'</li>'
+        h+='<li>'+a('/'+part_path(wid,d,x)+'/',(toc_label(x['num'],x['title']) if d['kind']=='ch' else x['title']))+'</li>'
     return '<h2>'+E(d['nouns'])+'</h2>'+h+'</ol>'
 def ra_note_html(ra,libw,listing):
     """The calm context note Research wrote for a related author (Sabatier), in the editorial-note box style, with onward reading."""
@@ -459,10 +468,11 @@ def part_pages(out,lib,by_html,author_ld):
             if nxt:
                 line=opening_line(B,nxt)
                 cont=('<a class="ch-next" rel="next" href="/'+part_path(wid,d,nxt)+'/"><span class="ch-next-k">Continue reading</span>'
-                      '<span class="ch-next-t">Next: '+E(nxt['num'])+'. '+E(nxt['title'])+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
+                      '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
+            canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
             body=(crumb_html(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
-              +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html
-              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
+              +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+canon_anchors.index_html(canons)
+              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
                  +'<p class="ch-reader"><a href="'+E(reader)+'">Continue in the reading room</a></p></div>'
@@ -1000,7 +1010,7 @@ def main():
             +head('A line from Jerome',quote+'.','From the prologue to the Commentary on Isaiah, in the 1845 Migne Latin text.')
             +'<p>Jerome is writing to Eustochium at the opening of his commentary on Isaiah. After recalling Christ as the power and wisdom of God, he adds:</p>'
             +'<blockquote><p lang="la">'+E(passage)+'</p></blockquote>'
-            +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'. This page exists so the line has a stable URL that does not use a hash fragment.</p>'
+            +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'.</p>'
             +'<p>No English translation published before 1931 is known. An English translation made for this site with a language model, not reviewed by a person, can be '+a('/#/read/'+jw['id']+'/'+jw['editions'][-1]['id'],'read beside the Latin')+'.</p>'
             +'<p>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' · '+a('/library/','Selected library')+'</p>')
         jd=fit([quote+".","A line from the prologue to Jerome's Commentary on Isaiah, in the 1845 Migne Latin text."],(("Read the Latin sentence in context, with a link to the full prologue.","The Latin sentence, with a link to the full prologue."),))
@@ -1085,7 +1095,7 @@ def main():
                 +'<li>'+a('/work/catena-aurea-john-part-1/','Catena Aurea on St. John (Part I)')+' and '+a('/work/catena-aurea-john-part-2/','Part II')+' by St. Thomas Aquinas</li>'
                 +'<li>'+a('/work/on-christian-doctrine/','On Christian Doctrine')+' by St. Augustine of Hippo</li>'
                 +'<li>'+a('/work/jerome-isaiah-prologue/','Commentary on Isaiah, Prologue')+' by St. Jerome (parallel Latin and English)</li>'
-                +'<li>Douay-Rheims books hosted here: '+a('/work/book-of-wisdom-douay-rheims/','Wisdom')+', '+a('/work/ecclesiasticus-douay-rheims/','Ecclesiasticus')+', '+a('/work/book-of-job-douay-rheims/','Job')+', and '+a('/work/book-of-proverbs-douay-rheims/','Proverbs')+'</li>'
+                +'<li>The whole Douay-Rheims Bible is hosted here, one book at a time (all 73 are in the reading room under Scripture). Four to begin with: '+a('/work/book-of-wisdom-douay-rheims/','Wisdom')+', '+a('/work/ecclesiasticus-douay-rheims/','Ecclesiasticus')+', '+a('/work/book-of-job-douay-rheims/','Job')+', and '+a('/work/book-of-proverbs-douay-rheims/','Proverbs')+'</li>'
                 +'<li>'+a('/guides/scripture-and-tradition/','Scripture and Tradition in the Church Fathers and Councils')+' (topic hub)</li>'
                 +'</ul></section>')+extra
         if k=='timeline':

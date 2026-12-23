@@ -1,4 +1,11 @@
 {
+ "pdf": {
+  "key": "pdf/the-coward-ia-coward00bens-0.b7406a11976d.pdf",
+  "url": "https://files.bibliothecacatholica.com/pdf/the-coward-ia-coward00bens-0.b7406a11976d.pdf",
+  "sha256": "b7406a11976d2e94fc1c8454cb2ee9c7999061444c160db6353968686af338c0",
+  "size": 1579303,
+  "epubSha256": "5c55c3c5f27273f52ce0bd608e8a46c031d76e86ab71138f45f119bc640dd795"
+ },
  "r2": {
   "source": {
    "kind": "archive.org",
@@ -14,8 +21,8 @@
   "rightsEvidence": "first published 1912, before 1931",
   "readGate": "hosted",
   "workId": "the-coward",
-  "editionId": null,
-  "hostedEditionId": "fp-20170322",
+  "editionId": "ia-coward00bens-0",
+  "hostedEditionId": "ia-coward00bens-0",
   "files": [
    {
     "kind": "pdf",
@@ -43,9 +50,9 @@
    "ia801400.us.archive.org"
   ],
   "large": true,
-  "tier": 3,
-  "priorityReason": "the dated printing a hosted text was checked against",
-  "priority": 347,
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 35,
   "batch": "batch-1"
  },
  "seq": 346

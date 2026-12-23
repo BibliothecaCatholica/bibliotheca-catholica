@@ -11,6 +11,14 @@ TRACKED = [Path(p) for p in subprocess.run(['git', 'ls-files'], cwd=ROOT, captur
 
 
 class AssembleDist(unittest.TestCase):
+    def test_dist_stays_under_the_pages_file_cap(self):
+        # Needs the generated pages (build_static) and the Study index, as in CI before npm test.
+        n = len(A.collect_paths())
+        self.assertLessEqual(n, A.MAX_DIST_FILES, f'dist/ would hold {n} files; Cloudflare Pages allows 20,000 and this check stops at {A.MAX_DIST_FILES}')
+
+    def test_hosting_records_do_not_ship(self):
+        self.assertFalse(any(str(p).startswith('data/published/') for p in A.collect_paths()))
+
     def test_required_root_files_ship(self):
         for f in ('CNAME', '.nojekyll', '.well-known/atproto-did', 'google3b007babfa8923a4.html', '_headers', 'sitemap.xml',
                   'robots.txt', '404.html', 'build.json', 'index.html', 'study/index.html', 'drafts/index.html'):

@@ -48,6 +48,9 @@ BUILT_DIRS = (
     'pagefind',
     'downloads/epub',
 )
+# Cloudflare Pages refuses a deployment of more than 20,000 files on this plan (the build fails at the upload step).
+# tests/test_assemble_dist.py fails the checks above MAX_DIST_FILES, so a pull request shows the problem before it merges.
+MAX_DIST_FILES = 19800
 REQUIRED_DIST_FILES = (
     'CNAME',
     '.nojekyll',
@@ -71,7 +74,7 @@ REQUIRED_DIST_FILES = (
 
 # Never published: repository-only paths (assemble() fails if one reaches dist/).
 REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/PROJECT-RULES.md', 'data/sources',
-             'data/structured', 'data/rites-src', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
+             'data/structured', 'data/rites-src', 'data/published', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
              'SECURITY.md', 'LICENSING.md', 'LICENSE', 'package.json', 'package-lock.json', '.gitattributes', '.gitignore')
 # Root files that ship: the site shell, crawl files, and host and verification files.
 PUBLIC_ROOT_FILES = frozenset({
@@ -82,8 +85,10 @@ PUBLIC_ROOT_FILES = frozenset({
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study
 # bundles and search index, EPUBs), the app's data, the atproto DID file, and the two routes not in the manifest.
 PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts')
-# Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com).
-BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src')
+# Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com;
+# data/published holds the per-edition hosting records, about 650 files, that only the build reads. Pages allows
+# 20,000 files in a deployment on this plan).
+BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src', 'data/published')
 # Single files outside those directories that the site links.
 PUBLIC_EXTRA_FILES = frozenset({
     'docs/CATALOG.md',  # "Sources & editorial notes" on the Open Data page (openData() in app.js)

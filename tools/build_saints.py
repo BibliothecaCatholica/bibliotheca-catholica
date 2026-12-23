@@ -140,6 +140,7 @@ def main():
     if bad:fail('data/saints-emblems.json: '+'; '.join(bad))
     WD=json.loads((ROOT/'data/saints-wikidata.json').read_text())['saints']
     G_=D['saints']
+    DOC={k:v for k,v in json.loads((ROOT/'data/saints-doctors.json').read_text()).items() if not k.startswith('_')}
     DATES={k:v for k,v in json.loads((ROOT/'data/saints-dates.json').read_text()).items() if not k.startswith('_')}
     bad=saints_lives.check(saints={x['id'] for x in rt['saints']})+saints_profile.check_related(REL,rt['saints'])
     if bad:fail('lives or related: '+'; '.join(bad))
@@ -165,6 +166,7 @@ def main():
             ce=(next((s for s in G_ if s['id']==x['id']),{}).get('catholic_encyclopedia') or {}).get('url','')
             srcs=sorted({r.split(':')[0] for s in BIO[x['id']]['sentences'] for r in s['src']})
             x['bio']={'text':' '.join(s['t'] for s in BIO[x['id']]['sentences']),'src':srcs,'ce':ce,'hosted':sorted({r for s in BIO[x['id']]['sentences'] for r in s['src'] if r.startswith('hosted:')})}
+        if x['id'] in DOC:x['doctor']=DOC[x['id']]
         if x['id'] in EMB:x['emblem']={k:EMB[x['id']][k] for k in('work','edition','block','text','printing','by')}
         rel=saints_profile.related(x['id'],rt['saints'],WD,REL)
         if rel:x['related']=rel

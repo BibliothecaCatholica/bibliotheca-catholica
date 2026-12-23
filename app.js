@@ -800,7 +800,7 @@ function support(){var shop=AFF.bookshopShop||'';
   var h='<div class="page-head"><div class="eyebrow">Adiuva bibliothecam</div><h1>Support the Library</h1><p class="lede">Bibliotheca Catholica is free for everyone, with no ads and no paywall. Donations cover hosting and the hours of curation behind every author page, edition, and link.</p></div>'+
    '<div class="sup-grid">'+
    '<div class="sup-card"><h2>Donate with PayPal</h2><p>Give once, or set up a monthly gift that keeps the library growing.</p><a class="btn sup-btn sup-pp" data-support="paypal" href="'+SUPPORT.paypal+'" target="_blank" rel="noopener">Donate with PayPal</a><p class="small muted">Choose one-time or monthly on the PayPal page.</p></div>'+
-   '<div class="sup-card"><h2>Buy Me a Coffee</h2><p>A small one-time gift, or a monthly membership, through Buy Me a Coffee.</p><a class="btn sup-btn sup-pp" data-support="bmc" href="'+SUPPORT.bmc+'" target="_blank" rel="noopener">Give on Buy Me a Coffee</a><p class="small muted">Payments are handled on the Buy Me a Coffee page.</p></div>'+
+   '<div class="sup-card"><h2>Buy Me a Coffee</h2><p>A small one-time gift, or a monthly membership, through Buy Me a Coffee.</p><a class="btn ghost sup-btn" data-support="bmc" href="'+SUPPORT.bmc+'" target="_blank" rel="noopener">Give on Buy Me a Coffee</a><p class="small muted">Payments are handled on the Buy Me a Coffee page.</p></div>'+
    '</div>'+
    '<h2 class="sup-h">Other ways to help</h2><ul class="sup-list">'+
    (shop?'<li><b>Buy books through our <a data-support="bookshop_shop" href="'+esc(shop)+'" target="_blank" rel="noopener sponsored">Bookshop.org shop</a>.</b> It supports independent bookstores, and the library earns a small commission at no extra cost to you.</li>':'')+

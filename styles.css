@@ -475,6 +475,8 @@ mark{background:color-mix(in srgb,var(--gold2) 45%,transparent);color:inherit;bo
 .sup-card p{margin:0 0 8px;color:var(--ink2)}
 .sup-ico{font-size:30px;line-height:1;color:var(--gold-ink)}
 .sup-btn{margin-top:4px}
+main:has(.sup-grid){padding-bottom:12px;min-height:0}
+.sup-btn.ghost,.sup-btn.ghost:hover{background:transparent;border-color:var(--rubric);color:var(--rubric)}
 .sup-btn.sup-pp:hover{filter:brightness(1.04);}
 .sup-h{margin:8px 0 10px}
 .sup-list{list-style:none;margin:0 0 18px;padding:0;max-width:760px;border-top:1px solid var(--line)}

@@ -1,0 +1,66 @@
+{
+ "note": "Painted look, December 22, 2026. Pictures used by the home hero and the reading-room head. Files are resized WebP with the checksums below.",
+ "home": {
+  "title": "Saint Matthew and the angel",
+  "origin": "Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism. Not a museum work and not credited to any painter.",
+  "credit": "Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.",
+  "processing": "The dark ground was lifted to the site's oxblood (#2a0a12) with a soft mask around the figures, so the picture's edges fade into the page. The photograph-style border pixels at the very edge were cropped off.",
+  "files": {
+   "matthew-600": {
+    "file": "assets/hero/tolle-lege-matthew-600.webp",
+    "width": 600,
+    "height": 800,
+    "bytes": 25972,
+    "sha256": "8744de4fa47514eb4ab1b5e0cf227983f99b6c9703bf28927941ad510322351f"
+   },
+   "matthew-1000": {
+    "file": "assets/hero/tolle-lege-matthew-1000.webp",
+    "width": 1000,
+    "height": 1333,
+    "bytes": 54532,
+    "sha256": "6d78f6edc943e048300f130b5e5cbe7b3d7a461d27746d73edd0d50e9e23eca6"
+   },
+   "matthew-1536": {
+    "file": "assets/hero/tolle-lege-matthew-1536.webp",
+    "width": 1536,
+    "height": 2048,
+    "bytes": 110430,
+    "sha256": "76339b9fc2ec4862df9e04a80f969e50da7907fb4844209a19c0d3c858f4ce2f"
+   }
+  }
+ },
+ "readingRoom": {
+  "title": "Saint John the Baptist Preaching",
+  "artist": "Mattia Preti (1613-1699)",
+  "date": "about 1650",
+  "museum": "The Metropolitan Museum of Art, accession 2005.477",
+  "creditLine": "Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005",
+  "source": "https://www.metmuseum.org/art/collection/search/438824",
+  "license": "CC0 (Metropolitan Museum of Art Open Access; the API reports isPublicDomain true)",
+  "retrieved": "2026-12-22",
+  "processing": "Cropped to remove the photograph's border and resized; no retouching.",
+  "files": {
+   "preti-640": {
+    "file": "assets/hero/reading-room-preti-640.webp",
+    "width": 640,
+    "height": 905,
+    "bytes": 37332,
+    "sha256": "bb264da1ffc53ddd04aa1ff005bcbc05dd5772181d49feb16123d6fec5fcd994"
+   },
+   "preti-1000": {
+    "file": "assets/hero/reading-room-preti-1000.webp",
+    "width": 1000,
+    "height": 1414,
+    "bytes": 124516,
+    "sha256": "2097aac2842773ca170b9f3cabee6b5e7678de6f59886ed1799884168b279f5d"
+   },
+   "preti-1400": {
+    "file": "assets/hero/reading-room-preti-1400.webp",
+    "width": 1400,
+    "height": 1979,
+    "bytes": 261454,
+    "sha256": "ce112317bfba4f8f693aaffaad96816226b04cdfd229241fbd94c2b212833ba0"
+   }
+  }
+ }
+}

@@ -27,7 +27,7 @@ class SaintYears(unittest.TestCase):
     def test_year_helpers_treat_zero_as_unknown(self):
         js = (ROOT / 'scripts/saints.js').read_text()
         self.assertIn('s.born&&s.born.year||null', js)
-        self.assertIn("return !y?''", js)
+        self.assertIn('y>=0&&y<2', js)  # years 0 and 1 are placeholders, not dates
 
 
 if __name__ == '__main__':

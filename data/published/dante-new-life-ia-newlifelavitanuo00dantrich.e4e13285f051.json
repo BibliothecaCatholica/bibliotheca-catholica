@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-newlifelavitanuo00dantrich",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dante-new-life-ia-newlifelavitanuo00dantrich.e4e13285f051.epub"
+  },
+  "fringe": false,
+  "slug": "dante-new-life-ia-newlifelavitanuo00dantrich.e4e13285f051",
+  "title": "The New Life (La Vita Nuova)",
+  "author": "Dante Alighieri",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-newlifelavitanuo00dantrich (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dante-new-life",
+  "editionId": "ia-newlifelavitanuo00dantrich",
+  "hostedEditionId": "ia-newlifelavitanuo00dantrich",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dante-new-life-ia-newlifelavitanuo00dantrich.e4e13285f051.epub",
+    "bytes": 180045,
+    "sha256": "e4e13285f0517e2ff6cc41912bb99a3434a380e5184ae417b96ad3418430a491",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dante-new-life-ia-newlifelavitanuo00dantrich.e4e13285f051.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dante-new-life-ia-newlifelavitanuo00dantrich.e4e13285f051.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 180045,
+     "sha256": "e4e13285f0517e2ff6cc41912bb99a3434a380e5184ae417b96ad3418430a491",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 122,
+  "batch": "batch-1"
+ },
+ "seq": 404
+}

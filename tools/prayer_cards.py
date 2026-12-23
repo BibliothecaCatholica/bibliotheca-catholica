@@ -22,7 +22,8 @@ def by_saint():
     """saintId -> list of that saint's cards, in display order (Aquinas has two)."""
     out = {}
     for c in load():
-        out.setdefault(c['saintId'], []).append(c)
+        if not c.get('noSaintPage'):
+            out.setdefault(c['saintId'], []).append(c)
     return out
 
 
@@ -33,12 +34,12 @@ def validate(saints, libw):
         if i in ids:
             raise SystemExit('prayer_cards: duplicate ' + i)
         ids.add(i)
-        if c['saintId'] not in saints:
+        if c['saintId'] not in saints and not c.get('noSaintPage'):
             raise SystemExit('prayer_cards: unknown saint ' + c['saintId'])
         if not (ROOT / 'assets/prayer-cards' / (i + '.webp')).exists():
             raise SystemExit('prayer_cards: missing image for ' + i)
         a, p = c['art'], c['prayer']
-        for k in ('title', 'artist', 'date', 'holder', 'accession', 'license', 'url', 'alt'):
+        for k in ('title', 'artist', 'date', 'license', 'alt') + (() if a.get('noHolder') else ('holder', 'accession', 'url')):
             if not a.get(k):
                 raise SystemExit('prayer_cards: %s art needs %s' % (i, k))
         if a['license'] not in ('Public domain', 'CC0'):
@@ -51,13 +52,17 @@ def validate(saints, libw):
 
 def credit_line(c):
     a = c['art']
+    if a.get('noHolder'):
+        return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '')
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.')
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
 
 
 def plain_credit(c):
     a = c['art']
-    return '%s. %s, %s. %s (%s). %s.' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'])
+    if a.get('noHolder'):
+        return '%s. %s, %s. %s.%s' % (a['title'], a['artist'], a['date'], a['license'], (' ' + a['note']) if a.get('note') else '')
+    return '%s. %s, %s. %s (%s). %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'], (' ' + a['note']) if a.get('note') else '')
 
 
 def prayer_html(c):
@@ -106,7 +111,7 @@ def tile(c, libw):
         src = ' <a href="/work/' + E(p['workId']) + '/">Read it here</a>.'
     return ('<section class="pc-tile" id="' + E(sid) + '" aria-labelledby="pc-' + E(sid) + '"><h2 id="pc-' + E(sid) + '">' + E(c['name']) + '</h2>' + pair(c)
             + '<p class="pc-note">' + E(p.get('note', '')) + src + '</p>'
-            + '<p class="pc-links"><a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a> \u00b7 <button type="button" class="btn ghost" data-print-card="' + E(sid) + '">Print this card</button></p>'
+            + '<p class="pc-links">' + (('<a href="/work/' + E(p['workId']) + '/">Read the Book of ' + E(c['name']) + '</a>') if c.get('noSaintPage') and p.get('workId') else '<a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a>') + ' \u00b7 <button type="button" class="btn ghost" data-print-card="' + E(sid) + '">Print this card</button></p>'
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 
@@ -155,6 +160,8 @@ def js_fields():
     """Fields copied into data/saints.js so the in-app saint pages can draw the same block: saintId -> list of cards."""
     out = {}
     for c in load():
+        if c.get('noSaintPage'):
+            continue
         p = c['prayer']
         out.setdefault(c['saintId'], []).append({'id': c['id'], 'name': c['name'], 'kind': p['kind'], 'title': c.get('title', ''), 'attribution': p.get('attribution', ''),
                                                  'long': bool(p.get('paragraphs')), 'caption': c.get('caption', ''), 'lines': [] if p.get('paragraphs') else p['lines'],

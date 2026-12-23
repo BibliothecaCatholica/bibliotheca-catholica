@@ -1,0 +1,1030 @@
+{
+  "id": "ia-atreatiseonthetruedevotion",
+  "kind": "ocr-transcription",
+  "title": "True Devotion to the Blessed Virgin",
+  "author": "Louis-Marie Grignion de Montfort, tr. Faber",
+  "rights": "Public domain in the USA. First published 1863; the scanned printing is of 1863.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "ATreatiseOnTheTrueDevotion",
+      "url": "https://archive.org/details/ATreatiseOnTheTrueDevotion",
+      "year": 1863,
+      "publisher": "London : Burns and Lambert",
+      "ocr": "ATreatiseOnTheTrueDevotion_djvu.xml",
+      "ocrSha256": "b2f163a1fff51ebfcc33af4b27858da527136df567facf81873ab782852b42ab",
+      "leaves": [
+        0,
+        220
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6433,
+          "tesseract": 145
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (145 of 6578 lines). The scanner's \"Digitized by Google\" stamp was dropped on 211 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 49198,
+  "unknownWords": 288,
+  "readRate": 0.9941,
+  "flaggedBlocks": 105,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "itized",
+        "yGoogk",
+        "yGoogk"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Salo"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Cloriviere's",
+        "Grandet's",
+        "Bastide's"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Grignon"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Blain,",
+        "Blain;",
+        "examinatur."
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Laurent-sur-Sevre"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "filwe"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "exterminator"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "hcereditare,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "parturio",
+        "formetur"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "(Ecolampadius"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "devotum",
+        "quedam"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "finium",
+        "circuibunt"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "insidiaberis",
+        "calcaneo"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "sagittce",
+        "potentis,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "wait,—exspec-tans",
+        "exspectavi."
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "collaudare,",
+        "prcemmat",
+        "benedictam",
+        "offensam"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "adjutor",
+        "optimus,",
+        "pulcherrimus,",
+        "simplicitas",
+        "pacifica,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "incalescite",
+        "effluite",
+        "currite,",
+        "tar-d&stis;",
+        "properate,",
+        "pergitis;",
+        "amaritudinibus",
+        "repleatur."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "delectetur,",
+        "conveniens",
+        "laudi;",
+        "defi-ciat",
+        "concalescat",
+        "excrescat",
+        "ardeat",
+        "arei"
+      ],
+      "n": 14
+    },
+    {
+      "block": 159,
+      "words": [
+        "thiriy-fold,",
+        "Creati"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "accipiens,",
+        "Mancipia"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "veniendi"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "subjiciuntur,",
+        "svbjiciuntur,",
+        "Bathsebee?"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "morior.",
+        "cadens"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "bail"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "thesaurum",
+        "dejects."
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Peccavi"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "solidest"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "prac-face.",
+        "legit,",
+        "intelligat.",
+        "capiat."
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "yGoogk"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "conse-erated"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "conse-erated"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "vovent",
+        "abrenuntiare",
+        "pompis",
+        "vovimus",
+        "mansuros.\"",
+        "Prcecipuum",
+        "Baptismate"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "aquissimum",
+        "secus",
+        "mancipio",
+        "per-petuum",
+        "addicere"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "compa-ravitj",
+        "liberali"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "depend-ent.on",
+        "pla-cita"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "gratiae"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "cdveo",
+        "largitorem",
+        "redeat,",
+        "fiuxib."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "bail,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "luctari",
+        "cupio"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "offerendum"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "confection"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "thesaurizat;"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Odilon,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Vautier",
+        "Birbac,"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "lAerarchia",
+        "Theatin",
+        "Phalacius,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "Congreganists"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Esclavage,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "repletur,",
+        "trickeries"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "volenti,",
+        "Excellentiorem",
+        "demonstro."
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "In-eiarnate"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Langeac,",
+        "Olier,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "eorruis;",
+        "effluant;"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "firmam",
+        "ancoram",
+        "alligamus.",
+        "dUigo,",
+        "trusteeship,"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Accepi"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "defessionem",
+        "possidens,",
+        "fugam",
+        "vertam,",
+        "proteo-tionem"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "in-dostries,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "ccelestibus",
+        "debiles.",
+        "mumble",
+        "se-euetly.",
+        "aggrandising"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "divitice"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "dilecta"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "consiliis"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Gueric,",
+        "credideris",
+        "Abrahce",
+        "Marice,",
+        "posuerit"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Maledicti",
+        "decli-nant",
+        "mandatis"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "conse-erated",
+        "hcereditare."
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "aggrandise"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "consUUs"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "pinguedine",
+        "efabuntur",
+        "ghriabuntur;",
+        "impium",
+        "superexaltatum",
+        "elevatum."
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "genera-tiombus",
+        "inebriamini,",
+        "porta-bimini.",
+        "putrescere",
+        "faciet"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Accepi"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "elati",
+        "sentiebam;",
+        "exaltavi"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "cepimus,",
+        "Laborasiis",
+        "intulis*"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "chisellings"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Dominumy"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "omittere."
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "videam,",
+        "iVo-verim"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Noverim",
+        "videam,"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "sacrata,",
+        "prcesidiwn."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Prohibentur",
+        "numismata",
+        "confraternitatibus",
+        "mancipiorum",
+        "italice",
+        "catenates",
+        "exprimentia.",
+        "libelli"
+      ],
+      "n": 20
+    },
+    {
+      "block": 367,
+      "words": [
+        "prsBcipue",
+        "damnantur",
+        "exstinguuntur.",
+        "Societatibus",
+        "ritum",
+        "mancipatum",
+        "ejusmodi",
+        "pertinens"
+      ],
+      "n": 12
+    },
+    {
+      "block": 368,
+      "words": [
+        "Traham"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Dirum-pamus",
+        "projiciamics'",
+        "Injice",
+        "compedes",
+        "subjice",
+        "humerum",
+        "abjidas"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "traham",
+        "Traham",
+        "Vincti"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Tronson,"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Amboise",
+        "Amboise,",
+        "Amboise,",
+        "Am-boise"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "venio,",
+        "Jiducid",
+        "gratice.",
+        "solummodb",
+        "magnijicus"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Capistran,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "facias;",
+        "probabUe",
+        "propinquum",
+        "cetemce",
+        "horrere",
+        "acediari,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "seminat",
+        "metet."
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "d'Oignies",
+        "Benzonius,",
+        "brachio",
+        "dispersit"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "aguntur,",
+        "exsultet"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "commovebitur.",
+        "Accipio",
+        "prcebe"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "JEcee",
+        "ancilta"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Tenui",
+        "dimittam",
+        "introducam",
+        "Sanetifica-tion:"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "adoremus,",
+        "respicias,",
+        "videant",
+        "inzqno",
+        "doloso",
+        "minui,",
+        "Crescite",
+        "mul-tiplicamini,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "conductest,",
+        "nourishest",
+        "protectest,"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "capiat."
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "yGoogk",
+        "yGoogk",
+        "mtts",
+        "fIfBtt"
+      ]
+    }
+  ],
+  "corrections": 22,
+  "correctionList": [
+    {
+      "ocr": "Saneta",
+      "reading": "Sancta"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "Lncifer",
+      "reading": "Lucifer"
+    },
+    {
+      "ocr": "merifs",
+      "reading": "merits"
+    },
+    {
+      "ocr": "tuin",
+      "reading": "thin"
+    },
+    {
+      "ocr": "gratiz",
+      "reading": "gratiæ"
+    },
+    {
+      "ocr": "fiill",
+      "reading": "full"
+    },
+    {
+      "ocr": "beautifiil",
+      "reading": "beautiful"
+    },
+    {
+      "ocr": "eharity",
+      "reading": "charity"
+    },
+    {
+      "ocr": "majr",
+      "reading": "mair"
+    },
+    {
+      "ocr": "anciUa",
+      "reading": "ancilla"
+    },
+    {
+      "ocr": "beeause",
+      "reading": "because"
+    },
+    {
+      "ocr": "stmt",
+      "reading": "sunt"
+    },
+    {
+      "ocr": "deerees",
+      "reading": "decrees"
+    },
+    {
+      "ocr": "patu",
+      "reading": "path"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "donee",
+      "reading": "donec"
+    },
+    {
+      "ocr": "mece",
+      "reading": "niece"
+    },
+    {
+      "ocr": "Esan",
+      "reading": "Esau"
+    },
+    {
+      "ocr": "mece",
+      "reading": "niece"
+    }
+  ],
+  "text": "data/texts/ia-atreatiseonthetruedevotion.txt",
+  "sha256": "4edaed9d4cb7ff84de2e6dac0afd74023891d2e7c054b1ea619d4e8e6f011a0e",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 49198,
+    "unknown": 288,
+    "readRate": 0.9941,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6433,
+      "tesseract": 145
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 43
+      },
+      "completeness": {
+        "ocr2Words": 49184,
+        "shortLeaves": [],
+        "leavesLostText": [
+          13
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 49198,
+        "ratio": 1.0003,
+        "leavesMissingRuns": [
+          13
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 49198,
+        "unread": 288,
+        "readRate": 0.9941
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 48963,
+        "unread": 280,
+        "readByList": 0,
+        "readRate": 0.9943
+      },
+      "la": {
+        "name": "Latin",
+        "words": 209,
+        "unread": 5,
+        "readByList": 12,
+        "readRate": 0.9761
+      },
+      "fr": {
+        "name": "French",
+        "words": 22,
+        "unread": 2,
+        "readByList": 3,
+        "readRate": 0.9091
+      },
+      "it": {
+        "name": "Italian",
+        "words": 4,
+        "unread": 1,
+        "readByList": 1,
+        "readRate": 0.75
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      220
+    ],
+    "scanStamps": {
+      "linesDropped": 211,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E118: London: Burns and Lambert, 1863 (catalog record, unchecked); read the title page before using the credit"
+}

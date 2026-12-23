@@ -1,0 +1,2374 @@
+{
+  "id": "ia-lifeofsaintboni00robiuoft",
+  "kind": "ocr-transcription",
+  "title": "The Life of St. Boniface",
+  "author": "Willibald, tr. G. W. Robinson",
+  "rights": "Public domain in the USA. First published 1916; the scanned printing is of 1916.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofsaintboni00robiuoft",
+      "url": "https://archive.org/details/lifeofsaintboni00robiuoft",
+      "year": 1916,
+      "publisher": "Cambridge : Harvard University Press",
+      "ocr": "lifeofsaintboni00robiuoft_djvu.xml",
+      "ocrSha256": "70fab06b73137588152068870b4ca259752bcc743f35c95df86d0164195c8dfd",
+      "leaves": [
+        0,
+        125
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3217,
+          "tesseract": 50
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (50 of 3267 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23261,
+  "unknownWords": 871,
+  "readRate": 0.9626,
+  "flaggedBlocks": 274,
+  "flagged": [
+    {
+      "block": 32,
+      "words": [
+        "Levison's",
+        "Bonifatii",
+        "Moguntini",
+        "(Hannoverae"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Emerton",
+        "Kennard",
+        "Dietz,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Dummler,",
+        "Bonifatii",
+        "Lulli"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Merowingici",
+        "Karolini",
+        "(Berolini,"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Germaniae"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Sturmi",
+        "Eigil,4",
+        "Eichstatt,8",
+        "Wynnebald,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Eigil,",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Hauck,",
+        "Kirchengeschichte"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Wynnebaldi,",
+        "carnale",
+        "propinquitatis",
+        "sanguini",
+        "copulatione",
+        "sociatus",
+        "glutinatus.\"]"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Livinus,2"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Domni",
+        "Nhutscelle.1"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Wynnebald"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Rettberg,",
+        "Kirchengeschichte",
+        "Ebert,",
+        "christlich-lateinischen",
+        "Literatur",
+        "zum",
+        "Zeitalter",
+        "Grossen"
+      ],
+      "n": 19
+    },
+    {
+      "block": 66,
+      "words": [
+        "Serarius,",
+        "(Moguntiae,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Wattenbach,",
+        "Geschichtsquellen",
+        "Mittelalter"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Classicorum",
+        "Vaticanis",
+        "Codicibus",
+        "Tomus"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Dummler9",
+        "(Bero-lini,"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Manitius,",
+        "lateinischen",
+        "Literatur"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Metricae",
+        "(Oxonii,",
+        "Wilmanns,",
+        "Rheinisches",
+        "Neue",
+        "Folge,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Wilmanns",
+        "(Etymologiae,",
+        "prosae",
+        "viguit;",
+        "egit"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Manitius"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Anecdota",
+        "Lanfranci,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Carolini,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Rustica",
+        "Sclaforum"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Serarius",
+        "Jaffe",
+        "Dummler",
+        "Aethelbald"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Diimmler,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Manitius,"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Diimmler,",
+        "Bonifatii"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Moguntini",
+        "Germanorum",
+        "pluriumque",
+        "Moguntiae,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Germanicarum,",
+        "Moguntina),"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Merowingici",
+        "Karolini"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Bugga,",
+        "Bugga;",
+        "Kylie"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Remy"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Edmond"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Ixxxix"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "lHbaldthe",
+        "Megingoz"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Levison",
+        "Bonifatii.",
+        "Levison",
+        "popularize",
+        "Otloh",
+        "Emmeram,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Levison,",
+        "Bonifatii,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Eichstatt.",
+        "Manitius's",
+        "lateinischen",
+        "Literatur"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Wattenbach",
+        "Geschichtsquellen,"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Rettberg",
+        "Hauck,",
+        "christlich-lateinischen",
+        "Literatur,",
+        "Mani-tius's",
+        "lateinischen",
+        "Literatur",
+        "Wegweiser,"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Selwyn's",
+        "Bonifazius-Lied",
+        "Ruthard,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Petitionibus",
+        "Fuldenses,",
+        "parvitas",
+        "permisit,",
+        "studui.",
+        "Petistis",
+        "precipuo",
+        "elegantique,"
+      ],
+      "n": 16
+    },
+    {
+      "block": 117,
+      "words": [
+        "Erinnerung",
+        "Verherrlichung",
+        "Winfried-Bonifazius,",
+        "Aposlels",
+        "eilfhundertjahrigen",
+        "dessen",
+        "Juni",
+        "Politische"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Vor",
+        "eilfhundert",
+        "Jahren",
+        "friiher",
+        "Pferdgewieher",
+        "wahnten,",
+        "als",
+        "Christuslehr*."
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "eilfhundert",
+        "Haremshelden,",
+        "Sodomiten,",
+        "bereiten",
+        "blut'gen"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Hirsaugiensis",
+        "(Basil-eae,",
+        "“Ruthardus",
+        "coenobii",
+        "giensis...",
+        "heroico",
+        "pulcherrime",
+        "Levison,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 125,
+      "words": [
+        "Megingoz"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "oilpress,",
+        "oilpress"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "tanus",
+        "Antiquissimi,",
+        "(Berolini,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "circumlocutory",
+        "thejgor^"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Eleganti",
+        "ambage."
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Dialogorum",
+        "eter",
+        "AmmarifffnT"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Grandisson,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Levison,",
+        "Bonifatii,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Ad-Escancastre,1",
+        "Wulfhard,",
+        "Wulfhard",
+        "veridical"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Wulfhard,",
+        "advibe-ttf"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Levison"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Isidorus",
+        "Hispalensis,",
+        "Etymologiae,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "jecture",
+        "Jaffé",
+        "Levison,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Isidorus",
+        "Hispalensis,",
+        "Etymologiae,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Nhutscelle;2",
+        "Winbert",
+        "venerably"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Nutshalling,",
+        "Selwyn",
+        "Nutescelle,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Conlationes,",
+        "Spiritalis",
+        "tropologia,",
+        "allegoria,",
+        "anagoge",
+        "historicae",
+        "tropology,",
+        "anagoge,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 172,
+      "words": [
+        "Commilitones."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "jUH*-^"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Winbert",
+        "Nhutscelle;",
+        "Wintra,",
+        "Tyssesburg;",
+        "Glestinga-burg;"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Tisbury."
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Acircium:",
+        "Isidorus",
+        "Hispalensis,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Winbert",
+        "Winbert",
+        "Winbert,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Lundenwich.3",
+        "Dorstet;"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Sublimatus:"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Stipendiis:"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Londonia,",
+        "Lundonia."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Wijk",
+        "bij",
+        "Duurstede,",
+        "Lek,"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Trecht,2"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Soetbeer",
+        "Dorstet",
+        "Forschungen"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Ultratrajectum",
+        "Rhenum).]"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "foecunda",
+        "Monacensis",
+        "foecundo,",
+        "Levison"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Winbert"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Glossarium",
+        "Mediae",
+        "Infimae",
+        "Latinitatis,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "directorship"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Lun-denwich.",
+        "Cuent,1",
+        "Cuentawich,2"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "annulment"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Beneficialwesens",
+        "(Erlangen,"
+      ]
+    },
+    {
+      "block": 235,
+      "words": [
+        "magnopere",
+        "volumus",
+        "sollicitum,",
+        "ecclesi",
+        "adque",
+        "conpulerit,",
+        "fraternitatis",
+        "arripiat,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 236,
+      "words": [
+        "iniioluta."
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Liutprand,",
+        "Liutprand,"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Langobardia.]"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "wTricir^",
+        "ti-ht*.C)"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Bugga"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "be-stween"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Dialogi,",
+        "Levison"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Amanaburch:"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Hofmann,",
+        "Vermischte",
+        "Beobachtungen",
+        "Rechten"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Abbatis,",
+        "Selwyn"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Amoneburg",
+        "Ohm"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Amanaburch.",
+        "iDettic",
+        "Deorulf."
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Bynna",
+        "andjbythe",
+        "ordertcT",
+        "Bynna"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "onlythe",
+        "voicelessword"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "inwhichJj^^",
+        "siTbyTTislside.",
+        "AncThlT",
+        "tructeHTiim,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "nataldayof"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Rettberg,",
+        "Kirchengeschichte"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "abovementioned"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "suburbicarii),"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "plebi;",
+        "Thuringis",
+        "provittciae",
+        "Altsaxonum"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Isidorus",
+        "Hispalensis,",
+        "Etymologiae,"
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "legerdemain",
+        "Gaesmere,2",
+        "Engelbert",
+        "Miihlbacher,",
+        "Innsbruck,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Geismar.]"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Succidere.]"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "arborem",
+        "succidisset."
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "Otloh",
+        "arboris",
+        "incisionem",
+        "paganorum",
+        "concurrit"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Theotbald",
+        "Heden,",
+        "andjunradwho:"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "arbore",
+        "praeciso.",
+        "axeman",
+        "Otloh",
+        "Arndt,",
+        "succidisset",
+        "praeciso",
+        "succidisset"
+      ],
+      "n": 14
+    },
+    {
+      "block": 293,
+      "words": [
+        "abovementioned",
+        "increasedj-nd",
+        "Orthorpf.3"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Ohrdruf,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Frideslare,1",
+        "Hamanaburch;"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Hugobert",
+        "Eremvulf"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Fritzlar.]"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Amanaburch,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Ticena,2",
+        "Liut-prand,"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Salzburch.1",
+        "Erembert,",
+        "Freising.",
+        "Gaibald,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "sionaries",
+        "iroschottische",
+        "Missionskirche",
+        "sechsten,",
+        "siebenten,",
+        "(Giitersloh,",
+        "Bonifatius,",
+        "Zerstorer"
+      ],
+      "n": 11
+    },
+    {
+      "block": 317,
+      "words": [
+        "Vivilo"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "anajDuFaway.2",
+        "Capitulare",
+        "Suessionense,",
+        "Capitularia,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Levison",
+        "Capitulare",
+        "Suessionense,",
+        "Karlmanni",
+        "Capitulare,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Aldebert,"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Capitulare",
+        "Suessio-nense,"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Bonifatio",
+        "obiectum",
+        "Levison.]"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Magontia",
+        "Isidorus",
+        "Hispalensis,",
+        "Etymologiae,"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Dioscurus",
+        "synodalV"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Haegsted.3",
+        "Wirzaburch,5"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Willibaldi,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Eichstatt.",
+        "Wiirzburg.]"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "(Hannoverae,",
+        "Germanicarum),",
+        "Rettberg"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Kirchengeschichte",
+        "Hauck,",
+        "Kirchengeschichte"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Bonifatius",
+        "Festgabe",
+        "zum",
+        "Bonifatius-Jubilaum"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Aelmere,3"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Eoba,",
+        "Trecht;",
+        "Wintrung",
+        "Wai",
+        "Hamund,",
+        "Scirbald,",
+        "Wacchar",
+        "Gundaecer,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 355,
+      "words": [
+        "Jaffe",
+        "Levison,"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Aelmere,",
+        "Zuyder",
+        "Zee.]"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Bordne,1",
+        "Ostor-",
+        "Westeraeche."
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Eigil,",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Bibrantibus:",
+        "geschwungenen",
+        "Bonnell,",
+        "Kiilb,",
+        "Arndt;",
+        "Wajjengeton)"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "vibrare",
+        "Academica",
+        "Priora,",
+        "collucet,",
+        "albescit",
+        "vibrat",
+        "Silius",
+        "Italicus,"
+      ],
+      "n": 17
+    },
+    {
+      "block": 369,
+      "words": [
+        "Eobanus",
+        "Adalharius",
+        "Fuldense,",
+        "Levison,"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "be-lievingTrieTTTSelves"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "(sSfc-W",
+        "(jifMSt'Ai4|\\"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "Bonifatiani,",
+        "Landesbibliothek",
+        "Scherer,",
+        "Bonifatiani",
+        "Landesbibliothek",
+        "Festgabe",
+        "zum",
+        "Bonifatius-Jubilaum"
+      ],
+      "n": 10
+    },
+    {
+      "block": 381,
+      "words": [
+        "Hammaburgensis"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Aelmere",
+        "Trecht.",
+        "Magontia,",
+        "Hadda"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Trecht,",
+        "Eigil,",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "abovementioned",
+        "Magontia."
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Magontia"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "Rheni",
+        "alveum",
+        "navim",
+        "trahere,",
+        "superiora",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Tangl",
+        "Todesjahr",
+        "Bonifatius,\"",
+        "Vereins",
+        "hessische",
+        "Landeskunde,",
+        "Neue",
+        "Folge,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 390,
+      "words": [
+        "Verberie",
+        "Wahrend",
+        "derselben",
+        "Zeit",
+        "hatte",
+        "hochster",
+        "eine",
+        "rasch"
+      ],
+      "n": 9
+    },
+    {
+      "block": 391,
+      "words": [
+        "Eigil",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Tangl"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "neap"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "Ledonis",
+        "malinae",
+        "inruptiones.]"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Alchuini",
+        "Liudgeri,",
+        "Carolini,",
+        "Bonifatius",
+        "dicata.\"]"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Willibaldi",
+        "Eichstadiani",
+        "Germanorum",
+        "Moguntini.",
+        "editus",
+        "codicibus",
+        "Eichstadium,",
+        "Magnifici"
+      ],
+      "n": 16
+    },
+    {
+      "block": 409,
+      "words": [
+        "Serarius,",
+        "(Mo-guntiae,",
+        "Serarius",
+        "facii.”"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Willibaldo,",
+        "Lullo,",
+        "Megingozo,",
+        "variae",
+        "Variae",
+        "scriptam",
+        "Willibaldo,",
+        "membranis"
+      ],
+      "n": 9
+    },
+    {
+      "block": 412,
+      "words": [
+        "Lauren",
+        "rchiepiscopi",
+        "Mogun-tini,",
+        "Germanorum",
+        "Wili-baldo",
+        "Eistatense",
+        "Probatis",
+        "(Coloniae"
+      ],
+      "n": 9
+    },
+    {
+      "block": 413,
+      "words": [
+        "(Augustae",
+        "Taurinorum,"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Maguntini,",
+        "Willibaldo",
+        "tomo",
+        "Henrici",
+        "Canisii,",
+        "Serario.",
+        "(Lutetiae",
+        "Parisiorum,"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Godfried",
+        "Papenbroeck.",
+        "Willibaldo",
+        "Trevirensi",
+        "editionibus",
+        "Canisii,",
+        "Serarii,",
+        "Mabilionis."
+      ],
+      "n": 11
+    },
+    {
+      "block": 417,
+      "words": [
+        "Willibaldo",
+        "Ger-maniae",
+        "(Hannoverae,"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Willibaldo.",
+        "facii",
+        "Serarius,"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "quorundum"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Willibaldo,",
+        "Pa-trologiae",
+        "Ixxxix"
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Jaffe.",
+        "Willibaldi",
+        "Bonifatii.",
+        "Germanicarum,",
+        "Berolini,",
+        "Bonifatii",
+        "Moguntini,"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Moguntini",
+        "Willibaldo,",
+        "con-scriptionem"
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Bonifatii,",
+        "Willibaldo.",
+        "Munchener",
+        "textkritischem",
+        "Apparat",
+        "Siebenund-zwanzigster",
+        "Bericht",
+        "wissenschaftlichen"
+      ],
+      "n": 13
+    },
+    {
+      "block": 425,
+      "words": [
+        "Bollandiana,",
+        "Levison,",
+        "Bonifatii,"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Levison.",
+        "Bonifatii",
+        "Willibaldo.",
+        "Bonifatii",
+        "Moguntini",
+        "(Hannoverae",
+        "Levison's",
+        "Ger-manicarum"
+      ],
+      "n": 11
+    },
+    {
+      "block": 428,
+      "words": [
+        "Jaffe."
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "Dummler,",
+        "Germaniae",
+        "Karolini",
+        "(Berolini,"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "Erwerdighen",
+        "hilligen",
+        "Bisschops",
+        "mertelers",
+        "sunte",
+        "Bonifacy.",
+        "Freckenhorst",
+        "Dorow"
+      ],
+      "n": 15
+    },
+    {
+      "block": 431,
+      "words": [
+        "Eduard",
+        "Bonnell.",
+        "achten",
+        "Jahrhunderts",
+        "zum",
+        "ersten",
+        "ubertragen.",
+        "Kiilb."
+      ],
+      "n": 19
+    },
+    {
+      "block": 432,
+      "words": [
+        "Wilden.",
+        "Ehrwurdigen",
+        "Kirchenge-schichte",
+        "Angelsachsen",
+        "(Schaffhausen,",
+        "Mertens.",
+        "Leiden",
+        "seligsten"
+      ],
+      "n": 12
+    },
+    {
+      "block": 434,
+      "words": [
+        "Archeveqw",
+        "Wil-libalde,",
+        "completee",
+        "Mimigerneford."
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Bollandiana,",
+        "Arndt,"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Binterim,"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "BonneU,"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Suessionense,"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Ebert,"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Eigil,"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "Festgabe",
+        "zum",
+        "Bonifatius-Jubi-lium"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "Forschungen"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Gaisford,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Hauck,",
+        "Hofmann,"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Isidorus",
+        "Hispalensis,"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Jaffe,"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Karlmanni",
+        "Kiilb,",
+        "Kylie,"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Levison,"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Manitius,",
+        "Edmond,",
+        "Fuldense,",
+        "Germaniae"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Capitularia,"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Merowingici",
+        "Karolini"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Bonifatii",
+        "Lulli"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Carolini,"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Eigil."
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "Willi-baldi,",
+        "Wynnebaldi.",
+        "Miihlbacher,",
+        "Engelbert,"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "Willibaldi,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Otloh,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Poenitentiale",
+        "Programm",
+        "kathol-ischen",
+        "zuNeisse,"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "Rettberg,",
+        "Rheinisches"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Bonifatii",
+        "Lulli",
+        "Scherer,",
+        "Schmitz,",
+        "Germani-carum,"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Selwyn,",
+        "Serarius,",
+        "Silius",
+        "Italicus,",
+        "Soetbeer,"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Tangl,"
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "Aquitanus,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Willibaldi,"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Wynnebaldi,"
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "Wasserschleben,"
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "Wattenbach,"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Wilmanns,"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Vereins",
+        "hess-ische",
+        "Landes-kunde,"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Adalharius",
+        "Ad-Escancastre",
+        "Aelmere",
+        "Zuyder",
+        "Zee),"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Aethelbald,",
+        "Aldebert,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Altsaxones,",
+        "Amanaburch",
+        "(Amoneburg),"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Beorwald,"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "Berehthere,"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "Bibrantibus,"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "Nhutscelle,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "NhutsceUe"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Aldebert"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "Bordne"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Bugga,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Wiirzburg,"
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Bynna,"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Remy,"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Bonifatiani,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "'uent"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "luentawich,"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Deorulf,",
+        "Dettic,",
+        "Dioscurus,",
+        "Dorstet,",
+        "Diimmler,"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Eanbercht,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Ebert,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Eigil,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Eoba",
+        "(Eobanus),"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "suburbicarii,"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "Erembert,",
+        "Freising,",
+        "Eremvulf,"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "Ad-Escancastre."
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "Freising,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "Frideslare",
+        "(Fritzlar),"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "Gaesmere",
+        "(Geismar),",
+        "Gaibald,"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "Glestingaburg",
+        "Gundaecer,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Hadda,",
+        "Haegsted",
+        "(Eichstatt),",
+        "Hamanaburch,",
+        "Aman-aburch."
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Hamund,",
+        "Hathovulf,",
+        "Hauck,",
+        "Heden,"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "Hugobert,"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Hunraed,"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Illehere,"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Jaffe,"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Kylie,"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Legerdemain,",
+        "Levison,",
+        "Liutprand,"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "Lundenwich"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Magontia"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Manitius,",
+        "Megingoz,",
+        "Wlirz-burg,"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Nhutscelle"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Oilpress,",
+        "Orthorpf",
+        "(Ohrdruf),",
+        "Ostoraeche,",
+        "Otloh,",
+        "Emmeram,"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Rettberg,"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Ruthard,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Hamanaburch,",
+        "Frideslare,",
+        "Gaesmere,",
+        "Salzburch",
+        "Scirbald,",
+        "Selwyn,",
+        "Serarius,"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Winbert,",
+        "Sturmi,"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Theotbald,",
+        "Thuringi"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Ticena"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Torchtwine,"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Trecht"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Tyssesburg",
+        "(Tisbury),"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Trecht."
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Vivilo,"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Aelmere,"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Wacchar,",
+        "Walthere,",
+        "Westeraeche,",
+        "Eichstatt,",
+        "Winbert,",
+        "Nhutscelle,",
+        "Wintra,",
+        "Tisbury,"
+      ],
+      "n": 14
+    }
+  ],
+  "corrections": 13,
+  "correctionList": [
+    {
+      "ocr": "Miinster",
+      "reading": "Munster"
+    },
+    {
+      "ocr": "heil",
+      "reading": "hell"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "tern",
+      "reading": "fern"
+    },
+    {
+      "ocr": "TlME",
+      "reading": "TiME"
+    },
+    {
+      "ocr": "LlFE",
+      "reading": "LiFE"
+    },
+    {
+      "ocr": "Eile",
+      "reading": "Elle"
+    },
+    {
+      "ocr": "sichern",
+      "reading": "sichem"
+    },
+    {
+      "ocr": "tina",
+      "reading": "fina"
+    },
+    {
+      "ocr": "Miinster",
+      "reading": "Munster"
+    },
+    {
+      "ocr": "Boorn",
+      "reading": "Boom"
+    },
+    {
+      "ocr": "anes",
+      "reading": "aries"
+    }
+  ],
+  "text": "data/texts/ia-lifeofsaintboni00robiuoft.txt",
+  "sha256": "a827f8f28baee1ef090373b6061c0359e084ea95a8046f3178c5879977f88a3e",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23261,
+    "unknown": 871,
+    "readRate": 0.9626,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3217,
+      "tesseract": 50
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 156
+      },
+      "completeness": {
+        "ocr2Words": 22969,
+        "shortLeaves": [
+          55
+        ],
+        "leavesLostText": [
+          0,
+          38,
+          45,
+          55,
+          56,
+          68,
+          75,
+          78,
+          85,
+          88,
+          120
+        ],
+        "leavesOutOfOrder": [
+          89
+        ],
+        "outputWords": 23261,
+        "ratio": 1.0127,
+        "leavesMissingRuns": [
+          55
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23261,
+        "unread": 871,
+        "readRate": 0.9626
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23031,
+        "unread": 851,
+        "readByList": 0,
+        "readRate": 0.963
+      },
+      "de": {
+        "name": "German",
+        "words": 160,
+        "unread": 16,
+        "readByList": 36,
+        "readRate": 0.9
+      },
+      "fr": {
+        "name": "French",
+        "words": 60,
+        "unread": 4,
+        "readByList": 6,
+        "readRate": 0.9333
+      },
+      "la": {
+        "name": "Latin",
+        "words": 10,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      125
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E008: Cambridge: Harvard University Press, 1916; confirm on the title page"
+}

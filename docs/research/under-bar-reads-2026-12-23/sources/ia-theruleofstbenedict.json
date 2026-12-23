@@ -1,0 +1,4101 @@
+{
+  "id": "ia-theruleofstbenedict",
+  "kind": "ocr-transcription",
+  "title": "The Rule of St. Benedict",
+  "author": "Benedict of Nursia, tr. D. Oswald Hunter Blair",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "TheRuleOfStBenedict",
+      "url": "https://archive.org/details/TheRuleOfStBenedict",
+      "year": 1907,
+      "publisher": "London Sands & Co.; St. Louis, Mo. B. Herder",
+      "ocr": "TheRuleOfStBenedict_djvu.xml",
+      "ocrSha256": "ccdc912ed101335b4cbc45d1c2ccc6c65a66aaecef5d9f7b025cfd2b0b9fa8d7",
+      "leaves": [
+        0,
+        252
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6635,
+          "tesseract": 237
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (237 of 6872 lines). The scanner's \"Digitized by Google\" stamp was dropped on 230 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 43452,
+  "unknownWords": 2688,
+  "readRate": 0.9381,
+  "flaggedBlocks": 416,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "ongoing"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "Aberdonensis."
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Fer-rariis,",
+        "Florilegium",
+        "Casinensis"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Generibus",
+        "debeat"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "adhibendis",
+        "Taciturnitate....."
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Psalmi",
+        "Nocturnis",
+        "/Estatis",
+        "agatur",
+        "Nocturna",
+        "Vigilae",
+        "agantur."
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Matutinorum",
+        "Solemnitas",
+        "agatur",
+        "Privatis",
+        "Matutini",
+        "agantur",
+        "Natalitiis",
+        "Vigiliae"
+      ],
+      "n": 14
+    },
+    {
+      "block": 39,
+      "words": [
+        "Psallendi...."
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Decanis"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "dormiant",
+        "Excommunicatione",
+        "Culparum",
+        "debeat",
+        "gravioribus"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "jussione",
+        "Abbatis,",
+        "junguntur",
+        "Excom-municatis",
+        "debeat",
+        "sollicitus",
+        "Excom-municatos",
+        "saepius"
+      ],
+      "n": 13
+    },
+    {
+      "block": 68,
+      "words": [
+        "Ferramentis,",
+        "debeant"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "debeant",
+        "aequaliter"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Septimanariis",
+        "Coquinae",
+        "Infantibus",
+        "Hebdomadario",
+        "Lectore",
+        "Ciborum"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Completorium",
+        "tarde",
+        "excommunicantur,",
+        "satisfaciant",
+        "falluntur"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "quibuslibet",
+        "delinquunt."
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "significanda"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Quotidiano...."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Quadragesimae",
+        "Observatione...."
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "proficiscuntur."
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Hospitibus",
+        "suscipere."
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Vestiariis",
+        "Calceariis"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Abbatis",
+        "Artificibus",
+        "Suscipiendorum",
+        "offeruntur."
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Sacerdotibus",
+        "voluerint",
+        "suscipiantur",
+        "Sacerdotibus",
+        "Ordinando",
+        "Praeposito"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "M6nks"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "l6l",
+        "iOf"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Ostiario",
+        "directis",
+        "injungantur....184",
+        "praesumat",
+        "de-fendere.",
+        "praesumat",
+        "caedere.",
+        "ift"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "admonitionem",
+        "excipe,",
+        "redeas,",
+        "dirigitur,",
+        "abrenuntians",
+        "voluntatibus,",
+        "militaturus,",
+        "obedientiae"
+      ],
+      "n": 10
+    },
+    {
+      "block": 115,
+      "words": [
+        "agendum",
+        "inchoas",
+        "perfici",
+        "instantissima",
+        "deposcas;",
+        "nymero",
+        "putare,",
+        "debeat"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "cepts",
+        "contristari.",
+        "ex-haeredet;",
+        "nequissimos",
+        "poenam",
+        "noluerint"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Exsurgamus",
+        "exci-",
+        "tante",
+        "dicente:",
+        "apertis",
+        "deiflcum",
+        "attonitis",
+        "audiamus,"
+      ],
+      "n": 25
+    },
+    {
+      "block": 124,
+      "words": [
+        "invocetis,",
+        "invitantis"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Succinctis"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Mtii",
+        "actuum",
+        "lumbis",
+        "ducatum",
+        "itinera",
+        "volumus",
+        "illuc",
+        "currendo,"
+      ],
+      "n": 20
+    },
+    {
+      "block": 127,
+      "words": [
+        "elatos,",
+        "existimantes,",
+        "operantem",
+        "nomini",
+        "imputavit"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "glorietur.",
+        "similabo",
+        "flaverunt",
+        "venti,",
+        "impegerunt",
+        "complens",
+        "monitis",
+        "respondere"
+      ],
+      "n": 12
+    },
+    {
+      "block": 129,
+      "words": [
+        "nescis,",
+        "adducit?",
+        "interrogassemus",
+        "habitatore",
+        "vimus",
+        "habitandi",
+        "compleamus",
+        "habitatoris"
+      ],
+      "n": 10
+    },
+    {
+      "block": 131,
+      "words": [
+        "Gos-"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "obedientiae",
+        "militanda;",
+        "rogemus",
+        "gratiae",
+        "jubeat",
+        "fugientes",
+        "volumus",
+        "pervenire"
+      ],
+      "n": 13
+    },
+    {
+      "block": 134,
+      "words": [
+        "Constituenda"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "servitu;",
+        "asperum,",
+        "constituturos",
+        "paululum",
+        "restrictius,",
+        "dictante",
+        "aequi-tatis",
+        "emendationem"
+      ],
+      "n": 22
+    },
+    {
+      "block": 136,
+      "words": [
+        "ft",
+        "itf",
+        "rra"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "GEgNBRIBUS"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Coenobitarum,",
+        "Anachoretarum,",
+        "Eremi-tarum,",
+        "probatione",
+        "diuturna,",
+        "didicerunt",
+        "pugnare;",
+        "acie"
+      ],
+      "n": 19
+    },
+    {
+      "block": 147,
+      "words": [
+        "Sarabites,",
+        "inclusi",
+        "ovilibus,",
+        "desideriorum",
+        "putaverint",
+        "licere."
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Quartum",
+        "Gyrovagum,",
+        "diver-sorum",
+        "hospitantur,",
+        "vagi",
+        "voluptatibus",
+        "Sarabaitis;",
+        "miserrima"
+      ],
+      "n": 13
+    },
+    {
+      "block": 151,
+      "words": [
+        "meminisse"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "implere.",
+        "praenomine,",
+        "dicente",
+        "Accepistis",
+        "adoptionis",
+        "Fortissimum"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Girovagi,\"",
+        "Sarabites."
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "constituere,",
+        "fermentum",
+        "discipulorum",
+        "mentibus",
+        "conspergatur."
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "iojan."
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "discipulorum",
+        "obedientiae,",
+        "utrarum-",
+        "tremendo",
+        "facienda",
+        "discussio,",
+        "sciatque",
+        "utilitatis"
+      ],
+      "n": 25
+    },
+    {
+      "block": 160,
+      "words": [
+        "Abbatis,",
+        "praeesse",
+        "ostendere,",
+        "capacibus",
+        "proponat:",
+        "simpli-cioribus,",
+        "demonstret."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "contra-ria,",
+        "prae-dicans,",
+        "inveniatur",
+        "peccanti:",
+        "enarras",
+        "assumis",
+        "odisti",
+        "disciplinam,"
+      ],
+      "n": 25
+    },
+    {
+      "block": 168,
+      "words": [
+        "Apostolicam"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "obsecra,",
+        "increpa:",
+        "miscens",
+        "terroribus",
+        "blandimenta:",
+        "dirum",
+        "indisciplinatos",
+        "inquietos"
+      ],
+      "n": 20
+    },
+    {
+      "block": 170,
+      "words": [
+        "meminisse",
+        "committitur,",
+        "sdatque",
+        "difficilem"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "disposi-quidem",
+        "blandimentis,",
+        "increpationibus,",
+        "suasionibus,",
+        "uniuscujusque",
+        "qualitatem",
+        "intelligentiam,",
+        "aug-mentatione"
+      ],
+      "n": 10
+    },
+    {
+      "block": 172,
+      "words": [
+        "parvipen-",
+        "commissarum,",
+        "sollicitudinem",
+        "transitoriis,",
+        "regendas,",
+        "redditurus",
+        "causetur",
+        "adji-cientur"
+      ],
+      "n": 20
+    },
+    {
+      "block": 175,
+      "words": [
+        "redditur",
+        "sollicitus.",
+        "monitioni-bus",
+        "emendationem",
+        "subministrat,",
+        "emendatus."
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "przcipua"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "congregationem,",
+        "juniori",
+        "praesu-mant",
+        "condecet"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "magistram",
+        "quantur",
+        "temere",
+        "de-clinetur",
+        "quoquam.",
+        "proprii"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "praesumat",
+        "proterve",
+        "contendere.",
+        "praesumpserit,",
+        "aequissimo",
+        "redditurum.",
+        "utilitatibus,",
+        "seniorum"
+      ],
+      "n": 9
+    },
+    {
+      "block": 189,
+      "words": [
+        "dili-",
+        "i8Tan."
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "ig",
+        "gere"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "occidere."
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "adulterari."
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "furtum."
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "falsum"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Abnegare"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "castigare."
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Delicias"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "recreare."
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "visitare."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "sepelire."
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Dolentem"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "praeponere."
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Iracundiae",
+        "Dolum"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "falsam"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "perjuret."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Maledicentes",
+        "benedicere."
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Persecutionem"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "superbum."
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "vinolentum."
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "edacem."
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "somnolentum."
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "pigrum."
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "murmurosum."
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "detractorem."
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "appli-cet,"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Gehennam",
+        "expavescere."
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "desiderare."
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "suspectam"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "custodire."
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "allidere:"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "seniori",
+        "patefacere,",
+        "pravo",
+        "custodire."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "(gufe"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "risui"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Risum",
+        "excussum"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Orationi"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "gemitu",
+        "caetero"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Desideria",
+        "odire."
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Abbatis",
+        "Dominicum",
+        "praeceptum:",
+        "Quce",
+        "quee"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "adim-",
+        "plere."
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "odire."
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Zelum",
+        "invidiam"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "Contentionem"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Elationem"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "venerari."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "mandments"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "discordante"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "noctuque",
+        "incessa-biliter",
+        "adimpleta,",
+        "reconsignata,",
+        "prepar-avit",
+        "stabilitas",
+        "congrega-tione."
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Obedibntia."
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "existimant,",
+        "aliquic"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "imperatum",
+        "imper-etur,",
+        "nesciunt",
+        "obedivit",
+        "exoccupa-tis",
+        "relin-quentes,",
+        "vicino",
+        "obedientiae"
+      ],
+      "n": 27
+    },
+    {
+      "block": 344,
+      "words": [
+        "atur,*",
+        "Ailarem",
+        "datorem",
+        "impleat",
+        "jus-sionem,",
+        "murmurantis.",
+        "consequitur",
+        "poenam"
+      ],
+      "n": 11
+    },
+    {
+      "block": 348,
+      "words": [
+        "Dixi,",
+        "custodiam"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "delinquam",
+        "ori",
+        "custodiam:",
+        "obmutui,",
+        "-liatus",
+        "silui",
+        "eloquiis",
+        "interdum"
+      ],
+      "n": 12
+    },
+    {
+      "block": 353,
+      "words": [
+        "eloquiis,",
+        "taciturnitatis",
+        "gravitatem",
+        "concedatur",
+        "licentia,*",
+        "effugies",
+        "condecet:"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "subjectione",
+        "reverentiae",
+        "requiran-tur.",
+        "Scurrilitates",
+        "otiosa",
+        "risum",
+        "moventia,",
+        "permittimus."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Omnts,",
+        "qut"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "exaltat,",
+        "humi-liat,",
+        "superbiae:",
+        "cavere"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "concedatur",
+        "licentia."
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "sentiebam,",
+        "ablactatus",
+        "Unc",
+        "volumus",
+        "culm",
+        "ascenditi",
+        "volumus",
+        "velociter"
+      ],
+      "n": 23
+    },
+    {
+      "block": 368,
+      "words": [
+        "oblivionem",
+        "fugiat,",
+        "praecepit",
+        "contemnent",
+        "gehenna",
+        "anir",
+        "revolvat.",
+        "custodiens"
+      ],
+      "n": 14
+    },
+    {
+      "block": 372,
+      "words": [
+        "^Estimet",
+        "respici",
+        "renuntiari.",
+        "cogitationibus",
+        "Scru\\",
+        "renes",
+        "quon",
+        "texisti"
+      ],
+      "n": 15
+    },
+    {
+      "block": 373,
+      "words": [
+        "Docemur",
+        "tatem,",
+        "cavemus",
+        "Scripti",
+        "demergit.",
+        "pavemus",
+        "quoc",
+        "negligentibus"
+      ],
+      "n": 11
+    },
+    {
+      "block": 376,
+      "words": [
+        "3oMaii",
+        "secus",
+        "introitum",
+        "delectationis",
+        "praecipit,",
+        "deputatis",
+        "noctuque",
+        "factorum"
+      ],
+      "n": 18
+    },
+    {
+      "block": 377,
+      "words": [
+        "subdat",
+        "imitans",
+        "pcmatn,"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "contrariis",
+        "quibuslibet",
+        "irrogatis",
+        "tacita",
+        "conscien-tia",
+        "amplectatur,",
+        "persevera",
+        "Confortetur"
+      ],
+      "n": 35
+    },
+    {
+      "block": 382,
+      "words": [
+        "absconse",
+        "commissa",
+        "humilem",
+        "confes-sionem",
+        "celaverit",
+        "Hortatur",
+        "spera",
+        "Confitemini"
+      ],
+      "n": 14
+    },
+    {
+      "block": 383,
+      "words": [
+        "extremitate",
+        "injunguntur,",
+        "operarium",
+        "judicet",
+        "inferiorem",
+        "viliorem,",
+        "pronuntiet,",
+        "intimo"
+      ],
+      "n": 12
+    },
+    {
+      "block": 386,
+      "words": [
+        "humiliasti",
+        "discam",
+        "Octavus",
+        "sterii",
+        "cohortantur"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "linguam",
+        "loquendum",
+        "prohibeat",
+        "taci-",
+        "turnitatem",
+        "interrogationem",
+        "multi-loquio",
+        "effugietur"
+      ],
+      "n": 9
+    },
+    {
+      "block": 388,
+      "words": [
+        "exaltat",
+        "Undecimus"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Duodecimus"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "xo",
+        "videntibus",
+        "ambu-lans,",
+        "stans,",
+        "defixis"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "ised"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "aspectibus,",
+        "existimans,",
+        "tremendo",
+        "repraesentari",
+        "existimet:",
+        "publicanus",
+        "evangelicus,",
+        "fixis"
+      ],
+      "n": 18
+    },
+    {
+      "block": 401,
+      "words": [
+        "Novembris",
+        "considerationem",
+        "surgendum",
+        "modice",
+        "pausetur,",
+        "digesti"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "surgant",
+        "psalterii",
+        "medita-tioni",
+        "inserviatur.",
+        "Novembris,",
+        "temperetur",
+        "Vigiliarum",
+        "parvissimo"
+      ],
+      "n": 15
+    },
+    {
+      "block": 410,
+      "words": [
+        "suprascripto,"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "praemisso"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "adjuvandum",
+        "dicendum",
+        "subjungendus",
+        "de-cantandus.",
+        "Ambrosianum:",
+        "psalmi",
+        "antiphonis.",
+        "sedentibus"
+      ],
+      "n": 10
+    },
+    {
+      "block": 416,
+      "words": [
+        "xa"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "analogium",
+        "canantur.",
+        "dicantur.",
+        "lectionem,",
+        "sedilibus",
+        "surgant",
+        "auctoritatis,",
+        "nominatissimis"
+      ],
+      "n": 17
+    },
+    {
+      "block": 421,
+      "words": [
+        "Kalen-"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Novembris",
+        "Psalmodiae",
+        "quantitas",
+        "tene-atur:",
+        "brevitatem",
+        "lectionibus,",
+        "memoriter"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "pleantur;",
+        "nocturnas",
+        "nonagesimo"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "temperius",
+        "surgatur,",
+        "teneatur",
+        "disposuimus)",
+        "residentibus",
+        "disposite",
+        "dixi",
+        "responsoriis"
+      ],
+      "n": 23
+    },
+    {
+      "block": 434,
+      "words": [
+        "perdicto,",
+        "lectionem",
+        "stantibus",
+        "perlecta,",
+        "respondeant",
+        "hymnum:",
+        "incipiant",
+        "Matutinos."
+      ],
+      "n": 21
+    },
+    {
+      "block": 437,
+      "words": [
+        "Matutinis"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "sexagesimus",
+        "tus",
+        "indirectum.^",
+        "centesi-mus",
+        "decimus",
+        "sexagesimus",
+        "lectio",
+        "Apoca-lypsi"
+      ],
+      "n": 12
+    },
+    {
+      "block": 439,
+      "words": [
+        "lectionibus",
+        "breviandum"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "privatis",
+        "Matuti-"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "norum",
+        "solemnitas",
+        "agatur,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "subtrahendo",
+        "Psalmi",
+        "dicantur,",
+        "trigesimus",
+        "quadragesimus",
+        "quinquagesimus",
+        "sexagesimus",
+        "sexagesimus"
+      ],
+      "n": 27
+    },
+    {
+      "block": 450,
+      "words": [
+        "Vespertina:6",
+        "ultimo",
+        "audientibus,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "cele-"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Priore,",
+        "scandalorum",
+        "spon-sionem",
+        "vitio.",
+        "agendis"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "festivitatibus,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "nitatibus,",
+        "agendum,",
+        "agatur,",
+        "anti-phonae",
+        "supradictus",
+        "teneatur."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "tecosten,",
+        "intermissione",
+        "dica-"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Psalmis,",
+        "responsoriis.",
+        "Pentecoste",
+        "Quadragesimae,",
+        "Scandalorum",
+        "sfinas."
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "solemnites,"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "ruption,",
+        "posterioribus",
+        "Psalmis",
+        "Matutini,",
+        "Nonaque",
+        "dicantur:",
+        "Vespera",
+        "dicantur"
+      ],
+      "n": 9
+    },
+    {
+      "block": 478,
+      "words": [
+        "Septies"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "dixi",
+        "septenarius",
+        "sacratus",
+        "Matutini,",
+        "Tertiæ,",
+        "Nonæ,",
+        "Vesperi,",
+        "Completorii-que"
+      ],
+      "n": 21
+    },
+    {
+      "block": 490,
+      "words": [
+        "Nocturnis,",
+        "Matutinis"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "digessimus",
+        "Psalmodiae,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "sequentibus",
+        "videamus."
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "dicantur",
+        "Psalmi",
+        "sigil-latim,",
+        "Horae",
+        "versum,",
+        "Psalmi",
+        "incipiantur.",
+        "expletionem"
+      ],
+      "n": 35
+    },
+    {
+      "block": 494,
+      "words": [
+        "indirectum.]"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "adjuvandum",
+        "hymnus",
+        "uniuscujusque",
+        "Horae.",
+        "dicenda",
+        "Psalmi",
+        "centesimi",
+        "octavi"
+      ],
+      "n": 29
+    },
+    {
+      "block": 505,
+      "words": [
+        "Sextam,",
+        "Nonamque",
+        "secundæ",
+        "residua",
+        "centesimo",
+        "terna",
+        "dicantur.",
+        "Ex-penso"
+      ],
+      "n": 11
+    },
+    {
+      "block": 510,
+      "words": [
+        "Psalmi,",
+        "centesimo",
+        "centesimum",
+        "vigesimum",
+        "septimum,",
+        "Psalmi",
+        "Psalmi",
+        "easdem"
+      ],
+      "n": 13
+    },
+    {
+      "block": 511,
+      "words": [
+        "Vespera",
+        "modulatione",
+        "canatur.",
+        "Psalmi",
+        "incipiantur",
+        "centesimo",
+        "centesimum",
+        "quadragesimum"
+      ],
+      "n": 38
+    },
+    {
+      "block": 512,
+      "words": [
+        "Digitized",
+        "bf"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "Disposito",
+        "Psalmodiae",
+        "diurnae,",
+        "reli-",
+        "Psalmi,",
+        "supersunt,",
+        "zequaliter"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "dividantur",
+        "praece-tiendo"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Psalmi,",
+        "unamquamque",
+        "constituantur",
+        "commo-nentes,",
+        "distributio",
+        "displicuerit,",
+        "ordinet,",
+        "judicaverit,"
+      ],
+      "n": 25
+    },
+    {
+      "block": 521,
+      "words": [
+        "praesentiam,"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "speculari"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "dubita-tione",
+        "assistimus."
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Psallite",
+        "psallam",
+        "consideremus,",
+        "oporteat",
+        "concordet",
+        "voci"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "universorum",
+        "multilo-quio,",
+        "inspirationis",
+        "gratie",
+        "protendatur.",
+        "conventu",
+        "brevietur",
+        "signo"
+      ],
+      "n": 10
+    },
+    {
+      "block": 541,
+      "words": [
+        "Degcanis"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Congregatio,",
+        "eligan-"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Juni",
+        "monii",
+        "constituantur",
+        "sollicitu-dinem",
+        "gerant",
+        "Decanias",
+        "Abbatis",
+        "Decani"
+      ],
+      "n": 19
+    },
+    {
+      "block": 546,
+      "words": [
+        "lecta"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "miant."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Abbatis",
+        "dormiant:*"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "cer-"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "soliciti",
+        "pausent.",
+        "Candela",
+        "ardeat",
+        "dormiant,",
+        "dormiunt,",
+        "signo",
+        "festinent"
+      ],
+      "n": 12
+    },
+    {
+      "block": 560,
+      "words": [
+        "ExcoMMUNICATIONB"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "inobe-"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "diens,",
+        "mur-",
+        "contrarius",
+        "ex-sistens",
+        "seniorum",
+        "contemptor",
+        "repertus",
+        "admoneatur"
+      ],
+      "n": 11
+    },
+    {
+      "block": 567,
+      "words": [
+        "tumacious,"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "correxerit,",
+        "excommunicationi",
+        "improbus",
+        "vindictae",
+        "subdatur."
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "communicationis",
+        "disciplinae"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "extendi:",
+        "culparum",
+        "Abbatis",
+        "pendeat",
+        "levioribus",
+        "participatione",
+        "privetur.",
+        "Privati"
+      ],
+      "n": 9
+    },
+    {
+      "block": 575,
+      "words": [
+        "Refectionem",
+        "cibi",
+        "accipiat;",
+        "reficiunt",
+        "vespera;",
+        "satisfactione",
+        "congrua",
+        "consequatur."
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "gravioris"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "culpz",
+        "noxa",
+        "suspendatur:"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "jungatur",
+        "in-junctum,",
+        "persistens",
+        "poenitentiae",
+        "luctu,",
+        "Traditum",
+        "interitum",
+        "Cibi"
+      ],
+      "n": 12
+    },
+    {
+      "block": 589,
+      "words": [
+        "praesumpserit"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "jussione",
+        "Abbatis",
+        "excom-",
+        "municato",
+        "jungere,",
+        "dirigere,",
+        "sortiatur",
+        "vin-dictam."
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "solicitudine"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "habentibus.",
+        "immittere",
+        "sympaectas,*",
+        "consolentur",
+        "fluctu-antem,",
+        "consolentur",
+        "ab-sorbeatur;",
+        "oretur"
+      ]
+    },
+    {
+      "block": 606,
+      "words": [
+        "Magnopere",
+        "solicitudinem",
+        "gerere",
+        "sagacitate",
+        "curare,",
+        "creditis",
+        "perdat.",
+        "Noverit"
+      ],
+      "n": 17
+    },
+    {
+      "block": 611,
+      "words": [
+        "compassus",
+        "imponere,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "correptus"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "communicatus,",
+        "emendaverit,",
+        "acrior",
+        "correptio,",
+        "verberum",
+        "procedat.",
+        "superbiam",
+        "elatus"
+      ],
+      "n": 23
+    },
+    {
+      "block": 622,
+      "words": [
+        "fre-"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "quently"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "vitio",
+        "egre-"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "ulii",
+        "ditur,",
+        "projicitur"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "sterio,",
+        "reverti",
+        "spondeat",
+        "emendationem",
+        "vitii",
+        "egressus",
+        "comprobetur.",
+        "denuo"
+      ],
+      "n": 11
+    },
+    {
+      "block": 633,
+      "words": [
+        "aetas"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "delinquunt,",
+        "nimiis",
+        "affligantur,",
+        "acri-bus",
+        "verberibus",
+        "coerceantur,",
+        "sanentur."
+      ]
+    },
+    {
+      "block": 647,
+      "words": [
+        "eliga-"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "congregatione"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "sobrius,",
+        "turbulentus,",
+        "jussione",
+        "Abbatis",
+        "jubentur,",
+        "contristet.",
+        "irra-tionabiliter",
+        "spernendo"
+      ],
+      "n": 20
+    },
+    {
+      "block": 654,
+      "words": [
+        "purchaseth",
+        "negligendum:",
+        "jussionem",
+        "Abbatis"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "tribuatur,",
+        "porrigatur",
+        "prohibuerit,",
+        "prae-sumat.",
+        "constitutam",
+        "scandalizentur,",
+        "eloquii,",
+        "mereatur"
+      ],
+      "n": 19
+    },
+    {
+      "block": 662,
+      "words": [
+        "vestibus,",
+        "&ov."
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "provideat",
+        "judicaverit,",
+        "custo-dienda,",
+        "recolligenda.",
+        "brevem",
+        "assignata",
+        "vicibus",
+        "succedunt,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 666,
+      "words": [
+        "peculiare"
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "radicitus",
+        "amputandum"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "praesumat"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "xoMar."
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "permiserit.",
+        "prcesumat.",
+        "nequissimo",
+        "vitio",
+        "delectari,",
+        "admoneatur",
+        "emendaverit,",
+        "correctioni"
+      ],
+      "n": 9
+    },
+    {
+      "block": 681,
+      "words": [
+        "Dividebatur"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "indiget,",
+        "contristetur;",
+        "indiget,",
+        "humilietur",
+        "extollatur"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "murmurationis",
+        "districtiori",
+        "disciplinae",
+        "subdatur."
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "CoQuiNE."
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "excusetur",
+        "coquinze",
+        "aegritudine,",
+        "utilitatis",
+        "occupatus"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "acquiritur."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "Imbecillibus",
+        "Congregatio,",
+        "Cellera-rius",
+        "excusetur"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "utilitatibus",
+        "occupantur.",
+        "caritate",
+        "Egressurus",
+        "septi-"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Lintea,",
+        "tergunt,",
+        "lavet:",
+        "lavent.",
+        "ministerii",
+        "Cellarario",
+        "reconsignet;",
+        "Cellera-rius"
+      ],
+      "n": 10
+    },
+    {
+      "block": 700,
+      "words": [
+        "Septimanarii"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "refectionis,",
+        "statutam",
+        "solemnibus",
+        "hebdomadarii,",
+        "Matutinis",
+        "genibus",
+        "provolvantur,",
+        "orari."
+      ],
+      "n": 17
+    },
+    {
+      "block": 702,
+      "words": [
+        "sustineant.",
+        "Accipiat"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "Db",
+        "atri"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "visitastis",
+        "Bt:",
+        "considerent,",
+        "superfluitate",
+        "contristent",
+        "acquiritur.",
+        "Abbati,",
+        "negligentiam"
+      ],
+      "n": 22
+    },
+    {
+      "block": 713,
+      "words": [
+        "delinquitur."
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "SRBNiBus,",
+        "trahatur",
+        "aetatibus,",
+        "senum",
+        "prospiciat.",
+        "Consideretur",
+        "imbecillitas,",
+        "nullatenus"
+      ],
+      "n": 24
+    },
+    {
+      "block": 720,
+      "words": [
+        "shewen"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "petat",
+        "elationis.",
+        "incipiente:",
+        "accepta",
+        "nullius",
+        "mussi-tatio,",
+        "legentis"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "biben-tibus,",
+        "vicissim",
+        "ministrent",
+        "indigeat",
+        "sonitu",
+        "cujuscumque",
+        "signi",
+        "aliunde"
+      ],
+      "n": 16
+    },
+    {
+      "block": 727,
+      "words": [
+        "Mixtum..."
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "refe-x",
+        "Tnlii",
+        "tionem",
+        "quotidianam"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "Nonae,",
+        "cocta",
+        "pulmentaria,",
+        "diversorum",
+        "reficiatur.",
+        "pulmentaria",
+        "cocta",
+        "sufficiant;"
+      ],
+      "n": 31
+    },
+    {
+      "block": 741,
+      "words": [
+        "scrupu-lositate",
+        "constituitur.",
+        "contuentes",
+        "im-becillitatem,",
+        "heminam",
+        "tolerantiam",
+        "abstinentiae,",
+        "habituros"
+      ],
+      "n": 17
+    },
+    {
+      "block": 749,
+      "words": [
+        "costen",
+        "aestate",
+        "agrorum",
+        "jejunent",
+        "reliquis",
+        "Sextam",
+        "prandeant.",
+        "prandii"
+      ],
+      "n": 20
+    },
+    {
+      "block": 759,
+      "words": [
+        "nocturnis",
+        "prandii,",
+        "prandii,",
+        "surrexerint",
+        "sedeant",
+        "Heptaticum,",
+        "Vespera,",
+        "intervallo,"
+      ],
+      "n": 28
+    },
+    {
+      "block": 765,
+      "words": [
+        "Heptateuch,",
+        "moderatione",
+        "honestissime"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Dg"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "relictis"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "fomi-tem.",
+        "Nocturnis",
+        "Psalmi",
+        "nona-gesimi",
+        "quarti",
+        "protra-hendo",
+        "volumus",
+        "talibus"
+      ],
+      "n": 13
+    },
+    {
+      "block": 772,
+      "words": [
+        "ultimo",
+        "emendentur.",
+        "remaneant,",
+        "recollocet"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "dormiat,",
+        "sedeat",
+        "fabulis",
+        "vacet,",
+        "emendetur.",
+        "Versum",
+        "supradiximus,",
+        "ultimo"
+      ],
+      "n": 14
+    },
+    {
+      "block": 779,
+      "words": [
+        "versum",
+        "vicem",
+        "corripiatur:",
+        "denuo",
+        "participationem,",
+        "sequestratus",
+        "reficiat",
+        "portione"
+      ],
+      "n": 15
+    },
+    {
+      "block": 780,
+      "words": [
+        "Digitized",
+        "t5y",
+        "Googk]"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "gravioribus"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "tono",
+        "excommum-"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "catur,",
+        "jaceat,",
+        "posito",
+        "pronus",
+        "exeun-tium",
+        "judicaverit",
+        "satisfactum",
+        "volvat"
+      ],
+      "n": 24
+    },
+    {
+      "block": 795,
+      "words": [
+        "pronuntiat",
+        "Psalmum,"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "antiphonam,"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "lectionem,",
+        "fefellerit:",
+        "satisfa-ctione",
+        "humiliatus",
+        "vindictae",
+        "subjaceat;",
+        "vapulent.*"
+      ]
+    },
+    {
+      "block": 802,
+      "words": [
+        "coquina,",
+        "cellario,",
+        "ministerio,",
+        "pistrino,",
+        "laborat,",
+        "deliquerit,",
+        "subjaceat",
+        "emenda-tioni,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 803,
+      "words": [
+        "vapulent."
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "whipt.*"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "^ov."
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "noctuque",
+        "Abbati,"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "sollicito",
+        "imponant.",
+        "tremore",
+        "usserit"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
+        "inimica"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "occupari"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "ordinari;"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "quartam",
+        "sextam",
+        "lectioni",
+        "vacent.",
+        "Sextam",
+        "pausent",
+        "lectis",
+        "agatur"
+      ],
+      "n": 12
+    },
+    {
+      "block": 830,
+      "words": [
+        "Kalendis",
+        "Quadragesimae,",
+        "lectioni",
+        "vacent:",
+        "agatur",
+        "injungitur.",
+        "signo",
+        "Nonae"
+      ],
+      "n": 15
+    },
+    {
+      "block": 831,
+      "words": [
+        "operentur",
+        "injungi-tur.",
+        "Quadragesimae,",
+        "circumeant",
+        "lectioni,",
+        "videant,",
+        "inveniatur",
+        "acediosus,"
+      ],
+      "n": 16
+    },
+    {
+      "block": 832,
+      "words": [
+        "lectioni",
+        "vacent",
+        "variis",
+        "deputati",
+        "negligens",
+        "injungatur",
+        "delicatis",
+        "opprimantur,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 838,
+      "words": [
+        "Quadragesimz",
+        "debeat",
+        "observa-"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "tionem",
+        "suademus",
+        "Quadragesimae",
+        "custo-dire,",
+        "diluere.",
+        "temperamus:",
+        "orationi",
+        "fletibus,"
+      ],
+      "n": 26
+    },
+    {
+      "block": 856,
+      "words": [
+        "geratur,"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "condatur.*",
+        "Expleto",
+        "exeant,",
+        "habeatur",
+        "peculiariter",
+        "impediatur",
+        "im-probitate.",
+        "secretius"
+      ],
+      "n": 14
+    },
+    {
+      "block": 860,
+      "words": [
+        "hospites"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "suscipiantur,",
+        "congruus",
+        "exhibeatur,",
+        "geratur",
+        "condatur."
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "ticis",
+        "occurratur",
+        "Priore",
+        "primitus",
+        "orent",
+        "socientur",
+        "osculum",
+        "offeratur,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 871,
+      "words": [
+        "Suscepti",
+        "usserit",
+        "Legatur",
+        "hospite",
+        "exhibeatur",
+        "Priore",
+        "frangatur",
+        "hospitem;"
+      ],
+      "n": 21
+    },
+    {
+      "block": 874,
+      "words": [
+        "Coquina",
+        "Abbatis"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "hospites,",
+        "desunt",
+        "inquietent",
+        "ingredian-tur",
+        "administrentur,",
+        "murmuratione",
+        "exeant,",
+        "im-peratur,"
+      ],
+      "n": 22
+    },
+    {
+      "block": 877,
+      "words": [
+        "Petita"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "monacho"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "quoquam",
+        "quaelibet",
+        "directum",
+        "praesumat",
+        "suscipere",
+        "indicatum",
+        "Abbati.",
+        "usserit"
+      ],
+      "n": 16
+    },
+    {
+      "block": 887,
+      "words": [
+        "VzEsTIARUS,"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "locorum",
+        "qualitatem",
+        "habitant,",
+        "aerum",
+        "temperiem",
+        "dentur,",
+        "indigetur,",
+        "calidis"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "mediocribus",
+        "cucullam",
+        "tunicam:",
+        "cucullam",
+        "hyeme",
+        "villosam,",
+        "vetustam;",
+        "indumenta"
+      ],
+      "n": 14
+    },
+    {
+      "block": 898,
+      "words": [
+        "utentibus",
+        "mensurata.",
+        "Accipientes",
+        "reddant",
+        "reponenda",
+        "vestiario",
+        "monacho",
+        "cucul-las"
+      ],
+      "n": 21
+    },
+    {
+      "block": 899,
+      "words": [
+        "Stramenta",
+        "lectorum",
+        "sufficiant,",
+        "matta,",
+        "sagum,"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "lecta",
+        "scrutanda",
+        "peculiare,",
+        "inveniatur.",
+        "gravissimz",
+        "radicitus",
+        "amputetur,",
+        "cuculla,"
+      ],
+      "n": 24
+    },
+    {
+      "block": 905,
+      "words": [
+        "Abbatis."
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "Abbatis",
+        "hospitibus"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "hospites,",
+        "dimittendos",
+        "procuret,",
+        "dis-ciplinam."
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "ioAug."
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "faciant",
+        "xoDec."
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "permiserit",
+        "extollitur",
+        "sterio,",
+        "humiliato",
+        "jubeat.",
+        "artificum",
+        "videant",
+        "transi-genda"
+      ],
+      "n": 16
+    },
+    {
+      "block": 927,
+      "words": [
+        "veniens",
+        "8ionem,",
+        "tribuatur",
+        "Joann,",
+        "veniens",
+        "perseveraverit",
+        "pulsans,",
+        "illatas"
+      ],
+      "n": 22
+    },
+    {
+      "block": 928,
+      "words": [
+        "steterit,",
+        "ducatur",
+        "supradictam",
+        "cellam",
+        "Novitiorum,",
+        "probetur",
+        "mensium",
+        "relegatur"
+      ],
+      "n": 20
+    },
+    {
+      "block": 929,
+      "words": [
+        "Suscipiendus"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "promittat",
+        "fecerit,",
+        "damnandum",
+        "irridet",
+        "promissione",
+        "scribat;",
+        "Novitius"
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "ponat.",
+        "posuerit,",
+        "in-cipiat",
+        "Noritius",
+        "versum:",
+        "eloquium",
+        "exspectatione",
+        "versum"
+      ],
+      "n": 32
+    },
+    {
+      "block": 937,
+      "words": [
+        "nobilibus"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "faciant",
+        "involvant",
+        "offerant.",
+        "tribuant",
+        "habendi.",
+        "noluerint",
+        "voluerint",
+        "eleemosynam"
+      ],
+      "n": 14
+    },
+    {
+      "block": 950,
+      "words": [
+        "suscipi",
+        "rogavent,"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "assentiatur:",
+        "perstiterit",
+        "disciplinam",
+        "servaturum,",
+        "venisti?",
+        "Con-cedatur",
+        "jusserit",
+        "nullatenus"
+      ],
+      "n": 21
+    },
+    {
+      "block": 957,
+      "words": [
+        "MOoNACHIS"
+      ]
+    },
+    {
+      "block": 960,
+      "words": [
+        "xsAug."
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "longinquis",
+        "provinciis",
+        "superven-",
+        "hospite",
+        "perturbat",
+        "suscipiatur",
+        "cupit.",
+        "rationabiliter"
+      ],
+      "n": 15
+    },
+    {
+      "block": 962,
+      "words": [
+        "superfluus,",
+        "vitiosus",
+        "hospitalitatis,",
+        "sociari",
+        "mere-atur",
+        "projici,",
+        "petierit",
+        "suscipiatur"
+      ],
+      "n": 11
+    },
+    {
+      "block": 969,
+      "words": [
+        "servitur,",
+        "militatur.",
+        "perspexerit",
+        "superiore",
+        "aliquantum",
+        "constituere",
+        "stabilire",
+        "ingreditur"
+      ],
+      "n": 11
+    },
+    {
+      "block": 971,
+      "words": [
+        "Sacerdotibus"
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "diaconum",
+        "petierit,",
+        "eligat",
+        "ela-tionem",
+        "praecipitur,",
+        "disciplinae",
+        "regulari",
+        "subditum."
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "dis-ciplinam,"
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "attendat",
+        "Abbatis",
+        "promovere",
+        "praepositis",
+        "constitutam",
+        "correxerit,",
+        "adhi-beatur",
+        "emenda-verit,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 983,
+      "words": [
+        "Augi",
+        "conservent,",
+        "ternxs",
+        "pus"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "adhibeatur"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "utens",
+        "disponat",
+        "cogi-tet",
+        "constituerit,",
+        "Psalmum",
+        "standum.",
+        "aetas",
+        "judicaverunt"
+      ],
+      "n": 16
+    },
+    {
+      "block": 991,
+      "words": [
+        "honorent:",
+        "diligant.",
+        "appellatione",
+        "nominum",
+        "Nonnos*",
+        "vocent,",
+        "assumptione,",
+        "Nonnos,"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "obviant",
+        "priore",
+        "petat.",
+        "Transeunte",
+        "surgat",
+        "sedendi:",
+        "praesumat",
+        "consedere,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 997,
+      "words": [
+        "Abbatis",
+        "ordinatione"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "aoAug."
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "consideretur",
+        "stituatur,",
+        "concors",
+        "congregatio,",
+        "saniori",
+        "elegerit."
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "consentientem",
+        "elegerit,",
+        "vicinis",
+        "claruerint,",
+        "prohi-beant",
+        "pravorum",
+        "constituant",
+        "dispensatorem;"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1005,
+      "words": [
+        "Ordinatus",
+        "cogitet",
+        "redditurus",
+        "villicationis",
+        "sciatque",
+        "oportere",
+        "sobrium,",
+        "superexaltet"
+      ],
+      "n": 23
+    },
+    {
+      "block": 1006,
+      "words": [
+        "turbu-lentus",
+        "con-sideratus,",
+        "seculum.",
+        "injungit,",
+        "discernat",
+        "tem-peret,",
+        "eogitans",
+        "discretionem"
+      ],
+      "n": 20
+    },
+    {
+      "block": 1008,
+      "words": [
+        "Præposito"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "AiPIUS"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "ordinationem",
+        "Praepositi",
+        "scandala",
+        "gravia",
+        "oriantur;",
+        "maligno",
+        "superbiae",
+        "in-flati,"
+      ],
+      "n": 30
+    },
+    {
+      "block": 1017,
+      "words": [
+        "tionem.",
+        "talibus",
+        "ordinatione"
+      ]
+    },
+    {
+      "block": 1018,
+      "words": [
+        "praevidemus",
+        "expedire",
+        "charitatisque",
+        "custodiam,",
+        "Abbatis",
+        "pendere",
+        "ordinationem",
+        "Decanos"
+      ],
+      "n": 38
+    },
+    {
+      "block": 1019,
+      "words": [
+        "pellatur.",
+        "Cogitet",
+        "invidiae",
+        "zeli",
+        "urat"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "OstTIARIO"
+      ]
+    },
+    {
+      "block": 1023,
+      "words": [
+        "acci-"
+      ]
+    },
+    {
+      "block": 1024,
+      "words": [
+        "Portarius",
+        "cellam",
+        "clamaverit,",
+        "reddat",
+        "festinanter,",
+        "Portarius,",
+        "indiget",
+        "juniorem"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1027,
+      "words": [
+        "volumus",
+        "congregatione",
+        "ignorantia",
+        "excuset."
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "Abbatis",
+        "orationi",
+        "commendent:",
+        "orationem",
+        "cpmmemoratio",
+        "absentium",
+        "Revertentes",
+        "expletur"
+      ],
+      "n": 16
+    },
+    {
+      "block": 1032,
+      "words": [
+        "praesumpserit,",
+        "vindictae",
+        "regulari",
+        "sub-jaceat.",
+        "Abbatis",
+        "jussione"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "gravia"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "injunguntur,",
+        "susci-",
+        "jubentis",
+        "impossibilitatis",
+        "super-biendo",
+        "suggestionem",
+        "perduraverit,",
+        "expe-dire;"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "quavis"
+      ]
+    },
+    {
+      "block": 1047,
+      "words": [
+        "praesumat",
+        "defendere",
+        "tueri,",
+        "quavis",
+        "consanguini-tatis",
+        "propinquitate",
+        "jungantur."
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "biddeth"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "praesumatur,",
+        "gravissima",
+        "scandalorum",
+        "oriri",
+        "transgressus",
+        "coerceatur."
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "praesumptionis"
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "stituimus",
+        "excommunicare",
+        "caedere,",
+        "arguantur,",
+        "Infantibus",
+        "decimum",
+        "disciplinae",
+        "dili-gentia"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1075,
+      "words": [
+        "Abbati",
+        "exhibendum"
+      ]
+    },
+    {
+      "block": 1076,
+      "words": [
+        "obedientiae",
+        "ituros",
+        "permittimus",
+        "imperia",
+        "praeponi),",
+        "caetero",
+        "sollicitudine",
+        "con-tentiosus"
+      ],
+      "n": 23
+    },
+    {
+      "block": 1084,
+      "words": [
+        "zelus"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "separat"
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "separat",
+        "zelum",
+        "ferventis-simo",
+        "patientissime",
+        "tole-rent.",
+        "certatim",
+        "impendant.",
+        "fraternitatis"
+      ],
+      "n": 16
+    },
+    {
+      "block": 1089,
+      "words": [
+        "descripsiz",
+        "demonstremus",
+        "perfectionem]"
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "®ufe"
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "teries,",
+        "festinant,",
+        "doctrinae",
+        "observatio",
+        "perducit",
+        "auctoritatis",
+        "resonat,",
+        "pervenia-mus"
+      ],
+      "n": 21
+    },
+    {
+      "block": 1102,
+      "words": [
+        "QJufe",
+        "J5f.",
+        "hasteneth"
+      ]
+    },
+    {
+      "block": 1104,
+      "words": [
+        "Notb",
+        "Fortissimam",
+        "fortissimum",
+        "fortitudinis",
+        "Perez,",
+        "Turrecremata,"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "oonoedatur",
+        "licentia.",
+        "Guigo,",
+        "Statut.",
+        "Carthus.,",
+        "Cisterciens.,",
+        "festivitatum"
+      ]
+    },
+    {
+      "block": 1106,
+      "words": [
+        "olunt",
+        "poBnam,"
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "Abomi-natio",
+        "defigens"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "Perez,",
+        "Turrecremata",
+        "considerationem"
+      ]
+    },
+    {
+      "block": 1109,
+      "words": [
+        "meditatio,",
+        "lectionibus",
+        "brevi-andum.",
+        "[gutture"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "directum.",
+        "Le-clerg,",
+        "Dictionnaire",
+        "Arch£o-logie",
+        "directum",
+        "directus",
+        "communiter,",
+        "alternatim.\""
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "Noth",
+        "Scandalorum"
+      ]
+    },
+    {
+      "block": 1112,
+      "words": [
+        "Litanice"
+      ]
+    },
+    {
+      "block": 1113,
+      "words": [
+        "noctur-nam",
+        "dormire",
+        "Milevitanum,",
+        "misscc",
+        "prohibitae",
+        "missio,",
+        "re-missio.)",
+        "Turrecremata,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1115,
+      "words": [
+        "directum",
+        "psallantur.",
+        "Tomasi",
+        "Antiphonaria",
+        "interpolate"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "Congregatio",
+        "dormiant."
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "Sympsectas:",
+        "aufA-TraiJciK,",
+        "collusores,",
+        "sympcectce"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "typho",
+        "superbice"
+      ]
+    },
+    {
+      "block": 1119,
+      "words": [
+        "susti-neant."
+      ]
+    },
+    {
+      "block": 1120,
+      "words": [
+        "Mixtum...",
+        "mixtum",
+        "monasticis,",
+        "ampli-i",
+        "merum",
+        "sputum",
+        "accipiat,",
+        "incipiat"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Perez",
+        "solemniores,"
+      ]
+    },
+    {
+      "block": 1122,
+      "words": [
+        "intellectibus",
+        "Heptateuch"
+      ]
+    },
+    {
+      "block": 1123,
+      "words": [
+        "vapulent.",
+        "aluntni,"
+      ]
+    },
+    {
+      "block": 1124,
+      "words": [
+        "offendunt",
+        "differtur:",
+        "frocco",
+        "cuculla",
+        "exuti",
+        "judicantur,",
+        "camisia",
+        "caeduntur"
+      ],
+      "n": 16
+    },
+    {
+      "block": 1125,
+      "words": [
+        "condatnr"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "Petita"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "eulogice,",
+        "Augtensium",
+        "refectorio,",
+        "Capi-tulare",
+        "Aquisgranense",
+        "refectorio"
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "Lanfranci,"
+      ]
+    },
+    {
+      "block": 1132,
+      "words": [
+        "Notb",
+        "Episoopus",
+        "adhibeatur"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "Regularium,"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "Nonnos.",
+        "nonnus",
+        "nonnus",
+        "Nonnus",
+        "Nonnus,",
+        "Nonnus,"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "whipt"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Congregatio"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "adhibeatur"
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "Fortissimum"
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "Geratur",
+        "condatur."
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "Girovagi,"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Heptateuch,"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "directum."
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "vapulent."
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "intellectibus,"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "dormiant."
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "Missce."
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "Mixtum."
+      ]
+    },
+    {
+      "block": 1253,
+      "words": [
+        "Nonnus."
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Petita"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "concedatur",
+        "licentia."
+      ]
+    },
+    {
+      "block": 1288,
+      "words": [
+        "Sarabaites,"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "Scandalorum"
+      ]
+    },
+    {
+      "block": 1302,
+      "words": [
+        "Sustineant"
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "Sympcectas."
+      ]
+    },
+    {
+      "block": 1332,
+      "words": [
+        "*y-u.c.ber^"
+      ]
+    }
+  ],
+  "corrections": 22,
+  "correctionList": [
+    {
+      "ocr": "puli",
+      "reading": "pull"
+    },
+    {
+      "ocr": "Arnen",
+      "reading": "Amen"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "rium",
+      "reading": "num"
+    },
+    {
+      "ocr": "antem",
+      "reading": "autem"
+    },
+    {
+      "ocr": "divinz",
+      "reading": "divinæ"
+    },
+    {
+      "ocr": "fleri",
+      "reading": "fieri"
+    },
+    {
+      "ocr": "ferra",
+      "reading": "terra"
+    },
+    {
+      "ocr": "mana",
+      "reading": "maria"
+    },
+    {
+      "ocr": "Operi",
+      "reading": "Open"
+    },
+    {
+      "ocr": "bora",
+      "reading": "hora"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Arnen",
+      "reading": "Amen"
+    },
+    {
+      "ocr": "fier",
+      "reading": "tier"
+    },
+    {
+      "ocr": "virium",
+      "reading": "vinum"
+    },
+    {
+      "ocr": "flxed",
+      "reading": "fixed"
+    },
+    {
+      "ocr": "Coneil",
+      "reading": "Concil"
+    },
+    {
+      "ocr": "Commuuion",
+      "reading": "Communion"
+    }
+  ],
+  "text": "data/texts/ia-theruleofstbenedict.txt",
+  "sha256": "61e29b88a37990f9d25363298f3c044207b190dcd9ac21d5023f6c3d83b1c5fa",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 43452,
+    "unknown": 2688,
+    "readRate": 0.9381,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6635,
+      "tesseract": 237
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 113
+      },
+      "completeness": {
+        "ocr2Words": 47384,
+        "shortLeaves": [
+          9,
+          158,
+          176,
+          188
+        ],
+        "leavesLostText": [
+          9,
+          15,
+          31,
+          71,
+          89,
+          100,
+          109,
+          120,
+          121,
+          154,
+          158,
+          172,
+          176,
+          188,
+          200,
+          250,
+          251
+        ],
+        "leavesOutOfOrder": [
+          19,
+          33,
+          171,
+          193
+        ],
+        "outputWords": 43452,
+        "ratio": 0.917,
+        "leavesMissingRuns": [
+          9,
+          31,
+          100,
+          120,
+          158,
+          172,
+          176,
+          188
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 43452,
+        "unread": 2688,
+        "readRate": 0.9381
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40215,
+        "unread": 2594,
+        "readByList": 0,
+        "readRate": 0.9355
+      },
+      "la": {
+        "name": "Latin",
+        "words": 3032,
+        "unread": 52,
+        "readByList": 528,
+        "readRate": 0.9828
+      },
+      "fr": {
+        "name": "French",
+        "words": 172,
+        "unread": 35,
+        "readByList": 1,
+        "readRate": 0.7965
+      },
+      "it": {
+        "name": "Italian",
+        "words": 32,
+        "unread": 6,
+        "readByList": 5,
+        "readRate": 0.8125
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      252
+    ],
+    "scanStamps": {
+      "linesDropped": 230,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 74,
+    "droppedHeadings": 22,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E090: London Sands & Co.; St. Louis, Mo. B. Herder, 1907 (catalog record, unchecked); read the title page before using the credit"
+}

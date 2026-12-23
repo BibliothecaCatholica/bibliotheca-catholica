@@ -1,0 +1,4526 @@
+{
+  "id": "ia-stbernardofclair00bernuoft",
+  "kind": "ocr-transcription",
+  "title": "Life of St. Malachy of Armagh",
+  "author": "tr. H. J. Lawlor",
+  "rights": "Public domain in the USA. First published 1920; the scanned printing is of 1920.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stbernardofclair00bernuoft",
+      "url": "https://archive.org/details/stbernardofclair00bernuoft",
+      "year": 1920,
+      "publisher": "London : Society for Promoting Christian Knowledge ; New York : Macmillan",
+      "ocr": "stbernardofclair00bernuoft_djvu.xml",
+      "ocrSha256": "0c8939e11bc1f26015e100d75e48cfca3df698e1fdcc2fe19d49bd599f35a65e",
+      "leaves": [
+        0,
+        281
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 10329,
+          "tesseract": 397
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (397 of 10726 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 87558,
+  "unknownWords": 1785,
+  "readRate": 0.9796,
+  "flaggedBlocks": 541,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "HJ-LAWLOR"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Malachiae",
+        "O'Donovan,",
+        "Inisfallen,",
+        "O'Conor,",
+        "Hibernicarum"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "MacCarthy,"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Hibernicum,",
+        "Moran,",
+        "Chartularies"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Eales,",
+        "Lovanii,",
+        "Inisfallen,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Dil",
+        "Diligendo"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Caley,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Bandinel,",
+        "Eadmeri",
+        "Novorum",
+        "Eales,",
+        "iSSg"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Cambrenszs"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Dimock"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "*Expugnatio",
+        "Hibernica*,",
+        "Topographia",
+        "Hibernica,",
+        "Gorman.",
+        "Gorman,",
+        "Gougand.",
+        "Gougaud,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Jaffe.",
+        "Jaffé,",
+        "Haqustaldensis",
+        "Symeonis",
+        "Kilkenniensis;",
+        "Malachiae.",
+        "Keating.",
+        "Keating,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 60,
+      "words": [
+        "Dinneen",
+        "Leabhar",
+        "Breac,"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Germaniae"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Mansi.",
+        "Sacrontm",
+        "Conciliorum"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Crosthwaite",
+        "Archceo-logical"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Culdee,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "O'Hanlon.",
+        "O'Hanlon,",
+        "O'Aforgair,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "O'Hanlon,",
+        "O'Hanlon,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Palrologice",
+        "mf"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Bacdae"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Ricardi",
+        "Haugustaldensis,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Theiner.",
+        "Theiner,",
+        "Hibernorum",
+        "divorum",
+        "Columbae",
+        "Brigidae",
+        "Lovanii,",
+        "Tundale."
+      ],
+      "n": 16
+    },
+    {
+      "block": 86,
+      "words": [
+        "Oenthreb",
+        "Oentreb",
+        "Bennclior",
+        "Caselensis",
+        "Catlac",
+        "Cellach",
+        "Cellach",
+        "Coleraine"
+      ],
+      "n": 37
+    },
+    {
+      "block": 89,
+      "words": [
+        "Laginia",
+        "Laigin",
+        "Luimneach",
+        "Lesmore",
+        "Lugaid",
+        "MacCarthy",
+        "(meic)",
+        "Carthaig"
+      ],
+      "n": 52
+    },
+    {
+      "block": 93,
+      "words": [
+        "coarbs",
+        "coarb."
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "legind"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Sulien,",
+        "Sulien",
+        "Bedell.2",
+        "Ithael.",
+        "Sulien's",
+        "Ricemarch,",
+        "Sulien.",
+        "Hieronymian"
+      ],
+      "n": 10
+    },
+    {
+      "block": 106,
+      "words": [
+        "Lawlor,",
+        "Ricemarch,"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Sulien,",
+        "Robartaich,",
+        "Brigte"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Lawlor,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Dunan,",
+        "Sitric,"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "MacCarthy,",
+        "Palatino-Vaticanus,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Ricemarch,",
+        "Ricemarch",
+        "Sulien's"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Sulien,",
+        "Robartaich,",
+        "Brigte"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Lawlor,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Dunan,",
+        "Sitric,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "MacCarthy,",
+        "Palatino-Vaticanus,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Dunan",
+        "Donough",
+        "O'Hanley",
+        "O'Hanley;",
+        "\"natione",
+        "Hibernensis.\"",
+        "natione",
+        "Hibernensis"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Donough",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Erolbh",
+        "(Erulf?),",
+        "Tostius",
+        "Keating,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Gougaud",
+        "Rathbreasal",
+        "interfuerunt",
+        "extiterunl",
+        "suffraganei",
+        "Cantuariensis,",
+        "Willelmus",
+        "RogerusSerberiensis,"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Bathoniensis,",
+        "Glamorgatensis,",
+        "Gislebertus",
+        "Lumniensis"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Manx",
+        "Turlough",
+        "O'Brien,",
+        "Boroimhe,",
+        "Turlough's",
+        "Turlough",
+        "Ofera,"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Donough",
+        "O'Dunan,",
+        "Midiae),",
+        "Murtough",
+        "Turlough,",
+        "ardri,",
+        "Murtough,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "O'Briens",
+        "O'Briens"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "O'Heney",
+        "hEnna),"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "O'Dunan,",
+        "Muire",
+        "Dunain,",
+        "Goidhil,",
+        "Leath",
+        "Chuinn"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "O'Dunan"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Rochfort,",
+        "Newtown,",
+        "Paparo,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Paparo"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Paparo",
+        "Paparo,",
+        "Skreen",
+        "Dunshaughlin,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Rochfort",
+        "Dunshaughlin",
+        "Ratoath."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Usnagh"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "(Theiner,",
+        "Rochfort's",
+        "Rochfort",
+        "Rochfort"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "{falrcheadk),"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Muire",
+        "Dunain,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "(fairche)",
+        "(Jainhcadha)"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "(Murtough"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "O'Dunan"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Cellach",
+        "coarb",
+        "Cene'l",
+        "Caincomrac",
+        "Baigill,",
+        "Cellach",
+        "Cellach",
+        "coarb"
+      ],
+      "n": 11
+    },
+    {
+      "block": 184,
+      "words": [
+        "Murtough",
+        "ardr'i",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Keating,",
+        "Keating"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "Cellach",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Cellach",
+        "coarb",
+        "Cellach's"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Cellach",
+        "O'Dunan.",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Rathbreasail",
+        "Keating",
+        "Rathbreasail",
+        "Fiadh",
+        "meic",
+        "Oengusa",
+        "Inisfallen,",
+        "Rathbreasail;"
+      ],
+      "n": 13
+    },
+    {
+      "block": 196,
+      "words": [
+        "Keating,",
+        "ft."
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Fiadh",
+        "meic",
+        "Oengusa",
+        "O'Dunan",
+        "Keating",
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Rathbreasail",
+        "Keating's"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Cellach,",
+        "coarb",
+        "Murtough"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Keating:"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Leathghlas;",
+        "chathar",
+        "chuigear",
+        "fhichid"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Leath",
+        "Chuinn,",
+        "Leath",
+        "Mogha.",
+        "Leath",
+        "Chuinn",
+        "Leath",
+        "Mogha"
+      ],
+      "n": 12
+    },
+    {
+      "block": 205,
+      "words": [
+        "(fairche)1",
+        "Raphoe.",
+        "Raphoe.",
+        "Inishowen,",
+        "Swilly",
+        "Foyle,",
+        "Raphoe",
+        "Arclstraw"
+      ],
+      "n": 12
+    },
+    {
+      "block": 207,
+      "words": [
+        "Newtown"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Raphoe.",
+        "Inishowen.",
+        "Inishowen",
+        "Inishowen",
+        "Raphoe",
+        "Raphoe",
+        "stabilized."
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Rath-breasail",
+        "Rathbreasail;"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Rathbreasail",
+        "Carntougher",
+        "O'Kanes"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "coarb"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "teampull",
+        "Muire",
+        "Luimncach",
+        "priomheaglais,]"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "Lambay",
+        "Greenogue,",
+        "interlopers;"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "O'Hanley,",
+        "Cellach",
+        "Rathbreasail,",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Paparo"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Raphoe,",
+        "Mochuta.",
+        "coarb",
+        "Mochuta."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Rathbreasail",
+        "coarbs",
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Rathbreasail.",
+        "Duleek,",
+        "Rath-breasail",
+        "Usnagh",
+        "Rathbreasail",
+        "Rathbreasail",
+        "Usnagh",
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Kilmoie)"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Usnagh,",
+        "Dunshaughlin,",
+        "Skreen",
+        "Duleek;",
+        "Duleek",
+        "Rathbreasail,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Rochfort,"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Rochfort",
+        "Newtown,",
+        "Newtown",
+        "Dunshaughlin,",
+        "Skreen,",
+        "Duleek,",
+        "Usnagh."
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Tachmon.",
+        "Loxewdy,",
+        "Ardnurcher"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Duleek",
+        "Rathbreasail",
+        "Duleek,",
+        "Usnagh"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Rathbreasail",
+        "Imar",
+        "O'Hagan.",
+        "Imar",
+        "Cellach,",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Cellach",
+        "Imar,",
+        "Cellach",
+        "Imar",
+        "MacCarthy,"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Cellach",
+        "Imar.",
+        "coarb",
+        "Rathbreasail,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Cellach,",
+        "coarb",
+        "Rathbreasail",
+        "coarb",
+        "Cellach.1",
+        "proclivities.",
+        "coarb"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Ceadd",
+        "coarb"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Conor",
+        "O'Loughlin,",
+        "MacCarthy,",
+        "Turlough",
+        "O'Conor,",
+        "Conor",
+        "O'Brien,",
+        "Murtough,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 250,
+      "words": [
+        "Iveragh,",
+        "Cellach.3"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Cellach",
+        "Cellach",
+        "Rathbreasail.",
+        "coarb",
+        "Cellach",
+        "coarbial"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Cellach",
+        "Conor",
+        "MacCarthy,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Cellach's"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "coarb",
+        "coarbial"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Cellach",
+        "O'Brien",
+        "MacCarthy,",
+        "Donough",
+        "coarb"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Araide"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Araide,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Rathbreasail;"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Rathbreasail.",
+        "Raphoe",
+        "Araide"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Tyrone,",
+        "waterway."
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Rathbreasail;",
+        "Donough",
+        "O'Carroll,",
+        "Rathbreasail",
+        "O'Kelly.",
+        "O'Kelly",
+        "O'Carroll",
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Cellach,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Tundale",
+        "ugt",
+        "iu",
+        "iu",
+        "nsis"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "coarb"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Cloync.3",
+        "Rathbreasail",
+        "Cloyne"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Inispatrick,",
+        "Skerries,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Paparo,",
+        "Paparo,",
+        "legatus",
+        "legatus"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Keating",
+        "Rath-breasail.",
+        "Keating",
+        "Rathbreasail."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Paparo",
+        "Poniificalis"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Paparo",
+        "Keating,",
+        "gravamen"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Paparo"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Crede"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "vg.\""
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Tundale's",
+        "Fiiedel",
+        "Tondale,",
+        "(Tundale,",
+        "'cuius",
+        "uitani...",
+        "Bernhardus...",
+        "transscribit"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Abbalis",
+        "Clarce-vallensis"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Oulton,"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Heh."
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Thady",
+        "Dowling",
+        "\"Cogganus,\"",
+        "Killeshin,",
+        "Carlow,",
+        "Maguire",
+        "Killeshin"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Vacandard"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Urbamtm,"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Maedoc",
+        "Mongair",
+        "Mughron",
+        "Mughron",
+        "Morgair,",
+        "légind",
+        "Morgair;",
+        "Mongain),"
+      ],
+      "n": 12
+    },
+    {
+      "block": 327,
+      "words": [
+        "O'Dogherty",
+        "MacFirbis",
+        "Toman."
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "O'Hanratty."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Neh."
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "uirtutum."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "ALu."
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "castigator"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Imar",
+        "Imar",
+        "O'Hagan,"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Imar",
+        "Gorman",
+        "Imar"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "(vg.).",
+        "[daimliac",
+        "Cellach",
+        "Imar",
+        "MacCarthy,"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Imar.",
+        "Imar]"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "Imar"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Imar"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "(vg.).",
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Cellach,",
+        "Maelisa,",
+        "Hanmer",
+        "Cellach",
+        "Rathbreasail",
+        "(Keating,",
+        "Ardpatrick,",
+        "Cellach,"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "gels."
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Tobiae."
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "twenly-fifth"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Hibernensis,",
+        "presbyterate,",
+        "(Wasserschhben,",
+        "Irischc",
+        "Kanonesammlung,",
+        "Melfi,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "(Vacandard,"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "egula-tions"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "ft.",
+        "Jev.",
+        "SoPss",
+        "Ixxiv."
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "(vg.:"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "hAinmire,",
+        "Rathbreasail",
+        "(Keating,",
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Carihach",
+        "Mochuta",
+        "communiiy",
+        "hAinmire"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Scotic",
+        "Cellach.",
+        "Imai's"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "O'Hanley,",
+        "Cellach",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Mumoniae,",
+        "Mumoniae",
+        "Carthy,",
+        "Teague",
+        "Carthy,",
+        "Turlough",
+        "O'Conor,",
+        "Teague,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 414,
+      "words": [
+        "Donough",
+        "Carthy.",
+        "Tundale,"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "Toirdelbach,",
+        "Corcach,",
+        "Corcach,",
+        "meic",
+        "Carthaig",
+        "Toirdelbach",
+        "Donnchad",
+        "meic"
+      ],
+      "n": 18
+    },
+    {
+      "block": 417,
+      "words": [
+        "Necessitatrm",
+        "uirtutem",
+        "conuertit.",
+        "Faciamus",
+        "daz.",
+        "gtatiam",
+        "uirtutem",
+        "(Hilberg):"
+      ],
+      "n": 14
+    },
+    {
+      "block": 419,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Conor",
+        "Donough",
+        "MacCarthy,",
+        "Turlough",
+        "Conor",
+        "O'Prien"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Maccaba-us."
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "whiti-sh"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        ">ugaid3",
+        "Luxovium,"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "Ixiii."
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Cellach",
+        "Imar"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "(vg,).]"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "coarb",
+        "eoarb",
+        "coarb,",
+        "Murtough",
+        "O'llanratty,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "O'llanratty,",
+        "chieftaincy"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Cognominabatur.",
+        "Maedoc,",
+        "thj",
+        "Kuno",
+        "Keltischen",
+        "Wortkunde,\"",
+        "{Preuss.",
+        "Akad."
+      ],
+      "n": 9
+    },
+    {
+      "block": 442,
+      "words": [
+        "Araide",
+        "Magheramorne,"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Lugaid,",
+        "Gorman),",
+        "Araide",
+        "Lugidus",
+        "Lugaid",
+        "Lugaid",
+        "aest.",
+        "(Piclish"
+      ],
+      "n": 11
+    },
+    {
+      "block": 445,
+      "words": [
+        "Lugaid",
+        "Tlinba",
+        "(Eilean-nanaomh?)",
+        "Canice",
+        "Brude,",
+        "Canice",
+        "Canice,",
+        "Tiree"
+      ],
+      "n": 10
+    },
+    {
+      "block": 446,
+      "words": [
+        "(vg.,"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Krusch",
+        "(Zonae",
+        "(Luxovium)"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Krusch",
+        "Merovingic,",
+        "(Zonae",
+        "Columbani,",
+        "Vcdastis,",
+        "Iohannis,"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Aceemetae,",
+        "perennis,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "Tanaidhe,",
+        "Odhar,",
+        "coarb"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "townlands,]"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Imar,",
+        "Scotic",
+        "Imar,?",
+        "lapidci,"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "rectories",
+        "townlands",
+        "Moran,"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Indrechtach,",
+        "'coarb",
+        "coarb",
+        "coarbs",
+        "Moengal,",
+        "Moenach",
+        "Ceile,",
+        "coarb"
+      ],
+      "n": 11
+    },
+    {
+      "block": 460,
+      "words": [
+        "\"Scotic\"",
+        "Monenna",
+        "dairlhcach,"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "quatrain",
+        "Rummun",
+        "Rathen",
+        "(Otia",
+        "Merseiana,"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Soulseat."
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Demorabatur,"
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Iveragh."
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Rathbreasail",
+        "(Keating,"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "Cellach",
+        "Imar"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Cellach.",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Tricesimo",
+        "ferine",
+        "Maedoc",
+        "Morgair",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "nx"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "conterminous."
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 497,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "(vg.).",
+        "Basilicae.]"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Iveragh,4"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Conor",
+        "O'Loughlin,",
+        "(Grenan",
+        "Cobha",
+        "(Iveagh,",
+        "Bregha",
+        "Araide",
+        "baronies"
+      ],
+      "n": 10
+    },
+    {
+      "block": 508,
+      "words": [
+        "Ibraceiise.",
+        "Iveragh,",
+        "Kenmare",
+        "Carthy's",
+        "O'Hanlon",
+        "Cahirciveen,"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "O'Donoghue,",
+        "Curiane,",
+        "Waterville.",
+        "Iveragh.]"
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Iveragh."
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Cellach",
+        "Conor's",
+        "Conor",
+        "O'Loughlin;",
+        "Rathluraigh,",
+        "Maghera,",
+        "Conor",
+        "Conor"
+      ],
+      "n": 9
+    },
+    {
+      "block": 519,
+      "words": [
+        "Iveragh.]"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "Cellach,"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "coarb",
+        "Murtough"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Conor",
+        "Carthy,",
+        "Murtough",
+        "Murtough",
+        "Turlough",
+        "Conor",
+        "Teague",
+        "Carthy."
+      ],
+      "n": 12
+    },
+    {
+      "block": 524,
+      "words": [
+        "Conor",
+        "O'Brien",
+        "Coffey,",
+        "Tundale,",
+        "(Tundale,"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "(coarb)"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Cellach,"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Cellach",
+        "coarb",
+        "coarbs"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "coarbs."
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "Cellach,",
+        "Cellach.",
+        "Murtough"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "Fiadh",
+        "meic",
+        "Oengusa"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Sinaich,",
+        "coarbs"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "Cellach",
+        "Murtough",
+        "coarb"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Conor",
+        "O'Loughlin,"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "Mattins"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "anglicized",
+        "Gillespie.",
+        "Rathbreasail",
+        "(Keating,",
+        "Rathbreasail."
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Cellach",
+        "con-dition]—a",
+        "Cellach.5",
+        "Cellach,"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "senoir",
+        "Gaoidheal"
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Maedoc",
+        "Morgair",
+        "coarbate"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Cellach"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "nigerrimus,",
+        "Murtough,"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "coarb",
+        "Murtough",
+        "Tyrone]"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "nigcr,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Murtough"
+      ]
+    },
+    {
+      "block": 564,
+      "words": [
+        "Conor",
+        "O'Brien",
+        "Carthy",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Murtough,",
+        "coarbate",
+        "Maedoc",
+        "Morgair",
+        "Mongair",
+        "Maedoc,",
+        "Tullaghoge,",
+        "Tyrone,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 567,
+      "words": [
+        "(vg.).",
+        "(vg."
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "foundlhalf-burnt",
+        "pierceth"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "horribilis",
+        "conflation",
+        "vg."
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "viperous"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Carthy"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "Ferdomnach;"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Cairthinn",
+        "coarb"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Gyrovagus."
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Conor",
+        "O'Loughlin."
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "ge?iera-tion:®"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "(vg.,"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Mulctatum",
+        "Mutatum"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "Sinaich,"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Donough",
+        "O'Carroll",
+        "Fearnmaigh",
+        "Farney,",
+        "ghan),",
+        "Fingal",
+        "Monaghannnd",
+        "thedeath"
+      ],
+      "n": 15
+    },
+    {
+      "block": 619,
+      "words": [
+        "Conor",
+        "O'Loughlin,",
+        "Donough",
+        "O'Carroll.]"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "(vg.,"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "Memrae);"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 631,
+      "words": [
+        "Muitough"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "meic",
+        "Tyrone",
+        "(O'Hanlon,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "Amosi."
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Mansi",
+        "channons"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Maghera,",
+        "Ecclcsiological",
+        "(Theiner,"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "iy.]"
+      ]
+    },
+    {
+      "block": 649,
+      "words": [
+        "Cellach",
+        "Cellach"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Rathbreasail"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Cinaeth",
+        "Baigill,",
+        "Donough",
+        "O'Carroll.",
+        "Gorman"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Sycarus,1",
+        "Sycarus.",
+        "Sycarus,",
+        "Sycarus",
+        "Sycarus,9",
+        "Sycarus."
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "O'Kclly",
+        "Donough",
+        "O'Carroll."
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "Cairngarroch",
+        "Gisburn",
+        "Newburgh,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Waltheni",
+        "Sycarus",
+        "Figaros)",
+        "Ncubato",
+        "Neuvelt).",
+        "Newbald,"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Waltheof1",
+        "Kirkham,2",
+        "palfrey."
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Wallenus,",
+        "Wadleuis",
+        "Wallevus),",
+        "Waldeve.",
+        "Waltheof",
+        "Liz,",
+        "Waltheof,",
+        "Waltheof"
+      ],
+      "n": 14
+    },
+    {
+      "block": 669,
+      "words": [
+        "Kirkham",
+        "Espec",
+        "Adeline.",
+        "Espec.",
+        "Waltheof."
+      ]
+    },
+    {
+      "block": 670,
+      "words": [
+        "Waltheof"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Runcinus,",
+        "rouncy"
+      ]
+    },
+    {
+      "block": 677,
+      "words": [
+        "Erming",
+        "Wissant.",
+        "Maitigny,]"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "Pontremoli,"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Barsur-Aube,",
+        "Tescelin",
+        "(Vacandard,",
+        "Vacandard,"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "Yporia.",
+        "Eporedia."
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "Vacandard,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "uenerat."
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Uhtred"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "Orbiers,"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Vacandard,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Fs."
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Condoirche",
+        "(Keating,",
+        "(Mansi,"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Donough",
+        "O'CarroIl"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Clyn's"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "apsidal"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Bective",
+        "Beatitudine)",
+        "Monasternenagh,",
+        "Baltinglas",
+        "Inislounaght",
+        "(Janauschek,",
+        "Cistcrdenses,",
+        "Vindobonioe,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 706,
+      "words": [
+        "Canmore",
+        "Atheling.",
+        "Liz,"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Roxburgh",
+        "Cruggleton"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 713,
+      "words": [
+        "(Ailred"
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "Cruggleton,1"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "Lapasperi,4"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Crugeldum.",
+        "Cruggleton",
+        "Wigtown",
+        "Sorby,",
+        "Wigtownshire."
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "Mochrum,",
+        "Wigtownshire,",
+        "Mochrum,",
+        "Cruggleton",
+        "Cairngarroch",
+        "Cruggleton.]"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Lapasperi",
+        "Lapaspcr,",
+        "Cairnganoch",
+        "garbh),",
+        "Wigtownshire.",
+        "equidistant",
+        "Stoneykirk,",
+        "Geswalt."
+      ],
+      "n": 16
+    },
+    {
+      "block": 731,
+      "words": [
+        "Getitibus.]"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "(professio)."
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "Ixxv.",
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "Gerlatus",
+        "Godscalcus",
+        "Scr."
+      ]
+    },
+    {
+      "block": 740,
+      "words": [
+        "Consecratio"
+      ]
+    },
+    {
+      "block": 742,
+      "words": [
+        "coarb"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "Dil."
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "(vg.),]"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Coleraine3"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Coleraine",
+        "erenachs"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Scr."
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Cloyne.8"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Serin,"
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Duevania",
+        "Duenuania.",
+        "Clueuuania.",
+        "Cloyne,",
+        "Tundale's",
+        "Friedel",
+        "Tondalc,"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Moriarty,",
+        "(Tundale,",
+        "Tundale",
+        "Cellach,",
+        "O'Morgair.",
+        "Cloyne"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "friends—rebuk-ing"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "MacMurrough,"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "coarb"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "Shalvey,",
+        "erenach",
+        "erenach"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "Muidhin,",
+        "(Keating,",
+        "Errew",
+        "Carthy",
+        "Carthy"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "quominus.",
+        "quomznas"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "Husenbeth,"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "(vg.);"
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "Faughart,1"
+      ]
+    },
+    {
+      "block": 848,
+      "words": [
+        "Faughart",
+        "Dundalk.]"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Faughart"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Kilcurry"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "(Mansi,"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "confusus",
+        "correptus.",
+        "conucntu...",
+        "correctus).",
+        "conuentu...",
+        "correptus."
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "(vg"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "Turlough",
+        "O'Conor,",
+        "Rory",
+        "O'Conor,",
+        "O'Flaherty",
+        "Murrough",
+        "Maelsechlainn,",
+        "Teague"
+      ],
+      "n": 16
+    },
+    {
+      "block": 881,
+      "words": [
+        "ey",
+        "o-dhy"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "exxxix."
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "Actsix."
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "(qviotation"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Guillclmum,",
+        "(vg.);",
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "uis",
+        "uidebis."
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "(vg.:"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Suriensis",
+        "Inislounaght,",
+        "Clonmel,",
+        "Surio.",
+        "Bagwell,",
+        "Janauschek,"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Martair,"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "(vg.).—"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "Paganelli,"
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "(Jaffe,"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "Maedoc,",
+        "coarb",
+        "Maedoc",
+        "Morgair,",
+        "Inispatrick",
+        "Skerries,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "Inispatrick.]"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Viride",
+        "Stagnum;"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "Gisburn,"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Soulseat,",
+        "Cairngarroch.",
+        "Premonstratensian"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Gisburn",
+        "Ribchester,",
+        "Gisburn.",
+        "Chetburn.",
+        "Gisburn,",
+        "Brus"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "Waltheof"
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "(Taffe,"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "exxxiii."
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Wissant"
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "vg."
+      ]
+    },
+    {
+      "block": 963,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "antiquiores",
+        "Cisterciensis,"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "sollemnitatem."
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 992,
+      "words": [
+        "iifiy-fourth",
+        "twentyninth"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "-Esthxiil-17",
+        "(vg.)"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1017,
+      "words": [
+        "besmirched"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "Rebekah"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "Sodoma,"
+      ]
+    },
+    {
+      "block": 1044,
+      "words": [
+        "(vg.);"
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "Igny"
+      ]
+    },
+    {
+      "block": 1055,
+      "words": [
+        "(vg.,"
+      ]
+    },
+    {
+      "block": 1060,
+      "words": [
+        "prostratest"
+      ]
+    },
+    {
+      "block": 1074,
+      "words": [
+        "(vg.,"
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 1084,
+      "words": [
+        "uestrum..."
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "(Sennett,"
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "Ileb."
+      ]
+    },
+    {
+      "block": 1094,
+      "words": [
+        "Cisterciensis,",
+        "Yacandard"
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "(vg.).?"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "(vg.",
+        "ler.]"
+      ]
+    },
+    {
+      "block": 1115,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "(vg.)]"
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "(vg.).",
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "(vg.:"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "(vg.",
+        "(vg."
+      ]
+    },
+    {
+      "block": 1130,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "Examinauit,",
+        "exinaniuit."
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "heritance"
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "versary"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "(vg.",
+        "righteousthe",
+        "annideath,",
+        "Dc"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "gratuiium",
+        "Mutt.",
+        "Ilab.",
+        "(vg.)..1",
+        "Ixviii."
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "(vg.)."
+      ]
+    },
+    {
+      "block": 1164,
+      "words": [
+        "cicius",
+        "riuus"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Zl"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "ttrcbalur",
+        "ntebatur."
+      ]
+    },
+    {
+      "block": 1181,
+      "words": [
+        "Tantillus."
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "3(vg.)."
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "(vg.);"
+      ]
+    },
+    {
+      "block": 1185,
+      "words": [
+        "Laetemur",
+        "Laetemur"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "Informauit.",
+        "Confirmauit."
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "(vg.).10"
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "ascendest."
+      ]
+    },
+    {
+      "block": 1198,
+      "words": [
+        "sheddest"
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "Lukei.",
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "8(vg.).",
+        "(vg.).]"
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "(vg."
+      ]
+    },
+    {
+      "block": 1209,
+      "words": [
+        "4(vg.).]"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "Boroimhe",
+        "Maelsechlainn"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "anmchara",
+        "dif-",
+        "iave",
+        "ipline"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "(Encycl.",
+        "Donough",
+        "O'Carroll,"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "(Keat-ing,",
+        "Expug.,",
+        "Donough",
+        "O'Carroll,"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "Donough"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Coarbs"
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "coarbs",
+        "Cellach,",
+        "Cathasach",
+        "\"coarb",
+        "Goidhil.\"",
+        "coarbs",
+        "Cellach",
+        "Amalgaid,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1227,
+      "words": [
+        "MacFirbis",
+        "coarbs"
+      ]
+    },
+    {
+      "block": 1228,
+      "words": [
+        "Cellach",
+        "Dubdalethe",
+        "Amalgaid",
+        "Dubdalethe",
+        "Aedt'042",
+        "Aed",
+        "Dommall",
+        "Dubesa"
+      ],
+      "n": 20
+    },
+    {
+      "block": 1229,
+      "words": [
+        "Murtough,",
+        "Dubdalethe",
+        "Mur-tough.",
+        "Dubdalethe",
+        "Sinaich,",
+        "Gairb-gaela,",
+        "coarbs",
+        "ferme"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1230,
+      "words": [
+        "coarb;",
+        "coarbs,",
+        "Murtough",
+        "Maelcoba,",
+        "xu.",
+        "Kuno",
+        "Amalgaid,",
+        "Cellach."
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "Murtough,"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "Cellach",
+        "Sinaich."
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Oirgialla,",
+        "Maguires,",
+        "Sinaich",
+        "Sinaich,",
+        "Sinaich",
+        "Sinaich"
+      ]
+    },
+    {
+      "block": 1237,
+      "words": [
+        "Mur-tough"
+      ]
+    },
+    {
+      "block": 1239,
+      "words": [
+        "O'Morgair"
+      ]
+    },
+    {
+      "block": 1240,
+      "words": [
+        "Carthy,"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "Murtough"
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "coarbate"
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "Achange"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "Sinaich,"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "O'Morgair"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "O'Morgair,",
+        "coarb"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "O'Morgair",
+        "coarbate"
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "erenach"
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "O'Morgair"
+      ]
+    },
+    {
+      "block": 1253,
+      "words": [
+        "O'Morgair"
+      ]
+    },
+    {
+      "block": 1255,
+      "words": [
+        "coarb",
+        "antedating"
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "Conor",
+        "O'Loughlin,",
+        "O'Brien",
+        "Carthy",
+        "Murtough;",
+        "Donough",
+        "O'Carroll",
+        "Whitley"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1258,
+      "words": [
+        "lun.",
+        "niclxx.",
+        "Donnchad",
+        "Cerbhaill,",
+        "Oirgialla,",
+        "nApstal",
+        "Oirgialla",
+        "Oirgialla,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1259,
+      "words": [
+        "O'Carroll,",
+        "coarbs",
+        "Lecan.",
+        "partizan",
+        "Murtough."
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "quaedam",
+        "pernoctabat",
+        "accensus",
+        "libidine",
+        "compos,",
+        "irruit",
+        "rabiosus",
+        "Conuersa"
+      ],
+      "n": 49
+    },
+    {
+      "block": 1264,
+      "words": [
+        "Ov.,"
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "Acoemetae,",
+        "Adeline,"
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Amalgaid,",
+        "coarbof",
+        "Anmckara,"
+      ]
+    },
+    {
+      "block": 1268,
+      "words": [
+        "Applecross,",
+        "Ardnurcher,",
+        "Ardpatrick,",
+        "Ardstraw,"
+      ]
+    },
+    {
+      "block": 1270,
+      "words": [
+        "Amalgaid,",
+        "Cathasach,",
+        "Dubdalethe,",
+        "Brigte,",
+        "Maelcoba,",
+        "Maelisa,",
+        "Murtough,"
+      ]
+    },
+    {
+      "block": 1271,
+      "words": [
+        "^vCellach",
+        "Gelesius,",
+        "Baltinglas,",
+        "Tanaidhe"
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "Beatitudine,",
+        "Bective,",
+        "Bedell,",
+        "Bregha,",
+        "Breifne,",
+        "Boioimhe,"
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "Brude,",
+        "Brus,",
+        "Cairngarroch,",
+        "Canice,",
+        "Carntougher",
+        "Carthach,",
+        "Cathasach,",
+        "Ceadd,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1277,
+      "words": [
+        "Gairb-gaela,",
+        "Sinaich,",
+        "O'Morgair",
+        "Rochfort",
+        "Clova,",
+        "Cloyne,",
+        "Coarb,",
+        "Coarbs"
+      ]
+    },
+    {
+      "block": 1278,
+      "words": [
+        "Coleraine,",
+        "coarb",
+        "O'Hanratty"
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "Inislounaght,"
+      ]
+    },
+    {
+      "block": 1280,
+      "words": [
+        "Muidhin",
+        "Carthy",
+        "Duleek,",
+        "Dunan,",
+        "Atheling,",
+        "Eporedia,",
+        "Erming",
+        "Erolbh,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1281,
+      "words": [
+        "Daimliac",
+        "Dairtheack,",
+        "Araide,",
+        "Cellach,",
+        "O'Morgair,",
+        "Inislounaght,",
+        "Imar,",
+        "Murrough"
+      ],
+      "n": 15
+    },
+    {
+      "block": 1282,
+      "words": [
+        "coarbs",
+        "Faughart,",
+        "Fearnmaigh",
+        "(Farney),",
+        "Ferdomnach,",
+        "legind,",
+        "martair,",
+        "Fiadh"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1283,
+      "words": [
+        "Godscalcus,",
+        "Gothric,",
+        "Gougaud,",
+        "Greenogue,",
+        "Grenan",
+        "Gyrovagus,",
+        "Hinba,.29",
+        "Igny,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1284,
+      "words": [
+        "Inislounaght,",
+        "Inispatrick,",
+        "lxf.,",
+        "Iihael,",
+        "Iveagh,",
+        "Iveragh,",
+        "Sulien,",
+        "coarb"
+      ],
+      "n": 23
+    },
+    {
+      "block": 1286,
+      "words": [
+        "O'Morgair",
+        "Loxewdy,",
+        "Lugaid,",
+        "Lugidus,",
+        "Cairthinn,",
+        "Carthy,",
+        "Iveragh,",
+        "Donough,"
+      ],
+      "n": 23
+    },
+    {
+      "block": 1288,
+      "words": [
+        "Cellach,",
+        "Iveragh,",
+        "coarb",
+        "Tullaghoge,"
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "Canmore,",
+        "Brigte,"
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "Rochfort,",
+        "Tachmon."
+      ]
+    },
+    {
+      "block": 1297,
+      "words": [
+        "of,fxxvii-xxix,",
+        "(memrae),",
+        "Soulseat,",
+        "Mochrum,",
+        "Mochuta,",
+        "Monasternenagh,",
+        "Monenna,",
+        "Moriarty,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1298,
+      "words": [
+        "Cloyne,",
+        "Newtown,",
+        "Newtown",
+        "coarb",
+        "Nostal,",
+        "Caincomrac,",
+        "Cinaeth,",
+        "Conor,"
+      ],
+      "n": 21
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Iinar,",
+        "OTIanley,",
+        "Donough,",
+        "O'Hanlon,",
+        "O'Hanratty,",
+        "Murtough,",
+        "coarb",
+        "O'Heney,"
+      ],
+      "n": 16
+    },
+    {
+      "block": 1300,
+      "words": [
+        "Cairngarroch,",
+        "O'Loughlin",
+        "Tighernan,",
+        "Paparo,",
+        "coarbs",
+        "coarbs",
+        "coarb",
+        "Lapasperi,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1302,
+      "words": [
+        "Kibchester,",
+        "Ricemarch,",
+        "Sulien,"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "Rochfort,",
+        "Rouncy,\"",
+        "Roxburgh,",
+        "Rummun,",
+        "Runcinus,",
+        "Liz,",
+        "Scotic,"
+      ]
+    },
+    {
+      "block": 1306,
+      "words": [
+        "Shalvey,",
+        "erenach",
+        "Sheelan,",
+        "Shrule,",
+        "Sinnch,",
+        "Sitric,",
+        "Skerries,",
+        "Skreen,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1309,
+      "words": [
+        "Stoneykirk,",
+        "Sulien"
+      ]
+    },
+    {
+      "block": 1310,
+      "words": [
+        "Surio,",
+        "Suriense",
+        "Sycarus",
+        "Tachmon,",
+        "Tanaidhe,",
+        "coarb",
+        "Termonfeckin,",
+        "Tescelin,"
+      ],
+      "n": 19
+    },
+    {
+      "block": 1311,
+      "words": [
+        "Viride",
+        "Stagnum,",
+        "Waltheof",
+        "(Waldeve,",
+        "Wallenus,",
+        "Wallevus),",
+        "Wardon,",
+        "Tostius"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1312,
+      "words": [
+        "Lecan,"
+      ]
+    },
+    {
+      "block": 1315,
+      "words": [
+        "Jv."
+      ]
+    },
+    {
+      "block": 1336,
+      "words": [
+        "Rabbinic)"
+      ]
+    },
+    {
+      "block": 1356,
+      "words": [
+        "Aristeas"
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "Hendred,",
+        "Berks."
+      ]
+    },
+    {
+      "block": 1359,
+      "words": [
+        "Asenath"
+      ]
+    },
+    {
+      "block": 1361,
+      "words": [
+        "(Rabbinic)"
+      ]
+    },
+    {
+      "block": 1362,
+      "words": [
+        "(Pirke",
+        "Aboth)."
+      ]
+    },
+    {
+      "block": 1363,
+      "words": [
+        "Berakhoth."
+      ]
+    },
+    {
+      "block": 1364,
+      "words": [
+        "Yoma."
+      ]
+    },
+    {
+      "block": 1365,
+      "words": [
+        "Shabbath."
+      ]
+    },
+    {
+      "block": 1366,
+      "words": [
+        "Mishnah",
+        "Tosefta."
+      ]
+    },
+    {
+      "block": 1367,
+      "words": [
+        "Dansy,",
+        "Hawarden."
+      ]
+    },
+    {
+      "block": 1369,
+      "words": [
+        "Tamid",
+        "Megilla",
+        "Aboda",
+        "Sukka",
+        "Middoth",
+        "Taanith",
+        "Sopherim",
+        "Megillath"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1388,
+      "words": [
+        "Apocriticus"
+      ]
+    },
+    {
+      "block": 1398,
+      "words": [
+        "Lugdunum",
+        "UEDL-BINDEEY,"
+      ]
+    },
+    {
+      "block": 1405,
+      "words": [
+        "Philosophumena."
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "Commonitory."
+      ]
+    },
+    {
+      "block": 1430,
+      "words": [
+        "Etheria.",
+        "McClure."
+      ]
+    },
+    {
+      "block": 1436,
+      "words": [
+        "Ethiopic",
+        "Didascalia."
+      ]
+    },
+    {
+      "block": 1477,
+      "words": [
+        "Wisconsin,"
+      ]
+    },
+    {
+      "block": 1487,
+      "words": [
+        "Guyenne",
+        "Anglaise,",
+        "Esquisse",
+        "Me'thodique"
+      ]
+    },
+    {
+      "block": 1532,
+      "words": [
+        "Stele"
+      ]
+    },
+    {
+      "block": 1534,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 1537,
+      "words": [
+        "Anglicarum\"",
+        "Newburgh."
+      ]
+    },
+    {
+      "block": 1539,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 1540,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 1543,
+      "words": [
+        "El-Amarna"
+      ]
+    },
+    {
+      "block": 1546,
+      "words": [
+        "Ricardi."
+      ]
+    },
+    {
+      "block": 1559,
+      "words": [
+        "Russel"
+      ]
+    },
+    {
+      "block": 1562,
+      "words": [
+        "Herschel."
+      ]
+    },
+    {
+      "block": 1565,
+      "words": [
+        "Neville-Polley,"
+      ]
+    },
+    {
+      "block": 1569,
+      "words": [
+        "McLaren."
+      ]
+    }
+  ],
+  "corrections": 43,
+  "correctionList": [
+    {
+      "ocr": "Ecclesiastieal",
+      "reading": "Ecclesiastical"
+    },
+    {
+      "ocr": "Briain",
+      "reading": "Brian"
+    },
+    {
+      "ocr": "Lairge",
+      "reading": "Large"
+    },
+    {
+      "ocr": "Seotus",
+      "reading": "Scotus"
+    },
+    {
+      "ocr": "Eadnier",
+      "reading": "Eadmer"
+    },
+    {
+      "ocr": "nnhistorical",
+      "reading": "unhistorical"
+    },
+    {
+      "ocr": "Armagli",
+      "reading": "Armagh"
+    },
+    {
+      "ocr": "Briain",
+      "reading": "Brian"
+    },
+    {
+      "ocr": "Briain",
+      "reading": "Brian"
+    },
+    {
+      "ocr": "eare",
+      "reading": "care"
+    },
+    {
+      "ocr": "necessanly",
+      "reading": "necessarily"
+    },
+    {
+      "ocr": "heen",
+      "reading": "been"
+    },
+    {
+      "ocr": "Clairvanx",
+      "reading": "Clairvaux"
+    },
+    {
+      "ocr": "lapidc",
+      "reading": "lapide"
+    },
+    {
+      "ocr": "bcing",
+      "reading": "being"
+    },
+    {
+      "ocr": "oratoiy",
+      "reading": "oratory"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Vercclli",
+      "reading": "Vercelli"
+    },
+    {
+      "ocr": "fale",
+      "reading": "tale"
+    },
+    {
+      "ocr": "propbecy",
+      "reading": "prophecy"
+    },
+    {
+      "ocr": "thern",
+      "reading": "them"
+    },
+    {
+      "ocr": "Lcinster",
+      "reading": "Leinster"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "uailing",
+      "reading": "hailing"
+    },
+    {
+      "ocr": "bora",
+      "reading": "hora"
+    },
+    {
+      "ocr": "siain",
+      "reading": "slain"
+    },
+    {
+      "ocr": "vili",
+      "reading": "viii"
+    },
+    {
+      "ocr": "Clairvanx",
+      "reading": "Clairvaux"
+    },
+    {
+      "ocr": "exxxii",
+      "reading": "cxxxii"
+    },
+    {
+      "ocr": "tliat",
+      "reading": "that"
+    },
+    {
+      "ocr": "faiieth",
+      "reading": "faileth"
+    },
+    {
+      "ocr": "shincth",
+      "reading": "shineth"
+    },
+    {
+      "ocr": "exxvii",
+      "reading": "cxxvii"
+    },
+    {
+      "ocr": "exxxvii",
+      "reading": "cxxxvii"
+    },
+    {
+      "ocr": "faste",
+      "reading": "taste"
+    },
+    {
+      "ocr": "tbanks",
+      "reading": "thanks"
+    },
+    {
+      "ocr": "offcreth",
+      "reading": "offereth"
+    },
+    {
+      "ocr": "hereavement",
+      "reading": "bereavement"
+    },
+    {
+      "ocr": "Ezck",
+      "reading": "Ezek"
+    },
+    {
+      "ocr": "Leinstcr",
+      "reading": "Leinster"
+    },
+    {
+      "ocr": "operi",
+      "reading": "open"
+    },
+    {
+      "ocr": "Larne",
+      "reading": "Lame"
+    },
+    {
+      "ocr": "Tuompson",
+      "reading": "Thompson"
+    }
+  ],
+  "text": "data/texts/ia-stbernardofclair00bernuoft.txt",
+  "sha256": "1c301ef07fd7768ef5ba05bf3fa619901e191c65e0f141c615d6d096d1dc9879",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 87558,
+    "unknown": 1785,
+    "readRate": 0.9796,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 10329,
+      "tesseract": 397
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 140
+      },
+      "completeness": {
+        "ocr2Words": 86081,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          74,
+          79,
+          87,
+          88,
+          97,
+          121,
+          200,
+          211,
+          217,
+          220,
+          224,
+          226
+        ],
+        "leavesOutOfOrder": [
+          8
+        ],
+        "outputWords": 87558,
+        "ratio": 1.0172,
+        "leavesMissingRuns": [
+          121
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 87558,
+        "unread": 1785,
+        "readRate": 0.9796
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 87528,
+        "unread": 1780,
+        "readByList": 0,
+        "readRate": 0.9797
+      },
+      "la": {
+        "name": "Latin",
+        "words": 27,
+        "unread": 5,
+        "readByList": 5,
+        "readRate": 0.8148
+      },
+      "fr": {
+        "name": "French",
+        "words": 3,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      281
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 7,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-D111: London: Society for Promoting Christian Knowledge; New York: Macmillan, 1920 (catalog record, unchecked); read the title page before using the credit"
+}

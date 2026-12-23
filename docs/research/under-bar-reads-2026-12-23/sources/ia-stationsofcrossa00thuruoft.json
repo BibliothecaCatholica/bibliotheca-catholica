@@ -1,0 +1,2860 @@
+{
+  "id": "ia-stationsofcrossa00thuruoft",
+  "kind": "ocr-transcription",
+  "title": "The Stations of the Cross",
+  "author": "Herbert Thurston",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stationsofcrossa00thuruoft",
+      "url": "https://archive.org/details/stationsofcrossa00thuruoft",
+      "year": 1914,
+      "publisher": "London : Burns and Oates",
+      "ocr": "stationsofcrossa00thuruoft_djvu.xml",
+      "ocrSha256": "50c3851acb4794985481e165e3cedcf73c87ee2e99ae89ad6289e772b96e0929",
+      "leaves": [
+        0,
+        247
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7227,
+          "tesseract": 105
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (105 of 7332 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 56436,
+  "unknownWords": 1374,
+  "readRate": 0.9757,
+  "flaggedBlocks": 307,
+  "flagged": [
+    {
+      "block": 4,
+      "words": [
+        "Krafft"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "Cristus",
+        "Slayr",
+        "gedruckt",
+        "vor",
+        "irem",
+        "Sritt",
+        "Pilatus"
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "vj",
+        "Theatrum",
+        "Adrichomius",
+        "Keppler",
+        "Stationen",
+        "Kreuzwegs.\"",
+        "Adrichomius,",
+        "Krafft"
+      ],
+      "n": 9
+    },
+    {
+      "block": 15,
+      "words": [
+        "vij"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "\"Gheestelyck",
+        "agie\""
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "travaille",
+        "wellwilier"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Bechetti",
+        "Lorvao."
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Wey's",
+        "Wey's",
+        "Guylforde's",
+        "pylgrymages"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Krafft",
+        "Cruysganch",
+        "Romanet"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Adrichomius",
+        "Stations—Impossi-bility"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Adrichomius",
+        "Quaresmius",
+        "Cross—Preva-lence",
+        "Parviller."
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Perreyve"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Ovewegingen,\"",
+        "Krafft",
+        "Fronth",
+        "Pe'lerin",
+        "Breydenbach,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Krafft",
+        "\"Geystlich"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "\"Geystlich",
+        "Strass\""
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "\"Ghestelyck",
+        "Pelgrimagie\"",
+        "Adrichomius's",
+        "Gheestelyck",
+        "Pelgrimagie\""
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Zuallardo",
+        "\"Geystlich",
+        "Strass,\"",
+        "Geystlich",
+        "Strass,\"",
+        "Gheestelyck",
+        "Pelgrimagie\""
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Thalhofer,",
+        "Kirchenlexicon,\"",
+        "Kreuzweg-,",
+        "baksheesh."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Silviae.\"",
+        "FeVotin,",
+        "Silvia",
+        "Etheria",
+        "Eucheria.",
+        "consortia",
+        "displicuerint",
+        "adorasse"
+      ],
+      "n": 11
+    },
+    {
+      "block": 53,
+      "words": [
+        "Prcesepe,",
+        "Grisar",
+        "Pudenziana,",
+        "Mosaique",
+        "Lagrang-e,",
+        "Biblique,\""
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Silvia,\""
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Civilta"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "plurimo",
+        "typice",
+        "mirifice",
+        "construc-tum",
+        "sepulchri,",
+        "provida",
+        "dimensus",
+        "Hierosolymae\""
+      ],
+      "n": 10
+    },
+    {
+      "block": 57,
+      "words": [
+        "Oliveti.",
+        "natatoria"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "aedificium",
+        "columnarum",
+        "fundamentis",
+        "atrio",
+        "preciosarum",
+        "basibus",
+        "capitellis",
+        "decoratis,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 59,
+      "words": [
+        "Schaftolsheim",
+        "Bechetti,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "sepulchri",
+        "erexit",
+        "construxit,\"",
+        "Sepp,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Pdlerin"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "SSmo",
+        "Croci-fisso/",
+        "Giosafat.'*",
+        "Gratie,'",
+        "Torelli"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Biichlein",
+        "ewigen",
+        "Weisheit,\""
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Approbatio"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Verard",
+        "\"Assavoir",
+        "memoire",
+        "faisoit",
+        "lonneur",
+        "nostre",
+        "jhu",
+        "acoustume"
+      ],
+      "n": 12
+    },
+    {
+      "block": 71,
+      "words": [
+        "credidit",
+        "auditui"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Frey",
+        "Lorvao",
+        "Minz,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Primeira"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Brito",
+        "Lorvao."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Quaresmius,",
+        "Brito,"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Tobler,",
+        "Enzina,",
+        "Viage",
+        "oy",
+        "Amargura*)."
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Keppler,",
+        "\"Kreuzweg\"",
+        "Beuron",
+        "Keppler",
+        "Citez",
+        "Dolereuse",
+        "Fetellus",
+        "Wilbrand"
+      ],
+      "n": 12
+    },
+    {
+      "block": 79,
+      "words": [
+        "Keppler,",
+        "Stationen",
+        "Kreuzwegs.",
+        "Eine",
+        "geschichtliche",
+        "Katholik1'",
+        "Kreuzwegandacht.\"]"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Seleucian",
+        "Teshrin,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "judicia-riam"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Sinding,",
+        "Mommert,",
+        "Grundstiick",
+        "traditionellen",
+        "Apocryphae,\""
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "fifteenth-cen-tury"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Calinus",
+        "Breydenbach,"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "latyn,",
+        "frensche",
+        "duche.\""
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Judictaria]"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Afrem"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Cyté"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Cyt<£",
+        "Schefer,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Uzzah"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "trafficking"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "sacerdotibus...",
+        "audiendi"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "statio",
+        "Statio",
+        "Anastasiam,",
+        "Statio",
+        "Lauren-tium,\""
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Real-Encyclopadie",
+        "Alterthiimer",
+        "Kraus),"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Wey,",
+        "Wey",
+        "Wey",
+        "Stacionibus",
+        "Wey",
+        "\"Pere-grinaciones",
+        "\"Peregrinaciones",
+        "Oliveti,\""
+      ],
+      "n": 12
+    },
+    {
+      "block": 139,
+      "words": [
+        "(veniunt",
+        "peragrandum",
+        "(ivimus"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Wey",
+        "Ketzel,",
+        "Pilatushaus,",
+        "circulus",
+        "Umgang}.",
+        "Wey"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Wey,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "estaciones"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Verdadera",
+        "Tierra",
+        "interestingto",
+        "Eguya,",
+        "Eguya"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "\\estaciones~\\"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Roxburghe"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Stacionibus",
+        "strat2",
+        "flent5",
+        "sudar6",
+        "sincopiza-vit7",
+        "Symonis14",
+        "Pharisey.\""
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Wey"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Wey",
+        "mett",
+        "Modyr",
+        "sorowyd",
+        "wymmen",
+        "Ashmole,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "crucibus"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "divitis",
+        "negantis"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "febant"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "egroti",
+        "sanabantur"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "judicatus"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "transivit",
+        "scolas,]"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Pilati.]"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Herodis.]"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Simonis",
+        "Pharisey,]"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Wey",
+        "crucibus,",
+        "flebant,",
+        "sudar,",
+        "Symonis",
+        "Pharisey,",
+        "Wey,",
+        "Wey"
+      ],
+      "n": 10
+    },
+    {
+      "block": 164,
+      "words": [
+        "forthe",
+        "distaunce,",
+        "memorye",
+        "berynge",
+        "feblenesse,",
+        "grounde",
+        "undernethe"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "\"Pylgrymages",
+        "Iherusalem,\"",
+        "Guylforde"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "aforesayde",
+        "vysited",
+        "wey",
+        "Pylate",
+        "crucyfyinge."
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "firste,",
+        "Pylate's",
+        "impressyd",
+        "ymage",
+        "wympell",
+        "var-nacle."
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Epulonis,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Bivium,",
+        "moche",
+        "strete,",
+        "wey,",
+        "Jherusalem",
+        "stode",
+        "sorowfully",
+        "wepte"
+      ],
+      "n": 16
+    },
+    {
+      "block": 170,
+      "words": [
+        "Guylforde"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "nexte",
+        "constreyned",
+        "Cirenen,",
+        "comynge",
+        "towne,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "blessyd",
+        "stode",
+        "dere",
+        "Sone",
+        "berynge",
+        "ouer",
+        "moche",
+        "sorowe"
+      ],
+      "n": 21
+    },
+    {
+      "block": 173,
+      "words": [
+        "passyd",
+        "strete,",
+        "ouer",
+        "vpon",
+        "stoude",
+        "vpon",
+        "stode",
+        "whan"
+      ],
+      "n": 14
+    },
+    {
+      "block": 174,
+      "words": [
+        "Guylforde",
+        "Torkington",
+        "Guylforde'",
+        "Torkington",
+        "crucyfyinge,\"",
+        "Torking-ton,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "vnto",
+        "Pylate,",
+        "scorged,",
+        "betyn,",
+        "iniuryes",
+        "deuysed,",
+        "fynally",
+        "clene"
+      ],
+      "n": 9
+    },
+    {
+      "block": 177,
+      "words": [
+        "gothe",
+        "Crucifige,'"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "vnto",
+        "lefte",
+        "Pylates",
+        "standethhyghervpon",
+        "thefronte",
+        "hyll,",
+        "Pylates",
+        "sendynge,"
+      ],
+      "n": 17
+    },
+    {
+      "block": 179,
+      "words": [
+        "Therby",
+        "fayre",
+        "fayre",
+        "churche",
+        "Saynt",
+        "Sarrasyns",
+        "muskey",
+        "theyr"
+      ],
+      "n": 21
+    },
+    {
+      "block": 180,
+      "words": [
+        "relyques",
+        "consola-cion",
+        "travayll"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "lytell",
+        "therby",
+        "seke,",
+        "Gospell"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "foryeuen.\"*"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Pylgfrymag-e",
+        "Guylforde"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "rj5"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "tl"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "<fi"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "*lfl°"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "particularmente",
+        "llamada",
+        "Cristianos\";",
+        "(nosotros",
+        "frayles)",
+        "Cruys-ganck,\"",
+        "Ketzel,",
+        "Tobler*"
+      ],
+      "n": 9
+    },
+    {
+      "block": 212,
+      "words": [
+        "comunmente",
+        "hazemos",
+        "frayles",
+        "caminamos",
+        "passo"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Calvarie",
+        "diligentia,",
+        "numeravi\"",
+        "(Tobler,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Wey"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Ricoldo",
+        "Pipinus,...."
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "^SdJGucci",
+        "Swinburn",
+        "Brigg..."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "d'Anglure"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Nompar",
+        "Caumont..."
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Lochner."
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "crucibus\"",
+        "Wey",
+        "Breydenbach's",
+        "Wey",
+        "Tschudi,",
+        "Reyss,\""
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Pfintzing",
+        "Wey",
+        "Breydenbach",
+        "Suriano...",
+        "Schachtent",
+        "Harff",
+        "Guylforde",
+        "Zuallardo"
+      ],
+      "n": 18
+    },
+    {
+      "block": 227,
+      "words": [
+        "Gorlitz",
+        "Emmerich,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Lutsch,",
+        "Kunstdenkmaler",
+        "Bezirks",
+        "Liegnitz,\""
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "i'iiio",
+        "tewi",
+        "ifiii",
+        "Mni\\",
+        "jjtii",
+        "pitonia",
+        "fttus",
+        "Krafft"
+      ],
+      "n": 11
+    },
+    {
+      "block": 230,
+      "words": [
+        "wofc."
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Andreade,",
+        "Quosque",
+        "anfractus",
+        "salebrasque",
+        "Robora",
+        "bajulus",
+        "referet",
+        "ping-imus"
+      ],
+      "n": 12
+    },
+    {
+      "block": 232,
+      "words": [
+        "Keppler",
+        "Daun,",
+        "Krafft",
+        "Kunstler",
+        "Zeit,\"",
+        "Mittheilungen",
+        "Vereins",
+        "begegnet"
+      ],
+      "n": 15
+    },
+    {
+      "block": 233,
+      "words": [
+        "Krafft)",
+        "vor",
+        "Thiergartnerthor",
+        "aufgerichtet",
+        "Siebenfall",
+        "welche",
+        "gemeiniglich",
+        "nent"
+      ],
+      "n": 22
+    },
+    {
+      "block": 234,
+      "words": [
+        "Krafft",
+        "Getreu,",
+        "Tilmann",
+        "Riemenschneider",
+        "Sterckx",
+        "Calvarien,",
+        "Calentyn,",
+        "Cruysganck"
+      ],
+      "n": 13
+    },
+    {
+      "block": 235,
+      "words": [
+        "Calvarien",
+        "Calentyn",
+        "pelerinage",
+        "denotement",
+        "principalement"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Calentyn"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Romanet",
+        "Englisberg,",
+        "commandery",
+        "Romanet"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Adrichomius",
+        "Vilvorde",
+        "maniere",
+        "gheestelyck",
+        "pelgrimagie",
+        "trecken",
+        "heyligen",
+        "Rohricht"
+      ],
+      "n": 10
+    },
+    {
+      "block": 239,
+      "words": [
+        "Caimi,",
+        "Fatti",
+        "Celebri",
+        "Sessia,\"",
+        "Caimi\"",
+        "Socle\"",
+        "Departementale",
+        "Arche*ologie,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 240,
+      "words": [
+        "Kerver",
+        "Direc-toire",
+        "Archange"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "honneste",
+        "homme",
+        "Romanet",
+        "ceste",
+        "demonstratifs",
+        "1'assemble'e",
+        "Romanet",
+        "quelconque"
+      ],
+      "n": 11
+    },
+    {
+      "block": 244,
+      "words": [
+        "Gey",
+        "trass,\""
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Krafft's,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Sanderus'",
+        "Sanderus,"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "premiere",
+        "Romanet",
+        "suivant",
+        "dessein",
+        "concu",
+        "derniere",
+        "primitif\"",
+        "(\"Bulletin"
+      ],
+      "n": 10
+    },
+    {
+      "block": 255,
+      "words": [
+        "miitternackt,'"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Hergenrother,",
+        "nn."
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "[*hochentworff']"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Schreiber"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Schreiber,",
+        "betracht",
+        "dy",
+        "siben",
+        "siben",
+        "hertzenlayd"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Schreiber,"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "berch",
+        "Calvarien",
+        "torrente",
+        "bibet)."
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "berch",
+        "Calvarien.\"",
+        "dovoet",
+        "hantboecxken",
+        "voor",
+        "jegelic",
+        "kersten",
+        "mensce"
+      ],
+      "n": 27
+    },
+    {
+      "block": 267,
+      "words": [
+        "comtempla-ted",
+        "Krafft,",
+        "Berch",
+        "Calvarien,\""
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Ketzel,",
+        "Krafft",
+        "Sterckx,",
+        "Sterckx"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "fallinge,",
+        "seaven",
+        "takinge",
+        "weeke."
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "streete,",
+        "againe,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "sweete"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "debilitie"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "voiage",
+        "seaven",
+        "heavie"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "nayled"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "nayled,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "contayninge",
+        "sixtie",
+        "Gheestelyck",
+        "Pelgrimagie,\""
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Berch",
+        "Calvarien,\""
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Berch",
+        "Calvarien,\""
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "brochure",
+        "xxxc"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "ganck",
+        "ghinck",
+        "wt",
+        "Pilatus",
+        "huse",
+        "opten",
+        "berch",
+        "Calvarien.\""
+      ],
+      "n": 11
+    },
+    {
+      "block": 288,
+      "words": [
+        "(recht",
+        "poorte)",
+        "Krafft.§"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "meditacie",
+        "passie",
+        "heeren",
+        "plaetse",
+        "plaetsen",
+        "geset",
+        "onse",
+        "Heve"
+      ],
+      "n": 38
+    },
+    {
+      "block": 290,
+      "words": [
+        "Daun,",
+        "Krafft",
+        "Kunstler",
+        "Zeit,\""
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "geystlich",
+        "strass",
+        "genant",
+        "wol",
+        "bekant."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Wiltu",
+        "geng",
+        "gantz",
+        "ausrechen",
+        "hastu",
+        "psalmen",
+        "magstu",
+        "sprechen"
+      ],
+      "n": 14
+    },
+    {
+      "block": 296,
+      "words": [
+        "ttlf",
+        "cfc",
+        "gegtttibert",
+        "^etbt",
+        "fcett",
+        "crweU",
+        "Vdrt",
+        "drttioi"
+      ],
+      "n": 33
+    },
+    {
+      "block": 297,
+      "words": [
+        "£)ie",
+        "vdircb",
+        "Wngm",
+        "Qetit",
+        "ttitti",
+        "Pefl"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Calentyn,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Belg-ique\"",
+        "Paesschen,"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "beghint",
+        "eerste",
+        "ghebet",
+        "vanden",
+        "langhen",
+        "Cruys-ganck.»I",
+        "cruys",
+        "ghebeden"
+      ],
+      "n": 26
+    },
+    {
+      "block": 304,
+      "words": [
+        "beghint",
+        "Cruysganck",
+        "berch",
+        "Calvarien"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "plaetfe",
+        "dace",
+        "Dtcfuctr",
+        "haren",
+        "doodé",
+        "{choot",
+        "ijid'tuaut",
+        "plactfe"
+      ],
+      "n": 11
+    },
+    {
+      "block": 307,
+      "words": [
+        "premiere",
+        "oraison"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Breydenbach",
+        "Breydenbach,"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "interpolates"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "jambe",
+        "Calefntyn,",
+        "modifica-"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Keppler",
+        "Adrichomius,",
+        "floruit/'",
+        "Adrichomius",
+        "Czech.",
+        "Adri-chomius",
+        "Adrichomius,",
+        "\"Katholik\""
+      ],
+      "n": 10
+    },
+    {
+      "block": 318,
+      "words": [
+        "Adri-chomius",
+        "Krafft",
+        "Adrichomius,",
+        "Wey's",
+        "Breydenbach"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Calentyn,"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "Sterckx",
+        "contayning",
+        "sixtie",
+        "Jorney,",
+        "sondrie"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "mediateur",
+        "ie",
+        "toufiours",
+        "enfuyure,",
+        "auec",
+        "gra-tintde,a",
+        "ie",
+        "eftre"
+      ],
+      "n": 11
+    },
+    {
+      "block": 324,
+      "words": [
+        "*Aue",
+        "l'honneur",
+        "confblation",
+        "d'icelle."
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Aulsi",
+        "depuis",
+        "douke",
+        "Dieueftoit,",
+        "iuiques",
+        "aulieu",
+        "luilz",
+        "cotretgniret"
+      ],
+      "n": 17
+    },
+    {
+      "block": 326,
+      "words": [
+        "contreind",
+        "fiefme",
+        "cbetrte.",
+        "'Exercice",
+        "cefte/piri-ruelle",
+        "iournee",
+        "ftra",
+        "Iefus"
+      ],
+      "n": 19
+    },
+    {
+      "block": 327,
+      "words": [
+        "Oraifbn",
+        "departedest.\""
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "troisieme",
+        "tombement",
+        "cheute\""
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "despecho",
+        "rauchas",
+        "hallamos",
+        "untada,",
+        "balsamo,",
+        "acaece"
+      ]
+    },
+    {
+      "block": 331,
+      "words": [
+        "Zuallardo,*",
+        "Adrichomius.",
+        "cubiertas,",
+        "conviene",
+        "edificio",
+        "cerrado\""
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "devotissimo",
+        "Viaggio"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "“Peregrinaciones",
+        "Röhricht,",
+        "\"Infrascripte",
+        "peregrinaciones,1'",
+        "Rohricht"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Zuallardo",
+        "Zuallardo's"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Zuallardo"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Zuallardo,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Sterckx",
+        "Sterckx",
+        "Calentyn",
+        "Adrichomius,"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Zuallardo),",
+        "Quaresmius,",
+        "Adrichomius.",
+        "Adrichomius,"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Langhe,"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Quaresmius",
+        "Captivifatis"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "grooten",
+        "Kruyswech}."
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Pilatus,"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Velde,",
+        "Rembry,"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "\\Sielkensy"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Adricho-mius,",
+        "Ketzel",
+        "Sterckx,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Verdadera",
+        "Infor-macion\"",
+        "Zuallardo",
+        "Quaresmius",
+        "Hietling",
+        "Seraphico\"",
+        "Adrichomius",
+        "Adrichomius,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 362,
+      "words": [
+        "Zuallardo",
+        "Trattato",
+        "Piante",
+        "Immagini",
+        "Edifizi",
+        "Angioli,"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Adrichomius",
+        "Quaresmius,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Elucidatio\";",
+        "Quaresmio,",
+        "Theologo,",
+        "Commissario",
+        "Apostolico,]"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Quaresmius,",
+        "Elucidatio,\"",
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Adrichomius's,"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Sterckx",
+        "Adrichomius",
+        "Adricho-mius"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "haulte",
+        "pargrandeanxiete",
+        "rustende,",
+        "aensiende",
+        "hooghen",
+        "berch",
+        "metgrooter",
+        "benautheden\""
+      ],
+      "n": 11
+    },
+    {
+      "block": 370,
+      "words": [
+        "Quaresmius",
+        "pi",
+        "Adrichomius.",
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Adrichomius's"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "Adrichomius"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Zuallardo"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Zuallardo",
+        "Quaresmius.",
+        "Zuallardo's"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "identifiable,",
+        "Adrichomius",
+        "Tyropcean",
+        "debouches"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "HoltjS'efiu",
+        "(zmum",
+        "trimum]"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Quaresmius."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Quaresmius,",
+        "interpolates"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Fieux"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "Pttafo",
+        "motivate",
+        "Inuamff",
+        "fuor",
+        "deStrada",
+        "segno",
+        "mestre",
+        "Sincontee"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Pieux",
+        "Aramon",
+        "Schefer",
+        "Bacchi.]"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Pi",
+        "Immagini\"",
+        "tury"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Brusserius",
+        "Savona",
+        "Rochechouart,",
+        "\"Geystlich",
+        "Strass\"",
+        "Elzearius"
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Barnabe\"",
+        "Oest.",
+        "Vierteljahresschrift",
+        "kat.",
+        "Conrady,",
+        "Rheinische",
+        "Pilg-erschriften,\"",
+        "Wey's"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Tschudi",
+        "Reyss",
+        "Bilgerfahrt",
+        "zum",
+        "heyligen",
+        "Ichnographia,\""
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Gey",
+        "StrauJ'"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Zuallardo",
+        "Quaresmius."
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "grosse"
+      ]
+    },
+    {
+      "block": 423,
+      "words": [
+        "Adrichomius",
+        "Geramb",
+        "Joao",
+        "Suchem"
+      ]
+    },
+    {
+      "block": 425,
+      "words": [
+        "Geramb",
+        "encontra",
+        "marmore",
+        "mostra",
+        "lugar",
+        "cahio",
+        "primera",
+        "Viage"
+      ],
+      "n": 9
+    },
+    {
+      "block": 430,
+      "words": [
+        "Adrichomius's",
+        "impressment",
+        "Adrichomius"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Liegnitz",
+        "Palastina",
+        "Verein,\""
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "monta-g;ieuse]"
+      ]
+    },
+    {
+      "block": 435,
+      "words": [
+        "Schick"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Parviller",
+        "Adrichomius"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Peregrinationcs"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Schick"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Quaresmius,",
+        "Quaresmius",
+        "Wey,",
+        "Breydenbach"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Quaresmius",
+        "Adrichomius,"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Reyss,\""
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "Adrichomius",
+        "Zuallardo's",
+        "Adrichomius.",
+        "Adrichomius",
+        "Pro-vinciade",
+        "Hietling,",
+        "Adrichomius's",
+        "Adrichomius"
+      ],
+      "n": 26
+    },
+    {
+      "block": 443,
+      "words": [
+        "Radzivil,",
+        "Quaresmius",
+        "Adrichomius.]"
+      ]
+    },
+    {
+      "block": 444,
+      "words": [
+        "Viage",
+        "Tierra",
+        "Hierusalemse",
+        "Reijse,\"",
+        "affectuose",
+        "conductus,\"",
+        "Hietling,",
+        "Elzearius"
+      ],
+      "n": 10
+    },
+    {
+      "block": 446,
+      "words": [
+        "Geramb"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "Geramb,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Bartlett,"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "Schick,",
+        "Zanecchia,",
+        "Tyropcean",
+        "\"Theologische",
+        "Quartalschrift\"",
+        "Tubingen,",
+        "Bebber",
+        "Zanecchia's"
+      ],
+      "n": 13
+    },
+    {
+      "block": 451,
+      "words": [
+        "Schick's"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Pratorium",
+        "Pilatus.\"",
+        "Mommert.",
+        "Haberland,",
+        "Pretoire"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Jeru-salem.f",
+        "Mommert,",
+        "Ganneau,",
+        "Schick,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Geyer,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Adrichomius's",
+        "Parviller,",
+        "Parviller's"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "Parviller's"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 470,
+      "words": [
+        "goingto",
+        "Carrington"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Biblique,\""
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Perreyve,"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "tiful."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Vernicle]"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Perreyve,",
+        "Procemium",
+        "Veronicam,",
+        "Procemium"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "synful",
+        "pepyl!"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "blod"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "prophete,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "myn"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "kerchy."
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "clene,"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "kepe",
+        "mysese",
+        "kerchy"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Perrey"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Perreyve"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "aultar",
+        "sus-taine"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "illuminamini"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "rOrient"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "cedificamt"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Dysmas",
+        "Gesmas,"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "providi,"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Perreyve"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "Geystlich",
+        "Strass\""
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "pulseless"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Caimi,",
+        "Adrichomius"
+      ]
+    },
+    {
+      "block": 542,
+      "words": [
+        "Terufa-lem.BethIehem,au"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Compofe'ecn",
+        "JangueTbyoife,",
+        "noaeilemet",
+        "ttan-flate'e,",
+        "fainft",
+        "Licenrie",
+        "facre'e",
+        "Theologi*"
+      ],
+      "n": 12
+    },
+    {
+      "block": 548,
+      "words": [
+        "d'Anglure,",
+        "Nompar"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Suriano",
+        "Martoni",
+        "Wey",
+        "Quaresmius",
+        "Sigoli",
+        "Suriano,",
+        "Martoni",
+        "Wey"
+      ],
+      "n": 13
+    },
+    {
+      "block": 550,
+      "words": [
+        "ENSUiVENTles",
+        "endulgences",
+        "pardonances"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "ensuites",
+        "Nostre",
+        "lesquelles",
+        "endulgences",
+        "furent",
+        "Silvestre,",
+        "Hellene,",
+        "furent"
+      ],
+      "n": 13
+    },
+    {
+      "block": 552,
+      "words": [
+        "Noper,",
+        "Caumont",
+        "Chasteau",
+        "Nuef,",
+        "Chasteau",
+        "Cullier",
+        "Ber-beguieres,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Suriano",
+        "Indulgentie",
+        "Suriano",
+        "Suriano",
+        "Quaresmius,",
+        "Quaresmius"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Nompar",
+        "Caumont,”",
+        "Rohricht,"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Su-riano",
+        "Wilbrand",
+        "Oldenburg",
+        "Ricoldus",
+        "Brusserius",
+        "FitzSimon",
+        "Lodulf",
+        "Sudheim"
+      ],
+      "n": 9
+    },
+    {
+      "block": 559,
+      "words": [
+        "Quaresmius's",
+        "Quaresmius",
+        "toacopy"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "obstantibus",
+        "Quaresmius",
+        "attenta",
+        "locorum",
+        "distantia",
+        "reviviscence",
+        "concedentis,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "ClementXIIhadbeenissued,",
+        "Quaresmius,",
+        "tabulce^",
+        "Suriano",
+        "redactions",
+        "\"Indul-gentie",
+        "Quares-mius",
+        "Quaresmius,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 564,
+      "words": [
+        "Gen-tili,",
+        "ultramontane"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Mocchegiani,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "prayerbook."
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "Overwegingen"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "\"Overwegingen",
+        "het",
+        "Lijden",
+        "Heeren",
+        "voor",
+        "degenen,",
+        "Geest",
+        "Plaatsen"
+      ],
+      "n": 16
+    },
+    {
+      "block": 572,
+      "words": [
+        "Verzeichniss",
+        "Chirograuhorum"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Kerver",
+        "nostre",
+        "proprices.",
+        "devotement,",
+        "visi-toit",
+        "corporellement",
+        "Sensuyt",
+        "Redempteur"
+      ],
+      "n": 9
+    },
+    {
+      "block": 575,
+      "words": [
+        "homme",
+        "nommé",
+        "demoure\"",
+        "devot.",
+        "etroictement",
+        "nostre",
+        "redempteur",
+        "Aesii\""
+      ],
+      "n": 18
+    },
+    {
+      "block": 582,
+      "words": [
+        "'jS"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "lllllil**]"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "grsl>"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "tj"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Procemium"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "Sigoli."
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Nompar"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Wey"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Claes",
+        "Dusen"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Riccoldo"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Riccoldo"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Procemium",
+        "Procemium"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "\"Geystlich",
+        "Strass,\""
+      ]
+    }
+  ],
+  "corrections": 17,
+  "correctionList": [
+    {
+      "ocr": "Haus",
+      "reading": "Hans"
+    },
+    {
+      "ocr": "Doiorosa",
+      "reading": "Dolorosa"
+    },
+    {
+      "ocr": "Prztorium",
+      "reading": "Prætorium"
+    },
+    {
+      "ocr": "conies",
+      "reading": "comes"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "usetul",
+      "reading": "useful"
+    },
+    {
+      "ocr": "Wiirtzburg",
+      "reading": "Wurtzburg"
+    },
+    {
+      "ocr": "Wiirtzburg",
+      "reading": "Wurtzburg"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "haus",
+      "reading": "hans"
+    },
+    {
+      "ocr": "inhumainly",
+      "reading": "inhumanly"
+    },
+    {
+      "ocr": "fone",
+      "reading": "tone"
+    },
+    {
+      "ocr": "fien",
+      "reading": "fieri"
+    },
+    {
+      "ocr": "qu'ii",
+      "reading": "qu'il"
+    },
+    {
+      "ocr": "feit",
+      "reading": "felt"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "briet",
+      "reading": "brief"
+    }
+  ],
+  "text": "data/texts/ia-stationsofcrossa00thuruoft.txt",
+  "sha256": "23645adf17bda49cb348b871f2c3ad5e15828e9e2727eb9fed3b8f75b393ed70",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 56436,
+    "unknown": 1374,
+    "readRate": 0.9757,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7227,
+      "tesseract": 105
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 60
+      },
+      "completeness": {
+        "ocr2Words": 56289,
+        "shortLeaves": [
+          80
+        ],
+        "leavesLostText": [
+          0,
+          2,
+          6,
+          66,
+          80,
+          110,
+          116,
+          162
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 56436,
+        "ratio": 1.0026,
+        "leavesMissingRuns": [
+          80,
+          110,
+          116,
+          150
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 56436,
+        "unread": 1374,
+        "readRate": 0.9757
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55969,
+        "unread": 1338,
+        "readByList": 0,
+        "readRate": 0.9761
+      },
+      "fr": {
+        "name": "French",
+        "words": 390,
+        "unread": 29,
+        "readByList": 43,
+        "readRate": 0.9256
+      },
+      "la": {
+        "name": "Latin",
+        "words": 39,
+        "unread": 1,
+        "readByList": 6,
+        "readRate": 0.9744
+      },
+      "de": {
+        "name": "German",
+        "words": 30,
+        "unread": 6,
+        "readByList": 6,
+        "readRate": 0.8
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 8,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      247
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 14,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E029: London: Burns and Oates, 1914; confirm on the title page"
+}

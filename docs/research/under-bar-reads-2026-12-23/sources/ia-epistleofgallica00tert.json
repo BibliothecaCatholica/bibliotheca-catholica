@@ -1,0 +1,801 @@
+{
+  "id": "ia-epistleofgallica00tert",
+  "kind": "ocr-transcription",
+  "title": "The Epistle of the Gallican Churches, with the Passion of St. Perpetua",
+  "author": "tr. T. Herbert Bindley",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "epistleofgallica00tert",
+      "url": "https://archive.org/details/epistleofgallica00tert",
+      "year": 1900,
+      "publisher": "London [etc.] : Society for Promoting Christian Knowledge ; New York : E. & J. B. Young",
+      "ocr": "epistleofgallica00tert_djvu.xml",
+      "ocrSha256": "549de46d8f35f7c1b349c7788c6508b8b2abb7e250fe63403cba1aca6f432023",
+      "leaves": [
+        0,
+        95
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2571,
+          "tesseract": 47
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (47 of 2618 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 18441,
+  "unknownWords": 232,
+  "readRate": 0.9874,
+  "flaggedBlocks": 89,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "UMlrelm"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Karthage"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "yEmilii",
+        "Genua,",
+        "Arelatc",
+        "Narbo",
+        "Massilia",
+        "Narbonensis.",
+        "kol",
+        "kl"
+      ],
+      "n": 18
+    },
+    {
+      "block": 53,
+      "words": [
+        "Twv",
+        "Xonrwv",
+        "clkoXovOcvv",
+        "UavXov",
+        "iirl",
+        "ras",
+        "TaXXias",
+        "(TreiXafxevos"
+      ],
+      "n": 40
+    },
+    {
+      "block": 56,
+      "words": [
+        "Massilia,",
+        "Phocaea"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Cheetham,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Lugdunum"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Smyrnaean"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Lugdunum"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Lugdunum,",
+        "Quartodeciman"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Irenzus",
+        "Biblias",
+        "Lugdunum;",
+        "Irenzus"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Polyc.,",
+        "yàp",
+        "Tov",
+        "Kaipoy",
+        "uaprupíov",
+        "ézickÓTOv",
+        "lloAvkápmov",
+        "^\"yevóuevos"
+      ],
+      "n": 9
+    },
+    {
+      "block": 70,
+      "words": [
+        "tva?/"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "(crrvAou"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "(tV",
+        "'OSou).]"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "{iTpcHTZTtOriaav).]"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "TTpGUTOTOKOS",
+        "VGKpiuv).]"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "(apxtjybu"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "{sacrilegiuni)",
+        "Alpe",
+        "aéeovs,",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "chiliarch"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Lugdunum"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "chiliarch"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "selfdefence.\""
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "parenthetic"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "GEdipodean",
+        "Pergamene"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "els",
+        "Ttov",
+        "fiaprvpcou.",
+        "Biblias"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "pra-scr."
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "BieVi/77?."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Δεβελτοῦ",
+        "Debeltum.”",
+        "Lugdunum;",
+        "Irenzus",
+        "às",
+        "Eipnratos",
+        "émeokdre).]"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "aliudme",
+        "Massilia"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Biblias,",
+        "Gehenna;",
+        "Lugdunum",
+        "Celtica,",
+        "fipaxiav",
+        "TrapaOeadcu,",
+        "ravra."
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Monog."
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "CEcumenius,",
+        "Irenzus,",
+        "CEcumenius'"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "nervo"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "Lugdunum,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "rhv",
+        "ttjs"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Smyrnaean"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "taureas",
+        "scapulis",
+        "patientissimis",
+        "inambulaverunt;",
+        "Perp.",
+        "exasperatus,",
+        "flagellis",
+        "vexari"
+      ],
+      "n": 9
+    },
+    {
+      "block": 153,
+      "words": [
+        "(Smyrn."
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Calig.",
+        "Qsrpoxrev.]"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Sonep",
+        "wdivwy:",
+        "rexvía",
+        "uoU,",
+        "mdAuv",
+        "clvo."
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Concilium",
+        "Galliarum,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "iTrtcrTricravTos:"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "rrjs",
+        "ypacprjs);"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "iraXiyyevtaia.]"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "(/xaprtyna)"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Biblias."
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Karthage."
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "awaiteth"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "testudo.\""
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "{testudo).]"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Karthage",
+        "Karthaginians,",
+        "Karthaginian"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "wrestlingschool."
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Leena:",
+        "Pausanias,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Sanavivaria.1"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Sanavivaria",
+        "Libitensis,\"",
+        "Lamprid.,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "trajecit"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Sanavivaria."
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Arelate",
+        "Biblias,"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Cheetham,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Concilium",
+        "Galliarum,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Genua,",
+        "TaXaTLa,",
+        "TaWia,",
+        "Leaena,",
+        "Lugdunum",
+        "Xwrpiiau",
+        "irpoacpiptLV,",
+        "Massilia"
+      ],
+      "n": 11
+    },
+    {
+      "block": 257,
+      "words": [
+        "Phocaea,",
+        "Plinius",
+        "TraXtyytvsaia,",
+        "Sacrilegium,",
+        "avivaria",
+        "Smyrnaean",
+        "crvyxXeia-Eis,"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "testudo,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "/Emilii"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "(Pre-Rabbinic)"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Oesterley,"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "Gazelee.]"
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Oesterley."
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "Aristeas."
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Hendred,",
+        "Berks."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Asenath."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "(Rabbinic)"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Pirqe",
+        "Aboth.",
+        "Oesterley.]"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Berakhoth.",
+        "Lukyn",
+        "Yoma."
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "Shabbath.",
+        "Oesterley.]"
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "Danby.]"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "Tamid",
+        "Sopherim]"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Taanith]"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "Aboda",
+        "Megilla]"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Megillath]"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Middoth",
+        "Sukka",
+        "Taanith]"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "Oesterley"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "/ovj"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "airb",
+      "reading": "arb"
+    },
+    {
+      "ocr": "Perpetna",
+      "reading": "Perpetua"
+    },
+    {
+      "ocr": "Perpetna",
+      "reading": "Perpetua"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    }
+  ],
+  "text": "data/texts/ia-epistleofgallica00tert.txt",
+  "sha256": "f322d18bfa1e50865f44ebd17909cf4920204b9c05be6782856664a9068285cc",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 18441,
+    "unknown": 232,
+    "readRate": 0.9874,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2571,
+      "tesseract": 47
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 28
+      },
+      "completeness": {
+        "ocr2Words": 18308,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          7
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 18441,
+        "ratio": 1.0073,
+        "leavesMissingRuns": [
+          82
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 18433,
+        "unread": 231,
+        "readRate": 0.9875
+      },
+      "grc": {
+        "words": 8,
+        "unread": 1,
+        "unreadForms": {
+          "Δεβελτοῦ": 1
+        },
+        "readRate": 0.875
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 18417,
+        "unread": 226,
+        "readByList": 0,
+        "readRate": 0.9877
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 10,
+        "unread": 5,
+        "readByList": 0,
+        "readRate": 0.5
+      },
+      "la": {
+        "name": "Latin",
+        "words": 6,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      95
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E047: London: Society for Promoting Christian Knowledge, 1900; confirm on the title page"
+}

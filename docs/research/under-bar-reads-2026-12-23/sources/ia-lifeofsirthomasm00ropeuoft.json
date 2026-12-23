@@ -1,0 +1,962 @@
+{
+  "id": "ia-lifeofsirthomasm00ropeuoft",
+  "kind": "ocr-transcription",
+  "title": "The Life of Sir Thomas More",
+  "author": "William Roper",
+  "rights": "Public domain in the USA. First published 1905; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofsirthomasm00ropeuoft",
+      "url": "https://archive.org/details/lifeofsirthomasm00ropeuoft",
+      "year": 1905,
+      "publisher": "London : Burns & Oates",
+      "ocr": "lifeofsirthomasm00ropeuoft_djvu.xml",
+      "ocrSha256": "4d024bb9869faeb3f0298bcbeb627e65a7a32f679912740f0a3331c3d478abd4",
+      "leaves": [
+        0,
+        221
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4737,
+          "tesseract": 41
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (41 of 4778 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 40899,
+  "unknownWords": 380,
+  "readRate": 0.9907,
+  "flaggedBlocks": 105,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "COLfrCE"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Grocyn,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Greaines,"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Rastell,",
+        "Rastell.",
+        "Plowden.",
+        "Paynell,",
+        "Paynell",
+        "Banbury,",
+        "Knollys,",
+        "Banbury"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Cresacre"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Beake,",
+        "Stourmouth,",
+        "Boynton,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Lewys,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Basel,"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Heywood"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Alington",
+        "Alington"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "happe",
+        "Arraignement,",
+        "Santity,",
+        "eter-nized",
+        "Countrey,",
+        "Renowne."
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Apophthegmes,",
+        "priuate",
+        "iudged",
+        "euen"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Difficultie",
+        "dazeling",
+        "dis-cerne",
+        "imbrace,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Enterchange",
+        "Freend-shippe",
+        "betweene",
+        "heere",
+        "Intercessour"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Ladiships",
+        "Seruant,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Grocyn,",
+        "Bucklersbury",
+        "Whitforde,",
+        "Stilliard."
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "happeth",
+        "fortuneth",
+        "perservation"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "subsidy",
+        "Marney,",
+        "Marney,",
+        "Marney?",
+        "reyengement",
+        "Wingfield"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "featherbeds;",
+        "glister"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "barelegged",
+        "revengement",
+        "Longland,",
+        "Tunstal"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "proponed,",
+        "Campegius,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Stokesley,",
+        "Stokesley,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "arbitrement.",
+        "Tunstal,",
+        "Vaysye,"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "eftsoons"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "spicula",
+        "ledunt."
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "committer",
+        "deflower",
+        "deflower"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Raynolds,",
+        "Gresham"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "misprision"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "gladder"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "rememembered",
+        "Megg,\"",
+        "dlffertur",
+        "to-morroiv\"",
+        "acknown,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Megg,",
+        "Megg,",
+        "dandleth",
+        "Megg!",
+        "Megg,",
+        "Megg,"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "inheretrix",
+        "Megg,",
+        "Megg,",
+        "mindeth"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "good-yere,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Tylle",
+        "Tylle"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "sorrier",
+        "malevokntla:",
+        "nosmet",
+        "seducemus,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "libertates",
+        "illesas,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Fitzjames,"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "cumber",
+        "Margret,",
+        "Utas",
+        "Megg,",
+        "Utas",
+        "javill.",
+        "javill"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Eliott,",
+        "Eliott",
+        "Eliott",
+        "Heywood"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "notus",
+        "tother",
+        "whitherside",
+        "soyleth",
+        "tother,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "assoyled",
+        "assoil"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "grippeth",
+        "founden",
+        "lese",
+        "lese",
+        "Alington",
+        "awork",
+        "accounteth",
+        "Allngton"
+      ],
+      "n": 24
+    },
+    {
+      "block": 106,
+      "words": [
+        "Margetj",
+        "escheator",
+        "escheator",
+        "clothman,",
+        "founden",
+        "tother",
+        "escheator.",
+        "wonnest"
+      ],
+      "n": 25
+    },
+    {
+      "block": 109,
+      "words": [
+        "leastwise",
+        "lese",
+        "Megg,"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Marget,",
+        "dlington,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Impellit"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "tother"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Bedell,",
+        "Tregonwell,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "t'one",
+        "tother."
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "lese",
+        "t'one",
+        "tother.",
+        "leastwise",
+        "tother.",
+        "tother,",
+        "damno"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "backside.",
+        "tother,",
+        "Aleyn",
+        "cumber",
+        "Utas",
+        "algorism"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Londinensi",
+        "celebri",
+        "literis",
+        "utcunque",
+        "versatus",
+        "egisset",
+        "Shyrevo",
+        "invictissimo"
+      ],
+      "n": 39
+    },
+    {
+      "block": 133,
+      "words": [
+        "firment",
+        "faxintque",
+        "perennem.",
+        "honorum",
+        "versaretur",
+        "improbaret,",
+        "nobilibus",
+        "furibus"
+      ],
+      "n": 29
+    },
+    {
+      "block": 134,
+      "words": [
+        "respiciens",
+        "coepit",
+        "persenescere.",
+        "subsecuta",
+        "adpetentis",
+        "senij",
+        "valetudo",
+        "deterior."
+      ],
+      "n": 38
+    },
+    {
+      "block": 136,
+      "words": [
+        "Chara",
+        "uxorcula",
+        "tumulum",
+        "Alicia"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "virentibus",
+        "vocet",
+        "privignis",
+        "novercae"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "juncti",
+        "poteramus",
+        "religioque",
+        "sinant.",
+        "societ",
+        "societ"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Puerorum,",
+        "Newcourt."
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Aldwych"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Manny"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Colte.",
+        "Newhall,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Dancy,",
+        "Cresacre.]"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "subsidy.]"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Isleworth,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Stilliard",
+        "Mercers,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Campeggio.]"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Tunstall",
+        "supputandi,\""
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "glister.",
+        "Clyster."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Goddes"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Longland,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Skelton's"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "all-ivere-it."
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Cresacre,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "spicula",
+        "pravisa"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "misprision"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Assertio",
+        "Lutherum,\""
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "PramunirC)"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "differtur"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Winkefield."
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Lewys"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "good-yere."
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Tylle",
+        "Tylle",
+        "Skelton,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Utas"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "javill.",
+        "Javel,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "soyleth.",
+        "Assoileth."
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "JEsop's"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "sely."
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Piepowder."
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "escbeator."
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "wannest.",
+        "Gettest"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "algorism"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Plowden)."
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "Singer-Gollancz,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Gratz,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "(Oellinger)."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Hoddesdon's",
+        "(Oellinger)."
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Aiington,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Bucklersbury:"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Campeggio,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Colte,"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Dancy,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Grocyn,"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Longland,"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "misprision"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Piepowder,",
+        "Steelyard",
+        "Stilliard,",
+        "Stokesley,",
+        "Tunstall,",
+        "Whitforde,"
+      ]
+    }
+  ],
+  "corrections": 7,
+  "correctionList": [
+    {
+      "ocr": "babeat",
+      "reading": "habeat"
+    },
+    {
+      "ocr": "findetb",
+      "reading": "findeth"
+    },
+    {
+      "ocr": "lllud",
+      "reading": "illud"
+    },
+    {
+      "ocr": "Coniers",
+      "reading": "Comers"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    },
+    {
+      "ocr": "reglus",
+      "reading": "regius"
+    },
+    {
+      "ocr": "fint",
+      "reading": "tint"
+    }
+  ],
+  "text": "data/texts/ia-lifeofsirthomasm00ropeuoft.txt",
+  "sha256": "3abce70777a4d83be0e2eb7392a9d7d6c7798e30dc144002675b96e1e4e5db15",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 40899,
+    "unknown": 380,
+    "readRate": 0.9907,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4737,
+      "tesseract": 41
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 24
+      },
+      "completeness": {
+        "ocr2Words": 41033,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 40899,
+        "ratio": 0.9967,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 40899,
+        "unread": 380,
+        "readRate": 0.9907
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 40848,
+        "unread": 378,
+        "readByList": 0,
+        "readRate": 0.9907
+      },
+      "la": {
+        "name": "Latin",
+        "words": 45,
+        "unread": 1,
+        "readByList": 4,
+        "readRate": 0.9778
+      },
+      "fr": {
+        "name": "French",
+        "words": 6,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8333
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      221
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 7,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E023: London: Burns & Oates, 1905; confirm on the title page"
+}

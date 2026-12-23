@@ -1,0 +1,892 @@
+{
+  "id": "ia-lourdesfranc00bensuoft",
+  "kind": "ocr-transcription",
+  "title": "Lourdes",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lourdesfranc00bensuoft",
+      "url": "https://archive.org/details/lourdesfranc00bensuoft",
+      "year": 1914,
+      "publisher": "London, Manresa Press",
+      "ocr": "lourdesfranc00bensuoft_djvu.xml",
+      "ocrSha256": "63d93326d57c9bc0fe11db466021152f3b0496d78378b3762401f6ce4087fe7e",
+      "leaves": [
+        0,
+        125
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "tesseract": 54,
+          "archive.org": 2520
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (54 of 2574 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 20420,
+  "unknownWords": 185,
+  "readRate": 0.9909,
+  "flaggedBlocks": 107,
+  "flagged": [
+    {
+      "block": 16,
+      "words": [
+        "Afait,"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "nrr"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Tarbes,",
+        "Tarbes;"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "miraculee"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Zaute-bourgeoise,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "piscines,"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Bernadette"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Borel?"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Argeles,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "brancardiers"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "catacombic"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "interloper"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Moderne,",
+        "brancardief",
+        "piscines."
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Borel",
+        "Borel",
+        "piscine,",
+        "gangrenous.",
+        "Oostacker."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "miracuUs"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Boissarie",
+        "miracule",
+        "miracule"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Boissarie,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "musketeer"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Vandenabeele"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Vandenabeele,",
+        "Nieurlet,",
+        "Hedezeele,",
+        "Dantois,]"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "Bardou.",
+        "renal"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Momeleu",
+        "(Tatrophie",
+        "dquin.",
+        "difficilement",
+        "facilement.",
+        "Amenee",
+        "I'a",
+        "I'appareil"
+      ],
+      "n": 12
+    },
+    {
+      "block": 84,
+      "words": [
+        "Touchet,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Juliette",
+        "Gosset,",
+        "centimetres"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Juliette",
+        "Gosset.",
+        "centimetres",
+        "centimetres."
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "miraculee",
+        "Boissarie's",
+        "Anvers,",
+        "everishness;",
+        "atrophy"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Anvers",
+        "Vorst"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "tW."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "finikin"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Bernadette,"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Juliette",
+        "Gosset"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Natalie",
+        "Audivin,"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Noemie",
+        "piscines,"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "Bardou"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Meunier,",
+        "centimetres"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Ferraud,",
+        "piscines."
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "neurasthenia",
+        "kilometres,",
+        "piscines,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Mourat",
+        "Simonet,",
+        "cystic"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "myelitis"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "centimetres,",
+        "centimetres."
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "piscines"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "rniracules"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "nullified,"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "ombrellino,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "adoronsV",
+        "adoronsT"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Sauvez-nous,",
+        "perissonsT",
+        "Sauvez-nous,",
+        "perissonsT'",
+        "plainsong"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "VieV"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "guérissez",
+        "guérissez"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Hosannal",
+        "Hosannal"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "ombrellino"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "etes"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "guéri!"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "ayez"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Ayez",
+        "pitie"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Tarbes,"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "centimetres"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Bardou"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "miracules"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "miracules."
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "piscines",
+        "piscines."
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "deepish"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Bethesda"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "miracules",
+        "brancardiers",
+        "brancardiers.",
+        "iniracule"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "brancar-diers",
+        "brancardier",
+        "piscines"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "ombrellino"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "guérissez"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "guérissez"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "etes",
+        "Dieul"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "ombrellino",
+        "Viet",
+        "rnalade!",
+        "fentendel"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Boissarie;"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "piscines,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Bernadette,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "guérissez"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "iniracules"
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Deschamps,"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Euphrasie",
+        "Bosc,"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "Sansen,",
+        "endo-pericarditis"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "Emilie,"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "piscines;",
+        "Lansman,",
+        "traumatism"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "disembowelment.",
+        "Deschamps'",
+        "lesi07i",
+        "piscine,"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Boissarie"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "Honorie",
+        "puru-lent",
+        "arthritis"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Bernadette,",
+        "Apostolicam"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Noelites",
+        "tuba"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "brancardiers",
+        "piscines."
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "^UfA^^"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Bernadette"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Affliciorum",
+        "piscine"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "tuberoses.",
+        "Paritura,"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "dierSy",
+        "piscines"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Goodier,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Jarrett,",
+        "Jarrett,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "circu-ation"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Trotman."
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Antigonish,"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Maisie"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Joyce,"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Dease."
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Atteridge."
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "T-ourdes."
+      ]
+    }
+  ],
+  "corrections": 8,
+  "correctionList": [
+    {
+      "ocr": "dehberate",
+      "reading": "deliberate"
+    },
+    {
+      "ocr": "scizes",
+      "reading": "seizes"
+    },
+    {
+      "ocr": "liiy",
+      "reading": "lily"
+    },
+    {
+      "ocr": "scize",
+      "reading": "seize"
+    },
+    {
+      "ocr": "scize",
+      "reading": "seize"
+    },
+    {
+      "ocr": "Eugenie",
+      "reading": "Eugenic"
+    },
+    {
+      "ocr": "scizes",
+      "reading": "seizes"
+    },
+    {
+      "ocr": "vvork",
+      "reading": "work"
+    }
+  ],
+  "text": "data/texts/ia-lourdesfranc00bensuoft.txt",
+  "sha256": "21c43b652706ad309af7ffb7e641f6655e1171c6ca78bb30b253c3ef44278591",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 20420,
+    "unknown": 185,
+    "readRate": 0.9909,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "tesseract": 54,
+      "archive.org": 2520
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 12
+      },
+      "completeness": {
+        "ocr2Words": 20451,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3,
+          9
+        ],
+        "leavesOutOfOrder": [
+          13
+        ],
+        "outputWords": 20420,
+        "ratio": 0.9985,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 20420,
+        "unread": 185,
+        "readRate": 0.9909
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 20283,
+        "unread": 177,
+        "readByList": 0,
+        "readRate": 0.9913
+      },
+      "fr": {
+        "name": "French",
+        "words": 128,
+        "unread": 8,
+        "readByList": 21,
+        "readRate": 0.9375
+      },
+      "la": {
+        "name": "Latin",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      125
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 1,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E052: London, Manresa Press, 1914 (catalog record, unchecked); read the title page before using the credit"
+}

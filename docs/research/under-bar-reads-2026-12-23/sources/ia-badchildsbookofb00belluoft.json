@@ -1,0 +1,225 @@
+{
+  "id": "ia-badchildsbookofb00belluoft",
+  "kind": "ocr-transcription",
+  "title": "The Bad Child's Book of Beasts",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1918; the scanned printing is of 1918.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "badchildsbookofb00belluoft",
+      "url": "https://archive.org/details/badchildsbookofb00belluoft",
+      "year": 1918,
+      "publisher": "London : Duckworth",
+      "ocr": "badchildsbookofb00belluoft_djvu.xml",
+      "ocrSha256": "d68503df34167a0ac0d044d9e67ccdbd03546ffd5196a840530e3fb060b9ac7f",
+      "leaves": [
+        0,
+        61
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 326,
+          "tesseract": 2
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (2 of 328 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 1140,
+  "unknownWords": 21,
+  "readRate": 0.9816,
+  "flaggedBlocks": 16,
+  "flagged": [
+    {
+      "block": 11,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "jape."
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Yak",
+        "Yak."
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Yak"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "kittenish"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Dromedary",
+        "Dromedary",
+        "Kurd."
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "coka"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "platinum."
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "squawk",
+        "Mu-se-um."
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Marmozet"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Marmoset"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Camelopard",
+        "Camelopard,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "hornlets"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "arrowroot"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Cariboo:"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "'Polly-wog/"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-badchildsbookofb00belluoft.txt",
+  "sha256": "df7eae38c2d641acf4b264a0b988fcb97a5d8b5ace56861dc22db284cd3e4d17",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 1140,
+    "unknown": 21,
+    "readRate": 0.9816,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 326,
+      "tesseract": 2
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 0
+      },
+      "completeness": {
+        "ocr2Words": 1117,
+        "shortLeaves": [],
+        "leavesLostText": [
+          3
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 1140,
+        "ratio": 1.0206,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 1140,
+        "unread": 21,
+        "readRate": 0.9816
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 1140,
+        "unread": 21,
+        "readByList": 0,
+        "readRate": 0.9816
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      61
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E049: London: Duckworth, 1918 (catalog record, unchecked); read the title page before using the credit"
+}

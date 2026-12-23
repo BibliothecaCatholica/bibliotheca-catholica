@@ -1,0 +1,7667 @@
+{
+  "id": "ia-OfGodAndHisCreatures",
+  "kind": "ocr-transcription",
+  "title": "Of God and his Creatures: an annotated translation (with some abridgement) of the Summa contra gentiles of Saint Thomas Aquinas",
+  "author": "Thomas Aquinas",
+  "rights": "Public domain in the USA. First published 1264; the scanned printing is of 1905.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "OfGodAndHisCreatures",
+      "url": "https://archive.org/details/OfGodAndHisCreatures",
+      "year": 1905,
+      "publisher": "Burns & Oates",
+      "ocr": "OfGodAndHisCreatures_djvu.xml",
+      "ocrSha256": "1a5b22fd1727fb249628fd356a2cd6c83a536b5e8fc4e625bba0acd4edc2e1fb",
+      "leaves": [
+        13,
+        452
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 22914,
+          "tesseract": 2144
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (2144 of 25058 lines). The scanner's \"Digitized by Google\" stamp was dropped on 517 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 293446,
+  "unknownWords": 3079,
+  "readRate": 0.9895,
+  "flaggedBlocks": 871,
+  "flagged": [
+    {
+      "block": 9,
+      "words": [
+        "Etbicus\""
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Humaniores,",
+        "Ethicus"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "maintainable,"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "vij"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Frette,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "sape",
+        "vertas."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "vij"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "WiUnumasttrii,",
+        "Seftembris"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Lightmindedness"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "xij"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "xvj"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "directe",
+        "considerationem.]"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "TL-Oftbe"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "reahis"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "(rudissimi",
+        "idiota).",
+        "phers"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "beargue",
+        "elec-",
+        "retricians;",
+        "cognises",
+        "molecular",
+        "matthe",
+        "pheknown",
+        "nomena"
+      ],
+      "n": 13
+    },
+    {
+      "block": 81,
+      "words": [
+        "Metaphysica,",
+        "napp."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "sophistic"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "philoso-",
+        "phers",
+        "natu-themselves",
+        "ral"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "lightmindedness"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Vlll-Ofthe",
+        "ftidently",
+        "Nomiand",
+        "vtbat"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "IX-Tbe"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "adstration,",
+        "versary,'",
+        "medi-",
+        "aeval",
+        "demonthe"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Xl-Reje&ion"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Naam"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "bedoes",
+        "adhial"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "posit"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Xlll-Reasons",
+        "posit",
+        "posit",
+        "exany",
+        "HfteL)",
+        "Compositionem",
+        "compmere",
+        "affirmaheavens"
+      ],
+      "n": 11
+    },
+    {
+      "block": 111,
+      "words": [
+        "monious"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "molecular",
+        "Bodder",
+        "(DeFu/.",
+        "nebular",
+        "molecular",
+        "teleologist,",
+        "molecular"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "movetur",
+        "movetur,"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "exsignifies",
+        "remotio.",
+        "affirma-",
+        "imtively,",
+        "(TAysics,",
+        "posit",
+        "reprebiology).",
+        "lasent"
+      ],
+      "n": 9
+    },
+    {
+      "block": 128,
+      "words": [
+        "XVl-That"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "posit",
+        "necesthat",
+        "eter:"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "educe",
+        "posited",
+        "combinable."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "XX-TAat"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "stategrowth",
+        "educing",
+        "tentiality",
+        "acenim",
+        "unicording",
+        "untur,",
+        "colligata",
+        "respectu"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "XXl-That"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "XXll-That"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "chapt",
+        "preme"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "(accidentia",
+        "possi-",
+        "•piduantia).",
+        "bilitics"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "aclual",
+        "apdistinction",
+        "pearances",
+        "SubjeS",
+        "percipere;",
+        "objetl",
+        "actualised.",
+        "instituof"
+      ],
+      "n": 12
+    },
+    {
+      "block": 148,
+      "words": [
+        "actualise"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "per-feftly"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "ciple",
+        "satisfac-definite"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "positing",
+        "posit",
+        "posited"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "mtentiof",
+        "Qhap.",
+        "(Sarace-",
+        "ncrum",
+        "loquentium)",
+        "avro",
+        "ttvai.",
+        "abstractissimum,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 160,
+      "words": [
+        "conceivability"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "rjv",
+        "tlvai,",
+        "aftually",
+        "bemodelled",
+        "plenissimum)",
+        "diffeof",
+        "rentia",
+        "exisorder,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 162,
+      "words": [
+        "Philosoable",
+        "phy,\"",
+        "Aristote-",
+        "comconceptual,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "pantheas",
+        "neo-Kanism.",
+        "tian",
+        "conmore",
+        "mediae",
+        "adprehending"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "XXVlll-That"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "fection",
+        "individualise",
+        "stan-which",
+        "limita-ences."
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "pergolden"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "abstracl",
+        "Concretionem"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "XXXl-Thatthe",
+        "productivity",
+        "productivity",
+        "produc-tivity,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "xto/0£\"'>",
+        "cepted,",
+        "taktrine",
+        "synonyma",
+        "homonyma"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "homonyma,"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "posit"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "susorigin",
+        "ceptible",
+        "apsense:",
+        "phepears,",
+        "nomena",
+        "appearlarge",
+        "moance,",
+        "individualize"
+      ],
+      "n": 9
+    },
+    {
+      "block": 198,
+      "words": [
+        "noumena.",
+        "attachingto",
+        "noumena,",
+        "thoughtname'",
+        "imt"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "volve",
+        "(ircpas);",
+        "adeperfeclion",
+        "(tcXos).",
+        "hyporeached:",
+        "tence",
+        "Asiaticlasts."
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "XL-Tbat"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "XLll-That"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "XLlll-That"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "abstrafi",
+        "abstraflum",
+        "avrb",
+        "oV.",
+        "abstraft",
+        "tantaevil,",
+        "perfeftum:",
+        "neglectat"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "cipient."
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "per-feftion:"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Metaactuality",
+        "comphysics,",
+        "exchuheness",
+        "JoSn9",
+        "completeprefer",
+        "adtuality",
+        "Perof",
+        "sonality,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 231,
+      "words": [
+        "developmanner",
+        "imtime"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "XIN-That"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "objeft",
+        "aft",
+        "objeft",
+        "perfefted"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "posits",
+        "miftness,",
+        "{guidditates",
+        "self-con-scious",
+        "aftivity.",
+        "aftivity"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Electhat",
+        "undervolcanic",
+        "conparticular,",
+        "cerned,",
+        "lava,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "nicable:",
+        "municable"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "derstanding",
+        "posited",
+        "posited",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "collocatio.",
+        "ongoings,",
+        "perfeftly:",
+        "commuperfectly",
+        "comknows",
+        "inasthe",
+        "undersame"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "lAl-Reasons"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "a6tualised,",
+        "aftualised",
+        "a6tualises"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Xoyo?,",
+        "mentale)",
+        "Maher's",
+        "cognisable",
+        "intellecta,",
+        "yerbum",
+        "mentale.",
+        "schoolman,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "crea-the",
+        "molecular",
+        "plication",
+        "interacting",
+        "be-tude,?all"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "solipsism,",
+        "(simiRtudo)",
+        "ne-tween",
+        "cessary",
+        "solipsism?"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "telligent",
+        "LIV-Thatthe",
+        "posits"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "aptiof",
+        "potena",
+        "tial,",
+        "poten",
+        "tiabe",
+        "lity,",
+        "creacreature.",
+        "estures"
+      ],
+      "n": 11
+    },
+    {
+      "block": 265,
+      "words": [
+        "Newimage,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "INl-That"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "all-perfeft"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "intues"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "underthe",
+        "knowvalued",
+        "arguprinciples.",
+        "intue'",
+        "intues",
+        "readyhis",
+        "soundmade",
+        "syllogiser"
+      ],
+      "n": 11
+    },
+    {
+      "block": 286,
+      "words": [
+        "combinable"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "bydiffe-rent",
+        "(compositione),"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "LIX-Tbattbe"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "vihat-ness",
+        "(quidditas,"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "nereasonings:",
+        "atas",
+        "cogniassociation"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "signata)"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Avicenney",
+        "sq.",
+        "(Alcan,",
+        "signata",
+        "effidefinite",
+        "cient",
+        "Cosmokgia,",
+        "Bodder,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 319,
+      "words": [
+        "tentially,",
+        "sq.",
+        "poabstract"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "co-incide"
+      ]
+    },
+    {
+      "block": 321,
+      "words": [
+        "oppo-"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "LXVW-That"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "acls",
+        "hypothecically",
+        "vious",
+        "conwhat",
+        "tingent",
+        "necesuncertainty,",
+        "sarily",
+        "depenhave"
+      ],
+      "n": 15
+    },
+    {
+      "block": 331,
+      "words": [
+        "fallacia",
+        "accidentis\\",
+        "(compdsitam),",
+        "(drvisam).$",
+        "compositionis",
+        "divisionis."
+      ]
+    },
+    {
+      "block": 332,
+      "words": [
+        "Fallacia",
+        "pothetically",
+        "causative",
+        "ele-",
+        "diviso.",
+        "tradi-any",
+        "proxi-",
+        "minican"
+      ],
+      "n": 9
+    },
+    {
+      "block": 336,
+      "words": [
+        "aftualised."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "LXIX-TAat",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Qemral"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "infi-",
+        "nite",
+        "tude?",
+        "enti-",
+        "Molinist"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "un-superimposition,",
+        "derstand"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "disin",
+        "pute",
+        "Molinists",
+        "(Destrufio",
+        "destrucomplete,",
+        "8'tonum,"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "stealetb"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "twecn",
+        "remem-contraries"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "potenti-",
+        "in-ality,",
+        "contem-",
+        "plation"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "LXXIU-Thatthe",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "(Chapp.",
+        "LXXlV-That"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "subperfect",
+        "beoffered",
+        "nisusf",
+        "tween",
+        "aft",
+        "aft",
+        "disthe",
+        "appetitindt."
+      ],
+      "n": 10
+    },
+    {
+      "block": 378,
+      "words": [
+        "augmen",
+        "multipliable"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "conjunctively"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "LXXVII-r>W"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "LXXVlIl-That"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "tura",
+        "tura"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "LXXXl-That"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "partakable"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "obantecedent",
+        "jedt",
+        "creaof",
+        "beall",
+        "tween",
+        "reit",
+        "quisite",
+        "perperfecl"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "LXXXll-Arguments"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "argu-not"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "LXXXlll-That"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "enti-the",
+        "tative",
+        "repug-",
+        "nances",
+        "mur-",
+        "mur",
+        "conjoining"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "LXXXVl-That",
+        "aft",
+        "dimwe"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "(munimentum)"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "bonitatem"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "LXXXVIII-Zto"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "elsetremity,",
+        "/Joi-A^im.",
+        "irpocujpco-t?.",
+        "sq.;",
+        "sq.;",
+        "Ethicus"
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "repraesentatur)",
+        "tus",
+        "(dgam."
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Maher's"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "XCI-Thaz"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "weare",
+        "towhomwewish",
+        "oragain"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "sq.,",
+        "4Sovn,",
+        "xapd.",
+        "Trotag."
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "XCll-In",
+        "posited"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "XClll-T&atsn"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "(Chapp.",
+        "hberalis."
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "(tempe-",
+        "nn."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "XGIV-Thatthe"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "ture’",
+        "corol-",
+        "lary",
+        "naman."
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "XCV-Tbat"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "(similitudinarie),"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "InUlUctus."
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "antece-as",
+        "aft,",
+        "intelUBus",
+        "principiorum",
+        "Pla-",
+        "diavoua.",
+        "voys"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "XCVII-Z74Za:"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "XCVUI-That"
+      ]
+    },
+    {
+      "block": 480,
+      "words": [
+        "exdown",
+        "prohibens,",
+        "orthofor",
+        "dox,",
+        "consentient",
+        "tegetatiya,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "communicator",
+        "elec\\",
+        "Lav,"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "fluens)."
+      ]
+    },
+    {
+      "block": 501,
+      "words": [
+        "rte",
+        "tike",
+        "vtine",
+        "haJe"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "dethe",
+        "incompaphilosophy",
+        "tibili"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "(Chapp.",
+        "(Chapp.",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Vl-That"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "puractuality/",
+        "conactuality/",
+        "identiappears",
+        "nefication",
+        "cessary,",
+        "unhas",
+        "Chapp.",
+        "Reafity,"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "lationes",
+        "rationts).",
+        "opposi-",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "XlV-Thatthe",
+        "ceptual,",
+        "appre-potentialities?"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "rptros",
+        "avOpamos",
+        "argu-that"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "dryf"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "kypothesi",
+        "tence"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "causative",
+        "aftualisation"
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "motherthough",
+        "uniall",
+        "Prias",
+        "mordial",
+        "prothat",
+        "Digitizec]"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "(creaturedom)"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Chapp.",
+        "'creaturedom.'"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "r6de",
+        "Tt,",
+        "rowvde",
+        "actualised:",
+        "determina-",
+        "menonce",
+        "tal",
+        "prinbeings."
+      ],
+      "n": 9
+    },
+    {
+      "block": 573,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "ovcia"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "Will-aétion"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "will-adtion",
+        "will-adtion"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "argutional",
+        "(mttlTtgibilia)",
+        "objeel,",
+        "appreargue",
+        "hension.",
+        "rareties"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "composito;",
+        "diviso9"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "peand",
+        "notwithnance",
+        "xxxiix"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "XXNl-Thatthe"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "dhirnst",
+        "(Chapp.",
+        "possibiworld",
+        "Thereincludes",
+        "naexpress"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "besense,",
+        "evointo",
+        "lution",
+        "neif",
+        "cessity,",
+        "actualisable,",
+        "possithis",
+        "disas"
+      ],
+      "n": 13
+    },
+    {
+      "block": 609,
+      "words": [
+        "pro-dudtion"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "molecules,",
+        "effedt",
+        "effedt,",
+        "prinof",
+        "ciple",
+        "theNeo-Platonists;"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "crea-a",
+        "poten-",
+        "MternitateMundi,",
+        "Murmu-",
+        "tiality"
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "mentator,",
+        "sibly"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "posited,"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 641,
+      "words": [
+        "Chapp.",
+        "localise"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "Tlace",
+        "(t6wos)",
+        "cornbody.",
+        "munication",
+        "(m-spicere)",
+        "ctSos",
+        "cISos.",
+        "ctSos"
+      ],
+      "n": 10
+    },
+    {
+      "block": 651,
+      "words": [
+        "(Chapp.",
+        "archetypical",
+        "Chapp.",
+        "supcresscntial",
+        "tian"
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "totalis"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "bim",
+        "nas",
+        "Thysics,"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "subsequence",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "advaneternity,",
+        "extage",
+        "hausted"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "subjcft-matter;",
+        "dissectingroom,",
+        "riparo-pHsico-antitbeological",
+        "atrophy"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "ov",
+        "ycvoficvov",
+        "ovSevos",
+        "preis",
+        "yevduevov",
+        "éx",
+        "pndevos"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "ueh,"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "eJil",
+        "Evolu-",
+        "tween",
+        "tinction",
+        "relatiyesy"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "indepen-"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "essentialities."
+      ]
+    },
+    {
+      "block": 689,
+      "words": [
+        "XIAV-That"
+      ]
+    },
+    {
+      "block": 690,
+      "words": [
+        "priyatiyum."
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "tfie"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "XLV-TAe"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "vidence",
+        "speculacreated",
+        "unimankind,",
+        "irresix,",
+        "dealin",
+        "proformer"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "{honorabilius)"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "YANW-That",
+        "*in-telle<5tual",
+        "agendi).",
+        "(moventur)",
+        "(moventia",
+        "seipsa)",
+        "aflioms,",
+        "aclion."
+      ],
+      "n": 10
+    },
+    {
+      "block": 706,
+      "words": [
+        "firee"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "(imptrium)"
+      ]
+    },
+    {
+      "block": 709,
+      "words": [
+        "Phaedrus,",
+        "momen-"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "intellec-",
+        "tual",
+        "cogifativa,",
+        "cogitativa",
+        "existimatione,",
+        "cogjitatiVa."
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "XUX-That"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "formafts,",
+        "Xoyos,",
+        "objeB",
+        "conta-",
+        "minatio,",
+        "effigiatum,",
+        "exterius",
+        "figuratum,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 721,
+      "words": [
+        "lAll-That"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "adtualisation"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "tinction",
+        "actualisation,",
+        "aeeidens,",
+        "actualised,",
+        "Etbkus,",
+        "actualisation"
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "cognisable",
+        "cognisable",
+        "subsistens,"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "chlorine,"
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "mixtio",
+        "(/ufit)",
+        "conjksio",
+        "(icpaiaris).",
+        "comf",
+        "hydrogen",
+        "dynamist",
+        "molecules,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 740,
+      "words": [
+        "pulsive.",
+        "Dynamism",
+        "thedeter-versely,",
+        "minable,",
+        "contaBus,",
+        "conjusio;",
+        "mixtio>"
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "essenti-tence"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "molecular",
+        "molecular",
+        "telligence"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Bodder,",
+        "Psycbokgia",
+        "Ratumafts,",
+        "corpuscles,",
+        "pofc"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "INll-P/ato",
+        "Pfuedoy",
+        "Pbadrus9",
+        "repug-",
+        "nance,",
+        "Pla-"
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "conjoint"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "sensory",
+        "sensory"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Phaedrus,"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "fagon"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "LVlll-That"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Tohtica,",
+        "Ovpfc",
+        "irascibiRs)",
+        "kiriBvfuai",
+        "concupiscibilis)",
+        "(Bddder,",
+        "Psycbologia",
+        "RationaTts,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 766,
+      "words": [
+        "Tinueus,"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "foyxos",
+        "Tmaus",
+        "vovs,",
+        "Ovjifc,",
+        "hnOvpia,",
+        "Tinutus,",
+        "allocated"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "ontogenetic",
+        "phylogenetic"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 774,
+      "words": [
+        "abtruse",
+        "Chapp.",
+        "(passfyus)"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "(intel-ledus",
+        "vcfc",
+        "TraBrjruc6<;),",
+        "(intelleclus",
+        "vovq",
+        "oWaros,",
+        "vovs),",
+        "vovs"
+      ],
+      "n": 13
+    },
+    {
+      "block": 776,
+      "words": [
+        "Psycbologia,",
+        "sq."
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "Lethielleux,",
+        "iraOrjriKos",
+        "vovc",
+        "kcu",
+        "avev",
+        "tovtov",
+        "ovOkv",
+        "voci"
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "intel-le&,—intelletus",
+        "airrov",
+        "clvoi",
+        "ohSifxlav",
+        "rj",
+        "ravrrjv"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "vovs",
+        "(Bodder,",
+        "Psycbologia,"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "gible",
+        "intelligibilis",
+        "intelligibilis",
+        "Bodder,",
+        "Psycbologia,"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Mailer's",
+        "passivus"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "vovs",
+        "dwAoUv",
+        "éorì",
+        "xai",
+        "prbevi"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "ivdytcrj",
+        "hrtl",
+        "tyuyrj",
+        "cutu",
+        "tva",
+        "yap",
+        "icuAvct",
+        "dXkArpwv"
+      ],
+      "n": 12
+    },
+    {
+      "block": 788,
+      "words": [
+        "Abu",
+        "Walid",
+        "Roschd"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Tkeatetus,"
+      ]
+    },
+    {
+      "block": 790,
+      "words": [
+        "amide?,"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "DestruBio",
+        "destruBionum",
+        "Averroisme,",
+        "humaniti",
+        "fivante",
+        "tel",
+        "semble",
+        "itre"
+      ],
+      "n": 16
+    },
+    {
+      "block": 794,
+      "words": [
+        "continuatio",
+        "(ittishVw"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "tasms....",
+        "poten-intellect",
+        "tial",
+        "Sumtna",
+        "vity",
+        "Commen-",
+        "artt.",
+        "Averroistic"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "indi-",
+        "sq.;",
+        "sensory",
+        "fis",
+        "cogi-"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "tatiya,"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "intel-intellect",
+        "aQfte"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "intel-",
+        "conttnuatio",
+        "(ittisal)",
+        "phan-"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "LX-TAat",
+        "(Yts"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "cognoscitiva.",
+        "cogitatiy*",
+        "cogitatiya",
+        "mative",
+        "poten-as",
+        "tial"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "posit"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "adtualisation",
+        "aftualisation",
+        "aftualisation",
+        "conative,",
+        "recolle8'wny",
+        "adtua-",
+        "lity",
+        "objedts"
+      ],
+      "n": 9
+    },
+    {
+      "block": 808,
+      "words": [
+        "actualisation,",
+        "frrcXcgcia,"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "aftualisation"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "LXl-That",
+        "adtualisations"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Destruilivum",
+        "considerationis.",
+        "actualisations",
+        "Ouoptlv,",
+        "intelledtual",
+        "actualisation,",
+        "unitate",
+        "telle"
+      ],
+      "n": 13
+    },
+    {
+      "block": 818,
+      "words": [
+        "IntelleBus",
+        "intelkStus,",
+        "organi",
+        "aBus,",
+        "communicat",
+        "adminicula",
+        "ris",
+        "intelleftus,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 823,
+      "words": [
+        "actualised)",
+        "totle",
+        "(actualised,"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "rov",
+        "fidvov",
+        "QvpaOcv",
+        "iirturianu",
+        "0ciov",
+        "clvcu",
+        "fiovov",
+        "intelthe"
+      ],
+      "n": 25
+    },
+    {
+      "block": 827,
+      "words": [
+        "ἐπιπλωσμός"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "predis-",
+        "materialis.",
+        "potentowns",
+        "tial",
+        "kovs",
+        "Philototle;",
+        "Avenroes"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "kirjfftfrii^",
+        "coniviTtfafrnp",
+        "itrriv",
+        "vAuco?",
+        "kovs,",
+        "coucm?",
+        "wwtuclhi",
+        "tinually"
+      ],
+      "n": 27
+    },
+    {
+      "block": 832,
+      "words": [
+        "a6lualising",
+        "aCtualising",
+        "posited"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "LXIV-TAtf"
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "mixtum)."
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "Venet.",
+        "materialtemperament"
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "LXV-TAat"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "IntelleSi"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Sensory"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "animay"
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Dt",
+        "animOy",
+        "sensory",
+        "aesHmativa",
+        "dc-",
+        "LXVII-jigain"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "(Chapp.",
+        "formt",
+        "imjudgements,"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "IntiUeB.",
+        "Avem-",
+        "uninot",
+        "versals",
+        "rity"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "congruence"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "(Bodder,",
+        "Psyckokgia,",
+        "inor-has",
+        "ganic;",
+        "\\utpurr6s",
+        "actualise",
+        "actualises"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "evolu-",
+        "ravt,",
+        "intelli-tion,",
+        "tween",
+        "sensory",
+        "chiselling",
+        "intelledtual"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "intelledt,"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "adtualisation"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "telledt"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "tial",
+        "poten-men"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Bodder,",
+        "Thaulerus",
+        "aninue,",
+        "vovq",
+        "\\wpurr6cy"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "dfuyrjc",
+        "airadyc",
+        "&ra0cc",
+        "afiiyrj.",
+        "7rcpi",
+        "tov",
+        "vov",
+        "xal"
+      ],
+      "n": 9
+    },
+    {
+      "block": 861,
+      "words": [
+        "acStualisation",
+        "intelledt",
+        "fwptov,",
+        "yivuxmuv"
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "refrigerator",
+        "sensory",
+        "potentiis"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "in-telle&t",
+        "wabyrixos",
+        "vovc",
+        "$0apróc."
+      ]
+    },
+    {
+      "block": 867,
+      "words": [
+        "continuatio",
+        "('DestruBio",
+        "de-stru&ionum,"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "Avcrroists"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "multipliable,",
+        "intelleft",
+        "beatitudine,",
+        "operandi",
+        "(Destructia",
+        "destruc-tionum,"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Averroism;"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "doit",
+        "AViceme;"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "phdosophe,",
+        "l'Averroisme,"
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "unitate"
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "{continuatid)"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "conjoins"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "cogitatfoa"
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "cogitatha"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "cogitativa",
+        "intelli-it",
+        "gence"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "vovc",
+        "EtinUlIigit",
+        "xupcoToc,",
+        "AristouUs",
+        "inteUeBum",
+        "fassibilem",
+        "firtutem",
+        "cogi-"
+      ],
+      "n": 14
+    },
+    {
+      "block": 904,
+      "words": [
+        "conative"
+      ]
+    },
+    {
+      "block": 905,
+      "words": [
+        "uniformities",
+        "anaesthetics.]"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "Averroists"
+      ]
+    },
+    {
+      "block": 907,
+      "words": [
+        "sensory"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Pfucdrus,"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "'uUogus",
+        "tnUlkBuaUj,",
+        "totle,"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "phan-",
+        "hominen)",
+        "tasms",
+        "indi-"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "Averroists"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "(payraaCa",
+        "sq.),",
+        "phan-",
+        "imaginatio,",
+        "tasm.\"",
+        "Wordscalled",
+        "intelworthian"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "actualised",
+        "comatose"
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "sensa-history",
+        "<rstimativa."
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Receptione",
+        "propinqua",
+        "1'AbW",
+        "Ecalle"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "maniire"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "proprement",
+        "dite.",
+        "Bodder,",
+        "TsycMogia,",
+        "Beyrurh,",
+        "transla-",
+        "inteWtgent"
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Bredin,"
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "revivable",
+        "apprebenstpa",
+        "sensibiUs,",
+        "underfaculty",
+        "colanimals",
+        "lecled",
+        "bethe",
+        "tween"
+      ],
+      "n": 19
+    },
+    {
+      "block": 926,
+      "words": [
+        "preserres",
+        "facul-",
+        "fTitle"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "wol£",
+        "<estimatfta"
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "ittisdl9",
+        "tivety",
+        "aninue",
+        "beatitudine,",
+        "IntelleQus"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "tnm",
+        "intelleSu",
+        "possibili]"
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "yiam",
+        "motoris,",
+        "yiam",
+        "ultinue",
+        "perfectiouis,",
+        "yiam",
+        "forme"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "RecolleSions"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "sensory.",
+        "sensory"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "/ticv",
+        "6/xot'ws",
+        "Bodder,",
+        "Tsychokgia"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "xai",
+        "óvvápe",
+        "ws,",
+        "ov",
+        "pv",
+        "duoiws",
+        "piv",
+        "pabetv"
+      ],
+      "n": 9
+    },
+    {
+      "block": 941,
+      "words": [
+        "{naturis)."
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "versals,"
+      ]
+    },
+    {
+      "block": 944,
+      "words": [
+        "geometer's"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "ise,'",
+        "universalise,'",
+        "condomestic",
+        "undertour",
+        "Hippias",
+        "Individuatio",
+        "Jit",
+        "materiam"
+      ],
+      "n": 15
+    },
+    {
+      "block": 952,
+      "words": [
+        "in-telledt"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "paedagogy.",
+        "Ueberweg,",
+        "Tkilosopky,",
+        "deve-body;",
+        "lopment"
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "illuminacognise",
+        "ramout",
+        "bling",
+        "rememposition",
+        "argu-"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "actualised,"
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "xadoXov",
+        "xai",
+        "xat.",
+        "$voic,",
+        "ro",
+        "yeyvopevoy",
+        "Paty,",
+        "olov"
+      ],
+      "n": 11
+    },
+    {
+      "block": 963,
+      "words": [
+        "LXXVlI-That",
+        "actualise",
+        "dematerialised,'",
+        "tellectual",
+        "dematerialising'",
+        "dematerialised,",
+        "phan-",
+        "corre-tasms"
+      ],
+      "n": 9
+    },
+    {
+      "block": 965,
+      "words": [
+        "positing",
+        "posit",
+        "posit",
+        "posited"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "LXXVlIl-That",
+        "AEHve",
+        "IntelleEl",
+        "perfedtion",
+        "vXif,",
+        "alriov",
+        "woirjriKov,"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "avayKt)",
+        "kui",
+        "^vyri",
+        "vtriipxav",
+        "ravraq",
+        "toq",
+        "aclive",
+        "intelacknowledgement,"
+      ],
+      "n": 16
+    },
+    {
+      "block": 968,
+      "words": [
+        "óc",
+        "olov",
+        "ro"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "\\iapior6c:",
+        "tlvai....",
+        "ohii",
+        "fitfuyfiat",
+        "ewfiart.",
+        "tvvapu",
+        "irwc",
+        "vorira,"
+      ],
+      "n": 41
+    },
+    {
+      "block": 970,
+      "words": [
+        "fi",
+        "jcara",
+        "Ivvafjuv",
+        "irporipa",
+        "kv",
+        "cW,"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "karà",
+        "δίναμιν"
+      ]
+    },
+    {
+      "block": 973,
+      "words": [
+        "oby",
+        "Gre",
+        "ov"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "xwotflrfleic",
+        "fxovov",
+        "tnrtp",
+        "separatum",
+        "(separatum)",
+        "rovro",
+        "jiovov",
+        "adavarov"
+      ],
+      "n": 10
+    },
+    {
+      "block": 975,
+      "words": [
+        "Traité"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "ael",
+        "yap",
+        "ovhk"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "Philoponus",
+        "rovro",
+        "kv",
+        "pitrp"
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "yap",
+        "ovrog",
+        "iravra",
+        "ytyvofieva",
+        "Rodier,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "aXX'",
+        "ov\\",
+        "piv",
+        "rati,",
+        "ov",
+        "&ydynj",
+        "afia",
+        "Otvpily].'"
+      ],
+      "n": 37
+    },
+    {
+      "block": 983,
+      "words": [
+        "hrav",
+        "Oevpjj,"
+      ]
+    },
+    {
+      "block": 985,
+      "words": [
+        "(substantiam"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "waBog",
+        "voiiv.",
+        "Siavoeladai",
+        "voely",
+        "Sidvoia",
+        "vovt",
+        "Jin.",
+        "(yfaxy)"
+      ],
+      "n": 21
+    },
+    {
+      "block": 988,
+      "words": [
+        "dividualised,"
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "Armenus",
+        "Abu",
+        "Algazali,",
+        "Pkilosopkets,",
+        "Destruens",
+        "Algazali",
+        "subjedt.",
+        "oucovfUvri,"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "{stramentum",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "Stramentum",
+        "imknowledge",
+        "ohjectum",
+        "termine",
+        "ohjectum",
+        "(intettgitur)."
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "ads.'"
+      ]
+    },
+    {
+      "block": 998,
+      "words": [
+        "privathings",
+        "bnOvfua",
+        "Ovpfc,",
+        "(Bekker's",
+        "vovctext,",
+        "beremembering",
+        "lieve",
+        "Etbicus,"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "LXXXlI-That"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "a6tive"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "underiv,",
+        "everythere"
+      ]
+    },
+    {
+      "block": 1003,
+      "words": [
+        "(aXoycx),",
+        "isable,",
+        "educable",
+        "\\oyu>;",
+        "ἐδος"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "etanimalis)"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "assailable"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "Deanima,",
+        "evoto",
+        "lution",
+        "opfor",
+        "ponents",
+        "preto",
+        "doei",
+        "preout"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1025,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "(Chapp.",
+        "Annelid",
+        "dectso),",
+        "decisionem),",
+        "Annelid",
+        "actualisation"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "tradueianism,",
+        "(traducitur)",
+        "Annelid,",
+        "eartht",
+        "ganglia",
+        "resto-",
+        "rative",
+        "Mothe"
+      ],
+      "n": 17
+    },
+    {
+      "block": 1030,
+      "words": [
+        "LXXXVU-TAat",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1031,
+      "words": [
+        "subjedt-matter:"
+      ]
+    },
+    {
+      "block": 1032,
+      "words": [
+        "(areAc'xcto,"
+      ]
+    },
+    {
+      "block": 1037,
+      "words": [
+        "adtualisation.",
+        "adtualisation"
+      ]
+    },
+    {
+      "block": 1038,
+      "words": [
+        "determinatam",
+        "verilatem.",
+        "'Determinare",
+        "bache-",
+        "afts;",
+        "dcvelopcs,",
+        "attri-introdudtion",
+        "eomple-never"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1040,
+      "words": [
+        "decistonem),",
+        "Annelid"
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "organisable"
+      ]
+    },
+    {
+      "block": 1043,
+      "words": [
+        "(Ppum",
+        "airofiefikrjKos",
+        "yfvxQv),",
+        "cisio",
+        "decido",
+        "suspedt,",
+        "ingemeant",
+        "decisio"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1045,
+      "words": [
+        "ratumaTts",
+        "yap",
+        "rovro",
+        "BvpaOiy",
+        "&pf*y)",
+        "nlvOifruciiv",
+        "^^ov",
+        "morphology"
+      ],
+      "n": 33
+    },
+    {
+      "block": 1046,
+      "words": [
+        "wc",
+        "rea<*",
+        "(wvivpia),",
+        "iy",
+        "dfpwtu)",
+        "y6ytpa",
+        "vrippaT*.",
+        "aaually"
+      ],
+      "n": 32
+    },
+    {
+      "block": 1048,
+      "words": [
+        "nutrient",
+        "pra",
+        "ele-said",
+        "icvevfia,",
+        "cnreppum",
+        "tfypwSc's",
+        "rc",
+        "kcli"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1049,
+      "words": [
+        "micro-to",
+        "scopic",
+        "spermatozoon",
+        "ovum,",
+        "micro-from",
+        "scopic",
+        "ovum",
+        "firmativa"
+      ],
+      "n": 13
+    },
+    {
+      "block": 1051,
+      "words": [
+        "morphology,",
+        "tisformatfya,",
+        "directrix",
+        "wvevpa,",
+        "spuma,",
+        "derful",
+        "bisected",
+        "Annelid"
+      ],
+      "n": 18
+    },
+    {
+      "block": 1052,
+      "words": [
+        "nucleated",
+        "lav",
+        "tic",
+        "ytwrfli^",
+        "centrosome",
+        "ovum,",
+        "gene-",
+        "voaro?"
+      ],
+      "n": 17
+    },
+    {
+      "block": 1053,
+      "words": [
+        "ovum",
+        "ovum",
+        "nucleated",
+        "spermatozoon",
+        "gene-as",
+        "pronucleus'",
+        "pronucleus",
+        "pronucleus,"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "altoanimaLy",
+        "gcther\""
+      ]
+    },
+    {
+      "block": 1068,
+      "words": [
+        "Eunapius."
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "gestion",
+        "semen'n",
+        "objicient",
+        "sugsuch"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "aftualisation"
+      ]
+    },
+    {
+      "block": 1085,
+      "words": [
+        "andscho-the",
+        "lastic"
+      ]
+    },
+    {
+      "block": 1086,
+      "words": [
+        "pcrfed",
+        "tence",
+        "pense."
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "XCVl-That"
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "(intelTtgibile)",
+        "objedls",
+        "aspedl",
+        "emsensible",
+        "accibodiment",
+        "pardent.",
+        "ticular",
+        "Xtfyos,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1096,
+      "words": [
+        "conse-",
+        "acci-space.",
+        "intel-le&ual",
+        "actualised.",
+        "XClX-Tbat",
+        "adtualised,"
+      ]
+    },
+    {
+      "block": 1098,
+      "words": [
+        "attriapart",
+        "Iptyvypv",
+        "fKos,"
+      ]
+    },
+    {
+      "block": 1100,
+      "words": [
+        "supspecies.",
+        "schoposition",
+        "lastic",
+        "Uwti4):",
+        "perfeQ",
+        "consnrnmatm"
+      ]
+    },
+    {
+      "block": 1101,
+      "words": [
+        "(Wellingtype"
+      ]
+    },
+    {
+      "block": 1105,
+      "words": [
+        "{com-positio)."
+      ]
+    },
+    {
+      "block": 1106,
+      "words": [
+        "velopment,",
+        "ticulars.",
+        "hexagon",
+        "hexagon,",
+        "terial",
+        "hexagon",
+        "hexagon",
+        "theless"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "multhrough",
+        "titude",
+        "unintellicorresponding",
+        "gible,",
+        "beknowing",
+        "ises.",
+        "explantions",
+        "intel-"
+      ],
+      "n": 12
+    },
+    {
+      "block": 1113,
+      "words": [
+        "indefectibly",
+        "compensatory"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "unistars",
+        "formity",
+        "bethe",
+        "spectroscope"
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "ticular.",
+        "cceleste,",
+        "splendent",
+        "expec-",
+        "tation",
+        "cctkste,",
+        "cakste",
+        "ftcya?"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1123,
+      "words": [
+        "contingente",
+        "utrumque)",
+        "proagent"
+      ]
+    },
+    {
+      "block": 1131,
+      "words": [
+        "conative",
+        "ALstimationem.",
+        "Yts",
+        "asttbelow",
+        "supmativa,",
+        "tance"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "alicujus),"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "mordial",
+        "lucfa",
+        "aclion",
+        "firtuitum,",
+        "A*o",
+        "casuale,",
+        "tov",
+        "aWoparov."
+      ],
+      "n": 9
+    },
+    {
+      "block": 1137,
+      "words": [
+        "positing"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "farnut",
+        "positioni",
+        "adjunfta",
+        "privatio",
+        "positioni.",
+        "mll9",
+        "manisfesta.",
+        "fiovXrjtris"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "motile.",
+        "irpoatpttri*",
+        "over-tneans"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "compositionis);"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1163,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "blameworthiness"
+      ]
+    },
+    {
+      "block": 1171,
+      "words": [
+        "co-ordina-]"
+      ]
+    },
+    {
+      "block": 1175,
+      "words": [
+        "elethan"
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "Macwith",
+        "kintosh's"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "fjkuda",
+        "xaflcaTuW,",
+        "'acciweather;",
+        "rikoQ"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "adtion",
+        "magu9",
+        "elsefavourite",
+        "ov",
+        "Lcaaroy,",
+        "operafiaWor.",
+        "'occaboth",
+        "(etninenter)"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1195,
+      "words": [
+        "Qiue",
+        "conportionate",
+        "sequently",
+        "relu-",
+        "formalia",
+        "aftis,",
+        "comproved",
+        "Jiistory"
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "adtualisation"
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "frimum",
+        "frimum",
+        "veloped",
+        "nfakes"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "intelli-every",
+        "gence"
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "movemediately",
+        "(motio",
+        "ordinatur"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "cceleste,",
+        "terest",
+        "catleste",
+        "talline",
+        "mistry,",
+        "mo-beaven",
+        "Moaemus.",
+        "velopment"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1208,
+      "words": [
+        "XXW-That"
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "actuand",
+        "relially",
+        "gious"
+      ]
+    },
+    {
+      "block": 1214,
+      "words": [
+        "Thilosophia",
+        "logy.",
+        "Etk."
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "im-koX",
+        "dtvpovvrts",
+        "$TifH0vpyovfiev",
+        "xpos",
+        "Xfififtara",
+        "negantem",
+        "Justibus",
+        "argumentandum;"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "oftheWiltf"
+      ]
+    },
+    {
+      "block": 1221,
+      "words": [
+        "objeBive",
+        "subwrong,",
+        "jefiive"
+      ]
+    },
+    {
+      "block": 1231,
+      "words": [
+        "perfedl,",
+        "obof",
+        "effloresjeftion",
+        "cence",
+        "withturity,\"",
+        "Nk."
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "XXVlI-TAat"
+      ]
+    },
+    {
+      "block": 1244,
+      "words": [
+        "resur-re&ion,"
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "tyappy:",
+        "happistotle,",
+        "Tolitics,",
+        "(Etk.",
+        "pleawhy",
+        "SicVos",
+        "fertis",
+        "aratra,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1246,
+      "words": [
+        "axcipoi',",
+        "attainability.",
+        "atquality,",
+        "tainable",
+        "attainability",
+        "impos-",
+        "insible,",
+        "nn."
+      ],
+      "n": 9
+    },
+    {
+      "block": 1247,
+      "words": [
+        "dientof"
+      ]
+    },
+    {
+      "block": 1248,
+      "words": [
+        "XXIX-T/iat"
+      ]
+    },
+    {
+      "block": 1254,
+      "words": [
+        "XXXVIll-That"
+      ]
+    },
+    {
+      "block": 1255,
+      "words": [
+        "'throwreception",
+        "adl",
+        "sciousness.",
+        "self-satisfadtion,"
+      ]
+    },
+    {
+      "block": 1261,
+      "words": [
+        "£houf",
+        "hi*her",
+        "substructure."
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "templa"
+      ]
+    },
+    {
+      "block": 1263,
+      "words": [
+        "Etb.",
+        "knowt",
+        "praceither.",
+        "tice"
+      ]
+    },
+    {
+      "block": 1264,
+      "words": [
+        "Scien-",
+        "'deduclive",
+        "tific",
+        "induHio",
+        "enumerationem",
+        "enumeranobler."
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "paucissimos,",
+        "congruit",
+        "felicion"
+      ]
+    },
+    {
+      "block": 1277,
+      "words": [
+        "(Ibn-Roschd,",
+        "continuatio,"
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "Tt",
+        "abrOV"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "Neo-Averroists,"
+      ]
+    },
+    {
+      "block": 1282,
+      "words": [
+        "Averroists,"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "inteUec-tiyam,",
+        "perteuire",
+        "oTtquh",
+        "intelligat",
+        "sepa-",
+        "XINl-That",
+        "(cernere)",
+        "(discernere)"
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "participant",
+        "ilTtm",
+        "cognitionis",
+        "Chapp.",
+        "iij,",
+        "intelTtgens",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "Enarrationes",
+        "illustrantur).\""
+      ]
+    },
+    {
+      "block": 1291,
+      "words": [
+        "Ontologism",
+        "Ontologists.",
+        "sq.)"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "PauTtnam,"
+      ]
+    },
+    {
+      "block": 1293,
+      "words": [
+        "axrrb",
+        "Kaffi",
+        "avro",
+        "\\xf>9",
+        "avroi)",
+        "vtyorjaOcu."
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "(Chapp.",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1299,
+      "words": [
+        "Terjectam",
+        "speculationem",
+        "seientiarum,",
+        "thirthe",
+        "teenth",
+        "perof",
+        "ectly",
+        "trafficking"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1302,
+      "words": [
+        "debarring"
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "frietb",
+        "Btk.",
+        "qualincaconsists",
+        "acbids",
+        "self-preservalife",
+        "tive",
+        "<£vcri5.",
+        "cessful"
+      ],
+      "n": 20
+    },
+    {
+      "block": 1306,
+      "words": [
+        "fulfillable.",
+        "ingenid)",
+        "positing,",
+        "Chapp.",
+        "sq.)"
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "rewara"
+      ]
+    },
+    {
+      "block": 1308,
+      "words": [
+        "cotnachean",
+        "lusus"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "gressing",
+        "dtwprjriKos",
+        "fiiog",
+        "canalone",
+        "($Qc.",
+        "Nithe"
+      ]
+    },
+    {
+      "block": 1310,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1312,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1314,
+      "words": [
+        "discursiva)."
+      ]
+    },
+    {
+      "block": 1316,
+      "words": [
+        "causatio,",
+        "intelli-formal",
+        "gence,",
+        "intel-ing",
+        "{yisio",
+        "intelUc-",
+        "ligencc."
+      ]
+    },
+    {
+      "block": 1317,
+      "words": [
+        "tus):"
+      ]
+    },
+    {
+      "block": 1322,
+      "words": [
+        "this-lify,",
+        "Jtnity.",
+        "gene-call"
+      ]
+    },
+    {
+      "block": 1323,
+      "words": [
+        "repre-"
+      ]
+    },
+    {
+      "block": 1326,
+      "words": [
+        "‘beau-tific",
+        "(Chapp.",
+        "excogitated"
+      ]
+    },
+    {
+      "block": 1327,
+      "words": [
+        "dtoell"
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "tUbra,",
+        "Verisimiles",
+        "exercitium",
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1336,
+      "words": [
+        "Llll-That"
+      ]
+    },
+    {
+      "block": 1341,
+      "words": [
+        "illuminatetb"
+      ]
+    },
+    {
+      "block": 1343,
+      "words": [
+        "conjoin"
+      ]
+    },
+    {
+      "block": 1347,
+      "words": [
+        "existentut.",
+        "spectroscopes",
+        "comparably",
+        "Chapp.",
+        "ence",
+        "indistantiam",
+        "intelUftu,",
+        "ittisa/,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1348,
+      "words": [
+        "proportio",
+        "babitu-"
+      ]
+    },
+    {
+      "block": 1351,
+      "words": [
+        "Ytdent",
+        "totaJiter.",
+        "facul-"
+      ]
+    },
+    {
+      "block": 1353,
+      "words": [
+        "Chapp.",
+        "perfe8",
+        "compre-",
+        "bension"
+      ]
+    },
+    {
+      "block": 1354,
+      "words": [
+        "LVII-Thaz"
+      ]
+    },
+    {
+      "block": 1355,
+      "words": [
+        "middlemost,"
+      ]
+    },
+    {
+      "block": 1356,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1358,
+      "words": [
+        "6i6d,",
+        "parallax,",
+        "comparata"
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "LVIII-Thaz"
+      ]
+    },
+    {
+      "block": 1365,
+      "words": [
+        "molecular;",
+        "nebulae",
+        "tween"
+      ]
+    },
+    {
+      "block": 1366,
+      "words": [
+        "tingent",
+        "indi-"
+      ]
+    },
+    {
+      "block": 1367,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1369,
+      "words": [
+        "LXl-That"
+      ]
+    },
+    {
+      "block": 1372,
+      "words": [
+        "LXll-That"
+      ]
+    },
+    {
+      "block": 1379,
+      "words": [
+        "LXIII-i?0w"
+      ]
+    },
+    {
+      "block": 1380,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1387,
+      "words": [
+        "ceeds",
+        "Superflui,",
+        "Intemperati",
+        "ineontinentes,",
+        "TSeoJ.",
+        "\\aoroi",
+        "kou"
+      ]
+    },
+    {
+      "block": 1388,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1389,
+      "words": [
+        "ordinante)."
+      ]
+    },
+    {
+      "block": 1391,
+      "words": [
+        "adscribes",
+        "Eta.,",
+        "ceptions",
+        "mortahbus",
+        "aegris.",
+        "Otwpia):",
+        "arternam,"
+      ]
+    },
+    {
+      "block": 1394,
+      "words": [
+        "Chapp.",
+        "(Jluxerint)"
+      ]
+    },
+    {
+      "block": 1395,
+      "words": [
+        "Lav,",
+        "physignify",
+        "dispositio.",
+        "someto",
+        "(vertitur",
+        "yia",
+        "conto",
+        "tinually."
+      ],
+      "n": 9
+    },
+    {
+      "block": 1397,
+      "words": [
+        "indestruftible,"
+      ]
+    },
+    {
+      "block": 1398,
+      "words": [
+        "indryisibiRa^"
+      ]
+    },
+    {
+      "block": 1399,
+      "words": [
+        "des'ttionis",
+        "dtsino),",
+        "decisionis.",
+        "des'ttionis",
+        "atomic"
+      ]
+    },
+    {
+      "block": 1400,
+      "words": [
+        "Chapp.",
+        "sq)."
+      ]
+    },
+    {
+      "block": 1404,
+      "words": [
+        "LXVlll-That",
+        "tially"
+      ]
+    },
+    {
+      "block": 1407,
+      "words": [
+        "LXIX-Ofthe"
+      ]
+    },
+    {
+      "block": 1411,
+      "words": [
+        "per-fe&ion",
+        "crea-",
+        "attri-things",
+        "subjeel",
+        "Ibn-Gebird."
+      ]
+    },
+    {
+      "block": 1412,
+      "words": [
+        "ture:"
+      ]
+    },
+    {
+      "block": 1416,
+      "words": [
+        "causative",
+        "phyreduce",
+        "posteconclude,",
+        "riori",
+        "sensory",
+        "metaphythemselves,'",
+        "fursical.",
+        "Heraclithe"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1418,
+      "words": [
+        "opportools.",
+        "tunity",
+        "nexion",
+        "philosonature",
+        "co-ordipher",
+        "pus",
+        "coelestey",
+        "everoperative"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1424,
+      "words": [
+        "vigo-",
+        "(virtuosius"
+      ]
+    },
+    {
+      "block": 1425,
+      "words": [
+        "instrupractically",
+        "mod",
+        "crcatbut",
+        "22-carat",
+        "Investigable"
+      ]
+    },
+    {
+      "block": 1426,
+      "words": [
+        "(pulcritudo",
+        "adunatione"
+      ]
+    },
+    {
+      "block": 1429,
+      "words": [
+        "prosa"
+      ]
+    },
+    {
+      "block": 1433,
+      "words": [
+        "LXXII-T/iat"
+      ]
+    },
+    {
+      "block": 1435,
+      "words": [
+        "a6ting",
+        "effe6ts",
+        "LXXlll-That",
+        "fection",
+        "defedt.",
+        "imperfeflion",
+        "defedt:"
+      ]
+    },
+    {
+      "block": 1436,
+      "words": [
+        "Chapp.",
+        "perto",
+        "perfeftion",
+        "imperthings"
+      ]
+    },
+    {
+      "block": 1440,
+      "words": [
+        "nullified",
+        "circum-spedtion"
+      ]
+    },
+    {
+      "block": 1441,
+      "words": [
+        "ymarmene",
+        "(elfiapfiiyrj)."
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "ibus).*"
+      ]
+    },
+    {
+      "block": 1443,
+      "words": [
+        "(ro",
+        "avropaTov)",
+        "rvyrj)",
+        "deof",
+        "velopment:",
+        "argunatural"
+      ]
+    },
+    {
+      "block": 1450,
+      "words": [
+        "forand",
+        "destrpy"
+      ]
+    },
+    {
+      "block": 1456,
+      "words": [
+        "selectable",
+        "unftersaK-"
+      ]
+    },
+    {
+      "block": 1459,
+      "words": [
+        "LXXVll-That"
+      ]
+    },
+    {
+      "block": 1462,
+      "words": [
+        "LXXXl-Of"
+      ]
+    },
+    {
+      "block": 1463,
+      "words": [
+        "expe-",
+        "direcrience,",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1464,
+      "words": [
+        "LXXXVlIl-That",
+        "ToKtics",
+        "Chapp.",
+        "capaci-",
+        "movegrievous",
+        "sq."
+      ]
+    },
+    {
+      "block": 1471,
+      "words": [
+        "Thois",
+        "Molinists,",
+        "opportuneaeon",
+        "troversy",
+        "aclion."
+      ]
+    },
+    {
+      "block": 1472,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1476,
+      "words": [
+        "comt",
+        "intelwere",
+        "lectual"
+      ]
+    },
+    {
+      "block": 1477,
+      "words": [
+        "speciever"
+      ]
+    },
+    {
+      "block": 1478,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1479,
+      "words": [
+        "Chapp.",
+        "sq.)."
+      ]
+    },
+    {
+      "block": 1481,
+      "words": [
+        "coelestia)"
+      ]
+    },
+    {
+      "block": 1482,
+      "words": [
+        "coelestium)",
+        "coelestium"
+      ]
+    },
+    {
+      "block": 1483,
+      "words": [
+        "evruxfc.",
+        "substi-",
+        "tute",
+        "ehgit"
+      ]
+    },
+    {
+      "block": 1484,
+      "words": [
+        "XClll-Of",
+        "scription",
+        "Epiphan.)"
+      ]
+    },
+    {
+      "block": 1485,
+      "words": [
+        "XCW-Ofthe"
+      ]
+    },
+    {
+      "block": 1486,
+      "words": [
+        "defor",
+        "yre"
+      ]
+    },
+    {
+      "block": 1489,
+      "words": [
+        "Positis",
+        "ponen-",
+        "pontnda."
+      ]
+    },
+    {
+      "block": 1494,
+      "words": [
+        "{causam"
+      ]
+    },
+    {
+      "block": 1495,
+      "words": [
+        "positing",
+        "posited",
+        "positing",
+        "posited,",
+        "XCVl-That"
+      ]
+    },
+    {
+      "block": 1496,
+      "words": [
+        "stitute",
+        "physi-"
+      ]
+    },
+    {
+      "block": 1500,
+      "words": [
+        "Movingt",
+        "goestoestabwith",
+        "lish",
+        "requithat",
+        "proworld",
+        "subcause,",
+        "unremay",
+        "requisolved."
+      ],
+      "n": 10
+    },
+    {
+      "block": 1505,
+      "words": [
+        "particularem).",
+        "posited"
+      ]
+    },
+    {
+      "block": 1506,
+      "words": [
+        "ceroperatic",
+        "Maclauren's",
+        "coneven"
+      ]
+    },
+    {
+      "block": 1508,
+      "words": [
+        "XCVl-That"
+      ]
+    },
+    {
+      "block": 1511,
+      "words": [
+        "ovine",
+        "firfKora."
+      ]
+    },
+    {
+      "block": 1512,
+      "words": [
+        "necesfree"
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "XCVII-ZTow"
+      ]
+    },
+    {
+      "block": 1519,
+      "words": [
+        "abietina)"
+      ]
+    },
+    {
+      "block": 1522,
+      "words": [
+        "minalism.",
+        "Cha-",
+        "rybdis",
+        "diately"
+      ]
+    },
+    {
+      "block": 1524,
+      "words": [
+        "inttlligibUia,",
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1525,
+      "words": [
+        "ultra-Nomi-nalists,"
+      ]
+    },
+    {
+      "block": 1526,
+      "words": [
+        "imme-whatever"
+      ]
+    },
+    {
+      "block": 1527,
+      "words": [
+        "produftion",
+        "effedts",
+        "actualise",
+        "unactualised."
+      ]
+    },
+    {
+      "block": 1528,
+      "words": [
+        "excise",
+        "molecular"
+      ]
+    },
+    {
+      "block": 1529,
+      "words": [
+        "numtrositas),"
+      ]
+    },
+    {
+      "block": 1532,
+      "words": [
+        "intel-le€tual"
+      ]
+    },
+    {
+      "block": 1533,
+      "words": [
+        "fcsitis",
+        "po-nendis,"
+      ]
+    },
+    {
+      "block": 1539,
+      "words": [
+        "(qualitercunque)"
+      ]
+    },
+    {
+      "block": 1540,
+      "words": [
+        "quatitercitnqui"
+      ]
+    },
+    {
+      "block": 1542,
+      "words": [
+        "(artificiatum",
+        "produdt",
+        "effedt"
+      ]
+    },
+    {
+      "block": 1543,
+      "words": [
+        "Cll-That"
+      ]
+    },
+    {
+      "block": 1544,
+      "words": [
+        "βούλησις",
+        "effe6t",
+        "wonderto",
+        "Maniclutum,"
+      ]
+    },
+    {
+      "block": 1548,
+      "words": [
+        "scends",
+        "prineipiorum"
+      ]
+    },
+    {
+      "block": 1549,
+      "words": [
+        "suffiangels,",
+        "cient",
+        "effecV",
+        "exbe",
+        "parsimony",
+        "eking",
+        "themangels,",
+        "effecl"
+      ]
+    },
+    {
+      "block": 1550,
+      "words": [
+        "{fascinationis),",
+        "apprehensionem.",
+        "physihuman",
+        "tial",
+        "struments"
+      ]
+    },
+    {
+      "block": 1551,
+      "words": [
+        "transmutare",
+        "{dicentur",
+        "aequrvoce",
+        "chapwere",
+        "appariter.",
+        "magimove",
+        "Aequivoce,"
+      ]
+    },
+    {
+      "block": 1552,
+      "words": [
+        "CVl-That"
+      ]
+    },
+    {
+      "block": 1554,
+      "words": [
+        "procurement"
+      ]
+    },
+    {
+      "block": 1557,
+      "words": [
+        "utrumque",
+        "naturaky",
+        "irpoaiptrnq)."
+      ]
+    },
+    {
+      "block": 1558,
+      "words": [
+        "CIX-TAat"
+      ]
+    },
+    {
+      "block": 1562,
+      "words": [
+        "conceivto",
+        "siances",
+        "Chapp.",
+        "<£vcr«",
+        "natutine"
+      ]
+    },
+    {
+      "block": 1563,
+      "words": [
+        "subsecond"
+      ]
+    },
+    {
+      "block": 1564,
+      "words": [
+        "havbody,"
+      ]
+    },
+    {
+      "block": 1568,
+      "words": [
+        "cogniif",
+        "exby"
+      ]
+    },
+    {
+      "block": 1571,
+      "words": [
+        "molecular",
+        "quidditas",
+        "assortment;",
+        "impor-know",
+        "tance"
+      ]
+    },
+    {
+      "block": 1574,
+      "words": [
+        "intues",
+        "acci-",
+        "fccts.\""
+      ]
+    },
+    {
+      "block": 1578,
+      "words": [
+        "CXll-That"
+      ]
+    },
+    {
+      "block": 1587,
+      "words": [
+        "Traise",
+        "vtorfa",
+        "eredl",
+        "inanito"
+      ]
+    },
+    {
+      "block": 1588,
+      "words": [
+        "CXIJI-That"
+      ]
+    },
+    {
+      "block": 1594,
+      "words": [
+        "NaturaRa",
+        "nathat",
+        "circumtural",
+        "perman.",
+        "argumensonal;",
+        "tation",
+        "indiin",
+        "deurmiimmoral,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1595,
+      "words": [
+        "{congruentia",
+        "'educable'"
+      ]
+    },
+    {
+      "block": 1596,
+      "words": [
+        "conceptible"
+      ]
+    },
+    {
+      "block": 1601,
+      "words": [
+        "ongoings"
+      ]
+    },
+    {
+      "block": 1612,
+      "words": [
+        "Kcpapel",
+        "Koriti",
+        "rai"
+      ]
+    },
+    {
+      "block": 1614,
+      "words": [
+        "CXVlll-That"
+      ]
+    },
+    {
+      "block": 1618,
+      "words": [
+        "apprehenaway",
+        "anthropmorphism,"
+      ]
+    },
+    {
+      "block": 1619,
+      "words": [
+        "CXlX-That"
+      ]
+    },
+    {
+      "block": 1621,
+      "words": [
+        "immutabilis9",
+        "affeSum",
+        "affec-",
+        "Euthyfbro,",
+        "Epititle",
+        "curean",
+        "poco-curante",
+        "intermundane"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1623,
+      "words": [
+        "^cs,"
+      ]
+    },
+    {
+      "block": 1624,
+      "words": [
+        "reUgja",
+        "religentem",
+        "refigiosum",
+        "nefas:",
+        "Ladtantius,",
+        "relior",
+        "permagare",
+        "Lallannently"
+      ],
+      "n": 14
+    },
+    {
+      "block": 1625,
+      "words": [
+        "posit"
+      ]
+    },
+    {
+      "block": 1632,
+      "words": [
+        "Graeco-Roman"
+      ]
+    },
+    {
+      "block": 1639,
+      "words": [
+        "CXXlI-Ofthe"
+      ]
+    },
+    {
+      "block": 1640,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1641,
+      "words": [
+        "sunto"
+      ]
+    },
+    {
+      "block": 1642,
+      "words": [
+        "prudentias)"
+      ]
+    },
+    {
+      "block": 1648,
+      "words": [
+        "CXXlll-That"
+      ]
+    },
+    {
+      "block": 1651,
+      "words": [
+        "dissolor",
+        "ving"
+      ]
+    },
+    {
+      "block": 1654,
+      "words": [
+        "in-stin£iu),i{"
+      ]
+    },
+    {
+      "block": 1655,
+      "words": [
+        "gency)",
+        "ls",
+        "elsenature"
+      ]
+    },
+    {
+      "block": 1661,
+      "words": [
+        "offwords"
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "CXXV-Tbat"
+      ]
+    },
+    {
+      "block": 1667,
+      "words": [
+        "dispensatory"
+      ]
+    },
+    {
+      "block": 1668,
+      "words": [
+        "effecls",
+        "endogamy,",
+        "CXXVI-TAat",
+        "bomtni"
+      ]
+    },
+    {
+      "block": 1670,
+      "words": [
+        "objedt"
+      ]
+    },
+    {
+      "block": 1671,
+      "words": [
+        "CXXVII-TAat"
+      ]
+    },
+    {
+      "block": 1673,
+      "words": [
+        "Ads",
+        "direfled",
+        "whattaken"
+      ]
+    },
+    {
+      "block": 1675,
+      "words": [
+        "defe6l",
+        "forv",
+        "reflitude"
+      ]
+    },
+    {
+      "block": 1677,
+      "words": [
+        "sibus,"
+      ]
+    },
+    {
+      "block": 1678,
+      "words": [
+        "Rawlinson",
+        "abstin.",
+        "obpossesses"
+      ]
+    },
+    {
+      "block": 1679,
+      "words": [
+        "δυνλεύειν",
+        "lutresilm,",
+        "Dracont.,"
+      ]
+    },
+    {
+      "block": 1682,
+      "words": [
+        "(naturale",
+        "judicatorium",
+        "prohi-",
+        "bition"
+      ]
+    },
+    {
+      "block": 1692,
+      "words": [
+        "requi-",
+        "'conven-site,",
+        "requir-",
+        "(vtyzos).",
+        "philsophy,"
+      ]
+    },
+    {
+      "block": 1694,
+      "words": [
+        "acV",
+        "a6b",
+        "inttrnis",
+        "nmjudicat",
+        "prator.",
+        "subordiall",
+        "Pofitkal"
+      ]
+    },
+    {
+      "block": 1696,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1697,
+      "words": [
+        "continous",
+        "nities",
+        "adlual"
+      ]
+    },
+    {
+      "block": 1707,
+      "words": [
+        "Ethicus,",
+        "hridvfirfrucdv"
+      ]
+    },
+    {
+      "block": 1708,
+      "words": [
+        "advertisewith"
+      ]
+    },
+    {
+      "block": 1709,
+      "words": [
+        "flabbiness",
+        "CXXXI-Ofthe"
+      ]
+    },
+    {
+      "block": 1710,
+      "words": [
+        "procurement"
+      ]
+    },
+    {
+      "block": 1718,
+      "words": [
+        "versity",
+        "invechis",
+        "tive"
+      ]
+    },
+    {
+      "block": 1727,
+      "words": [
+        "Novc",
+        "<pwm",
+        "andimposes",
+        "deuils"
+      ]
+    },
+    {
+      "block": 1728,
+      "words": [
+        "tht",
+        "Niconuuhean"
+      ]
+    },
+    {
+      "block": 1731,
+      "words": [
+        "CXXXVl-Of"
+      ]
+    },
+    {
+      "block": 1735,
+      "words": [
+        "procuratorship"
+      ]
+    },
+    {
+      "block": 1737,
+      "words": [
+        "Etbictu,"
+      ]
+    },
+    {
+      "block": 1749,
+      "words": [
+        "(praemittat)"
+      ]
+    },
+    {
+      "block": 1750,
+      "words": [
+        "to-day:f"
+      ]
+    },
+    {
+      "block": 1751,
+      "words": [
+        "fession",
+        "IntroduBion",
+        "occupet",
+        "soUcitudo",
+        "scUcitu-approved",
+        "dinem)",
+        "babenda",
+        "oceupo:"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1753,
+      "words": [
+        "selfsupport,",
+        "Fundamenimpetuous",
+        "tal",
+        "boob",
+        "restinstruments?",
+        "occuaside",
+        "adive",
+        "pations;"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1754,
+      "words": [
+        "procreants;"
+      ]
+    },
+    {
+      "block": 1757,
+      "words": [
+        "physiturn"
+      ]
+    },
+    {
+      "block": 1760,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1761,
+      "words": [
+        "GXXXlX-Against"
+      ]
+    },
+    {
+      "block": 1763,
+      "words": [
+        "faculnatural",
+        "habitibus",
+        "nn."
+      ]
+    },
+    {
+      "block": 1767,
+      "words": [
+        "areat",
+        "ture"
+      ]
+    },
+    {
+      "block": 1768,
+      "words": [
+        "aft",
+        "objeft",
+        "afts",
+        "a6t",
+        "(magnanimitas)",
+        "(moderantia,"
+      ]
+    },
+    {
+      "block": 1771,
+      "words": [
+        "Ethicus,",
+        "objeft,",
+        "a6t",
+        "a6ts",
+        "afts",
+        "conative"
+      ]
+    },
+    {
+      "block": 1772,
+      "words": [
+        "finalities"
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "objeft",
+        "disgregatiVum",
+        "Visnsf",
+        "buucpcrucbv",
+        "objedt",
+        "congregatfpnm,",
+        "ovyicpcrcxor;",
+        "adb"
+      ],
+      "n": 11
+    },
+    {
+      "block": 1776,
+      "words": [
+        "disgregate"
+      ]
+    },
+    {
+      "block": 1777,
+      "words": [
+        "Etkicus,"
+      ]
+    },
+    {
+      "block": 1778,
+      "words": [
+        "heatbtn",
+        "acls"
+      ]
+    },
+    {
+      "block": 1779,
+      "words": [
+        "ads,",
+        "(Denziger,",
+        "perfea",
+        "Mriiiou",
+        "Symbokrum",
+        "Vefintttonum,",
+        "nn."
+      ]
+    },
+    {
+      "block": 1787,
+      "words": [
+        "CXLII-OftAe"
+      ]
+    },
+    {
+      "block": 1789,
+      "words": [
+        "(supernaturalium)"
+      ]
+    },
+    {
+      "block": 1791,
+      "words": [
+        "telian",
+        "adminlcula",
+        "(afpodiacula,",
+        "intel-mysteries.",
+        "Jdminicukntibus",
+        "utimur"
+      ]
+    },
+    {
+      "block": 1793,
+      "words": [
+        "CXLlll-TAat"
+      ]
+    },
+    {
+      "block": 1795,
+      "words": [
+        "CXIAV-Ofthe"
+      ]
+    },
+    {
+      "block": 1798,
+      "words": [
+        "a6ts",
+        "a6ts"
+      ]
+    },
+    {
+      "block": 1800,
+      "words": [
+        "proter"
+      ]
+    },
+    {
+      "block": 1801,
+      "words": [
+        "(transcorporationem",
+        "ponentes)."
+      ]
+    },
+    {
+      "block": 1803,
+      "words": [
+        "Tkeol.",
+        "Etbicus,",
+        "meanthat",
+        "perleast",
+        "respecl",
+        "connotthe",
+        "nn.",
+        "revelaand"
+      ],
+      "n": 15
+    },
+    {
+      "block": 1806,
+      "words": [
+        "Ardiseus",
+        "incon-",
+        "H3e),",
+        "exsistent"
+      ]
+    },
+    {
+      "block": 1809,
+      "words": [
+        "dence.",
+        "dence."
+      ]
+    },
+    {
+      "block": 1812,
+      "words": [
+        "rism",
+        "shrift",
+        "qualit",
+        "aphoof"
+      ]
+    },
+    {
+      "block": 1815,
+      "words": [
+        "(Chapp.",
+        "CXI-CXHI)",
+        "artt.",
+        "Etbicus,"
+      ]
+    },
+    {
+      "block": 1816,
+      "words": [
+        "Chapp.",
+        "Chapp.",
+        "assis-",
+        "Thiol,",
+        "tance"
+      ]
+    },
+    {
+      "block": 1824,
+      "words": [
+        "divinise"
+      ]
+    },
+    {
+      "block": 1832,
+      "words": [
+        "MateriaTttcr",
+        "CLI-Thai"
+      ]
+    },
+    {
+      "block": 1833,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1835,
+      "words": [
+        "causative",
+        "posited",
+        "posited"
+      ]
+    },
+    {
+      "block": 1836,
+      "words": [
+        "gratue",
+        "gratificavit",
+        "tyapirwoer",
+        "yyas-",
+        "jrcxapirtyicFi?",
+        "gratificata,",
+        "faAa,",
+        "pergrata"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1838,
+      "words": [
+        "validate"
+      ]
+    },
+    {
+      "block": 1843,
+      "words": [
+        "causative",
+        "CLTL-TAat"
+      ]
+    },
+    {
+      "block": 1845,
+      "words": [
+        "Tiomsticos",
+        "asinos,",
+        "argugrace"
+      ]
+    },
+    {
+      "block": 1850,
+      "words": [
+        "ClAll-That"
+      ]
+    },
+    {
+      "block": 1851,
+      "words": [
+        "vate"
+      ]
+    },
+    {
+      "block": 1853,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1856,
+      "words": [
+        "GIAV-Tbat"
+      ]
+    },
+    {
+      "block": 1860,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 1861,
+      "words": [
+        "oQual",
+        "recipirevelations.",
+        "ent,",
+        "themtakes",
+        "sanclification",
+        "unin",
+        "ziv."
+      ]
+    },
+    {
+      "block": 1866,
+      "words": [
+        "inas-tholic",
+        "sanclification"
+      ]
+    },
+    {
+      "block": 1868,
+      "words": [
+        "CLVl-That",
+        "ele6tion",
+        "condu6t,",
+        "aft"
+      ]
+    },
+    {
+      "block": 1875,
+      "words": [
+        "effe6t",
+        "aft,",
+        "perfeti",
+        "perfeSl",
+        "PerfeSl",
+        "welldoing,"
+      ]
+    },
+    {
+      "block": 1879,
+      "words": [
+        "CINll-That"
+      ]
+    },
+    {
+      "block": 1882,
+      "words": [
+        "sophy"
+      ]
+    },
+    {
+      "block": 1883,
+      "words": [
+        "Bucephalus",
+        "Lai9f"
+      ]
+    },
+    {
+      "block": 1887,
+      "words": [
+        "CINlll-That"
+      ]
+    },
+    {
+      "block": 1890,
+      "words": [
+        "in-flidtions"
+      ]
+    },
+    {
+      "block": 1891,
+      "words": [
+        "unconvenanted",
+        "propocoming",
+        "sition:",
+        "thorthing",
+        "oughly",
+        "friendcondemned",
+        "Thowhat"
+      ]
+    },
+    {
+      "block": 1892,
+      "words": [
+        "'purificatory,*"
+      ]
+    },
+    {
+      "block": 1895,
+      "words": [
+        "obli-ever,",
+        "gations"
+      ]
+    },
+    {
+      "block": 1896,
+      "words": [
+        "CLXI-TAat"
+      ]
+    },
+    {
+      "block": 1898,
+      "words": [
+        "rejecl",
+        "Savi-",
+        "(A6ls",
+        "heatidings",
+        "rejecl",
+        "dichotomy"
+      ]
+    },
+    {
+      "block": 1900,
+      "words": [
+        "NaturaRs"
+      ]
+    },
+    {
+      "block": 1901,
+      "words": [
+        "(digniora).§"
+      ]
+    },
+    {
+      "block": 1902,
+      "words": [
+        "nary",
+        "imputability"
+      ]
+    },
+    {
+      "block": 1903,
+      "words": [
+        "occa-",
+        "praveniensy",
+        "'deve-worsc",
+        "lopment",
+        "&(otes"
+      ]
+    },
+    {
+      "block": 1904,
+      "words": [
+        "terioration",
+        "ordi-"
+      ]
+    },
+    {
+      "block": 1905,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 1906,
+      "words": [
+        "CLXIII-TAat"
+      ]
+    },
+    {
+      "block": 1910,
+      "words": [
+        "locomotor"
+      ]
+    },
+    {
+      "block": 1917,
+      "words": [
+        "gratuiwhich"
+      ]
+    },
+    {
+      "block": 1921,
+      "words": [
+        "l-Treface*"
+      ]
+    },
+    {
+      "block": 1923,
+      "words": [
+        "trol.",
+        "processum",
+        "emanationis",
+        "uniri",
+        "multipRcari",
+        "terminaeffectually",
+        "prea",
+        "moraine"
+      ],
+      "n": 12
+    },
+    {
+      "block": 1925,
+      "words": [
+        "percipiantur",
+        "participetur)"
+      ]
+    },
+    {
+      "block": 1927,
+      "words": [
+        "molecular",
+        "all-embra-cing,"
+      ]
+    },
+    {
+      "block": 1931,
+      "words": [
+        "effluent"
+      ]
+    },
+    {
+      "block": 1932,
+      "words": [
+        "[Chapp.",
+        "[Chapp.",
+        "[Chapp."
+      ]
+    },
+    {
+      "block": 1933,
+      "words": [
+        "imaginain",
+        "objecl.",
+        "Adls",
+        "immeobjeclively",
+        "undiate",
+        "vagaan",
+        "sq.)",
+        "astrono-]"
+      ]
+    },
+    {
+      "block": 1938,
+      "words": [
+        "lll-That"
+      ]
+    },
+    {
+      "block": 1944,
+      "words": [
+        "V-RejeEtion"
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "opitrQcvroc,"
+      ]
+    },
+    {
+      "block": 1946,
+      "words": [
+        "anti-Trini-and",
+        "kenosis"
+      ]
+    },
+    {
+      "block": 1949,
+      "words": [
+        "Vl-Of"
+      ]
+    },
+    {
+      "block": 1950,
+      "words": [
+        "werst"
+      ]
+    },
+    {
+      "block": 1952,
+      "words": [
+        "vioTrdruip,"
+      ]
+    },
+    {
+      "block": 1962,
+      "words": [
+        "Knabenbauer,",
+        "Messia",
+        "probandam",
+        "conquiri",
+        "mefiora",
+        "clariora."
+      ]
+    },
+    {
+      "block": 1963,
+      "words": [
+        "incedens)"
+      ]
+    },
+    {
+      "block": 1964,
+      "words": [
+        "fyufto"
+      ]
+    },
+    {
+      "block": 1965,
+      "words": [
+        "kafUv,",
+        "rf",
+        "avrov,",
+        "everthough",
+        "olroq",
+        "tov",
+        "aXrflivov",
+        "ak-qOwf,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1970,
+      "words": [
+        "eledt"
+      ]
+    },
+    {
+      "block": 1971,
+      "words": [
+        "overcometk",
+        "giyen",
+        "ele&."
+      ]
+    },
+    {
+      "block": 1975,
+      "words": [
+        "tThe",
+        "giye",
+        "{enosis"
+      ]
+    },
+    {
+      "block": 1977,
+      "words": [
+        "Xll-How"
+      ]
+    },
+    {
+      "block": 1980,
+      "words": [
+        "serimus",
+        "servimus);",
+        "[xarpcWw]"
+      ]
+    },
+    {
+      "block": 1981,
+      "words": [
+        "continuintensity;"
+      ]
+    },
+    {
+      "block": 1987,
+      "words": [
+        "arbitre-ment"
+      ]
+    },
+    {
+      "block": 1988,
+      "words": [
+        "Ocov,",
+        "brose,",
+        "SanSo,",
+        "Hort.",
+        "trvtvfian",
+        "6cov",
+        "tryevfxaTi",
+        "Xarpevovreg"
+      ],
+      "n": 16
+    },
+    {
+      "block": 1989,
+      "words": [
+        "haresibus^",
+        "arbitrement",
+        "arbitrement"
+      ]
+    },
+    {
+      "block": 1993,
+      "words": [
+        "XX-Oftbe",
+        "informi",
+        "produxit).",
+        "extraone",
+        "oyer",
+        "Testatranslation"
+      ]
+    },
+    {
+      "block": 1997,
+      "words": [
+        "tcvpioQ",
+        "wvfvfid",
+        "ttrnvj",
+        "elawell",
+        "borately",
+        "argu-",
+        "therejec-",
+        "afiio"
+      ],
+      "n": 13
+    },
+    {
+      "block": 2000,
+      "words": [
+        "XXll-Ofthe"
+      ]
+    },
+    {
+      "block": 2001,
+      "words": [
+        "remissio",
+        "tivQpvTos",
+        "avrov",
+        "rvcKa",
+        "kqI",
+        "pi)",
+        "aWov",
+        "avrov"
+      ],
+      "n": 9
+    },
+    {
+      "block": 2007,
+      "words": [
+        "Chapp.",
+        "LXXXIX-LXCI)."
+      ]
+    },
+    {
+      "block": 2008,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2009,
+      "words": [
+        "antithe",
+        "groanwho",
+        "ingy"
+      ]
+    },
+    {
+      "block": 2012,
+      "words": [
+        "{auftoritatem)"
+      ]
+    },
+    {
+      "block": 2014,
+      "words": [
+        "FiUoqne"
+      ]
+    },
+    {
+      "block": 2016,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2024,
+      "words": [
+        "intellefta,",
+        "(vestigium,"
+      ]
+    },
+    {
+      "block": 2027,
+      "words": [
+        "[imaginarie"
+      ]
+    },
+    {
+      "block": 2032,
+      "words": [
+        "fenosis,",
+        "aft",
+        "(apraypovy",
+        "kenosis",
+        "{enosis"
+      ]
+    },
+    {
+      "block": 2033,
+      "words": [
+        "XXXlll-Ofthe",
+        "haresibus,"
+      ]
+    },
+    {
+      "block": 2037,
+      "words": [
+        "XXXlV-Of"
+      ]
+    },
+    {
+      "block": 2041,
+      "words": [
+        "posited"
+      ]
+    },
+    {
+      "block": 2045,
+      "words": [
+        "Pss.",
+        "matter-of-facl,",
+        "condemna-latter"
+      ]
+    },
+    {
+      "block": 2046,
+      "words": [
+        "Tbeodorum",
+        "cona)",
+        "Catho-of",
+        "vigo-",
+        "rous"
+      ]
+    },
+    {
+      "block": 2054,
+      "words": [
+        "carnate,",
+        "cele-from",
+        "kenosis.",
+        "interpreta-",
+        "(exinanitio,",
+        "inhabi-",
+        "repre-",
+        "tatio"
+      ],
+      "n": 9
+    },
+    {
+      "block": 2056,
+      "words": [
+        "frst-bornof"
+      ]
+    },
+    {
+      "block": 2060,
+      "words": [
+        "Deusf",
+        "(Alexandrin.)",
+        "(Antiochen.)",
+        "Chal-]"
+      ]
+    },
+    {
+      "block": 2062,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 2066,
+      "words": [
+        "XXXVl-Ofthe",
+        "ofAntioch,",
+        "posited"
+      ]
+    },
+    {
+      "block": 2070,
+      "words": [
+        "Monothelisra,"
+      ]
+    },
+    {
+      "block": 2071,
+      "words": [
+        "theless"
+      ]
+    },
+    {
+      "block": 2076,
+      "words": [
+        "nbick",
+        "rcprchad",
+        "naff",
+        "stituted."
+      ]
+    },
+    {
+      "block": 2079,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2080,
+      "words": [
+        "indivit",
+        "noUt",
+        "indiViduantes.",
+        "aUqua"
+      ]
+    },
+    {
+      "block": 2081,
+      "words": [
+        "XUX-Ofyeflions"
+      ]
+    },
+    {
+      "block": 2085,
+      "words": [
+        "cept,",
+        "roism",
+        "Alexan-travesty",
+        "drines"
+      ]
+    },
+    {
+      "block": 2095,
+      "words": [
+        "suppositw"
+      ]
+    },
+    {
+      "block": 2096,
+      "words": [
+        "suppontre"
+      ]
+    },
+    {
+      "block": 2097,
+      "words": [
+        "XIAV-That"
+      ]
+    },
+    {
+      "block": 2098,
+      "words": [
+        "sation",
+        "posit",
+        "sq.,"
+      ]
+    },
+    {
+      "block": 2107,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2108,
+      "words": [
+        "a&uali-that",
+        "organisa-of",
+        "posit-stage",
+        "coftception"
+      ]
+    },
+    {
+      "block": 2110,
+      "words": [
+        "Juisse",
+        "rebquis",
+        "fcetibus",
+        "(Pesch,",
+        "Pr*le8iones",
+        "Dogma-tic*f"
+      ]
+    },
+    {
+      "block": 2111,
+      "words": [
+        "mys-feriis",
+        "nn."
+      ]
+    },
+    {
+      "block": 2117,
+      "words": [
+        "lAV-Ofthe",
+        "intel-ledtually"
+      ]
+    },
+    {
+      "block": 2119,
+      "words": [
+        "charisma"
+      ]
+    },
+    {
+      "block": 2120,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2124,
+      "words": [
+        "urayyeXtn",
+        "ctcrt"
+      ]
+    },
+    {
+      "block": 2129,
+      "words": [
+        "aptest"
+      ]
+    },
+    {
+      "block": 2139,
+      "words": [
+        "panalitates",
+        "swers",
+        "cupiscence,",
+        "tism.",
+        "himysothatwe"
+      ]
+    },
+    {
+      "block": 2140,
+      "words": [
+        "authorithat",
+        "(Denzinger,"
+      ]
+    },
+    {
+      "block": 2142,
+      "words": [
+        "L-Tbat"
+      ]
+    },
+    {
+      "block": 2145,
+      "words": [
+        "privauniversal",
+        "huhave"
+      ]
+    },
+    {
+      "block": 2146,
+      "words": [
+        "provi-",
+        "dence,'",
+        "Immacu-mere",
+        "Teace"
+      ]
+    },
+    {
+      "block": 2148,
+      "words": [
+        "in-fedled"
+      ]
+    },
+    {
+      "block": 2150,
+      "words": [
+        "naturale),",
+        "jection",
+        "trol",
+        "Averroism.",
+        "Averroistic",
+        "Averroism"
+      ]
+    },
+    {
+      "block": 2159,
+      "words": [
+        "procreant,",
+        "procreant",
+        "procreative"
+      ]
+    },
+    {
+      "block": 2160,
+      "words": [
+        "imwicked,'",
+        "exsupernatural.",
+        "totaliter",
+        "sanatur.",
+        "attainder",
+        "comscarcely",
+        "rtKva",
+        "opyrjq"
+      ],
+      "n": 10
+    },
+    {
+      "block": 2162,
+      "words": [
+        "INl-Ofthe",
+        "carnate:",
+        "effcdts.",
+        "intel-must"
+      ]
+    },
+    {
+      "block": 2163,
+      "words": [
+        "(instrumcnta",
+        "INll-Ofthe"
+      ]
+    },
+    {
+      "block": 2171,
+      "words": [
+        "self-contradic-tory:"
+      ]
+    },
+    {
+      "block": 2172,
+      "words": [
+        "INlll-Oftbe"
+      ]
+    },
+    {
+      "block": 2173,
+      "words": [
+        "prowho",
+        "rethe",
+        "evoof",
+        "lution"
+      ]
+    },
+    {
+      "block": 2174,
+      "words": [
+        "UX-Of"
+      ]
+    },
+    {
+      "block": 2176,
+      "words": [
+        "generart",
+        "regenerandos,",
+        "tradicts",
+        "Omm",
+        "Ytvum",
+        "vftum.",
+        "efficinnt",
+        "Edwardine"
+      ]
+    },
+    {
+      "block": 2178,
+      "words": [
+        "LXL-OftAe"
+      ]
+    },
+    {
+      "block": 2179,
+      "words": [
+        "iEschylus,",
+        "-xtXavy"
+      ]
+    },
+    {
+      "block": 2180,
+      "words": [
+        "LXlll-Ofthe"
+      ]
+    },
+    {
+      "block": 2182,
+      "words": [
+        "acci-",
+        "transub-",
+        "hooJ^",
+        "stantiation",
+        "tleties,"
+      ]
+    },
+    {
+      "block": 2183,
+      "words": [
+        "(quantitas",
+        "dimensroa"
+      ]
+    },
+    {
+      "block": 2184,
+      "words": [
+        "subjecl",
+        "possibi-",
+        "supercomprehend,'",
+        "lity",
+        "apo-",
+        "dictic."
+      ]
+    },
+    {
+      "block": 2185,
+      "words": [
+        "illustra-with"
+      ]
+    },
+    {
+      "block": 2186,
+      "words": [
+        "quamftbet"
+      ]
+    },
+    {
+      "block": 2189,
+      "words": [
+        "inade-",
+        "quate",
+        "faBum",
+        "tywetb.",
+        "rw?"
+      ]
+    },
+    {
+      "block": 2190,
+      "words": [
+        "LXVl-lFhat",
+        "positio),",
+        "produ6ts",
+        "substapce",
+        "rtew"
+      ]
+    },
+    {
+      "block": 2191,
+      "words": [
+        "LXVll-Answer"
+      ]
+    },
+    {
+      "block": 2192,
+      "words": [
+        "molecules,",
+        "Pesch,",
+        "Prakctiones",
+        "Franzelin,",
+        "respeEl",
+        "sq.",
+        "nwroc,",
+        "rpwrov"
+      ],
+      "n": 10
+    },
+    {
+      "block": 2193,
+      "words": [
+        "uncial"
+      ]
+    },
+    {
+      "block": 2195,
+      "words": [
+        "LXIX-Ofthe",
+        "Qonsecration",
+        "quantitas",
+        "dimensffa,",
+        "atomic",
+        "rpéywva",
+        "sq.,",
+        "invi-sible.—whether"
+      ]
+    },
+    {
+      "block": 2201,
+      "words": [
+        "noumenon,"
+      ]
+    },
+    {
+      "block": 2203,
+      "words": [
+        "{configurator)"
+      ]
+    },
+    {
+      "block": 2205,
+      "words": [
+        "Synopties."
+      ]
+    },
+    {
+      "block": 2206,
+      "words": [
+        "provable"
+      ]
+    },
+    {
+      "block": 2207,
+      "words": [
+        "composito,",
+        "diviso."
+      ]
+    },
+    {
+      "block": 2208,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2209,
+      "words": [
+        "«tVroc,",
+        "renovari,",
+        "renewea",
+        "LXXII-Ofthe"
+      ]
+    },
+    {
+      "block": 2210,
+      "words": [
+        "Ethicus",
+        "tians",
+        "deordinatio",
+        "'deorientation,'"
+      ]
+    },
+    {
+      "block": 2212,
+      "words": [
+        "peni-",
+        "Catho-",
+        "fierayoijaare",
+        "kcu",
+        "flcnrrioOriTw",
+        "ckchjtoc",
+        "absolvendi)"
+      ]
+    },
+    {
+      "block": 2216,
+      "words": [
+        "prohibet)",
+        "bly"
+      ]
+    },
+    {
+      "block": 2220,
+      "words": [
+        "dm"
+      ]
+    },
+    {
+      "block": 2221,
+      "words": [
+        "qutdam",
+        "mentiuutur,"
+      ]
+    },
+    {
+      "block": 2222,
+      "words": [
+        "confessariw",
+        "secun-and"
+      ]
+    },
+    {
+      "block": 2226,
+      "words": [
+        "LXXlV-Ofthe",
+        "sacrammtis",
+        "significationem"
+      ]
+    },
+    {
+      "block": 2228,
+      "words": [
+        "ticipare)"
+      ]
+    },
+    {
+      "block": 2230,
+      "words": [
+        "LXXV-Ofthe"
+      ]
+    },
+    {
+      "block": 2231,
+      "words": [
+        "knJghts",
+        "(sett"
+      ]
+    },
+    {
+      "block": 2232,
+      "words": [
+        "Suppkm.",
+        "Chrisbe",
+        "tian",
+        "Revotold",
+        "mdre",
+        "ilTtcit",
+        "a6b",
+        "tx"
+      ],
+      "n": 9
+    },
+    {
+      "block": 2233,
+      "words": [
+        "indelong",
+        "recifeasible",
+        "pients.",
+        "byters,",
+        "arguhad",
+        "congruentia"
+      ]
+    },
+    {
+      "block": 2237,
+      "words": [
+        "Pallis.",
+        "perpriest",
+        "conone",
+        "spicuous"
+      ]
+    },
+    {
+      "block": 2242,
+      "words": [
+        "Baliyus,",
+        "Baifo,",
+        "(Denziger,",
+        "nn.",
+        "cmtrariorum",
+        "ratto.",
+        "adthat"
+      ]
+    },
+    {
+      "block": 2243,
+      "words": [
+        "LXXVIII-OftAe",
+        "effciunt"
+      ]
+    },
+    {
+      "block": 2245,
+      "words": [
+        "Matriminister",
+        "Sacramony",
+        "Ephement",
+        "sians",
+        "sacramtntum,",
+        "fivarrjpioy9"
+      ]
+    },
+    {
+      "block": 2247,
+      "words": [
+        "Hymenaeus"
+      ]
+    },
+    {
+      "block": 2249,
+      "words": [
+        "fy™?5",
+        "The'wraith",
+        "tranforms"
+      ]
+    },
+    {
+      "block": 2250,
+      "words": [
+        "imperishability,",
+        "imperishability"
+      ]
+    },
+    {
+      "block": 2251,
+      "words": [
+        "adtually"
+      ]
+    },
+    {
+      "block": 2252,
+      "words": [
+        "lifewards",
+        "deathwards."
+      ]
+    },
+    {
+      "block": 2255,
+      "words": [
+        "indi-",
+        "obesity,",
+        "(sofu",
+        "carnibus",
+        "hu-dimensions:for",
+        "actualising",
+        "manis",
+        "pastus),"
+      ],
+      "n": 9
+    },
+    {
+      "block": 2258,
+      "words": [
+        "Tiphys,",
+        "vehat",
+        "futon",
+        "incorruftion,",
+        "Delectos",
+        "heroas:",
+        "Trojam",
+        "mittetur"
+      ],
+      "n": 11
+    },
+    {
+      "block": 2259,
+      "words": [
+        "liget",
+        "kxc\\"
+      ]
+    },
+    {
+      "block": 2265,
+      "words": [
+        "Qod"
+      ]
+    },
+    {
+      "block": 2268,
+      "words": [
+        "sible:"
+      ]
+    },
+    {
+      "block": 2269,
+      "words": [
+        "resurredtion"
+      ]
+    },
+    {
+      "block": 2270,
+      "words": [
+        "resurredtion",
+        "bodyy",
+        "conjecflesh",
+        "imposone",
+        "disin",
+        "resurre6tion,",
+        "Chapp.",
+        "Darlington"
+      ],
+      "n": 11
+    },
+    {
+      "block": 2271,
+      "words": [
+        "LXXXVI-OftAe",
+        "reftion,",
+        "adls"
+      ]
+    },
+    {
+      "block": 2272,
+      "words": [
+        "vivificet",
+        "defeft",
+        "subjedl",
+        "aftions,",
+        "itrayyeXoc",
+        "minished"
+      ]
+    },
+    {
+      "block": 2273,
+      "words": [
+        "subficietur"
+      ]
+    },
+    {
+      "block": 2276,
+      "words": [
+        "seemliness"
+      ]
+    },
+    {
+      "block": 2278,
+      "words": [
+        "obis",
+        "ahdte",
+        "(Ads",
+        "compenetrable",
+        "\\pvxucov,",
+        "^vguroc",
+        "rohen",
+        "AvOpviroc"
+      ]
+    },
+    {
+      "block": 2279,
+      "words": [
+        "LXXXVIII-Qf"
+      ]
+    },
+    {
+      "block": 2282,
+      "words": [
+        "resurmain",
+        "accidentatus",
+        "yap",
+        "iarl",
+        "perfetl",
+        "acc",
+        "idens.",
+        "fiye,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 2283,
+      "words": [
+        "LXXXIX-Ofthe",
+        "transmutability",
+        "XG-How"
+      ]
+    },
+    {
+      "block": 2284,
+      "words": [
+        "itavrtQ",
+        "ov",
+        "KoifiTjTOfieOa,",
+        "irdvrts",
+        "ft",
+        "sq.;",
+        "prescind",
+        "caelestia)"
+      ]
+    },
+    {
+      "block": 2285,
+      "words": [
+        "sensory",
+        "(alligatio)."
+      ]
+    },
+    {
+      "block": 2287,
+      "words": [
+        "disintegrate",
+        "imdifficulty",
+        "consoul",
+        "striction"
+      ]
+    },
+    {
+      "block": 2292,
+      "words": [
+        "disprovable,"
+      ]
+    },
+    {
+      "block": 2295,
+      "words": [
+        "posit"
+      ]
+    },
+    {
+      "block": 2298,
+      "words": [
+        "bation"
+      ]
+    },
+    {
+      "block": 2299,
+      "words": [
+        "Theatetus,"
+      ]
+    },
+    {
+      "block": 2302,
+      "words": [
+        "Chapp."
+      ]
+    },
+    {
+      "block": 2304,
+      "words": [
+        "EtL",
+        "Nit."
+      ]
+    },
+    {
+      "block": 2305,
+      "words": [
+        "dmonstratio",
+        "gratifi-totelian",
+        "cations?",
+        "Etkks",
+        "Ptr",
+        "XCW-Ofthe"
+      ]
+    },
+    {
+      "block": 2306,
+      "words": [
+        "XCV-Ofthe"
+      ]
+    },
+    {
+      "block": 2308,
+      "words": [
+        "(Chapp."
+      ]
+    },
+    {
+      "block": 2309,
+      "words": [
+        "qtuecunqui",
+        "nemybene",
+        "tult.",
+        "perthe",
+        "bemissible,",
+        "Thojustice",
+        "apprehen-",
+        "throughin"
+      ],
+      "n": 11
+    },
+    {
+      "block": 2310,
+      "words": [
+        "XCVl-Of"
+      ]
+    },
+    {
+      "block": 2311,
+      "words": [
+        "XCVll-Ofthe"
+      ]
+    },
+    {
+      "block": 2312,
+      "words": [
+        "Chapp.",
+        "Chapp.",
+        "molecular",
+        "Baian"
+      ]
+    },
+    {
+      "block": 2313,
+      "words": [
+        "farthere",
+        "opov",
+        "iravra",
+        "xpfifiaTa,"
+      ]
+    },
+    {
+      "block": 2314,
+      "words": [
+        "Chapp.",
+        "wdrn-out",
+        "encase",
+        "apperception"
+      ]
+    },
+    {
+      "block": 2316,
+      "words": [
+        "racrfpiov,—"
+      ]
+    }
+  ],
+  "corrections": 100,
+  "correctionList": [
+    {
+      "ocr": "Nibil",
+      "reading": "Nihil"
+    },
+    {
+      "ocr": "xvij",
+      "reading": "xvii"
+    },
+    {
+      "ocr": "xviij",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "lian",
+      "reading": "llan"
+    },
+    {
+      "ocr": "babens",
+      "reading": "habens"
+    },
+    {
+      "ocr": "Norn",
+      "reading": "Nom"
+    },
+    {
+      "ocr": "regardetb",
+      "reading": "regardeth"
+    },
+    {
+      "ocr": "findetb",
+      "reading": "findeth"
+    },
+    {
+      "ocr": "knowablc",
+      "reading": "knowable"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "Tbou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "batest",
+      "reading": "hatest"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "pcrfeCt",
+      "reading": "perfeCt"
+    },
+    {
+      "ocr": "hatb",
+      "reading": "hath"
+    },
+    {
+      "ocr": "Aviccnna",
+      "reading": "Avicenna"
+    },
+    {
+      "ocr": "plau",
+      "reading": "plan"
+    },
+    {
+      "ocr": "facl",
+      "reading": "fad"
+    },
+    {
+      "ocr": "Aetuality",
+      "reading": "Actuality"
+    },
+    {
+      "ocr": "Intellecf",
+      "reading": "Intellect"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "scat",
+      "reading": "seat"
+    },
+    {
+      "ocr": "Bocthius",
+      "reading": "Boethius"
+    },
+    {
+      "ocr": "vovv",
+      "reading": "vow"
+    },
+    {
+      "ocr": "vovv",
+      "reading": "vow"
+    },
+    {
+      "ocr": "beart",
+      "reading": "heart"
+    },
+    {
+      "ocr": "bominem",
+      "reading": "hominem"
+    },
+    {
+      "ocr": "Piato",
+      "reading": "Plato"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "tbeir",
+      "reading": "their"
+    },
+    {
+      "ocr": "effcCts",
+      "reading": "effeCts"
+    },
+    {
+      "ocr": "Metapb",
+      "reading": "Metaph"
+    },
+    {
+      "ocr": "kari",
+      "reading": "karl"
+    },
+    {
+      "ocr": "kari",
+      "reading": "karl"
+    },
+    {
+      "ocr": "itselt",
+      "reading": "itself"
+    },
+    {
+      "ocr": "torm",
+      "reading": "form"
+    },
+    {
+      "ocr": "FoRtion",
+      "reading": "FoRtiori"
+    },
+    {
+      "ocr": "secking",
+      "reading": "seeking"
+    },
+    {
+      "ocr": "tbat",
+      "reading": "that"
+    },
+    {
+      "ocr": "cceli",
+      "reading": "cccli"
+    },
+    {
+      "ocr": "ordaincr",
+      "reading": "ordainer"
+    },
+    {
+      "ocr": "itselt",
+      "reading": "itself"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ilan",
+      "reading": "llan"
+    },
+    {
+      "ocr": "knowetb",
+      "reading": "knoweth"
+    },
+    {
+      "ocr": "bouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "tbey",
+      "reading": "they"
+    },
+    {
+      "ocr": "mafe",
+      "reading": "mate"
+    },
+    {
+      "ocr": "acfs",
+      "reading": "acts"
+    },
+    {
+      "ocr": "exxxviii",
+      "reading": "cxxxviii"
+    },
+    {
+      "ocr": "Tbeol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "Tbeol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "Metapb",
+      "reading": "Metaph"
+    },
+    {
+      "ocr": "theretore",
+      "reading": "therefore"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "cians",
+      "reading": "clans"
+    },
+    {
+      "ocr": "concupisciblc",
+      "reading": "concupiscible"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "sbalt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "quarn",
+      "reading": "quam"
+    },
+    {
+      "ocr": "sbalt",
+      "reading": "shalt"
+    },
+    {
+      "ocr": "sinnetb",
+      "reading": "sinneth"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "enteretb",
+      "reading": "entereth"
+    },
+    {
+      "ocr": "siid",
+      "reading": "slid"
+    },
+    {
+      "ocr": "tbou",
+      "reading": "thou"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "TbeoL",
+      "reading": "TheoL"
+    },
+    {
+      "ocr": "TbeoL",
+      "reading": "TheoL"
+    },
+    {
+      "ocr": "bearetb",
+      "reading": "beareth"
+    },
+    {
+      "ocr": "rcason",
+      "reading": "reason"
+    },
+    {
+      "ocr": "Tbou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "Tbou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "Tbou",
+      "reading": "Thou"
+    },
+    {
+      "ocr": "batest",
+      "reading": "hatest"
+    },
+    {
+      "ocr": "ligbt",
+      "reading": "light"
+    },
+    {
+      "ocr": "Tbeol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "believetb",
+      "reading": "believeth"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "bast",
+      "reading": "hast"
+    },
+    {
+      "ocr": "modem",
+      "reading": "modern"
+    },
+    {
+      "ocr": "rejecfion",
+      "reading": "rejection"
+    },
+    {
+      "ocr": "xevi",
+      "reading": "xcvi"
+    },
+    {
+      "ocr": "Cbrist",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "frend",
+      "reading": "trend"
+    },
+    {
+      "ocr": "Gbost",
+      "reading": "Ghost"
+    },
+    {
+      "ocr": "mafe",
+      "reading": "mate"
+    },
+    {
+      "ocr": "Avcrroes",
+      "reading": "Averroes"
+    },
+    {
+      "ocr": "facls",
+      "reading": "fads"
+    },
+    {
+      "ocr": "Cbristus",
+      "reading": "Christus"
+    },
+    {
+      "ocr": "cxpeCted",
+      "reading": "expeCted"
+    },
+    {
+      "ocr": "mjracle",
+      "reading": "miracle"
+    },
+    {
+      "ocr": "laries",
+      "reading": "lanes"
+    },
+    {
+      "ocr": "servari",
+      "reading": "servan"
+    },
+    {
+      "ocr": "bour",
+      "reading": "hour"
+    },
+    {
+      "ocr": "eleft",
+      "reading": "cleft"
+    },
+    {
+      "ocr": "appiy",
+      "reading": "apply"
+    },
+    {
+      "ocr": "Cbristi",
+      "reading": "Christi"
+    },
+    {
+      "ocr": "fithe",
+      "reading": "tithe"
+    },
+    {
+      "ocr": "facl",
+      "reading": "fad"
+    }
+  ],
+  "text": "data/texts/ia-OfGodAndHisCreatures.txt",
+  "sha256": "72a14f92553478c1d71940fe88b8947b76a705dbc8eb785720c7dfa4286e9cb0",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 293446,
+    "unknown": 3079,
+    "readRate": 0.9895,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 22914,
+      "tesseract": 2144
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 251
+      },
+      "completeness": {
+        "ocr2Words": 293156,
+        "shortLeaves": [],
+        "leavesLostText": [
+          309,
+          349
+        ],
+        "leavesOutOfOrder": [
+          352,
+          398
+        ],
+        "outputWords": 293446,
+        "ratio": 1.001,
+        "leavesMissingRuns": [
+          159
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 293413,
+        "unread": 3073,
+        "readRate": 0.9895
+      },
+      "grc": {
+        "words": 33,
+        "unread": 6,
+        "unreadForms": {
+          "ἐπιπλωσμός": 1,
+          "ἄνεν": 1,
+          "δίναμιν": 1,
+          "ἐδος": 1,
+          "βούλησις": 1,
+          "δυνλεύειν": 1
+        },
+        "readRate": 0.8182
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 293310,
+        "unread": 3060,
+        "readByList": 0,
+        "readRate": 0.9896
+      },
+      "la": {
+        "name": "Latin",
+        "words": 66,
+        "unread": 8,
+        "readByList": 4,
+        "readRate": 0.8788
+      },
+      "fr": {
+        "name": "French",
+        "words": 37,
+        "unread": 5,
+        "readByList": 3,
+        "readRate": 0.8649
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      13,
+      452
+    ],
+    "scanStamps": {
+      "linesDropped": 517,
+      "cutFromLines": []
+    },
+    "omitted": [
+      {
+        "what": "the index",
+        "leaves": [
+          453,
+          455
+        ],
+        "pages": "421-423"
+      }
+    ],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 4,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "omitted": [
+    {
+      "what": "the index",
+      "leaves": [
+        453,
+        455
+      ],
+      "pages": "421-423"
+    }
+  ]
+}

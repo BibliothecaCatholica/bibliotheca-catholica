@@ -1,0 +1,645 @@
+{
+  "id": "ia-stcyprianonlords00cypruoft",
+  "kind": "ocr-transcription",
+  "title": "St. Cyprian on the Lord's Prayer",
+  "author": "tr. T. Herbert Bindley",
+  "rights": "Public domain in the USA. First published 1914; the scanned printing is of 1914.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "stcyprianonlords00cypruoft",
+      "url": "https://archive.org/details/stcyprianonlords00cypruoft",
+      "year": 1914,
+      "publisher": "London [etc.] Society for promoting Christian knowledge; New York, E. S. Gorham",
+      "ocr": "stcyprianonlords00cypruoft_djvu.xml",
+      "ocrSha256": "c5c1aaf43a1297650e188feaba418d40c43f79c0d6ae1525a69e544286e7cb45",
+      "leaves": [
+        0,
+        111
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2892,
+          "tesseract": 49
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (49 of 2941 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 19975,
+  "unknownWords": 114,
+  "readRate": 0.9943,
+  "flaggedBlocks": 74,
+  "flagged": [
+    {
+      "block": 29,
+      "words": [
+        "commentandi",
+        "Quanquam",
+        "hincvolumen",
+        "aptissimum",
+        "scripserit;",
+        "consequens",
+        "detraxit",
+        "Commonitory"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "anticipatorily"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Karthage)",
+        "catechumenate",
+        "Caecilianus.",
+        "Caecilian,",
+        "Presby-terate"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Biblica,"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Hieronym.",
+        "oratoriam",
+        "doceret",
+        "Carthagini.\""
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Karthage,"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Karthage"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Karthage,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Karthage",
+        "Karthage"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "\"Respondere"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Macrianus,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Karthage",
+        "Proc."
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Caesariani",
+        "distraint"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "honestior,",
+        "Karthage",
+        "Karthage,",
+        "Karthage"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "profitemur",
+        "debitoribus"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "Bobiensis",
+        "Sanday,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "plerisque",
+        "magisque",
+        "orantibus",
+        "plerique",
+        "faciamus"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Serin."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "inferri",
+        "orant",
+        "codicibus]"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "embolismus"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "patiaris",
+        "graeco",
+        "nusquam"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Hort,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "rov"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Kapdias,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Levamus"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "jubilance"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "(Hort"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Cyprianesque."
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Ixvii.",
+        "[Ixviii."
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "abluimus",
+        "abluimus"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Vindicabuntur:",
+        "judicabunt)"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "subtil"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Epaphro-"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "ditus"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "awaiteth."
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "seemliness,"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "daemoniacs,",
+        "stupifies"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "vl"
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "gf."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Vll."
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "xiy."
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Archbp.."
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "Caecilianus."
+      ]
+    },
+    {
+      "block": 514,
+      "words": [
+        "Karthage"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Karthage",
+        "Macrianus..."
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "(Pre-Rabbinic)"
+      ]
+    },
+    {
+      "block": 587,
+      "words": [
+        "Aristeas"
+      ]
+    },
+    {
+      "block": 590,
+      "words": [
+        "Asenath"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "(Rabbinic)"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "(Pirke",
+        "Aboth)."
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Berakoth"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Mishnah",
+        "Tosefta."
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Apocriticus"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Lugdunum"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Philosophumena."
+      ]
+    },
+    {
+      "block": 652,
+      "words": [
+        "Commonitory."
+      ]
+    },
+    {
+      "block": 658,
+      "words": [
+        "Anskarii"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Etheria.",
+        "McCujRE."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "Sarapion's"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "Ethiopic",
+        "Didascalia."
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "Guyenne",
+        "Anglaise,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Knaresborough."
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Stele"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Anglicarum\""
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "Newburgh."
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "El-Amarna"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Ricardi."
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Qur'an."
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "duxeen"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Sukkah."
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "Russel"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Herschel."
+      ]
+    },
+    {
+      "block": 832,
+      "words": [
+        "Arkwright."
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "Sandeman."
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "vovv",
+      "reading": "vow"
+    },
+    {
+      "ocr": "Wliat",
+      "reading": "What"
+    }
+  ],
+  "text": "data/texts/ia-stcyprianonlords00cypruoft.txt",
+  "sha256": "3bcc9c37ec7c0d5619a0759e26008c5cce7583ceb46ad3d8d30cc8db7cf83183",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 19975,
+    "unknown": 114,
+    "readRate": 0.9943,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2892,
+      "tesseract": 49
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 14
+      },
+      "completeness": {
+        "ocr2Words": 22473,
+        "shortLeaves": [
+          106
+        ],
+        "leavesLostText": [
+          5,
+          84,
+          106
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 19975,
+        "ratio": 0.8888,
+        "leavesMissingRuns": [
+          84,
+          106
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 19975,
+        "unread": 114,
+        "readRate": 0.9943
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 19949,
+        "unread": 112,
+        "readByList": 0,
+        "readRate": 0.9944
+      },
+      "la": {
+        "name": "Latin",
+        "words": 19,
+        "unread": 2,
+        "readByList": 3,
+        "readRate": 0.8947
+      },
+      "de": {
+        "name": "German",
+        "words": 5,
+        "unread": 0,
+        "readByList": 4,
+        "readRate": 1.0
+      },
+      "fr": {
+        "name": "French",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      111
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 7,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E051: London [etc.] Society for promoting Christian knowledge; New York, E. S. Gorham, 1914 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,183 @@
+{
+ "edition": "ia-prayerintelligen0000mari",
+ "ia": "prayerintelligen0000mari",
+ "readGate": {
+  "gate": 0.995,
+  "words": 9499,
+  "unknown": 90,
+  "readRate": 0.9905,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1582,
+   "tesseract": 19
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 16
+   },
+   "completeness": {
+    "ocr2Words": 9596,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [
+     14
+    ],
+    "outputWords": 9499,
+    "ratio": 0.9899,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 9499,
+    "unread": 90,
+    "readRate": 0.9905
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 9438,
+    "unread": 87,
+    "readByList": 0,
+    "readRate": 0.9908
+   },
+   "la": {
+    "name": "Latin",
+    "words": 54,
+    "unread": 2,
+    "readByList": 4,
+    "readRate": 0.963
+   },
+   "fr": {
+    "name": "French",
+    "words": 7,
+    "unread": 1,
+    "readByList": 0,
+    "readRate": 0.8571
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   81
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "lectio": 4,
+  "sensory": 2,
+  "Gerlac": 2,
+  "Abbat": 2,
+  "Str": 2,
+  "Marietan": 1,
+  "MAN-ibvs": 1,
+  "Tvrrim": 1,
+  "tEdificare": 1,
+  "Privs": 1,
+  "Compvtat": 1,
+  "Calo": 1,
+  "arbiirii": 1,
+  "caritate": 1,
+  "praecepti": 1,
+  "diligendi": 1,
+  "diligendo": 1,
+  "accom": 1,
+  "plishes": 1,
+  "praecipitur": 1,
+  "impedit": 1,
+  "totaliter": 1,
+  "dirigatur": 1,
+  "adhaerendo": 1,
+  "otium": 1,
+  "quaerit": 1,
+  "caritatis": 1,
+  "additionis": 1,
+  "obumbravit": 1,
+  "con-sequendy": 1,
+  "adhaeret": 1,
+  "utilisable": 1,
+  "quaedam": 1,
+  "choatio": 1,
+  "continuetur": 1,
+  "petii": 1,
+  "requiram": 1,
+  "inhabitem": 1,
+  "videam": 1,
+  "voluptatem": 1,
+  "vacatione": 1,
+  "quiete": 1,
+  "jument": 1,
+  "salvabis": 1,
+  "Clerissac": 1,
+  "meditatio": 1,
+  "Delatte": 1,
+  "adjuvandum": 1,
+  "insufficiencies": 1,
+  "litdeness": 1,
+  "perdurantes": 1,
+  "frangentes": 1,
+  "sumebant": 1,
+  "exsultatione": 1,
+  "plebem": 1,
+  "nudato": 1,
+  "fruendi": 1,
+  "qualecunque": 1,
+  "perfec-tionem": 1,
+  "mittitur": 1,
+  "instructionem": 1,
+  "pro-rumpat": 1,
+  "affectionem": 1,
+  "meditatione": 1,
+  "transluminous": 1,
+  "on-Jthe": 1,
+  "quietem": 1,
+  "quaelibet": 1,
+  "ccntemplatio": 1,
+  "ip": 1,
+  "intuitum": 1,
+  "discurseu": 1,
+  "figatur": 1,
+  "ecoutes": 1,
+  "FEf": 1,
+  "Jti": 1,
+  "iOV": 1,
+  "otf": 1,
+  "cj": 1,
+  "aum": 1,
+  "fi4": 1,
+  "9vr": 1,
+  "pci": 1
+ }
+}

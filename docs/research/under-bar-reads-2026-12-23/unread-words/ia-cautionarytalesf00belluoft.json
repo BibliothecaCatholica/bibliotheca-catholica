@@ -1,0 +1,115 @@
+{
+ "edition": "ia-cautionarytalesf00belluoft",
+ "ia": "cautionarytalesf00belluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 2607,
+  "unknown": 40,
+  "readRate": 0.9847,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 675,
+   "tesseract": 10
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 3
+   },
+   "completeness": {
+    "ocr2Words": 2623,
+    "shortLeaves": [],
+    "leavesLostText": [
+     0,
+     3
+    ],
+    "leavesOutOfOrder": [
+     82
+    ],
+    "outputWords": 2607,
+    "ratio": 0.9939,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 2607,
+    "unread": 40,
+    "readRate": 0.9847
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 2607,
+    "unread": 40,
+    "readByList": 0,
+    "readRate": 0.9847
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   91
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 2,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Lundy": 9,
+  "Godolphin": 5,
+  "Ponto": 3,
+  "IVIicrosoft": 1,
+  "Foible": 1,
+  "Bawl": 1,
+  "Oose": 1,
+  "Coutts": 1,
+  "D'Alton's": 1,
+  "Byng": 1,
+  "Athlone": 1,
+  "Brue": 1,
+  "Parvenoo": 1,
+  "Drat": 1,
+  "grandmamma": 1,
+  "Brackley": 1,
+  "Offendort": 1,
+  "Grandmamma": 1,
+  "Bilh'arcl-Room": 1,
+  "Champignon": 1,
+  "Greasiest": 1,
+  "Alberfylde": 1,
+  "Ij": 1,
+  "fj": 1,
+  "FflTl": 1,
+  "Muswell": 1
+ }
+}

@@ -1,0 +1,2268 @@
+{
+  "id": "ia-writingsofsaintf00fran",
+  "kind": "ocr-transcription",
+  "title": "The Writings of Saint Francis of Assisi",
+  "author": "Francis of Assisi, tr. Paschal Robinson",
+  "rights": "Public domain in the USA. First published 1906; the scanned printing is of 1906.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "writingsofsaintf00fran",
+      "url": "https://archive.org/details/writingsofsaintf00fran",
+      "year": 1906,
+      "publisher": "Philadelphia, Dolphin Press",
+      "ocr": "writingsofsaintf00fran_djvu.xml",
+      "ocrSha256": "c1e99e62c85d1b26e34f039d9b27e204d1024d1553d8d87984a0c3f4df0be5d8",
+      "leaves": [
+        0,
+        263
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 7399,
+          "tesseract": 133
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (133 of 7532 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 52815,
+  "unknownWords": 566,
+  "readRate": 0.9893,
+  "flaggedBlocks": 285,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "jftanct*"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "©olptmt"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "pernutti",
+        "péù>",
+        "Novembris,"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Provincialis"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Schuler"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Treio,",
+        "miseratione",
+        "Tituli",
+        "Pancratii",
+        "Treio,",
+        "admodum",
+        "Wadingum.\"",
+        "Francots"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "crudo",
+        "Tevere",
+        "l'ultimo",
+        "portarno.,?"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "adjec-tives—his"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "orans"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Provengale,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Gòrres:"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "idiota"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "ntas.",
+        "ofwmfcr",
+        "wvi",
+        "Jttel.",
+        "Iff",
+        "Fiif::",
+        "réte",
+        "til"
+      ],
+      "n": 10
+    },
+    {
+      "block": 72,
+      "words": [
+        "Lemmens:",
+        "generibus",
+        "Kerval:"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "fase,",
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "nrifmi"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "seraphica",
+        "Liegnitz",
+        "Mariano"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Klosters",
+        "atur,",
+        "Alessandri:",
+        "Inventario"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Capu-"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Manuscrit",
+        "Liegnitz,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Mariano,",
+        "Mariano"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Minocchi:",
+        "Nuovi",
+        "Studii"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Lemmens:"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "itatum,."
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Liegnitz",
+        "Ognissanti",
+        "Liegnitz",
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Ognissanti.]"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Firma-menta"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "Argomanez,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "formarum",
+        "introrsus",
+        "haurire"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "O'Shea,"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "putabat",
+        "praedicationis",
+        "acceptius",
+        "ftrmabat",
+        "acceptius.\""
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Patristica.)]"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Oposculi"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Berthaumier."
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Regel,",
+        "Franziskus",
+        "Hereneus"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Completas",
+        "segun",
+        "coleccion",
+        "Wadingo.",
+        "Ternel,"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "upgrowth"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "isci",
+        "emendata",
+        "denuo",
+        "Bonaventurae."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Ab-sorbeat,"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "Ortroy,1"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Analekten",
+        "Tubingen",
+        "Goetz:",
+        "Quellen",
+        "Gescliichte",
+        "Kirchengeschichte.",
+        "d'Alencon,",
+        "Francots"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Bollandiana,"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Macdonell,"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Lemmens'",
+        "Donovan,",
+        "O'Hare,",
+        "Wynne,",
+        "Oldegeering,",
+        "Suttina,",
+        "Lunghi.",
+        "Ognissanti,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "(Munic."
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Goetz:",
+        "Quellen",
+        "Kirchengeschichte,",
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Lemmens."
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "dextr.,",
+        "Ognissanti,",
+        "Floriano",
+        "Lemberg",
+        "Liegnitz1",
+        "Luttich",
+        "(Munic.",
+        "antepaen."
+      ],
+      "n": 11
+    },
+    {
+      "block": 141,
+      "words": [
+        "Ognissanti,",
+        "Floriano,"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Ognissanti,",
+        "Firmamento,",
+        "Conformi-tatum"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Lemmens:"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "HortTjs",
+        "IBoty*"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Ognissanti",
+        "Firmamenta."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Epil"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "flDf",
+        "'HThe",
+        "snti",
+        "Impettiti",
+        "£DbeHience*"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "tnmself*"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Stjatnoone",
+        "Armiti",
+        "slorp",
+        "Hortu"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "<£ooti",
+        "orks",
+        "enethy"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "JDf",
+        "aboiti*"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "^Tjjat",
+        "HTo"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "Lemmens."
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "Uow",
+        "tience*",
+        "Olessed",
+        "ertp"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Weacee",
+        "Eee"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Dlessed"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "ee"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "dlessed",
+        "fónljappp",
+        "^erbann"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Lemmens."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Olessed"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Olessed"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Olessed"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Nerbante"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "nere",
+        "Wktutfi"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "lejst"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "(Ognissanti",
+        "Liegnitz,",
+        "Conformita-tum*",
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Liegnitz)"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Liegnitz,",
+        "Mariano"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Appunti",
+        "cronologia",
+        "Serafico,",
+        "nn."
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Bussbruderschaften"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "istorum"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "77ozmenta",
+        "Firmamento,",
+        "Parmensis,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Ortroy,",
+        "Ottob.",
+        "Ottob.",
+        "Ottob."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "thuswise"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Jano:"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "Ottob."
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "Novembre,"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "SeraphiccE"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Hannonice",
+        "Guisia,"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "Katholische"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "partir",
+        "règie"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Ognissanti",
+        "Firmamento,",
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "capavo."
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "facito",
+        "occupatimi.\""
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Otiositas",
+        "inimica"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Eccle."
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "pise"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Ortroy"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "brin"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "dreinaria,"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "zv"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "cution"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Clarae.",
+        "Seraphicae",
+        "Legislationis"
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "(formulam"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Prudentibus",
+        "Gubernatis,"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Lemmens:",
+        "Anfànge",
+        "Clarissenordens",
+        "Romische",
+        "Ouartalschrift,",
+        "Kirchenges",
+        "chichi"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Seraphicae"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "Cozza-Luzi:"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "opuscule",
+        "genuinity."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Lem-mens'",
+        "Lemmens'"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "Étude"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Goetz,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "Lemmens),"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "nn."
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "(Ognissanti",
+        "Floriano,",
+        "Liegnitz,",
+        "(Municip.",
+        "Ognissanti,",
+        "Firmamento,'1"
+      ]
+    },
+    {
+      "block": 509,
+      "words": [
+        "quaestionibus"
+      ]
+    },
+    {
+      "block": 511,
+      "words": [
+        "eramus"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "volebant,"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "(Ognissanti),",
+        "opuscule",
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "admonitionibus",
+        "Moitasticae"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "residens",
+        "audiebat,",
+        "contemplativa",
+        "exprimitur?",
+        "Martham",
+        "exterioribus",
+        "occu",
+        "patam"
+      ],
+      "n": 10
+    },
+    {
+      "block": 552,
+      "words": [
+        "Giacoma"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Rebolledo"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Giacoma",
+        "Frej-e",
+        "Edouard",
+        "d'Alen-"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "opuscule",
+        "opus-cule"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Seraphicae"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "(Ognissanti",
+        "Floriano",
+        "Lemberg",
+        "Liegnitz",
+        "(Maz.",
+        "Maz."
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Luttich",
+        "Ognissanti,"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "opuscule"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Diis-seldorf,",
+        "(Ognissanti),",
+        "Floriano,",
+        "Liegnitz,",
+        "(munic.",
+        "(Guarnacci"
+      ]
+    },
+    {
+      "block": 644,
+      "words": [
+        "Firmamento,",
+        "Liegnitz,"
+      ]
+    },
+    {
+      "block": 646,
+      "words": [
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Farignano"
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "seduously"
+      ]
+    },
+    {
+      "block": 684,
+      "words": [
+        "Goetz",
+        "objurgations"
+      ]
+    },
+    {
+      "block": 686,
+      "words": [
+        "Qnelleny"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Ognissanti",
+        "Floriano",
+        "Lempp,6"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Edouard",
+        "-cantimi",
+        "Lempp",
+        "Ognissanti",
+        "Edouard"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "identiques,\""
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Cortone,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "authentica",
+        "appendice"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Cortone,"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Isidorean",
+        "Ognissanti",
+        "Edouard"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "eremitorium",
+        "orium."
+      ]
+    },
+    {
+      "block": 715,
+      "words": [
+        "Goetz,3"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "podestds,"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Seraphicae",
+        "Franciscanae"
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "Quellen,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "indi-"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Guarnacci"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "Serafini,",
+        "pecorello",
+        "nomi-",
+        "Autografi",
+        "Calligrafia"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "Oposculi"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 762,
+      "words": [
+        "opuscule"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "genuinity",
+        "opuscule"
+      ]
+    },
+    {
+      "block": 764,
+      "words": [
+        "Lemberg,",
+        "Liegnitz",
+        "Ognissanti"
+      ]
+    },
+    {
+      "block": 766,
+      "words": [
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "Isidorean",
+        "Firmamento,",
+        "Conformitatum"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "opuscule,",
+        "genuinity."
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "infusest"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "Crucifixae",
+        "{chartulani)"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Grisar,",
+        "Civilta"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "Edouard",
+        "Saturnino",
+        "Guida",
+        "palaeographers,",
+        "Wattenbach,",
+        "Dziatzko",
+        "atur-"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Suttina."
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Cherancé,"
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "Poètes"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Suttina,",
+        "Appunti",
+        "bibliografici",
+        "francescani,",
+        "Gasparry's"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "Goetz",
+        "Ascetica"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "Maz."
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "opuscule,"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "Liegnitz3"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Analekten.]"
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "tude"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "Goetz"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "Lemmens,"
+      ]
+    },
+    {
+      "block": 1132,
+      "words": [
+        "Herkless"
+      ]
+    },
+    {
+      "block": 1137,
+      "words": [
+        "Quellen,"
+      ]
+    },
+    {
+      "block": 1138,
+      "words": [
+        "Analekten,"
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "Liegnitz"
+      ]
+    },
+    {
+      "block": 1140,
+      "words": [
+        "Lempp",
+        "Lepitre",
+        "Kerval"
+      ]
+    },
+    {
+      "block": 1141,
+      "words": [
+        "Patti,\"",
+        "Lepitre,",
+        "Edouard",
+        "Alencon,"
+      ]
+    },
+    {
+      "block": 1143,
+      "words": [
+        "Capis-tran",
+        "Mandonnet,"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "Franciscalem"
+      ]
+    },
+    {
+      "block": 1146,
+      "words": [
+        "lek"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "règie"
+      ]
+    },
+    {
+      "block": 1148,
+      "words": [
+        "Ildebrando"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "Detestando,"
+      ]
+    },
+    {
+      "block": 1151,
+      "words": [
+        "Marson"
+      ]
+    },
+    {
+      "block": 1152,
+      "words": [
+        "Rosetti"
+      ]
+    },
+    {
+      "block": 1156,
+      "words": [
+        "Rebolledo,",
+        "Man-donnet,",
+        "Goetz,"
+      ]
+    },
+    {
+      "block": 1157,
+      "words": [
+        "lordo",
+        "Révue",
+        "Thomiste,"
+      ]
+    },
+    {
+      "block": 1158,
+      "words": [
+        "Quellen,"
+      ]
+    },
+    {
+      "block": 1159,
+      "words": [
+        "Codiculus",
+        "vestustus",
+        "idiomati",
+        "exaratus",
+        "Piceni",
+        "Metaurum",
+        "transmissus.''"
+      ]
+    },
+    {
+      "block": 1160,
+      "words": [
+        "Collutto"
+      ]
+    },
+    {
+      "block": 1164,
+      "words": [
+        "Bemar-dum,",
+        "memoralia?"
+      ]
+    },
+    {
+      "block": 1165,
+      "words": [
+        "Vallicellian"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "(Bertol.",
+        "Capistran"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "Dictorum",
+        "faciei",
+        "praemittenda.]"
+      ]
+    },
+    {
+      "block": 1172,
+      "words": [
+        "Praedicatio",
+        "quaedam"
+      ]
+    },
+    {
+      "block": 1176,
+      "words": [
+        "codicum",
+        "latinorum,"
+      ]
+    },
+    {
+      "block": 1178,
+      "words": [
+        "Junipero,''"
+      ]
+    },
+    {
+      "block": 1181,
+      "words": [
+        "quotquot",
+        "coluntur,",
+        "collegit"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "Alessandri:",
+        "Inventario"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "Bollandiana.1"
+      ]
+    },
+    {
+      "block": 1189,
+      "words": [
+        "Con-formiate"
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 1193,
+      "words": [
+        "Oposcoli"
+      ]
+    },
+    {
+      "block": 1194,
+      "words": [
+        "Hagiographica",
+        "mediae"
+      ]
+    },
+    {
+      "block": 1195,
+      "words": [
+        "Analekten",
+        "Tubingen"
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "tino",
+        "Francescane."
+      ]
+    },
+    {
+      "block": 1197,
+      "words": [
+        "Legendae"
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "Livorno,",
+        "Com-merciitm."
+      ]
+    },
+    {
+      "block": 1202,
+      "words": [
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "Clarae."
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "Chérancé:"
+      ]
+    },
+    {
+      "block": 1205,
+      "words": [
+        "Innsbruck,"
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Cozza-",
+        "Luzi:",
+        "Innocenzo"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Edouard",
+        "d'Alenqjon,",
+        "authentica."
+      ]
+    },
+    {
+      "block": 1212,
+      "words": [
+        "Litteraturund",
+        "Kirchengeschichte",
+        "Controversen",
+        "An-fànge",
+        "Katholische"
+      ]
+    },
+    {
+      "block": 1213,
+      "words": [
+        "Edouard's",
+        "acida",
+        "additis",
+        "opusculis",
+        "liturgicis",
+        "editionem",
+        "Eduardus",
+        "Alenconiensis,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1214,
+      "words": [
+        "Autografi",
+        "Calligrafia"
+      ]
+    },
+    {
+      "block": 1215,
+      "words": [
+        "Barbere,"
+      ]
+    },
+    {
+      "block": 1216,
+      "words": [
+        "Franciscaines."
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Gorres:"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "Goetz:",
+        "Quellen"
+      ]
+    },
+    {
+      "block": 1219,
+      "words": [
+        "Herkless:"
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "Jano,"
+      ]
+    },
+    {
+      "block": 1221,
+      "words": [
+        "Kerval:"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "Lemmens,",
+        "Clarissenordens",
+        "Romische",
+        "Quartalschrift,"
+      ]
+    },
+    {
+      "block": 1224,
+      "words": [
+        "Bodleienne."
+      ]
+    },
+    {
+      "block": 1225,
+      "words": [
+        "Isbister,"
+      ]
+    },
+    {
+      "block": 1226,
+      "words": [
+        "Macdonnell:"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "Mandonnet,"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "Germaniae"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "Bussbruderschaften."
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "Bonaventurae,"
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Assise.",
+        "Marsons'",
+        "Liegnitz."
+      ]
+    },
+    {
+      "block": 1238,
+      "words": [
+        "Seraphicae",
+        "Legislationis"
+      ]
+    },
+    {
+      "block": 1239,
+      "words": [
+        "Lemmens:"
+      ]
+    },
+    {
+      "block": 1240,
+      "words": [
+        "Warr:",
+        "erf"
+      ]
+    },
+    {
+      "block": 1241,
+      "words": [
+        "Suttina:",
+        "Appunti",
+        "Bibliografici",
+        "Francescani."
+      ]
+    },
+    {
+      "block": 1245,
+      "words": [
+        "Ortroy,"
+      ]
+    },
+    {
+      "block": 1247,
+      "words": [
+        "Fernandzin"
+      ]
+    },
+    {
+      "block": 1248,
+      "words": [
+        "Minorimi"
+      ]
+    },
+    {
+      "block": 1249,
+      "words": [
+        "Aegidius."
+      ]
+    },
+    {
+      "block": 1250,
+      "words": [
+        "Analekten."
+      ]
+    },
+    {
+      "block": 1251,
+      "words": [
+        "Anale",
+        "eta"
+      ]
+    },
+    {
+      "block": 1252,
+      "words": [
+        "atur,"
+      ]
+    },
+    {
+      "block": 1255,
+      "words": [
+        "/^assar",
+        "Capistran"
+      ]
+    },
+    {
+      "block": 1257,
+      "words": [
+        "Chérancé.",
+        "Civiltà"
+      ]
+    },
+    {
+      "block": 1261,
+      "words": [
+        "Conformitatum."
+      ]
+    },
+    {
+      "block": 1262,
+      "words": [
+        "Cozza-Luzi."
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "Warr."
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "Uccleston.",
+        "Edouard",
+        "d'Alencon."
+      ]
+    },
+    {
+      "block": 1269,
+      "words": [
+        "Uac",
+        "Firmamento,"
+      ]
+    },
+    {
+      "block": 1272,
+      "words": [
+        "Qaspary",
+        "Giacoma"
+      ]
+    },
+    {
+      "block": 1273,
+      "words": [
+        "Goetz."
+      ]
+    },
+    {
+      "block": 1274,
+      "words": [
+        "Guarnacci."
+      ]
+    },
+    {
+      "block": 1275,
+      "words": [
+        "LJague",
+        "Herkless."
+      ]
+    },
+    {
+      "block": 1277,
+      "words": [
+        "Tacoba.",
+        "Giacoma."
+      ]
+    },
+    {
+      "block": 1279,
+      "words": [
+        "adies."
+      ]
+    },
+    {
+      "block": 1280,
+      "words": [
+        "Lemm."
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "Lempp."
+      ]
+    },
+    {
+      "block": 1284,
+      "words": [
+        "l8l..."
+      ]
+    },
+    {
+      "block": 1285,
+      "words": [
+        "Luttich"
+      ]
+    },
+    {
+      "block": 1287,
+      "words": [
+        "Germaniae",
+        "Miiller."
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "Ognissanti",
+        "Serafico",
+        "Palaeographers'"
+      ]
+    },
+    {
+      "block": 1292,
+      "words": [
+        "Pecore",
+        "Ilo."
+      ]
+    },
+    {
+      "block": 1295,
+      "words": [
+        "Quellen,",
+        "Goetz."
+      ]
+    },
+    {
+      "block": 1296,
+      "words": [
+        "Daphael.",
+        "Rebolledo"
+      ]
+    },
+    {
+      "block": 1298,
+      "words": [
+        "Rosetti.",
+        "redaction"
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "Saturnino",
+        "Seraphicae",
+        "Legislationis"
+      ]
+    },
+    {
+      "block": 1303,
+      "words": [
+        "Lemmens...."
+      ]
+    },
+    {
+      "block": 1305,
+      "words": [
+        "Suttina.",
+        "HTancredi."
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "Farignano,"
+      ]
+    },
+    {
+      "block": 1309,
+      "words": [
+        "Jbald",
+        "Alencon.",
+        "yaii",
+        "Ortroy,",
+        "Ottob.",
+        "Clarae,"
+      ]
+    },
+    {
+      "block": 1310,
+      "words": [
+        "Tranci"
+      ]
+    },
+    {
+      "block": 1314,
+      "words": [
+        "Deacidified",
+        "Oxide",
+        "PreservationTechnologies"
+      ]
+    },
+    {
+      "block": 1316,
+      "words": [
+        "Cranberry"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "Histoirc",
+      "reading": "Histoire"
+    },
+    {
+      "ocr": "xviu",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "exxxv",
+      "reading": "cxxxv"
+    },
+    {
+      "ocr": "suppositious",
+      "reading": "suppositions"
+    },
+    {
+      "ocr": "Zeitsclirift",
+      "reading": "Zeitschrift"
+    },
+    {
+      "ocr": "nder",
+      "reading": "rider"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "eart",
+      "reading": "cart"
+    },
+    {
+      "ocr": "Dain",
+      "reading": "Dan"
+    },
+    {
+      "ocr": "bonor",
+      "reading": "honor"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Deiim",
+      "reading": "Deum"
+    },
+    {
+      "ocr": "amorig",
+      "reading": "among"
+    },
+    {
+      "ocr": "Brotliers",
+      "reading": "Brothers"
+    },
+    {
+      "ocr": "iust",
+      "reading": "lust"
+    },
+    {
+      "ocr": "Opiisc",
+      "reading": "Opusc"
+    },
+    {
+      "ocr": "fect",
+      "reading": "feet"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "Vili",
+      "reading": "Viii"
+    },
+    {
+      "ocr": "Franciscains",
+      "reading": "Franciscans"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "iiber",
+      "reading": "liber"
+    },
+    {
+      "ocr": "fiir",
+      "reading": "fur"
+    },
+    {
+      "ocr": "logie",
+      "reading": "logic"
+    },
+    {
+      "ocr": "Franciscain",
+      "reading": "Franciscan"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    }
+  ],
+  "text": "data/texts/ia-writingsofsaintf00fran.txt",
+  "sha256": "2602378460723942b6a42889f27b46089d5659f860244fa5b5b32b5bdd2668d6",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 52815,
+    "unknown": 566,
+    "readRate": 0.9893,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 7399,
+      "tesseract": 133
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 67
+      },
+      "completeness": {
+        "ocr2Words": 51314,
+        "shortLeaves": [
+          26
+        ],
+        "leavesLostText": [
+          9,
+          26,
+          51,
+          55,
+          56,
+          57,
+          59,
+          87,
+          91,
+          248
+        ],
+        "leavesOutOfOrder": [
+          11,
+          214
+        ],
+        "outputWords": 52815,
+        "ratio": 1.0293,
+        "leavesMissingRuns": [
+          26
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 52815,
+        "unread": 566,
+        "readRate": 0.9893
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 52498,
+        "unread": 556,
+        "readByList": 0,
+        "readRate": 0.9894
+      },
+      "fr": {
+        "name": "French",
+        "words": 212,
+        "unread": 6,
+        "readByList": 28,
+        "readRate": 0.9717
+      },
+      "de": {
+        "name": "German",
+        "words": 67,
+        "unread": 4,
+        "readByList": 2,
+        "readRate": 0.9403
+      },
+      "it": {
+        "name": "Italian",
+        "words": 27,
+        "unread": 0,
+        "readByList": 6,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 11,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      263
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 11,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-D001: Philadelphia: The Dolphin Press, 1906; confirm on the title page"
+}

@@ -1,0 +1,1111 @@
+{
+  "id": "ia-cu31924021989631",
+  "kind": "ocr-transcription",
+  "title": "Happy Ending",
+  "author": "Louise Imogen Guiney",
+  "rights": "Public domain in the USA. First published 1909; the scanned printing is of 1909.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cu31924021989631",
+      "url": "https://archive.org/details/cu31924021989631",
+      "year": 1909,
+      "publisher": "Boston, New York, Houghton Mifflin company",
+      "ocr": "cu31924021989631_djvu.xml",
+      "ocrSha256": "c51c0c59f268557d2ea70657372490230a5046788950dec951e56dc335b88139",
+      "leaves": [
+        0,
+        207
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3332,
+          "tesseract": 35
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (35 of 3367 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 17191,
+  "unknownWords": 242,
+  "readRate": 0.9859,
+  "flaggedBlocks": 143,
+  "flagged": [
+    {
+      "block": 7,
+      "words": [
+        "endinq-the",
+        "Cornell"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "flrutvr",
+        "ieAtnd,",
+        "tAe-Mouvr."
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "CPrai",
+        "-pai'fn."
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Wbtr",
+        "fftee",
+        "SitfAl",
+        "ifis",
+        "Slmrfman.",
+        "iAee-t",
+        "/fapp"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "Idyl\""
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Horologion"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "Doore"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "MDCCLXXVIII-MDCCCXXX"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Simoisius"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "icide",
+        "Bedesfolk",
+        "Optimo",
+        "Charista"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "MDCCCXIX-MDCCCX.CII"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Hylas"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Brecon"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "Antiquarium"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "puniest"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "ringletted"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "o'erdusked"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "oozy",
+        "nereids!"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "circumferent"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Impowered"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "sappy"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Belmont",
+        "Wayland",
+        "gyve",
+        "tameless"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "cameo'd",
+        "stonecrop"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Egdon",
+        "ashake",
+        "uptorn,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Nomsea!"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "spindrift"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "roseleaf"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Doore,",
+        "Snowe",
+        "inne,",
+        "Ladye"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "soone",
+        "Starre",
+        "soone",
+        "Hinde:"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "voyce",
+        "Trewe",
+        "Pitty",
+        "Mow,",
+        "lovelie",
+        "forspent,",
+        "Browe."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Warme",
+        "Sweete",
+        "bowerie",
+        "meeklie"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "onelie",
+        "Lorde",
+        "littel",
+        "Sonne."
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Hinde",
+        "Gyfte",
+        "wo'd",
+        "hayre!"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "farre",
+        "hadde"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "reck'd",
+        "hee"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Ladye"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "mee,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "mee"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "wo'd",
+        "Hee"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "mee!"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "prayse",
+        "Ladye."
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "lowlihood,"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "supersensual"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Starring"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "halloaing?"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Heartbeat"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "espial,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "dredge"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "withholdest,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "athrill"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "smoulderest"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "ebon"
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "Telamon!"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "alchemic"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "anticipant;"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Leighlin",
+        "Leighlin"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "foamy"
+      ]
+    },
+    {
+      "block": 309,
+      "words": [
+        "catkin"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "slumberous"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "odourless"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "upholden,"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "Actium."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "linden-bloom"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "bereaven"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "dolour"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "grime,"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "leg-endry!"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "foamy"
+      ]
+    },
+    {
+      "block": 385,
+      "words": [
+        "hushaby,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "dammar-pine,",
+        "Blsesilla!"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Aulon",
+        "Philophron,"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "Alcithoe!"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Xeno,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "jlEthalides'",
+        "Cnopus,",
+        "Tameless,",
+        "Cnopus"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Aristeus."
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Pastora!"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Rhodian"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "bobolink,",
+        "trillium,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Lovelace!"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "suspire"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "dogwood",
+        "wellside"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "naiads"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "Framlingham"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "thou'rt",
+        "flamy-fruited"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Phaeacians"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "Worlde",
+        "starrie"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "deny'd,"
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "snowtime"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "vervain"
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "agrimony,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Dogwood",
+        "betony"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "heirdom"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "sea-kelp",
+        "bluebird",
+        "mink",
+        "hillward"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "hyla",
+        "oboe"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "Brecon",
+        "Patutis",
+        "vallibus",
+        "errans",
+        "Subjacet",
+        "airiis"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Posteros."
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "fluctuant"
+      ]
+    },
+    {
+      "block": 507,
+      "words": [
+        "o'erfills"
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "inescapeable"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "footfall:"
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "marjoram"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "barberry-wreath,",
+        "bluets"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "grosbeak,"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "abstinent,"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "taffrail"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "spar",
+        "Surinam",
+        "Zanzibar,",
+        "Labradorian"
+      ]
+    },
+    {
+      "block": 534,
+      "words": [
+        "preens",
+        "halyards"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "heirdom"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "hawser"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Tow-Patb"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "interthrust"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Whenas"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "heptarchs,",
+        "kinless",
+        "ebon",
+        "malachite."
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "plangent,",
+        "showereth",
+        "lampadarium",
+        "Brasenose,"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "Appleton,",
+        "Cassington,",
+        "Holton,",
+        "Poyle,"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "cumbering",
+        "aligned"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Upbear",
+        "footfall",
+        "ensainted"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Osney"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "Susurrant",
+        "priestless"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Invasive"
+      ]
+    },
+    {
+      "block": 569,
+      "words": [
+        "riverward!"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "gracile"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "enthrone"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "tumultuary"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "enshadowed"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "undertow"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "lindens",
+        "interleave,",
+        "yester-eve,"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "hollies,"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Dowgate"
+      ]
+    },
+    {
+      "block": 593,
+      "words": [
+        "prayerless"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Corrode",
+        "Boboli."
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "ohne",
+        "Worte",
+        "Simoisius:"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "isthic",
+        "meminit",
+        "Nasonis",
+        "adempti,"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "Tristia,"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Nasonis",
+        "Deponat",
+        "pocula",
+        "mista"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "-atione,",
+        "quaedam",
+        "arbitra",
+        "disterminat",
+        "alterutris",
+        "Tempe-rantiam.\""
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Appleton"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Antiquarium:"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "ingeniose"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Osney"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Osney"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "priestless"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "seventeenth-cen-tury"
+      ]
+    }
+  ],
+  "corrections": 5,
+  "correctionList": [
+    {
+      "ocr": "lafe",
+      "reading": "late"
+    },
+    {
+      "ocr": "dunib",
+      "reading": "dumb"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "Donee",
+      "reading": "Donec"
+    },
+    {
+      "ocr": "xxvu",
+      "reading": "xxvii"
+    }
+  ],
+  "text": "data/texts/ia-cu31924021989631.txt",
+  "sha256": "327114870f253bdc7cb9b387ea73eb3f95d3011455348b3a0e6c42b212566d7e",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 17191,
+    "unknown": 242,
+    "readRate": 0.9859,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3332,
+      "tesseract": 35
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 11
+      },
+      "completeness": {
+        "ocr2Words": 17474,
+        "shortLeaves": [],
+        "leavesLostText": [
+          9
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 17191,
+        "ratio": 0.9838,
+        "leavesMissingRuns": [
+          9
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 17191,
+        "unread": 242,
+        "readRate": 0.9859
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 17183,
+        "unread": 242,
+        "readByList": 0,
+        "readRate": 0.9859
+      },
+      "la": {
+        "name": "Latin",
+        "words": 8,
+        "unread": 0,
+        "readByList": 1,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      207
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 29,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E064: Boston, New York, Houghton Mifflin company, 1909 (catalog record, unchecked); read the title page before using the credit"
+}

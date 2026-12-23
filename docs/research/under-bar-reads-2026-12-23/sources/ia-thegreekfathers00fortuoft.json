@@ -1,0 +1,4108 @@
+{
+  "id": "ia-thegreekfathers00fortuoft",
+  "kind": "ocr-transcription",
+  "title": "The Greek Fathers",
+  "author": "Adrian Fortescue",
+  "rights": "Public domain in the USA. First published 1908; the scanned printing is of 1908.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thegreekfathers00fortuoft",
+      "url": "https://archive.org/details/thegreekfathers00fortuoft",
+      "year": 1908,
+      "publisher": "London : Catholic Truth Society",
+      "ocr": "thegreekfathers00fortuoft_djvu.xml",
+      "ocrSha256": "aee94b6a2aa8f890d29b4329a091d80a5dcd2f545e2b23cd2f504129139e508e",
+      "leaves": [
+        0,
+        285
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9998,
+          "tesseract": 281
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (281 of 10279 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 78249,
+  "unknownWords": 1730,
+  "readRate": 0.9779,
+  "flaggedBlocks": 461,
+  "flagged": [
+    {
+      "block": 5,
+      "words": [
+        "adepti",
+        "habentur"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "sistent."
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Athanasios,",
+        "Basileios,",
+        "Kyrillos",
+        "Euseby,",
+        "Heilig-Kreuz."
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Athanasii",
+        "avaKojULiSt]",
+        "/meyaXov."
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "o'lvou",
+        "eXaiov."
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Nyssene's",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Sasima."
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "Eutropios's"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "asemi-Arian?",
+        "xvj"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "Homoitsios"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "Libyan",
+        "Meletios",
+        "Lykopolis.",
+        "Meletios",
+        "Meletios",
+        "Baukalis"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "\"Apetos",
+        "pro-paroxytone."
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "crystallizes",
+        "1Lykopolis"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Zephyrinos"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "Baukalis"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Kr/o-yua).",
+        "Demiurg"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "Marmarica."
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "Trore",
+        "fy."
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Lemm",
+        "PAersbovrg,"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "*Athanasios"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "(cfr.",
+        "ctra",
+        "ctra",
+        "Nazian-zos",
+        "1Sokrates,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Sokrates",
+        "Sokrates"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Pachomios"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Meletios",
+        "Lykopolis."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Eusebeios,",
+        "Thaleia",
+        "Eusebeios"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Thaleia",
+        "2Philostorgios:"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Euse"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Herakleia,",
+        "Paphnutios",
+        "Leontios",
+        "Eustathios",
+        "Makarios"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Genitum",
+        "Eusebeios"
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Melkites",
+        "1Mansi,"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "(Sozomenos"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "£glises",
+        "Denzinger,",
+        "Conciliengeschichte"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Axuma,"
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Eunomios",
+        "Kyzikos1",
+        "Aetios,",
+        "Anomoians",
+        "(ojuLoiovvios,",
+        "Ankyra,2",
+        "Herakleia",
+        "Homoios"
+      ],
+      "n": 12
+    },
+    {
+      "block": 136,
+      "words": [
+        "Homotisios1",
+        "testword",
+        "\"Homoiisios\"",
+        "Homoiisios",
+        "Anomoios",
+        "Heteromusios",
+        "(ere/ooyuoJo-fo?,",
+        "ry"
+      ],
+      "n": 9
+    },
+    {
+      "block": 137,
+      "words": [
+        "2Ankyra",
+        "Engktir,",
+        "Angora,",
+        "Angora",
+        "Eskijehr"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Uranios",
+        "Homoians.",
+        "Homoians"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Homousios",
+        "Homoiiisios",
+        "Homoiisios",
+        "Homoiiisios."
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Eusebeios",
+        "Byzantion"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "nent",
+        "Eustathios,",
+        "Makarios",
+        "Ischyras.",
+        "Makarios,",
+        "Ischyras'",
+        "Arsenios",
+        "Hypsele,"
+      ],
+      "n": 27
+    },
+    {
+      "block": 144,
+      "words": [
+        "Theodoretos,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "(Praefectura",
+        "Orientis),",
+        "nentius.",
+        "Pistos,",
+        "Pistos.",
+        "Pistos,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Homousian,",
+        "Homoiiisian,",
+        "Homoian,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "ctra",
+        "Sokrates,",
+        "Sozomenos,"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Homoiisios;"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Ixxxii,",
+        "encceniis",
+        "eyKaivtois,",
+        "cation”)."
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "zHist.",
+        "Belgrad.]"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "Calaris",
+        "Libyan",
+        "Eudaimonis,"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "(Eutychios,",
+        "Sozomenos",
+        "Anomoian",
+        "Ankyra",
+        "Ari-minium2",
+        "Sirmian"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Akakios",
+        "Kyzikos"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Libyan",
+        "fellow-Hellenes"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "1Ingemuittotus",
+        "miratusest",
+        "Luciferianos,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Constantium,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Homousian"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "1Sokratesl",
+        "Sozomenos,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Nazianzos",
+        "(t42o)"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Uniate",
+        "Melkite."
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "encaeniis\""
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Ankyra."
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Arminium."
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Valentian"
+      ]
+    },
+    {
+      "block": 207,
+      "words": [
+        "evavOpwTn'ia-eco?",
+        "rou",
+        "\\oyov,"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "apeiavwv",
+        "\\6yoi",
+        "Lopin"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "(jrepl",
+        "ey",
+        "crapKOv",
+        "Oeov",
+        "\\6yov",
+        "ἀρειανῶν",
+        "(wOea-i?",
+        "TrtWewy,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 211,
+      "words": [
+        "(aTroXoyrjTiKos",
+        "apcLavwv,",
+        "Con-stantlUS",
+        "(jrpos",
+        "imperatorem",
+        "Constantium,",
+        "(airo\\o-yla",
+        "Trepl"
+      ],
+      "n": 14
+    },
+    {
+      "block": 216,
+      "words": [
+        "TToXiTeia",
+        "oariov"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "(eTria-ToXal",
+        "eopraa-TiKai,1",
+        "Litterse",
+        "Drakontios",
+        "Orsisios",
+        "Amunis",
+        "Epiktetos,",
+        "Adelphios"
+      ],
+      "n": 12
+    },
+    {
+      "block": 218,
+      "words": [
+        "topr-ri"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Luciferan"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Innsbruck,",
+        "Postnicene",
+        "Draseke",
+        "Zeit",
+        "Catholique,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Athanasiana,",
+        "Kritiken,"
+      ]
+    },
+    {
+      "block": 223,
+      "words": [
+        "Silbert:",
+        "Lehre",
+        "Alexandrien",
+        "Vernet:",
+        "Atzberger:",
+        "Logoslehre",
+        "Strater:",
+        "Erlosungslehre"
+      ],
+      "n": 14
+    },
+    {
+      "block": 229,
+      "words": [
+        "Makrine",
+        "Makrine,",
+        "Makrine",
+        "Makrine"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Nazianzos.",
+        "2Bao-aetos",
+        "pro-paroxytone,",
+        "pro-perispomenon.]"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "Nausikrates,",
+        "Makrine",
+        "Makrine",
+        "Thaumaturges"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Makrine"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "(davnarovpyos,"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Akropolis",
+        "Nazianzos.5",
+        "Nazianzos",
+        "Propyleia",
+        "Dionysiac",
+        "Akropolis",
+        "Kolonos"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "Nazianzos",
+        "Himerios",
+        "(Sozomenos:",
+        "\"Cappadox\"",
+        "\"oaf.\"",
+        "Nazianzos",
+        "(Diocaesarea)"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Nazianzos,",
+        "Himerios",
+        "Prohairesios"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Makrine,",
+        "Naukratios",
+        "Makrine,"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Macrinte.]"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Makrine,",
+        "Dianeios.",
+        "differuwt",
+        "baptis-mum,",
+        "(eprjfjiiTw,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Libyan"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Makrine,",
+        "Annesos"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Makrine",
+        "Nazianzos",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Hegumenos",
+        "Nazianzos",
+        "Annesos"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "codify"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Melkite",
+        "(cfr."
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "coenobitarum"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Annesos",
+        "Dianeios",
+        "Ariminium.1",
+        "Dianeios",
+        "Dianeios'",
+        "Eusebeios",
+        "Ariminium"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Hellene,\"",
+        "Eusebeios,",
+        "Nazianzos,",
+        "Eusebeios,",
+        "Eusebe",
+        "Eusebeios",
+        "Annesos.",
+        "Nazianzos"
+      ],
+      "n": 10
+    },
+    {
+      "block": 261,
+      "words": [
+        "Eusebeios",
+        "beios'",
+        "Nazianzos",
+        "Melkites,"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Eusebeios"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Basilii,"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Chorepiscopi"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Angora",
+        "Kaisari,",
+        "Nazianzos,"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Galatos,",
+        "Galatos",
+        "Galatos"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Potanda.",
+        "Anthimos,",
+        "Eunomium,"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "Nazianzos)",
+        "Anthimos",
+        "Anthimos",
+        "Sasima",
+        "Anthimos.",
+        "Anthimos",
+        "Anthimos",
+        "Glykeros,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 283,
+      "words": [
+        "Nazianzos.",
+        "Eusebeios,",
+        "Kommagene),",
+        "Amphilochios,",
+        "Ikonion,"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "Eustathios",
+        "Eustathios",
+        "Eustathios,",
+        "Eustathios",
+        "1Sozomenos,"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Paulinos",
+        "Meletios."
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Nazianzos",
+        "Annesos.",
+        "Halys,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Homoiisian",
+        "Nazianzos",
+        "Meletios).",
+        "Helladios",
+        "Otreios",
+        "Nektarios",
+        "Helladios.3"
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Nazianzos,"
+      ]
+    },
+    {
+      "block": 302,
+      "words": [
+        "Annesos,",
+        "Makrine"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Makrines,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "4Horologion,"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "ofNazianzos",
+        "eius;",
+        "stolam"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Dianeios"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Annesos."
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Dianeios",
+        "Eusebeios"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "beios.",
+        "Annesos."
+      ]
+    },
+    {
+      "block": 316,
+      "words": [
+        "Uniate",
+        "Innsbruck,"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Basel",
+        "Basel",
+        "Fronton",
+        "Grseca)",
+        "(Innsbruck,"
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Eunomios",
+        "avarpeirTiKos",
+        "Sv<ra-e/3ovs",
+        "Eunomii",
+        "apologeticus",
+        "evertitur,",
+        "(jrepi",
+        "aylov"
+      ],
+      "n": 12
+    },
+    {
+      "block": 331,
+      "words": [
+        "Pneumatoma-chians)."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "ὅροι",
+        "(opoi",
+        "fusius",
+        "brevius",
+        "tractata).",
+        "Annesos,",
+        "Csesarea.",
+        "iudicio"
+      ],
+      "n": 12
+    },
+    {
+      "block": 334,
+      "words": [
+        "(Kara",
+        "usuriarios,"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Nazianzos;",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "Kiew",
+        "Melkite"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Euchologia."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Neoplatonic."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Fronton",
+        "Caracciolo",
+        "Postnicene"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "Trepl",
+        "Explicatio",
+        "apolo-getica",
+        "plov",
+        "IfwuoraMf",
+        "vojULoOerov,",
+        "Kaisarios.",
+        "(e*V"
+      ],
+      "n": 10
+    },
+    {
+      "block": 342,
+      "words": [
+        "(Ao'yo?",
+        "/ze'ya?,",
+        "catechetica",
+        "Eunomios",
+        "avripprjTiKol",
+        "Xoyot,",
+        "Eunomium,",
+        "Eunomios"
+      ],
+      "n": 15
+    },
+    {
+      "block": 343,
+      "words": [
+        "(Apollinarios),",
+        "Neoplatonic"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "Thaumaturges,",
+        "Makrine"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "Draseke."
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "Klose:",
+        "Zeugen,",
+        "Fialon:",
+        "Etude",
+        "Allard:",
+        "Weiss:",
+        "grossen",
+        "Kappadocier"
+      ],
+      "n": 33
+    },
+    {
+      "block": 351,
+      "words": [
+        "Nazianzene;",
+        "$eoAo'yo?)"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "Sasima,",
+        "Nazianzos,"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "Arianzos,",
+        "Nazianzos.",
+        "Nazianzos",
+        "(Naffayfo?),",
+        "Diocasarea,"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Nenizi."
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Nazianzos",
+        "Kaisarios,"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "Himerius",
+        "Tarracona"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "Quinisextum,",
+        "Trullanum",
+        "(bigamia",
+        "simultanea),",
+        "(bigamia",
+        "successiva).",
+        "(bigamia",
+        "interpretativa),"
+      ],
+      "n": 13
+    },
+    {
+      "block": 363,
+      "words": [
+        "Kaisarios",
+        "Nazianzos.3"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "3Sokrates",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Basilii"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "(Student-envereine)"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Kurds"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Kaisarios,",
+        "Kaisarios",
+        "Kaisarios",
+        "Kaisarios"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "Arianzos."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Annesos",
+        "Nazianzos.",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Kaisarios"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Nazianzos.",
+        "Annesos"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Kellner",
+        "(Heortologie,",
+        "ordina-tion,",
+        "Usener:",
+        "Religionsgesch.",
+        "Untersuchungen"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "Nazianzos",
+        "Ho-mousian.",
+        "Ariminium",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Luciferianos,"
+      ]
+    },
+    {
+      "block": 387,
+      "words": [
+        "(Homo-sianism);",
+        "Annesos,",
+        "Philokalia",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 388,
+      "words": [
+        "Sasima."
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Anthimos",
+        "Loofs",
+        "Realencyklopcidie",
+        "Clemencet"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Clemencet:"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Nazianzos",
+        "Sasima,",
+        "Nazianzos.",
+        "Sasima.",
+        "Sasima.3",
+        "forepost",
+        "Anthi-mos,",
+        "Anthimos'"
+      ],
+      "n": 12
+    },
+    {
+      "block": 394,
+      "words": [
+        "Sasima,",
+        "Nazianzos.",
+        "Nazianzos",
+        "Sasima,",
+        "Nazianzos",
+        "Sasima;",
+        "Sasima.",
+        "Sasima"
+      ],
+      "n": 9
+    },
+    {
+      "block": 396,
+      "words": [
+        "Sasima"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Demophilos"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "Sasima."
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "Pneumatomachians",
+        "Makedonios",
+        "Marathonios,"
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Marathonians.",
+        "Pneumatomachians",
+        "Zele",
+        "Didymos",
+        "cecumenic"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "zDidymos",
+        "Pneumatomachians"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Meletios",
+        "Nazianzos",
+        "Pneumatomachians",
+        "Lifegiver,",
+        "Meletios",
+        "Sasima,",
+        "Helladios",
+        "Sasima"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "séparées,",
+        "Paulinos,",
+        "Meletios'"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Meletios",
+        "Nektarios",
+        "Nazianzos."
+      ]
+    },
+    {
+      "block": 411,
+      "words": [
+        "Nazianzos.",
+        "Sasima",
+        "Eulalios",
+        "Arianzos."
+      ]
+    },
+    {
+      "block": 413,
+      "words": [
+        "Sasima",
+        "Uniates"
+      ]
+    },
+    {
+      "block": 414,
+      "words": [
+        "Arianzos",
+        "Nazianzos"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Alexios",
+        "Komnenos",
+        "cfr.",
+        "Innsbruck,"
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "Nazianzos.",
+        "Annesos."
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Nazianzos.",
+        "Annesos."
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Nazianzos."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Nazianzos."
+      ]
+    },
+    {
+      "block": 421,
+      "words": [
+        "Sasima.",
+        "Nazianzos.",
+        "Nazianzos.",
+        "Eulalios",
+        "Nazianzos.",
+        "Arianzos."
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "Nazianzene",
+        "Clemencet,",
+        "Caillau,",
+        "grczca",
+        "(xxxv-xxxvm).",
+        "Grceca",
+        "dogmatica,",
+        "Basilii"
+      ],
+      "n": 19
+    },
+    {
+      "block": 423,
+      "words": [
+        "Nazianzene",
+        "θεολογίας",
+        "Pneumatomachians.",
+        "(\\oyoi",
+        "o-Tt]\\irevriKoi",
+        "Kara",
+        "'lovXiavov),",
+        "(a-jroXoyri-"
+      ],
+      "n": 12
+    },
+    {
+      "block": 424,
+      "words": [
+        "Trepi",
+        "/3tov",
+        "kavTov,",
+        "hexametres,",
+        "pentametres,",
+        "trimetres,",
+        "anacreontic,",
+        "(Kpta-ros"
+      ],
+      "n": 9
+    },
+    {
+      "block": 425,
+      "words": [
+        "Arianzos",
+        "Nikobolos"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "Clemencet",
+        "Ull-mann:",
+        "(Darmstadt,",
+        "Zeugen",
+        "Stuttgart,",
+        "Nazianze",
+        "Montant:",
+        "rappor-tant"
+      ]
+    },
+    {
+      "block": 427,
+      "words": [
+        "(Krumbacher:",
+        "Gesch.",
+        "Draseke"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Weiss:",
+        "grossen",
+        "Kappadocier",
+        "(Braunsberg,",
+        "Draseke:",
+        "Verhdltnis",
+        "Apollinarismus",
+        "Kritiken,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 432,
+      "words": [
+        "Chrys6stomus",
+        "(proparoxytone",
+        "ohannes,",
+        "Chry-sostomi,",
+        "confessoris",
+        "illustrare",
+        "voluisti",
+        "doctrinis.\""
+      ]
+    },
+    {
+      "block": 433,
+      "words": [
+        "Nazianzene"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "Seleukos",
+        "(Nikator),",
+        "Seleucid",
+        "Antiochos,2",
+        "Ptolemaios",
+        "Seleukos"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "Seleucid",
+        "Iskanderun",
+        "Antakiye",
+        "churn"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "Nazianzene",
+        "Libanios,",
+        "Libanios,",
+        "Hellenes"
+      ]
+    },
+    {
+      "block": 438,
+      "words": [
+        "Melkite",
+        "Bkerki",
+        "Diarbekr"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Libanios,",
+        "Raphaneia.1"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Genesin"
+      ]
+    },
+    {
+      "block": 441,
+      "words": [
+        "Meletios",
+        "Eustathios,",
+        "Eudoxios",
+        "Eustathios",
+        "Eudoxios",
+        "Meletios,",
+        "Euzoios",
+        "Meletios"
+      ],
+      "n": 17
+    },
+    {
+      "block": 442,
+      "words": [
+        "Cavallera:",
+        "Schisme",
+        "Mdlkce",
+        "Meletios'"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "Meletios,",
+        "avavua-T",
+        "Akakios",
+        "(Sozomenos,",
+        "Sokrates",
+        "Theodoretos"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Karterios"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "1Sozomenos,",
+        "Karterios'"
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Meletios",
+        "Meletios",
+        "Ikonostasis,"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "scitote.",
+        "restiti."
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Ikonostasis"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "lese-majeste"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Vlachs."
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "reditum"
+      ]
+    },
+    {
+      "block": 466,
+      "words": [
+        "Stagtmm.",
+        "Joann."
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "exponers;"
+      ]
+    },
+    {
+      "block": 472,
+      "words": [
+        "Eucharisticus."
+      ]
+    },
+    {
+      "block": 473,
+      "words": [
+        "Judce."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Homousian"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "Judce.",
+        "Epiklesis"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Prosdoce:"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Prosdoce,",
+        "Lazari,",
+        "Baptizatis."
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "Nektarios"
+      ]
+    },
+    {
+      "block": 489,
+      "words": [
+        "Nektarios",
+        "Eutropios,"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Eutropios.",
+        "Eutropios"
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Eutropios",
+        "tropios",
+        "Eutropios",
+        "Eutropios;",
+        "sacrilegium",
+        "locale",
+        "violatio"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Eutropios."
+      ]
+    },
+    {
+      "block": 500,
+      "words": [
+        "aping"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "zChiliasm",
+        "(=Millennialism)"
+      ]
+    },
+    {
+      "block": 503,
+      "words": [
+        "Thaumaturges",
+        "Pamphilos",
+        "Berytos",
+        "Dionysios",
+        "Nazianzos",
+        "Methcdios"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "fiaxpol",
+        "Dioskuros,",
+        "Ammonios,",
+        "Eusebios",
+        "Euthymios."
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "pos-",
+        "(crvvoSos",
+        "Spvv,",
+        "Synodus",
+        "quer-cum)",
+        "oboles,",
+        "Qadi",
+        "Koi"
+      ],
+      "n": 9
+    },
+    {
+      "block": 506,
+      "words": [
+        "Photii,"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "reditum"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "2Sokrates,",
+        "Sozomenos,"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Arsakios",
+        "Arsakios",
+        "Attikos"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "Arsakios."
+      ]
+    },
+    {
+      "block": 520,
+      "words": [
+        "Arsakios",
+        "Attikos"
+      ]
+    },
+    {
+      "block": 521,
+      "words": [
+        "zDial."
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "(Mansi:"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Arabissos",
+        "Basiliskos,",
+        "Basiliskos",
+        "€vekev."
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "sKontakion",
+        "Horologion,",
+        "Nazianzene"
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "Meletios."
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Eutropios'"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "nople."
+      ]
+    },
+    {
+      "block": 548,
+      "words": [
+        "Eutropios",
+        "Beane",
+        "Hurter's",
+        "Anomeans",
+        "Incomprehensibili,",
+        "Lomler",
+        "(Rudolstadt,",
+        "Diibner"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Fronton",
+        "Duceus)",
+        "Bengel",
+        "(Stuttgart);",
+        "Nairn"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "(Innsbruck,",
+        "Moxom",
+        "testantism"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Eutropios",
+        "Anomeans"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "(/caret",
+        "ical",
+        "Trpo?",
+        "Julianum",
+        "iovSaiov?",
+        "eXXrjvas",
+        "qd.",
+        "iudseos"
+      ],
+      "n": 21
+    },
+    {
+      "block": 557,
+      "words": [
+        "Melkites",
+        "Bishophood"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Dialogos"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "(Trpoo-KOjULiSi'i),"
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "Arsakios",
+        "Attikos,",
+        "(dtaXoyos",
+        "Biov",
+        "'loavvov.",
+        "(Sokrates,",
+        "Sozomenos,",
+        "Theodoretos)"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "besonders",
+        "dessen",
+        "Zeitalter",
+        "Zeugen,",
+        "Verhdltniss",
+        "zum",
+        "Busch:",
+        "ive"
+      ],
+      "n": 9
+    },
+    {
+      "block": 563,
+      "words": [
+        "Antioche",
+        "considcre",
+        "orateur",
+        "Ackermann:",
+        "Beredsamkeit",
+        "(Wiirzburg,",
+        "snem",
+        "Verhdltniss"
+      ],
+      "n": 10
+    },
+    {
+      "block": 567,
+      "words": [
+        "Makarios,",
+        "Makarios"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Makarios",
+        "Makarios"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "(competens,",
+        "Batiffol",
+        "norunt",
+        "initiati."
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "tism"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "Karyxu"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Quartalschr.",
+        "catechumenorum),"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "(consignatio)",
+        "Thurston:"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "traditio"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Thurston:"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Thurston"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "^corto-fleVcs).",
+        "petents,"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Akakios",
+        "Homousios.",
+        "Homousios,",
+        "Akakios"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "deponendis)"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Ub."
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "(a-va-a-wjuLoi",
+        "(rvvaijuoi",
+        "XpivTov)",
+        "“Christbearers"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Epiklesis"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Akakios",
+        "Akakios",
+        "Akakios",
+        "Eusebeios,",
+        "Homoiisios.",
+        "eyicaiviois).",
+        "Akakios",
+        "Homoians,"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Akakios",
+        "Akakios",
+        "Akakios",
+        "Ariminium,",
+        "Akakios.",
+        "Akakios",
+        "Akakios",
+        "Akakios"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "1Eusebeios",
+        "Akakios",
+        "Nikomedia.",
+        "Ariminium",
+        "\"Ingemuit",
+        "miratus"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Sozomenos",
+        "Theodoretos"
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Lectio"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "rageously",
+        "dency",
+        "Sunworship",
+        "Taurobolion"
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Hertlein's",
+        "Allard:",
+        "Negri:",
+        "L'lmperatore",
+        "Hoepli,",
+        "admira-]"
+      ]
+    },
+    {
+      "block": 609,
+      "words": [
+        "tianity,",
+        "phic",
+        "Attis",
+        "Ahura-Mazda",
+        "Mar-duk.1",
+        "ble",
+        "Realencyhlopddie",
+        "Hinrichs,"
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Cumont:",
+        "Fontemoing,",
+        "(Attis,",
+        "(Trpbs",
+        "rbv",
+        "J3aa-i\\ta",
+        "ijXiov,",
+        "Hertlein,"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Alypios"
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "Hertlein,",
+        "Invectiv.",
+        "Sokrates",
+        "Allard"
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "Sokrates"
+      ]
+    },
+    {
+      "block": 616,
+      "words": [
+        "'Sokr.",
+        "Adler"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "Theodoretos,",
+        "cfr"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Akakios",
+        "Gelasios,"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "uniate,"
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Akakios"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "Akakios."
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Prevot",
+        "Morell",
+        "Grodeck",
+        "Koln",
+        "Grodeck's",
+        "Reischl",
+        "Rupp",
+        "Photios"
+      ],
+      "n": 13
+    },
+    {
+      "block": 637,
+      "words": [
+        "(TrpoKaTi'ixw-s)",
+        "(Kar^o-ei?",
+        "jui/o-Taycoyf"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Delacroix,",
+        "Bf.",
+        "Probst",
+        "Katholik",
+        "Rochat,",
+        "cate-",
+        "-chumenat",
+        "Gonnet,"
+      ],
+      "n": 13
+    },
+    {
+      "block": 642,
+      "words": [
+        "Trarepwv)."
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "1Sokr."
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Theon.",
+        "Plotinos",
+        "(Sokr."
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Theopompos.1",
+        "Parabolani2",
+        "Sokrates",
+        "Parabolani,",
+        "(Sokrates",
+        "Sokrates,",
+        "Ammonios,",
+        "Thaumasios"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Sokrates,",
+        "Pavabolani",
+        "(irapajBoXdvoi)",
+        "Kraus:",
+        "Realenz.",
+        "Kaisarion.",
+        "Kinaron\"",
+        "(Sokr."
+      ],
+      "n": 9
+    },
+    {
+      "block": 658,
+      "words": [
+        "Damaskios,",
+        "Sokr.",
+        "bacy,",
+        "Kopallik,",
+        "Attikos.",
+        "(Sokr."
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Arsakios",
+        "Attikos",
+        "Attikos",
+        "Sisinios",
+        "Ammonios."
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Thaumasios,"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "(Neo-ropios,",
+        "Sokrates"
+      ]
+    },
+    {
+      "block": 663,
+      "words": [
+        "Attikos",
+        "Sokrates,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Makedonios",
+        "Pneumatomachian,",
+        "Akakios",
+        "Acacian",
+        "Monotheletes",
+        "Sergios",
+        "(Lukaris)"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Nestorios)"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "4Sokr."
+      ]
+    },
+    {
+      "block": 667,
+      "words": [
+        "(Quattuordecim"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Uvpicaid",
+        "IlvpicateM)"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "(uTroWao-j?)",
+        "(jrpoa-wTroi')*",
+        "Theophdros",
+        "Homoiisios"
+      ]
+    },
+    {
+      "block": 674,
+      "words": [
+        "Christotokos",
+        "(xpierroTOKo?),"
+      ]
+    },
+    {
+      "block": 675,
+      "words": [
+        "(Sokr.",
+        "Avian.",
+        "Didymos",
+        "(fc.395):",
+        "Theotékos",
+        "Hapgood,",
+        "Graco-Russian",
+        "Gottesgebdrerin."
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "Anastasios,",
+        "Christotokos",
+        "Dorotheos",
+        "Markianopolis",
+        "wdlidat",
+        "alldh.",
+        "/xeTovcrLwcris",
+        "transsubstantiastio,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 680,
+      "words": [
+        "Anastasios",
+        "Dorotheos",
+        "Proklos",
+        "Kyzikos,",
+        "Proklos",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Theoto-kians"
+      ]
+    },
+    {
+      "block": 687,
+      "words": [
+        "Dioskoros"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "Eudokia,",
+        "Dioskoros."
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "Posidonios.1",
+        "Theotokians"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Mansi,",
+        "Dioskoros)"
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "(Christotokos)",
+        "(Anthropotokos).",
+        "Theotokians,"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "Massilia",
+        "Hurter's",
+        "Semipelagian"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Aidin",
+        "Ayasoluk.3",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "2Mansi,"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Ayasoluk"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "(Panayir",
+        "Dagh)",
+        "Dagh",
+        "Kaystros.",
+        "Artemision,"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "Candidian,",
+        "Candidian,"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "(Mansi,",
+        "Mansi,"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Candidian,",
+        "1Mansi"
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "cate",
+        "Candidian",
+        "newsemi-Nestorian"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Mansi,",
+        "Conciliengesch"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "Travayia",
+        "OeoroKos."
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "Candidian",
+        "mukari",
+        "telligible:",
+        "/udXiora,",
+        "^idXicrra,",
+        "Travayla",
+        "Panayia."
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "6eov",
+        "creo-ap/cw^e^",
+        "(cfr.",
+        "Mansi,",
+        "virdo-Tacns",
+        "Ixxvii,"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "(Barsumah,",
+        "Kurdistan",
+        "Urmiah,",
+        "Exegete"
+      ]
+    },
+    {
+      "block": 718,
+      "words": [
+        "Urfa,"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Nesibin,",
+        "Mosul."
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "Meshihaye",
+        "Nasrani"
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "Theotokian."
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Nastoriye"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "Christotokos."
+      ]
+    },
+    {
+      "block": 726,
+      "words": [
+        "Dioskoros.",
+        "Dioskoros"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "(Trd-Tras)",
+        "cfr."
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "Nike-phoros",
+        "KalHstos:"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "zMenaia"
+      ]
+    },
+    {
+      "block": 731,
+      "words": [
+        "3Nik.",
+        "cfr.",
+        "Balsamon",
+        "Euchologion"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "nople."
+      ]
+    },
+    {
+      "block": 743,
+      "words": [
+        "dria."
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "orin"
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "commentariü",
+        "supersunt",
+        "syriace,",
+        "Accedunt",
+        "frag-menta",
+        "Neumann",
+        "ctra",
+        "Julianum"
+      ],
+      "n": 12
+    },
+    {
+      "block": 750,
+      "words": [
+        "(Innsbruck,"
+      ]
+    },
+    {
+      "block": 751,
+      "words": [
+        "Oqeravpcov",
+        "Trepl",
+        "consubstantiali",
+        "(ircpl",
+        "Tpiados",
+        "Aoyo",
+        "consubst.",
+        "dia-logi"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "Arkadia",
+        "Eudokia",
+        "(\\6yoi",
+        "Trepl",
+        "opOfj?",
+        "Trio-Tew?.",
+        "(/caret",
+        "rwv"
+      ],
+      "n": 31
+    },
+    {
+      "block": 753,
+      "words": [
+        "(Kvp6s),",
+        "Monophysism",
+        "Eusebeios"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "OeVoi/.",
+        "nolunt",
+        "(ujrep",
+        "rwv",
+        "evayovs",
+        "Opya-Kela?",
+        "7rpo$",
+        "evaOeois"
+      ],
+      "n": 11
+    },
+    {
+      "block": 755,
+      "words": [
+        "(Trepi",
+        "7rpo(TKW-i'iare(*)$",
+        "elegantia,"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Kopallik,",
+        "Alexandrien",
+        "apxieTrla-KOTros,",
+        "d'Alex.",
+        "concile",
+        "Ephése",
+        "Kohlhofer,",
+        "(Wiirzburg,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 762,
+      "words": [
+        "Chrysorroas,1",
+        "khalifah.",
+        "Stu-dion)",
+        "ques-lXpixropp6as,",
+        "Nahr",
+        "barada);"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "/AeXy56s),",
+        "Beirut",
+        "Krumbacher",
+        "Melldtes)",
+        "Meno-logion"
+      ]
+    },
+    {
+      "block": 765,
+      "words": [
+        "Uz,"
+      ]
+    },
+    {
+      "block": 767,
+      "words": [
+        "nople",
+        "Kama,",
+        "Stambul,",
+        "Mosul",
+        "Beirut"
+      ]
+    },
+    {
+      "block": 768,
+      "words": [
+        "Nahr",
+        "barada",
+        "(Chrysorroas)",
+        "Salihiye",
+        "Hauran",
+        "plashing",
+        "Bedawin"
+      ]
+    },
+    {
+      "block": 769,
+      "words": [
+        "khalifahs",
+        "lMadinat",
+        "Dimishk",
+        "(Demeshek).",
+        "Misr",
+        "Bilad"
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "Sftk",
+        "at-Tawile",
+        "Melkite",
+        "Darb",
+        "al-Mustaklm"
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "Yarmuk",
+        "khalifah"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Mu'awiya,",
+        "Om-meyade",
+        "Ommeyade",
+        "khalifahs",
+        "khalifahs,",
+        "Rayahs",
+        "Ommeyades",
+        "khalifah."
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Ommeyades",
+        "(Jami'",
+        "Yahya,\"",
+        "Marwan,",
+        "Ommeyade",
+        "as-Saffah,",
+        "Abbasside",
+        "Abu-Ja'far,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 775,
+      "words": [
+        "Rayahs",
+        "Rayahs.]"
+      ]
+    },
+    {
+      "block": 777,
+      "words": [
+        "hijrah",
+        "Abdul-Malik,",
+        "Marwan,",
+        "'Ummeyah,",
+        "Hussain,1",
+        "Ommeyades,",
+        "Irak,",
+        "Al-Mansur*"
+      ],
+      "n": 17
+    },
+    {
+      "block": 779,
+      "words": [
+        "Adiutus.]"
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "perty"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "zVita,"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "khalifah.",
+        "Walid",
+        "Abdul-Malik.",
+        "Ommeyade",
+        "Madinah."
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "2Qubbat",
+        "as-Sachrah,",
+        "Abdul-Malik,"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "khalifahs"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "Sulaiman",
+        "Yazid",
+        "Hisham"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "Anastasios",
+        "Sinaitikos",
+        "Regnavit"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "Kraus:",
+        "Gesch.",
+        "Beissel,",
+        "Altchristl.",
+        "Kraus,",
+        "lexamenos",
+        "Garrucci:",
+        "crocifisso"
+      ],
+      "n": 12
+    },
+    {
+      "block": 800,
+      "words": [
+        "Kraus,"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "khalifahs",
+        "Yazid",
+        "Yazid",
+        "Xenaias"
+      ]
+    },
+    {
+      "block": 805,
+      "words": [
+        "Shiahs",
+        "Sunni."
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "Akroinos",
+        "khalifah",
+        "(X/CHC-T09"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "(Kopronymos,",
+        "sue-ceeded",
+        "Monagria",
+        "(Pophyrogennetos,",
+        "Tarasios"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "(Trpoo-Kvvtja-i^)",
+        "Constan-",
+        "Politianos",
+        "Theo-doretos"
+      ]
+    },
+    {
+      "block": 812,
+      "words": [
+        "Mansi,",
+        "Conciliengesch."
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "tinople",
+        "Studion"
+      ]
+    },
+    {
+      "block": 814,
+      "words": [
+        "Studion)"
+      ]
+    },
+    {
+      "block": 816,
+      "words": [
+        "kuptakh",
+        "Tvyovv",
+        "ylev",
+        "elkóvov.",
+        "Melkites"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Studion",
+        "Synodikon",
+        "Melkite",
+        "Synodikon",
+        "Hatheiiy,",
+        "Synodikon,",
+        "(Innsbruck.",
+        "Liturgiis"
+      ],
+      "n": 9
+    },
+    {
+      "block": 818,
+      "words": [
+        "khalifah;"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
+        "khalifah,",
+        "khalifah",
+        "Mansur,"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "khalifah",
+        "khalifah",
+        "hexametres:"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "Tuma,",
+        "khalifah"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "Euthymios"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "wadi"
+      ]
+    },
+    {
+      "block": 828,
+      "words": [
+        "wadi",
+        "Bedawin",
+        "kalogeroi,"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "salam",
+        "Mansur,",
+        "Chrysorroas."
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "fosterbrother."
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "lldvra",
+        "avdpuiriva,"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Maiumas,"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Hieromonachos,",
+        "hieromonachos",
+        "khalifah",
+        "Kopronymos",
+        "Mansur",
+        "Manzeros,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Kalogeros",
+        "Hieromonachos.",
+        "rrarep",
+        "pov",
+        "Trdrep",
+        "priestmonk",
+        "wdrep",
+        "Hegumenos."
+      ],
+      "n": 9
+    },
+    {
+      "block": 850,
+      "words": [
+        "(SiaiperiKj'j),",
+        "(opiarrLKj'j),",
+        "(aTroSeiKTiiuj)*",
+        "(evepyeia)",
+        "(Swapts),",
+        "subiectum).5",
+        "substantialis)",
+        "(o-vtrraa-i?)"
+      ],
+      "n": 10
+    },
+    {
+      "block": 851,
+      "words": [
+        "((pavracrriKoi),",
+        "(fjunj-fjLovevriKov),",
+        "(SiavorjriKov)",
+        "llb."
+      ]
+    },
+    {
+      "block": 852,
+      "words": [
+        "Ixviii"
+      ]
+    },
+    {
+      "block": 854,
+      "words": [
+        "9Ctra"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "lllb."
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "mentale).1"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Pneumatomachian"
+      ]
+    },
+    {
+      "block": 862,
+      "words": [
+        "Mono-theletes.4"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Daraias"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "Studion,",
+        "(cfr."
+      ]
+    },
+    {
+      "block": 878,
+      "words": [
+        "pavall."
+      ]
+    },
+    {
+      "block": 880,
+      "words": [
+        "Trarpbs",
+        "viov",
+        "eK-jropeterai.",
+        "Defide"
+      ]
+    },
+    {
+      "block": 881,
+      "words": [
+        "Trimetres."
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Oktoechos1"
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "Sticheron,",
+        "Idiomelon"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "Oktoechos",
+        "unlit",
+        "(Kpicrros",
+        "anesti,"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "Hatherly",
+        "Troparia.",
+        "Troparion",
+        "Heirmos",
+        "Sticheron",
+        "Idiomdon",
+        "Heirmos,"
+      ]
+    },
+    {
+      "block": 891,
+      "words": [
+        "troparia"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "troparion"
+      ]
+    },
+    {
+      "block": 894,
+      "words": [
+        "Xaot",
+        "Tracrxa",
+        "Kvptov,",
+        "yap",
+        "davdrov",
+        "irpbs",
+        "fayv",
+        "tK"
+      ],
+      "n": 13
+    },
+    {
+      "block": 901,
+      "words": [
+        "Anacreontic"
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "Mansur",
+        "Mansur",
+        "Mansur,",
+        "Mansur,"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Tpùs",
+        "toùs",
+        "Mansi"
+      ]
+    },
+    {
+      "block": 912,
+      "words": [
+        "Mansur"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "Chrysorroas,",
+        "(Sajmaa-Kyvo?,",
+        "damas-cenus)",
+        "VMansi,"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "Tpids",
+        "rpets",
+        "(Mansi,"
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "6Mansi,"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "(Krumbacher:",
+        "Byz."
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Megalomartyr."
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Ommeyade",
+        "khalifahs"
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "Horologion",
+        "Kontakion"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Kopronymos."
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "Porphyrogennetos."
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Grczca,"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "(Innsbruck,"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "philosophica",
+        "yvwrew,",
+        "scien-tice,",
+        "Maiumas.",
+        "philoso",
+        "(SiaXeKTiKv,",
+        "ἀιρέσεων",
+        "trvvrovla,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 938,
+      "words": [
+        "Burgundio"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "trepl",
+        "opOou",
+        "(eua-ayooyri",
+        "O-TOI-yeMw,",
+        "elementaris",
+        "dogmata",
+        "TpidSo?,",
+        "Trisagion"
+      ],
+      "n": 11
+    },
+    {
+      "block": 940,
+      "words": [
+        "confessione,"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "(\\6yoi",
+        "Xoyra?",
+        "ret?",
+        "apologeticse",
+        "abiiciunt,",
+        "(Trpoa-Kvvrjaris).",
+        "Mani-chczans",
+        "(/caret"
+      ],
+      "n": 14
+    },
+    {
+      "block": 942,
+      "words": [
+        "terbury",
+        "(cfr.",
+        "Seidel:",
+        "Bussdisciplin,",
+        "Regensburg,"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "(&dXe£?",
+        "disceptatio",
+        "Saraceni",
+        "αἰρε",
+        "αἰρε-o-ew?",
+        "vea-Topiavav,",
+        "hser.",
+        "crvvOerov"
+      ],
+      "n": 9
+    },
+    {
+      "block": 944,
+      "words": [
+        "eTTlCTKOTTOV",
+        "SfjOeV",
+        "TovSapLCLS",
+        "Tudarioe",
+        "jacobitam,",
+        "Xpia-TO)",
+        "voluntatibus",
+        "(irepl"
+      ],
+      "n": 12
+    },
+    {
+      "block": 946,
+      "words": [
+        "lepa",
+        "TrapdXXrjXa,",
+        "parallela,",
+        "(jrepl",
+        "aylwv",
+        "vrja-reitov,",
+        "jeiuniis,",
+        "(Trepl"
+      ],
+      "n": 10
+    },
+    {
+      "block": 947,
+      "words": [
+        "aperwv"
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "dormitione"
+      ]
+    },
+    {
+      "block": 950,
+      "words": [
+        "Barlaam",
+        "Joasaph,",
+        "Joasaph,",
+        "Barlaam,"
+      ]
+    },
+    {
+      "block": 951,
+      "words": [
+        "Langen:"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "Damaskus",
+        "Ermoni:",
+        "Pensce",
+        "damas-cenicse)",
+        "Krumbacher:",
+        "Gesch.",
+        "Byzantinischen",
+        "atur"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "khalifah"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "dria",
+        "Alexan",
+        "Aetios,",
+        "Akakios,"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "ngn",
+        "Ammonios,",
+        "Amphilochios,",
+        "Ikonion,",
+        "Anastasios,",
+        "Anastasios",
+        "Sinaitikos,",
+        "Ankyra,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 964,
+      "words": [
+        "Arsakios,",
+        "Hypsele,"
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "Attikos,",
+        "Nazianzos,",
+        "Annesos,"
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Eusebeios,"
+      ]
+    },
+    {
+      "block": 970,
+      "words": [
+        "Anthimos,",
+        "Ankyra,",
+        "Basiliskos,",
+        "Baukalis",
+        "dria,",
+        "Cappado-",
+        "Candidian,",
+        "Chiliasm,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 973,
+      "words": [
+        "dox"
+      ]
+    },
+    {
+      "block": 977,
+      "words": [
+        "rist,",
+        "Akakios,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "Demophilos,"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Dianeios,",
+        "Didymos",
+        "Dioskoros,",
+        "Dorotheos",
+        "Markianopolis,",
+        "Edena,",
+        "paci-"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "Eudokia,",
+        "Eudoxios,",
+        "Eunomios",
+        "Kyzikos,",
+        "Eusebeios",
+        "Eusebeios,",
+        "Eusebeios,",
+        "Eutropios,"
+      ],
+      "n": 14
+    },
+    {
+      "block": 985,
+      "words": [
+        "Nazianzos,"
+      ]
+    },
+    {
+      "block": 988,
+      "words": [
+        "Nazianzos",
+        "Annesos,"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "Thaumaturges,",
+        "Metropoli-",
+        "Himerios,",
+        "Nazianzos,",
+        "mily,",
+        "Kaisarios,",
+        "Hussain,",
+        "Nazian-"
+      ],
+      "n": 9
+    },
+    {
+      "block": 991,
+      "words": [
+        "Monagria,",
+        "ARIOSof",
+        "Nazianzos,",
+        "Libanios,",
+        "Calaris,"
+      ]
+    },
+    {
+      "block": 993,
+      "words": [
+        "Makarios,",
+        "Makedonios,",
+        "Makrine,",
+        "Makrine,",
+        "Marathonios,",
+        "Pneumato-machian",
+        "Markellos",
+        "Ankyra,"
+      ],
+      "n": 11
+    },
+    {
+      "block": 994,
+      "words": [
+        "Melkites,",
+        "Nau-kratios,",
+        "Nazianzos,",
+        "Nektarios"
+      ]
+    },
+    {
+      "block": 995,
+      "words": [
+        "Nazianzos,"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "Paphnutios",
+        "Paulinos,",
+        "Pistos,",
+        "Pneumatomachians,",
+        "Politianos",
+        "Herakleia,",
+        "Prohairesios,",
+        "Proklos"
+      ],
+      "n": 10
+    },
+    {
+      "block": 1001,
+      "words": [
+        "Seleukos",
+        "encaeniis",
+        "Phihp-popolis",
+        "Ankyra",
+        "Casa-rea",
+        "Zele",
+        "Tarasios",
+        "Herakleia,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 1002,
+      "words": [
+        "Theon,",
+        "Marmarica,",
+        "Theopompos,",
+        "Theo-tokians,",
+        "moian"
+      ]
+    }
+  ],
+  "corrections": 28,
+  "correctionList": [
+    {
+      "ocr": "Nibil",
+      "reading": "Nihil"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "BlTHYNIA",
+      "reading": "BiTHYNIA"
+    },
+    {
+      "ocr": "xxvu",
+      "reading": "xxvii"
+    },
+    {
+      "ocr": "Nicenc",
+      "reading": "Nicene"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "Bloud",
+      "reading": "Blond"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Nicza",
+      "reading": "Nicæa"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "xxxvu",
+      "reading": "xxxvii"
+    },
+    {
+      "ocr": "tnis",
+      "reading": "tuis"
+    },
+    {
+      "ocr": "relled",
+      "reading": "relied"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "woiild",
+      "reading": "would"
+    },
+    {
+      "ocr": "prot",
+      "reading": "prof"
+    },
+    {
+      "ocr": "lani",
+      "reading": "lam"
+    },
+    {
+      "ocr": "celi",
+      "reading": "cell"
+    },
+    {
+      "ocr": "evii",
+      "reading": "evil"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Kail",
+      "reading": "Kal"
+    },
+    {
+      "ocr": "lians",
+      "reading": "hans"
+    },
+    {
+      "ocr": "christl",
+      "reading": "christi"
+    },
+    {
+      "ocr": "plne",
+      "reading": "pine"
+    },
+    {
+      "ocr": "Bloud",
+      "reading": "Blond"
+    }
+  ],
+  "text": "data/texts/ia-thegreekfathers00fortuoft.txt",
+  "sha256": "4a7ffcafcf8ab73c037c77fb9f73785720697f0a157f88ee185b4f2ccbfd7668",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 78249,
+    "unknown": 1730,
+    "readRate": 0.9779,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9998,
+      "tesseract": 281
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 521
+      },
+      "completeness": {
+        "ocr2Words": 81424,
+        "shortLeaves": [
+          251
+        ],
+        "leavesLostText": [
+          0,
+          4
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 78249,
+        "ratio": 0.961,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 78171,
+        "unread": 1725,
+        "readRate": 0.9779
+      },
+      "grc": {
+        "words": 78,
+        "unread": 5,
+        "unreadForms": {
+          "ἀρειανῶν": 1,
+          "ὅροι": 1,
+          "θεολογίας": 1,
+          "ἀιρέσεων": 1,
+          "αἰρε": 1
+        },
+        "readRate": 0.9359
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 78006,
+        "unread": 1719,
+        "readByList": 0,
+        "readRate": 0.978
+      },
+      "de": {
+        "name": "German",
+        "words": 87,
+        "unread": 5,
+        "readByList": 13,
+        "readRate": 0.9425
+      },
+      "fr": {
+        "name": "French",
+        "words": 59,
+        "unread": 1,
+        "readByList": 4,
+        "readRate": 0.9831
+      },
+      "la": {
+        "name": "Latin",
+        "words": 19,
+        "unread": 0,
+        "readByList": 3,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      285
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 8,
+    "droppedHeadings": 2,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-D005: London: Catholic Truth Society, 1908; confirm on the title page"
+}

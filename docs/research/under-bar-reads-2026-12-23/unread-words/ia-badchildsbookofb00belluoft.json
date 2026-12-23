@@ -1,0 +1,103 @@
+{
+ "edition": "ia-badchildsbookofb00belluoft",
+ "ia": "badchildsbookofb00belluoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 1140,
+  "unknown": 21,
+  "readRate": 0.9816,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 326,
+   "tesseract": 2
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 0
+   },
+   "completeness": {
+    "ocr2Words": 1117,
+    "shortLeaves": [],
+    "leavesLostText": [
+     3
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 1140,
+    "ratio": 1.0206,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 1140,
+    "unread": 21,
+    "readRate": 0.9816
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 1140,
+    "unread": 21,
+    "readByList": 0,
+    "readRate": 0.9816
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   61
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Yak": 3,
+  "Dromedary": 2,
+  "Camelopard": 2,
+  "IVIicrosoft": 1,
+  "jape": 1,
+  "kittenish": 1,
+  "Kurd": 1,
+  "coka": 1,
+  "platinum": 1,
+  "squawk": 1,
+  "Mu-se-um": 1,
+  "Marmozet": 1,
+  "Marmoset": 1,
+  "hornlets": 1,
+  "arrowroot": 1,
+  "Cariboo": 1,
+  "Polly-wog": 1
+ }
+}

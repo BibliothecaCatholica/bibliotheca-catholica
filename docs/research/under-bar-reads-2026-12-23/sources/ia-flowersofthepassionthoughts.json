@@ -1,0 +1,887 @@
+{
+  "id": "ia-flowersofthepassionthoughts",
+  "kind": "ocr-transcription",
+  "title": "Flowers Of The Passion",
+  "author": "Paolo Della Croce",
+  "rights": "Public domain in the USA. First published 1893; the scanned printing is of 1893.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "FlowersOfThePassionThoughts",
+      "url": "https://archive.org/details/FlowersOfThePassionThoughts",
+      "year": 1893,
+      "publisher": "New York : Benziger Bros.",
+      "ocr": "FlowersOfThePassionThoughts_djvu.xml",
+      "ocrSha256": "a430d458830ac60ea2ca82178123d5cf16e6320b0c331924c74d452aea06b075",
+      "leaves": [
+        0,
+        268
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5968,
+          "tesseract": 106
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (106 of 6074 lines). The scanner's \"Digitized by Google\" stamp was dropped on 272 lines and cut from 1 lines that had other text (dropScanStamps).",
+  "words": 32460,
+  "unknownWords": 245,
+  "readRate": 0.9925,
+  "flaggedBlocks": 94,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "JESUS-AGONISANT,"
+      ]
+    },
+    {
+      "block": 18,
+      "words": [
+        "Xmjmmatur."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "medi-"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "consti-"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "ture"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "beauti-fies"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "fliest"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "lutem",
+        "figulo,",
+        "præbe"
+      ]
+    },
+    {
+      "block": 512,
+      "words": [
+        "Detach-mcnu"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "effi-.",
+        "cacious"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "CKOSa."
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Tissot."
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Keller.",
+        "Emmy",
+        "Giehrl."
+      ]
+    },
+    {
+      "block": 846,
+      "words": [
+        "Redemp-torist",
+        "Spirago-Clarke."
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "Faa"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Klauder.",
+        "Winifride",
+        "Wray."
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "Grou,"
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "Krebs."
+      ]
+    },
+    {
+      "block": 863,
+      "words": [
+        "Tesniere."
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "Coelenbier."
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Kin-kead."
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Cochem.",
+        "Lanslots,"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Cochem.",
+        "Kon-ings,",
+        "Ver-heyen.",
+        "Scheeben."
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "Coube,",
+        "Brady,",
+        "Wilmers."
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "Lasausse.",
+        "Krebs."
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Arnoudt,"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "Bernad,",
+        "Schmitt."
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "Grou.",
+        "Goesbriand."
+      ]
+    },
+    {
+      "block": 881,
+      "words": [
+        "Langogne."
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Lasance."
+      ]
+    },
+    {
+      "block": 883,
+      "words": [
+        "Wirth."
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "Vercruysse,"
+      ]
+    },
+    {
+      "block": 888,
+      "words": [
+        "Cochem."
+      ]
+    },
+    {
+      "block": 890,
+      "words": [
+        "Perraud.",
+        "Ilg-Clarke."
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "Perinaldo."
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Girardey,"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Girardey,"
+      ]
+    },
+    {
+      "block": 897,
+      "words": [
+        "Leguay."
+      ]
+    },
+    {
+      "block": 899,
+      "words": [
+        "Cloguet."
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Keller.",
+        "Lambskin,"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "Conaty,",
+        "Donnelly."
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "Lasance.",
+        "Girardey,",
+        "Girardey,",
+        "Girardey,",
+        "Geyer."
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Bougaud,"
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Keller,",
+        "Saintrain,",
+        "Chaignon,"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "Smetana,",
+        "Keller."
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Keller,"
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "Bayma,"
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "Demore.",
+        "Zollner."
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Rohner,"
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "Lasance."
+      ]
+    },
+    {
+      "block": 923,
+      "words": [
+        "Lehen,"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "Herchenbach.",
+        "Melandri.",
+        "Schmid.",
+        "Posr-Orricr.",
+        "Tag-gart.",
+        "Waggaman.",
+        "Taggart."
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Schmid.",
+        "Schmid."
+      ]
+    },
+    {
+      "block": 929,
+      "words": [
+        "Spalding,",
+        "Yorke.",
+        "Mulholland.",
+        "Crowley.",
+        "Donnelly."
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "Schmid.",
+        "O'Malley.",
+        "Schmid.",
+        "Bonesteel."
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Schmid.",
+        "Taggart.",
+        "Waggaman.",
+        "Donnelly.",
+        "Waggaman.",
+        "Taggart.",
+        "Brunowe.",
+        "Emmy"
+      ],
+      "n": 15
+    },
+    {
+      "block": 937,
+      "words": [
+        "Hinkson.",
+        "Schmid.",
+        "Sandeau.",
+        "Loraine",
+        "Dorsey."
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Taggart.",
+        "Emmy",
+        "Giehrl.",
+        "Waggaman.",
+        "Taggart.",
+        "Taggart.",
+        "Herchenbach."
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Tag-gart..",
+        "Taggart.",
+        "Brackel.",
+        "Keon.",
+        "Chaussee",
+        "Navery."
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Mulholland.",
+        "Navery.",
+        "Lamothe.",
+        "Yorke.",
+        "Donnelly.",
+        "Hardin",
+        "Bugg."
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "Bornier."
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "Historiograph",
+        "seriam",
+        "Solidamque",
+        "Operam",
+        "Navantibus,",
+        "Ac-commodavit",
+        "Guil.",
+        "Stang,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 946,
+      "words": [
+        "Bou-gaud.",
+        "Cochem.",
+        "Rivaux."
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "Wegener,",
+        "O'Conor,",
+        "Ayme."
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "Dey-mann,",
+        "Donnelly.",
+        "Gigot,"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "Gigot,"
+      ]
+    },
+    {
+      "block": 952,
+      "words": [
+        "Fairbanks."
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 958,
+      "words": [
+        "Scheurer,",
+        "Lasance."
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Stang.",
+        "Droste."
+      ]
+    },
+    {
+      "block": 962,
+      "words": [
+        "Thein."
+      ]
+    },
+    {
+      "block": 963,
+      "words": [
+        "Driscoll,",
+        "Driscoll.",
+        "Hunolt,",
+        "Hunolt,",
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 965,
+      "words": [
+        "copis",
+        "n-ecnon",
+        "Praefectis",
+        "Formularum",
+        "concedi",
+        "solitas",
+        "Americani",
+        "con-cinnatum"
+      ],
+      "n": 15
+    },
+    {
+      "block": 967,
+      "words": [
+        "Wapelhorst,",
+        "Roeggl."
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Georgiopolitano",
+        "Thein."
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Wirth.",
+        "Gigot.",
+        "Ronayne.",
+        "Hunolt.",
+        "Hunolt.",
+        "Wirth."
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Holaind,"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Wirth,",
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Gigot.",
+        "Stang,"
+      ]
+    },
+    {
+      "block": 975,
+      "words": [
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "Hunolt.",
+        "Synodi",
+        "Diocesanae",
+        "Provincialis",
+        "Celebrandae.",
+        "Luebber-mann.",
+        "Administrandi",
+        "quaedam"
+      ],
+      "n": 12
+    },
+    {
+      "block": 977,
+      "words": [
+        "Bierbaum."
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "McCallen,",
+        "Pott-geisser,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Hunolt,"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Hunolt,",
+        "Schouppe,"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "hodiernis",
+        "accom-modata,",
+        "Tanquerey,"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "Redacta,",
+        "Usui",
+        "Americani",
+        "accommodata.",
+        "Konings,",
+        "septima,",
+        "auctior",
+        "expolitior"
+      ],
+      "n": 14
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "iove",
+      "reading": "love"
+    },
+    {
+      "ocr": "Encharist",
+      "reading": "Eucharist"
+    },
+    {
+      "ocr": "faithtul",
+      "reading": "faithful"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "goiden",
+      "reading": "golden"
+    },
+    {
+      "ocr": "Sonl",
+      "reading": "Soul"
+    },
+    {
+      "ocr": "freeirig",
+      "reading": "freeing"
+    },
+    {
+      "ocr": "yoii",
+      "reading": "you"
+    },
+    {
+      "ocr": "Cife",
+      "reading": "Cite"
+    },
+    {
+      "ocr": "Ontlines",
+      "reading": "Outlines"
+    },
+    {
+      "ocr": "Wonnds",
+      "reading": "Wounds"
+    },
+    {
+      "ocr": "Liguon",
+      "reading": "Liguori"
+    },
+    {
+      "ocr": "CuRisTMAs",
+      "reading": "ChRisTMAs"
+    },
+    {
+      "ocr": "curis",
+      "reading": "curls"
+    }
+  ],
+  "text": "data/texts/ia-flowersofthepassionthoughts.txt",
+  "sha256": "ab81e26a3ed0f1684ec8fc6c41b2c8b49882b600cfaa2b5d5b950f9a28252e7a",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 32460,
+    "unknown": 245,
+    "readRate": 0.9925,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5968,
+      "tesseract": 106
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 63
+      },
+      "completeness": {
+        "ocr2Words": 32145,
+        "shortLeaves": [],
+        "leavesLostText": [
+          1,
+          6,
+          8
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 32460,
+        "ratio": 1.0098,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 32460,
+        "unread": 245,
+        "readRate": 0.9925
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 32452,
+        "unread": 245,
+        "readByList": 0,
+        "readRate": 0.9925
+      },
+      "la": {
+        "name": "Latin",
+        "words": 8,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      268
+    ],
+    "scanStamps": {
+      "linesDropped": 272,
+      "cutFromLines": [
+        "V Digitized by GOQQle"
+      ]
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-D384: New York: Benziger Bros, 1893; confirm on the title page"
+}

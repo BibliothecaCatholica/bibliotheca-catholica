@@ -1,0 +1,1335 @@
+{
+  "id": "ia-shepherdhermas01taylgoog",
+  "kind": "ocr-transcription",
+  "title": "The Shepherd of Hermas",
+  "author": "tr. C. Taylor",
+  "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "shepherdhermas01taylgoog",
+      "url": "https://archive.org/details/shepherdhermas01taylgoog",
+      "year": 1903,
+      "publisher": "E. & J.B. Young",
+      "ocr": "shepherdhermas01taylgoog_djvu.xml",
+      "ocrSha256": "ebfc7ff3cc3ce2e718f8e7b3999d67827d1734fb0013d9a83e600699ef4b0db5",
+      "leaves": [
+        0,
+        196
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 4769,
+          "tesseract": 171
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (171 of 4940 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 37977,
+  "unknownWords": 328,
+  "readRate": 0.9914,
+  "flaggedBlocks": 166,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Kebes",
+        "Cotterill,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Zahn's",
+        "Resch's",
+        "Paralleltexte",
+        "Evangelien;",
+        "Hermae"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "TertuUian,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "contemporaneity"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "uncial",
+        "Alef^"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Spyr.",
+        "Lambros",
+        "Rendel",
+        "Amherst",
+        "Papyri"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Ethiopic",
+        "Guindaguinde",
+        "marg."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Hoole,"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Cumae,"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Cumae,",
+        "Modad,",
+        "Hermis"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "redactor"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Modad,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Nerissa"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "dress'd"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "pruninghooks"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "singe",
+        "Shadrach,",
+        "Meshach,",
+        "singe"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Nerissa"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "enrooted",
+        "unfix",
+        "younker",
+        "Hugg'd"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Szm,",
+        "doubleminded,"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "tetrad"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "fourfaced,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "tetractys",
+        "tetrad"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "tetrad"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "fourfaced"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Kebes,",
+        "dodecads,"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Kebes,",
+        "\"Kebes\";",
+        "Kebes,",
+        "Philolaus"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Kronos,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "cathartic"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Parmenidean",
+        "Kebes"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Kebes"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "musar,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Kebes,"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "TertuUian",
+        "Pud.",
+        "Nonnus",
+        "TertuUian"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "excising"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "DidascaliUy",
+        "Didascalia"
+      ]
+    },
+    {
+      "block": 184,
+      "words": [
+        "Cumae,"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "anodia,",
+        "Kebes,",
+        "nayword,"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "purposeth"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Didache"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Kebes^"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Cumae"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Cumae"
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "Erythrae,",
+        "Cumae.",
+        "Ausc."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "Kebes"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Modad,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "receivedst"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Modad,",
+        "Modad",
+        "Stichometry",
+        "doubleminded"
+      ]
+    },
+    {
+      "block": 213,
+      "words": [
+        "Sibylla.\"",
+        "Rzach",
+        "Oracula",
+        "Sibylltna.",
+        "Journ,"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "Hoole,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "farmest,*"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "chondrizeis",
+        "Zahn,",
+        "Gebh.,",
+        "chronizeis^",
+        "Ardath,]"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "othonia^",
+        "lention",
+        "Dtdache"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "scabbed,"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "beforetime.",
+        "enquirest"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Kebes"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "doubleminded,"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "Hoole,",
+        "(Zahn,",
+        "Predigt",
+        "Sohne"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Didache",
+        "Xen.",
+        "usion",
+        "Modad,]"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "scabbed",
+        "traffick,",
+        "captivateth",
+        "profitest"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "chrasai"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Palat.",
+        "Kebes",
+        "Kebes"
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "upholden"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "modestid)"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "enquirest"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "reclineth"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "tessaron^",
+        "Diatessaron,'"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "(Zahn,",
+        "publick",
+        "Mannour"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "ketosy",
+        "cockatrice",
+        "kerastou",
+        "keramou\\",
+        "Zahn"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "proballein)"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "bridechamber,",
+        "Segri,*",
+        "doubleminded,",
+        "doubleminded.",
+        "Segri,",
+        "Rendel",
+        "sgar\\"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "Bousset's",
+        "Keane\""
+      ]
+    },
+    {
+      "block": 279,
+      "words": [
+        "figureth"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Susann.",
+        "Kebes"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "TertuUian",
+        "puerility",
+        "Fanuel.]"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Similitudines"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "powerover,"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "hearkenest"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "haplous^"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Didache^",
+        "Didache"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Kebes",
+        "Didache",
+        "Bryennios"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "apseuston)."
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Logion,",
+        "(Resch,",
+        "Agrapha),"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Bez.",
+        "(masc.)",
+        "Didascalia,",
+        "scrutator",
+        "Didascalia"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "(Protev,",
+        "Oxyrhynchus",
+        "Burkitt's"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "enquirest"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "marg.)"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "TralU",
+        "Aphraat."
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "trippeth",
+        "doubleminded.",
+        "thriveth"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "\"he-isunstable"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "Neph."
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Kebes"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "shamefast"
+      ]
+    },
+    {
+      "block": 341,
+      "words": [
+        "expence",
+        "sequent",
+        "sequent"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "Neph.",
+        "{Joum."
+      ]
+    },
+    {
+      "block": 344,
+      "words": [
+        "doublemindedness,",
+        "doubleminded,",
+        "doublemindedness;",
+        "doubleminded-ness,",
+        "enterpriseth."
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "doubleminded."
+      ]
+    },
+    {
+      "block": 348,
+      "words": [
+        "doublemindedness",
+        "doublemindedness"
+      ]
+    },
+    {
+      "block": 349,
+      "words": [
+        "akedia"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Acczdze,",
+        "binimeth"
+      ]
+    },
+    {
+      "block": 351,
+      "words": [
+        "goodnesse.\"",
+        "Skeat,",
+        "Accidie.'",
+        "accidioso",
+        "fummo,",
+        "acediaberis."
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "doubleminded",
+        "doublemindedness,",
+        "doubleminde*dness"
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "marg."
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "mindeth"
+      ]
+    },
+    {
+      "block": 359,
+      "words": [
+        "sooth-sayer,f",
+        "enquireth",
+        "solitarily,",
+        "replieth.",
+        "siphon"
+      ]
+    },
+    {
+      "block": 360,
+      "words": [
+        "doubleminded",
+        "Didache"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "vaticinate"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Didache"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "(Zenob.",
+        "Aesch.",
+        "siphon?",
+        "Rendel",
+        "squibbing"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Kebes",
+        "Polyc,",
+        "enduma^"
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "doubleminded"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "hard-to-walkin\"",
+        "Ebr.",
+        "{Joum."
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "overpowereth"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "ustin",
+        "Kebes,"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Didache,",
+        "Didascalia,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Modad,",
+        "Fanud,",
+        "tetractys",
+        "akedia,",
+        "aniatos,",
+        "anodia,",
+        "apseuston^",
+        "ckandrizeis,"
+      ],
+      "n": 15
+    },
+    {
+      "block": 393,
+      "words": [
+        "kerastou,"
+      ]
+    },
+    {
+      "block": 394,
+      "words": [
+        "ketoSt",
+        "lention,",
+        "othonia,",
+        "proballeirit"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Adultera,"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "Didascalia,"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Segri,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "TertuUian,"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "Ethio-pic,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Siphon,",
+        "Kebes,"
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Lugdunum"
+      ]
+    },
+    {
+      "block": 436,
+      "words": [
+        "(Pre-Rabbinic)"
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "Aristeas"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Hendred,",
+        "Berks."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Asenath"
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "(Rabbinic)"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "(Pirke",
+        "Aboth)."
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "Berakhoth."
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "Yoma."
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "Shabbath."
+      ]
+    },
+    {
+      "block": 465,
+      "words": [
+        "Mishnah",
+        "Tosefta."
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Danpsy,",
+        "Hawarden."
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "Tamid",
+        "Megilla",
+        "Aboda",
+        "Sukka",
+        "Middoth",
+        "Taanith",
+        "Sopherim",
+        "Megillath"
+      ],
+      "n": 9
+    },
+    {
+      "block": 480,
+      "words": [
+        "sug-gestion.\""
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Apocriticus"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Qallican"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "Philosophumena."
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Commonitory."
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Etheria.",
+        "McClure."
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "Sarapion's"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "Ethiopic",
+        "Didascalia."
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "Quyenne",
+        "Bemont."
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Gooch."
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "An^^lo-Saxon"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "Stele"
+      ]
+    },
+    {
+      "block": 645,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "Newburgh,"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 651,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "El-Amarna"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Ricardi."
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "Crafer,"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "Russel"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Herschel."
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "Sandeman."
+      ]
+    },
+    {
+      "block": 679,
+      "words": [
+        "rothea"
+      ]
+    },
+    {
+      "block": 680,
+      "words": [
+        "t*i..",
+        "Lon-don",
+        "Bmii^"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "-71'&PM<j-a^",
+        "TfeP",
+        "ciK"
+      ]
+    }
+  ],
+  "corrections": 14,
+  "correctionList": [
+    {
+      "ocr": "aith",
+      "reading": "ath"
+    },
+    {
+      "ocr": "theni",
+      "reading": "them"
+    },
+    {
+      "ocr": "thoii",
+      "reading": "thou"
+    },
+    {
+      "ocr": "coniposed",
+      "reading": "composed"
+    },
+    {
+      "ocr": "Siin",
+      "reading": "Sun"
+    },
+    {
+      "ocr": "stunibled",
+      "reading": "stumbled"
+    },
+    {
+      "ocr": "Mana",
+      "reading": "Maria"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Antioeh",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "Photlus",
+      "reading": "Photius"
+    },
+    {
+      "ocr": "Apostie",
+      "reading": "Apostle"
+    },
+    {
+      "ocr": "Jounson",
+      "reading": "Johnson"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Joun",
+      "reading": "John"
+    }
+  ],
+  "text": "data/texts/ia-shepherdhermas01taylgoog.txt",
+  "sha256": "7211b0bfa3755962dea47772c674f79fe4c986773c97324af2105bb5ea94a194",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 37977,
+    "unknown": 328,
+    "readRate": 0.9914,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 4769,
+      "tesseract": 171
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 85
+      },
+      "completeness": {
+        "ocr2Words": 37874,
+        "shortLeaves": [],
+        "leavesLostText": [
+          11,
+          188,
+          194
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 37977,
+        "ratio": 1.0027,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 37977,
+        "unread": 328,
+        "readRate": 0.9914
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 37977,
+        "unread": 328,
+        "readByList": 0,
+        "readRate": 0.9914
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      196
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 7,
+    "droppedHeadings": 11,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E061: E. & J.B. Young, 1903 (catalog record, unchecked); read the title page before using the credit"
+}

@@ -1,0 +1,162 @@
+{
+ "edition": "ia-theepistlesofsti01srawuoft",
+ "ia": "theepistlesofsti01srawuoft",
+ "readGate": {
+  "gate": 0.995,
+  "words": 23354,
+  "unknown": 151,
+  "readRate": 0.9935,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2743,
+   "tesseract": 54
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 83
+   },
+   "completeness": {
+    "ocr2Words": 23138,
+    "shortLeaves": [],
+    "leavesLostText": [
+     4,
+     9
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 23354,
+    "ratio": 1.0093,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 23349,
+    "unread": 151,
+    "readRate": 0.9935
+   },
+   "grc": {
+    "words": 5,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 23344,
+    "unread": 151,
+    "readByList": 0,
+    "readRate": 0.9935
+   },
+   "de": {
+    "name": "German",
+    "words": 5,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   99
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "Smyrn": 40,
+  "Polyc": 17,
+  "sq": 9,
+  "Zahn": 6,
+  "Judaistic": 5,
+  "Chronologic": 4,
+  "Cassobola": 4,
+  "Curetonian": 4,
+  "Hort": 3,
+  "Vossian": 3,
+  "esp": 3,
+  "interpolator": 2,
+  "ception": 2,
+  "Cburdb": 1,
+  "fCO": 1,
+  "dEMJioit": 1,
+  "Altchristlichen": 1,
+  "Litteratur": 1,
+  "Untersuch-ungen": 1,
+  "Selwyn": 1,
+  "Smectymnuus": 1,
+  "Prelatical": 1,
+  "Tyssington": 1,
+  "Wodeford": 1,
+  "Gonville": 1,
+  "Montacute": 1,
+  "Grossteste": 1,
+  "Medicean": 1,
+  "Ignatianae": 1,
+  "Antiochien": 1,
+  "Lightfcot": 1,
+  "Stephan": 1,
+  "Davidic": 1,
+  "Coele-Syria": 1,
+  "despiritualize": 1,
+  "gasan": 1,
+  "OeoQopoQ": 1,
+  "compedagogita": 1,
+  "demned": 1,
+  "ayfvvrjTos": 1,
+  "tvxapio-ria": 1,
+  "Goltz": 1,
+  "Texte": 1,
+  "Servianus": 1,
+  "rd-rov": 1,
+  "Rabbinic": 1,
+  "angelology": 1,
+  "condolens": 1,
+  "pomi": 1,
+  "noxialis": 1,
+  "Morsu": 1,
+  "corruit": 1,
+  "notavit": 1,
+  "solveret": 1,
+  "Ron-Christian": 1,
+  "Coran": 1,
+  "Quran": 1,
+  "CLAIR-TISDALL": 1,
+  "McCLUBE": 1,
+  "Romanensium": 1,
+  "SrENcE-JowEss": 1,
+  "bevelled": 1
+ }
+}

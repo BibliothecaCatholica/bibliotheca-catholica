@@ -1,0 +1,931 @@
+{
+  "id": "ia-joanofarc0000bell",
+  "kind": "ocr-transcription",
+  "title": "Joan of Arc",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "joanofarc0000bell",
+      "url": "https://archive.org/details/joanofarc0000bell",
+      "year": 1929,
+      "publisher": "London Cassell & Co",
+      "ocr": "joanofarc0000bell_djvu.xml",
+      "ocrSha256": "8d21c9f7a6334420c580fecdcb53d3a37ac077af1891de1be7e71632422e41e0",
+      "leaves": [
+        0,
+        137
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3014,
+          "tesseract": 18
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (18 of 3032 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 21853,
+  "unknownWords": 232,
+  "readRate": 0.9894,
+  "flaggedBlocks": 112,
+  "flagged": [
+    {
+      "block": 1,
+      "words": [
+        "Yr-v/Y",
+        "Yf"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "Sf"
+      ]
+    },
+    {
+      "block": 5,
+      "words": [
+        "YYfY",
+        "Yf",
+        "IftH-ir",
+        "P44vVi'"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "•>Vy"
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "sXf\\-"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "';fv."
+      ]
+    },
+    {
+      "block": 14,
+      "words": [
+        "xft",
+        "Sf"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "Yf"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "ilXr."
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "f'Vv..",
+        "•VO'v"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "ft"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Vicarship"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "Vaucouleurs,",
+        "Baudricourt"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Vaucouleurs,",
+        "Burey,",
+        "Lassois,",
+        "Vaucouleurs",
+        "Lassois'"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Lassois'"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Lassois",
+        "Vaucouleurs,",
+        "Baudricourt",
+        "Poulengy,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "trickster"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "Vaucouleurs.",
+        "Neufchateau,"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Chinon"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "Hauviette",
+        "Vaucouleurs."
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Burey",
+        "Lassois,",
+        "Baudricourt",
+        "Nouillonpont,”",
+        "Baudricourt"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Nouillonpont,"
+      ]
+    },
+    {
+      "block": 69,
+      "words": [
+        "Baudricourt."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Vaucouleurs",
+        "Rouvray,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Baudricourt",
+        "Poulengy",
+        "Nouillonpont",
+        "Baudricourt",
+        "Poulengy",
+        "Nouillonpont,"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Gien;",
+        "Gien,",
+        "Fierbois,",
+        "Chinon",
+        "Chinon"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Chinon,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Regnault",
+        "Tremoille,",
+        "Gaucourt,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Chinon",
+        "Coudray,”",
+        "Coutes,",
+        "Aulon,",
+        "Pasquerel,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Tremoille,",
+        "Capetian",
+        "Vassalage"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Tremoille,",
+        "Regnault"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Baudricourt",
+        "Vaucouleurs,",
+        "Chinon"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Coudray,"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "Regnault",
+        "Seguin",
+        "Seguin",
+        "Aymeiri",
+        "Lombart,"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "Rabuteau,"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "Seguin",
+        "Lombart",
+        "Seguin",
+        "Aymeiri"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Fierbois,",
+        "Chinon,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Hardi!"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Rotselaer,",
+        "Rotselaer"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Pasquerel",
+        "Nouillonpont",
+        "Poulengy"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Bethfort",
+        "Poule",
+        "Suffort,",
+        "Thalebot",
+        "Escalles",
+        "Bethfort,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Chinon,",
+        "Chinon"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Tourelles,”"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Tourelles"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Beaugency",
+        "Meung"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "provisionment",
+        "Checy"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Checy"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Checy,",
+        "Reilly"
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Reilly"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Regnart"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Glasdale",
+        "Tourelles,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "D'Aulnon"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Fastolf"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Tourelles."
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Tourelles,"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Tourelles,",
+        "Tourelles",
+        "Glasdale"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Glasdale",
+        "caltrop.",
+        "Tourelles"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "bivouacked",
+        "Tourelles",
+        "Glasdale"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Tourelles",
+        "Glasdale",
+        "Tourelles"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "Jargeau",
+        "Meung",
+        "Beaugency,"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "Tremoille,",
+        "Richemont,",
+        "Richemont,",
+        "Tremoille",
+        "Richemont",
+        "Tremoille"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "D'Aulnon"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "unhelmeted,"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Jargeau.",
+        "Jargeau,",
+        "Fastolf",
+        "Jargeau,",
+        "Fastolf"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Jargeau"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Meung",
+        "Jargeau),",
+        "Meung.",
+        "Cramoisy",
+        "Beaugency"
+      ]
+    },
+    {
+      "block": 180,
+      "words": [
+        "Beaugency,",
+        "outnumbering",
+        "Trémoille",
+        "Richemont,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Beaugency",
+        "Fastolf",
+        "Fastolf",
+        "Jargeau",
+        "Beaugency)"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Chastillon"
+      ]
+    },
+    {
+      "block": 185,
+      "words": [
+        "Fastolf",
+        "Lignerolles",
+        "Patay,"
+      ]
+    },
+    {
+      "block": 186,
+      "words": [
+        "View-Halloa"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Fastolf,",
+        "Fastolf"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Patay,"
+      ]
+    },
+    {
+      "block": 192,
+      "words": [
+        "Fastolf,",
+        "Corbeuil,"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Lignerolles",
+        "beflagged"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Tremoille"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Gien,"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Gien",
+        "Gien",
+        "Alencon"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Tremoille"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Phal"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Regnault",
+        "Gien,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "fascines,",
+        "fascines",
+        "replenishment;"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "Sept-Saulx,",
+        "chalky"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "Patay"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Crepy"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Regnault",
+        "Regnault"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Rouvray"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Cauchon,"
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "fascines"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Fierbois,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "TEchelle)",
+        "fascines,"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Greux"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Tremoille,"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Tremoille,",
+        "Tremoille",
+        "Flavy,",
+        "brigandish"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Flavy,"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Beaurevoir",
+        "Catelet,",
+        "Cauchon",
+        "Beaurevoir",
+        "Cauchon",
+        "Martinmas,"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Beaurevoir,",
+        "Martinmas"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Drugy",
+        "Valery,",
+        "Arques",
+        "lechery"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Cauchon,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "Formigny."
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Chinon,"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 269,
+      "words": [
+        "Cauchon,"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Cauchon"
+      ]
+    },
+    {
+      "block": 274,
+      "words": [
+        "Cauchon,"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "jJV",
+        "frHZ",
+        "-tv"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "pV",
+        "Vy...1"
+      ]
+    }
+  ],
+  "corrections": 3,
+  "correctionList": [
+    {
+      "ocr": "ioth",
+      "reading": "loth"
+    },
+    {
+      "ocr": "Clain",
+      "reading": "Clan"
+    },
+    {
+      "ocr": "effaee",
+      "reading": "efface"
+    }
+  ],
+  "text": "data/texts/ia-joanofarc0000bell.txt",
+  "sha256": "fd83325bcf9545c1f164820b836f4d035c218e871e5ddd903c2f4ad23f94b461",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 21853,
+    "unknown": 232,
+    "readRate": 0.9894,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3014,
+      "tesseract": 18
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 4
+      },
+      "completeness": {
+        "ocr2Words": 21960,
+        "shortLeaves": [],
+        "leavesLostText": [
+          134
+        ],
+        "leavesOutOfOrder": [
+          10
+        ],
+        "outputWords": 21853,
+        "ratio": 0.9951,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 21853,
+        "unread": 232,
+        "readRate": 0.9894
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 21853,
+        "unread": 232,
+        "readByList": 0,
+        "readRate": 0.9894
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      137
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E054: London Cassell & Co, 1929 (catalog record, unchecked); read the title page before using the credit"
+}

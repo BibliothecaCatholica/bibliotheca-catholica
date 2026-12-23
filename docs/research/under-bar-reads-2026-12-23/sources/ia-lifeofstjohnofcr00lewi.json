@@ -1,0 +1,2071 @@
+{
+  "id": "ia-lifeofstjohnofcr00lewi",
+  "kind": "ocr-transcription",
+  "title": "The Life of St. John of the Cross",
+  "author": "David Lewis",
+  "rights": "Public domain in the USA. First published 1873; the scanned printing is of 1873.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "lifeofstjohnofcr00lewi",
+      "url": "https://archive.org/details/lifeofstjohnofcr00lewi",
+      "year": 1873,
+      "publisher": "New York, Catholic Publication Society",
+      "ocr": "lifeofstjohnofcr00lewi_djvu.xml",
+      "ocrSha256": "fb6fade0c38d505889d0e7d739b9d628a3d770f7d43569110227da48d2cc3c5f",
+      "leaves": [
+        0,
+        293
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8891,
+          "tesseract": 308
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (308 of 9199 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 71579,
+  "unknownWords": 424,
+  "readRate": 0.9941,
+  "flaggedBlocks": 251,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "Dosithee"
+      ]
+    },
+    {
+      "block": 10,
+      "words": [
+        "Duruelo",
+        "Duruelo....."
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Duruelo",
+        "Duruelo",
+        "Man-zera"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "erome",
+        "Tostado"
+      ]
+    },
+    {
+      "block": 19,
+      "words": [
+        "escondiste"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "erome"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Caravaca",
+        "Pen-uela",
+        "Bujalance",
+        "Caravaca.."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Urena"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "retii*es",
+        "Penuela"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Doha"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Yesci",
+        "Codnor.",
+        "Alnwick,",
+        "Hulne."
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Aimeri"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Descalqos,",
+        "Ortega"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Descalgos,"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Eequena",
+        "Cas-till,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Orozco,"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "Jlontiveros,",
+        "Hontiveros,"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "Hontiveros,",
+        "w7ho"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Torrijos,"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Galves,",
+        "Hon-tiveros,",
+        "ili-treatment",
+        "Hontiveros,"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Hontiveros,",
+        "Izquierda,"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "two-ancf-"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Olmedo.",
+        "lour"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "San-Matias"
+      ]
+    },
+    {
+      "block": 113,
+      "words": [
+        "Mantius"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Orozco,"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Duruelo",
+        "Duruelo."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Orozco,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "Mejia",
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 132,
+      "words": [
+        "Duruelo."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Duruelo;",
+        "uan:"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "Duruelo",
+        "Duraelo",
+        "Man-zera",
+        "ITenares"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "uan"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Duruelo."
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "priorate,",
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Duruelo,",
+        "Duruelo."
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Mejia"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Manzera,",
+        "Duruelo,",
+        "Manzera.",
+        "Manzera,",
+        "Leiva,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Manzera,",
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Tardon,",
+        "Morena,",
+        "Mariano",
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Manzera",
+        "Duruelo,",
+        "Manzera,",
+        "Manzera,",
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Boda,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "Manzera",
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Manzera"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "Manzera",
+        "Manzera",
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "Dcscalcos,"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Duruelo,",
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Duruelo."
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "Avila—Refor-mation",
+        "Rxorcisms"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Fernandes,"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Yera,"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Ocana,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "Tostado"
+      ]
+    },
+    {
+      "block": 218,
+      "words": [
+        "priorate"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Duruelo,",
+        "Manzeia,",
+        "Tostado;"
+      ]
+    },
+    {
+      "block": 221,
+      "words": [
+        "Tostado,",
+        "Yaldemoro,"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "Tostado",
+        "Moraleja,",
+        "Manzera"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "Anda-lueia."
+      ]
+    },
+    {
+      "block": 227,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 228,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Ormaneto,",
+        "Sega,"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Tostado,",
+        "Tostado",
+        "Maldonado,",
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Maldonado"
+      ]
+    },
+    {
+      "block": 241,
+      "words": [
+        "Maldonado",
+        "Maldonado"
+      ]
+    },
+    {
+      "block": 243,
+      "words": [
+        "Maldonado."
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Moraleja.*",
+        "Maldonado",
+        "Moraleja,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "eseape-he"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Adonde",
+        "escondiste"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Moraleja,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Logrona",
+        "Pdojas;",
+        "Manzera,",
+        "Manzera"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Sega,"
+      ]
+    },
+    {
+      "block": 260,
+      "words": [
+        "jLclondc",
+        "escondiste,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Tostado"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "ohn,"
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Al-modovar"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Almodovar—"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Almo-dovar,",
+        "Duruelo",
+        "Sega,",
+        "Sega"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "Sega."
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Sega"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "Manzera,",
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Manzera."
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Almodovar",
+        "Almodovar",
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 298,
+      "words": [
+        "Man-zera,",
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "shoeless"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Sega",
+        "Almodovar."
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Penuela",
+        "Almodovar,",
+        "Penuela",
+        "Corencuela,"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "Almodovar,",
+        "Corencuela,"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Corenpuela"
+      ]
+    },
+    {
+      "block": 317,
+      "words": [
+        "Corenguela"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "Philippa",
+        "Caravajal",
+        "Iznatorafe,",
+        "Iznatorafe."
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "CorenQuela"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Corencuela"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "versity"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "tablished,",
+        "Munoz,",
+        "Virtucles"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Penuela,"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "Jaen",
+        "Iznato-rafe."
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Penuela,",
+        "Carleval,",
+        "Perez",
+        "Yaldiera,",
+        "Ojeda,"
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Penuela",
+        "Marzelo,",
+        "Penuela,",
+        "Marzelo.’"
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "Caravaca"
+      ]
+    },
+    {
+      "block": 357,
+      "words": [
+        "erome"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "Coren9uela."
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Castillians,",
+        "Andalucians."
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Doha"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "La-guna,",
+        "Mercado,"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Ruiz...",
+        "scudi"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "Yillanueva,"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Mercado,"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "uan"
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "Almodovar,",
+        "caparisoned."
+      ]
+    },
+    {
+      "block": 416,
+      "words": [
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Adonde",
+        "escondiste,",
+        "Penalosa,"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "Mariano"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 434,
+      "words": [
+        "fieshmeat,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Caravaca",
+        "Penuela",
+        "Bujalance—",
+        "Caravaca."
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Guevara,",
+        "Caravaca,",
+        "Caravaca.",
+        "Caravaca."
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "Penalosa",
+        "Caravaca."
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "Caravaca",
+        "Pehuela,",
+        "Linares",
+        "Pehuela,"
+      ]
+    },
+    {
+      "block": 458,
+      "words": [
+        "Peiiuela"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "Cuerva,"
+      ]
+    },
+    {
+      "block": 468,
+      "words": [
+        "Mancha"
+      ]
+    },
+    {
+      "block": 469,
+      "words": [
+        "Mancha",
+        "Porcuna"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Mancha"
+      ]
+    },
+    {
+      "block": 475,
+      "words": [
+        "Guadalcacar,"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Descalgos,"
+      ]
+    },
+    {
+      "block": 479,
+      "words": [
+        "midstream",
+        "Yaena",
+        "Jaen."
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Bujalance,"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Bujalance"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Bujalance",
+        "Caravaca,"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "Cara-vaca.",
+        "‘vfl"
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Caravaca"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "priorate;"
+      ]
+    },
+    {
+      "block": 494,
+      "words": [
+        "Duruelo;"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Urena"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "Penalosa,"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Urena"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Orozco",
+        "Covarruvias,"
+      ]
+    },
+    {
+      "block": 532,
+      "words": [
+        "priorate."
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Pehuela",
+        "Ubecla."
+      ]
+    },
+    {
+      "block": 541,
+      "words": [
+        "Teutonio,"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "Marmol,"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "Teutonio,"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "provincialate"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Penuela,",
+        "Penuela;"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Pefiuela.",
+        "Penalosa,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Penuela,"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Penuela"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Pehuela,"
+      ]
+    },
+    {
+      "block": 567,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Penuela.",
+        "Penuela"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Penuela,"
+      ]
+    },
+    {
+      "block": 582,
+      "words": [
+        "Pehuela.",
+        "Pehuela,",
+        "Pehuela"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Penalosa,",
+        "Pehuela,"
+      ]
+    },
+    {
+      "block": 585,
+      "words": [
+        "Pehuela",
+        "Guadalimar,"
+      ]
+    },
+    {
+      "block": 591,
+      "words": [
+        "Villa-roel,"
+      ]
+    },
+    {
+      "block": 597,
+      "words": [
+        "Pehuela",
+        "Pehuela",
+        "Pehuela"
+      ]
+    },
+    {
+      "block": 600,
+      "words": [
+        "Benavides"
+      ]
+    },
+    {
+      "block": 607,
+      "words": [
+        "Benavides,",
+        "Ortega,"
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Molina,"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "Lcetatus",
+        "Duruelo;"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Incolatus",
+        "prolongatus"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Ortega,"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Sotomayor,"
+      ]
+    },
+    {
+      "block": 633,
+      "words": [
+        "Bezerra,"
+      ]
+    },
+    {
+      "block": 635,
+      "words": [
+        "Penalosa",
+        "Mercado,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Zavallos",
+        "Zavallos",
+        "Zavallos,",
+        "Zavallos,",
+        "Zavallos,"
+      ]
+    },
+    {
+      "block": 637,
+      "words": [
+        "Zavallos",
+        "Zavallos",
+        "Martos",
+        "Zavallos"
+      ]
+    },
+    {
+      "block": 653,
+      "words": [
+        "Adonde",
+        "escondiste,"
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "Aimeii,"
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Andalucians,"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "Baithclomew,"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Bezerra,"
+      ]
+    },
+    {
+      "block": 700,
+      "words": [
+        "Bujalance,"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Coren^u-ela."
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Caravaca,"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Philippa,",
+        "Coren-",
+        "<?uela"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Carleval,"
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Moraleja,",
+        "Almodovar"
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Corenfjuela,"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Covarruvias,",
+        "Oroz-co,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Peiiuela,"
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "provincialate"
+      ]
+    },
+    {
+      "block": 735,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 745,
+      "words": [
+        "Izquierda,"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "Penuela,",
+        "Galves,"
+      ]
+    },
+    {
+      "block": 747,
+      "words": [
+        "astery",
+        "Moraleja,"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "provin¬",
+        "cial",
+        "Manzera,",
+        "Codnor,",
+        "Guadalcanal*,",
+        "Guevara,",
+        "Duruelo,",
+        "resa"
+      ],
+      "n": 10
+    },
+    {
+      "block": 749,
+      "words": [
+        "dovar,",
+        "provin¬",
+        "cial,",
+        "Penuela,",
+        "melite",
+        "Hontiveros,",
+        "Hulne,",
+        "Pe¬"
+      ],
+      "n": 12
+    },
+    {
+      "block": 750,
+      "words": [
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        ">hn"
+      ]
+    },
+    {
+      "block": 760,
+      "words": [
+        "Duruelo,",
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "Manzera,",
+        "Almodovar",
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "Penuela,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Laguna,"
+      ]
+    },
+    {
+      "block": 773,
+      "words": [
+        "Leiva,"
+      ]
+    },
+    {
+      "block": 776,
+      "words": [
+        "Linares,"
+      ]
+    },
+    {
+      "block": 782,
+      "words": [
+        "Maldonado,"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Mancha"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "Mantius"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "Mariano,"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Marmol,"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "Maizelo,",
+        "Nunez,",
+        "Ormaneto,"
+      ]
+    },
+    {
+      "block": 795,
+      "words": [
+        "Orozco,"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "Ortega,",
+        "Caravaca,"
+      ]
+    },
+    {
+      "block": 797,
+      "words": [
+        "Ortega,"
+      ]
+    },
+    {
+      "block": 803,
+      "words": [
+        "Gon-",
+        "GranadaJ"
+      ]
+    },
+    {
+      "block": 804,
+      "words": [
+        "zalez,",
+        "Mercado,",
+        "prophesiedby"
+      ]
+    },
+    {
+      "block": 806,
+      "words": [
+        "Penalosa,",
+        "peni-the",
+        "Moraleja,"
+      ]
+    },
+    {
+      "block": 807,
+      "words": [
+        "crees",
+        "amonasteryin"
+      ]
+    },
+    {
+      "block": 808,
+      "words": [
+        "Penuela,"
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "Perapa,",
+        "peni-"
+      ]
+    },
+    {
+      "block": 821,
+      "words": [
+        "Requena,"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 826,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "Sega,"
+      ]
+    },
+    {
+      "block": 830,
+      "words": [
+        "Almodovar,"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "Sotomayor,"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "Duru-elo,"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "Manzera,"
+      ]
+    },
+    {
+      "block": 845,
+      "words": [
+        "Tostado,"
+      ]
+    },
+    {
+      "block": 849,
+      "words": [
+        "Ureha,"
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "Valdemoro,"
+      ]
+    },
+    {
+      "block": 851,
+      "words": [
+        "Yaldiera,",
+        "Perez,"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "Mejia,",
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 858,
+      "words": [
+        "Vesci,"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Villaroel,"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Duruelo,"
+      ]
+    },
+    {
+      "block": 866,
+      "words": [
+        "Duruelo"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Pena-losa,"
+      ]
+    },
+    {
+      "block": 871,
+      "words": [
+        "Yera,"
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "Zavallos,"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "oj",
+        "rU"
+      ]
+    }
+  ],
+  "corrections": 64,
+  "correctionList": [
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wateh",
+      "reading": "watch"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Angustinian",
+      "reading": "Augustinian"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Carnpo",
+      "reading": "Campo"
+    },
+    {
+      "ocr": "oceupied",
+      "reading": "occupied"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "scculars",
+      "reading": "seculars"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Pliilip",
+      "reading": "Philip"
+    },
+    {
+      "ocr": "hegan",
+      "reading": "began"
+    },
+    {
+      "ocr": "hegged",
+      "reading": "begged"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "wliich",
+      "reading": "which"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "wreek",
+      "reading": "wreck"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "hank",
+      "reading": "bank"
+    },
+    {
+      "ocr": "hank",
+      "reading": "bank"
+    },
+    {
+      "ocr": "bouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "bimself",
+      "reading": "himself"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Calvaiy",
+      "reading": "Calvary"
+    },
+    {
+      "ocr": "moie",
+      "reading": "mole"
+    },
+    {
+      "ocr": "sanetity",
+      "reading": "sanctity"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "ministiy",
+      "reading": "ministry"
+    },
+    {
+      "ocr": "aUow",
+      "reading": "allow"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "heaid",
+      "reading": "head"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hade",
+      "reading": "bade"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "hade",
+      "reading": "bade"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "Dominie",
+      "reading": "Dominic"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "liowever",
+      "reading": "however"
+    },
+    {
+      "ocr": "bouse",
+      "reading": "house"
+    },
+    {
+      "ocr": "hade",
+      "reading": "bade"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Piaster",
+      "reading": "Plaster"
+    },
+    {
+      "ocr": "wliy",
+      "reading": "why"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "sucli",
+      "reading": "such"
+    },
+    {
+      "ocr": "hile",
+      "reading": "bile"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Ycpes",
+      "reading": "Yepes"
+    },
+    {
+      "ocr": "eave",
+      "reading": "cave"
+    },
+    {
+      "ocr": "Inearnation",
+      "reading": "Incarnation"
+    },
+    {
+      "ocr": "suades",
+      "reading": "shades"
+    }
+  ],
+  "text": "data/texts/ia-lifeofstjohnofcr00lewi.txt",
+  "sha256": "dad8436793e2db566cfb0ac0dc52f8549853e5a759b321b0b08f9070862a764f",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 71579,
+    "unknown": 424,
+    "readRate": 0.9941,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8891,
+      "tesseract": 308
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 68
+      },
+      "completeness": {
+        "ocr2Words": 71120,
+        "shortLeaves": [],
+        "leavesLostText": [
+          36,
+          290
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 71579,
+        "ratio": 1.0065,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 71579,
+        "unread": 424,
+        "readRate": 0.9941
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 71468,
+        "unread": 420,
+        "readByList": 0,
+        "readRate": 0.9941
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 102,
+        "unread": 4,
+        "readByList": 7,
+        "readRate": 0.9608
+      },
+      "fr": {
+        "name": "French",
+        "words": 9,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      293
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 1,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-D237: New York, Catholic Publication Society, 1873 (catalog record, unchecked); read the title page before using the credit"
+}

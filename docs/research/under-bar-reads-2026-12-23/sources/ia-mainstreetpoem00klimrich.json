@@ -1,0 +1,364 @@
+{
+  "id": "ia-mainstreetpoem00klimrich",
+  "kind": "ocr-transcription",
+  "title": "Main Street and Other Poems",
+  "author": "Joyce Kilmer",
+  "rights": "Public domain in the USA. First published 1917; the scanned printing is of 1917.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "mainstreetpoem00klimrich",
+      "url": "https://archive.org/details/mainstreetpoem00klimrich",
+      "year": 1917,
+      "publisher": "New York, George H. Doran company",
+      "ocr": "mainstreetpoem00klimrich_djvu.xml",
+      "ocrSha256": "1699debb31dce63d8672808b52ef907a4220b461a63cb91609a9b6a0a555ecdb",
+      "leaves": [
+        0,
+        93
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1329,
+          "tesseract": 11
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (11 of 1340 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 7268,
+  "unknownWords": 46,
+  "readRate": 0.9937,
+  "flaggedBlocks": 37,
+  "flagged": [
+    {
+      "block": 10,
+      "words": [
+        "Bellman,",
+        "Delineator,",
+        "McBride's"
+      ]
+    },
+    {
+      "block": 12,
+      "words": [
+        "Snowman"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "blossomy",
+        "sleighs"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "buggy,"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "reverberate"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Heaventown."
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Daly)"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "snowman"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "mittened",
+        "snowman"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Aline)"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "Interamna,",
+        "Ferni,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Aline)"
+      ]
+    },
+    {
+      "block": 65,
+      "words": [
+        "drowsily"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Aeolian"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "unappeasable"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Brawne"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "McDonough",
+        "Pearse"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Shaemas",
+        "Sheel)"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "murkier"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "Candescent,"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "emulative"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "hostler"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "hostler"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "hostler"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Garesche,"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "drest,"
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "grovelleth;"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Bregy)"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Imogen",
+        "Guiney)"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "tennis-racquet"
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Padraic",
+        "Pearse!"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "Verhaeren)"
+      ]
+    },
+    {
+      "block": 289,
+      "words": [
+        "belch"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "Alden"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "trireme"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "JUNl"
+      ]
+    },
+    {
+      "block": 323,
+      "words": [
+        "ttfl?"
+      ]
+    }
+  ],
+  "corrections": 0,
+  "correctionList": [],
+  "text": "data/texts/ia-mainstreetpoem00klimrich.txt",
+  "sha256": "eaaeee2a2c66e1cc349797c6a9a70b6c01df9d09b7364cc37ebf399b0fa32637",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 7268,
+    "unknown": 46,
+    "readRate": 0.9937,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1329,
+      "tesseract": 11
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 5
+      },
+      "completeness": {
+        "ocr2Words": 11160,
+        "shortLeaves": [
+          8,
+          87
+        ],
+        "leavesLostText": [
+          8,
+          87
+        ],
+        "leavesOutOfOrder": [
+          88
+        ],
+        "outputWords": 7268,
+        "ratio": 0.6513,
+        "leavesMissingRuns": [
+          8,
+          87
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 7268,
+        "unread": 46,
+        "readRate": 0.9937
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 7268,
+        "unread": 46,
+        "readByList": 0,
+        "readRate": 0.9937
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      93
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E050: New York, George H. Doran company, 1917 (catalog record, unchecked); read the title page before using the credit"
+}

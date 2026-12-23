@@ -1,0 +1,287 @@
+{
+  "id": "ia-cautionarytalesf00belluoft",
+  "kind": "ocr-transcription",
+  "title": "Cautionary Tales for Children",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1907; the scanned printing is of 1907.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "cautionarytalesf00belluoft",
+      "url": "https://archive.org/details/cautionarytalesf00belluoft",
+      "year": 1907,
+      "publisher": "London : E. Nash",
+      "ocr": "cautionarytalesf00belluoft_djvu.xml",
+      "ocrSha256": "9e0e184a45d7c2d3bb74d9045e51654d5999d916113c0fc79a91fbe3b9dcdfee",
+      "leaves": [
+        0,
+        91
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 675,
+          "tesseract": 10
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (10 of 685 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 2607,
+  "unknownWords": 40,
+  "readRate": 0.9847,
+  "flaggedBlocks": 23,
+  "flagged": [
+    {
+      "block": 8,
+      "words": [
+        "IVIicrosoft"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Foible,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "''Ponto!\"",
+        "Ponto",
+        "Ponto!"
+      ]
+    },
+    {
+      "block": 41,
+      "words": [
+        "Bawl,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "Oose"
+      ]
+    },
+    {
+      "block": 46,
+      "words": [
+        "Godolphin",
+        "Godolphin"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "Coutts",
+        "D'Alton's",
+        "Byng!",
+        "Godolphin",
+        "Athlone",
+        "Godolphin",
+        "Godolphin"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Brue,"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Lundy,",
+        "Lundy",
+        "Lundy!",
+        "Lundy!",
+        "Lundy,"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Parvenoo,",
+        "Drat!"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "grandmamma,"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "Lundy"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Lundy"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Lundy"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Brackley"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Lundy"
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Offendort),"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Grandmamma"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "Bilh'arcl-Room,",
+        "Champignon,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Greasiest"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Alberfylde,",
+        "Ij'",
+        "fj"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "FflTl"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "Muswell"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    }
+  ],
+  "text": "data/texts/ia-cautionarytalesf00belluoft.txt",
+  "sha256": "a06616a3049bd8eeba554998872e273f8033223823980f6ca6fc6922e5109573",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 2607,
+    "unknown": 40,
+    "readRate": 0.9847,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 675,
+      "tesseract": 10
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 3
+      },
+      "completeness": {
+        "ocr2Words": 2623,
+        "shortLeaves": [],
+        "leavesLostText": [
+          0,
+          3
+        ],
+        "leavesOutOfOrder": [
+          82
+        ],
+        "outputWords": 2607,
+        "ratio": 0.9939,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 2607,
+        "unread": 40,
+        "readRate": 0.9847
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 2607,
+        "unread": 40,
+        "readByList": 0,
+        "readRate": 0.9847
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      91
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E004: London: Eveleigh Nash, 1907; confirm on the title page"
+}

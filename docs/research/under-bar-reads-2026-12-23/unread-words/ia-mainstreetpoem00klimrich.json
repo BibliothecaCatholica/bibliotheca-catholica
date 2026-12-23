@@ -1,0 +1,136 @@
+{
+ "edition": "ia-mainstreetpoem00klimrich",
+ "ia": "mainstreetpoem00klimrich",
+ "readGate": {
+  "gate": 0.995,
+  "words": 7268,
+  "unknown": 46,
+  "readRate": 0.9937,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1329,
+   "tesseract": 11
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 5
+   },
+   "completeness": {
+    "ocr2Words": 11160,
+    "shortLeaves": [
+     8,
+     87
+    ],
+    "leavesLostText": [
+     8,
+     87
+    ],
+    "leavesOutOfOrder": [
+     88
+    ],
+    "outputWords": 7268,
+    "ratio": 0.6513,
+    "leavesMissingRuns": [
+     8,
+     87
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 7268,
+    "unread": 46,
+    "readRate": 0.9937
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 7268,
+    "unread": 46,
+    "readByList": 0,
+    "readRate": 0.9937
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   93
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ },
+ "unreadForms": {
+  "hostler": 3,
+  "snowman": 2,
+  "Aline": 2,
+  "Pearse": 2,
+  "Bellman": 1,
+  "Delineator": 1,
+  "McBride's": 1,
+  "Snowman": 1,
+  "blossomy": 1,
+  "sleighs": 1,
+  "buggy": 1,
+  "reverberate": 1,
+  "Heaventown": 1,
+  "Daly": 1,
+  "mittened": 1,
+  "Interamna": 1,
+  "Ferni": 1,
+  "drowsily": 1,
+  "Aeolian": 1,
+  "unappeasable": 1,
+  "Brawne": 1,
+  "McDonough": 1,
+  "Shaemas": 1,
+  "Sheel": 1,
+  "murkier": 1,
+  "Candescent": 1,
+  "emulative": 1,
+  "Garesche": 1,
+  "drest": 1,
+  "grovelleth": 1,
+  "Bregy": 1,
+  "Imogen": 1,
+  "Guiney": 1,
+  "tennis-racquet": 1,
+  "Padraic": 1,
+  "Verhaeren": 1,
+  "belch": 1,
+  "Alden": 1,
+  "trireme": 1,
+  "JUNl": 1,
+  "ttfl": 1
+ }
+}

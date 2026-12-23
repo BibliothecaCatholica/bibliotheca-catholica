@@ -1,0 +1,937 @@
+{
+  "id": "ia-legendsaintfran00saltgoog",
+  "kind": "ocr-transcription",
+  "title": "The Legend of Saint Francis by the Three Companions",
+  "author": "tr. E. G. Salter",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "legendsaintfran00saltgoog",
+      "url": "https://archive.org/details/legendsaintfran00saltgoog",
+      "year": 1902,
+      "publisher": "London : J.M. Dent and Co.",
+      "ocr": "legendsaintfran00saltgoog_djvu.xml",
+      "ocrSha256": "6894a1e06263dca7f0ef6564af8294c41e2676d89eb2e6352582a1d491410a34",
+      "leaves": [
+        0,
+        160
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 3549,
+          "tesseract": 434
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (434 of 3983 lines). The scanner's \"Digitized by Google\" stamp was dropped on 12 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 25662,
+  "unknownWords": 200,
+  "readRate": 0.9922,
+  "flaggedBlocks": 82,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "-jm",
+        "c1-M-D&€NT-",
+        "LONDOM-W-C*.—"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "MiNISTBR-GeNXKAL",
+        "Lbgbnd"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Arce,",
+        "nano,",
+        "footst<",
+        "meada",
+        "udgment",
+        "notnuumerof"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Fatherod",
+        "scovered,"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "whenas"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "nade"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "chur"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "uplifteth",
+        "accoutre"
+      ]
+    },
+    {
+      "block": 48,
+      "words": [
+        "bethinketh",
+        "unt("
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "esired",
+        "hine"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "timult",
+        "nockers"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "eady",
+        "hirt,",
+        "ppertaining"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "vn",
+        "magnifi-ently",
+        "rherein",
+        "fervency",
+        "Itar",
+        "leediest"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "whenas"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "wasHianew",
+        "blab",
+        "wiU"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "dureUi"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Natheless"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "renounc-"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Chiu-ch,",
+        "toil-rev^ards,",
+        "**Mj"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "purvey"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "flUingly",
+        "purvey",
+        "purveyed."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "whenas"
+      ]
+    },
+    {
+      "block": 83,
+      "words": [
+        "rithdrew."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "indals,",
+        "staflF,",
+        "pentance",
+        "lise:",
+        "whenas",
+        "moni-lions"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "Thd",
+        "hion"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "ising",
+        "arket-place",
+        "erein",
+        "un-ttered,"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "nothiii"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "lewn",
+        "loly"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "&:oodsi",
+        "coveteousness"
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "lling"
+      ]
+    },
+    {
+      "block": 97,
+      "words": [
+        "replieth:"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "escheweth"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "anigh"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "mighdl",
+        "nant"
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "diven"
+      ]
+    },
+    {
+      "block": 104,
+      "words": [
+        "uplandish"
+      ]
+    },
+    {
+      "block": 106,
+      "words": [
+        "hangc",
+        "Natheless",
+        "teiid",
+        "mattins."
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "per-feiving",
+        "Icven,"
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "Berna",
+        "whi",
+        "rca"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Ron",
+        "wi",
+        "wi",
+        "comif",
+        "rejoic",
+        "bishopr",
+        "nt",
+        "ey"
+      ],
+      "n": 10
+    },
+    {
+      "block": 120,
+      "words": [
+        "lieve",
+        "fervency",
+        "vertheless",
+        "tiu-ned",
+        "fervency"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "yine:"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Whc"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Miight,"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "comeliest"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "}ik,",
+        "lymen,"
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "trictly",
+        "everend",
+        "*°^8lwwn",
+        "tl",
+        "pentance,",
+        "Thi",
+        "worl",
+        "tha"
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "ivermuch",
+        "Chapte",
+        "i-jjyg",
+        "unt",
+        "unt",
+        "afflicte",
+        "aftc",
+        "rebellioa"
+      ],
+      "n": 19
+    },
+    {
+      "block": 140,
+      "words": [
+        "fulfillc",
+        "dwelling-placi",
+        "rancis.",
+        "Bonorius,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "^^^Jl\""
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Ihamefastness"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "fervency"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "forthright",
+        "^boured"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "natheless,"
+      ]
+    },
+    {
+      "block": 157,
+      "words": [
+        "Stig-mata."
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "rorld"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "ising",
+        "tw",
+        "Mothe"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "senseles"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "md",
+        "everlas"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "SaitI",
+        "anc)",
+        "iswer:",
+        "edng",
+        "say-ng:",
+        "docu-lent,"
+      ]
+    },
+    {
+      "block": 173,
+      "words": [
+        "Faloci-ulignani."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Arvede",
+        "Barine"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Civeua",
+        "Teofilo",
+        "Domenicbellt,"
+      ]
+    },
+    {
+      "block": 181,
+      "words": [
+        "Ufe."
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "Perfictienity"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Vernia,",
+        "I'une",
+        "viriliti",
+        "tressaillir"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "thaumaturge."
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Xlth",
+        "legationem",
+        "amplectens",
+        "cucurrit\")"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "venerabile",
+        "correndo",
+        "parv*",
+        "tardo.**"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "pecorello",
+        "fi-om",
+        "Vernia."
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "cade-lamb",
+        "cadelamb"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "compassiva"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "faith-fuUy,"
+      ]
+    },
+    {
+      "block": 206,
+      "words": [
+        "aedificabant",
+        "capeilam",
+        "pauperrimam",
+        "carpentarius",
+        "fabricam"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "dubonDieu.\""
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Astothestyle"
+      ]
+    },
+    {
+      "block": 214,
+      "words": [
+        "Colston"
+      ]
+    },
+    {
+      "block": 215,
+      "words": [
+        "rrrr^",
+        "Digitizec"
+      ]
+    }
+  ],
+  "corrections": 49,
+  "correctionList": [
+    {
+      "ocr": "Brotuers",
+      "reading": "Brothers"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "Coimt",
+      "reading": "Count"
+    },
+    {
+      "ocr": "heai",
+      "reading": "heal"
+    },
+    {
+      "ocr": "Grod's",
+      "reading": "God's"
+    },
+    {
+      "ocr": "immeasured",
+      "reading": "unmeasured"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "thejr",
+      "reading": "their"
+    },
+    {
+      "ocr": "goif",
+      "reading": "golf"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "chani",
+      "reading": "cham"
+    },
+    {
+      "ocr": "cnan",
+      "reading": "enan"
+    },
+    {
+      "ocr": "pirit",
+      "reading": "pint"
+    },
+    {
+      "ocr": "liall",
+      "reading": "hall"
+    },
+    {
+      "ocr": "irist",
+      "reading": "inst"
+    },
+    {
+      "ocr": "riest",
+      "reading": "nest"
+    },
+    {
+      "ocr": "riest",
+      "reading": "nest"
+    },
+    {
+      "ocr": "iear",
+      "reading": "lear"
+    },
+    {
+      "ocr": "liij",
+      "reading": "liii"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "suaded",
+      "reading": "shaded"
+    },
+    {
+      "ocr": "fhey",
+      "reading": "they"
+    },
+    {
+      "ocr": "bori",
+      "reading": "bon"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "liey",
+      "reading": "hey"
+    },
+    {
+      "ocr": "preacli",
+      "reading": "preach"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "riests",
+      "reading": "nests"
+    },
+    {
+      "ocr": "beir",
+      "reading": "heir"
+    },
+    {
+      "ocr": "rnien",
+      "reading": "mien"
+    },
+    {
+      "ocr": "devou",
+      "reading": "devon"
+    },
+    {
+      "ocr": "maide",
+      "reading": "made"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Frands",
+      "reading": "Frauds"
+    },
+    {
+      "ocr": "tmto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Whcreunto",
+      "reading": "Whereunto"
+    },
+    {
+      "ocr": "gloiy",
+      "reading": "glory"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "imto",
+      "reading": "unto"
+    },
+    {
+      "ocr": "Scries",
+      "reading": "Series"
+    },
+    {
+      "ocr": "BoUandist",
+      "reading": "Bollandist"
+    },
+    {
+      "ocr": "sult",
+      "reading": "suit"
+    },
+    {
+      "ocr": "yeai",
+      "reading": "yea"
+    },
+    {
+      "ocr": "fruitfiilness",
+      "reading": "fruitfulness"
+    },
+    {
+      "ocr": "Grod",
+      "reading": "God"
+    },
+    {
+      "ocr": "fread",
+      "reading": "tread"
+    }
+  ],
+  "text": "data/texts/ia-legendsaintfran00saltgoog.txt",
+  "sha256": "b18894f0b9739efddccc08dd777b58bf460ef2fd7f9d7e58fe0be7104b5a19b3",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 25662,
+    "unknown": 200,
+    "readRate": 0.9922,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 3549,
+      "tesseract": 434
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 288
+      },
+      "completeness": {
+        "ocr2Words": 25729,
+        "shortLeaves": [],
+        "leavesLostText": [
+          12,
+          20,
+          98,
+          108
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 25662,
+        "ratio": 0.9974,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 25662,
+        "unread": 200,
+        "readRate": 0.9922
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 25595,
+        "unread": 198,
+        "readByList": 0,
+        "readRate": 0.9923
+      },
+      "fr": {
+        "name": "French",
+        "words": 66,
+        "unread": 2,
+        "readByList": 10,
+        "readRate": 0.9697
+      },
+      "it": {
+        "name": "Italian",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      160
+    ],
+    "scanStamps": {
+      "linesDropped": 12,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 3,
+    "droppedHeadings": 9,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E011: London: J. M. Dent, 1902 (Temple Classics); confirm on the title page"
+}

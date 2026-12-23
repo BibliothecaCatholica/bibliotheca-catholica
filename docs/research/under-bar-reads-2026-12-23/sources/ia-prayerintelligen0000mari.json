@@ -1,0 +1,460 @@
+{
+  "id": "ia-prayerintelligen0000mari",
+  "kind": "ocr-transcription",
+  "title": "Prayer and Intelligence",
+  "author": "Jacques and Raïssa Maritain",
+  "rights": "Public domain in the USA. First published 1928; the scanned printing is of 1928.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "prayerintelligen0000mari",
+      "url": "https://archive.org/details/prayerintelligen0000mari",
+      "year": 1928,
+      "publisher": "London : Sheed & Ward",
+      "ocr": "prayerintelligen0000mari_djvu.xml",
+      "ocrSha256": "166f36b2d32431e1dbeaadbb3274b3cbb0888b36e960510e7083d62b8cc45f07",
+      "leaves": [
+        0,
+        81
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 1582,
+          "tesseract": 19
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (19 of 1601 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 9499,
+  "unknownWords": 90,
+  "readRate": 0.9905,
+  "flaggedBlocks": 43,
+  "flagged": [
+    {
+      "block": 15,
+      "words": [
+        "Marietan,"
+      ]
+    },
+    {
+      "block": 22,
+      "words": [
+        "MAN-ibvs"
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Tvrrim",
+        "tEdificare,",
+        "Privs",
+        "Compvtat"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "Calo."
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "arbiirii,”]"
+      ]
+    },
+    {
+      "block": 68,
+      "words": [
+        "sensory",
+        "sensory"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "(Gerlac"
+      ]
+    },
+    {
+      "block": 84,
+      "words": [
+        "caritate,"
+      ]
+    },
+    {
+      "block": 85,
+      "words": [
+        "praecepti",
+        "diligendi",
+        "diligendo"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "accom-^",
+        "plishes"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "praecipitur"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "impedit",
+        "totaliter",
+        "dirigatur"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "adhaerendo"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "otium",
+        "quaerit",
+        "caritatis.",
+        "additionis.”"
+      ]
+    },
+    {
+      "block": 111,
+      "words": [
+        "obumbravit"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "con-sequendy",
+        "adhaeret"
+      ]
+    },
+    {
+      "block": 120,
+      "words": [
+        "utilisable"
+      ]
+    },
+    {
+      "block": 125,
+      "words": [
+        "Abbat."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "quaedam",
+        "choatio",
+        "continuetur"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "petii",
+        "requiram,",
+        "inhabitem",
+        "videam",
+        "voluptatem"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "vacatione",
+        "quiete"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "jument",
+        "salvabis"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "(Clerissac."
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "lectio",
+        "lectio,",
+        "lectio,",
+        "meditatio,",
+        "lectio",
+        "Delatte."
+      ]
+    },
+    {
+      "block": 160,
+      "words": [
+        "Abbat",
+        "adjuvandum"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "(Gerlac"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "insufficiencies",
+        "litdeness,"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "perdurantes",
+        "frangentes",
+        "sumebant",
+        "exsultatione",
+        "plebem.”"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "nudato"
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "fruendi"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "qualecunque,",
+        "perfec-tionem",
+        "mittitur",
+        "instructionem",
+        "pro-rumpat",
+        "affectionem",
+        "meditatione",
+        "transluminous"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "(Str."
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Str."
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "on-Jthe"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "quietem",
+        "quaelibet",
+        "ccntemplatio",
+        "ip",
+        "intuitum",
+        "discurseu",
+        "figatur"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "ecoutes"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "FEf"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "-Jti"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "iOV"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "otf"
+      ]
+    },
+    {
+      "block": 212,
+      "words": [
+        "cj",
+        "aum",
+        "*fi4"
+      ]
+    },
+    {
+      "block": 222,
+      "words": [
+        "^‘9vr"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "pci"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "Tbeol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "Tbeol",
+      "reading": "Theol"
+    },
+    {
+      "ocr": "refract",
+      "reading": "retract"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    }
+  ],
+  "text": "data/texts/ia-prayerintelligen0000mari.txt",
+  "sha256": "bcd5f38fb250060ac25e26f6227cf42b50c083fd32d8a9ec0a1db6c75e82758b",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 9499,
+    "unknown": 90,
+    "readRate": 0.9905,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 1582,
+      "tesseract": 19
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 16
+      },
+      "completeness": {
+        "ocr2Words": 9596,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          14
+        ],
+        "outputWords": 9499,
+        "ratio": 0.9899,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 9499,
+        "unread": 90,
+        "readRate": 0.9905
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 9438,
+        "unread": 87,
+        "readByList": 0,
+        "readRate": 0.9908
+      },
+      "la": {
+        "name": "Latin",
+        "words": 54,
+        "unread": 2,
+        "readByList": 4,
+        "readRate": 0.963
+      },
+      "fr": {
+        "name": "French",
+        "words": 7,
+        "unread": 1,
+        "readByList": 0,
+        "readRate": 0.8571
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      81
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E002: London: Sheed & Ward, 1928; confirm on the title page"
+}

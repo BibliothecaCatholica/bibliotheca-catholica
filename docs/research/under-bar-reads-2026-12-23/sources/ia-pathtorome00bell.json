@@ -1,0 +1,3142 @@
+{
+  "id": "ia-pathtorome00bell",
+  "kind": "ocr-transcription",
+  "title": "The path to Rome",
+  "author": "Hilaire Belloc",
+  "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "pathtorome00bell",
+      "url": "https://archive.org/details/pathtorome00bell",
+      "year": 1902,
+      "publisher": "G. P. Putnam's Sons",
+      "ocr": "pathtorome00bell_djvu.xml",
+      "ocrSha256": "2e6e8b5f431804d45b5b705c17b1b3b2ade13a53ab08dd3a68ecbb69d926071e",
+      "leaves": [
+        5,
+        467
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 11838,
+          "tesseract": 85
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (85 of 11923 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 97913,
+  "unknownWords": 821,
+  "readRate": 0.9916,
+  "flaggedBlocks": 423,
+  "flagged": [
+    {
+      "block": 6,
+      "words": [
+        "Antiqui",
+        "numine"
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "XXc."
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Foreword,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "belaud",
+        "prolegomenaical",
+        "baritoning"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Chinon"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Neologisms,"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "nigglers"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "Aposiopaesian",
+        "Dithyramb",
+        "Anacoluthon",
+        "Metathesis",
+        "Hendiadys,",
+        "Gallicisms",
+        "Pichrocholian"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Grimsel,"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Acedes",
+        "Epistemonoscoptes."
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "busking"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "cross-nibbed",
+        "rubbishy"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Energumen,"
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "logicality"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "<Trinum:",
+        "Climacteric."
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Climacteric?"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Climacteric"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Climacteric"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Eurasia,"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Panurge"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Epinal"
+      ]
+    },
+    {
+      "block": 73,
+      "words": [
+        "Barine,",
+        "Barine",
+        "annealed",
+        "Gengoult."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "Brule",
+        "Brule",
+        "Barine.",
+        "Brule",
+        "Livret",
+        "con-ducteur"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Commercy",
+        "Napa",
+        "Han,”",
+        "barrelkin,",
+        "barrellet,",
+        "tirkin:"
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "hectolitres",
+        "Brule",
+        "hectolitre,",
+        "litre;",
+        "Barrois"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Heiltz",
+        "Maurupt,"
+      ]
+    },
+    {
+      "block": 79,
+      "words": [
+        "Barrois"
+      ]
+    },
+    {
+      "block": 80,
+      "words": [
+        "slantwise",
+        "unhooking",
+        "linesmen",
+        "Brule"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "Brule,"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "matelotte,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 92,
+      "words": [
+        "Aupres",
+        "Villey"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Villey",
+        "vallons",
+        "sonner",
+        "clairon,\""
+      ]
+    },
+    {
+      "block": 101,
+      "words": [
+        "hunk"
+      ]
+    },
+    {
+      "block": 102,
+      "words": [
+        "Brule",
+        "re-vivifler"
+      ]
+    },
+    {
+      "block": 103,
+      "words": [
+        "re-cross^BWIe",
+        "waterway"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "kilometres",
+        "kilometre"
+      ]
+    },
+    {
+      "block": 108,
+      "words": [
+        "Tourdenoise"
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "ris,",
+        "ris,",
+        "Bergere,",
+        "Ris,",
+        "Bergere,",
+        "ris.\""
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "Plinlimmon,"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Brule"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "hierachic"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "^ffe"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "spigots,",
+        "daftness,"
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Fittleworth,",
+        "Amberley"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Fernhurst,",
+        "Ditchling",
+        "Climping,",
+        "Barlton,",
+        "Duncton,",
+        "Cold-watham",
+        "Timberley,",
+        "Chevreuse"
+      ]
+    },
+    {
+      "block": 138,
+      "words": [
+        "Moreton",
+        "Bourton"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "breweries,"
+      ]
+    },
+    {
+      "block": 141,
+      "words": [
+        "Belphegor,"
+      ]
+    },
+    {
+      "block": 144,
+      "words": [
+        "Maigre,"
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "Thayon,",
+        "Thayon"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "twirligigs",
+        "Epinal"
+      ]
+    },
+    {
+      "block": 147,
+      "words": [
+        "Thayon,",
+        "Epinal,"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "Epinal,"
+      ]
+    },
+    {
+      "block": 149,
+      "words": [
+        "Epinal.",
+        "Epinal",
+        "Aubusson,"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "Epinal"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Epinal"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Plfl"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "Epinal,"
+      ]
+    },
+    {
+      "block": 164,
+      "words": [
+        "Epinal",
+        "Archettes,",
+        "Ar-chettes"
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "gradient,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "Curi-cante"
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "embrasures"
+      ]
+    },
+    {
+      "block": 170,
+      "words": [
+        "Archettes,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Archettes,",
+        "Glovelier",
+        "Weissen-stein,",
+        "Brienzer",
+        "Grimsel,",
+        "Bellinzona,",
+        "Principessa,",
+        "Tizzano,"
+      ],
+      "n": 10
+    },
+    {
+      "block": 173,
+      "words": [
+        "consecution,"
+      ]
+    },
+    {
+      "block": 174,
+      "words": [
+        "Archettes"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "jaunt"
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "rhodomontade):"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "impotencies"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "chirrups"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "<rf?",
+        "commemora-",
+        "^'gZM'L*",
+        "^?|ft_"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "Rupt,",
+        "Nug-gin,",
+        "Long-shoremen",
+        "Knowle,"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Rupt,"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "Rupt.\""
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "Rupt.\""
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "d'Alsace,"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "■.Aj"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "gradient"
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "aligned"
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "malignancies"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "moun-tain-living"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "Motherkin,\""
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "curtsied."
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "d'Alsace,",
+        "Aar."
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Aar",
+        "Solothurn"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Porrentruy",
+        "Portrut"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "Portrut,",
+        "rido-e",
+        "Ursanne.",
+        "Ursanne,",
+        "Glovelier.",
+        "Glo-velier",
+        "Under-velier",
+        "Weissenstein,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Porrentruy.",
+        "Solothurn"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "Giromagny."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Giromagny.",
+        "Giromagny"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "Epinal.",
+        "Epinal"
+      ]
+    },
+    {
+      "block": 266,
+      "words": [
+        "hap'orth"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Bar-tholdi,"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "melinite"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "WlMH"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "unprisoning"
+      ]
+    },
+    {
+      "block": 297,
+      "words": [
+        "Phocean."
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Phocean."
+      ]
+    },
+    {
+      "block": 300,
+      "words": [
+        "Mario;",
+        "trapezium,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Phocean;"
+      ]
+    },
+    {
+      "block": 303,
+      "words": [
+        "Porrentruy"
+      ]
+    },
+    {
+      "block": 304,
+      "words": [
+        "Jed",
+        "Cheviots,"
+      ]
+    },
+    {
+      "block": 305,
+      "words": [
+        "kilometres."
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Porrentruy"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Porrentruy"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Porrentruy,",
+        "debouch"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Por-rentruy.",
+        "eaved,"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "Porrentruy"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "autoscopic,",
+        "reentrant",
+        "Lenae!",
+        "Brule,",
+        "underplace",
+        "Heltz",
+        "Maurupt,",
+        "Porrentruy."
+      ],
+      "n": 9
+    },
+    {
+      "block": 323,
+      "words": [
+        "Porrentruy"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "LlHl"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Brune-",
+        "Farine"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Ursanne."
+      ]
+    },
+    {
+      "block": 330,
+      "words": [
+        "Ursanne",
+        "rhodomontade"
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "Arlette"
+      ]
+    },
+    {
+      "block": 335,
+      "words": [
+        "Ursanne."
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "Ml"
+      ]
+    },
+    {
+      "block": 339,
+      "words": [
+        "Porrentruy,",
+        "Delemont."
+      ]
+    },
+    {
+      "block": 340,
+      "words": [
+        "Ursanne,"
+      ]
+    },
+    {
+      "block": 346,
+      "words": [
+        "imaginaries."
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "brume",
+        "Glovelier,"
+      ]
+    },
+    {
+      "block": 358,
+      "words": [
+        "cwm;",
+        "Glovelier.",
+        "Glovelier"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Bene-dictory"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "Archimandrates;"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "tactu",
+        "dissipatory,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Hascisch-eaters,"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "polyktonous"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Undervelier,"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "Undervelier,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "glozed"
+      ]
+    },
+    {
+      "block": 397,
+      "words": [
+        "almae"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Undervelier"
+      ]
+    },
+    {
+      "block": 401,
+      "words": [
+        "cliche",
+        "toshy"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "higglers"
+      ]
+    },
+    {
+      "block": 404,
+      "words": [
+        "Undervelier"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Tarbes"
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "conturbat"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "browny"
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "Barbauld"
+      ]
+    },
+    {
+      "block": 437,
+      "words": [
+        "fc",
+        "fc",
+        "fc",
+        "Jy"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "beeswax"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "roysterer",
+        "gambol",
+        "frisk,"
+      ]
+    },
+    {
+      "block": 449,
+      "words": [
+        "Baphomet"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "Socage",
+        "Burgage."
+      ]
+    },
+    {
+      "block": 452,
+      "words": [
+        "Gansbrunnen,",
+        "Weissenstein."
+      ]
+    },
+    {
+      "block": 454,
+      "words": [
+        "criss-cross",
+        "\"Yaw\"",
+        "uncannily."
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "lepta",
+        "Satyricus",
+        "Empiricus",
+        "twaddle",
+        "Üeov",
+        "àAXeovat",
+        "aNeovor"
+      ]
+    },
+    {
+      "block": 463,
+      "words": [
+        "VlW,"
+      ]
+    },
+    {
+      "block": 467,
+      "words": [
+        "brume"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Weissenstein"
+      ]
+    },
+    {
+      "block": 474,
+      "words": [
+        "Porrentruy,"
+      ]
+    },
+    {
+      "block": 476,
+      "words": [
+        "Aar."
+      ]
+    },
+    {
+      "block": 477,
+      "words": [
+        "Mtp'w^",
+        "Kjl"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "Ursanne,"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "ft*-\"\""
+      ]
+    },
+    {
+      "block": 483,
+      "words": [
+        "Jaweh"
+      ]
+    },
+    {
+      "block": 484,
+      "words": [
+        "Burgdorf."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Aar,"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "Emmen,"
+      ]
+    },
+    {
+      "block": 492,
+      "words": [
+        "m'exprimer"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "Archettes,",
+        "Weissen-stein.",
+        "Glovelier",
+        "Aar."
+      ]
+    },
+    {
+      "block": 496,
+      "words": [
+        "Burgdorf,"
+      ]
+    },
+    {
+      "block": 498,
+      "words": [
+        "^AiD6t"
+      ]
+    },
+    {
+      "block": 502,
+      "words": [
+        "Emmen,",
+        "Burgdorf",
+        "Emmen.",
+        "Emmen",
+        "Emmen,",
+        "Emmen"
+      ]
+    },
+    {
+      "block": 505,
+      "words": [
+        "Frocot,"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "defaillance"
+      ]
+    },
+    {
+      "block": 508,
+      "words": [
+        "Pettily",
+        "lordless."
+      ]
+    },
+    {
+      "block": 510,
+      "words": [
+        "Emmen,",
+        "Langnau."
+      ]
+    },
+    {
+      "block": 513,
+      "words": [
+        "haversack."
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "chálets"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "Schangnau."
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "stuffless"
+      ]
+    },
+    {
+      "block": 519,
+      "words": [
+        "Pamela,\""
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "hullabooling,"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Burgdorf"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "Emmen,",
+        "Schangnau,",
+        "Brienzer"
+      ]
+    },
+    {
+      "block": 527,
+      "words": [
+        "Yaw!"
+      ]
+    },
+    {
+      "block": 528,
+      "words": [
+        "Burgdorf,",
+        "Wein,",
+        "hunk",
+        "Brienzer"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "Brienz",
+        "Wetterhorn",
+        "Ulrichen.",
+        "Brienzer",
+        "Wetterhorn.",
+        "Brienzer",
+        "Grimsel",
+        "Emmen,"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Brienzer",
+        "Brienz."
+      ]
+    },
+    {
+      "block": 536,
+      "words": [
+        "hunk",
+        "haversack"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Brienz."
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "vkff"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Brienz"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "Brienz,",
+        "Brienzer",
+        "Brienz"
+      ]
+    },
+    {
+      "block": 547,
+      "words": [
+        "Grimsel",
+        "Aar;",
+        "massif*,",
+        "Oberland.",
+        "Weissenstein)",
+        "Aar),",
+        "Oberland",
+        "Bavona"
+      ],
+      "n": 11
+    },
+    {
+      "block": 548,
+      "words": [
+        "Aar,"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "Hannibalian",
+        "horri-pilant"
+      ]
+    },
+    {
+      "block": 551,
+      "words": [
+        "Aar,",
+        "Brienz."
+      ]
+    },
+    {
+      "block": 552,
+      "words": [
+        "Toccia,",
+        "Maggia,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "Aar",
+        "Grimsel;",
+        "Furka.",
+        "Gries",
+        "Nufenen,"
+      ]
+    },
+    {
+      "block": 554,
+      "words": [
+        "Grimsel,",
+        "Nufenen,",
+        "Maggia",
+        "Maggia",
+        "Bavona),",
+        "Nufenen"
+      ]
+    },
+    {
+      "block": 555,
+      "words": [
+        "verglas,",
+        "Nufenen",
+        "Gries",
+        "Grimsel,",
+        "Gries",
+        "Gries",
+        "Bavona,"
+      ]
+    },
+    {
+      "block": 556,
+      "words": [
+        "Grimsel",
+        "Gries,",
+        "Brienz",
+        "Brienzer"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "Brienz",
+        "Grimsel"
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "Brienz",
+        "Aar"
+      ]
+    },
+    {
+      "block": 559,
+      "words": [
+        "Meiringen,"
+      ]
+    },
+    {
+      "block": 560,
+      "words": [
+        "Aar,\""
+      ]
+    },
+    {
+      "block": 561,
+      "words": [
+        "hartshorn",
+        "Richepin,"
+      ]
+    },
+    {
+      "block": 562,
+      "words": [
+        "Delivrande"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Aar",
+        "Aar"
+      ]
+    },
+    {
+      "block": 565,
+      "words": [
+        "Weissenstein",
+        "Brienzer"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "Aar,"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "Aar",
+        "Aar"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "haversack"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "Grimsel",
+        "Oberland"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Aar",
+        "Aar",
+        "Grimsel,"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "Brienzer",
+        "Brienzer"
+      ]
+    },
+    {
+      "block": 578,
+      "words": [
+        "BoxH,^."
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Cf.A-ncfofttM.nv"
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "Grimsel"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "chalets,",
+        "chalets",
+        "Ehringen,\"",
+        "Ulrichen,",
+        "Gries",
+        "Nufenen",
+        "Ulrichen",
+        "deep-eaved,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 587,
+      "words": [
+        "purblind,"
+      ]
+    },
+    {
+      "block": 589,
+      "words": [
+        "Factorem"
+      ]
+    },
+    {
+      "block": 594,
+      "words": [
+        "Nufenen",
+        "Gries",
+        "Gries,",
+        "Nufenen"
+      ]
+    },
+    {
+      "block": 595,
+      "words": [
+        "Nufenen",
+        "Gries,"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Gries.",
+        "Nufenen",
+        "impassability",
+        "Nufenen",
+        "Nufenen",
+        "Bellinzona.",
+        "Gries"
+      ]
+    },
+    {
+      "block": 598,
+      "words": [
+        "Nufenen",
+        "Gries.",
+        "Arkansaw"
+      ]
+    },
+    {
+      "block": 599,
+      "words": [
+        "Nufenen,",
+        "Gries."
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Gries.",
+        "Nufenen."
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Nufenen",
+        "Gries."
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "blizzard."
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "tourmente"
+      ]
+    },
+    {
+      "block": 618,
+      "words": [
+        "Furka"
+      ]
+    },
+    {
+      "block": 619,
+      "words": [
+        "Bellinzona,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "Furka;",
+        "Gries"
+      ]
+    },
+    {
+      "block": 623,
+      "words": [
+        "Hospenthal."
+      ]
+    },
+    {
+      "block": 628,
+      "words": [
+        "Airolo"
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "Airolo",
+        "traversa",
+        "Nenni!",
+        "Gottardo?",
+        "poco!",
+        "hest'erna",
+        "traversar",
+        "Bavona,"
+      ],
+      "n": 12
+    },
+    {
+      "block": 631,
+      "words": [
+        "Faido,",
+        "Airolans,"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Nufenen.",
+        "Bavona,",
+        "Airolo",
+        "Gries"
+      ]
+    },
+    {
+      "block": 634,
+      "words": [
+        "Airolo,",
+        "Faido,"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "Faido"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "coupe.",
+        "fleabite"
+      ]
+    },
+    {
+      "block": 640,
+      "words": [
+        "Huit",
+        "dix"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "offrir?",
+        "Huit",
+        "dix"
+      ]
+    },
+    {
+      "block": 643,
+      "words": [
+        "i-uiujfcfe",
+        "dix"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "marlin-spike,"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "Bodio,",
+        "Biasca."
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Biasca"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Andorra",
+        "Gresivaudan:"
+      ]
+    },
+    {
+      "block": 669,
+      "words": [
+        "amethystine,",
+        "Bellinzona."
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "boire;"
+      ]
+    },
+    {
+      "block": 673,
+      "words": [
+        "Bellinzona",
+        "Bellinzona"
+      ]
+    },
+    {
+      "block": 678,
+      "words": [
+        "Bel-linzona",
+        "^^mlmffii",
+        "tne"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "Bellinzona"
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "Faido,",
+        "Bellinzona,"
+      ]
+    },
+    {
+      "block": 702,
+      "words": [
+        "Hola!"
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "foresta!",
+        "fredo!",
+        "assassinare?",
+        "ritornare!"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "antistrophe,"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "jlfflgjl",
+        "sprit-sail."
+      ]
+    },
+    {
+      "block": 711,
+      "words": [
+        "Biasca",
+        "Matutinus",
+        "accipiens",
+        "recusatum",
+        "bospe\\",
+        "ignotas",
+        "stans",
+        "Aede"
+      ],
+      "n": 17
+    },
+    {
+      "block": 717,
+      "words": [
+        "glacis."
+      ]
+    },
+    {
+      "block": 719,
+      "words": [
+        "Chiasso."
+      ]
+    },
+    {
+      "block": 720,
+      "words": [
+        "dutiable"
+      ]
+    },
+    {
+      "block": 724,
+      "words": [
+        "Spitway"
+      ]
+    },
+    {
+      "block": 725,
+      "words": [
+        "trestles"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "Gries,"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "Moroso-Malodoroso"
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "mutoscopes,"
+      ]
+    },
+    {
+      "block": 746,
+      "words": [
+        "Piacenzan"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "Lambro",
+        "Piacenzan",
+        "Melegnano.",
+        "Trebbia,"
+      ]
+    },
+    {
+      "block": 752,
+      "words": [
+        "lapdog"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "Lambro"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "Melegnano,",
+        "Lambro,"
+      ]
+    },
+    {
+      "block": 755,
+      "words": [
+        "Trattoria."
+      ]
+    },
+    {
+      "block": 756,
+      "words": [
+        "Iffe"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Nepios!"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "metalled,",
+        "Lambro,",
+        "granda"
+      ]
+    },
+    {
+      "block": 759,
+      "words": [
+        "Piacenzan",
+        "Secugnano,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Amieson",
+        "perquisites"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Hulloa!...\"",
+        "crease"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "perquisite"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "Kiel",
+        "sans-soucis"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "Half-wav",
+        "pontoons."
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "Roncaglia,"
+      ]
+    },
+    {
+      "block": 820,
+      "words": [
+        "Saxonthorpe",
+        "Hauptstein)"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "Firenzuola,"
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "Chinon"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "redintegratio",
+        "redin-tegralio,"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "Medesano."
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Taro,",
+        "Enza,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Fornovo,",
+        "Cales-tano,",
+        "Tizzano,",
+        "Colagna",
+        "Fornovo",
+        "Taro,"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "Medesano."
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "dispiriting",
+        "Medesano,"
+      ]
+    },
+    {
+      "block": 844,
+      "words": [
+        "Ladro!",
+        "Sanguinamento!",
+        "forestiere?"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "Medesano",
+        "Taro",
+        "Fornovo",
+        "Taro"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "rami,",
+        "rami)"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "Fornovo."
+      ]
+    },
+    {
+      "block": 860,
+      "words": [
+        "Fornovo",
+        "rain-freshet"
+      ]
+    },
+    {
+      "block": 861,
+      "words": [
+        "Fornovo"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "lob"
+      ]
+    },
+    {
+      "block": 865,
+      "words": [
+        "Taro"
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "fordable."
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "Taro;"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Fornovo."
+      ]
+    },
+    {
+      "block": 872,
+      "words": [
+        "Cristophero.\""
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "Fornovo;",
+        "Calestano"
+      ]
+    },
+    {
+      "block": 875,
+      "words": [
+        "Pontremoli",
+        "Spezzia,"
+      ]
+    },
+    {
+      "block": 877,
+      "words": [
+        "Taro."
+      ]
+    },
+    {
+      "block": 882,
+      "words": [
+        "Calestano,",
+        "Taro",
+        "Taro",
+        "Calestano"
+      ]
+    },
+    {
+      "block": 884,
+      "words": [
+        "Calestano"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "unimprisonable"
+      ]
+    },
+    {
+      "block": 889,
+      "words": [
+        "Kader,"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "administratif"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "Calestano,"
+      ]
+    },
+    {
+      "block": 894,
+      "words": [
+        "Sindaco",
+        "Sindaco,"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Sindaco"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "Sindaco,",
+        "Sindaco,"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "bilingual"
+      ]
+    },
+    {
+      "block": 900,
+      "words": [
+        "Calestano,",
+        "Tizzano.\"",
+        "Tizzano,",
+        "Calestano",
+        "Frangi,"
+      ]
+    },
+    {
+      "block": 902,
+      "words": [
+        "Beduzzo",
+        "Tizzano"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "Frangi,",
+        "Beduzzo,",
+        "Tizzano)"
+      ]
+    },
+    {
+      "block": 906,
+      "words": [
+        "molinar\""
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "molinar\""
+      ]
+    },
+    {
+      "block": 909,
+      "words": [
+        "molinar\""
+      ]
+    },
+    {
+      "block": 910,
+      "words": [
+        "Molinar?"
+      ]
+    },
+    {
+      "block": 911,
+      "words": [
+        "Pourquoi?",
+        "molinar,",
+        "molinar"
+      ]
+    },
+    {
+      "block": 913,
+      "words": [
+        "molinar,"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "molinar",
+        "molinar",
+        "Tizzanian",
+        "molinar,"
+      ]
+    },
+    {
+      "block": 915,
+      "words": [
+        "molinar",
+        "Tizzano",
+        "Andiamo\"",
+        "Andiamo",
+        "Andiamo.\"",
+        "\"Andiamo.\""
+      ]
+    },
+    {
+      "block": 917,
+      "words": [
+        "belauding"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Andiamo."
+      ]
+    },
+    {
+      "block": 921,
+      "words": [
+        "Andiamo."
+      ]
+    },
+    {
+      "block": 924,
+      "words": [
+        "diapephradizing"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "Fromagioj",
+        "Pommodoro,",
+        "spaghetti",
+        "spaghetti"
+      ]
+    },
+    {
+      "block": 927,
+      "words": [
+        "Cinquante?"
+      ]
+    },
+    {
+      "block": 928,
+      "words": [
+        "Cinquante,",
+        "Tizzano",
+        "Parmense",
+        "Soixante",
+        "Dix?"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "Tira-buchon\""
+      ]
+    },
+    {
+      "block": 931,
+      "words": [
+        "Tizzano",
+        "Parmense",
+        "chiama",
+        "Tira-Buchon",
+        "tira",
+        "buchon.\""
+      ]
+    },
+    {
+      "block": 932,
+      "words": [
+        "Tiz-zano",
+        "Parmense,"
+      ]
+    },
+    {
+      "block": 933,
+      "words": [
+        "Tizzano",
+        "Enza,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "Canossa,",
+        "Rugino.\"",
+        "Enza,"
+      ]
+    },
+    {
+      "block": 935,
+      "words": [
+        "Enza",
+        "Collagna,",
+        "Collagna",
+        "Enza",
+        "fordable."
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "Collagna."
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "Cer-egio",
+        "Ceregio",
+        "Collagna;"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "Enza"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Enza"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Ceregio"
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "Collagna,",
+        "Collagna"
+      ]
+    },
+    {
+      "block": 943,
+      "words": [
+        "Collagna.\""
+      ]
+    },
+    {
+      "block": 945,
+      "words": [
+        "valourless"
+      ]
+    },
+    {
+      "block": 953,
+      "words": [
+        "sogging",
+        "Owers",
+        "clueless"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "Collagna"
+      ]
+    },
+    {
+      "block": 966,
+      "words": [
+        "Melisaunde.\""
+      ]
+    },
+    {
+      "block": 967,
+      "words": [
+        "Carrara,"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Borda,",
+        "trestle",
+        "Sillano,"
+      ]
+    },
+    {
+      "block": 969,
+      "words": [
+        "Unguam",
+        "latinam,",
+        "linguam",
+        "Italicam.",
+        "Visne",
+        "traductionem",
+        "linguam",
+        "Toscanam"
+      ],
+      "n": 9
+    },
+    {
+      "block": 970,
+      "words": [
+        "cultello;",
+        "dormire;",
+        "chiama?"
+      ]
+    },
+    {
+      "block": 971,
+      "words": [
+        "Pol-Hercle!"
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "Sillano."
+      ]
+    },
+    {
+      "block": 976,
+      "words": [
+        "Sillano,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "droughty"
+      ]
+    },
+    {
+      "block": 981,
+      "words": [
+        "agnostico-schismatical"
+      ]
+    },
+    {
+      "block": 982,
+      "words": [
+        "Garfagnana;"
+      ]
+    },
+    {
+      "block": 983,
+      "words": [
+        "Cham-pionnet",
+        "Garfagnana",
+        "Garfagnana!",
+        "Garfagnana!"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "Campogiamo"
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "worriment"
+      ]
+    },
+    {
+      "block": 990,
+      "words": [
+        "Dervorguilla,",
+        "Malay",
+        "Amershickel,",
+        "Bruckengebildung",
+        "kult-Historischer.",
+        "Passen-mayer;",
+        "Durat,",
+        "Toscanes;"
+      ]
+    },
+    {
+      "block": 991,
+      "words": [
+        "Garfagnana,",
+        "Bagni"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "Carrara",
+        "Garfagnana,",
+        "Bruttii),",
+        "Sextam..."
+      ]
+    },
+    {
+      "block": 1005,
+      "words": [
+        "regularest,"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "Albergo"
+      ]
+    },
+    {
+      "block": 1009,
+      "words": [
+        "Bramimonde."
+      ]
+    },
+    {
+      "block": 1012,
+      "words": [
+        "Luccans"
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "predestinarian",
+        "droughty,",
+        "Garfagnana"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "Albergo"
+      ]
+    },
+    {
+      "block": 1019,
+      "words": [
+        "pic-ture-tree"
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "Trattoria,"
+      ]
+    },
+    {
+      "block": 1027,
+      "words": [
+        "Poggi-bon-si,\""
+      ]
+    },
+    {
+      "block": 1028,
+      "words": [
+        "Amiato."
+      ]
+    },
+    {
+      "block": 1041,
+      "words": [
+        "morgue,",
+        "Yquem"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "Lyonnais,",
+        "centimetres"
+      ]
+    },
+    {
+      "block": 1046,
+      "words": [
+        "Bilateral",
+        "Vector",
+        "Refractor",
+        "Refractor.\""
+      ]
+    },
+    {
+      "block": 1048,
+      "words": [
+        "millimetre.",
+        "centimetres",
+        "Lyonnais."
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "centimetres",
+        "Lyonnais."
+      ]
+    },
+    {
+      "block": 1052,
+      "words": [
+        "lin-seed"
+      ]
+    },
+    {
+      "block": 1054,
+      "words": [
+        "Prefectorial"
+      ]
+    },
+    {
+      "block": 1056,
+      "words": [
+        "rhodomontade,"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "Arun;"
+      ]
+    },
+    {
+      "block": 1067,
+      "words": [
+        "Amiato"
+      ]
+    },
+    {
+      "block": 1074,
+      "words": [
+        "cornu",
+        "cornuum!"
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "Cornutorum"
+      ]
+    },
+    {
+      "block": 1076,
+      "words": [
+        "exce"
+      ]
+    },
+    {
+      "block": 1077,
+      "words": [
+        "Gregis",
+        "praesidium!"
+      ]
+    },
+    {
+      "block": 1079,
+      "words": [
+        "cornuum",
+        "cornu"
+      ]
+    },
+    {
+      "block": 1080,
+      "words": [
+        "cornuum",
+        "cornuto"
+      ]
+    },
+    {
+      "block": 1081,
+      "words": [
+        "cornuum",
+        "cornuto",
+        "clamo,",
+        "saluto",
+        "cornu",
+        "cornuum!"
+      ]
+    },
+    {
+      "block": 1082,
+      "words": [
+        "Fortunatam"
+      ]
+    },
+    {
+      "block": 1091,
+      "words": [
+        "drowsily"
+      ]
+    },
+    {
+      "block": 1106,
+      "words": [
+        "integrative"
+      ]
+    },
+    {
+      "block": 1107,
+      "words": [
+        "poulet",
+        "casserole,",
+        "Fingle"
+      ]
+    },
+    {
+      "block": 1108,
+      "words": [
+        "Fingle"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "Heph-zibah.\""
+      ]
+    },
+    {
+      "block": 1113,
+      "words": [
+        "Carran,"
+      ]
+    },
+    {
+      "block": 1114,
+      "words": [
+        "Llorente."
+      ]
+    },
+    {
+      "block": 1121,
+      "words": [
+        "Fingle",
+        "Bismarckville)"
+      ]
+    },
+    {
+      "block": 1127,
+      "words": [
+        "salami"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "Pslinthon"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "Montefiascone."
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "machicolation,"
+      ]
+    },
+    {
+      "block": 1142,
+      "words": [
+        "Montefiascone"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "plaguy"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "Garfagnana"
+      ]
+    },
+    {
+      "block": 1150,
+      "words": [
+        "glacis"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        ".-iasr"
+      ]
+    },
+    {
+      "block": 1167,
+      "words": [
+        "Ronciglione,"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "Ronciglione"
+      ]
+    },
+    {
+      "block": 1170,
+      "words": [
+        "Vene,"
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "drowsily;"
+      ]
+    },
+    {
+      "block": 1180,
+      "words": [
+        "englobed,",
+        "deka",
+        "hendeka",
+        "Ludisti",
+        "bibisti;"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Vexin"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "ifefc"
+      ]
+    },
+    {
+      "block": 1184,
+      "words": [
+        "l'a",
+        "spez-za,",
+        "sera!",
+        "puo",
+        "rac-com",
+        "modar"
+      ]
+    },
+    {
+      "block": 1185,
+      "words": [
+        "self-absorpti6n;"
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "architraves"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "continuent."
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "niminy-piminy"
+      ]
+    },
+    {
+      "block": 1209,
+      "words": [
+        "prossimma"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Hercle!"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "spinnies"
+      ]
+    },
+    {
+      "block": 1222,
+      "words": [
+        "dogg-"
+      ]
+    }
+  ],
+  "corrections": 18,
+  "correctionList": [
+    {
+      "ocr": "eold",
+      "reading": "cold"
+    },
+    {
+      "ocr": "viue",
+      "reading": "vine"
+    },
+    {
+      "ocr": "iEon",
+      "reading": "lEon"
+    },
+    {
+      "ocr": "tull",
+      "reading": "full"
+    },
+    {
+      "ocr": "faite",
+      "reading": "fate"
+    },
+    {
+      "ocr": "Griles",
+      "reading": "Giles"
+    },
+    {
+      "ocr": "betore",
+      "reading": "before"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "contusion",
+      "reading": "confusion"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "dignifies",
+      "reading": "dignities"
+    },
+    {
+      "ocr": "liens",
+      "reading": "hens"
+    },
+    {
+      "ocr": "Dornum",
+      "reading": "Domum"
+    },
+    {
+      "ocr": "tlbi",
+      "reading": "tibi"
+    },
+    {
+      "ocr": "Veii",
+      "reading": "Veil"
+    },
+    {
+      "ocr": "Mlssa",
+      "reading": "Missa"
+    }
+  ],
+  "text": "data/texts/ia-pathtorome00bell.txt",
+  "sha256": "dc58f9e8d3d7b607b15328b2534c130d588a272d65cf5150ce8fa1917bb4c2e8",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 97913,
+    "unknown": 821,
+    "readRate": 0.9916,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 11838,
+      "tesseract": 85
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 22
+      },
+      "completeness": {
+        "ocr2Words": 97699,
+        "shortLeaves": [],
+        "leavesLostText": [],
+        "leavesOutOfOrder": [
+          204,
+          231,
+          249,
+          272
+        ],
+        "outputWords": 97913,
+        "ratio": 1.0022,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 97913,
+        "unread": 821,
+        "readRate": 0.9916
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 97819,
+        "unread": 818,
+        "readByList": 0,
+        "readRate": 0.9916
+      },
+      "fr": {
+        "name": "French",
+        "words": 39,
+        "unread": 0,
+        "readByList": 6,
+        "readRate": 1.0
+      },
+      "it": {
+        "name": "Italian",
+        "words": 30,
+        "unread": 0,
+        "readByList": 5,
+        "readRate": 1.0
+      },
+      "la": {
+        "name": "Latin",
+        "words": 25,
+        "unread": 3,
+        "readByList": 1,
+        "readRate": 0.88
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      5,
+      467
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 2,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  }
+}

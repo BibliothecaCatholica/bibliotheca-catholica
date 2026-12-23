@@ -1,0 +1,1323 @@
+{
+  "id": "ia-testamentofignat00igna",
+  "kind": "ocr-transcription",
+  "title": "The Testament of Ignatius Loyola (Autobiography)",
+  "author": "Ignatius of Loyola, tr. E. M. Rix",
+  "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "testamentofignat00igna",
+      "url": "https://archive.org/details/testamentofignat00igna",
+      "year": 1900,
+      "publisher": "St. Louis : B. Herder",
+      "ocr": "testamentofignat00igna_djvu.xml",
+      "ocrSha256": "aeb0edaf86c8c90257d65fb680402b299b8fdebb3b77068082e3e6a97db49846",
+      "leaves": [
+        0,
+        253
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5947,
+          "tesseract": 44
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (44 of 5991 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 44296,
+  "unknownWords": 428,
+  "readRate": 0.9903,
+  "flaggedBlocks": 147,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "Ignacio"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "yt",
+        "ehh",
+        "fh)",
+        "Zz"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "narrabo,"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "ds"
+      ]
+    },
+    {
+      "block": 32,
+      "words": [
+        "Pidces"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "Ferara"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "ee",
+        "ng",
+        "onstitutions",
+        ">ncerni",
+        "ppendt."
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "iographica"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "Wes"
+      ]
+    },
+    {
+      "block": 47,
+      "words": [
+        "fundare"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "Gerezim"
+      ]
+    },
+    {
+      "block": 63,
+      "words": [
+        "uniformities.",
+        "pagandom"
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Thurston,",
+        "ee"
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "extasies"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Polanco"
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "Polanco,",
+        "Ponce",
+        "Cogordan,"
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "attigerat."
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "amanuenses",
+        "Codretto,!"
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Coudray.]"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "professa)",
+        "Tacchi",
+        "Venturi,",
+        "Abitate",
+        "Ignazio",
+        "Loiola.]"
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Polanco",
+        "ee"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Ignacio,"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Carneiro",
+        "successionis.",
+        "Ignacio,",
+        "nn."
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Polanco",
+        "solarium",
+        "Rosciam",
+        "confecta",
+        "pharmacopole",
+        "zgrotantium",
+        "instructa",
+        "Tacchi"
+      ],
+      "n": 9
+    },
+    {
+      "block": 92,
+      "words": [
+        "Manare,"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "amanuenses"
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "amanu-enses"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "ml",
+        "qn"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "Ls:",
+        "há",
+        "qe,.",
+        "qa",
+        "ry"
+      ]
+    },
+    {
+      "block": 107,
+      "words": [
+        "dilaceration"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Najera",
+        "Najera"
+      ]
+    },
+    {
+      "block": 119,
+      "words": [
+        "Fita,",
+        "Boletin",
+        "Academia",
+        "Alberdingk",
+        "Thijm,",
+        "Polanco,",
+        "Contador",
+        "Arévalo,"
+      ],
+      "n": 9
+    },
+    {
+      "block": 120,
+      "words": [
+        "godsdienstig",
+        "Gebied,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Bollandiana,"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Morces"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "extravasated"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Boletin",
+        "Academia",
+        "Antiguedades",
+        "Cantabria,"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "intensities"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "sordescit",
+        "celum",
+        "conspicio—*",
+        "sandstorm,"
+      ]
+    },
+    {
+      "block": 137,
+      "words": [
+        "Ogna,",
+        "Arancuz.",
+        "Najera.",
+        "Najera"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "bordon,"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "seedling"
+      ]
+    },
+    {
+      "block": 155,
+      "words": [
+        "“*parsimony,'””",
+        "plectrum,"
+      ]
+    },
+    {
+      "block": 167,
+      "words": [
+        "plectrum,"
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "Literavumque",
+        "pevitiam."
+      ]
+    },
+    {
+      "block": 175,
+      "words": [
+        "Faria),!"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Faria,"
+      ]
+    },
+    {
+      "block": 178,
+      "words": [
+        "Mixte,",
+        "Folch,",
+        "Eguia,",
+        "Eguia,"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "exaltating;"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "astern,"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "habitos",
+        "muchacho,",
+        "muchacho",
+        "habitos"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "quatrinz,"
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "Didaco",
+        "Nugnés,",
+        "tothisend"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "Moryson,"
+      ]
+    },
+    {
+      "block": 210,
+      "words": [
+        "gentlewomen,",
+        "friers,",
+        "stonie",
+        "friers’",
+        "knewe",
+        "qualitie,",
+        "Dutchesse",
+        "Fiorenza"
+      ],
+      "n": 14
+    },
+    {
+      "block": 212,
+      "words": [
+        "Moryson's"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "marchetto,",
+        "Marchetum.",
+        "Fulius."
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Cantabrian",
+        "Portundo,"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "Ardebalo,"
+      ]
+    },
+    {
+      "block": 229,
+      "words": [
+        "sammule”",
+        "Guya,!"
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Eguia,",
+        "Eguia,",
+        "Compluti",
+        "Michzlem",
+        "Eguia",
+        "idibus",
+        "cristiana"
+      ]
+    },
+    {
+      "block": 231,
+      "words": [
+        "Sagati,!",
+        "Arteaga",
+        "Calisto",
+        "Cáceres"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "(incantati",
+        "fascinati);",
+        "ensayalados,"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "Reinalde,"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Fita",
+        "Antezana,!",
+        "Prioste)",
+        "Vazquez.",
+        "Deza,",
+        "Vazquez,",
+        "Fita",
+        "Boletín"
+      ],
+      "n": 9
+    },
+    {
+      "block": 241,
+      "words": [
+        "Antezana",
+        "Rica,"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "Summulee",
+        "aphoristic"
+      ]
+    },
+    {
+      "block": 244,
+      "words": [
+        "Menendez",
+        "Pelayo's",
+        "Hetevodoxos",
+        "alumbvados,",
+        "Grenada,"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "Cardeni,",
+        "Jaen",
+        "Cirvello,"
+      ]
+    },
+    {
+      "block": 247,
+      "words": [
+        "Fita",
+        "Boletin,"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "Calisto",
+        "Calisto",
+        "Calisto"
+      ]
+    },
+    {
+      "block": 249,
+      "words": [
+        "Fita"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "Calisto,"
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Calisto"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "baccalaureat",
+        "Frias",
+        "Cáceres",
+        "Arteaga"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "baccalaureat",
+        "Frias,",
+        "baccalaureat",
+        "Frias"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Frias,"
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Frias"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Polanco"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Jaén",
+        "Giennii)",
+        "vostvo,",
+        "Fita",
+        "Jaén",
+        "Jaén"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Secunde",
+        "caritatis,"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Montaign.",
+        "Polanco"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "baccalaureat"
+      ]
+    },
+    {
+      "block": 277,
+      "words": [
+        "Peralta,",
+        "baccalaureat",
+        "Cantabrian",
+        "Amador"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "baccalaureat",
+        "Peralta",
+        "Amador"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "Calisto,",
+        "Cáceres,",
+        "Arteago."
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Leonora",
+        "Mascarenhas,",
+        "Calisto",
+        "bursaries",
+        "bursary",
+        "subsidy",
+        "Cáceres",
+        "Arteaga"
+      ],
+      "n": 10
+    },
+    {
+      "block": 282,
+      "words": [
+        "baccalaureat",
+        "Peralta,",
+        "Ori,!"
+      ]
+    },
+    {
+      "block": 284,
+      "words": [
+        "Ory,",
+        "Garvais,",
+        "Regnault,",
+        "Ory",
+        "Ignacio,",
+        "Fragus"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "Fragus",
+        "Fragus"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "baccalaureatship"
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Calisto",
+        "Cáceres,"
+      ]
+    },
+    {
+      "block": 291,
+      "words": [
+        "‘‘Ignigiste’’",
+        "Iñigo)",
+        "Pedroche,",
+        "(notado)",
+        "dejados",
+        "alumbrados"
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "Ignacio,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "(Polanco),"
+      ]
+    },
+    {
+      "block": 306,
+      "words": [
+        "Siguenza",
+        "baccalaureat"
+      ]
+    },
+    {
+      "block": 308,
+      "words": [
+        "Gasparo",
+        "Rozez",
+        "Hozez,"
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Gasparo",
+        "Dotis"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "Ortiz!",
+        "Verallo."
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "Ortiz"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "Progressu,",
+        "Ignacio,"
+      ]
+    },
+    {
+      "block": 318,
+      "words": [
+        "Przszpe"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Ortiz"
+      ]
+    },
+    {
+      "block": 322,
+      "words": [
+        "tg]"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "Ortiz,",
+        "baccalaureat",
+        "Hozez",
+        "Manderra",
+        "Barrera"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "Quirino",
+        "Garzoni",
+        "Tacchi",
+        "Venturi,",
+        "Abitate"
+      ]
+    },
+    {
+      "block": 327,
+      "words": [
+        "etter",
+        "Mixte,"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Legatus.]"
+      ]
+    },
+    {
+      "block": 329,
+      "words": [
+        "Gianvincenzo",
+        "Sanseverino.",
+        "Conversino,",
+        "Bertinoro."
+      ]
+    },
+    {
+      "block": 333,
+      "words": [
+        "bracinginfluence.",
+        "wasthe",
+        "Hozez",
+        "sup-ponendum",
+        "epitomizes"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "fidelities."
+      ]
+    },
+    {
+      "block": 350,
+      "words": [
+        "ossified",
+        "cartilages"
+      ]
+    },
+    {
+      "block": 352,
+      "words": [
+        "utilize",
+        "steadiest"
+      ]
+    },
+    {
+      "block": 354,
+      "words": [
+        "cumbering"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Manare,",
+        "Manare"
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Guia,",
+        "Eguia."
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Manare,"
+      ]
+    },
+    {
+      "block": 365,
+      "words": [
+        "Eguia",
+        "Estevan.",
+        "Eguias",
+        "Eguia",
+        "Estevan,",
+        "vuestro",
+        "tio",
+        "Mtro"
+      ],
+      "n": 10
+    },
+    {
+      "block": 366,
+      "words": [
+        "Manare",
+        "Polanco,",
+        "Manare,"
+      ]
+    },
+    {
+      "block": 367,
+      "words": [
+        "Loarte,",
+        "guese"
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "Manare,"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Polanco",
+        "Loarte,",
+        "Gasparo",
+        "Dotis",
+        "Ignacio,"
+      ]
+    },
+    {
+      "block": 370,
+      "words": [
+        "Polanco,",
+        "penitencias",
+        "bueno",
+        "Polanco,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "Ludovici",
+        "Gon-zalvez",
+        "Camara",
+        "Quedam,"
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "amanuenses",
+        "Coudray",
+        "(Coudretus),",
+        "amanuenses"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "ninetysix",
+        "Pedroche",
+        "Collectane..",
+        "pressmark:",
+        "excipiens",
+        "amanuenses",
+        "ro.",
+        "quedam"
+      ],
+      "n": 16
+    },
+    {
+      "block": 374,
+      "words": [
+        "Ximenez,",
+        "Ximenez"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Ximenez"
+      ]
+    },
+    {
+      "block": 376,
+      "words": [
+        "Fita",
+        "Fita",
+        "Boletin",
+        "Academia",
+        "Ignatiana."
+      ]
+    },
+    {
+      "block": 377,
+      "words": [
+        "Ximenez,",
+        "Ximenez"
+      ]
+    },
+    {
+      "block": 381,
+      "words": [
+        "Ignacio"
+      ]
+    },
+    {
+      "block": 382,
+      "words": [
+        "Fesu",
+        "Hispanice,"
+      ]
+    },
+    {
+      "block": 386,
+      "words": [
+        "Polanco,",
+        "Initius.",
+        "Polanco",
+        "Pedroche,",
+        "Delplace,",
+        "Manare,",
+        "Selecte",
+        "Indiavum"
+      ],
+      "n": 10
+    },
+    {
+      "block": 388,
+      "words": [
+        "Polanco's",
+        "Fesu,"
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Fesu.",
+        "Fesu,",
+        "Polanco.",
+        "Quadrimestres,",
+        "Mixte"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "Xaveriana.",
+        "Robeles,",
+        "Apartado"
+      ]
+    },
+    {
+      "block": 391,
+      "words": [
+        "Braunsberger.",
+        "Collegium",
+        "Germanicum",
+        "Civilta"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Steinhuber,",
+        "Germanici,",
+        "Schroder,",
+        "Perez;",
+        "Siervo",
+        "brochure",
+        "Rembry,",
+        "Manveze,"
+      ],
+      "n": 25
+    },
+    {
+      "block": 393,
+      "words": [
+        "Fita",
+        "Boletin",
+        "Academia",
+        "Boletin",
+        "Fita",
+        "Boletín",
+        "Cueva,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "utilize"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "Desclée,"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "Bearbeitung",
+        "Kolb,",
+        "Wien,",
+        "Kolb,"
+      ]
+    },
+    {
+      "block": 400,
+      "words": [
+        "bre"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "(Darley"
+      ]
+    },
+    {
+      "block": 426,
+      "words": [
+        "ry",
+        "Aig!"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "thie"
+      ]
+    },
+    {
+      "block": 429,
+      "words": [
+        "vee",
+        "nm",
+        "af!"
+      ]
+    }
+  ],
+  "corrections": 11,
+  "correctionList": [
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "concelve",
+      "reading": "conceive"
+    },
+    {
+      "ocr": "medizval",
+      "reading": "mediæval"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    },
+    {
+      "ocr": "glant",
+      "reading": "giant"
+    },
+    {
+      "ocr": "himselt",
+      "reading": "himself"
+    },
+    {
+      "ocr": "Biessed",
+      "reading": "Blessed"
+    },
+    {
+      "ocr": "waies",
+      "reading": "wales"
+    },
+    {
+      "ocr": "seene",
+      "reading": "scene"
+    },
+    {
+      "ocr": "llluminate",
+      "reading": "illuminate"
+    },
+    {
+      "ocr": "Fidel",
+      "reading": "Fidei"
+    }
+  ],
+  "text": "data/texts/ia-testamentofignat00igna.txt",
+  "sha256": "15f6ac73e29d81f871c7ae6f4dd2fc650c40f8adfe461c5ad2c5d1a19b4726e7",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 44296,
+    "unknown": 428,
+    "readRate": 0.9903,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5947,
+      "tesseract": 44
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 46
+      },
+      "completeness": {
+        "ocr2Words": 44187,
+        "shortLeaves": [],
+        "leavesLostText": [
+          2,
+          11
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 44296,
+        "ratio": 1.0025,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 44296,
+        "unread": 428,
+        "readRate": 0.9903
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 44193,
+        "unread": 416,
+        "readByList": 0,
+        "readRate": 0.9906
+      },
+      "es": {
+        "name": "Spanish",
+        "words": 49,
+        "unread": 4,
+        "readByList": 6,
+        "readRate": 0.9184
+      },
+      "fr": {
+        "name": "French",
+        "words": 38,
+        "unread": 7,
+        "readByList": 0,
+        "readRate": 0.8158
+      },
+      "la": {
+        "name": "Latin",
+        "words": 16,
+        "unread": 1,
+        "readByList": 5,
+        "readRate": 0.9375
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      253
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 6,
+    "droppedHeadings": 11,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-E030: St. Louis: B. Herder; London: Sands, 1900; confirm on the title page"
+}

@@ -1,0 +1,796 @@
+{
+  "id": "ia-theepistlesofsti01srawuoft",
+  "kind": "ocr-transcription",
+  "title": "The Epistles of St. Ignatius (and Polycarp)",
+  "author": "tr. J. H. Srawley",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "theepistlesofsti01srawuoft",
+      "url": "https://archive.org/details/theepistlesofsti01srawuoft",
+      "year": 1910,
+      "publisher": "London : Society for Promoting Christian Knowledge",
+      "ocr": "theepistlesofsti01srawuoft_djvu.xml",
+      "ocrSha256": "b15b026a42c69583c2ba3d988e3b02e5e0c4c2146fa9a40da7e4352680cdb41e",
+      "leaves": [
+        0,
+        99
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2743,
+          "tesseract": 54
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (54 of 2797 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 23354,
+  "unknownWords": 151,
+  "readRate": 0.9935,
+  "flaggedBlocks": 98,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "Cburdb"
+      ]
+    },
+    {
+      "block": 2,
+      "words": [
+        "fCO"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "dEMJioit,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Hort",
+        "Judaistic",
+        "Chronologic",
+        "Altchristlichen",
+        "Litteratur^",
+        "Zahn",
+        "Untersuch-ungen,"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Selwyn"
+      ]
+    },
+    {
+      "block": 51,
+      "words": [
+        "Cassobola,"
+      ]
+    },
+    {
+      "block": 52,
+      "words": [
+        "Cassobola",
+        "Cassobola,",
+        "Cassobola"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "interpolator"
+      ]
+    },
+    {
+      "block": 55,
+      "words": [
+        "Smectymnuus",
+        "Prelatical",
+        "Tyssington",
+        "Wodeford,",
+        "Gonville",
+        "Montacute,"
+      ]
+    },
+    {
+      "block": 56,
+      "words": [
+        "Grossteste"
+      ]
+    },
+    {
+      "block": 57,
+      "words": [
+        "Medicean"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "Ignatianae"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Vossian",
+        "Vossian",
+        "Vossian",
+        "interpolator",
+        "Curetonian"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "Zahn",
+        "Antiochien,",
+        "Curetonian"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "(Lightfcot)."
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "Curetonian"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "Chronologic,"
+      ]
+    },
+    {
+      "block": 71,
+      "words": [
+        "Stephan."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "esp."
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "Smyrn.",
+        "(Smyrn.",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 76,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 82,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "(Smyrn."
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "(Chronologic,"
+      ]
+    },
+    {
+      "block": 91,
+      "words": [
+        "Polyc."
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 94,
+      "words": [
+        "Polyc.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 96,
+      "words": [
+        "Smyrn.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 109,
+      "words": [
+        "ception"
+      ]
+    },
+    {
+      "block": 114,
+      "words": [
+        "(Chronologic,",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "Davidic",
+        "esp.",
+        "Smyrn.",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "esp.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Polyc."
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "Smyrn.",
+        "Smyrn.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 129,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 133,
+      "words": [
+        "Smyrn.",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 134,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 135,
+      "words": [
+        "Polyc."
+      ]
+    },
+    {
+      "block": 136,
+      "words": [
+        "Hort,"
+      ]
+    },
+    {
+      "block": 146,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 150,
+      "words": [
+        "Coele-Syria"
+      ]
+    },
+    {
+      "block": 152,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "Polyc.,"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "Smyrn.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 162,
+      "words": [
+        "despiritualize"
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 165,
+      "words": [
+        "^gasan."
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "OeoQopoQ."
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 179,
+      "words": [
+        "Zahn"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "compedagogita,'"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "demned"
+      ]
+    },
+    {
+      "block": 195,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Polyc.",
+        "ayfvvrjTos.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 202,
+      "words": [
+        "sq.]"
+      ]
+    },
+    {
+      "block": 208,
+      "words": [
+        "sq."
+      ]
+    },
+    {
+      "block": 224,
+      "words": [
+        "tvxapio-ria"
+      ]
+    },
+    {
+      "block": 238,
+      "words": [
+        "sq.,",
+        "sq.,",
+        "sq.",
+        "Zahn",
+        "Goltz",
+        "(Texte"
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Curetonian"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "sq.,",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 250,
+      "words": [
+        "Servianus"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 257,
+      "words": [
+        "Smyrn.",
+        "Polyc."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Judaistic"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "ception"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "Zahn"
+      ]
+    },
+    {
+      "block": 272,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "Polyc."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "rd-rov,",
+        "Smyrn.",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 281,
+      "words": [
+        "Polyc."
+      ]
+    },
+    {
+      "block": 283,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "sq.]"
+      ]
+    },
+    {
+      "block": 288,
+      "words": [
+        "Rabbinic",
+        "Hort",
+        "(Judaistic",
+        "sq.)."
+      ]
+    },
+    {
+      "block": 290,
+      "words": [
+        "Judaistic"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "Judaistic"
+      ]
+    },
+    {
+      "block": 299,
+      "words": [
+        "Zahn,"
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "angelology",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "sq.)"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "Polyc.,"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "condolens,",
+        "pomi",
+        "noxialis",
+        "Morsu",
+        "corruit,",
+        "notavit",
+        "solveret."
+      ]
+    },
+    {
+      "block": 403,
+      "words": [
+        "Ron-Christian"
+      ]
+    },
+    {
+      "block": 418,
+      "words": [
+        "Coran:"
+      ]
+    },
+    {
+      "block": 419,
+      "words": [
+        "Quran."
+      ]
+    },
+    {
+      "block": 420,
+      "words": [
+        "CLAIR-TISDALL,"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "McCLUBE,"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "Romanensium"
+      ]
+    },
+    {
+      "block": 450,
+      "words": [
+        "SrENcE-JowEss,"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "bevelled"
+      ]
+    }
+  ],
+  "corrections": 4,
+  "correctionList": [
+    {
+      "ocr": "Eusebins",
+      "reading": "Eusebius"
+    },
+    {
+      "ocr": "Irenzus",
+      "reading": "Irenæus"
+    },
+    {
+      "ocr": "Smyrnzans",
+      "reading": "Smyrnæans"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    }
+  ],
+  "text": "data/texts/ia-theepistlesofsti01srawuoft.txt",
+  "sha256": "0c3f11e6929696a39899e6899d1db41e1d6f9d1a51893297d5f2b4c6985d5b36",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 23354,
+    "unknown": 151,
+    "readRate": 0.9935,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2743,
+      "tesseract": 54
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 83
+      },
+      "completeness": {
+        "ocr2Words": 23138,
+        "shortLeaves": [],
+        "leavesLostText": [
+          4,
+          9
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 23354,
+        "ratio": 1.0093,
+        "leavesMissingRuns": []
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 23349,
+        "unread": 151,
+        "readRate": 0.9935
+      },
+      "grc": {
+        "words": 5,
+        "unread": 0,
+        "unreadForms": {},
+        "readRate": 1.0
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 23344,
+        "unread": 151,
+        "readByList": 0,
+        "readRate": 0.9935
+      },
+      "de": {
+        "name": "German",
+        "words": 5,
+        "unread": 0,
+        "readByList": 2,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt",
+      "hunspell-fr",
+      "hunspell-de",
+      "hunspell-it",
+      "hunspell-es",
+      "hunspell-pt"
+    ],
+    "leavesScored": [
+      0,
+      99
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "backlog bl-L045: read the title page before using the credit"
+}

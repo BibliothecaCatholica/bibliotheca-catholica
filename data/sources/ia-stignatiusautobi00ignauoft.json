@@ -29,10 +29,10 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (9 of 3596 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 3 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 0 words (keepOcr2Only).",
-  "words": 23083,
-  "unknownWords": 115,
-  "readRate": 0.995,
-  "flaggedBlocks": 53,
+  "words": 23049,
+  "unknownWords": 114,
+  "readRate": 0.9951,
+  "flaggedBlocks": 52,
   "flagged": [
     {
       "block": 15,
@@ -81,12 +81,6 @@
       "words": [
         "Faria.",
         "grayish"
-      ]
-    },
-    {
-      "block": 133,
-      "words": [
-        "ating"
       ]
     },
     {
@@ -432,13 +426,13 @@
     }
   ],
   "text": "data/texts/ia-stignatiusautobi00ignauoft.txt",
-  "sha256": "aec669e09eda11ad91763ceadf2befbd75543cf3fb583e5059a7953056393f1a",
+  "sha256": "ed433e111fb75779f0c3f05e2de3c09ad1c91ab4ea95a9355c77fa70506a5744",
   "checked": "2026-12-22",
   "readGate": {
     "gate": 0.995,
-    "words": 23083,
-    "unknown": 115,
-    "readRate": 0.995,
+    "words": 23049,
+    "unknown": 114,
+    "readRate": 0.9951,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -462,16 +456,16 @@
         "leavesOutOfOrder": [
           6
         ],
-        "outputWords": 23083,
-        "ratio": 1.0135,
+        "outputWords": 23049,
+        "ratio": 1.012,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 23083,
-        "unread": 115,
-        "readRate": 0.995
+        "words": 23049,
+        "unread": 114,
+        "readRate": 0.9951
       }
     },
     "scriptGate": "each",
@@ -479,10 +473,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 23083,
-        "unread": 115,
+        "words": 23049,
+        "unread": 114,
         "readByList": 0,
-        "readRate": 0.995
+        "readRate": 0.9951
       }
     },
     "languageLists": [
@@ -515,6 +509,7 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "droppedBodyLines": 41,
+    "droppedHeadings": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

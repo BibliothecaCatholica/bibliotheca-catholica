@@ -1636,7 +1636,14 @@ def rescore_record(rec, V, text=None):
     scripts = script_rates({**rep, 'latin': {'words': latin_words}}, unknown - extra_unread)
     rate = round(1 - unknown / max(1, words), 4)
     ok, failing = gate_passes(rate, scripts)
-    return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts,
+    lr_ = language_rates(langs)
+    tot_ = sum(d['words'] for d in lr_.values()); non_en_ = sum(d['words'] for k_, d in lr_.items() if k_ != 'en')
+    no_hint_ = bool(tot_) and not ((locals().get('e') or rec).get('ocrHints') or {}).get('lang') and non_en_ >= 0.05 * tot_
+    if no_hint_:  # a book in another language without a language hint is scored as English wherever the words cannot be placed
+        print(f"WARNING {(locals().get('e') or rec).get('edition')}: {non_en_} of {tot_} words ({round(100 * non_en_ / tot_)}%) read as a language other than English, but the spec has no "
+              f"ocrHints language, so words that cannot be placed are counted as English and the score is too low. Set ocrHints {{\"lang\": ..., \"year\": ..., \"script\": ...}} "
+              f"and rejoinLanguage in the spec.", file=sys.stderr, flush=True)
+    return {'words': words, 'unknown': unknown, 'readRate': rate, 'recordedRate': rec.get('readRate'), 'scripts': scripts, 'languageHintMissing': no_hint_,
             'disclosedWords': dict(disc),
             'accentUnread': sum(accent.values()), 'accentForms': dict(accent.most_common(12)),
             'languages': language_rates(langs), 'unreadForms': forms, 'passes': ok, 'failing': failing}

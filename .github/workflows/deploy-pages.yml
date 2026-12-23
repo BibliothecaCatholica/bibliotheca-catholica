@@ -30,9 +30,13 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: bash tools/deploy_build.sh
-      - name: Check the file count (Free plan limit is 20,000 per deployment)
+      - name: Check the file count against the cap
+        env:
+          # 20000 on the Free plan; set the repository variable PAGES_FILE_CAP to 100000 if the project's PAGES_WRANGLER_MAJOR_VERSION=4 raises it.
+          CAP: ${{ vars.PAGES_FILE_CAP || '20000' }}
         run: |
-          n=$(find dist -type f | wc -l); echo "dist files: $n"
-          [ "$n" -le 20000 ] || { echo "dist has more than 20,000 files"; exit 1; }
+          n=$(find dist -type f | wc -l); echo "dist files: $n of $CAP"
+          if [ "$n" -gt "$CAP" ]; then echo "::error::dist has $n files, over the cap of $CAP"; exit 1; fi
+          if [ $((n * 100)) -ge $((CAP * 95)) ]; then echo "::warning::dist is at $n of $CAP files (95% or more of the cap)"; fi
       - name: Upload to Cloudflare Pages (production branch)
         run: npx --yes wrangler@4 pages deploy dist --project-name=bibliotheca-catholica --branch=main --commit-hash="$GITHUB_SHA" --commit-message="Deployed from GitHub Actions"

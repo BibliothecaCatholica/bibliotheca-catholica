@@ -44,6 +44,8 @@ def validate(D,hub,lib):
         for f in('id','qid','name','tier','kind','aliases','status','feasts','wikidata'):
             if f not in s:fail(i+': missing '+f)
         if not re.match(r'^[a-z0-9-]+$',i):fail(i+': id must be kebab-case')
+        for k in('born','died'):
+            if s.get(k) and not s[k].get('year'):fail(i+': '+k+' year is 0 or empty; leave the field out when the year is unknown')
         if s.get('born') and s.get('died') and s['born']['year']>=s['died']['year']:fail(i+': born year is not before died year')
         if s['tier'] not in(1,2,3):fail(i+': tier')
         if s['tier']==1 and s.get('author_id')!=i:fail(i+': tier-1 id must equal its author id')
@@ -131,7 +133,16 @@ def main():
     import saints_lives
     LIVES=json.loads((ROOT/'data/saints-lives.json').read_text());REL=json.loads((ROOT/'data/saints-related.json').read_text())
     ART=json.loads((ROOT/'data/saints-art.json').read_text());START=json.loads((ROOT/'data/saints-start.json').read_text())
+    import saints_emblems,saints_bio
+    BIO=json.loads((ROOT/'data/saints-bio.json').read_text())
+    bad=saints_bio.check(saints={x['id'] for x in rt['saints']})
+    if bad:fail('data/saints-bio.json: '+'; '.join(bad))
+    EMB=json.loads((ROOT/'data/saints-emblems.json').read_text())
+    bad=saints_emblems.check(saints={x['id'] for x in rt['saints']})
+    if bad:fail('data/saints-emblems.json: '+'; '.join(bad))
     WD=json.loads((ROOT/'data/saints-wikidata.json').read_text())['saints']
+    G_=D['saints']
+    DOC={k:v for k,v in json.loads((ROOT/'data/saints-doctors.json').read_text()).items() if not k.startswith('_')}
     DATES={k:v for k,v in json.loads((ROOT/'data/saints-dates.json').read_text()).items() if not k.startswith('_')}
     bad=saints_lives.check(saints={x['id'] for x in rt['saints']})+saints_profile.check_related(REL,rt['saints'])
     if bad:fail('lives or related: '+'; '.join(bad))
@@ -153,6 +164,12 @@ def main():
         if WD.get(x['id']):x['wd']=WD[x['id']]
         if x['id'] in ART:x['art']=ART[x['id']]
         if x['id'] in START:x['start']=START[x['id']]
+        if BIO.get(x['id'],{}).get('verified')=='checked':
+            ce=(next((s for s in G_ if s['id']==x['id']),{}).get('catholic_encyclopedia') or {}).get('url','')
+            srcs=sorted({r.split(':')[0] for s in BIO[x['id']]['sentences'] for r in s['src']})
+            x['bio']={'text':' '.join(s['t'] for s in BIO[x['id']]['sentences']),'src':srcs,'ce':ce,'hosted':sorted({r for s in BIO[x['id']]['sentences'] for r in s['src'] if r.startswith('hosted:')})}
+        if x['id'] in DOC:x['doctor']=DOC[x['id']]
+        if x['id'] in EMB:x['emblem']={k:EMB[x['id']][k] for k in('work','edition','block','text','printing','by')}
         rel=saints_profile.related(x['id'],rt['saints'],WD,REL)
         if rel:x['related']=rel
     (ROOT/'data/saints.js').write_text('window.SAINTS_DATA='+json.dumps(rt,ensure_ascii=False,separators=(',',':'))+';\n')

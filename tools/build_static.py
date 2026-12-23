@@ -126,7 +126,7 @@ def s_status(s):return {'archangel':'Archangel','saint':'Saint','blessed':'Bless
 def s_years(s):  # mirrors years() in scripts/saints.js
     if s.get('years_display'):return s['years_display']
     f=lambda y:str(-y)+' BC' if y<0 else str(y)
-    b=s['born']['year'] if s.get('born') else None;d=s['died']['year'] if s.get('died') else None
+    b=(s.get('born') or {}).get('year') or None;d=(s.get('died') or {}).get('year') or None  # a year of 0 does not exist: unknown
     c='c. ' if d is not None and d<1000 else ''
     if b is not None and d is not None:return c+f(b)+'–'+f(d)
     if d is not None:return 'd. '+c+f(d)

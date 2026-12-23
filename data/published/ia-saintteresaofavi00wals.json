@@ -1,0 +1,47 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "saintteresaofavi00wals",
+   "url": "https://archive.org/details/saintteresaofavi00wals"
+  },
+  "fringe": false,
+  "slug": "ia-saintteresaofavi00wals",
+  "title": "Saint Teresa of Avila: A Biography",
+  "author": "William Thomas Walsh",
+  "year": 1943,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "docs/research/us-pd-renewal-checks-2026-11.csv (ia-saintteresaofavi00wals)",
+  "readGate": "near gate",
+  "workId": "walsh-saint-teresa",
+  "editionId": "ia-saintteresaofavi00wals",
+  "hostedEditionId": null,
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-saintteresaofavi00wals.pdf",
+    "bytes": 51578347,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/saintteresaofavi00wals/saintteresaofavi00wals.pdf",
+    "sourceSha1": "d80be36300986f42f0a7995bc97534d6a0ba02ef",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-saintteresaofavi00wals.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 1807599047,
+  "servers": [
+   "ia601502.us.archive.org",
+   "ia801502.us.archive.org"
+  ],
+  "readGateScore": 99.13,
+  "readGateNote": "partial hand pass on draft PR #165; HOLDS records the raw 98.82%",
+  "ownerReview": "pd-nonrenewal scan not yet approved for hosting; the owner reviews it before upload",
+  "tier": 4,
+  "priorityReason": "near the read gate: an original-scan page while the transcription is finished",
+  "priority": 349
+ },
+ "seq": 348
+}

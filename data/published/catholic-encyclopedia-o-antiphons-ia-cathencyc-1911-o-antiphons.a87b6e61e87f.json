@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-cathencyc-1911-o-antiphons",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.a87b6e61e87f.epub"
+  },
+  "fringe": false,
+  "slug": "catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.a87b6e61e87f",
+  "title": "O Antiphons (The Catholic Encyclopedia, 1911)",
+  "author": "H. T. Henry",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-cathencyc-1911-o-antiphons (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catholic-encyclopedia-o-antiphons",
+  "editionId": "ia-cathencyc-1911-o-antiphons",
+  "hostedEditionId": "ia-cathencyc-1911-o-antiphons",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.a87b6e61e87f.epub",
+    "bytes": 172435,
+    "sha256": "a87b6e61e87fc16552fb3a304913506dc915cd978eacbc5f06311f51b53d7851",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.a87b6e61e87f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catholic-encyclopedia-o-antiphons-ia-cathencyc-1911-o-antiphons.a87b6e61e87f.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 172435,
+     "sha256": "a87b6e61e87fc16552fb3a304913506dc915cd978eacbc5f06311f51b53d7851",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 115,
+  "batch": "batch-1"
+ },
+ "seq": 114
+}

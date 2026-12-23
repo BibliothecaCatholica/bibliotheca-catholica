@@ -8,6 +8,8 @@
 # rewrites them. Any other conflicted file stops the run so a person resolves it (for example data/library.json,
 # data/covers.json, or the shared tools/lexicon word lists). Then runs the build, static, and study steps once,
 # commits the regenerated output, and checks for drift. Pushes nothing.
+# data/published/<slug>.json shards differ per edition, so they merge cleanly; the build reassembles data/pdfs.json,
+# data/r2-manifest.json, and docs/R2-INVENTORY.md (git-ignored) first.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [ $# -ge 2 ] || { sed -n 2,3p "$0" | sed 's/^# \?//'; exit 2; }

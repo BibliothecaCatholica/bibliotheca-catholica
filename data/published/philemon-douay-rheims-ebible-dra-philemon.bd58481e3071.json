@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-philemon",
+   "url": "https://bibliothecacatholica.com/downloads/epub/philemon-douay-rheims-ebible-dra-philemon.bd58481e3071.epub"
+  },
+  "fringe": false,
+  "slug": "philemon-douay-rheims-ebible-dra-philemon.bd58481e3071",
+  "title": "The Epistle of St. Paul to Philemon (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-philemon (data/library.json)",
+  "readGate": "hosted",
+  "workId": "philemon-douay-rheims",
+  "editionId": "ebible-dra-philemon",
+  "hostedEditionId": "ebible-dra-philemon",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/philemon-douay-rheims-ebible-dra-philemon.bd58481e3071.epub",
+    "bytes": 46341,
+    "sha256": "bd58481e3071725b74ee6921f8c470cda115244ff171ac4b6bfb46e427142075",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/philemon-douay-rheims-ebible-dra-philemon.bd58481e3071.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/philemon-douay-rheims-ebible-dra-philemon.bd58481e3071.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 46341,
+     "sha256": "bd58481e3071725b74ee6921f8c470cda115244ff171ac4b6bfb46e427142075",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 40,
+  "batch": "batch-1"
+ },
+ "seq": 39
+}

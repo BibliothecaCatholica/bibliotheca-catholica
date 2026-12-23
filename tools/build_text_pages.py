@@ -340,6 +340,7 @@ PART_D={
     'oxford-conferences-on-prayer':{'about':"McNabb's eight conferences on prayer to the Catholic undergraduates of Oxford, Michaelmas Term 1902 (London, 1903): each conference its own page. Transcribed from the Internet Archive scan and corrected against the page images (a first pass; some small defects remain)."},
     'dante-new-life':{'about':"Dante's New Life (La Vita Nuova) in Dante Gabriel Rossetti's English translation (Ellis and Elvey, 1899): W. M. Rossetti's prefatory note, the translator's preface, the book itself, and the part the book prints as its Second Commencement. Transcribed from the Internet Archive scan and corrected against the page images (a first pass; some small defects remain)."},
     'sheen-life-of-all-living':{'about':"Fulton Sheen's The Life of All Living (The Century Co., 1929): six chapters, from what life is to its fecundity, its laws of expansion and mortification, its death, and its hymn. Transcribed from the Internet Archive scan and corrected against the page images (a first pass; some small defects remain)."},
+    'lewis-life-of-st-john-of-the-cross':{'about':"Internet Archive scan transcription of David Lewis, The Life of St. John of the Cross (New York: Catholic Publication Society, 1873): twenty-two chapters and the index, each its own page. The scan has no title page, so the year is the date of the Notice, August 26, 1873. No words were changed."},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

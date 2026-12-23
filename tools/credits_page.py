@@ -60,7 +60,7 @@ PAINTINGS = [
      'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1710', 'museum': 'Private collection',
      'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
      'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg',
-     'note': 'Resized for the page; no retouching.'},
+     'note': 'Resized for the page and lightly cleaned: dust specks and a few scratches were retouched out, the canvas grain was softened a little, and the tone and colour were lifted slightly. No repainting, and no detail added.'},
     {'id': 'art-season-christmas-epiphany', 'used': 'Christmas season (the Epiphany)', 'href': '/reading/christmas/', 'title': 'The Adoration of the Magi',
      'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1726', 'museum': 'The Courtauld, London (Samuel Courtauld Trust, P.1978.PG.342)',
      'license': 'Public domain. Photograph from Wikimedia Commons.',

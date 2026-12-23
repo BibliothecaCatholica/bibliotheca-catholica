@@ -52,12 +52,12 @@ def validate(saints, libw):
 def credit_line(c):
     a = c['art']
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.')
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
 
 
 def plain_credit(c):
     a = c['art']
-    return '%s. %s, %s. %s (%s). %s.' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'])
+    return '%s. %s, %s. %s (%s). %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'], (' ' + a['note']) if a.get('note') else '')
 
 
 def prayer_html(c):

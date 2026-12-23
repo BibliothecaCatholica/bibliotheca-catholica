@@ -147,7 +147,7 @@ add(B,'E-book libraries','Saints’ Books','https://www.saintsbooks.net/','Free 
 add(B,'E-book libraries','Biblioteca Virtual Miguel de Cervantes','https://www.cervantesvirtual.com/','Spanish digital library with the classics of the Spanish mystics and theologians (Teresa, John of the Cross, Luis de Granada).','spanish,mystics')
 P='media'
 def pod(cat,name,url,desc,tags='podcast'): add(P,cat,name,url,desc,tags)
-pod('Podcasts','The Bible in a Year (Fr. Mike Schmitz)','https://bibleinayear.fireside.fm/','Read the whole Bible in 365 daily episodes with Fr. Mike Schmitz and Jeff Cavins.','podcast,scripture,daily')
+pod('Podcasts','The Bible in a Year (Fr. Mike Schmitz)','https://bibleinayear.fireside.fm/','Hear the whole Bible in 365 daily episodes with Fr. Mike Schmitz and Jeff Cavins.','podcast,scripture,daily')
 pod('Podcasts','The Catechism in a Year (Fr. Mike Schmitz)','https://catechisminayear.fireside.fm/','The entire Catechism in 365 daily episodes.','podcast,catechism,daily')
 pod('Podcasts','Catholic Answers Live','https://www.catholic.com/audio/cal','Daily call-in apologetics radio show.','podcast,apologetics,radio')
 pod('Podcasts','Pints with Aquinas (Matt Fradd)','https://www.dailywire.com/show/pints-with-aquinas','Interviews and debates on philosophy and the Faith.','podcast,video')

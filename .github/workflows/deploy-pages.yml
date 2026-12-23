@@ -5,6 +5,8 @@ name: deploy-pages
 # A manual run (Actions > deploy-pages > Run workflow) can upload as a preview first: pick target "preview".
 # Needs two repository secrets: CLOUDFLARE_API_TOKEN (Account > Cloudflare Pages > Edit only) and CLOUDFLARE_ACCOUNT_ID.
 # Neither is ever printed. While either is missing the job ends green with a plain notice and uploads nothing.
+# Production uploads (every push to main, or a manual run with target production) also need the repository variable
+# PAGES_UPLOAD_LIVE set to on; it is off until Micah has decided about Cloudflare's own automatic builds.
 # One run at a time; waiting runs are not cancelled, and a push to main always deploys the newest main.
 on:
   push:
@@ -29,12 +31,16 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.target || 'production' }}
+      LIVE_ON: ${{ vars.PAGES_UPLOAD_LIVE }}
     steps:
       - name: Check the secrets exist
         id: gate
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set as a repository secret, so nothing is built or uploaded (see docs/DEPLOY-FROM-GITHUB.md)."
+            echo "ready=no" >> "$GITHUB_OUTPUT"
+          elif [ "$TARGET" = "production" ] && [ "$LIVE_ON" != "on" ]; then
+            echo "::notice::Production uploads are off: set the repository variable PAGES_UPLOAD_LIVE to on to allow them. Nothing is built or uploaded."
             echo "ready=no" >> "$GITHUB_OUTPUT"
           else
             echo "ready=yes" >> "$GITHUB_OUTPUT"
@@ -56,8 +62,8 @@ jobs:
       - name: Check the file count against the cap
         if: steps.gate.outputs.ready == 'yes'
         env:
-          # 20000 on the Free plan; set the repository variable PAGES_FILE_CAP to 100000 if PAGES_WRANGLER_MAJOR_VERSION=4 raises it.
-          CAP: ${{ vars.PAGES_FILE_CAP || '20000' }}
+          # 100000 with Workers Paid and wrangler 4 (PAGES_WRANGLER_MAJOR_VERSION=4); set the repository variable PAGES_FILE_CAP to 20000 if Cloudflare refuses more.
+          CAP: ${{ vars.PAGES_FILE_CAP || '100000' }}
         run: |
           n=$(find dist -type f | wc -l); echo "dist files: $n of $CAP"
           if [ "$n" -gt "$CAP" ]; then echo "::error::dist has $n files, over the cap of $CAP"; exit 1; fi

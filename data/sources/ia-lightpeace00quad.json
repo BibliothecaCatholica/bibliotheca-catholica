@@ -30,9 +30,9 @@
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (76 of 5110 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
   "words": 36052,
-  "unknownWords": 45,
-  "readRate": 0.9988,
-  "flaggedBlocks": 34,
+  "unknownWords": 49,
+  "readRate": 0.9986,
+  "flaggedBlocks": 36,
   "flagged": [
     {
       "block": 4,
@@ -153,6 +153,14 @@
       ]
     },
     {
+      "block": 278,
+      "words": [
+        "wiliest,",
+        "wiliest,",
+        "wiliest."
+      ]
+    },
+    {
       "block": 282,
       "words": [
         "sane-tity,"
@@ -226,6 +234,12 @@
       ]
     },
     {
+      "block": 432,
+      "words": [
+        "wiliest"
+      ]
+    },
+    {
       "block": 476,
       "words": [
         "IVth"
@@ -250,7 +264,7 @@
       ]
     }
   ],
-  "corrections": 40,
+  "corrections": 36,
   "correctionList": [
     {
       "ocr": "NiHii",
@@ -345,18 +359,6 @@
       "reading": "the"
     },
     {
-      "ocr": "wiliest",
-      "reading": "willest"
-    },
-    {
-      "ocr": "wiliest",
-      "reading": "willest"
-    },
-    {
-      "ocr": "wiliest",
-      "reading": "willest"
-    },
-    {
       "ocr": "whicli",
       "reading": "which"
     },
@@ -401,10 +403,6 @@
       "reading": "Dominum"
     },
     {
-      "ocr": "wiliest",
-      "reading": "willest"
-    },
-    {
       "ocr": "whicli",
       "reading": "which"
     },
@@ -414,13 +412,13 @@
     }
   ],
   "text": "data/texts/ia-lightpeace00quad.txt",
-  "sha256": "8e6f084147535f0de9b43bf3be04f7b5b3e7205cf05a814c40c5d387b9552d67",
+  "sha256": "c93aac45da20a91b73f10703358655494fd05b5ab83bf99bc545e933ade48759",
   "checked": "2026-12-22",
   "readGate": {
     "gate": 0.995,
     "words": 36052,
-    "unknown": 45,
-    "readRate": 0.9988,
+    "unknown": 49,
+    "readRate": 0.9986,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -450,8 +448,8 @@
     "scripts": {
       "latin": {
         "words": 36052,
-        "unread": 45,
-        "readRate": 0.9988
+        "unread": 49,
+        "readRate": 0.9986
       }
     },
     "scriptGate": "each",
@@ -460,9 +458,9 @@
       "en": {
         "name": "English",
         "words": 36043,
-        "unread": 44,
+        "unread": 48,
         "readByList": 0,
-        "readRate": 0.9988
+        "readRate": 0.9987
       },
       "la": {
         "name": "Latin",
@@ -509,6 +507,7 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "droppedBodyLines": 6,
+    "droppedHeadings": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

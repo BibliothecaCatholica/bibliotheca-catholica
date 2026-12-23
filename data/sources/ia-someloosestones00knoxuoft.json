@@ -29,10 +29,10 @@
     }
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (60 of 8996 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 7 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 113 words (keepOcr2Only).",
-  "words": 72358,
-  "unknownWords": 242,
-  "readRate": 0.9967,
-  "flaggedBlocks": 142,
+  "words": 72357,
+  "unknownWords": 247,
+  "readRate": 0.9966,
+  "flaggedBlocks": 143,
   "flagged": [
     {
       "block": 18,
@@ -87,6 +87,7 @@
     {
       "block": 68,
       "words": [
+        "tence",
         "Soteriology,"
       ]
     },
@@ -146,6 +147,7 @@
     {
       "block": 104,
       "words": [
+        "dence",
         "Positing"
       ]
     },
@@ -499,37 +501,32 @@
       ]
     },
     {
-      "block": 301,
+      "block": 295,
       "words": [
-        "tribu"
-      ]
-    },
-    {
-      "block": 303,
-      "words": [
+        "tribu",
         "lation."
       ]
     },
     {
-      "block": 312,
+      "block": 311,
       "words": [
         "phecy"
       ]
     },
     {
-      "block": 334,
+      "block": 335,
       "words": [
         "beleaguerment,"
       ]
     },
     {
-      "block": 336,
+      "block": 337,
       "words": [
         "excedentium.\""
       ]
     },
     {
-      "block": 337,
+      "block": 338,
       "words": [
         "ayyeAoi",
         "(oWyav)",
@@ -538,38 +535,38 @@
       ]
     },
     {
-      "block": 340,
+      "block": 341,
       "words": [
         "Matthsean,",
         "Matthsean,"
       ]
     },
     {
-      "block": 341,
+      "block": 342,
       "words": [
         "logion"
       ]
     },
     {
-      "block": 344,
+      "block": 345,
       "words": [
         "Streeter's"
       ]
     },
     {
-      "block": 352,
+      "block": 353,
       "words": [
         "Passmen,"
       ]
     },
     {
-      "block": 353,
+      "block": 354,
       "words": [
         "ology"
       ]
     },
     {
-      "block": 359,
+      "block": 360,
       "words": [
         "Eutychen",
         "extollamus",
@@ -582,59 +579,60 @@
       ]
     },
     {
-      "block": 366,
+      "block": 367,
       "words": [
         "Rawlin-son"
       ]
     },
     {
-      "block": 370,
+      "block": 371,
       "words": [
         "Galilsee"
       ]
     },
     {
-      "block": 379,
+      "block": 380,
       "words": [
         "tial",
         "qualitative"
       ]
     },
     {
-      "block": 395,
+      "block": 396,
       "words": [
         "Em'ly"
       ]
     },
     {
-      "block": 402,
+      "block": 403,
       "words": [
         "terminologies."
       ]
     },
     {
-      "block": 403,
+      "block": 404,
       "words": [
         "Em'ly's",
-        "Em'ly's"
+        "Em'ly's",
+        "tence"
       ]
     },
     {
-      "block": 412,
+      "block": 413,
       "words": [
         "compensatory",
         "fathomable"
       ]
     },
     {
-      "block": 415,
+      "block": 416,
       "words": [
         "Noakes,",
         "securi,"
       ]
     },
     {
-      "block": 416,
+      "block": 417,
       "words": [
         "crederem,",
         "catholicae",
@@ -643,31 +641,31 @@
       ]
     },
     {
-      "block": 417,
+      "block": 418,
       "words": [
         "consultum,"
       ]
     },
     {
-      "block": 422,
+      "block": 423,
       "words": [
         "Rawlinson"
       ]
     },
     {
-      "block": 429,
+      "block": 430,
       "words": [
         "auditions,"
       ]
     },
     {
-      "block": 430,
+      "block": 431,
       "words": [
         "levitated"
       ]
     },
     {
-      "block": 431,
+      "block": 432,
       "words": [
         "Emmerich",
         "Bernadette",
@@ -675,43 +673,43 @@
       ]
     },
     {
-      "block": 432,
+      "block": 433,
       "words": [
         "mediumistic"
       ]
     },
     {
-      "block": 434,
+      "block": 435,
       "words": [
         "atrnos-phere,"
       ]
     },
     {
-      "block": 435,
+      "block": 436,
       "words": [
         "correlate"
       ]
     },
     {
-      "block": 437,
+      "block": 438,
       "words": [
         "Rawrlinson"
       ]
     },
     {
-      "block": 438,
+      "block": 439,
       "words": [
         "Crockford,"
       ]
     },
     {
-      "block": 442,
+      "block": 443,
       "words": [
         "positing"
       ]
     },
     {
-      "block": 445,
+      "block": 446,
       "words": [
         "TroXXo/,",
         "illiterati",
@@ -720,19 +718,19 @@
       ]
     },
     {
-      "block": 446,
+      "block": 447,
       "words": [
         "Rawlinson"
       ]
     },
     {
-      "block": 452,
+      "block": 453,
       "words": [
         "mediumistic"
       ]
     },
     {
-      "block": 453,
+      "block": 454,
       "words": [
         "bogle",
         "bogle"
@@ -741,102 +739,108 @@
     {
       "block": 455,
       "words": [
+        "bogles"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
         "Bogulars"
       ]
     },
     {
-      "block": 458,
+      "block": 459,
       "words": [
         "Raupert,"
       ]
     },
     {
-      "block": 461,
+      "block": 462,
       "words": [
         "litmus"
       ]
     },
     {
-      "block": 469,
+      "block": 470,
       "words": [
         "Illingworth",
         "Solipsism,"
       ]
     },
     {
-      "block": 472,
+      "block": 473,
       "words": [
         "introverted",
         "quietus,"
       ]
     },
     {
-      "block": 476,
+      "block": 477,
       "words": [
         "Refutatio"
       ]
     },
     {
-      "block": 481,
+      "block": 482,
       "words": [
         "Impenetrability,"
       ]
     },
     {
-      "block": 484,
+      "block": 485,
       "words": [
         "laboriosum"
       ]
     },
     {
-      "block": 491,
+      "block": 492,
       "words": [
         "modernizing"
       ]
     },
     {
-      "block": 492,
+      "block": 493,
       "words": [
         "opeenions,",
         "pree-judices"
       ]
     },
     {
-      "block": 495,
+      "block": 496,
       "words": [
         "Rawlinson",
         "evaluates"
       ]
     },
     {
-      "block": 498,
+      "block": 499,
       "words": [
         "hari-kari"
       ]
     },
     {
-      "block": 499,
+      "block": 500,
       "words": [
         "headlights",
         "headlights"
       ]
     },
     {
-      "block": 501,
+      "block": 502,
       "words": [
         "pulpitfuls",
         "skimped"
       ]
     },
     {
-      "block": 541,
+      "block": 542,
       "words": [
         "Galilcee",
         "Rawlinson"
       ]
     },
     {
-      "block": 546,
+      "block": 547,
       "words": [
         "Bahrdt,",
         "Bernadette,",
@@ -844,62 +848,68 @@
       ]
     },
     {
-      "block": 549,
+      "block": 548,
+      "words": [
+        "Bogles,"
+      ]
+    },
+    {
+      "block": 550,
       "words": [
         "Cacodsemon,"
       ]
     },
     {
-      "block": 552,
+      "block": 553,
       "words": [
         "Cornford,"
       ]
     },
     {
-      "block": 553,
+      "block": 554,
       "words": [
         "d'Ars,"
       ]
     },
     {
-      "block": 554,
+      "block": 555,
       "words": [
         "tary,"
       ]
     },
     {
-      "block": 556,
+      "block": 557,
       "words": [
         "Durning-Lawrence,",
         "Egyptologist,"
       ]
     },
     {
-      "block": 559,
+      "block": 560,
       "words": [
         "Ferrero,"
       ]
     },
     {
-      "block": 560,
+      "block": 561,
       "words": [
         "Glossology,"
       ]
     },
     {
-      "block": 563,
+      "block": 564,
       "words": [
         "Hypermnestra,"
       ]
     },
     {
-      "block": 564,
+      "block": 565,
       "words": [
         "Streeter's"
       ]
     },
     {
-      "block": 574,
+      "block": 575,
       "words": [
         "Emmerich,",
         "Kenosis,",
@@ -907,37 +917,37 @@
       ]
     },
     {
-      "block": 575,
+      "block": 576,
       "words": [
         "Marcan"
       ]
     },
     {
-      "block": 576,
+      "block": 577,
       "words": [
         "plicit"
       ]
     },
     {
-      "block": 579,
+      "block": 580,
       "words": [
         "Rawlinson"
       ]
     },
     {
-      "block": 581,
+      "block": 582,
       "words": [
         "Imlah,"
       ]
     },
     {
-      "block": 598,
+      "block": 599,
       "words": [
         "Davidic"
       ]
     },
     {
-      "block": 601,
+      "block": 602,
       "words": [
         "Rabindranath",
         "Tagore,",
@@ -946,45 +956,45 @@
       ]
     },
     {
-      "block": 602,
+      "block": 603,
       "words": [
         "Sanday,",
         "Eugen,"
       ]
     },
     {
-      "block": 603,
+      "block": 604,
       "words": [
         "mediumistic,"
       ]
     },
     {
-      "block": 605,
+      "block": 606,
       "words": [
         "Solipsism,"
       ]
     },
     {
-      "block": 607,
+      "block": 608,
       "words": [
         "Spitta,"
       ]
     },
     {
-      "block": 614,
+      "block": 615,
       "words": [
         "Traducianism,"
       ]
     },
     {
-      "block": 615,
+      "block": 616,
       "words": [
         "Vianney,",
         "Barachiah,"
       ]
     }
   ],
-  "corrections": 18,
+  "corrections": 13,
   "correctionList": [
     {
       "ocr": "modem",
@@ -999,16 +1009,8 @@
       "reading": "five"
     },
     {
-      "ocr": "tence",
-      "reading": "fence"
-    },
-    {
       "ocr": "modem",
       "reading": "modern"
-    },
-    {
-      "ocr": "dence",
-      "reading": "deuce"
     },
     {
       "ocr": "modem",
@@ -1031,16 +1033,8 @@
       "reading": "five"
     },
     {
-      "ocr": "tence",
-      "reading": "fence"
-    },
-    {
       "ocr": "Sccurus",
       "reading": "Securus"
-    },
-    {
-      "ocr": "bogles",
-      "reading": "bogies"
     },
     {
       "ocr": "modem",
@@ -1053,20 +1047,16 @@
     {
       "ocr": "Modem",
       "reading": "Modern"
-    },
-    {
-      "ocr": "Bogles",
-      "reading": "Bogies"
     }
   ],
   "text": "data/texts/ia-someloosestones00knoxuoft.txt",
-  "sha256": "b8e4fc4355d9e275bff410e3e6ed0fe821affd2a1db067cc28277b959ab6d860",
+  "sha256": "323addd9f5991b1fe56df7b3f0d036dcb6f3bde34e38e13710b776ce566cbf9a",
   "checked": "2026-12-22",
   "readGate": {
     "gate": 0.995,
-    "words": 72358,
-    "unknown": 242,
-    "readRate": 0.9967,
+    "words": 72357,
+    "unknown": 247,
+    "readRate": 0.9966,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1088,16 +1078,16 @@
         "shortLeaves": [],
         "leavesLostText": [],
         "leavesOutOfOrder": [],
-        "outputWords": 72358,
+        "outputWords": 72357,
         "ratio": 1.0129,
         "leavesMissingRuns": []
       }
     },
     "scripts": {
       "latin": {
-        "words": 72354,
-        "unread": 242,
-        "readRate": 0.9967
+        "words": 72353,
+        "unread": 247,
+        "readRate": 0.9966
       },
       "grc": {
         "words": 4,
@@ -1111,10 +1101,10 @@
     "languages": {
       "en": {
         "name": "English",
-        "words": 72310,
-        "unread": 242,
+        "words": 72309,
+        "unread": 247,
         "readByList": 0,
-        "readRate": 0.9967
+        "readRate": 0.9966
       },
       "la": {
         "name": "Latin",
@@ -1154,6 +1144,7 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "droppedBodyLines": 9,
+    "droppedHeadings": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

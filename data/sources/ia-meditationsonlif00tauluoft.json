@@ -30,9 +30,9 @@
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (351 of 15059 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 1 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 31 words (keepOcr2Only).",
   "words": 107432,
-  "unknownWords": 112,
-  "readRate": 0.999,
-  "flaggedBlocks": 90,
+  "unknownWords": 115,
+  "readRate": 0.9989,
+  "flaggedBlocks": 92,
   "flagged": [
     {
       "block": 3,
@@ -289,6 +289,19 @@
       "block": 210,
       "words": [
         "permitteth"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "Ilis",
+        "Ilis."
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Ilis"
       ]
     },
     {
@@ -597,7 +610,7 @@
       ]
     }
   ],
-  "corrections": 210,
+  "corrections": 207,
   "correctionList": [
     {
       "ocr": "Bibhotheca",
@@ -946,18 +959,6 @@
     {
       "ocr": "vvith",
       "reading": "with"
-    },
-    {
-      "ocr": "Ilis",
-      "reading": "Ills"
-    },
-    {
-      "ocr": "Ilis",
-      "reading": "Ills"
-    },
-    {
-      "ocr": "Ilis",
-      "reading": "Ills"
     },
     {
       "ocr": "lieart",
@@ -1441,13 +1442,13 @@
     }
   ],
   "text": "data/texts/ia-meditationsonlif00tauluoft.txt",
-  "sha256": "950e2fd530dc350474deb6231464222f4615492a2e6cbef9e63761f7ca6941d9",
+  "sha256": "94af06efccdf5e04f3a4a899b49d73c829275ae6eaaad9bc0c3d54a69d974a47",
   "checked": "2026-12-22",
   "readGate": {
     "gate": 0.995,
     "words": 107432,
-    "unknown": 112,
-    "readRate": 0.999,
+    "unknown": 115,
+    "readRate": 0.9989,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
     "lineChoices": {
@@ -1477,8 +1478,8 @@
     "scripts": {
       "latin": {
         "words": 107432,
-        "unread": 112,
-        "readRate": 0.999
+        "unread": 115,
+        "readRate": 0.9989
       }
     },
     "scriptGate": "each",
@@ -1487,9 +1488,9 @@
       "en": {
         "name": "English",
         "words": 107430,
-        "unread": 111,
+        "unread": 114,
         "readByList": 0,
-        "readRate": 0.999
+        "readRate": 0.9989
       },
       "fr": {
         "name": "French",
@@ -1529,6 +1530,7 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "droppedBodyLines": 98,
+    "droppedHeadings": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

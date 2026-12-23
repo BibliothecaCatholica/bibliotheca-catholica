@@ -30,9 +30,9 @@
   ],
   "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (54 of 5491 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 12 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 140 words (keepOcr2Only).",
   "words": 40435,
-  "unknownWords": 168,
+  "unknownWords": 170,
   "readRate": 0.9958,
-  "flaggedBlocks": 93,
+  "flaggedBlocks": 94,
   "flagged": [
     {
       "block": 2,
@@ -150,6 +150,12 @@
       "block": 57,
       "words": [
         "repre-study"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "ference"
       ]
     },
     {
@@ -526,7 +532,8 @@
     {
       "block": 301,
       "words": [
-        "dif-"
+        "dif-",
+        "“ference"
       ]
     },
     {
@@ -666,7 +673,7 @@
       ]
     }
   ],
-  "corrections": 9,
+  "corrections": 7,
   "correctionList": [
     {
       "ocr": "Sout",
@@ -677,20 +684,12 @@
       "reading": "What"
     },
     {
-      "ocr": "ference",
-      "reading": "terence"
-    },
-    {
       "ocr": "tury",
       "reading": "fury"
     },
     {
       "ocr": "j",
       "reading": ";"
-    },
-    {
-      "ocr": "ference",
-      "reading": "terence"
     },
     {
       "ocr": "hattle",
@@ -706,12 +705,12 @@
     }
   ],
   "text": "data/texts/ia-lifeofalllivingp0000fult.txt",
-  "sha256": "e662cb73bc75ed70df0e32eaa13dd94ad7e72aa8dca0f7f1f02741b096180ee9",
+  "sha256": "662b0d30200de5c76fe65d14ddde4c6fcadcfd4c2cdaf19b50bd0564b8cc63e0",
   "checked": "2026-12-22",
   "readGate": {
     "gate": 0.995,
     "words": 40435,
-    "unknown": 168,
+    "unknown": 170,
     "readRate": 0.9958,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
@@ -746,7 +745,7 @@
     "scripts": {
       "latin": {
         "words": 40435,
-        "unread": 168,
+        "unread": 170,
         "readRate": 0.9958
       }
     },
@@ -756,7 +755,7 @@
       "en": {
         "name": "English",
         "words": 40409,
-        "unread": 168,
+        "unread": 170,
         "readByList": 0,
         "readRate": 0.9958
       },
@@ -805,6 +804,7 @@
     "verifiedWords": 0,
     "foreignWords": {},
     "droppedBodyLines": 0,
+    "droppedHeadings": 0,
     "hyphenCheck": true,
     "measured": "2026-12-22"
   },

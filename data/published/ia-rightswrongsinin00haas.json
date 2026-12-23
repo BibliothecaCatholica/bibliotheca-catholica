@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "rightswrongsinin00haas",
+   "url": "https://archive.org/details/rightswrongsinin00haas"
+  },
+  "fringe": false,
+  "slug": "ia-rightswrongsinin00haas",
+  "title": "Rights and Wrongs in Industry",
+  "author": "Francis J. Haas",
+  "year": 1933,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-rightswrongsinin00haas-ocr2 rightsEvidence",
+  "readGate": "hosted",
+  "workId": "haas-rights-and-wrongs-in-industry",
+  "editionId": "ia-rightswrongsinin00haas-ocr2",
+  "hostedEditionId": "ia-rightswrongsinin00haas-ocr2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-rightswrongsinin00haas.pdf",
+    "bytes": 4317818,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/rightswrongsinin00haas/rightswrongsinin00haas.pdf",
+    "sourceSha1": "b5d4412b1de90bb27fc73ada13360385f99910a6",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-rightswrongsinin00haas.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 4317818,
+     "sha256": "423ccae8bb6f5ae268efa5181c1942c434411452df532fd7b0b8a41149dbe79c",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 91687168,
+  "servers": [
+   "ia600108.us.archive.org",
+   "ia800108.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 7,
+  "batch": "batch-1"
+ },
+ "seq": 6
+}

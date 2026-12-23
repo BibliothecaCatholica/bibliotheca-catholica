@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-james",
+   "url": "https://bibliothecacatholica.com/downloads/epub/james-douay-rheims-ebible-dra-james.78dd1030576b.epub"
+  },
+  "fringe": false,
+  "slug": "james-douay-rheims-ebible-dra-james.78dd1030576b",
+  "title": "The Catholic Epistle of St. James (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-james (data/library.json)",
+  "readGate": "hosted",
+  "workId": "james-douay-rheims",
+  "editionId": "ebible-dra-james",
+  "hostedEditionId": "ebible-dra-james",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/james-douay-rheims-ebible-dra-james.78dd1030576b.epub",
+    "bytes": 58771,
+    "sha256": "78dd1030576b9a287bdbc03379d0bcb0cdd53973bc15d3f57b46f0dc3d5163c8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/james-douay-rheims-ebible-dra-james.78dd1030576b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/james-douay-rheims-ebible-dra-james.78dd1030576b.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 58771,
+     "sha256": "78dd1030576b9a287bdbc03379d0bcb0cdd53973bc15d3f57b46f0dc3d5163c8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 55,
+  "batch": "batch-1"
+ },
+ "seq": 54
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-spiritualletters00fn-nb",
+   "url": "https://bibliothecacatholica.com/downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.67cd01fcae42.epub"
+  },
+  "fringe": false,
+  "slug": "fenelon-letters-to-women-ia-spiritualletters00fn-nb.67cd01fcae42",
+  "title": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
+  "author": "François Fénelon",
+  "year": 1877,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-spiritualletters00fn-nb (data/library.json)",
+  "readGate": "hosted",
+  "workId": "fenelon-letters-to-women",
+  "editionId": "ia-spiritualletters00fn-nb",
+  "hostedEditionId": "ia-spiritualletters00fn-nb",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.67cd01fcae42.epub",
+    "bytes": 661947,
+    "sha256": "67cd01fcae42abdabb2df6113ffe5f6b9f790ccdc0c2bf9924554538b7f04f2a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.67cd01fcae42.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/fenelon-letters-to-women-ia-spiritualletters00fn-nb.67cd01fcae42.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 661947,
+     "sha256": "67cd01fcae42abdabb2df6113ffe5f6b9f790ccdc0c2bf9924554538b7f04f2a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 247,
+  "batch": "batch-1"
+ },
+ "seq": 246
+}

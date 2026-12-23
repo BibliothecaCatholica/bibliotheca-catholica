@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "collectedpoemsof0000ches",
+   "url": "https://archive.org/details/collectedpoemsof0000ches"
+  },
+  "fringe": false,
+  "slug": "ia-collectedpoemsof0000ches",
+  "title": "The Collected Poems of G. K. Chesterton",
+  "author": "G. K. Chesterton",
+  "year": 1927,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1927, before 1931",
+  "readGate": "hosted",
+  "workId": "chesterton-collected-poems-1927",
+  "editionId": "ia-collectedpoemsof0000ches-c1",
+  "hostedEditionId": "ia-collectedpoemsof0000ches-c1",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-collectedpoemsof0000ches.pdf",
+    "bytes": 14810370,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/collectedpoemsof0000ches/collectedpoemsof0000ches.pdf",
+    "sourceSha1": "0c516482ed52e429d0a5d5c5ef73608d1da84178",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-collectedpoemsof0000ches.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 868288753,
+  "servers": [
+   "ia600503.us.archive.org",
+   "ia800503.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 21,
+  "batch": "batch-1"
+ },
+ "seq": 20
+}

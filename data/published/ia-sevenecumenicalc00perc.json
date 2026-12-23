@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "352c1d340dd9dd5d69f1214078715cc6215094e33922a4e7a849ed05ff52374b",
+  "key": "pdf/seven-ecumenical-councils-ia-sevenecumenicalc00perc.25890be3ac01.pdf",
+  "sha256": "25890be3ac019e252dcc022160dc7cb74ba417558ade0fe969fc93e106875837",
+  "size": 3711554,
+  "url": "https://files.bibliothecacatholica.com/pdf/seven-ecumenical-councils-ia-sevenecumenicalc00perc.25890be3ac01.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "sevenecumenicalc00perc",
+   "url": "https://archive.org/details/sevenecumenicalc00perc"
+  },
+  "fringe": false,
+  "slug": "ia-sevenecumenicalc00perc",
+  "title": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1900, before 1931",
+  "readGate": "hosted",
+  "workId": "seven-ecumenical-councils",
+  "editionId": "ia-sevenecumenicalc00perc",
+  "hostedEditionId": "ia-sevenecumenicalc00perc",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-sevenecumenicalc00perc.pdf",
+    "bytes": 74242848,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/sevenecumenicalc00perc/sevenecumenicalc00perc.pdf",
+    "sourceSha1": "bbfdf912418e3f85f753340d3ee36672d44452b1",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-sevenecumenicalc00perc.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 1494877849,
+  "servers": [
+   "ia600806.us.archive.org",
+   "ia800806.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 33,
+  "batch": "batch-1"
+ },
+ "seq": 32
+}

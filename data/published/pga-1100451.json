@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "aafe8ed8708f95007ee7dae923a14a0e837e4101b8e0aaa9b062a6924f4ef3fd",
+  "key": "pdf/walsh-worlds-debt-catholic-church-pga-1100451.334407147a75.pdf",
+  "sha256": "334407147a75b5a8471ea9085c83bab82e8a668e328c9f45845608c05ce84e75",
+  "size": 1461454,
+  "url": "https://files.bibliothecacatholica.com/pdf/walsh-worlds-debt-catholic-church-pga-1100451.334407147a75.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "pdf-print",
+   "id": "pga-1100451",
+   "url": "https://gutenberg.net.au/ebooks11/1100451h.html"
+  },
+  "fringe": false,
+  "slug": "pga-1100451",
+  "title": "The World's Debt to the Catholic Church",
+  "author": "James J. Walsh",
+  "year": 1924,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-1100451 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "walsh-worlds-debt-catholic-church",
+  "editionId": "pga-1100451",
+  "hostedEditionId": "pga-1100451",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/pga-1100451.pdf",
+    "bytes": 834996,
+    "sha256": "76c05adc5085b1381e24ae58651fce6f06a26d25db6998fc2921ccb7ec83f56f",
+    "sourceUrl": null,
+    "localPath": "data/sources/pdf-prints/pga-1100451.pdf",
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/pga-1100451.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 834996,
+     "sha256": "76c05adc5085b1381e24ae58651fce6f06a26d25db6998fc2921ccb7ec83f56f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
+  "priority": 267,
+  "batch": "batch-1"
+ },
+ "seq": 266
+}

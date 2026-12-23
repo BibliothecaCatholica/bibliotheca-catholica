@@ -1,0 +1,38 @@
+name: deploy-pages
+# DRAFT, not yet turned on (see docs/DEPLOY-FROM-GITHUB.md). On every push to main this builds the site with the same
+# script Cloudflare runs (tools/deploy_build.sh) and uploads the finished dist/ to the Pages project with
+# `wrangler pages deploy`, so builds no longer wait in Cloudflare's queue or count against its build limit.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN (Account > Cloudflare Pages > Edit only) and CLOUDFLARE_ACCOUNT_ID.
+# Neither is ever printed. One run at a time; a newer push replaces any run still waiting.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: bash tools/deploy_build.sh
+      - name: Check the file count (Free plan limit is 20,000 per deployment)
+        run: |
+          n=$(find dist -type f | wc -l); echo "dist files: $n"
+          [ "$n" -le 20000 ] || { echo "dist has more than 20,000 files"; exit 1; }
+      - name: Upload to Cloudflare Pages (production branch)
+        run: npx --yes wrangler@4 pages deploy dist --project-name=bibliotheca-catholica --branch=main --commit-hash="$GITHUB_SHA" --commit-message="Deployed from GitHub Actions"

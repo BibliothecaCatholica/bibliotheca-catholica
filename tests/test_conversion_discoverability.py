@@ -47,7 +47,9 @@ class Season(unittest.TestCase):
 
     def test_built_footer_matches_the_build_date(self):
         foot = page('')[page('').index('<footer'):]
-        self.assertEqual(foot.count('class="nl-season"'), len(re.findall(r'<!-- season', foot)))
+        plan = 1 if S.in_season('', S.ADVENT_UNTIL) else 0  # the dated Advent plan link in the Study tools column
+        self.assertEqual(foot.count('href="/reading/advent-2026/"'), plan)
+        self.assertEqual(foot.count('class="nl-season"') + plan, len(re.findall(r'<!-- season', foot)))
         self.assertIn(S.newsletter_line(), foot)
         live = S.in_season(S.LENT_FROM, S.LENT_UNTIL)
         self.assertEqual(bool(re.search(r'data-show-from="2026-12-25" data-show-until="2027-02-10" hidden>', foot)), not live and S.season_today() < S.LENT_FROM)

@@ -20,7 +20,7 @@ class RightsRule(unittest.TestCase):
         s = RR.rule_sentence(datetime.date(2026, 11, 15))
         self.assertIn('in 2026, that means first published in 1930 or earlier', s)
         self.assertIn('moves forward one year each January 1', s)
-        self.assertIn('Unknown rights fail closed', s)
+        self.assertIn('When we cannot confirm a book’s rights, we do not host it', s)
         self.assertNotIn('—', s)
 
     def test_no_hard_coded_cutoff_in_rule_copy(self):

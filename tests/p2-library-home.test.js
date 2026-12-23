@@ -25,8 +25,8 @@ test('Recently added groups one author\'s additions on one day into one row',()=
  for(let i=1;i<authors.length;i++)assert.ok(!(authors[i]===authors[i-1]&&six[i].works[0].added===six[i-1].works[0].added));
  assert.equal(G.reduce((n,g)=>n+g.works.length,0),R.length,'no title is lost');
 });
-test('Curated Catalog heading and a one-click Hosted here only toggle that drives the existing filter',()=>{
- assert.ok(LIB.includes('<h2 class="lib-all-h">Curated Catalog</h2>'));
+test('All works heading and a one-click Hosted here only toggle that drives the existing filter',()=>{
+ assert.ok(LIB.includes('<h2 class="lib-all-h">All works in the reading room</h2>'));
  assert.ok(LIB.includes('<button type="button" id="library-hosted" class="btn ghost" aria-pressed="false">Hosted here only</button>'));
  assert.ok(LIB.includes("filter_name:'Read on this site'"),'the same filter_use event and name as before');
  assert.match(LIB,/hb\.addEventListener\('click',function\(\)\{r\.checked=!r\.checked;hsync\(\);draw\(\);r\.dispatchEvent\(new Event\('change'\)\)\}\)/);
@@ -41,4 +41,14 @@ test('one newsletter call to action on the home page: the footer\'s (redesign, D
  const html=fs.readFileSync('index.html','utf8'),main=html.slice(html.indexOf('<main'),html.indexOf('</main>')),foot=html.slice(html.indexOf('<footer'));
  assert.equal((main.match(/newsletter-box/g)||[]).length,0);assert.equal((foot.match(/class="footer-newsletter"/g)||[]).length,1);
  assert.doesNotMatch(fs.readFileSync('styles.css','utf8'),/footer-newsletter\{display:none\}/);
+});
+
+test('Recently added shows an original and our translation once, English title first; a day batch names one title',()=>{
+ const lib=JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'..','data/library.json'),'utf8')).works;
+ const c={esc:s=>String(s)};vm.createContext(c);vm.runInContext([fn(LIB,'raPair'),fn(LIB,'raLink')].join('\n'),c);
+ const link=id=>c.raLink(lib.find(w=>w.id===id)).replace(/<[^>]+>/g,'');
+ assert.equal(link('la-vie-intellectuelle-sertillanges'),'The Intellectual Life (La vie intellectuelle)');
+ assert.equal(link('regole-della-vita-matrimoniale'),'Rules of Married Life (Regole della vita matrimoniale)');
+ assert.equal(link('jerome-isaiah-prologue'),'Commentary on Isaiah, Prologue');
+ assert(LIB.includes(`raLink(w)+' and <a href="#/library/recent">'+(L.length-1)+' more</a>'`));
 });

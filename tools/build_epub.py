@@ -108,6 +108,20 @@ def lines_class(fragment, text, width, verse_book=False):
     return head + '>' + rest
 
 
+def without_screen_only(e):
+    """Layout that tools/auto_layout.py marks for the screen only (screenOnly blocks, 'argument' and 'summary') is left out,
+    so the published files keep the file's lines there until a batched rebuild takes it up."""
+    a = e.get('autoLayout')
+    if not a or not a.get('screenOnly'):
+        return e
+    skip = set(a['screenOnly'])
+    flow = AL.ranges_of([i for lo, hi in a['reflow'] for i in range(lo, hi + 1) if i not in skip])
+    kinds = {k: list(v) for k, v in a.get('kinds', {}).items() if k not in ('argument', 'summary')}
+    for i, k in a.get('unflowedKinds', {}).items():
+        kinds.setdefault(k, []).append([int(i), int(i)])
+    return dict(e, autoLayout=dict(a, reflow=flow, kinds=kinds))
+
+
 def fold_marks(s):
     """The curled quotation marks and em dashes the display layer writes (reader_formatting.typo_marks) folded back to the file's
     straight marks and double hyphen, on both sides of the text check; every other character must match exactly."""
@@ -143,7 +157,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     e = with_structure(next(x for x in w['editions'] if x['id'] == edition))
     global LANG
     LANG = lang_code(e) or 'en'
-    if DISPLAY: e = with_auto_layout(e)
+    if DISPLAY: e = without_screen_only(with_auto_layout(e))
     S = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text())
     raw = (ROOT / e['text']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == e['sha256'] == S['txt']['sha256'], 'TXT changed since the structure was built'

@@ -282,7 +282,7 @@ async function start() {
     const L = LIGHTS[m]; scene.background.set(L.bg); scene.fog.color.set(L.bg); floorBasic.color.set(L.bg);
     candle.visible = !!L.candle; floor.material = L.candle ? floorLit : floorBasic; groundShadow.visible = !L.candle; groundShadow.material.opacity = L.shadow;
     sun.intensity = L.sun; sun.color.set(L.sunC); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
-    if (L.candle) { candle.position.set(camera.aspect < .8 ? .85 : 1.5, 0, .75); key.position.set(candle.position.x, .78, candle.position.z); }
+    if (L.candle) { candle.position.set(camera.aspect < .8 ? .62 : 1.35, 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
     try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ }
     if (snap()) render();
   }

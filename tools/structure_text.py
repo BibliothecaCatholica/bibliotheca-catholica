@@ -255,6 +255,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.
                   ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
+                  # Hand-made map (December 23, 2026): Vie de saint Raymond de Pennafort (ia-viedesaintraymon0000cons-ne), 4 parts.
+                  ('vie-de-saint-raymond-de-pennafort', 'ia-viedesaintraymon0000cons-ne'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

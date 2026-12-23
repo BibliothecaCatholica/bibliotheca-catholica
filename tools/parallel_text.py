@@ -567,6 +567,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne',
         'la_label': 'Fava e Garagnani, Bologna, 1888',
     },
+    'ia-viedesaintraymon0000cons-ne-en': {
+        'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne',
+        'la_label': 'Gaume et Cie, Paris, 1888',
+    },
 }
 
 

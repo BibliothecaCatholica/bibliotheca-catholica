@@ -1,0 +1,472 @@
+{
+ "id": "ia-viedesaintraymon0000cons-ne-en",
+ "kind": "machine-translation",
+ "workId": "vie-de-saint-raymond-de-pennafort",
+ "title": "Life of Saint Raymond of Pennafort, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-ia-viedesaintraymon0000cons-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "9c4ada9e1ebccef9959e6ab327729b0ab4c8287856edf5a6d44f6a1416b83427",
+ "text": "data/texts/ia-viedesaintraymon0000cons-ne-en.txt",
+ "checked": "2026-12-23",
+ "translation": {
+  "original": "ia-viedesaintraymon0000cons-ne",
+  "originalSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
+  "originalPrinting": "J. Constant, O.P., Vie de saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique (Paris: Gaume et Cie, 1888)",
+  "model": "Claude Fable 5.2 (first draft and second pass)",
+  "modelId": "claude-fable-5-2",
+  "drafted": "2026-12-23",
+  "method": "Drafted by Claude Fable 5.2 (claude-fable-5-2) in 8 batches of whole blocks (about 2,400 words each, tools/translate_batches.py) from the home-PC read of the French with its glossary (glossary-fr-raymond-penafort.json, drawn up for this book), then brought up to the corrected French of December 23 and read through a second time in full by the same model; the second pass changed 59 blocks (spelling, Douay wording of Scripture, names, readings of damaged places). One English block for each French block (166, including the title page, the publishers' notice and the closing note). Guessed words are in [brackets] and words lost in the OCR are marked [...]; the French is hosted as transcribed, with its remaining OCR faults. No other English translation was consulted.",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)",
+  "humanReview": null,
+  "blocks": 166,
+  "names": {
+   "freres": "friars",
+   "precheurs": "preachers",
+   "cie": "co",
+   "ordre": "order",
+   "revue": "review",
+   "tiers": "third",
+   "vie": "life",
+   "espagne": "spain",
+   "l'espagne": "spain",
+   "marie": "mary",
+   "vierge": "virgin",
+   "cesars": "caesars",
+   "cesar": "caesar",
+   "gusman": "guzman",
+   "pologne": "poland",
+   "reine": "queen",
+   "alpes": "alps",
+   "nicolas": "nicholas",
+   "pierre": "peter",
+   "jacques": "james",
+   "jean": "john",
+   "ier": "i",
+   "maures": "moors",
+   "mere": "mother",
+   "saxe": "saxony",
+   "jourdain": "jordan",
+   "hugues": "hugh",
+   "grand": "great",
+   "allemands": "german",
+   "frere": "brother",
+   "religion": "order",
+   "etats": "states",
+   "evangile": "gospel",
+   "jeune": "younger",
+   "eglise": "church",
+   "monfort": "montfort",
+   "foulque": "fulk",
+   "vaudois": "waldenses",
+   "somme": "summa",
+   "fran": "french",
+   "moncon": "monzon",
+   "ordres": "orders"
+  },
+  "edits": [
+   "Block 97: two ' | ' marks the draft had put between the sentences of one French paragraph were replaced by a space (the French block is one paragraph).",
+   "Blocks 20 and 55: 'c. 1' and 'c. xvii' set to 'c. I' and 'c. XVII' as the French prints them."
+  ],
+  "fusedFootnotes": "Footnotes the OCR printed inside a sentence of the French stay where they are in the French text, and the English follows them: hosted blocks 31 to 33 (kinship of Raymond with the counts of Barcelona, split over a page turn), 69 and 70 ('Crevit mecum miseratio'), 77 (the first Redeemers in the palace of James I, moved by the second pass to the end of the block), and 142 and 143. They are not moved because that needs the hosted layout.",
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-23",
+   "blockCount": "166 and 166",
+   "flags": [],
+   "flagsCleared": 49,
+   "note": "The checker flagged 73 blocks with an empty names map. With the names map below 49 flags in 42 blocks remain; each is listed in clearedFlags with the reasons in clearedFlagsWhy. The English was edited in two places (see edits) before the last run."
+  },
+  "clearedFlags": [
+   {
+    "block": 4,
+    "check": "names",
+    "detail": "not in translation: par"
+   },
+   {
+    "block": 13,
+    "check": "names",
+    "detail": "not in translation: associer, mais, siecle"
+   },
+   {
+    "block": 17,
+    "check": "length",
+    "detail": "ratio 0.56"
+   },
+   {
+    "block": 23,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 27,
+    "check": "numbers",
+    "detail": "original {'': 1} missing, translation adds {}"
+   },
+   {
+    "block": 27,
+    "check": "names",
+    "detail": "not in translation: lynn"
+   },
+   {
+    "block": 31,
+    "check": "numbers",
+    "detail": "original {'CC': 1} missing, translation adds {}"
+   },
+   {
+    "block": 39,
+    "check": "numbers",
+    "detail": "original {'': 1} missing, translation adds {}"
+   },
+   {
+    "block": 43,
+    "check": "numbers",
+    "detail": "original {'75': 1} missing, translation adds {}"
+   },
+   {
+    "block": 43,
+    "check": "names",
+    "detail": "not in translation: parmi"
+   },
+   {
+    "block": 47,
+    "check": "numbers",
+    "detail": "original {'34': 1, '4': 1, '10': 1, '8': 1} missing, translation adds {}"
+   },
+   {
+    "block": 48,
+    "check": "numbers",
+    "detail": "original {'34': 1} missing, translation adds {}"
+   },
+   {
+    "block": 49,
+    "check": "names",
+    "detail": "not in translation: jemini"
+   },
+   {
+    "block": 58,
+    "check": "names",
+    "detail": "not in translation: æen"
+   },
+   {
+    "block": 63,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'III': 2}"
+   },
+   {
+    "block": 74,
+    "check": "numbers",
+    "detail": "original {'5': 1, '2': 1, '1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 77,
+    "check": "names",
+    "detail": "not in translation: l'appel, les"
+   },
+   {
+    "block": 78,
+    "check": "names",
+    "detail": "not in translation: ine"
+   },
+   {
+    "block": 79,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 83,
+    "check": "names",
+    "detail": "not in translation: avec"
+   },
+   {
+    "block": 94,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 95,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 95,
+    "check": "names",
+    "detail": "not in translation: depuis"
+   },
+   {
+    "block": 106,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 108,
+    "check": "numbers",
+    "detail": "original {'42': 1, '54': 1} missing, translation adds {}"
+   },
+   {
+    "block": 115,
+    "check": "numbers",
+    "detail": "original {'5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 116,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 117,
+    "check": "numbers",
+    "detail": "original {'4': 1, '1': 1, '3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 117,
+    "check": "names",
+    "detail": "not in translation: frere, redempteurs"
+   },
+   {
+    "block": 118,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 119,
+    "check": "names",
+    "detail": "not in translation: redempteurs"
+   },
+   {
+    "block": 123,
+    "check": "numbers",
+    "detail": "original {'4': 2} missing, translation adds {}"
+   },
+   {
+    "block": 123,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 126,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 132,
+    "check": "numbers",
+    "detail": "original {'14': 1} missing, translation adds {}"
+   },
+   {
+    "block": 133,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 136,
+    "check": "names",
+    "detail": "not in translation: mes"
+   },
+   {
+    "block": 138,
+    "check": "numbers",
+    "detail": "original {'II': 1} missing, translation adds {}"
+   },
+   {
+    "block": 142,
+    "check": "names",
+    "detail": "not in translation: deux, pap, rue"
+   },
+   {
+    "block": 143,
+    "check": "names",
+    "detail": "not in translation: ils"
+   },
+   {
+    "block": 148,
+    "check": "numbers",
+    "detail": "original {'2': 1, '1': 1, '5': 1} missing, translation adds {}"
+   },
+   {
+    "block": 148,
+    "check": "names",
+    "detail": "not in translation: here, hoi"
+   },
+   {
+    "block": 156,
+    "check": "names",
+    "detail": "not in translation: parlera"
+   },
+   {
+    "block": 157,
+    "check": "names",
+    "detail": "not in translation: mais, quel"
+   },
+   {
+    "block": 159,
+    "check": "names",
+    "detail": "not in translation: file"
+   },
+   {
+    "block": 162,
+    "check": "names",
+    "detail": "not in translation: pile"
+   },
+   {
+    "block": 164,
+    "check": "numbers",
+    "detail": "original {'11': 1} missing, translation adds {'IV': 1}"
+   },
+   {
+    "block": 164,
+    "check": "names",
+    "detail": "not in translation: quelque"
+   },
+   {
+    "block": 165,
+    "check": "names",
+    "detail": "not in translation: phumble"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "numbers": "A numeral the checker counts in the French that is not in the English is OCR debris in the French (a footnote mark or stray digit: '1Es= pagne', '4 juristes', 'plus 75 larges', '1l' for Il, 'IL' for Il, '(1)' marks, 'CC' for Ce), not a date or a citation; every real date and numeral was compared by hand (1175, 1220, 1223, 1237, 1238, 1275 and the papal and royal numerals agree). Blocks 20 and 55 (c. I, c. XVII) were first rendered c. 1 and c. xvii and were edited to match the French. Block 63: the French prints 'Innocent III' once and garbles two others ('[IT', 'Innocent' without numeral); the English gives III for Innocent III and Honorius III from the sense. Block 164: the French prints 'Urbain M' (a damaged numeral); the English reads 'Urban IV', historically consistent (the infanta's father was Manfred of Sicily, at odds with Urban IV, 1261 to 1264), and the block is on the uncertain list. Block 118: 'Jacques 1°' is James I.",
+   "names": "Capitalised French words that are not names: common words capitalised after a stray character or at a sentence start the OCR hid (Par, Mais, Parmi, Avec, Depuis, Quel, Quelque, Parlera, Deux, Ils, Les, Siècle, Associer), and OCR fragments (Lynn, Jemini, ÆEn, Ine, Mes, Pap, Rue, Here, Hoi, File and Pile for l'île, Phumble for l'humble). Frère and Frères in blocks 117, 123 and 126 are rendered 'Friar Preacher' and 'Brethren', and Rédempteurs in blocks 117 and 119 is the Order of Mercy ('Order of Mercy' in the English). Every name in the book was looked for in the English with the names map; none is left out.",
+   "length": "Block 17 is the heading CHAPITRE PREMIER (16 characters) and the English CHAPTER I (9)."
+  },
+  "backTranslation": {
+   "by": "the model that drafted and revised the translation, reading the English back into French in the same session (not an independent reader); the back-translation is from the English alone and was then compared with the hosted French",
+   "date": "2026-12-23",
+   "sample": [
+    {
+     "block": 40,
+     "english": "Bologna possessed the oldest university in the world: Theodosius the Younger had founded it.",
+     "back": "Bologne possédait la plus ancienne université du monde: Théodose le Jeune l'avait fondée.",
+     "french": "Bologne possédait la plus vieille université du monde: Théodose le Jeune l'avait fondée.",
+     "finding": "agrees; 'plus vieille' is 'oldest'; the damaged 'inc dent' is read as 'incident'."
+    },
+    {
+     "block": 50,
+     "english": "It would be difficult to tell all the joy that Barcelona felt at their arrival. She had, in a single day, the threefold happiness of seeing her bishop again...",
+     "back": "Il serait difficile de dire toute la joie que Barcelone éprouva à leur arrivée. Elle avait, en un seul jour, le triple bonheur de revoir son évêque...",
+     "french": "Il serait difficile de dire toute la joie qu'éprouva Barcelone à leur arrivée. Elle avait, en un seul jour, le triple bonheur de revoir son évêque...",
+     "finding": "agrees; the English supplies the full stop the OCR lost before 'Il serait'."
+    },
+    {
+     "block": 57,
+     "english": "The sight of the scene of his first successes [did not give him] the desire to seek new ones, to go and reawaken in the doctoral chairs the sleeping echoes of his first renown.",
+     "back": "La vue du théâtre de ses premiers succès [ne lui donnait pas] le désir d'en chercher de nouveaux, d'aller réveiller dans les chaires doctorales les échos endormis de sa première renommée.",
+     "french": "La vue du théâtre de ses premiers succès a pas le désir d'en chercher de nou-d'aller réveiller dans les chaires doc-les les échos endormis de sa première renommée.",
+     "finding": "agrees with the damaged French; the supplied words are in brackets, as the French has lost 'ne lui donnait' and the end of 'nouveaux'."
+    },
+    {
+     "block": 81,
+     "english": "Christian Spain was then placed between two centres of corruption and error: infidelity and heresy.",
+     "back": "L'Espagne chrétienne était alors placée entre deux foyers de corruption et d'erreur: l'infidélité et l'hérésie.",
+     "french": "L'Espagne chrétienne était alors placés entre deux foyers de corruption et d'erreur: l'infidélité et l'hérésie.",
+     "finding": "agrees; 'nés de la veille' is 'born but yesterday'; 'le mahométisme' is 'Mahometanism'."
+    },
+    {
+     "block": 101,
+     "english": "these have found themselves, little by little, consigned to oblivion, and have had to yield their glory along with their spoils to successors often far inferior to themselves.",
+     "back": "ceux-ci se sont vus, peu à peu, relégués dans l'oubli, et ont dû céder leur gloire avec leurs dépouilles à des successeurs souvent bien moindres qu'eux.",
+     "french": "ceux-ci se sont vus, peu à peu, relégués dans l'oubli, et ont dû céder leur gloire avec leurs dépouilles à des successeurs souvent bien moindres qu'eux.",
+     "finding": "agrees; 'premiers pions' in the French (OCR) is read 'first pioneers' (pionniers), a reading the English does not bracket."
+    },
+    {
+     "block": 125,
+     "english": "A lay Brother, named Martin, had led in the world a most licentious life. The remembrance of his disorders and the frequent awakening of ill-extinguished passions filled his soul with afflicting images.",
+     "back": "Un Frère convers, nommé Martin, avait mené dans le monde une vie des plus licencieuses. Le souvenir de ses désordres et l'éveil fréquent de passions mal éteintes remplissaient son âme d'images affligeantes.",
+     "french": "Un Frère convers, nommé Martin, avait mené dans le monde une vie des plus licencieuses. Le souvenir de ses désordres et l'éveil fréquent de passions mal éteintes remplissaient son âme d'images affligeantes.",
+     "finding": "agrees word for word; 'qu'il demans' is read 'was asking'."
+    },
+    {
+     "block": 144,
+     "english": "It seems, however, that in proportion as it has grown, the name of him who found it has faded more and more beside it.",
+     "back": "Il semble toutefois qu'à mesure qu'elle a grandi, le nom de celui qui la trouva s'est effacé de plus en plus à côté d'elle.",
+     "french": "Il semble toute= fois qu'à mesure qu'elle a grandi, le nom de celui qui la trouva s'est effacé de plus en plus à côté d'elle.",
+     "finding": "agrees; 'de l'avoir eue le premier' is 'to have been the first to conceive it', a slight widening of 'to have had it first'."
+    },
+    {
+     "block": 163,
+     "english": "he drew his cloak from the surface of the water as dry as he had laid it there ... he found himself carried, without noise or trace of passage, into the midst of the assembly of his brethren.",
+     "back": "il retira sa chape de la surface de l'eau aussi sèche qu'il l'y avait mise ... il se trouva transporté, sans bruit ni trace de passage, au milieu de l'assemblée de ses frères.",
+     "french": "il retira sa chappe de la surface de l'eau aussi sèche qu'il l'y avait mise ... il se trouva trans-té, sans bruit ni trace de passage, au mi- La l assemblée de ses frères.",
+     "finding": "agrees; 'Raymond des-cendit' is 'came ashore', an interpretation (he stepped down on to the shore) that the French allows."
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "the model that drafted and revised the translation, in the same session (not an independent reader)",
+   "date": "2026-12-23",
+   "scope": "ten blocks (11, 62, 79, 84, 102, 115, 127, 129, 151, 155) read against the French, other than the eight of the back-translation",
+   "findings": [
+    "No omissions or additions found in the ten blocks. Small points: block 102, 'prières' is rendered 'entreaties' (it can mean prayers); block 115, the French dates the death of Jordan of Saxony to 1238 (it was 1237) and the English keeps the printed date; block 127, 'le jeune' is OCR for 'le jeûne' and is read 'fast'; block 129, 'cette vertu' refers to a virtue named in the block before and is rendered 'this'; block 62, 'rrecueillir' is read 'gather'. The Latin and the Scripture references are as the French prints them. A person versed in nineteenth-century French and in Dominican history should still check the places marked uncertain."
+   ]
+  },
+  "uncertain": [
+   {
+    "block": 13,
+    "reason": "'Rien de meilleur leur que' and 'qui os {ous ses pas': a word and a verb lost; left as [...]"
+   },
+   {
+    "block": 38,
+    "reason": "'Balbeza' kept as printed (a name that could not be verified, possibly OCR or an old spelling); also in block 46"
+   },
+   {
+    "block": 46,
+    "reason": "'dans cette APE': one word unreadable (perhaps 'paix' or 'enceinte'), a gap"
+   },
+   {
+    "block": 47,
+    "reason": "'les onctions de la 8e avaient MERC A à la vie' read as 'the anointings of the Blessed Virgin had recalled to life', a conjecture from damaged OCR"
+   },
+   {
+    "block": 55,
+    "reason": "the French cites 'S. Luc, c. XVII, v. 9', which does not match the text (Luke xiv. 11 or xviii. 14); left as printed"
+   },
+   {
+    "block": 58,
+    "reason": "'lui créer une ere et un cours tout nouveaux' (ere read as era, perhaps for 'carrière'); 'maximes dantes' read as 'dégradantes'"
+   },
+   {
+    "block": 63,
+    "reason": "'ses belles qualités lui ...raient son cœur': verb damaged, 'won him his heart' is a conjecture"
+   },
+   {
+    "block": 77,
+    "reason": "the French calls Innocent III the uncle of Gregory IX, kept as written; 'Navas de Tolosa' as printed"
+   },
+   {
+    "block": 131,
+    "reason": "the French gives 1237 for the fall of Valencia (it was 1238); kept as printed"
+   },
+   {
+    "block": 115,
+    "reason": "the French dates the death of Jordan of Saxony to 1238 (it was 1237) and calls Hugh of Saint-Cher cardinal before his creation; translated as printed"
+   },
+   {
+    "block": 142,
+    "reason": "several words lost in the OCR, gaps kept as [...]; the number of unbelievers converted is lost"
+   },
+   {
+    "block": 145,
+    "reason": "'rerent' garbled; 'prepared' is a reading by conjecture"
+   },
+   {
+    "block": 164,
+    "reason": "'Urbain M' is a damaged numeral, read 'Urban IV'; 'Il' lost before 'n'y réussit pas'"
+   },
+   {
+    "block": 165,
+    "reason": "'Des rich sans nombre' garbled, probably 'miracles'; gap kept"
+   },
+   {
+    "block": 118,
+    "reason": "'Funiculus triplex difficile rumpitur' (Ecclesiastes iv. 12) is paraphrased by the author as 'le lien d'une triple tendresse'; the English follows the author"
+   }
+  ]
+ },
+ "originalScan": "https://archive.org/details/viedesaintraymon0000cons",
+ "priorEnglish": "No full English translation of Constant's life was found. A shorter English life of the saint is in Dyson, Stars in Saint Dominic's Crown (1897), which was not consulted."
+}

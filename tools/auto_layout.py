@@ -93,6 +93,23 @@ def decide(raw_block, width):
     return 'reflow'
 
 
+HEADING = re.compile(r'^\d{1,3}\. _[^_]+_$')
+
+
+def hanging_prose(block, raw_block, before, width):
+    """Two marks of wrapped prose with a hanging indent that decide() leaves alone (December 22, 2026, The City of God):
+    'heading', a numbered chapter heading wholly in italics, and 'argument', the all-capitals summary that follows a
+    block reading "ARGUMENT.". Every later line has one indent and every break is a wrap; otherwise ''."""
+    lines = raw_block.split('\n')
+    if len(lines) < 2 or len({len(l) - len(l.lstrip()) for l in lines[1:]}) != 1:
+        return ''
+    if any(len(a.rstrip()) + 1 + len(b.split()[0]) < width - MARGIN for a, b in zip(lines, lines[1:])):
+        return ''
+    if before == 'ARGUMENT.' and all(all_caps(l) for l in lines):
+        return 'argument'
+    return 'heading' if HEADING.match(block) else ''
+
+
 NOTE = re.compile(r'^(\[(Note|Footnote)\b|\[\d{1,3}\] \S|[*\u2020\u2021] ?[A-Za-z0-9(])')
 BREAK = re.compile(r'^[*\u2042 \t]+$')
 PARA_MIN = 160
@@ -222,18 +239,24 @@ def edition_layout(w, e, recs):
         verified.update(v['block'] for v in f['verse'])
         verified.update(x['block'] for x in f.get('emphasis', []))
     ordinary = html_ordinary(recs[e['id']]) if e['id'] in recs else None
-    reflow, kept, reasons, multi = [], [], {}, 0
+    reflow, kept, reasons, multi, screen, arguments = [], [], {}, 0, [], []
     for i in range(s, t):
         d = decide(RB[i][1], width)
         if d == 'single line':
             continue
         multi += 1
+        hanging = hanging_prose(B[i], RB[i][1], B[i - 1].strip() if i else '', width)
         if i in verified:
             d = 'scan-verified formatting'
         elif (e['id'], i) in KEEP:
             d = KEEP[(e['id'], i)]
         elif d == 'reflow' and ordinary is not None and fold(B[i]) not in ordinary:
             d = 'not an ordinary paragraph in the pinned HTML'
+        elif hanging and d != 'reflow':
+            d = 'reflow'
+            screen.append(i)  # on screen only: the published EPUB and PDF keep the file's lines (build_epub.py)
+            if hanging == 'argument':
+                arguments.append(i)
         if d == 'reflow':
             reflow.append(i)
         else:
@@ -247,14 +270,20 @@ def edition_layout(w, e, recs):
         else:
             ranges.append([i, i])
     share = len(reflow) / multi if multi else 0.0
-    kinds, flowed = {}, set(reflow)
+    kinds, flowed, unflowed = {}, set(reflow), {}
     for i in range(s, t):
         k = '' if i in verified else block_kind(B[i], RB[i][1])
-        if not k and i in flowed and set_in(RB[i][1]):
+        if i in arguments:
+            if k:
+                unflowed[str(i)] = k  # what the block is where the screen-only layout is left out
+            k = 'argument'
+        if not k and i in flowed and i not in screen and set_in(RB[i][1]):
             k = 'quote'
+        if not k and screen and i not in verified and HEADING.match(B[i]):
+            k = 'summary'  # a chapter's italic heading: no drop cap on its number (styles.css)
         if k:
             kinds.setdefault(k, []).append(i)
-    if len(kinds.get('quote', [])) > 0.4 * max(1, len(reflow)):
+    if len(kinds.get('quote', [])) > 0.4 * max(1, len(reflow) - len(screen)):
         del kinds['quote']  # a file that sets every paragraph in from the margin has no quotations to show
     kinds = {k: ranges_of(v) for k, v in sorted(kinds.items())}
     from reader_formatting import structure_for
@@ -263,6 +292,8 @@ def edition_layout(w, e, recs):
         **({'structure': st} if st else {}),  # roles and italics from data/structured/ for editions without chapter pages
         'edition': e['id'], 'work': w['id'], 'sha256': e['sha256'], 'wrapWidth': width, 'threshold': width - MARGIN,
         'body': [s, t - 1], 'reflow': ranges, 'em': em, **({'kinds': kinds} if kinds else {}),
+        **({'screenOnly': screen} if screen else {}),
+        **({'unflowedKinds': unflowed} if unflowed else {}),
         'stats': {'multiLineBlocks': multi, 'reflowed': len(reflow), 'kept': len(kept), 'share': round(share, 3),
                   'keptBecause': dict(sorted(reasons.items())), 'emphasisSpans': len(em),
                   'pinnedHtml': e['id'] in recs},

@@ -935,13 +935,13 @@
   "pg-45304-45305-r2": {
    "work": "The City of God",
    "multiLineBlocks": 2291,
-   "reflowed": 1496,
-   "kept": 795,
-   "share": 0.653,
+   "reflowed": 1871,
+   "kept": 420,
+   "share": 0.817,
    "emphasisSpans": 1525,
    "pinnedHtml": false,
    "keptBecause": {
-    "indented line": 755,
+    "indented line": 380,
     "run of spaces": 5,
     "short line": 35
    }
@@ -949,52 +949,52 @@
   "pg-45304-r2": {
    "work": "The City of God",
    "multiLineBlocks": 1073,
-   "reflowed": 786,
-   "kept": 287,
-   "share": 0.733,
+   "reflowed": 1007,
+   "kept": 66,
+   "share": 0.938,
    "emphasisSpans": 868,
    "pinnedHtml": false,
    "keptBecause": {
-    "indented line": 282,
+    "indented line": 61,
     "run of spaces": 5
    }
   },
   "pg-45305-r2": {
    "work": "The City of God",
    "multiLineBlocks": 1218,
-   "reflowed": 710,
-   "kept": 508,
-   "share": 0.583,
+   "reflowed": 864,
+   "kept": 354,
+   "share": 0.709,
    "emphasisSpans": 657,
    "pinnedHtml": false,
    "keptBecause": {
-    "indented line": 473,
+    "indented line": 319,
     "short line": 35
    }
   },
   "pg-45304": {
    "work": "The City of God",
    "multiLineBlocks": 1073,
-   "reflowed": 786,
-   "kept": 287,
-   "share": 0.733,
+   "reflowed": 1007,
+   "kept": 66,
+   "share": 0.938,
    "emphasisSpans": 868,
    "pinnedHtml": false,
    "keptBecause": {
-    "indented line": 282,
+    "indented line": 61,
     "run of spaces": 5
    }
   },
   "pg-45305": {
    "work": "The City of God",
    "multiLineBlocks": 1218,
-   "reflowed": 710,
-   "kept": 508,
-   "share": 0.583,
+   "reflowed": 864,
+   "kept": 354,
+   "share": 0.709,
    "emphasisSpans": 657,
    "pinnedHtml": false,
    "keptBecause": {
-    "indented line": 473,
+    "indented line": 319,
     "short line": 35
    }
   },
@@ -4621,8 +4621,20 @@
  },
  "spotCheck": [
   {
-   "edition": "pg-1696",
-   "block": 778
+   "edition": "fp-20090501",
+   "block": 402
+  },
+  {
+   "edition": "pg-12245",
+   "block": 197
+  },
+  {
+   "edition": "pg-16309-r2",
+   "block": 106
+  },
+  {
+   "edition": "pg-18482-r2",
+   "block": 86
   },
   {
    "edition": "pg-18755-r2",
@@ -4637,40 +4649,36 @@
    "block": 6468
   },
   {
+   "edition": "pg-20058",
+   "block": 399
+  },
+  {
    "edition": "pg-204",
    "block": 24
   },
   {
-   "edition": "pg-20450",
-   "block": 1171
-  },
-  {
-   "edition": "pg-22112",
-   "block": 759
+   "edition": "pg-22112-r2",
+   "block": 353
   },
   {
    "edition": "pg-22295",
    "block": 1110
   },
   {
-   "edition": "pg-38326",
-   "block": 154
+   "edition": "pg-45304",
+   "block": 1494
   },
   {
-   "edition": "pg-46947-r2",
-   "block": 1376
+   "edition": "pg-49604",
+   "block": 545
   },
   {
    "edition": "pg-5265-r2",
    "block": 1251
   },
   {
-   "edition": "pg-62254-r2",
-   "block": 542
-  },
-  {
-   "edition": "pg-6367",
-   "block": 136
+   "edition": "pg-6367-r2",
+   "block": 87
   },
   {
    "edition": "pg-70790",
@@ -4681,24 +4689,16 @@
    "block": 553
   },
   {
-   "edition": "pg-72411",
-   "block": 1125
+   "edition": "pg-72411-r2",
+   "block": 2497
   },
   {
    "edition": "pg-78085-r2",
    "block": 149
   },
   {
-   "edition": "pg-9656",
-   "block": 151
-  },
-  {
-   "edition": "pga-0500731",
-   "block": 145
-  },
-  {
-   "edition": "pga-0900401",
-   "block": 554
+   "edition": "pga-0900711",
+   "block": 167
   }
  ]
 }

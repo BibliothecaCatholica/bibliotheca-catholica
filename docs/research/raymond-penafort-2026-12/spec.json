@@ -13,7 +13,7 @@
    "scale": 1
   },
   "edition": "ia-viedesaintraymon0000cons-ne",
-  "firstLeaf": 0,
+  "firstLeaf": 6,
   "lastLeaf": 85,
   "ocrHints": {
    "lang": "fra",
@@ -22,18 +22,6 @@
   "note": "Paris: Gaume, 1888 (J. Constant, O.P.; from the coordinator's request, first book for the Fable translations; title page to be checked) Body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out.",
   "rejoinLanguage": "fr",
   "handFixes": [
-   {
-    "leaf": 0,
-    "page": null,
-    "ocr": "Troisième général de l'Ordre de Naint-Dominique",
-    "reading": "Troisième général de l'Ordre de Saint-Dominique"
-   },
-   {
-    "leaf": 0,
-    "page": null,
-    "ocr": "des Frères Précheurs >",
-    "reading": "des Frères Prêcheurs"
-   },
    {
     "leaf": 6,
     "page": null,
@@ -1257,6 +1245,13 @@
     "page": null,
     "ocr": "Il y avait done, de toutes parts, bien du mal",
     "reading": "Il y avait done, de toutes parts, bien du mal"
+   },
+   {
+    "leaf": 6,
+    "page": null,
+    "ocr": "NAINE RALMOND DE PEXNARORT",
+    "reading": "SAINT-RAYMOND DE PENNAFORT",
+    "heading": true
    }
   ],
   "verifiedWords": [

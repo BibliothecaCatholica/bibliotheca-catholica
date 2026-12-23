@@ -193,6 +193,8 @@ mark{background:color-mix(in srgb,var(--gold2) 45%,transparent);color:inherit;bo
 .footer-links{display:flex;flex-direction:column;}
 .small{font-size:13px;color:var(--muted)}
 .empty{padding:40px;text-align:center;color:var(--muted)}
+.sr-none{text-align:center;max-width:640px;margin-inline:auto;padding-top:var(--s-6,32px)}.sr-none h1{font-size:clamp(28px,4.4vw,44px)}.sr-none .lede{margin-inline:auto}.sr-none-ways{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 8px}.sr-none-ways .btn{min-height:44px;display:inline-flex;align-items:center}.sr-none .did-you-mean{text-align:center}
+main .sr-none h1::after{margin-inline:auto}
 @media (max-width:980px){
   .detail{grid-template-columns:1fr}.side{position:static}
   .pill{display:none}

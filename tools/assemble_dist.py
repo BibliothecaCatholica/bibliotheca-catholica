@@ -48,9 +48,10 @@ BUILT_DIRS = (
     'pagefind',
     'downloads/epub',
 )
-# Cloudflare Pages refuses a deployment of more than 20,000 files on this plan (the build fails at the upload step).
-# tests/test_assemble_dist.py fails the checks above MAX_DIST_FILES, so a pull request shows the problem before it merges.
-MAX_DIST_FILES = 19800
+# Cloudflare Pages allows 100,000 files per deployment on the Pro plan with PAGES_WRANGLER_MAJOR_VERSION=4 (proved on December 23, 2026 by a
+# preview of 20,922 files; the Free plan stopped at 20,000). tests/test_assemble_dist.py fails the checks above MAX_DIST_FILES, so a pull
+# request shows the problem before it merges.
+MAX_DIST_FILES = 90000
 REQUIRED_DIST_FILES = (
     'CNAME',
     '.nojekyll',

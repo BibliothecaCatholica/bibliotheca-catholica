@@ -1,0 +1,29 @@
+{
+ "edition": "pg-11505",
+ "title": "All Things Considered",
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9848,
+ "sourceWords": 59999,
+ "scans": [
+  {
+   "identifier": "allthingsconside0000gkch_t0w6",
+   "url": "https://archive.org/details/allthingsconside0000gkch_t0w6",
+   "ocrSha256": "51e67d3fee0c65a77b2e8419635b30d7a1c60799ad408750e3366c77d01b7852",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 1,
+ "method": "Cloud run: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 22).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 1 (1-based); title page: ninth edition, Methuen & Co. Ltd., 36 Essex Street W.C., London; verso: First Published (Eighth Edition) September 2nd 1915, Ninth Edition November 1915",
+ "editionEvidence": {
+  "printing": "London: Methuen and Co., 1915. Title page: ninth edition; the verso dates the ninth edition November 1915.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request, under rule 16",
+  "yearBasis": "title page on the page image",
+  "note": "Word agreement 95% or better and the title page confirmed on the page image (publisher, place, year), as PROJECT-RULES rule 16 asks. The Gutenberg text names the same printing."
+ }
+}

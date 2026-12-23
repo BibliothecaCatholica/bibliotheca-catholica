@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-dli-ernet-476361-essays",
+   "url": "https://bibliothecacatholica.com/downloads/epub/von-hugel-essays-addresses-ia-dli-ernet-476361-essays.dd196e854d65.epub"
+  },
+  "fringe": false,
+  "slug": "von-hugel-essays-addresses-ia-dli-ernet-476361-essays.dd196e854d65",
+  "title": "Essays and Addresses on the Philosophy of Religion (First Series)",
+  "author": "Friedrich von Hügel",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-dli-ernet-476361-essays (data/library.json)",
+  "readGate": "hosted",
+  "workId": "von-hugel-essays-addresses",
+  "editionId": "ia-dli-ernet-476361-essays",
+  "hostedEditionId": "ia-dli-ernet-476361-essays",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/von-hugel-essays-addresses-ia-dli-ernet-476361-essays.dd196e854d65.epub",
+    "bytes": 838600,
+    "sha256": "dd196e854d6565a4e4744d1cf48a775a72ad1d9ac8994269ec5218d1ca2c1cec",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/von-hugel-essays-addresses-ia-dli-ernet-476361-essays.dd196e854d65.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/von-hugel-essays-addresses-ia-dli-ernet-476361-essays.dd196e854d65.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 838600,
+     "sha256": "dd196e854d6565a4e4744d1cf48a775a72ad1d9ac8994269ec5218d1ca2c1cec",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 270,
+  "batch": "batch-1"
+ },
+ "seq": 401
+}

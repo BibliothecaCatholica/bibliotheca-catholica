@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a6788682p103thomuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8.epub"
+  },
+  "fringe": false,
+  "slug": "catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8",
+  "title": "Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I)",
+  "author": "Thomas Aquinas",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a6788682p103thomuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catena-aurea-luke",
+  "editionId": "ia-a6788682p103thomuoft",
+  "hostedEditionId": "ia-a6788682p103thomuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8.epub",
+    "bytes": 932571,
+    "sha256": "897a5d314ac8aec1ad0fcf818f9db3f9113710e4bcbb29dc487acc87c1d67e20",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8.epub",
+    "upload": {
+     "at": "2026-12-21",
+     "batch": "batch-1",
+     "bytes": 932571,
+     "sha256": "897a5d314ac8aec1ad0fcf818f9db3f9113710e4bcbb29dc487acc87c1d67e20",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 280,
+  "batch": "batch-1"
+ },
+ "seq": 279
+}

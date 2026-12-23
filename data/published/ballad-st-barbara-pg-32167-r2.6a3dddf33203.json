@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-32167-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub"
+  },
+  "fringe": false,
+  "slug": "ballad-st-barbara-pg-32167-r2.6a3dddf33203",
+  "title": "The Ballad of St. Barbara and Other Verses",
+  "author": "G. K. Chesterton",
+  "year": 1922,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-32167-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ballad-st-barbara",
+  "editionId": "pg-32167-r2",
+  "hostedEditionId": "pg-32167-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub",
+    "bytes": 121341,
+    "sha256": "6a3dddf33203a87c93f564d8adeaa2d5afc14e73aaff84acccacc9685cda9707",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 121341,
+     "sha256": "6a3dddf33203a87c93f564d8adeaa2d5afc14e73aaff84acccacc9685cda9707",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 92,
+  "batch": "batch-1"
+ },
+ "seq": 91
+}

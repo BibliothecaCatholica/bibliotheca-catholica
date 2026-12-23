@@ -28,9 +28,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
+import published  # noqa: E402
 from rights_rule import pd_by_date, pd_last_year  # noqa: E402
 
-MANIFEST = ROOT / 'data/r2-manifest.json'
 SOURCES = ROOT / 'data/r2-sources.json'
 DOC = ROOT / 'docs/R2-INVENTORY.md'
 BUCKET = 'bibliotheca-files'
@@ -302,7 +302,7 @@ def mb(n):
     return f'{n / 1e6:.1f} MB'
 
 
-def write_doc(m):
+def write_doc(m, path=None):
     items = m['items']
     total = sum(f['bytes'] for it in items for f in it['files'])
     held = sum(f['bytes'] for it in items for f in it['files'] if f['localPath'])
@@ -339,7 +339,7 @@ def write_doc(m):
     lines += ['', 'Fringe flags: no work in `data/library.json` is flagged in `data/editorial-flags.json` (its flags cover Isidore index',
               'records, which are never featured or pre-rendered), so every item here carries `fringe: false`. A flagged item would get',
               'an original-scan page with no featured placement.', '']
-    DOC.write_text('\n'.join(lines))
+    Path(path or DOC).write_text('\n'.join(lines))
 
 
 def main(argv=None):
@@ -352,19 +352,18 @@ def main(argv=None):
     if a.refresh:
         ids = set(snap.get('archiveOrg', {})) | set(catalogue_scans(library)) | set(witness_scans(library)) | set(snap.get('candidates', {}))
         snap = refresh(ids)
-    old = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
+    old = published.load_manifest()
     m = build(snap, library, old)
-    text = json.dumps(m, indent=1, ensure_ascii=False) + '\n'
     if a.check:
-        before = (MANIFEST.read_text() if MANIFEST.exists() else '', DOC.read_text() if DOC.exists() else '')
-        write_doc(m)
-        MANIFEST.write_text(text)
-        after = (MANIFEST.read_text(), DOC.read_text())
-        if before != after:
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            write_doc(m, Path(d) / 'doc.md')
+            doc = (Path(d) / 'doc.md').read_text()
+        if json.dumps(m, indent=1, ensure_ascii=False) != json.dumps(old, indent=1, ensure_ascii=False) or (DOC.exists() and DOC.read_text() != doc):
             print('r2 inventory is out of date: run python3 tools/r2_inventory.py')
             return 1
         return 0
-    MANIFEST.write_text(text)
+    published.save_manifest(m)
     write_doc(m)
     total = sum(f['bytes'] for it in m['items'] for f in it['files'])
     print(f"R2 inventory: {len(m['items'])} items, {gb(total)}; {len(m['excluded'])} excluded; batches: "

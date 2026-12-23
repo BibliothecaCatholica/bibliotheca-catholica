@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-1719-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ballad-white-horse-pg-1719-r2.afa5c84a0ea3.epub"
+  },
+  "fringe": false,
+  "slug": "ballad-white-horse-pg-1719-r2.afa5c84a0ea3",
+  "title": "The Ballad of the White Horse",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-1719-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ballad-white-horse",
+  "editionId": "pg-1719-r2",
+  "hostedEditionId": "pg-1719-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ballad-white-horse-pg-1719-r2.afa5c84a0ea3.epub",
+    "bytes": 299534,
+    "sha256": "afa5c84a0ea31472914edd4df20ba33b32e7d8a03b38335c33a3c68996617937",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ballad-white-horse-pg-1719-r2.afa5c84a0ea3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ballad-white-horse-pg-1719-r2.afa5c84a0ea3.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 299534,
+     "sha256": "afa5c84a0ea31472914edd4df20ba33b32e7d8a03b38335c33a3c68996617937",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 158,
+  "batch": "batch-1"
+ },
+ "seq": 157
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-1653-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/imitation-of-christ-pg-1653-r2.8d78c1571d92.epub"
+  },
+  "fringe": false,
+  "slug": "imitation-of-christ-pg-1653-r2.8d78c1571d92",
+  "title": "The Imitation of Christ",
+  "author": "Thomas à Kempis",
+  "year": 1909,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-1653-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "imitation-of-christ",
+  "editionId": "pg-1653-r2",
+  "hostedEditionId": "pg-1653-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/imitation-of-christ-pg-1653-r2.8d78c1571d92.epub",
+    "bytes": 689982,
+    "sha256": "8d78c1571d92eb09f9563ddd03529603ce59a64447fadf56be5139f505f1646c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/imitation-of-christ-pg-1653-r2.8d78c1571d92.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/imitation-of-christ-pg-1653-r2.8d78c1571d92.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 689982,
+     "sha256": "8d78c1571d92eb09f9563ddd03529603ce59a64447fadf56be5139f505f1646c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 254,
+  "batch": "batch-1"
+ },
+ "seq": 253
+}

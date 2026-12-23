@@ -169,7 +169,8 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
  r.addEventListener('change',function(){track('filter_use',{filter_name:'Read on this site',filter_value:r.checked?'on':'off',filter_scope:'library'})});
 }
 /* Deep-link gaps (2026-11-09): chapter and story pages, data/text-pages.js from tools/build_text_pages.py; real paths to the static pages */
-function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{},ol='<ol class="text-parts'+(T.k==='ch'?' tp-own':'')+'">';return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3>'+ol:(k?'':ol);return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
+// A contents line is the part's number, then its title, unless the title already says the number. Mirror: toc_label() in tools/build_static.py.
+function partsList(w){function tocLabel(num,title){var n=String(num).trim().toLowerCase(),t=String(title).trim().toLowerCase(),numeral=/^([0-9]+|[ivxlc]+)$/.test(n),q=n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(t===n||(numeral&&new RegExp('^[a-z]+ '+q+'$').test(t))||(!numeral&&new RegExp('(^|[^a-z0-9])'+q+'($|[^a-z0-9])').test(t)))return title;return num+'. '+title};var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{},ol='<ol class="text-parts'+(T.k==='ch'?' tp-own':'')+'">';return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3>'+ol:(k?'':ol);return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+esc(T.k==='ch'?tocLabel(x[1],x[2]):x[2])+'</a></li>'}).join('')+'</ol>'}
 /* Deep-link gaps (2026-11-09): writers outside the Catholic communion with their own static author page (LIBRARY_DATA.relatedAuthors) */
 function relatedAuthor(w){return (C.relatedAuthors||[]).find(function(r){return r.workIds.indexOf(w.id)>=0})}
 function raBadge(r){return '<span class="ef-badge tradition-badge" title="'+esc(r.evidence)+'">'+esc(r.badge+' · '+r.tradition)+'</span>'}
@@ -184,7 +185,7 @@ function editionReadLabel(edition){
  var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return c.name.split(/, (?=[0-9])/)[0]});
  return names.length ? 'Read translation by '+names.join(' and ') : 'Read here';
 }
-function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1];if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
+function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1].replace(/^[(\[“"]+/,'');if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
 // Design pass (owner-approved 2026-11-12, docs/DESIGN.md): one summary line per edition (edition, source, rights);
 // the full note, checked date, and rights evidence sit behind "Source and rights details" on the same page.
 function editionRow(w,e,primary){

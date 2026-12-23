@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "highpointsofmedi00wals",
+   "url": "https://archive.org/details/highpointsofmedi00wals"
+  },
+  "fringe": false,
+  "slug": "ia-highpointsofmedi00wals",
+  "title": "High Points of Medieval Culture",
+  "author": "James J. Walsh",
+  "year": 1937,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-highpointsofmedi00wals-r2 rightsEvidence",
+  "readGate": "hosted",
+  "workId": "walsh-high-points-medieval-culture",
+  "editionId": "ia-highpointsofmedi00wals-r2",
+  "hostedEditionId": "ia-highpointsofmedi00wals-r2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-highpointsofmedi00wals.pdf",
+    "bytes": 22039320,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/highpointsofmedi00wals/highpointsofmedi00wals.pdf",
+    "sourceSha1": "fac61f6a16dad1e46ba0de604d3f41ceab43411c",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-highpointsofmedi00wals.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 22039320,
+     "sha256": "388caed920895273ce1a329882e69dedf8d2a7c1cd4fc86c661fc5f8e73a2d35",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 661620610,
+  "servers": [
+   "ia600604.us.archive.org",
+   "ia800604.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 26,
+  "batch": "batch-1"
+ },
+ "seq": 25
+}

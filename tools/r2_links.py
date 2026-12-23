@@ -33,8 +33,11 @@ class R2Links:
                 self.items.append({**it, 'files': files})
 
     @classmethod
-    def load(cls, path=ROOT / 'data/r2-manifest.json'):
-        return cls(json.loads(Path(path).read_text()) if Path(path).exists() else None)
+    def load(cls, path=None):
+        if path is not None:
+            return cls(json.loads(Path(path).read_text()) if Path(path).exists() else None)
+        import published
+        return cls(published.load_manifest())
 
     def scan_pages(self):
         """Items that get an "Original scan" page: a PDF scan of a book not hosted here yet."""

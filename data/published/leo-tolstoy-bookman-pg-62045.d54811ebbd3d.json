@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-62045",
+   "url": "https://bibliothecacatholica.com/downloads/epub/leo-tolstoy-bookman-pg-62045.d54811ebbd3d.epub"
+  },
+  "fringe": false,
+  "slug": "leo-tolstoy-bookman-pg-62045.d54811ebbd3d",
+  "title": "Leo Tolstoy (Bookman Booklets)",
+  "author": "G. K. Chesterton",
+  "year": 1903,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-62045 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "leo-tolstoy-bookman",
+  "editionId": "pg-62045",
+  "hostedEditionId": "pg-62045",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/leo-tolstoy-bookman-pg-62045.d54811ebbd3d.epub",
+    "bytes": 128357,
+    "sha256": "d54811ebbd3d23605611992bebbfa4f21dbc7a2a3d340548c5a47b500f3b0677",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/leo-tolstoy-bookman-pg-62045.d54811ebbd3d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/leo-tolstoy-bookman-pg-62045.d54811ebbd3d.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 128357,
+     "sha256": "d54811ebbd3d23605611992bebbfa4f21dbc7a2a3d340548c5a47b500f3b0677",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 93,
+  "batch": "batch-1"
+ },
+ "seq": 92
+}

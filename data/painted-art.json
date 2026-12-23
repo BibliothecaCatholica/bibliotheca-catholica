@@ -1,31 +1,29 @@
 {
  "note": "Painted look, December 22, 2026. Pictures used by the home hero and the reading-room head. Files are resized WebP with the checksums below.",
  "home": {
-  "title": "Saint Matthew and the angel",
-  "origin": "Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism. Not a museum work and not credited to any painter.",
-  "credit": "Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.",
-  "processing": "The dark ground was lifted to the site's oxblood (#2a0a12) with a soft mask around the figures, so the picture's edges fade into the page. The photograph-style border pixels at the very edge were cropped off.",
+  "title": "The Martyrdom of Saint James",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "1722",
+  "location": "San Stae, Venice",
+  "license": "public domain (artist died 1754)",
+  "source": "Wikimedia Commons: Giovanni Battista Piazzetta, Martyrdom of Saint James (file name to confirm; delivered as piazzetta-james.jpg)",
+  "credit": "Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.",
+  "processing": "Shown at the right of the opening on the site's oxblood (#2a0a12), its left, top, and bottom edges feathered into the ground by the page, and running off the right edge. Gentle tone curves lift the midtones and highlights, a touch of vibrance warms the reds and browns, and the darkest tones are drawn slightly toward oxblood; a very light grain prevents banding. No repainting; faces natural.",
+  "placeholder": false,
   "files": {
-   "matthew-600": {
-    "file": "assets/hero/tolle-lege-matthew-600.webp",
+   "james-600": {
+    "file": "assets/hero/home-james-600.webp",
     "width": 600,
-    "height": 800,
-    "bytes": 25972,
-    "sha256": "8744de4fa47514eb4ab1b5e0cf227983f99b6c9703bf28927941ad510322351f"
+    "height": 741,
+    "bytes": 20642,
+    "sha256": "31d103980cd284b0dadc521bfeca321cc9ba2d5f9c41b0f49e6c707432e4af3f"
    },
-   "matthew-1000": {
-    "file": "assets/hero/tolle-lege-matthew-1000.webp",
+   "james-1000": {
+    "file": "assets/hero/home-james-1000.webp",
     "width": 1000,
-    "height": 1333,
-    "bytes": 54532,
-    "sha256": "6d78f6edc943e048300f130b5e5cbe7b3d7a461d27746d73edd0d50e9e23eca6"
-   },
-   "matthew-1536": {
-    "file": "assets/hero/tolle-lege-matthew-1536.webp",
-    "width": 1536,
-    "height": 2048,
-    "bytes": 110430,
-    "sha256": "76339b9fc2ec4862df9e04a80f969e50da7907fb4844209a19c0d3c858f4ce2f"
+    "height": 1235,
+    "bytes": 68772,
+    "sha256": "7ca0bfe0667dcd9ec0b224c1bef41167499a08154610ef337fc2382fda58fba3"
    }
   }
  },
@@ -60,6 +58,46 @@
     "height": 1979,
     "bytes": 261454,
     "sha256": "ce112317bfba4f8f693aaffaad96816226b04cdfd229241fbd94c2b212833ba0"
+   }
+  }
+ },
+ "prayers": {
+  "title": "Christ on the Mount of Olives (Christus am Oelberg)",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1730",
+  "museum": "Kunsthistorisches Museum, Vienna, Gemaldegalerie, inventory 9134",
+  "source": "https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg",
+  "license": "public domain (artist died 1734); photograph from the Yorck Project DVD via Wikimedia Commons",
+  "retrieved": "2026-12-23",
+  "processing": "Source file 2024x1535 (Yorck Project). Cropped 6 px at each edge to remove the scan border. Light cleaning, no repainting: a gentle luminance curve (gamma 1.22 blended in toward the shadows only) deepened the flat gray darks, especially the trees at right, and a slight warm grade (red +3.5%, green +0.8%, blue -4.5%, strongest in the shadows) returned warmth; no sharpening; faces untouched beyond the same curve. Resized with Lanczos and encoded as WebP.",
+  "files": {
+   "ricci-640": {
+    "file": "assets/hero/prayers-ricci-640.webp",
+    "width": 640,
+    "height": 484,
+    "bytes": 23352,
+    "sha256": "187190cf98202fbfd561a80905277750f51ba74b3b41435e48aa9af4e08dfb3c"
+   },
+   "ricci-1000": {
+    "file": "assets/hero/prayers-ricci-1000.webp",
+    "width": 1000,
+    "height": 757,
+    "bytes": 49030,
+    "sha256": "c71eef0034d1b1798e651814303740ba0d97fb15febadee2da2a0c788fceec64"
+   },
+   "ricci-1400": {
+    "file": "assets/hero/prayers-ricci-1400.webp",
+    "width": 1400,
+    "height": 1060,
+    "bytes": 76698,
+    "sha256": "aac67fc24f488212e3719ecbab869bcb83c76ea27064bfb3b4cf59492e2be36e"
+   },
+   "ricci-2000": {
+    "file": "assets/hero/prayers-ricci-2000.webp",
+    "width": 2000,
+    "height": 1514,
+    "bytes": 121242,
+    "sha256": "14f8a4f1441bb7990b9d9ec0894cf455900d2d9ca17469e8444972bc2c1b45d4"
    }
   }
  }

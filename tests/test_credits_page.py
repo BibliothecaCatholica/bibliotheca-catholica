@@ -1,7 +1,7 @@
 """The "Sources and credits" page (/credits/) and the colophon at the end of each book (owner direction, November 15, 2026;
 docs/PROJECT-RULES.md rules 2, 10, and 11; docs/DESIGN.md "Notices"). Credits leave the reading and author pages for one
 page generated from data; every item keeps its full credit there, and each page links to it. Nothing is deleted."""
-import json, re, sys, unittest
+import html, json, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -94,6 +94,23 @@ class CreditsPage(unittest.TestCase):
         self.assertIn('<p class="hero-credit">', R('index.html'))  # the home engraving keeps its line; its entry is on /credits/ too
         self.assertIn('id="home-engraving"', CREDITS)
 
+
+    def test_paintings_section_is_driven_by_one_list(self):
+        self.assertIn('<h2 id="paintings">Paintings</h2>', CREDITS)
+        self.assertGreaterEqual(len(CP.PAINTINGS), 3)
+        ids = [p['id'] for p in CP.PAINTINGS]
+        self.assertEqual(len(ids), len(set(ids)))
+        for p in CP.PAINTINGS:
+            for k in CP.PAINTING_FIELDS:
+                self.assertTrue(str(p.get(k, '')).strip(), (p.get('id'), k))
+            self.assertTrue(p['href'].startswith('/'), p['id'])
+            self.assertNotRegex(' '.join(str(v) for v in p.values()), '[\u2013\u2014]', p['id'])  # no dashes or en-dashes in our copy
+            self.assertIn('<li id="' + p['id'] + '">', CREDITS)
+            self.assertIn(html.escape(p['title'], quote=True), CREDITS)
+            self.assertIn(html.escape(p['museum'], quote=True), CREDITS)
+        for anchor in ('home-engraving', 'art-library', 'art-prayers'):
+            self.assertIn('id="' + anchor + '"', CREDITS)
+        self.assertIn('inv. 9134', CREDITS); self.assertIn('Yorck Project', CREDITS)
 
     def test_counts_agree_with_their_nouns(self):
         # QA, November 21, 2026: "1 OCR confusions" and "1 paragraphs" (Do We Agree?)

@@ -16,6 +16,11 @@ class AssembleDist(unittest.TestCase):
         n = len(A.collect_paths())
         self.assertLessEqual(n, A.MAX_DIST_FILES, f'dist/ would hold {n} files; Cloudflare Pages allows 20,000 and this check stops at {A.MAX_DIST_FILES}')
 
+    def test_cover_svg_sources_do_not_ship(self):
+        paths = [p.as_posix() for p in A.collect_paths()]
+        self.assertFalse([p for p in paths if p.startswith('assets/covers/') and p.endswith('.svg')])
+        self.assertTrue([p for p in paths if p.startswith('assets/covers/') and p.endswith('.webp')])
+
     def test_hosting_records_do_not_ship(self):
         self.assertFalse(any(str(p).startswith('data/published/') for p in A.collect_paths()))
 

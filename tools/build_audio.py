@@ -26,6 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import published  # noqa: E402
 FILES = 'https://files.bibliothecacatholica.com/'
 VOICES = {  # voice id -> (name shown, Kokoro language code): every British Kokoro voice, so the narrators can change
     'bm_fable': ('Fable', 'b'), 'bm_daniel': ('Daniel', 'b'), 'bm_george': ('George', 'b'), 'bm_lewis': ('Lewis', 'b'),
@@ -230,7 +231,7 @@ def main(argv=None):
     client = None
     if a.upload:
         import r2_upload
-        client = r2_upload.client_from_env(json.loads((ROOT / 'data/r2-manifest.json').read_text()))
+        client = r2_upload.client_from_env(published.load_manifest())
     if a.script:
         lines = []
         for i, (title, body) in enumerate(secs, 1):
@@ -262,10 +263,10 @@ def main(argv=None):
             got, n, ctype, cache = client.get(key)
             if got != digest or n != len(data):
                 sys.exit('verification failed after upload: ' + key)
-        t = {'n': i, 't': title, 'mp3': FILES + key, 's': secs_n, 'r': name + ' (synthetic voice)'}
+        t = {'n': i, 't': title, 'mp3': FILES + key, 's': secs_n, 'r': 'A synthetic voice'}
         tracks.append(t)
         print('%02d %-50s %6ds %s' % (i, title[:50], secs_n, 'uploaded' if client else 'local'))
-    rec = {'id': rid, 'work': a.work, 'edition': ed['id'], 'title': 'Read by %s (synthetic voice)' % name, 'voice': a.voice,
+    rec = {'id': rid, 'work': a.work, 'edition': ed['id'], 'title': 'Read by a synthetic voice', 'voice': a.voice,
            'url': '/work/%s/' % a.work, 'lang': 'English', 'time': clock(total), 'tracks': len(tracks), 'own': True}
     playlist = {'id': rid, 'title': rec['title'], 'url': rec['url'], 'sections': tracks}
     if a.record:

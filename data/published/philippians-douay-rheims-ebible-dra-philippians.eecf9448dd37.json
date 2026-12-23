@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-philippians",
+   "url": "https://bibliothecacatholica.com/downloads/epub/philippians-douay-rheims-ebible-dra-philippians.eecf9448dd37.epub"
+  },
+  "fringe": false,
+  "slug": "philippians-douay-rheims-ebible-dra-philippians.eecf9448dd37",
+  "title": "The Epistle of St. Paul to the Philippians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-philippians (data/library.json)",
+  "readGate": "hosted",
+  "workId": "philippians-douay-rheims",
+  "editionId": "ebible-dra-philippians",
+  "hostedEditionId": "ebible-dra-philippians",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/philippians-douay-rheims-ebible-dra-philippians.eecf9448dd37.epub",
+    "bytes": 59975,
+    "sha256": "eecf9448dd378688c9b3fef01b51e76634e7e4c0805b8b5bed3e5b324c9d4f09",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/philippians-douay-rheims-ebible-dra-philippians.eecf9448dd37.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/philippians-douay-rheims-ebible-dra-philippians.eecf9448dd37.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 59975,
+     "sha256": "eecf9448dd378688c9b3fef01b51e76634e7e4c0805b8b5bed3e5b324c9d4f09",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 57,
+  "batch": "batch-1"
+ },
+ "seq": 56
+}

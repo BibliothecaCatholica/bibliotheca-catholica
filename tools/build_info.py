@@ -7,7 +7,7 @@ def normalized_template(s):
     s=re.sub(r'<main id="main".*?</main>','<main id="main"></main>',s,flags=re.S)
     s=re.sub(r'<!-- jsonld:start -->.*?<!-- jsonld:end -->','',s,flags=re.S)
     s=re.sub(r'(<span id="gen">).*?(</span>)',r'\1\2',s)
-    s=re.sub(r'(<span id="build-id">).*?(</span>)',r'\1\2',s)
+    s=re.sub(r'(<meta name="build" content=")[^"]*(")',r'\1\2',s)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]+','data/site-copy.js',s)
     return s
 def snapshot(hub,lib):
@@ -30,5 +30,5 @@ def stamp(template,snapshot):
     info={'id':build,'sourceRepository':REPO,'dataSnapshot':snapshot,'note':'Content fingerprint, not a commit SHA or a claim that every record was reviewed on this date.','sha256':digests}
     (ROOT/'build.json').write_text(json.dumps(info,indent=2,sort_keys=True)+'\n')
     template=re.sub(r'(<span id="gen">).*?(</span>)',lambda m:m[1]+snapshot+m[2],template)
-    template=re.sub(r'(<span id="build-id">).*?(</span>)',lambda m:m[1]+build+m[2],template)
+    template=re.sub(r'(<meta name="build" content=")[^"]*(")',lambda m:m[1]+build+m[2],template)  # in the page source only
     return template

@@ -56,7 +56,7 @@ def policy_html(counts,total):
      '<section class="panel policy"><h2>Listing is not endorsement</h2>'
      '<p>The Isidore Index mirrors the catalogue of a third-party library, <a href="https://isidore.co/calibre" target="_blank" rel="noopener">isidore.co</a>, with its records imported as supplied. '
      'A book’s presence in the Index, in search results, or in the open data is not a recommendation, an endorsement, or a judgment that it is free of error. '
-     'Our own recommendations are the hand-picked shelves: <a href="#/library">Discover &amp; Read</a>, <a href="#/editions">Editions &amp; Translations</a>, and the <a href="#/reading">Reading Lists</a>.</p>'
+     'Our own recommendations are the hand-picked shelves: <a href="#/library">the reading room</a>, <a href="#/editions">Editions &amp; Translations</a>, and the <a href="#/reading">Reading Lists</a>.</p>'
      '<h2>Context notes on flagged records</h2>'
      '<p>Some records in the Index contain antisemitic conspiracy claims, conspiracy-theory history, or positions the Church does not accept, such as sedevacantism. '
      'We do not remove them: they remain available for historical study and research, and files stay on isidore.co. Instead, each flagged record carries a short, factual context note, this policy’s disclaimer, and a link back to this page. '

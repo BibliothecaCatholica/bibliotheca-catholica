@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-13342-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/robert-browning-pg-13342-r2.6be1f91f3759.epub"
+  },
+  "fringe": false,
+  "slug": "robert-browning-pg-13342-r2.6be1f91f3759",
+  "title": "Robert Browning",
+  "author": "G. K. Chesterton",
+  "year": 1903,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-13342-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "robert-browning",
+  "editionId": "pg-13342-r2",
+  "hostedEditionId": "pg-13342-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/robert-browning-pg-13342-r2.6be1f91f3759.epub",
+    "bytes": 421516,
+    "sha256": "6be1f91f3759002fc070beea6f969c558f53e6c8dcb9121ea3dd5c321b106065",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/robert-browning-pg-13342-r2.6be1f91f3759.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/robert-browning-pg-13342-r2.6be1f91f3759.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 421516,
+     "sha256": "6be1f91f3759002fc070beea6f969c558f53e6c8dcb9121ea3dd5c321b106065",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 191,
+  "batch": "batch-1"
+ },
+ "seq": 190
+}

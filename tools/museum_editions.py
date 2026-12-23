@@ -51,18 +51,19 @@ def edition_page(m, w):
     quote = ''
     if m.get('line'):
         quote = ('<blockquote class="museum-quote"><p>' + E(m['line']) + '</p>'
-                 + ('<footer lang="la"><i>' + E(m['lineLatin']) + '</i></footer>' if m.get('lineLatin') else '') + '</blockquote>')
+                 + ('<footer lang="la"><i>' + E(m['lineLatin']) + '</i></footer>' if m.get('lineLatin') else '')
+                 + ('<footer>' + E(m['lineRef']) + '</footer>' if m.get('lineRef') else '') + '</blockquote>')
     notes = ''
     if m.get('workNote'):
         notes += '<p><span class="mt-k">A note on the work</span> ' + E(m['workNote']) + '</p>'
     if m.get('textSource'):
         notes += '<p><span class="mt-k">Text</span> ' + E(m['textSource']) + '</p>'
-    back = ('<p class="kc-quote">\u201c' + E(m['line']) + '\u201d</p><p class="kc-by">' + E(w['author']) + ', ' + E(w['title']) + '</p>'
+    back = ('<p class="kc-quote">\u201c' + E(m['line']) + '\u201d</p><p class="kc-by">' + (E(m['lineRef']) + '. ' if m.get('lineRef') else '') + E(w['author']) + ', ' + E(w['title']) + '</p>'
             + ('<p class="kc-la" lang="la"><i>' + E(m['lineLatin']) + '</i></p>' if m.get('lineLatin') else '')
             if m.get('line') else '<p class="kc-quote">' + E(main) + '</p><p class="kc-by">' + E(w['author']) + '</p>')
     short = a['holder'].split(',')[0]
     return ('<div class="museum-page"><div class="page-head"><div class="eyebrow">Museum edition</div><h1>' + E(w['title']) + '</h1><p class="lede">' + E(w['author'])
-            + '. The same text, with a museum cover.</p></div>'
+            + '. The same text as our free reading edition, with a museum cover.</p></div>'
             '<div class="museum-grid"><div>' + cover_html(m, w) + '<p class="museum-cap">' + credit_line(m) + '</p></div>'
             '<div class="museum-text">' + quote
             + '<p>' + E(a.get('fit', '')) + '</p>'
@@ -85,7 +86,7 @@ def index_page(libw):
     for m in load():
         w = libw[m['workId']]
         rows.append('<li class="museum-card"><a href="/museum-editions/' + E(m['workId']) + '/">' + cover_html(m, w, 'mcover mc-small') + '<span class="mc-name">' + E(w['title']) + '</span><span class="mc-by">' + E(w['author']) + '</span></a></li>')
-    return ('<div class="page-head"><div class="eyebrow">Preview</div><h1>Museum Editions</h1><p class="lede">A small, curated line: the same hosted texts, each with a cover from an open-access museum work. The standard covers stay as they are.</p></div>'
+    return ('<div class="page-head"><h1>Museum Editions</h1><p class="lede">A small, curated line: the same hosted texts, each with a cover from an open-access museum work.</p></div>'
             '<ul class="museum-list">' + ''.join(rows) + '</ul>')
 
 

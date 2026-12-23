@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-2134-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub"
+  },
+  "fringe": false,
+  "slug": "utopia-usurers-pg-2134-r2.4658f48799b0",
+  "title": "Utopia of Usurers and Other Essays",
+  "author": "G. K. Chesterton",
+  "year": 1917,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-2134-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "utopia-usurers",
+  "editionId": "pg-2134-r2",
+  "hostedEditionId": "pg-2134-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub",
+    "bytes": 244795,
+    "sha256": "4658f48799b0e3b9d604296a750030b01dc162a066d979307a53f8904fab03ec",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 244795,
+     "sha256": "4658f48799b0e3b9d604296a750030b01dc162a066d979307a53f8904fab03ec",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 144,
+  "batch": "batch-1"
+ },
+ "seq": 143
+}

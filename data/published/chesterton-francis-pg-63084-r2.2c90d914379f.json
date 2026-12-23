@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-63084-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-francis-pg-63084-r2.2c90d914379f.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-francis-pg-63084-r2.2c90d914379f",
+  "title": "Saint Francis of Assisi",
+  "author": "G. K. Chesterton",
+  "year": 1923,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-63084-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-francis",
+  "editionId": "pg-63084-r2",
+  "hostedEditionId": "pg-63084-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-francis-pg-63084-r2.2c90d914379f.epub",
+    "bytes": 478864,
+    "sha256": "2c90d914379f6571cd326040823345a27e86ce3458c6a2c3b1f4936f8ff7fec0",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-francis-pg-63084-r2.2c90d914379f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-francis-pg-63084-r2.2c90d914379f.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 478864,
+     "sha256": "2c90d914379f6571cd326040823345a27e86ce3458c6a2c3b1f4936f8ff7fec0",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 208,
+  "batch": "batch-1"
+ },
+ "seq": 207
+}

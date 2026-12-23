@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
+import published  # noqa: E402
 import structure_text as ST  # noqa: E402
 from notices import PG_LINE  # noqa: E402
 
@@ -82,8 +83,8 @@ class PublishedEpub(unittest.TestCase):
             self.assertNotIn('review copy', text.lower(), ed)  # the pilot's review-copy marker (the phrase "not published" occurs in Newman's text)
 
     def test_typeset_pdfs_are_recorded_for_the_current_epub(self):
-        P = json.loads((ROOT / 'data/pdfs.json').read_text())['pdfs']
-        base = json.loads((ROOT / 'data/r2-manifest.json').read_text())['publicBase']
+        P = published.load_pdfs()['pdfs']
+        base = published.load_manifest()['publicBase']
         for ed, p in P.items():
             self.assertIn(ed, M)
             self.assertEqual(p['epubSha256'], M[ed]['sha256'], ed + ': the EPUB changed; rebuild its PDF (tools/publish_pdfs.py)')

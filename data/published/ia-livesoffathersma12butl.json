@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "livesoffathersma12butl",
+   "url": "https://archive.org/details/livesoffathersma12butl"
+  },
+  "fringe": false,
+  "slug": "ia-livesoffathersma12butl",
+  "title": "The Life of St. Eulalia of Merida",
+  "author": "Alban Butler",
+  "year": 1756,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1756, before 1931",
+  "readGate": "hosted",
+  "workId": "butler-eulalia-merida",
+  "editionId": "ia-butler-1842-eulalia",
+  "hostedEditionId": "ia-butler-1842-eulalia",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-livesoffathersma12butl.pdf",
+    "bytes": 34183983,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/livesoffathersma12butl/livesoffathersma12butl.pdf",
+    "sourceSha1": "0d2ee3b12be0e01ce07721cf6164477b8acaa8e0",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-livesoffathersma12butl.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 34183983,
+     "sha256": "69e79835cab755086dfa17d04e77389dbeda998925eed101075b673d13436f7a",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 657341120,
+  "servers": [
+   "ia600805.us.archive.org",
+   "ia800805.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 29,
+  "batch": "batch-1"
+ },
+ "seq": 28
+}

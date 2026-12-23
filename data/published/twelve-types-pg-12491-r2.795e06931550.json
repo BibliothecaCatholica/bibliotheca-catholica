@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-12491-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/twelve-types-pg-12491-r2.795e06931550.epub"
+  },
+  "fringe": false,
+  "slug": "twelve-types-pg-12491-r2.795e06931550",
+  "title": "Twelve Types",
+  "author": "G. K. Chesterton",
+  "year": 1902,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-12491-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "twelve-types",
+  "editionId": "pg-12491-r2",
+  "hostedEditionId": "pg-12491-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/twelve-types-pg-12491-r2.795e06931550.epub",
+    "bytes": 193611,
+    "sha256": "795e069315506ac7cc8ef0ff438539ea3685c03b268af3a5c365102cea455809",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/twelve-types-pg-12491-r2.795e06931550.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/twelve-types-pg-12491-r2.795e06931550.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 193611,
+     "sha256": "795e069315506ac7cc8ef0ff438539ea3685c03b268af3a5c365102cea455809",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 127,
+  "batch": "batch-1"
+ },
+ "seq": 125
+}

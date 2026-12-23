@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-35115-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/wine-water-song-pg-35115-r2.706a929cff53.epub"
+  },
+  "fringe": false,
+  "slug": "wine-water-song-pg-35115-r2.706a929cff53",
+  "title": "Wine, Water, and Song",
+  "author": "G. K. Chesterton",
+  "year": 1915,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-35115-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "wine-water-song",
+  "editionId": "pg-35115-r2",
+  "hostedEditionId": "pg-35115-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/wine-water-song-pg-35115-r2.706a929cff53.epub",
+    "bytes": 70437,
+    "sha256": "706a929cff53ca4b8bde8aaefdfc31b91ae7529217b826c3dfdee230cc1ae1ee",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/wine-water-song-pg-35115-r2.706a929cff53.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/wine-water-song-pg-35115-r2.706a929cff53.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 70437,
+     "sha256": "706a929cff53ca4b8bde8aaefdfc31b91ae7529217b826c3dfdee230cc1ae1ee",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 70,
+  "batch": "batch-1"
+ },
+ "seq": 68
+}

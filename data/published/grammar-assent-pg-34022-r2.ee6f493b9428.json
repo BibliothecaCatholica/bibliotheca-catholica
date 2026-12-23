@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-34022-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/grammar-assent-pg-34022-r2.ee6f493b9428.epub"
+  },
+  "fringe": false,
+  "slug": "grammar-assent-pg-34022-r2.ee6f493b9428",
+  "title": "An Essay in Aid of a Grammar of Assent",
+  "author": "John Henry Newman",
+  "year": 1874,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-34022-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "grammar-assent",
+  "editionId": "pg-34022-r2",
+  "hostedEditionId": "pg-34022-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/grammar-assent-pg-34022-r2.ee6f493b9428.epub",
+    "bytes": 984082,
+    "sha256": "ee6f493b94280fc361cde27cfcc3eea1c46f1d96414596625d3300df7faa693d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/grammar-assent-pg-34022-r2.ee6f493b9428.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/grammar-assent-pg-34022-r2.ee6f493b9428.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 984082,
+     "sha256": "ee6f493b94280fc361cde27cfcc3eea1c46f1d96414596625d3300df7faa693d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 286,
+  "batch": "batch-1"
+ },
+ "seq": 284
+}

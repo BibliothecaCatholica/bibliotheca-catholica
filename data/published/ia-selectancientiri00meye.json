@@ -1,0 +1,60 @@
+{
+ "pdf": {
+  "epubSha256": "0f57c0345653bf1a3c51b5329bcda147e386fa5430fe53ae82a9ffd69b55b14f",
+  "key": "pdf/meyer-ancient-irish-poetry-ia-selectancientiri00meye.41d34a02e2d2.pdf",
+  "sha256": "41d34a02e2d214bee488985651c0a0c8f93d1952621ff3dbd5e88185d524e6e7",
+  "size": 861022,
+  "url": "https://files.bibliothecacatholica.com/pdf/meyer-ancient-irish-poetry-ia-selectancientiri00meye.41d34a02e2d2.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "selectancientiri00meye",
+   "url": "https://archive.org/details/selectancientiri00meye"
+  },
+  "fringe": false,
+  "slug": "ia-selectancientiri00meye",
+  "title": "Selections from Ancient Irish Poetry",
+  "author": "Kuno Meyer",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1911, before 1931",
+  "readGate": "hosted",
+  "workId": "meyer-ancient-irish-poetry",
+  "editionId": "ia-selectancientiri00meye",
+  "hostedEditionId": "ia-selectancientiri00meye",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-selectancientiri00meye.pdf",
+    "bytes": 4636723,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/selectancientiri00meye/selectancientiri00meye.pdf",
+    "sourceSha1": "67847e714c602c0fc346f00e93c9dab4d5a435f1",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-selectancientiri00meye.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 4636723,
+     "sha256": "b68ca9fb8e5dbcc474f66331d0a6f6ecce4f9d555b64d55108a6902695e5637d",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 120588159,
+  "servers": [
+   "ia600602.us.archive.org",
+   "ia800602.us.archive.org"
+  ],
+  "readGateScore": 99.98,
+  "readGateNote": "hand pass on draft PR #159; hosting PR #163 (QA then merge)",
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 9,
+  "batch": "batch-1"
+ },
+ "seq": 8
+}

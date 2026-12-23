@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-tobias",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-tobias-douay-rheims-ebible-dra-tobias.a9a238c40003.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-tobias-douay-rheims-ebible-dra-tobias.a9a238c40003",
+  "title": "The Book of Tobias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-tobias (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-tobias-douay-rheims",
+  "editionId": "ebible-dra-tobias",
+  "hostedEditionId": "ebible-dra-tobias",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-tobias-douay-rheims-ebible-dra-tobias.a9a238c40003.epub",
+    "bytes": 85044,
+    "sha256": "a9a238c4000328bca6cff33157caa96a3d3ff58c18e032064e4e414fd8efb63d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-tobias-douay-rheims-ebible-dra-tobias.a9a238c40003.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-tobias-douay-rheims-ebible-dra-tobias.a9a238c40003.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 85044,
+     "sha256": "a9a238c4000328bca6cff33157caa96a3d3ff58c18e032064e4e414fd8efb63d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 75,
+  "batch": "batch-1"
+ },
+ "seq": 73
+}

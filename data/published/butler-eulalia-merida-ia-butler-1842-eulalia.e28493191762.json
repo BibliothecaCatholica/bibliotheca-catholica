@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-butler-1842-eulalia",
+   "url": "https://bibliothecacatholica.com/downloads/epub/butler-eulalia-merida-ia-butler-1842-eulalia.e28493191762.epub"
+  },
+  "fringe": false,
+  "slug": "butler-eulalia-merida-ia-butler-1842-eulalia.e28493191762",
+  "title": "The Life of St. Eulalia of Merida",
+  "author": "Alban Butler",
+  "year": 1756,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-butler-1842-eulalia (data/library.json)",
+  "readGate": "hosted",
+  "workId": "butler-eulalia-merida",
+  "editionId": "ia-butler-1842-eulalia",
+  "hostedEditionId": "ia-butler-1842-eulalia",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/butler-eulalia-merida-ia-butler-1842-eulalia.e28493191762.epub",
+    "bytes": 266567,
+    "sha256": "e2849319176232996ad8834b910f33a123fb43d97cbfff4188ce4f36929e0979",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/butler-eulalia-merida-ia-butler-1842-eulalia.e28493191762.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/butler-eulalia-merida-ia-butler-1842-eulalia.e28493191762.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 266567,
+     "sha256": "e2849319176232996ad8834b910f33a123fb43d97cbfff4188ce4f36929e0979",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 147,
+  "batch": "batch-1"
+ },
+ "seq": 145
+}

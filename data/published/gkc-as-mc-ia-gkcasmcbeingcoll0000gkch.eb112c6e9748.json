@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-gkcasmcbeingcoll0000gkch",
+   "url": "https://bibliothecacatholica.com/downloads/epub/gkc-as-mc-ia-gkcasmcbeingcoll0000gkch.eb112c6e9748.epub"
+  },
+  "fringe": false,
+  "slug": "gkc-as-mc-ia-gkcasmcbeingcoll0000gkch.eb112c6e9748",
+  "title": "G.K.C. as M.C.",
+  "author": "G. K. Chesterton",
+  "year": 1929,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-gkcasmcbeingcoll0000gkch (data/library.json)",
+  "readGate": "hosted",
+  "workId": "gkc-as-mc",
+  "editionId": "ia-gkcasmcbeingcoll0000gkch",
+  "hostedEditionId": "ia-gkcasmcbeingcoll0000gkch",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/gkc-as-mc-ia-gkcasmcbeingcoll0000gkch.eb112c6e9748.epub",
+    "bytes": 559043,
+    "sha256": "eb112c6e9748a41fd8c92c122704b1609e058fe6c66ca593a36d211a23f55464",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/gkc-as-mc-ia-gkcasmcbeingcoll0000gkch.eb112c6e9748.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/gkc-as-mc-ia-gkcasmcbeingcoll0000gkch.eb112c6e9748.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 559043,
+     "sha256": "eb112c6e9748a41fd8c92c122704b1609e058fe6c66ca593a36d211a23f55464",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 224,
+  "batch": "batch-1"
+ },
+ "seq": 222
+}

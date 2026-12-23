@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "30081003676057",
+   "url": "https://archive.org/details/30081003676057"
+  },
+  "fringe": false,
+  "slug": "ia-30081003676057",
+  "title": "Five Types",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1910, before 1931",
+  "readGate": "hosted",
+  "workId": "chesterton-five-types",
+  "editionId": "ia-30081003676057-c1",
+  "hostedEditionId": "ia-30081003676057-c1",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-30081003676057.pdf",
+    "bytes": 2276503,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/30081003676057/30081003676057.pdf",
+    "sourceSha1": "4d457ee30531e5b9f347b92d3be467a6eb74cb0f",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-30081003676057.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 11952553,
+  "servers": [
+   "ia600901.us.archive.org",
+   "ia800901.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 2,
+  "batch": "batch-1"
+ },
+ "seq": 1
+}

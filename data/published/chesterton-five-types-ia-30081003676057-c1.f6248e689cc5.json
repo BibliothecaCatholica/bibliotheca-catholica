@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-30081003676057-c1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-five-types-ia-30081003676057-c1.f6248e689cc5.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-five-types-ia-30081003676057-c1.f6248e689cc5",
+  "title": "Five Types",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-30081003676057-c1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-five-types",
+  "editionId": "ia-30081003676057-c1",
+  "hostedEditionId": "ia-30081003676057-c1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-five-types-ia-30081003676057-c1.f6248e689cc5.epub",
+    "bytes": 88091,
+    "sha256": "f6248e689cc51fba4c5bb721328179ebd5f67397271cd4af1582b9116a2e80f2",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-five-types-ia-30081003676057-c1.f6248e689cc5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-five-types-ia-30081003676057-c1.f6248e689cc5.epub",
+    "upload": {
+     "at": "2026-12-22",
+     "batch": "batch-1",
+     "bytes": 88091,
+     "sha256": "f6248e689cc51fba4c5bb721328179ebd5f67397271cd4af1582b9116a2e80f2",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 77,
+  "batch": "batch-1"
+ },
+ "seq": 75
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-saintbernardlove00bernuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.4ab680ad962c.epub"
+  },
+  "fringe": false,
+  "slug": "bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.4ab680ad962c",
+  "title": "On the Love of God",
+  "author": "Bernard of Clairvaux",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-saintbernardlove00bernuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "bernard-on-the-love-of-god",
+  "editionId": "ia-saintbernardlove00bernuoft",
+  "hostedEditionId": "ia-saintbernardlove00bernuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.4ab680ad962c.epub",
+    "bytes": 486807,
+    "sha256": "4ab680ad962cdd57c82d69c65450c5e7db5ff93d648c27b35deeed8b83449e84",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.4ab680ad962c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/bernard-on-the-love-of-god-ia-saintbernardlove00bernuoft.4ab680ad962c.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 486807,
+     "sha256": "4ab680ad962cdd57c82d69c65450c5e7db5ff93d648c27b35deeed8b83449e84",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 212,
+  "batch": "batch-1"
+ },
+ "seq": 210
+}

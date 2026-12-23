@@ -214,7 +214,7 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertEqual(sec.count(DLINE), 1)  # the page's one line sits beside its first affiliate link
         self.assertEqual(m.count('class="disclosure'), 1)
         app = (ROOT / 'app.js').read_text(encoding='utf-8')
-        self.assertIn("$('#rs-q').closest('.toolbar').before(box);oneDiscl();", app)  # the lazy desk keeps one line in the app too
+        self.assertIn("$('#rs-q').closest('.toolbar').before(box);$('#rs-out').insertAdjacentHTML('afterend',d.partner);oneDiscl();", app)  # the lazy desk keeps one line in the app too
         self.assertNotIn('donation', m.lower())
         self.assertNotIn('support the library', m.lower())
 
@@ -277,7 +277,7 @@ class AffiliateLinkTests(unittest.TestCase):
     def test_support_names_the_tool_apart_from_donations(self):
         sc = jsvar('data/site-copy.js', 'SITE_COPY')
         note = sc['supportTools']
-        self.assertIn('<h2 class="sup-h">Tools we support</h2>', note)
+        self.assertIn('<h2 class="sup-h">A tool we recommend</h2>', note)
         self.assertIn('Magisterium AI', note)
         self.assertNotIn(MAG, note); self.assertNotIn('sponsored', note)  # no referral link on /support/
         self.assertIn('not a donation to the library', note)

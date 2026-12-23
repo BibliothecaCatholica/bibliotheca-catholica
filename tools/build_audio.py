@@ -263,10 +263,10 @@ def main(argv=None):
             got, n, ctype, cache = client.get(key)
             if got != digest or n != len(data):
                 sys.exit('verification failed after upload: ' + key)
-        t = {'n': i, 't': title, 'mp3': FILES + key, 's': secs_n, 'r': name + ' (synthetic voice)'}
+        t = {'n': i, 't': title, 'mp3': FILES + key, 's': secs_n, 'r': 'A synthetic voice'}
         tracks.append(t)
         print('%02d %-50s %6ds %s' % (i, title[:50], secs_n, 'uploaded' if client else 'local'))
-    rec = {'id': rid, 'work': a.work, 'edition': ed['id'], 'title': 'Read by %s (synthetic voice)' % name, 'voice': a.voice,
+    rec = {'id': rid, 'work': a.work, 'edition': ed['id'], 'title': 'Read by a synthetic voice', 'voice': a.voice,
            'url': '/work/%s/' % a.work, 'lang': 'English', 'time': clock(total), 'tracks': len(tracks), 'own': True}
     playlist = {'id': rid, 'title': rec['title'], 'url': rec['url'], 'sections': tracks}
     if a.record:

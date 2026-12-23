@@ -2631,3 +2631,33 @@ body main .page-head.has-art .page-art.painted img{width:100%;height:100%;min-he
   body .home-hero .hero-credit{position:absolute;grid-area:auto;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);max-width:min(42vw,46rem);padding:0;text-align:left;font-size:13px;opacity:.85}
 }
 /* ==============================================================
+/* Prayers: a wide scene (December 23, 2026). Ricci's painting spans the whole width and melts into the oxblood on every side; the title lies over its dark
+   lower left, clear of the angel and of Christ, and the lede and credit sit just under the picture. Both figures (angel and Christ) stay in view. */
+body{--wb-h:clamp(600px,56vw,880px)}
+@media(min-width:901px){
+  body main .page-head.has-art:has(.page-art.wide){display:block;height:auto;min-height:0;position:relative;padding:calc(var(--wb-h) - 150px) 48px 64px max(20vw,48px);margin-bottom:var(--s-4);background:var(--pv-ox,#2a0a12);color:#faf6ec}
+  body main .page-head.has-art .page-art.wide{position:absolute;top:0;left:0;right:0;bottom:auto;width:100%;max-width:none;height:var(--wb-h);margin:0}
+  body main .page-head.has-art .page-art.wide img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 40%;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
+    mask-composite:intersect}
+  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){text-shadow:0 1px 18px #2a0a12,0 0 6px #2a0a12}
+  body main .page-head.has-art:has(.page-art.wide) .eyebrow{padding-top:0;margin:0}
+  body main .page-head.has-art:has(.page-art.wide) h1{font-size:clamp(48px,4.9vw,86px);white-space:nowrap;margin:0!important;max-width:none}
+  body main .page-head.has-art:has(.page-art.wide) .lede{max-width:46rem;margin:var(--s-5) 0 0 calc(48px - max(20vw,48px))!important;padding-left:0;text-shadow:none}
+  body main .page-head.has-art:has(.page-art.wide) .painted-credit{position:absolute;bottom:14px;left:48px;right:auto;top:auto;max-width:min(52rem,90vw);margin:0;padding:0;text-align:left;font-size:12.5px;z-index:1;color:#e8dccb;opacity:1;text-shadow:none}
+  body main .page-head.has-art:has(.page-art.wide) .painted-credit a{color:#f4d58a}
+}
+@media(max-width:900px){
+  body main .page-head.has-art:has(.page-art.wide){height:auto;min-height:0;padding:0 0 var(--s-3);background:var(--pv-ox,#2a0a12)}
+  body main .page-head.has-art .page-art.wide{display:block;position:relative;inset:auto;width:100%;height:auto;margin:calc(var(--pv-tb) - 8px) 0 0;grid-area:auto}
+  body main .page-head.has-art .page-art.wide img{position:static;inset:auto;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1.32;object-fit:cover;object-position:50% 50%;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);mask-composite:intersect}
+  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){padding-left:20px;padding-right:20px}
+  body main .page-head.has-art:has(.page-art.wide) .eyebrow{margin:-44px 0 0!important;padding-top:0;position:relative}
+  body main .page-head.has-art:has(.page-art.wide) h1{margin:0!important;font-size:clamp(44px,12vw,60px);position:relative}
+  body main .page-head.has-art:has(.page-art.wide) :is(.lede,.painted-credit){margin-left:0!important;max-width:none}
+}

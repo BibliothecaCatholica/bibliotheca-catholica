@@ -62,5 +62,45 @@
     "sha256": "ce112317bfba4f8f693aaffaad96816226b04cdfd229241fbd94c2b212833ba0"
    }
   }
+ },
+ "prayers": {
+  "title": "Christ on the Mount of Olives (Christus am Oelberg)",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1730",
+  "museum": "Kunsthistorisches Museum, Vienna, Gemaldegalerie, inventory 9134",
+  "source": "https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg",
+  "license": "public domain (artist died 1734); photograph from the Yorck Project DVD via Wikimedia Commons",
+  "retrieved": "2026-12-23",
+  "processing": "Source file 2024x1535 (Yorck Project). Cropped 6 px at each edge to remove the scan border. Light cleaning, no repainting: a gentle luminance curve (gamma 1.22 blended in toward the shadows only) deepened the flat gray darks, especially the trees at right, and a slight warm grade (red +3.5%, green +0.8%, blue -4.5%, strongest in the shadows) returned warmth; no sharpening; faces untouched beyond the same curve. Resized with Lanczos and encoded as WebP.",
+  "files": {
+   "ricci-640": {
+    "file": "assets/hero/prayers-ricci-640.webp",
+    "width": 640,
+    "height": 484,
+    "bytes": 23352,
+    "sha256": "187190cf98202fbfd561a80905277750f51ba74b3b41435e48aa9af4e08dfb3c"
+   },
+   "ricci-1000": {
+    "file": "assets/hero/prayers-ricci-1000.webp",
+    "width": 1000,
+    "height": 757,
+    "bytes": 49030,
+    "sha256": "c71eef0034d1b1798e651814303740ba0d97fb15febadee2da2a0c788fceec64"
+   },
+   "ricci-1400": {
+    "file": "assets/hero/prayers-ricci-1400.webp",
+    "width": 1400,
+    "height": 1060,
+    "bytes": 76698,
+    "sha256": "aac67fc24f488212e3719ecbab869bcb83c76ea27064bfb3b4cf59492e2be36e"
+   },
+   "ricci-2000": {
+    "file": "assets/hero/prayers-ricci-2000.webp",
+    "width": 2000,
+    "height": 1514,
+    "bytes": 121242,
+    "sha256": "14f8a4f1441bb7990b9d9ec0894cf455900d2d9ca17469e8444972bc2c1b45d4"
+   }
+  }
  }
 }

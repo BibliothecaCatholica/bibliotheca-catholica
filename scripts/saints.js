@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='82a551a534';
+  var VER='dfdd7efbd4';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -83,6 +83,7 @@
     var tiles=[['#/timeline/saints','T','Historical timeline','Follow saints through the centuries and open their writings, biographies, and sources.',''],
       ['#/saints/calendar','◷','Calendar','The year day by day, with the date each saint is listed by Vatican News, and other calendars labelled.',''],
       ['#/saints/az','A','A–Z','Every saint in the guide by name, with other names and spellings.',D.saints.length],
+      ['#/saints/patrons','P','Patron saints','Who is patron of what: trades, places, and causes, each linked to the saint and the page that names it.',D.saints.filter(function(x){return x.pf&&x.pf.patron&&x.pf.patron.length}).length],
       ['#/saints/writers','✎','Writers who are saints','Saints, blesseds, and venerables whose own books are in the library.',n[1]],
       ['#/saints/books','❦','The hagiography shelf','Butler, Baring-Gould, the Golden Legend, the Roman Martyrology (1897), and more, all public domain.',D.shelf.length],
       ['#/saints/legend','?','Saints of legend','Saints whose stories come mostly from tradition, and what that does and does not mean.',n[3]],
@@ -94,6 +95,15 @@
     h+='<h2 class="saint-ways-h">Begin with</h2><ul class="saint-gallery">'+begin.map(function(s){return '<li><a class="sg-arch" href="'+href(s)+'" aria-hidden="true" tabindex="-1"><img src="/assets/home-portraits/'+s.id+'.webp" width="600" height="840" loading="lazy" decoding="async" alt=""></a><p class="sg-n"><a href="'+href(s)+'">'+esc(s.name)+'</a></p><p class="sg-d">'+esc(years(s))+'</p></li>'}).join('')+'</ul><p class="saint-all"><a href="#/saints/az">All '+D.saints.length+' saints, A to Z</a></p>';
     h+=(root.SITE_COPY&&root.SITE_COPY.studyAsks&&root.SITE_COPY.studyAsks.saints)||'';
     render(h,'saints');wireSearch();if(root.BCTodayLine)root.BCTodayLine(document.getElementById('saints-today'))}
+  /* Patron index: every patronage line on a saint page (from the saints calendar facts), grouped A to Z by what it is for. */
+  function patrons(render,letter){var M={};D.saints.forEach(function(s){((s.pf||{}).patron||[]).forEach(function(t){var k=t.toLowerCase();(M[k]=M[k]||{t:t,s:[]}).s.push(s)})});
+    var key2=function(t){return t.toLowerCase().replace(/^(against|for|of)\s+/,'')},items=Object.keys(M).map(function(k){return M[k]}).sort(function(a,b){return key2(a.t).localeCompare(key2(b.t))||a.t.localeCompare(b.t)});
+    var L={};items.forEach(function(it){var c=key2(it.t).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(it)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();
+    var shown=letter&&L[letter]?[letter]:ks;
+    var h=crumbs()+head('Sancti · Patrons','Patron saints',items.length+' patronages across '+D.saints.filter(function(x){return x.pf&&x.pf.patron&&x.pf.patron.length}).length+' saints, as listed on each saint page with its source. A patronage is a tradition of devotion, not a doctrine.')+
+      '<nav class="az-bar" aria-label="Letters"><a href="#/saints/patrons"'+(!letter?' aria-current="true"':'')+'>All</a>'+ks.map(function(k){return '<a href="#/saints/patrons/'+k+'"'+(k===letter?' aria-current="true"':'')+'>'+k+'</a>'}).join('')+'</nav>'+
+      shown.map(function(k){return '<section class="pat-grp"><h2>'+k+'</h2><dl class="pat-list">'+L[k].map(function(it){return '<div><dt>'+esc(it.t)+'</dt><dd>'+it.s.sort(byName).map(function(x){return '<a href="'+href(x)+'">'+esc(x.name)+'</a>'}).join(', ')+'</dd></div>'}).join('')+'</dl></section>'}).join('');
+    render(h,'saints');document.title='Patron saints · Saints · Bibliotheca Catholica'}
   function az(render,letter){var L={};D.saints.forEach(function(s){var c=sortKey(s.name).charAt(0).toUpperCase();(L[c]=L[c]||[]).push(s)});var ks=Object.keys(L).sort();letter=(letter||'').toUpperCase();
     var list=(letter&&L[letter]?L[letter]:D.saints).slice().sort(byName);
     var h=crumbs()+head('Sancti · A–Z','Saints A–Z',D.saints.length+' saints, blesseds, venerables, and one archangel. Writers link to their author pages.')+
@@ -256,7 +266,7 @@
   function searchRows(norm){if(!D)return [];return D.saints.map(function(s){var f=(s.feasts.vatican_news||[]).map(function(v){return fmtDate(v.date)}).join(', ');
     return {type:'Saint',t:s.name,s:statusLabel(s)+(years(s)?' · '+years(s):'')+(f?' · Vatican News: '+f:'')+(flagLabel(s)?' · '+flagLabel(s):''),h:href(s),x:norm(s.name+' '+s.aliases.join(' ')+' saint saints'),w:3.2}})}
   function view(render,p){load(function(){if(!D){render('<div class="empty"><h2>The saints guide could not load</h2><p><a href="#/">Return home</a></p></div>','saints');return}
-    var a=p[0]||'';if(!a)landing(render);else if(a==='az')az(render,p[1]);else if(a==='calendar'){if(p[1])day(render,p[1]);else calendar(render)}else if(a==='writers')writers(render);else if(a==='legend')legend(render);else if(a==='preview'&&D.byId[p[1]]){render(pageV2(D.byId[p[1]]),'saints');document.title=D.byId[p[1]].name+' · Saints · Bibliotheca Catholica'}else if(a==='preview'){location.replace('#/saints')}else if(a==='books')books(render);else if(a==='about')about(render);else profile(render,a)})}
+    var a=p[0]||'';if(!a)landing(render);else if(a==='az')az(render,p[1]);else if(a==='patrons')patrons(render,p[1]);else if(a==='calendar'){if(p[1])day(render,p[1]);else calendar(render)}else if(a==='writers')writers(render);else if(a==='legend')legend(render);else if(a==='preview'&&D.byId[p[1]]){render(pageV2(D.byId[p[1]]),'saints');document.title=D.byId[p[1]].name+' · Saints · Bibliotheca Catholica'}else if(a==='preview'){location.replace('#/saints')}else if(a==='books')books(render);else if(a==='about')about(render);else profile(render,a)})}
   /* Saints a work is about or by (the static page's "Saint:" links, tools/build_static.py saints_for), minus the saint who is the work's own author. */
   function forWork(wid,authorId){if(!D)return [];var out=[],seen={};function add(x){if(x&&!seen[x.id]&&!(x.tier===1&&x.author_id&&x.author_id===authorId)){seen[x.id]=1;out.push(x)}}
     D.saints.forEach(function(x){if((x.reading_room_works||[]).indexOf(wid)>=0||(x.works_about||[]).indexOf(wid)>=0)add(x)});

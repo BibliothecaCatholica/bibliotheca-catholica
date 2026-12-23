@@ -18,6 +18,8 @@ sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_p
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 import canon_anchors
+import council_intro
+import council_subjects
 from lang_codes import lang_attr
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
@@ -319,7 +321,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -569,7 +571,7 @@ def part_pages(out,lib,by_html,author_ld):
                       '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
             body=(crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
-              +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+canon_anchors.index_html(canons)
+              +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
               +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
@@ -586,7 +588,13 @@ def part_pages(out,lib,by_html,author_ld):
             md=fit([what],(('The full text on one page, free, with a link into the reading room for notes and highlights.','The full text on one page, with a link into the reading room.','The full text, free to read.'),)+DESC_EXTRA)
             ld_part={'@context':'https://schema.org','@type':'Chapter' if d['kind']=='ch' else 'ShortStory','name':x['title'],'url':SITE+route+'/','position':k+1,
                      'isPartOf':{'@type':'Book','name':w['title'],'url':SITE+'work/'+wid+'/','author':author_ld(w)},'isAccessibleForFree':True,'inLanguage':e.get('language') or 'English'}
-            out[route]=(part_title(w,d,x,TITLES_SEEN)+' · Bibliotheca Catholica',md,body,[ld_part,crumbs(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
+            ptitle=part_title(w,d,x,TITLES_SEEN)+' · Bibliotheca Catholica'
+            if canons:  # a council page with canons: the title and description say what a reader would search for
+                cn=canon_anchors.search_title(x['title'],w['id'],canons)
+                if cn:
+                    ptitle=cn[0]+' · Bibliotheca Catholica'
+                    md=fit([cn[1]],(('Full English text, free, every canon with its own link.','Full English text, free.'),)+DESC_EXTRA)
+            out[route]=(ptitle,md,body,[ld_part,crumbs(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
     return TPD
 
 # Deep-link gaps 4 (2026-11-09): the Summa Theologiae by question and article (data/summa.json from tools/build_summa.py)
@@ -1304,6 +1312,7 @@ def main():
     directory+='<h2>Authors</h2><ul class="search-browse">'+''.join('<li>'+a('/author/'+au['id']+'/',au['name'])+'</li>' for au in sorted(authors,key=lambda au:au['name'].casefold()))+'</ul>'
     directory+='<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/editions/','Editions & Translations')+' · '+a('/reading/','Reading Lists')+'</p>'+study_partner.contextual_cta('search_helper')
     out['councils']=(councils_page.TITLE+' · Bibliotheca Catholica',councils_page.DESC,crumb_html(('Church Documents','magisterium/'),(councils_page.TITLE,''))+councils_page.body(lib)+study_partner.panel('councils'),[crumbs(('Church Documents','magisterium/'),(councils_page.TITLE,'councils/'))])
+    out['councils/subjects']=(council_subjects.TITLE+' · Bibliotheca Catholica',council_subjects.DESC,crumb_html(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,''))+council_subjects.body(),[crumbs(('Church Documents','magisterium/'),('The Ecumenical Councils','councils/'),(council_subjects.TITLE,'councils/subjects/'))])
     # Search inside the hosted texts (scripts/text-search.js; the index is data/search/ from tools/build_text_search.py).
     n_ed=sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired'))
     ts=(head('Search the reading room','Search inside the texts','Find a word or phrase in the '+str(n_ed)+' editions hosted here. Put a phrase in quotation marks to find it exactly. Each result opens the book at that paragraph.')
@@ -1322,13 +1331,24 @@ def main():
         +'<textarea id="qf-q" name="q" rows="3" maxlength="500" spellcheck="false"></textarea><p><button class="btn" type="submit">Find this line</button></p></form>'
         +'<noscript><p class="callout">The quote finder needs JavaScript. Without it, try '+a('/search-texts/','Search inside the texts')+' and put the line in quotation marks.</p></noscript>'
         +'<p class="result-meta" id="qf-meta" role="status" aria-live="polite"></p><ol class="ts-list qf-list" id="qf-out"></ol>'
+        +'<p class="qf-sharebar"><button class="btn ghost" type="button" id="qf-share" hidden>Copy link to this search</button><span class="small" id="qf-share-st" role="status" aria-live="polite"></span></p>'
         +'<div id="qf-ask" hidden>'+study_partner.contextual_cta('search_helper')+'</div>'
         +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. Nothing you type leaves your browser.</p>'
-        +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it.</p></details>'
+        +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it. See also '+a('/quotes/','Quotations checked')+', well-known sayings checked against the books.</p></details>'
         +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script><script defer src="/scripts/cite.js?v='+hashlib.sha256((ROOT/'scripts/cite.js').read_bytes()).hexdigest()[:10]+'"></script><script defer src="/scripts/quote-finder.js?v='+QUOTE_FINDER_V+'"></script>')
     out['quote-finder']=('Quote finder · Bibliotheca Catholica','Paste a quotation and see if it appears word for word in our hosted texts, with the edition and a link to the paragraph. Close matches are marked as such.',
                          crumb_html(('Search and browse','search/'),('Quote finder',''))+qf,[crumbs(('Search and browse','search/'),('Quote finder','quote-finder/'))])
-    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions. '+a('/quote-finder/','Quote finder')+': paste a line to see where it appears.</p><h2>Selected reading editions</h2>',1)
+    # Quotations checked (tools/quote_checks.py): a verdict page per well-known saying, computed from the text-search index.
+    if (ROOT/'data/search/manifest.json').exists():
+        import quote_checks
+        qdata,qrows,qn=quote_checks.compute_all()
+        out['quotes']=('Quotations checked · Bibliotheca Catholica','Well-known sayings credited to saints and authors, checked against the hosted texts: found word for word, close, or not found in the books we host.',
+                       crumb_html(('Search and browse','search/'),('Quotations checked',''))+quote_checks.index_page(qrows,qn),[crumbs(('Search and browse','search/'),('Quotations checked','quotes/'))])
+        for qit,qres in qrows:
+            out['quotes/'+qit['id']]=(qit['name']+': \u201c'+qit['saying'][:70].rstrip(' ,.;')+('\u2026' if len(qit['saying'])>70 else '')+'\u201d · Bibliotheca Catholica',
+                                      quote_checks.description(qit,qres['status']),
+                                      crumb_html(('Quotations checked','quotes/'),(qit['name'],''))+quote_checks.quote_page(qit,qres,qn),[crumbs(('Quotations checked','quotes/'),(qit['name'],'quotes/'+qit['id']+'/'))])
+    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions. '+a('/quote-finder/','Quote finder')+': paste a line to see where it appears. '+a('/quotes/','Quotations checked')+': well-known sayings and what the books show.</p><h2>Selected reading editions</h2>',1)
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
     extra_pages=ROOT/'tools/static_extra.json'
     if extra_pages.exists():

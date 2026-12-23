@@ -1,0 +1,52 @@
+{
+  "about": "The councils by subject. Each subject lists canons from the hosted council texts: whole decrees by their own headings (group), and single canons picked by hand (canon, with the phrase that is quoted). tools/council_subjects.py builds /councils/subjects/ from this file and fails if a link or phrase is not in the hosted text. Quoted words are the hosted words; nothing is summarised.",
+  "subjects": [
+    {"id": "baptism", "title": "Baptism", "desc": "Canons on the sacrament of baptism.", "entries": [
+      {"work": "council-of-trent", "part": "07-seventh-session", "group": "ON BAPTISM"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "the sacrament of baptism"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "08-council-of-vienne", "canon": 1, "phrase": "single baptism"}]},
+    {"id": "confirmation", "title": "Confirmation", "desc": "Canons on the sacrament of confirmation.", "entries": [
+      {"work": "council-of-trent", "part": "07-seventh-session", "group": "ON CONFIRMATION"}]},
+    {"id": "eucharist", "title": "The Eucharist", "desc": "Canons on the Most Holy Sacrament and on Communion.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "the bread being changed"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 20, "phrase": "Eucharist"},
+      {"work": "council-of-trent", "part": "13-thirteenth-session", "group": "EUCHARIST"},
+      {"work": "council-of-trent", "part": "21-twenty-first-session", "group": "COMMUNION"}]},
+    {"id": "mass", "title": "The Sacrifice of the Mass", "desc": "Canons on the Mass.", "entries": [
+      {"work": "council-of-trent", "part": "22-twenty-second-session", "group": "MASS"}]},
+    {"id": "penance", "title": "Penance and confession", "desc": "Canons on confession, satisfaction and absolution.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 21, "phrase": "confess all their sins"},
+      {"work": "council-of-trent", "part": "14-fourteenth-session", "group": "PENANCE"}]},
+    {"id": "anointing", "title": "Anointing of the sick", "desc": "Canons on extreme unction.", "entries": [
+      {"work": "council-of-trent", "part": "14-fourteenth-session", "group": "EXTREME UNCTION"}]},
+    {"id": "orders", "title": "Holy orders", "desc": "Canons on the sacrament of order.", "entries": [
+      {"work": "council-of-trent", "part": "23-twenty-third-session", "group": "ORDER"}]},
+    {"id": "celibacy", "title": "Clerical celibacy", "desc": "Canons forbidding clerics to keep concubines or to marry.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "02-first-lateran-council", "canon": 21, "phrase": "concubines"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "03-second-lateran-council", "canon": 6, "phrase": "contracted marriage"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "04-third-lateran-council", "canon": 11, "phrase": "women"}]},
+    {"id": "marriage", "title": "Marriage", "desc": "Canons on matrimony.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 51, "phrase": "clandestine marriages"},
+      {"work": "council-of-trent", "part": "24-twenty-fourth-session", "group": "MATRIMONY"}]},
+    {"id": "original-sin", "title": "Original sin", "desc": "Canons on the sin of Adam.", "entries": [
+      {"work": "council-of-trent", "part": "05-fifth-session", "group": "ORIGINAL SIN"}]},
+    {"id": "justification", "title": "Justification and grace", "desc": "Canons on how the sinner is justified.", "entries": [
+      {"work": "council-of-trent", "part": "06-sixth-session", "group": "JUSTIFICATION"}]},
+    {"id": "sacraments", "title": "The sacraments in general", "desc": "Canons on the sacraments of the New Law.", "entries": [
+      {"work": "council-of-trent", "part": "07-seventh-session", "group": "IN GENERAL"}]},
+    {"id": "papacy", "title": "The papacy", "desc": "Canons on the Roman see and the election of the pope.", "entries": [
+      {"work": "seven-ecumenical-councils", "part": "04-first-nicaea-canons-i-to-vi", "canon": 6, "phrase": "since the like is customary"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "04-third-lateran-council", "canon": 1, "phrase": "bishop of Rome"}]},
+    {"id": "usury", "title": "Usury", "desc": "Canons against usury.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "03-second-lateran-council", "canon": 13, "phrase": "usurers"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "04-third-lateran-council", "canon": 25, "phrase": "usury"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 67, "phrase": "usury"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "07-second-council-of-lyons", "canon": 26, "phrase": "usury"}]},
+    {"id": "images", "title": "Images and relics", "desc": "Canons on holy images and the relics of saints.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "01-fourth-council-of-constantinople", "canon": 3, "phrase": "holy images"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 62, "phrase": "relics of saints"}]},
+    {"id": "trinity", "title": "The Trinity", "desc": "Canons on the faith in one God, Father, Son and Holy Spirit.", "entries": [
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 1, "phrase": "Trinity"},
+      {"work": "disciplinary-decrees-of-the-general-councils", "part": "05-fourth-lateran-council", "canon": 2, "phrase": "Trinity"}]}
+  ]
+}

@@ -624,7 +624,7 @@ function timeline(scope,focus){window.BCTimeline.view(render,{scope:scope==='per
 var LZ={};
 function lazy(file,gv,cb,ver){var st=LZ[gv]||(LZ[gv]={w:[],l:false,d:null});if(st.d){cb&&cb(st.d);return}if(cb)st.w.push(cb);if(st.l)return;st.l=true;
   function done(){st.d=window[gv]||null;if(st.d&&LZIDX[gv])LZIDX[gv](st.d);st.w.splice(0).forEach(function(f){try{f(st.d)}catch(e){console.warn(e)}})}
-  if(window[gv]){setTimeout(done,0);return}var sc=document.createElement('script');sc.src='data/'+file+'?v='+(ver||'20261103-v26');sc.onload=done;sc.onerror=done;document.head.appendChild(sc)}
+  if(window[gv]){setTimeout(done,0);return}var sc=document.createElement('script');sc.src='data/'+file+'?v='+(((window.SITE_COPY||{}).dataV||{})[file]||ver||'20261103-v26');sc.onload=done;sc.onerror=done;document.head.appendChild(sc)}
 var LZIDX={HUB_ISIDORE:function(L){D.isidore=L;isoIdx(L)},
   RARE_DATA:function(R){R.items.forEach(function(r){IDX.push({type:'Rare & Obscure',t:r.t,s:(r.a||'')+(r.d?' · '+r.d:'')+' · '+r.th,h:'#/rare/'+encodeURIComponent(r.id),x:norm(r.t+' '+r.o+' '+r.a+' '+r.th+' '+r.g+' '+r.w+' '+r.lang),w:1.8})})},
   PROJECTS_DATA:function(R){R.items.forEach(function(p){IDX.push({type:'Projects & Translations',t:p.n,s:p.cat+' · '+p.d,h:p.u,ext:1,x:norm(p.n+' '+p.cat+' '+p.d+' '+p.tx+' '+p.lang),w:2})})}};
@@ -876,9 +876,13 @@ function canonicalFor(){var raw=(location.hash.replace(/^#\/?/,'')||window.BC_BO
    an Isidore Index filter or query (#/isidore/q=..., #/isidore/author=..., #/isidore/<text>), and a flagged book page are noindex,follow. */
 function robotsFor(hash,boot,search,flagged){var N='noindex,follow',raw=String(hash||'').replace(/^#\/?/,''),hashed=!!raw;if(!raw)raw=String(boot||'');if(flagged)return N;var p=raw.split('?')[0].split('/');var rest=p.slice(1).join('/').trim();if(p[0]==='search'){if(rest)return N;if(!hashed){try{if(String(new URLSearchParams(search||'').get('lookup')||'').trim())return N}catch(e){}}return 'index,follow'}if((p[0]==='isidore'||p[0]==='books')&&rest&&p[1]!=='book'&&p[1]!=='folders')return N;return 'index,follow'}
 function setMeta(sel,attr,val){var m=document.head.querySelector(sel);if(!m){m=document.createElement(sel.indexOf('link')===0?'link':'meta');var k=sel.match(/\[(\w+)=["']?([^"'\]]+)/);m.setAttribute(k[1],k[2]);document.head.appendChild(m)}m.setAttribute(attr,val)}
+/* bootDesc(hash, boot, staticDesc): a pre-rendered page opened at its own path (no #/ route) keeps the description its HTML carries, built from data in tools/build_static.py; scraping the rendered text glued the author name to the summary on work pages and picked up a footnote on saint pages. trimTail(text, linkText): a sentence that ends in a link ("... other way to read them. Choose a reading path") loses the link text. */
+function bootDesc(hash,boot,staticDesc){return boot&&!/^#\//.test(hash||'')&&String(staticDesc||'').length>=40?staticDesc:''}
+function trimTail(x,l){if(l&&x.length>l.length&&x.slice(-l.length)===l&&/[.!?]["\u201d\u2019)]*\s$/.test(x.slice(0,-l.length)))return x.slice(0,-l.length).trim();return x}
 function updateMeta(){var t=document.title,raw=(location.hash.replace(/^#\/?/,'')||window.BC_BOOT||'').split('?')[0].split('/'),d='';
   var focus=raw[0]==='editions'&&raw[1]?main.querySelector('#ed-'+CSS.escape(raw[1])+' .ed-why'):null;if(focus)d=t.replace(/ · .*$/,'')+': '+focus.textContent.trim();
-  if(!d)[].slice.call(main.querySelectorAll('.page-head .lede, .page-head p:not(.small), .detail-main p, main p')).some(function(el){var x=el.textContent.replace(/\s+/g,' ').trim();if(x)d+=(d?' ':'')+x;return d.length>=60});
+  if(!d)d=bootDesc(location.hash,window.BC_BOOT,DEF_DESC);
+  if(!d)[].slice.call(main.querySelectorAll('.page-head .lede, .page-head p:not(.small), .detail-main p, main p')).some(function(el){var x=el.textContent.replace(/\s+/g,' ').trim(),as=el.querySelectorAll('a');x=trimTail(x,as.length?as[as.length-1].textContent.replace(/\s+/g,' ').trim():'');if(x)d+=(d?' ':'')+x;return d.length>=60});
   if(!raw[0]&&SC.homeDesc)d=SC.homeDesc;if(d.length<40)d=DEF_DESC;if(d.length>200)d=d.slice(0,197).replace(/\s+\S*$/,'')+'…';var u=canonicalFor();
   var bk=raw[0]==='isidore'&&raw[1]==='book'&&efOf(raw[2]);setMeta('meta[name=robots]','content',robotsFor(location.hash,window.BC_BOOT,location.search,bk));
   setMeta('meta[name=description]','content',d);setMeta('link[rel=canonical]','href',u);setMeta('meta[property="og:title"]','content',t);setMeta('meta[property="og:description"]','content',d);setMeta('meta[property="og:url"]','content',u);setMeta('meta[name="twitter:title"]','content',t);setMeta('meta[name="twitter:description"]','content',d)}

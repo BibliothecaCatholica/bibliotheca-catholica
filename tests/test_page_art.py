@@ -36,7 +36,7 @@ class PageArt(unittest.TestCase):
     def test_home_painting_keeps_its_credit_line(self):
         home = (ROOT / 'index.html').read_text()
         self.assertIn('<p class="hero-credit">', home)
-        self.assertIn('made with AI', home)
+        self.assertIn('Piazzetta, The Martyrdom of Saint James, 1722', home)
 
 
 if __name__ == '__main__':

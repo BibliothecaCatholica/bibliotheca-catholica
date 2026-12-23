@@ -2472,7 +2472,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .qc-lead{max-width:34em;margin:0 0 .9rem;font:500 clamp(1.25rem,1.1rem + .8vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
 .qc-lead + .qf-line{font-size:1.05rem}
 
-
+/* =====================================================================
    The wide scene: the painting fills most of the width, close on the faces; text lies over its dark side
    ===================================================================== */
 body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100svh - 270px),660px)}
@@ -2501,7 +2501,7 @@ body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100
 @media(max-width:900px){
   body .home-hero .hero-inner{position:relative}
   body .home-hero .hero-orb{position:absolute;inset:0;order:0}
-  body .home-hero .hero-orb img.hero-art{object-position:58% 0;
+  body .home-hero .hero-orb img.hero-art{object-position:92% 0;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%);
     mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%)}
   body .home-hero .hero-text{padding-top:clamp(330px,92vw,420px);padding-bottom:var(--s-3)}

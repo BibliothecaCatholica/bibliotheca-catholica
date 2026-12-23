@@ -13,7 +13,9 @@ import r2_inventory as I  # noqa: E402
 import r2_upload as U  # noqa: E402
 from rights_rule import pd_by_date  # noqa: E402
 
-MANIFEST = json.loads((ROOT / 'data/r2-manifest.json').read_text())
+import published  # noqa: E402
+
+MANIFEST = published.load_manifest()
 
 
 class FakeClient:
@@ -53,6 +55,21 @@ class Inventory(unittest.TestCase):
         library = json.loads((ROOT / 'data/library.json').read_text())
         built = I.build(snap, library, MANIFEST)
         self.assertEqual(json.loads(json.dumps(built)), MANIFEST, 'run python3 tools/r2_inventory.py')
+
+    def test_adding_one_edition_changes_only_its_own_record(self):
+        # Per-edition files (data/published/) rely on this: an edition joining the inventory must not move, renumber or
+        # re-batch any other edition.
+        snap = json.loads(I.SOURCES.read_text())
+        library = json.loads((ROOT / 'data/library.json').read_text())
+        old = copy.deepcopy(MANIFEST)
+        gone = next(it for it in old['items'] if it['source']['kind'] == 'epub' and not it.get('ownerReview'))
+        old['items'] = [it for it in old['items'] if it['slug'] != gone['slug']]
+        built = json.loads(json.dumps(I.build(snap, library, old)))
+        self.assertEqual([it['slug'] for it in built['items'][:-1]], [it['slug'] for it in old['items']])
+        self.assertEqual(built['items'][-1]['slug'], gone['slug'])
+        for was, now in zip(old['items'], built['items']):
+            self.assertEqual(now, was, was['slug'])
+        self.assertGreater(built['items'][-1]['priority'], max(it['priority'] for it in old['items']))
 
     def test_every_listed_item_has_a_clean_basis(self):
         for it in MANIFEST['items']:

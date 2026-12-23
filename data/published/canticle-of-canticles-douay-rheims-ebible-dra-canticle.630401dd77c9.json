@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-canticle",
+   "url": "https://bibliothecacatholica.com/downloads/epub/canticle-of-canticles-douay-rheims-ebible-dra-canticle.630401dd77c9.epub"
+  },
+  "fringe": false,
+  "slug": "canticle-of-canticles-douay-rheims-ebible-dra-canticle.630401dd77c9",
+  "title": "The Canticle of Canticles (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-canticle (data/library.json)",
+  "readGate": "hosted",
+  "workId": "canticle-of-canticles-douay-rheims",
+  "editionId": "ebible-dra-canticle",
+  "hostedEditionId": "ebible-dra-canticle",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/canticle-of-canticles-douay-rheims-ebible-dra-canticle.630401dd77c9.epub",
+    "bytes": 59978,
+    "sha256": "630401dd77c9a1931e147b579618ab013278ea95b36c7921a93d368bfd8bf083",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/canticle-of-canticles-douay-rheims-ebible-dra-canticle.630401dd77c9.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/canticle-of-canticles-douay-rheims-ebible-dra-canticle.630401dd77c9.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 59978,
+     "sha256": "630401dd77c9a1931e147b579618ab013278ea95b36c7921a93d368bfd8bf083",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 59,
+  "batch": "batch-1"
+ },
+ "seq": 57
+}

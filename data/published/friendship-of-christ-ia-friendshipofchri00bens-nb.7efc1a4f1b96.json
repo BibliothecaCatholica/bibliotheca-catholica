@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-friendshipofchri00bens-nb",
+   "url": "https://bibliothecacatholica.com/downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.7efc1a4f1b96.epub"
+  },
+  "fringe": false,
+  "slug": "friendship-of-christ-ia-friendshipofchri00bens-nb.7efc1a4f1b96",
+  "title": "The Friendship of Christ",
+  "author": "Robert Hugh Benson",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-friendshipofchri00bens-nb (data/library.json)",
+  "readGate": "hosted",
+  "workId": "friendship-of-christ",
+  "editionId": "ia-friendshipofchri00bens-nb",
+  "hostedEditionId": "ia-friendshipofchri00bens-nb",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/friendship-of-christ-ia-friendshipofchri00bens-nb.7efc1a4f1b96.epub",
+    "bytes": 413482,
+    "sha256": "7efc1a4f1b963937878040d372d12b86666f3e33246e6f3402cb506495e9d5c6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.7efc1a4f1b96.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/friendship-of-christ-ia-friendshipofchri00bens-nb.7efc1a4f1b96.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 413482,
+     "sha256": "7efc1a4f1b963937878040d372d12b86666f3e33246e6f3402cb506495e9d5c6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 187,
+  "batch": "batch-1"
+ },
+ "seq": 185
+}

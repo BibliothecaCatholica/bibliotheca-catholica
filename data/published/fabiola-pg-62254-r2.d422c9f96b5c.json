@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-62254-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub"
+  },
+  "fringe": false,
+  "slug": "fabiola-pg-62254-r2.d422c9f96b5c",
+  "title": "Fabiola; or, The Church of the Catacombs",
+  "author": "Nicholas Wiseman",
+  "year": 1886,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-62254-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "fabiola",
+  "editionId": "pg-62254-r2",
+  "hostedEditionId": "pg-62254-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+    "bytes": 1001201,
+    "sha256": "d422c9f96b5c8ae4cdf8c7762f6f45aa325c805189d043d7b872c160129d78f7",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/fabiola-pg-62254-r2.d422c9f96b5c.epub",
+    "upload": {
+     "at": "2026-12-22",
+     "batch": "batch-1",
+     "bytes": 1001201,
+     "sha256": "d422c9f96b5c8ae4cdf8c7762f6f45aa325c805189d043d7b872c160129d78f7",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 287,
+  "batch": "batch-1"
+ },
+ "seq": 285
+}

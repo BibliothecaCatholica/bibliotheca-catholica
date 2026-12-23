@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-11605-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub"
+  },
+  "fringe": false,
+  "slug": "appetite-of-tyranny-pg-11605-r2.6b034bc84f84",
+  "title": "The Appetite of Tyranny",
+  "author": "G. K. Chesterton",
+  "year": 1915,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-11605-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "appetite-of-tyranny",
+  "editionId": "pg-11605-r2",
+  "hostedEditionId": "pg-11605-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub",
+    "bytes": 143830,
+    "sha256": "6b034bc84f84fc5a7eb79dfbdfa33bbb9d2e8e757c8355183fc2699756d0a9c8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 143830,
+     "sha256": "6b034bc84f84fc5a7eb79dfbdfa33bbb9d2e8e757c8355183fc2699756d0a9c8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 100,
+  "batch": "batch-1"
+ },
+ "seq": 98
+}

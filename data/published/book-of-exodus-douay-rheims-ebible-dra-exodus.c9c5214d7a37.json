@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-exodus",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-exodus-douay-rheims-ebible-dra-exodus.c9c5214d7a37.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-exodus-douay-rheims-ebible-dra-exodus.c9c5214d7a37",
+  "title": "The Book of Exodus (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-exodus (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-exodus-douay-rheims",
+  "editionId": "ebible-dra-exodus",
+  "hostedEditionId": "ebible-dra-exodus",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-exodus-douay-rheims-ebible-dra-exodus.c9c5214d7a37.epub",
+    "bytes": 232622,
+    "sha256": "c9c5214d7a37f538245efa2411eb564519e6ccff7e5ce2a0a899ba0dd54548bf",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-exodus-douay-rheims-ebible-dra-exodus.c9c5214d7a37.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-exodus-douay-rheims-ebible-dra-exodus.c9c5214d7a37.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 232622,
+     "sha256": "c9c5214d7a37f538245efa2411eb564519e6ccff7e5ce2a0a899ba0dd54548bf",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 141,
+  "batch": "batch-1"
+ },
+ "seq": 139
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-52057-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/abandonment-pg-52057-r2.34176696b89a.epub"
+  },
+  "fringe": false,
+  "slug": "abandonment-pg-52057-r2.34176696b89a",
+  "title": "Abandonment; or, Absolute Surrender to Divine Providence",
+  "author": "Jean-Pierre de Caussade",
+  "year": 1887,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-52057-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "abandonment",
+  "editionId": "pg-52057-r2",
+  "hostedEditionId": "pg-52057-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/abandonment-pg-52057-r2.34176696b89a.epub",
+    "bytes": 402609,
+    "sha256": "34176696b89a1f17adf24fa087d613cecbed9d2507f5cbb5cdd176afd28be3f4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/abandonment-pg-52057-r2.34176696b89a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/abandonment-pg-52057-r2.34176696b89a.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 402609,
+     "sha256": "34176696b89a1f17adf24fa087d613cecbed9d2507f5cbb5cdd176afd28be3f4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 184,
+  "batch": "batch-1"
+ },
+ "seq": 182
+}

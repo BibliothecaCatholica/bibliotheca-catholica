@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-470-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/heretics-pg-470-r2.a4255aad6a87.epub"
+  },
+  "fringe": false,
+  "slug": "heretics-pg-470-r2.a4255aad6a87",
+  "title": "Heretics",
+  "author": "G. K. Chesterton",
+  "year": 1919,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-470-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "heretics",
+  "editionId": "pg-470-r2",
+  "hostedEditionId": "pg-470-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/heretics-pg-470-r2.a4255aad6a87.epub",
+    "bytes": 541448,
+    "sha256": "a4255aad6a879049038e9ea396fb9c6c4565c5a259a262ef95fa7fe1fb6f655a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/heretics-pg-470-r2.a4255aad6a87.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/heretics-pg-470-r2.a4255aad6a87.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 541448,
+     "sha256": "a4255aad6a879049038e9ea396fb9c6c4565c5a259a262ef95fa7fe1fb6f655a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 220,
+  "batch": "batch-1"
+ },
+ "seq": 218
+}

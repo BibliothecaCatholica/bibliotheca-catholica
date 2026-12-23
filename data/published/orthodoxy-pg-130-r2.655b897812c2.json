@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-130-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/orthodoxy-pg-130-r2.655b897812c2.epub"
+  },
+  "fringe": false,
+  "slug": "orthodoxy-pg-130-r2.655b897812c2",
+  "title": "Orthodoxy",
+  "author": "G. K. Chesterton",
+  "year": 1909,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-130-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "orthodoxy",
+  "editionId": "pg-130-r2",
+  "hostedEditionId": "pg-130-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/orthodoxy-pg-130-r2.655b897812c2.epub",
+    "bytes": 401425,
+    "sha256": "655b897812c2f45193bd3e868e43e78d6c8dbfc1db4dcca05d542849987d5f0f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/orthodoxy-pg-130-r2.655b897812c2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/orthodoxy-pg-130-r2.655b897812c2.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 401425,
+     "sha256": "655b897812c2f45193bd3e868e43e78d6c8dbfc1db4dcca05d542849987d5f0f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 182,
+  "batch": "batch-1"
+ },
+ "seq": 180
+}

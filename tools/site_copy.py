@@ -7,11 +7,11 @@ reviews, or claims we cannot check.  Oxford commas; follow the money rules in AG
 """
 import datetime,html,os,re
 E=html.escape
-from rights_rule import RULE_SENTENCE
+from rights_rule import pd_last_year,rule_sentence
 import study_partner
 # (path, label, one-line description) for the home page's "Sections of the library" list
 SECTION_LINKS=[
- ('/library/','Reading Room: Discover & Read','classic texts to read here, with source editions and rights notes'),
+ ('/library/','The reading room','classic texts to read here, with source editions and rights notes'),
  ('/authors/','Catholic Authors','biographies and works online, from the Apostolic Fathers to today'),
  ('/saints/','Saints & Hagiography','sourced feast days, the saints of legend, and the old lives of the saints'),
  ('/doctors/','Doctors of the Church','the saints honored for eminent teaching'),
@@ -29,7 +29,7 @@ SECTION_LINKS=[
  ('/rare/','Rare & Obscure','lesser-known books and manuscripts online'),
  ('/projects/','Projects','open Catholic software, data, and translations'),
  ('/substacks/','Catholic Substacks','writers and newsletters worth reading'),
- ('/data/','Open Data','the catalogue as JSON and CSV, free to reuse'),
+ ('/data/','Open Data','the catalog as JSON and CSV, free to reuse'),
 ]
 INFO_LINKS=[('/about/','About the library'),('/policy/','Fidelity & Editorial Policy'),('/rights/','Rights & Permissions'),('/takedown/','Takedown requests'),('/support/','Support the Library')]
 LICENSING_URL='/licensing/'
@@ -77,6 +77,18 @@ def apply_season(s,today=None):
         return m.group(0)[:m.start(3)-m.start(0)]+inner+'<!-- /season -->'
     return SEASON_RE.sub(one,s)
 
+def turns_with_the_year(words):
+    """Copy that states the public-domain year line, for this year and the next, as two dated blocks: the line moves every
+    January 1 and the pages may not be rebuilt that day. words(date) returns the HTML for that date."""
+    y=int(season_today()[:4])
+    return (seasonal('','%d-12-31'%y,'span','',words(datetime.date(y,1,1)))
+            +seasonal('%d-01-01'%(y+1),'','span','',words(datetime.date(y+1,1,1))))
+def rule_copy():
+    """The hosting rule (tools/rights_rule.py) as page copy."""
+    return turns_with_the_year(lambda d:E(rule_sentence(d)))
+def pd_year_copy(add=0):
+    """The last public-domain year by date (plus `add`), as page copy."""
+    return turns_with_the_year(lambda d:str(pd_last_year(d)+add))
 # Lent 2027 EPUB Pilot waitlist (owner request, December 21, 2026). Live from December 25, 2026 (the day after the Advent plan
 # ends) to Ash Wednesday, February 10, 2027. One Substack URL with the owner's campaign tags; each link carries
 # data-bundle-interest, so scripts/analytics.js sends bundle_interest_click (docs/ANALYTICS.md) beside the usual outbound_click.
@@ -118,18 +130,21 @@ HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
-HERO_IMG=('<img class="hero-art" src="/assets/hero/dore-paradiso-31-640.webp" srcset="/assets/hero/dore-paradiso-31-360.webp 360w, /assets/hero/dore-paradiso-31-640.webp 640w" '
-     'sizes="(max-width: 720px) 250px, 380px" width="640" height="710" fetchpriority="high" decoding="async" '
-     'alt="Engraving: Dante and Beatrice look up at the highest heaven, a vast rose of light ringed with angels.">')
-HERO_CREDIT=('Gustave Doré, <cite>The Empyrean</cite> (Paradiso, Canto XXXI), from the 1892 Cassell <cite>Divine Comedy</cite>. Public domain, via '
-     '<a href="https://commons.wikimedia.org/wiki/File:Paradiso_Canto_31.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+# Painted look (owner's pick, December 22, 2026): the home hero is an original Bibliotheca Catholica painting made with AI in the manner of
+# Baroque tenebrism (Saint Matthew and the angel), baked onto the oxblood ground so its dark edges fade into the page. Records and
+# checksums: data/painted-art.json.
+HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
+     '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
+     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
+     'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
+HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
 # into five section heads. Each plate is cropped from the 1871 Berlin Göttliche Komödie scan on Wikimedia Commons (public
 # domain) and credited under its own band and on /credits/. Keys are the page keys used by both renderers.
 _PDP = 'https://commons.wikimedia.org/wiki/File:'
 PAGE_ART = {
- 'library': ('dore-paradiso-14', 'Paradiso, Canto XIV', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199950%29.jpg', 1206, 1509,
-             'Engraving: Beatrice stands on a cloud above Dante as a host of spirits streams across the sky.'),
+ 'library': ('reading-room-preti', 'Saint John the Baptist Preaching', 'https://www.metmuseum.org/art/collection/search/438824', 1596, 2256,
+             'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
  'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
              'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
  'councils': ('dore-paradiso-03', 'Paradiso, Canto III', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199779%29.jpg', 1220, 1524,
@@ -150,13 +165,23 @@ PAGE_ART = {
  'reading': ('dore-paradiso-16', 'Paradiso, Canto XVI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200021%29.jpg', 816, 1017,
              'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
 }
+PAINTED_ART={'library'}  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
+ 'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
 def art_credit(key):
     f, canto, url, w, h, alt = PAGE_ART[key]
+    if key in PAINTED_ART:
+        return PAINTED_CREDIT[key]
     return ('Gustave Doré, <cite>' + E(canto) + '</cite>, from the 1871 Berlin <cite>Göttliche Komödie</cite>. Public domain, via '
             '<a href="' + E(url) + '" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 def art_figure(key):
-    """The engraving and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
+    """The engraving (or painting) and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
     f, canto, url, w, h, alt = PAGE_ART[key]
+    if key in PAINTED_ART:
+        return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
+                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 66vw" width="' + str(w)
+                + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
+                '<p class="art-credit painted-credit">' + E(canto) + ', Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0. <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
@@ -167,14 +192,15 @@ def with_art(key, html_):
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)
 HERO_LINE='Take up and read: two thousand years of Catholic books, free to read here.'
 def home_hero():
-    # Redesign (December 9, 2026): a burgundy gradient band with Doré's Empyrean (Paradiso, Canto XXXI; public domain, source in
-    # data/hero.json) cropped to a circle with a gold glow, "Tolle Lege", one line, one gold button, one text link. The h1 keeps
-    # the site name for search engines and screen readers (visually hidden); the credit line stays under the circle.
-    return ('<section class="home-hero"><div class="hero-inner"><figure class="hero-orb">'+HERO_IMG+'</figure>'
-     '<div class="hero-text"><h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
+    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and a tall original painting of Saint Matthew at the right,
+    # the same picture at every size (above the title on a phone). One gold button, one text link. The h1 keeps the site name for
+    # search engines and screen readers (visually hidden); the credit line sits under the button on a phone and under the painting on a wide screen.
+    return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'
+     '<h1 class="hero-title">Tolle Lege<span class="sr-only"> · Bibliotheca Catholica</span></h1>'
      '<p class="hero-trans">'+E(HERO_LINE)+'</p>'
-     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div></div>'
-     '<p class="hero-credit">'+HERO_CREDIT+'</p></section>')
+     '<div class="hero-cta"><a class="btn hero-btn" href="/library/">Enter the reading room</a><a class="hero-link" href="/reading/">Help me choose a book</a></div></div>'
+     '<figure class="hero-orb">'+HERO_IMG+'</figure>'
+     '<p class="hero-credit">'+HERO_CREDIT+'</p></div></section>')
 def home_dates(d):
     """Our own copy writes a range as "354 to 430" (AGENTS.md rule 5); the data keeps its en-dash."""
     return E(d.replace('\u2013',' to '))
@@ -224,12 +250,12 @@ def about_page(n):
      '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
      'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The '+a('/isidore/','Isidore Index')+' catalogues '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
+     'The '+a('/isidore/','Isidore Index')+' catalogs '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
      'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
      '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
-     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalogue record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
-     +E(RULE_SENTENCE)+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
+     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
+     +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
      '<h2>Dates, files, and sections</h2>'
      '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
      'Ebook files, Isidore Index files, and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
@@ -244,7 +270,7 @@ def about_page(n):
      '<h2>Editorial policy</h2>'
      '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement: some records in the Isidore Index carry calm, factual context notes, and they are never featured. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
      '<h2>Goals</h2>'
-     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalogue is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
+     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
      '<h2>Help the library</h2>'
      '<p>The library is independent and has no ads. You can '+a('/support/','support the library')+', suggest a correction, or offer commentary from the Support page. To follow the project, see '+'<a href="https://x.com/BiblioCatholica" target="_blank" rel="noopener">X</a>'+' and the '+'<a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>'+' on Substack.</p></section>')
 

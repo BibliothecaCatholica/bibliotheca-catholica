@@ -23,7 +23,7 @@ test('every work page has at most one filled button and at most six buttons',()=
 test('a hosted work leads with one "Read here" and keeps its rights evidence behind a disclosure',()=>{
  const h=workHtml('summa-theologiae');  // an unmapped hosted work (several editions, its own article pages); mapped works get the title-page work page
  assert.match(h,/<a class="btn" href="#\/read\/summa-theologiae\/pg-17611-r2">Read here<\/a>/);
- assert.ok(h.indexOf('Read here')<h.indexOf('Listen, download, and print copies'));
+ assert.ok(h.indexOf('Read here')<h.indexOf('Download and print copies'));
  assert.match(h,/<details class="ed-details"><summary>Source and rights details<\/summary>/);
  const e=W.LIBRARY_DATA.works.find(w=>w.id==='summa-theologiae').editions[0];
  assert.ok(h.includes(e.checked)&&h.includes('Source checked'),'checked date stays on the page');
@@ -74,7 +74,9 @@ test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keybo
  const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
  assert.deepEqual(labels,['Read','Explore','Pray','Search','Support']);assert.ok(!html.includes('nav-more'));
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
- for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/reading/advent-2026/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ // The Advent plan is in the list only through December 24, 2026 (dated block, tools/site_copy.py); after that it is reached from Reading Lists.
+ const adv='<li data-show-until="2026-12-24"><a href="/reading/advent-2026/">';assert.ok(nav.includes(adv)||!nav.includes('/reading/advent-2026/'),'/reading/advent-2026/');
  assert.ok(nav.includes('href="/search/" data-nav="search"')&&nav.includes('href="/support/" data-nav="support" data-support="header"'),'Search and Support items; Support keeps its support_click target');
  const css=fs.readFileSync('styles.css','utf8');
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);

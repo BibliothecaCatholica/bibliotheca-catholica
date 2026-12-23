@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-paralipomenon-1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.47f8d91ca168.epub"
+  },
+  "fringe": false,
+  "slug": "first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.47f8d91ca168",
+  "title": "The First Book of Paralipomenon (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-paralipomenon-1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "first-book-of-paralipomenon-douay-rheims",
+  "editionId": "ebible-dra-paralipomenon-1",
+  "hostedEditionId": "ebible-dra-paralipomenon-1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.47f8d91ca168.epub",
+    "bytes": 176911,
+    "sha256": "47f8d91ca1687b1cc3f2c12f37e01ee2d00f216c52923dafdbd6c6008769cd19",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.47f8d91ca168.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/first-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-1.47f8d91ca168.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 176911,
+     "sha256": "47f8d91ca1687b1cc3f2c12f37e01ee2d00f216c52923dafdbd6c6008769cd19",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 119,
+  "batch": "batch-1"
+ },
+ "seq": 117
+}

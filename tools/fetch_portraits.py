@@ -75,7 +75,11 @@ def build():
             except Exception as e:
                 failed.append((a['id'], str(e)[:80]))
                 continue
-            square(im).resize((SIZE, SIZE), Image.LANCZOS).save(path, 'WEBP', quality=QUALITY, method=6)
+            im = square(im).resize((SIZE, SIZE), Image.LANCZOS)
+            if im.convert('L').getextrema()[1] < 8:  # a solid black file (a transparent SVG flattened): show the initial instead
+                failed.append((a['id'], 'blank image, not hosted'))
+                continue
+            im.save(path, 'WEBP', quality=QUALITY, method=6)
             time.sleep(1.5)
         data = path.read_bytes()
         c = a['imgCredit']

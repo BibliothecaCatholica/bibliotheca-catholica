@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-8092-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub"
+  },
+  "fringe": false,
+  "slug": "tremendous-trifles-pg-8092-r2.decfd2121568",
+  "title": "Tremendous Trifles",
+  "author": "G. K. Chesterton",
+  "year": 1909,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-8092-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "tremendous-trifles",
+  "editionId": "pg-8092-r2",
+  "hostedEditionId": "pg-8092-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub",
+    "bytes": 379259,
+    "sha256": "decfd212156898550dec68baeef27b36ef15ad2009378e57fe0454b931d01022",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 379259,
+     "sha256": "decfd212156898550dec68baeef27b36ef15ad2009378e57fe0454b931d01022",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 172,
+  "batch": "batch-1"
+ },
+ "seq": 170
+}

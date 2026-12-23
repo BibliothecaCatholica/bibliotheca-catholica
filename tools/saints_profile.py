@@ -30,8 +30,23 @@ def parse(f):
 def patron_list(v):
     v=re.sub(r'\s*\([^)]*\)','',re.split(r'(?<!St)(?<!Mt)\. (?=[A-Z])',v or '')[0].rstrip('.'))
     items=[x.strip() for x in re.split(r',\s*(?:and\s+)?|\s+and\s+(?=[a-z])',v) if x.strip()]
-    items=[x for x in items if not re.match(r'^\d+\s',x) and x.lower() not in('writings',)]
-    return items
+    items=[y.strip() for x in items for y in x.split(';') if y.strip()]
+    items=[x for x in items if not re.match(r'^\d+\s',x) and x.lower() not in('writings','others')]
+    # The source lists places as "Saint-Jérôme, Québec, city of": fold the trailing kind and the bare country back in.
+    out=[]
+    for x in items:
+        if re.match(r'^(city|town|diocese|archdiocese|country|region|island) of$',x,re.I) and len(out)>=2:
+            b=out.pop();a=out.pop();out.append(x+' '+a+', '+b);continue
+        if out and re.match(r'^[A-Z][\w\u00C0-\u017F]+$',x) and re.match(r'^(arch)?diocese of |^(city|town) of ',out[-1]) and ',' not in out[-1]:
+            out[-1]+=', '+x;continue
+        out.append(x)
+    # "against hail" and "against hailstorms" say the same thing: keep the longer.
+    low=[x.lower() for x in out]
+    out=[x for i,x in enumerate(out) if not any(j!=i and low[j].startswith(low[i]) and low[i].startswith('against ') and low[j]!=low[i] for j in range(len(out)))]
+    seen=set();res=[]
+    for x in out:
+        if x.lower() not in seen:seen.add(x.lower());res.append(x)
+    return res
 def short(v,n=90):
     """One clause of a fact: first sentence only, no parenthetical modern names, no trailing "as <birth name>"."""
     v=re.split(r'(?<!St)(?<!Mt)(?<!Bl)\. (?=[A-Z])',(v or '').strip())[0].rstrip('.')
@@ -72,7 +87,7 @@ def facts(doc,guide,sid):
     for k,label in(('born','birth'),('died','death')):
         # the guide's own life years come from Wikidata; say so when the calendar gives a different year
         g=(s.get(k) or {}).get('year');m=re.search(r'(?<!\d)(\d{3,4})(?!\d)',r.get(k,''))
-        if g and m and 'c.' not in r.get(k,'')[:m.start()+1] and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
+        if g and m and ('c.' not in r.get(k,'')[:m.start()+1] or abs(int(m.group(1))-g)>5) and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
             why.append('The year of the '+label+' differs between sources: %s in this calendar, %d in Wikidata.'%(m.group(1),g))
     if why:r['disagree']=' '.join(why)
     return r if len(r)>1 else None

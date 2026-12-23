@@ -74,7 +74,7 @@ class Pages(unittest.TestCase):
     def test_rights_page_explains(self):
         s=(ROOT/'rights/index.html').read_text()
         sys.path.insert(0,str(ROOT/'tools'));import rights_rule
-        for k in ('Public domain (US)','Open license','Permission granted','Link only','Unknown','first published in %d or earlier'%rights_rule.pd_last_year(),'Unknown rights fail closed','href="/policy/"','checked','may not be in the public domain in your country'):self.assertIn(k,s)
+        for k in ('Public domain (US)','Open license','Permission granted','Link only','Unknown','first published in %d or earlier'%rights_rule.pd_last_year(),'When we cannot confirm a book’s rights, we do not host it','href="/policy/"','checked','may not be in the public domain in your country'):self.assertIn(k,s)
     def test_app_routes_and_footer(self):
         app=(ROOT/'app.js').read_text();html=(ROOT/'index.html').read_text()
         self.assertIn("case 'rights':case 'takedown':case 'licensing':rightsPage(p[0])",app)

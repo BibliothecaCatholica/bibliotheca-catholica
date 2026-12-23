@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-matthew",
+   "url": "https://bibliothecacatholica.com/downloads/epub/gospel-of-matthew-douay-rheims-ebible-dra-matthew.10e10143887d.epub"
+  },
+  "fringe": false,
+  "slug": "gospel-of-matthew-douay-rheims-ebible-dra-matthew.10e10143887d",
+  "title": "The Gospel According to St. Matthew (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-matthew (data/library.json)",
+  "readGate": "hosted",
+  "workId": "gospel-of-matthew-douay-rheims",
+  "editionId": "ebible-dra-matthew",
+  "hostedEditionId": "ebible-dra-matthew",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/gospel-of-matthew-douay-rheims-ebible-dra-matthew.10e10143887d.epub",
+    "bytes": 193630,
+    "sha256": "10e10143887d52c7c375c687a8dc79e968ef6632dcf350f7a33ea2bd5e364ef6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/gospel-of-matthew-douay-rheims-ebible-dra-matthew.10e10143887d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/gospel-of-matthew-douay-rheims-ebible-dra-matthew.10e10143887d.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 193630,
+     "sha256": "10e10143887d52c7c375c687a8dc79e968ef6632dcf350f7a33ea2bd5e364ef6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 128,
+  "batch": "batch-1"
+ },
+ "seq": 126
+}

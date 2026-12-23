@@ -1,0 +1,52 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "dli.ernet.531861",
+   "url": "https://archive.org/details/dli.ernet.531861"
+  },
+  "fringe": false,
+  "slug": "ia-dli-ernet-531861",
+  "title": "The Footsteps at the Lock",
+  "author": "Ronald A. Knox",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1928, before 1931",
+  "readGate": "hosted",
+  "workId": "footsteps-at-the-lock",
+  "editionId": null,
+  "hostedEditionId": "fp-20090501",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-dli-ernet-531861.pdf",
+    "bytes": 120685015,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/dli.ernet.531861/531861-The%20Footsteps%20At%20The%20Lock.pdf",
+    "sourceSha1": "b9fe97b571d0faf488f69842e5c902c8ed19c835",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-dli-ernet-531861.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 120685015,
+     "sha256": "d44468d8881e1ad7aec91ebe6e5bc7f58d142e2952a48a77ee213634102a151b",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 45426886,
+  "servers": [
+   "ia600603.us.archive.org",
+   "ia800603.us.archive.org"
+  ],
+  "large": true,
+  "tier": 3,
+  "priorityReason": "the dated printing a hosted text was checked against",
+  "priority": 347,
+  "batch": "batch-1"
+ },
+ "seq": 345
+}

@@ -1,0 +1,47 @@
+/* Phone-app feel (December 23, 2026): opening screen, "Add to your phone" sheet, and the Continue reading card on Home.
+   Uses the shared --v2-* painted-look names (styles.css), with fallbacks. */
+#app-splash{position:fixed;inset:0;z-index:10000;background:var(--v2-ground,#2a0a12);color:var(--v2-text,#faf6ec);overflow:hidden;transition:opacity .6s ease}
+#app-splash.out{opacity:0;pointer-events:none}
+#app-splash .as-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 14%}
+#app-splash .as-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,10,18,0) 30%,rgba(42,10,18,.82) 68%,#2a0a12 100%)}
+#app-splash .as-text{position:absolute;left:0;right:0;bottom:max(72px,env(safe-area-inset-bottom));text-align:center;padding:0 24px}
+#app-splash .brand-mark{width:44px;height:44px;color:var(--v2-gold,#f4d58a);margin-bottom:14px}
+#app-splash .as-eyebrow{font:600 13px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--v2-gold,#f4d58a)}
+#app-splash .as-title{font:500 clamp(44px,13vw,72px)/1 var(--display);margin:12px 0 10px;color:#fbf2df}
+#app-splash .as-trans{font:italic 500 21px var(--display);color:#f0dfc4}
+@media(min-width:700px){#app-splash .as-art{object-position:50% 20%}}
+@media(prefers-reduced-motion:reduce){#app-splash{transition:none}}
+
+#app-invite{position:fixed;left:0;right:0;bottom:0;z-index:9000;margin:0 auto;max-width:520px;background:var(--v2-ground,#2a0a12);color:var(--v2-text,#faf6ec);border-top:1px solid var(--v2-hairline,rgba(244,213,138,.35));border-radius:18px 18px 0 0;padding:24px 24px calc(28px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.35);animation:ai-up .45s ease both}
+@keyframes ai-up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#app-invite{animation:none}}
+#app-invite .ai-x{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--v2-muted,#e6d5c6);font-size:26px;cursor:pointer;border-radius:50%}
+#app-invite .ai-head{display:flex;gap:14px;align-items:center}
+#app-invite .ai-icon{flex:none;width:54px;height:54px;border-radius:12px;background:var(--v2-ground-2,#561826);border:1px solid var(--v2-hairline,rgba(244,213,138,.4));display:flex;align-items:center;justify-content:center;color:var(--v2-gold,#f4d58a)}
+#app-invite .ai-icon .brand-mark{width:32px;height:32px;color:var(--v2-gold,#f4d58a)}
+#app-invite .ai-eyebrow{font:600 12px var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--v2-gold,#f4d58a)}
+#app-invite .ai-title{font:500 24px/1.2 var(--display)}
+#app-invite .ai-lede{font:18px/1.5 var(--serif);color:var(--v2-muted,#e6d5c6);margin:10px 0 14px}
+#app-invite .ai-steps{font:18px/1.7 var(--serif);margin:0 0 16px;padding-left:22px}
+#app-invite .ai-share{vertical-align:-5px;color:var(--v2-gold,#f4d58a)}
+#app-invite .ai-actions{display:flex;flex-direction:column;gap:10px}
+#app-invite button.ai-go,#app-invite button.ai-no{min-height:48px;font:17px var(--serif);border-radius:2px;cursor:pointer;border:1px solid rgba(244,213,138,.5);background:transparent;color:var(--v2-gold,#f4d58a)}
+#app-invite button.ai-go{background:var(--v2-gold,#f4d58a);color:var(--v2-ground,#2a0a12);border-color:var(--v2-gold,#f4d58a)}
+#app-invite :focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(min-width:700px){#app-invite{left:auto;right:24px;bottom:24px;border-radius:12px;border:1px solid var(--v2-hairline,rgba(244,213,138,.35))}}
+
+/* Continue reading, lead card on Home */
+.continue-reading.has-lead .cr-lead{display:flex;gap:18px;align-items:center;margin-top:16px;padding:18px;background:linear-gradient(165deg,#2a0a12,#561826);color:#faf6ec;text-decoration:none;border-radius:3px;box-shadow:0 0 0 1px rgba(244,213,138,.35),0 0 50px rgba(244,213,138,.12)}
+.cr-lead-art{flex:none;width:96px;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:2px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.cr-lead-text{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.cr-lead-text b{font:500 26px/1.15 var(--display);color:#fbf2df}
+.cr-lead-by{font:italic 17px var(--serif);color:#e6d5c6}
+.cr-lead .cr-pos{font:14px var(--serif);color:#e6d5c6;opacity:.85;margin-top:6px}
+.cr-lead .bc-bar{display:block;height:2px;background:rgba(244,213,138,.3);margin:4px 0 10px;border-radius:0}
+.cr-lead .bc-bar i{display:block;height:100%;background:#f4d58a}
+.cr-lead-go{align-self:flex-start;padding:11px 18px;background:#f4d58a;color:#2a0a12;font:17px var(--serif);border-radius:2px}
+.cr-lead:hover .cr-lead-go{background:#fbe5a8}
+.cr-lead:focus-visible{outline:3px solid #f4d58a;outline-offset:3px}
+.cr-lead.no-art{padding-left:24px}
+@media(max-width:520px){.cr-lead-text b{font-size:22px}.cr-lead-go{align-self:stretch;text-align:center}.cr-lead{flex-wrap:wrap}.cr-lead-text{flex-basis:calc(100% - 120px)}.cr-lead-go{flex-basis:100%}}
+.continue-reading.has-lead .cr-list{margin-top:18px}

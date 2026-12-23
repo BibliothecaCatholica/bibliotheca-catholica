@@ -426,7 +426,7 @@ function homeSaints(){var P=SC.homePool,ul=$('.people-gallery');if(!P||P.length<
 /* The Advent novena block hides itself after its data-until date (the reader's own day); delete the block in tools/site_copy.py to remove it. */
 function homeNovena(){var e=$('#home-novena');if(!e)return;var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);if(t>e.getAttribute('data-until'))e.remove()}
 function home(){
-  var h=(SC.hero||'')+'<div class="home-body">'+(window.BCReader?window.BCReader.continueRow():'')+(window.BCOffline?window.BCOffline.row():'')+(SC.paths||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+'</div>';
+  var h=(SC.hero||'')+'<div class="home-body">'+(window.BCReader?window.BCReader.continueRow('home'):'')+(window.BCOffline?window.BCOffline.row():'')+(SC.paths||'')+((SC.studyAsks&&SC.studyAsks.home)||'')+'</div>';
   render(h,'');homeNovena();homeSaints();document.title=SC.homeTitle||'Bibliotheca Catholica';hsInit();todayLine($('#home-today'));
 }
 /* Design part 2: Today is one line (date, feast or season, and a link). The daily outbound links live on the Prayers page.

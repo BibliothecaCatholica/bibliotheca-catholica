@@ -203,7 +203,7 @@ def art_figure(key):
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
 SEASON_PLATE = {'christmas': ('season-christmas-epiphany', 1141, 1200,
-    'The Adoration of the Magi by Sebastiano Ricci: the three kings kneel before the Child in Mary\u2019s arms',
+    'The Adoration of the Magi by Sebastiano Ricci: the three kings kneel before the Child in Mary\u2019s arms.',
     'The Epiphany, January 6',
     'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain.')}
 def season_plate(sid):

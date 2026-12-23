@@ -1,0 +1,206 @@
+{
+  "id": "ia-onunionwithgod00albeuoft",
+  "kind": "ocr-transcription",
+  "title": "On Union with God",
+  "author": "Albert the Great",
+  "rights": "Public domain in the USA. First published 1911; the scanned printing is of 1911.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "onunionwithgod00albeuoft",
+      "url": "https://archive.org/details/onunionwithgod00albeuoft",
+      "year": 1911,
+      "publisher": "R. & T. Washbourne, Ltd.",
+      "ocr": "onunionwithgod00albeuoft_djvu.xml",
+      "ocrSha256": "d22efb783b3e9aaf456c401ce7e43225dd403c140a39a67029b09e3a5ceb8bff",
+      "leaves": [
+        5,
+        114
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 2533,
+          "tesseract": 4
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (4 of 2537 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 13434,
+  "unknownWords": 24,
+  "readRate": 0.9982,
+  "flaggedBlocks": 15,
+  "flagged": [
+    {
+      "block": 0,
+      "words": [
+        "(Dbetat."
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "Bngelus"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "authen",
+        "ticity.]"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Bollstadt,",
+        "Lauin-gen"
+      ]
+    },
+    {
+      "block": 124,
+      "words": [
+        "Ixxii."
+      ]
+    },
+    {
+      "block": 163,
+      "words": [
+        "sedendo"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "crea"
+      ]
+    },
+    {
+      "block": 220,
+      "words": [
+        "Ixxxiii."
+      ]
+    },
+    {
+      "block": 233,
+      "words": [
+        "separatest"
+      ]
+    },
+    {
+      "block": 248,
+      "words": [
+        "clingest",
+        "preferrest"
+      ]
+    },
+    {
+      "block": 273,
+      "words": [
+        "fection."
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "contem",
+        "plation",
+        "Thisdistinction",
+        "belost",
+        "sightof"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "thouart"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "accom",
+        "plish"
+      ]
+    },
+    {
+      "block": 451,
+      "words": [
+        "schol",
+        "astics"
+      ]
+    }
+  ],
+  "corrections": 1,
+  "correctionList": [
+    {
+      "ocr": "chanty",
+      "reading": "charity"
+    }
+  ],
+  "text": "data/texts/ia-onunionwithgod00albeuoft.txt",
+  "sha256": "b7daf0f2608d5002f895310a607ddfe3e50d31287f9731f343a618f81a3b9d10",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 13434,
+    "unknown": 24,
+    "readRate": 0.9982,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 2533,
+      "tesseract": 4
+    },
+    "scripts": {
+      "latin": {
+        "words": 13434,
+        "unread": 24,
+        "readRate": 0.9982
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 13434,
+        "unread": 24,
+        "readByList": 0,
+        "readRate": 0.9982
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      5,
+      114
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 5,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "Visually checked title page (leaf 5): London, R. & T. Washbourne, Ltd., 1911. Trimmed library stamps and rear publisher list (leaves 5 to 114)."
+}

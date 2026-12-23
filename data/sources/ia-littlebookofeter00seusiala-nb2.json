@@ -1,0 +1,313 @@
+{
+  "id": "ia-littlebookofeter00seusiala-nb2",
+  "kind": "ocr-transcription",
+  "title": "Little Book of Eternal Wisdom",
+  "author": "Henry Suso",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "littlebookofeter00seusiala",
+      "url": "https://archive.org/details/littlebookofeter00seusiala",
+      "year": 1910,
+      "publisher": "The Angelus Company",
+      "ocr": "littlebookofeter00seusiala_djvu.xml",
+      "ocrSha256": "c6d097c69f4bb0914fcede8dcae2251b698271afae20c28d143a031a33a0b58c",
+      "leaves": [
+        5,
+        166
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5567,
+          "tesseract": 34
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (34 of 5601 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 45495,
+  "unknownWords": 34,
+  "readRate": 0.9993,
+  "flaggedBlocks": 28,
+  "flagged": [
+    {
+      "block": 13,
+      "words": [
+        "Thurgarton"
+      ]
+    },
+    {
+      "block": 20,
+      "words": [
+        "Sebastopolii",
+        "Salford,"
+      ]
+    },
+    {
+      "block": 24,
+      "words": [
+        "Foreword"
+      ]
+    },
+    {
+      "block": 89,
+      "words": [
+        "Diepenbrock,"
+      ]
+    },
+    {
+      "block": 95,
+      "words": [
+        "vemas,",
+        "venuis,"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "notning."
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "wicn"
+      ]
+    },
+    {
+      "block": 251,
+      "words": [
+        "allowest",
+        "sorrily."
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "Butthou,"
+      ]
+    },
+    {
+      "block": 256,
+      "words": [
+        "Sei'vant."
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "self-egression"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "dcst"
+      ]
+    },
+    {
+      "block": 276,
+      "words": [
+        "garnish"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "Canlicorum,"
+      ]
+    },
+    {
+      "block": 295,
+      "words": [
+        "actest"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "continuest",
+        "disarmest"
+      ]
+    },
+    {
+      "block": 313,
+      "words": [
+        "derivest"
+      ]
+    },
+    {
+      "block": 314,
+      "words": [
+        "reciprocation"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "in-fec~led,"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "gloat"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "disenthrall",
+        "swervest,"
+      ]
+    },
+    {
+      "block": 406,
+      "words": [
+        "comeliest",
+        "in-scrutably"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "outflowing"
+      ]
+    },
+    {
+      "block": 461,
+      "words": [
+        "outflowings"
+      ]
+    },
+    {
+      "block": 478,
+      "words": [
+        "abiltty."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "forgavest"
+      ]
+    },
+    {
+      "block": 488,
+      "words": [
+        "stoodst"
+      ]
+    },
+    {
+      "block": 504,
+      "words": [
+        "foundest"
+      ]
+    }
+  ],
+  "corrections": 9,
+  "correctionList": [
+    {
+      "ocr": "mhil",
+      "reading": "nihil"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "xIIl",
+      "reading": "xIIi"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "Cbapter",
+      "reading": "Chapter"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    }
+  ],
+  "text": "data/texts/ia-littlebookofeter00seusiala-nb2.txt",
+  "sha256": "ec7263828d42c2720483688f45b2d932cc994672cf2e5f808415273b01a60097",
+  "checked": "2026-12-23",
+  "readGate": {
+    "gate": 0.995,
+    "words": 45495,
+    "unknown": 34,
+    "readRate": 0.9993,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5567,
+      "tesseract": 34
+    },
+    "scripts": {
+      "latin": {
+        "words": 45495,
+        "unread": 34,
+        "readRate": 0.9993
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 45495,
+        "unread": 34,
+        "readByList": 0,
+        "readRate": 0.9993
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      5,
+      166
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 31,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-23"
+  },
+  "note": "Visually checked title page (leaf 5): Norwood, London, The Angelus Company; imprimatur 1910. Trimmed library stamp and rear barcode slip (leaves 5 to 166)."
+}

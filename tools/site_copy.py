@@ -283,7 +283,6 @@ def about_page(n):
      '<h2>Where the texts come from</h2>'
      '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
      +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
-     '<p>How a hosted book is made, and how our editions differ from one another, is shown with a real page on '+a('/guides/how-we-make-our-editions/','How we make our editions')+'.</p>'
      '<h2>Dates, files, and sections</h2>'
      '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
      'Ebook files, Isidore Index files, and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '

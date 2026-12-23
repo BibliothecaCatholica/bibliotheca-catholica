@@ -99,7 +99,7 @@ def basis_line(e):
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
     return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
-            + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>')
+            + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>.</p>')
 
 
 def source_record(eid):
@@ -211,7 +211,7 @@ def page_html(lib, hub, hero_credit):
     return ('<div class="page-head"><div class="eyebrow">Bibliotheca Catholica</div><h1>Sources and credits</h1>'
             '<p class="lede">Where every hosted book, portrait, and excerpt comes from, and why each may be shown here.</p></div>'
             '<p>Each reading page ends with a short colophon and each author page with small credit links. They point to the full '
-            'record on this page. How a book is made, from the named printing to the credit line, is on <a href="/guides/how-we-make-our-editions/">How we make our editions</a>. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
+            'record on this page. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
             'licences are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
             '<a href="/takedown/">Takedown requests</a>.</p>'
             '<nav class="credits-toc" aria-label="On this page"><a href="' + URL + '#books">Books (' + str(len(books)) + ')</a> · <a href="' + URL + '#portraits">Portraits ('

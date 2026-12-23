@@ -28,7 +28,7 @@
    }
   }
  ],
- "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 205 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (173 of 2311 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 18 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 343 words (keepOcr2Only). The hosted text is the text of the home-PC build (commit 89ea1fdd, 99.59%, sha256 dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522) plus the page-spot fixes listed in pageSpotFixes: places and headings the Dec 23 pass settled from whole page images, each read by two independent readers who had not seen the OCR and who agreed, and five line-end and page-turn joins made by script and listed with them; this record's readGate was measured on the home-PC text and was not re-measured on the hosted text.",
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 205 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (173 of 2311 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 18 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 343 words (keepOcr2Only). The hosted text is the text of the home-PC build (commit 89ea1fdd, 99.59%, sha256 dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522) plus the page-spot fixes listed in pageSpotFixes: places and headings the Dec 23 pass settled from whole page images, each read by two independent readers who had not seen the OCR and who agreed, and five line-end and page-turn joins made by script and listed with them, and 30 single-word fixes (spacing, accents, letters) where Tesseract on the same page read the corrected word and are listed with the readers 'Tesseract agrees'; this record's readGate was measured on the home-PC text and was not re-measured on the hosted text.",
  "words": 16800,
  "unknownWords": 69,
  "readRate": 0.9959,
@@ -359,7 +359,7 @@
   }
  ],
  "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
- "sha256": "e86bc8e347752cdec8737ed025573e1fcb50a7f99ebad2f63318d53eb8305caf",
+ "sha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
  "checked": "2026-12-23",
  "handFixes": [
   {
@@ -1799,21 +1799,263 @@
    "why": "chapter III heading (page image 0059, two blind readers)",
    "kind": "heading",
    "readers": "two blind readers agree"
+  },
+  {
+   "leaf": 84,
+   "old": "jour de l'Éipiphanie",
+   "new": "jour de l'Épiphanie",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 84,
+   "old": "de Phumble religieux",
+   "new": "de l’humble religieux",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 17,
+   "old": "étaithpas pour",
+   "new": "était pas pour",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 19,
+   "old": "L’histoirene dit",
+   "new": "L’histoire ne dit",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 55,
+   "old": "l’exercicemodéré du",
+   "new": "l’exercice modéré du",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 62,
+   "old": "tout espoirde jamais",
+   "new": "tout espoir de jamais",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 60,
+   "old": "Raymondne fut",
+   "new": "Raymond ne fut",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "ouvrit pourses premiers",
+   "new": "ouvrit pour ses premiers",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "il portases regards",
+   "new": "il porta ses regards",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 15,
+   "old": "quiatti-rent",
+   "new": "qui attirent",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 41,
+   "old": "libre etpur,sà une",
+   "new": "libre et pur, à une",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 21,
+   "old": "la dime,sets les",
+   "new": "la dime, et les",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 23,
+   "old": "les assaults des faveurs",
+   "new": "les assauts des faveurs",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 63,
+   "old": "par les assaults que",
+   "new": "par les assauts que",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 65,
+   "old": "elle-mème des cieux",
+   "new": "elle-même des cieux",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 78,
+   "old": "un goùt farouche",
+   "new": "un goût farouche",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 23,
+   "old": "d’apôz tres",
+   "new": "d’apôtres",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 78,
+   "old": "Devrait-on, eneffet,",
+   "new": "Devrait-on, en effet,",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 83,
+   "old": "avee l'Infant",
+   "new": "avec l'Infant",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 15,
+   "old": "vainqueurs des armées infideles",
+   "new": "vainqueurs des armées infidèles",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 37,
+   "old": "vaisseaux infideles",
+   "new": "vaisseaux infidèles",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 50,
+   "old": "conte-naïent les canons",
+   "new": "contenaient les canons",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 79,
+   "old": "un relicf",
+   "new": "un relief",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 34,
+   "old": "seul alors rrecueillir",
+   "new": "seul alors recueillir",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 24,
+   "old": "l’enceinté du",
+   "new": "l’enceinte du",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 73,
+   "old": "menent nécessa",
+   "new": "mènent nécessa",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 12,
+   "old": "qu'au-eun pays",
+   "new": "qu'aucun pays",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 51,
+   "old": "qu’en wolu-me,",
+   "new": "qu’en volume,",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 31,
+   "old": "civilisé.ÆEn face",
+   "new": "civilisé. En face",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": 58,
+   "old": "le prenier successeur",
+   "new": "le premier successeur",
+   "why": "slip fixed after Tesseract read the page",
+   "kind": "word",
+   "readers": "Tesseract agrees"
   }
  ],
  "hostedText": {
-  "basis": "The home-PC text (commit 89ea1fdd) plus the pageSpotFixes of December 23, 2026 (two independent readers on whole page images, page-turn joins, noise removals); one header sentence updated to say so.",
+  "basis": "The home-PC text (commit 89ea1fdd) plus the pageSpotFixes of December 23, 2026 (two independent readers on whole page images, page-turn joins, noise removals); one header sentence updated to say so. On December 23 a second round added 30 word-level fixes (pageSpotFixes entries with readers 'Tesseract agrees'): each was settled only where Tesseract on the same page image read the corrected word.",
   "pcTextSha256": "dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522",
   "pcTextFile": "docs/research/raymond-penafort-2026-12/text.txt",
   "pageSpotLog": "docs/research/raymond-penafort-2026-12/page-spot-log.json",
-  "hostedSha256": "e86bc8e347752cdec8737ed025573e1fcb50a7f99ebad2f63318d53eb8305caf",
+  "hostedSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
   "readGateMeasuredOn": "the home-PC text; not re-measured on the hosted text, which differs from it by the fixes in pageSpotFixes",
   "notFixed": [
-   "Éipiphanie",
-   "Innocent LIT",
-   "Phumble",
+   "Innocent LIT (leaf 34; Tesseract reads II, not III, so no reader agrees yet)",
+   "Cétait (leaf 41; Tesseract reads Ctétait)",
+   "degrâce, dessté-moignages and mémes (no page image of the leaf, or Tesseract does not read the corrected form)",
+   "accent slips Tesseract reads the same as the OCR (extrème, évèque x3, empècher, pälir, achevêque, l'eùt, d'ètre, s'ar-rèter, désignè-rent), which may be printed that way",
    "1e il est vrai",
-   "frères”etdes (fixed) and other residual OCR slips that no page reader has yet seen"
+   "infideles (third place, leaf 80s, garbled)",
+   "other residual OCR slips that no page reader has yet seen"
   ]
  },
  "verifiedWords": [

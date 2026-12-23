@@ -4,7 +4,7 @@ The site is a calm reading library: few choices on a screen, type doing the work
 
 ## Shape and light
 
-- **Two shapes:** the arch (saints, authors, hero art) and the circle (icons, the hero engraving, glyph rings). Rectangles are only for text and rows. Corners on controls are 6 px; fields in the Isidore Index search are a full capsule.
+- **Two shapes:** the arch (saints, authors) and the circle (icons, glyph rings). Rectangles are for text and rows, and for the full-width painted heroes (home and the reading room), whose edges fade into the oxblood ground with a mask, never a border. Corners on controls are 6 px; fields in the Isidore Index search are a full capsule.
 - **Light is a signal:** gold (`--gold`, `#f4d58a` on dark grounds, `--gold-ink` on ivory) marks the one current or primary thing, a focus, or a hairline. A soft glow (`--illum`, `--glow`) appears only on the home hero and on keyboard focus of fields. Motion has a clear start and end, follows an action or a single load, and is off under `prefers-reduced-motion`.
 - **Palette:** ivory `#faf6ec` page, ink `#1c1a2e` text, oxblood `#8b1e2d` rubric (`#e8838c` in dark), the oxblood gradient `#2a0a12`, `#561826` at 62 percent, `#8a3a30` for bands and the home hero. Dark mode inverts ground and text. Colors come from tokens in `:root` and `[data-theme=dark]` (`styles.css`); no one-off hex in a page rule. No Google four-color dots, sparkles, AI gradients, or pulsing badges.
 
@@ -35,7 +35,7 @@ List thumbnails are the self-hosted public-domain set in `assets/portraits/` (16
 
 ## Home
 
-`home_hero()` and `home_paths()` in `tools/site_copy.py`, `styles/home.css`. The Oxblood hero holds Doré's Empyrean (Paradiso XXXI) as a circle with a gold glow, "Tolle Lege" (the h1; the site name is visually hidden), one gold "Enter the reading room" button, and "Help me choose a book" as a text link, with the credit line under the circle. The body has the Today link, four saints in tall arches that rotate by the reader's day (`homeSaints()` in `app.js`, six in `HOME_POOL`; the fixed four are the no-JavaScript and crawler view), "All saints and authors", and one Magisterium AI block (short paragraph, one outlined button with `rel="noopener sponsored"`, and the non-endorsement note and affiliate line directly beneath). Newsletter, About, and Explore live in the footer.
+`home_hero()` and `home_paths()` in `tools/site_copy.py`, `styles.css` (the painted-look block at the end). The oxblood hero (`--v2-ground`) holds an original Bibliotheca Catholica painting of Saint Matthew and the angel, made with AI in the manner of Baroque tenebrism (credited as such, never to a painter or museum; record and checksums in `data/painted-art.json`), as one tall picture at every size, with "Tolle Lege" (the h1; the site name is visually hidden), one gold "Enter the reading room" button, and "Help me choose a book" as a text link, with the credit line under the button. The header turns oxblood on pages whose first screen is a painted hero. The body has the Today link, four saints in tall arches that rotate by the reader's day (`homeSaints()` in `app.js`, six in `HOME_POOL`; the fixed four are the no-JavaScript and crawler view), "All saints and authors", and one Magisterium AI block (short paragraph, one outlined button with `rel="noopener sponsored"`, and the non-endorsement note and affiliate line directly beneath). Newsletter, About, and Explore live in the footer.
 
 ## Catalogue pages
 

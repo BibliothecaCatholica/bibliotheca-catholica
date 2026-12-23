@@ -87,7 +87,7 @@ PAGES_LIST = [
    {'work': W, 'edition': ED, 'loc': 'I, q. 3, a. 7', 'url': '/summa/1/q3/a7/',
     'quote': 'The absolute simplicity of God may be shown in many ways. First, from the previous articles of this question. For there is neither composition of quantitative parts in God, since He is not a body; nor composition of matter and form;'},
    {'work': W, 'edition': ED, 'loc': 'I, q. 3, a. 7', 'url': '/summa/1/q3/a7/',
-    'quote': 'Therefore, it is clear that God is nowise composite, but is altogether simple. Secondly, because every composite is posterior to its component parts, and is dependent on them; but God is the first being, as shown above (Q. 2, A. 3).'},
+    'quote': 'nor His essence from His existence; neither is there in Him composition of genus and difference, nor of subject and accident. Therefore, it is clear that God is nowise composite, but is altogether simple. Secondly, because every composite is posterior to its component parts, and is dependent on them; but God is the first being, as shown above (Q. 2, A. 3).'},
    {'work': W, 'edition': ED, 'loc': 'I, q. 3, a. 7', 'url': '/summa/1/q3/a7/',
     'quote': 'And so, since God is absolute form, or rather absolute being, He can be in no way composite.'},
   ],
@@ -122,15 +122,17 @@ PAGES_LIST = [
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 78, a. 1', 'url': '/summa/2-2/q78/a1/',
     'quote': '''In like manner he commits an injustice who lends wine or wheat, and asks for double payment, viz. one, the return of the thing in equal measure, the other, the price of the use, which is called usury.'''},
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 78, a. 1', 'url': '/summa/2-2/q78/a1/',
-    'quote': '''Hence it is by its very nature unlawful to take payment for the use of money lent, which payment is known as usury: and just as a man is bound to restore other ill-gotten goods, so is he bound to restore the money which he has taken in usury.'''},
-   {'work': W, 'edition': ED, 'loc': 'II-II, q. 78, a. 1', 'url': '/summa/2-2/q78/a1/',
+    'quote': '''the proper and principal use of money is its consumption or alienation whereby it is sunk in exchange. Hence it is by its very nature unlawful to take payment for the use of money lent, which payment is known as usury: and just as a man is bound to restore other ill-gotten goods, so is he bound to restore the money which he has taken in usury.'''},
+   {'work': W, 'edition': ED, 'loc': 'II-II, q. 78, a. 1, reply to objection 5', 'url': '/summa/2-2/q78/a1/',
     'quote': '''He that is not bound to lend, may accept repayment for what he has done, but he must not exact more.'''},
+   {'work': W, 'edition': ED, 'loc': 'II-II, q. 78, a. 2, reply to objection 1', 'url': '/summa/2-2/q78/a2/',
+    'quote': '''A lender may without sin enter an agreement with the borrower for compensation for the loss he incurs of something he ought to have, for this is not to sell the use of money but to avoid a loss.'''},
   ],
   'context': [
    'The article asks “Whether it is a sin to take usury for money lent?” and answers in the disputed form of the Summa. Seven objections argue that it is not: Luke 19:23, the permission to lend to a stranger in Deuteronomy 23:19 and 20, the fact that civil law allows usury, the view that “Lend, hoping for nothing thereby” is only a counsel, the claim that one may accept a price for what one is not bound to do, the comparison of a silver coin with a silver vessel, and the claim that the borrower freely gives the usury. Aquinas begins his own reply, under “On the contrary,” with Exodus 22:25.',
    'The “I answer that” rests on a distinction between things whose use consists in their consumption, such as wine and wheat, and things whose use does not, such as a house. Of the first kind he says that to lend them is to transfer the ownership, so that the use cannot be reckoned apart from the thing. Of the house he says that a man may lawfully make a charge for its use, as in renting and letting. Money, he says, falls on the side of wine and wheat, because its proper and principal use is its consumption or alienation in exchange.',
    'The replies read the objections in this light. The reply to the third says that human law has permitted usury, “not that it looks upon usury as harmonizing with justice, but lest the advantage of many should be hindered.” The reply to the sixth says that the principal use of a silver vessel is not its consumption, so its use may be sold, whereas the principal use of silver money is sinking it in exchange. The reply to the seventh says that the borrower gives usury “under a certain necessity.”',
-   'This page quotes one article. It does not apply the argument to any modern form of lending, and it does not give later teaching of the Church. For the other points Aquinas takes up in the same question, read [whether it is lawful to ask for any other kind of consideration for money lent](/summa/2-2/q78/a2/) and [whether it is lawful to borrow money under a condition of usury](/summa/2-2/q78/a4/).',
+   'This page quotes one article, with one passage from the next. In the reply to the first objection of [the second article](/summa/2-2/q78/a2/), Aquinas says that a lender may without sin agree with the borrower on compensation for a loss he incurs, since that is to avoid a loss and not to sell the use of money. This page does not apply the argument to any modern form of lending, and it does not give later teaching of the Church. For the other points Aquinas takes up in the same question, read [whether it is lawful to ask for any other kind of consideration for money lent](/summa/2-2/q78/a2/) and [whether it is lawful to borrow money under a condition of usury](/summa/2-2/q78/a4/).',
   ],
   'keep_reading': [
    {'label': 'Summa Theologiae II-II, q. 78: Of the Sin of Usury (all articles)', 'url': '/summa/2-2/q78/'},
@@ -157,7 +159,7 @@ PAGES_LIST = [
     'quote': '''Now a lie is evil in respect of its genus, since it is an action bearing on undue matter. For as words are naturally signs of intellectual acts, it is unnatural and undue for anyone to signify by words something that is not in his mind.'''},
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 110, a. 3', 'url': '/summa/2-2/q110/a3/',
     'quote': '''Therefore every lie is a sin, as also Augustine declares (Contra Mend. i).'''},
-   {'work': W, 'edition': ED, 'loc': 'II-II, q. 110, a. 3', 'url': '/summa/2-2/q110/a3/',
+   {'work': W, 'edition': ED, 'loc': 'II-II, q. 110, a. 3, reply to objection 4', 'url': '/summa/2-2/q110/a3/',
     'quote': '''Therefore it is not lawful to tell a lie in order to deliver another from any danger whatever. Nevertheless it is lawful to hide the truth prudently, by keeping it back, as Augustine says (Contra Mend. x).'''},
   ],
   'context': [
@@ -180,7 +182,7 @@ PAGES_LIST = [
   'description': 'Aquinas on fasting: Summa Theologiae II-II, q. 147, a. 1, quoted from our free English edition, with the three purposes he names and the limits he sets.',
   'question': 'Is fasting a virtue? Why people fast, according to Aquinas',
   'eyebrow': 'Summa Theologiae',
-  'answer': ('In Summa Theologiae II-II, q. 147, a. 1, Thomas Aquinas answers that fasting is an act of virtue, because it is directed by reason to a good end. '
+  'answer': ('In Summa Theologiae II-II, q. 147, a. 1, Thomas Aquinas answers that fasting is an act of virtue, and he cites the Apostle, who reckons it together with other virtuous acts. '
              'He names three purposes for which fasting is practiced: to bridle the lusts of the flesh, to let the mind rise more freely to the contemplation of heavenly things, and to satisfy for sins.'),
   'passages': [
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 147, a. 1', 'url': '/summa/2-2/q147/a1/',
@@ -223,7 +225,7 @@ PAGES_LIST = [
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 150, a. 1', 'url': '/summa/2-2/q150/a1/',
     'quote': '''In this sense drunkenness denotes not a sin, but a penal defect resulting from a fault.'''},
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 150, a. 1', 'url': '/summa/2-2/q150/a1/',
-    'quote': '''drunkenness may occur without sin, especially if it is not through his negligence, and thus we believe that Noah was made drunk as related in Gen. 9.'''},
+    'quote': '''through the wine being too strong, without the drinker being cognizant of this: and in this way too, drunkenness may occur without sin, especially if it is not through his negligence, and thus we believe that Noah was made drunk as related in Gen. 9.'''},
    {'work': W, 'edition': ED, 'loc': 'II-II, q. 150, a. 1', 'url': '/summa/2-2/q150/a1/',
     'quote': '''In another way drunkenness may result from inordinate concupiscence and use of wine: in this way it is accounted a sin, and is comprised under gluttony as a species under its genus.'''},
   ],

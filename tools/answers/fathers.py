@@ -12,7 +12,7 @@ CW = 'Confessions'
 PAGES_LIST = [
  {
   'slug': 'wherever-christ-jesus-is-there-is-the-catholic-church-ignatius',
-  'title': 'Where Christ Jesus Is, There Is the Catholic Church: Ignatius',
+  'title': 'Wherever Jesus Christ Is, There Is the Catholic Church: Ignatius',
   'description': 'Ignatius of Antioch on the catholic church and the Eucharist in his letter to the Smyrnaeans, quoted from our free English edition with context.',
   'question': 'What did Ignatius mean by “wherever Jesus Christ is, there is the catholic church”?',
   'eyebrow': 'Apostolic Fathers',
@@ -29,9 +29,10 @@ PAGES_LIST = [
     'quote': 'because they confess not the Eucharist to be the flesh of our Saviour Jesus Christ, which suffered for our sins, and which the Father, of His goodness, raised up again.'},
   ],
   'context': [
-   'The words are the end of a short chapter on order in the local church. Ignatius tells the Smyrnaeans to follow the bishop, and the chapter adds that a Eucharist is to be deemed proper when it is administered by the bishop or by one to whom the bishop has entrusted it. He says it is not lawful without the bishop either to baptize or to celebrate a love-feast. The comparison with the catholic church is the reason he gives for gathering around the bishop. The passage does not define the word “catholic,” and it does not say how the local church relates to other churches.',
+   'The words come near the end of a short chapter on order in the local church. Ignatius tells the Smyrnaeans to follow the bishop, and the chapter adds that a Eucharist is to be deemed proper when it is administered by the bishop or by one to whom the bishop has entrusted it. He says it is not lawful without the bishop either to baptize or to celebrate a love-feast. He sets the gathering around the bishop beside the catholic church gathered where Jesus Christ is. The passage does not define the word “catholic,” and it does not say how the local church relates to other churches.',
    'Chapter 7 comes just before, and it is the source of the Eucharist lines. Ignatius describes people who abstain from the Eucharist and from prayer, and he gives their reason as a denial that the Eucharist is the flesh of Christ. He calls it “this gift of God.” This page quotes only what he says there. For the wider evidence of the first centuries, read the [guide to the Eucharist in the early church](/guides/eucharist-in-the-early-church/).',
    'This edition prints two forms of the letter, labeled Shorter and Longer, one after the other. The quotations above come from the shorter. In the longer, the sentence about the bishop ends differently: it compares the people gathering where the bishop appears with the heavenly host standing by where Christ is. The introductory notice to the Ignatian letters in the same volume sets out the controversy over the two forms, so read it before relying on a single wording.',
+   'The same [introductory notice](/work/apostolic-fathers/ch/06-the-epistles-of-ignatius-introductory-notice/) says that Ignatius perished at Rome on the 20th of December 107, or, as some think, who deny a twofold expedition of Trajan against the Parthians, on the same day of the year A.D. 116.',
   ],
   'keep_reading': [
    {'label': 'Ignatius to the Smyrnaeans, full chapter pages in The Writings of the Apostolic Fathers', 'url': '/work/apostolic-fathers/ch/12-ignatius-to-the-smyrnaeans/'},
@@ -59,6 +60,8 @@ PAGES_LIST = [
     'quote': 'I am the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ.'},
    {'work': AFW, 'edition': AF, 'loc': 'Ignatius to the Romans, chapter 4 (shorter recension)', 'url': '/work/apostolic-fathers/ch/10-ignatius-to-the-romans/',
     'quote': 'I do not, as Peter and Paul, issue commandments unto you. They were apostles; I am but a condemned man:'},
+   {'work': AFW, 'edition': AF, 'loc': 'Ignatius to the Romans, chapter 4 (shorter recension)', 'url': '/work/apostolic-fathers/ch/10-ignatius-to-the-romans/',
+    'quote': 'while I am, even until now, a servant.'},
   ],
   'context': [
    'The sentence comes from chapter 4 of a letter that Ignatius writes as a prisoner on his way to Rome. In the lines just before it he asks that the wild beasts become his tomb, so that he may be no trouble to anyone after death, and in the lines just after it he asks for prayer. The image of wheat and bread is Ignatius’s own picture of his death. This page does not describe how his sentence was carried out; the same volume prints a separate account, [the Martyrdom of Ignatius](/work/apostolic-fathers/ch/15-the-martyrdom-of-ignatius/).',
@@ -88,6 +91,8 @@ PAGES_LIST = [
     'quote': 'Christ therefore was sent forth by God, and the apostles by Christ.'},
    {'work': AFW, 'edition': AF, 'loc': 'First Epistle of Clement, chapter 42', 'url': '/work/apostolic-fathers/ch/01-the-first-epistle-of-clement/',
     'quote': 'And thus preaching through countries and cities, they appointed the first fruits [of their labours], having first proved them by the Spirit,'},
+   {'work': AFW, 'edition': AF, 'loc': 'First Epistle of Clement, chapter 42', 'url': '/work/apostolic-fathers/ch/01-the-first-epistle-of-clement/',
+    'quote': 'to be bishops and deacons of those who should afterwards believe.'},
    {'work': AFW, 'edition': AF, 'loc': 'First Epistle of Clement, chapter 44', 'url': '/work/apostolic-fathers/ch/01-the-first-epistle-of-clement/',
     'quote': 'Our apostles also knew, through our Lord Jesus Christ, that there would be strife on account of the office'},
    {'work': AFW, 'edition': AF, 'loc': 'First Epistle of Clement, chapter 44', 'url': '/work/apostolic-fathers/ch/01-the-first-epistle-of-clement/',
@@ -112,7 +117,7 @@ PAGES_LIST = [
  },
  {
   'slug': 'late-have-i-loved-thee-augustine-confessions-x-27',
-  'title': '“Late Have I Loved Thee”: Augustine’s Confessions X.27',
+  'title': '“Late Have I Loved Thee”: Confessions X.27, “Too Late Loved I Thee”',
   'description': 'Who wrote “Late have I loved thee”? Augustine, in Confessions X.27. Read the passage in E. B. Pusey’s free English translation, with context.',
   'question': 'Who wrote “Late have I loved thee”? Augustine’s Confessions X.27',
   'eyebrow': 'Augustine',

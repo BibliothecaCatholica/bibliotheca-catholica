@@ -79,3 +79,26 @@ def index_html(found, minimum=3):
         out.append('<ul>' + ''.join('<li><a href="#' + html.escape(aid) + '">Canon ' + str(n) + '</a></li>' for aid, n in groups[g]) + '</ul>')
     out.append('</nav>')
     return ''.join(out)
+
+
+_COUNCIL_OF = {'council-of-trent': 'Council of Trent', 'dogmatic-constitutions-of-the-first-vatican-council': 'First Vatican Council'}
+
+
+def search_title(part_title, work_id, found):
+    """(page title, description sentence) in the words a reader searches for, e.g. "Council of Trent, Seventh Session: canons on
+    baptism, confirmation". Works that hold several councils already name the council in the part title."""
+    prefix = _COUNCIL_OF.get(work_id)
+    head = (prefix + ', ' if prefix and prefix.lower() not in part_title.lower() else '') + part_title
+    if work_id.endswith('with-history-and-commentary'):
+        head += ' with history and commentary'
+    groups, n_all = [], 0
+    for i in sorted(found):
+        _, n, g = found[i]
+        n_all += 1
+        label = re.sub(r'^(on|of|concerning)\s+(the\s+)?', '', g.strip().rstrip('.'), flags=re.I).lower() if g else ''
+        if label and label not in groups:
+            groups.append(label)
+    if groups:
+        names = ', '.join(groups[:-1]) + (' and ' if len(groups) > 1 else '') + groups[-1]
+        return head + ': canons on ' + names, head + ': ' + str(n_all) + ' canons on ' + names + '.'
+    return head + ': ' + str(n_all) + ' canons', head + ': the ' + str(n_all) + ' canons in English.'

@@ -488,7 +488,13 @@ def part_pages(out,lib,by_html,author_ld):
             md=fit([what],(('The full text on one page, free, with a link into the reading room for notes and highlights.','The full text on one page, with a link into the reading room.','The full text, free to read.'),)+DESC_EXTRA)
             ld_part={'@context':'https://schema.org','@type':'Chapter' if d['kind']=='ch' else 'ShortStory','name':x['title'],'url':SITE+route+'/','position':k+1,
                      'isPartOf':{'@type':'Book','name':w['title'],'url':SITE+'work/'+wid+'/','author':author_ld(w)},'isAccessibleForFree':True,'inLanguage':e.get('language') or 'English'}
-            out[route]=(x['title']+' ('+w['title']+', '+part_label(d,x,True)+') · Bibliotheca Catholica',md,body,[ld_part,crumbs(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
+            ptitle=x['title']+' ('+w['title']+', '+part_label(d,x,True)+') · Bibliotheca Catholica'
+            if canons:  # a council page with canons: the title and description say what a reader would search for
+                cn=canon_anchors.search_title(x['title'],w['id'],canons)
+                if cn:
+                    ptitle=cn[0]+' · Bibliotheca Catholica'
+                    md=fit([cn[1]],(('Full English text, free, every canon with its own link.','Full English text, free.'),)+DESC_EXTRA)
+            out[route]=(ptitle,md,body,[ld_part,crumbs(('Discover & Read','library/'),(w['title'],'work/'+wid+'/'),(x['title'],route+'/'))])
     return TPD
 
 # Deep-link gaps 4 (2026-11-09): the Summa Theologiae by question and article (data/summa.json from tools/build_summa.py)

@@ -27,6 +27,13 @@ class CanonAnchors(unittest.TestCase):
         self.assertEqual(CA.index_html({1: ('canon-1', 1, ''), 2: ('canon-2', 2, '')}), '')
         self.assertIn('href="#canon-3"', CA.index_html({1: ('canon-1', 1, ''), 2: ('canon-2', 2, ''), 3: ('canon-3', 3, '')}))
 
+    def test_search_title(self):
+        f = {1: ('baptism-canon-1', 1, 'ON BAPTISM'), 2: ('baptism-canon-2', 2, 'ON BAPTISM'), 3: ('confirmation-canon-1', 1, 'ON CONFIRMATION')}
+        t, d = CA.search_title('Seventh Session', 'council-of-trent', f)
+        self.assertEqual(t, 'Council of Trent, Seventh Session: canons on baptism and confirmation')
+        self.assertIn('3 canons', d)
+        self.assertEqual(CA.search_title('Fourth Lateran Council (1215)', 'x', {1: ('canon-1', 1, '')})[0], 'Fourth Lateran Council (1215): 1 canons')
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -44,6 +44,8 @@ def validate(D,hub,lib):
         for f in('id','qid','name','tier','kind','aliases','status','feasts','wikidata'):
             if f not in s:fail(i+': missing '+f)
         if not re.match(r'^[a-z0-9-]+$',i):fail(i+': id must be kebab-case')
+        for k in('born','died'):
+            if s.get(k) and not s[k].get('year'):fail(i+': '+k+' year is 0 or empty; leave the field out when the year is unknown')
         if s.get('born') and s.get('died') and s['born']['year']>=s['died']['year']:fail(i+': born year is not before died year')
         if s['tier'] not in(1,2,3):fail(i+': tier')
         if s['tier']==1 and s.get('author_id')!=i:fail(i+': tier-1 id must equal its author id')

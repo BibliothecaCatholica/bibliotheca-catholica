@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='f048ce5cbc';
+  var VER='f99cf2416b';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -27,7 +27,7 @@
     return {vn:vn.sort(byName),other:other.sort(byName)}}
   function href(s){return s.tier===1&&s.author_id&&!s.art?'#/author/'+s.author_id:'#/saints/'+s.id}
   function statusLabel(s){var v=(s.status||{}).value;return v==='archangel'?'Archangel':v==='saint'?'Saint':v==='blessed'?'Blessed':v==='venerable'?'Venerable':'Status not recorded'}
-  function years(s){if(s.years_display)return s.years_display;var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year,d=s.died&&s.died.year;
+  function years(s){if(s.years_display)return s.years_display;var f=function(y){return y<0?(-y)+' BC':String(y)};var b=s.born&&s.born.year||null,d=s.died&&s.died.year||null;
     if(b!=null&&d!=null)return (d<1000?'c. ':'')+f(b)+' – '+f(d);if(d!=null)return 'd. '+(d<1000?'c. ':'')+f(d);if(b!=null)return 'b. '+f(b);return ''}
   var FLAGL={'tradition':'Tradition and legend','tradition-with-historical-core':'Historical core, later legend','angel':'Archangel'};
   /* the flag's label, or '' when it only repeats the status (Michael: status Archangel, flag "angel"), so a row never reads "Archangel Archangel" */
@@ -194,7 +194,7 @@
      One template with two looks: the painted hero (a dark single-figure museum painting, data/saints-art.json) and a simple light
      hero for a saint without one. A part with no data is left out, never shown empty. Facts are labelled with where they come from. */
   function srcTag(t){return '<span class="v2-src">'+esc(t)+'</span>'}
-  function lifeYears(s){var f=function(y){return y<0?(-y)+' BC':String(y)},b=s.born&&s.born.year,d=s.died&&s.died.year;return b!=null&&d!=null?f(b)+' to '+f(d):d!=null?'died '+f(d):''}
+  function lifeYears(s){var f=function(y){return y<0?(-y)+' BC':String(y)},b=s.born&&s.born.year||null,d=s.died&&s.died.year||null;return b!=null&&d!=null?f(b)+' to '+f(d):d!=null?'died '+f(d):''}
   function v2Books(s){var out=[],seen={};function add(id,rel){var w=work(id),e=hosted(w);if(!w||!e||seen[id])return;seen[id]=1;out.push({w:w,e:e,rel:rel})}
     (s.reading_room_works||[]).forEach(function(id){add(id,'By '+s.name.split(' ')[0])});
     if(s.tier===1&&s.author_id)lib().forEach(function(w){if(w.authorId===s.author_id)add(w.id,'By '+s.name.split(' ')[0])});
@@ -217,9 +217,9 @@
     return R.length?'<section class="v2-glance"><h2>At a glance</h2><dl>'+R.join('')+'</dl></section>':''}
   function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
     var facts=[['Feast',(((s.feasts||{}).vatican_news||[])[0]||{}).date?fmtDate(s.feasts.vatican_news[0].date):((p.days||[])[0]?fmtDate(p.days[0]):'')],['Born',p.born],['Died',p.died],['Canonized',p.canonized],['Beatified',p.beatified]].filter(function(x){return x[1]});
-    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null?'':(y<0?(-y)+' BC':String(y))};
-    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?'at '+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
-    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?'at '+wd.death_place[0]:''].filter(Boolean).join(' ')]);
+    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return !y?'':(y<0?(-y)+' BC':String(y))};
+    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?(yr('born')?'at ':'')+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
+    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?(yr('died')?'at ':'')+wd.death_place[0]:''].filter(Boolean).join(' ')]);
     var fig=A?'<figure class="v2-fig"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="400" height="560"><figcaption>'+A.caption+'</figcaption></figure>':'';
     var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'"><div class="v2-in">'+fig+'<div><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',lifeYears(s)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
       (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+

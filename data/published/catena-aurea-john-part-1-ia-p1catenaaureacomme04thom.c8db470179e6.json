@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-p1catenaaureacomme04thom",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catena-aurea-john-part-1-ia-p1catenaaureacomme04thom.c8db470179e6.epub"
+  },
+  "fringe": false,
+  "slug": "catena-aurea-john-part-1-ia-p1catenaaureacomme04thom.c8db470179e6",
+  "title": "Catena Aurea: Commentary on the Four Gospels (St. John, Part I)",
+  "author": "Thomas Aquinas",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-p1catenaaureacomme04thom (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catena-aurea-john-part-1",
+  "editionId": "ia-p1catenaaureacomme04thom",
+  "hostedEditionId": "ia-p1catenaaureacomme04thom",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catena-aurea-john-part-1-ia-p1catenaaureacomme04thom.c8db470179e6.epub",
+    "bytes": 898057,
+    "sha256": "c8db470179e623acda8732fc2c4ac8943b3af3c09604e9edaab6e012e8d4d3e6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catena-aurea-john-part-1-ia-p1catenaaureacomme04thom.c8db470179e6.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catena-aurea-john-part-1-ia-p1catenaaureacomme04thom.c8db470179e6.epub",
+    "upload": {
+     "at": "2026-12-21",
+     "batch": "batch-1",
+     "bytes": 898057,
+     "sha256": "c8db470179e623acda8732fc2c4ac8943b3af3c09604e9edaab6e012e8d4d3e6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 277,
+  "batch": "batch-1"
+ },
+ "seq": 276
+}

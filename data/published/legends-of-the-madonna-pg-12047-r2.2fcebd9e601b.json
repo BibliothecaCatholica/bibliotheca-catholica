@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-12047-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/legends-of-the-madonna-pg-12047-r2.2fcebd9e601b.epub"
+  },
+  "fringe": false,
+  "slug": "legends-of-the-madonna-pg-12047-r2.2fcebd9e601b",
+  "title": "Legends of the Madonna",
+  "author": "Anna Jameson",
+  "year": 1898,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-12047-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "legends-of-the-madonna",
+  "editionId": "pg-12047-r2",
+  "hostedEditionId": "pg-12047-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/legends-of-the-madonna-pg-12047-r2.2fcebd9e601b.epub",
+    "bytes": 858349,
+    "sha256": "2fcebd9e601bdeb310878a38aead36d78323f4abe6edc9eaf1323ff0152519e8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/legends-of-the-madonna-pg-12047-r2.2fcebd9e601b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/legends-of-the-madonna-pg-12047-r2.2fcebd9e601b.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 858349,
+     "sha256": "2fcebd9e601bdeb310878a38aead36d78323f4abe6edc9eaf1323ff0152519e8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 274,
+  "batch": "batch-1"
+ },
+ "seq": 273
+}

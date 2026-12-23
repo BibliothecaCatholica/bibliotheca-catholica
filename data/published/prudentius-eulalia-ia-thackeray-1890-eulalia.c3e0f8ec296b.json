@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thackeray-1890-eulalia",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prudentius-eulalia-ia-thackeray-1890-eulalia.c3e0f8ec296b.epub"
+  },
+  "fringe": false,
+  "slug": "prudentius-eulalia-ia-thackeray-1890-eulalia.c3e0f8ec296b",
+  "title": "St. Eulalia (Peristephanon III)",
+  "author": "Prudentius",
+  "year": 1890,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thackeray-1890-eulalia (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prudentius-eulalia",
+  "editionId": "ia-thackeray-1890-eulalia",
+  "hostedEditionId": "ia-thackeray-1890-eulalia",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prudentius-eulalia-ia-thackeray-1890-eulalia.c3e0f8ec296b.epub",
+    "bytes": 208195,
+    "sha256": "c3e0f8ec296bb514307e0b24fe13d69f7e0a72de76e0b2810bf7f07b21db4e70",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prudentius-eulalia-ia-thackeray-1890-eulalia.c3e0f8ec296b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prudentius-eulalia-ia-thackeray-1890-eulalia.c3e0f8ec296b.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 208195,
+     "sha256": "c3e0f8ec296bb514307e0b24fe13d69f7e0a72de76e0b2810bf7f07b21db4e70",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 133,
+  "batch": "batch-1"
+ },
+ "seq": 132
+}

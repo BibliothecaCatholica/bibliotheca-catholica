@@ -1,4 +1,4 @@
-"""Upload one approved batch of `data/r2-manifest.json` to the R2 bucket `bibliotheca-files`. Dry run by default.
+"""Upload one approved batch of the R2 manifest (assembled from `data/published/`) to the R2 bucket `bibliotheca-files`. Dry run by default.
 
     python3 tools/r2_upload.py --batch batch-1             # dry run: what would be uploaded, and the projected size
     python3 tools/r2_upload.py --batch batch-1 --kind epub  # only the EPUBs of the batch (add --apply)
@@ -32,7 +32,8 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / 'data/r2-manifest.json'
+sys.path.insert(0, str(ROOT / 'tools'))
+import published  # noqa: E402
 CACHE = ROOT / '.r2-cache'
 API = 'https://api.cloudflare.com/client/v4'
 KEY_PREFIXES = ('pdf/', 'epub/', 'scans/')
@@ -172,7 +173,7 @@ def delete(manifest, key, client):
 
 
 def write(manifest):
-    MANIFEST.write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + '\n')
+    published.save_manifest(manifest)
 
 
 def account_from_api(token):
@@ -204,7 +205,7 @@ def main(argv=None, client=None):
     ap.add_argument('--delete', metavar='KEY', help='delete one object (roll back) and clear its upload record')
     ap.add_argument('--usage', action='store_true', help='print the bucket size and object count (read only)')
     a = ap.parse_args(argv)
-    manifest = json.loads(MANIFEST.read_text())
+    manifest = published.load_manifest()
     try:
         if a.usage:
             u = (client or client_from_env(manifest)).usage()
@@ -234,7 +235,7 @@ def main(argv=None, client=None):
         if stored + add > manifest['freeTierBytes']:
             raise Failed(f'{a.batch} would take R2 past the free tier ({(stored + add) / 1e9:.2f} GB); stop and ask the owner')
         n = apply(manifest, a.batch, client or client_from_env(manifest), kind=a.kind)
-        print(f'{a.batch}: {n / 1e9:.2f} GB uploaded and verified; data/r2-manifest.json records each object. Commit it.')
+        print(f'{a.batch}: {n / 1e9:.2f} GB uploaded and verified; data/published/ shards record each object. Commit those shards only.')
         return 0
     except Failed as e:
         print('r2_upload: ' + str(e), file=sys.stderr)

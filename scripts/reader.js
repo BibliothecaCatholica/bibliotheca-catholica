@@ -427,3 +427,4 @@ addEventListener('hashchange',function(){
 });
 W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;
 })();
+/* Offline menu (December 22, 2026): this line gives the file a new address after an edge cache kept an old copy under the first one. */

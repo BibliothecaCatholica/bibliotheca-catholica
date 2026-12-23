@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-76305-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catholic-church-conversion-pg-76305-r2.8c92da4c431b.epub"
+  },
+  "fringe": false,
+  "slug": "catholic-church-conversion-pg-76305-r2.8c92da4c431b",
+  "title": "The Catholic Church and Conversion",
+  "author": "G. K. Chesterton",
+  "year": 1927,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-76305-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catholic-church-conversion",
+  "editionId": "pg-76305-r2",
+  "hostedEditionId": "pg-76305-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catholic-church-conversion-pg-76305-r2.8c92da4c431b.epub",
+    "bytes": 340838,
+    "sha256": "8c92da4c431b8d452e18f15122e2a9721360ee9974a320a5ff98d2558d471a4c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catholic-church-conversion-pg-76305-r2.8c92da4c431b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catholic-church-conversion-pg-76305-r2.8c92da4c431b.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 340838,
+     "sha256": "8c92da4c431b8d452e18f15122e2a9721360ee9974a320a5ff98d2558d471a4c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 165,
+  "batch": "batch-1"
+ },
+ "seq": 164
+}

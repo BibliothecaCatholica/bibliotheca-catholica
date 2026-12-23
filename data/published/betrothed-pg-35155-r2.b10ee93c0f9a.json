@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-35155-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/betrothed-pg-35155-r2.b10ee93c0f9a.epub"
+  },
+  "fringe": false,
+  "slug": "betrothed-pg-35155-r2.b10ee93c0f9a",
+  "title": "The Betrothed",
+  "author": "Alessandro Manzoni",
+  "year": 1834,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-35155-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "betrothed",
+  "editionId": "pg-35155-r2",
+  "hostedEditionId": "pg-35155-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/betrothed-pg-35155-r2.b10ee93c0f9a.epub",
+    "bytes": 1239970,
+    "sha256": "b10ee93c0f9a4a3b72bcf76d657b75254fd98234c2a6a3ebb8062310a7de2280",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/betrothed-pg-35155-r2.b10ee93c0f9a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/betrothed-pg-35155-r2.b10ee93c0f9a.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 1239970,
+     "sha256": "b10ee93c0f9a4a3b72bcf76d657b75254fd98234c2a6a3ebb8062310a7de2280",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 302,
+  "batch": "batch-1"
+ },
+ "seq": 301
+}

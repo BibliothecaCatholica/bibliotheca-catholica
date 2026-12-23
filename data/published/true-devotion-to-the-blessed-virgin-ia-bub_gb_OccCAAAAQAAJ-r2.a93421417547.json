@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-bub_gb_OccCAAAAQAAJ-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub"
+  },
+  "fringe": false,
+  "slug": "true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547",
+  "title": "A Treatise on the True Devotion to the Blessed Virgin",
+  "author": "Louis-Marie Grignion de Montfort",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-bub_gb_OccCAAAAQAAJ-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "true-devotion-to-the-blessed-virgin",
+  "editionId": "ia-bub_gb_OccCAAAAQAAJ-r2",
+  "hostedEditionId": "ia-bub_gb_OccCAAAAQAAJ-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub",
+    "bytes": 464226,
+    "sha256": "a934214175471718390aac0dbfd13914814719e327eae35a09ddca76870fe354",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 464226,
+     "sha256": "a934214175471718390aac0dbfd13914814719e327eae35a09ddca76870fe354",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 205,
+  "batch": "batch-1"
+ },
+ "seq": 204
+}

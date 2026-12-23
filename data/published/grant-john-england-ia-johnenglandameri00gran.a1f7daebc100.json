@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-johnenglandameri00gran",
+   "url": "https://bibliothecacatholica.com/downloads/epub/grant-john-england-ia-johnenglandameri00gran.a1f7daebc100.epub"
+  },
+  "fringe": false,
+  "slug": "grant-john-england-ia-johnenglandameri00gran.a1f7daebc100",
+  "title": "John England, American Christopher",
+  "author": "Dorothy Fremont Grant",
+  "year": 1949,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "the hosted edition ia-johnenglandameri00gran (data/library.json)",
+  "readGate": "hosted",
+  "workId": "grant-john-england",
+  "editionId": "ia-johnenglandameri00gran",
+  "hostedEditionId": "ia-johnenglandameri00gran",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/grant-john-england-ia-johnenglandameri00gran.a1f7daebc100.epub",
+    "bytes": 599154,
+    "sha256": "a1f7daebc100369e8e3a579b258f5b2445fb9c26b573a9ae6236532955c991ba",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/grant-john-england-ia-johnenglandameri00gran.a1f7daebc100.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/grant-john-england-ia-johnenglandameri00gran.a1f7daebc100.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 599154,
+     "sha256": "a1f7daebc100369e8e3a579b258f5b2445fb9c26b573a9ae6236532955c991ba",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 234,
+  "batch": "batch-1"
+ },
+ "seq": 233
+}

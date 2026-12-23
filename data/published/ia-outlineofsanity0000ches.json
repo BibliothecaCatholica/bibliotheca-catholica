@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "46d110c2bcd362d8301d69f6c1fa789fa36fe99ffcf8539f74690d97506ef2e5",
+  "key": "pdf/outline-of-sanity-ia-outlineofsanity0000ches.452d5b97db16.pdf",
+  "sha256": "452d5b97db16f33280a4df5fae7a4392e204f74fe6aa54a29a2140f66a66be61",
+  "size": 1236982,
+  "url": "https://files.bibliothecacatholica.com/pdf/outline-of-sanity-ia-outlineofsanity0000ches.452d5b97db16.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "outlineofsanity0000ches",
+   "url": "https://archive.org/details/outlineofsanity0000ches"
+  },
+  "fringe": false,
+  "slug": "ia-outlineofsanity0000ches",
+  "title": "The Outline of Sanity",
+  "author": "G. K. Chesterton",
+  "year": 1926,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1926, before 1931",
+  "readGate": "hosted",
+  "workId": "outline-of-sanity",
+  "editionId": "ia-outlineofsanity0000ches",
+  "hostedEditionId": "ia-outlineofsanity0000ches",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-outlineofsanity0000ches.pdf",
+    "bytes": 10355011,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/outlineofsanity0000ches/outlineofsanity0000ches.pdf",
+    "sourceSha1": "4dbf48021bc3274e06955bf0d1f4c37989c0b116",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-outlineofsanity0000ches.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 10355011,
+     "sha256": "db01a950936e67645366e86a47d814da52a769257e70b98ef1c0b0a5348fede3",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 491754062,
+  "servers": [
+   "ia601009.us.archive.org",
+   "ia801009.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 11,
+  "batch": "batch-1"
+ },
+ "seq": 10
+}

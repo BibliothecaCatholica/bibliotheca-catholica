@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "peo-trent-1848-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/council-of-trent-peo-trent-1848-r2.4e5326020117.epub"
+  },
+  "fringe": false,
+  "slug": "council-of-trent-peo-trent-1848-r2.4e5326020117",
+  "title": "The Canons and Decrees of the Council of Trent",
+  "author": "Council of Trent",
+  "year": 1848,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition peo-trent-1848-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "council-of-trent",
+  "editionId": "peo-trent-1848-r2",
+  "hostedEditionId": "peo-trent-1848-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/council-of-trent-peo-trent-1848-r2.4e5326020117.epub",
+    "bytes": 639936,
+    "sha256": "4e532602011751a2d7df362678953450903b2ea99f35da7040a11d04ff01c385",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/council-of-trent-peo-trent-1848-r2.4e5326020117.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/council-of-trent-peo-trent-1848-r2.4e5326020117.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 639936,
+     "sha256": "4e532602011751a2d7df362678953450903b2ea99f35da7040a11d04ff01c385",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 240,
+  "batch": "batch-1"
+ },
+ "seq": 239
+}

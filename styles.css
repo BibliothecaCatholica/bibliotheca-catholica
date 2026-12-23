@@ -2461,3 +2461,6 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .qc-verdict .qc-mark{font-size:1.5em;min-width:1.3em;vertical-align:-.12em}
 .qc-lead{max-width:34em;margin:0 0 .9rem;font:500 clamp(1.25rem,1.1rem + .8vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
 .qc-lead + .qf-line{font-size:1.05rem}
+
+
+.v2-patron{display:flex;gap:12px;align-items:baseline;margin-top:18px}.v2-patron>span{flex:none;font:11px var(--serif);letter-spacing:.18em;text-transform:uppercase;color:var(--v2-gold,#c9a24d)}.v2-hero.light .v2-patron>span{color:var(--gold-ink)}.v2-patron .v2-chips{margin:0}@media(max-width:640px){.v2-patron{display:block}.v2-patron>span{display:block;margin-bottom:6px}}

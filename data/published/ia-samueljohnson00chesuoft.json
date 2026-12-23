@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "e06c542c40dc42a885cda03e1b9741e52dd3f7d2056383a8feb8fc8eb3656792",
+  "key": "pdf/samuel-johnson-meynell-ia-samueljohnson00chesuoft.c648c03d6cc3.pdf",
+  "sha256": "c648c03d6cc3fef188ddc3395b1579d0b608f8cfcb12c962bf51a959b4556e71",
+  "size": 1228138,
+  "url": "https://files.bibliothecacatholica.com/pdf/samuel-johnson-meynell-ia-samueljohnson00chesuoft.c648c03d6cc3.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "samueljohnson00chesuoft",
+   "url": "https://archive.org/details/samueljohnson00chesuoft"
+  },
+  "fringe": false,
+  "slug": "ia-samueljohnson00chesuoft",
+  "title": "Samuel Johnson",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1911, before 1931",
+  "readGate": "hosted",
+  "workId": "samuel-johnson-meynell",
+  "editionId": "ia-samueljohnson00chesuoft",
+  "hostedEditionId": "ia-samueljohnson00chesuoft",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-samueljohnson00chesuoft.pdf",
+    "bytes": 19969924,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/samueljohnson00chesuoft/samueljohnson00chesuoft.pdf",
+    "sourceSha1": "ed4fe20091352503840493028a557c31643b9255",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-samueljohnson00chesuoft.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 19969924,
+     "sha256": "3e95a2cb1f3709664086ca9dc84c1ef3df9d0821d12cd617a17dcbb2759bc371",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 316533910,
+  "servers": [
+   "ia803200.us.archive.org",
+   "ia903200.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 25,
+  "batch": "batch-1"
+ },
+ "seq": 24
+}

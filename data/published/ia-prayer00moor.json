@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "prayer00moor",
+   "url": "https://archive.org/details/prayer00moor"
+  },
+  "fringe": false,
+  "slug": "ia-prayer00moor",
+  "title": "Prayer",
+  "author": "Thomas Verner Moore",
+  "year": 1931,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-prayer00moor-ocr2 rightsEvidence",
+  "readGate": "hosted",
+  "workId": "moore-prayer",
+  "editionId": "ia-prayer00moor-ocr2",
+  "hostedEditionId": "ia-prayer00moor-ocr2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-prayer00moor.pdf",
+    "bytes": 10830269,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/prayer00moor/prayer00moor.pdf",
+    "sourceSha1": "e6da8a7ed1d3abcf4269f707e417c342f0ca5afc",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-prayer00moor.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 10830269,
+     "sha256": "c1da3e92b93da966ca13596ea5230958ab397ffe5074792773e08de482556316",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 455291925,
+  "servers": [
+   "ia600800.us.archive.org",
+   "ia800800.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 13,
+  "batch": "batch-1"
+ },
+ "seq": 12
+}

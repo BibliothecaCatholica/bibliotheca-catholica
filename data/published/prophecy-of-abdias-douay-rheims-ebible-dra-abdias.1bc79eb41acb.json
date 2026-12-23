@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-abdias",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-abdias-douay-rheims-ebible-dra-abdias.1bc79eb41acb.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-abdias-douay-rheims-ebible-dra-abdias.1bc79eb41acb",
+  "title": "The Prophecy of Abdias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-abdias (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-abdias-douay-rheims",
+  "editionId": "ebible-dra-abdias",
+  "hostedEditionId": "ebible-dra-abdias",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-abdias-douay-rheims-ebible-dra-abdias.1bc79eb41acb.epub",
+    "bytes": 43191,
+    "sha256": "1bc79eb41acbd5155beb5b276bc8a2afc5c085a2681775456d1b43f9863026a3",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-abdias-douay-rheims-ebible-dra-abdias.1bc79eb41acb.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-abdias-douay-rheims-ebible-dra-abdias.1bc79eb41acb.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 43191,
+     "sha256": "1bc79eb41acbd5155beb5b276bc8a2afc5c085a2681775456d1b43f9863026a3",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 37,
+  "batch": "batch-1"
+ },
+ "seq": 36
+}

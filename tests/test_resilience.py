@@ -24,7 +24,7 @@ class Resilience(unittest.TestCase):
         files=['index.html']+(ROOT/'docs/static-pages.txt').read_text().split()
         for f in files:
             s=(ROOT/f).read_text();self.assertIn('<span id="gen">'+snap+'</span>',s,f)
-            self.assertIn('<span id="build-id">'+info['id']+'</span>',s,f)
+            self.assertIn('<meta name="build" content="'+info['id']+'">',s,f)
         self.assertEqual(info['sha256']['app.js'],hashlib.sha256((ROOT/'app.js').read_bytes()).hexdigest())
         s=(ROOT/'index.html').read_text()
         self.assertEqual(info['sha256']['index.template'],hashlib.sha256(build_info.normalized_template(s).encode()).hexdigest())

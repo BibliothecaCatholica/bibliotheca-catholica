@@ -1613,6 +1613,7 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
 /* ==== system ==== */
 /* The late system layer (docs/DESIGN.md). It folds three files into one, in their old cascade order: the libraries desk, the calm layer, and the polish layer. Screen blocks are kept as they were. */
 /* ---- Library desk (the libraries hub) (was styles/library-desk.css) ---- */
+.library-affiliate{margin-top:2.5rem}
 .library-desk{margin:1.5rem 0 2.5rem;padding:clamp(1rem,3vw,2rem);border:1px solid var(--line);border-top:3px solid var(--rubric);border-radius:8px;background:var(--card)}
 .library-desk>h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:.3rem 0 .7rem}.library-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin:1.8rem 0}.library-paths article{border-bottom:1px solid var(--line);padding-bottom:1.2rem;display:flex;flex-direction:column}.library-paths h3{font-size:1.15rem;margin:0}.library-paths p{flex:1;margin:.5rem 0 1rem}.library-paths a{font-weight:600}.library-source-search{border-top:1px solid var(--line);padding-top:1rem}.library-source-search form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:.55rem 1rem;align-items:center}.library-source-search label{grid-row:1;font-weight:600}.library-source-search input,.library-source-search select{grid-row:2;min-width:0;width:100%;padding:.7rem;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--muted);border-radius:4px}.library-source-search button{grid-row:2;min-height:44px}.library-source-search .small{margin-top:.75rem}@media(max-width:760px){.library-paths{grid-template-columns:1fr 1fr}.library-source-search form{display:flex;flex-direction:column;align-items:stretch}}@media(max-width:440px){.library-paths{grid-template-columns:1fr}}
 /* ---- Calm layer: subtract before decorating (was styles/calm.css) ---- */
@@ -2211,6 +2212,7 @@ main .rb-chip{font:500 18px var(--serif)}
 .reading-text{text-wrap:pretty;font-variant-numeric:oldstyle-nums;font-kerning:normal;font-variant-ligatures:common-ligatures;hanging-punctuation:first}
 .reading-text p.reading-caps{white-space:pre-line;text-align:center;text-indent:0;text-wrap:balance;font-variant-caps:all-small-caps;font-variant-numeric:lining-nums;letter-spacing:.07em;line-height:1.4;color:var(--ink2);margin:1.7em 0 .6em}
 .reading-text p.reading-caps+p.reading-caps{margin-top:-.45em}
+.reading-text p.reading-argument,.edition-designed p.reading-argument{text-indent:0;font-variant-caps:all-small-caps;font-variant-numeric:lining-nums;letter-spacing:.03em}
 .reading-text p.reading-break{white-space:normal;text-align:center;text-indent:0;color:var(--gold);letter-spacing:.35em;margin:1.5em 0}
 .reading-text p.reading-note{white-space:normal;text-indent:0;font-size:.8em;line-height:1.55;color:var(--ink2);margin:.7em 0;padding-inline-start:.9em;border-inline-start:1px solid var(--line)}
 .reading-text p.reading-note+p.reading-note{margin-top:-.2em}
@@ -2220,8 +2222,8 @@ main .rb-chip{font:500 18px var(--serif)}
 .edition-designed p.reading-para{margin:0;text-indent:1.5em}
 .edition-designed p:is(.reading-caps,.reading-break,.reading-note)+p:is(.reading-para,.reading-prose,:not([class])){text-indent:0}
 .edition-designed p.reading-note{margin:.9em 0}
-.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark){text-indent:0}
-.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose)~p):not(.lead-mark)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose):not(.reading-argument,.reading-summary)~p):not(.lead-mark,.reading-argument,.reading-summary){text-indent:0}
+.ch-main .edition-designed>p:is(.reading-para,.reading-prose):nth-child(-n+9):not(:is(.reading-para,.reading-prose):not(.reading-argument,.reading-summary)~p):not(.lead-mark,.reading-argument,.reading-summary)::first-letter{float:left;font:500 3.3em/.82 var(--display);color:var(--rubric);padding:.08em .08em 0 0}
 @media(max-width:600px){.reading-text p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3}}
 /* a non-English original carries lang on its text (tools/lang_codes.py), so the browser may hyphenate it by that language's rules */
 .reading-text[lang] p:is(.reading-prose,.reading-para){hyphens:auto;hyphenate-limit-chars:7 3 3}
@@ -2517,6 +2519,7 @@ p:has(>.canon-anchor){scroll-margin-top:5rem}
 
 .v2-patron{display:flex;gap:12px;align-items:baseline;margin-top:18px}.v2-patron>span{flex:none;font:11px var(--serif);letter-spacing:.18em;text-transform:uppercase;color:var(--v2-gold,#c9a24d)}.v2-hero.light .v2-patron>span{color:var(--gold-ink)}.v2-patron .v2-chips{margin:0}@media(max-width:640px){.v2-patron{display:block}.v2-patron>span{display:block;margin-bottom:6px}}
 
+.v2-bio .v2-life,.v2-emblem .v2-life{max-width:44em}
 .pat-grp h2{font:600 22px var(--serif);color:var(--gold-ink);margin:28px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px}.pat-list div{display:flex;gap:18px;padding:7px 0;border-bottom:1px solid var(--line)}.pat-list dt{flex:0 0 38%;font:17px/1.5 var(--serif)}.pat-list dd{margin:0;font:17px/1.5 var(--serif)}@media(max-width:640px){.pat-list div{display:block}.pat-list dt{font-weight:600}}
 
 /* Painted look (owner's pick, December 22, 2026): oxblood grounds, one painting per hero, serif type, few choices.

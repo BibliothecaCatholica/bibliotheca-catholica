@@ -82,7 +82,7 @@ def checks(r):
     if r.get('scanException'):  # owner-approved, per edition (November 20, 2026)
         x = r['scanException']
         return ('Not compared with a scan: ' + E(x['reason']) + ' Hosted by an owner-approved exception (' + E(x['date']) + '); '
-                + format(r['readGate']['readRate'], '.2%') + ' of ' + plural(r['readGate']['words'], 'word') + ' pass the read gate.')
+                + format(r['readGate']['readRate'], '.2%') + ' of ' + plural(r['readGate']['words'], 'word') + ' pass our automatic word check.')
     if r.get('readRate') is not None:
         fixes = len(r.get('handFixes') or [])
         return ('Transcribed from the scan: ' + format(r['readRate'], '.2%') + ' of ' + plural(r['words'], 'word') + ' read, '

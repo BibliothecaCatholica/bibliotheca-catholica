@@ -7,11 +7,11 @@ reviews, or claims we cannot check.  Oxford commas; follow the money rules in AG
 """
 import datetime,html,os,re
 E=html.escape
-from rights_rule import RULE_SENTENCE
+from rights_rule import pd_last_year,rule_sentence
 import study_partner
 # (path, label, one-line description) for the home page's "Sections of the library" list
 SECTION_LINKS=[
- ('/library/','Reading Room: Discover & Read','classic texts to read here, with source editions and rights notes'),
+ ('/library/','The reading room','classic texts to read here, with source editions and rights notes'),
  ('/authors/','Catholic Authors','biographies and works online, from the Apostolic Fathers to today'),
  ('/saints/','Saints & Hagiography','sourced feast days, the saints of legend, and the old lives of the saints'),
  ('/doctors/','Doctors of the Church','the saints honored for eminent teaching'),
@@ -29,7 +29,7 @@ SECTION_LINKS=[
  ('/rare/','Rare & Obscure','lesser-known books and manuscripts online'),
  ('/projects/','Projects','open Catholic software, data, and translations'),
  ('/substacks/','Catholic Substacks','writers and newsletters worth reading'),
- ('/data/','Open Data','the catalogue as JSON and CSV, free to reuse'),
+ ('/data/','Open Data','the catalog as JSON and CSV, free to reuse'),
 ]
 INFO_LINKS=[('/about/','About the library'),('/policy/','Fidelity & Editorial Policy'),('/rights/','Rights & Permissions'),('/takedown/','Takedown requests'),('/support/','Support the Library')]
 LICENSING_URL='/licensing/'
@@ -77,6 +77,18 @@ def apply_season(s,today=None):
         return m.group(0)[:m.start(3)-m.start(0)]+inner+'<!-- /season -->'
     return SEASON_RE.sub(one,s)
 
+def turns_with_the_year(words):
+    """Copy that states the public-domain year line, for this year and the next, as two dated blocks: the line moves every
+    January 1 and the pages may not be rebuilt that day. words(date) returns the HTML for that date."""
+    y=int(season_today()[:4])
+    return (seasonal('','%d-12-31'%y,'span','',words(datetime.date(y,1,1)))
+            +seasonal('%d-01-01'%(y+1),'','span','',words(datetime.date(y+1,1,1))))
+def rule_copy():
+    """The hosting rule (tools/rights_rule.py) as page copy."""
+    return turns_with_the_year(lambda d:E(rule_sentence(d)))
+def pd_year_copy(add=0):
+    """The last public-domain year by date (plus `add`), as page copy."""
+    return turns_with_the_year(lambda d:str(pd_last_year(d)+add))
 # Lent 2027 EPUB Pilot waitlist (owner request, December 21, 2026). Live from December 25, 2026 (the day after the Advent plan
 # ends) to Ash Wednesday, February 10, 2027. One Substack URL with the owner's campaign tags; each link carries
 # data-bundle-interest, so scripts/analytics.js sends bundle_interest_click (docs/ANALYTICS.md) beside the usual outbound_click.
@@ -238,12 +250,12 @@ def about_page(n):
      '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
      'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The '+a('/isidore/','Isidore Index')+' catalogues '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
+     'The '+a('/isidore/','Isidore Index')+' catalogs '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
      'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
      '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
-     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalogue record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
-     +E(RULE_SENTENCE)+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
+     '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
+     +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
      '<h2>Dates, files, and sections</h2>'
      '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
      'Ebook files, Isidore Index files, and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
@@ -258,7 +270,7 @@ def about_page(n):
      '<h2>Editorial policy</h2>'
      '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement: some records in the Isidore Index carry calm, factual context notes, and they are never featured. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
      '<h2>Goals</h2>'
-     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalogue is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
+     '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
      '<h2>Help the library</h2>'
      '<p>The library is independent and has no ads. You can '+a('/support/','support the library')+', suggest a correction, or offer commentary from the Support page. To follow the project, see '+'<a href="https://x.com/BiblioCatholica" target="_blank" rel="noopener">X</a>'+' and the '+'<a href="https://bibliothecacatholica.substack.com/subscribe" target="_blank" rel="noopener">Newsletter</a>'+' on Substack.</p></section>')
 

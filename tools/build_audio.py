@@ -51,6 +51,10 @@ CITE_TAIL = re.compile(r"(?:\s+" + ONE_CITE + r")+\s*$")
 CITATION = re.compile(r"^[\W\dIM]{0,6}(?:[1-4I]{1,3} )?" + BOOKS + r"\b[.,]?,? ?(?:[ivxlcIVXLC]+|\d+)?[.:,]? ?(?:pp?[.\W]{1,3})?[\d\w]{0,4}(?:[-, ]+\d+)*\W{0,3}f?\.?$")
 
 
+REFS = re.compile(r"\s*\(\s*(?:(?:[ivxlc]{2,}|[ivxlc]+(?=\.)|\d{1,3}(?!\d))\.?,?(?:\s*[-\u2013,;]?\s*)?)+\)")       # '(xxx.-xxxiv.)', '(vii.)': a section reference
+REFLINE = re.compile(r"^[A-Z][A-Za-z. ]{2,40},? ?[ivxlc]+\.,? ?\d+[\d\u2013,. -]*$")   # 'De invent. Rhetor., ii. 53.'
+
+
 def spoken_case(m):
     """A RUN OF CAPITALS is read as words, not spelled out: 'SERVANT OF THE SERVANTS' -> 'Servant of the servants'."""
     t = m.group(0)
@@ -70,6 +74,7 @@ def speakable(block, vocab=None, verse=False):
         s = re.sub(r'^\s*\d+\s+(?=\S)', '', s)
     s = s.replace('\u2014', ', ').replace('\u2013', ' to ').replace('--', ', ')
     s = re.sub(r'\s+', ' ', s).strip()
+    s = REFS.sub('', s)
     s = CITE_TAIL.sub('', ' ' + s).strip()                                    # footnote references run on at a paragraph's end
     s = re.sub(r'(?<![\w.,])0(?= [A-Za-z])', 'O', s)                           # a scanned 'O Lord' read as zero
     s = re.sub(r'(?<=[.,;:!?\u201d"\u2019\'])\s?[1-9]\d?(?=\s+[A-Za-z]|$)', '', s)   # a footnote number after punctuation
@@ -82,7 +87,7 @@ def speakable(block, vocab=None, verse=False):
     s = re.sub(r'\b(chapter|book|part|letter|psalm|canon|session|discourse|prayer) ([IVXLC]+)(?=[.:,;]|$)', lambda m: m.group(1).capitalize() + ' ' + roman_to_int(m.group(2)), s, flags=re.I)
     s = re.sub(r'^[IVXLC]{1,7}\.?$', lambda m: roman_to_int(m.group(0).rstrip('.')) + '.', s)
     s = re.sub(r"\b[A-Z][A-Z'\u2019]+(?:[ ,;:-]+[A-Z][A-Z'\u2019]*)+\b", spoken_case, s)
-    if not re.search(r'[A-Za-z]{2}', s) or FURNITURE.match(s) or (len(s) < 60 and CITATION.match(s)):
+    if not re.search(r'[A-Za-z]{2}', s) or FURNITURE.match(s) or (len(s) < 60 and (CITATION.match(s) or REFLINE.match(s))):
         return ''
     return s
 
@@ -204,6 +209,7 @@ def main(argv=None):
     ap.add_argument('--model', help='Piper voice .onnx')
     ap.add_argument('--speaker')
     ap.add_argument('--limit', type=int, help='only the first N sections (to listen before running a whole book)')
+    ap.add_argument('--skip-sections', type=int, default=0, help='leave out the first N sections (an editor\'s introduction that is not the text)')
     ap.add_argument('--out', default=os.path.join(tempfile.gettempdir(), 'bc-audio-build'))
     ap.add_argument('--resume', action='store_true', help='keep chapters whose MP3 already exists in --out (a stopped run continues)')
     ap.add_argument('--from-dir', action='store_true', help='make no audio: take the NN.mp3 files already in --out/<work>, upload them, and record (for MP3s rendered on another machine)')
@@ -222,7 +228,7 @@ def main(argv=None):
         a.voice = voice_for(work)
     text_pages = json.loads((ROOT / 'data/text-pages.json').read_text())
     blocks = split_text((ROOT / ed['text']).read_text(encoding='utf-8'))
-    secs = sections(a.work, ed, blocks, text_pages)[:a.limit]
+    secs = sections(a.work, ed, blocks, text_pages)[a.skip_sections:][:a.limit]
     vocab, verse = vocabulary(blocks), work.get('category') == 'Scripture'
     name = VOICES.get(a.voice, (a.voice, ''))[0]
     engine = None
@@ -272,7 +278,7 @@ def main(argv=None):
     if a.record:
         if not client:
             sys.exit('--record needs --upload: the playlist must point at files that are on R2')
-        if len(tracks) < len(sections(a.work, ed, blocks, text_pages)):
+        if len(tracks) < len(sections(a.work, ed, blocks, text_pages)[a.skip_sections:]):
             sys.exit('--record needs the whole book (no --limit)')
         record(rec, playlist)
         print('recorded', rid, rec['time'])

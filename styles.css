@@ -2707,3 +2707,4 @@ body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
   body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)){padding-bottom:76px}
   body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{position:absolute;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);top:auto;margin:0;padding:0;max-width:min(42vw,46rem);z-index:2;color:#e6d5c6;opacity:.9;text-shadow:none;filter:none}
 }
+@media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}

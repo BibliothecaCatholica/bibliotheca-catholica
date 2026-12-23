@@ -394,6 +394,7 @@ function reading(arg){
   }
   // Opening a different named path should show that complete path.
   if(cur){RF={q:'',access:''};$('#rl-q').value=''}$('#rl-access').value=RF.access;draw();if(cur)document.title=GD.lists.find(function(l){return l.id===cur}).t+' · Reading Lists · Bibliotheca Catholica';
+  if(cur){var sl=GD.lists.find(function(l){return l.id===cur}),ph=$('#main .page-head');if(sl&&sl.season&&ph){ph.classList.add('season-head');var e=ph.querySelector('.eyebrow'),h1=ph.querySelector('h1'),ld=ph.querySelector('.lede');if(e)e.textContent='A reading path for the season';if(h1)h1.textContent=sl.t;if(ld)ld.textContent=sl.sub||''}}
   $('#rl-q').addEventListener('input',function(e){RF.q=e.target.value;draw()});$('#rl-access').addEventListener('change',function(e){RF.access=e.target.value;draw()});
  })}
 function featuredMini(){var F=GD.featured;return '<a class="feat-mini" href="#/substacks"><span class="k read">column</span> Read <b>'+esc(F.author)+'</b>’s Chesterton commentary column, coming soon, and his essays on Substack</a>'}

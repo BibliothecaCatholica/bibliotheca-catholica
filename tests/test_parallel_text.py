@@ -341,9 +341,12 @@ class BernardOnTheLoveOfGod(unittest.TestCase):
         self.rec = json.loads((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.json').read_text())
         self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.txt.gz').read_bytes()).decode('utf-8')
 
-    def test_the_waiver_names_who_when_and_a_floor_the_text_clears(self):
+    def test_the_waiver_names_who_when_a_floor_and_the_note_to_readers(self):
         w = self.rec['gateWaiver']
-        self.assertEqual((w['by'], w['on']), ('Micah', '2026-12-23'))
+        self.assertTrue(w['by'].startswith('Micah'))
+        self.assertEqual(w['on'], '2026-12-23')
+        self.assertIn('coordinator', w['floorSetBy'])
+        self.assertIn('one word in a hundred', self.la[1])
         self.assertGreaterEqual(self.rec['readGate']['readRate'], w['floor'])
         self.assertLess(self.rec['readGate']['readRate'], self.rec['readGate']['gate'])
         self.assertIn('knownFaults', self.rec['transcription'])

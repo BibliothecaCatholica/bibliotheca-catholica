@@ -547,7 +547,8 @@ EDITIONS = {
                  "and doubtful words were checked against the page image; the record of that work, with its known faults, is "
                  "data/parallel/sources/%s.json. Left out of this reading text: the editor's admonitions and notes, the running heads, "
                  "and the page numbers. The printing's chapter headings run CAPUT I. to CAPUT XV.; the English translation has the first "
-                 "eleven chapters. Public domain.")},
+                 "eleven chapters. About one word in a hundred is still misread or not yet checked against the page, mostly in the "
+                 "Scripture references; these will be corrected in a later edition. Public domain.")},
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
         'la_label': 'Du Bois and Pusey, Oxford, 1838',

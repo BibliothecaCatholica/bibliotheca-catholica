@@ -1,290 +1,317 @@
 {
- "note": "Editions whose cover uses a painting or photograph the owner supplied (owner decision, December 10, 2026; the earlier rule was typographic covers only). Key: edition id. Value: {\"credit\": \"owner-supplied: <what and by whom>\"}. tests/test_covers.py allows an embedded image only for these editions, and /credits/ states the exception only when this list is not empty.",
- "editions": {
-  "ia-OnThePriesthood": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-OnThePriesthood-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-ascentofmountcar00johnuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-bub_gb_OccCAAAAQAAJ": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-bub_gb_OccCAAAAQAAJ-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-butler-1842-eulalia": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-cathencyc-1907-advent": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-cathencyc-1911-o-antiphons": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-confessionsofaco00bensuoft-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-cu31924013588847": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-darknightofsoul00sain": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-dialoguesofsaint00greg": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-dialoguesofsaint00greg-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-discoursesaddres00newm-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-doweagree0000gkch": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-ecclesiasticalhi00euse": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 21, 2026)"
-  },
-  "ia-fivebooksofsiren42iren": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-friendshipofchri00bens-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-generallyspeakin00ches-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-gkcasmcbeingcoll0000gkch": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-highpointsofmedi00wals-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-interiorcastleor00tere": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-introductiontodefran": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-introductiontodefran-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-jameslaynezjesui00fich": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-johnenglandameri00gran": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-minorworksofstte00tere-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-moldersofmedieva00cass": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-mysteryofiniquit00furf": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-oftheloveofgod-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-oftheloveofgod-nb-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-outlineofsanity0000ches": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-prayer00moor": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-prayer00moor-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-resurrectionofro0000gilb-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-resurrectionofro0000gilb-r2-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-rightswrongsinin00haas": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-rightswrongsinin00haas-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-robertlouisstev00nicogoog": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-saintbernardlove00bernuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-samueljohnson00chesuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-selectancientiri00meye": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-sevenecumenicalc00perc": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-simplicitytolsto00chesuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-spiritualletters00fn-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-stanselmeproslog00anseuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-superstitionsofs0000unse-q9f6": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-thackeray-1890-eulalia": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-thecatechismofth00donouoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-themirrorofperfection-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-thespiritualcombat-nb": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-thespiritualcombat-nb-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
-  },
-  "ia-thewayofperfecti00tereuoft": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-thewayofperfecti00tereuoft-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-thingwhyiamcatho00ches-0-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "ia-thingwhyiamcatho00ches-0-r2-ocr2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-1004-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-14021-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-14328-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-15992-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-16309-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-1653-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-1695-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-1717-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-1719-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-18482-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-19690-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-22112-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-223-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-24526-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-24574-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-30664-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-34022-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-35155-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-45304-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-45304-45305-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-45604-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-46947-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-470-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-48395-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-52057-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-5265-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-53841-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-63084-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-6367-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-65688-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-70175-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-70690-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-70790-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-7165-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-7403-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-76305-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-78085-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "pg-8442-r2": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
-  },
-  "se-incredulity-father-brown": {
-   "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+  "note": "Editions whose cover uses a painting or photograph the owner supplied (owner decision, December 10, 2026; the earlier rule was typographic covers only). Key: edition id. Value: {\"credit\": \"owner-supplied: <what and by whom>\"}. tests/test_covers.py allows an embedded image only for these editions, and /credits/ states the exception only when this list is not empty.",
+  "editions": {
+    "ia-OnThePriesthood": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-OnThePriesthood-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-ascentofmountcar00johnuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-bub_gb_OccCAAAAQAAJ": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-bub_gb_OccCAAAAQAAJ-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-butler-1842-eulalia": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-cathencyc-1907-advent": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-cathencyc-1911-o-antiphons": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-confessionsofaco00bensuoft-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-cu31924013588847": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-darknightofsoul00sain": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-dialoguesofsaint00greg": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-dialoguesofsaint00greg-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-discoursesaddres00newm-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-doweagree0000gkch": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-ecclesiasticalhi00euse": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 21, 2026)"
+    },
+    "ia-fivebooksofsiren42iren": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-friendshipofchri00bens-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-generallyspeakin00ches-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-gkcasmcbeingcoll0000gkch": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-highpointsofmedi00wals-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-interiorcastleor00tere": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-introductiontodefran": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-introductiontodefran-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-jameslaynezjesui00fich": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-johnenglandameri00gran": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-minorworksofstte00tere-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-moldersofmedieva00cass": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-mysteryofiniquit00furf": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-oftheloveofgod-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-oftheloveofgod-nb-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-outlineofsanity0000ches": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-prayer00moor": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-prayer00moor-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-resurrectionofro0000gilb-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-resurrectionofro0000gilb-r2-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-rightswrongsinin00haas": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-rightswrongsinin00haas-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-robertlouisstev00nicogoog": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-saintbernardlove00bernuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-samueljohnson00chesuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-selectancientiri00meye": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-sevenecumenicalc00perc": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-simplicitytolsto00chesuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-spiritualletters00fn-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-stanselmeproslog00anseuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-superstitionsofs0000unse-q9f6": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thackeray-1890-eulalia": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thecatechismofth00donouoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-themirrorofperfection-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-thespiritualcombat-nb": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-thespiritualcombat-nb-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-thewayofperfecti00tereuoft": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thewayofperfecti00tereuoft-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thingwhyiamcatho00ches-0-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thingwhyiamcatho00ches-0-r2-ocr2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-1004-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-14021-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-14328-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-15992-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-16309-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-1653-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-1695-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-1717-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-1719-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-18482-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-19690-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-22112-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-223-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-24526-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-24574-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-30664-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-34022-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-35155-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-45304-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-45304-45305-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-45604-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-46947-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-470-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-48395-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-52057-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-5265-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-53841-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-63084-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-6367-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-65688-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-70175-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-70690-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-70790-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-7165-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-7403-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-76305-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-78085-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "pg-8442-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "se-incredulity-father-brown": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-confessionsofaco00bensuoft-nb-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-ecclesiasticalhi00euse-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 21, 2026)"
+    },
+    "ia-introductiontodefran-ocr2-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-saintbernardlove00bernuoft-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-stanselmeproslog00anseuoft-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-thecatechismofth00donouoft-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-themirrorofperfection-nb-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    },
+    "ia-thewayofperfecti00tereuoft-ocr2-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 17, 2026)"
+    },
+    "ia-oftheloveofgod-nb-ocr2-r2": {
+      "credit": "owner-supplied: painted cover made for Bibliotheca Catholica (approved December 19, 2026)"
+    }
   }
- }
 }

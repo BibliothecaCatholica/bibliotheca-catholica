@@ -12,7 +12,8 @@ Nothing is deleted from data/ or from the build output: what left a page is here
     portrait the author pages show. Author pages show only an "Image credit" link.
   * Wikipedia excerpts (anchor `wiki-<author id>`): article link, "shortened", and CC BY-SA 4.0 with its link, for
     every author page that shows an excerpt. Those pages show only a "Text credit" link.
-  * The home page engraving (anchor `home-engraving`); its credit line also stays on the home page.
+  * Paintings: the pictures shown at the top of a page, one entry each in the PAINTINGS list below (anchor = the entry's `id`).
+  * The home page painting (anchor `home-engraving`); its credit line also stays on the home page.
 """
 import html
 import json
@@ -24,6 +25,56 @@ OWNER_ART = json.loads((ROOT / 'data/owner-cover-art.json').read_text())['editio
 CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 PROVENANCE = 'https://texts.bibliothecacatholica.com/provenance/'
 URL = '/credits/'
+
+# ======================= PAINTINGS: ADD A CREDIT BY ADDING ONE ENTRY TO THIS LIST =======================
+# Every painting used on the site is credited here, in the "Paintings" section of /credits/. To credit a new one, append ONE dict
+# to PAINTINGS (nothing else in this file changes) with these keys, all plain text (no HTML, no dashes or en-dashes in our wording):
+#   id       the anchor, e.g. 'art-prayers' (keep the existing ones: art-library, art-prayers, home-engraving)
+#   used     the page where it is shown, e.g. 'Prayers'
+#   href     that page's path, e.g. '/prayers/'
+#   title    the work's title
+#   artist   the painter, with dates if known
+#   date     e.g. 'about 1730'
+#   museum   the museum with its accession or inventory number, e.g. 'Kunsthistorisches Museum, Vienna (inv. 9134)'
+#   license  the license and the source line, e.g. 'Public domain. Photograph: Yorck Project, via Wikimedia Commons.'
+#   source   (optional) the URL of the file page, shown as a link
+#   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
+# tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
+PAINTINGS = [
+    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'Saint Matthew and the angel',
+     'artist': 'Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism (not credited to any painter)',
+     'date': '2026', 'museum': 'Not a museum work',
+     'license': 'Our own image, shown under the site\u2019s licences.',
+     'note': 'The dark ground was lifted to the site\u2019s oxblood and the edges fade into the page.'},
+    {'id': 'art-library', 'used': 'Reading room', 'href': '/library/', 'title': 'Saint John the Baptist Preaching',
+     'artist': 'Mattia Preti (1613 to 1699)', 'date': 'about 1650',
+     'museum': 'The Metropolitan Museum of Art, New York (accession 2005.477), gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005',
+     'license': 'CC0 (Metropolitan Museum of Art Open Access).', 'source': 'https://www.metmuseum.org/art/collection/search/438824',
+     'note': 'Cropped to remove the photograph\u2019s border and resized; no retouching.'},
+    {'id': 'art-prayers', 'used': 'Prayers', 'href': '/prayers/', 'title': 'Christ on the Mount of Olives',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1730',
+     'museum': 'Kunsthistorisches Museum, Vienna, Gem\u00e4ldegalerie (inv. 9134)',
+     'license': 'Public domain. Photograph: Yorck Project, via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg',
+     'note': 'Cropped at the edges, resized, and lightly cleaned: the shadows were deepened and a little warmth returned with a gentle tone curve; no repainting.'},
+    {'id': 'art-season-christmas', 'used': 'Christmas season', 'href': '/reading/christmas/', 'title': 'The Holy Family with the Infant Saint John',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1710', 'museum': 'Private collection',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg',
+     'note': 'Resized for the page and lightly cleaned: dust specks and a few scratches were retouched out, the canvas grain was softened a little, and the tone and colour were lifted slightly. No repainting, and no detail added.'},
+    {'id': 'art-season-christmas-epiphany', 'used': 'Christmas season (the Epiphany)', 'href': '/reading/christmas/', 'title': 'The Adoration of the Magi',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1726', 'museum': 'The Courtauld, London (Samuel Courtauld Trust, P.1978.PG.342)',
+     'license': 'Public domain. Photograph from Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg',
+     'note': 'Resized for the page; no retouching.'},
+]
+PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'license')
+
+
+def painting_item(p):
+    return ('<li id="' + E(p['id']) + '"><a href="' + E(p['href']) + '">' + E(p['used']) + '</a>: <cite>' + E(p['title']) + '</cite>, ' + E(p['artist'])
+            + ', ' + E(p['date']) + '. ' + E(p['museum']) + '. ' + E(p['license'])
+            + (' <a href="' + E(p['source']) + '" target="_blank" rel="noopener">Source</a>.' if p.get('source') else '')
+            + (' ' + E(p['note']) if p.get('note') else '') + '</li>')
 E = lambda s: html.escape(str(s), quote=True)
 
 
@@ -164,14 +215,16 @@ def page_html(lib, hub, hero_credit):
             'licences are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
             '<a href="/takedown/">Takedown requests</a>.</p>'
             '<nav class="credits-toc" aria-label="On this page"><a href="' + URL + '#books">Books (' + str(len(books)) + ')</a> · <a href="' + URL + '#portraits">Portraits ('
-            + str(len(P)) + ')</a> · <a href="' + URL + '#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="' + URL + '#images">Other images</a></nav>'
+            + str(len(P)) + ')</a> · <a href="' + URL + '#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="' + URL + '#paintings">Paintings</a> · <a href="' + URL + '#images">Other images</a></nav>'
             '<h2 id="books">Books</h2><p>Every hosted edition, including retired editions kept for earlier links. A SHA-256 identifies the exact file served.</p>'
             + ''.join(book_record(w, e, libw) for w, e in books)
             + '<h2 id="portraits">Portraits</h2><ul class="credit-list">' + ''.join(portrait_entry(a) for a in P) + '</ul>'
             + '<h2 id="wikipedia">Wikipedia excerpts</h2><p>These excerpts are shortened from Wikipedia and shared under CC BY-SA 4.0; they are '
             'not covered by the site’s own licences.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
-            + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page painting: ' + hero_credit + '</li>'
-            + ''.join('<li id="art-' + k + '">' + label + (' painting: ' if k in site_copy.PAINTED_ART else ' engraving: ') + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
+            + '<h2 id="paintings">Paintings</h2><p>The paintings shown at the top of a page, with where each is kept and its license.</p><ul class="credit-list">'
+            + ''.join(painting_item(p) for p in PAINTINGS) + '</ul>'
+            + '<h2 id="images">Other images</h2><ul class="credit-list">'
+            + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS if k not in site_copy.PAINTED_ART)
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'

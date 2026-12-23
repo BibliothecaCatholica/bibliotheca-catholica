@@ -2410,6 +2410,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .pc-back{container-type:inline-size;background:#f7f0e2;border:1px solid #e1d6c0;padding:22px 18px 13px;display:flex;flex-direction:column;text-align:center;font-family:"Cormorant Garamond",serif;color:#2a1a1a}
 .pc-back .pc-kind{font-size:3.1cqw}.pc-kind{margin:0;font-family:"EB Garamond",serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:#7a5a14}
 .pc-text{margin:auto 0;font-style:italic;font-size:1.62rem;line-height:1.3;padding:10px 0}.pc-back .pc-text{font-size:7.2cqw;line-height:1.25;padding:6px 0}
+.pc-pbox{margin:auto 0}.pc-pbox .pc-text{margin:0}.pc-ending{margin:.55em 0 0;font-style:italic;font-size:4cqw;line-height:1.28;color:#5a4d3e}
 .pc-drop{font-style:normal;font-weight:600;font-size:2.3em;line-height:.8;color:#6b1f2a;padding-right:.03em}
 .pc-cross{display:block;margin:10px auto 6px;flex:none}
 .pc-back.pc-mid .pc-text{font-size:6.4cqw}.pc-back.pc-mid2 .pc-text{font-size:5.6cqw;line-height:1.24}

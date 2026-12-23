@@ -71,7 +71,11 @@ def prayer_html(c):
         return '<div class="pc-text pc-paras">' + ''.join('<p>' + E(x) + '</p>' for x in L) + '</div>'
     if len(L) == 1:
         t = L[0]
-        return '<p class="pc-text"><span class="pc-drop">' + E(t[:1]) + '</span>' + E(t[1:]) + '</p>'
+        end = c['prayer'].get('ending')
+        body = '<p class="pc-text"><span class="pc-drop">' + E(t[:1]) + '</span>' + E(t[1:]) + '</p>'
+        if end:
+            return '<div class="pc-pbox">' + body + '<p class="pc-ending">' + E(end) + '</p></div>'
+        return body
     return '<p class="pc-text pc-verse">' + ''.join('<span>' + E(x) + '</span>' for x in L) + '</p>'
 
 

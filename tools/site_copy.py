@@ -123,7 +123,7 @@ HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologia
 # checksums: data/painted-art.json.
 HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
      '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
-     'sizes="(max-width: 900px) 100vw, 54vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
+     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
      'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
 HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
@@ -167,7 +167,7 @@ def art_figure(key):
     f, canto, url, w, h, alt = PAGE_ART[key]
     if key in PAINTED_ART:
         return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
-                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 54vw" width="' + str(w)
+                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 66vw" width="' + str(w)
                 + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
                 '<p class="art-credit painted-credit">' + E(canto) + ', Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0. <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '

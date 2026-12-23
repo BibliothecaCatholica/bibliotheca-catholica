@@ -61,14 +61,15 @@ class TestAnalytics(unittest.TestCase):
             '  X-Robots-Tag: noindex\n'
         ))
         blocks = re.split(r'\n(?=\S)', text.strip())
-        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/feed.xml', '/opds.xml', '/opensearch.xml', '/manifest.webmanifest', '/fonts/*', '/assets/*', '/scripts/*', '/styles/*', '/data/*.js', '/*'])  # cache rules sit before the bare rule, which test_security_headers reads to the end
-        bare = blocks[-1]
+        self.assertEqual([b.split('\n')[0] for b in blocks], ['https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*', '/feed.xml', '/opds.xml', '/opensearch.xml', '/manifest.webmanifest', '/fonts/*', '/assets/*', '/scripts/*', '/styles/*', '/data/*.js', '/*', '/widgets/*'])  # /widgets/* must follow /* so `! Content-Security-Policy` detaches the global frame-ancestors 'self'
+        bare = next(b for b in blocks if b.split('\n')[0] == '/*')
         self.assertNotIn('X-Robots-Tag', bare)
         self.assertNotIn('noindex', bare)
 
     def test_security_headers(self):
         text = (ROOT / '_headers').read_text()
-        bare = text[text.index('\n/*\n'):]
+        blocks = re.split(r'\n(?=\S)', text.strip())
+        bare = next(b for b in blocks if b.split('\n')[0] == '/*')
         h = dict(l.strip().split(': ', 1) for l in bare.strip().split('\n')[1:])
         self.assertEqual(h['X-Content-Type-Options'], 'nosniff')
         self.assertEqual(h['Referrer-Policy'], 'strict-origin-when-cross-origin')

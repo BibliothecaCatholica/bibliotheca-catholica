@@ -359,7 +359,7 @@ function reading(arg){
      rlRow('/guides/mary-in-the-early-church/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Mary in the Early Church','New Eve, Theotokos, and Patristic Marian witness.','Patristics')+
      rlRow('/guides/papacy-and-apostolic-succession/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','The Papacy and Apostolic Succession','Clement, Ignatius, Irenaeus, Chalcedon, and Vatican I.','Patristics')+
      rlRow('/guides/scripture-and-tradition/',RL_ICONS.fathers||RL_ICONS.start,'Topic hub','Scripture and Tradition','The rule of faith, biblical canon, and apostolic tradition.','Patristics')+
-     rlRow('/guides/verified-edition-standard/',RL_ICONS.start,'Standard','The Verified Edition Standard','Rights checks, two-model OCR review, SHA-256 checksums, and provenance JSON.','Verification')+
+     rlRow('/guides/verified-edition-standard/',RL_ICONS.start,'Standard','The Verified Edition Standard','Rights checks, read scores for our transcriptions, SHA-256 checksums, and provenance JSON.','Verification')+
      rlRow('/guides/misattributed-thomas-aquinas-quotes/',RL_ICONS.start,'Audit','Did St. Thomas Aquinas Really Say That?','Check famous Aquinas quotes against the Summa Theologiae.','Verification')+
      rlRow('/guides/misattributed-chesterton-quotes/',RL_ICONS.start,'Audit','Did G. K. Chesterton Really Say That?','Check viral Chesterton attributions against hosted editions.','Verification')+
      rlRow('/guides/misattributed-st-francis-quotes/',RL_ICONS.start,'Audit','Did St. Francis Really Say That?','Check the Peace Prayer and famous quotes against early Franciscan texts.','Verification')+

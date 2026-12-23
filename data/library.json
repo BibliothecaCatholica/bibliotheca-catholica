@@ -10940,8 +10940,23 @@
       "date": "1912",
       "editions": [
         {
+          "id": "ia-coward00bens-0",
+          "label": "Bibliotheca Catholica edition (1912 B. Herder printing)",
+          "source": "https://archive.org/details/coward00bens_0",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+          "checked": "2026-12-22",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1912 printing (St. Louis, Mo.: B. Herder, 1912; copyright 1912 by Joseph Gummersbach). Read rate 99.98% (100,353 words, 21 unread words kept as printed).",
+          "sourceTitle": "The Coward",
+          "access": "full-text",
+          "text": "data/texts/ia-coward00bens-0.txt",
+          "rightsBasis": "pd-date",
+          "sha256": "55287e6f6f1002b7db4f08b1849c286ae1e3abcbef65dffd900c136a90bbb75f"
+        },
+        {
           "id": "fp-20170322",
-          "label": "Faded Page #20170322",
+          "label": "Faded Page #20170322 (retired; replaced by the Bibliotheca Catholica transcription)",
           "source": "https://www.fadedpage.com/showbook.php?pid=20170322",
           "language": "English",
           "contributors": [],
@@ -10953,7 +10968,12 @@
           "access": "full-text",
           "text": "data/texts/fp-20170322.txt",
           "sha256": "418d1ef108788a74a5662b822eb4926f300f4f5cd7a0e47d9bde6c2f7c3b3544",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "ia-coward00bens-0",
+            "reason": "Replaced by the Bibliotheca Catholica scan transcription of the 1912 printing. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14367,8 +14387,8 @@
           "rightsBasis": "pd-date",
           "sourceTitle": "THE DIVINE MOTHERHOOD",
           "text": "data/texts/ia-thedivinemotherh00voniuoft-nb3.txt",
-          "sha256": "186f7515c65612b264c463f9e7a457ccc68957af6b5e1d04d598c2290c44783d",
-          "note": "The title page carries no year; the imprimaturs are dated 1920 and 1921 (Freiburg, April 25, 1921), and the catalogue date is 1921. London and St. Louis: B. Herder. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 20,890 words, 99.66% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
+          "sha256": "193d0dac2e3711d854bd96af8be64ba8efd010774dce40cc1f76eb8948ff23fb",
+          "note": "The title page carries no year; the imprimaturs are dated 1920 and 1921 (Freiburg, April 25, 1921), and the catalogue date is 1921. London and St. Louis: B. Herder. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 20,892 words, 99.63% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Anscar Vonier, The Divine Motherhood (London and St. Louis: B. Herder, 1921; the title page has no year, and the imprimatur is dated April 25, 1921)"
         }
       ]
@@ -14499,8 +14519,8 @@
           "rightsBasis": "pd-date",
           "sourceTitle": "The Scale of Perfection",
           "text": "data/texts/ia-scaleorladderofp00hilt.txt",
-          "sha256": "03a2daa07805899fdbc03a64cf29e2cd0d2a2db1d00b39da443995dfbefc3bd5",
-          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 125,890 words, 99.62% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
+          "sha256": "3a403728fcf0300b06c550a3a5b4187a0d7e080fcc06d9ae2095e7ba3b8d3645",
+          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Walter Hilton, The Scale of Perfection (London: Westminster Art and Book Company, 1908)"
         }
       ]

@@ -240,7 +240,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-collectedpoemsof0000ches-c1 | The Collected Poems of G. K. Chesterton | 0% | map | yes | yes | yes |
 | ia-confessionsofaco00bensuoft-nb | The Confessions of a Convert | 0% | map | yes | yes | yes |
 | pg-14328-r2 | The Consolation of Philosophy | 65% | map | yes | yes | yes |
-| fp-20170322 | The Coward | 100% | map | yes | yes | yes |
+| ia-coward00bens-0 | The Coward | 0% | map | yes | yes | yes |
 | pg-11554-r2 | The Crimes of England | 88% | map | yes | yes | yes |
 | ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | map | yes | yes | yes |
 | ia-thedecreesofthe00unknuoft | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |

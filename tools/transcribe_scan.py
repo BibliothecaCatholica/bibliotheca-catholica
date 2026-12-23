@@ -309,6 +309,9 @@ def known(w, V, depth=1):
 
 
 
+RECUR = collections.Counter()
+
+
 def repair(tok, V):
     """Return (fixed token, changed?) for one whitespace token; only a unique known repair is accepted."""
     m = re.match(f"^([^{LETTERS}]*)([{LETTERS}][{LETTERS}0-9'*]*?)([^{LETTERS}]*)$", tok)
@@ -334,6 +337,8 @@ def repair(tok, V):
     ranked = sorted(cands, key=lambda c: -V.get(c.lower(), 0))
     if ranked and (len(ranked) == 1 or V.get(ranked[0].lower(), 0) >= 20 * max(1, V.get(ranked[1].lower(), 0))):
         c = ranked[0]
+        if (os.environ.get('BIB_ORDER') != '0') and RECUR.get(core.lower(), 0) >= 3 and RECUR.get(c.lower(), 0) < RECUR.get(core.lower(), 0):
+            return tok, 'unknown'  # the book spells it this way throughout: kept as printed and flagged, never changed silently
         return pre + c + post, (core, c)
     return tok, 'unknown'  # names included: kept as printed and flagged, never accepted silently
 
@@ -474,8 +479,28 @@ def page_lines(obj):
                     gaps.append((bx[k][2] + bx[k + 1][0]) / 2); break
         if len(gaps) >= 10 and len(gaps) >= 0.4 * len(pend) and max(gaps) - min(gaps) < 0.06 * Wd:
             split_x = statistics.median(gaps)
+    band_ = None
+    if (os.environ.get('BIB_ORDER') != '0') and split_x is None and len(pend) >= 12:
+        # two columns that sit close together: the OCR sometimes lists a line across both as one. The gutter band lies between
+        # the right edge of the left-column lines and the left edge of the right-column lines; inside the stretch of the page
+        # where the columns run, a line that crosses the band is cut at its middle (a full-width paragraph above or below stays whole)
+        Wd = int(obj.get('width') or 0) or max(b[2] for _, _, bx, _ in pend for b in bx)
+        lines_ = [(min(b[0] for b in bx), max(b[2] for b in bx), min(b[3] for b in bx), max(b[1] for b in bx)) for _, _, bx, _ in pend]
+        Ls = [l for l in lines_ if l[1] < 0.62 * Wd and l[1] > 0.3 * Wd]; Rs = [l for l in lines_ if l[0] > 0.38 * Wd and l[0] < 0.7 * Wd]
+        if len(Ls) >= 6 and len(Rs) >= 6:
+            Lr = statistics.median(sorted(l[1] for l in Ls)); Rl = statistics.median(sorted(l[0] for l in Rs))
+            if Rl > Lr:
+                zt = min(min(l[2] for l in Ls), min(l[2] for l in Rs)); zb = max(max(l[3] for l in Ls), max(l[3] for l in Rs))
+                band_ = ((Lr + Rl) / 2, zt, zb, Lr, Rl)
     for p_i, l_i, boxes, toks in pend:
         parts = [(boxes, toks)]
+        if split_x is None and band_ is not None:
+            mx_, zt_, zb_, Lr_, Rl_ = band_
+            x0_ = min(b[0] for b in boxes); x1_ = max(b[2] for b in boxes); t_ = min(b[3] for b in boxes); y_ = max(b[1] for b in boxes)
+            if x0_ < Lr_ and x1_ > Rl_ and t_ >= zt_ - 5 and y_ <= zb_ + 5:
+                lb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 < mx_]; rb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 >= mx_]
+                if len(lb) >= 2 and len(rb) >= 2:
+                    parts = [([b for b, _ in lb], [t for _, t in lb]), ([b for b, _ in rb], [t for _, t in rb])]
         if split_x is not None:
             lb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 < split_x]; rb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 >= split_x]
             if lb and rb:
@@ -485,7 +510,7 @@ def page_lines(obj):
             if text:
                 out.append({'x': min(b[0] for b in bx), 'x2': max(b[2] for b in bx), 'top': min(b[3] for b in bx),
                             'y': max(b[1] for b in bx), 'h': statistics.median(b[1] - b[3] for b in bx),
-                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i})
+                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i, 'cut': (('L' if bx is parts[0][0] else 'R') if len(parts) == 2 else None)})
     if (os.environ.get('BIB_ORDER') != '0'):  # scan stamps and the Internet Archive colophon are not printed text of the book
         out = [l for l in out if not re.search(r'(?i)digiti[sz]ed\s+by\s+the\s+internet|archive\.org/details|^\W*in\s+20\d\d\s+with\s+funding\s+from', l['text'])]
     if (os.environ.get('BIB_ORDER') != '0') and len(out) > 2:
@@ -497,16 +522,20 @@ def page_lines(obj):
                    if min(a['y'], b['y']) - max(a['top'], b['top']) > 0.5 * min(a['h'], b['h']) and (a['x2'] < b['x'] or b['x2'] < a['x'])) >= 4
         if cols:  # two real columns: each column read top to bottom, the left one first; a line across both stays where it is
             Wd = int(obj.get('width') or 0) or max(l['x2'] for l in out)
-            mid = Wd / 2
-            Lc = [l for l in out if l['x2'] <= mid * 1.08]; Rc = [l for l in out if l['x'] >= mid * 0.92]
-            ok = len(Lc) >= 6 and len(Rc) >= 6 and sum(l['x2'] - l['x'] for l in Lc) / len(Lc) > 0.25 * Wd * 0.5 and sum(l['x2'] - l['x'] for l in Rc) / len(Rc) > 0.25 * Wd * 0.5
+            # the gutter: the x in the middle of the page that the fewest lines cross (the columns need not be centred on the page width)
+            lo_, hi_ = min(l['x'] for l in out), max(l['x2'] for l in out)
+            cand_ = range(int(lo_ + 0.3 * (hi_ - lo_)), int(lo_ + 0.7 * (hi_ - lo_)) + 1, 4)
+            gx_ = min(cand_, key=lambda s_: (sum(1 for l in out if l['x'] < s_ < l['x2']), abs(s_ - (lo_ + hi_) / 2)))
+            mid = gx_ / 1.0
+            Lc = [l for l in out if l['x2'] <= gx_]; Rc = [l for l in out if l['x'] >= gx_]
+            ok = len(Lc) >= 6 and len(Rc) >= 6 and sum(l['x2'] - l['x'] for l in Lc) / len(Lc) > 0.125 * Wd and sum(l['x2'] - l['x'] for l in Rc) / len(Rc) > 0.125 * Wd
             if ok:
                 new_, seg = [], []
                 def flush():
-                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), l['x'] >= mid * 0.92, l['y']))  # a page number at the top stays first
+                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), (l['cut'] == 'R') if l.get('cut') else l['x'] >= gx_, l['y']))  # a page number at the top stays first
                     new_.extend(seg); seg.clear()
                 for l in sorted(out, key=lambda l: l['y']):
-                    if l['x'] < mid * 0.92 and l['x2'] > mid * 1.08:
+                    if l['x'] < gx_ < l['x2'] and not l.get('cut'):
                         flush(); new_.append(l)
                     else:
                         seg.append(l)
@@ -1225,6 +1254,10 @@ def build(e, cache, V, unlimited=None):
             drop_scan_stamps(ls, stamps_found)
         info['scanStamps'] = {'linesDropped': len(stamps_found['dropped']), 'cutFromLines': stamps_found['cut']}
     apply_hand_fixes(raw_pages, e)
+    global RECUR
+    # how often each form stands in the lines of this book: a form that recurs and is commoner than the word it would be
+    # repaired to is the book's own spelling (Barcelone, a Latin abbreviation "D. Thom."), not an OCR slip
+    RECUR = collections.Counter(re.sub(r"^[^\w]+|[^\w]+$", '', t).lower() for _, ls_ in raw_pages for l in ls_ for t in l['text'].split())
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
     heads = {h for h, n in firsts.items() if n >= 3 and h}
     # keepRepeatedCapitals: a volume of several works repeats its own headings ("CANON III."), which are not a library's stamp
@@ -1382,6 +1415,9 @@ def build(e, cache, V, unlimited=None):
             text = re.sub(r'\s+([,;:.!?])', r'\1', re.sub(r'\s+', ' ', text))
             text, nj = re.subn(r'(?<=[A-Za-z]) j(?= [a-z])', ';', text)  # a semicolon the OCR read as a lone "j"
             corrections.extend({'ocr': 'j', 'reading': ';'} for _ in range(nj))
+            if os.environ.get('BIB_SUBS'):  # the same per-book readings, applied after lines are joined (a word split in two pieces across a line end)
+                for old_, new_ in json.load(open(os.environ['BIB_SUBS'], encoding='utf-8')):
+                    text = text.replace(old_, new_)
             text = score_line(text, bad)
             out.append(text)
         if bad:  # the first 8 unread words are listed; n counts them all (a cap here once hid unread words)

@@ -124,7 +124,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
-                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
+                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'ia-coward00bens-0'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),

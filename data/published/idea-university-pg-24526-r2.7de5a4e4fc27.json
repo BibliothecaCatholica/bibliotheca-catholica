@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-24526-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub"
+  },
+  "fringe": false,
+  "slug": "idea-university-pg-24526-r2.7de5a4e4fc27",
+  "title": "The Idea of a University",
+  "author": "John Henry Newman",
+  "year": 1905,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-24526-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "idea-university",
+  "editionId": "pg-24526-r2",
+  "hostedEditionId": "pg-24526-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub",
+    "bytes": 1261706,
+    "sha256": "7de5a4e4fc2767ce3975c1ee4e7d530f629a769802f736d657d2e8cfede6ee50",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/idea-university-pg-24526-r2.7de5a4e4fc27.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 1261706,
+     "sha256": "7de5a4e4fc2767ce3975c1ee4e7d530f629a769802f736d657d2e8cfede6ee50",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 303,
+  "batch": "batch-1"
+ },
+ "seq": 302
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-prayer00moor-ocr2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/moore-prayer-ia-prayer00moor-ocr2.83e22bb4fb12.epub"
+  },
+  "fringe": false,
+  "slug": "moore-prayer-ia-prayer00moor-ocr2.83e22bb4fb12",
+  "title": "Prayer",
+  "author": "Thomas Verner Moore",
+  "year": 1931,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "the hosted edition ia-prayer00moor-ocr2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "moore-prayer",
+  "editionId": "ia-prayer00moor-ocr2",
+  "hostedEditionId": "ia-prayer00moor-ocr2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/moore-prayer-ia-prayer00moor-ocr2.83e22bb4fb12.epub",
+    "bytes": 450806,
+    "sha256": "83e22bb4fb127d96dcc68dfe4bfdf4d2f67189ecd4dd54a25df80a415c73112a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/moore-prayer-ia-prayer00moor-ocr2.83e22bb4fb12.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/moore-prayer-ia-prayer00moor-ocr2.83e22bb4fb12.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 450806,
+     "sha256": "83e22bb4fb127d96dcc68dfe4bfdf4d2f67189ecd4dd54a25df80a415c73112a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 202,
+  "batch": "batch-1"
+ },
+ "seq": 201
+}

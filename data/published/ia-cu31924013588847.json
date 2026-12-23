@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "9b5177db299c2470dac38df922f73580c32e63618ad2426a5257a12d0f016eb4",
+  "key": "pdf/ayscough-faustula-ia-cu31924013588847.9a5a63119613.pdf",
+  "sha256": "9a5a631196131112e77a2f567aee44e36bbf276ce797dd2dce420b3375d68dbf",
+  "size": 1611592,
+  "url": "https://files.bibliothecacatholica.com/pdf/ayscough-faustula-ia-cu31924013588847.9a5a63119613.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "cu31924013588847",
+   "url": "https://archive.org/details/cu31924013588847"
+  },
+  "fringe": false,
+  "slug": "ia-cu31924013588847",
+  "title": "Faustula",
+  "author": "John Ayscough",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1912, before 1931",
+  "readGate": "hosted",
+  "workId": "ayscough-faustula",
+  "editionId": "ia-cu31924013588847",
+  "hostedEditionId": "ia-cu31924013588847",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-cu31924013588847.pdf",
+    "bytes": 7674849,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/cu31924013588847/cu31924013588847.pdf",
+    "sourceSha1": "94802f2093fd80dfe318147e90ad941d8a50d763",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-cu31924013588847.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 156637912,
+  "servers": [
+   "ia803203.us.archive.org",
+   "ia903203.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 10,
+  "batch": "batch-1"
+ },
+ "seq": 9
+}

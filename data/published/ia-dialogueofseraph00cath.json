@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "27e8b8fbf70744f1d7c650c35531e473e858c5a0d09695f03c0664b3e4ed235d",
+  "key": "pdf/catherine-dialogue-ia-dialogueofseraph00cath.9d7749f787ba.pdf",
+  "sha256": "9d7749f787ba120594979f49dfcb5151882822563209d25eb9b485dfbcc69629",
+  "size": 1343989,
+  "url": "https://files.bibliothecacatholica.com/pdf/catherine-dialogue-ia-dialogueofseraph00cath.9d7749f787ba.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "dialogueofseraph00cath",
+   "url": "https://archive.org/details/dialogueofseraph00cath"
+  },
+  "fringe": false,
+  "slug": "ia-dialogueofseraph00cath",
+  "title": "The Dialogue of St. Catherine of Siena",
+  "author": "Catherine of Siena",
+  "year": 1907,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1907, before 1931",
+  "readGate": "hosted",
+  "workId": "catherine-dialogue",
+  "editionId": "ia-dialogueofseraph00cath",
+  "hostedEditionId": "ia-dialogueofseraph00cath",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-dialogueofseraph00cath.pdf",
+    "bytes": 15675595,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/dialogueofseraph00cath/dialogueofseraph00cath.pdf",
+    "sourceSha1": "49380779ffa049d818989a79688e4ff7fb542e19",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-dialogueofseraph00cath.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 494082490,
+  "servers": [
+   "ia600907.us.archive.org",
+   "ia800907.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 23,
+  "batch": "batch-1"
+ },
+ "seq": 22
+}

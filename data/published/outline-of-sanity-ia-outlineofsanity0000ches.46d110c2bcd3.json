@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-outlineofsanity0000ches",
+   "url": "https://bibliothecacatholica.com/downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub"
+  },
+  "fringe": false,
+  "slug": "outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3",
+  "title": "The Outline of Sanity",
+  "author": "G. K. Chesterton",
+  "year": 1926,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-outlineofsanity0000ches (data/library.json)",
+  "readGate": "hosted",
+  "workId": "outline-of-sanity",
+  "editionId": "ia-outlineofsanity0000ches",
+  "hostedEditionId": "ia-outlineofsanity0000ches",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub",
+    "bytes": 533408,
+    "sha256": "46d110c2bcd362d8301d69f6c1fa789fa36fe99ffcf8539f74690d97506ef2e5",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 533408,
+     "sha256": "46d110c2bcd362d8301d69f6c1fa789fa36fe99ffcf8539f74690d97506ef2e5",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 218,
+  "batch": "batch-1"
+ },
+ "seq": 217
+}

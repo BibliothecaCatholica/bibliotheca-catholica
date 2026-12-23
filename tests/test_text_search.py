@@ -167,8 +167,20 @@ class Pages(unittest.TestCase):
         self.assertIn('window.BC_BOOT="search-texts"', html)
         self.assertNotRegex(html, '[–—]')
 
+    def test_quote_finder_page(self):
+        page = ROOT / 'quote-finder/index.html'
+        if not page.exists():
+            self.skipTest('built by tools/build_static.py')
+        html = page.read_text(encoding='utf-8')
+        self.assertIn('id="qf-form"', html)
+        self.assertIn('<script defer src="/scripts/quote-finder.js?v=', html)
+        self.assertIn('window.BC_BOOT="quote-finder"', html)
+        self.assertNotRegex(html, '[–—]')
+        # Not live until the owner decides: no Magisterium AI branding claim on this page
+        self.assertNotIn('Powered by Magisterium', html)
+
     def test_no_third_party_requests(self):
-        for f in ('scripts/text-search.js', 'scripts/cite.js'):
+        for f in ('scripts/text-search.js', 'scripts/cite.js', 'scripts/quote-finder.js'):
             js = (ROOT / f).read_text(encoding='utf-8')
             self.assertNotRegex(js, r'https?://(?!bibliothecacatholica\.com)', f)
             self.assertNotIn('track(', js, f)

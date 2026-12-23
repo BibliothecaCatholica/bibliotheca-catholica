@@ -427,6 +427,7 @@ def colophon_html(w,e,pd):
           ('Type','Set in EB Garamond and Cormorant Garamond.')]
     return ('<section class="end-colophon" aria-labelledby="colophon-h"><h2 id="colophon-h">Colophon</h2>'
             +''.join('<p><b>'+k+'.</b> '+v+'</p>' for k,v in (r for r in rows if r))+'</section>')
+QUOTE_FINDER_V='20261222-qf1'  # bump when scripts/quote-finder.js changes
 TEXT_SEARCH_V='20261217-ts2'  # bump when scripts/text-search.js changes
 def cite_attrs(w,e,d,x):
     """Paragraph links and citations (scripts/cite.js): what a citation names, as the page credits it. Each paragraph
@@ -1180,7 +1181,19 @@ def main():
         +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script>')
     out['search-texts']=('Search inside the texts · Bibliotheca Catholica','Search the full text of every edition hosted at Bibliotheca Catholica for a word or phrase, with a snippet and a link to the exact paragraph.',
                          crumb_html(('Search and browse','search/'),('Search inside the texts',''))+ts,[crumbs(('Search and browse','search/'),('Search inside the texts','search-texts/'))])
-    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions.</p><h2>Selected reading editions</h2>',1)
+    # Quote finder (scripts/quote-finder.js): paste a line, see the exact paragraph, a close match marked as such, or nothing.
+    qf=(head('Search the reading room','Quote finder','Paste a line you have seen quoted. We look for it, word for word, in the '+str(n_ed)+' editions hosted here, and link the exact paragraph.')
+        +'<form class="ts-form qf-form" id="qf-form" role="search" action="/quote-finder/" method="get"><label for="qf-q">The line</label>'
+        +'<textarea id="qf-q" name="q" rows="3" maxlength="500" spellcheck="false"></textarea><p><button class="btn" type="submit">Find this line</button></p></form>'
+        +'<noscript><p class="callout">The quote finder needs JavaScript. Without it, try '+a('/search-texts/','Search inside the texts')+' and put the line in quotation marks.</p></noscript>'
+        +'<p class="result-meta" id="qf-meta" role="status" aria-live="polite"></p><ol class="ts-list qf-list" id="qf-out"></ol>'
+        +'<div id="qf-ask" hidden>'+study_partner.contextual_cta('search_helper')+'</div>'
+        +'<details class="panel"><summary>What this can and cannot tell you</summary><p>The finder compares your line with the text of each hosted edition, ignoring capitals, accents, and punctuation but not wording. An exact match means the words appear in that edition in that order. A close match is shown only as a lead and is marked, because a changed word can change the meaning. When nothing is found, the line may still be real: it may come from a book we do not host, or from another translation. The finder never calls a quotation genuine or false. Nothing you type leaves your browser.</p>'
+        +'<p>Every paragraph in a hosted book can be linked or cited: choose the small paragraph mark that appears beside it.</p></details>'
+        +'<script defer src="/scripts/text-search.js?v='+TEXT_SEARCH_V+'"></script><script defer src="/scripts/cite.js?v='+hashlib.sha256((ROOT/'scripts/cite.js').read_bytes()).hexdigest()[:10]+'"></script><script defer src="/scripts/quote-finder.js?v='+QUOTE_FINDER_V+'"></script>')
+    out['quote-finder']=('Quote finder · Bibliotheca Catholica','Paste a quotation and see if it appears word for word in our hosted texts, with the edition and a link to the paragraph. Close matches are marked as such.',
+                         crumb_html(('Search and browse','search/'),('Quote finder',''))+qf,[crumbs(('Search and browse','search/'),('Quote finder','quote-finder/'))])
+    directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions. '+a('/quote-finder/','Quote finder')+': paste a line to see where it appears.</p><h2>Selected reading editions</h2>',1)
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
     extra_pages=ROOT/'tools/static_extra.json'
     if extra_pages.exists():

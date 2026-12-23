@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='20261201-ops18';
+  var VER='82a551a534';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -195,6 +195,10 @@
      hero for a saint without one. A part with no data is left out, never shown empty. Facts are labelled with where they come from. */
   function srcTag(t){return '<span class="v2-src">'+esc(t)+'</span>'}
   function lifeYears(s){var f=function(y){return y<0?(-y)+' BC':String(y)},b=s.born&&s.born.year,d=s.died&&s.died.year;return b!=null&&d!=null?f(b)+' to '+f(d):d!=null?'died '+f(d):''}
+  /* The gold line under the name is read back from the Born and Died rows beside it, so the two can never disagree
+     (a test walks every saint). "c." stays wherever the row has it. */
+  function rowYear(t){t=String(t||'');var m=/\bc\.\s*(\d{1,4})\b(\s*BC)?/i.exec(t),c=!!m;if(!m)m=/\b(\d{3,4})\b(\s*BC)?/.exec(t);if(!m)m=/\b(\d{1,2})\s*BC\b/.exec(t);return m?(c?'c. ':'')+m[1]+(m[2]?' BC':''):''}
+  function heroYears(facts){var b='',d='';facts.forEach(function(f){if(f[0]==='Born')b=rowYear(f[1]);if(f[0]==='Died')d=rowYear(f[1])});return b&&d?b+' to '+d:d?'died '+d:b?'born '+b:''}
   function v2Books(s){var out=[],seen={};function add(id,rel){var w=work(id),e=hosted(w);if(!w||!e||seen[id])return;seen[id]=1;out.push({w:w,e:e,rel:rel})}
     (s.reading_room_works||[]).forEach(function(id){add(id,'By '+s.name.split(' ')[0])});
     if(s.tier===1&&s.author_id)lib().forEach(function(w){if(w.authorId===s.author_id)add(w.id,'By '+s.name.split(' ')[0])});
@@ -215,15 +219,19 @@
     row('Buried',esc((w.burial||[]).join('; ')),'Wikidata');
     var ws=v2Books(s).filter(function(b){return b.rel.indexOf('By')===0});row('Writings in our library',ws.map(function(b){return '<a href="#/read/'+b.w.id+'/'+b.e.id+'">'+esc(b.w.title)+'</a>'}).join(' · '),'Our library');
     return R.length?'<section class="v2-glance"><h2>At a glance</h2><dl>'+R.join('')+'</dl></section>':''}
-  function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
+  function v2Facts(s){var p=s.pf||{};
     var facts=[['Feast',(((s.feasts||{}).vatican_news||[])[0]||{}).date?fmtDate(s.feasts.vatican_news[0].date):((p.days||[])[0]?fmtDate(p.days[0]):'')],['Born',p.born],['Died',p.died],['Canonized',p.canonized],['Beatified',p.beatified]].filter(function(x){return x[1]});
-    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null?'':(y<0?(-y)+' BC':String(y))};
-    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?'at '+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
-    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?'at '+wd.death_place[0]:''].filter(Boolean).join(' ')]);
+    var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null||(y>=0&&y<2)?'':(y<0?(-y)+' BC':String(y))};  /* years 0 and 1 are placeholders in the guide, not dates */
+    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?(yr('born')?'at ':'')+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
+    if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?(yr('died')?'at ':'')+wd.death_place[0]:''].filter(Boolean).join(' ')]);
+    var ord={Feast:0,Born:1,Died:2,Canonized:3,Beatified:4};facts.sort(function(a,b){return ord[a[0]]-ord[b[0]]});
+    return facts}
+  function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
+    var facts=v2Facts(s);
     var fig=A?'<figure class="v2-fig"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="400" height="560"><figcaption>'+A.caption+'</figcaption></figure>':'';
-    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'"><div class="v2-in">'+fig+'<div><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',lifeYears(s)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
+    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'"><div class="v2-in">'+fig+'<div><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',heroYears(facts)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
       (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+
-      (p.patron&&p.patron.length?'<ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')+'</div></div></header><div class="v2-body"><div>';
+      (p.patron&&p.patron.length?'<div class="v2-patron"><span>Patron of</span><ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+'</div></div></header><div class="v2-body"><div>';
     if(W){var wk=work(W.work);if(wk)h+='<section><h2>In their own words</h2><blockquote class="v2-q"><p>“'+esc(W.quote)+'”</p><footer><cite>'+esc(wk.title)+'</cite> · <a href="'+readerHref(W)+'">Read it in the text</a></footer></blockquote></section>'}
     if(L){var lw=work(L.work);h+='<section><h2>A short life</h2><p class="v2-life">'+esc(L.text)+'</p><small class="cr">'+esc(L.printing)+'. '+(L.note?esc(L.note)+' ':'')+'<a href="'+readerHref(L)+'">Read the full entry</a></small></section>'}
     if(sa){var w2=work(sa.work),e2=hosted(w2);if(w2&&e2)h+='<section><h2>Start here</h2><a class="v2-start" href="#/read/'+w2.id+'/'+e2.id+'"><img src="/assets/covers/'+esc(e2.id)+'.webp" alt="" width="72" height="108"><div><b>'+esc(w2.title)+'</b><span>'+esc(sa.why)+'</span></div></a></section>'}
@@ -253,6 +261,6 @@
   function forWork(wid,authorId){if(!D)return [];var out=[],seen={};function add(x){if(x&&!seen[x.id]&&!(x.tier===1&&x.author_id&&x.author_id===authorId)){seen[x.id]=1;out.push(x)}}
     D.saints.forEach(function(x){if((x.reading_room_works||[]).indexOf(wid)>=0||(x.works_about||[]).indexOf(wid)>=0)add(x)});
     D.shelf.forEach(function(b){if(b.work_id===wid)(b.about||[]).forEach(function(id){add(D.byId[id])})});return out}
-  var api={forWork:forWork,core:core,load:load,view:view,authorPanel:authorPanel,todayLine:todayLine,searchRows:searchRows,lookup:function(q){return lookup(D,q)},get:function(id){return D&&D.byId[id]},href:href};
+  var api={forWork:forWork,core:core,v2:{facts:v2Facts,heroYears:heroYears},load:load,view:view,authorPanel:authorPanel,todayLine:todayLine,searchRows:searchRows,lookup:function(q){return lookup(D,q)},get:function(id){return D&&D.byId[id]},href:href};
   if(typeof module!=='undefined')module.exports=api;else root.BCSaints=api;
 })(typeof window!=='undefined'?window:globalThis);

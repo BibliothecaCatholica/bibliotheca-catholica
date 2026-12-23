@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-35110",
+   "url": "https://bibliothecacatholica.com/downloads/epub/development-doctrine-pg-35110.3fd46bc4ab23.epub"
+  },
+  "fringe": false,
+  "slug": "development-doctrine-pg-35110.3fd46bc4ab23",
+  "title": "An Essay on the Development of Christian Doctrine",
+  "author": "John Henry Newman",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-35110 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "development-doctrine",
+  "editionId": "pg-35110",
+  "hostedEditionId": "pg-35110",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/development-doctrine-pg-35110.3fd46bc4ab23.epub",
+    "bytes": 945049,
+    "sha256": "3fd46bc4ab232b81b94ac4c44a32e9111d8b6caaffa5c3ff05a542c39508a179",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/development-doctrine-pg-35110.3fd46bc4ab23.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/development-doctrine-pg-35110.3fd46bc4ab23.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 945049,
+     "sha256": "3fd46bc4ab232b81b94ac4c44a32e9111d8b6caaffa5c3ff05a542c39508a179",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 281,
+  "batch": "batch-1"
+ },
+ "seq": 280
+}

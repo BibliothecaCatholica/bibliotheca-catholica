@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "4b9afda3181d0a9db6cccbb6ca93de3a24ffed0242e4f910d0282184ce54d508",
+  "key": "pdf/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.438bd3f2252e.pdf",
+  "sha256": "438bd3f2252e24297a1af93d3ccea445ee170099c3ce8b4390b062a430252c3d",
+  "size": 605500,
+  "url": "https://files.bibliothecacatholica.com/pdf/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.438bd3f2252e.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "simplicitytolsto00chesuoft",
+   "url": "https://archive.org/details/simplicitytolsto00chesuoft"
+  },
+  "fringe": false,
+  "slug": "ia-simplicitytolsto00chesuoft",
+  "title": "Simplicity and Tolstoy",
+  "author": "G. K. Chesterton",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1912, before 1931",
+  "readGate": "hosted",
+  "workId": "simplicity-and-tolstoy",
+  "editionId": "ia-simplicitytolsto00chesuoft",
+  "hostedEditionId": "ia-simplicitytolsto00chesuoft",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-simplicitytolsto00chesuoft.pdf",
+    "bytes": 4505863,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/simplicitytolsto00chesuoft/simplicitytolsto00chesuoft.pdf",
+    "sourceSha1": "ceb339a8372a7a15f9e20dd2d1fc6adedeeca482",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-simplicitytolsto00chesuoft.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 4505863,
+     "sha256": "ba3582b199f7df3494ed1beee6fba2ab63e0d4d2f230fea44d63e10ca4307333",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 74617981,
+  "servers": [
+   "ia600900.us.archive.org",
+   "ia800900.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 8,
+  "batch": "batch-1"
+ },
+ "seq": 7
+}

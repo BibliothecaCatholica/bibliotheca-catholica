@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "07470918.1.emory.edu",
+   "url": "https://archive.org/details/07470918.1.emory.edu"
+  },
+  "fringe": false,
+  "slug": "ia-07470918-1-emory-edu",
+  "title": "Advent (The Catholic Encyclopedia, 1907)",
+  "author": "Francis Mershman",
+  "year": 1907,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1907, before 1931",
+  "readGate": "hosted",
+  "workId": "catholic-encyclopedia-advent",
+  "editionId": "ia-cathencyc-1907-advent",
+  "hostedEditionId": "ia-cathencyc-1907-advent",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-07470918-1-emory-edu.pdf",
+    "bytes": 69754821,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/07470918.1.emory.edu/07470918_1.pdf",
+    "sourceSha1": "f1d5e89968c04e2fdbfd52db11196d30e3552581",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-07470918-1-emory-edu.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 69754821,
+     "sha256": "58cdaa80a1753d439418ff861a65e68857c051e2014c1bb467e9bf6d0053b6b2",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 207839566,
+  "servers": [
+   "ia601903.us.archive.org",
+   "ia801903.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 32,
+  "batch": "batch-1"
+ },
+ "seq": 31
+}

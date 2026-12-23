@@ -61,6 +61,11 @@ PAINTINGS = [
      'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
      'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg',
      'note': 'Resized for the page; no retouching.'},
+    {'id': 'art-season-christmas-epiphany', 'used': 'Christmas season (the Epiphany)', 'href': '/reading/christmas/', 'title': 'The Adoration of the Magi',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1726', 'museum': 'The Courtauld, London (Samuel Courtauld Trust, P.1978.PG.342)',
+     'license': 'Public domain. Photograph from Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg',
+     'note': 'Resized for the page; no retouching.'},
 ]
 PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'license')
 

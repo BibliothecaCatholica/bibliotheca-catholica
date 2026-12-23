@@ -168,7 +168,7 @@ PAGE_ART = {
              'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
 }
 PAINTED_ART={'library', 'prayers', 'season-christmas'}
-PAINTED_TALL={'season-christmas'}  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
+PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
@@ -202,6 +202,16 @@ def art_figure(key):
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
+SEASON_PLATE = {'christmas': ('season-christmas-epiphany', 1141, 1200,
+    'The Adoration of the Magi by Sebastiano Ricci: the three kings kneel before the Child in Mary\u2019s arms',
+    'The Epiphany, January 6',
+    'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain.')}
+def season_plate(sid):
+    """A second painting inside a season page, under the dates (the Epiphany shares the Christmas page)."""
+    f, w, h, alt, cap, credit = SEASON_PLATE[sid]
+    return ('<figure class="season-plate"><img src="/assets/hero/' + f + '-1141.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f + '-1141.webp 1141w" '
+            'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
+            '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
 def with_art(key, html_):
     """Puts a section's engraving into its first .page-head; the same rule as withPageArt() in app.js."""
     if key not in PAGE_ART or '<div class="page-head">' not in html_:

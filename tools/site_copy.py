@@ -130,14 +130,14 @@ HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
-# Painted look (owner's pick, December 22, 2026): the home hero is an original Bibliotheca Catholica painting made with AI in the manner of
-# Baroque tenebrism (Saint Matthew and the angel), baked onto the oxblood ground so its dark edges fade into the page. Records and
-# checksums: data/painted-art.json.
-HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
-     '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
-     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
-     'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
-HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
+# Painted look (owner's pick, December 22, 2026; painting changed December 23, 2026): Piazzetta's Martyrdom of Saint James (1722, San Stae,
+# Venice; public domain), graded by tools/make_home_hero.py and set on the oxblood ground by styles.css ("Home painting") so its edges melt into the page and the title
+# sits on the dark side. Records and checksums: data/painted-art.json.
+HERO_IMG=('<img class="hero-art" src="/assets/hero/home-james-1000.webp" srcset="/assets/hero/home-james-600.webp 600w, '
+     '/assets/hero/home-james-1000.webp 1000w" '
+     'sizes="(max-width: 900px) 112vw, 58vw" width="1000" height="1235" fetchpriority="high" decoding="async" '
+     'alt="Painting: the executioner, at left, pulls a rope across Saint James, an old man with a white beard who looks up toward heaven, in a dark scene lit from the side.">')
+HERO_CREDIT='Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
 # into five section heads. Each plate is cropped from the 1871 Berlin Göttliche Komödie scan on Wikimedia Commons (public
 # domain) and credited under its own band and on /credits/. Keys are the page keys used by both renderers.
@@ -219,7 +219,7 @@ def with_art(key, html_):
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)
 HERO_LINE='Take up and read: two thousand years of Catholic books, free to read here.'
 def home_hero():
-    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and a tall original painting of Saint Matthew at the right,
+    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and Piazzetta's Martyrdom of Saint James at the right,
     # the same picture at every size (above the title on a phone). One gold button, one text link. The h1 keeps the site name for
     # search engines and screen readers (visually hidden); the credit line sits under the button on a phone and under the painting on a wide screen.
     return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'

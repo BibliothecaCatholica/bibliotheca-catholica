@@ -2506,7 +2506,7 @@ body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100
 @media(max-width:900px){
   body .home-hero .hero-inner{position:relative}
   body .home-hero .hero-orb{position:absolute;inset:0;order:0}
-  body .home-hero .hero-orb img.hero-art{object-position:58% 0;
+  body .home-hero .hero-orb img.hero-art{object-position:92% 0;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%);
     mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%)}
   body .home-hero .hero-text{padding-top:clamp(330px,92vw,420px);padding-bottom:var(--s-3)}
@@ -2718,4 +2718,38 @@ body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
     -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent);
     mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent)}
   body main .page-head.season-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{max-width:none;white-space:nowrap;font-size:13px}
+}
+
+/* ==============================================================
+   Home painting (December 23, 2026): Piazzetta's Saint James shown large at the right, his face clear and lit below the menu. The file
+   is the painting alone (tools/make_home_hero.py); the page feathers its left and bottom into the oxblood ground, and the top just above
+   his head, and lets it run off the right edge. --hj-w is the painting's width, --hj-top where it starts (behind the menu).
+   ============================================================== */
+body{--hj-w:clamp(560px,54vw,800px);--hj-top:84px}
+body .home-hero .hero-orb img.hero-art{position:absolute;top:var(--hj-top);left:0;width:100%;height:auto;min-height:0;aspect-ratio:1000/1235;object-fit:fill;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);-webkit-mask-composite:source-over;mask-composite:add}
+@media(min-width:901px){
+  body .home-hero .hero-orb{position:absolute;top:0;right:0;bottom:0;left:auto;width:var(--hj-w);overflow:hidden;align-self:auto;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+  body .home-hero .hero-text{max-width:min(44vw,620px)}
+}
+@media(max-width:900px){
+  body{--hj-w:clamp(380px,112vw,640px);--hj-top:58px}
+  body .home-hero .hero-orb{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:none;mask-image:none}
+  body .home-hero .hero-orb img.hero-art{left:auto;right:-6vw;width:var(--hj-w);
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%)}
+  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.8)}
+}
+
+/* Taller opening (version 2): about a screen high, the painting larger, Saint James's whole figure in view */
+body{--hj-w:min(58vw,920px,calc((100svh - 40px) / 1.235 * 1.06));--hj-top:40px}
+@media(min-width:901px){
+  body .home-hero .hero-inner{height:clamp(600px,100svh,1160px)}
+  body .home-hero .hero-orb{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%)}
+}
+@media(max-width:900px){
+  body{--hj-w:clamp(390px,116vw,660px);--hj-top:52px}
+  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.82)}
 }

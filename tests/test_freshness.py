@@ -49,7 +49,7 @@ class Alts(unittest.TestCase):
     """Every non-empty alt is a whole sentence (or a "Cover of" or "Portrait of" label): nothing cut off mid-phrase."""
     def whole(self,alt):return bool(re.search(r'[.!?)]$',alt)) or alt.startswith(('Cover of ','Portrait of '))
     def test_engraving_alts_are_complete(self):
-        self.assertTrue(site_copy.HERO_IMG.rstrip().endswith('scrolls, and shelves of books behind them.">'))
+        self.assertTrue(site_copy.HERO_IMG.rstrip().endswith('lit from the side.">'))
         for key,(_f,_c,_u,_w,_h,alt) in site_copy.PAGE_ART.items():self.assertTrue(alt.endswith('.'),key)
         self.assertIn('an evening sky behind him.',site_copy.PAGE_ART['library'][5])
     def test_no_truncated_alt_in_any_built_page(self):

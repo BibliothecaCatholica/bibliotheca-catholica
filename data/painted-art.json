@@ -1,31 +1,29 @@
 {
  "note": "Painted look, December 22, 2026. Pictures used by the home hero and the reading-room head. Files are resized WebP with the checksums below.",
  "home": {
-  "title": "Saint Matthew and the angel",
-  "origin": "Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism. Not a museum work and not credited to any painter.",
-  "credit": "Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.",
-  "processing": "The dark ground was lifted to the site's oxblood (#2a0a12) with a soft mask around the figures, so the picture's edges fade into the page. The photograph-style border pixels at the very edge were cropped off.",
+  "title": "The Martyrdom of Saint James",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "1722",
+  "location": "San Stae, Venice",
+  "license": "public domain (artist died 1754)",
+  "source": "Wikimedia Commons: Giovanni Battista Piazzetta, Martyrdom of Saint James (file name to confirm; delivered as piazzetta-james.jpg)",
+  "credit": "Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.",
+  "processing": "Shown at the right of the opening on the site's oxblood (#2a0a12), its left, top, and bottom edges feathered into the ground by the page, and running off the right edge. Gentle tone curves lift the midtones and highlights, a touch of vibrance warms the reds and browns, and the darkest tones are drawn slightly toward oxblood; a very light grain prevents banding. No repainting; faces natural.",
+  "placeholder": false,
   "files": {
-   "matthew-600": {
-    "file": "assets/hero/tolle-lege-matthew-600.webp",
+   "james-600": {
+    "file": "assets/hero/home-james-600.webp",
     "width": 600,
-    "height": 800,
-    "bytes": 25972,
-    "sha256": "8744de4fa47514eb4ab1b5e0cf227983f99b6c9703bf28927941ad510322351f"
+    "height": 741,
+    "bytes": 20642,
+    "sha256": "31d103980cd284b0dadc521bfeca321cc9ba2d5f9c41b0f49e6c707432e4af3f"
    },
-   "matthew-1000": {
-    "file": "assets/hero/tolle-lege-matthew-1000.webp",
+   "james-1000": {
+    "file": "assets/hero/home-james-1000.webp",
     "width": 1000,
-    "height": 1333,
-    "bytes": 54532,
-    "sha256": "6d78f6edc943e048300f130b5e5cbe7b3d7a461d27746d73edd0d50e9e23eca6"
-   },
-   "matthew-1536": {
-    "file": "assets/hero/tolle-lege-matthew-1536.webp",
-    "width": 1536,
-    "height": 2048,
-    "bytes": 110430,
-    "sha256": "76339b9fc2ec4862df9e04a80f969e50da7907fb4844209a19c0d3c858f4ce2f"
+    "height": 1235,
+    "bytes": 68772,
+    "sha256": "7ca0bfe0667dcd9ec0b224c1bef41167499a08154610ef337fc2382fda58fba3"
    }
   }
  },

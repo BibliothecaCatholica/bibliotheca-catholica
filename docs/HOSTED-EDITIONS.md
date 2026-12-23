@@ -168,6 +168,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-OnThePriesthood-ocr2 | On the Priesthood | 0% | map | yes | yes | yes |
 | ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
+| ia-oxfordconference00mcna | Oxford Conferences on Prayer | 0% | map | yes | yes | yes |
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
 | ia-parochialplainse07newm | Parochial and Plain Sermons, Volume VII | 0% | map | yes | yes | yes |
 | pg-31184-r2 | Poems | 1% | map | yes | yes | yes |
@@ -204,10 +205,12 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-11605-r2 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-theartofthinking00balmuoft | The Art of Thinking Well | 0% | map | yes | yes | yes |
 | ia-ascentofmountcar00johnuoft | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
+| ia-stignatiusautobi00ignauoft | The Autobiography of St. Ignatius | 0% | map | yes | yes | yes |
 | pg-5265-r2 | The Ball and the Cross | 98% | map | yes | yes | yes |
 | pg-32167-r2 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
 | pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
 | pg-11560-r2 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
+| ia-beliefofcatholic0000knox | The Belief of Catholics | 0% | map | yes | yes | yes |
 | pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
 | ebible-dra-deuteronomy | The Book of Deuteronomy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-esther | The Book of Esther (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -293,6 +296,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-lamentations | The Lamentations of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | map | yes | yes | yes |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
+| ia-lifeofalllivingp0000fult | The Life of All Living | 0% | map | yes | yes | yes |
 | ia-lifesaintfranci02bonagoog | The Life of Saint Francis | 0% | map | yes | yes | yes |
 | pg-8120-r2 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | map | yes | yes | yes |
@@ -309,6 +313,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
 | pg-20058-r2 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |
 | pg-13468 | The New Jerusalem | 68% | map | yes | yes | yes |
+| ia-newlifelavitanuo00dantrich | The New Life (La Vita Nuova) | 0% | map | yes | yes | yes |
 | ia-outlineofsanity0000ches | The Outline of Sanity | 0% | map | yes | yes | yes |
 | pga-0900711 | The Poet and the Lunatics | 100% | map | yes | yes | yes |
 | ebible-dra-abdias | The Prophecy of Abdias (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -331,6 +336,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-queenofsevenswor0000ches | The Queen of Seven Swords | 0% | map | yes | yes | yes |
 | ia-resurrectionofro0000gilb-r2-ocr2 | The Resurrection of Rome | 0% | map | yes | yes | yes |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
+| ia-rhythmoflifeando00meynuoft | The Rhythm of Life and Other Essays | 0% | map | yes | yes | yes |
 | ia-scaleorladderofp00hilt | The Scale of Perfection | 0% | map | yes | yes | yes |
 | ebible-dra-kings-2 | The Second Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-machabees-2 | The Second Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -367,6 +373,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-12491-r2 | Twelve Types | 91% | map | yes | yes | yes |
 | pg-2134-r2 | Utopia of Usurers and Other Essays | 85% | map | yes | yes | yes |
 | pg-14203-r2 | Varied Types | 91% | map | yes | yes | yes |
+| ia-viedesaintraymon0000cons-ne | Vie de saint Raymond de Pennafort | 0% | map | yes | yes | yes |
+| ia-viedesaintraymon0000cons-ne-en | Vie de saint Raymond de Pennafort | 0% | · | · | yes | · |
 | pg-53841-r2 | Virgin Saints and Martyrs | 97% | map | yes | yes | yes |
 | pg-27250-r2 | What I Saw in America | 97% | map | yes | yes | yes |
 | pg-1717-r2 | What's Wrong with the World | 92% | map | yes | yes | yes |

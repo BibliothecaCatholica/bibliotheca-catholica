@@ -85,3 +85,124 @@ def nonrenewal_problems(ev):
     if not str(ev.get('scan', '')).strip():
         p.append('scan missing: name the printing the hosted text follows')
     return p
+
+
+# --- Three-layer rights intake schema (underlying work / translation / editorial apparatus) -------------------------
+# Forces factual extraction without any prose verdict escape slot. Models fill the facts; `evaluate_intake()` computes
+# hostability deterministically and fails closed on any missing, ambiguous, foreign-only, or in-copyright layer.
+RENEWAL_NOTICE_VALUES = ('y', 'n', 'unchecked')
+LAYER_PRESENCE_VALUES = ('present', 'absent', 'unknown')
+LAYER_STATUS_VALUES = ('pd_us', 'pd_foreign', 'in_copyright', 'open_license', 'permission', 'unknown')
+NULL_REASONS = ('not_on_page', 'illegible', 'page_missing')
+INTAKE_LAYERS = ('underlyingWork', 'translationLayer', 'editorialApparatus')
+
+
+def intake_problems(record):
+    """Validate a typed three-layer rights intake record (dict); returns [] when valid."""
+    if not isinstance(record, dict) or not record:
+        return ['missing intake record']
+    p = []
+    if 'verdict' in record:
+        p.append('verdict field forbidden: rules engine computes status from facts')
+
+    imprint_year = record.get('imprintYear')
+    if imprint_year is None:
+        if record.get('nullReason') not in NULL_REASONS:
+            p.append(f'imprintYear is null without valid nullReason in {NULL_REASONS}')
+    elif not isinstance(imprint_year, int) or isinstance(imprint_year, bool):
+        p.append('imprintYear must be an int or null')
+
+    copy_years = record.get('copyrightYears')
+    if not isinstance(copy_years, list) or any(
+        not isinstance(y, int) or isinstance(y, bool) for y in copy_years
+    ):
+        p.append('copyrightYears must be a list of ints')
+
+    claimant = record.get('claimant')
+    if claimant is not None and not isinstance(claimant, str):
+        p.append('claimant must be a string or null')
+
+    if record.get('renewalNotice') not in RENEWAL_NOTICE_VALUES:
+        p.append(f'renewalNotice must be one of {RENEWAL_NOTICE_VALUES}')
+
+    for layer_name in INTAKE_LAYERS:
+        layer = record.get(layer_name)
+        if not isinstance(layer, dict):
+            p.append(f'{layer_name} must be an object')
+            continue
+        presence = layer.get('present')
+        if presence not in LAYER_PRESENCE_VALUES:
+            p.append(f'{layer_name}.present must be one of {LAYER_PRESENCE_VALUES}')
+            continue
+        if presence == 'present':
+            if layer.get('status') not in LAYER_STATUS_VALUES:
+                p.append(f'{layer_name}.status must be one of {LAYER_STATUS_VALUES}')
+            year = layer.get('year')
+            if year is not None and (not isinstance(year, int) or isinstance(year, bool)):
+                p.append(f'{layer_name}.year must be an int or null')
+            if not str(layer.get('evidence', '')).strip():
+                p.append(f'{layer_name}.evidence missing')
+    return p
+
+
+def evaluate_intake(record, today=None):
+    """Deterministically evaluate a three-layer rights intake record. Always fails closed."""
+    problems = intake_problems(record)
+    if problems:
+        return {
+            'hostable': False,
+            'basis': None,
+            'blockingLayers': [],
+            'problems': problems,
+        }
+
+    blocking = []
+    bases_used = []
+    for layer_name in INTAKE_LAYERS:
+        layer = record[layer_name]
+        presence = layer['present']
+        if presence == 'absent':
+            continue
+        if presence == 'unknown':
+            blocking.append(layer_name)
+            continue
+
+        status = layer['status']
+        year = layer.get('year')
+        if status == 'pd_us':
+            if year is not None and pd_by_date(year, today):
+                bases_used.append('pd-date')
+            elif year is not None and NONRENEWAL_YEARS[0] <= year <= NONRENEWAL_YEARS[1]:
+                nr_probs = nonrenewal_problems(layer.get('nonRenewal'))
+                if not nr_probs:
+                    bases_used.append('pd-nonrenewal')
+                else:
+                    blocking.append(layer_name)
+            else:
+                blocking.append(layer_name)
+        elif status == 'open_license':
+            bases_used.append('open-license')
+        elif status == 'permission':
+            bases_used.append('permission')
+        else:
+            blocking.append(layer_name)
+
+    if blocking:
+        return {
+            'hostable': False,
+            'basis': None,
+            'blockingLayers': blocking,
+            'problems': [],
+        }
+
+    basis = None
+    for candidate in ('permission', 'open-license', 'pd-nonrenewal', 'pd-date'):
+        if candidate in bases_used:
+            basis = candidate
+            break
+    return {
+        'hostable': True,
+        'basis': basis,
+        'blockingLayers': [],
+        'problems': [],
+    }

@@ -30,6 +30,84 @@ class RightsRule(unittest.TestCase):
             text = (ROOT / path).read_text()
             self.assertIsNone(re.search(r'(?i)pre-1931 (selection )?rule|1931 rule|published before 1931 and', text), path)
 
+    def _base_intake(self):
+        return {
+            'imprintYear': 1910,
+            'copyrightYears': [1910],
+            'claimant': 'Burns and Oates',
+            'renewalNotice': 'n',
+            'nullReason': None,
+            'underlyingWork': {
+                'present': 'present',
+                'status': 'pd_us',
+                'year': 1900,
+                'evidence': 'First published 1900.',
+            },
+            'translationLayer': {
+                'present': 'present',
+                'status': 'pd_us',
+                'year': 1910,
+                'evidence': 'Title page imprint 1910.',
+            },
+            'editorialApparatus': {
+                'present': 'absent',
+            },
+        }
+
+    def test_intake_blocks_modern_translation_of_pd_original(self):
+        rec = self._base_intake()
+        rec['translationLayer'] = {
+            'present': 'present',
+            'status': 'in_copyright',
+            'year': 1965,
+            'evidence': 'Copyright 1965 by modern translator.',
+        }
+        res = RR.evaluate_intake(rec, datetime.date(2026, 12, 23))
+        self.assertFalse(res['hostable'])
+        self.assertEqual(res['blockingLayers'], ['translationLayer'])
+        self.assertIsNone(res['basis'])
+
+    def test_intake_allows_all_pd_layers(self):
+        rec = self._base_intake()
+        res = RR.evaluate_intake(rec, datetime.date(2026, 12, 23))
+        self.assertTrue(res['hostable'])
+        self.assertEqual(res['basis'], 'pd-date')
+        self.assertEqual(res['blockingLayers'], [])
+        self.assertEqual(res['problems'], [])
+
+    def test_intake_forbids_prose_verdict_key(self):
+        rec = self._base_intake()
+        rec['verdict'] = 'probably public domain'
+        probs = RR.intake_problems(rec)
+        self.assertTrue(any('verdict field forbidden' in p for p in probs))
+        res = RR.evaluate_intake(rec, datetime.date(2026, 12, 23))
+        self.assertFalse(res['hostable'])
+
+    def test_intake_requires_null_reason_when_imprint_year_missing(self):
+        rec = self._base_intake()
+        rec['imprintYear'] = None
+        rec['nullReason'] = None
+        probs = RR.intake_problems(rec)
+        self.assertTrue(any('nullReason' in p for p in probs))
+
+    def test_intake_fails_closed_on_unknown_and_pd_foreign(self):
+        rec = self._base_intake()
+        rec['editorialApparatus'] = {'present': 'unknown'}
+        res = RR.evaluate_intake(rec, datetime.date(2026, 12, 23))
+        self.assertFalse(res['hostable'])
+        self.assertEqual(res['blockingLayers'], ['editorialApparatus'])
+
+        rec2 = self._base_intake()
+        rec2['translationLayer'] = {
+            'present': 'present',
+            'status': 'pd_foreign',
+            'year': 1940,
+            'evidence': 'Public domain in France only.',
+        }
+        res2 = RR.evaluate_intake(rec2, datetime.date(2026, 12, 23))
+        self.assertFalse(res2['hostable'])
+        self.assertEqual(res2['blockingLayers'], ['translationLayer'])
+
 
 if __name__ == '__main__':
     unittest.main()

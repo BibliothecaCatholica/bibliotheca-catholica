@@ -70,6 +70,23 @@ def paragraph_faults(text):
     return foot, split, fex, sex
 
 
+def lost_headings(lines):
+    """Titles in capitals with no CHAPTER/BOOK/PART numeral line just above, in a book that numbers its chapters elsewhere."""
+    num = re.compile(r'^\s*(CHAPTER|BOOK|PART|CANTO|SECTION)\b', re.I)
+    numbered = sum(1 for l in lines if num.match(l))
+    if numbered < 5:
+        return 0, []
+    n, ex = 0, []
+    for i, l in enumerate(lines):
+        t = l.strip()
+        if len(t) > 14 and t.upper() == t and re.search(r'[A-Z]{4}', t) and not num.match(t) and not re.search(r'\d', t) and not t.startswith('***'):
+            if not any(num.match(lines[j]) for j in range(max(0, i - 3), i)):
+                n += 1
+                if len(ex) < 4:
+                    ex.append((i + 1, t[:70]))
+    return (n if n > numbered * 0.3 else 0), ex
+
+
 def scan(path):
     text = open(path, encoding='utf-8', errors='replace').read()
     lines = text.split('\n')
@@ -80,6 +97,7 @@ def scan(path):
         hits = [(text.count('\n', 0, m.start()) + 1, m.group(0).strip()[:70]) for m in rx.finditer(text)]
         counts[k] = len(hits)
         ex[k] = hits[:4]
+    counts['heading'], ex['heading'] = lost_headings(lines)
     lw = ligature_words(text)
     counts['ctlig'] += len(lw)
     ex['ctlig'] = (ex['ctlig'] + lw)[:4]
@@ -88,8 +106,10 @@ def scan(path):
     counts['footpara'], ex['footpara'] = round(foot), fex
     counts['split'], ex['split'] = split, sex
     counts['boiler'] = len(INFO['boiler'].findall(text))
-    weights = dict(stamp=3, runhead=1, symbol=1, ctlig=1, ocrword=0.5, digitI=1, footcut=1, footpara=1, split=1)
+    weights = dict(stamp=3, runhead=1, symbol=1, ctlig=1, ocrword=0.5, digitI=1, footcut=1, footpara=1, split=1, heading=0.1)
     score = sum(weights[k] * counts[k] for k in weights) / words * 10000
+    if sum(v for k, v in counts.items() if k in weights) < 4:
+        score = min(score, 5.9)  # too few hits in a short text to call it damaged
     verdict = 'fine' if score < 6 else 'small fixes' if score < 12 else 'rebuild'
     return dict(words=words, counts=counts, score=round(score, 1), verdict=verdict), ex
 

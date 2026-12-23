@@ -110,6 +110,8 @@ def is_public(rel: Path, routes: frozenset[str]) -> bool:
         return True
     if any(posix == d or posix.startswith(d + '/') for d in BUILD_ONLY_DIRS):
         return False
+    if posix.startswith('assets/covers/') and posix.endswith('.svg'):
+        return False  # the cover sources (389 files): pages load the .webp and -og.jpg rendered from them, nothing links the .svg
     top = rel.parts[0] if rel.parts else ''
     return len(rel.parts) > 1 and (top in PUBLIC_DIRS or top in routes)
 

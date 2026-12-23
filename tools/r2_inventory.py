@@ -265,27 +265,35 @@ def build(snap, library, old):
              'files': [{'kind': 'pdf', 'key': f'pdf/{eid}.pdf', 'bytes': path.stat().st_size, 'sha256': sha256(path),
                         'sourceUrl': None, 'localPath': str(path.relative_to(ROOT))}]}, 'source-pdf')
 
-    # Items already in data/published/ keep their place (their `seq`); new ones follow, ranked by tier and size. The
-    # manifest is assembled in `seq` order, so ranking by size alone would put a new small item mid-list and make the
-    # built order differ from the assembled one (tests/test_r2.py).
-    seq = {slug: s['seq'] for slug, s in published.read_shards()[1].items() if 'r2' in s}
-    items.sort(key=lambda it: (seq.get(it['slug'], 10 ** 9), it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
-    # A priority never changes once written (renumbering would touch every shard); new items continue after the highest.
-    kept = {slug: s['r2']['priority'] for slug, s in published.read_shards()[1].items() if 'r2' in s and 'priority' in s['r2']}
-    top = max(kept.values(), default=0)
-    for it in items:
-        if it['slug'] in kept:
-            it['priority'] = kept[it['slug']]
-        else:
-            top += 1
-            it['priority'] = top
+    # Items already in the manifest keep their place, priority and batch, so adding an edition changes only that edition's
+    # record (the per-edition files under data/published/ rely on this). New items follow in rank order (tier, size, slug)
+    # and take the next priority; priority is a stable rank, not a position. Compute any size or tier order from `tier` and
+    # the files where it is needed.
+    known = {it['slug']: (n, it) for n, it in enumerate(old.get('items', []))}
+    kept = sorted((it for it in items if it['slug'] in known), key=lambda it: known[it['slug']][0])
+    fresh = sorted((it for it in items if it['slug'] not in known),
+                   key=lambda it: (it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
+    top = max([o.get('priority', 0) for _, o in known.values()] or [0])
+    for it in kept:
+        it['priority'] = known[it['slug']][1].get('priority', top + 1)
+    for n, it in enumerate(fresh, top + 1):
+        it['priority'] = n
+    items = kept + fresh
     sizes = {it['slug']: sum(f['bytes'] for f in it['files']) for it in items}
-    # Batches follow the ranking: 1, what pairs with or was built from hosted texts (tiers 1 to 3); 2, near-gate books and
-    # series completions (tiers 4 and 5); 3, research candidates (tier 6). A batch over BATCH_TARGET spills into the next.
-    # Non-renewal scans not yet approved for hosting join no batch until the owner reviews them.
+    # Batches: 1, what pairs with or was built from hosted texts (tiers 1 to 3); 2, near-gate books and series completions
+    # (tiers 4 and 5); 3, research candidates (tier 6). A new item joins the first batch from its group with room under
+    # BATCH_TARGET; an item already placed keeps its batch. Non-renewal scans not yet approved for hosting join no batch
+    # until the owner reviews them.
     groups = {1: 1, 2: 1, 3: 1, 4: 2, 5: 2, 6: 3}
     batches = {}
-    for it in items:
+    for it in kept:
+        if it.get('ownerReview'):
+            continue
+        ob = known[it['slug']][1].get('batch')
+        if ob:
+            batches.setdefault(ob, []).append(it['slug'])
+            it['batch'] = ob
+    for it in fresh:
         if it.get('ownerReview'):
             continue
         n = groups[it['tier']]
@@ -293,6 +301,12 @@ def build(snap, library, old):
             n += 1
         batches.setdefault(f'batch-{n}', []).append(it['slug'])
         it['batch'] = f'batch-{n}'
+    for it in kept:
+        if not it.get('ownerReview') and 'batch' not in it:
+            n = groups[it['tier']]
+            while sum(sizes[s] for s in batches.get(f'batch-{n}', [])) + sizes[it['slug']] > BATCH_TARGET:
+                n += 1
+            batches.setdefault(f'batch-{n}', []).append(it['slug']); it['batch'] = f'batch-{n}'
     batches = dict(sorted(batches.items(), key=lambda kv: int(kv[0].split('-')[1])))
     excluded.sort(key=lambda x: x['source']['id'])
     return {

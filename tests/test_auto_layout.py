@@ -136,5 +136,19 @@ process.stdout.write(JSON.stringify(jobs.map(j=>j.blocks.map((b,i)=>c.render(j.e
         self.assertGreater(html.index('text-auto-layout'), html.index('</article>'))
 
 
+class HangingProse(unittest.TestCase):
+    def test_argument_and_italic_heading_flow_on_screen_only(self):
+        arg = '  AUGUSTINE CENSURES THE PAGANS, WHO ATTRIBUTED THE CALAMITIES OF THE\n      WORLD TO THE CHRISTIAN RELIGION.'
+        head = "1. _Of the adversaries of the name of Christ, whom the barbarians for\n           Christ's sake spared._"
+        self.assertEqual(A.hanging_prose(arg.strip(), arg, 'ARGUMENT.', 71), 'argument')
+        self.assertEqual(A.hanging_prose(arg.strip(), arg, 'BOOK FIRST.', 71), '')
+        self.assertEqual(A.hanging_prose(head, head, '', 71), 'heading')
+        self.assertEqual(A.hanging_prose('1. _A line_\n   _b_', '1. _A line_\n   _b_', '', 71), '')
+        from build_epub import without_screen_only
+        layout = {'reflow': [[3, 5]], 'screenOnly': [4], 'kinds': {'argument': [[4, 4]]}, 'unflowedKinds': {4: 'caps'}}
+        out = without_screen_only({'autoLayout': layout})['autoLayout']
+        self.assertEqual((out['reflow'], out['kinds']), ([[3, 3], [5, 5]], {'caps': [[4, 4]]}))
+
+
 if __name__ == '__main__':
     unittest.main()

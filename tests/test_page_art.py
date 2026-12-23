@@ -18,18 +18,25 @@ class PageArt(unittest.TestCase):
         credits = (ROOT / 'credits/index.html').read_text()
         self.assertIn('id="art-councils"', credits)
         self.assertIn('Göttliche Komödie', credits)
-        for rel, key in (('councils/index.html', 'councils'), ('magisterium/index.html', 'magisterium'),
-                         ('library/index.html', 'library')):
+        for rel, key in (('councils/index.html', 'councils'), ('magisterium/index.html', 'magisterium')):
             html = (ROOT / rel).read_text()
             caps = re.findall(r'<figcaption class="art-credit">(.*?)</figcaption>', html)
             self.assertEqual(len(caps), 1, rel)
             self.assertEqual(caps[0], '<a href="/credits/#art-' + key + '">Image credits</a>', rel)
             self.assertNotIn('Göttliche Komödie', caps[0])
 
-    def test_home_engraving_keeps_its_full_credit_line(self):
+    def test_reading_room_painting_carries_museum_credit(self):
+        html = (ROOT / 'library/index.html').read_text()
+        caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
+        self.assertEqual(len(caps), 1)
+        self.assertIn('Mattia Preti', caps[0]); self.assertIn('2005.477', caps[0]); self.assertIn('CC0', caps[0])
+        self.assertIn('<a href="/credits/#art-library">Image credits</a>', caps[0])
+        self.assertIn('Metropolitan Museum of Art', (ROOT / 'credits/index.html').read_text())
+
+    def test_home_painting_keeps_its_credit_line(self):
         home = (ROOT / 'index.html').read_text()
         self.assertIn('<p class="hero-credit">', home)
-        self.assertIn('Gustave Doré, <cite>The Empyrean</cite>', home)
+        self.assertIn('made with AI', home)
 
 
 if __name__ == '__main__':

@@ -24,7 +24,7 @@ function splash(){
  s.innerHTML='<img class="as-art" src="/assets/app/splash-james-1000.webp" srcset="/assets/app/splash-james-640.webp 640w, /assets/app/splash-james-1000.webp 1000w" sizes="100vw" alt=""><div class="as-shade"></div><div class="as-text">'+MARK+'<div class="as-eyebrow">Bibliotheca Catholica</div><div class="as-title">Tolle Lege</div><div class="as-trans">Take up and read</div></div>';
  D.documentElement.appendChild(s);
  var gone=false;function done(){if(gone)return;gone=true;s.classList.add('out');setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s)},reduced()?0:700)}
- s.addEventListener('click',done);setTimeout(done,reduced()?500:1600);
+ ['pointerdown','keydown','touchstart','wheel'].forEach(function(t){D.addEventListener(t,done,{once:true,passive:true})});setTimeout(done,reduced()?400:1100);
 }
 splash();
 

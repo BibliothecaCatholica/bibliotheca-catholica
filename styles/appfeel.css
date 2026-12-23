@@ -1,6 +1,6 @@
 /* Phone-app feel (December 23, 2026): opening screen, "Add to your phone" sheet, and the Continue reading card on Home.
    Uses the shared --v2-* painted-look names (styles.css), with fallbacks. */
-#app-splash{position:fixed;inset:0;z-index:10000;background:var(--v2-ground,#2a0a12);color:var(--v2-text,#faf6ec);overflow:hidden;transition:opacity .6s ease}
+#app-splash{position:fixed;inset:0;z-index:10000;background:var(--v2-ground,#2a0a12);color:var(--v2-text,#faf6ec);overflow:hidden;transition:opacity .5s ease;pointer-events:none}
 #app-splash.out{opacity:0;pointer-events:none}
 #app-splash .as-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 14%}
 #app-splash .as-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,10,18,0) 30%,rgba(42,10,18,.82) 68%,#2a0a12 100%)}
@@ -45,3 +45,5 @@
 .cr-lead.no-art{padding-left:24px}
 @media(max-width:520px){.cr-lead-text b{font-size:22px}.cr-lead-go{align-self:stretch;text-align:center}.cr-lead{flex-wrap:wrap}.cr-lead-text{flex-basis:calc(100% - 120px)}.cr-lead-go{flex-basis:100%}}
 .continue-reading.has-lead .cr-list{margin-top:18px}
+/* never over the open phone menu */
+body:has(.mainnav.open) #app-invite{display:none}

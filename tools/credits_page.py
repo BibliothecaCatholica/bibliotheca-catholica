@@ -56,6 +56,11 @@ PAINTINGS = [
      'museum': 'Kunsthistorisches Museum, Vienna, Gem\u00e4ldegalerie (inv. 9134)',
      'license': 'Public domain. Photograph: Yorck Project, via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg',
      'note': 'Cropped at the edges, resized, and lightly cleaned: the shadows were deepened and a little warmth returned with a gentle tone curve; no repainting.'},
+    {'id': 'art-season-christmas', 'used': 'Christmas season', 'href': '/reading/christmas/', 'title': 'The Holy Family with the Infant Saint John',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1710', 'museum': 'Private collection',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg',
+     'note': 'Resized for the page; no retouching.'},
 ]
 PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'license')
 

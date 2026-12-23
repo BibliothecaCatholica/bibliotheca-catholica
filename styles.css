@@ -2492,6 +2492,11 @@ body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100
     -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent);
     mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent)}
   body main .page-head.has-art:has(.page-art.painted)>:not(.page-art){text-shadow:0 1px 18px rgba(42,10,18,.95)}
+  /* A tall painting shown near its real size beside the heading (Christmas season page): narrow column, ground fades on every side */
+  body main .page-head.has-art .page-art.painted.tall{width:min(30vw,400px);right:clamp(24px,7vw,120px)}
+  body main .page-head.has-art .page-art.painted.tall img{object-position:50% 20%;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);mask-composite:intersect}
   body main .page-head.has-art:has(.page-art.painted) .eyebrow{padding-top:0}
   body main .page-head.has-art:has(.page-art.painted) h1{font-size:clamp(48px,5.6vw,84px);white-space:nowrap}
   body main .page-head.has-art:has(.page-art.painted) .lede{max-width:28ch}

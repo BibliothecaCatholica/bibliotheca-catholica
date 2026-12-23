@@ -337,7 +337,7 @@ class DouayBooks(unittest.TestCase):
 class CurDeusHomo(unittest.TestCase):
     """Our own Latin transcription beside the English: the read gate, the record, and the speakers of each shown pair."""
     def setUp(self):
-        self.align, _, _, self.en, self.la = load('ia-stanselmeproslog00anseuoft')
+        self.align, _, _, self.en, self.la = load('ia-stanselmeproslog00anseuoft-r2')
         self.rec = json.loads((ROOT / 'data/parallel/sources/bc-anselm-cur-deus-homo-la.json').read_text())
         self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-anselm-cur-deus-homo-la.txt.gz').read_bytes()).decode('utf-8')
 

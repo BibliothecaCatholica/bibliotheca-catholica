@@ -530,7 +530,7 @@ EDITIONS = {
         'kind': 'units', 'work': 'consolation-philosophy', 'source': 'sources/pg-13316.txt.gz',
         'la_label': 'Loeb Classical Library text, Stewart and Rand, 1918',
     },
-    'ia-stanselmeproslog00anseuoft': {
+    'ia-stanselmeproslog00anseuoft-r2': {
         'kind': 'dialogue', 'work': 'anselm-proslogium-monologium-cur-deus-homo',
         'source': 'sources/bc-anselm-cur-deus-homo-la.txt.gz',
         'la_label': 'Bibliotheca Catholica edition, transcribed from the Fritzsche printing, Zurich, 1886',

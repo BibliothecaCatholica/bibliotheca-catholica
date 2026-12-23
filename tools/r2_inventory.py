@@ -265,9 +265,20 @@ def build(snap, library, old):
              'files': [{'kind': 'pdf', 'key': f'pdf/{eid}.pdf', 'bytes': path.stat().st_size, 'sha256': sha256(path),
                         'sourceUrl': None, 'localPath': str(path.relative_to(ROOT))}]}, 'source-pdf')
 
-    items.sort(key=lambda it: (it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
-    for n, it in enumerate(items, 1):
-        it['priority'] = n
+    # Items already in data/published/ keep their place (their `seq`); new ones follow, ranked by tier and size. The
+    # manifest is assembled in `seq` order, so ranking by size alone would put a new small item mid-list and make the
+    # built order differ from the assembled one (tests/test_r2.py).
+    seq = {slug: s['seq'] for slug, s in published.read_shards()[1].items() if 'r2' in s}
+    items.sort(key=lambda it: (seq.get(it['slug'], 10 ** 9), it['tier'], bool(it.get('ownerReview')), sum(f['bytes'] for f in it['files']), it['slug']))
+    # A priority never changes once written (renumbering would touch every shard); new items continue after the highest.
+    kept = {slug: s['r2']['priority'] for slug, s in published.read_shards()[1].items() if 'r2' in s and 'priority' in s['r2']}
+    top = max(kept.values(), default=0)
+    for it in items:
+        if it['slug'] in kept:
+            it['priority'] = kept[it['slug']]
+        else:
+            top += 1
+            it['priority'] = top
     sizes = {it['slug']: sum(f['bytes'] for f in it['files']) for it in items}
     # Batches follow the ranking: 1, what pairs with or was built from hosted texts (tiers 1 to 3); 2, near-gate books and
     # series completions (tiers 4 and 5); 3, research candidates (tier 6). A batch over BATCH_TARGET spills into the next.

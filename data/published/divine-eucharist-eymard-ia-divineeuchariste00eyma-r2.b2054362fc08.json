@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-divineeuchariste00eyma-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/divine-eucharist-eymard-ia-divineeuchariste00eyma-r2.b2054362fc08.epub"
+  },
+  "fringe": false,
+  "slug": "divine-eucharist-eymard-ia-divineeuchariste00eyma-r2.b2054362fc08",
+  "title": "The Divine Eucharist: The Eucharist and Christian Perfection",
+  "author": "Peter Julian Eymard",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-divineeuchariste00eyma-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "divine-eucharist-eymard",
+  "editionId": "ia-divineeuchariste00eyma-r2",
+  "hostedEditionId": "ia-divineeuchariste00eyma-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/divine-eucharist-eymard-ia-divineeuchariste00eyma-r2.b2054362fc08.epub",
+    "bytes": 747855,
+    "sha256": "b2054362fc081036d483a46564484bd2c87b6ac4e59c2f2c28e80cc065c7528e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/divine-eucharist-eymard-ia-divineeuchariste00eyma-r2.b2054362fc08.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/divine-eucharist-eymard-ia-divineeuchariste00eyma-r2.b2054362fc08.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 747855,
+     "sha256": "b2054362fc081036d483a46564484bd2c87b6ac4e59c2f2c28e80cc065c7528e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 379,
+  "batch": "batch-1"
+ },
+ "seq": 397
+}

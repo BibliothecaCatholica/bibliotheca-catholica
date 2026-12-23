@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2-r2.5f49c025c9b2.epub"
+  },
+  "fringe": false,
+  "slug": "way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2-r2.5f49c025c9b2",
+  "title": "The Way of Perfection",
+  "author": "Teresa of Ávila",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thewayofperfecti00tereuoft-ocr2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "way-of-perfection",
+  "editionId": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+  "hostedEditionId": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2-r2.5f49c025c9b2.epub",
+    "bytes": 736245,
+    "sha256": "5f49c025c9b2cc80392837db9b299c4ffd7af46d1fed36926b898ea4c7904830",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2-r2.5f49c025c9b2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/way-of-perfection-ia-thewayofperfecti00tereuoft-ocr2-r2.5f49c025c9b2.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 736245,
+     "sha256": "5f49c025c9b2cc80392837db9b299c4ffd7af46d1fed36926b898ea4c7904830",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 378,
+  "batch": "batch-1"
+ },
+ "seq": 396
+}

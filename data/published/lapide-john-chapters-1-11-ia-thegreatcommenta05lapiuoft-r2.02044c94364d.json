@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thegreatcommenta05lapiuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft-r2.02044c94364d.epub"
+  },
+  "fringe": false,
+  "slug": "lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft-r2.02044c94364d",
+  "title": "The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI",
+  "author": "Cornelius a Lapide",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thegreatcommenta05lapiuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lapide-john-chapters-1-11",
+  "editionId": "ia-thegreatcommenta05lapiuoft-r2",
+  "hostedEditionId": "ia-thegreatcommenta05lapiuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft-r2.02044c94364d.epub",
+    "bytes": 1013490,
+    "sha256": "02044c94364d554c6920f703fe02fcb6fd7d7583ad9d1db552bbc0db9cf94439",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft-r2.02044c94364d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lapide-john-chapters-1-11-ia-thegreatcommenta05lapiuoft-r2.02044c94364d.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 1013490,
+     "sha256": "02044c94364d554c6920f703fe02fcb6fd7d7583ad9d1db552bbc0db9cf94439",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 381,
+  "batch": "batch-1"
+ },
+ "seq": 401
+}

@@ -5,7 +5,8 @@ Why: Cloudflare's Git build queue held the live site for hours on December 22 an
 ## Turning it on
 1. Create a Cloudflare API token with only Account > Cloudflare Pages > Edit. Add repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 2. In Cloudflare, Workers & Pages > bibliotheca-catholica > Settings > Builds & deployments, turn off automatic production deployments (otherwise each merge is also built on Cloudflare) and set preview deployments to None or Custom. Cloudflare says a Git-connected project cannot be converted to direct upload, so the Git link stays; only automatic deployments are paused.
-3. Run the workflow once by hand (Actions > deploy-pages > Run workflow) and check the live site.
+3. Run the workflow once by hand with target "preview" (Actions > deploy-pages > Run workflow). It uploads to the branch `github-upload-test`; open the preview address it prints and check a book page, an EPUB, a PDF, an old redirect and the home page. Then run it once with target "production".
+4. Until the two secrets exist, every run ends green with a notice and uploads nothing.
 
 ## Turning it off again
 Turn automatic production deployments back on in the same settings page and disable this workflow. Nothing else changes.

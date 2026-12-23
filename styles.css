@@ -2714,3 +2714,8 @@ body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
   body main .page-head.season-head .page-art.painted{width:min(68vw,1400px)}
   body main .page-head.season-head .page-art.painted img{object-position:50% 24%}
 }
+@media(min-width:901px){
+  body main .page-head.season-head .page-art.painted img{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.04) 8%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.34) 29%,rgba(0,0,0,.62) 40%,rgba(0,0,0,.86) 50%,#000 60%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent);
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.04) 8%,rgba(0,0,0,.14) 18%,rgba(0,0,0,.34) 29%,rgba(0,0,0,.62) 40%,rgba(0,0,0,.86) 50%,#000 60%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent)}
+}

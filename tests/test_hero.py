@@ -12,7 +12,9 @@ class Hero(unittest.TestCase):
         self.assertIn('made with AI', H['home']['origin'])
         self.assertIn('CC0', H['readingRoom']['license'])
         self.assertEqual(H['readingRoom']['museum'], 'The Metropolitan Museum of Art, accession 2005.477')
-        for rec in (H['home'], H['readingRoom']):
+        self.assertIn('public domain', H['prayers']['license'])
+        self.assertIn('inventory 9134', H['prayers']['museum'])
+        for rec in (H['home'], H['readingRoom'], H['prayers']):
             self.assertTrue(rec['files'])
             for f in rec['files'].values():
                 data = (ROOT / f['file']).read_bytes()
@@ -20,9 +22,8 @@ class Hero(unittest.TestCase):
                 self.assertEqual(len(data), f['bytes'])
 
     def test_phone_pictures_stay_small(self):
-        for key in ('matthew-600', 'preti-640'):
-            rec = H['home']['files'] if key.startswith('matthew') else H['readingRoom']['files']
-            self.assertLess(rec[key]['bytes'], 60_000, key)
+        for rec, key in ((H['home'], 'matthew-600'), (H['readingRoom'], 'preti-640'), (H['prayers'], 'ricci-640')):
+            self.assertLess(rec['files'][key]['bytes'], 60_000, key)
 
     def test_on_the_home_page_with_credit(self):
         home = (ROOT / 'index.html').read_text()

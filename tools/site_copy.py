@@ -131,11 +131,11 @@ HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','or
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
 # Painted look (owner's pick, December 22, 2026; painting changed December 23, 2026): Piazzetta's Martyrdom of Saint James (1722, San Stae,
-# Venice; public domain), cropped and set on the oxblood ground by tools/make_home_hero.py so its edges melt into the page and the title
+# Venice; public domain), graded by tools/make_home_hero.py and set on the oxblood ground by styles.css ("Home painting") so its edges melt into the page and the title
 # sits on the dark side. Records and checksums: data/painted-art.json.
 HERO_IMG=('<img class="hero-art" src="/assets/hero/home-james-1000.webp" srcset="/assets/hero/home-james-600.webp 600w, '
-     '/assets/hero/home-james-1000.webp 1000w, /assets/hero/home-james-1536.webp 1536w" '
-     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="960" fetchpriority="high" decoding="async" '
+     '/assets/hero/home-james-1000.webp 1000w" '
+     'sizes="(max-width: 900px) 112vw, 58vw" width="1000" height="1235" fetchpriority="high" decoding="async" '
      'alt="Painting: the executioner, at left, pulls a rope across Saint James, an old man with a white beard who looks up toward heaven, in a dark scene lit from the side.">')
 HERO_CREDIT='Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried

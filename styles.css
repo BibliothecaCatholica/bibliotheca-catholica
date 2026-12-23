@@ -2665,3 +2665,26 @@ body main .page-head.has-art .page-art.painted img{width:100%;height:100%;min-he
   body .home-hero .hero-credit{position:absolute;grid-area:auto;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);max-width:min(42vw,46rem);padding:0;text-align:left;font-size:13px;opacity:.85}
 }
 /* ==============================================================
+
+/* ==============================================================
+   Home painting (December 23, 2026): Piazzetta's Saint James shown large at the right, his face clear and lit below the menu. The file
+   is the painting alone (tools/make_home_hero.py); the page feathers its left and bottom into the oxblood ground, and the top just above
+   his head, and lets it run off the right edge. --hj-w is the painting's width, --hj-top where it starts (behind the menu).
+   ============================================================== */
+body{--hj-w:clamp(560px,54vw,800px);--hj-top:84px}
+body .home-hero .hero-orb img.hero-art{position:absolute;top:var(--hj-top);left:0;width:100%;height:auto;min-height:0;aspect-ratio:1000/1235;object-fit:fill;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);-webkit-mask-composite:source-over;mask-composite:add}
+@media(min-width:901px){
+  body .home-hero .hero-orb{position:absolute;top:0;right:0;bottom:0;left:auto;width:var(--hj-w);overflow:hidden;align-self:auto;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+  body .home-hero .hero-text{max-width:min(44vw,620px)}
+}
+@media(max-width:900px){
+  body{--hj-w:clamp(380px,112vw,640px);--hj-top:58px}
+  body .home-hero .hero-orb{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:none;mask-image:none}
+  body .home-hero .hero-orb img.hero-art{left:auto;right:-6vw;width:var(--hj-w);
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%)}
+  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.8)}
+}

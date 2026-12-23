@@ -2472,7 +2472,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .qc-lead{max-width:34em;margin:0 0 .9rem;font:500 clamp(1.25rem,1.1rem + .8vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
 .qc-lead + .qf-line{font-size:1.05rem}
 
-
+/* =====================================================================
    The wide scene: the painting fills most of the width, close on the faces; text lies over its dark side
    ===================================================================== */
 body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100svh - 270px),660px)}

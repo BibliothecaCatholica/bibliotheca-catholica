@@ -20,7 +20,7 @@ TITLE = 'The Councils by Subject'
 DESC = 'What the ecumenical councils laid down on baptism, the Eucharist, penance, marriage, grace and the papacy, with each canon linked in the hosted text.'
 LEDE = 'What the councils laid down on one subject, with every canon linked to its place in the hosted text. Oldest council first.'
 VISIBLE = 3
-WORDS = 12
+WORDS = 18
 STOP = re.compile(r'^(NOTES?\.?|Elenchus\.?)$', re.I)
 NUMERAL = re.compile(r'^\s*(?:\[Page [^\]]*\]\s*)*(?:CANON|Canon)\s+[IVXLCl\d]+\.?[\s.\-:\u2013\u2014]*|^\s*(?:\[Page [^\]]*\]\s*)*\d{1,3}\.\s+')
 
@@ -55,8 +55,23 @@ def _words(text, n=WORDS):
     return ' '.join(w[:n]) + (' …' if len(w) > n else '')
 
 
+def _quote(text, n=32):
+    """The claim a canon states, then its closing words ("let him be anathema."). Trent's canons name an error and then condemn it,
+    so an excerpt that stops before the condemnation could be read as the Church's own view. A claim longer than n words is cut
+    with a mark, and the closing words still follow."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
+    m = re.search(r'[;,:\s]*(let (?:him|them) be (?:be )?anathema\.?)\s*$', text, re.I)
+    if not m:
+        w = text.split()
+        return ' '.join(w[:n]) + (' …' if len(w) > n else '')
+    claim, tail = text[:m.start()].rstrip(' ;,:'), m.group(1)
+    w = claim.split()
+    return (' '.join(w) if len(w) <= n + 8 else ' '.join(w[:n]) + ' …') + '; ' + tail if len(w) <= n + 8 else ' '.join(w[:n]) + ' … ' + tail
+
+
 def _sentence(text, phrase):
     """The sentence of `text` that holds `phrase` (case-insensitive), trimmed to a readable length; None if absent."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
     m = re.search(re.escape(phrase), text, re.I)
     if not m:
         return None
@@ -107,7 +122,7 @@ def resolve(subjects=None):
                 cs = []
                 for i, (aid, num, _) in sel:
                     body = NUMERAL.sub('', _span(B, found, i, x))
-                    cs.append((str(num), _words(body), href + '#' + aid))
+                    cs.append((str(num), _quote(body), href + '#' + aid))
                 rows.append({'order': (n, idx, 0), 'where': where, 'what': 'On ' + what[:1].lower() + what[1:], 'href': href, 'canons': cs})
             else:
                 hit = next(((i, v) for i, v in found.items() if v[1] == en['canon']), None)
@@ -135,7 +150,7 @@ def _row_html(r):
     if r.get('single'):
         n, q, h = r['canons'][0]
         return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(r['where']) + '</a></p>'
-                '<p class="sg-quote"><a href="' + E(h) + '"><b>Canon ' + E(n) + '.</b> “' + E(q) + '”</a></p></li>')
+                '<p class="sg-quote"><a href="' + E(h) + '"><b>Canon ' + E(n) + '.</b> ' + E(q) + '</a></p></li>')
     cs = ['<li><a href="' + E(h) + '"><b>' + E(n) + '.</b> ' + E(q) + '</a></li>' for n, q, h in r['canons']]
     head, rest = cs[:VISIBLE], cs[VISIBLE:]
     more = ('<details class="sg-more"><summary>Show all ' + str(len(cs)) + '</summary><ol start="' + str(VISIBLE + 1) + '">' + ''.join(rest) + '</ol></details>') if rest else ''
@@ -149,10 +164,10 @@ def body():
     secs = ''
     for s, rows in res:
         if rows:
-            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2><p class="sg-desc">' + E(s['desc']) + '</p>'
+            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>'
                      '<ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></section>')
     return ('<div class="page-head has-art sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
-            '<p class="lede">' + E(LEDE) + '</p></div>'
+            '<p class="lede">' + E(LEDE) + '</p><p class="sg-form">Trent\'s canons name an error and then condemn it.</p></div>'
             '<div class="sg-body"><nav class="sg-nav" aria-label="Subjects">' + nav + '</nav>' + secs +
             '<p class="small sg-note">Quoted words are the hosted text. Subjects are chosen by hand; a canon that is not listed may still touch the subject. '
             'The Second Vatican Council is linked on <a href="/councils/">the councils page</a>, not hosted here. '

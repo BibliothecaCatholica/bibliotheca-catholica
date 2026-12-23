@@ -17,6 +17,13 @@ class CouncilSubjects(unittest.TestCase):
         lat = next(r for r in euch if r['where'].startswith('Fourth Lateran') and r['canons'][0][0] == '1')
         self.assertIn('the bread being changed', lat['canons'][0][1])
 
+    def test_trent_excerpts_end_with_the_condemnation(self):
+        res, _ = CS.resolve()
+        bap = dict((s['id'], rows) for s, rows in res)['baptism']
+        trent = next(r for r in bap if r['where'].startswith('Council of Trent'))
+        self.assertTrue(all(c[1].rstrip().endswith('anathema.') for c in trent['canons']), [c[1][-30:] for c in trent['canons']])
+        self.assertNotIn('[Page', ' '.join(c[1] for c in trent['canons']))
+
     def test_sentence_keeps_the_phrase(self):
         s = CS._sentence('One. Two is here with the phrase inside it. Three.', 'the phrase')
         self.assertEqual(s, 'Two is here with the phrase inside it.')

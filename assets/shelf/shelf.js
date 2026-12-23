@@ -1,301 +1,383 @@
-// My Shelf prototype: our own code on three.js (MIT). Not derived from any other shelf or reader.
-// Loads only on /assets/shelf/ (later /shelf/). The normal reading pages are untouched.
+// My Shelf prototype v2: our own code on three.js (MIT). Not derived from any other shelf or reader.
+// A bright quiet room, one book facing out at the centre with its neighbours tucked beside it,
+// and a reader that opens the book from above with our own text on curved, turning pages.
 import * as THREE from '/assets/shelf/three.module.min.js';
 
 const BOOKS = [
-  { id: 'jerome-isaiah-prologue', ed: 'cc-pl24-1845-isaiah-prologue-en', title: 'Commentary on Isaiah', sub: 'Prologue', spine: 'Isaiah', who: 'Saint Jerome', art: 'Saint Jerome, Jusepe de Ribera', t: 0.22, h: 1.52, lc: 0x6a1c28 },
-  { id: 'ambrose-on-holy-virginity', ed: 'ia-onholyvirginity00ambr-nb3', title: 'On Holy Virginity', sub: '', spine: 'Holy Virginity', who: 'Saint Ambrose', art: 'Saint Ambrose, Francisco de Goya', t: 0.25, h: 1.46, lc: 0x1f4a33 },
-  { id: 'peter-1-douay-rheims', ed: 'ebible-dra-peter-1', title: 'First Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'First Peter', who: 'Douay-Rheims', art: 'The Tears of Saint Peter, Jusepe de Ribera', t: 0.17, h: 1.5, lc: 0x5a381c },
-  { id: 'prophecy-of-daniel-douay-rheims', ed: 'ebible-dra-daniel', title: 'The Prophecy of Daniel', sub: 'Douay-Rheims', spine: 'Daniel', who: 'Douay-Rheims', art: 'Daniel in the Lions\u2019 Den, Peter Paul Rubens', t: 0.2, h: 1.55, lc: 0x1e3552 },
-  { id: 'book-of-tobias-douay-rheims', ed: 'ebible-dra-tobias', title: 'The Book of Tobias', sub: 'Douay-Rheims', spine: 'Tobias', who: 'Douay-Rheims', art: 'Tobias Curing His Father\u2019s Blindness, Bernardo Strozzi', t: 0.18, h: 1.44, lc: 0x2e1d16 },
-  { id: 'apocalypse-douay-rheims', ed: 'ebible-dra-apocalypse', title: 'The Apocalypse of St. John', sub: 'Douay-Rheims', spine: 'Apocalypse', who: 'Douay-Rheims', art: 'The Immaculate Conception, Guido Reni', t: 0.27, h: 1.53, lc: 0x24477a },
-  { id: 'fourth-book-of-kings-douay-rheims', ed: 'ebible-dra-kings-4', title: 'The Fourth Book of Kings', sub: 'Douay-Rheims', spine: 'Fourth Kings', who: 'Douay-Rheims', art: 'Elijah Taken Up in a Chariot of Fire, Giuseppe Angeli', t: 0.23, h: 1.49, lc: 0x55203f },
-  { id: 'prophecy-of-micheas-douay-rheims', ed: 'ebible-dra-micheas', title: 'The Prophecy of Micheas', sub: 'Douay-Rheims', spine: 'Micheas', who: 'Douay-Rheims', art: 'The Adoration of the Shepherds, Giovanni Girolamo Savoldo', t: 0.16, h: 1.42, lc: 0x4a4a22 },
+  { id: 'jerome-isaiah-prologue', ed: 'cc-pl24-1845-isaiah-prologue-en', title: 'Commentary on Isaiah', sub: 'Prologue', spine: 'Isaiah', who: 'Saint Jerome', art: 'Saint Jerome, Jusepe de Ribera', t: .22, h: 1.52, lc: 0x6a1c28 },
+  { id: 'ambrose-on-holy-virginity', ed: 'ia-onholyvirginity00ambr-nb3', title: 'On Holy Virginity', sub: '', spine: 'Holy Virginity', who: 'Saint Ambrose', art: 'Saint Ambrose, Francisco de Goya', t: .25, h: 1.46, lc: 0x1f4a33 },
+  { id: 'book-of-judges-douay-rheims', ed: 'ebible-dra-judges', title: 'The Book of Judges', sub: 'Douay-Rheims', spine: 'Judges', who: 'Douay-Rheims', art: 'Samson Captured by the Philistines, Guercino', t: .2, h: 1.5, lc: 0x3a2418 },
+  { id: 'book-of-tobias-douay-rheims', ed: 'ebible-dra-tobias', title: 'The Book of Tobias', sub: 'Douay-Rheims', spine: 'Tobias', who: 'Douay-Rheims', art: 'Tobias Curing His Father\u2019s Blindness, Bernardo Strozzi', t: .18, h: 1.44, lc: 0x2c3a52 },
+  { id: 'fourth-book-of-kings-douay-rheims', ed: 'ebible-dra-kings-4', title: 'The Fourth Book of Kings', sub: 'Douay-Rheims', spine: 'Fourth Kings', who: 'Douay-Rheims', art: 'Elijah Taken Up in a Chariot of Fire, Giuseppe Angeli', t: .23, h: 1.49, lc: 0x55203f },
+  { id: 'book-of-wisdom-douay-rheims', ed: 'ebible-dra-wisdom', title: 'The Book of Wisdom', sub: 'Douay-Rheims', spine: 'Wisdom', who: 'Douay-Rheims', art: 'The Martyrdom of Saint Gennaro, Mattia Preti', t: .19, h: 1.47, lc: 0x4a3a1c },
+  { id: 'ecclesiastes-douay-rheims', ed: 'ebible-dra-ecclesiastes', title: 'Ecclesiastes', sub: 'Douay-Rheims', spine: 'Ecclesiastes', who: 'Douay-Rheims', art: 'Saint Jerome, Hendrick ter Brugghen', t: .16, h: 1.43, lc: 0x23402f },
+  { id: 'prophecy-of-micheas-douay-rheims', ed: 'ebible-dra-micheas', title: 'The Prophecy of Micheas', sub: 'Douay-Rheims', spine: 'Micheas', who: 'Douay-Rheims', art: 'The Adoration of the Shepherds, Giovanni Girolamo Savoldo', t: .17, h: 1.46, lc: 0x4a1d1d },
+  { id: 'peter-1-douay-rheims', ed: 'ebible-dra-peter-1', title: 'First Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'First Peter', who: 'Douay-Rheims', art: 'The Tears of Saint Peter, Jusepe de Ribera', t: .17, h: 1.5, lc: 0x5a381c },
+  { id: 'peter-2-douay-rheims', ed: 'ebible-dra-peter-2', title: 'Second Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'Second Peter', who: 'Douay-Rheims', art: 'Saint Peter Repentant, Georges de La Tour', t: .16, h: 1.48, lc: 0x2a2018 },
+  { id: 'corinthians-1-douay-rheims', ed: 'ebible-dra-corinthians-1', title: 'First Epistle to the Corinthians', sub: 'Douay-Rheims', spine: 'First Corinthians', who: 'Douay-Rheims', art: 'The Resurrection, Cecco del Caravaggio', t: .24, h: 1.52, lc: 0x1e3552 },
+  { id: 'apocalypse-douay-rheims', ed: 'ebible-dra-apocalypse', title: 'The Apocalypse of St. John', sub: 'Douay-Rheims', spine: 'Apocalypse', who: 'Douay-Rheims', art: 'The Immaculate Conception, Guido Reni', t: .27, h: 1.53, lc: 0x24477a },
 ];
-BOOKS.forEach((b) => { b.img = '/assets/shelf/covers/' + b.id + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; b.work = '/work/' + b.id + '/'; });
+BOOKS.forEach((b) => { b.img = '/assets/shelf/covers/' + b.id + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; });
 
 const $ = (s) => document.querySelector(s);
 const q = new URLSearchParams(location.search);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hasGL = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
 const weak = (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
-const manual = q.has('manual'); // tests: no draw loop, frames are stepped by hand
+const manual = q.has('manual');
 const lowPower = weak || (matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 500);
-
 let started = false;
-// Plain list (also the fallback)
-const tiles = $('#tiles');
+
+// ---- plain list: also the fallback
 BOOKS.forEach((b) => {
   const li = document.createElement('li'); li.className = 'tile';
   const a = document.createElement('a'); a.href = b.read;
   const im = new Image(); im.src = b.img; im.width = 640; im.height = 960; im.loading = 'lazy'; im.alt = 'Painted cover of ' + b.title;
-  const t = document.createElement('b'); t.textContent = b.title;
-  const w = document.createElement('i'); w.textContent = b.who;
-  a.append(im, t, w); li.append(a); tiles.append(li);
+  const t = document.createElement('b'); t.textContent = b.title; const w = document.createElement('i'); w.textContent = b.who;
+  a.append(im, t, w); li.append(a); $('#tiles').append(li);
 });
 const wantPlain = q.get('3d') !== '1' && (q.get('plain') === '1' || reduce || !hasGL || weak);
 if (wantPlain) document.body.classList.add('is-plain');
-$('#to3d').addEventListener('click', () => { if (!hasGL) { alert('This browser cannot show the 3D shelf.'); return; } document.body.classList.remove('is-plain'); start(); });
+$('#to3d').addEventListener('click', () => { if (!hasGL) return; document.body.classList.remove('is-plain'); start(); });
 if (!wantPlain) start();
 
 async function start() {
   if (started) return; started = true;
   const t0 = performance.now();
-  const canvas = $('#gl');
-  const hint = $('#hint');
-  hint.textContent = 'Lighting the candle\u2026';
-  try { await Promise.all([document.fonts.load('600 40px "Cormorant Garamond"'), document.fonts.load('italic 30px "Cormorant Garamond"')]); } catch (e) { /* system serif */ }
+  const canvas = $('#gl'); const body = document.body;
+  try { await Promise.all([document.fonts.load('600 40px "Cormorant Garamond"'), document.fonts.load('italic 30px "Cormorant Garamond"'), document.fonts.load('26px "EB Garamond"'), document.fonts.load('italic 26px "EB Garamond"')]); } catch (e) { /* system serif */ }
   const imgs = await Promise.all(BOOKS.map((b) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = b.img; })));
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !lowPower, powerPreference: 'high-performance' });
-  const dpr = Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2);
-  renderer.setPixelRatio(dpr);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.15;
-  renderer.shadowMap.enabled = !lowPower;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = lowPower ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap;
   const maxAniso = renderer.capabilities.getMaxAnisotropy();
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0xe8e4db); scene.fog = new THREE.Fog(0xe8e4db, 9, 26);
+  const camera = new THREE.PerspectiveCamera(30, 1, .1, 60);
 
-  const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x0e0508);
-  scene.fog = new THREE.Fog(0x0e0508, 7, 15);
-  const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 40);
-
-  // ---- textures drawn in code
-  const tex = (c, srgb = true) => { const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = Math.min(8, maxAniso); return t; };
+  // ---- drawn textures
   const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
-  const rnd = (() => { let s = 7; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+  const tex = (c, srgb = true) => { const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = Math.min(8, maxAniso); return t; };
+  const rnd = (() => { let s = 11; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+  const weave = (() => { // cloth weave: grey, tiles
+    const [c, x] = mk(128, 128); x.fillStyle = '#b4b4b4'; x.fillRect(0, 0, 128, 128);
+    for (let i = 0; i < 128; i += 4) for (let j = 0; j < 128; j += 4) { const v = ((i + j) / 4) % 2 ? 200 : 150; x.fillStyle = 'rgb(' + v + ',' + v + ',' + v + ')'; x.fillRect(i, j, 4, 3); x.fillStyle = 'rgba(0,0,0,.25)'; x.fillRect(i, j + 3, 4, 1); x.fillRect(i + 3, j, 1, 4); }
+    for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '255,255,255' : '0,0,0') + ',' + rnd() * .12 + ')'; x.fillRect(rnd() * 128, rnd() * 128, 1 + rnd() * 5, 1); }
+    const t = tex(c, false); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(8, 12); return t;
+  })();
+  const weaveColor = (() => { const t = weave.clone(); t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; return t; })();
+  const grain = (() => { const [c, x] = mk(256, 256); const d = x.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = 100 + rnd() * 120; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); x.filter = 'blur(.8px)'; x.drawImage(c, 0, 0); const t = tex(c, false); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 4); return t; })();
+  const edgeStripes = (vertical) => { const [c, x] = mk(256, 256); x.fillStyle = '#efe6d0'; x.fillRect(0, 0, 256, 256); for (let i = 0; i < 256; i += 2) { x.fillStyle = 'rgba(120,95,55,' + (.1 + rnd() * .25) + ')'; vertical ? x.fillRect(i, 0, 1, 256) : x.fillRect(0, i, 256, 1); } return tex(c); };
+  const stripV = edgeStripes(true), stripH = edgeStripes(false);
 
-  const [gc, gx] = mk(256, 256); // leather grain
-  { const d = gx.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = 120 + rnd() * 100; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } gx.putImageData(d, 0, 0); gx.globalAlpha = .5; gx.filter = 'blur(1.2px)'; gx.drawImage(gc, 0, 0); }
-  const grain = tex(gc, false); grain.wrapS = grain.wrapT = THREE.RepeatWrapping; grain.repeat.set(2, 3);
-
-  const stripes = (vertical) => { const [c, x] = mk(256, 256); x.fillStyle = '#efe4cb'; x.fillRect(0, 0, 256, 256); for (let i = 0; i < 256; i += 2) { x.fillStyle = 'rgba(120,95,55,' + (.1 + rnd() * .22) + ')'; vertical ? x.fillRect(i, 0, 1, 256) : x.fillRect(0, i, 256, 1); } return tex(c); };
-  const stripV = stripes(true), stripH = stripes(false);
-
-  const wood = (() => { const [c, x] = mk(1024, 256); const g = x.createLinearGradient(0, 0, 0, 256); g.addColorStop(0, '#4a2a18'); g.addColorStop(1, '#2c180e'); x.fillStyle = g; x.fillRect(0, 0, 1024, 256); for (let i = 0; i < 160; i++) { x.strokeStyle = 'rgba(' + (rnd() > .5 ? '20,10,5' : '110,70,40') + ',' + (.08 + rnd() * .2) + ')'; x.lineWidth = .6 + rnd() * 1.6; const y = rnd() * 256; x.beginPath(); x.moveTo(0, y); for (let k = 1; k <= 8; k++) x.lineTo(k * 128, y + (rnd() - .5) * 9); x.stroke(); } return tex(c); })();
-  wood.wrapS = THREE.RepeatWrapping; wood.repeat.set(2, 1);
-  const wallTex = (() => { const [c, x] = mk(512, 512); x.fillStyle = '#3a1119'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 4000; i++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '0,0,0' : '120,40,50') + ',' + rnd() * .07 + ')'; x.fillRect(rnd() * 512, rnd() * 512, 2 + rnd() * 30, 2 + rnd() * 30); } return tex(c); })();
-  wallTex.wrapS = wallTex.wrapT = THREE.RepeatWrapping; wallTex.repeat.set(3, 2);
-
-  const font = (w, s, it) => (it ? 'italic ' : '') + w + ' ' + s + 'px "Cormorant Garamond", Georgia, serif';
-  const gild = (x, y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#f0d98a'); g.addColorStop(.45, '#c9a24b'); g.addColorStop(1, '#8e6a22'); return g; };
+  const FONT_D = '"Cormorant Garamond", Georgia, serif', FONT_T = '"EB Garamond", Georgia, serif';
+  const font = (w, s, it, fam = FONT_D) => (it ? 'italic ' : '') + w + ' ' + s + 'px ' + fam;
+  const gild = (x, y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#f6e3a0'); g.addColorStop(.4, '#d4ac55'); g.addColorStop(1, '#8a6422'); return g; };
   const spaced = (x, s, px, cx, y, fill) => { x.fillStyle = fill; x.letterSpacing = px + 'px'; x.fillText(s, cx + px / 2, y); x.letterSpacing = '0px'; };
-  function wrap(x, text, maxW) { const words = text.split(' '), lines = []; let l = ''; for (const w of words) { const t = l ? l + ' ' + w : w; if (x.measureText(t).width > maxW && l) { lines.push(l); l = w; } else l = t; } lines.push(l); return lines; }
+  function wrapLines(x, text, maxW) { const out = []; text.split('\n').forEach((para) => { if (!para.trim()) { out.push(''); return; } let l = ''; para.split(/\s+/).forEach((w) => { const t = l ? l + ' ' + w : w; if (x.measureText(t).width > maxW && l) { out.push(l); l = w; } else l = t; }); out.push(l); }); return out; }
 
-  function coverCanvas(img, b) {
-    const [c, x] = mk(640, 960);
-    x.drawImage(img, 0, 0, 640, 960);
-    const vg = x.createRadialGradient(320, 420, 260, 320, 480, 720); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(8,3,4,.55)'); x.fillStyle = vg; x.fillRect(0, 0, 640, 960);
-    const bg = x.createLinearGradient(0, 640, 0, 960); bg.addColorStop(0, 'rgba(10,4,6,0)'); bg.addColorStop(1, 'rgba(10,4,6,.82)'); x.fillStyle = bg; x.fillRect(0, 600, 640, 360);
-    const hinge = x.createLinearGradient(0, 0, 70, 0); hinge.addColorStop(0, 'rgba(0,0,0,.55)'); hinge.addColorStop(.35, 'rgba(0,0,0,.12)'); hinge.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = hinge; x.fillRect(0, 0, 70, 960);
-    x.strokeStyle = gild(x, 0, 960); x.lineWidth = 3; x.strokeRect(30, 30, 580, 900); x.lineWidth = 1; x.strokeRect(40, 40, 560, 880);
-    [[30, 30], [610, 30], [30, 930], [610, 930]].forEach(([px, py]) => { x.fillStyle = gild(x, 0, 960); x.beginPath(); x.arc(px, py, 7, 0, 7); x.fill(); });
-    x.textAlign = 'center'; x.textBaseline = 'alphabetic';
-    x.font = font(600, 50); const lines = wrap(x, b.title.toUpperCase(), 500);
-    let y = 960 - 120 - (lines.length - 1) * 54 - (b.sub && b.sub !== b.who ? 26 : 0);
-    x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 10;
-    lines.forEach((l, i) => spaced(x, l, 4, 320, y + i * 54, gild(x, y - 40, y + 20)));
-    y += (lines.length - 1) * 54 + 40;
-    x.font = font(500, 28, true); if (b.sub && b.sub !== b.who) { spaced(x, b.sub, 1, 320, y, '#e8d7a8'); y += 36; }
-    x.shadowBlur = 0; x.font = font(600, 22); spaced(x, b.who.toUpperCase(), 6, 320, 960 - 66, '#c9a24b');
-    return c;
+  // cover: the painting fills the whole front; only a fine gilt line and worn edges
+  function coverMaps(img) {
+    const [c, x] = mk(640, 960); x.drawImage(img, 0, 0, 640, 960);
+    const [o, ox] = mk(640, 960); ox.fillStyle = 'rgb(0,150,0)'; ox.fillRect(0, 0, 640, 960); // roughness .6, no metal
+    const hinge = x.createLinearGradient(0, 0, 60, 0); hinge.addColorStop(0, 'rgba(0,0,0,.5)'); hinge.addColorStop(.4, 'rgba(0,0,0,.1)'); hinge.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = hinge; x.fillRect(0, 0, 60, 960);
+    const wear = x.createLinearGradient(0, 0, 0, 960); void wear;
+    x.strokeStyle = gild(x, 0, 960); x.lineWidth = 2.5; x.strokeRect(26, 26, 588, 908);
+    ox.strokeStyle = 'rgb(0,70,255)'; ox.lineWidth = 2.5; ox.strokeRect(26, 26, 588, 908);
+    for (let k = 0; k < 260; k++) { const edge = rnd(); const px = edge < .5 ? rnd() * 640 : (rnd() > .5 ? rnd() * 8 : 640 - rnd() * 8), py = edge < .5 ? (rnd() > .5 ? rnd() * 7 : 960 - rnd() * 7) : rnd() * 960; x.fillStyle = 'rgba(205,185,150,' + (.08 + rnd() * .22) + ')'; x.fillRect(px, py, 1 + rnd() * 5, 1 + rnd() * 3); }
+    return [tex(c), tex(o, false)];
   }
-  function avgColor(img) { const [c, x] = mk(8, 8); x.drawImage(img, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0; for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; } const n = d.length / 4; return new THREE.Color(r / n / 255, g / n / 255, b / n / 255); }
-  function leatherColor(img) { const c = avgColor(img).convertSRGBToLinear ? avgColor(img) : avgColor(img); const hsl = {}; c.getHSL(hsl); return new THREE.Color().setHSL(hsl.h, Math.min(.62, Math.max(.3, hsl.s * 1.25)), .15 + Math.min(.06, hsl.l * .1)); }
-  function spineCanvas(b, color) {
-    const cw = Math.round(b.t * 640), ch = Math.round(b.h * 640); const [c, x] = mk(cw, ch);
-    const base = '#' + color.getHexString(); x.fillStyle = base; x.fillRect(0, 0, cw, ch);
-    const sh = x.createLinearGradient(0, 0, cw, 0); sh.addColorStop(0, 'rgba(0,0,0,.5)'); sh.addColorStop(.25, 'rgba(255,255,255,.08)'); sh.addColorStop(.7, 'rgba(0,0,0,.05)'); sh.addColorStop(1, 'rgba(0,0,0,.5)'); x.fillStyle = sh; x.fillRect(0, 0, cw, ch);
-    const band = (y) => { x.fillStyle = gild(x, y, y + 10); x.fillRect(10, y, cw - 20, 3); x.fillRect(10, y + 9, cw - 20, 1.5); };
-    band(34); band(ch - 47); band(150); band(ch - 163);
-    x.save(); x.translate(cw / 2, ch / 2 - 70); x.rotate(Math.PI / 2); x.textAlign = 'center'; x.textBaseline = 'middle';
-    let fs = Math.min(cw * .42, 54); x.font = font(600, fs); const maxL = ch - 660; const m = x.measureText(b.spine.toUpperCase()).width + b.spine.length * 5; if (m > maxL) fs *= maxL / m;
-    x.font = font(600, fs); x.shadowColor = 'rgba(0,0,0,.8)'; x.shadowBlur = 3; x.shadowOffsetY = 1;
-    x.fillStyle = gild(x, -fs, fs); x.letterSpacing = '5px'; x.fillText(b.spine.toUpperCase(), 0, 0);
-    x.restore();
-    x.save(); x.translate(cw / 2, ch - 255); x.rotate(Math.PI / 2); x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = font(500, Math.min(cw * .24, 26), true); x.fillStyle = '#d8bf78'; x.fillText(b.who.split(' ').pop(), 0, 0); x.restore();
-    x.fillStyle = gild(x, 0, 60); x.save(); x.translate(cw / 2, 92); x.rotate(Math.PI / 4); x.fillRect(-7, -7, 14, 14); x.restore();
-    x.save(); x.translate(cw / 2, ch - 100); x.rotate(Math.PI / 4); x.fillRect(-7, -7, 14, 14); x.restore();
-    return c;
-  }
-  function titlePage(b) {
-    const [c, x] = mk(640, 960); x.fillStyle = '#efe4cb'; x.fillRect(0, 0, 640, 960);
-    const g = x.createLinearGradient(0, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,.28)'); g.addColorStop(.12, 'rgba(70,45,20,0)'); x.fillStyle = g; x.fillRect(0, 0, 640, 960);
-    x.textAlign = 'center'; x.fillStyle = '#5a1a22'; x.font = font(500, 30); spaced(x, '\u2720', 0, 320, 150, '#8a1f2c');
-    x.font = font(600, 54); const lines = wrap(x, b.title, 480); lines.forEach((l, i) => { x.fillStyle = '#2b1a14'; x.fillText(l, 320, 330 + i * 62); });
-    x.font = font(500, 28, true); x.fillStyle = '#6b4a2a'; x.fillText(b.sub || '', 320, 330 + lines.length * 62 + 10);
-    x.strokeStyle = '#8a1f2c'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(250, 560); x.lineTo(390, 560); x.stroke();
-    x.font = font(600, 26); spaced(x, b.who.toUpperCase(), 5, 320, 620, '#2b1a14');
-    x.font = font(500, 22, true); x.fillStyle = '#6b4a2a'; x.fillText('Bibliotheca Catholica edition', 320, 850); x.fillText('Free to read', 320, 884);
-    return c;
+  function spineMaps(b, colorHex) {
+    const cw = Math.round(b.t * 700), ch = Math.round(b.h * 700); const [c, x] = mk(cw, ch), [o, ox] = mk(cw, ch);
+    x.fillStyle = '#' + colorHex.getHexString(); x.fillRect(0, 0, cw, ch);
+    x.globalCompositeOperation = 'multiply'; x.globalAlpha = .55; const pat = x.createPattern(weave.image, 'repeat'); x.fillStyle = pat; x.fillRect(0, 0, cw, ch); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
+    const sh = x.createLinearGradient(0, 0, cw, 0); sh.addColorStop(0, 'rgba(0,0,0,.45)'); sh.addColorStop(.3, 'rgba(255,255,255,.07)'); sh.addColorStop(.72, 'rgba(0,0,0,.04)'); sh.addColorStop(1, 'rgba(0,0,0,.45)'); x.fillStyle = sh; x.fillRect(0, 0, cw, ch);
+    ox.fillStyle = 'rgb(0,175,0)'; ox.fillRect(0, 0, cw, ch);
+    const both = (fn) => { fn(x, true); fn(ox, false); };
+    const fillG = (cx, y0, y1) => (cx === x ? gild(x, y0, y1) : 'rgb(0,60,255)');
+    const bandY = [ch * .09, ch * .165, ch * .83, ch * .905];
+    bandY.forEach((y) => { x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, y - 6, cw, 3); x.fillStyle = 'rgba(255,255,255,.1)'; x.fillRect(0, y + 14, cw, 2); both((cx) => { cx.fillStyle = fillG(cx, y, y + 4); cx.fillRect(8, y - 1, cw - 16, 2.5); cx.fillRect(8, y + 5, cw - 16, 1.4); }); });
+    function vtext(text, cy, size, it, spacing, maxLen) {
+      let fs = size; x.font = font(600, fs, it); const w = x.measureText(text).width + spacing * text.length; if (w > maxLen) fs *= maxLen / w;
+      both((cx) => { cx.save(); cx.translate(cw / 2, cy); cx.rotate(Math.PI / 2); cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.font = font(600, fs, it); cx.letterSpacing = spacing + 'px'; if (cx === x) { cx.shadowColor = 'rgba(0,0,0,.6)'; cx.shadowBlur = 3; cx.shadowOffsetY = 1; } cx.fillStyle = fillG(cx, -fs, fs); cx.fillText(text, 0, 0); cx.restore(); });
+    }
+    vtext(b.spine.toUpperCase(), ch * .42, Math.min(cw * .44, 56), false, 5, ch * .4);
+    vtext(b.who.split(' ').pop().toUpperCase(), ch * .745, Math.min(cw * .24, 24), false, 3, ch * .13);
+    both((cx) => { cx.fillStyle = fillG(cx, 0, 60); [ch * .125, ch * .945, ch * .5 + ch * .31].forEach((yy, k) => { if (k === 2) return; cx.save(); cx.translate(cw / 2, yy); cx.rotate(Math.PI / 4); cx.fillRect(-6, -6, 12, 12); cx.restore(); }); });
+    return [tex(c), tex(o, false)];
   }
 
-  const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = '#7a2430'; x.fillRect(0, 0, 320, 480); for (let i = 0; i < 900; i++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
+  // ---- a clean infinite room: seamless floor that fades into the same colour
+  const floorBasic = new THREE.MeshBasicMaterial({ color: 0xe8e4db });
+  const floorLit = new THREE.MeshStandardMaterial({ color: 0x2a1512, roughness: .85 });
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), floorBasic); floor.rotation.x = -Math.PI / 2; floor.position.y = -.0005; floor.receiveShadow = true; scene.add(floor);
+  const groundShadow = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .26 })); groundShadow.rotation.x = -Math.PI / 2; groundShadow.receiveShadow = true; scene.add(groundShadow);
 
-  // ---- shelf and room
-  const shelfMat = new THREE.MeshStandardMaterial({ map: wood, roughness: .55, color: 0xb08868 });
-  const shelf = new THREE.Mesh(new THREE.BoxGeometry(5.4, .16, 1.55), shelfMat); shelf.position.set(0, -.08, -.12); shelf.receiveShadow = true; shelf.castShadow = true; scene.add(shelf);
-  const lip = new THREE.Mesh(new THREE.BoxGeometry(5.5, .2, .08), shelfMat); lip.position.set(0, -.2, .67); lip.receiveShadow = true; scene.add(lip);
-  const apron = new THREE.Mesh(new THREE.BoxGeometry(5.3, 1.4, .1), new THREE.MeshStandardMaterial({ map: wood, color: 0x6d4c36, roughness: .7 })); apron.position.set(0, -.88, .6); scene.add(apron);
-  const wall = new THREE.Mesh(new THREE.PlaneGeometry(14, 7), new THREE.MeshStandardMaterial({ map: wallTex, roughness: .95, color: 0xffffff })); wall.position.set(0, 1.6, -.95); wall.receiveShadow = true; scene.add(wall);
-  const sideL = new THREE.Mesh(new THREE.BoxGeometry(.12, 4, 1.6), new THREE.MeshStandardMaterial({ map: wood, roughness: .6, color: 0x7a583f })); sideL.position.set(-2.76, 1.7, -.12); scene.add(sideL);
-  const sideR = sideL.clone(); sideR.position.x = 2.76; scene.add(sideR);
+  // ---- reflections for gilt and varnish, from a small room we draw ourselves
+  const envScene = new THREE.Scene(); { const room = new THREE.Mesh(new THREE.BoxGeometry(14, 8, 14), new THREE.MeshBasicMaterial({ color: 0xd6cfc0, side: THREE.BackSide })); envScene.add(room); const panel = (w, h, p, r) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(9, 8.6, 8), side: THREE.DoubleSide })); m.position.set(...p); m.rotation.set(...r); envScene.add(m); }; panel(5, 3, [-4, 3, 4], [0, .6, 0]); panel(4, 4, [0, 3.9, 0], [Math.PI / 2, 0, 0]); panel(3, 2, [5, 2, 2], [0, -1.1, 0]); }
+  const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(envScene, .03).texture; scene.environmentIntensity = .7; pm.dispose();
+
+  // ---- lights
+  const sun = new THREE.DirectionalLight(0xfff3e0, 2.4); sun.position.set(-2.2, 6.4, 3.0); sun.castShadow = true;
+  sun.shadow.mapSize.set(lowPower ? 1024 : 2048, lowPower ? 1024 : 2048); const sc = sun.shadow.camera; sc.left = -5; sc.right = 5; sc.top = 5; sc.bottom = -5; sc.near = 1; sc.far = 18; sun.shadow.bias = -.0004; sun.shadow.normalBias = .02; sun.shadow.radius = 5; sun.shadow.blurSamples = 12; scene.add(sun);
+  const hemi = new THREE.HemisphereLight(0xfffaf0, 0xcfc6b8, .9); scene.add(hemi);
+  const key = new THREE.PointLight(0xff9a40, 0, 0, 2); key.castShadow = false; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -.0008; key.shadow.normalBias = .02; scene.add(key);
 
   // ---- books
-  const GAP = .012, SPINE_Z = .5;
-  const total = BOOKS.reduce((s, b) => s + b.t + GAP, 0);
-  let cursor = -total / 2 - .55; // leave the right of the shelf for the candle
+  const ST = .012, shelfGroup = new THREE.Group(); scene.add(shelfGroup);
   const books = BOOKS.map((b, i) => {
     const color = new THREE.Color(b.lc);
-    const leather = new THREE.MeshStandardMaterial({ color, roughness: .62, bumpMap: grain, bumpScale: 1.2 });
-    const pageMatV = new THREE.MeshStandardMaterial({ map: stripV, roughness: .9 }), pageMatH = new THREE.MeshStandardMaterial({ map: stripH, roughness: .9 }), paper = new THREE.MeshStandardMaterial({ color: 0xe9ddc2, roughness: .95 });
-    const spineTex = tex(spineCanvas(b, color)); const coverTex = tex(coverCanvas(imgs[i], b)); const titleTex = tex(titlePage(b));
+    const [coverTex, coverORM] = coverMaps(imgs[i]); const [spineTex, spineORM] = spineMaps(b, color);
+    const cloth = new THREE.MeshStandardMaterial({ color, map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .78 });
     const W = 1, H = b.h, T = b.t, B = .022;
     const g = new THREE.Group();
-    const pages = new THREE.Mesh(new THREE.BoxGeometry(W - .05, H - .07, T - B * 2 - .004), [pageMatV, paper, pageMatH, pageMatH, paper, paper]); pages.position.set(.0, 0, 0); pages.castShadow = true; pages.receiveShadow = true; g.add(pages);
-    const leaf = new THREE.Mesh(new THREE.PlaneGeometry(W - .05, H - .07), new THREE.MeshStandardMaterial({ map: titleTex, roughness: .9 })); leaf.position.set(0, 0, T / 2 - B - .0015); g.add(leaf);
-    const back = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), leather); back.position.set(0, 0, -T / 2 + B / 2); back.castShadow = true; back.receiveShadow = true; g.add(back);
-    const spine = new THREE.Mesh(new THREE.BoxGeometry(.03, H, T), [leather, new THREE.MeshStandardMaterial({ map: spineTex, roughness: .5, bumpMap: grain, bumpScale: .6 }), leather, leather, leather, leather]); spine.position.set(-W / 2, 0, 0); spine.castShadow = true; spine.receiveShadow = true; g.add(spine);
+    const pv = new THREE.MeshStandardMaterial({ map: stripV, roughness: .95 }), ph = new THREE.MeshStandardMaterial({ map: stripH, roughness: .95 }), paper = new THREE.MeshStandardMaterial({ color: 0xe9ddc2, roughness: .95 });
+    const pages = new THREE.Mesh(new THREE.BoxGeometry(W - .05, H - .07, T - B * 2 - .004), [pv, paper, ph, ph, paper, paper]); pages.castShadow = pages.receiveShadow = true; g.add(pages);
+    const back = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), cloth); back.position.z = -T / 2 + B / 2; back.castShadow = back.receiveShadow = true; g.add(back);
+    const spineMat = new THREE.MeshStandardMaterial({ map: spineTex, roughnessMap: spineORM, metalnessMap: spineORM, metalness: 1, roughness: 1, bumpMap: weave, bumpScale: .8 });
+    const spine = new THREE.Mesh(new THREE.BoxGeometry(.034, H, T), [cloth, spineMat, cloth, cloth, cloth, cloth]); spine.position.x = -W / 2; spine.castShadow = spine.receiveShadow = true; g.add(spine);
+    // raised bands across the spine
+    [.09, .165, .83, .905].forEach((f) => { const band = new THREE.Mesh(new THREE.BoxGeometry(.016, .02, T * .98), cloth); band.position.set(-W / 2 - .02, H / 2 - f * H, 0); band.castShadow = true; g.add(band); });
     const hinge = new THREE.Group(); hinge.position.set(-W / 2, 0, T / 2 - B / 2); g.add(hinge);
-    const endpaper = new THREE.MeshStandardMaterial({ map: endTex, roughness: .8 });
-    const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughness: .5, clearcoat: .25, clearcoatRoughness: .5, bumpMap: grain, bumpScale: .5 });
-    const front = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), [leather, leather, leather, leather, coverMat, endpaper]); front.position.set(W / 2, 0, 0); front.castShadow = true; front.receiveShadow = true; hinge.add(front);
-    const holder = new THREE.Group(); holder.add(g); scene.add(holder);
-    const home = { x: cursor + T / 2, y: H / 2, z: SPINE_Z - W / 2 };
-    cursor += T + GAP;
-    holder.position.set(home.x, home.y, home.z); holder.rotation.y = Math.PI / 2;
-    g.rotation.z = 0; if (i === 4) { holder.rotation.z = -.07; home.x += .03; } // one leaning volume
-    const o = { b, i, holder, hinge, home, pos: holder.position.clone(), ry: Math.PI / 2, open: 0, lift: 0, W, H, T, hit: [pages, back, spine, front] };
+    const endpaper = new THREE.MeshStandardMaterial({ color: 0x7a2430, roughness: .85 });
+    const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
+    const front = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), [cloth, cloth, cloth, cloth, coverMat, endpaper]); front.position.x = W / 2; front.castShadow = front.receiveShadow = true; hinge.add(front);
+    const holder = new THREE.Group(); holder.add(g); shelfGroup.add(holder);
+    const o = { b, i, holder, W, H, T, x: 0, y: H / 2, z: 0, ry: Math.PI / 2, rz: 0 };
     holder.traverse((m) => { m.userData.book = i; });
     return o;
   });
+  const lean = (i) => (i % 5 === 3 ? -.05 : 0);
 
-  // ---- candle
-  const candle = new THREE.Group(); candle.position.set(1.5, 0, .72); scene.add(candle);
-  const brass = new THREE.MeshStandardMaterial({ color: 0xb08a3c, roughness: .35, metalness: .65 });
-  const base = new THREE.Mesh(new THREE.CylinderGeometry(.14, .17, .04, 28), brass); base.position.y = .02; base.receiveShadow = true; candle.add(base);
-  const stem = new THREE.Mesh(new THREE.CylinderGeometry(.045, .06, .16, 20), brass); stem.position.y = .12; candle.add(stem);
-  const cup = new THREE.Mesh(new THREE.CylinderGeometry(.085, .045, .04, 24), brass); cup.position.y = .22; candle.add(cup);
-  const wax = new THREE.Mesh(new THREE.CylinderGeometry(.048, .05, .46, 24), new THREE.MeshStandardMaterial({ color: 0xf1e3c2, roughness: .5, emissive: 0x7a5a2a, emissiveIntensity: .25 })); wax.position.y = .47; candle.add(wax);
-  const fc = (() => { const [c, x] = mk(128, 128); const g = x.createRadialGradient(64, 64, 2, 64, 64, 62); g.addColorStop(0, 'rgba(255,248,214,1)'); g.addColorStop(.18, 'rgba(255,205,110,.95)'); g.addColorStop(.5, 'rgba(255,140,40,.35)'); g.addColorStop(1, 'rgba(255,100,20,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
-  const flame = new THREE.Sprite(new THREE.SpriteMaterial({ map: fc, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true })); flame.scale.set(.22, .36, 1); flame.position.y = .78; candle.add(flame);
-  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: fc, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .35 })); glow.scale.set(1.3, 1.3, 1); glow.position.y = .78; candle.add(glow);
+  // ---- candle: only in the candle light
+  const candle = new THREE.Group(); candle.visible = false; scene.add(candle);
+  const brass = new THREE.MeshStandardMaterial({ color: 0xc9a24b, roughness: .3, metalness: 1 });
+  { const pts = [[0, 0], [.17, 0], [.18, .012], [.165, .03], [.1, .04], [.06, .06], [.04, .1], [.034, .16], [.05, .2], [.07, .215], [.06, .235], [.052, .24]].map(([r, y]) => new THREE.Vector2(r, y)); const holder = new THREE.Mesh(new THREE.LatheGeometry(pts, 40), brass); holder.castShadow = false; candle.add(holder);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.085, .011, 10, 28), brass); ring.position.set(-.2, .09, 0); ring.rotation.y = 0; ring.rotation.x = 0; candle.add(ring); }
+  const wax = new THREE.Mesh(new THREE.CylinderGeometry(.04, .044, .42, 28), new THREE.MeshStandardMaterial({ color: 0xf3e6c8, roughness: .45, emissive: 0x6a4a1c, emissiveIntensity: .35 })); wax.position.y = .45; candle.add(wax);
+  const flameGeo = (() => { const pts = []; for (let i = 0; i <= 14; i++) { const t = i / 14; const r = Math.sin(Math.PI * Math.pow(t, .62)) * .03 * (1 - .15 * t); pts.push(new THREE.Vector2(Math.max(r, 0), t * .13)); } return new THREE.LatheGeometry(pts, 18); })();
+  const flameMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 1.3, .35), transparent: true, opacity: .95, toneMapped: false }); const flame = new THREE.Mesh(flameGeo, flameMat); flame.position.y = .67; candle.add(flame);
+  const core = new THREE.Mesh(flameGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(2.5, 2.2, 1.4), transparent: true, opacity: .9, toneMapped: false })); core.scale.set(.55, .55, .55); core.position.y = .672; candle.add(core);
+  const gc = (() => { const [c, x] = mk(128, 128); const g = x.createRadialGradient(64, 64, 1, 64, 64, 64); g.addColorStop(0, 'rgba(255,170,70,.75)'); g.addColorStop(.35, 'rgba(255,120,30,.25)'); g.addColorStop(1, 'rgba(255,90,10,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: gc, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, toneMapped: false })); glow.scale.set(1.6, 1.6, 1); glow.position.y = .74; candle.add(glow);
 
-  // ---- light
-  const key = new THREE.PointLight(0xffa24a, 6, 0, 2); key.castShadow = !lowPower; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -.0008; key.shadow.normalBias = .02; key.shadow.camera.near = .1; key.shadow.camera.far = 14; scene.add(key);
-  const hemi = new THREE.HemisphereLight(0xffd9b0, 0x2a0d13, .25); scene.add(hemi);
-  const fill = new THREE.DirectionalLight(0xffc890, 0); fill.position.set(-3, 4, 5); scene.add(fill);
-  const MODES = {
-    candle: { color: 0xffa24a, intensity: 7, pos: [1.5, .78, .72], hemi: .5, fill: .9, expo: 1.25, flame: 1 },
-    lamp: { color: 0xffd9a0, intensity: 26, pos: [1.2, 2.3, 2.6], hemi: 1.0, fill: 0, expo: 1.15, flame: 0 },
-    day: { color: 0xfff2dc, intensity: 0, pos: [0, 2, 3], hemi: 1.7, fill: 3.6, expo: 1.1, flame: 0 },
+  // ---- reader: a book laid open under the camera
+  const reader = new THREE.Group(); reader.visible = false; scene.add(reader);
+  const PW = .95, PH = 1.425, SEG = 22;
+  let R = null; // current reader state
+
+  function pageCanvas(kind, n, other, ctxData) {
+    const [c, x] = mk(640, 960); x.fillStyle = '#f4ecda'; x.fillRect(0, 0, 640, 960);
+    for (let k = 0; k < 700; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '120,95,55' : '255,255,255') + ',' + rnd() * .05 + ')'; x.fillRect(rnd() * 640, rnd() * 960, 1 + rnd() * 14, 1); }
+    if (other) { x.save(); x.globalAlpha = .055; x.translate(640, 0); x.scale(-1, 1); x.drawImage(other, 0, 0); x.restore(); } // the other side faintly shows through
+    x.textBaseline = 'alphabetic'; x.fillStyle = '#2a1c16';
+    if (kind === 'title') {
+      const b = ctxData; x.textAlign = 'center'; x.fillStyle = '#8a1f2c'; x.font = font(500, 34); x.fillText('\u2720', 320, 190);
+      x.font = font(600, 56); x.fillStyle = '#2a1c16'; const ls = wrapLines(x, b.title, 470); ls.forEach((l, i) => x.fillText(l, 320, 360 + i * 64));
+      let y = 360 + ls.length * 64 - 10; if (b.sub && b.sub !== b.who) { x.font = font(500, 28, true); x.fillStyle = '#6b4a2a'; x.fillText(b.sub, 320, y + 34); y += 40; }
+      x.strokeStyle = '#8a1f2c'; x.lineWidth = 1.4; x.beginPath(); x.moveTo(260, y + 74); x.lineTo(380, y + 74); x.stroke();
+      x.font = font(600, 26); x.fillStyle = '#2a1c16'; spaced(x, b.who.toUpperCase(), 5, 320, y + 124, '#2a1c16');
+      x.font = font(500, 23, true); x.fillStyle = '#6b4a2a'; x.fillText('Bibliotheca Catholica edition', 320, 862); x.fillText('Free to read', 320, 892);
+    } else if (kind === 'note') {
+      x.textAlign = 'center'; x.font = font(500, 22, true, FONT_T); x.fillStyle = '#6b4a2a'; const t = ctxData; const ls = wrapLines(x, t, 400); ls.forEach((l, i) => x.fillText(l, 320, 560 + i * 32));
+    } else if (kind === 'text') {
+      const { lines, head } = ctxData; x.textAlign = 'left'; x.font = font(400, 25, false, FONT_T); x.fillStyle = '#2a1c16'; let y = 112;
+      if (head) { x.textAlign = 'center'; x.font = font(500, 22, false, FONT_T); x.letterSpacing = '4px'; x.fillStyle = '#6b4a2a'; x.fillText(head.toUpperCase(), 320, 70); x.letterSpacing = '0px'; x.textAlign = 'left'; x.fillStyle = '#2a1c16'; x.font = font(400, 25, false, FONT_T); }
+      lines.forEach((l) => { if (l.startsWith('\u0001')) { x.font = font(500, 34, false, FONT_D); x.fillText(l.slice(1), 70, y); x.font = font(400, 25, false, FONT_T); } else x.fillText(l, 70, y); y += 34.5; });
+    }
+    if (n >= 0) { x.textAlign = 'center'; x.font = font(400, 20, false, FONT_T); x.fillStyle = '#7a6a58'; x.fillText(String(n), 320, 920); }
+    const gut = x.createLinearGradient(0, 0, 90, 0); gut.addColorStop(0, 'rgba(70,45,20,.34)'); gut.addColorStop(.3, 'rgba(70,45,20,.08)'); gut.addColorStop(1, 'rgba(70,45,20,0)'); // spine side is drawn at the left
+    x.fillStyle = gut; if (kind !== 'verso-only') x.fillRect(0, 0, 90, 960);
+    return c;
+  }
+  function paginate(text) {
+    const [, x] = mk(10, 10); x.font = font(400, 25, false, FONT_T);
+    const lines = []; text.split('\n').forEach((raw, idx) => { const t = raw.trim(); if (!t) { if (lines.length && lines[lines.length - 1] !== '') lines.push(''); return; } if (idx < 4 && t.length < 60 && !/[.;,:]$/.test(t)) { lines.push('\u0001' + t); lines.push(''); return; } wrapLines(x, t, 500).forEach((l) => lines.push(l)); lines.push(''); });
+    const pages = []; let cur = []; lines.forEach((l) => { if (cur.length >= 22) { pages.push(cur); cur = []; } if (!(cur.length === 0 && l === '')) cur.push(l); }); if (cur.length) pages.push(cur); return pages;
+  }
+
+  async function loadText(b) {
+    try { const r = await fetch('/data/texts/' + b.ed + '.txt'); if (!r.ok) throw 0; const s = await r.text(); const i = s.indexOf('*** START OF THE HOSTED TEXT'); return (i >= 0 ? s.slice(s.indexOf('\n', i) + 1) : s).trim(); } catch (e) { return 'The text opens in the reading room.'; }
+  }
+
+  async function buildReader(i) {
+    const b = BOOKS[i]; const o = books[i]; const text = await loadText(b);
+    const tp = paginate(text).slice(0, 12);
+    const contents = [{ kind: 'title', data: b }, { kind: 'note', data: 'Set from our hosted edition. Open the whole text with the book icon above.' }];
+    tp.forEach((ls, k) => contents.push({ kind: 'text', data: { lines: ls, head: k % 2 ? b.title : b.who } }));
+    if (contents.length % 2) contents.push({ kind: 'note', data: '' });
+    const N = contents.length / 2; const nums = contents.map((_, k) => (k >= 2 ? k - 1 : -1));
+    const canv = contents.map((c, k) => pageCanvas(c.kind, nums[k], null, c.data));
+    // second pass: let each side show the other faintly through the paper
+    const tex2 = contents.map((c, k) => { const side = k % 2 ? k - 1 : k + 1; const cv = pageCanvas(c.kind, nums[k], canv[side], c.data); if (k % 2) { const [, x] = [0, cv.getContext('2d')]; const g = x.createLinearGradient(550, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,0)'); g.addColorStop(1, 'rgba(70,45,20,.3)'); x.fillStyle = g; x.fillRect(550, 0, 90, 960); } return tex(cv); });
+    const group = new THREE.Group(); reader.add(group);
+    const leather = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc), map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .8 });
+    const [coverTex, coverORM] = coverMaps(imgs[i]);
+    const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
+    const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = '#7a2430'; x.fillRect(0, 0, 320, 480); for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
+    const endMat = new THREE.MeshStandardMaterial({ map: endTex, roughness: .85 });
+    // case: back board (right) and the cover board (hinged)
+    const backBoard = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, leather, endMat, leather, leather]); backBoard.position.set(PW / 2 + .015, -.07, 0); backBoard.receiveShadow = backBoard.castShadow = true; group.add(backBoard);
+    const spineStrip = new THREE.Mesh(new THREE.BoxGeometry(.05, .03, PH + .05), leather); spineStrip.position.set(0, -.085, 0); group.add(spineStrip);
+    const pivot = new THREE.Group(); group.add(pivot);
+    const board = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, coverMat, endMat, leather, leather]); board.position.set(PW / 2 + .015, -.01, 0); board.castShadow = board.receiveShadow = true; pivot.add(board);
+    const edgeMat = [new THREE.MeshStandardMaterial({ map: stripV, roughness: .95 }), new THREE.MeshStandardMaterial({ map: stripV, roughness: .95 }), new THREE.MeshStandardMaterial({ color: 0xf2e9d4 }), new THREE.MeshStandardMaterial({ color: 0xcfc3a8 }), new THREE.MeshStandardMaterial({ map: stripH, roughness: .95 }), new THREE.MeshStandardMaterial({ map: stripH, roughness: .95 })];
+    const blockR = new THREE.Mesh(new THREE.BoxGeometry(PW, 1, PH), edgeMat); blockR.receiveShadow = true; blockR.castShadow = true; group.add(blockR);
+    const blockL = new THREE.Mesh(new THREE.BoxGeometry(PW, 1, PH), edgeMat); blockL.receiveShadow = true; blockL.castShadow = true; group.add(blockL);
+    // leaves
+    const idx = []; for (let j = 0; j < SEG; j++) { const a = j * 2, b2 = j * 2 + 1, c2 = (j + 1) * 2, d = (j + 1) * 2 + 1; idx.push(a, b2, c2, b2, d, c2); }
+    const leaves = []; for (let k = 0; k < N; k++) {
+      const geo = new THREE.BufferGeometry(); const pos = new Float32Array((SEG + 1) * 2 * 3), uv = new Float32Array((SEG + 1) * 2 * 2);
+      for (let j = 0; j <= SEG; j++) { uv.set([j / SEG, 1, j / SEG, 0], j * 4); }
+      geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); geo.setIndex(idx);
+      const tf = tex2[2 * k]; const tb = tex2[2 * k + 1].clone(); tb.needsUpdate = true; tb.wrapS = THREE.RepeatWrapping; tb.repeat.x = -1; tb.offset.x = 1; tb.colorSpace = THREE.SRGBColorSpace;
+      const mf = new THREE.MeshStandardMaterial({ map: tf, roughness: .95 }); mf.shadowSide = THREE.DoubleSide; const mb = new THREE.MeshStandardMaterial({ map: tb, roughness: .95, side: THREE.BackSide });
+      const f = new THREE.Mesh(geo, mf), bk = new THREE.Mesh(geo, mb); f.castShadow = true; f.receiveShadow = true; bk.receiveShadow = true; f.frustumCulled = bk.frustumCulled = false; group.add(f, bk);
+      leaves.push({ k, geo, pos, theta: 0, target: 0 });
+    }
+    R = { i, b, group, N, leaves, pivot, board, blockR, blockL, backBoard, theta: 0, thetaT: 0, cur: 0, total: contents.length, curSmooth: 0 };
+    poseReader(true);
+  }
+
+  function poseLeaf(L, yR, yL) {
+    const th = L.theta, p = L.pos, ds = PW / SEG, curl = 1.0 * Math.sin(th); let x = 0, y = 0; const k = THREE.MathUtils.clamp(th / Math.PI, 0, 1); const base = THREE.MathUtils.lerp(yR, yL, k);
+    const bow = Math.cos(th) * Math.cos(th);
+    for (let j = 0; j <= SEG; j++) {
+      const u = j / SEG; if (j > 0) { const ph = th - curl * u * .9; x += ds * Math.cos(ph); y += ds * Math.sin(ph); }
+      const gut = .022 * Math.pow(1 - u, 3) * bow; const X = x, Y = base + y + gut;
+      p[j * 6] = X; p[j * 6 + 1] = Y; p[j * 6 + 2] = -PH / 2; p[j * 6 + 3] = X; p[j * 6 + 4] = Y; p[j * 6 + 5] = PH / 2;
+    }
+    L.geo.attributes.position.needsUpdate = true; L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
+  }
+  function poseReader(snap) {
+    if (!R) return; const N = R.N; let sum = 0; R.leaves.forEach((L) => { sum += L.theta; }); const f = sum / (Math.PI * N);
+    const tR = .006 + .054 * (1 - f), tL = .006 + .054 * f; const topR = -.06 + tR, topL = -.06 + tL;
+    R.blockL.visible = R.theta > 2.3; R.blockR.scale.y = tR; R.blockR.position.set(PW / 2, -.06 + tR / 2, 0); R.blockL.scale.y = tL; R.blockL.position.set(-PW / 2, -.06 + tL / 2, 0);
+    R.leaves.forEach((L) => { poseLeaf(L, topR + .0006 * (N - L.k), topL + .0006 * (L.k + 1)); });
+    const kb = THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1); R.pivot.position.y = THREE.MathUtils.lerp(.03, -.08, kb); R.pivot.rotation.z = R.theta;
+    // keep the open cover flat on the left: its inside face sits at the base of the left block
+    void snap;
+  }
+
+  // ---- state
+  let sel = 0, mode = 'shelf', light = 'day', lightK = { v: 0 }, fadeBusy = false;
+  const titles = $('#titles'); const tis = BOOKS.map((b) => { const d = document.createElement('div'); d.className = 'ti'; d.innerHTML = '<h2></h2><p></p>'; d.querySelector('h2').textContent = b.title; d.querySelector('p').textContent = b.sub && b.sub !== b.who ? b.who + ' \u00b7 ' + b.sub : b.who; titles.append(d); return d; });
+  const listmenu = $('#listmenu'); BOOKS.forEach((b, i) => { const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = b.title; bt.addEventListener('click', () => { go(i); toggleMenu(listmenu, $('#listbtn'), false); }); listmenu.append(bt); });
+  function placeTitles() { const step = Math.min(innerWidth * .62, 860); tis.forEach((d, i) => { const dx = (i - sel) * step; d.style.transform = 'translateX(calc(-50% + ' + dx + 'px))'; d.classList.toggle('cur', i === sel); d.classList.toggle('side', Math.abs(i - sel) === 1); }); }
+  function toggleMenu(m, btn, on) { const open = on === undefined ? m.hidden : on; m.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
+  $('#lampbtn').addEventListener('click', () => { toggleMenu($('#lightmenu'), $('#lampbtn')); toggleMenu(listmenu, $('#listbtn'), false); });
+  $('#listbtn').addEventListener('click', () => { toggleMenu(listmenu, $('#listbtn')); toggleMenu($('#lightmenu'), $('#lampbtn'), false); });
+  document.querySelectorAll('[data-light]').forEach((bt) => bt.addEventListener('click', () => { setLight(bt.dataset.light); toggleMenu($('#lightmenu'), $('#lampbtn'), false); }));
+
+  const LIGHTS = {
+    day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .26, candle: 0 },
+    lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
+    candle: { bg: 0x140a0c, sun: 0, sunC: 0xffffff, hemi: .22, env: .25, expo: 1.3, shadow: 0, candle: 1 },
   };
-  let mode = 'candle'; const L = { intensity: 5.5, hemi: .32, fill: 0, expo: 1.2, flame: 1, color: new THREE.Color(0xffa24a), pos: new THREE.Vector3(1.5, .78, .72) };
-  let boost = 0; // extra light on the held book
-  document.querySelectorAll('[data-light]').forEach((btn) => btn.addEventListener('click', () => setMode(btn.dataset.light)));
-  function setMode(m) { mode = m; document.querySelectorAll('[data-light]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.light === m))); try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ } if (snap()) applyLight(1, 0); }
-  try { const m = localStorage.getItem('bc-shelf-light'); if (m && MODES[m] && !q.get('light')) mode = m; } catch (e) { /* ignore */ }
-  if (q.get('light') && MODES[q.get('light')]) mode = q.get('light');
-  document.querySelectorAll('[data-light]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.light === mode)));
-  const tmpC = new THREE.Color(), tmpV = new THREE.Vector3();
-  function applyLight(k, t) {
-    const M = MODES[mode];
-    const heldKey = sel >= 0 ? 1 : 0;
-    L.intensity += ((M.intensity + (mode === 'candle' ? heldKey * 4.5 : 0)) - L.intensity) * k;
-    L.hemi += ((M.hemi + heldKey * (mode === 'candle' ? .2 : 0)) - L.hemi) * k; L.fill += (M.fill - L.fill) * k; L.expo += (M.expo - L.expo) * k; L.flame += (M.flame - L.flame) * k;
-    L.color.lerp(tmpC.set(M.color), k);
-    const target = tmpV.set(...M.pos); if (mode === 'candle' && sel >= 0) target.set(1.5, 1.15, 2.6 + books[sel].pos.z * .0);
-    L.pos.lerp(target, k);
-    const fl = reduce ? 1 : 1 + .07 * Math.sin(t * 11) + .045 * Math.sin(t * 19.3 + 1.7) + .03 * Math.sin(t * 31 + .4);
-    key.color.copy(L.color); key.intensity = L.intensity * (mode === 'candle' ? fl : 1); key.position.copy(L.pos);
-    hemi.intensity = L.hemi; fill.intensity = L.fill; renderer.toneMappingExposure = L.expo;
-    flame.material.opacity = L.flame; glow.material.opacity = .35 * L.flame; flame.visible = glow.visible = L.flame > .02;
-    flame.scale.set(.2 + .02 * fl, .34 + .05 * (fl - 1) * 4, 1);
+  function setLight(m) {
+    light = m; body.classList.remove('m-day', 'm-lamp', 'm-candle'); body.classList.add('m-' + m);
+    document.querySelectorAll('[data-light]').forEach((x) => x.setAttribute('aria-checked', String(x.dataset.light === m)));
+    const L = LIGHTS[m]; scene.background.set(L.bg); scene.fog.color.set(L.bg); floorBasic.color.set(L.bg);
+    candle.visible = !!L.candle; floor.material = L.candle ? floorLit : floorBasic; groundShadow.visible = !L.candle; groundShadow.material.opacity = L.shadow;
+    sun.intensity = L.sun; sun.color.set(L.sunC); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
+    if (L.candle) { candle.position.set(camera.aspect < .8 ? .85 : 1.5, 0, .75); key.position.set(candle.position.x, .78, candle.position.z); }
+    try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ }
+    if (snap()) render();
   }
+  const snap = () => (manual && !smooth) || reduce; let smooth = false;
 
-  // ---- state and motion
-  let userPanned = false, PAN0 = .28; let sel = -1, hover = -1, opened = false, panX = PAN0, panTarget = PAN0, savedPan = PAN0, camBase = { d: 6, y: .85 };
-  const ui = { title: $('#title'), t1: $('#t1'), t2: $('#t2'), open: $('#open'), back: $('#back'), read: $('#read'), hint, credit: $('#credit'), pick: $('#pick') };
-  BOOKS.forEach((b, i) => { const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = b.title; bt.addEventListener('click', () => select(i)); ui.pick.append(bt); });
+  function go(i, fromUser) { if (mode !== 'shelf' || i < 0 || i >= BOOKS.length) return; sel = i; placeTitles(); $('#credit').textContent = 'Cover: ' + BOOKS[i].art + '.'; if (snap()) { settle(); } void fromUser; }
+  const bookW = BOOKS.map((b) => b.t);
 
+  function layoutTarget(o) {
+    const s = sel, i = o.i, Ts = books[s].T;
+    if (i === s) return { x: 0, y: o.H / 2, z: .85, ry: -.0, rz: 0 };
+    const dir = i < s ? -1 : 1; let x = .5 + .04; const lo = Math.min(i, s) + 1, hi = Math.max(i, s) - 1; for (let j = lo; j <= hi; j++) x += books[j].T + ST; x += o.T / 2;
+    return { x: dir * x, y: o.H / 2, z: -.55, ry: Math.PI / 2, rz: lean(i) * (Math.abs(i - s) === 1 ? 0 : 1) * dir };
+  }
+  let time = 0; const cam = { x: 0, d: 6 };
+  const kk = (r, dt) => (snap() ? 1 : 1 - Math.exp(-r * dt));
   function fit() {
-    const w = canvas.clientWidth, h = canvas.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h;
-    const ext = w / h < .8 ? 1.55 : w / h < 1.3 ? 3.2 : 4.5; // how much shelf to show
-    camBase.d = Math.max(4.4, (ext / 2) / (Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect));
-    camBase.d = Math.min(camBase.d, 12); camBase.y = .78 + (w / h < .8 ? .06 : 0);
-    camera.updateProjectionMatrix();
-    if (!userPanned && sel < 0) { PAN0 = w / h < .8 ? -.42 : .28; panX = panTarget = savedPan = PAN0; }
+    const w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h;
+    const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)); const ext = w / h < .8 ? 1.75 : w / h < 1.3 ? 3.1 : 3.6; const dW = (ext / 2) / (tan * camera.aspect); const dH = (2.75 / 2) / tan; cam.dShelf = Math.min(Math.max(dW, 3.4), Math.max(dH, 3.4) + (w / h < .8 ? 2 : 0)); cam.dShelf = Math.max(dW, dH); cam.dShelf = Math.min(cam.dShelf, 11);
+    cam.dRead = Math.max(((2 * PW * 1.1) / 2) / (tan * camera.aspect), ((PH * 1.12) / 2) / tan); cam.dReadSingle = Math.max((PW * 1.14 / 2) / (tan * camera.aspect), ((PH * 1.12) / 2) / tan);
+    camera.updateProjectionMatrix(); placeTitles();
   }
-  const maxPan = () => 1.4;
-  function select(i) {
-    if (sel === i) return;
-    if (sel < 0) savedPan = panTarget; sel = i; opened = false;
-    panTarget = 0;
-    const b = BOOKS[i]; ui.t1.textContent = b.title; ui.t2.textContent = b.sub && b.sub !== b.who ? b.who + ' \u00b7 ' + b.sub : b.who; ui.title.classList.add('on');
-    ui.credit.textContent = 'Cover: ' + b.art + '.'; ui.hint.classList.add('off');
-    ui.open.hidden = false; ui.back.hidden = false; ui.read.hidden = true; ui.read.href = b.read; ui.open.textContent = 'Open the book';
-    if (snap()) settle();
-  }
-  function deselect() { if (sel < 0) return; sel = -1; opened = false; panTarget = savedPan; ui.title.classList.remove('on'); ui.hint.classList.remove('off'); ui.credit.textContent = ''; ui.open.hidden = ui.back.hidden = ui.read.hidden = true; if (snap()) settle(); }
-  function openBook() { if (sel < 0) return; opened = true; ui.open.hidden = true; ui.read.hidden = false; ui.title.classList.remove('on'); ui.read.focus({ preventScroll: true }); if (snap()) settle(); }
-  ui.open.addEventListener('click', openBook); ui.back.addEventListener('click', () => { if (opened) { opened = false; ui.open.hidden = false; ui.read.hidden = true; ui.title.classList.add('on'); } else deselect(); if (snap()) settle(); });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') { ui.back.click(); } });
-  canvas.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') { hover = Math.min(BOOKS.length - 1, hover + 1); if (sel >= 0) select(hover); e.preventDefault(); }
-    else if (e.key === 'ArrowLeft') { hover = Math.max(0, hover < 0 ? 0 : hover - 1); if (sel >= 0) select(hover); e.preventDefault(); }
-    else if (e.key === 'Enter' || e.key === ' ') { if (sel < 0 && hover >= 0) select(hover); else if (sel >= 0 && !opened) openBook(); e.preventDefault(); }
-  });
-
-  // pointer: tap to choose, drag sideways to slide the shelf on small screens
-  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); let down = null, pointer = { x: 0, y: 0 };
-  const hitsMeshes = []; books.forEach((o) => o.holder.traverse((m) => { if (m.isMesh) hitsMeshes.push(m); }));
-  function pick(ev) { const r = canvas.getBoundingClientRect(); ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); const h = ray.intersectObjects(hitsMeshes, false)[0]; return h ? h.object.userData.book ?? bookOf(h.object) : -1; }
-  const bookOf = (m) => { while (m && m.userData.book === undefined) m = m.parent; return m ? m.userData.book : -1; };
-  canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, pan: panTarget, moved: false }; canvas.setPointerCapture(e.pointerId); });
-  canvas.addEventListener('pointermove', (e) => {
-    pointer.x = (e.clientX / innerWidth) * 2 - 1; pointer.y = (e.clientY / innerHeight) * 2 - 1;
-    if (down) { const dx = e.clientX - down.x; if (Math.abs(dx) > 8) down.moved = true; if (down.moved && sel < 0) { userPanned = true; const per = (Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect * camBase.d * 2) / canvas.clientWidth; panTarget = THREE.MathUtils.clamp(down.pan - dx * per, -.6, maxPan()); } }
-    else if (sel < 0 && e.pointerType === 'mouse') { const h = pick(e); if (h !== hover) { hover = h; canvas.style.cursor = h >= 0 ? 'pointer' : 'default'; if (manual) settle(); } }
-  });
-  canvas.addEventListener('pointerup', (e) => { const d = down; down = null; if (d && !d.moved) { const h = pick(e); if (sel < 0) { if (h >= 0) select(h); } else if (h === sel && !opened) openBook(); else if (h < 0 && !opened) deselect(); } });
-  canvas.addEventListener('wheel', (e) => { if (sel < 0 && Math.abs(e.deltaX) + Math.abs(e.deltaY) > 0) { userPanned = true; panTarget = THREE.MathUtils.clamp(panTarget + (e.deltaX || e.deltaY) * .0025, -.6, maxPan()); e.preventDefault(); } }, { passive: false });
-
-  let smooth = false; const snap = () => (manual && !smooth) || reduce;
-  const kk = (rate, dt) => (snap() ? 1 : 1 - Math.exp(-rate * dt));
-  let time = 0;
+  const camState = { x: 0, y: .86, z: 6, lx: 0, ly: .72, lz: 0, up: 0 };
   function update(dt) {
     time += dt;
-    panX += (panTarget - panX) * kk(5, dt);
-    books.forEach((o) => {
-      const isSel = o.i === sel; let tx = o.home.x, ty = o.home.y, tz = o.home.z, try_ = Math.PI / 2, op = 0, tzr = o.i === 4 ? -.07 : 0;
-      if (o.i === hover && sel < 0) tz += .13;
-      if (isSel) { tx = 0 + panX + (opened && camera.aspect >= .8 ? .5 : 0); ty = o.H / 2 + (opened ? -.02 : -.1); tz = opened ? (camera.aspect < .8 ? 1.3 : 1.35) : (camera.aspect < .8 ? .6 : .95); try_ = opened ? -.04 : -.12; op = opened ? 1 : 0; tzr = 0; }
-      const a = kk(isSel ? 4.2 : 6, dt);
-      o.pos.x += (tx - o.pos.x) * a; o.pos.y += (ty - o.pos.y) * a; o.pos.z += (tz - o.pos.z) * a; o.ry += (try_ - o.ry) * a; o.open += (op - o.open) * kk(3.4, dt);
-      o.holder.position.copy(o.pos); o.holder.rotation.y = o.ry; o.holder.rotation.z += (tzr - o.holder.rotation.z) * a;
-      o.hinge.rotation.y = -o.open * 2.75;
-    });
-    const px = reduce ? 0 : pointer.x * .18, py = reduce ? 0 : pointer.y * .05;
-    camera.position.set(panX + px, camBase.y + .2 - py, camBase.d); camera.lookAt(panX + px * .3, camBase.y - .05, 0);
-    applyLight(kk(4, dt), time);
+    const a = kk(4.6, dt);
+    books.forEach((o) => { const t = layoutTarget(o); const rr = kk(i2r(o), dt); o.x += (t.x - o.x) * a; o.y += (t.y - o.y) * a; o.z += (t.z - o.z) * a; o.ry += (t.ry - o.ry) * rr; o.rz += (t.rz - o.rz) * a; o.holder.position.set(o.x, o.y, o.z); o.holder.rotation.set(0, o.ry, o.rz); });
+    // camera
+    if (mode === 'shelf') { const tx = 0, ty = 1.0, tz = cam.dShelf; camState.x += (tx - camState.x) * a; camState.y += (ty - camState.y) * a; camState.z += (tz - camState.z) * a; camState.lx = camState.x; camState.ly = camera.aspect < .8 ? .55 : .98; camState.lz = 0; camState.up = 0; const px = reduce ? 0 : pointer.x * .12; camera.up.set(0, 1, 0); camera.position.set(camState.x + px, camState.y + 0.1, camState.z); camera.lookAt(camState.lx, camState.ly, camState.lz); }
+    else { const portrait = camera.aspect < .8; const d = portrait ? cam.dReadSingle : cam.dRead; const kb0 = R ? THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1) : 1; const cx = portrait ? (R && R.cur % 2 === 0 ? PW / 2 : -PW / 2) : PW / 2 * (1 - kb0); const b = kk(4, dt); camState.x += (cx - camState.x) * b; camState.y += (d - camState.y) * b; camState.z = 0; camera.up.set(0, 0, -1); camera.position.set(camState.x, camState.y, camState.y * .16); camera.lookAt(camState.x, 0, 0); }
+    // reader animation
+    if (R) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
+    // candle flicker and light
+    if (candle.visible) { const fl = reduce ? 1 : 1 + .06 * Math.sin(time * 11) + .04 * Math.sin(time * 19.3 + 1.7) + .03 * Math.sin(time * 31 + .4); key.intensity = 16 * fl; flame.scale.set(1 + .06 * (fl - 1) * 6, 1 + .22 * (fl - 1) * 6, 1 + .06 * (fl - 1) * 6); glow.material.opacity = .9 * fl; core.scale.setScalar(.55 * (1 + .1 * (fl - 1) * 6)); if (mode === 'reader') { key.position.set(2, 2.6, 1.2); } else key.position.set(candle.position.x, .78, candle.position.z); }
+    if (mode === 'reader' && light === 'candle') key.intensity = 20;
+    sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
+    if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .32; hemi.intensity = L0.hemi * .42; scene.environmentIntensity = L0.env * .3; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
   }
-  function settle() { for (let i = 0; i < 3; i++) update(1); render(); }
+  const i2r = (o) => (o.i === sel ? 3.4 : 5);
+
+  // ---- reader control
+  async function openReader() {
+    if (mode !== 'shelf' || fadeBusy) return; fadeBusy = true; const i = sel;
+    canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
+    await buildReader(i); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
+    floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
+    $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
+    canvas.classList.remove('fade'); fadeBusy = false; updatePager();
+    setTimeout(() => { if (R && R.i === i) { R.thetaT = Math.PI; if (snap()) settle(); } }, snap() ? 0 : 450);
+  }
+  function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
+  function closeReader() {
+    if (mode !== 'reader' || fadeBusy) return; fadeBusy = true; canvas.classList.add('fade');
+    const done = () => { reader.remove(R.group); R.group.traverse((m) => { if (m.geometry) m.geometry.dispose(); }); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
+    if (snap()) done(); else setTimeout(done, 330);
+  }
+  function turn(dir) {
+    if (!R) return; const portrait = camera.aspect < .8; const step = portrait ? 1 : 2; let n = R.cur + dir * step;
+    if (R.thetaT < Math.PI * .5) { if (dir > 0) { R.thetaT = Math.PI; if (snap()) settle(); } return; }
+    n = Math.max(0, Math.min(R.total - 1, n)); if (!portrait && n % 2) n -= 1; R.cur = n; const flipped = Math.floor((n + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < flipped ? Math.PI : 0; }); updatePager(); if (snap()) settle();
+  }
+  function updatePager() { if (!R) return; const p = $('#pager'); const portrait = camera.aspect < .8; const a = R.cur - 1, b = R.cur; p.textContent = R.cur <= 1 ? BOOKS[R.i].title : (portrait ? 'Page ' + (R.cur - 1) : 'Pages ' + Math.max(1, a) + '\u2013' + Math.min(R.total - 2, b)); }
+  function settle() { for (let i = 0; i < 4; i++) update(1); render(); }
   function render() { renderer.render(scene, camera); }
 
-  fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas);
+  // ---- input
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); const pointer = { x: 0, y: 0 }; let down = null; let wheelAcc = 0, wheelT = 0;
+  const meshes = []; books.forEach((o) => o.holder.traverse((m) => { if (m.isMesh) meshes.push(m); }));
+  const bookOf = (m) => { while (m && m.userData.book === undefined) m = m.parent; return m ? m.userData.book : -1; };
+  function pick(ev) { const r = canvas.getBoundingClientRect(); ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); const h = ray.intersectObjects(meshes, false)[0]; return h ? bookOf(h.object) : -1; }
+  canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointermove', (e) => { pointer.x = (e.clientX / innerWidth) * 2 - 1; pointer.y = (e.clientY / innerHeight) * 2 - 1; if (mode === 'shelf' && e.pointerType === 'mouse' && !down) { const h = pick(e); canvas.style.cursor = h >= 0 ? 'pointer' : 'default'; } });
+  canvas.addEventListener('pointerup', (e) => {
+    const d = down; down = null; if (!d) return; const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) { if (mode === 'shelf') go(sel + (dx < 0 ? 1 : -1)); else turn(dx < 0 ? 1 : -1); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (mode === 'shelf') { const h = pick(e); if (h === sel) openReader(); else if (h >= 0) go(h); }
+    else { const r = canvas.getBoundingClientRect(); turn(e.clientX - r.left > r.width / 2 ? 1 : -1); }
+  });
+  canvas.addEventListener('wheel', (e) => { const v = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY; if (!v) return; e.preventDefault(); wheelAcc += v; const now = performance.now(); if (now - wheelT < 350) return; if (Math.abs(wheelAcc) > 30) { const dir = wheelAcc > 0 ? 1 : -1; wheelAcc = 0; wheelT = now; if (mode === 'shelf') go(sel + dir); else turn(dir); } }, { passive: false });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('#lightmenu').hidden || !listmenu.hidden) { toggleMenu($('#lightmenu'), $('#lampbtn'), false); toggleMenu(listmenu, $('#listbtn'), false); } else closeReader(); return; } if (e.target.closest && e.target.closest('.menu')) return; if (e.key === 'ArrowRight') { mode === 'shelf' ? go(sel + 1) : turn(1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { mode === 'shelf' ? go(sel - 1) : turn(-1); e.preventDefault(); } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === canvas && mode === 'shelf') { openReader(); e.preventDefault(); } });
+  $('#prev').addEventListener('click', () => go(sel - 1)); $('#next').addEventListener('click', () => (mode === 'shelf' ? go(sel + 1) : turn(1)));
+  $('#closebtn').addEventListener('click', closeReader);
+
+  // ---- go
+  try { const m = localStorage.getItem('bc-shelf-light'); if (m && LIGHTS[m] && !q.get('light')) light = m; } catch (e) { /* ignore */ }
+  if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
+  fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas); setLight(light);
+  // start composed, with the neighbours already tucked
+  sel = Math.min(BOOKS.length - 1, Math.max(0, +(q.get('book') || 3))); books.forEach((o) => { const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = 'Cover: ' + BOOKS[sel].art + '.';
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
-  window.__shelf = { smooth: (v) => { smooth = v; }, select, openBook, deselect, setMode, books, update, render, settle, stats, setPan: (x) => { panTarget = panX = x; }, renderer, THREE };
-  hint.textContent = 'Choose a book';
-  if (q.get('book') !== null && BOOKS[+q.get('book')]) { select(+q.get('book')); if (q.has('open')) openBook(); }
+  window.__shelf = { smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
+  if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }
   if (manual) { settle(); return; }
-  let last = performance.now(), run = true;
-  document.addEventListener('visibilitychange', () => { run = !document.hidden; last = performance.now(); if (run) requestAnimationFrame(loop); });
-  function loop(now) {
-    if (!run) return; const dt = Math.min(.05, (now - last) / 1000); last = now;
-    const s = performance.now(); update(dt); render(); stats.ms += performance.now() - s; stats.frames++;
-    requestAnimationFrame(loop);
-  }
+  let last = performance.now(), run = true; document.addEventListener('visibilitychange', () => { run = !document.hidden; last = performance.now(); if (run) requestAnimationFrame(loop); });
+  function loop(now) { if (!run) return; const dt = Math.min(.05, (now - last) / 1000); last = now; const s = performance.now(); update(dt); render(); stats.ms += performance.now() - s; stats.frames++; requestAnimationFrame(loop); }
   requestAnimationFrame(loop);
 }

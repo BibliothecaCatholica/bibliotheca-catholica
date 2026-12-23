@@ -510,7 +510,7 @@ def page_lines(obj):
             if text:
                 out.append({'x': min(b[0] for b in bx), 'x2': max(b[2] for b in bx), 'top': min(b[3] for b in bx),
                             'y': max(b[1] for b in bx), 'h': statistics.median(b[1] - b[3] for b in bx),
-                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i})
+                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i, 'cut': (('L' if bx is parts[0][0] else 'R') if len(parts) == 2 else None)})
     if (os.environ.get('BIB_ORDER') != '0'):  # scan stamps and the Internet Archive colophon are not printed text of the book
         out = [l for l in out if not re.search(r'(?i)digiti[sz]ed\s+by\s+the\s+internet|archive\.org/details|^\W*in\s+20\d\d\s+with\s+funding\s+from', l['text'])]
     if (os.environ.get('BIB_ORDER') != '0') and len(out) > 2:
@@ -532,10 +532,10 @@ def page_lines(obj):
             if ok:
                 new_, seg = [], []
                 def flush():
-                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), l['x'] >= gx_, l['y']))  # a page number at the top stays first
+                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), (l['cut'] == 'R') if l.get('cut') else l['x'] >= gx_, l['y']))  # a page number at the top stays first
                     new_.extend(seg); seg.clear()
                 for l in sorted(out, key=lambda l: l['y']):
-                    if l['x'] < gx_ < l['x2']:
+                    if l['x'] < gx_ < l['x2'] and not l.get('cut'):
                         flush(); new_.append(l)
                     else:
                         seg.append(l)

@@ -1169,6 +1169,15 @@ class TwoColumnPages(unittest.TestCase):
         got = [l['text'] for l in T.page_lines(self._page(rows))]
         self.assertIn('THE WHOLE WIDTH OF THE PAGE SET AS ONE LINE OF ORDINARY PROSE WITH NO COLUMN AT ALL IN IT HERE', got)
 
+    def test_percival_ephesus_leaf_238_real_page(self):
+        """The real archive.org page object (Percival, leaf 238): the left column's last lines run across both columns as single
+        lines. The left halves must read straight on from the left column, and the right halves from the right column."""
+        import xml.etree.ElementTree as ET
+        obj = ET.parse(str(Path(__file__).parent / 'fixtures' / 'percival-leaf-238-page-object.xml')).getroot()
+        txt = ' '.join(l['text'] for l in T.page_lines(obj))
+        self.assertIn('suffered no injustice at my hands, but have been exposed by me only to their profit', txt)
+        self.assertIn('But this we shall ac- complisli most excellently if we shall turn over the words of the holy Fathers', txt)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-24574-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/loss-and-gain-pg-24574-r2.4271698848cc.epub"
+  },
+  "fringe": false,
+  "slug": "loss-and-gain-pg-24574-r2.4271698848cc",
+  "title": "Loss and Gain: The Story of a Convert",
+  "author": "John Henry Newman",
+  "year": 1893,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-24574-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "loss-and-gain",
+  "editionId": "pg-24574-r2",
+  "hostedEditionId": "pg-24574-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/loss-and-gain-pg-24574-r2.4271698848cc.epub",
+    "bytes": 951024,
+    "sha256": "4271698848ccdab1fc3160e5da4dec465a9959b66dcddb06e933c6bec7164885",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/loss-and-gain-pg-24574-r2.4271698848cc.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/loss-and-gain-pg-24574-r2.4271698848cc.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 951024,
+     "sha256": "4271698848ccdab1fc3160e5da4dec465a9959b66dcddb06e933c6bec7164885",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 283,
+  "batch": "batch-1"
+ },
+ "seq": 281
+}

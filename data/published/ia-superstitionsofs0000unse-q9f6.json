@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "6ae9a39910f104c3077094d5fbe1a537014b7c3fa74beecf1cb26d391a770a2d",
+  "key": "pdf/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.5978b9fbe4fe.pdf",
+  "sha256": "5978b9fbe4fe934c107c9ec9c6fedc486fb2c3c151d83505534ffe08fd7d0ddd",
+  "size": 509985,
+  "url": "https://files.bibliothecacatholica.com/pdf/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.5978b9fbe4fe.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "superstitionsofs0000unse_q9f6",
+   "url": "https://archive.org/details/superstitionsofs0000unse_q9f6"
+  },
+  "fringe": false,
+  "slug": "ia-superstitionsofs0000unse-q9f6",
+  "title": "The Superstitions of the Sceptic",
+  "author": "G. K. Chesterton",
+  "year": 1925,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1925, before 1931",
+  "readGate": "hosted",
+  "workId": "superstitions-of-the-sceptic",
+  "editionId": "ia-superstitionsofs0000unse-q9f6",
+  "hostedEditionId": "ia-superstitionsofs0000unse-q9f6",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-superstitionsofs0000unse-q9f6.pdf",
+    "bytes": 2677400,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/superstitionsofs0000unse_q9f6/superstitionsofs0000unse_q9f6.pdf",
+    "sourceSha1": "52d753befa04c37d718dec9f2794e452c4f0690b",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-superstitionsofs0000unse-q9f6.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 2677400,
+     "sha256": "3c67d73fb5722661cf3aa50b94c3c5407699a7f3905c4c37c8c9a335ca687fc3",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 141047566,
+  "servers": [
+   "ia601801.us.archive.org",
+   "ia801801.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 3,
+  "batch": "batch-1"
+ },
+ "seq": 2
+}

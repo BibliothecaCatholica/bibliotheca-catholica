@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-fivebooksofsiren42iren",
+   "url": "https://bibliothecacatholica.com/downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0.epub"
+  },
+  "fringe": false,
+  "slug": "irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0",
+  "title": "Against Heresies",
+  "author": "Irenaeus of Lyons",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-fivebooksofsiren42iren (data/library.json)",
+  "readGate": "hosted",
+  "workId": "irenaeus-against-heresies",
+  "editionId": "ia-fivebooksofsiren42iren",
+  "hostedEditionId": "ia-fivebooksofsiren42iren",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0.epub",
+    "bytes": 1503563,
+    "sha256": "d01d23bba6f0a9d0068a21655dd9abc4b20c412cb49401ef621ac5037103b283",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/irenaeus-against-heresies-ia-fivebooksofsiren42iren.d01d23bba6f0.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 1503563,
+     "sha256": "d01d23bba6f0a9d0068a21655dd9abc4b20c412cb49401ef621ac5037103b283",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 312,
+  "batch": "batch-1"
+ },
+ "seq": 310
+}

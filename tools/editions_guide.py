@@ -118,7 +118,7 @@ def html():
         'each carrying the credit line. The EPUB is checked with EPUBCheck when it is built.</p></li>'
         '</ol></section>'
         '<section class="guide-section"><h2>Our editions are not all made the same way</h2>'
-        '<p>The credit line on each book tells you which kind it is.</p>'
+        '<p>The credit line on each book tells you which kind it is. This is our general standard. Where a book differs, its own notes say so.</p>'
         '<ul>'
         '<li><strong>Transcribed from a scan</strong> (' + _tens(k['transcribed']) + ' editions): made the way this page describes, from a named printing.</li>'
         '<li><strong>Prepared from another text</strong> (' + _tens(k['prepared_checked'] + k['prepared']) + ' editions): a text from Project Gutenberg or a similar source that we structured for reading. Where the credit says &ldquo;checked against&rdquo; a printing, the text was compared word by word with a dated scan of that printing and agreed at 95% or better. The comparison is a measure of agreement, not a proofread.</li>'

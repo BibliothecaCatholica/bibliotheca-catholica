@@ -348,8 +348,23 @@ WORK_IDS = {
  'dante':['divine-comedy'], 'betrothed':['betrothed'],
  'lordworld':['lord-world'], 'hopkins':['hopkins-poems']
 }
+# Hosted copies a guide offers as "Read here" only (December 2026). Kept apart from workIds on purpose:
+# tools/build_print_editions.py puts a guide's print picks, with their affiliate links, on every workIds work page,
+# and adding affiliate links is an owner decision. The reader pages read both (scripts/guides.js, build_static.py).
+HOSTED_IDS = {
+ 'apfathers':['apostolic-fathers'], 'cityofgod':['city-of-god'], 'summa':['summa-theologiae'],
+ 'devout':['introduction-to-the-devout-life'],
+ 'johncross':['dark-night-of-the-soul', 'ascent-of-mount-carmel'], 'teresa':['interior-castle'],
+ 'spiritualcombat':['spiritual-combat'], 'truedevotion':['true-devotion-to-the-blessed-virgin'],
+}
+# The Bible is 73 works, so its guide points to the reading room shelf instead of listing each book.
+HOSTED_SHELF = {'bible':'Scripture & Liturgy'}
 for work in W:
     work['workIds'] = WORK_IDS.get(work['id'], [])
+    if work['id'] in HOSTED_IDS:
+        work['hostedIds'] = HOSTED_IDS[work['id']]
+    if work['id'] in HOSTED_SHELF:
+        work['hostedShelf'] = HOSTED_SHELF[work['id']]
     if work['id'] == 'teresa':
         work['related'] = [work['free'].pop()]
     elif work['id'] == 'exercises':
@@ -366,7 +381,7 @@ for work in W:
     elif work['id'] == 'summa':
         work['free'].append(('Summa Theologica (CCEL)', CC+'aquinas/summa'))
     if work.get('multi') or work['id'] in ('apfathers','johncross','fatherbrown','ckaquinas','belloc'):
-        work['readingNote'] = 'This shelf covers more than one work. Each online link identifies the particular title available; it may not include the whole collection.'
+        work['readingNote'] = 'This guide covers more than one work. Each online link identifies the particular title available; it may not include the whole collection.'
 
 # Additional free reading editions verified during the collection audit.
 for work in W:

@@ -1,0 +1,60 @@
+{
+ "pdf": {
+  "epubSha256": "c3bc9e796cf8237dc3174f6f06a3f950f1a76b6632ea3e47c7deb02e3e139b82",
+  "key": "pdf/fichter-james-laynez-ia-jameslaynezjesui00fich.fc2502ed6d8d.pdf",
+  "sha256": "fc2502ed6d8da2c1dd93f936bd0a17c545ba04abfa476b0ac9f9ed88becb1945",
+  "size": 2260928,
+  "url": "https://files.bibliothecacatholica.com/pdf/fichter-james-laynez-ia-jameslaynezjesui00fich.fc2502ed6d8d.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "jameslaynezjesui00fich",
+   "url": "https://archive.org/details/jameslaynezjesui00fich"
+  },
+  "fringe": false,
+  "slug": "ia-jameslaynezjesui00fich",
+  "title": "James Laynez, Jesuit",
+  "author": "Joseph H. Fichter",
+  "year": 1944,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-jameslaynezjesui00fich rightsEvidence",
+  "readGate": "hosted",
+  "workId": "fichter-james-laynez",
+  "editionId": "ia-jameslaynezjesui00fich",
+  "hostedEditionId": "ia-jameslaynezjesui00fich",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-jameslaynezjesui00fich.pdf",
+    "bytes": 29745173,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/jameslaynezjesui00fich/jameslaynezjesui00fich.pdf",
+    "sourceSha1": "1c1a7b257723d7fa45176ebc96f852c7645177b6",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-jameslaynezjesui00fich.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 29745173,
+     "sha256": "0a9aa8f464c6319e41581ba5ab0bf9c2ef78614e7658a65aaa4574f298386ffb",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 694876107,
+  "servers": [
+   "ia601903.us.archive.org",
+   "ia801903.us.archive.org"
+  ],
+  "readGateScore": 99.57,
+  "readGateNote": "hand pass on draft PR #164 (Hosting: Micah to approve); HOLDS records the raw 99.02%",
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 28,
+  "batch": "batch-1"
+ },
+ "seq": 27
+}

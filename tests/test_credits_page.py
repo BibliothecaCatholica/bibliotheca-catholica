@@ -19,8 +19,9 @@ class CreditsPage(unittest.TestCase):
         self.assertIn('<h1>Sources and credits</h1>', CREDITS)
         self.assertEqual(PAGE.count('G-HFG445Y1LT'), R('about/index.html').count('G-HFG445Y1LT'))  # one GA4 tag, as on every page
         self.assertIn('<loc>https://bibliothecacatholica.com/credits/</loc>', R('sitemap.xml'))
-        for p in ('index.html', 'about/index.html', 'credits/index.html'):
-            self.assertIn('<a href="/credits/">Sources &amp; credits</a>', R(p), p)
+        for p in ('index.html', 'about/index.html', 'credits/index.html'):  # one footer link for the pair (December 22, 2026)
+            self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>', R(p), p)
+        self.assertIn('<a href="/credits/">Sources and credits</a>', main(R('licensing/index.html')))
         self.assertIn("if(path==='credits')return true;", R('app.js'))  # the app keeps the static page as the view
         self.assertNotIn('—', ''.join(re.findall(r"'([^']*)'", R('tools/credits_page.py'))))  # our copy: no em-dashes
 

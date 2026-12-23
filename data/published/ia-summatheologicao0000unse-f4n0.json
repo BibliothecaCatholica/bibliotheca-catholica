@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "summatheologicao0000unse_f4n0",
+   "url": "https://archive.org/details/summatheologicao0000unse_f4n0"
+  },
+  "fringe": false,
+  "slug": "ia-summatheologicao0000unse-f4n0",
+  "title": "Summa Theologiae",
+  "author": "Thomas Aquinas",
+  "year": 1922,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1922, before 1931",
+  "readGate": "hosted",
+  "workId": "summa-theologiae",
+  "editionId": "ia-summa-supplement",
+  "hostedEditionId": "ia-summa-supplement",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-summatheologicao0000unse-f4n0.pdf",
+    "bytes": 13018602,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/summatheologicao0000unse_f4n0/summatheologicao0000unse_f4n0.pdf",
+    "sourceSha1": "68f7b25144e650c5ace07d5d6ad30f431aada0c1",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-summatheologicao0000unse-f4n0.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 13018602,
+     "sha256": "5e375be1b264b1b005997c04b6d64a1e00babc98ed388593d3ef76087c9a390d",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 524513412,
+  "servers": [
+   "ia803204.us.archive.org",
+   "ia903204.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 17,
+  "batch": "batch-1"
+ },
+ "seq": 16
+}

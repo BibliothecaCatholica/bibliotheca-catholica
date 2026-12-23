@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "resurrectionofro0000gilb",
+   "url": "https://archive.org/details/resurrectionofro0000gilb"
+  },
+  "fringe": false,
+  "slug": "ia-resurrectionofro0000gilb",
+  "title": "The Resurrection of Rome",
+  "author": "G. K. Chesterton",
+  "year": 1930,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1930, before 1931",
+  "readGate": "hosted",
+  "workId": "resurrection-of-rome",
+  "editionId": "ia-resurrectionofro0000gilb-r2-ocr2",
+  "hostedEditionId": "ia-resurrectionofro0000gilb-r2-ocr2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-resurrectionofro0000gilb.pdf",
+    "bytes": 12960888,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/resurrectionofro0000gilb/resurrectionofro0000gilb.pdf",
+    "sourceSha1": "35b81ec0a062a126bcca8af07df5e05e08ff1000",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-resurrectionofro0000gilb.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 12960888,
+     "sha256": "19094de1a62edce1d94c65f78f9a1295dde1638902710da95eb32cc4bef839d9",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 649288655,
+  "servers": [
+   "ia803209.us.archive.org",
+   "ia903209.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 16,
+  "batch": "batch-1"
+ },
+ "seq": 15
+}

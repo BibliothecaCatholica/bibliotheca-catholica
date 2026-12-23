@@ -124,7 +124,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
-                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
+                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'ia-coward00bens-0'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
@@ -243,6 +243,14 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
+                  # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
+                  ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
+                  ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Luke's Gospel (ia-thegreatcommenta04lapiuoft), 24 parts.
+                  ('lapide-luke', 'ia-thegreatcommenta04lapiuoft'),
+                  # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
+                  ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft'),
                   # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r3), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.

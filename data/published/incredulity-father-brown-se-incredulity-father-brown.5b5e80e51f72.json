@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "se-incredulity-father-brown",
+   "url": "https://bibliothecacatholica.com/downloads/epub/incredulity-father-brown-se-incredulity-father-brown.5b5e80e51f72.epub"
+  },
+  "fringe": false,
+  "slug": "incredulity-father-brown-se-incredulity-father-brown.5b5e80e51f72",
+  "title": "The Incredulity of Father Brown",
+  "author": "G. K. Chesterton",
+  "year": 1926,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition se-incredulity-father-brown (data/library.json)",
+  "readGate": "hosted",
+  "workId": "incredulity-father-brown",
+  "editionId": "se-incredulity-father-brown",
+  "hostedEditionId": "se-incredulity-father-brown",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/incredulity-father-brown-se-incredulity-father-brown.5b5e80e51f72.epub",
+    "bytes": 598850,
+    "sha256": "5b5e80e51f72a6effab38ea3bd9be9ef4cb76476ea458b4fbe6b80c8642ac4db",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/incredulity-father-brown-se-incredulity-father-brown.5b5e80e51f72.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/incredulity-father-brown-se-incredulity-father-brown.5b5e80e51f72.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 598850,
+     "sha256": "5b5e80e51f72a6effab38ea3bd9be9ef4cb76476ea458b4fbe6b80c8642ac4db",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 234,
+  "batch": "batch-1"
+ },
+ "seq": 232
+}

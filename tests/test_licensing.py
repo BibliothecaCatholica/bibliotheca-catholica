@@ -35,7 +35,7 @@ class Licensing(unittest.TestCase):
         self.assertNotIn('We host only works published before 1931',m)
         self.assertNotIn('public-domain editions published before 1931',main(R('index.html')))
         self.assertNotIn('Our rule is to host only texts first published before 1931',m)
-        self.assertIn('Unknown rights fail closed',m)
+        self.assertIn('When we cannot confirm a book’s rights, we do not host it',m)
     def test_wikipedia_credit_on_author_pages(self):
         # Rule 11 (owner, November 15, 2026): the author page shows a small "Text credit" link; the full attribution
         # (article link, "shortened", CC BY-SA 4.0 and its link) is the author's entry on /credits/.

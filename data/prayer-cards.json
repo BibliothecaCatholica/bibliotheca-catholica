@@ -1,0 +1,123 @@
+{
+  "_note": "Saint prayer cards: a museum painting on the front, a short prayer on the back, printed free from the browser. Rules: open-license museum art (CC0 or public domain), one large figure in the dark Spanish and Dutch manner, and a prayer copied exactly from a named source, never composed. Add a card with an entry here and its image at assets/prayer-cards/<saintId>.webp (900x1260, 5:7). Order is display order. Optional prayer fields: workId (a hosted work the words come from), note.",
+  "cards": [
+    {
+      "id": "peter-the-apostle",
+      "saintId": "peter-the-apostle",
+      "name": "Peter",
+      "art": {
+        "title": "Penitent Saint Peter",
+        "artist": "Jusepe de Ribera",
+        "date": "about 1630",
+        "medium": "painting",
+        "holder": "Art Institute of Chicago",
+        "accession": "1993.60",
+        "license": "Public domain",
+        "url": "https://www.artic.edu/artworks/120172",
+        "alt": "Saint Peter, an old man in an ochre cloak, looks up with clasped hands against a black ground."
+      },
+      "prayer": {
+        "kind": "Words of the saint",
+        "lines": [
+          "Lord, thou knowest all things: thou knowest that I love thee."
+        ],
+        "source": "Gospel of John 21:17, Douay-Rheims",
+        "workId": "gospel-of-john-douay-rheims",
+        "note": "Peter's answer to Christ, in the Douay-Rheims text hosted here. It is his own words, not a formal prayer."
+      }
+    },
+    {
+      "id": "francis-of-assisi",
+      "saintId": "francis-of-assisi",
+      "name": "Francis",
+      "art": {
+        "title": "Saint Francis",
+        "artist": "Peter Paul Rubens",
+        "date": "about 1615",
+        "medium": "painting",
+        "holder": "Art Institute of Chicago",
+        "accession": "1983.372",
+        "license": "Public domain",
+        "url": "https://www.artic.edu/artworks/100342",
+        "alt": "Saint Francis in a grey habit holds a small crucifix to his breast, with a stormy sky behind him."
+      },
+      "prayer": {
+        "kind": "His own prayer",
+        "lines": [
+          "Most high, omnipotent, good Lord,",
+          "To Thee be praise, glory, honour and benediction,",
+          "To thee alone, most Highest, are they due;",
+          "There is no man who worthily may name Thee."
+        ],
+        "source": "The Praise of Creatures, first stanza, in The Mirror of Perfection (1902 translation)",
+        "workId": "mirror-of-perfection",
+        "note": "The hosted Mirror of Perfection prints the canticle as running text; the line breaks here are added and the words are unchanged. The book is ascribed to Brother Leo."
+      }
+    },
+    {
+      "id": "aquinas-before-mass",
+      "saintId": "thomas-aquinas",
+      "name": "Thomas Aquinas",
+      "title": "Prayer before Holy Communion",
+      "art": {
+        "title": "The Supper at Emmaus (detail)",
+        "artist": "Diego Velázquez",
+        "date": "about 1622 to 1623",
+        "medium": "painting",
+        "holder": "The Metropolitan Museum of Art",
+        "accession": "14.40.631",
+        "license": "CC0",
+        "url": "https://www.metmuseum.org/art/collection/search/437871",
+        "alt": "Christ in a red robe at table, his wounded hand showing, lit from the left against a dark ground.",
+        "detail": true
+      },
+      "prayer": {
+        "kind": "Before Mass",
+        "attribution": "Attributed to Saint Thomas Aquinas",
+        "lines": [
+          "Almighty and everlasting God, behold I draw near to the Sacrament of Thine only-begotten Son our Lord Jesus Christ; and I come, as one sick, to the Physician of life; unclean, to the Fountain of mercy; blind, to the Light of eternal glory; poor and needy, to the Lord of heaven and earth.",
+          "And I ask, that, in the abundance of Thine infinite goodness, Thou wouldest vouchsafe to heal mine infirmity, wash mine uncleanness, enlighten my blindness, enrich my poverty, and clothe my nakedness: that I may receive the Bread of Angels, the King of kings and the Lord of lords with such reverence and humility, such contrition and devotion, such piety and faith, such purpose and intention, as will most conduce to the salvation of my soul.",
+          "Grant me to receive, I beseech Thee, not only the Sacrament of the Body and Blood of the Lord, but also the reality and the virtue of the Sacrament.",
+          "O most gracious God, grant that I may so receive the Body of Thine only-begotten Son our Lord Jesus Christ which He took from the Virgin Mary, as to attain to be incorporated into His mystical body, and numbered among its members. O most loving Father, grant that I may one day see face to face and for evermore, Him, whom now veiled, I, a pilgrim, purpose to receive on my way, and who with Thee liveth and reigneth in the unity of the Holy Ghost God, world without end. Amen."
+        ],
+        "paragraphs": true,
+        "source": "The Roman Missal (R. & T. Washbourne, London, 1910), p. lvii",
+        "note": "Printed in the Roman Missal of 1910 without a name. The Missale Romanum of 1922 prints the Latin under the heading \"Oratio S. Thomae Aquinatis\", so the prayer is attributed to him, not proved to be his. The painting is a detail of The Supper at Emmaus."
+      },
+      "caption": "BEFORE MASS",
+      "pdf": "/assets/prayer-cards/aquinas-mass-prayer-cards-letter.pdf"
+    },
+    {
+      "id": "aquinas-after-mass",
+      "saintId": "thomas-aquinas",
+      "name": "Thomas Aquinas",
+      "title": "Thanksgiving after Holy Communion",
+      "art": {
+        "title": "The Supper at Emmaus (detail)",
+        "artist": "Diego Velázquez",
+        "date": "about 1622 to 1623",
+        "medium": "painting",
+        "holder": "The Metropolitan Museum of Art",
+        "accession": "14.40.631",
+        "license": "CC0",
+        "url": "https://www.metmuseum.org/art/collection/search/437871",
+        "alt": "An old man at table looks up in recognition beside a younger man seen from behind, in dim side light.",
+        "detail": true
+      },
+      "prayer": {
+        "kind": "After Mass",
+        "attribution": "Attributed to Saint Thomas Aquinas",
+        "lines": [
+          "I give Thee thanks, Holy Lord, Father Almighty, Everlasting God, who without any merit of mine, but in the pure condescension of Thy mercy, hast vouchsafed to feed me, Thine unworthy servant, with the precious Body and Blood of Thy Son our Lord Jesus Christ.",
+          "And I humbly entreat Thee that this holy Communion may not be to me a cause for punishment, but an intercession for pardon. May it be to me the armour of faith, and the shield of good will: the blunting and extermination of all vices and evil desires; an increase of charity and patience, of humility and obedience, and of every virtue; a sure defence against the snares of all enemies, visible and invisible; a quieting of all undue cravings of mind and body; and a cleaving to Thee, the true and only God; and the happy consummation of my end.",
+          "And I pray that Thou wouldest vouchsafe to bring me, a sinner, to that unspeakable Banquet, wherein with Thy Son and the Holy Ghost, Thou art to Thy Saints true light, full contentment, everlasting joy, and perfect happiness. Through the same Christ our Lord. Amen."
+        ],
+        "paragraphs": true,
+        "source": "The Roman Missal (R. & T. Washbourne, London, 1910), pp. lvii to lviii",
+        "note": "Printed in the Roman Missal of 1910 without a name. The Missale Romanum of 1922 prints the Latin under the heading \"Oratio S. Thomae Aquinatis\", so the prayer is attributed to him, not proved to be his. The painting is a detail of The Supper at Emmaus."
+      },
+      "caption": "AFTER MASS",
+      "pdf": "/assets/prayer-cards/aquinas-mass-prayer-cards-letter.pdf"
+    }
+  ]
+}

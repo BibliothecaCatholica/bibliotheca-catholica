@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-superstitionsofs0000unse-q9f6",
+   "url": "https://bibliothecacatholica.com/downloads/epub/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.6ae9a39910f1.epub"
+  },
+  "fringe": false,
+  "slug": "superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.6ae9a39910f1",
+  "title": "The Superstitions of the Sceptic",
+  "author": "G. K. Chesterton",
+  "year": 1925,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-superstitionsofs0000unse-q9f6 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "superstitions-of-the-sceptic",
+  "editionId": "ia-superstitionsofs0000unse-q9f6",
+  "hostedEditionId": "ia-superstitionsofs0000unse-q9f6",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.6ae9a39910f1.epub",
+    "bytes": 213129,
+    "sha256": "6ae9a39910f104c3077094d5fbe1a537014b7c3fa74beecf1cb26d391a770a2d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.6ae9a39910f1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/superstitions-of-the-sceptic-ia-superstitionsofs0000unse-q9f6.6ae9a39910f1.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 213129,
+     "sha256": "6ae9a39910f104c3077094d5fbe1a537014b7c3fa74beecf1cb26d391a770a2d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 137,
+  "batch": "batch-1"
+ },
+ "seq": 135
+}

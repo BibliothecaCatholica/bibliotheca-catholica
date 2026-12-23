@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "807ab7792a706bcde4bae1d8f26cf3dd27b3d9d5cdbf98bd40aa9ad9524723c2",
+  "key": "pdf/sword-of-wood-pga-0900731.7bcd9142f466.pdf",
+  "sha256": "7bcd9142f46695eefdb9f4e7a20621bafba0666afaa3b02f012d9d91e416a5dc",
+  "size": 212533,
+  "url": "https://files.bibliothecacatholica.com/pdf/sword-of-wood-pga-0900731.7bcd9142f466.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "pdf-print",
+   "id": "pga-0900731",
+   "url": "https://gutenberg.net.au/ebooks09/0900731h.html"
+  },
+  "fringe": false,
+  "slug": "pga-0900731",
+  "title": "The Sword of Wood",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0900731 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "sword-of-wood",
+  "editionId": "pga-0900731",
+  "hostedEditionId": "pga-0900731",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/pga-0900731.pdf",
+    "bytes": 421087,
+    "sha256": "7125e5db75459714fe08ba9596a1ba4d2650bfb5a8ae07e7d2bec878ad7390d6",
+    "sourceUrl": null,
+    "localPath": "data/sources/pdf-prints/pga-0900731.pdf",
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/pga-0900731.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 421087,
+     "sha256": "7125e5db75459714fe08ba9596a1ba4d2650bfb5a8ae07e7d2bec878ad7390d6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "the source PDF a hosted text was imported from; kept in git as provenance, mirrored here",
+  "priority": 191,
+  "batch": "batch-1"
+ },
+ "seq": 189
+}

@@ -71,6 +71,7 @@ class SEO(unittest.TestCase):
                 j=json.loads(x);self.assertEqual(j['@context'],'https://schema.org',r)
                 if j['@type']=='BreadcrumbList':
                     self.assertEqual(j['itemListElement'][0]['item'],SITE);self.assertEqual(j['itemListElement'][-1]['item'],p.canon[0],r)
+                if j['@type']=='Person' and r.startswith('saints/'):continue  # checked against data/saints.json in the saint test below
                 if j['@type']=='Person':
                     a=hub[r.split('/')[1]];self.assertEqual(j['name'],a['name'])
                     if 'birthDate' in j:self.assertEqual(int(j['birthDate']),a['born'])
@@ -113,4 +114,51 @@ class SEO(unittest.TestCase):
         for r in PAGES:
             if r.startswith('author/'):
                 s=(ROOT/r).read_text();self.assertNotRegex(s[s.index('<main'):s.index('</main>')],r'isidore\.co/CalibreLibrary/')
+    # --- December 22, 2026: titles and descriptions fixed at the source (tools/build_static.py; app.js keeps them at runtime) ---
+    def test_work_descriptions_do_not_repeat_the_author(self):
+        # the live defect was "Augustine of Hippo Augustine looks back ...": the author link's text glued to the summary by app.js
+        p=PARSED['work/confessions/index.html'];d=p.meta['description'][0]
+        self.assertTrue(d.startswith('Confessions by Augustine of Hippo: Augustine looks back'),d)
+        self.assertNotIn('Augustine of Hippo Augustine',d)
+        for r,q in PARSED.items():
+            if r.startswith('work/') and r.count('/')==2:self.assertNotRegex(q.meta['description'][0],r'^(.{4,40}?) \1\b',r)
+    def test_library_description_is_a_clean_sentence(self):
+        d=PARSED['library/index.html'].meta['description'][0]
+        self.assertNotIn('Choose a reading path',d);self.assertRegex(d,r'[.!?]$')
+    def test_saint_pages_describe_from_structured_fields_and_carry_person_jsonld(self):
+        sd={x['id']:x for x in json.loads((ROOT/'data/saints.json').read_text())['saints']}
+        pages=[r for r in PAGES if re.fullmatch(r'saints/[a-z0-9-]+/index\.html',r) and r.split('/')[1] in sd and sd[r.split('/')[1]]['tier']>1]
+        self.assertGreaterEqual(len(pages),40)
+        for r in pages:
+            x=sd[r.split('/')[1]];p=PARSED[r];d=p.meta['description'][0]
+            for bad in('From the title on Vatican News','Roman Martyrology','Saint of the day'):self.assertNotIn(bad,d,r)
+            self.assertTrue(d.startswith(x['name']),r);self.assertNotRegex(d,'[\u2013\u2014]',r);self.assertRegex(d,r'[.!?]$',r)
+            for v in x['feasts']['vatican_news']:self.assertIn(str(int(v['date'][3:])),d,r)
+            j=[json.loads(t) for t in p.ld];types=[y['@type'] for y in j]
+            self.assertIn('BreadcrumbList',types,r)
+            if x['kind']!='person':self.assertNotIn('Person',types,r);continue
+            per=j[types.index('Person')];self.assertEqual(per['name'],x['name']);self.assertEqual(per['url'],SITE+'saints/'+x['id']+'/')
+            self.assertEqual(per['sameAs'],[x['wikidata']])
+            if 'birthDate' in per:  # only when the record holds both years and the saint carries no tradition flag
+                self.assertEqual((int(per['birthDate']),int(per['deathDate'])),(x['born']['year'],x['died']['year']));self.assertFalse(x['historicity'] and x['historicity'].get('flag'))
+        agnes=[json.loads(t) for t in PARSED['saints/agnes-of-rome/index.html'].ld]
+        self.assertEqual([y for y in agnes if y['@type']=='Person'][0]['birthDate'],'0291')
+        self.assertEqual([y['@type'] for y in [json.loads(t) for t in PARSED['saints/barbara/index.html'].ld] if y['@type']!='Organization'],['Person','BreadcrumbList'])
+        self.assertNotIn('birthDate',[y for y in [json.loads(t) for t in PARSED['saints/barbara/index.html'].ld] if y['@type']=='Person'][0])  # tradition: no life dates in the data
+    def test_author_pages_use_name_forms_dates_and_offers(self):
+        a=PARSED['author/heinrich-denzinger/index.html'].meta['description'][0]
+        self.assertIn('1819 to 1883',a);self.assertIn('Enchiridion',a);self.assertIn('Heinrich Joseph Dominicus Denzinger',a);self.assertGreaterEqual(len(a),120)
+        s=PARSED['author/antonin-dalmace-sertillanges/index.html']
+        self.assertIn('Antonin Sertillanges',s.title);self.assertIn('Antonin-Dalmace Sertillanges',s.title)
+        d=s.meta['description'][0];self.assertIn('1863 to 1948',d);self.assertIn('Also known as Antonin Sertillanges',d);self.assertIn('Isidore Index',d)
+        t=PARSED['author/thomas-aquinas/index.html'].meta['description'][0];self.assertIn('Read here: Summa Theologiae',t)  # a hosted work, by title
+    def test_chapter_titles_do_not_repeat_themselves(self):
+        self.assertEqual(PARSED['work/confessions/ch/01-book-i/index.html'].title,'Confessions, Book I · Bibliotheca Catholica')
+        n=0
+        for r,q in PARSED.items():
+            if re.fullmatch(r'work/[^/]+/(ch|part|sec)[^/]*/[^/]+/index\.html',r) or r.count('/')==4 and r.startswith('work/'):
+                n+=1;t=q.title.replace(' · Bibliotheca Catholica','')
+                m=re.fullmatch(r'(.+) \((.+), (.+)\)',t)
+                if m:self.assertNotEqual(m.group(1).lower(),m.group(3).lower(),r)  # "Book I (Confessions, book I)"
+        self.assertGreater(n,1000)
 if __name__=='__main__':unittest.main()

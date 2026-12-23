@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-aggeus",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-aggeus-douay-rheims-ebible-dra-aggeus.d0369ad3859d.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-aggeus-douay-rheims-ebible-dra-aggeus.d0369ad3859d",
+  "title": "The Prophecy of Aggeus (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-aggeus (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-aggeus-douay-rheims",
+  "editionId": "ebible-dra-aggeus",
+  "hostedEditionId": "ebible-dra-aggeus",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-aggeus-douay-rheims-ebible-dra-aggeus.d0369ad3859d.epub",
+    "bytes": 46756,
+    "sha256": "d0369ad3859d26dce9788c92d821c66b85bd28129b44ce687ca117bb8dfd093c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-aggeus-douay-rheims-ebible-dra-aggeus.d0369ad3859d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-aggeus-douay-rheims-ebible-dra-aggeus.d0369ad3859d.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 46756,
+     "sha256": "d0369ad3859d26dce9788c92d821c66b85bd28129b44ce687ca117bb8dfd093c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 42,
+  "batch": "batch-1"
+ },
+ "seq": 40
+}

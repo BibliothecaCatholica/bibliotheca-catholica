@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-nehemias",
+   "url": "https://bibliothecacatholica.com/downloads/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.c7d0eab5e932.epub"
+  },
+  "fringe": false,
+  "slug": "second-book-of-esdras-douay-rheims-ebible-dra-nehemias.c7d0eab5e932",
+  "title": "The Book of Nehemias (Second Esdras) (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-nehemias (data/library.json)",
+  "readGate": "hosted",
+  "workId": "second-book-of-esdras-douay-rheims",
+  "editionId": "ebible-dra-nehemias",
+  "hostedEditionId": "ebible-dra-nehemias",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.c7d0eab5e932.epub",
+    "bytes": 112983,
+    "sha256": "c7d0eab5e932c79d2db69099e03827213191ded471f7a318b6dd07ae3ca31570",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.c7d0eab5e932.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/second-book-of-esdras-douay-rheims-ebible-dra-nehemias.c7d0eab5e932.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 112983,
+     "sha256": "c7d0eab5e932c79d2db69099e03827213191ded471f7a318b6dd07ae3ca31570",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 90,
+  "batch": "batch-1"
+ },
+ "seq": 88
+}

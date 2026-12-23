@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-kings-1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/first-book-of-kings-douay-rheims-ebible-dra-kings-1.b242428d6bc1.epub"
+  },
+  "fringe": false,
+  "slug": "first-book-of-kings-douay-rheims-ebible-dra-kings-1.b242428d6bc1",
+  "title": "The First Book of Kings (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-kings-1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "first-book-of-kings-douay-rheims",
+  "editionId": "ebible-dra-kings-1",
+  "hostedEditionId": "ebible-dra-kings-1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/first-book-of-kings-douay-rheims-ebible-dra-kings-1.b242428d6bc1.epub",
+    "bytes": 196043,
+    "sha256": "b242428d6bc1758aa51b0d76d5ba2dc70f5a4f70149db68ad0ce07a3268a9a1f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/first-book-of-kings-douay-rheims-ebible-dra-kings-1.b242428d6bc1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/first-book-of-kings-douay-rheims-ebible-dra-kings-1.b242428d6bc1.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 196043,
+     "sha256": "b242428d6bc1758aa51b0d76d5ba2dc70f5a4f70149db68ad0ce07a3268a9a1f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 130,
+  "batch": "batch-1"
+ },
+ "seq": 128
+}

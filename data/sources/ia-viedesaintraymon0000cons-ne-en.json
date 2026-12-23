@@ -10,21 +10,21 @@
  "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
- "sha256": "9c4ada9e1ebccef9959e6ab327729b0ab4c8287856edf5a6d44f6a1416b83427",
+ "sha256": "ffbd1ef6b911c34a5c6551a8c4c07763b5f81a46a8919b550ed3e25aac534d79",
  "text": "data/texts/ia-viedesaintraymon0000cons-ne-en.txt",
  "checked": "2026-12-23",
  "translation": {
   "original": "ia-viedesaintraymon0000cons-ne",
-  "originalSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
+  "originalSha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
   "originalPrinting": "J. Constant, O.P., Vie de saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique (Paris: Gaume et Cie, 1888)",
   "model": "Claude Fable 5.2 (first draft and second pass)",
   "modelId": "claude-fable-5-2",
   "drafted": "2026-12-23",
-  "method": "Drafted by Claude Fable 5.2 (claude-fable-5-2) in 8 batches of whole blocks (about 2,400 words each, tools/translate_batches.py) from the home-PC read of the French with its glossary (glossary-fr-raymond-penafort.json, drawn up for this book), then brought up to the corrected French of December 23 and read through a second time in full by the same model; the second pass changed 59 blocks (spelling, Douay wording of Scripture, names, readings of damaged places). One English block for each French block (166, including the title page, the publishers' notice and the closing note). Guessed words are in [brackets] and words lost in the OCR are marked [...]; the French is hosted as transcribed, with its remaining OCR faults. No other English translation was consulted.",
+  "method": "Drafted by Claude Fable 5.2 (claude-fable-5-2) in 8 batches of whole blocks (about 2,400 words each, tools/translate_batches.py) from the home-PC read of the French with its glossary (glossary-fr-raymond-penafort.json, drawn up for this book), then brought up to the corrected French of December 23 and read through a second time in full by the same model; the second pass changed 59 blocks (spelling, Douay wording of Scripture, names, readings of damaged places). One English block for each French block (165 since the French footnote was moved on December 23, 166 before;  including the title page, the publishers' notice and the closing note). Guessed words are in [brackets] and words lost in the OCR are marked [...]; the French is hosted as transcribed, with its remaining OCR faults. No other English translation was consulted.",
   "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
   "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)",
   "humanReview": null,
-  "blocks": 166,
+  "blocks": 165,
   "names": {
    "freres": "friars",
    "precheurs": "preachers",
@@ -67,20 +67,23 @@
    "somme": "summa",
    "fran": "french",
    "moncon": "monzon",
-   "ordres": "orders"
+   "ordres": "orders",
+   "francais": "french"
   },
   "edits": [
    "Block 97: two ' | ' marks the draft had put between the sentences of one French paragraph were replaced by a space (the French block is one paragraph).",
-   "Blocks 20 and 55: 'c. 1' and 'c. xvii' set to 'c. I' and 'c. XVII' as the French prints them."
+   "Blocks 20 and 55: 'c. 1' and 'c. xvii' set to 'c. I' and 'c. XVII' as the French prints them.",
+   "Block 142 (December 23): the English paragraph that the footnote interrupted ('... and soon all the Christian countries' / note / 'were able to reap its benefits. Doubtless it was no small glory ...') was joined into one block, and the note, block 143, follows it, as in the French; no word was changed.",
+   "Block 116 (December 23): the French now prints 'Français' (rejoined from 'Fran-çais'), and the names map gained francais = french so the names check finds 'the French' in the English; the English was not changed."
   ],
-  "fusedFootnotes": "Footnotes the OCR printed inside a sentence of the French stay where they are in the French text, and the English follows them: hosted blocks 31 to 33 (kinship of Raymond with the counts of Barcelona, split over a page turn), 69 and 70 ('Crevit mecum miseratio'), 77 (the first Redeemers in the palace of James I, moved by the second pass to the end of the block), and 142 and 143. They are not moved because that needs the hosted layout.",
+  "fusedFootnotes": "Footnotes the OCR printed inside a sentence of the French stay where they are in the French text, and the English follows them: hosted blocks 31 to 33 (kinship of Raymond with the counts of Barcelona, split over a page turn), 69 and 70 ('Crevit mecum miseratio'), 77 (the first Redeemers in the palace of James I, moved by the second pass to the end of the block), and 142 and 143 (the note on the Life of Saint Thomas, which on December 23 was moved in both the French and the English to follow its paragraph, so it no longer interrupts the sentence; this one is no longer fused). The others are not moved because that needs the hosted layout.",
   "checks": {
    "tool": "tools/translation_checks.py",
    "date": "2026-12-23",
-   "blockCount": "166 and 166",
+   "blockCount": "166 and 166 when run; 165 and 165 after the December 23 footnote move (below)",
    "flags": [],
    "flagsCleared": 49,
-   "note": "The checker flagged 73 blocks with an empty names map. With the names map below 49 flags in 42 blocks remain; each is listed in clearedFlags with the reasons in clearedFlagsWhy. The English was edited in two places (see edits) before the last run."
+   "note": "The checker flagged 73 blocks with an empty names map. With the names map below 49 flags in 42 blocks remain; each is listed in clearedFlags with the reasons in clearedFlagsWhy. The English was edited in two places (see edits) before the last run. After the checker ran, the French footnote '(1) La vie de saint Thomas ...' was moved to follow its paragraph (the French now reads 'tous les pays chrétiens purent en recueillir les bienfaits' without the note inside the sentence), and the English was moved the same way: the paragraph and its continuation became one block and the note follows it, so the English has 165 blocks, as the French does. Block numbers after that place (cleared flags, uncertain, back-translation and read samples) were renumbered by one."
   },
   "clearedFlags": [
    {
@@ -284,53 +287,53 @@
     "detail": "not in translation: ils"
    },
    {
-    "block": 148,
+    "block": 147,
     "check": "numbers",
     "detail": "original {'2': 1, '1': 1, '5': 1} missing, translation adds {}"
    },
    {
-    "block": 148,
+    "block": 147,
     "check": "names",
     "detail": "not in translation: here, hoi"
    },
    {
-    "block": 156,
+    "block": 155,
     "check": "names",
     "detail": "not in translation: parlera"
    },
    {
-    "block": 157,
+    "block": 156,
     "check": "names",
     "detail": "not in translation: mais, quel"
    },
    {
-    "block": 159,
+    "block": 158,
     "check": "names",
     "detail": "not in translation: file"
    },
    {
-    "block": 162,
+    "block": 161,
     "check": "names",
     "detail": "not in translation: pile"
    },
    {
-    "block": 164,
+    "block": 163,
     "check": "numbers",
     "detail": "original {'11': 1} missing, translation adds {'IV': 1}"
    },
    {
-    "block": 164,
+    "block": 163,
     "check": "names",
     "detail": "not in translation: quelque"
    },
    {
-    "block": 165,
+    "block": 164,
     "check": "names",
     "detail": "not in translation: phumble"
    }
   ],
   "clearedFlagsWhy": {
-   "numbers": "A numeral the checker counts in the French that is not in the English is OCR debris in the French (a footnote mark or stray digit: '1Es= pagne', '4 juristes', 'plus 75 larges', '1l' for Il, 'IL' for Il, '(1)' marks, 'CC' for Ce), not a date or a citation; every real date and numeral was compared by hand (1175, 1220, 1223, 1237, 1238, 1275 and the papal and royal numerals agree). Blocks 20 and 55 (c. I, c. XVII) were first rendered c. 1 and c. xvii and were edited to match the French. Block 63: the French prints 'Innocent III' once and garbles two others ('[IT', 'Innocent' without numeral); the English gives III for Innocent III and Honorius III from the sense. Block 164: the French prints 'Urbain M' (a damaged numeral); the English reads 'Urban IV', historically consistent (the infanta's father was Manfred of Sicily, at odds with Urban IV, 1261 to 1264), and the block is on the uncertain list. Block 118: 'Jacques 1°' is James I.",
+   "numbers": "A numeral the checker counts in the French that is not in the English is OCR debris in the French (a footnote mark or stray digit: '1Es= pagne', '4 juristes', 'plus 75 larges', '1l' for Il, 'IL' for Il, '(1)' marks, 'CC' for Ce), not a date or a citation; every real date and numeral was compared by hand (1175, 1220, 1223, 1237, 1238, 1275 and the papal and royal numerals agree). Blocks 20 and 55 (c. I, c. XVII) were first rendered c. 1 and c. xvii and were edited to match the French. Block 63: the French prints 'Innocent III' once and garbles two others ('[IT', 'Innocent' without numeral); the English gives III for Innocent III and Honorius III from the sense. Block 163: the French prints 'Urbain M' (a damaged numeral); the English reads 'Urban IV', historically consistent (the infanta's father was Manfred of Sicily, at odds with Urban IV, 1261 to 1264), and the block is on the uncertain list. Block 118: 'Jacques 1°' is James I.",
    "names": "Capitalised French words that are not names: common words capitalised after a stray character or at a sentence start the OCR hid (Par, Mais, Parmi, Avec, Depuis, Quel, Quelque, Parlera, Deux, Ils, Les, Siècle, Associer), and OCR fragments (Lynn, Jemini, ÆEn, Ine, Mes, Pap, Rue, Here, Hoi, File and Pile for l'île, Phumble for l'humble). Frère and Frères in blocks 117, 123 and 126 are rendered 'Friar Preacher' and 'Brethren', and Rédempteurs in blocks 117 and 119 is the Order of Mercy ('Order of Mercy' in the English). Every name in the book was looked for in the English with the names map; none is left out.",
    "length": "Block 17 is the heading CHAPITRE PREMIER (16 characters) and the English CHAPTER I (9)."
   },
@@ -381,14 +384,14 @@
      "finding": "agrees word for word; 'qu'il demans' is read 'was asking'."
     },
     {
-     "block": 144,
+     "block": 142,
      "english": "It seems, however, that in proportion as it has grown, the name of him who found it has faded more and more beside it.",
      "back": "Il semble toutefois qu'à mesure qu'elle a grandi, le nom de celui qui la trouva s'est effacé de plus en plus à côté d'elle.",
      "french": "Il semble toute= fois qu'à mesure qu'elle a grandi, le nom de celui qui la trouva s'est effacé de plus en plus à côté d'elle.",
      "finding": "agrees; 'de l'avoir eue le premier' is 'to have been the first to conceive it', a slight widening of 'to have had it first'."
     },
     {
-     "block": 163,
+     "block": 162,
      "english": "he drew his cloak from the surface of the water as dry as he had laid it there ... he found himself carried, without noise or trace of passage, into the midst of the assembly of his brethren.",
      "back": "il retira sa chape de la surface de l'eau aussi sèche qu'il l'y avait mise ... il se trouva transporté, sans bruit ni trace de passage, au milieu de l'assemblée de ses frères.",
      "french": "il retira sa chappe de la surface de l'eau aussi sèche qu'il l'y avait mise ... il se trouva trans-té, sans bruit ni trace de passage, au mi- La l assemblée de ses frères.",
@@ -399,7 +402,7 @@
   "sampleRead": {
    "by": "the model that drafted and revised the translation, in the same session (not an independent reader)",
    "date": "2026-12-23",
-   "scope": "ten blocks (11, 62, 79, 84, 102, 115, 127, 129, 151, 155) read against the French, other than the eight of the back-translation",
+   "scope": "ten blocks (11, 62, 79, 84, 102, 115, 127, 129, 150, 154) read against the French, other than the eight of the back-translation",
    "findings": [
     "No omissions or additions found in the ten blocks. Small points: block 102, 'prières' is rendered 'entreaties' (it can mean prayers); block 115, the French dates the death of Jordan of Saxony to 1238 (it was 1237) and the English keeps the printed date; block 127, 'le jeune' is OCR for 'le jeûne' and is read 'fast'; block 129, 'cette vertu' refers to a virtue named in the block before and is rendered 'this'; block 62, 'rrecueillir' is read 'gather'. The Latin and the Scripture references are as the French prints them. A person versed in nineteenth-century French and in Dominican history should still check the places marked uncertain."
    ]
@@ -450,15 +453,15 @@
     "reason": "several words lost in the OCR, gaps kept as [...]; the number of unbelievers converted is lost"
    },
    {
-    "block": 145,
+    "block": 144,
     "reason": "'rerent' garbled; 'prepared' is a reading by conjecture"
    },
    {
-    "block": 164,
+    "block": 163,
     "reason": "'Urbain M' is a damaged numeral, read 'Urban IV'; 'Il' lost before 'n'y réussit pas'"
    },
    {
-    "block": 165,
+    "block": 164,
     "reason": "'Des rich sans nombre' garbled, probably 'miracles'; gap kept"
    },
    {

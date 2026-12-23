@@ -28,7 +28,7 @@
    }
   }
  ],
- "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 205 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (173 of 2311 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 18 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 343 words (keepOcr2Only). The hosted text is the text of the home-PC build (commit 89ea1fdd, 99.59%, sha256 dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522) plus the page-spot fixes listed in pageSpotFixes: places and headings the Dec 23 pass settled from whole page images, each read by two independent readers who had not seen the OCR and who agreed, and five line-end and page-turn joins made by script and listed with them, and 30 single-word fixes (spacing, accents, letters) where Tesseract on the same page read the corrected word and are listed with the readers 'Tesseract agrees'; this record's readGate was measured on the home-PC text and was not re-measured on the hosted text.",
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 205 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 32 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, fra+lat) was run on the scan's page images and its reading taken for a line only where it read more words (173 of 2311 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Where the Internet Archive OCR skipped text, 18 blocks were taken whole from Unlimited-OCR-2's reading of the same page images, adding 343 words (keepOcr2Only). The hosted text is the text of the home-PC build (commit 89ea1fdd, 99.59%, sha256 dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522) plus the page-spot fixes listed in pageSpotFixes: places and headings the Dec 23 pass settled from whole page images, each read by two independent readers who had not seen the OCR and who agreed, and five line-end and page-turn joins made by script and listed with them, 30 single-word fixes (spacing, accents, letters) where Tesseract on the same page read the corrected word and are listed with the readers 'Tesseract agrees', and 29 further line-end splits rejoined by script without supplying any word (listed with leaf null and the readers 'mechanical rejoin of a line-end split, no word supplied'; one of them moves a footnote that had interrupted a sentence to follow its paragraph). This record's readGate was measured on the home-PC text and was not re-measured on the hosted text; the home PC later rescored the previous hosted text (rescoreDec23), and the present text, with 29 more split pieces rejoined, has not been rescored.",
  "words": 16800,
  "unknownWords": 69,
  "readRate": 0.9959,
@@ -359,7 +359,7 @@
   }
  ],
  "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
- "sha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
+ "sha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
  "checked": "2026-12-23",
  "handFixes": [
   {
@@ -2039,24 +2039,257 @@
    "why": "slip fixed after Tesseract read the page",
    "kind": "word",
    "readers": "Tesseract agrees"
+  },
+  {
+   "leaf": null,
+   "old": "expi-raient",
+   "new": "expiraient",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "béné-dictions",
+   "new": "bénédictions",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "domi-nicaine",
+   "new": "dominicaine",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "tire-rait",
+   "new": "tirerait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "diver-gentes",
+   "new": "divergentes",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "Fran-çais",
+   "new": "Français",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "É-. glise",
+   "new": "Église",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "prin-cipes",
+   "new": "principes",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "infli-. ger",
+   "new": "infliger",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "se-.. rait",
+   "new": "serait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "étran-. ger",
+   "new": "étranger",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "es-quisser",
+   "new": "esquisser",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "atten-k dre",
+   "new": "attendre",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "l'at-l'atteindre",
+   "new": "l'atteindre",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "s'ar-rèter",
+   "new": "s'arrêter",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "providen-tielet",
+   "new": "providentiel et",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "con-fiéd’abord",
+   "new": "confié d’abord",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "lap-prochait",
+   "new": "l’approchait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "quipré-para",
+   "new": "qui prépara",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "gouvernalepre-mier",
+   "new": "gouverna le premier",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "dominicaine,issu",
+   "new": "dominicaine, issu",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "d'au- L tres",
+   "new": "d'autres",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "en- E core",
+   "new": "encore",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "équi- Le Ty valait",
+   "new": "équivalait",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "abdi- EPA quat la",
+   "new": "abdiquât la",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "dé- … truire",
+   "new": "détruire",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "des- … cendit",
+   "new": "descendit",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "lui- … même",
+   "new": "lui-même",
+   "why": "line-end split rejoined, no word supplied",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
+  },
+  {
+   "leaf": null,
+   "old": "tous les pays chré-\n\n[Note: (1) ...]\n\ntiens purent",
+   "new": "tous les pays chrétiens purent (note (1) now follows this paragraph)",
+   "why": "line-end split rejoined, no word supplied; the footnote that interrupted the sentence moved to follow the paragraph",
+   "kind": "join",
+   "readers": "mechanical rejoin of a line-end split, no word supplied"
   }
  ],
  "hostedText": {
-  "basis": "The home-PC text (commit 89ea1fdd) plus the pageSpotFixes of December 23, 2026 (two independent readers on whole page images, page-turn joins, noise removals); one header sentence updated to say so. On December 23 a second round added 30 word-level fixes (pageSpotFixes entries with readers 'Tesseract agrees'): each was settled only where Tesseract on the same page image read the corrected word.",
+  "basis": "The home-PC text (commit 89ea1fdd) plus the pageSpotFixes of December 23, 2026 (two independent readers on whole page images, page-turn joins, noise removals); one header sentence updated to say so. On December 23 a second round added 30 word-level fixes (pageSpotFixes entries with readers 'Tesseract agrees'): each was settled only where Tesseract on the same page image read the corrected word. On December 23 a third round rejoined 29 line-end splits (for example expi-raient to expiraient), mechanically and without supplying any word, and moved the footnote '(1) La vie de saint Thomas ...' from the middle of the sentence 'tous les pays chrétiens purent en recueillir les bienfaits' to follow that paragraph; these are pageSpotFixes entries with leaf null.",
   "pcTextSha256": "dd6249cd9cee9e60bbfe495f656edc38f1d2184794051163bd7bd345fa6e6522",
   "pcTextFile": "docs/research/raymond-penafort-2026-12/text.txt",
   "pageSpotLog": "docs/research/raymond-penafort-2026-12/page-spot-log.json",
-  "hostedSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
-  "readGateMeasuredOn": "the home-PC text; not re-measured on the hosted text, which differs from it by the fixes in pageSpotFixes",
+  "hostedSha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
+  "readGateMeasuredOn": "the home-PC text; not re-measured on the hosted text, which differs from it by the fixes in pageSpotFixes. The hosted text of the 30 Tesseract-agreed fixes (sha256 20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09) was rescored by the home PC on Dec 23 2026 (see rescoreDec23); the present text, with 29 more split pieces rejoined, has not been rescored.",
   "notFixed": [
    "Innocent LIT (leaf 34; Tesseract reads II, not III, so no reader agrees yet)",
    "Cétait (leaf 41; Tesseract reads Ctétait)",
    "degrâce, dessté-moignages and mémes (no page image of the leaf, or Tesseract does not read the corrected form)",
-   "accent slips Tesseract reads the same as the OCR (extrème, évèque x3, empècher, pälir, achevêque, l'eùt, d'ètre, s'ar-rèter, désignè-rent), which may be printed that way",
+   "accent slips Tesseract reads the same as the OCR (extrème, évèque x3, empècher, pälir, achevêque, l'eùt, d'ètre, désignè-rent), which may be printed that way",
    "1e il est vrai",
    "infideles (third place, leaf 80s, garbled)",
    "other residual OCR slips that no page reader has yet seen"
-  ]
+  ],
+  "previousHostedSha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09"
  },
  "verifiedWords": [
   "Balbeza",
@@ -2205,5 +2438,16 @@
   "hyphenCheck": true,
   "measured": "2026-12-22"
  },
- "note": "Constant's Life of Saint Raymond of Pennafort, from the Année Dominicaine, with the publishers' notice (Paris: Gaume et Cie, 1888, 3 rue de l'Abbaye). Title page on leaf 6; the body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out. Footnotes are printed in the text where the OCR set them."
+ "note": "Constant's Life of Saint Raymond of Pennafort, from the Année Dominicaine, with the publishers' notice (Paris: Gaume et Cie, 1888, 3 rue de l'Abbaye). Title page on leaf 6; the body ends on leaf 85 (FIN); leaf 86 is the table of contents and leaves 88 onward are the publisher's catalogue, left out. Footnotes are printed in the text where the OCR set them.",
+ "rescoreDec23": {
+  "scoredText": "the previous hosted text",
+  "sha256": "20c1ccd7e57faa5da6366d88e8486ec6019b671cf0688460e389da7bd12ccf09",
+  "readRate": 0.99499,
+  "readRatePercent": "99.499%",
+  "words": 16767,
+  "unread": 84,
+  "scoring": "French scoring",
+  "source": "the home PC, Dec 23 2026",
+  "note": "This is the score of the previous bytes (sha256 above). The current hosted text has 29 more split pieces rejoined and has not been rescored, so the stated score belongs to the previous text. readGate above is the home-PC measurement and is unchanged."
+ }
 }

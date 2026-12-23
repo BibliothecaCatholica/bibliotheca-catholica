@@ -29,7 +29,8 @@ def _first_sentence(text: str | None, limit: int = 240) -> str:
     s = _clean(text)
     if not s:
         return ''
-    m = re.match(r'^(.+?[.!?])(\s|$)', s)
+    # not after citation abbreviations such as "q." and "a." (II-II, q. 64, a. 7)
+    m = re.match(r'^(.+?(?<!\bq)(?<!\ba)(?<!\bQ)(?<!\bA)(?<!\bSt)(?<!\bch)[.!?])(\s|$)', s)
     out = m.group(1) if m else s
     if len(out) > limit:
         out = out[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:-') + '...'

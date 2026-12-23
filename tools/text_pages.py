@@ -8728,4 +8728,13 @@ WORKS = {
    ('07-quarta-regola', '7', 'Quarta e ultima regola, modale', 'Quarta e ultima regola.', 'La quarta e ultima regola, la quale le p', 'lesiastiche e teologiche.'),
    ('08-conclusioni-teologiche', '8', 'Le nove conclusioni teologiche', 'Prima conclusione teologica.', 'La prima conclusione è questa. Se uno uo', 'gloriosae Virgini Mariae.'),
   ]),
+ # Hand-made map (December 23, 2026): Vie de saint Raymond de Pennafort (ia-viedesaintraymon0000cons-ne), 4 parts.
+ 'vie-de-saint-raymond-de-pennafort': dict(edition='ia-viedesaintraymon0000cons-ne', kind='ch', noun='Part', nouns='Parts',
+  start_after='*** START OF THE TRANSCRIPTION ***\nVIE',
+  parts=[
+   ('01-avis-des-editeurs', '1', 'Avis des éditeurs', 'AVIS DES ÉDITEURS', 'La petite Vie de saint Raymond que nous venons', 'de nombreuses et profondes sympathies.'),
+   ('02-chapitre-i', '2', 'Chapitre premier: de la naissance de saint Raymond à son retour à Barcelone', ('VIE', 'DE SAINT RAYMOND DE PENNAFORT', 'CHAPITRE PREMIER', 'DE LA NAISSANCE DE SAINT RAYMOND', 'JUSQU’A SON RETOUR A BARCELONE'), 'Diligite justitiam, qui judicatis terram.', 'dans le glorieux enseignement de Bologne.'),
+   ('03-chapitre-ii', '3', 'Chapitre II: du retour à Barcelone à l’élévation au généralat', ('CHAPITRE II', 'DEPUIS LE RETOUR DE SAINT RAYMOND A BARCELONE', 'JUSQU’A SON ÉLÉVATION AU GÉNÉRALAT'), 'Qui se humiliat exaltabitur.', 'qui la pût or atteindre.'),
+   ('04-chapitre-iii', '4', 'Chapitre III: de l’élévation au généralat à la mort de saint Raymond', ('CHAPITRE III', 'DEPUIS L’ÉLÉVATION DE SAINT RAYMOND AU GÉNÉRALAT', 'JUSQU’A SA MORT'), 'Justum deduxit per vias rectas', 'au 23 janvier. FIN]'),
+  ]),
 }

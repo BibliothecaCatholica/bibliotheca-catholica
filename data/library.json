@@ -14561,6 +14561,63 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods (Edinburgh: T. & T. Clark, 1873)"
         }
       ]
+    },
+    {
+      "id": "vie-de-saint-raymond-de-pennafort",
+      "title": "Vie de saint Raymond de Pennafort",
+      "author": "J. Constant",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Raymond of Pennafort (about 1175 to 1275), canonist, confessor of kings, third Master General of the Dominicans, and co-founder of the Order of Mercy. The French original of 1888, with an English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1888 (this text from the Paris printing of 1888)",
+      "editions": [
+        {
+          "id": "ia-viedesaintraymon0000cons-ne",
+          "label": "Transcription of the Internet Archive scan (Paris: Gaume et Cie, 1888), in French",
+          "source": "https://archive.org/details/viedesaintraymon0000cons",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Vie de Saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique",
+          "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
+          "sha256": "e86bc8e347752cdec8737ed025573e1fcb50a7f99ebad2f63318d53eb8305caf",
+          "note": "J. Constant, O.P., Vie de saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique (Paris: Gaume et Cie, 1888), with the publishers' notice; the life is taken from the Année Dominicaine. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, 205 misreadings corrected from the page images, and a further group of places and headings read on whole pages by two independent readers (each listed in the provenance record). 16,800 words, 99.59% of them known words or checked forms, measured before the page-spot fixes; this automatic word check is not proofreading. Not a manual proofread: some OCR faults remain (for example Éipiphanie, Innocent LIT, Phumble), a few footnotes are printed inside the sentence they interrupt, and Latin quotations are as the scan prints them.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)"
+        },
+        {
+          "id": "ia-viedesaintraymon0000cons-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from J. Constant, Vie de saint Raymond de Pennafort (Paris, 1888)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-viedesaintraymon0000cons-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-viedesaintraymon0000cons-ne (Paris, 1888, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted French text alone and revised it in a second full pass, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. The French is shown beside it in the reader. No full English translation of Constant's life was found (Dyson, Stars in Saint Dominic's Crown, 1897, gives a shorter English life). The French has OCR faults the translation reads through; damaged words are marked [...] or put in brackets.",
+          "sourceTitle": "Life of Saint Raymond of Pennafort, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)",
+          "translation": {
+            "of": "ia-viedesaintraymon0000cons-ne",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-viedesaintraymon0000cons-ne-en.txt",
+          "sha256": "9c4ada9e1ebccef9959e6ab327729b0ab4c8287856edf5a6d44f6a1416b83427"
+        }
+      ]
     }
   ],
   "series": [

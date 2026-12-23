@@ -487,12 +487,11 @@ def page_lines(obj):
                             'y': max(b[1] for b in bx), 'h': statistics.median(b[1] - b[3] for b in bx),
                             'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i})
     if (os.environ.get('BIB_ORDER') != '0'):  # scan stamps and the Internet Archive colophon are not printed text of the book
-        out = [l for l in out if not re.search(r'(?i)digiti[sz]ed\s+by\s+(the\s+internet|go+gle)|archive\.org/details|^\W*in\s+20\d\d\s+with\s+funding\s+from', l['text'])]
+        out = [l for l in out if not re.search(r'(?i)digiti[sz]ed\s+by\s+the\s+internet|archive\.org/details|^\W*in\s+20\d\d\s+with\s+funding\s+from', l['text'])]
     if (os.environ.get('BIB_ORDER') != '0') and len(out) > 2:
         # reading order by page position, only on a page whose lines come out of order (archive.org sometimes lists a
         # footnote or a line from the next page early). A page with two columns or a side note keeps its order.
         H_ = int(obj.get('height') or 0) or 10**9
-        out = [l for l in out if not (l['y'] > 0.85 * H_ and re.fullmatch(r'(?i)\W*(digiti[sz]ed\s*(by)?\W*\S{0,10}|google\W*|by\W*)', l['text'].strip()))]
         inv = any(b['top'] < a['top'] - 1.2 * max(a['h'], b['h']) and len(b['text']) > 4 for a, b in zip(out, out[1:]))
         cols = sum(1 for i, a in enumerate(out) for b in out[i + 1:]
                    if min(a['y'], b['y']) - max(a['top'], b['top']) > 0.5 * min(a['h'], b['h']) and (a['x2'] < b['x'] or b['x2'] < a['x'])) >= 4
@@ -829,7 +828,7 @@ def verse_paras(raw_pages, e, heads, stamps, V):
     for height, ls in raw_pages:
         ls = [l for l in ls if not is_stamp(l['text'], stamps)]
         ls = body(ls, height, heads, keep_roman=True)  # no vocabulary: a Latin heading would look unread and be dropped as a rule
-        if e.get('dropScanStamps'):
+        if drop_stamps_on(e):
             ls = drop_scan_stamps(ls)
         ls = explode_newlines(ls)
         if not ls:
@@ -1005,7 +1004,7 @@ def _third_ocr_page(task):
     raw = Path(raw_path_s).read_text(encoding='utf-8')
     pages = uocr_parse(raw)
     lines = uocr_lines(pages[0] if pages else [], width, obj_h)
-    if e.get('dropScanStamps'):
+    if drop_stamps_on(e):
         lines = drop_scan_stamps(lines)
     inserts, read_all = [], lines
     there = 0
@@ -1145,6 +1144,13 @@ def completeness(e, words, report, out=()):
 LOGO = r'(?:[oO0]{2}[\^gqGQ]{1,2}[lI]?[ecCE]|[Gg][oOaA0]{2}g[lI][ec]|OOQ)'
 
 
+def drop_stamps_on(e):
+    """Scan stamps are dropped (after the footnotes are found) unless the spec says dropScanStamps false or BIB_ORDER=0."""
+    if 'dropScanStamps' in e:
+        return bool(e['dropScanStamps'])
+    return os.environ.get('BIB_ORDER') != '0'
+
+
 def strip_scan_stamp(text):
     """The line without a scanner's "Digitized by Google" stamp ('' when the line was only the stamp), or unchanged.
     Only the stamp's own words are ever cut from a line with other text."""
@@ -1212,7 +1218,7 @@ def build(e, cache, V, unlimited=None):
         if ahead:
             ahead.result()
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
-    if e.get('dropScanStamps'):
+    if drop_stamps_on(e):
         # only counted here: they are taken out after body() has judged the page foot, or a footnote's short last line
         # becomes the bottom line and goes as a running foot (Trent, Dolman 1848, December 12, 2026)
         for _, ls in raw_pages:
@@ -1247,7 +1253,7 @@ def build(e, cache, V, unlimited=None):
                 dropped_body.append([leaf_at(e, n_page), gone[:70]])
             if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
                 ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
-            if e.get('dropScanStamps'):
+            if drop_stamps_on(e):
                 ls = drop_scan_stamps(ls)
             ls = explode_newlines(ls)  # a handFix reading with a newline restores a printed line the OCR lost (a numeral above a title)
             if notes_off(e, leaf_at(e, n_page)):  # a decree set in smaller type is not a footnote (Trent, Session XXI, chapter VI)
@@ -1311,7 +1317,7 @@ def build(e, cache, V, unlimited=None):
             j = k
             while j < len(raw_pages) and in_verse(j) == in_verse(k):
                 j += 1
-            run = verse_paras(raw_pages[k:j], {'dropScanStamps': e.get('dropScanStamps')}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
+            run = verse_paras(raw_pages[k:j], {'dropScanStamps': drop_stamps_on(e)}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
             paras += run
             kinds += [in_verse(k)] * len(run)
             k = j

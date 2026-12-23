@@ -28,6 +28,40 @@ class GeoSEO(unittest.TestCase):
         self.assertIn(SITE + 'councils/', txt)
         self.assertIn(SITE + 'guides/verify-church-father-quotes-with-ai/', txt)
 
+    def test_llms_txt_urls_map_to_built_pages_and_data_files(self):
+        """Every site URL in the committed llms.txt is a built page (/dir/ has index.html) or a shipped file."""
+        txt = (ROOT / 'llms.txt').read_text(encoding='utf-8')
+        self.assertLess(len(txt.encode('utf-8')), 12500, 'llms.txt stays about 12 KB')
+        self.assertNotIn('\u2014', txt)
+        self.assertNotIn('\u2013', txt)
+        paths = set(re.findall(r'https://bibliothecacatholica\.com(/[^\s)`]*)', txt))
+        self.assertGreater(len(paths), 40)
+        for path in sorted(paths):
+            path = path.rstrip('.,;:')
+            if '<' in path or '#' in path:
+                continue  # URL patterns (/work/<id>/) are checked below with real examples
+            rel = path.lstrip('/')
+            target = ROOT / (rel + 'index.html' if path.endswith('/') else rel)
+            self.assertTrue(path == '/' and (ROOT / 'index.html').is_file() or target.is_file(), f'llms.txt lists {path}, which is not built')
+        for example in ('work/confessions/index.html', 'work/confessions/ch/01-book-i/index.html', 'summa/1/q2/a3/index.html',
+                        'summa/supp/index.html', 'data/open/manifest.json', 'data/library.json', 'feed.xml', 'opds.xml', 'sitemap.xml'):
+            self.assertTrue((ROOT / example).is_file(), f'cited example {example} is not built')
+        self.assertIn('id="reading-p-', (ROOT / 'work/confessions/ch/01-book-i/index.html').read_text(encoding='utf-8'))
+
+    def test_llms_txt_states_the_licensing_split_as_licensing_page_does(self):
+        txt = (ROOT / 'llms.txt').read_text(encoding='utf-8')
+        page = (ROOT / 'licensing/index.html').read_text(encoding='utf-8')
+        for needle in ('AGPL', 'CC0 1.0', 'CC BY 4.0', 'CC BY-SA 4.0'):
+            self.assertIn(needle, txt)
+            self.assertIn(needle, page)
+        self.assertNotIn('code (MIT)', txt.lower(), 'the code license is AGPL since December 17, 2026')
+
+    def test_llms_full_has_how_to_cite_and_feeds(self):
+        txt = (ROOT / 'llms-full.txt').read_text(encoding='utf-8')
+        for needle in ('## How to Cite', '## Open Data and Feeds', 'reading-p-N', SITE + 'feed.xml', SITE + 'opds.xml',
+                       SITE + 'data/open/manifest.json', SITE + 'data/library.json', SITE + 'licensing/'):
+            self.assertIn(needle, txt)
+
     def test_robots_welcomes_ai_search_crawlers_and_llms_indexes(self):
         txt = (ROOT / 'robots.txt').read_text(encoding='utf-8')
         for bot in ('OAI-SearchBot', 'PerplexityBot', 'Claude-SearchBot', 'Googlebot'):

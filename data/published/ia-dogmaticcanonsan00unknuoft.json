@@ -1,0 +1,52 @@
+{
+ "pdf": {
+  "epubSha256": "e332a3d401a6b08fc48bacc799bab64a41ad8983a8053d2720e0dfac41f0b9de",
+  "key": "pdf/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft.03b4ddfbe21d.pdf",
+  "sha256": "03b4ddfbe21dbbbcea8afc2c82f77d192a464a5873c178ec1d1f2184b7c4dbd2",
+  "size": 767485,
+  "url": "https://files.bibliothecacatholica.com/pdf/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft.03b4ddfbe21d.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "dogmaticcanonsan00unknuoft",
+   "url": "https://archive.org/details/dogmaticcanonsan00unknuoft"
+  },
+  "fringe": false,
+  "slug": "ia-dogmaticcanonsan00unknuoft",
+  "title": "Dogmatic Canons and Decrees",
+  "author": "Catholic Church",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1912, before 1931",
+  "readGate": "hosted",
+  "workId": "dogmatic-canons-and-decrees",
+  "editionId": "ia-dogmaticcanonsan00unknuoft",
+  "hostedEditionId": "ia-dogmaticcanonsan00unknuoft",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-dogmaticcanonsan00unknuoft.pdf",
+    "bytes": 14431340,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/dogmaticcanonsan00unknuoft/dogmaticcanonsan00unknuoft.pdf",
+    "sourceSha1": "35e21eea4f1af16ca6ef527cdd94a6a4e683c749",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-dogmaticcanonsan00unknuoft.pdf",
+    "upload": null
+   }
+  ],
+  "pageImagesBytes": 1031572212,
+  "servers": [
+   "ia600704.us.archive.org",
+   "ia800704.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 20,
+  "batch": "batch-1"
+ },
+ "seq": 19
+}

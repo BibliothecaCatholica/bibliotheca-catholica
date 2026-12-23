@@ -1,0 +1,51 @@
+{
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "thingwhyiamcatho00ches_0",
+   "url": "https://archive.org/details/thingwhyiamcatho00ches_0"
+  },
+  "fringe": false,
+  "slug": "ia-thingwhyiamcatho00ches-0",
+  "title": "The Thing",
+  "author": "G. K. Chesterton",
+  "year": 1929,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "first published 1929, before 1931",
+  "readGate": "hosted",
+  "workId": "the-thing",
+  "editionId": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+  "hostedEditionId": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-thingwhyiamcatho00ches-0.pdf",
+    "bytes": 45899267,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/thingwhyiamcatho00ches_0/thingwhyiamcatho00ches_0.pdf",
+    "sourceSha1": "52cc45984327a94e6c7302feca03a778066f46cd",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-thingwhyiamcatho00ches-0.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 45899267,
+     "sha256": "954512853d15916bfcf075bbf3d731b8c650747116ffb47eba507286db4d9cd9",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 583526268,
+  "servers": [
+   "ia600804.us.archive.org",
+   "ia800804.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 30,
+  "batch": "batch-1"
+ },
+ "seq": 29
+}

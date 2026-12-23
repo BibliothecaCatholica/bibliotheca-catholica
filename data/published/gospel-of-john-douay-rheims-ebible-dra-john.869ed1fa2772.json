@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-john",
+   "url": "https://bibliothecacatholica.com/downloads/epub/gospel-of-john-douay-rheims-ebible-dra-john.869ed1fa2772.epub"
+  },
+  "fringe": false,
+  "slug": "gospel-of-john-douay-rheims-ebible-dra-john.869ed1fa2772",
+  "title": "The Gospel According to St. John (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-john (data/library.json)",
+  "readGate": "hosted",
+  "workId": "gospel-of-john-douay-rheims",
+  "editionId": "ebible-dra-john",
+  "hostedEditionId": "ebible-dra-john",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/gospel-of-john-douay-rheims-ebible-dra-john.869ed1fa2772.epub",
+    "bytes": 162144,
+    "sha256": "869ed1fa27722a9ba0d8e65c7bad708f24a0c8df6c28d00da4715944a71b063a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/gospel-of-john-douay-rheims-ebible-dra-john.869ed1fa2772.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/gospel-of-john-douay-rheims-ebible-dra-john.869ed1fa2772.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 162144,
+     "sha256": "869ed1fa27722a9ba0d8e65c7bad708f24a0c8df6c28d00da4715944a71b063a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 109,
+  "batch": "batch-1"
+ },
+ "seq": 108
+}

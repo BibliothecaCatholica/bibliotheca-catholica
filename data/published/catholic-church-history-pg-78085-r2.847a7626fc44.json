@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-78085-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catholic-church-history-pg-78085-r2.847a7626fc44.epub"
+  },
+  "fringe": false,
+  "slug": "catholic-church-history-pg-78085-r2.847a7626fc44",
+  "title": "The Catholic Church and History",
+  "author": "Hilaire Belloc",
+  "year": 1926,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-78085-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catholic-church-history",
+  "editionId": "pg-78085-r2",
+  "hostedEditionId": "pg-78085-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catholic-church-history-pg-78085-r2.847a7626fc44.epub",
+    "bytes": 394726,
+    "sha256": "847a7626fc449caeb80dac7ffbda2ddcbf5a28a66184352225a41980fae08e2b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catholic-church-history-pg-78085-r2.847a7626fc44.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catholic-church-history-pg-78085-r2.847a7626fc44.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 394726,
+     "sha256": "847a7626fc449caeb80dac7ffbda2ddcbf5a28a66184352225a41980fae08e2b",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 177,
+  "batch": "batch-1"
+ },
+ "seq": 176
+}

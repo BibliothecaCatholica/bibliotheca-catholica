@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-moldersofmedieva00cass",
+   "url": "https://bibliothecacatholica.com/downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.d85636bee7f5.epub"
+  },
+  "fringe": false,
+  "slug": "cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.d85636bee7f5",
+  "title": "Molders of the Medieval Mind",
+  "author": "Francis P. Cassidy",
+  "year": 1944,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "the hosted edition ia-moldersofmedieva00cass (data/library.json)",
+  "readGate": "hosted",
+  "workId": "cassidy-molders-of-the-medieval-mind",
+  "editionId": "ia-moldersofmedieva00cass",
+  "hostedEditionId": "ia-moldersofmedieva00cass",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.d85636bee7f5.epub",
+    "bytes": 520472,
+    "sha256": "d85636bee7f5a48d810ee49ac500b1cd40d318bda1575e82189e230244b1c911",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.d85636bee7f5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/cassidy-molders-of-the-medieval-mind-ia-moldersofmedieva00cass.d85636bee7f5.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 520472,
+     "sha256": "d85636bee7f5a48d810ee49ac500b1cd40d318bda1575e82189e230244b1c911",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 214,
+  "batch": "batch-1"
+ },
+ "seq": 213
+}

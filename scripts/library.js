@@ -122,6 +122,20 @@ function authorWorks(id){var works=C.works.filter(function(w){return w.authorId=
 // The same words as library_counts() in tools/build_static.py; hosted = editions with a text, not retired (tools/hosted_counts.py)
 function libraryCounts(){var h=0;C.works.forEach(function(w){w.editions.forEach(function(e){if(e.text&&!e.retired)h++})});return C.works.length+' works in the catalog, with '+h+' editions to read on this site.'}
 var LF={q:'',topic:'',format:'',sort:'curated',readable:false};
+/* Shareable filter state (December 22, 2026): q, topic, format, hosted, and sort live in the query string (history.replaceState, so
+   no history entries) and are restored on load, on /library/ and on /?...#/library. Analytics never sees them: page_path and
+   page_location are built from the route, and only utm_ tags are read from the query (docs/ANALYTICS.md). */
+var LQ=['q','topic','format','hosted','sort'];
+function lfFromUrl(search){var o={},p;try{p=new URLSearchParams(search||'')}catch(e){return o}
+ if(p.has('q'))o.q=String(p.get('q')).slice(0,200);if(p.has('topic'))o.topic=String(p.get('topic'));if(p.has('format'))o.format=String(p.get('format'));
+ if(p.get('hosted')==='1')o.readable=true;if(p.has('sort'))o.sort=String(p.get('sort'));return o}
+function lfToSearch(st,search){var p;try{p=new URLSearchParams(search||'')}catch(e){return ''}
+ LQ.forEach(function(k){p.delete(k)});
+ if(st.q&&st.q.trim())p.set('q',st.q);if(st.topic)p.set('topic',st.topic);if(st.format)p.set('format',st.format);if(st.readable)p.set('hosted','1');if(st.sort&&st.sort!=='curated')p.set('sort',st.sort);
+ var out=p.toString();return out?'?'+out:''}
+function lfWrite(st){try{var next=lfToSearch(st,location.search);if(next!==location.search&&window.history&&history.replaceState)history.replaceState(history.state,'',location.pathname+next+location.hash)}catch(e){}}
+function lfClear(){try{if(location.hash.indexOf('#/library')===0)return;var next=lfToSearch({},location.search);if(next!==location.search&&history.replaceState)history.replaceState(history.state,'',location.pathname+next+location.hash)}catch(e){}}
+if(window.addEventListener)window.addEventListener('hashchange',lfClear);
 function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err){}
  var topics=Array.from(new Set(C.works.map(shelfOf))).sort();if(SHELF_OF[topic])topic=SHELF_OF[topic];
  if(topic==='recent'){render('<a class="backlink" href="#/library">Reading room</a><div class="page-head"><h1>Recently added</h1></div>'+recentlyAdded(true),'library');document.title='Recently added · Bibliotheca Catholica';return}
@@ -135,8 +149,12 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
  // Design refresh (owner's pick, November 17, 2026: faceted catalogue): Subject is a radio set with counts; t mirrors a select's value
  var t={get value(){var c=ts.querySelector('input:checked');return c?c.value:''},set value(v){Array.prototype.forEach.call(ts.querySelectorAll('input'),function(i){i.checked=i.value===(v||'')})},addEventListener:function(n,fn){ts.addEventListener(n,fn)}};
  document.querySelector('.lib-facets').addEventListener('submit',function(e){e.preventDefault()});
- if(topics.includes(topic))LF.topic=topic;q.value=LF.q;t.value=LF.topic;f.value=LF.format;s.value=LF.sort||'curated';r.checked=LF.readable;
- function draw(){LF={q:q.value,topic:t.value,format:f.value,sort:s.value,readable:r.checked};var query=norm(q.value).trim(),works=C.works.filter(function(w){return (!f.value||formats(w).includes(f.value))&&(!t.value||shelfOf(w)===t.value)&&(!r.checked||w.editions.some(function(e){return e.text}))&&query.split(/\s+/).every(function(token){return norm(w.title+' '+w.author+' '+w.category+' '+shelfOf(w)+' '+w.description).includes(token)})});if(s.value==='title')works=works.slice().sort(function(a,b){return a.title.localeCompare(b.title)});else if(s.value==='author')works=works.slice().sort(function(a,b){return a.author.localeCompare(b.author)||a.title.localeCompare(b.title)});var brief=s.value==='curated'&&!q.value.trim()&&!t.value&&!f.value&&!r.checked;document.getElementById('library-results').innerHTML=(s.value==='curated'?shelves(works,brief):cards(works))||'<p>No works match these filters.</p>';var rc=document.getElementById('library-recent');if(rc)rc.hidden=!brief;document.getElementById('library-count').textContent=works.length+(works.length===1?' work':' works')}
+ if(topics.includes(topic))LF.topic=topic;
+ var fromUrl=lfFromUrl(location.search);if(fromUrl.q!=null)LF.q=fromUrl.q;if(fromUrl.topic!=null&&(topics.includes(fromUrl.topic)||fromUrl.topic===''))LF.topic=fromUrl.topic;
+ if(fromUrl.format!=null&&Array.prototype.some.call(f.options,function(o){return o.value===fromUrl.format}))LF.format=fromUrl.format;
+ if(fromUrl.readable)LF.readable=true;if(fromUrl.sort!=null&&Array.prototype.some.call(s.options,function(o){return o.value===fromUrl.sort}))LF.sort=fromUrl.sort;
+ q.value=LF.q;t.value=LF.topic;f.value=LF.format;s.value=LF.sort||'curated';r.checked=LF.readable;
+ function draw(){LF={q:q.value,topic:t.value,format:f.value,sort:s.value,readable:r.checked};lfWrite(LF);var query=norm(q.value).trim(),works=C.works.filter(function(w){return (!f.value||formats(w).includes(f.value))&&(!t.value||shelfOf(w)===t.value)&&(!r.checked||w.editions.some(function(e){return e.text}))&&query.split(/\s+/).every(function(token){return norm(w.title+' '+w.author+' '+w.category+' '+shelfOf(w)+' '+w.description).includes(token)})});if(s.value==='title')works=works.slice().sort(function(a,b){return a.title.localeCompare(b.title)});else if(s.value==='author')works=works.slice().sort(function(a,b){return a.author.localeCompare(b.author)||a.title.localeCompare(b.title)});var brief=s.value==='curated'&&!q.value.trim()&&!t.value&&!f.value&&!r.checked;document.getElementById('library-results').innerHTML=(s.value==='curated'?shelves(works,brief):cards(works))||'<p>No works match these filters.</p>';var rc=document.getElementById('library-recent');if(rc)rc.hidden=!brief;document.getElementById('library-count').textContent=works.length+(works.length===1?' work':' works')}
  var hb=document.getElementById('library-hosted');function hsync(){hb.setAttribute('aria-pressed',r.checked?'true':'false');hb.classList.toggle('on',r.checked)}
  hb.addEventListener('click',function(){r.checked=!r.checked;hsync();draw();r.dispatchEvent(new Event('change'))});r.addEventListener('change',hsync);hsync();
  var ft=document.getElementById('library-filters-toggle'),fc=document.getElementById('library-cat');
@@ -151,7 +169,8 @@ function library(render,topic){try{topic=decodeURIComponent(topic||'')}catch(err
  r.addEventListener('change',function(){track('filter_use',{filter_name:'Read on this site',filter_value:r.checked?'on':'off',filter_scope:'library'})});
 }
 /* Deep-link gaps (2026-11-09): chapter and story pages, data/text-pages.js from tools/build_text_pages.py; real paths to the static pages */
-function partsList(w){var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{},ol='<ol class="text-parts'+(T.k==='ch'?' tp-own':'')+'">';return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3>'+ol:(k?'':ol);return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+(T.k==='ch'?esc(x[1])+'. ':'')+esc(x[2])+'</a></li>'}).join('')+'</ol>'}
+// A contents line is the part's number, then its title, unless the title already says the number. Mirror: toc_label() in tools/build_static.py.
+function partsList(w){function tocLabel(num,title){var n=String(num).trim().toLowerCase(),t=String(title).trim().toLowerCase(),numeral=/^([0-9]+|[ivxlc]+)$/.test(n),q=n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(t===n||(numeral&&new RegExp('^[a-z]+ '+q+'$').test(t))||(!numeral&&new RegExp('(^|[^a-z0-9])'+q+'($|[^a-z0-9])').test(t)))return title;return num+'. '+title};var T=window.TEXT_PAGES&&window.TEXT_PAGES[w.id];if(!T)return '';var g=T.g||{},ol='<ol class="text-parts'+(T.k==='ch'?' tp-own':'')+'">';return '<h2>'+esc(T.n)+'</h2>'+T.i.map(function(x,k){var h=g[x[0]]?(k?'</ol>':'')+'<h3>'+esc(g[x[0]])+'</h3>'+ol:(k?'':ol);return h+'<li><a href="/work/'+w.id+'/'+T.k+'/'+x[0]+'/">'+esc(T.k==='ch'?tocLabel(x[1],x[2]):x[2])+'</a></li>'}).join('')+'</ol>'}
 /* Deep-link gaps (2026-11-09): writers outside the Catholic communion with their own static author page (LIBRARY_DATA.relatedAuthors) */
 function relatedAuthor(w){return (C.relatedAuthors||[]).find(function(r){return r.workIds.indexOf(w.id)>=0})}
 function raBadge(r){return '<span class="ef-badge tradition-badge" title="'+esc(r.evidence)+'">'+esc(r.badge+' · '+r.tradition)+'</span>'}
@@ -166,7 +185,7 @@ function editionReadLabel(edition){
  var names=(edition.contributors||[]).filter(function(c){return /translator/i.test(c.role)}).map(function(c){return c.name.split(/, (?=[0-9])/)[0]});
  return names.length ? 'Read translation by '+names.join(' and ') : 'Read here';
 }
-function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1];if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
+function firstSentence(t){t=String(t||'');var re=/([.!?])[”"’)]?\s+(?=[A-Z“"(])/g,m;while((m=re.exec(t))){var before=t.slice(0,m.index),word=(/(\S+)$/.exec(before)||['',''])[1].replace(/^[(\[“"]+/,'');if(m[1]==='.'&&(/^(St|Sts|Bl|Ven|Fr|Dr|Mr|Mrs|Msgr|Card|Abp|Bp|Rev|Vol|vol|ch|cf|ca|c|e\.g|i\.e|Jr|Sr|Ss|No|pp|p)$/.test(word)||/^[A-Z]$/.test(word)||/\.[A-Z]$/.test(word)))continue;return t.slice(0,re.lastIndex).trim()}return t}
 // Design pass (owner-approved 2026-11-12, docs/DESIGN.md): one summary line per edition (edition, source, rights);
 // the full note, checked date, and rights evidence sit behind "Source and rights details" on the same page.
 function editionRow(w,e,primary){

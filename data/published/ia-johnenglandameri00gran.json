@@ -1,0 +1,58 @@
+{
+ "pdf": {
+  "epubSha256": "a1f7daebc100369e8e3a579b258f5b2445fb9c26b573a9ae6236532955c991ba",
+  "key": "pdf/grant-john-england-ia-johnenglandameri00gran.bacf172d38a6.pdf",
+  "sha256": "bacf172d38a6f6651a699552f9b1439d3910770c8f9c1115c18507890aa020ab",
+  "size": 1387392,
+  "url": "https://files.bibliothecacatholica.com/pdf/grant-john-england-ia-johnenglandameri00gran.bacf172d38a6.pdf"
+ },
+ "r2": {
+  "source": {
+   "kind": "archive.org",
+   "id": "johnenglandameri00gran",
+   "url": "https://archive.org/details/johnenglandameri00gran"
+  },
+  "fringe": false,
+  "slug": "ia-johnenglandameri00gran",
+  "title": "John England, American Christopher",
+  "author": "Dorothy Fremont Grant",
+  "year": 1949,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "data/library.json ia-johnenglandameri00gran rightsEvidence",
+  "readGate": "hosted",
+  "workId": "grant-john-england",
+  "editionId": "ia-johnenglandameri00gran",
+  "hostedEditionId": "ia-johnenglandameri00gran",
+  "files": [
+   {
+    "kind": "pdf",
+    "key": "pdf/ia-johnenglandameri00gran.pdf",
+    "bytes": 13567822,
+    "sha256": null,
+    "sourceUrl": "https://archive.org/download/johnenglandameri00gran/johnenglandameri00gran.pdf",
+    "sourceSha1": "ccd6f039c1720d33f61ba003f356d0dc01bd9d90",
+    "localPath": null,
+    "contentType": "application/pdf",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/pdf/ia-johnenglandameri00gran.pdf",
+    "upload": {
+     "at": "2026-12-11",
+     "batch": "batch-1",
+     "bytes": 13567822,
+     "sha256": "d12cd067bebd359fed6a1e55d96269a3ca481827b57693f39cd17b4179a48338",
+     "verified": true
+    }
+   }
+  ],
+  "pageImagesBytes": 381954256,
+  "servers": [
+   "ia600600.us.archive.org",
+   "ia800600.us.archive.org"
+  ],
+  "tier": 1,
+  "priorityReason": "pairs with a hosted text: readers can check the transcription against the original scan",
+  "priority": 18,
+  "batch": "batch-1"
+ },
+ "seq": 17
+}

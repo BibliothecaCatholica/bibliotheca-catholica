@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-67639",
+   "url": "https://bibliothecacatholica.com/downloads/epub/william-blake-pg-67639.19fb1d78d258.epub"
+  },
+  "fringe": false,
+  "slug": "william-blake-pg-67639.19fb1d78d258",
+  "title": "William Blake",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-67639 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "william-blake",
+  "editionId": "pg-67639",
+  "hostedEditionId": "pg-67639",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/william-blake-pg-67639.19fb1d78d258.epub",
+    "bytes": 233251,
+    "sha256": "19fb1d78d258aea71757205aa868bab89d33ed1fc426b91e67e5ec1872fc97ec",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/william-blake-pg-67639.19fb1d78d258.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/william-blake-pg-67639.19fb1d78d258.epub",
+    "upload": {
+     "at": "2026-12-20",
+     "batch": "batch-1",
+     "bytes": 233251,
+     "sha256": "19fb1d78d258aea71757205aa868bab89d33ed1fc426b91e67e5ec1872fc97ec",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 141,
+  "batch": "batch-1"
+ },
+ "seq": 140
+}

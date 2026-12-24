@@ -4,7 +4,7 @@ The site is a calm reading library: few choices on a screen, type doing the work
 
 ## Shape and light
 
-- **Two shapes:** the arch (saints, authors) and the circle (icons, glyph rings). Rectangles are for text and rows, and for the full-width painted heroes (home and the reading room), whose edges fade into the oxblood ground with a mask, never a border. Corners on controls are 6 px; fields in the Isidore Index search are a full capsule.
+- **Two shapes:** the arch (saints, authors) and the circle (icons, glyph rings). Rectangles are for text and rows, and for the full-width painted heroes (home and the reading room), whose edges fade into the oxblood ground with a mask, never a border. Corners on controls are 6 px.
 - **Light is a signal:** gold (`--gold`, `#f4d58a` on dark grounds, `--gold-ink` on ivory) marks the one current or primary thing, a focus, or a hairline. A soft glow (`--illum`, `--glow`) appears only on the home hero and on keyboard focus of fields. Motion has a clear start and end, follows an action or a single load, and is off under `prefers-reduced-motion`.
 - **Palette:** ivory `#faf6ec` page, ink `#1c1a2e` text, oxblood `#8b1e2d` rubric (`#e8838c` in dark), the oxblood gradient `#2a0a12`, `#561826` at 62 percent, `#8a3a30` for bands and the home hero. Dark mode inverts ground and text. Colors come from tokens in `:root` and `[data-theme=dark]` (`styles.css`); no one-off hex in a page rule. No Google four-color dots, sparkles, AI gradients, or pulsing badges.
 
@@ -104,7 +104,6 @@ Designed editions (Part D; the Orthodoxy pilot, November 15, 2026) read as books
 ## Pages with their own rules
 
 - **Saints landing:** one line of ways in, a gallery of six large arches, then "All N saints, A to Z". **Timeline:** centuries fold (first open), a gold chevron marks each card. **Authors directory:** eras fold (first open, an era jump opens its section). **Prayers:** two daily links, the rest folded. **Study desk (`/study/`):** one tool at a time with JavaScript, all on the page without it; its masthead is the shared header spliced at build (`<!-- site-header -->`), run by `scripts/chrome.js`.
-- **Isidore Index:** a one-line standfirst, search, Refine fold, one notice, rows with title, authors, one muted meta line, formats as plain text, and a Details link plus one source link (rights rule 10: unhosted records link isidore.co's book page, hostable ones the files page).
 - **Reading room rows:** a cover only once loaded (`ld` and `gone` classes in `scripts/library.js`), one action per row ("Read here" or "Read at source"; "Find a copy" only for works with neither).
 - **Header:** Read, Explore, Pray (each with a list), Search, Support; the current section is oxblood with a gold hairline. Choosing a link in a list closes it (`setNav` in `app.js`, mirrored in `chrome.js`).
 - **Footer:** a quiet colophon: gold hairline, serif small-caps headings, centered credit line; every destination still present.

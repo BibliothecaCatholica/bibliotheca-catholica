@@ -144,7 +144,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft-r2'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
-                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain'),
+                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
                   # Chapter maps batch 12 (December 18, 2026)
@@ -156,7 +156,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184-r2'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706-r2'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
-                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
+                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ia-onchristiandoctr00augu-cd-ne'), ('baring-c', 'pga-0500731'),
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   # Chapter maps batch 17 (December 19, 2026)
@@ -174,7 +174,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # batch 22 (Dec 19 2026)
                   ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
                   # batch 23 (Dec 19 2026)
-                  ('true-devotion-to-the-blessed-virgin', 'ia-bub_gb_OccCAAAAQAAJ-r2'),
+                  ('true-devotion-to-the-blessed-virgin', 'ia-atreatiseonthetruedevotion-ne'),
                   # batch 24 (Dec 19 2026)
                   ('divine-comedy', 'pg-1004-r2'),
                   # Batch 25 (December 19, 2026): The Dream of Gerontius, corrected edition pg-48927-r2 (seventeen characters restored).
@@ -206,7 +206,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (ia-p1catenaaureacomme04thom), 10 parts.
                   ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom'),
                   # auto_map draft (December 21, 2026): Catechism of the Summa Theologica (ia-catechismofsumma00pegu-nb3), 3 parts.
-                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-nb3'),
+                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-ne'),
                   # auto_map draft (December 21, 2026): The Wit and Wisdom of G. K. Chesterton (ia-witwisdomofgkche00ches-c1), 10 parts.
                   ('chesterton-wit-and-wisdom', 'ia-witwisdomofgkche00ches-c1'),
                   # auto_map draft (December 21, 2026): The Collected Poems of G. K. Chesterton (ia-collectedpoemsof0000ches-c1), 3 parts.
@@ -223,8 +223,6 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r2'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
-                  # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
-                  ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
                   ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r2'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
@@ -251,6 +249,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('lapide-luke', 'ia-thegreatcommenta04lapiuoft-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
                   ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft-r2'),
+                  ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
@@ -263,6 +262,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
                   # Hand-made map (December 23, 2026): Vie de saint Raymond de Pennafort (ia-viedesaintraymon0000cons-ne), 4 parts.
                   ('vie-de-saint-raymond-de-pennafort', 'ia-viedesaintraymon0000cons-ne'),
+                  # Hand-made map (December 24, 2026): Le bienheureux Raymond de Capoue (ia-lebienheureuxray00corm-ne), 12 parts.
+                  ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

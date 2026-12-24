@@ -268,7 +268,7 @@ def day_page(md,entries,a):
             h+='<li class="saint-row"><b>'+nm+'</b>'+(' <span class="saint-meta">'+E(x['facts'])+'</span>' if x['facts'] else '')+(' <span class="saint-note small muted">'+E(' '.join(x['notes']))+'</span>' if x['notes'] else '')+((' <span class="saint-reading small">'+' · '.join(a(r['href'],r['label']) for r in (x.get('readings') or ([x['reading']] if x.get('reading') else [])))+'</span>') if (x.get('readings') or x.get('reading')) else '')+'</li>'
         h+='</ul></section>'
     prev,nxt=neighbours(md)
-    h+='<p class="small muted">'+E(PAGE_NOTE)+' '+a('/references/','Resources')+' · '+a('/saints/about/','Sources & method')+'</p>'
+    h+='<p class="small muted">'+E(PAGE_NOTE)+' '+a('/resources/','Resources')+' · '+a('/saints/about/','Sources & method')+'</p>'
     h+='<p class="cal-nav">'+a('/saints/calendar/'+prev+'/',''+fmt_day(prev))+' '+a('/saints/calendar/'+nxt+'/',fmt_day(nxt)+'')+'</p>'
     h+='<p>'+a('/#/saints/calendar','The whole year')+' · '+a('/saints/','Saints & Hagiography')+'</p>'
     order={t:i for i,(t,_) in enumerate(TYPES)}

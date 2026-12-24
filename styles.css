@@ -2747,3 +2747,11 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(min-width:901px){
   main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
 }
+/* Rites: on desktop the breadcrumb sits under the painting with its credit; on phone the shared strip above the painting is used */
+@media(min-width:901px){
+  main:has(.page-art.painted) .rites-page .rites-crumbs-m{display:none}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d{position:static;display:block;max-width:60rem;margin:6px 0 0;padding:0 var(--pad);margin-left:max(0px,calc((100% - 1180px)/2 + 0px));left:auto;top:auto;color:var(--ink2);text-shadow:none;font:14.5px/1.4 var(--serif)}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d a{color:var(--rubric);border-bottom:1px solid currentColor}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
+}
+@media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-1720-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/man-who-knew-too-much-pg-1720-r2.5f659132ceea.epub"
+  },
+  "fringe": false,
+  "slug": "man-who-knew-too-much-pg-1720-r2.5f659132ceea",
+  "title": "The Man Who Knew Too Much",
+  "author": "G. K. Chesterton",
+  "year": 1922,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-1720-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "man-who-knew-too-much",
+  "editionId": "pg-1720-r2",
+  "hostedEditionId": "pg-1720-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/man-who-knew-too-much-pg-1720-r2.5f659132ceea.epub",
+    "bytes": 408852,
+    "sha256": "5f659132ceeae2256f8f31db4e340b4317a9328d59183a94e13226e254b537ba",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/man-who-knew-too-much-pg-1720-r2.5f659132ceea.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/man-who-knew-too-much-pg-1720-r2.5f659132ceea.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 408852,
+     "sha256": "5f659132ceeae2256f8f31db4e340b4317a9328d59183a94e13226e254b537ba",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 439,
+  "batch": "batch-1"
+ },
+ "seq": 440
+}

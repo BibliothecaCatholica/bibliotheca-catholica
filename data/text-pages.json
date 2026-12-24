@@ -6451,24 +6451,24 @@
   "man-who-knew-too-much": {
    "partD": {
     "about": "Project Gutenberg #1720: first published in 1922. Eight Horne Fisher stories, divided as the hosted text heads them; no words were changed.",
-    "words": 59628,
+    "words": 59615,
     "minutes": 259
    },
-   "edition": "pg-1720",
+   "edition": "pg-1720-r2",
    "kind": "story",
    "editionLine": "",
    "noun": "Story",
    "nouns": "Stories",
-   "sha256": "3fae9881d7b8659830ded1be58c43abddbc1a3a131c405e25dc3e06c8e9cf335",
-   "blocks": 1081,
+   "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
+   "blocks": 1023,
    "items": [
     {
      "slug": "01-the-face-in-the-target",
      "num": "I",
      "title": "The Face in the Target",
-     "heading": 16,
-     "start": 17,
-     "end": 141,
+     "heading": 9,
+     "start": 10,
+     "end": 134,
      "section": 0,
      "words": 7535,
      "firstWords": "Harold March, the rising reviewer and social critic, was walking vigorously across"
@@ -6477,10 +6477,10 @@
      "slug": "02-the-vanishing-prince",
      "num": "II",
      "title": "The Vanishing Prince",
-     "heading": 142,
-     "start": 143,
-     "end": 276,
-     "section": 4,
+     "heading": 135,
+     "start": 136,
+     "end": 269,
+     "section": 3,
      "words": 7544,
      "firstWords": "This tale begins among a tangle of tales round a name that"
     },
@@ -6488,9 +6488,9 @@
      "slug": "03-the-soul-of-the-schoolboy",
      "num": "III",
      "title": "The Soul of the Schoolboy",
-     "heading": 277,
-     "start": 278,
-     "end": 385,
+     "heading": 270,
+     "start": 271,
+     "end": 378,
      "section": 7,
      "words": 5319,
      "firstWords": "A large map of London would be needed to display the wild"
@@ -6499,10 +6499,10 @@
      "slug": "04-the-bottomless-well",
      "num": "IV",
      "title": "The Bottomless Well",
-     "heading": 386,
-     "start": 387,
-     "end": 512,
-     "section": 11,
+     "heading": 379,
+     "start": 380,
+     "end": 505,
+     "section": 10,
      "words": 6187,
      "firstWords": "In an oasis, or green island, in the red and yellow seas"
     },
@@ -6510,9 +6510,9 @@
      "slug": "05-the-fad-of-the-fisherman",
      "num": "V",
      "title": "The Fad of the Fisherman",
-     "heading": 513,
-     "start": 514,
-     "end": 652,
+     "heading": 506,
+     "start": 507,
+     "end": 645,
      "section": 14,
      "words": 6941,
      "firstWords": "A thing can sometimes be too extraordinary to be remembered. If it"
@@ -6521,9 +6521,9 @@
      "slug": "06-the-hole-in-the-wall",
      "num": "VI",
      "title": "The Hole in the Wall",
-     "heading": 653,
-     "start": 654,
-     "end": 786,
+     "heading": 646,
+     "start": 647,
+     "end": 779,
      "section": 18,
      "words": 8874,
      "firstWords": "Two men, the one an architect and the other an archaeologist, met"
@@ -6532,9 +6532,9 @@
      "slug": "07-the-temple-of-silence",
      "num": "VII",
      "title": "The Temple of Silence",
-     "heading": 787,
-     "start": 788,
-     "end": 926,
+     "heading": 780,
+     "start": 781,
+     "end": 919,
      "section": 22,
      "words": 9461,
      "firstWords": "Harold March and the few who cultivated the friendship of Horne Fisher,"
@@ -6543,48 +6543,48 @@
      "slug": "08-the-vengeance-of-the-statue",
      "num": "VIII",
      "title": "The Vengeance of the Statue",
-     "heading": 927,
-     "start": 928,
-     "end": 1029,
+     "heading": 920,
+     "start": 921,
+     "end": 1021,
      "section": 26,
-     "words": 7767,
+     "words": 7754,
      "firstWords": "It was on the sunny veranda of a seaside hotel, overlooking a"
     }
    ],
    "structure": {
-    "sha256": "3fae9881d7b8659830ded1be58c43abddbc1a3a131c405e25dc3e06c8e9cf335",
-    "source": "data/structured/man-who-knew-too-much-pg-1720.json",
+    "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
+    "source": "data/structured/man-who-knew-too-much-pg-1720-r2.json",
     "roles": [
      [
-      16,
+      9,
       "chapter"
      ],
      [
-      142,
+      135,
       "chapter"
      ],
      [
-      277,
+      270,
       "chapter"
      ],
      [
-      386,
+      379,
       "chapter"
      ],
      [
-      513,
+      506,
       "chapter"
      ],
      [
-      653,
+      646,
       "chapter"
      ],
      [
-      787,
+      780,
       "chapter"
      ],
      [
-      927,
+      920,
       "chapter"
      ]
     ],
@@ -42297,21 +42297,21 @@
     "words": 50166,
     "minutes": 218
    },
-   "edition": "pg-9656",
+   "edition": "pg-9656-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Essay",
    "nouns": "Essays",
-   "sha256": "f52bec8aa9f82e8dbff8e6240bf3e0b43663ed52f2f3bfa53bc3872d1e56d350",
-   "blocks": 507,
+   "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
+   "blocks": 452,
    "items": [
     {
      "slug": "01-introductory-on-gargoyles",
      "num": "I",
      "title": "Introductory: On Gargoyles",
-     "heading": 51,
-     "start": 52,
-     "end": 64,
+     "heading": 46,
+     "start": 47,
+     "end": 59,
      "section": 1,
      "words": 1519,
      "firstWords": "Alone at some distance from the wasting walls of a disused abbey"
@@ -42320,9 +42320,9 @@
      "slug": "02-the-surrender-of-a-cockney",
      "num": "II",
      "title": "The Surrender of a Cockney",
-     "heading": 65,
-     "start": 66,
-     "end": 83,
+     "heading": 60,
+     "start": 61,
+     "end": 78,
      "section": 1,
      "words": 1203,
      "firstWords": "Every man, though he were born in the very belfry of Bow"
@@ -42331,9 +42331,9 @@
      "slug": "03-the-nightmare",
      "num": "III",
      "title": "The Nightmare",
-     "heading": 84,
-     "start": 85,
-     "end": 92,
+     "heading": 79,
+     "start": 80,
+     "end": 87,
      "section": 2,
      "words": 1282,
      "firstWords": "A sunset of copper and gold had just broken down and gone"
@@ -42342,9 +42342,9 @@
      "slug": "04-the-telegraph-poles",
      "num": "IV",
      "title": "The Telegraph Poles",
-     "heading": 93,
-     "start": 94,
-     "end": 111,
+     "heading": 88,
+     "start": 89,
+     "end": 106,
      "section": 2,
      "words": 1340,
      "firstWords": "My friend and I were walking in one of those wastes of"
@@ -42353,9 +42353,9 @@
      "slug": "05-a-drama-of-dolls",
      "num": "V",
      "title": "A Drama of Dolls",
-     "heading": 112,
-     "start": 113,
-     "end": 122,
+     "heading": 107,
+     "start": 108,
+     "end": 117,
      "section": 3,
      "words": 1160,
      "firstWords": "In a small grey town of stone in one of the great"
@@ -42364,9 +42364,9 @@
      "slug": "06-the-man-and-his-newspaper",
      "num": "VI",
      "title": "The Man and His Newspaper",
-     "heading": 123,
-     "start": 124,
-     "end": 145,
+     "heading": 118,
+     "start": 119,
+     "end": 140,
      "section": 3,
      "words": 1553,
      "firstWords": "At a little station, which I decline to specify, somewhere between Oxford"
@@ -42375,9 +42375,9 @@
      "slug": "07-the-appetite-of-earth",
      "num": "VII",
      "title": "The Appetite of Earth",
-     "heading": 146,
-     "start": 147,
-     "end": 151,
+     "heading": 141,
+     "start": 142,
+     "end": 146,
      "section": 4,
      "words": 1169,
      "firstWords": "I was walking the other day in a kitchen garden, which I"
@@ -42386,9 +42386,9 @@
      "slug": "08-simmons-and-the-social-tie",
      "num": "VIII",
      "title": "Simmons and the Social Tie",
-     "heading": 152,
-     "start": 153,
-     "end": 161,
+     "heading": 147,
+     "start": 148,
+     "end": 156,
      "section": 4,
      "words": 1581,
      "firstWords": "It is a platitude, and none the less true for that, that"
@@ -42397,9 +42397,9 @@
      "slug": "09-cheese",
      "num": "IX",
      "title": "Cheese",
-     "heading": 162,
-     "start": 163,
-     "end": 165,
+     "heading": 157,
+     "start": 158,
+     "end": 160,
      "section": 4,
      "words": 1075,
      "firstWords": "My forthcoming work in five volumes, “The Neglect of Cheese in European"
@@ -42408,9 +42408,9 @@
      "slug": "10-the-red-town",
      "num": "X",
      "title": "The Red Town",
-     "heading": 166,
-     "start": 167,
-     "end": 177,
+     "heading": 161,
+     "start": 162,
+     "end": 172,
      "section": 4,
      "words": 1359,
      "firstWords": "When a man says that democracy is false because most people are"
@@ -42419,10 +42419,10 @@
      "slug": "11-the-furrows",
      "num": "XI",
      "title": "The Furrows",
-     "heading": 178,
-     "start": 179,
-     "end": 184,
-     "section": 5,
+     "heading": 173,
+     "start": 174,
+     "end": 179,
+     "section": 4,
      "words": 861,
      "firstWords": "As I see the corn grow green all about my neighbourhood, there"
     },
@@ -42430,9 +42430,9 @@
      "slug": "12-the-philosophy-of-sight-seeing",
      "num": "XII",
      "title": "The Philosophy of Sight-seeing",
-     "heading": 185,
-     "start": 186,
-     "end": 191,
+     "heading": 180,
+     "start": 181,
+     "end": 186,
      "section": 5,
      "words": 1430,
      "firstWords": "It would be really interesting to know exactly why an intelligent person--by"
@@ -42441,9 +42441,9 @@
      "slug": "13-a-criminal-head",
      "num": "XIII",
      "title": "A Criminal Head",
-     "heading": 192,
-     "start": 193,
-     "end": 201,
+     "heading": 187,
+     "start": 188,
+     "end": 196,
      "section": 5,
      "words": 1343,
      "firstWords": "When men of science (or, more often, men who talk about science)"
@@ -42452,9 +42452,9 @@
      "slug": "14-the-wrath-of-the-roses",
      "num": "XIV",
      "title": "The Wrath of the Roses",
-     "heading": 202,
-     "start": 203,
-     "end": 210,
+     "heading": 197,
+     "start": 198,
+     "end": 205,
      "section": 5,
      "words": 1035,
      "firstWords": "The position of the rose among flowers is like that of the"
@@ -42463,10 +42463,10 @@
      "slug": "15-the-gold-of-glastonbury",
      "num": "XV",
      "title": "The Gold of Glastonbury",
-     "heading": 211,
-     "start": 212,
-     "end": 216,
-     "section": 6,
+     "heading": 206,
+     "start": 207,
+     "end": 211,
+     "section": 5,
      "words": 1157,
      "firstWords": "One silver morning I walked into a small grey town of stone,"
     },
@@ -42474,9 +42474,9 @@
      "slug": "16-the-futurists",
      "num": "XVI",
      "title": "The Futurists",
-     "heading": 217,
-     "start": 218,
-     "end": 226,
+     "heading": 212,
+     "start": 213,
+     "end": 221,
      "section": 6,
      "words": 1489,
      "firstWords": "It was a warm golden evening, fit for October, and I was"
@@ -42485,9 +42485,9 @@
      "slug": "17-dukes",
      "num": "XVII",
      "title": "Dukes",
-     "heading": 227,
-     "start": 228,
-     "end": 253,
+     "heading": 222,
+     "start": 223,
+     "end": 248,
      "section": 6,
      "words": 1550,
      "firstWords": "The Duc de Chambertin-Pommard was a small but lively relic of a"
@@ -42496,9 +42496,9 @@
      "slug": "18-the-glory-of-grey",
      "num": "XVIII",
      "title": "The Glory of Grey",
-     "heading": 254,
-     "start": 255,
-     "end": 259,
+     "heading": 249,
+     "start": 250,
+     "end": 254,
      "section": 7,
      "words": 1238,
      "firstWords": "I suppose that, taking this summer as a whole, people will not"
@@ -42507,9 +42507,9 @@
      "slug": "19-the-anarchist",
      "num": "XIX",
      "title": "The Anarchist",
-     "heading": 260,
-     "start": 261,
-     "end": 278,
+     "heading": 255,
+     "start": 256,
+     "end": 273,
      "section": 7,
      "words": 1483,
      "firstWords": "I have now lived for about two months in the country, and"
@@ -42518,9 +42518,9 @@
      "slug": "20-how-i-found-the-superman",
      "num": "XX",
      "title": "How I Found the Superman",
-     "heading": 279,
-     "start": 280,
-     "end": 295,
+     "heading": 274,
+     "start": 275,
+     "end": 290,
      "section": 7,
      "words": 1185,
      "firstWords": "Readers of Mr. Bernard Shaw and other modern writers may be interested"
@@ -42529,9 +42529,9 @@
      "slug": "21-the-new-house",
      "num": "XXI",
      "title": "The New House",
-     "heading": 296,
-     "start": 297,
-     "end": 301,
+     "heading": 291,
+     "start": 292,
+     "end": 296,
      "section": 8,
      "words": 1164,
      "firstWords": "Within a stone's throw of my house they are building another house."
@@ -42540,9 +42540,9 @@
      "slug": "22-the-wings-of-stone",
      "num": "XXII",
      "title": "The Wings of Stone",
-     "heading": 302,
-     "start": 303,
-     "end": 306,
+     "heading": 297,
+     "start": 298,
+     "end": 301,
      "section": 8,
      "words": 984,
      "firstWords": "The preceding essay is about a half-built house upon my private horizon;"
@@ -42551,9 +42551,9 @@
      "slug": "23-the-three-kinds-of-men",
      "num": "XXIII",
      "title": "The Three Kinds of Men",
-     "heading": 307,
-     "start": 308,
-     "end": 314,
+     "heading": 302,
+     "start": 303,
+     "end": 309,
      "section": 8,
      "words": 1370,
      "firstWords": "Roughly speaking, there are three kinds of people in this world. The"
@@ -42562,10 +42562,10 @@
      "slug": "24-the-steward-of-the-chiltern-hundreds",
      "num": "XXIV",
      "title": "The Steward of the Chiltern Hundreds",
-     "heading": 315,
-     "start": 316,
-     "end": 320,
-     "section": 9,
+     "heading": 310,
+     "start": 311,
+     "end": 315,
+     "section": 8,
      "words": 1047,
      "firstWords": "The other day on a stray spur of the Chiltern Hills I"
     },
@@ -42573,9 +42573,9 @@
      "slug": "25-the-field-of-blood",
      "num": "XXV",
      "title": "The Field of Blood",
-     "heading": 321,
-     "start": 322,
-     "end": 330,
+     "heading": 316,
+     "start": 317,
+     "end": 325,
      "section": 9,
      "words": 960,
      "firstWords": "In my daily paper this morning I read the following interesting paragraphs,"
@@ -42584,9 +42584,9 @@
      "slug": "26-the-strangeness-of-luxury",
      "num": "XXVI",
      "title": "The Strangeness of Luxury",
-     "heading": 331,
-     "start": 332,
-     "end": 339,
+     "heading": 326,
+     "start": 327,
+     "end": 334,
      "section": 9,
      "words": 1375,
      "firstWords": "It is an English misfortune that what is called “public spirit” is"
@@ -42595,9 +42595,9 @@
      "slug": "27-the-triumph-of-the-donkey",
      "num": "XXVII",
      "title": "The Triumph of the Donkey",
-     "heading": 340,
-     "start": 341,
-     "end": 354,
+     "heading": 335,
+     "start": 336,
+     "end": 349,
      "section": 9,
      "words": 1560,
      "firstWords": "Doubtless the unsympathetic might state my doctrine that one should not own"
@@ -42606,9 +42606,9 @@
      "slug": "28-the-wheel",
      "num": "XXVIII",
      "title": "The Wheel",
-     "heading": 355,
-     "start": 356,
-     "end": 361,
+     "heading": 350,
+     "start": 351,
+     "end": 356,
      "section": 10,
      "words": 930,
      "firstWords": "In a quiet and rustic though fairly famous church in my neighbourhood"
@@ -42617,9 +42617,9 @@
      "slug": "29-five-hundred-and-fifty-five",
      "num": "XXIX",
      "title": "Five Hundred and Fifty-five",
-     "heading": 362,
-     "start": 363,
-     "end": 367,
+     "heading": 357,
+     "start": 358,
+     "end": 362,
      "section": 10,
      "words": 974,
      "firstWords": "Life is full of a ceaseless shower of small coincidences: too small"
@@ -42628,9 +42628,9 @@
      "slug": "30-ethandune",
      "num": "XXX",
      "title": "Ethandune",
-     "heading": 368,
-     "start": 369,
-     "end": 374,
+     "heading": 363,
+     "start": 364,
+     "end": 369,
      "section": 10,
      "words": 1377,
      "firstWords": "Perhaps you do not know where Ethandune is. Nor do I; nor"
@@ -42639,9 +42639,9 @@
      "slug": "31-the-flat-freak",
      "num": "XXXI",
      "title": "The Flat Freak",
-     "heading": 375,
-     "start": 376,
-     "end": 384,
+     "heading": 370,
+     "start": 371,
+     "end": 379,
      "section": 10,
      "words": 1441,
      "firstWords": "Some time ago a Sub-Tropical Dinner was given by some South African"
@@ -42650,10 +42650,10 @@
      "slug": "32-the-garden-of-the-sea",
      "num": "XXXII",
      "title": "The Garden of the Sea",
-     "heading": 385,
-     "start": 386,
-     "end": 389,
-     "section": 11,
+     "heading": 380,
+     "start": 381,
+     "end": 384,
+     "section": 10,
      "words": 1043,
      "firstWords": "One sometimes hears from persons of the chillier type of culture the"
     },
@@ -42661,9 +42661,9 @@
      "slug": "33-the-sentimentalist",
      "num": "XXXIII",
      "title": "The Sentimentalist",
-     "heading": 390,
-     "start": 391,
-     "end": 402,
+     "heading": 385,
+     "start": 386,
+     "end": 397,
      "section": 11,
      "words": 1231,
      "firstWords": "“Sentimentalism is the most broken reed on which righteousness can lean”; these"
@@ -42672,9 +42672,9 @@
      "slug": "34-the-white-horses",
      "num": "XXXIV",
      "title": "The White Horses",
-     "heading": 403,
-     "start": 404,
-     "end": 412,
+     "heading": 398,
+     "start": 399,
+     "end": 407,
      "section": 11,
      "words": 1441,
      "firstWords": "It is within my experience, which is very brief and occasional in"
@@ -42683,9 +42683,9 @@
      "slug": "35-the-long-bow",
      "num": "XXXV",
      "title": "The Long Bow",
-     "heading": 413,
-     "start": 414,
-     "end": 421,
+     "heading": 408,
+     "start": 409,
+     "end": 416,
      "section": 11,
      "words": 1738,
      "firstWords": "I find myself still sitting in front of the last book by"
@@ -42694,10 +42694,10 @@
      "slug": "36-the-modern-scrooge",
      "num": "XXXVI",
      "title": "The Modern Scrooge",
-     "heading": 422,
-     "start": 423,
-     "end": 433,
-     "section": 12,
+     "heading": 417,
+     "start": 418,
+     "end": 428,
+     "section": 11,
      "words": 1783,
      "firstWords": "Mr. Vernon-Smith, of Trinity, and the Social Settlement, Tooting, author of “A"
     },
@@ -42705,9 +42705,9 @@
      "slug": "37-the-high-plains",
      "num": "XXXVII",
      "title": "The High Plains",
-     "heading": 434,
-     "start": 435,
-     "end": 442,
+     "heading": 429,
+     "start": 430,
+     "end": 437,
      "section": 12,
      "words": 1146,
      "firstWords": "By high plains I do not mean table-lands; table-lands do not interest"
@@ -42716,9 +42716,9 @@
      "slug": "38-the-chorus",
      "num": "XXXVIII",
      "title": "The Chorus",
-     "heading": 443,
-     "start": 444,
-     "end": 450,
+     "heading": 438,
+     "start": 439,
+     "end": 445,
      "section": 12,
      "words": 1284,
      "firstWords": "One of the most marked instances of the decline of true popular"
@@ -42727,100 +42727,104 @@
      "slug": "39-a-romance-of-the-marshes",
      "num": "XXXIX",
      "title": "A Romance of the Marshes",
-     "heading": 451,
-     "start": 452,
-     "end": 455,
+     "heading": 446,
+     "start": 447,
+     "end": 450,
      "section": 12,
      "words": 1306,
      "firstWords": "In books as a whole marshes are described as desolate and colourless,"
     }
    ],
    "structure": {
-    "sha256": "f52bec8aa9f82e8dbff8e6240bf3e0b43663ed52f2f3bfa53bc3872d1e56d350",
-    "source": "data/structured/alarms-discursions-pg-9656.json",
+    "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
+    "source": "data/structured/alarms-discursions-pg-9656-r2.json",
     "roles": [
      [
-      51,
+      46,
       "chapter"
      ],
      [
-      65,
+      60,
       "chapter"
      ],
      [
-      84,
+      79,
       "chapter"
      ],
      [
-      93,
+      88,
       "chapter"
      ],
      [
-      112,
+      107,
       "chapter"
      ],
      [
-      123,
+      118,
       "chapter"
      ],
      [
-      146,
+      141,
       "chapter"
      ],
      [
-      152,
+      147,
       "chapter"
      ],
      [
-      162,
+      157,
       "chapter"
      ],
      [
-      166,
+      161,
       "chapter"
      ],
      [
-      178,
+      173,
       "chapter"
      ],
      [
-      185,
+      180,
       "chapter"
      ],
      [
-      192,
+      187,
       "chapter"
      ],
      [
-      202,
+      197,
       "chapter"
      ],
      [
-      211,
+      206,
       "chapter"
      ],
      [
-      217,
+      212,
       "chapter"
      ],
      [
-      227,
+      222,
       "chapter"
      ],
      [
-      254,
+      249,
       "chapter"
      ],
      [
-      260,
+      255,
       "chapter"
      ],
      [
-      279,
+      274,
       "chapter"
      ],
      [
-      296,
+      291,
+      "chapter"
+     ],
+     [
+      297,
       "chapter"
      ],
      [
@@ -42828,39 +42832,39 @@
       "chapter"
      ],
      [
-      307,
+      310,
       "chapter"
      ],
      [
-      315,
+      316,
       "chapter"
      ],
      [
-      321,
+      326,
       "chapter"
      ],
      [
-      331,
+      335,
       "chapter"
      ],
      [
-      340,
+      350,
       "chapter"
      ],
      [
-      355,
+      357,
       "chapter"
      ],
      [
-      362,
+      363,
       "chapter"
      ],
      [
-      368,
+      370,
       "chapter"
      ],
      [
-      375,
+      380,
       "chapter"
      ],
      [
@@ -42868,31 +42872,27 @@
       "chapter"
      ],
      [
-      390,
+      398,
       "chapter"
      ],
      [
-      403,
+      408,
       "chapter"
      ],
      [
-      413,
+      417,
       "chapter"
      ],
      [
-      422,
+      429,
       "chapter"
      ],
      [
-      434,
+      438,
       "chapter"
      ],
      [
-      443,
-      "chapter"
-     ],
-     [
-      451,
+      446,
       "chapter"
      ]
     ],
@@ -44238,21 +44238,21 @@
     "words": 65752,
     "minutes": 286
    },
-   "edition": "pg-60164",
+   "edition": "pg-60164-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Essay",
    "nouns": "Essays",
-   "sha256": "e45a912e2dbeb9cf265f1ed0cbfe408575b6a6dccb0ea07918ea4314e86f8131",
-   "blocks": 476,
+   "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
+   "blocks": 421,
    "items": [
     {
      "slug": "01-introduction",
      "num": "Introduction",
      "title": "Introduction",
-     "heading": 17,
-     "start": 18,
-     "end": 22,
+     "heading": 12,
+     "start": 13,
+     "end": 17,
      "section": 0,
      "words": 1153,
      "firstWords": "I have strung these things together on a slight enough thread; but"
@@ -44261,13 +44261,18 @@
      "slug": "02-the-romance-of-rhyme",
      "num": "I",
      "title": "The Romance of Rhyme",
-     "heading": 57,
-     "start": 58,
-     "end": 76,
+     "heading": 52,
+     "start": 53,
+     "end": 71,
      "section": 1,
      "words": 5717,
      "firstWords": "The poet in the comic opera, it will be remembered (I hope),",
      "before": [
+      18,
+      19,
+      20,
+      21,
+      22,
       23,
       24,
       25,
@@ -44296,21 +44301,16 @@
       48,
       49,
       50,
-      51,
-      52,
-      53,
-      54,
-      55,
-      56
+      51
      ]
     },
     {
      "slug": "03-hamlet-and-the-psycho-analyst",
      "num": "II",
      "title": "Hamlet and the Psycho-Analyst",
-     "heading": 77,
-     "start": 78,
-     "end": 87,
+     "heading": 72,
+     "start": 73,
+     "end": 82,
      "section": 2,
      "words": 4178,
      "firstWords": "This morning, for a long stretch of hours before breakfast, and even"
@@ -44319,9 +44319,9 @@
      "slug": "04-the-meaning-of-mock-turkey",
      "num": "III",
      "title": "The Meaning of Mock Turkey",
-     "heading": 88,
-     "start": 89,
-     "end": 96,
+     "heading": 83,
+     "start": 84,
+     "end": 91,
      "section": 2,
      "words": 2986,
      "firstWords": "Having lately taken part in a pageant of Nursery Rhymes, in the"
@@ -44330,9 +44330,9 @@
      "slug": "05-shakespeare-and-the-legal-lady",
      "num": "IV",
      "title": "Shakespeare and the Legal Lady",
-     "heading": 97,
-     "start": 98,
-     "end": 107,
+     "heading": 92,
+     "start": 93,
+     "end": 102,
      "section": 2,
      "words": 2549,
      "firstWords": "I wonder how long liberated woman will endure the invidious ban which"
@@ -44341,10 +44341,10 @@
      "slug": "06-on-being-an-old-bean",
      "num": "V",
      "title": "On Being an Old Bean",
-     "heading": 108,
-     "start": 109,
-     "end": 112,
-     "section": 3,
+     "heading": 103,
+     "start": 104,
+     "end": 107,
+     "section": 2,
      "words": 1527,
      "firstWords": "I was looking at some press cuttings that had pursued me down"
     },
@@ -44352,9 +44352,9 @@
      "slug": "07-the-fear-of-the-film",
      "num": "VI",
      "title": "The Fear of the Film",
-     "heading": 113,
-     "start": 114,
-     "end": 118,
+     "heading": 108,
+     "start": 109,
+     "end": 113,
      "section": 3,
      "words": 1745,
      "firstWords": "Long lists are being given of particular cases in which children have"
@@ -44363,9 +44363,9 @@
      "slug": "08-wings-and-the-housemaid",
      "num": "VII",
      "title": "Wings and the Housemaid",
-     "heading": 119,
-     "start": 120,
-     "end": 125,
+     "heading": 114,
+     "start": 115,
+     "end": 120,
      "section": 3,
      "words": 1462,
      "firstWords": "Among the numberless fictitious things that I have fortunately never written, there"
@@ -44374,9 +44374,9 @@
      "slug": "09-the-slavery-of-free-verse",
      "num": "VIII",
      "title": "The Slavery of Free Verse",
-     "heading": 126,
-     "start": 127,
-     "end": 131,
+     "heading": 121,
+     "start": 122,
+     "end": 126,
      "section": 3,
      "words": 1519,
      "firstWords": "The truth most needed to-day is that the end is never the"
@@ -44385,9 +44385,9 @@
      "slug": "10-prohibition-and-the-press",
      "num": "IX",
      "title": "Prohibition and the Press",
-     "heading": 132,
-     "start": 133,
-     "end": 136,
+     "heading": 127,
+     "start": 128,
+     "end": 131,
      "section": 3,
      "words": 1648,
      "firstWords": "An organ of the Nonconformist Conscience, while commenting very kindly on my"
@@ -44396,9 +44396,9 @@
      "slug": "11-the-mercy-of-mr-arnold-bennett",
      "num": "X",
      "title": "The Mercy of Mr. Arnold Bennett",
-     "heading": 137,
-     "start": 138,
-     "end": 146,
+     "heading": 132,
+     "start": 133,
+     "end": 141,
      "section": 3,
      "words": 1970,
      "firstWords": "Mr. Arnold Bennett recently wrote one of his humorous and humane causeries,"
@@ -44407,9 +44407,9 @@
      "slug": "12-a-defence-of-dramatic-unities",
      "num": "XI",
      "title": "A Defence of Dramatic Unities",
-     "heading": 147,
-     "start": 148,
-     "end": 150,
+     "heading": 142,
+     "start": 143,
+     "end": 145,
      "section": 4,
      "words": 1594,
      "firstWords": "Injustice is done to the old classical rules of artistic criticism, because"
@@ -44418,9 +44418,9 @@
      "slug": "13-the-boredom-of-butterflies",
      "num": "XII",
      "title": "The Boredom of Butterflies",
-     "heading": 151,
-     "start": 152,
-     "end": 159,
+     "heading": 146,
+     "start": 147,
+     "end": 154,
      "section": 4,
      "words": 1552,
      "firstWords": "There is one thing which critics perhaps tend to forget when they"
@@ -44429,9 +44429,9 @@
      "slug": "14-the-terror-of-a-toy",
      "num": "XIII",
      "title": "The Terror of a Toy",
-     "heading": 160,
-     "start": 161,
-     "end": 164,
+     "heading": 155,
+     "start": 156,
+     "end": 159,
      "section": 4,
      "words": 1475,
      "firstWords": "It would be too high and hopeful a compliment to say that"
@@ -44440,9 +44440,9 @@
      "slug": "15-false-theory-and-the-theatre",
      "num": "XIV",
      "title": "False Theory and the Theatre",
-     "heading": 165,
-     "start": 166,
-     "end": 170,
+     "heading": 160,
+     "start": 161,
+     "end": 165,
      "section": 4,
      "words": 1680,
      "firstWords": "A theatrical manager recently insisted on introducing Chinese labour into the theatrical"
@@ -44451,9 +44451,9 @@
      "slug": "16-the-secret-society-of-mankind",
      "num": "XV",
      "title": "The Secret Society of Mankind",
-     "heading": 171,
-     "start": 172,
-     "end": 178,
+     "heading": 166,
+     "start": 167,
+     "end": 173,
      "section": 4,
      "words": 2039,
      "firstWords": "With that fantastic love of paradox which gives pain to so many"
@@ -44462,10 +44462,10 @@
      "slug": "17-the-sentimentalism-of-divorce",
      "num": "XVI",
      "title": "The Sentimentalism of Divorce",
-     "heading": 179,
-     "start": 180,
-     "end": 184,
-     "section": 5,
+     "heading": 174,
+     "start": 175,
+     "end": 179,
+     "section": 4,
      "words": 1480,
      "firstWords": "Divorce is a thing which the newspapers now not only advertise, but"
     },
@@ -44473,9 +44473,9 @@
      "slug": "18-street-cries-and-stretching-the-law",
      "num": "XVII",
      "title": "Street Cries and Stretching the Law",
-     "heading": 185,
-     "start": 186,
-     "end": 191,
+     "heading": 180,
+     "start": 181,
+     "end": 186,
      "section": 5,
      "words": 1681,
      "firstWords": "About a hundred years ago some enemy sowed among our people the"
@@ -44484,9 +44484,9 @@
      "slug": "19-the-revolt-of-the-spoilt-child",
      "num": "XVIII",
      "title": "The Revolt of the Spoilt Child",
-     "heading": 192,
-     "start": 193,
-     "end": 198,
+     "heading": 187,
+     "start": 188,
+     "end": 193,
      "section": 5,
      "words": 1542,
      "firstWords": "Everybody says that each generation revolts against the last. Nobody seems to"
@@ -44495,9 +44495,9 @@
      "slug": "20-the-innocence-of-the-criminal",
      "num": "XIX",
      "title": "The Innocence of the Criminal",
-     "heading": 199,
-     "start": 200,
-     "end": 204,
+     "heading": 194,
+     "start": 195,
+     "end": 199,
      "section": 5,
      "words": 1807,
      "firstWords": "A phrase, which we have all heard, is sometimes uttered by some"
@@ -44506,9 +44506,9 @@
      "slug": "21-the-prudery-of-the-feminists",
      "num": "XX",
      "title": "The Prudery of the Feminists",
-     "heading": 205,
-     "start": 206,
-     "end": 210,
+     "heading": 200,
+     "start": 201,
+     "end": 205,
      "section": 5,
      "words": 1722,
      "firstWords": "In the ultimate and universal sense I am astonished at the lack"
@@ -44517,10 +44517,10 @@
      "slug": "22-how-mad-laws-are-made",
      "num": "XXI",
      "title": "How Mad Laws Are Made",
-     "heading": 211,
-     "start": 212,
-     "end": 217,
-     "section": 6,
+     "heading": 206,
+     "start": 207,
+     "end": 212,
+     "section": 5,
      "words": 1762,
      "firstWords": "Any one of the strange laws we suffer is a compromise between"
     },
@@ -44528,9 +44528,9 @@
      "slug": "23-the-pagoda-of-progress",
      "num": "XXII",
      "title": "The Pagoda of Progress",
-     "heading": 218,
-     "start": 219,
-     "end": 224,
+     "heading": 213,
+     "start": 214,
+     "end": 219,
      "section": 6,
      "words": 1420,
      "firstWords": "There is one fashionable fallacy that crops up everywhere like a weed,"
@@ -44539,9 +44539,9 @@
      "slug": "24-the-myth-of-the-mayflower",
      "num": "XXIII",
      "title": "The Myth of the “Mayflower”",
-     "heading": 225,
-     "start": 226,
-     "end": 231,
+     "heading": 220,
+     "start": 221,
+     "end": 226,
      "section": 6,
      "words": 1785,
      "firstWords": "Agnosticism, the ancient confession of ignorance, was a singularly sane and healthy"
@@ -44550,9 +44550,9 @@
      "slug": "25-much-too-modern-history",
      "num": "XXIV",
      "title": "Much Too Modern History",
-     "heading": 232,
-     "start": 233,
-     "end": 241,
+     "heading": 227,
+     "start": 228,
+     "end": 236,
      "section": 6,
      "words": 1429,
      "firstWords": "All wise men will agree that history ought to be taught more"
@@ -44561,9 +44561,9 @@
      "slug": "26-the-evolution-of-slaves",
      "num": "XXV",
      "title": "The Evolution of Slaves",
-     "heading": 242,
-     "start": 243,
-     "end": 247,
+     "heading": 237,
+     "start": 238,
+     "end": 242,
      "section": 6,
      "words": 1804,
      "firstWords": "A very curious and interesting thing has recently happened in America. There"
@@ -44572,10 +44572,10 @@
      "slug": "27-is-darwin-dead",
      "num": "XXVI",
      "title": "Is Darwin Dead?",
-     "heading": 248,
-     "start": 249,
-     "end": 253,
-     "section": 7,
+     "heading": 243,
+     "start": 244,
+     "end": 248,
+     "section": 6,
      "words": 2065,
      "firstWords": "Mr. Ernest Newman, that lively and acute critic, once rebuked the arrogance"
     },
@@ -44583,9 +44583,9 @@
      "slug": "28-turning-inside-out",
      "num": "XXVII",
      "title": "Turning Inside Out",
-     "heading": 254,
-     "start": 255,
-     "end": 263,
+     "heading": 249,
+     "start": 250,
+     "end": 258,
      "section": 7,
      "words": 3322,
      "firstWords": "When the author of “If Winter Comes” brought out another book about"
@@ -44594,9 +44594,9 @@
      "slug": "29-strikes-and-the-spirit-of-wonder",
      "num": "XXVIII",
      "title": "Strikes and the Spirit of Wonder",
-     "heading": 264,
-     "start": 265,
-     "end": 267,
+     "heading": 259,
+     "start": 260,
+     "end": 262,
      "section": 7,
      "words": 1766,
      "firstWords": "There is a story which pleases me so much that I feel"
@@ -44605,9 +44605,9 @@
      "slug": "30-a-note-on-old-nonsense",
      "num": "XXIX",
      "title": "A Note on Old Nonsense",
-     "heading": 268,
-     "start": 269,
-     "end": 274,
+     "heading": 263,
+     "start": 264,
+     "end": 269,
      "section": 7,
      "words": 1840,
      "firstWords": "The Suffragettes have found out that they were wrong; I might even"
@@ -44616,21 +44616,41 @@
      "slug": "31-milton-and-merry-england",
      "num": "XXX",
      "title": "Milton and Merry England",
-     "heading": 275,
-     "start": 276,
-     "end": 299,
+     "heading": 270,
+     "start": 271,
+     "end": 294,
      "section": 7,
      "words": 5533,
      "firstWords": "Mr. Freeman, in contributing to the “London Mercury” some of those critical"
     }
    ],
    "structure": {
-    "sha256": "e45a912e2dbeb9cf265f1ed0cbfe408575b6a6dccb0ea07918ea4314e86f8131",
-    "source": "data/structured/fancies-versus-fads-pg-60164.json",
+    "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
+    "source": "data/structured/fancies-versus-fads-pg-60164-r2.json",
     "roles": [
      [
-      17,
+      12,
       "chapter"
+     ],
+     [
+      18,
+      "heading"
+     ],
+     [
+      19,
+      "heading"
+     ],
+     [
+      20,
+      "heading"
+     ],
+     [
+      21,
+      "heading"
+     ],
+     [
+      22,
+      "heading"
      ],
      [
       23,
@@ -44750,38 +44770,22 @@
      ],
      [
       52,
-      "heading"
-     ],
-     [
-      53,
-      "heading"
-     ],
-     [
-      54,
-      "heading"
-     ],
-     [
-      55,
-      "heading"
-     ],
-     [
-      56,
-      "heading"
-     ],
-     [
-      57,
       "chapter"
      ],
      [
-      77,
+      72,
       "chapter"
      ],
      [
-      88,
+      83,
       "chapter"
      ],
      [
-      97,
+      92,
+      "chapter"
+     ],
+     [
+      103,
       "chapter"
      ],
      [
@@ -44789,15 +44793,15 @@
       "chapter"
      ],
      [
-      113,
+      114,
       "chapter"
      ],
      [
-      119,
+      121,
       "chapter"
      ],
      [
-      126,
+      127,
       "chapter"
      ],
      [
@@ -44805,15 +44809,15 @@
       "chapter"
      ],
      [
-      137,
+      142,
       "chapter"
      ],
      [
-      147,
+      146,
       "chapter"
      ],
      [
-      151,
+      155,
       "chapter"
      ],
      [
@@ -44821,71 +44825,67 @@
       "chapter"
      ],
      [
-      165,
+      166,
       "chapter"
      ],
      [
-      171,
+      174,
       "chapter"
      ],
      [
-      179,
+      180,
       "chapter"
      ],
      [
-      185,
+      187,
       "chapter"
      ],
      [
-      192,
+      194,
       "chapter"
      ],
      [
-      199,
+      200,
       "chapter"
      ],
      [
-      205,
+      206,
       "chapter"
      ],
      [
-      211,
+      213,
       "chapter"
      ],
      [
-      218,
+      220,
       "chapter"
      ],
      [
-      225,
+      227,
       "chapter"
      ],
      [
-      232,
+      237,
       "chapter"
      ],
      [
-      242,
+      243,
       "chapter"
      ],
      [
-      248,
+      249,
       "chapter"
      ],
      [
-      254,
+      259,
       "chapter"
      ],
      [
-      264,
+      263,
       "chapter"
      ],
      [
-      268,
-      "chapter"
-     ],
-     [
-      275,
+      270,
       "chapter"
      ]
     ],
@@ -81252,32 +81252,32 @@
     "words": 8498,
     "minutes": 37
    },
-   "edition": "pg-25795",
+   "edition": "pg-25795-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Essay",
    "nouns": "Essays",
-   "sha256": "d73428eefa91eff426fdd3ad5e0b092832d66fc565c13da9532d448c721c985b",
-   "blocks": 95,
+   "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
+   "blocks": 39,
    "items": [
     {
      "slug": "01-lord-kitchener",
      "num": "I",
      "title": "Lord Kitchener",
-     "heading": 18,
-     "start": 19,
-     "end": 42,
+     "heading": 12,
+     "start": 13,
+     "end": 36,
      "section": 0,
      "words": 8498,
      "firstWords": "Horatio Herbert Kitchener was Irish by birth but English by extraction, being"
     }
    ],
    "structure": {
-    "sha256": "d73428eefa91eff426fdd3ad5e0b092832d66fc565c13da9532d448c721c985b",
-    "source": "data/structured/lord-kitchener-pg-25795.json",
+    "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
+    "source": "data/structured/lord-kitchener-pg-25795-r2.json",
     "roles": [
      [
-      18,
+      12,
       "chapter"
      ]
     ],

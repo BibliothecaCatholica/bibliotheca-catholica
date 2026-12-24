@@ -2545,6 +2545,19 @@
     "short line": 1
    }
   },
+  "pg-1720-r2": {
+   "work": "The Man Who Knew Too Much",
+   "multiLineBlocks": 874,
+   "reflowed": 872,
+   "kept": 2,
+   "share": 0.998,
+   "emphasisSpans": 7,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1,
+    "indented line": 1
+   }
+  },
   "pg-1720": {
    "work": "The Man Who Knew Too Much",
    "multiLineBlocks": 875,
@@ -2634,6 +2647,19 @@
     "all-capitals line": 1,
     "indented line": 3,
     "short line": 2
+   }
+  },
+  "pg-9656-r2": {
+   "work": "Alarms and Discursions",
+   "multiLineBlocks": 341,
+   "reflowed": 326,
+   "kept": 15,
+   "share": 0.956,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 14,
+    "short line": 1
    }
   },
   "pg-9656": {
@@ -2859,6 +2885,19 @@
     "indented line": 5
    }
   },
+  "pg-60164-r2": {
+   "work": "Fancies Versus Fads",
+   "multiLineBlocks": 302,
+   "reflowed": 279,
+   "kept": 23,
+   "share": 0.924,
+   "emphasisSpans": 141,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 12,
+    "indented line": 11
+   }
+  },
   "pg-60164": {
    "work": "Fancies Versus Fads",
    "multiLineBlocks": 302,
@@ -2984,6 +3023,18 @@
    "keptBecause": {
     "all-capitals line": 2,
     "indented line": 3
+   }
+  },
+  "pg-25795-r2": {
+   "work": "Lord Kitchener",
+   "multiLineBlocks": 25,
+   "reflowed": 24,
+   "kept": 1,
+   "share": 0.96,
+   "emphasisSpans": 4,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 1
    }
   },
   "pg-25795": {
@@ -5147,12 +5198,16 @@
  },
  "spotCheck": [
   {
+   "edition": "fp-20170322",
+   "block": 2360
+  },
+  {
    "edition": "pg-16309-r2",
    "block": 106
   },
   {
-   "edition": "pg-1720",
-   "block": 605
+   "edition": "pg-1720-r2",
+   "block": 599
   },
   {
    "edition": "pg-18482-r2",
@@ -5199,16 +5254,12 @@
    "block": 1251
   },
   {
-   "edition": "pg-60057",
-   "block": 170
-  },
-  {
    "edition": "pg-6367-r2",
    "block": 87
   },
   {
-   "edition": "pg-70690",
-   "block": 256
+   "edition": "pg-69185",
+   "block": 833
   },
   {
    "edition": "pg-70790",

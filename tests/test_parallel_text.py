@@ -559,8 +559,45 @@ class SchroederCouncilsLatin(unittest.TestCase):
 
     def test_canon_counts_and_series(self):
         la = pt.parse_canons(self.src, pt.EDITIONS['ia-disciplinarycouncils']['councils'])
-        self.assertEqual([[len(s[1]) for s in series] for _, series in la], [[27], [22], [30], [27], [70], [17, 9], [31]])
-        self.assertEqual(self.align['latin']['councils'], 7)
+        want = [[27], [22], [30], [27], [70], [17, 9], [31], [20], [7], [15], [1, 7, 18, 11, 1, 9, 5, 22]]  # councils 8 to 18, as printed
+        self.assertEqual([[len(s[1]) for s in series] for _, series in la], want[:len(la)])
+        self.assertEqual(self.align['latin']['councils'], len(la))
+
+    def test_vienne_pairs_canon_by_canon_and_the_english_extras_stay_unpaired(self):
+        if self.align['latin']['councils'] < 8:
+            return
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        def beside(latin_start):
+            li = next(i for i, b in enumerate(self.la) if b.startswith(latin_start))
+            return ' '.join(self.en[i] for i in pairs[(li,)])
+        self.assertIn('Adhering firmly to the foundation', beside('1. Fidei catholicae fundamento'))
+        self.assertIn('Grave complaints have come to us', beside('19. Gravis ad nos praelatorum'))
+        # the English holds a second series of eighteen Clementine canons that Schroeder prints only in English
+        self.assertTrue(any(not g[1] and self.en[g[0][0]].startswith('Abbots and other religious') for g in self.align['review']))
+
+    def test_constance_and_basel_pair_by_the_number_the_english_prints(self):
+        if self.align['latin']['councils'] < 10:
+            return
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        def beside(latin_start):
+            li = next(i for i, b in enumerate(self.la) if b.startswith(latin_start))
+            return ' '.join(self.en[i] for i in pairs[(li,)])
+        self.assertIn('Wishing to remove what is derogatory', beside('1. Attendentes, quod a tempore'))
+        self.assertIn('Since, in regard to the unions', beside('2. Uniones et incorporationes'))
+        self.assertIn('Every cleric, whatever may be his status', beside('1. Quicumque clericus, cujuscumque status'))
+        self.assertIn('Whoever, having a colored title', beside('6. Quicumque non violentus'))
+
+    def test_lateran_v_keeps_its_bulls_and_pairs_only_what_the_english_has(self):
+        if self.align['latin']['councils'] < 11:
+            return
+        for head in ('Ex Bulla \u201cApostolici regiminis', 'Ex Bulla "Supernae dispositionis arbitrio', 'Ex Bulla \u201cSupernae majestatis praesidio'):
+            self.assertTrue(any(b.startswith(head) for b in self.la), head)
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        li = next(i for i, b in enumerate(self.la) if b.startswith('Cum itaque diebus nostris'))
+        self.assertIn('sower of cockle', ' '.join(self.en[i] for i in pairs[(li,)]))
+        # the two bulls the English prints and Schroeder's Latin does not stay English-only
+        for first in ('Inter sollicitudines', 'Dum intra mentis arcana'):
+            self.assertFalse(any(b.startswith('Ex Bulla') and first in b for b in self.la))
 
     def test_known_canons_stand_beside_their_english(self):
         pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}

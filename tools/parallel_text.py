@@ -553,10 +553,10 @@ EDITIONS = {
         'kind': 'canons', 'work': 'disciplinary-decrees-of-the-general-councils',
         'source': 'sources/bc-schroeder-canones-la.txt.gz', 'firstCouncil': 8,
         'la_label': 'Schroeder, Disciplinary Decrees of the General Councils, "Canones Conciliorum" (Herder, 1937)',
-        'councils': [{'n': 8, 'ratio': (1.0, 12.0)}, {'n': 9}, {'n': 10}, {'n': 11}, {'n': 12}, {'n': 13, 'seriesHeading': 'SERIES SECUNDA'}, {'n': 14}],
+        'councils': [{'n': 8, 'ratio': (1.0, 12.0)}, {'n': 9}, {'n': 10}, {'n': 11}, {'n': 12}, {'n': 13, 'seriesHeading': 'SERIES SECUNDA'}, {'n': 14}, {'n': 15}],
         'latinTitle': 'CANONES CONCILIORUM',
         'markTitle': 'CANONES CONCILIORUM',
-        'note': ("Latin originals of the canons of the Eighth to the Fourteenth General Councils (Constantinople IV to Lyons II), "
+        'note': ("Latin originals of the canons of the Eighth to the Fifteenth General Councils (Constantinople IV to Vienne), "
                  "a Bibliotheca Catholica edition transcribed from the \"Canones Conciliorum\" printed at the back of Schroeder's "
                  "Disciplinary Decrees of the General Councils (Herder, 1937), from the scan at %s. The text was read from the page "
                  "images by three character-recognition engines, and doubtful words were settled on the page image; the record of that "
@@ -1432,6 +1432,9 @@ def build_chapters(eid, cfg, en_raw):
 # ---------------------------------------------------------------- canons (Schroeder, councils 8 to 18)
 
 COUNCIL_HEAD = re.compile(r'CANONES CONCILI')
+BULL_HEAD = re.compile(r'Ex Bulla ')
+UNNUMBERED = '\x00'
+SEQUENCE_RATIO = (0.4, 2.5)  # canons aligned by length, not by number: a looser band, and the review list names the rest
 CANON_RATIO = (0.5, 2.0)  # canon n is beside canon n, so only a grossly mismatched pair is held for review
 EN_COUNCIL = re.compile(r'THE [A-Z]+ GENERAL COUNCIL \(')
 CANON_NUM = re.compile(r'(?:Can\.?\s+)?(\d+)\.\s')
@@ -1450,9 +1453,18 @@ def parse_canons(text, order):
         if re.fullmatch(r'SERIES SECUNDA', l):  # the printed heading of a series that starts again at 1
             series.append([None, []])
             continue
+        if BULL_HEAD.match(l):  # Lateran V prints each bull under its own heading line
+            if series[-1][0] is None and not series[-1][1]:
+                series[-1][0] = l
+            else:
+                series.append([l, []])
+            continue
         cur = series[-1][1]
         if not cur and not CANON_NUM.match(l):
-            heads.append(l)  # the rest of the council's printed title
+            if series[-1][0] is not None:
+                cur.append(UNNUMBERED + l)  # a decree that the printing leaves unnumbered
+            else:
+                heads.append(l)  # the rest of the council's printed title
             continue
         m = CANON_NUM.match(l)
         if m and int(m.group(1)) == len(cur) + 1:
@@ -1464,6 +1476,51 @@ def parse_canons(text, order):
         else:
             heads.append(l)
     return councils
+
+
+EN_NUMBER = re.compile(r'^(\d+|[zZ]|[gG]|[lI]\d?)\s*[.,:;-]?\s+')
+
+
+def en_number(b):
+    """The canon number an English block starts with, reading the engines' usual slips (z for 2, g for 9, a comma for the stop)."""
+    if re.fullmatch(r'\d+', b):  # the number stands alone on its line
+        return int(b)
+    m = EN_NUMBER.match(b)
+    if not m:
+        return None
+    w = m.group(1)
+    return 2 if w in 'zZ' else 9 if w in 'gG' else int(w) if w.isdigit() else None
+
+
+def pair_by_number(en_idx, la_idx, la_nums, eb, lb, band):
+    """Canons printed in one run: English blocks are grouped under the number they start with (blocks without a number
+    belong to the canon before; a run's unnumbered start pairs with an unnumbered Latin decree) and set beside the next
+    Latin canon of that number. Anything unmatched stays alone, in the review list."""
+    entries = []  # [number or None, [english blocks]]
+    for i in en_idx:
+        n = en_number(eb[i])
+        if n is None and entries:
+            entries[-1][1].append(i)
+        else:
+            entries.append([n, [i]])
+    shown, review, p = [], [], 0
+    for n, blocks_ in entries:
+        j = next((j for j in range(p, len(la_idx)) if la_nums[j] == n), None) if la_idx else None
+        if j is None or (n is None and j != p):
+            review.append([blocks_, [], None])
+            continue
+        for k in range(p, j):
+            review.append([[], [la_idx[k]], None])
+        p = j + 1
+        el = sum(len(re.sub(r'\s+', ' ', eb[i])) for i in blocks_)
+        r = round(len(lb[la_idx[j]]) / el, 3)
+        (shown if band[0] <= r <= band[1] else review).append([blocks_, [la_idx[j]]] if band[0] <= r <= band[1] else [blocks_, [la_idx[j]], r])
+    review += [[[], [la_idx[k]], None] for k in range(p, len(la_idx))]
+    return shown, review
+
+
+def canon_line(n, t):
+    return t[1:] if t.startswith(UNNUMBERED) else '%d. %s' % (n, t)
 
 
 def build_canons(eid, cfg, en_raw):
@@ -1484,11 +1541,11 @@ def build_canons(eid, cfg, en_raw):
         lines += ['\n'.join(heads), '']
         ser = []
         for k, (title, cans) in enumerate(series):
-            if k:
-                lines += [c['seriesHeading'], '']
+            if title or (k and c.get('seriesHeading')):
+                lines += [title or c['seriesHeading'], '']
             idx = []
             for n, t in enumerate(cans, 1):
-                lines += ['%d. %s' % (n, t), '']
+                lines += [canon_line(n, t), '']
                 idx.append(t)
             ser.append(idx)
         marks.append(ser)
@@ -1501,19 +1558,49 @@ def build_canons(eid, cfg, en_raw):
         cursor = next(i for i in range(cursor, len(lb)) if lb[i] == '\n'.join(heads)) + 1
         sl = []
         for k, (title, cans) in enumerate(series):
-            if k:
-                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == c['seriesHeading']) + 1
+            if title or (k and c.get('seriesHeading')):
+                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == (title or c['seriesHeading'])) + 1
             idx = []
             for n, t in enumerate(cans, 1):
-                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == '%d. %s' % (n, t))
+                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == canon_line(n, t))
                 idx.append(cursor)
                 cursor += 1
             sl.append(idx)
         L.append(sl)
-    en_chapters, la_chapters, head_out, ratios = [], [], {}, []
-    for ci, c in enumerate(cfg['councils']):
+    en_chapters, la_chapters, head_out, ratios, nums, seq_shown, seq_review = [], [], {}, [], [], [], []
+    for ci, ((heads, series), c) in enumerate(zip(la, cfg['councils'])):
         a = eh[c['n'] - cfg['firstCouncil']]
         z = eh[c['n'] - cfg['firstCouncil'] + 1] if c['n'] - cfg['firstCouncil'] + 1 < len(eh) else stop
+        nums.append({})
+        if c.get('sequence'):
+            # Councils whose English has no CANON headings: the canons of a bull (or of the whole council) are aligned by
+            # length as one run; a bull heading in the English ("From the bull ...") starts the next run.
+            def run_key(title):
+                w = re.sub(r'[^a-z ]', ' ', re.sub(r'^(From the bull|Ex Bulla)', '', title or '').lower()).split()
+                return ' '.join(w[:2])
+            en_runs, la_runs = [['', []]], []
+            for i in range(a + 1, z):
+                b = eb[i]
+                if re.match(r'From the bull ', b):
+                    en_runs.append([run_key(b), []])
+                elif re.fullmatch(r'[A-Z][A-Z ]+|Of the following decrees.*', b):
+                    continue  # the council's title or its editor's note
+                else:
+                    en_runs[-1][1].append(i)
+            for (title, cans), idx in zip(series, L[ci]):
+                if title or not la_runs:
+                    la_runs.append([run_key(title), []])
+                la_runs[-1][1] += idx
+                nums[ci].setdefault(la_runs[-1][0], []).extend(None if t.startswith(UNNUMBERED) else n for n, t in enumerate(cans, 1))
+            en_runs = [r for r in en_runs if r[1]]
+            by_key = {k: ix for k, ix in la_runs}
+            if len(by_key) != len(la_runs) or not set(by_key) <= {k for k, _ in en_runs}:
+                raise SystemExit('%s: council %d: the bulls of the Latin are not all in the English' % (eid, c['n']))
+            for key, er in en_runs:  # a bull the Latin does not print stands in English alone
+                sh, rv = pair_by_number(er, by_key.get(key, []), nums[ci].get(key, []), eb, lb, c.get('ratio', SEQUENCE_RATIO))
+                seq_shown += sh
+                seq_review += rv
+            continue
         ecan = []
         for i in range(a + 1, z):
             if re.fullmatch(r'CANON \d+', eb[i]):
@@ -1538,6 +1625,7 @@ def build_canons(eid, cfg, en_raw):
                 la_chapters.append([sl[k]] if k < len(sl) else [])
                 ratios.append(c.get('ratio', CANON_RATIO))
     shown, review = pair_chapters([e for e in en_chapters], la_chapters, lambda i: len(re.sub(r'\s+', ' ', eb[i])), lambda i: len(lb[i]), ratios)
+    shown, review = shown + seq_shown, review + seq_review
     left = {'councils': len(la), 'canonsPaired': sum(1 for e, l in zip(en_chapters, la_chapters) if e and l),
             'groupsShown': len(shown), 'groupsForReview': len(review), 'readGate': rec['readGate']['readRate'], 'heads': head_out}
     return txt, rec, shown, review, None, left

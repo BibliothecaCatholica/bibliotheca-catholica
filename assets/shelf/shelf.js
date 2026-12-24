@@ -188,6 +188,8 @@ async function start() {
 
   // ---- candle: its look lives in candle.js (a replaceable module)
   const candleObj = createCandle({ THREE, mk, key, reduce }); const candle = candleObj.group; candle.visible = false; scene.add(candle);
+  // candle light is only a warm glow from beyond the frame: its light and flicker are kept, but the candlestick and flame are never drawn
+  candle.traverse((o) => { if (o.isMesh || o.isSprite || o.isPoints || o.isLine) o.visible = false; }); const glowX = () => (camera.aspect < .8 ? 2.1 : 3.6);
 
   // ---- reader: a book laid open under the camera
   const reader = new THREE.Group(); reader.visible = false; scene.add(reader);
@@ -494,7 +496,7 @@ async function start() {
   const LIGHTS = {
     day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2, candle: 0 },
     lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
-    candle: { bg: 0x110809, sun: 0, sunC: 0xffffff, hemi: .22, env: .08, expo: 1.32, shadow: 0, candle: 1 },
+    candle: { bg: 0x110809, sun: 0, sunC: 0xffffff, hemi: .42, env: .2, expo: 1.32, shadow: 0, candle: 1 },
   };
   function setLight(m) {
     light = m; body.classList.remove('m-day', 'm-lamp', 'm-candle'); body.classList.add('m-' + m);
@@ -502,7 +504,7 @@ async function start() {
     const L = LIGHTS[m]; scene.background.set(L.bg); scene.fog.color.set(L.bg); floorBasic.color.set(L.bg);
     candle.visible = !!L.candle; floor.material = L.candle ? floorLit : floorBasic; groundShadow.visible = !L.candle; groundShadow.material.opacity = L.shadow;
     sun.intensity = L.sun; sun.color.set(L.sunC); hemi.color.set(L.candle ? 0x6b3d1c : 0xfffaf0); hemi.groundColor.set(L.candle ? 0x120806 : 0xcfc6b8); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
-    if (L.candle) { candle.position.set(camera.aspect < .8 ? .62 : 1.35, 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
+    if (L.candle) { candle.position.set(glowX(), 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
     try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ }
     if (snap()) render();
   }
@@ -537,7 +539,7 @@ async function start() {
     // reader animation
     if (R && !OP.on) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
     // candle flicker and light
-    if (candle.visible) candleObj.update({ time, reading: mode === 'reader', aspect: camera.aspect });
+    if (candle.visible) { candleObj.update({ time, reading: mode === 'reader', aspect: camera.aspect }); if (mode !== 'reader') key.intensity *= 6; }
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
     const rl = OP.on ? OP.rl : mode === 'reader' ? 1 : 0; const lr = THREE.MathUtils.lerp; sun.position.set(lr(-2.2, -1.6, rl), lr(6.4, 4.4, rl), lr(3.0, 2.4, rl));
     if (!L0.candle) { sun.intensity = L0.sun * lr(1, .26, rl); hemi.intensity = L0.hemi * lr(1, .36, rl); scene.environmentIntensity = L0.env * lr(1, .25, rl); }
@@ -582,7 +584,7 @@ async function start() {
     camera.getWorldDirection(upV); fadeQ.position.copy(camera.position).addScaledVector(upV, dp); fadeQ.quaternion.copy(camera.quaternion); fadeQ.scale.set(fh * camera.aspect * 1.3, fh * 1.3, 1);
     fadeQ.material.color.copy(scene.background); fadeQ.material.opacity = kf; fadeQ.visible = kf > .002 && kf < .999;
     shelfGroup.visible = kf < .999; floor.visible = kf < .5; groundShadow.visible = kf < .5 && !LIGHTS[light].candle; groundShadow.material.opacity = LIGHTS[light].shadow * (1 - kf); OP.rl = kc;
-    if (candle.visible) { candle.position.set(lerp(camera.aspect < .8 ? .62 : 1.35, 2.2, kc), 0, lerp(1.4, 1.0, kc)); key.position.set(candle.position.x, .78, candle.position.z); }
+    if (candle.visible) { candle.position.set(lerp(glowX(), 2.2, kc), 0, lerp(1.4, 1.0, kc)); key.position.set(candle.position.x, .78, candle.position.z); }
     if (u > .5 && OP.dir > 0) body.classList.add('reading'); if (u < .5 && OP.dir < 0) body.classList.remove('reading');
   }
   function stepOP(dt) {
@@ -597,7 +599,7 @@ async function start() {
       candle.position.set(2.2, 0, 1.0); R.theta = R.thetaT = Math.PI; fadeBusy = false; updatePager();
     } else {
       $('#tocmenu').hidden = true; reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading', 'opening'); fadeQ.visible = false; shelfGroup.visible = true; groundShadow.material.opacity = LIGHTS[light].shadow; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor();
-      canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; fadeBusy = false; if (candle.visible) { candle.position.set(camera.aspect < .8 ? .62 : 1.35, 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
+      canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; fadeBusy = false; if (candle.visible) { candle.position.set(glowX(), 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
     }
   }
 

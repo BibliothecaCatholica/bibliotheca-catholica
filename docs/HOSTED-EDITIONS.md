@@ -157,7 +157,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
 | pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
 | pg-1718-r2 | Manalive | 97% | map | yes | yes | yes |
-| ia-theworksofcardinalnewmanmeditations-nb2 | Meditations and Devotions of the Late Cardinal Newman | 0% | map | yes | yes | yes |
+| ia-theworksofcardinalnewmanmeditations-nb2-r2 | Meditations and Devotions of the Late Cardinal Newman | 0% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2-r2 | Of the Love of God | 0% | map | yes | yes | yes |
@@ -166,7 +166,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
 | ia-stathanasiusonth00athauoft-r2 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
-| ia-OnThePriesthood-ocr2 | On the Priesthood | 0% | map | yes | yes | yes |
+| ia-OnThePriesthood-ocr2-r2 | On the Priesthood | 0% | map | yes | yes | yes |
 | ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | ia-oxfordconference00mcna | Oxford Conferences on Prayer | 0% | map | yes | yes | yes |
@@ -190,7 +190,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-selectancientiri00meye | Selections from Ancient Irish Poetry | 0% | map | yes | yes | yes |
 | ia-simplicitytolsto00chesuoft | Simplicity and Tolstoy | 0% | map | yes | yes | yes |
 | pg-70790-r2 | Spiritual Exercises: adapted retreat edition | 91% | map | yes | yes | yes |
-| ia-spiritualletters00fn-nb | Spiritual Letters of Archbishop Fénelon: Letters to Women | 0% | map | yes | yes | yes |
+| ia-spiritualletters00fn-nb-r2 | Spiritual Letters of Archbishop Fénelon: Letters to Women | 0% | map | yes | yes | yes |
 | ia-thackeray-1890-eulalia | St. Eulalia (Peristephanon III) | excluded (verse) | map | yes | yes | yes |
 | pg-16772 | Story of a Soul | 92% | HTML | yes | yes | yes |
 | pg-17611-r2 | Summa Theologiae | 93% | index | · | yes | yes |
@@ -297,7 +297,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-lamentations | The Lamentations of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-7165-r2 | The Legends of Saint Patrick | excluded (verse) | map | yes | yes | yes |
 | pg-6367-r2 | The Life and Legends of Saint Francis of Assisi | 100% | map | yes | yes | yes |
-| ia-lifeofalllivingp0000fult | The Life of All Living | 0% | map | yes | yes | yes |
+| ia-lifeofalllivingp0000fult-r2 | The Life of All Living | 0% | map | yes | yes | yes |
 | ia-lifesaintfranci02bonagoog | The Life of Saint Francis | 0% | map | yes | yes | yes |
 | pg-8120-r2 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | map | yes | yes | yes |

@@ -162,13 +162,13 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r2'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r2'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r2'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r2'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r2'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
@@ -240,7 +240,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
                   ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
-                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
+                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
                   ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
@@ -250,7 +250,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
                   ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft-r2'),
                   ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
-                  ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
+                  ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult-r2'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
                   ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),

@@ -100,7 +100,28 @@ async function start() {
 
   // ---- a clean infinite room: seamless floor that fades into the same colour
   const floorBasic = new THREE.MeshBasicMaterial({ color: 0xe8e4db });
-  const floorLit = new THREE.MeshStandardMaterial({ color: 0x2a1512, roughness: .85 });
+  const oakMaps = (() => {
+    const [wc, wx] = mk(256, 256), [rc, rx] = mk(256, 256);
+    wx.fillStyle = '#24140e'; wx.fillRect(0, 0, 256, 256);
+    rx.fillStyle = '#a2a2a2'; rx.fillRect(0, 0, 256, 256);
+    for (let y = 0; y < 256; y++) {
+      const wave = Math.sin(y * 0.17) * 0.5 + Math.sin(y * 0.53 + Math.sin(y * 0.04) * 3.0) * 0.35 + (rnd() - 0.5) * 0.4;
+      wx.fillStyle = wave < 0 ? `rgba(10,5,3,${Math.min(0.42, Math.abs(wave) * 0.25)})` : `rgba(88,46,24,${Math.min(0.28, wave * 0.18)})`;
+      wx.fillRect(0, y, 256, 1);
+      const rv = Math.round(156 - wave * 28);
+      rx.fillStyle = `rgb(${rv},${rv},${rv})`;
+      rx.fillRect(0, y, 256, 1);
+    }
+    for (let k = 0; k < 220; k++) {
+      wx.fillStyle = `rgba(16,8,4,${0.08 + rnd() * 0.16})`;
+      wx.fillRect(rnd() * 256, rnd() * 256, 18 + rnd() * 90, 1);
+    }
+    const wt = tex(wc, true), rt = tex(rc, false);
+    wt.wrapS = wt.wrapT = rt.wrapS = rt.wrapT = THREE.RepeatWrapping;
+    wt.repeat.set(18, 18); rt.repeat.set(18, 18);
+    return { map: wt, roughnessMap: rt };
+  })();
+  const floorLit = new THREE.MeshStandardMaterial({ color: 0xffffff, map: oakMaps.map, roughnessMap: oakMaps.roughnessMap, roughness: .72, metalness: .04 });
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), floorBasic); floor.rotation.x = -Math.PI / 2; floor.position.y = -.0005; floor.receiveShadow = true; scene.add(floor);
   const groundShadow = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .2 })); groundShadow.rotation.x = -Math.PI / 2; groundShadow.receiveShadow = true; scene.add(groundShadow);
 
@@ -355,14 +376,14 @@ async function start() {
   const LIGHTS = {
     day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2, candle: 0 },
     lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
-    candle: { bg: 0x140a0c, sun: 0, sunC: 0xffffff, hemi: .34, env: .36, expo: 1.3, shadow: 0, candle: 1 },
+    candle: { bg: 0x110809, sun: 0, sunC: 0xffffff, hemi: .22, env: .08, expo: 1.32, shadow: 0, candle: 1 },
   };
   function setLight(m) {
     light = m; body.classList.remove('m-day', 'm-lamp', 'm-candle'); body.classList.add('m-' + m);
     document.querySelectorAll('[data-light]').forEach((x) => x.setAttribute('aria-checked', String(x.dataset.light === m)));
     const L = LIGHTS[m]; scene.background.set(L.bg); scene.fog.color.set(L.bg); floorBasic.color.set(L.bg);
     candle.visible = !!L.candle; floor.material = L.candle ? floorLit : floorBasic; groundShadow.visible = !L.candle; groundShadow.material.opacity = L.shadow;
-    sun.intensity = L.sun; sun.color.set(L.sunC); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
+    sun.intensity = L.sun; sun.color.set(L.sunC); hemi.color.set(L.candle ? 0x6b3d1c : 0xfffaf0); hemi.groundColor.set(L.candle ? 0x120806 : 0xcfc6b8); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
     if (L.candle) { candle.position.set(camera.aspect < .8 ? .62 : 1.35, 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
     try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ }
     if (snap()) render();

@@ -141,7 +141,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
 | ia-howreformationha0000bell | How the Reformation Happened | 0% | map | yes | yes | yes |
-| ia-introductiontodefran-ocr2-r2 | Introduction to the Devout Life | 0% | map | yes | yes | yes |
+| ia-introductiontodefran-ocr2-r3 | Introduction to the Devout Life | 0% | map | yes | yes | yes |
 | pg-61758-r2 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |
@@ -368,7 +368,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-a592027600mannuoft | The True Story of the Vatican Council | 0% | map | yes | yes | yes |
 | pg-60057-r2 | The Uses of Diversity | 91% | map | yes | yes | yes |
 | pg-18639-r2 | The Victorian Age in Literature | 82% | map | yes | yes | yes |
-| ia-thewayofperfecti00tereuoft-ocr2-r2 | The Way of Perfection | 0% | map | yes | yes | yes |
+| ia-thewayofperfecti00tereuoft-ocr2-r3 | The Way of Perfection | 0% | map | yes | yes | yes |
 | pg-12037-r2 | The Wild Knight and Other Poems | 12% | map | yes | yes | yes |
 | pg-223-r2 | The Wisdom of Father Brown | 98% | map | yes | yes | yes |
 | ia-wisdomofdesert00birmrich | The Wisdom of the Desert | 0% | map | yes | yes | yes |

@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-introductiontodefran-ocr2-r3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/introduction-to-the-devout-life-ia-introductiontodefran-ocr2-r3.046975872948.epub"
+  },
+  "fringe": false,
+  "slug": "introduction-to-the-devout-life-ia-introductiontodefran-ocr2-r3.046975872948",
+  "title": "Introduction to the Devout Life",
+  "author": "Francis de Sales",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-introductiontodefran-ocr2-r3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "introduction-to-the-devout-life",
+  "editionId": "ia-introductiontodefran-ocr2-r3",
+  "hostedEditionId": "ia-introductiontodefran-ocr2-r3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/introduction-to-the-devout-life-ia-introductiontodefran-ocr2-r3.046975872948.epub",
+    "bytes": 868310,
+    "sha256": "0469758729489f5ea6cf7e7c42f0a11ee885fb12037c0aca7821905092ed1b39",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/introduction-to-the-devout-life-ia-introductiontodefran-ocr2-r3.046975872948.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/introduction-to-the-devout-life-ia-introductiontodefran-ocr2-r3.046975872948.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 438,
+  "batch": "batch-1"
+ },
+ "seq": 439
+}

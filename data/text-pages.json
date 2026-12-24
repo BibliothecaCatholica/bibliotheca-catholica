@@ -9970,21 +9970,21 @@
     "words": 116293,
     "minutes": 506
    },
-   "edition": "pg-38326",
+   "edition": "pg-38326-r2",
    "kind": "ch",
    "editionLine": "",
    "noun": "Book",
    "nouns": "Books",
-   "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8",
-   "blocks": 3889,
+   "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
+   "blocks": 3834,
    "items": [
     {
      "slug": "01-book-i",
      "num": "I",
      "title": "Book I",
-     "heading": 103,
-     "start": 104,
-     "end": 237,
+     "heading": 98,
+     "start": 99,
+     "end": 232,
      "section": 2,
      "words": 21492,
      "firstWords": "Chap. I. Of the Situation of Britain and Ireland, and of their"
@@ -9993,9 +9993,9 @@
      "slug": "02-book-ii",
      "num": "II",
      "title": "Book II",
-     "heading": 238,
-     "start": 239,
-     "end": 344,
+     "heading": 233,
+     "start": 234,
+     "end": 339,
      "section": 6,
      "words": 17892,
      "firstWords": "Chap. I. Of the death of the blessed Pope Gregory.(143) [604 A.D.]"
@@ -10004,9 +10004,9 @@
      "slug": "03-book-iii",
      "num": "III",
      "title": "Book III",
-     "heading": 345,
-     "start": 346,
-     "end": 480,
+     "heading": 340,
+     "start": 341,
+     "end": 475,
      "section": 9,
      "words": 23903,
      "firstWords": "Chap. I. How King Edwin’s next successors lost both the faith of"
@@ -10015,9 +10015,9 @@
      "slug": "04-book-iv",
      "num": "IV",
      "title": "Book IV",
-     "heading": 481,
-     "start": 482,
-     "end": 658,
+     "heading": 476,
+     "start": 477,
+     "end": 653,
      "section": 13,
      "words": 26000,
      "firstWords": "Chap. I. How when Deusdedit died, Wighard was sent to Rome to"
@@ -10026,36 +10026,36 @@
      "slug": "05-book-v",
      "num": "V",
      "title": "Book V",
-     "heading": 659,
-     "start": 660,
-     "end": 898,
+     "heading": 654,
+     "start": 655,
+     "end": 893,
      "section": 18,
      "words": 27006,
      "firstWords": "Chap. I. How Ethelwald, successor to Cuthbert, leading a hermit’s life, calmed"
     }
    ],
    "structure": {
-    "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8",
-    "source": "data/structured/bede-ecclesiastical-history-pg-38326.json",
+    "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
+    "source": "data/structured/bede-ecclesiastical-history-pg-38326-r2.json",
     "roles": [
      [
-      103,
+      98,
       "chapter"
      ],
      [
-      238,
+      233,
       "chapter"
      ],
      [
-      345,
+      340,
       "chapter"
      ],
      [
-      481,
+      476,
       "chapter"
      ],
      [
-      659,
+      654,
       "chapter"
      ]
     ],

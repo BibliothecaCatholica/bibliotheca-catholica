@@ -122,7 +122,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
 | ia-dogmaticcanonsan00unknuoft-r2 | Dogmatic Canons and Decrees | 0% | map | yes | yes | yes |
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-38326 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
+| pg-38326-r2 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-dli-ernet-476361-essays | Essays and Addresses on the Philosophy of Religion (First Series) | 0% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |

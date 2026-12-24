@@ -2425,8 +2425,28 @@
       ],
       "editions": [
         {
+          "id": "pg-38326-r2",
+          "label": "Bibliotheca Catholica edition (London: George Bell and Sons, 1907)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-38326-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "A. M. Sellar"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "A revised translation with introduction, life, and notes by A. M. Sellar, London: George Bell and Sons, 1907. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Bede's Ecclesiastical History of England",
+          "access": "full-text",
+          "text": "data/texts/pg-38326-r2.txt",
+          "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: George Bell and Sons, 1907)"
+        },
+        {
           "id": "pg-38326",
-          "label": "Project Gutenberg #38326",
+          "label": "Project Gutenberg #38326 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/38326",
           "language": "English",
           "contributors": [
@@ -2442,7 +2462,12 @@
           "digitalRelease": "Dec 17, 2011",
           "access": "full-text",
           "text": "data/texts/pg-38326.txt",
-          "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8"
+          "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-38326-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

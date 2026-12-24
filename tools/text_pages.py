@@ -664,7 +664,7 @@ WORKS = {
   ]),
  # Orthodoxy flow batch 2 (November 19, 2026): maps from the headings each file prints, reviewed by hand.
  # Bede: the five books (Sellar); the preface, index, and footnotes stay in the reader.
- 'bede-ecclesiastical-history': dict(edition='pg-38326', kind='ch', noun='Book', nouns='Books',
+ 'bede-ecclesiastical-history': dict(edition='pg-38326-r2', kind='ch', noun='Book', nouns='Books',
   start_after='Moreover, I beseech all men who shall hear or read this history of our\nnation, that for my infirmities both of mind and body, they will offer up\nfrequent intercessions to the throne of Grace. And I further pray, that in\nrecompense for the labour wherewith I have recorded in the several\nprovinces and more important places those events which I considered worthy\nof note and of interest to their inhabitants, I may for my reward have the\nbenefit of their pious prayers.',
   end_before='INDEX',
   parts=[

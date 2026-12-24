@@ -77,7 +77,7 @@ if __name__ == '__main__':
 
 class PlainBands(unittest.TestCase):
     def test_pages_without_a_painting_use_the_plain_oxblood_band(self):
-        for rel in ('rites/index.html', 'guides/aquinas-five-ways/index.html'):
+        for rel in ('timeline/index.html', 'guides/aquinas-five-ways/index.html'):
             html = (ROOT / rel).read_text()
             main = html[html.index('<main'):html.index('</main>')]
             self.assertIn('<div class="page-head has-art plain-band">', main, rel)

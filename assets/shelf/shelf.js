@@ -214,6 +214,7 @@ async function start() {
   function typeset(raw, bible) {
     const blocks = parseBlocks(raw, bible); const pages = [[]]; let y = TS.top; const over = []; const lh = TS.lh;
     const put = (items, keep) => {
+      if (keep && y > TS.top && y + items.reduce((t, q) => t + q.h, 0) + keep > TS.bottom + 1) { pages.push([]); y = TS.top; }
       for (let i = 0; i < items.length; i++) {
         const it = items[i]; let need = it.h;
         if (it.ops.length === 0 && y === TS.top) continue;

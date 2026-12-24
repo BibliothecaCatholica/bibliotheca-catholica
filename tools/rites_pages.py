@@ -3,7 +3,9 @@ tools/build_rites.py) and the static pages (tools/build_static.py). Links are cr
 Rules (docs/RITES.md): every fact carries its source link; a low-confidence field is never shown as
 plain fact ("Unverified" marker or "Not yet verified"); no population numbers; no em-dashes."""
 from html import escape
-import re
+import re,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
 def E(s):return escape(str(s),quote=True)
 NYV='<span class="rites-nyv">Not yet verified</span>'
 UNV='<span class="rites-unv" title="Low confidence in our sources. Shown with its source; check before relying on it.">Unverified</span>'
@@ -34,6 +36,7 @@ def crumbs(*items):
     L=[('Bibliotheca Catholica','/')]+list(items[:-1])
     return '<nav class="crumbs small" aria-label="Breadcrumb">'+' › '.join('<a href="'+E(u)+'">'+E(n)+'</a>' for n,u in L)+' › <span aria-current="page">'+E(items[-1][0])+'</span></nav>'
 def head(eyebrow,h1,lede):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1><p class="lede">'+E(lede)+'</p></div>'
+def head_band(eyebrow,h1):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1></div>'
 def fit(cands):
     for c in cands:
         c=re.sub(r'\s+',' ',c).strip()
@@ -138,11 +141,33 @@ def landing(D):
         lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(((UNV+' ') if r['books'].get('unv') else '')+E(r['books']['v']) if r.get('books') else '<span class="small">Not listed</span>')+'</td></tr>')
     ltable=('<div class="table-wrap" role="region" aria-labelledby="rites-t2" tabindex="0"><table class="rites-table"><caption id="rites-t2">Rites and uses within the Latin Church</caption><thead><tr><th scope="col">Rite or use</th><th scope="col">Where</th><th scope="col">Current books</th></tr></thead><tbody>'+lrows+'</tbody></table></div>')
     import site_copy  # the section-header engraving (tools/site_copy.py PAGE_ART)
-    body=(crumbs(('Rites & Liturgy','/rites/'))+site_copy.with_art('rites',head('Rites & Liturgy','Rites & Liturgy',lede))+
+    body=(site_copy.with_art('rites',head_band('Rites & Liturgy','Rites & Liturgy'))+crumbs(('Rites & Liturgy','/rites/'))+
+          '<p class="lede">'+E(lede)+'</p>'
+          '<p class="rites-compare-link"><a class="btn" href="/rites/compare/">Compare the Mass across the rites</a></p>'
           '<p class="section-intro">The Catholic Church is a communion of Churches. Alongside the Latin Church are 23 Eastern Catholic Churches, each with its own hierarchy and liturgical tradition. This guide lists them in a table, with a map of the countries where each has its own jurisdiction, and links to public-domain liturgical texts.</p>'
           '<div class="rites-layout"><div class="rites-main">'+table+ltable+'</div><aside class="rites-aside" aria-label="Map">'+slot('fam-ant',True)+'</aside></div>'+CANON+VARIANTS+
           '<p class="rites-more"><a href="/rites/sources/">Sources and method</a> · <a href="/rights/">Rights badges</a> · <a href="/saints/">Saints &amp; Hagiography</a></p>')
     return {'title':'Rites & Liturgy','h1':'Rites & Liturgy','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
+def compare_page(D):
+    import site_copy
+    C=json.loads((ROOT/'data/rites-compare.json').read_text(encoding='utf-8'))
+    cols=C['columns'];lede=fit(['The Creed, the Our Father, and the words of institution set side by side in the Roman, Sarum, Byzantine, and Armenian rites, quoted exactly from named scans.'])
+    th=''.join('<th scope="col">'+E(c['label'])+'</th>' for c in cols)
+    rows=''
+    for m in C['moments']:
+        rows+='<tr><th scope="row">'+E(m['label'])+'</th>'
+        for c in cols:
+            cell=C['cells'][m['id']][c['id']]
+            rows+='<td data-label="'+E(c['label'])+'">'+E(cell['text'])+'<span class="rites-cite">p. '+E(cell['page'])+'</span></td>'
+        rows+='</tr>'
+    srcs_='<ul class="rites-sources">'+''.join('<li><b>'+E(c['label'])+'</b>: '+ext(c['url'],c['source'])+'</li>' for c in cols)+'</ul>'
+    body=(site_copy.with_art('rites-compare',head_band('Rites & Liturgy','The same Mass, rite by rite'))+crumbs(('Rites & Liturgy','/rites/'),('Compare the rites','/rites/compare/'))+
+          '<p class="lede">'+E(lede)+'</p>'
+          '<div class="table-wrap" role="region" aria-labelledby="rites-cmp" tabindex="0"><table class="rites-table rites-compare"><caption id="rites-cmp">Three moments of the Mass in five printings</caption><thead><tr><th scope="col">Moment</th>'+th+'</tr></thead><tbody>'+rows+'</tbody></table></div>'
+          '<p class="small">Each passage is the start of the text as printed, cut at a sentence. A square bracket with a question mark marks a word the scan leaves uncertain. The Armenian rite prints the Lord\'s Prayer as "Our Father, etc.", shown as printed. The Byzantine column is a 1906 printing made for the Orthodox, standing in until a Catholic text of the Divine Liturgy is hosted here. The Anaphora of Addai and Mari, of the Chaldean tradition, has no narrative of institution in its oldest text, so it is not in this table. Opening, readings, and Communion will follow when each has a quoted text in every column.</p>'
+          '<h2>Printings quoted</h2>'+srcs_+
+          '<p class="rites-more"><a href="/rites/">Rites &amp; Liturgy</a> · <a href="/rites/sources/">Sources and method</a></p>')
+    return {'title':'The same Mass, rite by rite','h1':'The same Mass, rite by rite','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
 def record_page(D,r):
     F=D['families'][r['family']];d=rec_desc(r,F);L=D['layers'].get(r['id'])
     eb=('Church sui iuris · '+(F['label']+' tradition' if r['family']!='lat' else 'Latin Church')) if r['kind']=='church' else 'Rite or use · Latin Church'
@@ -206,7 +231,7 @@ def sources_page(D):
     return {'title':'Rites & Liturgy: sources and method','h1':'Rites & Liturgy: sources and method','desc':fit([lede]),'html':'<div class="rites-page">'+h+'</div>'}
 def build(D):
     D=dict(D);D['order_fam']=['lat','alex','ant','arm','chal','byz'];D['titles']={r['id']:r['name'] for r in D['records']}
-    pages={'':landing(D),'sources':sources_page(D)}
+    pages={'':landing(D),'compare':compare_page(D),'sources':sources_page(D)}
     for r in D['records']:pages[r['id']]=record_page(D,r)
     info_map={lid+'|'+v:info(D,lid,v) for lid in D['layers'] for v in('present','heartland')}
     status={lid+'|'+v:status_text(D,lid,v) for lid in D['layers'] for v in('present','heartland')}

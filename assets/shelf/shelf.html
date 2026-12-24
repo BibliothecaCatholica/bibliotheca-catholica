@@ -22,10 +22,6 @@
 @font-face{font-family:"EB Garamond";font-style:italic;font-weight:400 800;font-display:swap;src:url(/assets/shelf/ebgaramond-italic-latin.woff2) format("woff2")}
 :root{--bg:#e8e4db;--ink:#241915;--soft:rgba(36,25,21,.58);--line:rgba(36,25,21,.22);--accent:#7a1f2b;--panel:rgba(250,246,238,.94)}
 body.m-lamp{--bg:#d8c4a2;--ink:#2a1a10;--soft:rgba(42,26,16,.62);--line:rgba(42,26,16,.25)}
-body.m-candle #gl~.vig{opacity:1}
-.vig{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .8s;background:radial-gradient(ellipse 82% 76% at 58% 52%,rgba(0,0,0,0) 36%,rgba(8,3,3,.36) 76%,rgba(4,1,1,.8) 100%)}
-body.m-candle .credit{right:auto;left:16px;text-align:left}
-body.m-candle{--bg:#140a0c;--ink:#f1e6cf;--soft:rgba(241,230,207,.62);--line:rgba(241,230,207,.25);--accent:#c9a24b;--panel:rgba(30,14,18,.95)}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;transition:background .6s,color .6s}
 body{display:flex;flex-direction:column;height:100dvh}
@@ -83,7 +79,7 @@ body.is-plain .plain{display:block}
 </head>
 <body class="m-day">
 <main id="stage" aria-label="Shelf of books">
-<canvas id="gl" tabindex="0" aria-label="A shelf of books. Left and right arrow keys choose a book, Enter opens it."></canvas><div class="vig" aria-hidden="true"></div>
+<canvas id="gl" tabindex="0" aria-label="A shelf of books. Left and right arrow keys choose a book, Enter opens it."></canvas>
 <a class="ico tl" href="/" aria-label="Back to the library" title="Library"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></a>
 <button class="ico tl2 shelfonly" id="listbtn" type="button" aria-label="All books" aria-haspopup="true" aria-expanded="false" title="All books"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
 <button class="ico tl2 readonly" id="closebtn" type="button" aria-label="Close the book" title="Close the book"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -91,7 +87,7 @@ body.is-plain .plain{display:block}
 <div class="menu readonly" id="tocmenu" role="menu" hidden aria-label="Contents"></div>
 <a class="ico tl3 readonly" id="fullbtn" href="#" aria-label="Read the whole text" title="Read the whole text"><svg viewBox="0 0 24 24"><path d="M4 5.5c3-1.2 5.5-1 8 .8 2.5-1.8 5-2 8-.8v12c-3-1.2-5.5-1-8 .8-2.5-1.8-5-2-8-.8z"/><path d="M12 6.3v12"/></svg></a>
 <button class="ico tr" id="lampbtn" type="button" aria-label="Light" aria-haspopup="true" aria-expanded="false" title="Light"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>
-<div class="menu" id="lightmenu" role="menu" hidden aria-label="Light"><button role="menuitemradio" data-light="day" aria-checked="true">Daylight</button><button role="menuitemradio" data-light="lamp" aria-checked="false">Lamp</button><button role="menuitemradio" data-light="candle" aria-checked="false">Candle</button></div>
+<div class="menu" id="lightmenu" role="menu" hidden aria-label="Light"><button role="menuitemradio" data-light="day" aria-checked="true">Daylight</button><button role="menuitemradio" data-light="lamp" aria-checked="false">Lamp</button></div>
 <div class="menu" id="listmenu" role="menu" hidden aria-label="All books"></div>
 <button class="ico navb prev shelfonly" id="prev" type="button" aria-label="Previous book"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
 <button class="ico navb next" id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>

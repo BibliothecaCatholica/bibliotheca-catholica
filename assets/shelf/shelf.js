@@ -2,7 +2,6 @@
 // A bright quiet room, one book facing out at the centre with its neighbours tucked beside it,
 // and a reader that opens the book from above with our own text on curved, turning pages.
 import * as THREE from '/assets/shelf/three.module.min.js';
-import { createCandle } from '/assets/shelf/candle.js';
 
 // the books come from data/shelf-books.json, which tools/build_shelf.py writes from data/library.json
 const BOOKS = await fetch('/data/shelf-books.json').then((r) => r.json()).then((d) => d.books).catch(() => []);
@@ -101,28 +100,6 @@ async function start() {
 
   // ---- a clean infinite room: seamless floor that fades into the same colour
   const floorBasic = new THREE.MeshBasicMaterial({ color: 0xe8e4db });
-  const oakMaps = (() => {
-    const [wc, wx] = mk(256, 256), [rc, rx] = mk(256, 256);
-    wx.fillStyle = '#24140e'; wx.fillRect(0, 0, 256, 256);
-    rx.fillStyle = '#a2a2a2'; rx.fillRect(0, 0, 256, 256);
-    for (let y = 0; y < 256; y++) {
-      const wave = Math.sin(y * 0.17) * 0.5 + Math.sin(y * 0.53 + Math.sin(y * 0.04) * 3.0) * 0.35 + (rnd() - 0.5) * 0.4;
-      wx.fillStyle = wave < 0 ? `rgba(10,5,3,${Math.min(0.42, Math.abs(wave) * 0.25)})` : `rgba(88,46,24,${Math.min(0.28, wave * 0.18)})`;
-      wx.fillRect(0, y, 256, 1);
-      const rv = Math.round(156 - wave * 28);
-      rx.fillStyle = `rgb(${rv},${rv},${rv})`;
-      rx.fillRect(0, y, 256, 1);
-    }
-    for (let k = 0; k < 220; k++) {
-      wx.fillStyle = `rgba(16,8,4,${0.08 + rnd() * 0.16})`;
-      wx.fillRect(rnd() * 256, rnd() * 256, 18 + rnd() * 90, 1);
-    }
-    const wt = tex(wc, true), rt = tex(rc, false);
-    wt.wrapS = wt.wrapT = rt.wrapS = rt.wrapT = THREE.RepeatWrapping;
-    wt.repeat.set(18, 18); rt.repeat.set(18, 18);
-    return { map: wt, roughnessMap: rt };
-  })();
-  const floorLit = new THREE.MeshStandardMaterial({ color: 0xffffff, map: oakMaps.map, roughnessMap: oakMaps.roughnessMap, roughness: .72, metalness: .04 });
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), floorBasic); floor.rotation.x = -Math.PI / 2; floor.position.y = -.0005; floor.receiveShadow = true; scene.add(floor);
   const groundShadow = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .2 })); groundShadow.rotation.x = -Math.PI / 2; groundShadow.receiveShadow = true; scene.add(groundShadow);
 
@@ -185,11 +162,6 @@ async function start() {
   }
   const streamNow = () => { stream(); return Promise.all(books.filter((o) => o.busy).map((o) => loadImg(o.b))).then(() => new Promise((r) => setTimeout(r, 0))); };
   const lean = (i) => (i % 5 === 3 ? -.05 : 0);
-
-  // ---- candle: its look lives in candle.js (a replaceable module)
-  const candleObj = createCandle({ THREE, mk, key, reduce }); const candle = candleObj.group; candle.visible = false; scene.add(candle);
-  // candle light is only a warm glow from beyond the frame: its light and flicker are kept, but the candlestick and flame are never drawn
-  candle.traverse((o) => { if (o.isMesh || o.isSprite || o.isPoints || o.isLine) o.visible = false; }); const glowX = () => (camera.aspect < .8 ? 2.1 : 3.6);
 
   // ---- reader: a book laid open under the camera
   const reader = new THREE.Group(); reader.visible = false; scene.add(reader);
@@ -494,17 +466,15 @@ async function start() {
   document.querySelectorAll('[data-light]').forEach((bt) => bt.addEventListener('click', () => { setLight(bt.dataset.light); toggleMenu($('#lightmenu'), $('#lampbtn'), false); }));
 
   const LIGHTS = {
-    day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2, candle: 0 },
-    lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
-    candle: { bg: 0x110809, sun: 0, sunC: 0xffffff, hemi: .42, env: .2, expo: 1.32, shadow: 0, candle: 1 },
+    day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2 },
+    lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3 },
   };
   function setLight(m) {
-    light = m; body.classList.remove('m-day', 'm-lamp', 'm-candle'); body.classList.add('m-' + m);
+    light = m; body.classList.remove('m-day', 'm-lamp'); body.classList.add('m-' + m);
     document.querySelectorAll('[data-light]').forEach((x) => x.setAttribute('aria-checked', String(x.dataset.light === m)));
     const L = LIGHTS[m]; scene.background.set(L.bg); scene.fog.color.set(L.bg); floorBasic.color.set(L.bg);
-    candle.visible = !!L.candle; floor.material = L.candle ? floorLit : floorBasic; groundShadow.visible = !L.candle; groundShadow.material.opacity = L.shadow;
-    sun.intensity = L.sun; sun.color.set(L.sunC); hemi.color.set(L.candle ? 0x6b3d1c : 0xfffaf0); hemi.groundColor.set(L.candle ? 0x120806 : 0xcfc6b8); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = L.candle ? 16 : 0; key.castShadow = !!L.candle && !lowPower;
-    if (L.candle) { candle.position.set(glowX(), 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
+    groundShadow.visible = true; groundShadow.material.opacity = L.shadow;
+    sun.intensity = L.sun; sun.color.set(L.sunC); hemi.intensity = L.hemi; scene.environmentIntensity = L.env; renderer.toneMappingExposure = L.expo; key.intensity = 0; key.castShadow = false;
     try { localStorage.setItem('bc-shelf-light', m); } catch (e) { /* private mode */ }
     if (snap()) render();
   }
@@ -538,11 +508,9 @@ async function start() {
     else { const portrait = camera.aspect < .8; const d = portrait ? cam.dReadSingle : cam.dRead; const kb0 = R ? THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1) : 1; const cx = portrait ? (R && R.cur % 2 === 0 ? PW / 2 : -PW / 2) : PW / 2 * (1 - kb0); const b = kk(4, dt); camState.x += (cx - camState.x) * b; camState.y += (d - camState.y) * b; camState.z = 0; camera.up.set(0, 0, -1); camera.position.set(camState.x, camState.y, camState.y * .16); camera.lookAt(camState.x, 0, 0); }
     // reader animation
     if (R && !OP.on) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
-    // candle flicker and light
-    if (candle.visible) { candleObj.update({ time, reading: mode === 'reader', aspect: camera.aspect }); if (mode !== 'reader') key.intensity *= 6; }
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
     const rl = OP.on ? OP.rl : mode === 'reader' ? 1 : 0; const lr = THREE.MathUtils.lerp; sun.position.set(lr(-2.2, -1.6, rl), lr(6.4, 4.4, rl), lr(3.0, 2.4, rl));
-    if (!L0.candle) { sun.intensity = L0.sun * lr(1, .26, rl); hemi.intensity = L0.hemi * lr(1, .36, rl); scene.environmentIntensity = L0.env * lr(1, .25, rl); }
+    { sun.intensity = L0.sun * lr(1, .26, rl); hemi.intensity = L0.hemi * lr(1, .36, rl); scene.environmentIntensity = L0.env * lr(1, .25, rl); }
   }
   const i2r = (o) => (o.i === sel ? 3.4 : 5);
 
@@ -583,8 +551,7 @@ async function start() {
     tmpV.set(CX, CY, 0); R.group.localToWorld(tmpV); const dist = camera.position.distanceTo(tmpV), dp = dist + .4, fh = 2 * dp * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
     camera.getWorldDirection(upV); fadeQ.position.copy(camera.position).addScaledVector(upV, dp); fadeQ.quaternion.copy(camera.quaternion); fadeQ.scale.set(fh * camera.aspect * 1.3, fh * 1.3, 1);
     fadeQ.material.color.copy(scene.background); fadeQ.material.opacity = kf; fadeQ.visible = kf > .002 && kf < .999;
-    shelfGroup.visible = kf < .999; floor.visible = kf < .5; groundShadow.visible = kf < .5 && !LIGHTS[light].candle; groundShadow.material.opacity = LIGHTS[light].shadow * (1 - kf); OP.rl = kc;
-    if (candle.visible) { candle.position.set(lerp(glowX(), 2.2, kc), 0, lerp(1.4, 1.0, kc)); key.position.set(candle.position.x, .78, candle.position.z); }
+    shelfGroup.visible = kf < .999; floor.visible = kf < .5; groundShadow.visible = kf < .5 ; groundShadow.material.opacity = LIGHTS[light].shadow * (1 - kf); OP.rl = kc;
     if (u > .5 && OP.dir > 0) body.classList.add('reading'); if (u < .5 && OP.dir < 0) body.classList.remove('reading');
   }
   function stepOP(dt) {
@@ -596,10 +563,10 @@ async function start() {
     OP.on = false; OP.skip = false; const o = books[R.i]; o.holder.visible = o.built;
     if (OP.dir > 0) {
       body.classList.remove('opening'); body.classList.add('reading'); fadeQ.visible = false; shelfGroup.visible = false; floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; camState.x = camera.aspect < .8 ? PW / 2 : 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; camState.z = 0;
-      candle.position.set(2.2, 0, 1.0); R.theta = R.thetaT = Math.PI; fadeBusy = false; updatePager();
+      R.theta = R.thetaT = Math.PI; fadeBusy = false; updatePager();
     } else {
       $('#tocmenu').hidden = true; reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading', 'opening'); fadeQ.visible = false; shelfGroup.visible = true; groundShadow.material.opacity = LIGHTS[light].shadow; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor();
-      canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; fadeBusy = false; if (candle.visible) { candle.position.set(glowX(), 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
+      canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; fadeBusy = false;
     }
   }
 
@@ -613,14 +580,14 @@ async function start() {
       books[i].holder.visible = false; Object.assign(OP, { on: true, dir: 1, t: 0, dur: saved ? 2.9 : 2.4, f: saved ? f : 0, skip: false, rl: 0 }); opApply(0); return;
     }
     canvas.classList.add('fade'); if (reduce) await new Promise((r) => setTimeout(r, 330));
-    await buildReader(i, spot ? spot.c : 0); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
+    await buildReader(i, spot ? spot.c : 0); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true;
     floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
     $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
     canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y'; canvas.classList.remove('fade'); fadeBusy = false; updatePager();
     if (spot && (spot.c > 0 || spot.cur > 1)) { R.theta = R.thetaT = Math.PI; R.cur = Math.max(R.minCur, Math.min(spot.cur, R.maxCur)); R.leaves.forEach((L) => { L.theta = L.target = L.k < Math.floor((R.cur + 1) / 2) ? Math.PI : 0; }); poseReader(); updatePager(); if (snap()) settle(); } else
     setTimeout(() => { if (R && R.i === i) { R.thetaT = Math.PI; if (snap()) settle(); } }, snap() ? 0 : 450);
   }
-  function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
+  function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf'; }
   function closeReader() {
     if (OP.on) { OP.skip = true; return; } if (mode !== 'reader' || fadeBusy) return; fadeBusy = true;
     if (!snap()) { // the same movement, run backwards: pages close, the cover comes down, the book goes back to its place
@@ -723,8 +690,8 @@ async function start() {
   $('#closebtn').addEventListener('click', closeReader);
 
   // ---- go
-  try { const m = localStorage.getItem('bc-shelf-light'); if (m && LIGHTS[m] && !q.get('light')) light = m; } catch (e) { /* ignore */ }
-  if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
+  try { let m = localStorage.getItem('bc-shelf-light'); if (m === 'candle') m = 'lamp'; if (m && LIGHTS[m] && !q.get('light')) light = m; } catch (e) { /* ignore */ }
+  if (q.get('light') === 'candle') light = 'lamp'; else if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
   fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas); setLight(light);
   // start composed, with the neighbours already tucked
   { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); const li = q.has('book') ? -1 : BOOKS.findIndex((x) => x.id === myRead().last); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : li >= 0 ? li : Math.max(0, BOOKS.findIndex((x) => x.id === 'peter-1-douay-rheims')))); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';

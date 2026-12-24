@@ -1,0 +1,575 @@
+{
+ "id": "ia-lifeofstcolumban0207jona",
+ "kind": "ocr-transcription",
+ "title": "The Life of St. Columban",
+ "author": "Jonas, tr. D. C. Munro",
+ "rights": "Public domain in the USA. First published 1895; the scanned printing is of 1895.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "lifeofstcolumban0207jona",
+   "url": "https://archive.org/details/lifeofstcolumban0207jona",
+   "year": 1895,
+   "publisher": "Philadelphia, Pa. : Dept. of History of the University of Pennsylvania",
+   "ocr": "lifeofstcolumban0207jona_djvu.xml",
+   "ocrSha256": "fab941469a8cd1f6303ccb835a93d3b9ae3accab29918dc93474c01d7db8315b",
+   "leaves": [
+    0,
+    43
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 1380,
+     "tesseract": 75
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (75 of 1455 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 16644,
+ "unknownWords": 124,
+ "readRate": 0.9925,
+ "flaggedBlocks": 59,
+ "flagged": [
+  {
+   "block": 17,
+   "words": [
+    "Vorzeit.''"
+   ]
+  },
+  {
+   "block": 34,
+   "words": [
+    "ardeat,"
+   ]
+  },
+  {
+   "block": 39,
+   "words": [
+    "Vosagus,^",
+    "Anagrates.*"
+   ]
+  },
+  {
+   "block": 40,
+   "words": [
+    "Caramtoc,",
+    "Salicis,",
+    "Caramtoc",
+    "Marculf",
+    "Caramtoc",
+    "Marculf",
+    "Marculf,",
+    "Anegray"
+   ],
+   "n": 10
+  },
+  {
+   "block": 42,
+   "words": [
+    "Anegray.]"
+   ]
+  },
+  {
+   "block": 44,
+   "words": [
+    "Anegray"
+   ]
+  },
+  {
+   "block": 45,
+   "words": [
+    "holluca."
+   ]
+  },
+  {
+   "block": 46,
+   "words": [
+    "Domoalis"
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "Luxovium}",
+    "Autierin,",
+    "Somarius,"
+   ]
+  },
+  {
+   "block": 50,
+   "words": [
+    "Parologia,"
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Brusch",
+    "Loignon"
+   ]
+  },
+  {
+   "block": 54,
+   "words": [
+    "Comininus,",
+    "Eunocus",
+    "Equanacus,",
+    "Gurganus,"
+   ]
+  },
+  {
+   "block": 55,
+   "words": [
+    "Waldelen,",
+    "Juvencus",
+    "Besan"
+   ]
+  },
+  {
+   "block": 57,
+   "words": [
+    "Ramelen,",
+    "Movisana"
+   ]
+  },
+  {
+   "block": 58,
+   "words": [
+    "bawl",
+    "Calmem,",
+    "Baniaritiaj",
+    "Theudegisil,",
+    "Theudegisil",
+    "Theudegisil"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "Winnoc,",
+    "Winnoc"
+   ]
+  },
+  {
+   "block": 61,
+   "words": [
+    "tyhrum,",
+    "plug,",
+    "plug,",
+    "daciculum,"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "Hesiodic"
+   ]
+  },
+  {
+   "block": 65,
+   "words": [
+    "Winnoc,",
+    "Winnoc,",
+    "Winnoc",
+    "Winnoc,",
+    "Winnoc"
+   ]
+  },
+  {
+   "block": 67,
+   "words": [
+    "Theudegisil"
+   ]
+  },
+  {
+   "block": 68,
+   "words": [
+    "Chamnoald,",
+    "frisk",
+    "Chamnoald",
+    "sqniruis,"
+   ]
+  },
+  {
+   "block": 69,
+   "words": [
+    "Chilperich,"
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "Bruuhilda."
+   ]
+  },
+  {
+   "block": 71,
+   "words": [
+    "Bruuhilda,"
+   ]
+  },
+  {
+   "block": 72,
+   "words": [
+    "Brocariaca."
+   ]
+  },
+  {
+   "block": 73,
+   "words": [
+    "Spissia,"
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "Baudulf."
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "Dou,"
+   ]
+  },
+  {
+   "block": 81,
+   "words": [
+    "Bertarius,",
+    "Baudulf"
+   ]
+  },
+  {
+   "block": 83,
+   "words": [
+    "Ragamund",
+    "Mietius,"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "Cavalo."
+   ]
+  },
+  {
+   "block": 85,
+   "words": [
+    "Cavalo",
+    "Chora^",
+    "Theudemanda,",
+    "Chora",
+    "Ragamund,",
+    "Chlotar,"
+   ]
+  },
+  {
+   "block": 86,
+   "words": [
+    "Lua,"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "Jonne"
+   ]
+  },
+  {
+   "block": 90,
+   "words": [
+    "Potentinus,"
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "Leoparius,"
+   ]
+  },
+  {
+   "block": 97,
+   "words": [
+    "Chrodowald,",
+    "Theudebert's",
+    "Ragamund."
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "Leoparius"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "Suffronius,"
+   ]
+  },
+  {
+   "block": 103,
+   "words": [
+    "Suffronius,",
+    "Theudebald"
+   ]
+  },
+  {
+   "block": 105,
+   "words": [
+    "Chlotar,",
+    "Chlotar",
+    "Chlotar"
+   ]
+  },
+  {
+   "block": 106,
+   "words": [
+    "Chlotar",
+    "Chlotar",
+    "Chlotar"
+   ]
+  },
+  {
+   "block": 107,
+   "words": [
+    "Chlotar"
+   ]
+  },
+  {
+   "block": 108,
+   "words": [
+    "Hagneric,"
+   ]
+  },
+  {
+   "block": 109,
+   "words": [
+    "Eussy",
+    "Autharius,",
+    "Aiga.",
+    "Chlotar,",
+    "Brieg,",
+    "Rebais."
+   ]
+  },
+  {
+   "block": 111,
+   "words": [
+    "Jouarre"
+   ]
+  },
+  {
+   "block": 112,
+   "words": [
+    "Brigantia}"
+   ]
+  },
+  {
+   "block": 113,
+   "words": [
+    "Maguntiacum.^"
+   ]
+  },
+  {
+   "block": 114,
+   "words": [
+    "cupa,",
+    "Wodan",
+    "Columbrn"
+   ]
+  },
+  {
+   "block": 118,
+   "words": [
+    "Chagnoald,",
+    "Chagnoald"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "Ziilpich,",
+    "Ziilpich."
+   ]
+  },
+  {
+   "block": 121,
+   "words": [
+    "Chagnoald.",
+    "Ziilpich"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "Theuderich's"
+   ]
+  },
+  {
+   "block": 123,
+   "words": [
+    "Branhilda",
+    "Chlotar",
+    "Chlotar."
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "Chlotar"
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "tkftt"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "Bohium,^"
+   ]
+  },
+  {
+   "block": 130,
+   "words": [
+    "Chlotar,",
+    "Chlotar.",
+    "Chlotar's"
+   ]
+  },
+  {
+   "block": 133,
+   "words": [
+    "Patrologiae",
+    "Latinae",
+    "CompletuSj"
+   ]
+  }
+ ],
+ "corrections": 5,
+ "correctionList": [
+  {
+   "ocr": "queni",
+   "reading": "quem"
+  },
+  {
+   "ocr": "hecame",
+   "reading": "became"
+  },
+  {
+   "ocr": "Columhan",
+   "reading": "Columban"
+  },
+  {
+   "ocr": "Grod",
+   "reading": "God"
+  },
+  {
+   "ocr": "hecause",
+   "reading": "because"
+  }
+ ],
+ "text": "data/texts/ia-lifeofstcolumban0207jona.txt",
+ "sha256": "d5729bbdbb4ce9cef650f5189bc1276f268617091101b5075f9903772eec5256",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 16644,
+  "unknown": 124,
+  "readRate": 0.9925,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 1380,
+   "tesseract": 75
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 18
+   },
+   "completeness": {
+    "ocr2Words": 16646,
+    "shortLeaves": [],
+    "leavesLostText": [],
+    "leavesOutOfOrder": [],
+    "outputWords": 16664,
+    "ratio": 1.0011,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 16644,
+    "unread": 124,
+    "readRate": 0.9925
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 16644,
+    "unread": 124,
+    "readByList": 0,
+    "readRate": 0.9925
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   43
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-E001: Philadelphia: Department of History, University of Pennsylvania, 1895; confirm on the title page",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9925,
+  "namesCountedAsRead": 0.9993,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 124 unread words, 113 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ },
+ "verifiedWords": [
+  "Bregenz",
+  "Brunhilda",
+  "Theudebert",
+  "Theuderich"
+ ],
+ "verifiedWordsNote": "Dec 24, 2026: names read on the page images (leaf 20, printed p. 19, and leaf 33, printed p. 32): Theuderich, Theudebert, Brunhilda, Bregenz."
+}

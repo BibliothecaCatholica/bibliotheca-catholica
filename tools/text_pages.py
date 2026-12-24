@@ -9085,4 +9085,9 @@ WORKS = {
    ('10-in-churches', 'X', 'In Churches', 'X. IN CHURCHES', 'THE image of the Virgin Mary in art underwent', 'minded greatly to improve upon Giotto.'),
    ('11-the-effectual-influence', 'XI', 'The Effectual Influence', 'XI. THE EFFECTUAL INFLUENCE', 'WITH unparalleled unanimity a long line of centuries secured', 'STONE AND SON, LTD. BANBURY.'),
   ]),
+ 'jonas-life-of-st-columban': dict(edition='ia-lifeofstcolumban0207jona', kind='ch', noun='Part', nouns='Parts',
+  start_after='Vol. II. Life of St. Columban, by the monk Jonas. No. 7.',
+  parts=[
+   ('01-the-life-of-st-columban', '1', 'The Life of St. Columban', 'By the monk Jonas.', 'Mabillon: Acta Sanctorum Ordinis S. Benedicti, Vol. I,', 'In Bobbio.]'),
+  ]),
 }

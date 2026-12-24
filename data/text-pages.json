@@ -143465,6 +143465,45 @@
     "front": [],
     "em": []
    }
+  },
+  "jonas-life-of-st-columban": {
+   "partD": {
+    "about": "Internet Archive scan transcription of The Life of St. Columban, by the monk Jonas of Bobbio, translated by Dana C. Munro (Translations and Reprints from the Original Sources of European History, Vol. II, No. 7; Philadelphia: University of Pennsylvania): the seventh-century life of the Irish missionary, with a short editor's introduction.",
+    "words": 16296,
+    "minutes": 71
+   },
+   "edition": "ia-lifeofstcolumban0207jona",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "d5729bbdbb4ce9cef650f5189bc1276f268617091101b5075f9903772eec5256",
+   "blocks": 140,
+   "items": [
+    {
+     "slug": "01-the-life-of-st-columban",
+     "num": "1",
+     "title": "The Life of St. Columban",
+     "heading": 22,
+     "start": 23,
+     "end": 138,
+     "section": 0,
+     "words": 16296,
+     "firstWords": "Mabillon: Acta Sanctorum Ordinis S. Benedicti, Vol. I, Venice, 1733, pp. 3-26."
+    }
+   ],
+   "structure": {
+    "sha256": "d5729bbdbb4ce9cef650f5189bc1276f268617091101b5075f9903772eec5256",
+    "source": "data/structured/jonas-life-of-st-columban-ia-lifeofstcolumban0207jona.json",
+    "roles": [
+     [
+      22,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

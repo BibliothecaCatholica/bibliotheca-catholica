@@ -258,6 +258,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('taylor-shepherd-of-hermas', 'ia-shepherdhermas01taylgoog'),
                   ('belloc-path-to-rome', 'ia-pathtorome00bell'),
                   ('meynell-mary-mother-of-jesus', 'ia-marymotherofjes00meynuoft'),
+                  ('jonas-life-of-st-columban', 'ia-lifeofstcolumban0207jona'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),

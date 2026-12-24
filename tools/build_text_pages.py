@@ -349,6 +349,7 @@ PART_D={
     'taylor-shepherd-of-hermas':{'about':"Internet Archive scan transcription of The Shepherd of Hermas in C. Taylor's English translation, with introduction and notes (Early Church Classics, Vol. I; London: S.P.C.K., 1903): the introduction, the five visions and the twelve mandates, with the translator's footnotes, and an index."},
     'belloc-path-to-rome':{'about':"Internet Archive scan transcription of Hilaire Belloc, The Path to Rome (New York: Longmans, Green and Co., 1902): his account of walking from Lorraine to Rome in 1901, preceded by the author's Praise of This Book. The drawings and maps are not reproduced."},
     'meynell-mary-mother-of-jesus':{'about':"Internet Archive scan transcription of Alice Meynell, Mary, the Mother of Jesus: An Essay, illustrated by R. Anning Bell (London: Philip Lee Warner for the Medici Society, 1912): eleven chapters on Our Lady in the Gospels, tradition, poetry and the arts. The plates are not reproduced."},
+    'jonas-life-of-st-columban':{'about':"Internet Archive scan transcription of The Life of St. Columban, by the monk Jonas of Bobbio, translated by Dana C. Munro (Translations and Reprints from the Original Sources of European History, Vol. II, No. 7; Philadelphia: University of Pennsylvania): the seventh-century life of the Irish missionary, with a short editor's introduction."},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

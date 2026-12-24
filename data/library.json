@@ -12450,8 +12450,24 @@
       "date": "1609",
       "editions": [
         {
+          "id": "ia-introductiontodefran-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected",
+          "source": "https://archive.org/details/introductiontodefran",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (read by two readers who agreed). Corrected edition (2026-12-24): replaces ia-introductiontodefran-ocr2-r2; 155 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
+          "text": "data/texts/ia-introductiontodefran-ocr2-r3.txt",
+          "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900) and corrected and corrected"
+        },
+        {
           "id": "ia-introductiontodefran-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/introductiontodefran",
           "language": "English",
           "contributors": [],
@@ -12463,7 +12479,11 @@
           "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
           "text": "data/texts/ia-introductiontodefran-ocr2-r2.txt",
           "sha256": "bd692c93533aaf9f2085c8aed58d8fe5987cec515a7c85afa475fe01567f7053",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900) and corrected"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-introductiontodefran-ocr2-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-introductiontodefran-ocr2",
@@ -12481,7 +12501,7 @@
           "sha256": "940bd737be6745b9b53a850677dda9f53fe29f3affb987454b38c3da9db477fb",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-introductiontodefran-ocr2-r2",
+            "replacedBy": "ia-introductiontodefran-ocr2-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -12501,7 +12521,7 @@
           "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-introductiontodefran-ocr2-r2",
+            "replacedBy": "ia-introductiontodefran-ocr2-r3",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12832,8 +12852,33 @@
       "date": "1583",
       "editions": [
         {
+          "id": "ia-thewayofperfecti00tereuoft-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected, corrected",
+          "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "The Benedictines of Stanbrook"
+            },
+            {
+              "role": "reviser and annotator",
+              "name": "Zimmerman, Benedict (Prior), O.C.D."
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (read by two readers who agreed). Corrected edition (2026-12-24): replaces ia-thewayofperfecti00tereuoft-ocr2-r2; 72 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The way of perfection",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r3.txt",
+          "sha256": "cea0aad1e63c4d392bcf3d480d0ce1773fc445099af6831f4b949ce776a2bd63",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition) and corrected and corrected"
+        },
+        {
           "id": "ia-thewayofperfecti00tereuoft-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thewayofperfecti00tereuoft",
           "language": "English",
           "contributors": [
@@ -12854,7 +12899,11 @@
           "sourceTitle": "The way of perfection",
           "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r2.txt",
           "sha256": "39029ba19659e673b06d3011f13be954a16d42f3c2a2f0ced8f5e7253f75a0cd",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition) and corrected"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-thewayofperfecti00tereuoft-ocr2",
@@ -12881,7 +12930,7 @@
           "sha256": "d6026e7a8b007ce5568d14c10ae9652dfb6910d762a6d37ccde761354ed9d100",
           "retired": {
             "date": "2026-12-23",
-            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -12910,7 +12959,7 @@
           "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r3",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }

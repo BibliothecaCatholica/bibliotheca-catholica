@@ -29,7 +29,8 @@ def main():
     ap.add_argument('count', type=int)
     ap.add_argument('--date', default='2026-12-23')
     a = ap.parse_args()
-    old_id, new_id = a.edition, a.edition + '-r2'
+    old_id = a.edition
+    new_id = old_id[:-3] + '-r3' if old_id.endswith('-r2') else old_id + '-r2'  # a second correction of an -r2 edition is -r3
     nw = '1 word was' if a.count == 1 else '%d words and marks were' % a.count
     lib = json.loads((ROOT / 'data/library.json').read_text())
     old = work = None
@@ -52,7 +53,7 @@ def main():
     rec['correctedFrom'] = {'edition': old_id, 'text': old['text'], 'sha256': old['sha256'],
                             'note': 'The earlier edition, kept unchanged as the retired edition.'}
     rec['pageCorrections'] = {'count': a.count, 'date': a.date,
-                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/%s.json.' % old_id}
+                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/%s.json.' % old_id}
     (ROOT / ('data/sources/%s.json' % new_id)).write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n')
     ne = {k: v for k, v in old.items() if k not in ('retired',)}
     label = re.sub(r' \(retired[^)]*\)$', '', old['label'])

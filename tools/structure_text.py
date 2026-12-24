@@ -168,9 +168,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r2'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r3'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
-                  ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r2'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
+                  ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
                   ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
                   # batch 23 (Dec 19 2026)

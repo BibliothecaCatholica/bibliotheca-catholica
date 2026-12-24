@@ -2735,3 +2735,7 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 .rites-page .rc-note{max-width:44rem;margin:32px auto;padding:0 var(--pad)}
 .rites-page .rc~h2,.rites-page .rc~.rites-sources{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
 @media(max-width:900px){.rites-page .rc-grid{grid-template-columns:1fr}.rites-page .rc-card p{font-size:18px}}
+@media(max-width:900px){
+  main .rites-page .page-head .crumbs{position:static;display:block;order:5;background:transparent;padding:18px 0 20px;color:var(--on-ox-soft);text-shadow:none}
+  main .rites-page .page-head.has-art:has(.page-art.painted) h1{padding-bottom:.18em;line-height:1.15;overflow:visible}
+}

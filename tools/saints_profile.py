@@ -78,7 +78,7 @@ def facts(doc,guide,sid):
             if x not in pat:pat.append(x)
     lead_row=(json.loads((ROOT/'data/saints-patron-lead.json').read_text()) if (ROOT/'data/saints-patron-lead.json').exists() else {}).get(sid,{})
     lead=lead_row.get('lead',[])
-    if lead and lead_row.get('only'):pat=list(lead)  # the calendar list is replaced by what the cited source states
+    if lead_row.get('only'):pat=list(lead)  # the calendar list is replaced by what the cited source states
     elif lead:
         low={x.lower():x for x in pat}
         pat=lead+[x for x in pat if x.lower() not in {y.lower() for y in lead}]

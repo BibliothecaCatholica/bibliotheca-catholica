@@ -94,7 +94,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 81% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | map | yes | yes | yes |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | map | yes | yes | yes |
-| pg-9656 | Alarms and Discursions | 96% | map | yes | yes | yes |
+| pg-9656-r2 | Alarms and Discursions | 96% | map | yes | yes | yes |
 | pg-11505-r2 | All Things Considered | 98% | map | yes | yes | yes |
 | pg-34022-r2 | An Essay in Aid of a Grammar of Assent | 98% | map | yes | yes | yes |
 | pg-35110 | An Essay on the Development of Christian Doctrine | 94% | map | yes | yes | yes |
@@ -122,13 +122,13 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
 | ia-dogmaticcanonsan00unknuoft-r2 | Dogmatic Canons and Decrees | 0% | map | yes | yes | yes |
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
-| pg-38326 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
+| pg-38326-r2 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
 | ebible-dra-ecclesiasticus-r2 | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-dli-ernet-476361-essays | Essays and Addresses on the Philosophy of Religion (First Series) | 0% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
 | pg-62254-r2 | Fabiola; or, The Church of the Catacombs | 96% | map | yes | yes | yes |
-| pg-60164 | Fancies Versus Fads | 92% | map | yes | yes | yes |
+| pg-60164-r2 | Fancies Versus Fads | 92% | map | yes | yes | yes |
 | ia-cu31924013588847 | Faustula | 0% | map | yes | yes | yes |
 | ia-30081003676057-c1 | Five Types | 0% | map | yes | yes | yes |
 | pga-0300781 | Four Faultless Felons | 100% | map | yes | yes | yes |
@@ -152,7 +152,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-62045 | Leo Tolstoy (Bookman Booklets) | 76% | map | yes | yes | yes |
 | pg-18787 | Life of St. Francis of Assisi | 89% | map | yes | yes | yes |
 | pg-62048-r2 | London | 55% | map | yes | yes | yes |
-| pg-25795 | Lord Kitchener | 96% | map | yes | yes | yes |
+| pg-25795-r2 | Lord Kitchener | 96% | map | yes | yes | yes |
 | pg-14021-r2 | Lord of the World | 99% | map | yes | yes | yes |
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
 | pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
@@ -308,7 +308,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-20450 | The Lives of the Saints: January, February, and March | 77% | map | yes | yes | yes |
 | pg-49604 | The Lives of the Saints: July | 83% | map | yes | yes | yes |
 | pg-48395-r2 | The Lives of the Saints: March | 89% | map | yes | yes | yes |
-| pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
+| pg-1720-r2 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
 | ia-minorworksofstte00tere-nb | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
 | ia-themirrorofperfection-nb-r2 | The Mirror of Perfection | 0% | map | yes | yes | yes |

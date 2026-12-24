@@ -127,6 +127,7 @@ def html():
         '</ul></section>'
         '<section class="guide-section"><h2>If you find a mistake</h2>'
         '<p>Tell us, as <a href="/policy/">our policy page</a> describes, naming the edition and the passage. We confirm it on the page image, fix it in a new edition, and say so on the record.</p>'
+        '<p>A hosted text never changes. A correction is a new edition with the next version number, and the one it replaces stays open at its own address. So a copied citation names the version it was taken from, and a paragraph link always opens the text it was copied from. Each edition\'s record in <a href="/credits/">Sources and credits</a> keeps its corrections log: the version, the date, and what changed, written only from what our records can show.</p>'
         '<h2>Continue</h2><ul>'
         '<li><a href="/credits/">Sources and credits, every edition and checksum</a></li>'
         '<li><a href="/guides/verified-edition-standard/">The verified edition standard</a></li>'

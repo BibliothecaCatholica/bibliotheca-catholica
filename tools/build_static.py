@@ -18,6 +18,7 @@ sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_p
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 import canon_anchors
+import edition_versions
 import council_intro
 import council_subjects
 from lang_codes import lang_attr
@@ -544,7 +545,7 @@ def cite_attrs(w,e,d,x):
     tr=[re.split(r', (?=[0-9])',c['name'])[0] for c in e.get('contributors') or [] if re.search('translator',c.get('role',''),re.I)]
     lead=d['noun']+' '+x['num']  # mirror: partLabel() in scripts/cite.js
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
-    attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',e.get('editionCredit') or e['label'])]+([('translators','|'.join(tr))] if tr else [])
+    attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(e.get('editionCredit') or e['label']).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()

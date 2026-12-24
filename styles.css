@@ -2711,3 +2711,10 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(min-width:901px){
   main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
 }
+
+/* One gold action per page, on cream pages too (one site, direction B): the page's single primary action is gold, every other button is outlined */
+.btn.gold,.saint-search .btn,.topbar .search-submit{background:var(--illum);color:#2a0a12;border:1px solid var(--gilt);border-radius:4px;font:600 14px/1 var(--sans);box-shadow:none;text-shadow:none}
+.btn.gold:hover,.saint-search .btn:hover,.topbar .search-submit:hover{background:#f8e3a8;color:#2a0a12}
+.topbar .search-submit{padding:0 14px;font-style:normal;top:5px;bottom:auto;height:34px;min-height:0}
+.study-partner-link.btn:not(.ghost){background:transparent;color:var(--rubric);border-color:var(--rubric)}
+.study-partner-link.btn:not(.ghost):hover{background:color-mix(in srgb,var(--rubric) 10%,transparent);color:var(--rubric)}

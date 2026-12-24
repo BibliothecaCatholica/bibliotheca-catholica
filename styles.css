@@ -2861,3 +2861,6 @@ main .page-head.plain-band+hr{display:none}
 
 /* Resources: the Friends of the library box is flat oxblood with one gold button (review r15 item 14) */
 main .friends{background:var(--v2-ground,#2a0a12);background-image:none;box-shadow:none;border:0;border-radius:4px}
+
+/* An arch frame shows a soft parchment tint until its portrait has loaded (review r15 item 7) */
+.sg-arch{background:color-mix(in srgb,var(--gold) 14%,var(--bg2))}

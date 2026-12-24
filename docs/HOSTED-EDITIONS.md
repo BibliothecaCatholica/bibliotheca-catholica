@@ -144,8 +144,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-61758-r2 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne-r3 | La vie intellectuelle | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne-r3-en | La vie intellectuelle | 0% | · | · | yes | · |
+| ia-lavieintellectue00sert-ne-r4 | La vie intellectuelle | 0% | map | yes | yes | yes |
+| ia-lavieintellectue00sert-ne-r4-en | La vie intellectuelle | 0% | · | · | yes | · |
 | ia-lebienheureuxray00corm-ne | Le bienheureux Raymond de Capoue | 0% | map | yes | yes | yes |
 | ia-lebienheureuxray00corm-ne-en | Le bienheureux Raymond de Capoue | 0% | · | · | yes | · |
 | pg-12047-r2 | Legends of the Madonna | 91% | map | yes | yes | yes |

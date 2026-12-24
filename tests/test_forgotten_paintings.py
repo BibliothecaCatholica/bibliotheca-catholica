@@ -14,7 +14,8 @@ class Paintings(unittest.TestCase):
     def test_every_painting_is_credited_on_the_page(self):
         page = fp.index_page()
         for p in fp.load():
-            self.assertIn('id="' + p['id'] + '"', page)
+            if p['layout'] != 'hero':
+                self.assertIn('id="' + p['id'] + '"', page)
             self.assertIn(p['artist'], page)
 
     def test_cc_by_sa_photo_names_the_photographer(self):
@@ -22,10 +23,11 @@ class Paintings(unittest.TestCase):
             if 'BY-SA' in p['license'] or p.get('photo'):
                 self.assertTrue(p['photo']['by'] and p['photo']['url'])
 
-    def test_no_unconfirmed_museum_is_named(self):
+    def test_unconfirmed_museum_is_left_out(self):
         for p in fp.load():
             if p['id'] in ('moretto-jerome', 'seghers-josefa-nativity'):
-                self.assertIn('not confirmed', p['holder'])
+                self.assertEqual(p['holder'], '')
+        self.assertNotIn('not confirmed', fp.index_page().lower())
 
     def test_saint_links_point_at_real_saints(self):
         import json

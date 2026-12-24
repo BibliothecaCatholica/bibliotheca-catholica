@@ -2,6 +2,23 @@
  "_note": "Paintings brought to light (Micah, Dec 24 2026): little-known sacred paintings, shown full size with credits. Additions only; nothing here replaces a painting elsewhere. `note` only where a source (the Commons file page) says it. Rosalia (Novelli) held until the saint is confirmed. Rendered by tools/forgotten_paintings.py.",
  "paintings": [
   {
+   "id": "serodine-mocking",
+   "title": "The Mocking of Christ",
+   "artist": "Giovanni Serodine",
+   "date": "about 1625",
+   "holder": "Private collection",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File%3ACristo_deriso_-_Serodine.jpg",
+   "img": "serodine-mocking.webp",
+   "w": 1600,
+   "h": 1206,
+   "alt": "Christ, a candle in the shadows, is mocked by two men holding a bowl.",
+   "note": "The painting is in a private collection, and its location is not recorded.",
+   "saints": [],
+   "layout": "full"
+  },
+  {
    "id": "cavarozzi-holy-family",
    "title": "Holy Family",
    "artist": "Bartolomeo Cavarozzi",
@@ -20,7 +37,8 @@
      "id": "joseph",
      "name": "Joseph"
     }
-   ]
+   ],
+   "layout": "pair"
   },
   {
    "id": "cavarozzi-holy-family-catherine",
@@ -45,7 +63,8 @@
      "id": "joseph",
      "name": "Joseph"
     }
-   ]
+   ],
+   "layout": "pair"
   },
   {
    "id": "cerano-peter-paul",
@@ -76,102 +95,8 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Collection_Motais_de_Narbonne_-_Saint_Pierre_et_saint_Paul_%281627-28%29_-_Giovanni_Battista_Crespi_detto_Il_Cerano.jpg",
     "change": "resized only"
-   }
-  },
-  {
-   "id": "cairo-catherine",
-   "title": "Saint Catherine of Alexandria",
-   "artist": "Francesco Cairo",
-   "date": "17th century",
-   "holder": "Kunsthistorisches Museum, Vienna",
-   "accession": "GG 5672",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File:Francesco_Cairo_-_Hl._Katharina_-_GG_5672_-_Kunsthistorisches_Museum.jpg",
-   "img": "cairo-catherine.webp",
-   "w": 1127,
-   "h": 1384,
-   "alt": "Saint Catherine in profile with her eyes lowered, holding the palm of martyrdom, in a red dress.",
-   "note": "",
-   "saints": [
-    {
-     "id": "catherine-of-alexandria",
-     "name": "Catherine of Alexandria"
-    }
-   ]
-  },
-  {
-   "id": "novelli-virgin-glory",
-   "title": "The Virgin and Child in Glory",
-   "artist": "Pietro Novelli (Il Monrealese)",
-   "date": "17th century",
-   "holder": "Museum of Fine Arts, Boston",
-   "accession": "2005.649",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File:Pietro_Novelli_%28Il_Monrealese%29_-_The_Virgin_and_Child_in_Glory_-_2005.649_-_Museum_of_Fine_Arts.jpg",
-   "img": "novelli-virgin-glory.webp",
-   "w": 1314,
-   "h": 1600,
-   "alt": "The Virgin holds the Child on clouds among cherubs; he holds a crown and a palm.",
-   "note": "",
-   "saints": []
-  },
-  {
-   "id": "lotto-crucifixion-mourners",
-   "title": "Crucifixion, the mourners (detail)",
-   "artist": "Lorenzo Lotto",
-   "date": "1531",
-   "holder": "Monte San Giusto, Marche",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File:Lotto%2C_crocifissione_02.jpg",
-   "img": "lotto-crucifixion-mourners.webp",
-   "w": 1351,
-   "h": 1600,
-   "alt": "The mourners at the foot of the Cross: Mary swoons in the arms of the women and Saint John.",
-   "note": "A detail of Lotto's Crucifixion of 1531, in the Marche. The whole picture shows the Crucifixion with two thieves, soldiers and horsemen.",
-   "saints": []
-  },
-  {
-   "id": "moretto-jerome",
-   "title": "Saint Jerome (tall panel)",
-   "artist": "Moretto da Brescia",
-   "date": "16th century",
-   "holder": "Museum not confirmed",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File:Moretto_da_Brescia_-_Saint_Jerome_-_Google_Art_Project.jpg",
-   "img": "moretto-jerome.webp",
-   "w": 567,
-   "h": 1600,
-   "alt": "Saint Jerome in a cardinal's red hat and robe reads from an open book on a stone ledge lettered with his name.",
-   "note": "",
-   "saints": [
-    {
-     "id": "jerome",
-     "name": "Jerome"
-    }
-   ]
-  },
-  {
-   "id": "seghers-josefa-nativity",
-   "title": "Adoration of the Child, with Saint Francis and Saint Clare",
-   "artist": "Josefa de Obidos, after Gerard Seghers",
-   "date": "1647",
-   "holder": "Lisbon, museum not confirmed",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File%3AJosefa_s.francisco.jpg",
-   "img": "seghers-josefa-nativity.webp",
-   "w": 1600,
-   "h": 1157,
-   "alt": "Saint Francis and Saint Clare kneel in the cave at Bethlehem, lit by the Child in the manger.",
-   "note": "A copy of a lost composition by Gerard Seghers, probably made from Pieter de Jode's print of it.",
-   "saints": [
-    {
-     "id": "francis-of-assisi",
-     "name": "Francis"
-    }
-   ]
+   },
+   "layout": "left"
   },
   {
    "id": "collantes-jerome",
@@ -180,7 +105,7 @@
    "date": "17th century",
    "holder": "Statens Museum for Kunst, Copenhagen",
    "accession": "KMSsp54",
-   "license": "CC0 (museum)",
+   "license": "CC0",
    "commons": "https://commons.wikimedia.org/wiki/File%3AFrancisco_Collantes%2C_Den_Hellige_Hieronymus_g%C3%B8r_bod%2C_%2C_KMSsp54%2C_Statens_Museum_for_Kunst.jpg",
    "img": "collantes-jerome.webp",
    "w": 1367,
@@ -192,76 +117,8 @@
      "id": "jerome",
      "name": "Jerome"
     }
-   ]
-  },
-  {
-   "id": "serodine-mocking",
-   "title": "The Mocking of Christ",
-   "artist": "Giovanni Serodine",
-   "date": "about 1625",
-   "holder": "Private collection",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File%3ACristo_deriso_-_Serodine.jpg",
-   "img": "serodine-mocking.webp",
-   "w": 1600,
-   "h": 1206,
-   "alt": "Christ, a candle in the shadows, is mocked by two men holding a bowl.",
-   "note": "The painting is in a private collection, and its location is not recorded.",
-   "saints": []
-  },
-  {
-   "id": "dolci-catherine-siena",
-   "title": "Saint Catherine of Siena",
-   "artist": "Carlo Dolci",
-   "date": "17th century",
-   "holder": "Dulwich Picture Gallery, London",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File%3ADolci%2C_Carlo_-_St._Catherine_of_Siena_-_Google_Art_Project.jpg",
-   "img": "dolci-catherine-siena.webp",
-   "w": 1302,
-   "h": 1600,
-   "alt": "Saint Catherine of Siena in a white veil under a crown of thorns, a tear on her cheek.",
-   "note": "",
-   "saints": []
-  },
-  {
-   "id": "borgianni-christopher",
-   "title": "Saint Christopher carrying the Infant Christ",
-   "artist": "Orazio Borgianni",
-   "date": "about 1615",
-   "holder": "National Gallery of Scotland, Edinburgh",
-   "accession": "NG 48",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File%3ASaint_Christopher_Carrying_the_Infant_Christ.jpg",
-   "img": "borgianni-christopher.webp",
-   "w": 1186,
-   "h": 1600,
-   "alt": "Saint Christopher bends under the weight of the Child on his shoulders, a staff in his hand.",
-   "note": "",
-   "saints": [
-    {
-     "id": "christopher",
-     "name": "Christopher"
-    }
-   ]
-  },
-  {
-   "id": "saraceni-anne",
-   "title": "The Virgin and Child with Saint Anne and an angel",
-   "artist": "Carlo Saraceni",
-   "date": "17th century",
-   "holder": "National Museum, Warsaw",
-   "accession": "",
-   "license": "Public domain",
-   "commons": "https://commons.wikimedia.org/wiki/File%3ACarlo_Saraceni_-_Virgin_Mary_with_Child_Jesus%2C_St._Anne_and_Angel_-_158659_-_National_Museum_in_Warsaw.jpg",
-   "img": "saraceni-anne.webp",
-   "w": 1600,
-   "h": 1198,
-   "alt": "Mary and Saint Anne with an angel gather round the sleeping Child.",
-   "note": "",
-   "saints": []
+   ],
+   "layout": "right"
   },
   {
    "id": "janssens-annunciation",
@@ -277,7 +134,8 @@
    "h": 1600,
    "alt": "The angel, in white, points to the dove above as Mary kneels with her hand on her breast.",
    "note": "",
-   "saints": []
+   "saints": [],
+   "layout": "pair"
   },
   {
    "id": "janssens-crowning",
@@ -293,7 +151,8 @@
    "h": 1600,
    "alt": "Christ, bound and crowned with thorns, is struck by soldiers in a dark cell.",
    "note": "",
-   "saints": []
+   "saints": [],
+   "layout": "pair"
   },
   {
    "id": "leonardo-john-baptist",
@@ -314,7 +173,168 @@
      "id": "john-the-baptist",
      "name": "John the Baptist"
     }
-   ]
+   ],
+   "layout": "left"
+  },
+  {
+   "id": "dolci-catherine-siena",
+   "title": "Saint Catherine of Siena",
+   "artist": "Carlo Dolci",
+   "date": "17th century",
+   "holder": "Dulwich Picture Gallery, London",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File%3ADolci%2C_Carlo_-_St._Catherine_of_Siena_-_Google_Art_Project.jpg",
+   "img": "dolci-catherine-siena.webp",
+   "w": 1302,
+   "h": 1600,
+   "alt": "Saint Catherine of Siena in a white veil under a crown of thorns, a tear on her cheek.",
+   "note": "",
+   "saints": [],
+   "layout": "right"
+  },
+  {
+   "id": "seghers-josefa-nativity",
+   "title": "Adoration of the Child, with Saint Francis and Saint Clare",
+   "artist": "Josefa de Obidos, after Gerard Seghers",
+   "date": "1647",
+   "holder": "",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File%3AJosefa_s.francisco.jpg",
+   "img": "seghers-josefa-nativity.webp",
+   "w": 1600,
+   "h": 1157,
+   "alt": "Saint Francis and Saint Clare kneel in the cave at Bethlehem, lit by the Child in the manger.",
+   "note": "A copy of a lost composition by Gerard Seghers, probably made from Pieter de Jode's print of it.",
+   "saints": [
+    {
+     "id": "francis-of-assisi",
+     "name": "Francis"
+    }
+   ],
+   "layout": "full"
+  },
+  {
+   "id": "borgianni-christopher",
+   "title": "Saint Christopher carrying the Infant Christ",
+   "artist": "Orazio Borgianni",
+   "date": "about 1615",
+   "holder": "National Gallery of Scotland, Edinburgh",
+   "accession": "NG 48",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File%3ASaint_Christopher_Carrying_the_Infant_Christ.jpg",
+   "img": "borgianni-christopher.webp",
+   "w": 1186,
+   "h": 1600,
+   "alt": "Saint Christopher bends under the weight of the Child on his shoulders, a staff in his hand.",
+   "note": "",
+   "saints": [
+    {
+     "id": "christopher",
+     "name": "Christopher"
+    }
+   ],
+   "layout": "left"
+  },
+  {
+   "id": "cairo-catherine",
+   "title": "Saint Catherine of Alexandria",
+   "artist": "Francesco Cairo",
+   "date": "17th century",
+   "holder": "Kunsthistorisches Museum, Vienna",
+   "accession": "GG 5672",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File:Francesco_Cairo_-_Hl._Katharina_-_GG_5672_-_Kunsthistorisches_Museum.jpg",
+   "img": "cairo-catherine.webp",
+   "w": 1127,
+   "h": 1384,
+   "alt": "Saint Catherine in profile with her eyes lowered, holding the palm of martyrdom, in a red dress.",
+   "note": "",
+   "saints": [
+    {
+     "id": "catherine-of-alexandria",
+     "name": "Catherine of Alexandria"
+    }
+   ],
+   "layout": "pair"
+  },
+  {
+   "id": "novelli-virgin-glory",
+   "title": "The Virgin and Child in Glory",
+   "artist": "Pietro Novelli (Il Monrealese)",
+   "date": "17th century",
+   "holder": "Museum of Fine Arts, Boston",
+   "accession": "2005.649",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File:Pietro_Novelli_%28Il_Monrealese%29_-_The_Virgin_and_Child_in_Glory_-_2005.649_-_Museum_of_Fine_Arts.jpg",
+   "img": "novelli-virgin-glory.webp",
+   "w": 1314,
+   "h": 1600,
+   "alt": "The Virgin holds the Child on clouds among cherubs; he holds a crown and a palm.",
+   "note": "",
+   "saints": [],
+   "layout": "pair"
+  },
+  {
+   "id": "lotto-crucifixion-mourners",
+   "title": "Crucifixion, the mourners (detail)",
+   "artist": "Lorenzo Lotto",
+   "date": "about 1530 to 1534",
+   "holder": "Santa Maria della Pietà, Monte San Giusto (Marche)",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File:Lotto%2C_crocifissione_02.jpg",
+   "img": "lotto-crucifixion-mourners.webp",
+   "w": 1351,
+   "h": 1600,
+   "alt": "The mourners at the foot of the Cross: Mary swoons in the arms of the women and Saint John.",
+   "note": "A detail of Lotto's altarpiece in the church of Santa Maria della Pietà in Telusiano. The whole picture shows Christ and the two thieves on their crosses, soldiers on horseback and the mourners below.",
+   "saints": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crucifixion_with_Piet%C3%A0_(Lotto)",
+    "https://www.finestresullarte.info/en/news/a-video-to-learn-about-lorenzo-lotto-s-extraordinary-crucifixion-in-monte-san-giusto"
+   ],
+   "layout": "right"
+  },
+  {
+   "id": "moretto-jerome",
+   "title": "Saint Jerome (tall panel)",
+   "artist": "Moretto da Brescia",
+   "date": "16th century",
+   "holder": "",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File:Moretto_da_Brescia_-_Saint_Jerome_-_Google_Art_Project.jpg",
+   "img": "moretto-jerome.webp",
+   "w": 567,
+   "h": 1600,
+   "alt": "Saint Jerome in a cardinal's red hat and robe reads from an open book on a stone ledge lettered with his name.",
+   "note": "",
+   "saints": [
+    {
+     "id": "jerome",
+     "name": "Jerome"
+    }
+   ],
+   "layout": "left"
+  },
+  {
+   "id": "saraceni-anne",
+   "title": "The Virgin and Child with Saint Anne and an angel",
+   "artist": "Carlo Saraceni",
+   "date": "17th century",
+   "holder": "National Museum, Warsaw",
+   "accession": "",
+   "license": "Public domain",
+   "commons": "https://commons.wikimedia.org/wiki/File%3ACarlo_Saraceni_-_Virgin_Mary_with_Child_Jesus%2C_St._Anne_and_Angel_-_158659_-_National_Museum_in_Warsaw.jpg",
+   "img": "saraceni-anne.webp",
+   "w": 1600,
+   "h": 1144,
+   "alt": "Mary and Saint Anne with an angel gather round the sleeping Child.",
+   "note": "",
+   "saints": [],
+   "layout": "hero"
   }
  ]
 }

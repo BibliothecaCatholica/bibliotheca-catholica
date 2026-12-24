@@ -9,7 +9,7 @@ test('paired books offer Reading and Academic, and open in Reading unless the re
  assert.doesNotMatch(lib,/PAR\.latin\.translation&&st!=='0'/);
 });
 test('the original is placed before its English, which keeps its own id (highlights, notes and paragraph links)',()=>{
- assert.match(lib,/start\.insertAdjacentElement\('beforebegin',p\)/);
+ assert.match(lib,/first\.insertAdjacentElement\('beforebegin',p\)/);
  assert.doesNotMatch(lib,/p\.id=/);
 });
 test('Academic styles: the original on the left page, English on the right',()=>{

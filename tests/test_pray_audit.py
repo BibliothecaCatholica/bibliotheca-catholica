@@ -39,7 +39,8 @@ class PrayAudit(unittest.TestCase):
     def test_static_prayers_grouped_by_category(self):
         m=main_of('prayers/index.html')
         heads=re.findall(r'<h2>([^<]+)</h2>',m)
-        for c in('Daily','Prayer collections','Rosary &amp; chaplets','Apps','Find a parish'):self.assertIn(c,heads)
+        for c in('Daily','Prayer collections','Rosary &amp; chaplets','Apps','Find a parish'):self.assertNotIn(c,heads)  # outside lists moved to /resources/ on December 24, 2026
+        self.assertIn('href="/resources/"',m)
         hs=[int(x) for x in re.findall(r'<h([1-6])\b',m)]
         self.assertEqual(hs[0],1);self.assertFalse([1 for a,b in zip(hs,hs[1:]) if b>a+1],'no skipped heading levels')
 

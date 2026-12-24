@@ -1081,7 +1081,12 @@ class Records(unittest.TestCase):
             self.assertTrue(text.rstrip().endswith(T.END), r['id'])
             self.assertIn('Not a manual proofread.', text, r['id'])
             self.assertIn('*** START OF THE TRANSCRIPTION ***', text, r['id'])
-            self.assertGreaterEqual(r['readRate'], 0.995, r['id'])  # unread words stay flagged; this is the gate
+            # unread words stay flagged; this is the gate. A record with a `nearMiss` basis (December 23, 2026: a complete, readable book at
+            # 99.0% or better, hosted with a note) may sit under 99.5%, never under 99.0%.
+            self.assertGreaterEqual(r['readRate'], r['nearMiss']['floor'] if r.get('nearMiss') else 0.995, r['id'])
+            if r.get('nearMiss'):
+                self.assertGreaterEqual(r['nearMiss']['floor'], 0.99, r['id'])
+                self.assertEqual(r['nearMiss']['readRate'], r['readRate'], r['id'])
             if 'readGate' in r:  # recorded with every score since November 22, 2026
                 self.assertEqual((r['readGate']['readRate'], r['readGate']['gate']), (r['readRate'], 0.995), r['id'])
                 self.assertEqual(r['unknownWords'], sum(f.get('n', len(f['words'])) for f in r['flagged']), r['id'])
@@ -1103,6 +1108,9 @@ class Records(unittest.TestCase):
             rs = T.rescore_record(r, HOSTED_V)  # Greek and Hebrew counted: each script, and the whole text, reaches the gate
             if r['id'] in BELOW_GATE_V2:  # the owner decides these (docs/research/greek-hebrew-gate-2026-12/); the list must stay true
                 self.assertFalse(rs['passes'], (r['id'], 'now passes: remove it from BELOW_GATE_V2'))
+            elif r.get('nearMiss'):  # hosted with a note at 99.0% or better: the rescore must still reach the floor, overall and per script
+                fl = r['nearMiss']['floor']
+                self.assertTrue(rs['readRate'] >= fl and all(d['readRate'] >= fl for d in rs['scripts'].values()), (r['id'], rs['scripts']))
             else:
                 self.assertTrue(rs['passes'], (r['id'], rs['failing'], rs['scripts']))
             self.assertEqual(r['corrections'], len(r['correctionList']), r['id'])

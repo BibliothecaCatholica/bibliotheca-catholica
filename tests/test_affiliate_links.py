@@ -126,8 +126,8 @@ class AffiliateLinkTests(unittest.TestCase):
                 self.assertIn('rel="noopener sponsored"', a, name)
                 self.assertNotRegex(a, r'data-(support|ga|track|event)', name)
 
-    def test_libraries_page_uses_tan_referral_link(self):
-        m = main_of(self.pages['libraries/index.html'])
+    def test_resources_page_uses_tan_referral_link(self):
+        m = main_of(self.pages['resources/index.html'])
         self.assertIn('TAN Books', m)
         texts = re.findall(r'<a [^>]*href="https://lddy\.no/1qbrw"[^>]*>([^<]*)</a>', m)
         self.assertEqual(texts, ['Browse TAN Books'])
@@ -135,7 +135,7 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn(DLINE, m)
         self.assertNotIn('https://tanbooks.com/', m)
         hub = json.loads((ROOT / 'data/catholic-hub.json').read_text())
-        tan = [r for r in hub['resources'] if r['name'] == 'TAN Books' and r['category'] == 'Publishers']
+        tan = [r for r in hub['resources'] if r['name'] == 'TAN Books' and r['category'] == 'Books in print']
         self.assertEqual(len(tan), 1)
         self.assertEqual(tan[0]['url'], TAN)
 
@@ -199,11 +199,11 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertIn('The newsletter sign-up form on the Advent reading plan is provided by Substack under its own', pol)
         self.assertIn('affiliate (a referral link', pol)
         self.assertIn('Some links to Bookshop.org, TAN Books, and Magisterium AI are affiliate links', pol)
-        self.assertIn('The “Search another collection” form on the <a href="/libraries/">Libraries</a> page sends what you type to Open Library', pol)
+        self.assertNotIn('Search another collection', pol)  # the Libraries page and its form were retired December 24, 2026
 
-    def test_magisterium_on_libraries(self):
-        # #70: /libraries/ keeps its own wording, with sponsored rel and the commission line beside the link; not a donation
-        m = main_of(self.pages['libraries/index.html'])
+    def test_magisterium_on_resources(self):
+        # #70: /resources/ (the old /libraries/ placement, moved December 24, 2026) keeps its own wording, with sponsored rel and the commission line beside the link; not a donation
+        m = main_of(self.pages['resources/index.html'])
         a = re.search(r'<a [^>]*href="' + re.escape(MAG) + r'"[^>]*>', m).group(0)
         self.assertIn('rel="noopener sponsored"', a)
         self.assertIn('target="_blank"', a)
@@ -214,7 +214,7 @@ class AffiliateLinkTests(unittest.TestCase):
         self.assertEqual(sec.count(DLINE), 1)  # the page's one line sits beside its first affiliate link
         self.assertEqual(m.count('class="disclosure'), 1)
         app = (ROOT / 'app.js').read_text(encoding='utf-8')
-        self.assertIn("$('#rs-q').closest('.toolbar').before(box);$('#rs-out').insertAdjacentHTML('afterend',d.partner);oneDiscl();", app)  # the lazy desk keeps one line in the app too
+        self.assertIn("if(k==='resources')lazy('library-desk.js','LIBRARY_DESK',function(d){if(!d||!$('#rs-out'))return;$('#rs-out').insertAdjacentHTML('afterend',d.partner);oneDiscl()},'20261222');", app)  # the lazy desk keeps one line in the app too
         self.assertNotIn('donation', m.lower())
         self.assertNotIn('support the library', m.lower())
 
@@ -261,7 +261,7 @@ class AffiliateLinkTests(unittest.TestCase):
         sc = jsvar('data/site-copy.js', 'SITE_COPY')
         self.assertEqual(sc['studyPartner'], SP.panel('magisterium'))
         app = (ROOT / 'app.js').read_text(encoding='utf-8')
-        self.assertIn("<div id=\"rs-out\"></div>'+(k==='references'?(SC.referencesSaintsCredit||''):'')+(k==='magisterium'?(SC.studyPartner||''):'')+((SC.studyAsks&&SC.studyAsks[k])||'')", app)
+        self.assertIn("<div id=\"rs-out\"></div>'+(k==='resources'?(SC.referencesSaintsCredit||''):'')+(k==='magisterium'?(SC.studyPartner||''):'')+((SC.studyAsks&&SC.studyAsks[k])||'')", app)
         # never hard-coded: the URL lives only in data/affiliates.js (and the pages built from it)
         for f in list((ROOT / 'tools').glob('*.py')) + [ROOT / 'app.js'] + list((ROOT / 'scripts').glob('*.js')):
             self.assertNotIn(MAG, f.read_text(encoding='utf-8'), f.name)
@@ -295,7 +295,7 @@ class AffiliateLinkTests(unittest.TestCase):
         para = para[:para.index('</p>')]
         self.assertIn('Those links appear on these pages:', para)
         self.assertIn('The referral does not appear on author pages, chapter or reading pages, or in the header or footer.', para)
-        for href in ('/', '/scripture/', '/libraries/', '/magisterium/', '/councils/', '/summa/', '/study/',
+        for href in ('/', '/scripture/', '/resources/', '/magisterium/', '/councils/', '/summa/', '/study/',
                      '/saints/', '/saints/calendar/', '/doctors/', '/prayers/', '/about/magisterium-ai/',
                      '/work/confessions/', '/work/orthodoxy/'):
             self.assertIn('href="' + href + '"', para, href)

@@ -19,16 +19,11 @@ SECTION_LINKS=[
  ('/editions/','Editions & Translations','which translation of each classic to read or buy'),
  ('/reading/','Reading Lists','curated paths for beginners, apologetics, spiritual classics, and more'),
  ('/reading/advent-2026/','Advent with the Fathers','a daily reading plan for Advent 2026, November 29 to December 24'),
- ('/isidore/','The Isidore Index','e-books and PDFs in the St. Isidore library, each with a rights badge'),
  ('/scripture/','Sacred Scripture','Bibles, commentaries, and daily readings'),
  ('/magisterium/','Church Documents','catechisms, councils, encyclicals, and canon law'),
  ('/prayers/','Prayers & Devotions','the common prayers of the Church and the Rosary'),
- ('/references/','Reference Works','encyclopedias, dictionaries, liturgy, and chant'),
- ('/libraries/','Digital Libraries','the great Catholic archives and online libraries'),
- ('/media/','Podcasts & Media','podcasts, channels, radio, and news'),
+ ('/resources/','Resources','the few places we send you for the day’s readings, a parish, and official texts'),
  ('/rare/','Rare & Obscure','lesser-known books and manuscripts online'),
- ('/projects/','Projects','open Catholic software, data, and translations'),
- ('/substacks/','Catholic Substacks','writers and newsletters worth reading'),
  ('/data/','Open Data','the catalog as JSON and CSV, free to reuse'),
 ]
 INFO_LINKS=[('/about/','About the library'),('/policy/','Fidelity & Editorial Policy'),('/rights/','Rights & Permissions'),('/takedown/','Takedown requests'),('/support/','Support the Library')]
@@ -130,14 +125,14 @@ HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
-# Painted look (owner's pick, December 22, 2026): the home hero is an original Bibliotheca Catholica painting made with AI in the manner of
-# Baroque tenebrism (Saint Matthew and the angel), baked onto the oxblood ground so its dark edges fade into the page. Records and
-# checksums: data/painted-art.json.
-HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
-     '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
-     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
-     'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
-HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
+# Painted look (owner's pick, December 22, 2026; painting changed December 23, 2026): Piazzetta's Martyrdom of Saint James (1722, San Stae,
+# Venice; public domain), graded by tools/make_home_hero.py and set on the oxblood ground by styles.css ("Home painting") so its edges melt into the page and the title
+# sits on the dark side. Records and checksums: data/painted-art.json.
+HERO_IMG=('<img class="hero-art" src="/assets/hero/home-james-1000.webp" srcset="/assets/hero/home-james-600.webp 600w, '
+     '/assets/hero/home-james-1000.webp 1000w" '
+     'sizes="(max-width: 900px) 112vw, 58vw" width="1000" height="1235" fetchpriority="high" decoding="async" '
+     'alt="Painting: the executioner, at left, pulls a rope across Saint James, an old man with a white beard who looks up toward heaven, in a dark scene lit from the side.">')
+HERO_CREDIT='Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
 # into five section heads. Each plate is cropped from the 1871 Berlin Göttliche Komödie scan on Wikimedia Commons (public
 # domain) and credited under its own band and on /credits/. Keys are the page keys used by both renderers.
@@ -147,27 +142,72 @@ PAGE_ART = {
              'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
  'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
              'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
- 'councils': ('dore-paradiso-03', 'Paradiso, Canto III', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199779%29.jpg', 1220, 1524,
-             'Engraving: Dante and Beatrice meet a gathering of robed spirits among the clouds.'),
- 'saints': ('dore-paradiso-31-madonna', 'Paradiso, Canto XXXI', _PDP + 'Paradiso_Canto_31_-_Madonna_%28148200440%29.jpg', 1843, 2282,
-             'Engraving: the Virgin enthroned in the highest heaven, ringed by countless angels, with saints below.'),
+ 'councils': ('councils-borgianni', 'Christ among the Doctors', 'https://www.rijksmuseum.nl/en/collection/SK-C-1709', 1000, 743,
+             'Painting: the boy Christ in a red tunic and green mantle speaks to a ring of turbaned teachers, one of whom leans over an open book.'),
+ 'saints': ('saints-baglione', 'The Ecstasy of Saint Francis', 'https://www.artic.edu/artworks/160030', 1000, 1057,
+             'Painting: Saint Francis in a brown habit swoons back in the arms of two angels, one hand resting on a skull.'),
  'summa': ('dore-paradiso-12', 'Paradiso, Canto XII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199891%29.jpg', 1235, 1544,
              'Engraving: Dante and Beatrice stand on a cloud between two rings of shining spirits.'),
  # Extended to five more sections (November 21, 2026), no plate repeated
- 'prayers': ('dore-paradiso-21', 'Paradiso, Canto XXI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200170%29.jpg', 805, 1010,
-             'Engraving: Beatrice stands on a cloud beside Dante, with angels above them.'),
- 'doctors': ('dore-paradiso-28', 'Paradiso, Canto XXVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200346%29.jpg', 811, 1009,
-             'Engraving: Dante and Beatrice look up at vast concentric bands of angels.'),
- 'rites': ('dore-paradiso-27', 'Paradiso, Canto XXVII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200320%29.jpg', 779, 981,
-             'Engraving: rays of light fall through a host of angels gathered above the clouds.'),
+ 'prayers': ('prayers-ricci', 'Christ on the Mount of Olives', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg', 2012, 1523,
+             'Painting: Christ kneels in prayer in the Garden of Gethsemane, his hand raised, while an angel in flight holds out the chalice, under a night sky with a moon.'),
+ # A book page opens on a painting (data/painted-art.json "confessions"; the page is /work/<id>/ and the key is 'work-<id>')
+ 'work-confessions': ('work-confessions-champaigne', 'Saint Augustine', 'https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg', 1600, 2041,
+             'Painting: Saint Augustine in a bishop\u2019s gold-embroidered cope looks up toward a ray of light, a pen in one hand and a flaming heart in the other, at his desk among books.'),
+ 'season-christmas': ('season-christmas-ricci', 'The Holy Family with the Infant Saint John', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg', 757, 1002,
+             'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
+ 'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
+             'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
+ 'rites': ('rites-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1000, 768,
+             'Painting: a priest raises the chalice at an altar beneath a tall wooden cross on a Brazilian shore, with Portuguese soldiers and monks kneeling and the native people of the coast looking on among the trees.'),
+ 'rites-compare': ('rites-carreno', 'The Foundation of the Trinitarian Order', 'https://commons.wikimedia.org/wiki/File:La_Fondation_de_l%27ordre_des_Trinitaires_-_Juan_Carre%C3%B1o_de_Miranda_;_Francisco_Rizi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1964_36.jpg', 1000, 697,
+             'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
  'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
              'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
- 'reading': ('dore-paradiso-16', 'Paradiso, Canto XVI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200021%29.jpg', 816, 1017,
-             'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
+ 'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
+             'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
+ 'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
+             'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library'}  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_ART={'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
+PAINTED_SIZES={'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
+PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
+PAINTED_CREDIT['work-confessions']=('<cite>Saint Augustine</cite>, Philippe de Champaigne, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via '
+ '<a href="https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint John</cite>, Sebastiano Ricci, about 1710. Private collection. Public domain; lightly cleaned. '
+ 'Scan from the Web Gallery of Art, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['rites']=('<cite>The First Mass in Brazil</cite>, Victor Meirelles, 1859 to 1861. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain. '
+ 'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order</cite>, Juan Carre\u00f1o de Miranda and Francisco Rizi, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain. '
+ 'Photograph via Wikimedia Commons.')
+PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
+ 'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT.update({
+ 'resources': '<cite>The Adoration of the Magi</cite>, Sebastiano Ricci, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. '
+  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
+  'CC0 (Open Access), via <a href="https://www.nga.gov/collection/art-object-page.46151.html" target="_blank" rel="noopener">the National Gallery of Art</a>.',
+ 'saints': '<cite>The Ecstasy of Saint Francis</cite>, Giovanni Baglione, 1601. The Art Institute of Chicago, Bequest of Suzette Morton Davidson (2002.378). '
+  'CC0 (public domain), via <a href="https://www.artic.edu/artworks/160030" target="_blank" rel="noopener">the Art Institute of Chicago</a>.',
+ 'reading': '<cite>The Inspiration of Saint Matthew</cite>, Caravaggio, about 1602. San Luigi dei Francesi, Rome. Public domain. '
+  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
+  'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
+})
+PAINTED_SHORT={'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
+ 'rites':'The First Mass in Brazil: Victor Meirelles painted it in Paris, 1859 to 1861, from Pero Vaz de Caminha\u2019s letter to the king of Portugal. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain.',
+ 'rites-compare':'Juan Carre\u00f1o de Miranda and Francisco Rizi, The Foundation of the Trinitarian Order, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain.',
+'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
+ 'saints':'Giovanni Baglione, The Ecstasy of Saint Francis, 1601. The Art Institute of Chicago (2002.378). CC0.',
+ 'reading':'Caravaggio, The Inspiration of Saint Matthew, about 1602. San Luigi dei Francesi, Rome. Public domain. Photograph via Wikimedia Commons.',
+ 'councils':'Orazio Borgianni, Christ among the Doctors, about 1609. Rijksmuseum, Amsterdam (SK-C-1709). Public Domain Mark.',
+ 'work-confessions':'Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via Wikimedia Commons.',
+ 'library':'Saint John the Baptist Preaching, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0.',
+ 'season-christmas':'Sebastiano Ricci, The Holy Family with the Infant Saint John, about 1710. Private collection. Public domain; lightly cleaned.',
+ 'prayers':'Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.'}  # the one-line credit under the band
 def art_credit(key):
     f, canto, url, w, h, alt = PAGE_ART[key]
     if key in PAINTED_ART:
@@ -178,13 +218,31 @@ def art_figure(key):
     """The engraving (or painting) and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
     f, canto, url, w, h, alt = PAGE_ART[key]
     if key in PAINTED_ART:
-        return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
-                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 66vw" width="' + str(w)
+        if key in PAINTED_TALL:
+            return ('<figure class="page-art painted tall"><img src="/assets/hero/' + f + '-757.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f
+                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
+                    '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+        wide = key in PAINTED_WIDE
+        sizes = PAINTED_SIZES.get(key) or ((640, 1000, 1400, 2000) if wide else (640, 1000, 1400))
+        srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
+        mid = 1000 if 1000 in sizes else sizes[-1]
+        return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset
+                + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 54vw') + '" width="' + str(w)
                 + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                '<p class="art-credit painted-credit">' + E(canto) + ', Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0. <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
+SEASON_PLATE = {'christmas': ('season-christmas-epiphany', 1141, 1200,
+    'The Adoration of the Magi by Sebastiano Ricci: the three kings kneel before the Child in Mary\u2019s arms.',
+    'The Epiphany, January 6',
+    'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain.')}
+def season_plate(sid):
+    """A second painting inside a season page, under the dates (the Epiphany shares the Christmas page)."""
+    f, w, h, alt, cap, credit = SEASON_PLATE[sid]
+    return ('<figure class="season-plate"><img src="/assets/hero/' + f + '-1141.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f + '-1141.webp 1141w" '
+            'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
+            '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
 def with_art(key, html_):
     """Puts a section's engraving into its first .page-head; the same rule as withPageArt() in app.js."""
     if key not in PAGE_ART or '<div class="page-head">' not in html_:
@@ -192,7 +250,7 @@ def with_art(key, html_):
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)
 HERO_LINE='Take up and read: two thousand years of Catholic books, free to read here.'
 def home_hero():
-    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and a tall original painting of Saint Matthew at the right,
+    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and Piazzetta's Martyrdom of Saint James at the right,
     # the same picture at every size (above the title on a phone). One gold button, one text link. The h1 keeps the site name for
     # search engines and screen readers (visually hidden); the credit line sits under the button on a phone and under the painting on a wide screen.
     return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'
@@ -247,28 +305,27 @@ def about_page(n):
     return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
      '<p class="lede">A free Catholic library of libraries: a selected reading room and a curated resource index, with links to original Church sources and digital libraries. Coverage is selective, not exhaustive.</p></div>'
      '<section class="panel policy"><h2>What is here</h2>'
-     '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
+     '<p>The library has three parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
      'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The '+a('/isidore/','Isidore Index')+' catalogs '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
-     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
+     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/resources/','Resources')+', point to the Church’s own documents and the few outside places we recommend.</p>'
      '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
      '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '
      +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
      '<h2>Dates, files, and sections</h2>'
      '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
-     'Ebook files, Isidore Index files, and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
+     'Ebook files and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
      'In the reader, sections divide a source into manageable reading lengths; they are navigation aids, not editorial chapters or scholarly paragraph numbers.</p>'
      '<h2>Licensing &amp; credits</h2>'
      '<p>The site’s code is under the GNU Affero General Public License (AGPL), the '+a('/data/','open data')+' is dedicated to the public domain under CC0, and the writing on these pages is under CC BY 4.0. Hosted texts carry no license from us: they are public domain in the United States, and each keeps its source’s notice. Author excerpts from Wikipedia are shortened and shared under CC BY-SA 4.0, and each excerpt, portrait, and hosted book is credited in full on '+a('/credits/','Sources and credits')+'. The details are in our <a href="'+LICENSING_URL+'">licensing note</a>, a summary rather than legal advice.</p>'
      '<h2>Our name</h2>'
      '<p>Bibliotheca Catholica (bibliothecacatholica.com) is an independent project. It is not affiliated with IntraText’s “Bibliotheca Catholica” collection (intratext.com) or with Minha Biblioteca Católica (bibliotecacatolica.com.br), and it does not speak for them.</p>'
      '<h2>Rights badges</h2>'
-     '<p>Every record carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
+     '<p>Every edition carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
      'A rights holder who wants a text or link removed can follow the '+a('/takedown/','takedown process')+'.</p>'
      '<h2>Editorial policy</h2>'
-     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement: some records in the Isidore Index carry calm, factual context notes, and they are never featured. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
+     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
      '<h2>Goals</h2>'
      '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
      '<h2>Help the library</h2>'
@@ -300,6 +357,10 @@ def newsletter_box():
 # --- /disclosure/ (owner-approved preview 2026-11-09): the affiliate relationships, in plain words.
 DISCLOSURE_TITLE='Affiliate disclosure'
 DISCLOSURE_DESC='How Bibliotheca Catholica uses affiliate links to Bookshop.org, TAN Books, and Magisterium AI, and why free reading here always comes first.'
+def friends_card(r):
+    """Friends of the library: one warm, wide card near the top of /resources/ (December 24, 2026). Words and a link only: we use no picture of the channel's and embed nothing."""
+    return ('<section class="friends" aria-labelledby="friends-h"><div class="eyebrow">Friends of the library</div><h2 id="friends-h">'+E(r['name'])+'</h2>'
+            '<p>'+E(r['desc'])+'</p><p><a class="btn" href="'+E(r['url'])+'" target="_blank" rel="noopener">Watch on YouTube</a></p></section>')
 def references_saints_credit():
     """Plain credit on /references/ for saints-calendar research (owner option A, 2026-11-21). No affiliate URL."""
     return ('<p class="small muted">Saints calendar: Magisterium AI was used to help find gaps in the list. '

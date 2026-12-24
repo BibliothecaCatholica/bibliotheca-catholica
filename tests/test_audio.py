@@ -96,3 +96,13 @@ class AudioTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class SectionReferences(unittest.TestCase):
+    def test_section_references_and_footnote_markers_are_not_read(self):
+        s = BA.speakable
+        self.assertEqual(s('A proof (xxx.-xxxiv.) and more (vii.) here.'), 'A proof and more here.')
+        self.assertEqual(s('Darkness,(1) and manna.(2)'), 'Darkness, and manna.')
+        self.assertEqual(s('De invent. Rhetor., ii. 53.'), '')
+        self.assertIn('(1999)', s('In the year (1999) it began.'))
+        self.assertIn('(c)', s('(c) a list item'))

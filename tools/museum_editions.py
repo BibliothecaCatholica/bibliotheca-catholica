@@ -19,10 +19,17 @@ def by_work():
     return {m['workId']: m for m in load()}
 
 
+def corrected_note(a):
+    if not a.get('corrected'):
+        return ''
+    return (' Colour lightly corrected; <a href="' + E(a['url']) + '" target="_blank" rel="noopener">see the museum\'s original</a>.')
+
+
 def credit_line(m):
     a = m['art']
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.')
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). '
+            + (('<a href="' + E(a['license_url']) + '" target="_blank" rel="noopener">' + E(a['license']) + '</a>') if a.get('license_url') else E(a['license'])) + '.' + corrected_note(a) + (' ' + E(a['note']) if a.get('note') else ''))
 
 
 def cover_html(m, w, cls='mcover'):
@@ -64,7 +71,7 @@ def edition_page(m, w):
             + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> \u00b7 <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a> \u00b7 <a href="#keepsake" class="museum-jump">Printable card</a></p>'
             '<p class="museum-small">Museum images are open-access works. The museum does not endorse this site. Credits are on the <a href="/credits/#museum-' + E(wid) + '">credits page</a>.</p></div></div>'
             '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'
-            '<figcaption><cite>' + E(a['title']) + '</cite>, ' + E(a['artist']) + ', ' + E(a['date']) + '.<br>' + E(a.get('credit') or a['holder']) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.</figcaption></figure></section>'
+            '<figcaption><cite>' + E(a['title']) + '</cite>, ' + E(a['artist']) + ', ' + E(a['date']) + '.<br>' + E(a.get('credit') or a['holder']) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.' + corrected_note(a) + '</figcaption></figure></section>'
             '<section class="museum-title-sec" aria-labelledby="mt-h"><h2 id="mt-h" class="sr-only">Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica \u00b7 Museum edition</p>'
             '<p class="mt-title">' + E(main) + '</p>' + ('<p class="mt-sub">' + E(sub) + '</p>' if sub else '') + '<p class="mt-mark" aria-hidden="true">\u2720</p><p class="mt-author">' + E(w['author']) + '</p>'
             + ('<div class="mt-notes">' + notes + '</div>' if notes else '') + '</div></section>'
@@ -72,7 +79,7 @@ def edition_page(m, w):
             '<p class="kc-help">A keepsake to print, free. Use your browser\u2019s print command (or the button) and choose card or A6 size; the front and back print on separate sheets.</p>'
             '<p class="kc-actions"><button type="button" class="btn ghost" data-print="1">Print the card</button></p>'
             '<div class="kc-pair"><div class="kc-face kc-front"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="" decoding="async"><span class="kc-cap">' + E(a['title']).upper() + '</span></div>'
-            '<div class="kc-face kc-back">' + back + '<p class="kc-credit">' + E(a['title']) + ', ' + E(a['artist']) + ', ' + E(a['date']) + '. ' + E(short) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.<br>Free to read at bibliothecacatholica.com</p></div></div></section></div>')
+            '<div class="kc-face kc-back">' + back + '<p class="kc-credit">' + E(a['title']) + ', ' + E(a['artist']) + ', ' + E(a['date']) + '. ' + E(short) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.' + (' Colour lightly corrected.' if a.get('corrected') else '') + '<br>Free to read at bibliothecacatholica.com</p></div></div></section></div>')
 
 
 def index_page(libw):

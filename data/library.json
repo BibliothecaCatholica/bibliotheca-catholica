@@ -51,8 +51,41 @@
       "added": "2026-11-09",
       "editions": [
         {
+          "id": "ia-onchristiandoctr00augu-cd-ne",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), read from the page images",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Shaw, J. F. (Rev. Professor J. F. Shaw, of Londonderry)"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Shaw translation 1873; the scanned printing is of 1873. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian Doctrine",
+          "text": "data/texts/ia-onchristiandoctr00augu-cd-ne.txt",
+          "sha256": "bd53f8a957bbfa7549c0660db22445dbd1f802e527c7ef99c49271adf81cc5d6",
+          "note": "Bibliotheca Catholica edition. J. F. Shaw's translation (Edinburgh: T. & T. Clark, 1873; Nicene and Post-Nicene Fathers, series I, volume II), the same translation as the CCEL copy this edition replaces. Transcribed by Bibliotheca Catholica from the Internet Archive scan, read from the page images, block by block: running heads and page numbers removed, footnotes kept apart as notes, headings kept, words rejoined across line breaks. 69,334 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Four chapter headings the reading had dropped were put back from the page images (logged in docs/research/near-miss-2026-12-23/). A few small slips may remain, and the Greek words have not yet been checked on the page image. The Enchiridion that shares this scan is its own hosted edition. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)",
+          "translationYear": 1873
+        },
+        {
+          "id": "on-christian-doctrine-newadvent",
+          "label": "New Advent reading edition",
+          "source": "https://www.newadvent.org/fathers/1202.htm",
+          "language": "English",
+          "contributors": [],
+          "rights": "External edition; its source notices apply. Not hosted here.",
+          "checked": "2026-11-09",
+          "note": "Link only. Consult the source page for translation and editorial credits. Do not use New Advent HTML as a hosting source.",
+          "access": "full-text"
+        },
+        {
           "id": "ccel-npnf102-doctrine",
-          "label": "Shaw translation (NPNF Series I, Vol. II)",
+          "label": "Shaw translation (NPNF Series I, Vol. II) (retired; replaced by the Bibliotheca Catholica edition)",
           "translationYear": 1873,
           "source": "https://www.ccel.org/ccel/schaff/npnf102.html",
           "language": "English",
@@ -72,36 +105,16 @@
           "sourceTitle": "On Christian Doctrine",
           "access": "full-text",
           "text": "data/texts/ccel-npnf102-doctrine.txt",
-          "sha256": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad"
+          "sha256": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-onchristiandoctr00augu-cd-ne",
+            "reason": "Replaced by the Bibliotheca Catholica edition of the same Shaw translation, read from the scan of the 1873 printing: chapter headings, notes and four books in order. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
-          "id": "on-christian-doctrine-newadvent",
-          "label": "New Advent reading edition",
-          "source": "https://www.newadvent.org/fathers/1202.htm",
-          "language": "English",
-          "contributors": [],
-          "rights": "External edition; its source notices apply. Not hosted here.",
-          "checked": "2026-11-09",
-          "note": "Link only. Consult the source page for translation and editorial credits. Do not use New Advent HTML as a hosting source.",
-          "access": "full-text"
-        }
-      ]
-    },
-    {
-      "id": "on-christian-doctrine-shaw-1873",
-      "title": "On Christian Doctrine (Shaw, 1873 printing)",
-      "author": "Augustine of Hippo",
-      "authorId": "augustine-of-hippo",
-      "category": "Church Fathers",
-      "tradition": "Catholic tradition",
-      "description": "Augustine's guide to interpreting Scripture and teaching its meaning, in J. F. Shaw's translation, transcribed from the 1873 Edinburgh printing: things and signs, figurative language, and Christian eloquence, in four books (De Doctrina Christiana).",
-      "reviewStatus": "source-checked",
-      "date": "397 (this printing 1873)",
-      "added": "2026-12-21",
-      "editions": [
-        {
           "id": "ia-onchristiandoctr00augu-cd",
-          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onchristiandoctr00augu",
           "language": "English",
           "contributors": [
@@ -118,9 +131,15 @@
           "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
           "sha256": "77ff675ee8f6ce1343875052ba1d69bc01ea1fa83b21c4ccd1926800fbe3e41e",
           "note": "Augustine's On Christian Doctrine in the Shaw translation; Edinburgh: T. & T. Clark, 1873, leaves 14 to 184 of the volume that also holds the Enchiridion. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 69,370 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-onchristiandoctr00augu-cd-ne",
+            "reason": "Replaced by a new reading of the same scan from its page images, with the City of God index and other debris gone. Kept so that earlier links and reader notes still open it."
+          }
         }
-      ]
+      ],
+      "date": "397"
     },
     {
       "id": "rule-of-benedict",
@@ -3073,8 +3092,29 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "ia-stathanasiusonth00athauoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891), corrected",
+          "source": "https://archive.org/details/stathanasiusonth00athauoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Archibald Robertson"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Athanasius on the incarnation",
+          "text": "data/texts/ia-stathanasiusonth00athauoft-r2.txt",
+          "sha256": "ce0075df7efa1768a3f0069278201164594dae7f276b9f4f910f321918a369cf",
+          "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-stathanasiusonth00athauoft; 4 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891) and corrected"
+        },
+        {
           "id": "ia-stathanasiusonth00athauoft",
-          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891)",
+          "label": "Transcription of the Internet Archive scan (London: David Nutt, 1891) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/stathanasiusonth00athauoft",
           "language": "English",
           "contributors": [
@@ -3091,7 +3131,11 @@
           "text": "data/texts/ia-stathanasiusonth00athauoft.txt",
           "sha256": "212fa1c92d40c253200d6d0a547aafcffa78f8592fdf3c8cdd3f5ae9c0d81f7b",
           "note": "Athanasius's treatise On the Incarnation of the Word, translated by Archibald Robertson; London: David Nutt, 1891. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 34,995 words, 99.75% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Athanasius of Alexandria, On the Incarnation, translated by Archibald Robertson (London: David Nutt, 1891)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-stathanasiusonth00athauoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "athanasius-of-alexandria-on-the-incarnation-of-the-word-newadvent",
@@ -7562,24 +7606,24 @@
         },
         {
           "id": "ia-livesofsaints10abari",
-          "label": "Internet Archive scan, vol. 10 (London: John C. Nimmo, 1897)",
+          "label": "Internet Archive scan, vol. 10 (London: John C. Nimmo, 1898)",
           "source": "https://archive.org/details/livesofsaints10abari",
           "language": "English",
           "contributors": [],
           "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
           "checked": "2026-10-25",
-          "note": "",
+          "note": "The title page prints MDCCCXCVIII (1898), checked on the page image on December 23, 2026.",
           "access": "full-text"
         },
         {
           "id": "ia-livesofsaints0013bari",
-          "label": "Internet Archive scan, vol. 13 (London: John C. Nimmo, 1897)",
+          "label": "Internet Archive scan, vol. 13 (London: John C. Nimmo, 1898)",
           "source": "https://archive.org/details/livesofsaints0013bari",
           "language": "English",
           "contributors": [],
           "rights": "External scan at the Internet Archive; not hosted here. Published before 1931 (public domain in the USA); outside the U.S., check local copyright rules.",
           "checked": "2026-10-25",
-          "note": "",
+          "note": "The title page prints MDCCCXCVIII (1898), checked on the page image on December 23, 2026.",
           "access": "full-text"
         },
         {
@@ -8599,8 +8643,24 @@
       "date": "1917",
       "editions": [
         {
+          "id": "pg-20897-r2",
+          "label": "Bibliotheca Catholica edition (London: Chatto and Windus, 1917)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-20897-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1917. Transcribed from a Chatto & Windus, London printing scanned by the Internet Archive (ashorthistory00chesuoft); the file does not give that printing's year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "A Short History of England",
+          "access": "full-text",
+          "text": "data/texts/pg-20897-r2.txt",
+          "sha256": "fd515a6be16ee1c6dbdfd5ac65f34ad29a7616e4064ca0e6a2a22cba2cf09221",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Chatto and Windus, 1917)"
+        },
+        {
           "id": "pg-20897",
-          "label": "Project Gutenberg #20897",
+          "label": "Project Gutenberg #20897 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/20897",
           "language": "English",
           "contributors": [],
@@ -8612,7 +8672,12 @@
           "access": "full-text",
           "text": "data/texts/pg-20897.txt",
           "sha256": "c98dd2ed66cae95f60d7c3b62b8942143fa631e022e1f7310c4d873452bddf56",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-20897-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -8761,8 +8826,24 @@
       "date": "1922",
       "editions": [
         {
+          "id": "pg-27250-r2",
+          "label": "Bibliotheca Catholica edition (London: Hodder and Stoughton, 1922)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-27250-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1922. Transcribed from a Hodder and Stoughton, London printing scanned by the Internet Archive; the file does not give that printing's year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "What I Saw in America",
+          "access": "full-text",
+          "text": "data/texts/pg-27250-r2.txt",
+          "sha256": "a3661c81c5e5edf6f55494405c6c255f25e0a623757a75fe8daac40bc2a0eaa8",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Hodder and Stoughton, 1922)"
+        },
+        {
           "id": "pg-27250",
-          "label": "Project Gutenberg #27250",
+          "label": "Project Gutenberg #27250 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/27250",
           "language": "English",
           "contributors": [],
@@ -8774,7 +8855,12 @@
           "access": "full-text",
           "text": "data/texts/pg-27250.txt",
           "sha256": "ff9a27bf3d1b9a18467ad07cf1ca4938e1aa6b3fe839a5b8520030cfaa3873b8",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-27250-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9044,8 +9130,24 @@
       "date": "1901",
       "editions": [
         {
+          "id": "pg-12245-r2",
+          "label": "Bibliotheca Catholica edition (London: R. Brimley Johnson, 1902)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-12245-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1901. The title page names the second edition, R. Brimley Johnson, London, MDCCCCII. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Defendant",
+          "access": "full-text",
+          "text": "data/texts/pg-12245-r2.txt",
+          "sha256": "b2bb38cdade3f0dfc7514b6ccdcfc5c6868117a2fd0ef6b109398f52ab7efdbf",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. Brimley Johnson, 1902)"
+        },
+        {
           "id": "pg-12245",
-          "label": "Project Gutenberg #12245",
+          "label": "Project Gutenberg #12245 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/12245",
           "language": "English",
           "contributors": [],
@@ -9057,7 +9159,12 @@
           "access": "full-text",
           "text": "data/texts/pg-12245.txt",
           "sha256": "c20ae3d0c20b04c445d416766ba3f1211fb21bb279a0d647008d86cbef2f0e58",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-12245-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9125,8 +9232,24 @@
       "date": "1908",
       "editions": [
         {
+          "id": "pg-11505-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., 1915)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-11505-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1908. The transcribed copy is the ninth edition (November 1915); the file records the eighth edition at 1s. net, September 1915. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "All Things Considered",
+          "access": "full-text",
+          "text": "data/texts/pg-11505-r2.txt",
+          "sha256": "3820d4a7db70ca3ee90073c5b7cf9d6bcef38368b030e60dcd5faf9b6c50ab38",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., 1915)"
+        },
+        {
           "id": "pg-11505",
-          "label": "Project Gutenberg #11505",
+          "label": "Project Gutenberg #11505 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/11505",
           "language": "English",
           "contributors": [],
@@ -9138,7 +9261,12 @@
           "access": "full-text",
           "text": "data/texts/pg-11505.txt",
           "sha256": "b7c220b94c52d4e495b79551e5b604416899ca346490a03f32ac20d458850eef",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-11505-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9389,8 +9517,24 @@
       "date": "1909",
       "editions": [
         {
+          "id": "pg-19535-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1909)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-19535-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1909. The title page names the John Lane Company, New York, MCMIX, copyright 1909. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "George Bernard Shaw",
+          "access": "full-text",
+          "text": "data/texts/pg-19535-r2.txt",
+          "sha256": "b1be3c3206486a2d04b09ff199344056e84dccc3115438594ae4c3f417112411",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1909)"
+        },
+        {
           "id": "pg-19535",
-          "label": "Project Gutenberg #19535",
+          "label": "Project Gutenberg #19535 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/19535",
           "language": "English",
           "contributors": [],
@@ -9402,7 +9546,12 @@
           "access": "full-text",
           "text": "data/texts/pg-19535.txt",
           "sha256": "5d3ac4eaa2b22d3707b92a1d0363b7d13763afbfac320a2b31a7d8a1fa0e8aee",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-19535-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9667,8 +9816,24 @@
       "date": "1900",
       "editions": [
         {
+          "id": "pg-14706-r2",
+          "label": "Bibliotheca Catholica edition (London: R. Brimley Johnson, 1900)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14706-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1900. The title page names R. Brimley Johnson, London, 1900. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Greybeards at Play: Literature and Art for Old Gentlemen",
+          "access": "full-text",
+          "text": "data/texts/pg-14706-r2.txt",
+          "sha256": "2951b66be6bacdf965572f10aec15a99d4addb90f3580626adb363a70dd2cbfe",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: R. Brimley Johnson, 1900)"
+        },
+        {
           "id": "pg-14706",
-          "label": "Project Gutenberg #14706",
+          "label": "Project Gutenberg #14706 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14706",
           "language": "English",
           "contributors": [],
@@ -9680,7 +9845,12 @@
           "access": "full-text",
           "text": "data/texts/pg-14706.txt",
           "sha256": "40852637f5d0263b82db6ff7f24fec65ed367b6957682eaaabe908682194c880",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-14706-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -9908,8 +10078,24 @@
       "date": "1915",
       "editions": [
         {
+          "id": "pg-31184-r2",
+          "label": "Bibliotheca Catholica edition (New York: John Lane Company, 1916)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-31184-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1915. The transcribed copy is the John Lane Company, New York printing of 1916. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Poems",
+          "access": "full-text",
+          "text": "data/texts/pg-31184-r2.txt",
+          "sha256": "17ce795e7a7ab0d5a1971e42f1a78804f1cd9c3be8f4ff865a7a3f7ea0b8ce68",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: John Lane Company, 1916)"
+        },
+        {
           "id": "pg-31184",
-          "label": "Project Gutenberg #31184",
+          "label": "Project Gutenberg #31184 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/31184",
           "language": "English",
           "contributors": [],
@@ -9921,7 +10107,12 @@
           "access": "full-text",
           "text": "data/texts/pg-31184.txt",
           "sha256": "fae94330f05b87ea7f6af453bde13ebad351df7cdb2ca7bf003270cba7a7083c",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-31184-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10460,8 +10651,24 @@
       "date": "1903",
       "editions": [
         {
+          "id": "pg-14203-r2",
+          "label": "Bibliotheca Catholica edition (New York: Dodd, Mead and Company, 1905)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-14203-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-22",
+          "note": "First published 1903. The transcribed copy is the Dodd, Mead and Company, New York printing; the file records publication in September 1905. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Varied Types",
+          "access": "full-text",
+          "text": "data/texts/pg-14203-r2.txt",
+          "sha256": "67167bbfdd6feedf6de70ff9aadb8937a2dd68a08b23adfe95906880e7a44049",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York: Dodd, Mead and Company, 1905)"
+        },
+        {
           "id": "pg-14203",
-          "label": "Project Gutenberg #14203",
+          "label": "Project Gutenberg #14203 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/14203",
           "language": "English",
           "contributors": [],
@@ -10473,7 +10680,12 @@
           "access": "full-text",
           "text": "data/texts/pg-14203.txt",
           "sha256": "2d46a2a05ef76332e784d4e3f8538bb3392dbed43b20605ca5db562f0227bb81",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-22",
+            "replacedBy": "pg-14203-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10733,7 +10945,8 @@
           "access": "full-text",
           "text": "data/texts/ia-queenofsevenswor0000ches.txt",
           "rightsBasis": "pd-date",
-          "sha256": "9cff6b69408f1289e364620bfc22e12b43b980653c02af9ff9b75f1b81ab87ec"
+          "sha256": "9cff6b69408f1289e364620bfc22e12b43b980653c02af9ff9b75f1b81ab87ec",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London and New York: Sheed & Ward, 1933 printing of the 1926 text)"
         },
         {
           "id": "fp-20200364",
@@ -10831,7 +11044,8 @@
           "access": "full-text",
           "text": "data/texts/ia-dli-ernet-476361-essays.txt",
           "rightsBasis": "pd-date",
-          "sha256": "ba8372dd78d4fb8ba66a73db85a793fbf9911e6712f143ae84b444ac55a57428"
+          "sha256": "ba8372dd78d4fb8ba66a73db85a793fbf9911e6712f143ae84b444ac55a57428",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: J. M. Dent & Sons; New York: E. P. Dutton, reprint of the 1921 text, last reprinted 1949)"
         },
         {
           "id": "fp-20241220",
@@ -11404,7 +11618,8 @@
           "access": "full-text",
           "text": "data/texts/ia-jesuitmartyrsofc0000devi.txt",
           "rightsBasis": "pd-date",
-          "sha256": "4af0ed736533341660c6c733f4a31b16947c45fd67d353e95d1f80c9c037477e"
+          "sha256": "4af0ed736533341660c6c733f4a31b16947c45fd67d353e95d1f80c9c037477e",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Toronto: The Canadian Messenger, third edition, revised and augmented, 1925)"
         },
         {
           "id": "fp-20240310",
@@ -12235,8 +12450,24 @@
       "date": "1609",
       "editions": [
         {
+          "id": "ia-introductiontodefran-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected",
+          "source": "https://archive.org/details/introductiontodefran",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
+          "text": "data/texts/ia-introductiontodefran-ocr2-r2.txt",
+          "sha256": "bd692c93533aaf9f2085c8aed58d8fe5987cec515a7c85afa475fe01567f7053",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900) and corrected"
+        },
+        {
           "id": "ia-introductiontodefran-ocr2",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading)",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/introductiontodefran",
           "language": "English",
           "contributors": [],
@@ -12248,7 +12479,11 @@
           "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
           "text": "data/texts/ia-introductiontodefran-ocr2.txt",
           "sha256": "940bd737be6745b9b53a850677dda9f53fe29f3affb987454b38c3da9db477fb",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-introductiontodefran-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-introductiontodefran",
@@ -12266,7 +12501,7 @@
           "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-introductiontodefran-ocr2",
+            "replacedBy": "ia-introductiontodefran-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12343,7 +12578,7 @@
         "The treatise has two books. The first, Of the Night of Sense, describes the imperfections of beginners and the signs by which the soul is led into the dark night; the second, Of the Night of the Spirit, follows the deeper purification that leads to union with God. The introduction, the footnotes and the Latin and Greek quotations that the scan prints are kept; the index at the back is not."
       ],
       "excerpt": {
-        "editionId": "ia-darknightofsoul00sain",
+        "editionId": "ia-darknightofsoul00sain-ne",
         "note": "The opening line of the poem the treatise comments on, from the hosted text.",
         "text": "In a dark night, With anxious love inflamed, O, happy lot!"
       },
@@ -12356,8 +12591,33 @@
       "date": "1618",
       "editions": [
         {
+          "id": "ia-darknightofsoul00sain-ne",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1908), read again from the page images",
+          "source": "https://archive.org/details/darknightofsoul00sain",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lewis, David"
+            },
+            {
+              "role": "corrections and introductory essay",
+              "name": "Zimmerman, Benedict, O.C.D."
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dark night of the soul",
+          "text": "data/texts/ia-darknightofsoul00sain-ne.txt",
+          "sha256": "e34ae6f453272722fd8311825b904514e69500abe2d42adb4cdc05100c57aa85",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1908)",
+          "note": "Bibliotheca Catholica edition. Translated by David Lewis, with corrections and an introductory essay by Benedict Zimmerman, O.C.D. (London: Thomas Baker, 1908). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker, London, 1908), read again from the page images, block by block: running heads, page numbers and library stamps removed, footnotes kept apart as notes after the paragraph they belong to, chapter and stanza numerals kept as headings, words rejoined across line breaks. Two later fixes are logged in docs/research/near-miss-2026-12-23/ia-darknightofsoul00sain-ne.patches.md: the contents page xxii, which the reading had lost, was put back, and one paragraph split across a page turn was joined. 47,695 words, 99.92% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Four pages (107, 108, 133, 134) were read from the archive text, and the Greek footnote of Book II, chapter V was checked on the page image (page 79): all but two marks read as printed, and the two that are hard to tell at the scan's size, the opening word and the accent of \"outo\", stand as the reading gave them. The index (pages 185 to 187) is left out of the transcription."
+        },
+        {
           "id": "ia-darknightofsoul00sain",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1908)",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1908) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/darknightofsoul00sain",
           "language": "English",
           "contributors": [
@@ -12378,7 +12638,12 @@
           "sourceTitle": "The dark night of the soul",
           "text": "data/texts/ia-darknightofsoul00sain.txt",
           "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1908)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1908)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-darknightofsoul00sain-ne",
+            "reason": "Replaced by a new reading of the same scan from its page images: notes kept apart from the body, contents and stanzas kept, debris lines gone. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -12410,8 +12675,33 @@
       "date": "1078",
       "editions": [
         {
+          "id": "ia-stanselmeproslog00anseuoft-r2",
+          "label": "Transcription of the Internet Archive scan (Chicago: Open Court Publishing Co., 1903), corrected",
+          "source": "https://archive.org/details/stanselmeproslog00anseuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Deane, Sidney Norton"
+            },
+            {
+              "role": "appendix author",
+              "name": "Gaunilo of Marmoutiers"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the Latin by Sidney Norton Deane, with an introduction, bibliography and reprints of opinions on the ontological argument (Chicago: Open Court Publishing Co., 1903). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Open Court Publishing Co. (Chicago), 1903): running heads and page numbers removed, 48 hand fixes against the page images (stray marks and ornament debris from the OCR), 14 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 81 lines and a third (Unlimited-OCR-2) that supplied 651 lines where each read more words. 95,692 words, 99.92% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The first paragraph begins with a drop capital that the OCR read as debris (\"rT^HE\"), and a few lines on the struck-through pages (leaves 48, 49, 80, 81, 82) are garbled. Not a manual proofread. The transcription covers leaves 6 to 329 of the scan. A few pages of the scan carry pencil and ink strikes through the lines (leaves 48 and 49, and 80 to 82 especially), and the OCR read those lines as strings of symbols and letters; they are left as the OCR gave them and the page image is the authority. Corrected edition (2026-12-23): replaces ia-stanselmeproslog00anseuoft; 32 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Anselme: Proslogium; Monologium; an appendix In behalf of the fool by Gaunilon; and Cur Deus homo",
+          "text": "data/texts/ia-stanselmeproslog00anseuoft-r2.txt",
+          "sha256": "7d639db36d6820324cd163ce74b9083da26710bbc85cd51626fd6f277f5e87e4",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Chicago: Open Court Publishing Co., 1903) and corrected"
+        },
+        {
           "id": "ia-stanselmeproslog00anseuoft",
-          "label": "Transcription of the Internet Archive scan (Chicago: Open Court Publishing Co., 1903)",
+          "label": "Transcription of the Internet Archive scan (Chicago: Open Court Publishing Co., 1903) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/stanselmeproslog00anseuoft",
           "language": "English",
           "contributors": [
@@ -12432,7 +12722,11 @@
           "sourceTitle": "St. Anselme: Proslogium; Monologium; an appendix In behalf of the fool by Gaunilon; and Cur Deus homo",
           "text": "data/texts/ia-stanselmeproslog00anseuoft.txt",
           "sha256": "793ab262692c244eeffbda23725feb66671739e0ce94bf16557fd10306c5246e",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Chicago: Open Court Publishing Co., 1903)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-stanselmeproslog00anseuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -12463,8 +12757,29 @@
       "date": "1566",
       "editions": [
         {
+          "id": "ia-thecatechismofth00donouoft-r2",
+          "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829), corrected",
+          "source": "https://archive.org/details/thecatechismofth00donouoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Donovan, J., professor at the Royal College, Maynooth"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by the Rev. J. Donovan, professor at the Royal College, Maynooth (Baltimore: Lucas Brothers). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Lucas Brothers (Baltimore), the Internet Archive catalogue gives 1829): running heads and page numbers removed, 316 hand fixes against the page images (stray marks and ornament debris from the OCR), 23 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 765 lines and a third (Unlimited-OCR-2) that supplied 1558 lines where each read more words. 203,871 words, 99.54% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, which are many and full of abbreviated Latin authorities, are kept as [Note: ...] paragraphs and are the least certain part of the text. Not a manual proofread. The Latin Praxis Catechismi (leaves 394 to 405, pages 389 to 400) and the general index (leaves 406 to 418, pages 401 to 413) are left out of the transcription. Corrected edition (2026-12-23): replaces ia-thecatechismofth00donouoft; 37 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The catechism of the Council of Trent",
+          "text": "data/texts/ia-thecatechismofth00donouoft-r2.txt",
+          "sha256": "80f527f856ffbf290f6f0885b0ffe0d2dff989cb4697db28eb19b64efd94c51e",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829) and corrected"
+        },
+        {
           "id": "ia-thecatechismofth00donouoft",
-          "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829)",
+          "label": "Transcription of the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thecatechismofth00donouoft",
           "language": "English",
           "contributors": [
@@ -12481,7 +12796,11 @@
           "sourceTitle": "The catechism of the Council of Trent",
           "text": "data/texts/ia-thecatechismofth00donouoft.txt",
           "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (Baltimore: Lucas Brothers; catalogued 1829)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thecatechismofth00donouoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -12513,8 +12832,33 @@
       "date": "1583",
       "editions": [
         {
+          "id": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected",
+          "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "The Benedictines of Stanbrook"
+            },
+            {
+              "role": "reviser and annotator",
+              "name": "Zimmerman, Benedict (Prior), O.C.D."
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The way of perfection",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r2.txt",
+          "sha256": "39029ba19659e673b06d3011f13be954a16d42f3c2a2f0ced8f5e7253f75a0cd",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition) and corrected"
+        },
+        {
           "id": "ia-thewayofperfecti00tereuoft-ocr2",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading)",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thewayofperfecti00tereuoft",
           "language": "English",
           "contributors": [
@@ -12535,7 +12879,11 @@
           "sourceTitle": "The way of perfection",
           "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2.txt",
           "sha256": "d6026e7a8b007ce5568d14c10ae9652dfb6910d762a6d37ccde761354ed9d100",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-thewayofperfecti00tereuoft",
@@ -12562,7 +12910,7 @@
           "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2",
+            "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12581,7 +12929,7 @@
         "Book I treats the night of sense, the stripping of the appetites that keeps the soul from God. Book II treats faith as the dark road by which the understanding is led to union, and Book III the cleansing of the memory and the will. The prefatory essay and the author's own prologue are kept in the text; the scriptural and subject indexes at the back of the book are not."
       ],
       "excerpt": {
-        "editionId": "ia-ascentofmountcar00johnuoft",
+        "editionId": "ia-ascentofmountcar00johnuoft-ne",
         "note": "From the opening of the commentary on the first stanza, in the hosted text.",
         "text": "in order to reach perfection, the soul has to pass, ordinarily, through two kinds of night, which spiritual writers call purgations, or purifications, of the soul"
       },
@@ -12596,8 +12944,33 @@
       "date": "1618",
       "editions": [
         {
+          "id": "ia-ascentofmountcar00johnuoft-ne",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1922, fourth impression), read again from the page images",
+          "source": "https://archive.org/details/ascentofmountcar00johnuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lewis, David"
+            },
+            {
+              "role": "corrections and prefatory essay",
+              "name": "Zimmerman, Benedict, O.C.D."
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Ascent Of Mount Carmel",
+          "text": "data/texts/ia-ascentofmountcar00johnuoft-ne.txt",
+          "sha256": "4175022afc305615e80a13066eeac23c6deb5545ed28a26d79768acd5d693325",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1922, fourth impression)",
+          "note": "Bibliotheca Catholica edition. Translated by David Lewis, with corrections and a prefatory essay by Benedict Zimmerman, O.C.D. (London: Thomas Baker; the copy scanned is the fourth impression, 1922). Transcribed by Bibliotheca Catholica from the Internet Archive scan, read again from the page images, block by block: running heads and page numbers removed, footnotes kept apart as notes, headings kept, words rejoined across line breaks. 111,652 words, 99.92% of them known words or checked names; this automatic word check is not proofreading. A few small slips may remain. The printed contents list (pages iii to ix) came out scrambled in the reading and is not reproduced correctly here, so use the chapter list on this site's book page instead; the chapter headings in the body are in order and checked. Not a manual proofread."
+        },
+        {
           "id": "ia-ascentofmountcar00johnuoft",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1922, fourth impression)",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1922, fourth impression) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/ascentofmountcar00johnuoft",
           "language": "English",
           "contributors": [
@@ -12618,7 +12991,12 @@
           "sourceTitle": "The ascent of Mount Carmel",
           "text": "data/texts/ia-ascentofmountcar00johnuoft.txt",
           "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1922, fourth impression)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1922, fourth impression)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-ascentofmountcar00johnuoft-ne",
+            "reason": "Replaced by a new reading of the same scan from its page images, with footnotes kept apart and the opening pages complete. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -12650,8 +13028,29 @@
       "date": "1843",
       "editions": [
         {
+          "id": "ia-atreatiseonthetruedevotion-ne",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Lambert, 1863), read from the page images",
+          "source": "https://archive.org/details/ATreatiseOnTheTrueDevotion",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Faber, Frederick William"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "A Treatise On The True Devotion To The Blessed Virgin",
+          "text": "data/texts/ia-atreatiseonthetruedevotion-ne.txt",
+          "sha256": "b0d16ba02800fce7066be7920b4c3e2d134e65b5ac96177513d2fe055b6d44ac",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan ATreatiseOnTheTrueDevotion (London: Burns and Lambert, 1863)",
+          "note": "Bibliotheca Catholica edition. Translated from the French by Frederick William Faber, D.D., of the Oratory (London: Burns and Lambert, 1863). Transcribed by Bibliotheca Catholica from the Internet Archive scan ATreatiseOnTheTrueDevotion, read from the page images, block by block: running heads, page numbers and library stamps removed, footnotes kept apart as notes after the paragraph they belong to, headings kept, words rejoined across line breaks. 48,684 words, 99.45% of them known words or checked names (the rest are mostly proper names and Latin or French quotations); this automatic word check is not proofreading. A few small slips may remain. The printed contents list \"Preliminary Observations\" and \"II. Its Motives\" in Part II, but the pages carry no heading for them (checked on pages 77 and 89 to 94 of the scan): the preliminary observations open directly under the Part II title, and the motives are run in as \"The first Motive\", \"The second Motive\" in italics. All their text is here. Not a manual proofread."
+        },
+        {
           "id": "ia-bub_gb_OccCAAAAQAAJ-r2",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863), corrected",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/bub_gb_OccCAAAAQAAJ",
           "language": "English",
           "contributors": [
@@ -12668,7 +13067,12 @@
           "sourceTitle": "A treatise on the true devotion to the blessed virgin, tr. by F.W. Faber",
           "text": "data/texts/ia-bub_gb_OccCAAAAQAAJ-r2.txt",
           "sha256": "48f80e86e94e5d67e5cf449a71eeada7a20e8f631e5e601af1c0c307b02a5262",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863) and corrected"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London: Burns and Lambert, 1863) and corrected",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-atreatiseonthetruedevotion-ne",
+            "reason": "Replaced by a new reading of a second scan of the same 1863 printing, made from the page images with footnotes kept apart. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-bub_gb_OccCAAAAQAAJ",
@@ -12691,7 +13095,7 @@
           "sha256": "1e7193dedbfd6f41c03f8fee9d9cba287f5dcbe3b483343825c3484ca2325e94",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-bub_gb_OccCAAAAQAAJ-r2",
+            "replacedBy": "ia-atreatiseonthetruedevotion-ne",
             "reason": "Replaced by a second reading of the same scan: more words read, the last scan watermark lines removed, and printed pages 90 and 91, which the scan lacks, supplied from another scan of the same 1863 printing. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -12799,8 +13203,33 @@
       "date": "1126",
       "editions": [
         {
+          "id": "ia-saintbernardlove00bernuoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1884, second edition), corrected",
+          "source": "https://archive.org/details/saintbernardlove00bernuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Patmore, Marianne Caroline"
+            },
+            {
+              "role": "translator",
+              "name": "Patmore, Coventry"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated by Marianne Caroline Patmore and Coventry Patmore (London: Burns and Oates, 1884, second edition). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Burns and Oates (London), 1884): running heads and page numbers removed, 10 hand fixes against the page images (stray marks and ornament debris from the OCR), 16 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 17 lines and a third (Unlimited-OCR-2) that supplied 131 lines where each read more words. 47,335 words, 99.92% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The black-letter headings of the later part of the book were read by the OCR as strings of letters and digits (for example \"33Ie00eti\"); they are left as read, and the page image is the authority. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-saintbernardlove00bernuoft; 111 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Saint Bernard on the love of God",
+          "text": "data/texts/ia-saintbernardlove00bernuoft-r2.txt",
+          "sha256": "0575fd9ec9efa77048e5f283737d6565b7de001dd3e3f1b8aa27f9de4045c2f4",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Burns and Oates, 1884, second edition) and corrected"
+        },
+        {
           "id": "ia-saintbernardlove00bernuoft",
-          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1884, second edition)",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1884, second edition) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/saintbernardlove00bernuoft",
           "language": "English",
           "contributors": [
@@ -12821,7 +13250,11 @@
           "sourceTitle": "Saint Bernard on the love of God",
           "text": "data/texts/ia-saintbernardlove00bernuoft.txt",
           "sha256": "45137b60dfbb5c1a34151871339d8af8bbe4579fdc3b6fdd42b1796cecf9603b",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Burns and Oates, 1884, second edition)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-saintbernardlove00bernuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13014,8 +13447,24 @@
       "date": "1913",
       "editions": [
         {
+          "id": "ia-confessionsofaco00bensuoft-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London; New York: Longmans, 1913), corrected",
+          "source": "https://archive.org/details/confessionsofaco00bensuoft",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-23",
+          "note": "First published 1913 (the scanned printing is of 1913). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 9 OCR confusions repaired, and 57 paragraphs that keep a word the OCR could not read (99.79% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-confessionsofaco00bensuoft-nb; 23 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Confessions of a Convert",
+          "text": "data/texts/ia-confessionsofaco00bensuoft-nb-r2.txt",
+          "sha256": "c02525e1a2fcf4052076ad7446d24acde6e935e08cb1f1852a7c1374932600f6",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York: Longmans, 1913) and corrected"
+        },
+        {
           "id": "ia-confessionsofaco00bensuoft-nb",
-          "label": "Transcription of the Internet Archive scan (London; New York: Longmans, 1913)",
+          "label": "Transcription of the Internet Archive scan (London; New York: Longmans, 1913) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/confessionsofaco00bensuoft",
           "language": "English",
           "contributors": [],
@@ -13027,7 +13476,11 @@
           "sourceTitle": "The Confessions of a Convert",
           "text": "data/texts/ia-confessionsofaco00bensuoft-nb.txt",
           "sha256": "b883dd20bf42d827e39f60abd62505a0934b8ec8e724710e3b5553fb2dcc2a48",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York: Longmans, 1913)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-confessionsofaco00bensuoft-nb-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"
@@ -13104,8 +13557,29 @@
       "date": "1616",
       "editions": [
         {
+          "id": "ia-oftheloveofgod-nb-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading), corrected",
+          "source": "https://archive.org/details/OfTheLoveOfGod",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lear, H. L. Sidney"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-23",
+          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-oftheloveofgod-nb-ocr2; 68 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Of the Love of God",
+          "text": "data/texts/ia-oftheloveofgod-nb-ocr2-r2.txt",
+          "sha256": "87cd6183b5a192116f2aa6bc49351cbeb614a20ceffef8e5f3a7d3afeecb20a9",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888) and corrected"
+        },
+        {
           "id": "ia-oftheloveofgod-nb-ocr2",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading)",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/OfTheLoveOfGod",
           "language": "English",
           "contributors": [
@@ -13122,7 +13596,11 @@
           "sourceTitle": "Of the Love of God",
           "text": "data/texts/ia-oftheloveofgod-nb-ocr2.txt",
           "sha256": "6fad66856e75031b3b7f4c10f73c7a46eeaf66b249d5f5fb5a2d6f7bd1cbc499",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-oftheloveofgod-nb-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-oftheloveofgod-nb",
@@ -13145,7 +13623,7 @@
           "sha256": "c42c4ddd1f549e974ee2809922eba58c15c5d2c60890f382de2d4ddecf7b6190",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-oftheloveofgod-nb-ocr2",
+            "replacedBy": "ia-oftheloveofgod-nb-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -13193,8 +13671,29 @@
       "date": "1902",
       "editions": [
         {
+          "id": "ia-themirrorofperfection-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902), corrected",
+          "source": "https://archive.org/details/TheMirrorOfPerfection",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "De la Warr, Constance, Countess"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-23",
+          "note": "First published 1902 (the scanned printing is of 1902). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 3 OCR confusions repaired, and 45 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-themirrorofperfection-nb; 59 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Mirror of Perfection",
+          "text": "data/texts/ia-themirrorofperfection-nb-r2.txt",
+          "sha256": "e8a2b54525b7d5c46ede325904c919454bb0d3321f474a93f51945f7c7b1818e",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902) and corrected"
+        },
+        {
           "id": "ia-themirrorofperfection-nb",
-          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902)",
+          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/TheMirrorOfPerfection",
           "language": "English",
           "contributors": [
@@ -13211,7 +13710,11 @@
           "sourceTitle": "The Mirror of Perfection",
           "text": "data/texts/ia-themirrorofperfection-nb.txt",
           "sha256": "2c6f6bc813892164d4af4fe39008ff950c30b6e5597ab09061c1dc207ffd482c",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-themirrorofperfection-nb-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"
@@ -13337,8 +13840,37 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-dogmaticcanonsan00unknuoft-r2",
+          "label": "Transcription of the Internet Archive scan (New York: The Devin-Adair Company, 1912), corrected",
+          "source": "https://archive.org/details/dogmaticcanonsan00unknuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Waterworth, J. (Council of Trent)"
+            },
+            {
+              "role": "translator",
+              "name": "Manning, Henry Edward (Vatican Council)"
+            },
+            {
+              "role": "translator",
+              "name": "McCabe, Edward (Syllabus)"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "DOGMATIC CANONS AND DECREES",
+          "text": "data/texts/ia-dogmaticcanonsan00unknuoft-r2.txt",
+          "sha256": "2820957b4105b0fe205cd62d8ccf8b098e2a00cd80ceeb031e58260a07bcb7ca",
+          "note": "First published in 1912 by The Devin-Adair Company, New York; no compiler is named on the title page. By the preface the translations are Canon Waterworth's (Trent), Cardinal Manning's (Vatican Council) and Cardinal McCabe's (the Syllabus). Footnotes are left out; see the scan. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-dogmaticcanonsan00unknuoft; 36 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Dogmatic Canons and Decrees (New York: The Devin-Adair Company, 1912) and corrected"
+        },
+        {
           "id": "ia-dogmaticcanonsan00unknuoft",
-          "label": "Transcription of the Internet Archive scan (New York: The Devin-Adair Company, 1912)",
+          "label": "Transcription of the Internet Archive scan (New York: The Devin-Adair Company, 1912) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dogmaticcanonsan00unknuoft",
           "language": "English",
           "contributors": [
@@ -13363,7 +13895,11 @@
           "text": "data/texts/ia-dogmaticcanonsan00unknuoft.txt",
           "sha256": "2553dc2a8300f265d08abb482fff78b765cfe050bb7eb865a6549beb68cddfdf",
           "note": "First published in 1912 by The Devin-Adair Company, New York; no compiler is named on the title page. By the preface the translations are Canon Waterworth's (Trent), Cardinal Manning's (Vatican Council) and Cardinal McCabe's (the Syllabus). Footnotes are left out; see the scan. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Dogmatic Canons and Decrees (New York: The Devin-Adair Company, 1912)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-dogmaticcanonsan00unknuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13415,8 +13951,33 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-ecclesiasticalhi00euse-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856), corrected",
+          "source": "https://archive.org/details/ecclesiasticalhi00euse",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Christian Frederick Cruse"
+            },
+            {
+              "role": "other",
+              "name": "Isaac Boyle (An Historical View of the Council of Nice)"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The ecclesiastical history of Eusebius Pamphilus, bishop of Cesarea, in Palestine",
+          "text": "data/texts/ia-ecclesiasticalhi00euse-r2.txt",
+          "sha256": "08b66f8276b327abc555182becebccc9381d842654ca753ebc528417ad9260c8",
+          "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images. Corrected edition (2026-12-23): replaces ia-ecclesiasticalhi00euse; 4 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856) and corrected"
+        },
+        {
           "id": "ia-ecclesiasticalhi00euse",
-          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856)",
+          "label": "Transcription of the Internet Archive scan (New York: Thomas N. Stanford, 1856) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/ecclesiasticalhi00euse",
           "language": "English",
           "contributors": [
@@ -13437,7 +13998,11 @@
           "text": "data/texts/ia-ecclesiasticalhi00euse.txt",
           "sha256": "28ac72a2ebda5669201981d1ddd565133efa28af7c6a0000626dda0f55d116af",
           "note": "Cruse's translation, with his introduction and Isaac Boyle's Historical View of the Council of Nice; tenth edition, New York: Thomas N. Stanford, 1856. Footnotes stay in the text as bracketed notes. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, lines corrected against the page images.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Eusebius Pamphilus, The Ecclesiastical History, translated by Christian Frederick Cruse (New York: Thomas N. Stanford, 1856)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-ecclesiasticalhi00euse-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13453,8 +14018,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-explanationofbal00kink-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921), corrected",
+          "source": "https://archive.org/details/explanationofbal00kink",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "An explanation of the Baltimore catechism of Christian doctrine : for the use of Sunday-school teachers and advanced classes",
+          "text": "data/texts/ia-explanationofbal00kink-r2.txt",
+          "sha256": "674b1a8953abbffcfa6fdd86ee5af4e8606d9842f1a869abfb07780846e7e794",
+          "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-explanationofbal00kink; 1 word corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921) and corrected"
+        },
+        {
           "id": "ia-explanationofbal00kink",
-          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921)",
+          "label": "Transcription of the Internet Archive scan (New York: Benziger Brothers, 1921) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/explanationofbal00kink",
           "language": "English",
           "contributors": [],
@@ -13466,7 +14047,11 @@
           "text": "data/texts/ia-explanationofbal00kink.txt",
           "sha256": "6e84f501045bcad0e82bddc7b17a4d1176162b8ea7391694ec391ae1aad5cc82",
           "note": "First published 1891; this is the printing with the 1921 imprimatur, New York: Benziger Brothers, 1921. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 130,696 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas L. Kinkead, An Explanation of the Baltimore Catechism of Christian Doctrine (New York: Benziger Brothers, 1921)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-explanationofbal00kink-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13547,8 +14132,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-thedecreesofthe00unknuoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1907), corrected",
+          "source": "https://archive.org/details/thedecreesofthe00unknuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Vincent McNabb, O.P."
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Decrees of the Vatican Council",
+          "text": "data/texts/ia-thedecreesofthe00unknuoft-r2.txt",
+          "sha256": "67fa2265d89292a2ce7abd7aee00f826025ec97ebaa58907bb4bf7f0d02ce0ca",
+          "note": "Edited with an introduction by Vincent McNabb, O.P.; London: Burns and Oates, 1907. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 9,042 words, 99.76% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-thedecreesofthe00unknuoft; 11 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Decrees of the Vatican Council, edited by Vincent McNabb, O.P. (London: Burns and Oates, 1907) and corrected"
+        },
+        {
           "id": "ia-thedecreesofthe00unknuoft",
-          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1907)",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1907) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thedecreesofthe00unknuoft",
           "language": "English",
           "contributors": [
@@ -13565,7 +14171,11 @@
           "text": "data/texts/ia-thedecreesofthe00unknuoft.txt",
           "sha256": "c7161749a06541c27a8306fd2958b502c6e93f0e8422e461f3e3a7c7cc41c92b",
           "note": "Edited with an introduction by Vincent McNabb, O.P.; London: Burns and Oates, 1907. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 9,042 words, 99.76% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Decrees of the Vatican Council, edited by Vincent McNabb, O.P. (London: Burns and Oates, 1907)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thedecreesofthe00unknuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13731,8 +14341,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-catechismofsumma00pegu-ne",
+          "label": "Transcription of the Internet Archive scan (London: Burns, Oates and Washbourne, 1922), read again from the page images",
+          "source": "https://archive.org/details/catechismofsumma00pegu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Aelred Whitacre, O.P."
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Catechism Of The Summa Theologica",
+          "text": "data/texts/ia-catechismofsumma00pegu-ne.txt",
+          "sha256": "a53e74db46d783b61e1362184aa47411c81019993d3bc451408b5bfbcdae689d",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Pègues, Catechism of the Summa Theologica, translated by Aelred Whitacre, O.P. (London: Burns, Oates and Washbourne, 1922)",
+          "note": "Bibliotheca Catholica edition. Adapted from the French and done into English by Aelred Whitacre, O.P.; London: Burns, Oates and Washbourne, 1922, with the imprimatur of June 8, 1922. Transcribed by Bibliotheca Catholica from the Internet Archive scan, read again from the page images, block by block: running heads and page numbers removed, footnotes kept apart as notes, headings kept, words rejoined across line breaks. 91,815 words, 99.95% of them known words or checked names; this automatic word check is not proofreading. A few small slips may remain. Not a manual proofread."
+        },
+        {
           "id": "ia-catechismofsumma00pegu-nb3",
-          "label": "Transcription of the Internet Archive scan (London: Burns, Oates and Washbourne, 1922)",
+          "label": "Transcription of the Internet Archive scan (London: Burns, Oates and Washbourne, 1922) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/catechismofsumma00pegu",
           "language": "English",
           "contributors": [
@@ -13749,7 +14380,12 @@
           "text": "data/texts/ia-catechismofsumma00pegu-nb3.txt",
           "sha256": "f008be8c04e219672d27ffe2a2dc360a6c203d646b0d4f94a88039157921d0a8",
           "note": "Adapted from the French and done into English by Aelred Whitacre, O.P.; London: Burns, Oates and Washbourne, 1922, with the imprimatur of June 8, 1922. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 91,762 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Pègues, Catechism of the Summa Theologica, translated by Aelred Whitacre, O.P. (London: Burns, Oates and Washbourne, 1922)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Thomas Pègues, Catechism of the Summa Theologica, translated by Aelred Whitacre, O.P. (London: Burns, Oates and Washbourne, 1922)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-catechismofsumma00pegu-ne",
+            "reason": "Replaced by a new reading of the same scan from its page images. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -13796,8 +14432,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-onchristiandoctr00augu-r2",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), corrected",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian doctrine ; The enchiridion",
+          "text": "data/texts/ia-onchristiandoctr00augu-r2.txt",
+          "sha256": "5a5cc5f05e3d06fac338ab3826b10378c9c9153b85b001feb3d59b303d7d93b5",
+          "note": "The Enchiridion of Augustine, addressed to Laurentius, being a treatise on faith, hope, and love; Edinburgh: T. & T. Clark, 1873. The scan's catalogue title also names On Christian Doctrine, but the transcription holds the Enchiridion only. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 35,699 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-onchristiandoctr00augu; 124 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, The Enchiridion (Edinburgh: T. & T. Clark, 1873) and corrected"
+        },
+        {
           "id": "ia-onchristiandoctr00augu",
-          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onchristiandoctr00augu",
           "language": "English",
           "contributors": [],
@@ -13809,7 +14461,11 @@
           "text": "data/texts/ia-onchristiandoctr00augu.txt",
           "sha256": "63ad0b5c3037a058d6eed260a278bc04f2259991efd6788994380e77551fe7e7",
           "note": "The Enchiridion of Augustine, addressed to Laurentius, being a treatise on faith, hope, and love; Edinburgh: T. & T. Clark, 1873. The scan's catalogue title also names On Christian Doctrine, but the transcription holds the Enchiridion only. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 35,699 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, The Enchiridion (Edinburgh: T. & T. Clark, 1873)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-onchristiandoctr00augu-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14117,8 +14773,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-divineeuchariste00eyma-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912), corrected",
+          "source": "https://archive.org/details/divineeuchariste00eyma",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The divine eucharist : extracts from the writings and sermons of Pierre-Julien Eymard",
+          "text": "data/texts/ia-divineeuchariste00eyma-r2.txt",
+          "sha256": "f1bcbc100b73615d0e4db2abd772e578cb1176e00b34165e6044147ed0991eef",
+          "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Pierre-Julien Eymard, from the sixth French edition; New York: Fathers of the Blessed Sacrament. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 121,287 words, 99.90% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-divineeuchariste00eyma; 9 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Peter Julian Eymard, The Divine Eucharist (New York: Fathers of the Blessed Sacrament, 1912; the title page has no year, and the imprimatur is dated January 4, 1912) and corrected"
+        },
+        {
           "id": "ia-divineeuchariste00eyma",
-          "label": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912)",
+          "label": "Transcription of the Internet Archive scan (New York: Fathers of the Blessed Sacrament, 1912) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/divineeuchariste00eyma",
           "language": "English",
           "contributors": [],
@@ -14130,7 +14802,11 @@
           "text": "data/texts/ia-divineeuchariste00eyma.txt",
           "sha256": "a193adf8db50f33d8390ac6234b107af194a105c43a6cb425028b2da7f8e736d",
           "note": "The title page carries no year; the imprimatur is dated New York, January 4, 1912. Extracts from the writings and sermons of Pierre-Julien Eymard, from the sixth French edition; New York: Fathers of the Blessed Sacrament. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 121,287 words, 99.90% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Peter Julian Eymard, The Divine Eucharist (New York: Fathers of the Blessed Sacrament, 1912; the title page has no year, and the imprimatur is dated January 4, 1912)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-divineeuchariste00eyma-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14147,8 +14823,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-sevenwordsspoken00bell-r2",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877), corrected",
+          "source": "https://archive.org/details/sevenwordsspoken00bell",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Seven Words Spoken by Christ on the Cross",
+          "text": "data/texts/ia-sevenwordsspoken00bell-r2.txt",
+          "sha256": "d702bff9fa21d483232bd99589f7124038af41847327d90b533ee52eea1e8ff0",
+          "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. London: Burns and Oates, 1877 (printed by James Stanley, Roehampton). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,126 words, 99.86% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-sevenwordsspoken00bell; 82 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Robert Bellarmine, The Seven Words Spoken by Christ on the Cross (London: Burns and Oates, 1877) and corrected"
+        },
+        {
           "id": "ia-sevenwordsspoken00bell",
-          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877)",
+          "label": "Transcription of the Internet Archive scan (London: Burns and Oates, 1877) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/sevenwordsspoken00bell",
           "language": "English",
           "contributors": [],
@@ -14160,7 +14852,11 @@
           "text": "data/texts/ia-sevenwordsspoken00bell.txt",
           "sha256": "40ac7843eef6075864d94039eeb1b65ccfd4580b04c710d6d38e5fdd18b588ed",
           "note": "Translated from the Latin; reprinted from the Messenger of the Sacred Heart. London: Burns and Oates, 1877 (printed by James Stanley, Roehampton). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 59,126 words, 99.86% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Robert Bellarmine, The Seven Words Spoken by Christ on the Cross (London: Burns and Oates, 1877)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-sevenwordsspoken00bell-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14453,8 +15149,29 @@
       "added": "2026-12-22",
       "editions": [
         {
+          "id": "ia-thegreatcomment02lapiuoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1889), corrected",
+          "source": "https://archive.org/details/thegreatcomment02lapiuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Thomas W. Mossman"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Great commentary of Cornelius à Lapide",
+          "text": "data/texts/ia-thegreatcomment02lapiuoft-r2.txt",
+          "sha256": "0fcf58b291001d9077a40008b93ad018ac85ee6d01700b813cb9c7c86230e973",
+          "note": "The second volume of Thomas W. Mossman's translation, S. Matthew's Gospel, chapters X to XXI, third edition; London: John Hodges, 1889. A library stamp, series advertisements and library catalogue marks are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 174,624 words, 99.63% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-thegreatcomment02lapiuoft; 23 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, vol. II (London: John Hodges, 1889) and corrected"
+        },
+        {
           "id": "ia-thegreatcomment02lapiuoft",
-          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1889)",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1889) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thegreatcomment02lapiuoft",
           "language": "English",
           "contributors": [
@@ -14471,7 +15188,11 @@
           "text": "data/texts/ia-thegreatcomment02lapiuoft.txt",
           "sha256": "e057b334bb987e83242cc07ba17eab3e8b09a44b819bbf90ea7407a724264130",
           "note": "The second volume of Thomas W. Mossman's translation, S. Matthew's Gospel, chapters X to XXI, third edition; London: John Hodges, 1889. A library stamp, series advertisements and library catalogue marks are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 174,624 words, 99.63% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, vol. II (London: John Hodges, 1889)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thegreatcomment02lapiuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14487,8 +15208,29 @@
       "added": "2026-12-22",
       "editions": [
         {
+          "id": "ia-thegreatcommenta04lapiuoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1892), corrected",
+          "source": "https://archive.org/details/thegreatcommenta04lapiuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Thomas W. Mossman"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Great commentary of Cornelius à Lapide",
+          "text": "data/texts/ia-thegreatcommenta04lapiuoft-r2.txt",
+          "sha256": "1854d0671f6090351a70f463de622201dbf3c1ce9551847722324f91625e1975",
+          "note": "The volume on S. Luke's Gospel in Thomas W. Mossman's translation; London: John Hodges, 1892 (the printed date is partly blurred, and the catalogue gives 1892). Library stamps after the last page are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 211,339 words, 99.71% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-thegreatcommenta04lapiuoft; 20 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, S. Luke's Gospel (London: John Hodges, 1892) and corrected"
+        },
+        {
           "id": "ia-thegreatcommenta04lapiuoft",
-          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1892)",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1892) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thegreatcommenta04lapiuoft",
           "language": "English",
           "contributors": [
@@ -14505,7 +15247,11 @@
           "text": "data/texts/ia-thegreatcommenta04lapiuoft.txt",
           "sha256": "a065362eccdc3a510d78fa25c7e8245300276e49b917341ed78305cb0f1405ba",
           "note": "The volume on S. Luke's Gospel in Thomas W. Mossman's translation; London: John Hodges, 1892 (the printed date is partly blurred, and the catalogue gives 1892). Library stamps after the last page are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 211,339 words, 99.71% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, S. Luke's Gospel (London: John Hodges, 1892)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thegreatcommenta04lapiuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14521,8 +15267,29 @@
       "added": "2026-12-22",
       "editions": [
         {
+          "id": "ia-thegreatcommenta05lapiuoft-r2",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1887), corrected",
+          "source": "https://archive.org/details/thegreatcommenta05lapiuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Thomas W. Mossman"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Great commentary of Cornelius à Lapide",
+          "text": "data/texts/ia-thegreatcommenta05lapiuoft-r2.txt",
+          "sha256": "3cbf5e809f66163b49dcdec6c8415e12826d9a226b1f550846243b1f39fec6e3",
+          "note": "The first of two volumes on S. John's Gospel in Thomas W. Mossman's translation, chapters I to XI; London: John Hodges, 1887. Series advertisements before the title page and library stamps after the last page are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 164,804 words, 99.81% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-23): replaces ia-thegreatcommenta05lapiuoft; 16 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, S. John's Gospel, chapters I to XI (London: John Hodges, 1887) and corrected"
+        },
+        {
           "id": "ia-thegreatcommenta05lapiuoft",
-          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1887)",
+          "label": "Transcription of the Internet Archive scan (London: John Hodges, 1887) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thegreatcommenta05lapiuoft",
           "language": "English",
           "contributors": [
@@ -14539,7 +15306,11 @@
           "text": "data/texts/ia-thegreatcommenta05lapiuoft.txt",
           "sha256": "96301f83e6971c2d01a7fb01eafecf3747ade9a30e9bdac82fb3b2debe60977f",
           "note": "The first of two volumes on S. John's Gospel in Thomas W. Mossman's translation, chapters I to XI; London: John Hodges, 1887. Series advertisements before the title page and library stamps after the last page are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 164,804 words, 99.81% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Cornelius a Lapide, The Great Commentary, translated by Thomas W. Mossman, S. John's Gospel, chapters I to XI (London: John Hodges, 1887)"
+          "retired": {
+            "date": "2026-12-23",
+            "replacedBy": "ia-thegreatcommenta05lapiuoft-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14579,6 +15350,341 @@
           "sha256": "8d8c1fbdb8044a7fb4bcf49a414c21755a809bc0185aaa47867aa19cb7543581",
           "note": "The Works of Aurelius Augustine, vol. VII, On the Trinity, translated by Arthur West Haddan and edited by Marcus Dods; Edinburgh: T. & T. Clark, 1873. The text runs to the end of the treatise; the scripture and subject indexes are left out. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 190,063 words, 99.91% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On the Trinity, translated by Arthur West Haddan, edited by Marcus Dods (Edinburgh: T. & T. Clark, 1873)"
+        }
+      ]
+    },
+    {
+      "id": "vie-de-saint-raymond-de-pennafort",
+      "title": "Vie de saint Raymond de Pennafort",
+      "author": "J. Constant",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Raymond of Pennafort (about 1175 to 1275), canonist, confessor of kings, third Master General of the Dominicans, and co-founder of the Order of Mercy. The French original of 1888, with an English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-23",
+      "date": "1888 (this text from the Paris printing of 1888)",
+      "editions": [
+        {
+          "id": "ia-viedesaintraymon0000cons-ne",
+          "label": "Transcription of the Internet Archive scan (Paris: Gaume et Cie, 1888), in French",
+          "source": "https://archive.org/details/viedesaintraymon0000cons",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Vie de Saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique",
+          "text": "data/texts/ia-viedesaintraymon0000cons-ne.txt",
+          "sha256": "eb0717f36788afdf14f3a4c75447e4119aae64002340aaf72128b8e3accde3aa",
+          "note": "J. Constant, O.P., Vie de saint Raymond de Pennafort, troisième général de l'Ordre de Saint-Dominique (Paris: Gaume et Cie, 1888), with the publishers' notice; the life is taken from the Année Dominicaine. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, 205 misreadings corrected from the page images, a further group of places and headings read on whole pages by two independent readers, 30 single-word slips fixed where Tesseract read the page with the corrected word, and 29 line-end splits rejoined (for example expi-raient to expiraient, one footnote moved out of the sentence it interrupted), each listed in the provenance record. 16,800 words, 99.59% of them known words or checked forms, measured before the page-spot fixes; the previous text, before the joins, was rescored by the home PC at 99.499% (16,767 words, 84 unread) and this text has not been rescored; this automatic word check is not proofreading. Not a manual proofread: some OCR faults remain (for example Innocent LIT, Cétait, and some accents), a few footnotes are printed inside the sentence they interrupt, and Latin quotations are as the scan prints them.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)"
+        },
+        {
+          "id": "ia-viedesaintraymon0000cons-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from J. Constant, Vie de saint Raymond de Pennafort (Paris, 1888)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-viedesaintraymon0000cons-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-viedesaintraymon0000cons-ne (Paris, 1888, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted French text alone and revised it in a second full pass, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. The French is shown beside it in the reader. No full English translation of Constant's life was found (Dyson, Stars in Saint Dominic's Crown, 1897, gives a shorter English life). The French has OCR faults the translation reads through; damaged words are marked [...] or put in brackets.",
+          "sourceTitle": "Life of Saint Raymond of Pennafort, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2), from J. Constant, Vie de saint Raymond de Pennafort (Paris: Gaume et Cie, 1888)",
+          "translation": {
+            "of": "ia-viedesaintraymon0000cons-ne",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-viedesaintraymon0000cons-ne-en.txt",
+          "sha256": "ffbd1ef6b911c34a5c6551a8c4c07763b5f81a46a8919b550ed3e25aac534d79"
+        }
+      ]
+    },
+    {
+      "id": "autobiography-ignatius-loyola",
+      "title": "The Autobiography of St. Ignatius",
+      "author": "Ignatius of Loyola",
+      "authorId": "ignatius-of-loyola",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "The account of his life that Ignatius of Loyola dictated to Father Gonzalez, from the wound at Pampeluna and his conversion through Manresa, Jerusalem, and his studies at Alcala and Paris, in the Benziger edition of J. F. X. O'Conor, S.J., with an appendix on the Jesuit work for education.",
+      "reviewStatus": "source-checked",
+      "date": "1555 (this printing 1900)",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-stignatiusautobi00ignauoft",
+          "label": "Bibliotheca Catholica edition (New York: Benziger Brothers, 1900)",
+          "source": "https://archive.org/details/stignatiusautobi00ignauoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "J. F. X. O'Conor, S.J."
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1900; the scanned printing is of 1900.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Autobiography of St. Ignatius",
+          "text": "data/texts/ia-stignatiusautobi00ignauoft.txt",
+          "sha256": "8f35e063867e0749cd988c5fc2d6cd267f24dc3dffee99c1d3f55cd10e2a5b47",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1900 printing (New York, Cincinnati, Chicago: Benziger Brothers). Edited by J. F. X. O'Conor, S.J.; the title page prints 1900 and names no translator. Imprimatur of Michael Augustine, Archbishop of New York, with nihil obstat of Edward I. Purbrick, S.J., Provincial, and Jacobus J. Casey, S.J., Censor Deputatus, dated New York, December 14, 1899; copyright 1900 by Benziger Brothers. The text is the account Ignatius dictated to Father Luis Gonzalez da Camara, with the Gonzalez preface and an appendix on the Jesuit work for education. Our automatic word check read 99.50% of the 23,001 words; 115 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ignatius of Loyola, The Autobiography of St. Ignatius, edited by J. F. X. O'Conor, S.J. (New York, Cincinnati, Chicago: Benziger Brothers, 1900; the title page prints 1900 and the copyright line says 1900)"
+        }
+      ]
+    },
+    {
+      "id": "knox-belief-of-catholics",
+      "title": "The Belief of Catholics",
+      "author": "Ronald A. Knox",
+      "authorId": "ronald-knox",
+      "category": "Apologetics",
+      "tradition": "Catholic tradition",
+      "description": "Ronald Knox's plain account of what Catholics believe and why: the modern distaste for religion, the case for God and for Christ's claim, where Protestantism goes wrong, the foundation of the Church, and the faith, rules, sacraments and hopes of Catholic life.",
+      "reviewStatus": "source-checked",
+      "date": "1927",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-beliefofcatholic0000knox",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927)",
+          "source": "https://archive.org/details/beliefofcatholic0000knox",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Belief of Catholics",
+          "text": "data/texts/ia-beliefofcatholic0000knox.txt",
+          "sha256": "3a09224adc16a8c0c32371d0bff044ac46148a80acceb00825e4db3c0d6a5013",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ronald A. Knox, The Belief of Catholics (New York and London: Harper & Brothers, 1927; the title page prints no year, and 1927 is the date of the author's preface and of the library catalogue)"
+        }
+      ]
+    },
+    {
+      "id": "meynell-rhythm-of-life",
+      "title": "The Rhythm of Life and Other Essays",
+      "author": "Alice Meynell",
+      "category": "Essays",
+      "tradition": "Catholic tradition",
+      "description": "Twenty essays by Alice Meynell on the rhythm of the mind, the unit of the world, composure, pathos and honour, landscape, and innocence, with studies of Oliver Wendell Holmes, James Russell Lowell, and Coventry Patmore's odes.",
+      "reviewStatus": "source-checked",
+      "date": "1905",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-rhythmoflifeando00meynuoft",
+          "label": "Bibliotheca Catholica edition (London: John Lane, 1905)",
+          "source": "https://archive.org/details/rhythmoflifeando00meynuoft",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. The scanned printing, the ninth edition, is of 1905.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Rhythm of Life and Other Essays",
+          "text": "data/texts/ia-rhythmoflifeando00meynuoft.txt",
+          "sha256": "dfe66bd35a6805cdc001da635fd9324d7da8d90388990e25b016de0963784222",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1905 printing (London: John Lane, The Bodley Head; printed in Edinburgh by T. and A. Constable). The title page reads 'Ninth Edition' and gives no year; 1905 is the date the library catalogue gives for this printing. Our automatic word check read 99.59% of the 19,378 words; 79 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Alice Meynell, The Rhythm of Life and Other Essays, ninth edition (London: John Lane, 1905; the title page prints no year, and 1905 is the date the library catalogue gives for this printing)"
+        }
+      ]
+    },
+    {
+      "id": "oxford-conferences-on-prayer",
+      "title": "Oxford Conferences on Prayer",
+      "author": "Vincent McNabb",
+      "category": "Spiritual life",
+      "tradition": "Catholic tradition",
+      "description": "Eight conferences on prayer given by Fr. Vincent McNabb, O.P., to the Catholic undergraduates of Oxford in Michaelmas Term 1902: its nature and divisions, its theology and psychology, vocal, mental and liturgical prayer, the prayer of Christ, and the hindrances to prayer.",
+      "reviewStatus": "source-checked",
+      "date": "1903",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-oxfordconference00mcna",
+          "label": "Bibliotheca Catholica edition (London: Kegan Paul, Trench, Trübner, 1903)",
+          "source": "https://archive.org/details/oxfordconference00mcna",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1903; the scanned printing is of 1903.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Oxford Conferences on Prayer",
+          "text": "data/texts/ia-oxfordconference00mcna.txt",
+          "sha256": "df669f89265b4c97a46f85642c3f56b7308a10655ea88797434122b5d0e149c0",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1903 printing (London: Kegan Paul, Trench, Trübner). The title page gives 1903; the conferences are dated Michaelmas Term, 1902. Censores deputati Fr. Petrus Reader, O.P., and Fr. Leo Moore, O.P.; imprimatur of Fr. Laurentius Shapcote, O.P., and of Franciscus, Archbishop of Westminster (undated). Our automatic word check read 99.78% of the 34,416 words; 76 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Vincent McNabb, Oxford Conferences on Prayer (London: Kegan Paul, Trench, Trübner, 1903; the title page prints 1903)"
+        }
+      ]
+    },
+    {
+      "id": "dante-new-life",
+      "title": "The New Life (La Vita Nuova)",
+      "author": "Dante Alighieri",
+      "authorId": "dante-alighieri",
+      "category": "Poetry",
+      "tradition": "Catholic tradition",
+      "description": "Dante's youthful story of his love for Beatrice, told in prose and verse, in Dante Gabriel Rossetti's English translation: the book that leads into the Divine Comedy.",
+      "reviewStatus": "source-checked",
+      "date": "c. 1294 (Rossetti's translation 1861; this printing 1899)",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-newlifelavitanuo00dantrich",
+          "label": "Bibliotheca Catholica edition (London: Ellis and Elvey, 1899)",
+          "source": "https://archive.org/details/newlifelavitanuo00dantrich",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Dante Gabriel Rossetti"
+            },
+            {
+              "role": "editor",
+              "name": "William Michael Rossetti (prefatory note, August 1899)"
+            }
+          ],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Dante wrote the work about 1294; Rossetti's translation was first published in 1861; the scanned printing is of 1899.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Vita Nuova",
+          "text": "data/texts/ia-newlifelavitanuo00dantrich.txt",
+          "sha256": "0518390f56834cbd6419e2bb05b71f096fe083df110e8cc702b341d56cd2abe3",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1899 printing (London: Ellis and Elvey; printed by Hazell, Watson, & Viney). The title page prints no year; the prefatory note by W. M. Rossetti is dated August 1899, and the volume is advertised as part of the Siddal Edition of D. G. Rossetti's Works. English text only, with a few Italian and Latin phrases quoted in the notes. Our automatic word check read 99.61% of the 24,646 words; 96 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Dante Alighieri, The New Life (La Vita Nuova), translated by Dante Gabriel Rossetti (London: Ellis and Elvey, 1899; the title page prints no year, and the prefatory note is dated August 1899)"
+        }
+      ]
+    },
+    {
+      "id": "sheen-life-of-all-living",
+      "title": "The Life of All Living",
+      "author": "Fulton J. Sheen",
+      "authorId": "fulton-j-sheen",
+      "category": "Philosophy",
+      "tradition": "Catholic tradition",
+      "description": "Fulton Sheen's argument that the natural life of plant, animal and man is an analogy of the supernatural life: what life is, its fecundity, its laws of expansion and mortification, its death, and its hymn.",
+      "reviewStatus": "source-checked",
+      "date": "1929",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-lifeofalllivingp0000fult",
+          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929)",
+          "source": "https://archive.org/details/lifeofalllivingp0000fult",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of All Living",
+          "text": "data/texts/ia-lifeofalllivingp0000fult.txt",
+          "sha256": "25dc3413bdf732a36e738289b2ebc88c345d340ef3de89148280a924872c8e6f",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1929 printing (New York: The Century Co.). The title page prints no year; the copyright page gives 1929, with the nihil obstat of Arthur J. Scanlan and the imprimatur of Patrick Cardinal Hayes, New York, Feast of the Epiphany, 1929. Our automatic word check read 99.63% of the 40,359 words; 151 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Fulton J. Sheen, The Life of All Living (New York: The Century Co., 1929; the title page prints no year, and the copyright page gives 1929)"
+        }
+      ]
+    },
+    {
+      "id": "lewis-life-of-st-john-of-the-cross",
+      "title": "The Life of St. John of the Cross",
+      "author": "David Lewis",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "David Lewis's life of the Carmelite friar and mystic, compiled from the early Carmelite lives: his boyhood in Spain, his part in St. Teresa's reform, his imprisonment, and his death and burial.",
+      "reviewStatus": "source-checked",
+      "date": "1873",
+      "added": "2026-12-23",
+      "editions": [
+        {
+          "id": "ia-lifeofstjohnofcr00lewi",
+          "label": "Bibliotheca Catholica edition (New York: Catholic Publication Society, 1873)",
+          "source": "https://archive.org/details/lifeofstjohnofcr00lewi",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-23",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of St. John of the Cross",
+          "text": "data/texts/ia-lifeofstjohnofcr00lewi.txt",
+          "sha256": "204a55a432eecbebc8341e13fa3f0acc78eaf17524a57875e92dd14c18ca8f6c",
+          "note": "The scan has no title page, so the Notice is the first printed page; it is dated August 26, 1873, and the library catalogue names the New York: Catholic Publication Society as publisher. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, and the scan's library date-due card and nine misread chapter-heading letters corrected from the page images (logged). 71,579 words, 99.41% of them known words or checked names by the automatic word check, just under our usual 99.5% mark; most of the words it could not check are Spanish and Latin names and terms. Chapter pages, order and notes were checked against the page images at three places. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from David Lewis, The Life of St. John of the Cross (New York: Catholic Publication Society, 1873, as the library catalogue gives it; the scan has no title page, and the Notice is dated August 26, 1873)"
+        }
+      ]
+    },
+    {
+      "id": "le-bienheureux-raymond-de-capoue",
+      "title": "Le bienheureux Raymond de Capoue",
+      "author": "Hyacinthe-Marie Cormier",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Raymond of Capua (about 1330 to 1399), Master General of the Dominicans and the confessor and biographer of Catherine of Siena. The French life of 1899, with a new English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-24",
+      "date": "1899 (this text from the Rome printing of 1899)",
+      "editions": [
+        {
+          "id": "ia-lebienheureuxray00corm-ne",
+          "label": "Transcription of the Internet Archive scan (Rome: Imprimerie Vaticane, 1899), in French",
+          "source": "https://archive.org/details/lebienheureuxray00corm",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Le bienheureux Raymond de Capoue, XXIIIe Maître Général de l'Ordre des Frères-Prêcheurs",
+          "text": "data/texts/ia-lebienheureuxray00corm-ne.txt",
+          "sha256": "ef77937cf3288b91ac78e11266bf6ce31e5d3522fce878c89988a41d7562023a",
+          "note": "H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899), with the Master General's letter, the decree confirming the cult, and the table of contents. French original, read from the Internet Archive scan by the home PC and then corrected on the page images: about 75 whole pages read against the text, each correction applied only where Tesseract agreed or a second reader who had not seen the answer agreed, and 14 more corrections by two readers; every correction is listed in the provenance record. 39,482 words; scored by passage in its own language, French 99.33% and Latin 94.58% known words, 99.06% overall (371 unread), measured before the last 14 corrections; this automatic word check is not proofreading. Not a manual proofread: the headings of chapters II, VI and IX are missing, the title page and some other places carry OCR errors, footnotes sometimes sit inside the sentence they interrupt, and the Latin quotations are weaker than the French.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)"
+        },
+        {
+          "id": "ia-lebienheureuxray00corm-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from H.-M. Cormier, Le bienheureux Raymond de Capoue (Rome, 1899)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-lebienheureuxray00corm-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-lebienheureuxray00corm-ne (Rome, 1899, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted French text and Claude Fable 5.2 revised it in a second pass, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. An earlier English translation exists (Blessed Raymund of Capua, tr. J. Dillon Trant, Boston, 1900); it was not consulted. The French has OCR faults the translation reads through; damaged words are marked [unclear] or put in brackets.",
+          "sourceTitle": "Blessed Raymond of Capua, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)",
+          "translation": {
+            "of": "ia-lebienheureuxray00corm-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-lebienheureuxray00corm-ne-en.txt",
+          "sha256": "77602d89c4f1caeca37f8559df8e63089c449509dc521f9822995dfc9261f630"
         }
       ]
     }

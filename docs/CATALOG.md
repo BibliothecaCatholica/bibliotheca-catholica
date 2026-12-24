@@ -2,7 +2,7 @@
 
 ## Catalog and delivery inputs
 
-The 288 hosted TXT editions are also published at `https://texts.bibliothecacatholica.com/texts/` from `BibliothecaCatholica/bibliotheca-texts`. `textArchive` in `data/library.json` controls the reader's preferred host. Original local paths, hashes, and source records remain authoritative; the reader falls back to local files on archive failure. Export with `python3 tools/build_text_archive.py --output /absolute/path/to/bibliotheca-texts`. The export preserves original bytes and includes provenance, a searchable directory, and a manifest. The full October 22 assessment is in the private `bibliotheca-ops` repository (`site-notes/docs/archive/PROJECT-REVIEW-2026-10-22.md`).
+The 298 hosted TXT editions are also published at `https://texts.bibliothecacatholica.com/texts/` from `BibliothecaCatholica/bibliotheca-texts`. `textArchive` in `data/library.json` controls the reader's preferred host. Original local paths, hashes, and source records remain authoritative; the reader falls back to local files on archive failure. Export with `python3 tools/build_text_archive.py --output /absolute/path/to/bibliotheca-texts`. The export preserves original bytes and includes provenance, a searchable directory, and a manifest. The full October 22 assessment is in the private `bibliotheca-ops` repository (`site-notes/docs/archive/PROJECT-REVIEW-2026-10-22.md`).
 
 `data/library.json` is the maintained source; `python3 tools/build_library.py` validates it and emits `data/library.js`. Both are committed so the site can still deploy as plain static files. There are no production API keys, application server, or database. The Study desk bundles pinned npm dependencies; see [OPERATIONS](OPERATIONS.md#validation) for setup.
 
@@ -27,7 +27,7 @@ Dated additions, skipped candidates, and source-check results are in [catalog re
 - Existing guide links to covered editions now show the actual work title and its local edition page, making differences from a recommended print edition visible.
 - The claim that *The Everlasting Man* “baptised” Lewis's imagination was removed; that phrase concerns MacDonald's *Phantastes*. No substitute quotation was added.
 
-The 6,633-book Isidore import is preserved separately and is **unreviewed**, including its automatic author associations. “Selected library” search includes the site's existing author/resource/guide selections plus the new catalog, but excludes imported books and folders. Older selections have not all received a fresh bibliographic audit. Search scopes are encoded in the URL.
+The Isidore import (6,633 books) is no longer published on the site (removed December 2026); `data/books.json` stays as a maintenance source. Older selections have not all received a fresh bibliographic audit.
 
 ## Adding a reading edition
 
@@ -48,14 +48,14 @@ The [hosted inventory](HOSTED-TEXT-INVENTORY.md) distinguishes the actual local 
 
 This release establishes the model rather than claiming a complete scholarly catalog. Expand the reviewed collections by topic, give each edition a human editorial pass, add exact translation/publication dates when established, and audit the older guide's remaining outbound links and attributions. PDF/EPUB rendering and account-synchronized annotations are not part of this release.
 
-## Reading room and Isidore downloads
+## Matching works to isidore.co records
 
-The reading room is the primary way to read. EPUB and PDF files in the St. Isidore e-book library are the alternate path. `python3 tools/match_isidore.py` writes `data/isidore-matches.json` and `.js` from `library.json` and `books.json`, with no network access. A work and an Isidore book match only when:
+The reading room is the primary way to read. `python3 tools/match_isidore.py` writes `data/isidore-matches.json` and `.js` from `library.json` and `books.json`, with no network access. Nothing on the site shows the matches now; `app.js` loads `data/isidore-matches.js` only to send an old `#/isidore/book/<id>` link to its work page. A work and an Isidore book match only when:
 - the title is the same (ignoring a leading article, "Saint"/"St.", and "Holy"), or the Isidore title adds only a tail naming the author, or extends a title of three or more words;
 - an author name token also matches;
 - the book has an EPUB or PDF file.
 
-Commentaries, guides, selections, and numbered volumes are excluded, and Anglican (Lewis) reference records are never matched. Matched works show **Other formats** on their work page. Matched Isidore books whose work has a hosted reading edition show **Read online here**. Review the printout whenever the catalog changes; translations may differ between the two paths.
+Commentaries, guides, selections, and numbered volumes are excluded, and Anglican (Lewis) reference records are never matched. Review the printout whenever the catalog changes; translations may differ between the two paths.
 
 ## Reading access audit
 

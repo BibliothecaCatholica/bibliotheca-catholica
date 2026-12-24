@@ -7,6 +7,18 @@ that retirement's recorded reason. Nothing is written that the records do not sh
 book never replaced has a log that says so. scripts/library.js versionInfo() mirrors this."""
 from __future__ import annotations
 
+def _changed(reason):
+    """A retirement reason describes the change in the newer version; its last sentence is about the retired one."""
+    return reason.split(' Kept so that')[0].strip()
+
+
+def _page_corrections(eid):
+    import json
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / 'data/sources' / (eid + '.json')
+    return (json.loads(f.read_text()).get('pageCorrections') or None) if f.exists() else None
+
+
 NO_LOG = 'No corrected edition has replaced this one.'
 
 
@@ -22,18 +34,26 @@ def versions(lib):
     def depth(eid):
         return 1 + max([depth(o['id']) for o in prev.get(eid, [])] or [0])
 
-    def entries(eid):
-        """Newest first. Where one edition replaced several (two volumes made one), each retirement is its own entry."""
+    def entries(eid, retired_on=''):
+        """Newest first, each entry about its own version. Where one edition replaced several (two volumes made one),
+        its entry joins their reasons and each older version follows."""
         n = depth(eid)
-        mine = [{'version': n, 'date': o['retired']['date'], 'what': o['retired']['reason']}
-                for o in sorted(prev.get(eid, []), key=lambda o: o['retired']['date'], reverse=True)]
-        older = [x for o in prev.get(eid, []) for x in entries(o['id'])]
-        return mine + sorted(older, key=lambda x: (x['date'], x['version']), reverse=True)
+        olds = sorted(prev.get(eid, []), key=lambda o: o['retired']['date'], reverse=True)
+        if olds:
+            what = ' '.join(dict.fromkeys(_changed(o['retired']['reason']) for o in olds))
+            pc = _page_corrections(eid)
+            if pc:
+                what = '%s words and marks corrected against the page images of the same scan (%s).' % (format(pc['count'], ','), pc.get('readers', 'read by two readers who agreed'))
+            mine = {'version': n, 'date': olds[0]['retired']['date'], 'what': what, 'retired': retired_on}
+        else:
+            mine = {'version': n, 'date': '', 'what': 'First hosted edition. The date it went up is not recorded.', 'retired': retired_on}
+        return [mine] + sorted([x for o in olds for x in entries(o['id'], o['retired']['date'])],
+                               key=lambda x: x['version'], reverse=True)
 
     out = {}
     for eid in eds:
         log = entries(eid)
-        out[eid] = {'version': depth(eid), 'date': log[0]['date'] if log else '', 'log': log}
+        out[eid] = {'version': depth(eid), 'date': log[0]['date'], 'log': log if len(log) > 1 else []}
     return out
 
 

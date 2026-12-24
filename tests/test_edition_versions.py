@@ -18,7 +18,7 @@ class Versions(unittest.TestCase):
                 if r and r.get('replacedBy') in V:
                     new = V[r['replacedBy']]
                     self.assertGreater(new['version'], V[e['id']]['version'])
-                    self.assertIn({'version': new['version'], 'date': r['date'], 'what': r['reason']}, new['log'])
+                    self.assertIn(r['date'], [x['retired'] for x in new['log']])  # the old version says when it was retired
         self.assertTrue(all(v['version'] >= 1 for v in V.values()))
 
     def test_no_invented_dates(self):

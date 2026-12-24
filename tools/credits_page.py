@@ -192,8 +192,9 @@ def book_record(w, e, libw):
     vi = EV.info(e['id'])
     rows.insert(0, ('Version', E(EV.line(vi)[:-1])))
     rows.insert(1, ('Corrections log', '<ol class="corrections-log">' + ''.join(
-        '<li>Version ' + str(x['version']) + ', ' + E(EV.long_date(x['date'])) + ': ' + E(x['what']) + '</li>' for x in vi['log'])
-        + '</ol>' if vi['log'] else E(EV.NO_LOG)))
+        '<li>Version ' + str(x['version']) + (', ' + E(EV.long_date(x['date'])) if x['date'] else '') + ': ' + E(x['what'])
+        + (' Retired ' + E(EV.long_date(x['retired'])) + '; still opens from older links.' if x['retired'] else '') + '</li>' for x in vi['log'])
+        + '</ol>' if vi['log'] else ('See the Retired entry below.' if e.get('retired') else E(EV.NO_LOG))))
     if e.get('retired'):
         rt = e['retired']
         rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="' + URL + '#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '

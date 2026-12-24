@@ -57355,116 +57355,2029 @@
   "ascent-of-mount-carmel": {
    "partD": {
     "about": "Internet Archive scan transcription of David Lewis's translation (London: Thomas Baker, fourth impression, 1922). The three books, each headed as the book prints it. The prefatory essay, argument, and prologue stay in the reader. No words were changed.",
-    "words": 104725,
-    "minutes": 455
+    "words": 103507,
+    "minutes": 450
    },
-   "edition": "ia-ascentofmountcar00johnuoft",
+   "edition": "ia-ascentofmountcar00johnuoft-ne",
    "kind": "ch",
    "editionLine": "",
-   "noun": "Book",
-   "nouns": "Books",
-   "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
-   "blocks": 1227,
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "4175022afc305615e80a13066eeac23c6deb5545ed28a26d79768acd5d693325",
+   "blocks": 1284,
    "items": [
     {
-     "slug": "01-the-nature-of-the-dark-night-and-the-necessity-of-passi",
-     "num": "I",
-     "title": "The Nature of the Dark Night and the Necessity of Passing through It",
-     "heading": 163,
-     "start": 169,
-     "end": 345,
+     "slug": "01-prologue",
+     "num": "1",
+     "title": "Prologue",
+     "heading": 154,
+     "start": 155,
+     "end": 167,
      "section": 4,
-     "words": 15239,
-     "firstWords": "Two kinds of this night, corresponding with the division of the soul",
+     "words": 1649,
+     "firstWords": "THE dark night, through which the soul passes, on its way to"
+    },
+    {
+     "slug": "01-b1-two-kinds-of-this-night-corresponding-with-the",
+     "num": "I",
+     "title": "Two kinds of this night, corresponding with the division of the soul into higher and lower",
+     "group": "Book I: The Nature of the Dark Night",
+     "heading": 168,
+     "start": 170,
+     "end": 175,
+     "section": 4,
+     "words": 464,
+     "firstWords": "STANZA I.",
      "titleBlocks": [
-      164,
-      165,
-      166,
-      167,
-      168
+      169
      ]
     },
     {
-     "slug": "02-proximate-means-of-union-faith-the-second-night-of-the",
+     "slug": "02-b1-the-nature-and-cause-of-the-dark-night",
      "num": "II",
-     "title": "Proximate Means of Union, Faith: the Second Night of the Spirit",
-     "heading": 346,
-     "start": 349,
-     "end": 814,
-     "section": 9,
-     "words": 51167,
-     "firstWords": "STANZA II.",
+     "title": "The nature and cause of the dark night",
+     "heading": 176,
+     "start": 178,
+     "end": 183,
+     "section": 5,
+     "words": 545,
+     "firstWords": "'In a dark night.'—The journey of the soul to the divine union",
      "titleBlocks": [
-      347,
-      348
+      177
      ]
     },
     {
-     "slug": "03-the-purgation-and-active-night-of-the-memory-and-the-wi",
+     "slug": "03-b1-the-first-cause-of-this-night-the-privation-of-the",
      "num": "III",
-     "title": "The Purgation and Active Night of the Memory and the Will",
-     "heading": 815,
-     "start": 818,
-     "end": 1225,
-     "section": 23,
-     "words": 38319,
-     "firstWords": "Sey",
+     "title": "The first cause of this night, the privation of the desire in all things",
+     "heading": 184,
+     "start": 186,
+     "end": 189,
+     "section": 5,
+     "words": 688,
+     "firstWords": "THE privation of all pleasure to the desire in all things is",
      "titleBlocks": [
-      816,
-      817
+      185
+     ]
+    },
+    {
+     "slug": "04-b1-the-necessity-of-passing-truly-through-the-dark-night",
+     "num": "IV",
+     "title": "The necessity of passing truly through the dark night of sense, which is the mortification of the desire, in order to enter on the road of union with God",
+     "heading": 190,
+     "start": 192,
+     "end": 205,
+     "section": 5,
+     "words": 1575,
+     "firstWords": "THE soul must of necessity—if we would attain to the divine union",
+     "titleBlocks": [
+      191
+     ]
+    },
+    {
+     "slug": "05-b1-continuation-of-the-same-subject-proofs-from-scripture",
+     "num": "V",
+     "title": "Continuation of the same subject. Proofs from Scripture of the necessity of drawing near unto God through the dark night of mortified desires",
+     "heading": 206,
+     "start": 208,
+     "end": 221,
+     "section": 5,
+     "words": 1716,
+     "firstWords": "I HAVE now explained how great is the distance between created things",
+     "titleBlocks": [
+      207
+     ]
+    },
+    {
+     "slug": "06-b1-two-great-evils-of-the-desires-negative-and-positive",
+     "num": "VI",
+     "title": "Two great evils of the desires: negative and positive. Proofs from Scripture",
+     "heading": 222,
+     "start": 224,
+     "end": 239,
+     "section": 6,
+     "words": 1309,
+     "firstWords": "To make this matter more clear, and perfectly understood, it is advisable",
+     "titleBlocks": [
+      223
+     ]
+    },
+    {
+     "slug": "07-b1-the-desires-torment-the-soul-proofs-and-illustrations",
+     "num": "VII",
+     "title": "The desires torment the soul. Proofs and illustrations",
+     "heading": 240,
+     "start": 242,
+     "end": 250,
+     "section": 6,
+     "words": 613,
+     "firstWords": "THE second positive evil which the desires inflict is a certain torment",
+     "titleBlocks": [
+      241
+     ]
+    },
+    {
+     "slug": "08-b1-the-desires-darken-the-soul-proofs-and-illustrations",
+     "num": "VIII",
+     "title": "The desires darken the soul. Proofs and illustrations",
+     "heading": 251,
+     "start": 253,
+     "end": 262,
+     "section": 7,
+     "words": 1342,
+     "firstWords": "THE third evil which the desires inflict is darkness and blindness of",
+     "titleBlocks": [
+      252
+     ]
+    },
+    {
+     "slug": "09-b1-the-desires-pollute-the-soul-proofs-from-scripture",
+     "num": "IX",
+     "title": "The desires pollute the soul. Proofs from Scripture",
+     "heading": 263,
+     "start": 265,
+     "end": 272,
+     "section": 7,
+     "words": 1172,
+     "firstWords": "THE fourth evil which the desires inflict on the soul is that",
+     "titleBlocks": [
+      264
+     ]
+    },
+    {
+     "slug": "10-b1-the-desires-make-the-soul-lukewarm-and-enfeeble-virtue",
+     "num": "X",
+     "title": "The desires make the soul lukewarm, and enfeeble virtue. Proofs and illustrations",
+     "heading": 273,
+     "start": 275,
+     "end": 286,
+     "section": 7,
+     "words": 676,
+     "firstWords": "THE fifth evil inflicted on the soul by its desire is lukewarmness",
+     "titleBlocks": [
+      274
+     ]
+    },
+    {
+     "slug": "11-b1-the-necessity-of-freedom-from-all-desires-however",
+     "num": "XI",
+     "title": "The necessity of freedom from all desires, however slight, for the divine union",
+     "heading": 287,
+     "start": 289,
+     "end": 307,
+     "section": 8,
+     "words": 1923,
+     "firstWords": "It seems reasonable here for the reader to ask, whether it be",
+     "titleBlocks": [
+      288
+     ]
+    },
+    {
+     "slug": "12-b1-the-nature-of-those-desires-which-suffice-to-injure",
+     "num": "XII",
+     "title": "The nature of those desires which suffice to injure the soul",
+     "heading": 308,
+     "start": 310,
+     "end": 316,
+     "section": 8,
+     "words": 947,
+     "firstWords": "I MIGHT have spoken at greater length of the night of sense,",
+     "titleBlocks": [
+      309
+     ]
+    },
+    {
+     "slug": "13-b1-how-the-soul-enters-by-faith-into-the-night-of-sense",
+     "num": "XIII",
+     "title": "How the soul enters by faith into the night of sense",
+     "heading": 317,
+     "start": 319,
+     "end": 351,
+     "section": 9,
+     "words": 1227,
+     "firstWords": "It now remains for me to give some directions by which the",
+     "titleBlocks": [
+      318
+     ]
+    },
+    {
+     "slug": "14-b1-explanation-of-the-second-line-of-the-stanza-with",
+     "num": "XIV",
+     "title": "Explanation of the second line of the stanza. With anxious love inflamed",
+     "heading": 352,
+     "start": 354,
+     "end": 356,
+     "section": 10,
+     "words": 423,
+     "firstWords": "Now that I have explained the first line of the stanza, which",
+     "titleBlocks": [
+      353
+     ]
+    },
+    {
+     "slug": "15-b1-explanation-of-the-last-lines",
+     "num": "XV",
+     "title": "Explanation of the last lines",
+     "heading": 357,
+     "start": 359,
+     "end": 360,
+     "section": 10,
+     "words": 202,
+     "firstWords": "'O HAPPY lot! forth unobserved I went, my house being now at",
+     "titleBlocks": [
+      358
+     ]
+    },
+    {
+     "slug": "01-b2-stanza-ii-in-darkness-and-in-safety-by-the-secret",
+     "num": "I",
+     "title": "Stanza II: In Darkness and in Safety",
+     "group": "Book II: Proximate Means of Union, Faith: the Second Night of the Spirit",
+     "heading": 363,
+     "start": 366,
+     "end": 372,
+     "section": 10,
+     "words": 742,
+     "firstWords": "HERE the soul sings of that happy lot, attained by detachment of",
+     "titleBlocks": [
+      364,
+      365
+     ],
+     "before": [
+      361,
+      362
+     ]
+    },
+    {
+     "slug": "02-b2-the-second-part-or-cause-of-this-night-faith-two",
+     "num": "II",
+     "title": "The second part, or cause of this night, Faith. Two reasons why it is darker than the first and third",
+     "heading": 373,
+     "start": 375,
+     "end": 378,
+     "section": 10,
+     "words": 382,
+     "firstWords": "I HAVE now to treat of the second part of this night—faith—which",
+     "titleBlocks": [
+      374
+     ]
+    },
+    {
+     "slug": "03-b2-faith-the-dark-night-of-the-soul-proofs-from-reason",
+     "num": "III",
+     "title": "Faith, the dark night of the soul. Proofs from reason and the Holy Scriptures",
+     "heading": 379,
+     "start": 381,
+     "end": 388,
+     "section": 10,
+     "words": 1058,
+     "firstWords": "FAITH, according to theologians, is a habit of the soul, certain and",
+     "titleBlocks": [
+      380
+     ]
+    },
+    {
+     "slug": "04-b2-how-the-soul-must-be-in-darkness-in-order-to-be-duly",
+     "num": "IV",
+     "title": "How the soul must be in darkness, in order to be duly guided by faith to the highest contemplation",
+     "heading": 389,
+     "start": 391,
+     "end": 399,
+     "section": 11,
+     "words": 1555,
+     "firstWords": "I BELIEVE that I have now in some measure explained how faith",
+     "titleBlocks": [
+      390
+     ]
+    },
+    {
+     "slug": "05-b2-the-union-of-the-soul-with-god-a-comparison",
+     "num": "V",
+     "title": "The union of the soul with God. A comparison",
+     "heading": 400,
+     "start": 402,
+     "end": 410,
+     "section": 11,
+     "words": 1760,
+     "firstWords": "WHAT I have hitherto written will, in some degree, explain the nature",
+     "titleBlocks": [
+      401
+     ]
+    },
+    {
+     "slug": "06-b2-the-three-theological-virtues-perfect-the-powers-of",
+     "num": "VI",
+     "title": "The three theological virtues perfect the powers of the soul, and bring them into a state of emptiness and darkness. Proofs from S. Luke and Isaias",
+     "heading": 411,
+     "start": 413,
+     "end": 425,
+     "section": 11,
+     "words": 1084,
+     "firstWords": "HAVING now to explain how the three powers of the soul, understanding,",
+     "titleBlocks": [
+      412
+     ]
+    },
+    {
+     "slug": "07-b2-the-straitness-of-the-way-of-life-the-detachment-and",
+     "num": "VII",
+     "title": "The straitness of the way of life. The detachment and freedom necessary for those who walk in it. The detachment of the understanding",
+     "heading": 426,
+     "start": 428,
+     "end": 445,
+     "section": 12,
+     "words": 2176,
+     "firstWords": "THE pureness and detachment of the three powers of the soul require,",
+     "titleBlocks": [
+      427
+     ]
+    },
+    {
+     "slug": "08-b2-no-creature-no-knowledge-comprehensible-by-the",
+     "num": "VIII",
+     "title": "No creature, no knowledge, comprehensible by the understanding, can subserve as proximate means of union with God",
+     "heading": 446,
+     "start": 448,
+     "end": 458,
+     "section": 12,
+     "words": 1505,
+     "firstWords": "BEFORE I discuss the proper and fitting means of union with God,",
+     "titleBlocks": [
+      447
+     ]
+    },
+    {
+     "slug": "09-b2-faith-is-the-proximate-and-proportionate-means-of-the",
+     "num": "IX",
+     "title": "Faith is the proximate and proportionate means of the understanding by which the soul may attain to the divine union of love. Proofs from the Holy Scriptures",
+     "heading": 459,
+     "start": 461,
+     "end": 473,
+     "section": 13,
+     "words": 803,
+     "firstWords": "It appears then from what I have written that the understanding, if",
+     "titleBlocks": [
+      460
+     ]
+    },
+    {
+     "slug": "10-b2-the-divisions-of-the-apprehensions-and-acts-of-the",
+     "num": "X",
+     "title": "The divisions of the apprehensions and acts of the understanding",
+     "heading": 474,
+     "start": 476,
+     "end": 477,
+     "section": 13,
+     "words": 268,
+     "firstWords": "IN order to describe specially the gain and the loss which the",
+     "titleBlocks": [
+      475
+     ]
+    },
+    {
+     "slug": "11-b2-of-the-hurt-and-hindrance-resulting-from-apprehensions",
+     "num": "XI",
+     "title": "Of the hurt and hindrance resulting from apprehensions of the understanding supernaturally produced through the instrumentality of the outward senses. How the soul is to be guided under such circumstances",
+     "heading": 478,
+     "start": 480,
+     "end": 499,
+     "section": 13,
+     "words": 2551,
+     "firstWords": "THE first notions, mentioned in the foregoing chapter, are those which relate",
+     "titleBlocks": [
+      479
+     ]
+    },
+    {
+     "slug": "12-b2-of-natural-and-imaginary-apprehensions-their-nature",
+     "num": "XII",
+     "title": "Of natural and imaginary apprehensions. Their nature. They cannot be proportionate means of union. The evil results of not knowing how to detach oneself from them in time",
+     "heading": 500,
+     "start": 502,
+     "end": 516,
+     "section": 14,
+     "words": 1744,
+     "firstWords": "BEFORE discussing the imaginary visions which are wont to be represented supernaturally",
+     "titleBlocks": [
+      501
+     ]
+    },
+    {
+     "slug": "13-b2-the-signs-to-be-observed-by-the-spiritual-man-that-he",
+     "num": "XIII",
+     "title": "The signs to be observed by the spiritual man that he may know when to withdraw the understanding from imaginary forms and discursive meditations",
+     "heading": 517,
+     "start": 519,
+     "end": 525,
+     "section": 14,
+     "words": 869,
+     "firstWords": "To avoid confusion in my teaching, I find it necessary in this",
+     "titleBlocks": [
+      518
+     ]
+    },
+    {
+     "slug": "14-b2-the-fitness-of-these-signs",
+     "num": "XIV",
+     "title": "The fitness of these signs",
+     "heading": 526,
+     "start": 528,
+     "end": 543,
+     "section": 15,
+     "words": 2806,
+     "firstWords": "The necessity of observing them for spiritual progress.",
+     "titleBlocks": [
+      527
+     ]
+    },
+    {
+     "slug": "15-b2-of-the-occasional-necessity-of-meditating-and-exerting",
+     "num": "XV",
+     "title": "Of the occasional necessity of meditating and exerting the natural faculties on the part of those who begin to enter on the contemplative state",
+     "heading": 544,
+     "start": 546,
+     "end": 548,
+     "section": 15,
+     "words": 762,
+     "firstWords": "HERE it may be asked, whether proficients, those whom God has begun",
+     "titleBlocks": [
+      545
+     ]
+    },
+    {
+     "slug": "16-b2-of-imaginary-apprehensions-supernaturally-represented",
+     "num": "XVI",
+     "title": "Of imaginary apprehensions supernaturally represented to the fancy. They cannot be proximate means of union with God",
+     "heading": 549,
+     "start": 551,
+     "end": 570,
+     "section": 15,
+     "words": 2568,
+     "firstWords": "And now having treated of those impressions which the soul receives in",
+     "titleBlocks": [
+      550
+     ]
+    },
+    {
+     "slug": "17-b2-of-the-ends-and-way-of-god-in-communicating-spiritual",
+     "num": "XVII",
+     "title": "Of the ends and way of God in communicating spiritual blessings to the soul through the senses. Answer to the question proposed",
+     "heading": 571,
+     "start": 573,
+     "end": 588,
+     "section": 16,
+     "words": 2162,
+     "firstWords": "I HAVE much to say of the end which God has in",
+     "titleBlocks": [
+      572
+     ]
+    },
+    {
+     "slug": "18-b2-how-souls-are-injured-because-their-spiritual",
+     "num": "XVIII",
+     "title": "How souls are injured because their spiritual directors do not guide them aright amid these visions. How these visions, though from God, become occasions of error",
+     "heading": 589,
+     "start": 591,
+     "end": 599,
+     "section": 16,
+     "words": 1517,
+     "firstWords": "I CANNOT be so concise with respect to visions as I desire,",
+     "titleBlocks": [
+      590
+     ]
+    },
+    {
+     "slug": "19-b2-visions-revelations-and-locutions-though-true-and-from",
+     "num": "XIX",
+     "title": "Visions, revelations, and locutions, though true and from God, may deceive. Proofs from Holy Scriptures",
+     "heading": 600,
+     "start": 602,
+     "end": 627,
+     "section": 17,
+     "words": 3017,
+     "firstWords": "THERE are two reasons why divine locutions and visions prove untrue to",
+     "titleBlocks": [
+      601
+     ]
+    },
+    {
+     "slug": "20-b2-proofs-from-scripture-that-the-divine-locutions-though",
+     "num": "XX",
+     "title": "Proofs from Scripture that the divine locutions, though always true, are not always certain in their causes",
+     "heading": 628,
+     "start": 630,
+     "end": 648,
+     "section": 17,
+     "words": 1584,
+     "firstWords": "It is necessary for me now to show the second reason why",
+     "titleBlocks": [
+      629
+     ]
+    },
+    {
+     "slug": "21-b2-god-is-at-times-displeased-with-certain-prayers-though",
+     "num": "XXI",
+     "title": "God is at times displeased with certain prayers, though He answers them. Illustrations of His anger with such prayers",
+     "heading": 649,
+     "start": 651,
+     "end": 666,
+     "section": 18,
+     "words": 2788,
+     "firstWords": "SOME spiritual persons, as I have said,* persuade themselves—not reflecting on the",
+     "titleBlocks": [
+      650
+     ]
+    },
+    {
+     "slug": "22-b2-it-is-not-lawful-under-the-new-law-as-it-was-under-the",
+     "num": "XXII",
+     "title": "It is not lawful, under the new law, as it was under the old, to enquire of God by supernatural ways. This doctrine profitable for the understanding of the mysteries of our holy faith. Proofs from St. Paul",
+     "heading": 667,
+     "start": 669,
+     "end": 692,
+     "section": 19,
+     "words": 3949,
+     "firstWords": "DOUBTS spring up before us, and hinder us from advancing as rapidly",
+     "titleBlocks": [
+      668
+     ]
+    },
+    {
+     "slug": "23-b2-of-the-purely-spiritual-apprehensions-of-the",
+     "num": "XXIII",
+     "title": "Of the purely spiritual apprehensions of the understanding",
+     "heading": 693,
+     "start": 695,
+     "end": 699,
+     "section": 19,
+     "words": 735,
+     "firstWords": "I HAVE been somewhat concise in the discussion of those intellectual apprehensions",
+     "titleBlocks": [
+      694
+     ]
+    },
+    {
+     "slug": "24-b2-of-the-two-kinds-of-spiritual-visions-which-come-by",
+     "num": "XXIV",
+     "title": "Of the two kinds of spiritual visions which come by the supernatural way",
+     "heading": 700,
+     "start": 702,
+     "end": 712,
+     "section": 20,
+     "words": 1586,
+     "firstWords": "I say, then, speaking directly of the spiritual visions, independent of any",
+     "titleBlocks": [
+      701
+     ]
+    },
+    {
+     "slug": "25-b2-of-revelations-their-nature-and-division",
+     "num": "XXV",
+     "title": "Of revelations: their nature and division",
+     "heading": 713,
+     "start": 715,
+     "end": 716,
+     "section": 20,
+     "words": 233,
+     "firstWords": "I HAVE now to speak, in the order laid down, of the",
+     "titleBlocks": [
+      714
+     ]
+    },
+    {
+     "slug": "26-b2-chapter-xxvi",
+     "num": "XXVI",
+     "title": "Chapter Xxvi",
+     "heading": 717,
+     "start": 718,
+     "end": 744,
+     "section": 20,
+     "words": 3117,
+     "firstWords": "The knowledge of pure truths. Two kinds thereof. The conduct of the"
+    },
+    {
+     "slug": "27-b2-of-the-second-kind-of-revelations-the-disclosure-of",
+     "num": "XXVII",
+     "title": "Of the second kind of revelations, the disclosure of secrets and hidden mysteries. How they may subserve and hinder the divine union. Of the many delusions of the devil incident to them",
+     "heading": 745,
+     "start": 747,
+     "end": 756,
+     "section": 21,
+     "words": 1087,
+     "firstWords": "I EXPLAINED the second kind of revelations to be the manifestation of",
+     "titleBlocks": [
+      746
+     ]
+    },
+    {
+     "slug": "28-b2-of-the-interior-locutions-which-occur-supernaturally",
+     "num": "XXVIII",
+     "title": "Of the interior locutions which occur supernaturally. Their different kinds",
+     "heading": 757,
+     "start": 759,
+     "end": 761,
+     "section": 21,
+     "words": 350,
+     "firstWords": "It is necessary for the reader to keep in mind continually the",
+     "titleBlocks": [
+      758
+     ]
+    },
+    {
+     "slug": "29-b2-of-the-first-kind-of-words-formed-by-the-mind-self",
+     "num": "XXIX",
+     "title": "Of the first kind of words formed by the mind self-recollected The causes of them. The advantages and disadvantages of them",
+     "heading": 762,
+     "start": 764,
+     "end": 777,
+     "section": 21,
+     "words": 2085,
+     "firstWords": "At all times when successive words take place, it is when the",
+     "titleBlocks": [
+      763
+     ]
+    },
+    {
+     "slug": "30-b2-of-interior-words-formally-wrought-in-a-supernatural",
+     "num": "XXX",
+     "title": "Of interior words formally wrought in a supernatural way. Of the dangers incident thereto; and a necessary caution against delusions",
+     "heading": 778,
+     "start": 780,
+     "end": 785,
+     "section": 22,
+     "words": 1073,
+     "firstWords": "THE second kind of interior locutions are formal words, uttered in the",
+     "titleBlocks": [
+      779
+     ]
+    },
+    {
+     "slug": "31-b2-of-the-interior-substantial-locutions-the-difference",
+     "num": "XXXI",
+     "title": "Of the interior substantial locutions: the difference between them and the formal. The profitableness of them. The resignation and reverence of the soul in respect of them",
+     "heading": 786,
+     "start": 788,
+     "end": 798,
+     "section": 22,
+     "words": 692,
+     "firstWords": "THE third kind of interior locutions are the substantial words. Though these",
+     "titleBlocks": [
+      787
+     ]
+    },
+    {
+     "slug": "32-b2-of-intellectual-apprehensions-resulting-from-the",
+     "num": "XXXII",
+     "title": "Of intellectual apprehensions resulting from the interior impressions supernaturally effected. The sources of them. The conduct to be observed by the soul, so that these apprehensions shall not hinder it on the way of union",
+     "heading": 799,
+     "start": 801,
+     "end": 816,
+     "section": 22,
+     "words": 1529,
+     "firstWords": "It remains for me now to discuss the fourth and last kind",
+     "titleBlocks": [
+      800
+     ]
+    },
+    {
+     "slug": "01-b3-of-the-natural-apprehensions-of-the-memory-which-is-to",
+     "num": "I",
+     "title": "Of the natural apprehensions of the memory: which is to be emptied of them, that the soul, according to that faculty, may be united with God",
+     "group": "Book III: The Purgation and Active Night of the Memory and the Will",
+     "heading": 817,
+     "start": 819,
+     "end": 843,
+     "section": 23,
+     "words": 2452,
+     "firstWords": "It is necessary to keep in mind the special object of each",
+     "titleBlocks": [
+      818
+     ]
+    },
+    {
+     "slug": "02-b3-three-kinds-of-evils-to-which-the-soul-is-liable-when",
+     "num": "II",
+     "title": "Three kinds of evils to which the soul is liable, when not in darkness, with respect to the knowledge and reflections of the memory. Explanation of the first",
+     "heading": 844,
+     "start": 846,
+     "end": 852,
+     "section": 24,
+     "words": 950,
+     "firstWords": "THE spiritual man is subject to three evils and inconveniences, if he",
+     "titleBlocks": [
+      845
+     ]
+    },
+    {
+     "slug": "03-b3-of-the-second-evil-coming-from-the-evil-spirit-through",
+     "num": "III",
+     "title": "Of the second evil, coming from the evil spirit through the natural apprehensions of the memory",
+     "heading": 853,
+     "start": 855,
+     "end": 856,
+     "section": 24,
+     "words": 352,
+     "firstWords": "THE second positive evil, to which the soul is liable from the",
+     "titleBlocks": [
+      854
+     ]
+    },
+    {
+     "slug": "04-b3-of-the-third-evil-proceeding-from-the-distinct-natural",
+     "num": "IV",
+     "title": "Of the third evil, proceeding from the distinct natural knowledge of the memory",
+     "heading": 857,
+     "start": 859,
+     "end": 863,
+     "section": 24,
+     "words": 429,
+     "firstWords": "THE third evil, to which the soul is liable from the natural",
+     "titleBlocks": [
+      858
+     ]
+    },
+    {
+     "slug": "05-b3-the-profitableness-of-forgetfulness-and-emptiness-with",
+     "num": "V",
+     "title": "The profitableness of forgetfulness, and emptiness with regard to all thoughts and knowledge, which naturally occur to the memory",
+     "heading": 864,
+     "start": 866,
+     "end": 874,
+     "section": 24,
+     "words": 585,
+     "firstWords": "THE evils which flow into the soul, through the apprehensions of the",
+     "titleBlocks": [
+      865
+     ]
+    },
+    {
+     "slug": "06-b3-of-the-second-kind-of-apprehensions-the-imaginary-and",
+     "num": "VI",
+     "title": "Of the second kind of apprehensions: the imaginary and supernatural",
+     "heading": 875,
+     "start": 877,
+     "end": 881,
+     "section": 25,
+     "words": 465,
+     "firstWords": "THOUGH, while treating of the first kind of natural apprehensions, I also",
+     "titleBlocks": [
+      876
+     ]
+    },
+    {
+     "slug": "07-b3-the-evils-inflicted-on-the-soul-by-the-knowledge-of",
+     "num": "VII",
+     "title": "The evils inflicted on the soul by the knowledge of supernatural things if reflected upon. Their number",
+     "heading": 882,
+     "start": 884,
+     "end": 893,
+     "section": 25,
+     "words": 549,
+     "firstWords": "THE spiritual man exposes himself to five kinds of evils, if he",
+     "titleBlocks": [
+      883
+     ]
+    },
+    {
+     "slug": "08-b3-of-the-second-evil-the-danger-of-self-conceit-and",
+     "num": "VIII",
+     "title": "Of the second evil: the danger of self-conceit and presumption",
+     "heading": 894,
+     "start": 896,
+     "end": 899,
+     "section": 25,
+     "words": 589,
+     "firstWords": "THESE supernatural apprehensions of the memory, if attended to, or regarded at",
+     "titleBlocks": [
+      895
+     ]
+    },
+    {
+     "slug": "09-b3-of-the-third-evil-the-work-of-the-devil-through-the",
+     "num": "IX",
+     "title": "Of the third evil: the work of the devil through the imaginary apprehensions of the memory",
+     "heading": 900,
+     "start": 902,
+     "end": 905,
+     "section": 25,
+     "words": 499,
+     "firstWords": "FROM what I have already written, we may gather and learn how",
+     "titleBlocks": [
+      901
+     ]
+    },
+    {
+     "slug": "10-b3-of-the-fourth-evil-of-the-distinct-supernatural",
+     "num": "X",
+     "title": "Of the fourth evil of the distinct supernatural apprehensions of the memory: the impediment to union",
+     "heading": 906,
+     "start": 908,
+     "end": 908,
+     "section": 25,
+     "words": 170,
+     "firstWords": "THERE is not much to be said here about the fourth evil,",
+     "titleBlocks": [
+      907
+     ]
+    },
+    {
+     "slug": "11-b3-of-the-fifth-evil-resulting-from-the-imaginary",
+     "num": "XI",
+     "title": "Of the fifth evil, resulting from the imaginary supernatural apprehensions: low and unseemly views of God",
+     "heading": 909,
+     "start": 911,
+     "end": 919,
+     "section": 25,
+     "words": 618,
+     "firstWords": "THE fifth evil is no less hurtful to the soul. It flows",
+     "titleBlocks": [
+      910
+     ]
+    },
+    {
+     "slug": "12-b3-the-benefits-of-withdrawing-the-soul-from-the",
+     "num": "XII",
+     "title": "The benefits of withdrawing the soul from the apprehensions of the imagination. Answer to an objection. The difference between the natural and supernatural imaginary apprehensions",
+     "heading": 920,
+     "start": 922,
+     "end": 933,
+     "section": 26,
+     "words": 2039,
+     "firstWords": "THE benefits that result from emptying the imaginative faculty of these imaginary",
+     "titleBlocks": [
+      921
+     ]
+    },
+    {
+     "slug": "13-b3-of-spiritual-knowledge-as-it-relates-to-memory",
+     "num": "XIII",
+     "title": "Of spiritual knowledge as it relates to memory",
+     "heading": 934,
+     "start": 936,
+     "end": 937,
+     "section": 26,
+     "words": 416,
+     "firstWords": "THE third kind of apprehensions of the memory is spiritual knowledge: not",
+     "titleBlocks": [
+      935
+     ]
+    },
+    {
+     "slug": "14-b3-general-directions-for-the-guidance-of-the-spiritual",
+     "num": "XIV",
+     "title": "General directions for the guidance of the spiritual man in relation to the memory",
+     "heading": 938,
+     "start": 940,
+     "end": 943,
+     "section": 26,
+     "words": 652,
+     "firstWords": "To conclude, then, this subject of the memory, it may be as",
+     "titleBlocks": [
+      939
+     ]
+    },
+    {
+     "slug": "15-b3-of-the-dark-night-of-the-will-proofs-from-deuteronomy",
+     "num": "XV",
+     "title": "Of the dark night of the will. Proofs from Deuteronomy and the Psalms. Division of the affections of the will",
+     "heading": 944,
+     "start": 946,
+     "end": 958,
+     "section": 26,
+     "words": 996,
+     "firstWords": "WE have done nothing by the purification of the understanding towards grounding",
+     "titleBlocks": [
+      945
+     ]
+    },
+    {
+     "slug": "16-b3-of-the-first-affection-of-the-will-what-joy-is-its",
+     "num": "XVI",
+     "title": "Of the first affection of the will. What joy is. Its diverse sources",
+     "heading": 959,
+     "start": 961,
+     "end": 963,
+     "section": 27,
+     "words": 350,
+     "firstWords": "THE first of the passions of the soul and of the affections",
+     "titleBlocks": [
+      960
+     ]
+    },
+    {
+     "slug": "17-b3-of-joy-in-temporal-goods-how-it-is-to-be-directed",
+     "num": "XVII",
+     "title": "Of joy in temporal goods. How it is to be directed",
+     "heading": 964,
+     "start": 966,
+     "end": 983,
+     "section": 27,
+     "words": 1322,
+     "firstWords": "THE first source of joy I mentioned is temporal good; by which",
+     "titleBlocks": [
+      965
+     ]
+    },
+    {
+     "slug": "18-b3-chapter-xviii",
+     "num": "XVIII",
+     "title": "Chapter Xviii",
+     "heading": 984,
+     "start": 985,
+     "end": 1008,
+     "section": 28,
+     "words": 1869,
+     "firstWords": "[Note: || I Cor. vii. 27.]"
+    },
+    {
+     "slug": "19-b3-the-benefits-resulting-from-withdrawing-our-joy-from",
+     "num": "XIX",
+     "title": "The benefits resulting from withdrawing our joy from temporal things",
+     "heading": 1009,
+     "start": 1011,
+     "end": 1019,
+     "section": 28,
+     "words": 1058,
+     "firstWords": "THE spiritual man, then, must be very careful of the beginnings of",
+     "titleBlocks": [
+      1010
+     ]
+    },
+    {
+     "slug": "20-b3-the-joy-of-the-will-in-natural-goods-is-vanity-how-to",
+     "num": "XX",
+     "title": "The joy of the will in natural goods is vanity. How to direct the will to God therein",
+     "heading": 1020,
+     "start": 1022,
+     "end": 1026,
+     "section": 29,
+     "words": 528,
+     "firstWords": "By natural goods I mean beauty, grace, comeliness, bodily constitution, and all",
+     "titleBlocks": [
+      1021
+     ]
+    },
+    {
+     "slug": "21-b3-the-evils-of-the-wills-rejoicing-in-natural-goods",
+     "num": "XXI",
+     "title": "The evils of the will's rejoicing in natural goods",
+     "heading": 1027,
+     "start": 1029,
+     "end": 1045,
+     "section": 29,
+     "words": 1363,
+     "firstWords": "Though many of these evils and benefits, which I describe under these",
+     "titleBlocks": [
+      1028
+     ]
+    },
+    {
+     "slug": "22-b3-the-benefits-of-not-rejoicing-in-natural-goods",
+     "num": "XXII",
+     "title": "The benefits of not rejoicing in natural goods",
+     "heading": 1046,
+     "start": 1048,
+     "end": 1054,
+     "section": 29,
+     "words": 634,
+     "firstWords": "MANY are the benefits which the soul reaps when it withdraws the",
+     "titleBlocks": [
+      1047
+     ]
+    },
+    {
+     "slug": "23-b3-of-the-third-kind-sensible-goods-their-nature-and",
+     "num": "XXIII",
+     "title": "Of the third kind, sensible goods. Their nature and varieties. The regulation of the will with respect to them",
+     "heading": 1055,
+     "start": 1057,
+     "end": 1063,
+     "section": 30,
+     "words": 1052,
+     "firstWords": "I HAVE now to speak of joy in sensible goods, wherein the",
+     "titleBlocks": [
+      1056
+     ]
+    },
+    {
+     "slug": "24-b3-the-evils-which-befall-the-soul-when-the-will-has-joy",
+     "num": "XXIV",
+     "title": "The evils which befall the soul when the will has joy in sensible goods",
+     "heading": 1064,
+     "start": 1066,
+     "end": 1073,
+     "section": 30,
+     "words": 605,
+     "firstWords": "In the first place, if the soul does not quench the joy",
+     "titleBlocks": [
+      1065
+     ]
+    },
+    {
+     "slug": "25-b3-the-spiritual-and-temporal-benefits-of-self-denial-in",
+     "num": "XXV",
+     "title": "The spiritual and temporal benefits of self-denial in the joy in sensible things",
+     "heading": 1074,
+     "start": 1076,
+     "end": 1089,
+     "section": 30,
+     "words": 1113,
+     "firstWords": "MARVELLOUS benefits result from self-denial in the joy which sensible goods supply;",
+     "titleBlocks": [
+      1075
+     ]
+    },
+    {
+     "slug": "26-b3-the-fourth-kind-of-goods-moral-goods-how-the-will-may",
+     "num": "XXVI",
+     "title": "The fourth kind of goods: moral goods. How the will may lawfully rejoice in them",
+     "heading": 1090,
+     "start": 1092,
+     "end": 1097,
+     "section": 31,
+     "words": 1081,
+     "firstWords": "THE fourth kind of goods in which the will rejoices are moral",
+     "titleBlocks": [
+      1091
+     ]
+    },
+    {
+     "slug": "27-b3-seven-evils-to-which-men-are-liable-if-the-will",
+     "num": "XXVII",
+     "title": "Seven evils to which men are liable if the will rejoices in moral goods",
+     "heading": 1098,
+     "start": 1100,
+     "end": 1115,
+     "section": 31,
+     "words": 1459,
+     "firstWords": "THE principal evils to which men become exposed through the rejoicing of",
+     "titleBlocks": [
+      1099
+     ]
+    },
+    {
+     "slug": "28-b3-the-benefits-of-repressing-all-joy-in-moral-goods",
+     "num": "XXVIII",
+     "title": "The benefits of repressing all joy in moral goods",
+     "heading": 1116,
+     "start": 1118,
+     "end": 1124,
+     "section": 31,
+     "words": 590,
+     "firstWords": "VERY great benefits result to the soul, provided the will is restrained",
+     "titleBlocks": [
+      1117
+     ]
+    },
+    {
+     "slug": "29-b3-the-fifth-kind-of-goods-in-which-the-will-has-joy-the",
+     "num": "XXIX",
+     "title": "The fifth kind of goods, in which the will has joy; the supernatural. Their nature, and the difference between them and spiritual goods. How joy in them is to be directed unto God",
+     "heading": 1125,
+     "start": 1127,
+     "end": 1133,
+     "section": 32,
+     "words": 833,
+     "firstWords": "I HAVE now to speak of the fifth kind of goods in",
+     "titleBlocks": [
+      1126
+     ]
+    },
+    {
+     "slug": "30-b3-the-evils-resulting-from-the-wills-rejoicing-in-this",
+     "num": "XXX",
+     "title": "The evils resulting from the will's rejoicing in this kind of goods",
+     "heading": 1134,
+     "start": 1136,
+     "end": 1153,
+     "section": 32,
+     "words": 1584,
+     "firstWords": "HE who rejoices in supernatural goods falls, in my opinion, into three",
+     "titleBlocks": [
+      1135
+     ]
+    },
+    {
+     "slug": "31-b3-chapter-xxxi",
+     "num": "XXXI",
+     "title": "Chapter Xxxi",
+     "heading": 1154,
+     "start": 1155,
+     "end": 1162,
+     "section": 32,
+     "words": 544,
+     "firstWords": "[Note: || St. Luke xxiv. 15, 26.]"
+    },
+    {
+     "slug": "32-b3-the-sixth-kind-of-goods-in-which-the-will-rejoices",
+     "num": "XXXII",
+     "title": "The sixth kind of goods in which the will rejoices. Their nature. The first division of them",
+     "heading": 1163,
+     "start": 1165,
+     "end": 1171,
+     "section": 33,
+     "words": 385,
+     "firstWords": "THE chief object of my book being the guiding of the spirit",
+     "titleBlocks": [
+      1164
+     ]
+    },
+    {
+     "slug": "33-b3-of-the-spiritual-goods-distinctly-cognisable-by-the",
+     "num": "XXXIII",
+     "title": "Of the spiritual goods distinctly cognisable by the understanding and the memory. The conduct of the will with respect to joy in them",
+     "heading": 1172,
+     "start": 1174,
+     "end": 1178,
+     "section": 33,
+     "words": 235,
+     "firstWords": "My labour would be great here if I had now to treat",
+     "titleBlocks": [
+      1173
+     ]
+    },
+    {
+     "slug": "34-b3-of-the-sweet-spiritual-goods-which-distinctly-affect",
+     "num": "XXXIV",
+     "title": "Of the sweet spiritual goods which distinctly affect the will. Their diversities",
+     "heading": 1179,
+     "start": 1181,
+     "end": 1187,
+     "section": 33,
+     "words": 1273,
+     "firstWords": "EVERYTHING that furnishes a distinct joy to the will may be classed",
+     "titleBlocks": [
+      1180
+     ]
+    },
+    {
+     "slug": "35-b3-the-subject-continued-the-ignorance-of-some-people-in",
+     "num": "XXXV",
+     "title": "The subject continued. The ignorance of some people in the matter of images",
+     "heading": 1188,
+     "start": 1190,
+     "end": 1194,
+     "section": 33,
+     "words": 769,
+     "firstWords": "I HAVE much to say of the ignorance of some people with",
+     "titleBlocks": [
+      1189
+     ]
+    },
+    {
+     "slug": "36-b3-how-the-joy-of-the-will-in-sacred-images-is-to-be",
+     "num": "XXXVI",
+     "title": "How the joy of the will in sacred images is to be referred to God, so that there shall be no hindrance in it, or occasions of error",
+     "heading": 1195,
+     "start": 1197,
+     "end": 1199,
+     "section": 34,
+     "words": 585,
+     "firstWords": "As images are very profitable, in that they put us in mind",
+     "titleBlocks": [
+      1196
+     ]
+    },
+    {
+     "slug": "37-b3-motive-goods-continued-oratories-and-places-of-prayer",
+     "num": "XXXVII",
+     "title": "Motive goods continued. Oratories and places of prayer",
+     "heading": 1200,
+     "start": 1202,
+     "end": 1216,
+     "section": 34,
+     "words": 1076,
+     "firstWords": "I THINK I have now explained how the spiritual man may fall",
+     "titleBlocks": [
+      1201
+     ]
+    },
+    {
+     "slug": "38-b3-the-right-use-of-churches-and-oratories-how-the-soul",
+     "num": "XXXVIII",
+     "title": "The right use of churches and oratories. How the soul is to be directed through them unto God",
+     "heading": 1217,
+     "start": 1219,
+     "end": 1221,
+     "section": 34,
+     "words": 629,
+     "firstWords": "As to the guidance of the soul onwards to God through this",
+     "titleBlocks": [
+      1218
+     ]
+    },
+    {
+     "slug": "39-b3-continuation-of-the-same-subject",
+     "num": "XXXIX",
+     "title": "Continuation of the same subject",
+     "heading": 1222,
+     "start": 1224,
+     "end": 1226,
+     "section": 34,
+     "words": 332,
+     "firstWords": "THE reason, then, why some spiritual persons are never able to enter",
+     "titleBlocks": [
+      1223
+     ]
+    },
+    {
+     "slug": "40-b3-of-some-evils-to-which-men-are-liable-who-indulge-in",
+     "num": "XL",
+     "title": "Of some evils to which men are liable who indulge in the sensible sweetness which results from objects and places of devotion",
+     "heading": 1227,
+     "start": 1229,
+     "end": 1231,
+     "section": 35,
+     "words": 285,
+     "firstWords": "THE spiritual man is subject to many evils, if he will walk",
+     "titleBlocks": [
+      1228
+     ]
+    },
+    {
+     "slug": "41-b3-of-the-three-kinds-of-devotional-places-how-the-will",
+     "num": "XLI",
+     "title": "Of the three kinds of devotional places. How the will is to regulate itself in the matter",
+     "heading": 1232,
+     "start": 1234,
+     "end": 1244,
+     "section": 35,
+     "words": 936,
+     "firstWords": "THERE are three kinds of places by means of which God is",
+     "titleBlocks": [
+      1233
+     ]
+    },
+    {
+     "slug": "42-b3-chapter-xlii",
+     "num": "XLII",
+     "title": "Chapter Xlii",
+     "heading": 1245,
+     "start": 1246,
+     "end": 1250,
+     "section": 35,
+     "words": 514,
+     "firstWords": "[Note: § Exod. xxiv. 12. || Genes. xxii. 2. ¶ 3 Kings"
+    },
+    {
+     "slug": "43-b3-how-the-joy-and-strength-of-the-will-is-to-be-directed",
+     "num": "XLIII",
+     "title": "How the joy and strength of the will is to be directed to God in these devotions",
+     "heading": 1251,
+     "start": 1253,
+     "end": 1269,
+     "section": 35,
+     "words": 1220,
+     "firstWords": "LET such people then know that the more they rely on their",
+     "titleBlocks": [
+      1252
+     ]
+    },
+    {
+     "slug": "44-b3-of-the-second-kind-of-distinct-goods-in-which-the-will",
+     "num": "XLIV",
+     "title": "Of the second kind of distinct goods in which the will vainly rejoices",
+     "heading": 1270,
+     "start": 1272,
+     "end": 1282,
+     "section": 36,
+     "words": 914,
+     "firstWords": "THE second kind of distinct sweet goods in which the will vainly",
+     "titleBlocks": [
+      1271
      ]
     }
    ],
    "structure": {
-    "sha256": "1a4beb33eabe4a75979e1ef405ec30f5ebe8260461d3eef88750c6146ea72d5c",
-    "source": "data/structured/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.json",
+    "sha256": "4175022afc305615e80a13066eeac23c6deb5545ed28a26d79768acd5d693325",
+    "source": "data/structured/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.json",
     "roles": [
      [
-      163,
+      154,
       "chapter"
-     ],
-     [
-      164,
-      "heading"
-     ],
-     [
-      165,
-      "heading"
-     ],
-     [
-      166,
-      "heading"
-     ],
-     [
-      167,
-      "heading"
      ],
      [
       168,
-      "heading"
-     ],
-     [
-      346,
       "chapter"
      ],
      [
-      347,
+      169,
       "heading"
      ],
      [
-      348,
-      "heading"
-     ],
-     [
-      815,
+      176,
       "chapter"
      ],
      [
-      816,
+      177,
+      "heading"
+     ],
+     [
+      184,
+      "chapter"
+     ],
+     [
+      185,
+      "heading"
+     ],
+     [
+      190,
+      "chapter"
+     ],
+     [
+      191,
+      "heading"
+     ],
+     [
+      206,
+      "chapter"
+     ],
+     [
+      207,
+      "heading"
+     ],
+     [
+      222,
+      "chapter"
+     ],
+     [
+      223,
+      "heading"
+     ],
+     [
+      240,
+      "chapter"
+     ],
+     [
+      241,
+      "heading"
+     ],
+     [
+      251,
+      "chapter"
+     ],
+     [
+      252,
+      "heading"
+     ],
+     [
+      263,
+      "chapter"
+     ],
+     [
+      264,
+      "heading"
+     ],
+     [
+      273,
+      "chapter"
+     ],
+     [
+      274,
+      "heading"
+     ],
+     [
+      287,
+      "chapter"
+     ],
+     [
+      288,
+      "heading"
+     ],
+     [
+      308,
+      "chapter"
+     ],
+     [
+      309,
+      "heading"
+     ],
+     [
+      317,
+      "chapter"
+     ],
+     [
+      318,
+      "heading"
+     ],
+     [
+      352,
+      "chapter"
+     ],
+     [
+      353,
+      "heading"
+     ],
+     [
+      357,
+      "chapter"
+     ],
+     [
+      358,
+      "heading"
+     ],
+     [
+      361,
+      "heading"
+     ],
+     [
+      362,
+      "heading"
+     ],
+     [
+      363,
+      "chapter"
+     ],
+     [
+      364,
+      "heading"
+     ],
+     [
+      365,
+      "heading"
+     ],
+     [
+      373,
+      "chapter"
+     ],
+     [
+      374,
+      "heading"
+     ],
+     [
+      379,
+      "chapter"
+     ],
+     [
+      380,
+      "heading"
+     ],
+     [
+      389,
+      "chapter"
+     ],
+     [
+      390,
+      "heading"
+     ],
+     [
+      400,
+      "chapter"
+     ],
+     [
+      401,
+      "heading"
+     ],
+     [
+      411,
+      "chapter"
+     ],
+     [
+      412,
+      "heading"
+     ],
+     [
+      426,
+      "chapter"
+     ],
+     [
+      427,
+      "heading"
+     ],
+     [
+      446,
+      "chapter"
+     ],
+     [
+      447,
+      "heading"
+     ],
+     [
+      459,
+      "chapter"
+     ],
+     [
+      460,
+      "heading"
+     ],
+     [
+      474,
+      "chapter"
+     ],
+     [
+      475,
+      "heading"
+     ],
+     [
+      478,
+      "chapter"
+     ],
+     [
+      479,
+      "heading"
+     ],
+     [
+      500,
+      "chapter"
+     ],
+     [
+      501,
+      "heading"
+     ],
+     [
+      517,
+      "chapter"
+     ],
+     [
+      518,
+      "heading"
+     ],
+     [
+      526,
+      "chapter"
+     ],
+     [
+      527,
+      "heading"
+     ],
+     [
+      544,
+      "chapter"
+     ],
+     [
+      545,
+      "heading"
+     ],
+     [
+      549,
+      "chapter"
+     ],
+     [
+      550,
+      "heading"
+     ],
+     [
+      571,
+      "chapter"
+     ],
+     [
+      572,
+      "heading"
+     ],
+     [
+      589,
+      "chapter"
+     ],
+     [
+      590,
+      "heading"
+     ],
+     [
+      600,
+      "chapter"
+     ],
+     [
+      601,
+      "heading"
+     ],
+     [
+      628,
+      "chapter"
+     ],
+     [
+      629,
+      "heading"
+     ],
+     [
+      649,
+      "chapter"
+     ],
+     [
+      650,
+      "heading"
+     ],
+     [
+      667,
+      "chapter"
+     ],
+     [
+      668,
+      "heading"
+     ],
+     [
+      693,
+      "chapter"
+     ],
+     [
+      694,
+      "heading"
+     ],
+     [
+      700,
+      "chapter"
+     ],
+     [
+      701,
+      "heading"
+     ],
+     [
+      713,
+      "chapter"
+     ],
+     [
+      714,
+      "heading"
+     ],
+     [
+      717,
+      "chapter"
+     ],
+     [
+      745,
+      "chapter"
+     ],
+     [
+      746,
+      "heading"
+     ],
+     [
+      757,
+      "chapter"
+     ],
+     [
+      758,
+      "heading"
+     ],
+     [
+      762,
+      "chapter"
+     ],
+     [
+      763,
+      "heading"
+     ],
+     [
+      778,
+      "chapter"
+     ],
+     [
+      779,
+      "heading"
+     ],
+     [
+      786,
+      "chapter"
+     ],
+     [
+      787,
+      "heading"
+     ],
+     [
+      799,
+      "chapter"
+     ],
+     [
+      800,
       "heading"
      ],
      [
       817,
+      "chapter"
+     ],
+     [
+      818,
+      "heading"
+     ],
+     [
+      844,
+      "chapter"
+     ],
+     [
+      845,
+      "heading"
+     ],
+     [
+      853,
+      "chapter"
+     ],
+     [
+      854,
+      "heading"
+     ],
+     [
+      857,
+      "chapter"
+     ],
+     [
+      858,
+      "heading"
+     ],
+     [
+      864,
+      "chapter"
+     ],
+     [
+      865,
+      "heading"
+     ],
+     [
+      875,
+      "chapter"
+     ],
+     [
+      876,
+      "heading"
+     ],
+     [
+      882,
+      "chapter"
+     ],
+     [
+      883,
+      "heading"
+     ],
+     [
+      894,
+      "chapter"
+     ],
+     [
+      895,
+      "heading"
+     ],
+     [
+      900,
+      "chapter"
+     ],
+     [
+      901,
+      "heading"
+     ],
+     [
+      906,
+      "chapter"
+     ],
+     [
+      907,
+      "heading"
+     ],
+     [
+      909,
+      "chapter"
+     ],
+     [
+      910,
+      "heading"
+     ],
+     [
+      920,
+      "chapter"
+     ],
+     [
+      921,
+      "heading"
+     ],
+     [
+      934,
+      "chapter"
+     ],
+     [
+      935,
+      "heading"
+     ],
+     [
+      938,
+      "chapter"
+     ],
+     [
+      939,
+      "heading"
+     ],
+     [
+      944,
+      "chapter"
+     ],
+     [
+      945,
+      "heading"
+     ],
+     [
+      959,
+      "chapter"
+     ],
+     [
+      960,
+      "heading"
+     ],
+     [
+      964,
+      "chapter"
+     ],
+     [
+      965,
+      "heading"
+     ],
+     [
+      984,
+      "chapter"
+     ],
+     [
+      1009,
+      "chapter"
+     ],
+     [
+      1010,
+      "heading"
+     ],
+     [
+      1020,
+      "chapter"
+     ],
+     [
+      1021,
+      "heading"
+     ],
+     [
+      1027,
+      "chapter"
+     ],
+     [
+      1028,
+      "heading"
+     ],
+     [
+      1046,
+      "chapter"
+     ],
+     [
+      1047,
+      "heading"
+     ],
+     [
+      1055,
+      "chapter"
+     ],
+     [
+      1056,
+      "heading"
+     ],
+     [
+      1064,
+      "chapter"
+     ],
+     [
+      1065,
+      "heading"
+     ],
+     [
+      1074,
+      "chapter"
+     ],
+     [
+      1075,
+      "heading"
+     ],
+     [
+      1090,
+      "chapter"
+     ],
+     [
+      1091,
+      "heading"
+     ],
+     [
+      1098,
+      "chapter"
+     ],
+     [
+      1099,
+      "heading"
+     ],
+     [
+      1116,
+      "chapter"
+     ],
+     [
+      1117,
+      "heading"
+     ],
+     [
+      1125,
+      "chapter"
+     ],
+     [
+      1126,
+      "heading"
+     ],
+     [
+      1134,
+      "chapter"
+     ],
+     [
+      1135,
+      "heading"
+     ],
+     [
+      1154,
+      "chapter"
+     ],
+     [
+      1163,
+      "chapter"
+     ],
+     [
+      1164,
+      "heading"
+     ],
+     [
+      1172,
+      "chapter"
+     ],
+     [
+      1173,
+      "heading"
+     ],
+     [
+      1179,
+      "chapter"
+     ],
+     [
+      1180,
+      "heading"
+     ],
+     [
+      1188,
+      "chapter"
+     ],
+     [
+      1189,
+      "heading"
+     ],
+     [
+      1195,
+      "chapter"
+     ],
+     [
+      1196,
+      "heading"
+     ],
+     [
+      1200,
+      "chapter"
+     ],
+     [
+      1201,
+      "heading"
+     ],
+     [
+      1217,
+      "chapter"
+     ],
+     [
+      1218,
+      "heading"
+     ],
+     [
+      1222,
+      "chapter"
+     ],
+     [
+      1223,
+      "heading"
+     ],
+     [
+      1227,
+      "chapter"
+     ],
+     [
+      1228,
+      "heading"
+     ],
+     [
+      1232,
+      "chapter"
+     ],
+     [
+      1233,
+      "heading"
+     ],
+     [
+      1245,
+      "chapter"
+     ],
+     [
+      1251,
+      "chapter"
+     ],
+     [
+      1252,
+      "heading"
+     ],
+     [
+      1270,
+      "chapter"
+     ],
+     [
+      1271,
       "heading"
      ]
     ],
@@ -57475,64 +59388,892 @@
   "dark-night-of-the-soul": {
    "partD": {
     "about": "Internet Archive scan transcription of David Lewis's translation (London: Thomas Baker, 1908). The two books, each headed as the book prints it. The introductory essay stays in the reader. No words were changed.",
-    "words": 44830,
-    "minutes": 195
+    "words": 43350,
+    "minutes": 188
    },
-   "edition": "ia-darknightofsoul00sain",
+   "edition": "ia-darknightofsoul00sain-ne",
    "kind": "ch",
    "editionLine": "",
-   "noun": "Book",
-   "nouns": "Books",
-   "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
-   "blocks": 616,
+   "noun": "Chapter",
+   "nouns": "Chapters",
+   "sha256": "e34ae6f453272722fd8311825b904514e69500abe2d42adb4cdc05100c57aa85",
+   "blocks": 759,
    "items": [
     {
-     "slug": "01-of-the-night-of-sense",
+     "slug": "01-b1-begins-with-the-first-stanza-and-treats-of-the",
      "num": "I",
-     "title": "Of the Night of Sense",
-     "heading": 99,
-     "start": 101,
-     "end": 273,
-     "section": 2,
-     "words": 15670,
-     "firstWords": "In a dark night, With anxious love inflamed, O, happy lot!",
+     "title": "Begins with the first stanza and treats of the imperfections of beginners",
+     "group": "Book I",
+     "heading": 155,
+     "start": 157,
+     "end": 163,
+     "section": 4,
+     "words": 622,
+     "firstWords": "In a dark night.",
      "titleBlocks": [
-      100
+      156
      ]
     },
     {
-     "slug": "02-of-the-night-of-the-spirit",
+     "slug": "02-b1-of-some-spiritual-imperfections-to-which-beginners-are",
      "num": "II",
-     "title": "Of the Night of the Spirit",
-     "heading": 274,
-     "start": 276,
-     "end": 613,
-     "section": 7,
-     "words": 29160,
-     "firstWords": "The Second Night; that of the spirit. When it begins.",
+     "title": "Of some spiritual imperfections to which beginners are liable in the matter of pride",
+     "heading": 164,
+     "start": 166,
+     "end": 183,
+     "section": 4,
+     "words": 1433,
+     "firstWords": "WHEN beginners become aware of their own fervour and diligence in their",
      "titleBlocks": [
-      275
+      165
+     ]
+    },
+    {
+     "slug": "03-b1-of-the-imperfections-into-which-some-beginners-are",
+     "num": "III",
+     "title": "Of the imperfections into which some beginners are wont to fall, in the matter of the second capital sin, which is avarice, in the spiritual sense",
+     "heading": 184,
+     "start": 186,
+     "end": 191,
+     "section": 5,
+     "words": 624,
+     "firstWords": "MANY a beginner also falls at times into great spiritual avarice. Scarcely",
+     "titleBlocks": [
+      185
+     ]
+    },
+    {
+     "slug": "04-b1-of-other-imperfections-into-which-some-beginners-are",
+     "num": "IV",
+     "title": "Of other imperfections into which some beginners are wont to fall, in the matter of the third sin, which is luxury, spiritually understood",
+     "heading": 192,
+     "start": 194,
+     "end": 205,
+     "section": 5,
+     "words": 1136,
+     "firstWords": "MANY beginners fall into other imperfections, over and above those belonging to",
+     "titleBlocks": [
+      193
+     ]
+    },
+    {
+     "slug": "05-b1-of-the-imperfections-of-beginners-in-the-matter-of",
+     "num": "V",
+     "title": "Of the imperfections of beginners in the matter of anger",
+     "heading": 206,
+     "start": 208,
+     "end": 210,
+     "section": 5,
+     "words": 313,
+     "firstWords": "MANY beginners, because of their inordinate appetite for spiritual sweetness, generally fall",
+     "titleBlocks": [
+      207
+     ]
+    },
+    {
+     "slug": "06-b1-of-the-imperfections-in-the-matter-of-spiritual",
+     "num": "VI",
+     "title": "Of the imperfections in the matter of spiritual gluttony",
+     "heading": 211,
+     "start": 213,
+     "end": 221,
+     "section": 6,
+     "words": 1214,
+     "firstWords": "THERE is much to say of the fourth capital sin, which is",
+     "titleBlocks": [
+      212
+     ]
+    },
+    {
+     "slug": "07-b1-of-the-imperfections-in-the-matter-of-envy-and",
+     "num": "VII",
+     "title": "Of the imperfections in the matter of envy and spiritual sloth",
+     "heading": 222,
+     "start": 224,
+     "end": 230,
+     "section": 6,
+     "words": 721,
+     "firstWords": "BEGINNERS are not free from many imperfections, in the matter of the",
+     "titleBlocks": [
+      223
+     ]
+    },
+    {
+     "slug": "08-b1-explanation-of-the-first-line-of-the-first-stanza",
+     "num": "VIII",
+     "title": "Explanation of the first line of the first stanza. 'Beginning of the explanation of the dark night.'",
+     "heading": 231,
+     "start": 233,
+     "end": 242,
+     "section": 6,
+     "words": 830,
+     "firstWords": "'In a dark night.' This night—it is contemplation—produces in spiritual men two",
+     "titleBlocks": [
+      232
+     ]
+    },
+    {
+     "slug": "09-b1-of-the-signs-by-which-it-may-be-known-that-the",
+     "num": "IX",
+     "title": "Of the signs by which it may be known that the spiritual man is walking in the way of this night or purgation of sense",
+     "heading": 243,
+     "start": 245,
+     "end": 262,
+     "section": 6,
+     "words": 1676,
+     "firstWords": "BUT as these aridities frequently proceed, not from this night and purgation",
+     "titleBlocks": [
+      244
+     ]
+    },
+    {
+     "slug": "10-b1-how-they-are-to-conduct-themselves-who-have-entered",
+     "num": "X",
+     "title": "How they are to conduct themselves who have entered the dark night",
+     "heading": 263,
+     "start": 265,
+     "end": 275,
+     "section": 7,
+     "words": 1045,
+     "firstWords": "DURING the aridities, then, of the night of sense—when God effects the",
+     "titleBlocks": [
+      264
+     ]
+    },
+    {
+     "slug": "11-b1-stanza-i-with-anxious-love-inflamed",
+     "num": "XI",
+     "title": "STANZA I. With anxious love inflamed",
+     "heading": 276,
+     "start": 278,
+     "end": 291,
+     "section": 7,
+     "words": 1110,
+     "firstWords": "THE burning fire of love, in general, is not felt at first,",
+     "titleBlocks": [
+      277
+     ]
+    },
+    {
+     "slug": "12-b1-of-the-benefits-which-the-night-of-sense-brings-to-the",
+     "num": "XII",
+     "title": "Of the benefits which the night of sense brings to the soul",
+     "heading": 292,
+     "start": 294,
+     "end": 315,
+     "section": 8,
+     "words": 1932,
+     "firstWords": "THIS night and purgation of the appetite is full of happiness to",
+     "titleBlocks": [
+      293
+     ]
+    },
+    {
+     "slug": "13-b1-of-other-benefits-which-the-night-of-sense-brings-to",
+     "num": "XIII",
+     "title": "Of other benefits which the night of sense brings to the soul",
+     "heading": 316,
+     "start": 318,
+     "end": 339,
+     "section": 9,
+     "words": 1544,
+     "firstWords": "THE imperfections of spiritual avarice, under the influence of which the soul",
+     "titleBlocks": [
+      317
+     ]
+    },
+    {
+     "slug": "14-b1-the-last-line-of-the-first-stanza-explained",
+     "num": "XIV",
+     "title": "The last line of the first stanza explained",
+     "heading": 340,
+     "start": 342,
+     "end": 351,
+     "section": 9,
+     "words": 885,
+     "firstWords": "‘My house being now at rest.’ When the house of sensuality was",
+     "titleBlocks": [
+      341
+     ]
+    },
+    {
+     "slug": "01-b2-the-second-night-that-of-the-spirit-when-it-begins",
+     "num": "I",
+     "title": "The Second Night; that of the spirit. When it begins",
+     "group": "Book II: Of the Night of the Spirit",
+     "heading": 354,
+     "start": 356,
+     "end": 361,
+     "section": 10,
+     "words": 631,
+     "firstWords": "THE soul, which God is leading onwards, enters not into the union",
+     "titleBlocks": [
+      355
+     ],
+     "before": [
+      352,
+      353
+     ]
+    },
+    {
+     "slug": "02-b2-of-certain-imperfections-of-proficients",
+     "num": "II",
+     "title": "Of certain imperfections of proficients",
+     "heading": 362,
+     "start": 364,
+     "end": 371,
+     "section": 10,
+     "words": 748,
+     "firstWords": "PROFICIENTS labour under two kinds of imperfections; one habitual, the other actual.",
+     "titleBlocks": [
+      363
+     ]
+    },
+    {
+     "slug": "03-b2-notes-on-that-which-is-to-follow",
+     "num": "III",
+     "title": "Notes on that which is to follow",
+     "heading": 372,
+     "start": 374,
+     "end": 383,
+     "section": 10,
+     "words": 649,
+     "firstWords": "PROFICIENTS, then, experienced during the past time these sweet communications, in order",
+     "titleBlocks": [
+      373
+     ]
+    },
+    {
+     "slug": "04-b2-explanation-of-the-first-stanza-in-a-dark-night-with",
+     "num": "IV",
+     "title": "Explanation of the first stanza. In a dark night, With anxious love inflamed. O, happy lot! Forth unobserved I went, My house being now at rest",
+     "heading": 384,
+     "start": 386,
+     "end": 388,
+     "section": 10,
+     "words": 299,
+     "firstWords": "TAKING these words, then, with reference to purgation, contemplation, or detachment, or",
+     "titleBlocks": [
+      385
+     ]
+    },
+    {
+     "slug": "05-b2-explains-how-this-dim-contemplation-is-not-a-night",
+     "num": "V",
+     "title": "Explains how this dim contemplation is not a night only, but pain and torment also for the soul",
+     "heading": 389,
+     "start": 391,
+     "end": 404,
+     "section": 11,
+     "words": 1173,
+     "firstWords": "In a dark night.",
+     "titleBlocks": [
+      390
+     ]
+    },
+    {
+     "slug": "06-b2-of-other-sufferings-of-the-soul-in-this-night",
+     "num": "VI",
+     "title": "Of other sufferings of the soul in this night",
+     "heading": 405,
+     "start": 407,
+     "end": 422,
+     "section": 11,
+     "words": 1332,
+     "firstWords": "THE third kind of suffering and pain for the soul comes from",
+     "titleBlocks": [
+      406
+     ]
+    },
+    {
+     "slug": "07-b2-the-same-subject-continued-other-afflictions-and",
+     "num": "VII",
+     "title": "The same subject continued. Other afflictions and trials of the will",
+     "heading": 423,
+     "start": 425,
+     "end": 438,
+     "section": 12,
+     "words": 1759,
+     "firstWords": "THE afflictions and distress of the will now are also very great;",
+     "titleBlocks": [
+      424
+     ]
+    },
+    {
+     "slug": "08-b2-of-other-sufferings-which-distress-the-soul-in-this",
+     "num": "VIII",
+     "title": "Of other sufferings which distress the soul in this state",
+     "heading": 439,
+     "start": 441,
+     "end": 454,
+     "section": 12,
+     "words": 1053,
+     "firstWords": "ANOTHER source of much affliction and distress to the soul in this",
+     "titleBlocks": [
+      440
+     ]
+    },
+    {
+     "slug": "09-b2-how-this-night-enlightens-the-mind-though-it-brings",
+     "num": "IX",
+     "title": "How this night enlightens the mind though it brings darkness over it",
+     "heading": 455,
+     "start": 457,
+     "end": 481,
+     "section": 13,
+     "words": 2086,
+     "firstWords": "It remains for me now to explain that this blessed night, though",
+     "titleBlocks": [
+      456
+     ]
+    },
+    {
+     "slug": "10-b2-explanation-of-this-purgation-by-a-comparison",
+     "num": "X",
+     "title": "Explanation of this purgation by a comparison",
+     "heading": 482,
+     "start": 484,
+     "end": 496,
+     "section": 13,
+     "words": 1215,
+     "firstWords": "To make what I have said, and what I have still to",
+     "titleBlocks": [
+      483
+     ]
+    },
+    {
+     "slug": "11-b2-begins-the-explanation-of-the-second-line-of-the-first",
+     "num": "XI",
+     "title": "Begins the explanation of the second line of the first, and shows how a vehement passion of divine love is the fruit of these sharp afflictions of the soul",
+     "heading": 497,
+     "start": 499,
+     "end": 514,
+     "section": 14,
+     "words": 1238,
+     "firstWords": "With anxious love inflamed.",
+     "titleBlocks": [
+      498
+     ]
+    },
+    {
+     "slug": "12-b2-shows-how-this-awful-night-is-a-purgatory-and-how-in",
+     "num": "XII",
+     "title": "Shows how this awful night is a purgatory, and how in it the divine wisdom illuminates men on earth with that light in which the angels are purified and enlightened in heaven",
+     "heading": 515,
+     "start": 517,
+     "end": 529,
+     "section": 14,
+     "words": 1006,
+     "firstWords": "WHAT I have said will enable us to see how the dark",
+     "titleBlocks": [
+      516
+     ]
+    },
+    {
+     "slug": "13-b2-other-sweet-effects-wrought-in-the-soul-in-the-dark",
+     "num": "XIII",
+     "title": "Other sweet effects wrought in the soul in the dark night of contemplation",
+     "heading": 530,
+     "start": 532,
+     "end": 554,
+     "section": 15,
+     "words": 1827,
+     "firstWords": "By the expression ‘burning’ we understand some of the sweet effects which",
+     "titleBlocks": [
+      531
+     ]
+    },
+    {
+     "slug": "14-b2-repeats-and-explains-the-last-three-lines-of-the-first",
+     "num": "XIV",
+     "title": "Repeats and explains the last three lines of the first stanza",
+     "heading": 555,
+     "start": 557,
+     "end": 560,
+     "section": 15,
+     "words": 549,
+     "firstWords": "O happy lot! Forth unobserved I went, My house being now at",
+     "titleBlocks": [
+      556
+     ]
+    },
+    {
+     "slug": "15-b2-the-second-stanza-and-its-explanation",
+     "num": "XV",
+     "title": "The second stanza and its explanation",
+     "heading": 561,
+     "start": 563,
+     "end": 567,
+     "section": 16,
+     "words": 242,
+     "firstWords": "In darkness and in safety, By the secret ladder, disguised, O happy",
+     "titleBlocks": [
+      562
+     ]
+    },
+    {
+     "slug": "16-b2-showeth-how-the-soul-journeys-securely-when-in",
+     "num": "XVI",
+     "title": "Showeth how the soul journeys securely when in darkness",
+     "heading": 568,
+     "start": 570,
+     "end": 595,
+     "section": 16,
+     "words": 2433,
+     "firstWords": "In darkness and in safety.",
+     "titleBlocks": [
+      569
+     ]
+    },
+    {
+     "slug": "17-b2-gives-the-second-line-and-explains-how-this-dim",
+     "num": "XVII",
+     "title": "Gives the second line and explains how this dim contemplation is secret",
+     "heading": 596,
+     "start": 598,
+     "end": 621,
+     "section": 17,
+     "words": 1612,
+     "firstWords": "By the secret ladder, disguised.",
+     "titleBlocks": [
+      597
+     ]
+    },
+    {
+     "slug": "18-b2-shows-how-this-secret-wisdom-is-also-a-ladder",
+     "num": "XVIII",
+     "title": "Shows how this secret wisdom is also a ladder",
+     "heading": 622,
+     "start": 624,
+     "end": 631,
+     "section": 17,
+     "words": 860,
+     "firstWords": "It remains for me to explain the second property, namely, how this",
+     "titleBlocks": [
+      623
+     ]
+    },
+    {
+     "slug": "19-b2-begins-the-explanation-of-the-ten-degrees-of-the",
+     "num": "XIX",
+     "title": "Begins the explanation of the ten degrees of the mystic ladder according to St. Bernard and St. Thomas",
+     "heading": 632,
+     "start": 634,
+     "end": 656,
+     "section": 18,
+     "words": 1591,
+     "firstWords": "THE steps of the ladder of love, by which the soul, ascending",
+     "titleBlocks": [
+      633
+     ]
+    },
+    {
+     "slug": "20-b2-of-the-other-five-degrees",
+     "num": "XX",
+     "title": "Of the other five degrees",
+     "heading": 657,
+     "start": 659,
+     "end": 680,
+     "section": 18,
+     "words": 1068,
+     "firstWords": "WHEN the soul has ascended to the sixth step, it runs swiftly",
+     "titleBlocks": [
+      658
+     ]
+    },
+    {
+     "slug": "21-b2-the-meaning-of-disguised-the-colours-in-which-the-soul",
+     "num": "XXI",
+     "title": "The meaning of ‘disguised.’ The colours in which the soul disguises itself in this night",
+     "heading": 681,
+     "start": 683,
+     "end": 708,
+     "section": 19,
+     "words": 1655,
+     "firstWords": "HAVING now explained why contemplation is called a secret ladder, I have",
+     "titleBlocks": [
+      682
+     ]
+    },
+    {
+     "slug": "22-b2-explains-the-third-line-of-the-second-stanza",
+     "num": "XXII",
+     "title": "Explains the third line of the second stanza",
+     "heading": 709,
+     "start": 711,
+     "end": 714,
+     "section": 20,
+     "words": 231,
+     "firstWords": "O happy lot!",
+     "titleBlocks": [
+      710
+     ]
+    },
+    {
+     "slug": "23-b2-explains-the-fourth-line-describes-the-wonderful",
+     "num": "XXIII",
+     "title": "Explains the fourth line, describes the wonderful hiding place of the soul in this night, and how the devil, though he enters other most secret places, enters not this",
+     "heading": 715,
+     "start": 717,
+     "end": 737,
+     "section": 20,
+     "words": 2103,
+     "firstWords": "In darkness and concealment.",
+     "titleBlocks": [
+      716
+     ]
+    },
+    {
+     "slug": "24-b2-concludes-the-explanation-of-the-second-stanza",
+     "num": "XXIV",
+     "title": "Concludes the explanation of the second stanza",
+     "heading": 738,
+     "start": 740,
+     "end": 749,
+     "section": 21,
+     "words": 612,
+     "firstWords": "My house being now at rest.",
+     "titleBlocks": [
+      739
+     ]
+    },
+    {
+     "slug": "25-b2-in-which-the-third-stanza-is-briefly-explained",
+     "num": "XXV",
+     "title": "In which the third stanza is briefly explained",
+     "heading": 750,
+     "start": 752,
+     "end": 757,
+     "section": 21,
+     "words": 293,
+     "firstWords": "In that happy night, In secret, seen of none, Seeing nought myself,",
+     "titleBlocks": [
+      751
      ]
     }
    ],
    "structure": {
-    "sha256": "e064a5b31354d7a26cb08414fcceff15f3a6e6e2062eb55f6e09f8c1576a733a",
-    "source": "data/structured/dark-night-of-the-soul-ia-darknightofsoul00sain.json",
+    "sha256": "e34ae6f453272722fd8311825b904514e69500abe2d42adb4cdc05100c57aa85",
+    "source": "data/structured/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.json",
     "roles": [
      [
-      99,
+      155,
       "chapter"
      ],
      [
-      100,
+      156,
       "heading"
      ],
      [
-      274,
+      164,
       "chapter"
      ],
      [
-      275,
+      165,
+      "heading"
+     ],
+     [
+      184,
+      "chapter"
+     ],
+     [
+      185,
+      "heading"
+     ],
+     [
+      192,
+      "chapter"
+     ],
+     [
+      193,
+      "heading"
+     ],
+     [
+      206,
+      "chapter"
+     ],
+     [
+      207,
+      "heading"
+     ],
+     [
+      211,
+      "chapter"
+     ],
+     [
+      212,
+      "heading"
+     ],
+     [
+      222,
+      "chapter"
+     ],
+     [
+      223,
+      "heading"
+     ],
+     [
+      231,
+      "chapter"
+     ],
+     [
+      232,
+      "heading"
+     ],
+     [
+      243,
+      "chapter"
+     ],
+     [
+      244,
+      "heading"
+     ],
+     [
+      263,
+      "chapter"
+     ],
+     [
+      264,
+      "heading"
+     ],
+     [
+      276,
+      "chapter"
+     ],
+     [
+      277,
+      "heading"
+     ],
+     [
+      292,
+      "chapter"
+     ],
+     [
+      293,
+      "heading"
+     ],
+     [
+      316,
+      "chapter"
+     ],
+     [
+      317,
+      "heading"
+     ],
+     [
+      340,
+      "chapter"
+     ],
+     [
+      341,
+      "heading"
+     ],
+     [
+      352,
+      "heading"
+     ],
+     [
+      353,
+      "heading"
+     ],
+     [
+      354,
+      "chapter"
+     ],
+     [
+      355,
+      "heading"
+     ],
+     [
+      362,
+      "chapter"
+     ],
+     [
+      363,
+      "heading"
+     ],
+     [
+      372,
+      "chapter"
+     ],
+     [
+      373,
+      "heading"
+     ],
+     [
+      384,
+      "chapter"
+     ],
+     [
+      385,
+      "heading"
+     ],
+     [
+      389,
+      "chapter"
+     ],
+     [
+      390,
+      "heading"
+     ],
+     [
+      405,
+      "chapter"
+     ],
+     [
+      406,
+      "heading"
+     ],
+     [
+      423,
+      "chapter"
+     ],
+     [
+      424,
+      "heading"
+     ],
+     [
+      439,
+      "chapter"
+     ],
+     [
+      440,
+      "heading"
+     ],
+     [
+      455,
+      "chapter"
+     ],
+     [
+      456,
+      "heading"
+     ],
+     [
+      482,
+      "chapter"
+     ],
+     [
+      483,
+      "heading"
+     ],
+     [
+      497,
+      "chapter"
+     ],
+     [
+      498,
+      "heading"
+     ],
+     [
+      515,
+      "chapter"
+     ],
+     [
+      516,
+      "heading"
+     ],
+     [
+      530,
+      "chapter"
+     ],
+     [
+      531,
+      "heading"
+     ],
+     [
+      555,
+      "chapter"
+     ],
+     [
+      556,
+      "heading"
+     ],
+     [
+      561,
+      "chapter"
+     ],
+     [
+      562,
+      "heading"
+     ],
+     [
+      568,
+      "chapter"
+     ],
+     [
+      569,
+      "heading"
+     ],
+     [
+      596,
+      "chapter"
+     ],
+     [
+      597,
+      "heading"
+     ],
+     [
+      622,
+      "chapter"
+     ],
+     [
+      623,
+      "heading"
+     ],
+     [
+      632,
+      "chapter"
+     ],
+     [
+      633,
+      "heading"
+     ],
+     [
+      657,
+      "chapter"
+     ],
+     [
+      658,
+      "heading"
+     ],
+     [
+      681,
+      "chapter"
+     ],
+     [
+      682,
+      "heading"
+     ],
+     [
+      709,
+      "chapter"
+     ],
+     [
+      710,
+      "heading"
+     ],
+     [
+      715,
+      "chapter"
+     ],
+     [
+      716,
+      "heading"
+     ],
+     [
+      738,
+      "chapter"
+     ],
+     [
+      739,
+      "heading"
+     ],
+     [
+      750,
+      "chapter"
+     ],
+     [
+      751,
       "heading"
      ]
     ],
@@ -108328,236 +111069,207 @@
   "true-devotion-to-the-blessed-virgin": {
    "partD": {
     "about": "Our edition, transcribed from the scan of the 1863 Burns and Lambert printing of Father Faber's translation, read a second time; pages 90 and 91, missing from that scan, come from another scan of the same printing. Two parts: two sections in the first, and in the second some preliminary observations, four sections, the manner of practising the devotion at Holy Communion, and the act of consecration. The section headings are garbled in the text, so their titles here are given in plain form. The prefaces and the introduction stay in the reader. No words were changed.",
-    "words": 45570,
-    "minutes": 198
+    "words": 48343,
+    "minutes": 210
    },
-   "edition": "ia-bub_gb_OccCAAAAQAAJ-r2",
+   "edition": "ia-atreatiseonthetruedevotion-ne",
    "kind": "ch",
    "editionLine": "",
    "noun": "Section",
    "nouns": "Sections",
-   "sha256": "48f80e86e94e5d67e5cf449a71eeada7a20e8f631e5e601af1c0c307b02a5262",
-   "blocks": 389,
+   "sha256": "b0d16ba02800fce7066be7920b4c3e2d134e65b5ac96177513d2fe055b6d44ac",
+   "blocks": 433,
    "items": [
     {
-     "slug": "01-p1-excellence-and-necessity-of-devotion-to-our-blessed-la",
+     "slug": "01-translators-preface",
+     "num": "1",
+     "title": "Translator's Preface",
+     "heading": 37,
+     "start": 38,
+     "end": 47,
+     "section": 1,
+     "words": 1375,
+     "firstWords": "It was in the year 1846 or 1847, at St. Wilfrid's, that"
+    },
+    {
+     "slug": "02-preface-to-the-french-edition",
+     "num": "2",
+     "title": "Preface to the French Edition",
+     "heading": 48,
+     "start": 49,
+     "end": 52,
+     "section": 1,
+     "words": 739,
+     "firstWords": "“God wishes that His holy Mother should now be more known, more"
+    },
+    {
+     "slug": "03-introduction",
+     "num": "3",
+     "title": "Introduction",
+     "heading": 53,
+     "start": 54,
+     "end": 71,
+     "section": 1,
+     "words": 1355,
+     "firstWords": "It is by the most holy Virgin Mary that Jesus has come"
+    },
+    {
+     "slug": "04-p1-excellence-and-necessity-of-devotion-to-our-blessed-la",
      "num": "I",
      "title": "Excellence and Necessity of Devotion to Our Blessed Lady",
      "group": "Part I: On Devotion to Our Blessed Lady in General",
-     "heading": 66,
-     "start": 68,
-     "end": 123,
-     "section": 1,
-     "words": 7261,
-     "firstWords": "I Avow, with all the Church, that Mary, being but a mere",
-     "titleBlocks": [
-      67
+     "heading": 77,
+     "start": 78,
+     "end": 139,
+     "section": 2,
+     "words": 7222,
+     "firstWords": "I avow, with all the Church, that Mary, being but a mere",
+     "before": [
+      72,
+      73,
+      74,
+      75,
+      76
      ]
     },
     {
-     "slug": "02-p1-discernment-of-the-true-devotion-to-our-blessed-lady",
+     "slug": "05-p1-discernment-of-the-true-devotion-to-our-blessed-lady",
      "num": "II",
      "title": "Discernment of the True Devotion to Our Blessed Lady",
-     "heading": 124,
-     "start": 126,
-     "end": 188,
-     "section": 3,
-     "words": 9461,
-     "firstWords": "Having said something so far of the necessity which we have of",
-     "titleBlocks": [
-      125
-     ]
+     "heading": 140,
+     "start": 141,
+     "end": 216,
+     "section": 4,
+     "words": 9412,
+     "firstWords": "Having said something so far of the necessity which we have of"
     },
     {
-     "slug": "01-p2-preliminary-observations",
-     "num": "Preliminary",
-     "title": "Preliminary Observations",
+     "slug": "06-p2-the-perfect-consecration-to-jesus-by-mary",
+     "num": "Intro",
+     "title": "Part II: The Perfect Consecration to Jesus by Mary",
      "group": "Part II: On the Most Excellent Devotion to Our Blessed Lady, or the Perfect Consecration to Jesus by Mary",
-     "heading": 190,
-     "start": 193,
-     "end": 196,
-     "section": 5,
-     "words": 1159,
+     "heading": 217,
+     "start": 219,
+     "end": 223,
+     "section": 6,
+     "words": 1153,
      "firstWords": "THERE are several interior practices of true devotion to the Blessed Virgin.",
      "titleBlocks": [
-      191,
-      192
-     ],
-     "before": [
-      189
+      218
      ]
     },
     {
-     "slug": "02-p2-in-what-consists-the-perfect-consecration-to-jesus-chr",
+     "slug": "07-p2-in-what-consists-the-perfect-consecration",
      "num": "I",
      "title": "In What Consists the Perfect Consecration to Jesus Christ",
-     "heading": 197,
-     "start": 199,
-     "end": 211,
-     "section": 5,
-     "words": 2216,
-     "firstWords": "All our perfection consists in being conformed, united, and consecrated to Jesus",
-     "titleBlocks": [
-      198
-     ]
-    },
-    {
-     "slug": "03-p2-the-motives-of-this-perfect-consecration",
-     "num": "II",
-     "title": "The Motives of This Perfect Consecration",
-     "heading": 212,
-     "start": 213,
-     "end": 305,
+     "heading": 224,
+     "start": 225,
+     "end": 343,
      "section": 6,
-     "words": 14449,
-     "firstWords": "First Motive, which shows us the excellence of this consecration of ourselves"
+     "words": 16120,
+     "firstWords": "All our perfection consists in being conformed, united, and consecrated to Jesus"
     },
     {
-     "slug": "04-p2-the-wonderful-effects-which-this-devotion-produces-in",
+     "slug": "08-p2-the-wonderful-effects-of-this-devotion",
      "num": "III",
-     "title": "The Wonderful Effects Which This Devotion Produces in the Soul Which Is Faithful to It",
-     "heading": 306,
-     "start": 309,
-     "end": 318,
-     "section": 8,
-     "words": 2573,
-     "firstWords": "My dear brother, be sure that, if you are faithful to the",
-     "titleBlocks": [
-      307,
-      308
-     ]
+     "title": "The Wonderful Effects of This Devotion",
+     "heading": 344,
+     "start": 345,
+     "end": 362,
+     "section": 9,
+     "words": 2569,
+     "firstWords": "My dear brother, be sure that, if you are faithful to the"
     },
     {
-     "slug": "05-p2-particular-practices-of-this-devotion",
+     "slug": "09-p2-particular-practices-of-this-devotion",
      "num": "IV",
      "title": "Particular Practices of This Devotion",
-     "heading": 319,
-     "start": 321,
-     "end": 365,
-     "section": 9,
-     "words": 6569,
-     "firstWords": "l. External Practices.",
-     "titleBlocks": [
-      320
-     ]
-    },
-    {
-     "slug": "06-p2-manner-of-practising-this-devotion-to-our-lady-when-we",
-     "num": "Practice",
-     "title": "Manner of Practising This Devotion to Our Lady, When We Go to Holy Communion",
-     "heading": 366,
-     "start": 368,
-     "end": 375,
+     "heading": 363,
+     "start": 364,
+     "end": 422,
      "section": 10,
-     "words": 1157,
-     "firstWords": "1. Before Communion.",
-     "titleBlocks": [
-      367
-     ]
+     "words": 7680,
+     "firstWords": "1. External Practices."
     },
     {
-     "slug": "07-p2-consecration-of-ourselves-to-jesus-christ-the-incarnat",
+     "slug": "10-consecration-of-ourselves-to-jesus-christ",
      "num": "Act",
      "title": "Consecration of Ourselves to Jesus Christ, the Incarnate Wisdom, by the Hands of Mary",
-     "heading": 376,
-     "start": 379,
-     "end": 387,
-     "section": 10,
-     "words": 725,
-     "firstWords": "O Eternal and Incarnate Wisdom! O sweetest and most Adorable Jesus I",
-     "titleBlocks": [
-      377,
-      378
-     ]
+     "heading": 423,
+     "start": 424,
+     "end": 431,
+     "section": 12,
+     "words": 718,
+     "firstWords": "O Eternal and Incarnate Wisdom! O sweetest and most Adorable Jesus! True"
     }
    ],
    "structure": {
-    "sha256": "48f80e86e94e5d67e5cf449a71eeada7a20e8f631e5e601af1c0c307b02a5262",
-    "source": "data/structured/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.json",
+    "sha256": "b0d16ba02800fce7066be7920b4c3e2d134e65b5ac96177513d2fe055b6d44ac",
+    "source": "data/structured/true-devotion-to-the-blessed-virgin-ia-atreatiseonthetruedevotion-ne.json",
     "roles": [
      [
-      66,
+      37,
       "chapter"
      ],
      [
-      67,
-      "heading"
-     ],
-     [
-      124,
+      48,
       "chapter"
      ],
      [
-      125,
-      "heading"
-     ],
-     [
-      189,
-      "heading"
-     ],
-     [
-      190,
+      53,
       "chapter"
      ],
      [
-      191,
+      72,
       "heading"
      ],
      [
-      192,
+      73,
       "heading"
      ],
      [
-      197,
+      74,
+      "heading"
+     ],
+     [
+      75,
+      "heading"
+     ],
+     [
+      76,
+      "heading"
+     ],
+     [
+      77,
       "chapter"
      ],
      [
-      198,
-      "heading"
-     ],
-     [
-      212,
+      140,
       "chapter"
      ],
      [
-      306,
+      217,
       "chapter"
      ],
      [
-      307,
+      218,
       "heading"
      ],
      [
-      308,
-      "heading"
-     ],
-     [
-      319,
+      224,
       "chapter"
      ],
      [
-      320,
-      "heading"
-     ],
-     [
-      366,
+      344,
       "chapter"
      ],
      [
-      367,
-      "heading"
-     ],
-     [
-      376,
+      363,
       "chapter"
      ],
      [
-      377,
-      "heading"
-     ],
-     [
-      378,
-      "heading"
+      423,
+      "chapter"
      ]
     ],
     "front": [],
@@ -122410,86 +125122,108 @@
   "catechism-of-the-summa": {
    "partD": {
     "about": "Father Pègues's catechism of the Summa Theologica in three parts: God, man, and Jesus Christ, in Aelred Whitacre's English adaptation of 1922.",
-    "words": 92810,
-    "minutes": 404
+    "words": 90214,
+    "minutes": 392
    },
-   "edition": "ia-catechismofsumma00pegu-nb3",
+   "edition": "ia-catechismofsumma00pegu-ne",
    "kind": "ch",
    "editionLine": "",
    "noun": "Part",
    "nouns": "Parts",
-   "sha256": "f008be8c04e219672d27ffe2a2dc360a6c203d646b0d4f94a88039157921d0a8",
-   "blocks": 4585,
+   "sha256": "a53e74db46d783b61e1362184aa47411c81019993d3bc451408b5bfbcdae689d",
+   "blocks": 4394,
    "items": [
     {
      "slug": "01-of-god",
      "num": "1",
      "title": "Of God",
-     "heading": 37,
-     "start": 39,
-     "end": 73,
-     "section": 1,
-     "words": 376,
-     "firstWords": "(Sovereign Being; Cause and Lord of all Things)",
+     "heading": 134,
+     "start": 136,
+     "end": 959,
+     "section": 3,
+     "words": 13982,
+     "firstWords": "(THE SOVEREIGN BEING; THE SOURCE AND MASTER OF ALL THINGS)",
      "titleBlocks": [
-      38
+      135
      ]
     },
     {
      "slug": "02-of-man",
      "num": "2",
      "title": "Of Man",
-     "heading": 74,
-     "start": 76,
-     "end": 205,
-     "section": 2,
-     "words": 1376,
-     "firstWords": "(Who CAME FROM God and Who must return to Him)",
+     "heading": 960,
+     "start": 962,
+     "end": 3225,
+     "section": 27,
+     "words": 45418,
+     "firstWords": "(WHO CAME FROM GOD AND WHO MUST RETURN TO GOD)",
      "titleBlocks": [
-      75
+      961
      ]
     },
     {
      "slug": "03-jesus-christ",
      "num": "3",
      "title": "Jesus Christ",
-     "heading": 206,
-     "start": 208,
-     "end": 4583,
-     "section": 5,
-     "words": 91058,
-     "firstWords": "(God made Man in order to lead Man to God)",
+     "heading": 3226,
+     "start": 3228,
+     "end": 4383,
+     "section": 92,
+     "words": 30544,
+     "firstWords": "(THE WAY WHEREBY MAN RETURNS TO GOD)",
      "titleBlocks": [
-      207
+      3227
+     ]
+    },
+    {
+     "slug": "04-epilogue",
+     "num": "4",
+     "title": "Epilogue: a Prayer to Our Lord Jesus Christ",
+     "heading": 4384,
+     "start": 4386,
+     "end": 4392,
+     "section": 125,
+     "words": 270,
+     "firstWords": "O JESUS, most sweet Son of the glorious Virgin Mary, and the",
+     "titleBlocks": [
+      4385
      ]
     }
    ],
    "structure": {
-    "sha256": "f008be8c04e219672d27ffe2a2dc360a6c203d646b0d4f94a88039157921d0a8",
-    "source": "data/structured/catechism-of-the-summa-ia-catechismofsumma00pegu-nb3.json",
+    "sha256": "a53e74db46d783b61e1362184aa47411c81019993d3bc451408b5bfbcdae689d",
+    "source": "data/structured/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.json",
     "roles": [
      [
-      37,
+      134,
       "chapter"
      ],
      [
-      38,
+      135,
       "heading"
      ],
      [
-      74,
+      960,
       "chapter"
      ],
      [
-      75,
+      961,
       "heading"
      ],
      [
-      206,
+      3226,
       "chapter"
      ],
      [
-      207,
+      3227,
+      "heading"
+     ],
+     [
+      4384,
+      "chapter"
+     ],
+     [
+      4385,
       "heading"
      ]
     ],

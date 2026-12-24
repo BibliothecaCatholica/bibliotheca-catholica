@@ -144,7 +144,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 8 (December 17, 2026)
                   ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft-r2'),
                   ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
-                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain'),
+                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
                   # Chapter maps batch 12 (December 18, 2026)
@@ -174,7 +174,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # batch 22 (Dec 19 2026)
                   ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
                   # batch 23 (Dec 19 2026)
-                  ('true-devotion-to-the-blessed-virgin', 'ia-bub_gb_OccCAAAAQAAJ-r2'),
+                  ('true-devotion-to-the-blessed-virgin', 'ia-atreatiseonthetruedevotion-ne'),
                   # batch 24 (Dec 19 2026)
                   ('divine-comedy', 'pg-1004-r2'),
                   # Batch 25 (December 19, 2026): The Dream of Gerontius, corrected edition pg-48927-r2 (seventeen characters restored).
@@ -206,7 +206,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (ia-p1catenaaureacomme04thom), 10 parts.
                   ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom'),
                   # auto_map draft (December 21, 2026): Catechism of the Summa Theologica (ia-catechismofsumma00pegu-nb3), 3 parts.
-                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-nb3'),
+                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-ne'),
                   # auto_map draft (December 21, 2026): The Wit and Wisdom of G. K. Chesterton (ia-witwisdomofgkche00ches-c1), 10 parts.
                   ('chesterton-wit-and-wisdom', 'ia-witwisdomofgkche00ches-c1'),
                   # auto_map draft (December 21, 2026): The Collected Poems of G. K. Chesterton (ia-collectedpoemsof0000ches-c1), 3 parts.

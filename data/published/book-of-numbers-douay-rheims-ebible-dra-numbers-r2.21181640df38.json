@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-numbers-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-numbers-douay-rheims-ebible-dra-numbers-r2.21181640df38.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-numbers-douay-rheims-ebible-dra-numbers-r2.21181640df38",
+  "title": "The Book of Numbers (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-numbers-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-numbers-douay-rheims",
+  "editionId": "ebible-dra-numbers-r2",
+  "hostedEditionId": "ebible-dra-numbers-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-numbers-douay-rheims-ebible-dra-numbers-r2.21181640df38.epub",
+    "bytes": 230467,
+    "sha256": "21181640df38e14778c57d6f81406fb2cdcc49ef08055b0f0308f8993e4976b7",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-numbers-douay-rheims-ebible-dra-numbers-r2.21181640df38.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-numbers-douay-rheims-ebible-dra-numbers-r2.21181640df38.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 464,
+  "batch": "batch-1"
+ },
+ "seq": 464
+}

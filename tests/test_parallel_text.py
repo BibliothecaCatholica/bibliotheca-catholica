@@ -8,7 +8,16 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import parallel_text as pt  # noqa: E402
 
 
+def live(eid):
+    # a corrected edition (-r2, -r3) takes over its predecessor's pairing: follow it, so a test names the book, not the revision
+    for e in (eid, eid + '-r2', eid[:-3] + '-r3' if eid.endswith('-r2') else eid + '-r3'):
+        if (ROOT / 'data/parallel' / (e + '.json')).exists():
+            return e
+    return eid
+
+
 def load(eid):
+    eid = live(eid)
     align = json.loads((ROOT / 'data/parallel' / (eid + '.json')).read_text())
     en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
     la_raw = (ROOT / align['latin']['path'].lstrip('/')).read_bytes()  # data/parallel/texts/<eid>-la.txt, or the hosted original of a translation of ours
@@ -77,7 +86,7 @@ class Wisdom(unittest.TestCase):
 
 class Ecclesiasticus(unittest.TestCase):
     def test_every_english_verse_paired_with_its_latin(self):
-        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus-r2')
         self.assertEqual(len(align['pairs']), 1591)
         self.assertNotIn('review', align)
         used = []
@@ -92,7 +101,7 @@ class Ecclesiasticus(unittest.TestCase):
         self.assertEqual(len(used), 1592)  # every Latin verse, once
 
     def test_chapter_29_versification_map(self):
-        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(29, 16)]
         self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['16', '17'])
@@ -103,7 +112,7 @@ class Ecclesiasticus(unittest.TestCase):
         self.assertIn('fœneratoris', la[got[(29, 34)][1][0]])
 
     def test_prologue_stands_unpaired_before_chapter_one(self):
-        align, _, _, _, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, _, la = load('ebible-dra-ecclesiasticus-r2')
         paired = {i for _, l in align['pairs'] for i in l}
         pro = [i for i, b in enumerate(la) if b.startswith('Prologus')]
         self.assertEqual(len(pro), 1)
@@ -243,7 +252,7 @@ class DouayBooks(unittest.TestCase):
                 self.assertTrue(en[e[0]].startswith('%d ' % v), (slug, c, v))
 
     def test_leviticus_6_21_22_joined(self):
-        align, _, _, en, la = load('ebible-dra-leviticus')
+        align, _, _, en, la = load('ebible-dra-leviticus-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(6, 21)]
         self.assertEqual((len(e), len(l)), (2, 2))
@@ -259,21 +268,21 @@ class DouayBooks(unittest.TestCase):
 
     def test_italic_marks_do_not_run_words_together(self):
         for slug in ('lamentations', 'ecclesiasticus'):
-            la = open(ROOT / ('data/parallel/texts/ebible-dra-%s-la.txt' % slug), encoding='utf-8').read()
+            la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-' + slug)), encoding='utf-8').read()
             self.assertNotIn('PrologusEt', la)
             self.assertNotRegex(la, r'\n\d+ (Beth|Ghimel|Daleth)[A-Z]')
-        la = open(ROOT / 'data/parallel/texts/ebible-dra-lamentations-la.txt', encoding='utf-8').read()
+        la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-lamentations')), encoding='utf-8').read()
         self.assertIn('\n2 Beth Plorans ploravit', la)
 
     def test_isaias_45_46_versification(self):
-        align, _, _, en, la = load('ebible-dra-isaias')
+        align, _, _, en, la = load('ebible-dra-isaias-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         self.assertEqual([len(x) for x in got[(45, 23)]], [2, 1])
         self.assertEqual([len(x) for x in got[(46, 11)]], [1, 2])
         self.assertTrue(la[got[(46, 12)][1][0]].startswith('13 '))
 
     def test_kings_1_24_14_15_joined(self):
-        align, _, _, en, la = load('ebible-dra-kings-1')
+        align, _, _, en, la = load('ebible-dra-kings-1-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         self.assertEqual([len(x) for x in got[(24, 14)]], [2, 2])
         self.assertNotIn((24, 15), got)
@@ -288,7 +297,7 @@ class DouayBooks(unittest.TestCase):
         import json
         # Genesis now passes on its own (99.57%, the names of the other hosted books being known words by then)
         for slug in ('numbers', 'josue', 'paralipomenon-1', 'esdras-1', 'nehemias'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             c = rec['readGateConfirmedNames']
             self.assertTrue(c['confirmedNames'] and c['confirmedOccurrences'] >= len(c['confirmedNames']), slug)
             self.assertLess(c['rateBeforeConfirmation'], 0.995, slug)
@@ -304,7 +313,7 @@ class DouayBooks(unittest.TestCase):
             self.assertEqual([len(x) for x in got[ref]], sizes, (slug, ref))
 
     def test_psalms_joined_verses(self):
-        align, _, _, en, la = load('ebible-dra-psalms-r2')
+        align, _, _, en, la = load('ebible-dra-psalms-r3')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         for ref, sizes in (((15, 10), [2, 1]), ((19, 9), [1, 2]), ((42, 4), [3, 2]), ((125, 6), [2, 1]), ((135, 26), [2, 1])):
             self.assertEqual([len(x) for x in got[ref]], sizes, ref)
@@ -312,12 +321,12 @@ class DouayBooks(unittest.TestCase):
     def test_second_scan_witness_for_books_under_the_gate_on_the_first(self):
         import json
         for slug in ('galatians', 'timothy-1', 'philemon', 'peter-2', 'john-2', 'ezechiel', 'psalms'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             self.assertEqual(rec['iaWitness']['identifier'], 'holybibletransla00soui', slug)
             self.assertGreaterEqual(rec['collation']['agreement'], 0.95, slug)
 
     def test_judith_4_versification(self):
-        align, _, _, en, la = load('ebible-dra-judith')
+        align, _, _, en, la = load('ebible-dra-judith-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(4, 5)]
         self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['5', '6'])
@@ -336,7 +345,7 @@ class DouayBooks(unittest.TestCase):
         self.assertTrue(la[got[(7, 8)][1][0]].startswith('8 '))
 
     def test_job_1_1_has_no_footnote_text(self):
-        _, _, _, _, la = load('ebible-dra-job')
+        _, _, _, _, la = load('ebible-dra-job-r2')
         v1 = next(b for b in la if b.startswith('1 Vir erat'))
         self.assertEqual(v1, '1 Vir erat in terra Hus, nomine Job: et erat vir ille simplex, et rectus, ac timens Deum, et recedens a malo.')
 

@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-daniel-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-daniel-douay-rheims-ebible-dra-daniel-r2.340997c5dfa4.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-daniel-douay-rheims-ebible-dra-daniel-r2.340997c5dfa4",
+  "title": "The Prophecy of Daniel (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-daniel-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-daniel-douay-rheims",
+  "editionId": "ebible-dra-daniel-r2",
+  "hostedEditionId": "ebible-dra-daniel-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-daniel-douay-rheims-ebible-dra-daniel-r2.340997c5dfa4.epub",
+    "bytes": 135576,
+    "sha256": "340997c5dfa4e895b9e4db6493e3a753d0850d6700bca185881fa1f798aa4bc8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-daniel-douay-rheims-ebible-dra-daniel-r2.340997c5dfa4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-daniel-douay-rheims-ebible-dra-daniel-r2.340997c5dfa4.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 446,
+  "batch": "batch-1"
+ },
+ "seq": 446
+}

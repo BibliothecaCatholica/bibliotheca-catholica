@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-ecclesiasticus-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus-r2.9c8a5cf940e4.epub"
+  },
+  "fringe": false,
+  "slug": "ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus-r2.9c8a5cf940e4",
+  "title": "Ecclesiasticus (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-ecclesiasticus-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ecclesiasticus-douay-rheims",
+  "editionId": "ebible-dra-ecclesiasticus-r2",
+  "hostedEditionId": "ebible-dra-ecclesiasticus-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus-r2.9c8a5cf940e4.epub",
+    "bytes": 247280,
+    "sha256": "9c8a5cf940e4e5fc0b4f29820e8a1e296c0a447c03ab6e3feb58293fc0443c68",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus-r2.9c8a5cf940e4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ecclesiasticus-douay-rheims-ebible-dra-ecclesiasticus-r2.9c8a5cf940e4.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 466,
+  "batch": "batch-1"
+ },
+ "seq": 466
+}

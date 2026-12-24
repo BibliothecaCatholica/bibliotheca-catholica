@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-judges-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-judges-douay-rheims-ebible-dra-judges-r2.1e9c28636826.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-judges-douay-rheims-ebible-dra-judges-r2.1e9c28636826",
+  "title": "The Book of Judges (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-judges-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-judges-douay-rheims",
+  "editionId": "ebible-dra-judges-r2",
+  "hostedEditionId": "ebible-dra-judges-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-judges-douay-rheims-ebible-dra-judges-r2.1e9c28636826.epub",
+    "bytes": 153943,
+    "sha256": "1e9c28636826b6707cf7c002966d1c7808abe862c4f5617fe50c9c3cea34060b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-judges-douay-rheims-ebible-dra-judges-r2.1e9c28636826.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-judges-douay-rheims-ebible-dra-judges-r2.1e9c28636826.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 450,
+  "batch": "batch-1"
+ },
+ "seq": 450
+}

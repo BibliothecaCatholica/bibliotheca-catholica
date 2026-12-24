@@ -3620,8 +3620,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-ecclesiasticus-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (51 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), Ecclesiasticus only: 96.2% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.80% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-ecclesiasticus; 4 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "Ecclesiasticus (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-ecclesiasticus-r2.txt",
+          "sha256": "54df91c51efb882a38d6abab5fbe913bf60c8ab1cf3ad613e8b7d1fa1d420d98",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-ecclesiasticus",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -3642,7 +3667,12 @@
           "text": "data/texts/ebible-dra-ecclesiasticus.txt",
           "sha256": "2378ab2fe96df31f629b117801e9ae9cdb7779814dde9de4e994c6f7eac04e39",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-ecclesiasticus-r2",
+            "reason": "Replaced by the corrected edition, in which 4 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3761,8 +3791,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-judith-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (16 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.9% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.54% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-judith; 5 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Judith (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-judith-r2.txt",
+          "sha256": "55d702174c915d040166f7f8570fe63315d5db1c6ff619dca10def28a77f1762",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-judith",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -3783,7 +3838,12 @@
           "text": "data/texts/ebible-dra-judith.txt",
           "sha256": "e2b46068deea9ab8eea8a971e0928082e879508c14d6710727ba21a7d3be19f7",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-judith-r2",
+            "reason": "Replaced by the corrected edition, in which 5 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3808,8 +3868,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-job-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (42 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.81% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-job; 4 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Job (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-job-r2.txt",
+          "sha256": "98baee6636d8aab64d8ff600c4783fc1392aa45f63c2cbc67be406535c741a23",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-job",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -3830,7 +3915,12 @@
           "text": "data/texts/ebible-dra-job.txt",
           "sha256": "887ff5547f6a82e7f0a0e2166a88433b2232755f042dd032d6e30b108385359d",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-job-r2",
+            "reason": "Replaced by the corrected edition, in which 4 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3855,8 +3945,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-proverbs-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (31 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.75% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-proverbs; 2 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Proverbs (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-proverbs-r2.txt",
+          "sha256": "522d7b1a53f02ed3c2511cd834b1646f9828f6778099f0ec8d3be5565a6875e5",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-proverbs",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -3877,7 +3992,12 @@
           "text": "data/texts/ebible-dra-proverbs.txt",
           "sha256": "51997fd348796b49226e0246ad8146b8b5e8743dcbed440e2de220a6d1ff1a5a",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-proverbs-r2",
+            "reason": "Replaced by the corrected edition, in which 2 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -3996,8 +4116,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-exodus-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (40 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.4% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.79% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-exodus; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Exodus (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-exodus-r2.txt",
+          "sha256": "b0344efd7f6ba1059df013108b6101cf76aee62ecaa2235d7f3b737afa998442",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-exodus",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4018,7 +4163,12 @@
           "text": "data/texts/ebible-dra-exodus.txt",
           "sha256": "50076e29024e9d6c3dc05c17b900120b6319d172792ba2fb500b7d3af21a88d2",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-exodus-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4043,8 +4193,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-leviticus-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (27 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.2% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.87% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-leviticus; 4 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Leviticus (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-leviticus-r2.txt",
+          "sha256": "7a8bad2f1b3235eec2f4267d38ccc78949916e79ca46f2015fa4a5a4e8aee0fc",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-leviticus",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4065,7 +4240,12 @@
           "text": "data/texts/ebible-dra-leviticus.txt",
           "sha256": "ddb3b9e4dbcb015e1aefda11d885e2b2c227f6df4bbdf8f9caffe1fcd2a2b24c",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-leviticus-r2",
+            "reason": "Replaced by the corrected edition, in which 4 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4090,8 +4270,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-deuteronomy-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (34 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.7% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.75% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-deuteronomy; 3 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Deuteronomy (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-deuteronomy-r2.txt",
+          "sha256": "5be8c6d916aec6dee1599a6922d37e0351e7944e90a9841699567453808581ab",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-deuteronomy",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4112,7 +4317,12 @@
           "text": "data/texts/ebible-dra-deuteronomy.txt",
           "sha256": "c75f7a87e5a8533462879eb33a85d4dd81e94f34b4e9eb3bf03e3a5b311e443f",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-deuteronomy-r2",
+            "reason": "Replaced by the corrected edition, in which 3 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4137,8 +4347,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-judges-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (21 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 97.0% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.53% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-judges; 4 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Judges (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-judges-r2.txt",
+          "sha256": "2a568836d7ca49c5703086c7c05c95481810cb38ff79117cb86d51428ba45212",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-judges",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4159,7 +4394,12 @@
           "text": "data/texts/ebible-dra-judges.txt",
           "sha256": "3ed8264188d6d7de71d11e99a89c4647842d3dd6b164449f09a610b3869d34a0",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-judges-r2",
+            "reason": "Replaced by the corrected edition, in which 4 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4513,8 +4753,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-osee-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (14 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.3% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.83% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-osee; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Osee (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-osee-r2.txt",
+          "sha256": "3a2b225cd57e3835e974c15093c6b2763afc17372218e1995fcfea741e20aefb",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-osee",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4535,7 +4800,12 @@
           "text": "data/texts/ebible-dra-osee.txt",
           "sha256": "d9a34f9c792840f94f8e96a8a8b57780ad06d5966135e2f3934ef8cbc5b339d9",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-osee-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4701,8 +4971,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-zacharias-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (14 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.9% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.83% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-zacharias; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Zacharias (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-zacharias-r2.txt",
+          "sha256": "cff2fbf83445c0322fa53bba0e34b319e4a8d781f760c51c2ab5047e58d50673",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-zacharias",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4723,7 +5018,12 @@
           "text": "data/texts/ebible-dra-zacharias.txt",
           "sha256": "ee82839f0c7ecd9e906365e898471b72da7a9d516be581e460ceecfd0212d7f6",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-zacharias-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4795,8 +5095,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-daniel-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (14 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.8% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.90% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-daniel; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Daniel (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-daniel-r2.txt",
+          "sha256": "6bec98b7f631f769973de38b9d6fa2a21878b5c668a8a44a260e1966e4a402b8",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-daniel",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4817,7 +5142,12 @@
           "text": "data/texts/ebible-dra-daniel.txt",
           "sha256": "6e61081647523bc8af763324a26ff35758443c5e46aa44bb08f6b4f8cb635b72",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-daniel-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4842,8 +5172,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-isaias-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (66 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.4% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.82% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-isaias; 18 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Isaias (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-isaias-r2.txt",
+          "sha256": "8ccbbc29e66c826cb5f53dc5c9fd277fb5a97dbaa10aa6c6b788100ccaca3820",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-isaias",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4864,7 +5219,12 @@
           "text": "data/texts/ebible-dra-isaias.txt",
           "sha256": "78249e5dbc0a774dcf60f321e4ffb1d4bb0342ceecdf5da96d92ff021a25bf26",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-isaias-r2",
+            "reason": "Replaced by the corrected edition, in which 18 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4889,8 +5249,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-jeremias-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (52 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.8% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.81% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-jeremias; 15 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Jeremias (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-jeremias-r2.txt",
+          "sha256": "bdb2966812d80a7e98fd96e63d1b5f3b82a5097935cb845eeb4e00078275aec3",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-jeremias",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -4911,7 +5296,12 @@
           "text": "data/texts/ebible-dra-jeremias.txt",
           "sha256": "a46c9013c71c811c89aad3582ab63145c6a10eede0fa61f9ddce3f9027766e43",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-jeremias-r2",
+            "reason": "Replaced by the corrected edition, in which 15 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -4983,8 +5373,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-kings-1-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (31 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.76% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-kings-1; 2 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The First Book of Kings (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-kings-1-r2.txt",
+          "sha256": "dfd4a16a118150553067401dcf63ebabc7cd74a42556c971a90e03c465d39763",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-kings-1",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5005,7 +5420,12 @@
           "text": "data/texts/ebible-dra-kings-1.txt",
           "sha256": "3b7f6fbe5dba7c90e0a3f809da0d903f07ce16bab737c55ab056273719453a1e",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-kings-1-r2",
+            "reason": "Replaced by the corrected edition, in which 2 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5030,8 +5450,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-kings-2-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (24 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 97.0% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.57% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-kings-2; 2 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Second Book of Kings (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-kings-2-r2.txt",
+          "sha256": "2cb0152aaac6d7277174fadee21aa00a9ec6bed527ba1c7509f648c329d3f66f",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-kings-2",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5052,7 +5497,12 @@
           "text": "data/texts/ebible-dra-kings-2.txt",
           "sha256": "c6072c596c193a94664f6a21b4ce578874d98eb7d55f44d018718dac8c072cec",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-kings-2-r2",
+            "reason": "Replaced by the corrected edition, in which 2 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5077,8 +5527,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-kings-3-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (22 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 97.0% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.67% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-kings-3; 5 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Third Book of Kings (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-kings-3-r2.txt",
+          "sha256": "c39b401779be50bcd1afc904f292d9b178cdb25d6ee8c9762a7fb11b85253ada",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-kings-3",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5099,7 +5574,12 @@
           "text": "data/texts/ebible-dra-kings-3.txt",
           "sha256": "e62ba5404eb0480bc206b0ab79bf43d33b11d55eed5e91b2ffae764e44ed2021",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-kings-3-r2",
+            "reason": "Replaced by the corrected edition, in which 5 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5124,8 +5604,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-kings-4-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (25 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.9% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.70% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-kings-4; 9 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Fourth Book of Kings (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-kings-4-r2.txt",
+          "sha256": "69a006d1139f3175e198457dc157089ff1f7433225e356bc837a412b4e22a91b",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-kings-4",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5146,7 +5651,12 @@
           "text": "data/texts/ebible-dra-kings-4.txt",
           "sha256": "1fbc19e7e3ef2bfb3babc19c374ede99ca7f64a43fcebdcd2ed4d2f6abd8d041",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-kings-4-r2",
+            "reason": "Replaced by the corrected edition, in which 9 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5171,8 +5681,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-paralipomenon-2-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (36 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.7% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.71% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-paralipomenon-2; 5 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Second Book of Paralipomenon (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-paralipomenon-2-r2.txt",
+          "sha256": "b60d27ef155899dd68457143d60defc6c7fff307c1091f4fbcfd67ca97aa0214",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-paralipomenon-2",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5193,7 +5728,12 @@
           "text": "data/texts/ebible-dra-paralipomenon-2.txt",
           "sha256": "144085acaf0ef745a06631134d6d80dbbbd6528203bc09003b3fa73657b0415f",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-paralipomenon-2-r2",
+            "reason": "Replaced by the corrected edition, in which 5 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5218,8 +5758,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-esther-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (16 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.66% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-esther; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Esther (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-esther-r2.txt",
+          "sha256": "641587e99b3e3f025830bb5a7043b3668daff9a30d984206de02cd3766110de9",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-esther",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5240,7 +5805,12 @@
           "text": "data/texts/ebible-dra-esther.txt",
           "sha256": "7c22e18cd79fadea605a6b3b8c7c8e4cbdc3ea70ae86e6bf352ddeabcacd3f83",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-esther-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5312,8 +5882,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-machabees-2-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (15 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.70% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-machabees-2; 10 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Second Book of Machabees (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-machabees-2-r2.txt",
+          "sha256": "a7f702132209f650b1bc12fb419506a7fa84fce833f039c9b92335c1d4eb4fc4",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-machabees-2",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5334,7 +5929,12 @@
           "text": "data/texts/ebible-dra-machabees-2.txt",
           "sha256": "81f7fd9cb1f8f27563fec495be898675e1263028bbbe4cce03f93c7cca69de50",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-machabees-2-r2",
+            "reason": "Replaced by the corrected edition, in which 10 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5406,8 +6006,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-numbers-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (36 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.4% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.87% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-numbers; 6 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Numbers (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-numbers-r2.txt",
+          "sha256": "1309335b56aa15204f046f3671e5b1f665143f402ace160165e710ce7f5ee687",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-numbers",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5428,7 +6053,12 @@
           "text": "data/texts/ebible-dra-numbers.txt",
           "sha256": "dac6b84a912fdef35cf75e19cb3682bbc43918be3fcc4304508d03969e4aa843",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-numbers-r2",
+            "reason": "Replaced by the corrected edition, in which 6 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5453,8 +6083,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-josue-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (24 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.4% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.80% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-josue; 5 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Josue (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-josue-r2.txt",
+          "sha256": "dd5b04e1c92eb14ba5a23a25abf2e64f2945c7289406d0991f649b3806b03534",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-josue",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5475,7 +6130,12 @@
           "text": "data/texts/ebible-dra-josue.txt",
           "sha256": "def6d1cf7d46cb9e32476d3b8f668f25f40753aed35d1d13173d1c8255fa20ef",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-josue-r2",
+            "reason": "Replaced by the corrected edition, in which 5 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5500,8 +6160,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-paralipomenon-1-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (29 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.6% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.75% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-paralipomenon-1; 5 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The First Book of Paralipomenon (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-paralipomenon-1-r2.txt",
+          "sha256": "6f0cc2e697527d2e14c83687e9a27ee12dc93fbf7ad50d4127662ce56483f10b",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-paralipomenon-1",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5522,7 +6207,12 @@
           "text": "data/texts/ebible-dra-paralipomenon-1.txt",
           "sha256": "d467db1939c0e30fd38bef973acf252799edc0d2510a85e14f1df193e29ad56a",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-paralipomenon-1-r2",
+            "reason": "Replaced by the corrected edition, in which 5 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5547,8 +6237,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-esdras-1-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (10 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.7% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.84% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-esdras-1; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The First Book of Esdras (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-esdras-1-r2.txt",
+          "sha256": "9b6c0bb60408cdd9a0f6aaad7d3fa6e3aa3d26143f92b42777976edd5a90fd08",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-esdras-1",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5569,7 +6284,12 @@
           "text": "data/texts/ebible-dra-esdras-1.txt",
           "sha256": "a0358629a07dca281c387e32c83d1962eaa974386f88651a2ce5f4cd0a694e6c",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-esdras-1-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5594,8 +6314,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-nehemias-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (13 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.0% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.87% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-nehemias; 7 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Nehemias (Second Esdras) (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-nehemias-r2.txt",
+          "sha256": "cc7898a8958776fa402c6cc18ee308dfa14ce543db1f814442d45cbd95e2c98f",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-nehemias",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5616,7 +6361,12 @@
           "text": "data/texts/ebible-dra-nehemias.txt",
           "sha256": "4981dd75f564fdaa9a760b903f5deede2a2f26760b9aa706618b5385d2c45f81",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-nehemias-r2",
+            "reason": "Replaced by the corrected edition, in which 7 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5641,8 +6391,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-matthew-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (28 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.3% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.89% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-matthew; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Gospel According to St. Matthew (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-matthew-r2.txt",
+          "sha256": "f2d8077c69bec5d409a563bc059dcc53e23f0053c79f1a9cf090d7951c77615f",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-matthew",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5663,7 +6438,12 @@
           "text": "data/texts/ebible-dra-matthew.txt",
           "sha256": "a4c4b8c4ab7b81e25e202cf7807d22fdfb4e10f4b8e5b55044702e00caf5633c",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-matthew-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5688,8 +6468,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-mark-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (16 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.9% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.84% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-mark; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Gospel According to St. Mark (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-mark-r2.txt",
+          "sha256": "39503e46540ebdab79d2efaaf91de980ac8ffffea96048dc434fbbb5a3b770b7",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-mark",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5710,7 +6515,12 @@
           "text": "data/texts/ebible-dra-mark.txt",
           "sha256": "1afb332d1e1938291e717d6fc03c2093a1d761e0be75d0c80bd651ed6204e069",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-mark-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5735,8 +6545,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-luke-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (24 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.8% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.85% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-luke; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Gospel According to St. Luke (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-luke-r2.txt",
+          "sha256": "7ef9073c42c86256a9a46e9e39d5c5183f014101cf06f26b31169e24af588ab5",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-luke",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5757,7 +6592,12 @@
           "text": "data/texts/ebible-dra-luke.txt",
           "sha256": "9cb52ad0bf7051f109432a5ce3a9aa3c5ac23494c87908a40b38c6b78dd0b6b4",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-luke-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5829,8 +6669,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-acts-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (28 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 96.2% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.83% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-acts; 3 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Acts of the Apostles (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-acts-r2.txt",
+          "sha256": "d32f3e28850eee2f04521219b785af6c18fd51760bec2b37f86fbacaa0effd34",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-acts",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5851,7 +6716,12 @@
           "text": "data/texts/ebible-dra-acts.txt",
           "sha256": "e3c744d453a1f5e913b911c5d591262362a357cdcd0c5a58817c3cc75951c889",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-acts-r2",
+            "reason": "Replaced by the corrected edition, in which 3 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -5970,8 +6840,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-corinthians-2-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (13 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.4% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.93% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-corinthians-2; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Second Epistle of St. Paul to the Corinthians (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-corinthians-2-r2.txt",
+          "sha256": "502ac7de5d537bcf0dbb8d135b75f0133b92ba72ced6350b4567bf72d7afe448",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-corinthians-2",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -5992,7 +6887,12 @@
           "text": "data/texts/ebible-dra-corinthians-2.txt",
           "sha256": "c8f5ad986f3605bb0ced56d69e9be50faebb769dbd481b20e3e1a9da7129ae0b",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-corinthians-2-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -6346,8 +7246,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-hebrews-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (13 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.9% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.90% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-hebrews; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Epistle of St. Paul to the Hebrews (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-hebrews-r2.txt",
+          "sha256": "be33df7bf687c1591cb217d92c47c656d194b9177e7a0736b4766b477741d81a",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-hebrews",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -6368,7 +7293,12 @@
           "text": "data/texts/ebible-dra-hebrews.txt",
           "sha256": "df7bdbb5be5d7c40aebea4b00861314b76ce22438b6bb31d9bd9094d1fa98d2b",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-hebrews-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -6628,8 +7558,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-apocalypse-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (22 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 95.2% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.93% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-apocalypse; 1 word the eBible.org text has wrong is corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Apocalypse of St. John (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-apocalypse-r2.txt",
+          "sha256": "01aee2bb9484bfcf6558e8037354a47db251e53490fc8a12120cd6a35ee182bf",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+        },
+        {
           "id": "ebible-dra-apocalypse",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -6650,7 +7605,12 @@
           "text": "data/texts/ebible-dra-apocalypse.txt",
           "sha256": "610374f67c2ec5a28da1a20503560ba91e4faf9375ecfb19c98e6ec9077dd639",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (New York; Cincinnati; Chicago: Benziger Brothers, no year printed; catalogued 1899)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-apocalypse-r2",
+            "reason": "Replaced by the corrected edition, in which 1 word misread by the eBible.org transcription is corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -6675,8 +7635,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
+          "id": "ebible-dra-ezechiel-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (48 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 98.0% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.89% of its words pass our automatic word check. Corrected edition (2026-12-24): replaces ebible-dra-ezechiel; 6 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Prophecy of Ezechiel (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-ezechiel-r2.txt",
+          "sha256": "dfcf559c8097f9c666a685cf23a3946cde1fc702f29c4c2eef44d0c1e9f9b587",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)"
+        },
+        {
           "id": "ebible-dra-ezechiel",
-          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -6697,7 +7682,12 @@
           "text": "data/texts/ebible-dra-ezechiel.txt",
           "sha256": "1d1b942f845578c90288e86e38921c19623da141c5c969aea7f1c48e25dd09a4",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-ezechiel-r2",
+            "reason": "Replaced by the corrected edition, in which 6 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -6957,8 +7947,33 @@
       "date": "1609 (Challoner revision 1750)",
       "editions": [
         {
-          "id": "ebible-dra-psalms-r2",
+          "id": "ebible-dra-psalms-r3",
           "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected",
+          "source": "https://ebible.org/engDRA/",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "English College at Douay"
+            },
+            {
+              "role": "reviser",
+              "name": "Challoner, Richard"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. eBible.org notices retained.",
+          "checked": "2026-12-24",
+          "note": "The Douay Old Testament (English College at Douay, 1609) as revised by Richard Challoner (1749-1752), in the text eBible.org gives as the Douay-Rheims American Edition of 1899, one page per chapter (150 chapters), with the verse numbers; the chapter summaries and Challoner's annotations of the printed Bibles are not in it. Compared word by word with the Internet Archive scan of the 1899 Benziger Brothers printing (New York; the Denvir edition), this book only: 97.1% of its words are confirmed by the scan's OCR, and differing passages are listed in the provenance record. 99.93% of its words pass our automatic word check. Corrected edition (December 19, 2026): replaces ebible-dra-psalms. The second half of Psalm 127:3 (\"Thy children as olive plants, round about thy table.\"), missing from the eBible.org transcription, is restored as the 1899 Benziger Brothers and 1912 Fitzgibbon scans both print it; the restoration is listed in the provenance record. Corrected edition (2026-12-24): replaces ebible-dra-psalms-r2; 6 words the eBible.org text has wrong are corrected where both Internet Archive scans (1899, 1912) agree.",
+          "sourceTitle": "The Book of Psalms (Douay-Rheims, American edition of 1899)",
+          "access": "full-text",
+          "text": "data/texts/ebible-dra-psalms-r3.txt",
+          "sha256": "3df1c8d28ac393a025bea905a3efb06783ac79fce974ebf8df593333bc951fb3",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)"
+        },
+        {
+          "id": "ebible-dra-psalms-r2",
+          "label": "Douay-Rheims, American edition of 1899, eBible.org transcription, corrected (retired; replaced by the corrected edition)",
           "source": "https://ebible.org/engDRA/",
           "language": "English",
           "contributors": [
@@ -6979,7 +7994,12 @@
           "text": "data/texts/ebible-dra-psalms-r2.txt",
           "sha256": "e9984abec7cb0f055b8969f1f96160ab44c766cf9f26afa38547d6228ad0e048",
           "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)"
+          "editionCredit": "Bibliotheca Catholica edition, prepared from the eBible.org transcription and checked against the printing (Sioux City, Iowa: Maurice Fitzgibbon, no year printed; approbations dated 1911, catalogued 1912)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ebible-dra-psalms-r3",
+            "reason": "Replaced by the corrected edition, in which 6 words misread by the eBible.org transcription are corrected where both Internet Archive scans agree. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ebible-dra-psalms",
@@ -7006,7 +8026,7 @@
           "rightsBasis": "pd-date",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ebible-dra-psalms-r2",
+            "replacedBy": "ebible-dra-psalms-r3",
             "reason": "The eBible.org transcription leaves out the second half of Psalm 127:3; it is restored in the new edition from the 1899 and 1912 scans. Kept so that earlier links and reader notes still open it."
           }
         }

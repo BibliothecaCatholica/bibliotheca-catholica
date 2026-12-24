@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-zacharias-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias-r2.c702ff0dfcf6.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias-r2.c702ff0dfcf6",
+  "title": "The Prophecy of Zacharias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-zacharias-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-zacharias-douay-rheims",
+  "editionId": "ebible-dra-zacharias-r2",
+  "hostedEditionId": "ebible-dra-zacharias-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias-r2.c702ff0dfcf6.epub",
+    "bytes": 84358,
+    "sha256": "c702ff0dfcf61444e11d07f13d9389d65c6dfe9958b44cbb66a5d1f8b67f45b0",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias-r2.c702ff0dfcf6.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-zacharias-douay-rheims-ebible-dra-zacharias-r2.c702ff0dfcf6.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 438,
+  "batch": "batch-1"
+ },
+ "seq": 438
+}

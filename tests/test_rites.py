@@ -116,7 +116,7 @@ class RitesMap(unittest.TestCase):
         self.assertIn('Natural Earth',R('LICENSING.md'))
 class RitesPages(unittest.TestCase):
     def test_static_pages_titles_descriptions_h1_canonical_sitemap(self):
-        self.assertEqual(len(ROUTES),33);titles=set();descs=set();sm=R('sitemap.xml')
+        self.assertEqual(len(ROUTES),34);titles=set();descs=set();sm=R('sitemap.xml')
         for route in ROUTES:
             s=page(route);t=re.search(r'<title>(.*?)</title>',s).group(1);d=re.search(r'<meta name="description" content="([^"]*)">',s).group(1)
             self.assertTrue(150<=len(d.replace('&amp;','&').replace('&#x27;',"'"))<=160,(route,len(d)));titles.add(t);descs.add(d)
@@ -124,7 +124,7 @@ class RitesPages(unittest.TestCase):
             self.assertIn('<link rel="canonical" href="https://bibliothecacatholica.com/'+route+'/">',s)
             self.assertIn('<loc>https://bibliothecacatholica.com/'+route+'/</loc>',sm)
             self.assertIn('"@type":"BreadcrumbList"',s)
-        self.assertEqual(len(titles),33);self.assertEqual(len(descs),33)
+        self.assertEqual(len(titles),34);self.assertEqual(len(descs),34)
     def test_app_description_is_the_lede(self):
         for k,pg in J['pages'].items():self.assertIn('<p class="lede">'+RP.E(pg['desc'])+'</p>',pg['html'],k)
     def test_resources_carry_rights_status(self):
@@ -148,7 +148,7 @@ class RitesPages(unittest.TestCase):
         self.assertEqual(idx.count('scripts/rites.js'),1);self.assertNotIn('data/rites.js',idx)  # lazy-loaded
         app=R('app.js');self.assertIn("case 'rites':if(window.BCRites)window.BCRites.view(render,p.slice(1));else notfound()",app)
         self.assertIn("saints|rites|guides)$/.test(s[0])",app);self.assertIn("p[0]==='rites'",app)
-        self.assertNotIn('RITES_DATA',R('data/books.js'));self.assertNotIn('rites',R('scripts/analytics.js').lower())
+        self.assertNotIn('RITES_DATA',R('data/data.js'));self.assertNotIn('rites',R('scripts/analytics.js').lower())
     def test_builds_are_current(self):
         before=R('data/rites.js');B.main();self.assertEqual(R('data/rites.js'),before)
 if __name__=='__main__':unittest.main()

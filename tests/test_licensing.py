@@ -21,7 +21,7 @@ class Licensing(unittest.TestCase):
             if a.get('extract'):self.assertNotIn(a['extract'][:80],lib)
         for p in('data/open/authors.json',):self.assertNotIn('"extract"',R(p))
     def test_footer_links_on_every_page(self):
-        for p in('index.html','about/index.html','author/augustine-of-hippo/index.html','isidore/index.html'):
+        for p in('index.html','about/index.html','author/augustine-of-hippo/index.html'):
             f=footer(R(p))
             with self.subTest(p):
                 self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>',f);self.assertNotIn('LICENSING.md',f);self.assertIn('https://creativecommons.org/licenses/by-sa/4.0/',f)
@@ -75,10 +75,13 @@ class Licensing(unittest.TestCase):
         app=R('app.js');self.assertIn('function portraitOk(a,full){return !!(a.img&&a.imgCredit&&(full||a.imgCredit.pd))}',app)
         self.assertIn("avatar(a,null,1)",app);self.assertIn('portraitCredit(a)',app)
     def test_no_raw_isidore_folder_links(self):
-        for p in('data/catholic-hub.json','data/data.js','data/authors-detail.js','data/isidore-authors.js','tools/resources.py','data/open/isidore-folders.json','data/open/authors.json','app.js'):
+        for p in('data/catholic-hub.json','data/data.js','data/authors-detail.js','tools/resources.py','data/open/authors.json','app.js'):
             self.assertNotRegex(R(p),r'isidore\.co/CalibreLibrary/[^"\s]',p)
-        self.assertIn('does not vouch for',R('app.js'));self.assertIn('does not vouch for',main(R('rights/index.html')));self.assertIn('does not vouch for',main(R('isidore/index.html')))
-        self.assertIn('>Isidore Index</a>',R('index.html'));self.assertNotIn('Ebooks &amp; PDFs',R('index.html'))
+        # the Isidore Index was removed (December 2026); the rights and licensing pages still say we do not host or vouch for isidore.co
+        self.assertIn('does not vouch for',main(R('rights/index.html')));self.assertIn('does not vouch for',main(R('licensing/index.html')))
+        self.assertIn('does not vouch for',R('LICENSING.md'))
+        self.assertNotIn('Isidore Index',R('index.html'));self.assertNotIn('Ebooks &amp; PDFs',R('index.html'))
+        self.assertFalse((ROOT/'isidore').exists())
 
 class V181(unittest.TestCase):
     def test_licensing_page_renders_licensing_md_and_is_in_sitemap(self):
@@ -105,14 +108,13 @@ class V181(unittest.TestCase):
         files=json.loads(R('data/portrait-credits.json'))['files']
         self.assertEqual(files['roger-bacon']['license'],'CC BY-SA 3.0');self.assertFalse(files['roger-bacon']['shown'])
         self.assertNotIn('imgCredit',next(a for a in hub['authors'] if a['id']=='roger-bacon'))
-    def test_former_folder_authors_link_to_their_index_search(self):
-        hub=json.loads(R('data/catholic-hub.json'));names={i['f']:i.get('a') or i['n'] for i in hub['isidore']}  # v18.2: the books' author name
-        A=[a for a in hub['authors'] if a.get('isidoreFolder')];self.assertEqual(len(A),211)
-        import urllib.parse
-        for a in A[:400]:
+    def test_author_pages_no_longer_link_the_isidore_index(self):
+        hub=json.loads(R('data/catholic-hub.json'))
+        A=[a for a in hub['authors'] if a.get('isidoreFolder')];self.assertEqual(len(A),211)  # the folder names stay as data
+        for a in A:
             with self.subTest(a['id']):
-                self.assertIn('href="/#/isidore/author='+urllib.parse.quote(names[a['isidoreFolder']],safe='')+'"',main(R('author/'+a['id']+'/index.html')))
-        self.assertIn("All their books in the Isidore Index",R('app.js'))
+                m=main(R('author/'+a['id']+'/index.html'))
+                self.assertNotIn('/isidore/',m);self.assertNotIn('#/isidore',m);self.assertNotIn('Isidore Index',m)
 
 class V182(unittest.TestCase):
     """v18.2 QA fixes: Isidore names from the books, /licensing/ table and self-link, portrait-credits fields, era shown once."""
@@ -122,9 +124,7 @@ class V182(unittest.TestCase):
         self.assertEqual(I['Angela of Foligno, Bl., 1248_-1309']['a'],'Angela of Foligno, Bl., 1248?-1309')
         self.assertEqual(I['Llull, Ramon, 1232_-1316']['a'],'Llull, Ramon, 1232?-1316')
         self.assertEqual(I['Kierkegaard, Soren']['a'],'Kierkegaard, Søren')
-        import csv,io
-        rows=list(csv.DictReader(io.StringIO(R('data/open/isidore-folders.csv'))))
-        w=next(r for r in rows if r['folder']=='Wojtyla, Karol');self.assertTrue(w['index_url'].endswith('#/isidore/author=Wojty%C5%82a%2C%20Karol'))
+        self.assertFalse((ROOT/'data/open/isidore-folders.csv').exists())  # removed with the Index; git history keeps it
     def test_licensing_page_stacks_and_has_no_self_link(self):
         s=R('licensing/index.html');page=s[s.index('<main'):]
         self.assertNotIn('also shown on the site at',page)

@@ -7,10 +7,24 @@
 /author/ /authors/ 301
 /work /library/ 301
 /work/ /library/ 301
-/isidore/book /isidore/ 301
-/isidore/book/ /isidore/ 301
-/isidore/folders /isidore/ 301
-/isidore/folders/ /isidore/ 301
+# The Isidore Index was removed in December 2026: every old path goes straight to the reading room (no chains).
+/isidore /library/ 301
+/isidore/ /library/ 301
+/isidore/book /library/ 301
+/isidore/book/ /library/ 301
+/isidore/folders /library/ 301
+/isidore/folders/ /library/ 301
+# Retired sections (December 24, 2026): their outside lists moved to one short Resources page.
+/media /resources/ 301
+/media/ /resources/ 301
+/substacks /resources/ 301
+/substacks/ /resources/ 301
+/projects /resources/ 301
+/projects/ /resources/ 301
+/libraries /resources/ 301
+/libraries/ /resources/ 301
+/references /resources/ 301
+/references/ /resources/ 301
 /guides /reading/ 301
 /guides/ /reading/ 301
 
@@ -150,7 +164,7 @@
 /downloads/epub/aquinas-prayer-contemplative-pg-22295.9032c22e5b36.epub /downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.20527e6ef1a6.epub 301
 # Covers (owner-supplied painted art), December 18, 2026: EPUBs rebuilt with new covers
 /downloads/epub/apologia-pg-19690-r2.a7d198ebcd98.epub /downloads/epub/apologia-pg-19690-r2.c5c2319dbcf8.epub 301
-/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.82ef65d9f93e.epub 301
+/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.78d329027170.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.5dbedede748f.epub 301
 /downloads/epub/ayscough-faustula-ia-cu31924013588847.7b3ec44d2618.epub /downloads/epub/ayscough-faustula-ia-cu31924013588847.9b5177db299c.epub 301
 /downloads/epub/ball-and-cross-pg-5265-r2.79161233289c.epub /downloads/epub/ball-and-cross-pg-5265-r2.ad9342c67530.epub 301
 /downloads/epub/baring-gould-lives-february-pg-45604-r2.62a6d9850684.epub /downloads/epub/baring-gould-lives-february-pg-45604-r2.1070976a9b3b.epub 301
@@ -166,7 +180,7 @@
 /downloads/epub/chesterton-francis-pg-63084-r2.8d36b9f5561d.epub /downloads/epub/chesterton-francis-pg-63084-r2.2c90d914379f.epub 301
 /downloads/epub/come-rack-pg-15992-r2.e46c2e493757.epub /downloads/epub/come-rack-pg-15992-r2.ac95625b9ca0.epub 301
 /downloads/epub/consolation-philosophy-pg-14328-r2.9ba7186ea6ff.epub /downloads/epub/consolation-philosophy-pg-14328-r2.bb9b6fcb5744.epub 301
-/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.402b8f2ae773.epub 301
+/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8701f197673f.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.c5290428d71e.epub 301
 /downloads/epub/europe-faith-pg-8442-r2.7614cb1d32d6.epub /downloads/epub/europe-faith-pg-8442-r2.8d940149e25f.epub 301
 /downloads/epub/everlasting-man-pg-65688-r2.7bc7cbaf31af.epub /downloads/epub/everlasting-man-pg-65688-r2.c5a697b7c559.epub 301
 /downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.0d7b65cdb0b7.epub /downloads/epub/fichter-james-laynez-ia-jameslaynezjesui00fich.c3bc9e796cf8.epub 301
@@ -190,7 +204,7 @@
 /downloads/epub/abandonment-pg-52057-r2.5bc15ae6ba53.epub /downloads/epub/abandonment-pg-52057-r2.34176696b89a.epub 301
 /downloads/epub/ayscough-faustula-ia-cu31924013588847.ea88678947bd.epub /downloads/epub/ayscough-faustula-ia-cu31924013588847.9b5177db299c.epub 301
 /downloads/epub/ballad-white-horse-pg-1719-r2.4660a7b0d3d3.epub /downloads/epub/ballad-white-horse-pg-1719-r2.afa5c84a0ea3.epub 301
-/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.402b8f2ae773.epub 301
+/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.91d8bacee6fa.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.c5290428d71e.epub 301
 /downloads/epub/lord-world-pg-14021-r2.fb3a7f97f163.epub /downloads/epub/lord-world-pg-14021-r2.036cf2d538c1.epub 301
 /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.377461355ad6.epub /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub 301
 /downloads/epub/abandonment-pg-52057-r2.7d16f23cd165.epub /downloads/epub/abandonment-pg-52057-r2.34176696b89a.epub 301
@@ -205,7 +219,7 @@
 /downloads/epub/loss-and-gain-pg-24574-r2.f095d108fada.epub /downloads/epub/loss-and-gain-pg-24574-r2.4271698848cc.epub 301
 /downloads/epub/manalive-pg-1718.b4299dae1754.epub /downloads/epub/manalive-pg-1718-r2.423163d19828.epub 301
 /downloads/epub/napoleon-notting-hill-pg-20058.3a753241c055.epub /downloads/epub/napoleon-notting-hill-pg-20058-r2.8870e8e1af1d.epub 301
-/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.5cf3bf19341e.epub /downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.852aeb1f030a.epub 301
+/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.5cf3bf19341e.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
 /downloads/epub/the-coward-fp-20170322.7cd7fe179b0f.epub /downloads/epub/the-coward-ia-coward00bens-0.5c55c3c5f272.epub 301
 /downloads/epub/whats-wrong-world-pg-1717-r2.7ecd1a5959ad.epub /downloads/epub/whats-wrong-world-pg-1717-r2.fd486f35b080.epub 301
 /downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.4b1244eb13fb.epub /downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.a8df88a7fb2d.epub 301
@@ -230,7 +244,7 @@
 /downloads/epub/apostolic-fathers-pg-77576.1f7e30bd3d8d.epub /downloads/epub/apostolic-fathers-pg-77576.849391f87b0e.epub 301
 /downloads/epub/appetite-of-tyranny-pg-11605.8b2755b7575e.epub /downloads/epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub 301
 /downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.ebf4f36f3a1c.epub /downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.20527e6ef1a6.epub 301
-/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.82ef65d9f93e.epub 301
+/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.83a36a098d66.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.5dbedede748f.epub 301
 /downloads/epub/ayscough-faustula-ia-cu31924013588847.b81293947f7d.epub /downloads/epub/ayscough-faustula-ia-cu31924013588847.9b5177db299c.epub 301
 /downloads/epub/ball-and-cross-pg-5265-r2.97e3c6afda5e.epub /downloads/epub/ball-and-cross-pg-5265-r2.ad9342c67530.epub 301
 /downloads/epub/ballad-st-barbara-pg-32167.066db63058aa.epub /downloads/epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub 301
@@ -285,7 +299,7 @@
 /downloads/epub/corinthians-1-douay-rheims-ebible-dra-corinthians-1.98f9f9c1b3e2.epub /downloads/epub/corinthians-1-douay-rheims-ebible-dra-corinthians-1.9a667b9e0b8a.epub 301
 /downloads/epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2.07ba159118e9.epub /downloads/epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2.b3c97d348389.epub 301
 /downloads/epub/crimes-of-england-pg-11554.cc7f37780082.epub /downloads/epub/crimes-of-england-pg-11554-r2.9c85938e5d7d.epub 301
-/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8ee3bd90e26c.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.402b8f2ae773.epub 301
+/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.8ee3bd90e26c.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.c5290428d71e.epub 301
 /downloads/epub/development-doctrine-pg-35110.206aa49569e4.epub /downloads/epub/development-doctrine-pg-35110.3fd46bc4ab23.epub 301
 /downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2.b93f21a6446f.epub /downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2.d03b57b5ca6b.epub 301
 /downloads/epub/dickens-appreciations-criticisms-pg-22362.4a85436efd6d.epub /downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.441200617716.epub 301
@@ -364,7 +378,7 @@
 /downloads/epub/napoleon-notting-hill-pg-20058.8446303ba8be.epub /downloads/epub/napoleon-notting-hill-pg-20058-r2.8870e8e1af1d.epub 301
 /downloads/epub/new-jerusalem-pg-13468.2102327458ce.epub /downloads/epub/new-jerusalem-pg-13468.50f05adaab9a.epub 301
 /downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2.27c98d6df8f5.epub /downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub 301
-/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.ca73c6142cee.epub /downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.852aeb1f030a.epub 301
+/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.ca73c6142cee.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
 /downloads/epub/on-the-priesthood-ia-OnThePriesthood-ocr2.34713390658f.epub /downloads/epub/on-the-priesthood-ia-OnThePriesthood-ocr2.25d3fc11800a.epub 301
 /downloads/epub/orthodoxy-pg-130-r2.ad55c26d84a4.epub /downloads/epub/orthodoxy-pg-130-r2.655b897812c2.epub 301
 /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.063c63a7949d.epub /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub 301
@@ -433,7 +447,7 @@
 /downloads/epub/trees-of-pride-pg-1721.5e177750cbf5.epub /downloads/epub/trees-of-pride-pg-1721.8d0ec1eb3070.epub 301
 /downloads/epub/tremendous-trifles-pg-8092.fd3638f698e1.epub /downloads/epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub 301
 /downloads/epub/trial-of-john-jasper-pg-70690-r2.76851907486c.epub /downloads/epub/trial-of-john-jasper-pg-70690-r2.fd0f96856d37.epub 301
-/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.0dd408d684ec.epub /downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub 301
+/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.0dd408d684ec.epub /downloads/epub/true-devotion-to-the-blessed-virgin-ia-atreatiseonthetruedevotion-ne.47f82ebc7d57.epub 301
 /downloads/epub/twelve-types-pg-12491.1d902d4f4206.epub /downloads/epub/twelve-types-pg-12491-r2.795e06931550.epub 301
 /downloads/epub/uses-of-diversity-pg-60057.3ec50ad564c8.epub /downloads/epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub 301
 /downloads/epub/utopia-usurers-pg-2134.2910ab71cdb7.epub /downloads/epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub 301
@@ -556,7 +570,7 @@
 /downloads/epub/apostolic-fathers-pg-77576.4ed1e8dca0c4.epub /downloads/epub/apostolic-fathers-pg-77576.849391f87b0e.epub 301
 /downloads/epub/appetite-of-tyranny-pg-11605-r2.fa060b7d3780.epub /downloads/epub/appetite-of-tyranny-pg-11605-r2.6b034bc84f84.epub 301
 /downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.53dae294c009.epub /downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.20527e6ef1a6.epub 301
-/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.5f192488bba3.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.82ef65d9f93e.epub 301
+/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.5f192488bba3.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.5dbedede748f.epub 301
 /downloads/epub/ayscough-faustula-ia-cu31924013588847.525d9a9b3c11.epub /downloads/epub/ayscough-faustula-ia-cu31924013588847.9b5177db299c.epub 301
 /downloads/epub/ball-and-cross-pg-5265-r2.60013d953485.epub /downloads/epub/ball-and-cross-pg-5265-r2.ad9342c67530.epub 301
 /downloads/epub/ballad-st-barbara-pg-32167-r2.3fdbb169dcb7.epub /downloads/epub/ballad-st-barbara-pg-32167-r2.6a3dddf33203.epub 301
@@ -593,7 +607,7 @@
 /downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb.c46db49781d1.epub /downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.a8df88a7fb2d.epub 301
 /downloads/epub/consolation-philosophy-pg-14328-r2.7cc3d3594bed.epub /downloads/epub/consolation-philosophy-pg-14328-r2.bb9b6fcb5744.epub 301
 /downloads/epub/crimes-of-england-pg-11554-r2.970371f1e382.epub /downloads/epub/crimes-of-england-pg-11554-r2.9c85938e5d7d.epub 301
-/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.c3d972ae394e.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.402b8f2ae773.epub 301
+/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.c3d972ae394e.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.c5290428d71e.epub 301
 /downloads/epub/development-doctrine-pg-35110.88d7ea69627c.epub /downloads/epub/development-doctrine-pg-35110.3fd46bc4ab23.epub 301
 /downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2.7aac9abaaacd.epub /downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2.d03b57b5ca6b.epub 301
 /downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.e2d98f98816d.epub /downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.441200617716.epub 301
@@ -656,7 +670,7 @@
 /downloads/epub/napoleon-notting-hill-pg-20058-r2.da98de583ea0.epub /downloads/epub/napoleon-notting-hill-pg-20058-r2.8870e8e1af1d.epub 301
 /downloads/epub/new-jerusalem-pg-13468.ce65272f0c40.epub /downloads/epub/new-jerusalem-pg-13468.50f05adaab9a.epub 301
 /downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2.0ef2061d2706.epub /downloads/epub/of-the-love-of-god-ia-oftheloveofgod-nb-ocr2-r2.0941451e10e7.epub 301
-/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.92b210157ae9.epub /downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.852aeb1f030a.epub 301
+/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.92b210157ae9.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
 /downloads/epub/on-the-priesthood-ia-OnThePriesthood-ocr2.c87e08ffd819.epub /downloads/epub/on-the-priesthood-ia-OnThePriesthood-ocr2.25d3fc11800a.epub 301
 /downloads/epub/orthodoxy-pg-130-r2.0806fe738742.epub /downloads/epub/orthodoxy-pg-130-r2.655b897812c2.epub 301
 /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.cc6d4a18828f.epub /downloads/epub/outline-of-sanity-ia-outlineofsanity0000ches.46d110c2bcd3.epub 301
@@ -698,7 +712,7 @@
 /downloads/epub/trees-of-pride-pg-1721.8ec5c861f634.epub /downloads/epub/trees-of-pride-pg-1721.8d0ec1eb3070.epub 301
 /downloads/epub/tremendous-trifles-pg-8092-r2.23a50eafaddf.epub /downloads/epub/tremendous-trifles-pg-8092-r2.decfd2121568.epub 301
 /downloads/epub/trial-of-john-jasper-pg-70690-r2.a99209d39a5f.epub /downloads/epub/trial-of-john-jasper-pg-70690-r2.fd0f96856d37.epub 301
-/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.6fde6172e18b.epub /downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub 301
+/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.6fde6172e18b.epub /downloads/epub/true-devotion-to-the-blessed-virgin-ia-atreatiseonthetruedevotion-ne.47f82ebc7d57.epub 301
 /downloads/epub/twelve-types-pg-12491-r2.b3e39dda5187.epub /downloads/epub/twelve-types-pg-12491-r2.795e06931550.epub 301
 /downloads/epub/uses-of-diversity-pg-60057-r2.e678d5111414.epub /downloads/epub/uses-of-diversity-pg-60057-r2.cb7547250c75.epub 301
 /downloads/epub/utopia-usurers-pg-2134-r2.d741976458bd.epub /downloads/epub/utopia-usurers-pg-2134-r2.4658f48799b0.epub 301
@@ -724,7 +738,7 @@
 /downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse.5990d34f5b02.epub /downloads/epub/ecclesiastical-history-of-eusebius-ia-ecclesiasticalhi00euse-r2.fb689b08f7b4.epub 301
 /downloads/epub/catena-aurea-luke-ia-a6788682p103thomuoft.df80022a4fb8.epub /downloads/epub/catena-aurea-luke-ia-a6788682p103thomuoft.897a5d314ac8.epub 301
 /downloads/epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.6e695fbba632.epub /downloads/epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.8168743a0c06.epub 301
-/downloads/epub/on-christian-doctrine-shaw-1873-ia-onchristiandoctr00augu-cd.53cbf7c17ba1.epub /downloads/epub/on-christian-doctrine-shaw-1873-ia-onchristiandoctr00augu-cd.db6f6b99a76e.epub 301
+/downloads/epub/on-christian-doctrine-shaw-1873-ia-onchristiandoctr00augu-cd.53cbf7c17ba1.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
 /downloads/epub/jesuit-martyrs-of-canada-fp-20240310.2d6b7586d2da.epub /downloads/epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.585650a25256.epub 301
 /downloads/epub/jesuit-martyrs-of-canada-fp-20240310.8452796a8bf9.epub /downloads/epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.585650a25256.epub 301
 /downloads/epub/queen-of-seven-swords-fp-20200364.b2cc527faa68.epub /downloads/epub/queen-of-seven-swords-ia-queenofsevenswor0000ches.a4103aa1798b.epub 301
@@ -968,8 +982,6 @@
 /saints/peter-of-alcantara/ /author/peter-of-alcantara/ 301
 /saints/peter-of-alexandria /author/peter-of-alexandria/ 301
 /saints/peter-of-alexandria/ /author/peter-of-alexandria/ 301
-/saints/philip-neri /author/philip-neri/ 301
-/saints/philip-neri/ /author/philip-neri/ 301
 /saints/pio-of-pietrelcina /author/pio-of-pietrelcina/ 301
 /saints/pio-of-pietrelcina/ /author/pio-of-pietrelcina/ 301
 /saints/polycarp-of-smyrna /author/polycarp-of-smyrna/ 301
@@ -1081,3 +1093,10 @@
 /downloads/epub/the-defendant-pg-12245.ed88c9e02031.epub /downloads/epub/the-defendant-pg-12245-r2.657dc8a21cfd.epub 301
 /downloads/epub/varied-types-pg-14203.5729f2d063b9.epub /downloads/epub/varied-types-pg-14203-r2.c6bd6204c19c.epub 301
 /downloads/epub/what-i-saw-america-pg-27250.20412269f2ea.epub /downloads/epub/what-i-saw-america-pg-27250-r2.6455bf9e9dfa.epub 301
+/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft.82ef65d9f93e.epub /downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.5dbedede748f.epub 301
+/downloads/epub/catechism-of-the-summa-ia-catechismofsumma00pegu-nb3.14b62c6cf762.epub /downloads/epub/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0.epub 301
+/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain.402b8f2ae773.epub /downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.c5290428d71e.epub 301
+/downloads/epub/true-devotion-to-the-blessed-virgin-ia-bub_gb_OccCAAAAQAAJ-r2.a93421417547.epub /downloads/epub/true-devotion-to-the-blessed-virgin-ia-atreatiseonthetruedevotion-ne.47f82ebc7d57.epub 301
+/downloads/epub/on-christian-doctrine-ccel-npnf102-doctrine.852aeb1f030a.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
+/downloads/epub/on-christian-doctrine-shaw-1873-ia-onchristiandoctr00augu-cd.db6f6b99a76e.epub /downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.ddd2242eec00.epub 301
+/work/on-christian-doctrine-shaw-1873/ /work/on-christian-doctrine/ 301

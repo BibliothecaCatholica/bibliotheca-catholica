@@ -1,0 +1,7 @@
+# Le bienheureux Raymond de Capoue (H.-M. Cormier, O.P., Rome: Imprimerie Vaticane, 1899): rebuilt read
+
+Scan: archive.org lebienheureuxray00corm (open). The text is the home PC's rebuild of the scan, corrected by page checks of December 23, 2026.
+Scores are made by passage in its own language (French against French, Latin and Italian passages against Latin and Italian; a Latin word inside French prose counts as unread unless it is a quotation, title or name). On the PC's run of text v4: French 99.33% (268 unread), Latin 94.58% (120 unread of 2,197), Italian 3 unread of 17; overall 371 unread of 39,482 words, 99.06%. The hosted text (v5) adds 14 further corrections (below) and has not been rescored.
+Page checks (whole pages against the text, by one reader per page; a correction is applied only where Tesseract on the same page agrees or a second reader, who did not see the proposed answer, agrees): batch 1, 34 pages; batch 2, 25 pages; batch 3, 16 pages; then 41 garbled spots and 2 more read on their page images.
+Known faults: the headings of chapters II, VI and IX are missing and the title page has OCR errors; the Latin quotations are weaker than the French; footnotes sometimes sit inside the sentence they interrupt; about 370 words are still unread.
+Files: the correction logs and page-check files as saved by the readers (CSV and JSON), the unread-word list, and the Latin and Italian passages.

@@ -30,6 +30,5 @@ and the app's Buy tab keep the Bookshop links they already had.
 ## Templated intro
 
 "<Name> (<dates>) appears in our authors list under <era>, as a <up to three roles from tags>. This page lists <edition
-guides>, <works to read at outside sources>, and <books in the Isidore Index, each linked to its catalog record with a
-rights badge>." Pages with none of those end with "This page links outside sources about <Name>." The roles come from
+guides> and <works to read at outside sources>." Pages with none of those end with "This page links outside sources about <Name>." The roles come from
 `ROLE` in `tools/author_pages.py` and `AU_ROLE` in `app.js` (keep them identical).

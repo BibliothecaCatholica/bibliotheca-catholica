@@ -5,12 +5,12 @@ Entry: {"saint-id": {"sentences":[{"t":"One plain sentence.","src":["ce","wd","h
   sentences  4 to 7, each 40 to 280 characters, 120 to 950 characters in all, no dashes (our copy), Oxford comma, plain words
   src        one or more of: ce (the saint's Catholic Encyclopedia entry on New Advent, 1913, public domain, the URL in
              data/saints.json catholic_encyclopedia.url); wd (the Wikidata snapshot data/saints-wikidata.json); cal (the
-             saints calendar facts); hosted:<edition>:<block> (a block of a hosted text we carry, which must exist).
+             saints calendar facts); hosted:<edition>:<block> (a block of a hosted text we carry, which must exist); vat:<https://www.vatican.va/content/...html> (a Holy See page that states the claim).
              A sentence may state only what its sources state; where sources disagree, say so or leave it out.
   verified   "checked" only after a separate reader has compared every sentence with its sources; the page shows a life
              only when it is "checked".
 """
-import json,re,sys
+import json,re,re,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import saints_words as W
@@ -39,6 +39,8 @@ def check(D=None,saints=None):
                 elif r=='wd':
                     if sid not in WD:bad.append('%s[%d]: no Wikidata record'%(sid,i))
                 elif r=='cal':pass
+                elif r.startswith('vat:'):
+                    if not re.match(r'^vat:https://www\.vatican\.va/content/[\w./%-]+\.html$',r):bad.append('%s[%d]: vat source must be a www.vatican.va content page URL: %s'%(sid,i,r))
                 elif r.startswith('hosted:'):
                     try:_,ed,n=r.split(':');B,w,e=W.blocks(ed)
                     except (ValueError,SystemExit):bad.append('%s[%d]: bad hosted source %s'%(sid,i,r));continue

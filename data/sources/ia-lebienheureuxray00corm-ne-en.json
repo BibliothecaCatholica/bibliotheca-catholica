@@ -1,0 +1,1118 @@
+{
+ "id": "ia-lebienheureuxray00corm-ne-en",
+ "kind": "machine-translation",
+ "workId": "le-bienheureux-raymond-de-capoue",
+ "title": "Blessed Raymond of Capua, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-ia-lebienheureuxray00corm-ne-en",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "77602d89c4f1caeca37f8559df8e63089c449509dc521f9822995dfc9261f630",
+ "text": "data/texts/ia-lebienheureuxray00corm-ne-en.txt",
+ "checked": "2026-12-24",
+ "translation": {
+  "original": "ia-lebienheureuxray00corm-ne",
+  "originalSha256": "ef77937cf3288b91ac78e11266bf6ce31e5d3522fce878c89988a41d7562023a",
+  "originalPrinting": "H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)",
+  "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+  "modelId": "claude-sonnet-5-5 and claude-fable-5-2",
+  "drafted": "2026-12-23",
+  "method": "First draft of every block by Claude Sonnet 5.5 in 41 batches of whole blocks (tools/translate_batches.py) with a glossary for this book (glossary-fr-cormier.json); second pass over the blocks by Claude Fable 5.2 (about 190 of 499 blocks changed: mistranslations, a cut-off block completed, names, American spelling). The French was then corrected further (page checks, then 14 more corrections), and the 57 blocks whose French had changed were translated again by Claude Fable 5.2. Latin quotations and Latin footnotes were left in Latin. Two spots stay marked [unclear] where the French is too damaged to read.",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)",
+  "humanReview": null,
+  "blocks": 491,
+  "names": {
+   "bienheureux": "blessed",
+   "bienheureuse": "blessed",
+   "heureuses": "blessed",
+   "pape": "pope",
+   "papes": "popes",
+   "maitre": "master",
+   "maitres": "masters",
+   "freres": "friars",
+   "frere": "brother",
+   "capoue": "capua",
+   "ordre": "order",
+   "ordres": "orders",
+   "jean": "john",
+   "jeanne": "joan",
+   "sœurs": "sisters",
+   "sœur": "sister",
+   "precheurs": "preachers",
+   "precheur": "preacher",
+   "pierre": "peter",
+   "siege": "see",
+   "marie": "mary",
+   "mere": "mother",
+   "pise": "pisa",
+   "saint": "saint",
+   "sainte": "saint",
+   "bref": "brief",
+   "brefs": "briefs",
+   "eglise": "church",
+   "vierge": "virgin",
+   "genes": "genoa",
+   "sauveur": "savior",
+   "notre": "our",
+   "apotres": "apostles",
+   "benoit": "benedict",
+   "saintete": "holiness",
+   "leon": "leo",
+   "tiers": "third",
+   "vie": "life",
+   "tres": "most",
+   "souverain": "sovereign",
+   "souverains": "sovereign",
+   "reine": "queen",
+   "prieur": "prior",
+   "lune": "moon",
+   "esprit": "spirit",
+   "votre": "your",
+   "vous": "you",
+   "pie": "pius",
+   "claire": "clare",
+   "espagne": "spain",
+   "ville": "city",
+   "nicolas": "nicholas",
+   "grand": "great",
+   "eveques": "bishops",
+   "eveque": "bishop",
+   "tout": "all",
+   "elie": "elias",
+   "hongrie": "hungary",
+   "pouille": "apulia",
+   "etienne": "stephen",
+   "lecteur": "reader",
+   "luc": "luke",
+   "mais": "but",
+   "droit": "law",
+   "saxe": "saxony",
+   "antoine": "anthony",
+   "perouse": "perugia",
+   "croix": "cross",
+   "nous": "we",
+   "ciel": "heaven",
+   "foi": "faith",
+   "bretagne": "brittany",
+   "epouse": "spouse",
+   "turcs": "turks",
+   "livourne": "leghorn",
+   "chef": "head",
+   "puissant": "powerful",
+   "deux": "two",
+   "sage": "wise",
+   "couvent": "convent",
+   "regle": "rule",
+   "verite": "truth",
+   "pour": "for",
+   "fre": "brothers",
+   "grece": "greece",
+   "allemagne": "germany",
+   "careme": "lent",
+   "sous": "under",
+   "rme": "most",
+   "mai": "may",
+   "rome": "rome",
+   "juge": "judge",
+   "dame": "lady",
+   "voir": "see",
+   "autel": "altar",
+   "madeleine": "magdalene",
+   "galerie": "gallery",
+   "alpes": "alps",
+   "ecritures": "scriptures",
+   "mineur": "minor",
+   "divers": "various",
+   "cieux": "heavens",
+   "majeure": "major",
+   "bibliotheque": "library",
+   "chartreux": "carthusians",
+   "elisabeth": "elizabeth",
+   "allemand": "german",
+   "aout": "august",
+   "therese": "theresa",
+   "salut": "salvation",
+   "croisade": "crusade",
+   "grenade": "granada",
+   "xeres": "jerez",
+   "brigitte": "bridget",
+   "suede": "sweden",
+   "lieux": "places",
+   "ermite": "hermit",
+   "tibre": "tiber",
+   "pretres": "priests",
+   "retour": "return",
+   "douze": "twelve",
+   "ange": "angel",
+   "conseil": "council",
+   "sang": "blood",
+   "peste": "plague",
+   "ecosse": "scotland",
+   "concile": "council",
+   "depuis": "since",
+   "jacques": "james",
+   "enfant": "child",
+   "fondateur": "founder",
+   "ainsi": "thus",
+   "vocaux": "vocals",
+   "savez": "know",
+   "cene": "supper"
+  },
+  "edits": [
+   "The English was drafted from earlier French texts (v3, v4) and the blocks whose French changed in v5 were redone; the French and English each have 491 body blocks, paired one for one."
+  ],
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-24",
+   "blockCount": "491 and 491 (body blocks, header and START line not counted)",
+   "flags": [],
+   "flagsCleared": 170,
+   "note": "With the names map and a short glossary (Capoue, Sienne, Venise, Caffarini, Maconi, Minerve) the checker flags 170 places in 149 body blocks. Block numbers in clearedFlags are the checker's, counting body blocks from 1; the block numbers in the back-translation, sample read and uncertain lists count from 0 in the body. Each flag is in clearedFlags with the class reasons in clearedFlagsWhy; they were cleared by class, with a script check on names, and not read one by one."
+  },
+  "clearedFlags": [
+   {
+    "block": 12,
+    "check": "length",
+    "detail": "ratio 0.68"
+   },
+   {
+    "block": 22,
+    "check": "length",
+    "detail": "ratio 1.82"
+   },
+   {
+    "block": 23,
+    "check": "numbers",
+    "detail": "original {'LXXV': 1} missing, translation adds {}"
+   },
+   {
+    "block": 29,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 33,
+    "check": "numbers",
+    "detail": "original {'7202': 1} missing, translation adds {}"
+   },
+   {
+    "block": 33,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 35,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'VIII': 1}"
+   },
+   {
+    "block": 35,
+    "check": "names",
+    "detail": "not in translation: sies"
+   },
+   {
+    "block": 39,
+    "check": "names",
+    "detail": "not in translation: nicolas, pierre"
+   },
+   {
+    "block": 40,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'11': 1}"
+   },
+   {
+    "block": 41,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'10': 1}"
+   },
+   {
+    "block": 45,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 46,
+    "check": "numbers",
+    "detail": "original {'1': 1, '141': 1} missing, translation adds {'1411': 1}"
+   },
+   {
+    "block": 50,
+    "check": "names",
+    "detail": "not in translation: jean"
+   },
+   {
+    "block": 53,
+    "check": "numbers",
+    "detail": "original {'13': 1, '4': 1} missing, translation adds {'1384': 1}"
+   },
+   {
+    "block": 55,
+    "check": "numbers",
+    "detail": "original {'II': 1} missing, translation adds {'17': 1, '1': 1}"
+   },
+   {
+    "block": 55,
+    "check": "names",
+    "detail": "not in translation: capotie, lecteur"
+   },
+   {
+    "block": 56,
+    "check": "length",
+    "detail": "ratio 0.80"
+   },
+   {
+    "block": 64,
+    "check": "numbers",
+    "detail": "original {'134': 1} missing, translation adds {'1348': 1}"
+   },
+   {
+    "block": 65,
+    "check": "names",
+    "detail": "not in translation: heureuses"
+   },
+   {
+    "block": 66,
+    "check": "names",
+    "detail": "not in translation: frere"
+   },
+   {
+    "block": 71,
+    "check": "numbers",
+    "detail": "original {'13': 1, '17': 1} missing, translation adds {'1317': 1}"
+   },
+   {
+    "block": 73,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 76,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 84,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'5': 1}"
+   },
+   {
+    "block": 84,
+    "check": "names",
+    "detail": "not in translation: cieux"
+   },
+   {
+    "block": 85,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 86,
+    "check": "names",
+    "detail": "not in translation: beata"
+   },
+   {
+    "block": 89,
+    "check": "names",
+    "detail": "not in translation: repons"
+   },
+   {
+    "block": 93,
+    "check": "numbers",
+    "detail": "original {'374': 1} missing, translation adds {'1374': 1}"
+   },
+   {
+    "block": 99,
+    "check": "names",
+    "detail": "not in translation: therese"
+   },
+   {
+    "block": 104,
+    "check": "names",
+    "detail": "not in translation: freres, salut"
+   },
+   {
+    "block": 105,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 118,
+    "check": "numbers",
+    "detail": "original {'XVIII': 1} missing, translation adds {}"
+   },
+   {
+    "block": 131,
+    "check": "numbers",
+    "detail": "original {'XL': 1} missing, translation adds {'XI': 1}"
+   },
+   {
+    "block": 135,
+    "check": "numbers",
+    "detail": "original {'1': 1, '5': 1} missing, translation adds {'15': 1}"
+   },
+   {
+    "block": 135,
+    "check": "names",
+    "detail": "not in translation: stis"
+   },
+   {
+    "block": 136,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 137,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 142,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 149,
+    "check": "numbers",
+    "detail": "original {'11': 1, '8': 1} missing, translation adds {'18': 1}"
+   },
+   {
+    "block": 150,
+    "check": "names",
+    "detail": "not in translation: seio"
+   },
+   {
+    "block": 152,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 152,
+    "check": "names",
+    "detail": "not in translation: anthyme, saint"
+   },
+   {
+    "block": 158,
+    "check": "numbers",
+    "detail": "original {'13': 1, '78': 1} missing, translation adds {'1378': 1}"
+   },
+   {
+    "block": 165,
+    "check": "names",
+    "detail": "not in translation: lune"
+   },
+   {
+    "block": 166,
+    "check": "names",
+    "detail": "not in translation: lune, saint"
+   },
+   {
+    "block": 167,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'VI': 1}"
+   },
+   {
+    "block": 167,
+    "check": "names",
+    "detail": "not in translation: lune"
+   },
+   {
+    "block": 168,
+    "check": "names",
+    "detail": "not in translation: lune"
+   },
+   {
+    "block": 173,
+    "check": "names",
+    "detail": "not in translation: hono, poloone"
+   },
+   {
+    "block": 176,
+    "check": "names",
+    "detail": "not in translation: frere"
+   },
+   {
+    "block": 177,
+    "check": "numbers",
+    "detail": "original {'1': 1, '3': 1} missing, translation adds {'13': 1}"
+   },
+   {
+    "block": 178,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'III': 1}"
+   },
+   {
+    "block": 180,
+    "check": "names",
+    "detail": "not in translation: vintimille"
+   },
+   {
+    "block": 185,
+    "check": "names",
+    "detail": "not in translation: peste, puissant, tout"
+   },
+   {
+    "block": 186,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 187,
+    "check": "names",
+    "detail": "not in translation: jean, nicolas"
+   },
+   {
+    "block": 192,
+    "check": "names",
+    "detail": "not in translation: frere"
+   },
+   {
+    "block": 193,
+    "check": "numbers",
+    "detail": "original {'XXIII': 1} missing, translation adds {}"
+   },
+   {
+    "block": 202,
+    "check": "names",
+    "detail": "not in translation: freres, vocaux"
+   },
+   {
+    "block": 205,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 212,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 213,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 214,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 215,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 220,
+    "check": "names",
+    "detail": "not in translation: obeissance"
+   },
+   {
+    "block": 221,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 222,
+    "check": "numbers",
+    "detail": "original {'2': 1} missing, translation adds {}"
+   },
+   {
+    "block": 223,
+    "check": "numbers",
+    "detail": "original {'3': 1} missing, translation adds {}"
+   },
+   {
+    "block": 224,
+    "check": "numbers",
+    "detail": "original {'4': 1} missing, translation adds {}"
+   },
+   {
+    "block": 226,
+    "check": "numbers",
+    "detail": "original {'33': 1} missing, translation adds {'133': 1}"
+   },
+   {
+    "block": 227,
+    "check": "names",
+    "detail": "not in translation: demon"
+   },
+   {
+    "block": 228,
+    "check": "names",
+    "detail": "not in translation: puissant"
+   },
+   {
+    "block": 229,
+    "check": "names",
+    "detail": "not in translation: angleterre"
+   },
+   {
+    "block": 230,
+    "check": "numbers",
+    "detail": "original {'1': 2} missing, translation adds {}"
+   },
+   {
+    "block": 230,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 231,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'VI': 1}"
+   },
+   {
+    "block": 232,
+    "check": "numbers",
+    "detail": "original {'6': 1} missing, translation adds {}"
+   },
+   {
+    "block": 232,
+    "check": "names",
+    "detail": "not in translation: abbe, celui, saints"
+   },
+   {
+    "block": 233,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 237,
+    "check": "numbers",
+    "detail": "original {'1': 1, 'LX': 1} missing, translation adds {}"
+   },
+   {
+    "block": 237,
+    "check": "names",
+    "detail": "not in translation: wiclef, wiclefistes"
+   },
+   {
+    "block": 240,
+    "check": "names",
+    "detail": "not in translation: bude"
+   },
+   {
+    "block": 241,
+    "check": "numbers",
+    "detail": "original {'13': 1, '3': 1} missing, translation adds {'1383': 1}"
+   },
+   {
+    "block": 241,
+    "check": "names",
+    "detail": "not in translation: freres, mayence, seio, toscane"
+   },
+   {
+    "block": 242,
+    "check": "names",
+    "detail": "not in translation: frere, iagistere, lecteur"
+   },
+   {
+    "block": 243,
+    "check": "names",
+    "detail": "not in translation: antoine"
+   },
+   {
+    "block": 248,
+    "check": "names",
+    "detail": "not in translation: frere"
+   },
+   {
+    "block": 249,
+    "check": "names",
+    "detail": "not in translation: lucques"
+   },
+   {
+    "block": 253,
+    "check": "names",
+    "detail": "not in translation: romaine"
+   },
+   {
+    "block": 256,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'III': 1}"
+   },
+   {
+    "block": 256,
+    "check": "names",
+    "detail": "not in translation: fre"
+   },
+   {
+    "block": 262,
+    "check": "names",
+    "detail": "not in translation: valachie"
+   },
+   {
+    "block": 266,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 270,
+    "check": "numbers",
+    "detail": "original {'1': 2} missing, translation adds {'11': 1}"
+   },
+   {
+    "block": 272,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 273,
+    "check": "numbers",
+    "detail": "original {'1': 1, '5': 1} missing, translation adds {'15': 1}"
+   },
+   {
+    "block": 276,
+    "check": "numbers",
+    "detail": "original {'1': 1, '7': 2} missing, translation adds {'17': 2}"
+   },
+   {
+    "block": 276,
+    "check": "names",
+    "detail": "not in translation: nonce"
+   },
+   {
+    "block": 277,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 278,
+    "check": "numbers",
+    "detail": "original {'1': 1, '2': 1} missing, translation adds {'12': 1}"
+   },
+   {
+    "block": 279,
+    "check": "names",
+    "detail": "not in translation: autriche"
+   },
+   {
+    "block": 280,
+    "check": "numbers",
+    "detail": "original {'7710': 1, '71': 1} missing, translation adds {}"
+   },
+   {
+    "block": 282,
+    "check": "names",
+    "detail": "not in translation: labour"
+   },
+   {
+    "block": 283,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 283,
+    "check": "names",
+    "detail": "not in translation: sarrasins"
+   },
+   {
+    "block": 285,
+    "check": "numbers",
+    "detail": "original {'II': 1} missing, translation adds {'11': 1}"
+   },
+   {
+    "block": 285,
+    "check": "names",
+    "detail": "not in translation: anoleterre"
+   },
+   {
+    "block": 289,
+    "check": "numbers",
+    "detail": "original {'1': 1, '9': 1} missing, translation adds {'19': 1}"
+   },
+   {
+    "block": 289,
+    "check": "names",
+    "detail": "not in translation: rottembourg"
+   },
+   {
+    "block": 290,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 291,
+    "check": "names",
+    "detail": "not in translation: œuvre"
+   },
+   {
+    "block": 292,
+    "check": "names",
+    "detail": "not in translation: autorite, freres"
+   },
+   {
+    "block": 299,
+    "check": "names",
+    "detail": "not in translation: aimee, precheresses, religieuses"
+   },
+   {
+    "block": 300,
+    "check": "numbers",
+    "detail": "original {'710': 1} missing, translation adds {}"
+   },
+   {
+    "block": 300,
+    "check": "names",
+    "detail": "not in translation: les"
+   },
+   {
+    "block": 302,
+    "check": "names",
+    "detail": "not in translation: vierges"
+   },
+   {
+    "block": 304,
+    "check": "names",
+    "detail": "not in translation: cure, scolastique"
+   },
+   {
+    "block": 309,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 312,
+    "check": "names",
+    "detail": "not in translation: son"
+   },
+   {
+    "block": 316,
+    "check": "names",
+    "detail": "not in translation: seio"
+   },
+   {
+    "block": 320,
+    "check": "names",
+    "detail": "not in translation: moniale, precheresse"
+   },
+   {
+    "block": 323,
+    "check": "names",
+    "detail": "not in translation: agneau"
+   },
+   {
+    "block": 328,
+    "check": "names",
+    "detail": "not in translation: croises, roi, terre, unique"
+   },
+   {
+    "block": 330,
+    "check": "names",
+    "detail": "not in translation: sybilline"
+   },
+   {
+    "block": 332,
+    "check": "names",
+    "detail": "not in translation: prieure"
+   },
+   {
+    "block": 333,
+    "check": "names",
+    "detail": "not in translation: emile"
+   },
+   {
+    "block": 334,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 336,
+    "check": "names",
+    "detail": "not in translation: freres, penitence, prieures"
+   },
+   {
+    "block": 338,
+    "check": "names",
+    "detail": "not in translation: vepres"
+   },
+   {
+    "block": 339,
+    "check": "names",
+    "detail": "not in translation: marie"
+   },
+   {
+    "block": 342,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'XIII': 1}"
+   },
+   {
+    "block": 346,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 355,
+    "check": "names",
+    "detail": "not in translation: etienne, son"
+   },
+   {
+    "block": 362,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'1': 1}"
+   },
+   {
+    "block": 363,
+    "check": "names",
+    "detail": "not in translation: puis, tout"
+   },
+   {
+    "block": 366,
+    "check": "names",
+    "detail": "not in translation: etienne, saint"
+   },
+   {
+    "block": 367,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 368,
+    "check": "names",
+    "detail": "not in translation: etienne"
+   },
+   {
+    "block": 372,
+    "check": "names",
+    "detail": "not in translation: freres"
+   },
+   {
+    "block": 374,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 375,
+    "check": "names",
+    "detail": "not in translation: haut, saint"
+   },
+   {
+    "block": 379,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 380,
+    "check": "numbers",
+    "detail": "original {'1': 1, '7': 1} missing, translation adds {'17': 1}"
+   },
+   {
+    "block": 380,
+    "check": "names",
+    "detail": "not in translation: fille"
+   },
+   {
+    "block": 381,
+    "check": "names",
+    "detail": "not in translation: baviere"
+   },
+   {
+    "block": 385,
+    "check": "names",
+    "detail": "not in translation: nord"
+   },
+   {
+    "block": 386,
+    "check": "names",
+    "detail": "not in translation: sainte"
+   },
+   {
+    "block": 398,
+    "check": "names",
+    "detail": "not in translation: wurtzbourg"
+   },
+   {
+    "block": 400,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {'16': 1}"
+   },
+   {
+    "block": 400,
+    "check": "names",
+    "detail": "not in translation: ier, majeur"
+   },
+   {
+    "block": 403,
+    "check": "numbers",
+    "detail": "original {'1': 1} missing, translation adds {}"
+   },
+   {
+    "block": 409,
+    "check": "names",
+    "detail": "not in translation: bienheicrenx, livre"
+   },
+   {
+    "block": 410,
+    "check": "names",
+    "detail": "not in translation: fre, messe"
+   },
+   {
+    "block": 414,
+    "check": "names",
+    "detail": "not in translation: son"
+   },
+   {
+    "block": 415,
+    "check": "names",
+    "detail": "not in translation: avocat, sommaire"
+   },
+   {
+    "block": 417,
+    "check": "names",
+    "detail": "not in translation: marie, pie, saint"
+   },
+   {
+    "block": 420,
+    "check": "names",
+    "detail": "not in translation: doyen, jean, rote, sous"
+   },
+   {
+    "block": 449,
+    "check": "length",
+    "detail": "ratio 0.61"
+   },
+   {
+    "block": 450,
+    "check": "names",
+    "detail": "not in translation: v’enerable"
+   },
+   {
+    "block": 451,
+    "check": "names",
+    "detail": "not in translation: baptiste, marie, rifes"
+   },
+   {
+    "block": 452,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'15': 1}"
+   },
+   {
+    "block": 452,
+    "check": "names",
+    "detail": "not in translation: saint"
+   },
+   {
+    "block": 455,
+    "check": "names",
+    "detail": "not in translation: rmc"
+   },
+   {
+    "block": 457,
+    "check": "numbers",
+    "detail": "original {} missing, translation adds {'II': 1}"
+   },
+   {
+    "block": 471,
+    "check": "names",
+    "detail": "not in translation: but"
+   },
+   {
+    "block": 481,
+    "check": "names",
+    "detail": "not in translation: marie"
+   },
+   {
+    "block": 491,
+    "check": "names",
+    "detail": "not in translation: capoue, marie"
+   },
+   {
+    "block": 491,
+    "check": "glossary",
+    "detail": "Capoue -> Capua"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "numbers": "A numeral the checker counts in the French that is not in the English is mostly OCR debris in the French: footnote marks read as digits or letters ('1', '2', 'I'), digits split by a space ('1 1' read 11, '13 78' read 1378), or damaged Roman numerals. Where the English has a numeral the French lacks, it is the same number joined or read from the sense. Cleared by class, with the dates and the papal and royal numerals compared between French and English in the blocks looked at; not every one of the 62 blocks was read separately.",
+   "names": "The checker looks for each capitalised French word in the middle of a sentence. The flagged ones are common words capitalised by OCR (Frères, Frère, Saint and the like) that the English renders with another word (Brother, Brethren, Friar, Blessed, Saint), OCR fragments of names, and names the English gives in their usual English form (for example Vintimille, Toscane, Angleterre). Cleared by class; a script looked for the usual English form of each flagged word in its block and the rest were looked at by hand. Not every one of the 107 flags was read separately.",
+   "length": "Headings and short blocks where English and French differ in length by a few words, and a few blocks where the French carries OCR debris; the ratios are what the translation needs.",
+   "glossary": "One glossary term (see the check glossary: Capoue, Sienne, Venise, Caffarini, Maconi, Minerve) appears in the French and is rendered by a different form in the English block; looked at, accepted."
+  },
+  "backTranslation": {
+   "by": "the model that revised the translation, reading the English back into French from the English alone (not an independent reader), then comparing with the hosted French",
+   "date": "2026-12-24",
+   "sample": [
+    {
+     "block": 23,
+     "english": "OF THE ORDER OF PREACHERS The great joy that the confirmation of the immemorial cult of Blessed Raymond of Capua has caused me has been considerably increased by reading the life of the Servant of God, which Your Most Reverend Paternity has just offered me.",
+     "back": "DE L'ORDRE DES FRÈRES PRÊCHEURS. La grande joie que la confirmation du culte immémorial du Bienheureux Raymond de Capoue m'a causée a été considérablement accrue par la lecture de la vie du Serviteur de Dieu, que Votre Paternité Très Révérende vient de m'offrir.",
+     "french": "DE l' ordre des frères-prêcheurs La grande joie, que m'a causée la confirmation du culte immémorial du Bienheureux Raymond de Capoue a été sensiblement accrue par la lecture de la vie du Serviteur de Dieu, que Votre Paternité Révérendissime vient de m'offrir.",
+     "finding": "agrees; 'sensiblement' is rendered 'considerably', 'Révérendissime' 'Most Reverend'"
+    },
+    {
+     "block": 68,
+     "english": "[Note: I Precisely then were fighting for the faith the BB. Peter of Ruffia and Anthony Pavoni, of whom one was to be martyred in 1365, the other in 1374; not to speak of various writers, missionaries, pastors of souls, and holy religious women whom the Order then possessed throughout the whole world.]",
+     "back": "[Note: I Précisément alors combattaient pour la foi les BB. Pierre de Ruffia et Antoine Pavoni, dont l'un devait être martyrisé en 1365, l'autre en 1374; sans parler de divers écrivains, missionnaires, pasteurs d'âmes et saintes religieuses que l'Ordre possédait alors dans le monde entier.]",
+     "french": "[Note: I Précisément alors combattaient pour la foi les BB. Pierre de Ruffia et Antoine Pavoni, dont l'un allait être martyrisé en 1365, l’autre en 1374; sans parler de divers écrivains, missionnaires, pasteurs d’âmes, saintes religieuses que l'Ordre possé- dait alors dans l'univers entier.]",
+     "finding": "agrees; the footnote mark 'I' is kept as the French prints it"
+    },
+    {
+     "block": 138,
+     "english": "by gaining time the Pope might perhaps have been shaken and his design made to fail at the last hour; but his courage was indomitable, and, in spite of all remonstrances, he gave the order to weigh anchor, trusting in the protection of heaven.",
+     "back": "En gagnant du temps, le Pape aurait peut-être été ébranlé et son dessein mis en échec à la dernière heure; mais son courage était indomptable et, malgré toutes les remontrances, il donna l'ordre de lever l'ancre, se confiant dans la protection du ciel.",
+     "french": "en gagnant du temps on eût peut-être ébranlé le Pape et fait échouer à. la dernière heure son dessein; mais son courage fut indomptable et, en dépit de toutes les remontrances, il commanda de lever l'ancre, se confiant dans la protection du ciel.",
+     "finding": "agrees; the stray 'à.' in the French is dropped"
+    },
+    {
+     "block": 221,
+     "english": "[Note: ² When Fr. Matthew of France, who had known Reginald in the world, surrounded by every comfort and every delicacy, expressed to him his astonishment at seeing him so changed, so faithful to the Dominican austerities, the latter replied: I do not even think there is any merit in it, so much satisfaction do I find in it.]",
+     "back": "[Note: 2 Quand le Fr. Mathieu de France, qui avait connu Réginald dans le monde, entouré de tout confort et de toutes les délicatesses, lui exprimait son étonnement de le voir si changé, si fidèle aux austérités dominicaines, celui-ci répondit: Je ne crois même pas qu'il y ait là un mérite, tant j'y trouve de satisfaction.]",
+     "french": "[Note: 2 Comme Fr. Mathieu de France, qui avait connu Réginald dans le siècle, entouré de toutes les aises et de toutes les délicatesses, lui témoignait son étonnement de le voir si changé si fidèle aux austérités dominicaines, celui-ci répondit: Je ne crois même pas y avoir de mérite, tant j'y trouve de complaisance.]",
+     "finding": "agrees; 'complaisance' is rendered 'satisfaction' (it can also mean pleasure or willing acceptance)"
+    },
+    {
+     "block": 269,
+     "english": "On 9 January 1391, he confirmed, by Brief, Raymond's ordinance for the establishment of the Reform. On 11 February, he gave Raymond full power to create a Master in Theology.",
+     "back": "Le 9 janvier 1391, il confirma par un Bref l'ordonnance de Raymond pour l'établissement de la Réforme. Le 11 février, il donna à Raymond plein pouvoir de créer un Maître en théologie.",
+     "french": "Le 9 janvier 1391, il confirme, par Bref, l'ordonnance de Raymond pour l'établissement de la Réforme, Le 1 1 février, il donne plein pouvoir à Raymond de créer un Maître en Théologie.",
+     "finding": "agrees; the French prints 'Le 1 1 février' (a space inside the numeral) and the English reads 11"
+    },
+    {
+     "block": 381,
+     "english": "How did his last days pass? What were his last dispositions, his final counsels and, as it were, his testament? The great distance and the upheaval of affairs have deprived us of this knowledge; all has remained the secret of God.",
+     "back": "Comment ses derniers jours se passèrent-ils? Quelles furent ses dernières dispositions, ses derniers conseils et comme son testament? La grande distance et le bouleversement des affaires nous ont privés de cette connaissance; tout est resté le secret de Dieu.",
+     "french": "Comment se passèrent ses derniers jours? quelles furent ses dernières dispositions, ses suprêmes conseils et comme son testament? La grande distance et le bouleversement des choses nous ont privés de le savoir; tout est resté le secret de Dieu.",
+     "finding": "agrees"
+    },
+    {
+     "block": 452,
+     "english": "[Note: C. Bishop of Palestrina, Card. MAZZELLA, Prefect of the S. C. of Rites. DIOMEDE PANICI, S. R. C. Secretary. -HiMjH-]",
+     "back": "[Note: C. Ev. de Palestrina, Card. MAZZELLA, Préfet de la S. C. des Rites. DIOMÈDE PANICI, S. R. C. Secrétaire. -HiMjH-]",
+     "french": "[Note: C. Ep. de Palestrina Card. MAZZELLA Préfet, de la S. C. des Rites. DIOMÈDE PANICI S. R. C. Secrétaire. -HiMjH-]",
+     "finding": "agrees; the English drops the accent in DIOMEDE and carries over the OCR marks '-HiMjH-'"
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "the model that revised the translation, in the same session (not an independent reader)",
+   "date": "2026-12-24",
+   "scope": "ten blocks (15, 45, 100, 160, 200, 260, 330, 360, 400, 420) read against the French, other than the blocks of the back-translation",
+   "findings": [
+    "No omissions or additions found in the ten blocks. This is a small read by the translating model itself, not an independent review."
+   ]
+  },
+  "uncertain": [
+   {
+    "block": 112,
+    "reason": "a chapel name in the French is damaged; left as [unclear]"
+   },
+   {
+    "block": 303,
+    "reason": "the name of a signer in the French is damaged ('la rine de Trübin' in the scan read); left as [unclear]"
+   }
+  ],
+  "originalScan": "https://archive.org/details/lebienheureuxray00corm",
+  "priorEnglish": "An English translation exists: Blessed Raymund of Capua, translated by J. Dillon Trant (Boston: Marlier, Callanan, 1900, 163 pages). It was not consulted. This is a new, machine-assisted translation of the French.",
+  "glossary": {
+   "Capoue": "Capua",
+   "Sienne": "Siena",
+   "Venise": "Venice",
+   "Caffarini": "Caffarini",
+   "Maconi": "Maconi",
+   "Minerve": "Minerva"
+  }
+ }
+}

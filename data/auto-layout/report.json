@@ -1011,6 +1011,21 @@
     "short line": 35
    }
   },
+  "pg-38326-r2": {
+   "work": "Ecclesiastical History of the English People",
+   "multiLineBlocks": 1755,
+   "reflowed": 1193,
+   "kept": 562,
+   "share": 0.68,
+   "emphasisSpans": 925,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 18,
+    "indented line": 430,
+    "run of spaces": 1,
+    "short line": 113
+   }
+  },
   "pg-38326": {
    "work": "Ecclesiastical History of the English People",
    "multiLineBlocks": 1759,
@@ -2885,6 +2900,19 @@
     "short line": 1
    }
   },
+  "pg-1720-r2": {
+   "work": "The Man Who Knew Too Much",
+   "multiLineBlocks": 874,
+   "reflowed": 872,
+   "kept": 2,
+   "share": 0.998,
+   "emphasisSpans": 7,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 1,
+    "indented line": 1
+   }
+  },
   "pg-1720": {
    "work": "The Man Who Knew Too Much",
    "multiLineBlocks": 875,
@@ -2974,6 +3002,19 @@
     "all-capitals line": 1,
     "indented line": 3,
     "short line": 2
+   }
+  },
+  "pg-9656-r2": {
+   "work": "Alarms and Discursions",
+   "multiLineBlocks": 341,
+   "reflowed": 326,
+   "kept": 15,
+   "share": 0.956,
+   "emphasisSpans": 0,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 14,
+    "short line": 1
    }
   },
   "pg-9656": {
@@ -3199,6 +3240,19 @@
     "indented line": 5
    }
   },
+  "pg-60164-r2": {
+   "work": "Fancies Versus Fads",
+   "multiLineBlocks": 302,
+   "reflowed": 279,
+   "kept": 23,
+   "share": 0.924,
+   "emphasisSpans": 141,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "all-capitals line": 12,
+    "indented line": 11
+   }
+  },
   "pg-60164": {
    "work": "Fancies Versus Fads",
    "multiLineBlocks": 302,
@@ -3324,6 +3378,18 @@
    "keptBecause": {
     "all-capitals line": 2,
     "indented line": 3
+   }
+  },
+  "pg-25795-r2": {
+   "work": "Lord Kitchener",
+   "multiLineBlocks": 25,
+   "reflowed": 24,
+   "kept": 1,
+   "share": 0.96,
+   "emphasisSpans": 4,
+   "pinnedHtml": false,
+   "keptBecause": {
+    "indented line": 1
    }
   },
   "pg-25795": {
@@ -5545,16 +5611,16 @@
  },
  "spotCheck": [
   {
-   "edition": "pg-16309-r2",
-   "block": 106
+   "edition": "fp-20170322",
+   "block": 394
   },
   {
-   "edition": "pg-1720",
-   "block": 605
+   "edition": "pg-12047",
+   "block": 437
   },
   {
-   "edition": "pg-18482-r2",
-   "block": 86
+   "edition": "pg-1718",
+   "block": 213
   },
   {
    "edition": "pg-18755-r2",
@@ -5565,20 +5631,20 @@
    "block": 7956
   },
   {
-   "edition": "pg-19950-r2",
-   "block": 6468
+   "edition": "pg-18787",
+   "block": 1221
   },
   {
-   "edition": "pg-20058-r2",
-   "block": 894
+   "edition": "pg-19950-r2",
+   "block": 6468
   },
   {
    "edition": "pg-204",
    "block": 24
   },
   {
-   "edition": "pg-22112-r2",
-   "block": 353
+   "edition": "pg-20450",
+   "block": 570
   },
   {
    "edition": "pg-22295",
@@ -5589,24 +5655,20 @@
    "block": 1494
   },
   {
-   "edition": "pg-49604",
-   "block": 545
-  },
-  {
    "edition": "pg-5265-r2",
    "block": 1251
   },
   {
-   "edition": "pg-60057",
-   "block": 170
+   "edition": "pg-59239",
+   "block": 659
+  },
+  {
+   "edition": "pg-61758",
+   "block": 56
   },
   {
    "edition": "pg-6367-r2",
-   "block": 87
-  },
-  {
-   "edition": "pg-70690",
-   "block": 256
+   "block": 1047
   },
   {
    "edition": "pg-70790",
@@ -5617,8 +5679,12 @@
    "block": 553
   },
   {
+   "edition": "pg-72411",
+   "block": 1291
+  },
+  {
    "edition": "pg-72411-r2",
-   "block": 2497
+   "block": 659
   },
   {
    "edition": "pg-78085-r2",

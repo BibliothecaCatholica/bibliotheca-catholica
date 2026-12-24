@@ -1,0 +1,29 @@
+{
+ "edition": "pg-1720",
+ "title": "The Man Who Knew Too Much",
+ "checked": "2026-12-24",
+ "status": "accepted",
+ "agreement": 0.9844,
+ "sourceWords": 59922,
+ "scans": [
+  {
+   "identifier": "manwhoknewtoomuc00chesuoft",
+   "url": "https://archive.org/details/manwhoknewtoomuc00chesuoft",
+   "ocrSha256": "b8a284c95bcad36cdaa182bce2e9fbdd8ac6ce7fdfc7a9dd06f8261a770361ec",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 9,
+ "method": "Cloud run: word alignment of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 24).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 9 (1-based); title page: Harper & Brothers Publishers, New York and London, MCMXXII; verso: Copyright 1922, First Edition",
+ "editionEvidence": {
+  "printing": "New York and London: Harper and Brothers, 1922",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-24"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-24), on the coordinator's request, under rule 16",
+  "yearBasis": "title page or its verso on the page image",
+  "note": "Word agreement 95% or better and the printing confirmed on the page image, as PROJECT-RULES rule 16 asks."
+ }
+}

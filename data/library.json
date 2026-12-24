@@ -2450,8 +2450,28 @@
       ],
       "editions": [
         {
+          "id": "pg-38326-r2",
+          "label": "Bibliotheca Catholica edition (London: George Bell and Sons, 1907)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-38326-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "A. M. Sellar"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "A revised translation with introduction, life, and notes by A. M. Sellar, London: George Bell and Sons, 1907. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Bede's Ecclesiastical History of England",
+          "access": "full-text",
+          "text": "data/texts/pg-38326-r2.txt",
+          "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: George Bell and Sons, 1907)"
+        },
+        {
           "id": "pg-38326",
-          "label": "Project Gutenberg #38326",
+          "label": "Project Gutenberg #38326 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/38326",
           "language": "English",
           "contributors": [
@@ -2467,7 +2487,12 @@
           "digitalRelease": "Dec 17, 2011",
           "access": "full-text",
           "text": "data/texts/pg-38326.txt",
-          "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8"
+          "sha256": "977da0babf070c825befb0a5db65a9cc2440d9ab45aa869a959c1bab911be2c8",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-38326-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10178,8 +10203,24 @@
       "date": "1922",
       "editions": [
         {
+          "id": "pg-1720-r2",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper and Brothers, 1922)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1720-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1922. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Man Who Knew Too Much",
+          "access": "full-text",
+          "text": "data/texts/pg-1720-r2.txt",
+          "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York and London: Harper and Brothers, 1922)"
+        },
+        {
           "id": "pg-1720",
-          "label": "Project Gutenberg #1720",
+          "label": "Project Gutenberg #1720 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1720",
           "language": "English",
           "contributors": [],
@@ -10191,7 +10232,12 @@
           "access": "full-text",
           "text": "data/texts/pg-1720.txt",
           "sha256": "3fae9881d7b8659830ded1be58c43abddbc1a3a131c405e25dc3e06c8e9cf335",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-1720-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10361,8 +10407,24 @@
       "date": "1910",
       "editions": [
         {
+          "id": "pg-9656-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., fifth edition, 1927)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-9656-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1910. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Alarms and Discursions",
+          "access": "full-text",
+          "text": "data/texts/pg-9656-r2.txt",
+          "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., fifth edition, 1927)"
+        },
+        {
           "id": "pg-9656",
-          "label": "Project Gutenberg #9656",
+          "label": "Project Gutenberg #9656 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/9656",
           "language": "English",
           "contributors": [],
@@ -10374,7 +10436,12 @@
           "access": "full-text",
           "text": "data/texts/pg-9656.txt",
           "sha256": "f52bec8aa9f82e8dbff8e6240bf3e0b43663ed52f2f3bfa53bc3872d1e56d350",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-9656-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -10813,8 +10880,24 @@
       "date": "1923",
       "editions": [
         {
+          "id": "pg-60164-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., 1923)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-60164-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1923. The transcribed copy is a Methuen & Co., London printing; the file does not give its year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Fancies Versus Fads",
+          "access": "full-text",
+          "text": "data/texts/pg-60164-r2.txt",
+          "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., 1923)"
+        },
+        {
           "id": "pg-60164",
-          "label": "Project Gutenberg #60164",
+          "label": "Project Gutenberg #60164 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/60164",
           "language": "English",
           "contributors": [],
@@ -10826,7 +10909,12 @@
           "access": "full-text",
           "text": "data/texts/pg-60164.txt",
           "sha256": "e45a912e2dbeb9cf265f1ed0cbfe408575b6a6dccb0ea07918ea4314e86f8131",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-60164-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -11096,8 +11184,24 @@
       "date": "1917",
       "editions": [
         {
+          "id": "pg-25795-r2",
+          "label": "Bibliotheca Catholica edition (London, 1917)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-25795-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1917. The file names London, 1917. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Lord Kitchener",
+          "access": "full-text",
+          "text": "data/texts/pg-25795-r2.txt",
+          "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London, 1917)"
+        },
+        {
           "id": "pg-25795",
-          "label": "Project Gutenberg #25795",
+          "label": "Project Gutenberg #25795 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/25795",
           "language": "English",
           "contributors": [],
@@ -11109,7 +11213,12 @@
           "access": "full-text",
           "text": "data/texts/pg-25795.txt",
           "sha256": "d73428eefa91eff426fdd3ad5e0b092832d66fc565c13da9532d448c721c985b",
-          "rightsBasis": "pd-date"
+          "rightsBasis": "pd-date",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-25795-r2",
+            "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

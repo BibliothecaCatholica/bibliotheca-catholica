@@ -460,7 +460,7 @@ WORKS = {
    ('17-the-return-of-the-barbarian', 'XVII', 'The Return of the Barbarian', ('XVII', 'THE RETURN OF THE BARBARIAN'), 'The only way to write a popular history, as', 'point to nothing but a mob.'),
    ('18-conclusion', 'XVIII', 'Conclusion', ('XVIII', 'CONCLUSION'), 'In so small a book on so large a', "[Illustration: Publisher's logo]"),
   ]),
- 'man-who-knew-too-much': dict(edition='pg-1720', kind='story', noun='Story', nouns='Stories',
+ 'man-who-knew-too-much': dict(edition='pg-1720-r2', kind='story', noun='Story', nouns='Stories',
   start_after='THE MAN WHO KNEW TOO MUCH',
   parts=[
    ('01-the-face-in-the-target', 'I', 'The Face in the Target', 'I. THE FACE IN THE TARGET', 'Harold March, the rising reviewer and social critic, was', 'to throw back the big fish."'),
@@ -470,7 +470,7 @@ WORKS = {
    ('05-the-fad-of-the-fisherman', 'V', 'The Fad of the Fisherman', 'V. THE FAD OF THE FISHERMAN', 'A thing can sometimes be too extraordinary to be', 'break the line and get away."'),
    ('06-the-hole-in-the-wall', 'VI', 'The Hole in the Wall', 'VI. THE HOLE IN THE WALL', 'Two men, the one an architect and the other', 'would stay on my bald head."'),
    ('07-the-temple-of-silence', 'VII', 'The Temple of Silence', 'VII. THE TEMPLE OF SILENCE', 'Harold March and the few who cultivated the friendship', 'green park to the gray horizon.'),
-   ('08-the-vengeance-of-the-statue', 'VIII', 'The Vengeance of the Statue', 'VIII. THE VENGEANCE OF THE STATUE', 'It was on the sunny veranda of a seaside', 'Knew Too Much, by G.K. Chesterton'),
+   ('08-the-vengeance-of-the-statue', 'VIII', 'The Vengeance of the Statue', 'VIII. THE VENGEANCE OF THE STATUE', 'It was on the sunny veranda of a seaside', 'much knew what is worth knowing.'),
   ]),
  'flying-inn': dict(edition='pg-59239', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='CHAPTER                                            PAGE\n              I. A SERMON ON INNS                             11\n             II. THE END OF OLIVE ISLAND                      21\n            III. THE SIGN OF “THE OLD SHIP”                   32\n             IV. THE INN FINDS WINGS                          41\n              V. THE ASTONISHMENT OF THE AGENT                52\n             VI. THE HOLE IN HEAVEN                           63\n            VII. THE SOCIETY OF SIMPLE SOULS                  75\n           VIII. VOX POPULI VOX DEI                           86\n             IX. THE HIGHER CRITICISM AND MR. HIBBS           97\n              X. THE CHARACTER OF QUOODLE                    110\n             XI. VEGETARIANISM IN THE DRAWING-ROOM           122\n            XII. VEGETARIANISM IN THE FOREST                 136\n           XIII. THE BATTLE OF THE TUNNEL                    149\n            XIV. THE CREATURE THAT MAN FORGETS               166\n             XV. THE SONGS OF THE CAR CLUB                   178\n            XVI. THE SEVEN MOODS OF DORIAN                   191\n           XVII. THE POET IN PARLIAMENT                      205\n          XVIII. THE REPUBLIC OF PEACEWAYS                   221\n            XIX. THE HOSPITALITY OF THE CAPTAIN              235\n             XX. THE TURK AND THE FUTURISTS                  247\n            XXI. THE ROAD TO ROUNDABOUT                      260\n           XXII. THE CHEMISTRY OF MR. CROOKE                 276\n          XXIII. THE MARCH ON IVYWOOD                        290\n           XXIV. THE ENIGMAS OF LADY JOAN                    302\n            XXV. THE FINDING OF THE SUPERMAN                 316',
@@ -664,7 +664,7 @@ WORKS = {
   ]),
  # Orthodoxy flow batch 2 (November 19, 2026): maps from the headings each file prints, reviewed by hand.
  # Bede: the five books (Sellar); the preface, index, and footnotes stay in the reader.
- 'bede-ecclesiastical-history': dict(edition='pg-38326', kind='ch', noun='Book', nouns='Books',
+ 'bede-ecclesiastical-history': dict(edition='pg-38326-r2', kind='ch', noun='Book', nouns='Books',
   start_after='Moreover, I beseech all men who shall hear or read this history of our\nnation, that for my infirmities both of mind and body, they will offer up\nfrequent intercessions to the throne of Grace. And I further pray, that in\nrecompense for the labour wherewith I have recorded in the several\nprovinces and more important places those events which I considered worthy\nof note and of interest to their inhabitants, I may for my reward have the\nbenefit of their pious prayers.',
   end_before='INDEX',
   parts=[
@@ -3002,7 +3002,7 @@ WORKS = {
    ('34-a-dead-poet', 'XXXIV', 'A Dead Poet', 'A DEAD POET', 'With Francis Thompson we lose the greatest poetic', 'human thing left for human beings.'),
    ('35-christmas', 'XXXV', 'Christmas', 'CHRISTMAS', 'There is no more dangerous or disgusting habit', 'enigma has rather increased than diminished.'),
   ]),
- 'alarms-discursions': dict(edition='pg-9656', kind='ch', noun='Essay', nouns='Essays',
+ 'alarms-discursions': dict(edition='pg-9656-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='39: A ROMANCE OF THE MARSHES',
   parts=[
    ('01-introductory-on-gargoyles', 'I', 'Introductory: On Gargoyles', 'Introductory: On Gargoyles', 'Alone at some distance from the wasting walls', 'of the consecration of the church.'),
@@ -3142,7 +3142,7 @@ WORKS = {
    ('34-on-historical-novels', 'XXXIV', 'On Historical Novels', 'On Historical Novels ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'It is very easy, of course, to smile', 'might even read a little history.'),
    ('35-on-monsters', 'XXXV', 'On Monsters', 'On Monsters ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~', 'I once saw in the newspapers this paragraph,', 'that he certainly will not work.'),
   ]),
- 'fancies-versus-fads': dict(edition='pg-60164', kind='ch', noun='Essay', nouns='Essays',
+ 'fancies-versus-fads': dict(edition='pg-60164-r2', kind='ch', noun='Essay', nouns='Essays',
   start_after='PRINTED IN GREAT BRITAIN',
   end_before='_Printed in Great Britain by_ Butler & Tanner Ltd., _Frome and London_',
   divisions=['CONTENTS', 'PAGE', 'INTRODUCTION                                                           v', 'THE ROMANCE OF RHYME                                                   1', 'HAMLET AND THE PSYCHO-ANALYST                                         20', 'THE MEANING OF MOCK TURKEY                                            35', 'SHAKESPEARE AND THE LEGAL LADY                                        46', 'ON BEING AN OLD BEAN                                                  55', 'THE FEAR OF THE FILM                                                  61', 'WINGS AND THE HOUSEMAID                                               68', 'THE SLAVERY OF FREE VERSE                                             74', 'PROHIBITION AND THE PRESS                                             80', 'THE MERCY OF MR. ARNOLD BENNETT                                       86', 'A DEFENCE OF DRAMATIC UNITIES                                         93', 'THE BOREDOM OF BUTTERFLIES                                            99', 'THE TERROR OF A TOY                                                  105', 'FALSE THEORY AND THE THEATRE                                         111', 'THE SECRET SOCIETY OF MANKIND                                        117', 'THE SENTIMENTALISM OF DIVORCE                                        124', 'STREET CRIES AND STRETCHING THE LAW                                  130', 'THE REVOLT OF THE SPOILT CHILD                                       136', 'THE INNOCENCE OF THE CRIMINAL                                        142', 'THE PRUDERY OF THE FEMINISTS                                         149', 'HOW MAD LAWS ARE MADE                                                155', 'THE PAGODA OF PROGRESS                                               161', 'THE MYTH OF THE “MAYFLOWER”                                          166', 'MUCH TOO MODERN HISTORY                                              173', 'THE EVOLUTION OF SLAVES                                              179', 'IS DARWIN DEAD?                                                      186', 'TURNING INSIDE OUT                                                   193', 'STRIKES AND THE SPIRIT OF WONDER                                     205', 'A NOTE ON OLD NONSENSE                                               212', 'MILTON AND MERRY ENGLAND                                             219', 'FANCIES VERSUS FADS'],
@@ -5491,11 +5491,11 @@ WORKS = {
    ('02-act-ii', 'II', 'Act II', 'ACT II', '_The same room lighted more brilliantly an hour', 'CURTAIN'),
    ('03-act-iii', 'III', 'Act III', 'ACT III', '_Room partly darkened, a table with a lamp', "New York G.P. Putnam's Sons London"),
   ]),
- 'lord-kitchener': dict(edition='pg-25795', kind='ch', noun='Essay', nouns='Essays',
-  start_after='*** START OF THE PROJECT GUTENBERG EBOOK LORD KITCHENER ***',
+ 'lord-kitchener': dict(edition='pg-25795-r2', kind='ch', noun='Essay', nouns='Essays',
+  start_after='*** START OF THE HOSTED TEXT: LORD KITCHENER ***\nLORD KITCHENER',
   end_before="_Printed in Great Britain by_ THE FIELD & QUEEN (HORACE COX) LTD.,\n                 _Bream's Buildings, London, E.C. 4_.",
   parts=[
-   ('01-lord-kitchener', 'I', 'Lord Kitchener', {'text': 'LORD KITCHENER', 'occurrence': 2}, 'Horatio Herbert Kitchener was Irish by birth but', 'the world and the reunion of Christian men.'),
+   ('01-lord-kitchener', 'I', 'Lord Kitchener', {'text': 'LORD KITCHENER', 'occurrence': 1}, 'Horatio Herbert Kitchener was Irish by birth but', 'the world and the reunion of Christian men.'),
   ]),
  'divorce-versus-democracy': dict(edition='pg-62467-r2', kind='ch', noun='Part', nouns='Parts',
   start_after='*** START OF THE HOSTED TEXT: DIVORCE VERSUS DEMOCRACY ***',

@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-prayerintelligen0000mari",
+   "url": "https://bibliothecacatholica.com/downloads/epub/maritain-prayer-and-intelligence-ia-prayerintelligen0000mari.fb481806bde3.epub"
+  },
+  "fringe": false,
+  "slug": "maritain-prayer-and-intelligence-ia-prayerintelligen0000mari.fb481806bde3",
+  "title": "Prayer and Intelligence",
+  "author": "Jacques and Raïssa Maritain",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-prayerintelligen0000mari (data/library.json)",
+  "readGate": "hosted",
+  "workId": "maritain-prayer-and-intelligence",
+  "editionId": "ia-prayerintelligen0000mari",
+  "hostedEditionId": "ia-prayerintelligen0000mari",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/maritain-prayer-and-intelligence-ia-prayerintelligen0000mari.fb481806bde3.epub",
+    "bytes": 104431,
+    "sha256": "fb481806bde310bd5ecff8f976d83b10e16de7be3f3e97fd5e5dcaf65d6be2bb",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/maritain-prayer-and-intelligence-ia-prayerintelligen0000mari.fb481806bde3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/maritain-prayer-and-intelligence-ia-prayerintelligen0000mari.fb481806bde3.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 440,
+  "batch": "batch-1"
+ },
+ "seq": 441
+}

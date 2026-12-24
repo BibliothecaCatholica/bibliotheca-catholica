@@ -353,7 +353,7 @@ class DouayBooks(unittest.TestCase):
 class BernardOnTheLoveOfGod(unittest.TestCase):
     """Our own Latin of De diligendo Deo: hosted below the read gate on the owner's waiver, so the waiver and the faults stay on record."""
     def setUp(self):
-        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft')
+        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft-r2')
         self.rec = json.loads((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.json').read_text())
         self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.txt.gz').read_bytes()).decode('utf-8')
 
@@ -521,3 +521,16 @@ class ChapterPairing(unittest.TestCase):
         shown, review = pt.pair_chapters(en, la, el.get, ll.get)
         self.assertEqual(shown, [[[0], [10]], [[1], [11]], [[2], [12]]])
         self.assertEqual(review, [[[3], [13], 0.3]])
+
+
+class TranslationOriginalLanguage(unittest.TestCase):
+    """The original shown beside a translation carries its own language code (it sets hyphenation and letter shapes in the reader)."""
+
+    def test_codes(self):
+        want = {'ia-lavieintellectue00sert-ne-r3-en': 'fr', 'ia-viedesaintraymon0000cons-ne-en': 'fr',
+                'ia-lebienheureuxray00corm-ne-en': 'fr', 'ia-regoledellavitam00cheruoft-ne-en': 'it',
+                'cc-pl24-1845-isaiah-prologue-en': 'la'}
+        for eid, lang in want.items():
+            p = ROOT / 'data/parallel' / (eid + '.json')
+            if p.exists():
+                self.assertEqual(json.loads(p.read_text())['latin']['lang'], lang, eid)

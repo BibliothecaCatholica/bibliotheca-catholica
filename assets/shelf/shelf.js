@@ -319,6 +319,7 @@ async function start() {
   }
   // an editor's footnotes (a block that begins "(1) ...") are left out of the shelf view, with their marks in the text; the plain page keeps them
   function dropNotes(blocks) {
+    blocks = blocks.filter((b) => !(b.type === 'prose' && (/^\[Illustration/.test(b.text) || /^\(Reproduced by/.test(b.text))));  // picture captions the shelf cannot show
     const noteRe = /^[\[(]\d{1,2}[\])]\s/; if (!blocks.some((b) => b.type === 'prose' && noteRe.test(b.text))) return blocks;
     return blocks.filter((b) => !(b.type === 'prose' && noteRe.test(b.text))).map((b) => (b.type === 'prose' ? { ...b, text: b.text.replace(/(?<=[\w.,;:'"\u201d\u2019])[\[(]\d{1,2}[\])](?=[\s.,;])/g, '') } : b));
   }
@@ -340,6 +341,12 @@ async function start() {
     if (h > 0 && rest.slice(0, h).some((x) => x.type === 'prose' && x.text.length > 300)) { let j = h; while (j > 0 && rest[j - 1].type === 'head') j--; return rest.slice(j); }
     return rest;
   }
+  // a few books are given their opening by hand (data/shelf-books.json: startAt)
+  function startAtBlock(blocks, sa) {
+    const txt = (x) => (x.text || (x.rows ? x.rows.join(' ') : '') || '').trim(); let n = sa.nth || 0, at = -1;
+    blocks.forEach((x, j) => { if (at < 0 && (sa.exact ? txt(x) === sa.match : txt(x).includes(sa.match))) { if (n === 0) at = j; else n--; } });
+    if (at < 0) return blocks; let j = at, back = sa.back === undefined ? 2 : sa.back; while (back > 0 && j > 0 && blocks[j - 1].type === 'head') { j--; back--; } return blocks.slice(j);
+  }
   // the contents menu: the book's own headings, each with the block it starts at
   function headsOf(blocks) {
     const out = []; blocks.forEach((x, bi) => {
@@ -352,7 +359,7 @@ async function start() {
   const bookCache = new Map();
   async function chunkOf(b, c) {
     let bc = bookCache.get(b.id);
-    if (!bc) { const text = await loadText(b); const bl = parseBlocks(text, /^ebible-dra-/.test(b.ed)); bc = { blocks: /^ebible-dra-/.test(b.ed) ? bl : trimFront(dropNotes(bl)), chunks: [] }; bc.heads = headsOf(bc.blocks); bookCache.set(b.id, bc); }
+    if (!bc) { const text = await loadText(b); const bl = parseBlocks(text, /^ebible-dra-/.test(b.ed)); bc = { blocks: /^ebible-dra-/.test(b.ed) ? bl : trimFront(dropNotes(bl)), chunks: [] }; if (b.startAt) bc.blocks = startAtBlock(bc.blocks, b.startAt); bc.heads = headsOf(bc.blocks); bookCache.set(b.id, bc); }
     while (bc.chunks.length <= c) {
       const k = bc.chunks.length; const start = k === 0 ? 0 : bc.chunks[k - 1].next; if (start === null || start === undefined) return null;
       const want = k === 0 ? 1 : 0; const r = typesetBlocks(bc.blocks, start, k === 0 ? 15 : 17); if (r.over.length) console.warn('overflow', b.id, r.over);

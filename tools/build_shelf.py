@@ -23,6 +23,19 @@ TITLE = 'The Shelf: read hosted books as real volumes · Bibliotheca Catholica'
 DESC = 'Choose a book from the shelf and read it open on the page, with painted covers, turning leaves and our own hosted texts. A plain list is one tap away.'
 
 
+# Books whose front matter no rule recognises: where the shelf should begin, set by hand (checked against the first blocks of each text).
+# match: text of the block to start at (exact: the whole block says it); nth: which occurrence; back: how many heading blocks just above it to keep.
+START = {
+    'betrothed': {'match': 'That branch of the Lake of Como', 'back': 2},
+    'manalive': {'match': 'Chapter I How the Great Wind', 'back': 2},
+    'meynell-collected-poems-1914': {'match': 'THE SHEPHERDESS', 'exact': True, 'back': 0},
+    'footsteps-at-the-lock': {'match': 'CHAPTER I', 'exact': True, 'back': 0},
+    'thomas-carlyle-bookman': {'match': 'THOMAS CARLYLE', 'exact': True, 'nth': 1, 'back': 0},
+}
+# Texts that wait off the shelf until a better text is hosted (bad scans); reported to the proofreading thread.
+HOLD = {'mirror-of-perfection', 'of-the-love-of-god'}
+
+
 def clean_title(title: str) -> str:
     """The title as the shelf shows it: without '(Douay-Rheims)', which the author line already says."""
     t = re.sub(r'\s*\((?:the )?Douay[- ]Rheims[^)]*\)', '', title).strip()
@@ -80,7 +93,7 @@ def books() -> list[dict]:
             cover = ROOT / 'assets/covers' / (e['id'] + '.webp')
             if e.get('access') != 'full-text' or not text or not (ROOT / text).is_file() or not cover.is_file():
                 continue
-            if w['id'] in seen or (e.get('language') or 'English') != 'English':
+            if w['id'] in HOLD or w['id'] in seen or (e.get('language') or 'English') != 'English':
                 continue
             seen.add(w['id'])
             size = (ROOT / text).stat().st_size
@@ -91,6 +104,7 @@ def books() -> list[dict]:
                 't': round(.14 + .14 * min(1, max(0, math.log10(max(size, 1) / 20000) / 2.2)), 3),
                 'h': round(1.42 + (hsh % 13) / 100, 2),
                 'lc': colours.get(e['id'], 0x5e2a2c),
+                **({'startAt': START[w['id']]} if w['id'] in START else {}),
             })
             break
     museum = {m['workId'] for m in json.loads((ROOT / 'data/museum-editions.json').read_text(encoding='utf-8'))['editions']}

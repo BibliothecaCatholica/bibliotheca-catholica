@@ -2688,3 +2688,4 @@ main:has(.page-art.painted){position:relative}
 main:has(.page-art.painted) :is(.crumbs,.backlink){position:absolute;z-index:3;top:calc(var(--hdr) + 18px);left:calc(var(--pad) - (100vw - 100%)/2);margin:0;padding:0;width:auto;max-width:none;color:var(--on-ox-soft);font:500 15px/1.3 var(--serif);text-shadow:var(--shade)}
 main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
 main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
+@media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}

@@ -550,7 +550,7 @@ EDITIONS = {
                  "eleven chapters. About one word in a hundred is still misread or not yet checked against the page, mostly in the "
                  "Scripture references; these will be corrected in a later edition. Public domain.")},
     'pg-3296': {
-        'kind': 'section', 'work': 'confessions', 'source': 'sources/pg-33849.txt.gz',
+        'kind': 'section', 'work': 'confessions', 'source': 'sources/bc-augustine-confessions-la.txt.gz', 'own': True,
         'la_label': 'Du Bois and Pusey, Oxford, 1838',
     },
     # Our own machine-assisted translation (docs/PROJECT-RULES.md, rule 13): the hosted English edition is the translation and
@@ -788,6 +788,39 @@ def clean_confessions(raw_text):
     return header, title, books, tail, counts, heads
 
 
+def parse_own_confessions(text, rec):
+    """Our own transcription: LIBER headings, one argument, numbered sections. Returns what clean_confessions returns."""
+    heads = rec['chapterHeads']
+    hl, books = [], []
+    body = re.sub(r'(?m)^=== leaf \d+ ===\n?', '', text)
+    pre, *rest = re.split(r'(?m)^(LIBER [A-Z ]+\.)$', body)
+    if pre.strip():
+        raise SystemExit('Latin Confessions: text before the first book')
+    for bi, (head, chunk) in enumerate(zip(rest[0::2], rest[1::2]), 1):
+        lines = [l.strip() for l in chunk.split('\n') if l.strip()]
+        paras, nxt = [], 1
+        for l in lines:
+            m = re.match(r'(\d+)\. ', l)
+            if m and int(m.group(1)) == nxt:
+                paras.append(l)
+                nxt += 1
+            elif paras:
+                paras[-1] += ' ' + l
+            else:
+                paras.append(l)
+        for i, p in enumerate(paras):
+            m = re.match(r'(\d+)\. ', p)
+            h = heads.get('%d.%s' % (bi, m.group(1))) if m else None
+            if h:
+                hl.append(h)
+                paras[i] = '%s%d%s %s' % (HMARK, len(hl) - 1, HMARK, p)
+        books.append((head, paras))
+    if len(hl) != len(heads):
+        raise SystemExit('Latin Confessions: chapter summaries do not match the sections')
+    title = 'S. AUR. AUGUSTINI HIPPONENSIS EPISCOPI CONFESSIONUM LIBRI TREDECIM.'
+    return title, title, books, 'x\n', {'marginalSummaries': len(hl), 'readGate': rec['readGate']['readRate']}, hl
+
+
 def split_sections(paras):
     """Argument paragraph(s) and the numbered sections 1, 2, 3 ... of one book (numbers must run on without a gap)."""
     out, intro, nxt = [], [], 1
@@ -808,13 +841,23 @@ def build_section(eid, cfg, en_raw):
     rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
     if rec['sha256'] != sha(src):
         raise SystemExit('%s: pinned original does not match its record' % eid)
-    header, title, books, tail, counts, hl = clean_confessions(src.decode('utf-8-sig'))
-    note = ('Reading text of the Latin Confessiones, prepared by Bibliotheca Catholica from the Project Gutenberg eBook #33849 '
-            '(Du Bois and Pusey, Oxford, 1838). Left out of this reading text, and kept in the pinned original '
-            '(data/parallel/sources/pg-33849.txt.gz): the Scripture references in the margins, the page and note marks, '
-            'the textual and patristic footnotes, the front matter, and the appendices after Book XIII. No words of the Latin '
-            'books were changed. The marginal chapter summaries are carried as chapter headings in the alignment file '
-            '(data/parallel/pg-3296.json).')
+    if cfg.get('own'):
+        own_latin(rec, src)
+        header, title, books, tail, counts, hl = parse_own_confessions(src.decode('utf-8'), rec)
+        note = ('Latin Confessiones, a Bibliotheca Catholica edition transcribed from the Oxford printing of 1838 (Du Bois and '
+                'Pusey, J. H. Parker; scan on the Internet Archive, a545544600auguuoft). Left out: the footnotes, the Scripture '
+                'references in the margins, running heads and page numbers, and the editor\'s note at the end of Book X. About '
+                'one word in five hundred is still misread or not yet checked against the page, mostly in Scripture references; these '
+                'will be corrected in a later edition (%s). The marginal chapter summaries are carried as chapter headings in '
+                'the alignment file (data/parallel/%s.json).' % (rec['source'], eid))
+    else:
+        header, title, books, tail, counts, hl = clean_confessions(src.decode('utf-8-sig'))
+        note = ('Reading text of the Latin Confessiones, prepared by Bibliotheca Catholica from the Project Gutenberg eBook #33849 '
+                '(Du Bois and Pusey, Oxford, 1838). Left out of this reading text, and kept in the pinned original '
+                '(data/parallel/sources/pg-33849.txt.gz): the Scripture references in the margins, the page and note marks, '
+                'the textual and patristic footnotes, the front matter, and the appendices after Book XIII. No words of the Latin '
+                'books were changed. The marginal chapter summaries are carried as chapter headings in the alignment file '
+                '(data/parallel/pg-3296.json).')
     lines = [header.rstrip(), '', note, '', '*** START OF THE HOSTED TEXT: CONFESSIONES ***', '', title, '']
     la_sections = []  # per book: indexes into the final block list, filled below
     plan = []

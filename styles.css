@@ -2718,3 +2718,6 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 .topbar .search-submit{padding:0 14px;font-style:normal;top:5px;bottom:auto;height:34px;min-height:0}
 .study-partner-link.btn:not(.ghost){background:transparent;color:var(--rubric);border-color:var(--rubric)}
 .study-partner-link.btn:not(.ghost):hover{background:color-mix(in srgb,var(--rubric) 10%,transparent);color:var(--rubric)}
+
+/* a link inside a guide's list or table is underlined too, so it is told apart from the text by more than colour */
+.guide-page :is(li,td) a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}

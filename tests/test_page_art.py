@@ -73,3 +73,19 @@ class PageArt(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PlainBands(unittest.TestCase):
+    def test_pages_without_a_painting_use_the_plain_oxblood_band(self):
+        for rel in ('rites/index.html', 'guides/aquinas-five-ways/index.html'):
+            html = (ROOT / rel).read_text()
+            main = html[html.index('<main'):html.index('</main>')]
+            self.assertIn('<div class="page-head has-art plain-band">', main, rel)
+            self.assertNotIn('<figure class="page-art', main, rel)
+            self.assertNotIn('dore-paradiso', main, rel)
+
+    def test_guide_image_comes_from_data_when_listed(self):
+        import sys
+        sys.path.insert(0, str(ROOT / 'tools'))
+        import guide_pages
+        self.assertEqual(guide_pages.guide_band('nope', '<div class="page-head">x</div>'), '<div class="page-head has-art plain-band">x</div>')

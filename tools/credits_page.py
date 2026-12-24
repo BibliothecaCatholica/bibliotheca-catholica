@@ -234,8 +234,8 @@ def hosted_authors(lib):
 
 
 ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), ('councils', 'Councils'), ('saints', 'Saints'),
-              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'), ('rites', 'Rites & Liturgy'),
-              ('timeline', 'Timeline'), ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
+              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'),
+              ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
 
 
 def page_html(lib, hub, hero_credit):
@@ -260,7 +260,6 @@ def page_html(lib, hub, hero_credit):
             + '<h2 id="paintings">Paintings</h2><p>The paintings shown at the top of a page, with where each is kept and its license.</p><ul class="credit-list">'
             + ''.join(painting_item(p) for p in PAINTINGS) + '</ul>'
             + '<h2 id="images">Other images</h2><ul class="credit-list">'
-            + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS if k not in site_copy.PAINTED_ART)
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'

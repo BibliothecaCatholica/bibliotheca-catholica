@@ -163,13 +163,10 @@ PAGE_ART = {
              'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
  'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
              'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
- 'rites': ('dore-paradiso-27', 'Paradiso, Canto XXVII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200320%29.jpg', 779, 981,
-             'Engraving: rays of light fall through a host of angels gathered above the clouds.'),
- 'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
-             'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
+PLAIN_BAND=('rites', 'timeline')  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
 PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
 PAINTED_SIZES={'work-confessions': (640, 1000, 1600), 'magisterium': (640, 770)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
@@ -242,7 +239,9 @@ def season_plate(sid):
             'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
             '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
 def with_art(key, html_):
-    """Puts a section's engraving into its first .page-head; the same rule as withPageArt() in app.js."""
+    """Puts a section's painting (or a plain band, for PLAIN_BAND keys) into its first .page-head; the same rule as withPageArt() in app.js."""
+    if key in PLAIN_BAND:
+        return html_.replace('<div class="page-head">', '<div class="page-head has-art plain-band">', 1)
     if key not in PAGE_ART or '<div class="page-head">' not in html_:
         return html_
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)

@@ -71,7 +71,7 @@ def facts(doc,guide,sid):
     for k,name in(('Born','born'),('Died','died'),('Canonized','canonized'),('Beatified','beatified')):
         v=next((p[k] for p in P if p.get(k)),None)
         if v and k=='Born' and re.match(r'c\.?\s*1(?!\d)',v):v=None  # "c.1": a placeholder year, not a source's claim
-        if v:r[name]=short(v)
+        if v:r[name]=re.sub(r'^noon\s+','',short(v))  # a time of day is not shown unless a source we cite states it
     pat=[]
     for p in P:
         for x in patron_list(p.get('Patronage')):

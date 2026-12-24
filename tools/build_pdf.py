@@ -61,7 +61,7 @@ section.notice pre{white-space:pre-wrap;font:inherit}
 """
 
 
-VERSE = {'pg-1719', 'pg-1004', 'pg-1004-r2', 'pg-22403', 'pg-48927', 'pg-48927-r2', 'pg-7165'}  # the five verse works tools/auto_layout.py leaves unflowed: keep the file's line breaks
+VERSE = {'pg-1719', 'pg-1004', 'pg-1004-r2', 'pg-22403-r2', 'pg-48927', 'pg-48927-r2', 'pg-7165'}  # the five verse works tools/auto_layout.py leaves unflowed: keep the file's line breaks
 
 
 def spine(z):

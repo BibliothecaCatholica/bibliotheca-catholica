@@ -6605,7 +6605,7 @@ WORKS = {
  # Chapter maps batch 19 (December 19, 2026): Hopkins's Poems (Bridges, 1918) and Thackeray's Prudentius selection.
  # Hopkins: each poem is its own page under the number the book prints; a poem the book leaves untitled is labelled by
  # its opening words. The file prints "53" a second time above St. Winefred's Well, which is poem 58.
- 'hopkins-poems': dict(edition='pg-22403', kind='ch', noun='Poem', nouns='Poems',
+ 'hopkins-poems': dict(edition='pg-22403-r2', kind='ch', noun='Poem', nouns='Poems',
   start_after='(7)\n_EARLY POEMS_',
   end_before="EDITOR'S NOTES",
   divisions=['UNFINISHED POEMS\n& FRAGMENTS', '_POEMS 1876-1889_'],

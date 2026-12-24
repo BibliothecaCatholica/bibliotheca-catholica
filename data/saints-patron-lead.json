@@ -55,10 +55,11 @@
  },
  "francis-of-assisi": {
   "lead": [
+   "Italy",
    "ecologists"
   ],
   "only": true,
-  "src": "vat:https://www.vatican.va/content/john-paul-ii/en/apost_letters/1979/documents/hf_jp-ii_apl_19791129_inter-sanctos.html"
+  "src": "vat:https://www.vatican.va/content/john-paul-ii/en/apost_letters/1979/documents/hf_jp-ii_apl_19791129_inter-sanctos.html;vat:https://www.vatican.va/content/pius-xii/fr/briefs.html"
  },
  "lucy-of-syracuse": {
   "lead": [
@@ -130,5 +131,12 @@
   "lead": [],
   "only": true,
   "src": ""
+ },
+ "thomas-aquinas": {
+  "lead": [
+   "Catholic universities, colleges, and schools"
+  ],
+  "only": true,
+  "src": "ce:https://www.newadvent.org/cathen/14663b.htm"
  }
 }

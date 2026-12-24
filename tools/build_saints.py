@@ -162,11 +162,15 @@ def main():
             x['pf']=pf
         if x['id'] in HOLD:
             pf=x.get('pf') or {}
-            for k,v in HOLD[x['id']].items():pf[k]=v
-            if any('date not known' in v for v in HOLD[x['id']].values()):pf['disagree']='No birth or death year is shown where none is known from a source we can cite.'
+            h=HOLD[x['id']]
+            for k,v in h.items():
+                if isinstance(v,str) and k in ('born','died'):pf[k]=v
+            unknown=any('date not known' in v for v in h.values() if isinstance(v,str))
+            if unknown:pf['disagree']='No birth or death year is shown where none is known from a source we can cite.'
+            elif h.get('disagree'):pf['disagree']=h['disagree']
             else:pf.pop('disagree',None)
             x['pf']=pf
-            if any('date not known' in v for v in HOLD[x['id']].values()):x['years_hidden']=True
+            if unknown or h.get('years_hidden'):x['years_hidden']=True
         w=saints_profile.words(x['id'])
         if w:x['words']={k:w[k] for k in('work','edition','block','quote','by')}
         if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}

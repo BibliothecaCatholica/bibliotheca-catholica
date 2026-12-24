@@ -164,6 +164,8 @@ PAGE_ART = {
              'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
  'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
              'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
+ 'classics': ('classics-rembrandt', 'Aristotle with a Bust of Homer', 'https://www.metmuseum.org/art/collection/search/437394', 3792, 4000,
+             'Painting: Aristotle in a dark cap and gold chain rests a hand on a bust of Homer and gazes at it.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 
@@ -182,7 +184,7 @@ PAGE_ART = {
              'Painting: the Virgin with the Child appears among angels in a dark sky above Saint Philip Neri, who kneels with his hands open toward her.'),
 }
 PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
-PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
+PAINTED_ART={'classics', 'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
 PAINTED_SIZES={'scripture': (640, 888), 'museum-editions': (640, 957), 'saints-calendar': (547,), 'prayer-cards': (594,), 'prayers-of-the-saints': (650,), 'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
@@ -199,6 +201,9 @@ PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order<
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'classics': '<cite>Aristotle with a Bust of Homer</cite>, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0 (Open Access), '
+  'via <a href="https://www.metmuseum.org/art/collection/search/437394" target="_blank" rel="noopener">the Met</a>. '
+  'Shadows lightened (gamma 0.72 on luminance, colour kept, deepest blacks unchanged); no cropping or retouching.',
  'scripture': '<cite>The Sermon on the Mount</cite>, Sebastiano Ricci, about 1725. Sold at Sotheby\u2019s (lot 175); present owner not confirmed. Public domain. Photograph via '
   '<a href="https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'authors': '<cite>Saint Ambrose</cite>, Francisco de Goya, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0 (Open Access), via '
@@ -226,7 +231,8 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'scripture':'Sebastiano Ricci, The Sermon on the Mount, about 1725. Sold at Sotheby\u2019s (lot 175). Public domain, via Wikimedia Commons.',
+PAINTED_SHORT={'classics':'Aristotle with a Bust of Homer, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0. Shadows lightened.',
+ 'scripture':'Sebastiano Ricci, The Sermon on the Mount, about 1725. Sold at Sotheby\u2019s (lot 175). Public domain, via Wikimedia Commons.',
  'authors':'Francisco de Goya, Saint Ambrose, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0.',
  'museum-editions':'Sebastiano Ricci, Moses Defending the Daughters of Jethro, between 1708 and 1711. Private collection. Public domain, via Wikimedia Commons.',
  'prayer-cards':'Giovanni Battista Piazzetta, The Ecstasy of Saint Francis. Public domain, via Wikimedia Commons.',

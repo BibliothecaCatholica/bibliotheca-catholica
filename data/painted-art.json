@@ -527,5 +527,38 @@
     "sha256": "821aace85eaf4ecf9a56513171a689ccc206990f25f4ba0580fd23b0b8d1867e"
    }
   }
+ },
+ "classics": {
+  "title": "Aristotle with a Bust of Homer",
+  "artist": "Rembrandt van Rijn (1606 to 1669)",
+  "date": "1653",
+  "museum": "The Metropolitan Museum of Art, accession 61.198",
+  "source": "https://www.metmuseum.org/art/collection/search/437394",
+  "license": "CC0 (Metropolitan Museum of Art Open Access)",
+  "retrieved": "2026-12-24",
+  "processing": "Shadows lightened (gamma 0.72 on luminance, colour kept, deepest blacks unchanged); no cropping or retouching. Source file 3792x4000 (Met Open Access), resized with Lanczos and encoded as WebP.",
+  "files": {
+   "rembrandt-640": {
+    "file": "assets/hero/classics-rembrandt-640.webp",
+    "width": 640,
+    "height": 675,
+    "bytes": 23580,
+    "sha256": "d3e1c1b295d7fe40c8e09686440e2a865c5db09468bb27913ed7855d85663a13"
+   },
+   "rembrandt-1000": {
+    "file": "assets/hero/classics-rembrandt-1000.webp",
+    "width": 1000,
+    "height": 1055,
+    "bytes": 57658,
+    "sha256": "1a170d43ec368adb5e34c1f436b72ce6950d9fc3bf996a0257f3943b7872f30f"
+   },
+   "rembrandt-1400": {
+    "file": "assets/hero/classics-rembrandt-1400.webp",
+    "width": 1400,
+    "height": 1477,
+    "bytes": 127628,
+    "sha256": "d7f7525f99ff4dacb8d44845fa716616b7023472dc251754cd9e03fb054e4f4d"
+   }
+  }
  }
 }

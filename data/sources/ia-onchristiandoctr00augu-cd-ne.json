@@ -16,15 +16,15 @@
   }
  ],
  "method": "OCR-2 page reading: each page image read block by block by the OCR-2 engine; running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph; headings kept; words rejoined across line breaks. Not a manual proofread.",
- "words": 69270,
+ "words": 69334,
  "unknownWords": 19,
  "readRate": 0.9996,
  "text": "data/texts/ia-onchristiandoctr00augu-cd-ne.txt",
- "sha256": "46fe030c23007a207114d8db965b3f198720c3af341fae9983f3b88e4afeb58a",
+ "sha256": "bd53f8a957bbfa7549c0660db22445dbd1f802e527c7ef99c49271adf81cc5d6",
  "checked": "2026-12-23",
  "readGate": {
   "gate": 0.995,
-  "words": 69270,
+  "words": 69334,
   "unknown": 28,
   "readRate": 0.9996,
   "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -52,7 +52,7 @@
   },
   "scripts": {
    "latin": {
-    "words": 69256,
+    "words": 69320,
     "unread": 10,
     "readRate": 0.9999
    },
@@ -76,7 +76,7 @@
   "languages": {
    "en": {
     "name": "English",
-    "words": 69172,
+    "words": 69236,
     "unread": 19,
     "readByList": 0,
     "readRate": 0.9997

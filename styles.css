@@ -2781,3 +2781,4 @@ body:has(.v2-hero:not(.light)) .topbar .searchwrap input{background:rgba(250,246
 }
 main:has(>.v2>.v2-hero:not(.light)),main:has(.v2-hero:not(.light)){padding-top:0}
 .v2-hero:not(.light){margin-top:0}
+.v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}

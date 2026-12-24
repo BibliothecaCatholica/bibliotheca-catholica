@@ -76,6 +76,10 @@ def facts(doc,guide,sid):
     for p in P:
         for x in patron_list(p.get('Patronage')):
             if x not in pat:pat.append(x)
+    lead=(json.loads((ROOT/'data/saints-patron-lead.json').read_text()) if (ROOT/'data/saints-patron-lead.json').exists() else {}).get(sid,{}).get('lead',[])
+    if lead:
+        low={x.lower():x for x in pat}
+        pat=lead+[x for x in pat if x.lower() not in {y.lower() for y in lead}]
     if pat:r['patron']=pat[:8]
     days=sorted({md for md,e in E}|{o for md,e in E for o in e.get('o',[])})
     r['days']=days

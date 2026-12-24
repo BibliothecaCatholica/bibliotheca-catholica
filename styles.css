@@ -2566,7 +2566,8 @@ main .page-head.has-art a:not(.btn){color:var(--illum)}
 @media(min-width:901px){
   .home-hero{margin:0}
   .home-hero .hero-inner{position:relative;display:block;max-width:none;margin:0;padding:0;min-height:var(--band-h)}
-  .home-hero .hero-text,main .page-head.has-art:has(.page-art.painted:not(.wide))>:not(.page-art){position:relative;z-index:1;max-width:min(560px,calc(46vw - var(--pad) - 24px));transform:none}
+  .home-hero .hero-text{position:relative;z-index:1;max-width:calc(min(560px,46vw - var(--pad) - 24px) + var(--pad));transform:none}
+  main .page-head.has-art:has(.page-art.painted:not(.wide))>:not(.page-art){position:relative;z-index:1;max-width:min(560px,calc(46vw - var(--pad) - 24px));transform:none}
   .home-hero .hero-text{margin:0;padding:calc(var(--hdr) + 12vh) 0 110px var(--pad)}
   .home-hero .hero-orb,main .page-head.has-art:has(.page-art.painted:not(.wide)) .page-art.painted{position:absolute;top:0;right:0;bottom:0;left:auto;width:54%;margin:0;border:0;border-left:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:auto;line-height:0}
   .home-hero .hero-orb img.hero-art,main .page-head.has-art .page-art.painted img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:cover;object-position:var(--op,50% 14%);filter:none;outline:0;border-radius:0}
@@ -2610,4 +2611,14 @@ main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static
   main .page-head.has-art:not(:has(.page-art.painted)) .page-art{order:-1;width:100px;margin:0 0 22px}
   main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{text-align:left;padding:0}
   main .page-head.has-art:not(:has(.page-art.painted)) h1{font-size:clamp(36px,10vw,48px)}
+}
+
+/* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
+.home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
+@media(max-width:900px){
+  main .page-head.has-art:has(.page-art.painted) h1{margin-top:26px}
+  main .page-head.has-art:has(.page-art.painted) .eyebrow+h1{margin-top:0}
+  main .page-head.has-art:has(.page-art.painted) :is(p.art-credit,p.painted-credit){padding:22px 24px;margin:0}
+  main .page-head.has-art .page-art.painted.wide{--par:4/3}
+  main .page-head.has-art:has(.page-art.painted) .lede+*{margin-top:12px}
 }

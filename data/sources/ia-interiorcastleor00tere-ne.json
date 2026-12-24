@@ -1,0 +1,125 @@
+{
+ "id": "ia-interiorcastleor00tere-ne",
+ "kind": "ocr-transcription",
+ "title": "The Interior Castle, Or The Mansions",
+ "author": "Saint Teresa of Jesus",
+ "rights": "Public domain in the USA. First published 1577; the scanned printing is of 1921.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "interiorcastleor00tere",
+   "url": "https://archive.org/details/interiorcastleor00tere",
+   "year": 1921
+  }
+ ],
+ "method": "OCR-2 page reading: each page image read block by block by the OCR-2 engine; running heads, page numbers and library stamps dropped; footnotes kept apart as notes after the paragraph; headings kept; words rejoined across line breaks. Not a manual proofread.",
+ "words": 47551,
+ "unknownWords": 60,
+ "readRate": 0.9987,
+ "text": "data/texts/ia-interiorcastleor00tere-ne.txt",
+ "sha256": "c70da319c53e191e2d5d433f8168caf60020462897a4a64d13ebd4903535c397",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 47852,
+  "unknown": 56,
+  "readRate": 0.9988,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5464,
+   "tesseract": 57
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 15
+   },
+   "completeness": {
+    "ocr2Words": 47545,
+    "shortLeaves": [],
+    "leavesLostText": [
+     106
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 47852,
+    "ratio": 1.0065,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 47852,
+    "unread": 56,
+    "readRate": 0.9988
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 47834,
+    "unread": 56,
+    "readByList": 0,
+    "readRate": 0.9988
+   },
+   "la": {
+    "name": "Latin",
+    "words": 18,
+    "unread": 0,
+    "readByList": 4,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "ocrHints": {
+   "lang": "eng",
+   "year": 1908,
+   "script": "antiqua"
+  },
+  "leavesScored": [
+   4,
+   209
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": [
+    "Digitized^by the Internet Archive"
+   ]
+  },
+  "omitted": [
+   {
+    "what": "the index",
+    "leaves": [
+     210,
+     214
+    ],
+    "pages": "185-187"
+   }
+  ],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 55,
+  "hyphenCheck": true,
+  "measured": "2026-12-23"
+ }
+}

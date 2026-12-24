@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='ef87213be2';
+  var VER='be0f9ce09c';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -111,7 +111,7 @@
       '<ul class="saint-list">'+list.map(function(s){var al=s.aliases.filter(function(a){return key(a)!==key(s.name)}).slice(0,4);return srow(s).replace('</li>',al.length?'<span class="saint-aka">Also: '+esc(al.join(' · '))+'</span></li>':'</li>')}).join('')+'</ul>';
     render(h,'saints');document.title='Saints A–Z · Bibliotheca Catholica'}
   function calendar(render){var c={};D.saints.forEach(function(s){(s.feasts.vatican_news||[]).forEach(function(v){c[v.date]=(c[v.date]||0)+1})});var today=mdOf();
-    var h=crumbs()+head('Sancti · the calendar','Saints’ calendar',D.cal?'Every day of the year opens one list of the saints, blessed, and feasts kept on it, with short facts and a note wherever calendars disagree. Shaded days have a saint from our guide listed by Vatican News. '+esc(VN_NOTE):'Days on which Vatican News lists a saint from our guide. '+esc(VN_NOTE));
+    var h='<nav class="crumbs small" aria-label="Breadcrumb"><a href="/">Bibliotheca Catholica</a> › <a href="/saints/">Saints &amp; Hagiography</a> › <span aria-current="page">Calendar</span></nav>'+(root.withPageArt||function(k,x){return x})('saints-calendar',head('Sancti · the calendar','Saints’ calendar',D.cal?'Every day of the year opens one list of the saints, blessed, and feasts kept on it, with short facts and a note wherever calendars disagree. Shaded days have a saint from our guide listed by Vatican News. '+esc(VN_NOTE):'Days on which Vatican News lists a saint from our guide. '+esc(VN_NOTE)));
     // Pray audit (2026-11-30): Jump to today (the reader's own date, an outlined secondary button) and a key for the two day marks.
     h+='<p class="cal-jump"><a class="btn ghost" href="'+dayHref(D,today)+'">Jump to today, '+esc(fmtDate(today))+'</a></p>';
     h+='<p class="cal-legend small"><span class="cal-key"><span class="cal-d has" aria-hidden="true">8</span> A saint from our guide is listed by Vatican News</span> <span class="cal-key"><span class="cal-d today" aria-hidden="true">8</span> Today</span></p>';
@@ -190,8 +190,9 @@
       '<p class="small muted">Facts from the calendar credited on the <a href="/resources/">Resources</a> page.</p></div>'}
   /* A life in our own words (data/saints-bio.json): shown only once a separate reader has checked each sentence against its sources. */
   var BIO_SRC={ce:'Catholic Encyclopedia (1913)',wd:'Wikidata',cal:'the saints calendar',hosted:'a hosted text in our library',vat:'the Holy See (vatican.va)'};
-  function bioBlock(s,ht){var b=s.bio;if(!b)return '';var h=ht||'h2',names=b.src.map(function(k){return BIO_SRC[k]||k}).join(', ');
-    return '<section class="v2-bio"><'+h+'>Life in brief</'+h+'><p class="v2-life">'+esc(b.text)+'</p><small class="cr">Written by Bibliotheca Catholica from '+esc(names)+'.'+(b.ce?' <a href="'+esc(b.ce)+'" target="_blank" rel="noopener">Read the full Catholic Encyclopedia entry</a>.':'')+((b.vat||[]).length?' Vatican pages: '+b.vat.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>'}).join(', ')+'.':'')+'</small></section>'}
+  function bioBlock(s,ht){var b=s.bio;if(!b)return '';var h=ht||'h2',seen={},hs=(b.hosted||[]).map(function(r){var ed=r.split(':')[1],w=lib().find(function(x){return(x.editions||[]).some(function(e){return e.id===ed})});if(!w||seen[w.id])return '';seen[w.id]=1;return '<a href="#/read/'+w.id+'/'+ed+'"><i>'+esc(w.title)+'</i></a>'+(w.author?', by '+esc(w.author):'')}).filter(Boolean),
+      names=b.src.filter(function(k){return k!=='hosted'||!hs.length}).map(function(k){return esc(BIO_SRC[k]||k)}).concat(hs).join(', ');
+    return '<section class="v2-bio"><'+h+'>Life in brief</'+h+'><p class="v2-life">'+esc(b.text)+'</p><small class="cr">Written by Bibliotheca Catholica from '+names+'.'+(b.ce?' <a href="'+esc(b.ce)+'" target="_blank" rel="noopener">Read the full Catholic Encyclopedia entry</a>.':'')+((b.vat||[]).length?' Vatican pages: '+b.vat.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>'}).join(', ')+'.':'')+'</small></section>'}
   /* Emblems in art: one passage of Jameson's Sacred and Legendary Art (data/saints-emblems.json), verbatim, with the printing. */
   function emblemBlock(s){var e=s.emblem;if(!e)return '';return '<section class="v2-emblem"><h2>In art</h2><p class="v2-life">'+esc(e.text)+'</p><small class="cr">'+esc(e.by)+', <i>Sacred and Legendary Art</i> ('+esc(e.printing.replace(/^Jameson, Sacred and Legendary Art, /,''))+'). <a href="'+readerHref(e)+'">Read it in the book</a></small></section>'}
   function wordsBlock(s){var w=s.words;if(!w)return '';var wk=work(w.work);if(!wk)return '';
@@ -201,7 +202,7 @@
   function profile(render,id){var s=D.byId[id];if(!s){render('<div class="empty"><h2>Saint not found</h2><p><a href="#/saints/az">Browse saints A–Z</a></p></div>','saints');return}
     if(s.art){render(pageV2(s)+(s.tier===1&&s.author_id?'<p class="v2-more"><a href="#/author/'+esc(s.author_id)+'">'+esc(s.name)+' as an author: all writings and commentary</a></p>':''),'saints');document.title=s.name+' · Saints · Bibliotheca Catholica';opened(s);return}
     if(s.tier===1&&s.author_id){location.replace('#/author/'+s.author_id);return}
-    var h=crumbs()+'<article class="saint-page"><header class="au-head"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1>'+flagBadge(s)+statusLine(s)+histBox(s)+factsBlock(s)+'</header>'+bioBlock(s)+wordsBlock(s)+linkChips(s)+
+    var h=crumbs()+'<div class="page-head has-art plain-band"><div class="eyebrow">'+esc(statusLabel(s))+(years(s)?' · '+esc(years(s))+' <span class="small">('+esc(s.years_source||'Wikidata')+')</span>':'')+'</div><h1>'+esc(s.name)+'</h1></div><article class="saint-page"><header class="au-head">'+flagBadge(s)+statusLine(s)+histBox(s)+factsBlock(s)+'</header>'+bioBlock(s)+wordsBlock(s)+linkChips(s)+
       '<section class="panel"><h2>Feast days</h2>'+feastBlock(s)+'<p class="small muted">'+esc(VN_NOTE)+' <a href="#/saints/about">How dates are labelled</a></p></section>'+
       cardBlock(s)+(worksBlock(s)||livesBlock(s)?'<section class="panel">'+worksBlock(s)+livesBlock(s)+'</section>':'')+
       (s.aliases.length?'<p class="small muted saint-aka">Also known as: '+esc(s.aliases.join(' · '))+' (<a href="'+esc(s.aliases_source||s.wikidata)+'" target="_blank" rel="noopener">Wikidata</a>)</p>':'')+'</article>';
@@ -249,7 +250,7 @@
     var facts=v2Facts(s);
     var fig=A?'<figure class="v2-art'+(A.clear?' below':'')+'"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="1200" height="1200" fetchpriority="high"></figure>':'';
     var cred=A?'<p class="v2-credit">'+A.caption+'</p>':'';
-    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'">'+fig+'<div class="v2-in"><div class="v2-txt"><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',heroYears(facts)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
+    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'">'+fig+'<div class="v2-in"><div class="v2-txt"><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',(s.years_hidden?'':heroYears(facts))].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
       (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+
       (p.patron&&p.patron.length?'<div class="v2-patron"><span>Patron of</span><ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+'</div>'+cred+'</div></header><div class="v2-body"><div>';
     if(W){var wk=work(W.work);if(wk)h+='<section><h2>'+(/^Words attributed/.test(W.by||'')?'In her words, as Augustine records them':'In their own words')+'</h2><blockquote class="v2-q"><p>“'+esc(W.quote)+'”</p><footer><cite>'+esc(wk.title)+'</cite> · <a href="'+readerHref(W)+'">Read it in the text</a></footer></blockquote></section>'}
@@ -257,6 +258,7 @@
     if(!L)h+=bioBlock(s);
     h+=emblemBlock(s);
     if((s.more||[]).length)h+='<section class="v2-more"><h2>More paintings</h2><div class="v2-more-row">'+s.more.map(function(m){return '<figure><img src="/assets/saint-art/more/'+esc(m.img)+'" alt="'+esc(m.alt)+'" loading="lazy" width="'+m.w+'" height="'+m.h+'"><figcaption>'+m.caption+'</figcaption></figure>'}).join('')+'</div></section>';
+    if(A&&A.more)h+='<section class="v2-pan"><h2>'+esc(A.more.heading)+'</h2><div class="v2-pan-row">'+A.more.items.map(function(it){return '<figure><img src="/assets/saint-art/'+esc(it.img)+'" alt="" loading="lazy"><figcaption><b>'+esc(it.line)+'</b><small>'+esc(it.credit)+'</small></figcaption></figure>'}).join('')+'</div></section>';
     if(sa){var w2=work(sa.work),e2=hosted(w2);if(w2&&e2)h+='<section><h2>Start here</h2><a class="v2-start" href="#/read/'+w2.id+'/'+e2.id+'"><img src="/assets/covers/'+esc(e2.id)+'.webp" alt="" width="72" height="108"><div><b>'+esc(w2.title)+'</b><span>'+esc(sa.why)+'</span></div></a></section>'}
     var bk=v2Books(s);if(bk.length)h+='<section><h2>Read here</h2><div class="v2-books">'+bk.map(function(b){return '<a class="v2-b" href="#/read/'+b.w.id+'/'+b.e.id+'"><img src="/assets/covers/'+esc(b.e.id)+'.webp" alt="" loading="lazy" width="104" height="156"><b>'+esc(b.w.title)+'</b>'+esc(b.rel)+'</a>'}).join('')+'</div></section>';
     if((s.related||[]).length)h+='<section><h2>Related saints</h2><div class="v2-rel">'+s.related.map(function(r){var o=D.byId[r.id];return o?'<a href="'+href(o)+'">'+esc(o.name)+'<small>'+esc(r.label)+'</small></a>':''}).join('')+'</div></section>';

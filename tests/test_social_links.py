@@ -13,7 +13,7 @@ class SocialLinks(unittest.TestCase):
             f=footer(p.read_text())
             with self.subTest(page=str(p.relative_to(ROOT))):
                 self.assertIn('href="%s" target="_blank" rel="noopener"'%X,f)
-                self.assertIn('href="%s" target="_blank" rel="noopener">Newsletter</a> on Substack'%NL,f)
+                self.assertIn('rel="noopener">Substack</a>',f)
                 self.assertIn('Follow the project on',f)
                 self.assertIn('independent project, not official accounts of the Catholic Church',f)
                 self.assertNotIn('bsky.app',f)

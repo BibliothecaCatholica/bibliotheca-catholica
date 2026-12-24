@@ -4,18 +4,18 @@
 import * as THREE from '/assets/shelf/three.module.min.js';
 
 const BOOKS = [
-  { id: 'jerome-isaiah-prologue', ed: 'cc-pl24-1845-isaiah-prologue-en', title: 'Commentary on Isaiah', sub: 'Prologue', spine: 'Isaiah', who: 'Saint Jerome', art: 'Saint Jerome, Jusepe de Ribera', t: .22, h: 1.52, lc: 0x6a1c28 },
-  { id: 'ambrose-on-holy-virginity', ed: 'ia-onholyvirginity00ambr-nb3', title: 'On Holy Virginity', sub: '', spine: 'Holy Virginity', who: 'Saint Ambrose', art: 'Saint Ambrose, Francisco de Goya', t: .25, h: 1.46, lc: 0x1f4a33 },
-  { id: 'book-of-judges-douay-rheims', ed: 'ebible-dra-judges', title: 'The Book of Judges', sub: 'Douay-Rheims', spine: 'Judges', who: 'Douay-Rheims', art: 'Samson Captured by the Philistines, Guercino', t: .2, h: 1.5, lc: 0x3a2418 },
-  { id: 'book-of-tobias-douay-rheims', ed: 'ebible-dra-tobias', title: 'The Book of Tobias', sub: 'Douay-Rheims', spine: 'Tobias', who: 'Douay-Rheims', art: 'Tobias Curing His Father\u2019s Blindness, Bernardo Strozzi', t: .18, h: 1.44, lc: 0x2c3a52 },
-  { id: 'fourth-book-of-kings-douay-rheims', ed: 'ebible-dra-kings-4', title: 'The Fourth Book of Kings', sub: 'Douay-Rheims', spine: 'Fourth Kings', who: 'Douay-Rheims', art: 'Elijah Taken Up in a Chariot of Fire, Giuseppe Angeli', t: .23, h: 1.49, lc: 0x55203f },
-  { id: 'book-of-wisdom-douay-rheims', ed: 'ebible-dra-wisdom', title: 'The Book of Wisdom', sub: 'Douay-Rheims', spine: 'Wisdom', who: 'Douay-Rheims', art: 'The Martyrdom of Saint Gennaro, Mattia Preti', t: .19, h: 1.47, lc: 0x4a3a1c },
-  { id: 'ecclesiastes-douay-rheims', ed: 'ebible-dra-ecclesiastes', title: 'Ecclesiastes', sub: 'Douay-Rheims', spine: 'Ecclesiastes', who: 'Douay-Rheims', art: 'Saint Jerome, Hendrick ter Brugghen', t: .16, h: 1.43, lc: 0x23402f },
-  { id: 'prophecy-of-micheas-douay-rheims', ed: 'ebible-dra-micheas', title: 'The Prophecy of Micheas', sub: 'Douay-Rheims', spine: 'Micheas', who: 'Douay-Rheims', art: 'The Adoration of the Shepherds, Giovanni Girolamo Savoldo', t: .17, h: 1.46, lc: 0x4a1d1d },
-  { id: 'peter-1-douay-rheims', ed: 'ebible-dra-peter-1', title: 'First Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'First Peter', who: 'Douay-Rheims', art: 'The Tears of Saint Peter, Jusepe de Ribera', t: .17, h: 1.5, lc: 0x5a381c },
-  { id: 'peter-2-douay-rheims', ed: 'ebible-dra-peter-2', title: 'Second Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'Second Peter', who: 'Douay-Rheims', art: 'Saint Peter Repentant, Georges de La Tour', t: .16, h: 1.48, lc: 0x2a2018 },
-  { id: 'corinthians-1-douay-rheims', ed: 'ebible-dra-corinthians-1', title: 'First Epistle to the Corinthians', sub: 'Douay-Rheims', spine: 'First Corinthians', who: 'Douay-Rheims', art: 'The Resurrection, Cecco del Caravaggio', t: .24, h: 1.52, lc: 0x1e3552 },
-  { id: 'apocalypse-douay-rheims', ed: 'ebible-dra-apocalypse', title: 'The Apocalypse of St. John', sub: 'Douay-Rheims', spine: 'Apocalypse', who: 'Douay-Rheims', art: 'The Immaculate Conception, Guido Reni', t: .27, h: 1.53, lc: 0x24477a },
+  { id: 'jerome-isaiah-prologue', ed: 'cc-pl24-1845-isaiah-prologue-en', title: 'Commentary on Isaiah', sub: 'Prologue', spine: 'Isaiah', who: 'Saint Jerome', art: 'Saint Jerome, Jusepe de Ribera', t: .22, h: 1.52, lc: 0x5e2a2c },
+  { id: 'ambrose-on-holy-virginity', ed: 'ia-onholyvirginity00ambr-nb3', title: 'On Holy Virginity', sub: '', spine: 'Holy Virginity', who: 'Saint Ambrose', art: 'Saint Ambrose, Francisco de Goya', t: .25, h: 1.46, lc: 0x34452f },
+  { id: 'book-of-judges-douay-rheims', ed: 'ebible-dra-judges', title: 'The Book of Judges', sub: 'Douay-Rheims', spine: 'Judges', who: 'Douay-Rheims', art: 'Samson Captured by the Philistines, Guercino', t: .2, h: 1.5, lc: 0x4a3626 },
+  { id: 'book-of-tobias-douay-rheims', ed: 'ebible-dra-tobias', title: 'The Book of Tobias', sub: 'Douay-Rheims', spine: 'Tobias', who: 'Douay-Rheims', art: 'Tobias Curing His Father\u2019s Blindness, Bernardo Strozzi', t: .18, h: 1.44, lc: 0x3a4654 },
+  { id: 'fourth-book-of-kings-douay-rheims', ed: 'ebible-dra-kings-4', title: 'The Fourth Book of Kings', sub: 'Douay-Rheims', spine: 'Fourth Kings', who: 'Douay-Rheims', art: 'Elijah Taken Up in a Chariot of Fire, Giuseppe Angeli', t: .23, h: 1.49, lc: 0x5b3a34 },
+  { id: 'book-of-wisdom-douay-rheims', ed: 'ebible-dra-wisdom', title: 'The Book of Wisdom', sub: 'Douay-Rheims', spine: 'Wisdom', who: 'Douay-Rheims', art: 'The Martyrdom of Saint Gennaro, Mattia Preti', t: .19, h: 1.47, lc: 0x6b5a3e },
+  { id: 'ecclesiastes-douay-rheims', ed: 'ebible-dra-ecclesiastes', title: 'Ecclesiastes', sub: 'Douay-Rheims', spine: 'Ecclesiastes', who: 'Douay-Rheims', art: 'Saint Jerome, Hendrick ter Brugghen', t: .16, h: 1.43, lc: 0x2f3f38 },
+  { id: 'prophecy-of-micheas-douay-rheims', ed: 'ebible-dra-micheas', title: 'The Prophecy of Micheas', sub: 'Douay-Rheims', spine: 'Micheas', who: 'Douay-Rheims', art: 'The Adoration of the Shepherds, Giovanni Girolamo Savoldo', t: .17, h: 1.46, lc: 0x4f3038 },
+  { id: 'peter-1-douay-rheims', ed: 'ebible-dra-peter-1', title: 'First Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'First Peter', who: 'Douay-Rheims', art: 'The Tears of Saint Peter, Jusepe de Ribera', t: .17, h: 1.5, lc: 0x6e4a2e },
+  { id: 'peter-2-douay-rheims', ed: 'ebible-dra-peter-2', title: 'Second Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'Second Peter', who: 'Douay-Rheims', art: 'Saint Peter Repentant, Georges de La Tour', t: .16, h: 1.48, lc: 0x2b2420 },
+  { id: 'corinthians-1-douay-rheims', ed: 'ebible-dra-corinthians-1', title: 'First Epistle to the Corinthians', sub: 'Douay-Rheims', spine: 'First Corinthians', who: 'Douay-Rheims', art: 'The Resurrection, Cecco del Caravaggio', t: .24, h: 1.52, lc: 0x3c4a4c },
+  { id: 'apocalypse-douay-rheims', ed: 'ebible-dra-apocalypse', title: 'The Apocalypse of St. John', sub: 'Douay-Rheims', spine: 'Apocalypse', who: 'Douay-Rheims', art: 'The Immaculate Conception, Guido Reni', t: .27, h: 1.53, lc: 0x41485a },
 ];
 BOOKS.forEach((b) => { b.img = '/assets/shelf/covers/' + b.id + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; });
 
@@ -52,7 +52,7 @@ async function start() {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1;
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = lowPower ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = lowPower ? THREE.PCFShadowMap : THREE.VSMShadowMap;
   const maxAniso = renderer.capabilities.getMaxAnisotropy();
   const scene = new THREE.Scene(); scene.background = new THREE.Color(0xe8e4db); scene.fog = new THREE.Fog(0xe8e4db, 9, 26);
   const camera = new THREE.PerspectiveCamera(30, 1, .1, 60);
@@ -94,6 +94,7 @@ async function start() {
     x.fillStyle = '#' + colorHex.getHexString(); x.fillRect(0, 0, cw, ch);
     x.globalCompositeOperation = 'multiply'; x.globalAlpha = .55; const pat = x.createPattern(weave.image, 'repeat'); x.fillStyle = pat; x.fillRect(0, 0, cw, ch); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
     const sh = x.createLinearGradient(0, 0, cw, 0); sh.addColorStop(0, 'rgba(0,0,0,.45)'); sh.addColorStop(.3, 'rgba(255,255,255,.07)'); sh.addColorStop(.72, 'rgba(0,0,0,.04)'); sh.addColorStop(1, 'rgba(0,0,0,.45)'); x.fillStyle = sh; x.fillRect(0, 0, cw, ch);
+    const fade = x.createLinearGradient(0, 0, 0, ch); fade.addColorStop(0, 'rgba(235,215,175,.16)'); fade.addColorStop(.35, 'rgba(235,215,175,0)'); fade.addColorStop(1, 'rgba(0,0,0,.12)'); x.fillStyle = fade; x.fillRect(0, 0, cw, ch);
     ox.fillStyle = 'rgb(0,175,0)'; ox.fillRect(0, 0, cw, ch);
     const both = (fn) => { fn(x, true); fn(ox, false); };
     const fillG = (cx, y0, y1) => (cx === x ? gild(x, y0, y1) : 'rgb(0,60,255)');
@@ -113,7 +114,7 @@ async function start() {
   const floorBasic = new THREE.MeshBasicMaterial({ color: 0xe8e4db });
   const floorLit = new THREE.MeshStandardMaterial({ color: 0x2a1512, roughness: .85 });
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), floorBasic); floor.rotation.x = -Math.PI / 2; floor.position.y = -.0005; floor.receiveShadow = true; scene.add(floor);
-  const groundShadow = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .26 })); groundShadow.rotation.x = -Math.PI / 2; groundShadow.receiveShadow = true; scene.add(groundShadow);
+  const groundShadow = new THREE.Mesh(new THREE.PlaneGeometry(120, 120), new THREE.ShadowMaterial({ opacity: .2 })); groundShadow.rotation.x = -Math.PI / 2; groundShadow.receiveShadow = true; scene.add(groundShadow);
 
   // ---- reflections for gilt and varnish, from a small room we draw ourselves
   const envScene = new THREE.Scene(); { const room = new THREE.Mesh(new THREE.BoxGeometry(14, 8, 14), new THREE.MeshBasicMaterial({ color: 0xd6cfc0, side: THREE.BackSide })); envScene.add(room); const panel = (w, h, p, r) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(9, 8.6, 8), side: THREE.DoubleSide })); m.position.set(...p); m.rotation.set(...r); envScene.add(m); }; panel(5, 3, [-4, 3, 4], [0, .6, 0]); panel(4, 4, [0, 3.9, 0], [Math.PI / 2, 0, 0]); panel(3, 2, [5, 2, 2], [0, -1.1, 0]); }
@@ -121,7 +122,7 @@ async function start() {
 
   // ---- lights
   const sun = new THREE.DirectionalLight(0xfff3e0, 2.4); sun.position.set(-2.2, 6.4, 3.0); sun.castShadow = true;
-  sun.shadow.mapSize.set(lowPower ? 1024 : 2048, lowPower ? 1024 : 2048); const sc = sun.shadow.camera; sc.left = -5; sc.right = 5; sc.top = 5; sc.bottom = -5; sc.near = 1; sc.far = 18; sun.shadow.bias = -.0004; sun.shadow.normalBias = .02; sun.shadow.radius = 5; sun.shadow.blurSamples = 12; scene.add(sun);
+  sun.shadow.mapSize.set(1024, 1024); const sc = sun.shadow.camera; sc.left = -5; sc.right = 5; sc.top = 5; sc.bottom = -5; sc.near = 1; sc.far = 18; sun.shadow.bias = -.0004; sun.shadow.normalBias = .02; sun.shadow.radius = 9; sun.shadow.blurSamples = 20; scene.add(sun);
   const hemi = new THREE.HemisphereLight(0xfffaf0, 0xcfc6b8, .9); scene.add(hemi);
   const key = new THREE.PointLight(0xff9a40, 0, 0, 2); key.castShadow = false; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -.0008; key.shadow.normalBias = .02; scene.add(key);
 
@@ -141,7 +142,7 @@ async function start() {
     // raised bands across the spine
     [.09, .165, .83, .905].forEach((f) => { const band = new THREE.Mesh(new THREE.BoxGeometry(.016, .02, T * .98), cloth); band.position.set(-W / 2 - .02, H / 2 - f * H, 0); band.castShadow = true; g.add(band); });
     const hinge = new THREE.Group(); hinge.position.set(-W / 2, 0, T / 2 - B / 2); g.add(hinge);
-    const endpaper = new THREE.MeshStandardMaterial({ color: 0x7a2430, roughness: .85 });
+    const endpaper = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc).offsetHSL(0, -.04, .07), roughness: .85 });
     const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
     const front = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), [cloth, cloth, cloth, cloth, coverMat, endpaper]); front.position.x = W / 2; front.castShadow = front.receiveShadow = true; hinge.add(front);
     const holder = new THREE.Group(); holder.add(g); shelfGroup.add(holder);
@@ -168,34 +169,119 @@ async function start() {
   const PW = .95, PH = 1.425, SEG = 22;
   let R = null; // current reader state
 
-  function pageCanvas(kind, n, other, ctxData) {
+  // ---- typesetting: justified lines, a drop initial, real headings, small run-on verse numbers
+  const TS = { L: 80, W: 480, top: 134, bottom: 872, lh: 33.5, body: 24 };
+  const mctx = mk(8, 8)[1];
+  const mw = (txt, f, sp) => { mctx.font = f; mctx.letterSpacing = (sp || 0) + 'px'; return mctx.measureText(txt).width; };
+  const F_BODY = font(400, TS.body, false, FONT_T), F_NUM = font(600, 13.5, false, FONT_T);
+  const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+  function parseBlocks(raw, bible) {
+    const lines = raw.split('\n').map((s) => s.trim()).filter((s) => !/^\*{3}.*\*{3}$/.test(s));
+    const blocks = []; let para = null; let body = false;
+    const flush = () => { if (para) { blocks.push(para); para = null; } };
+    const chapRe = /^((?:[1-4] )?[A-Z][A-Za-z\u2019' ]+?) (\d{1,3})$/;
+    lines.forEach((t, li) => {
+      if (!t) { if (!bible) flush(); return; }
+      if (bible) {
+        const m = chapRe.exec(t);
+        if (m && t.length < 34 && !/[.,;:]$/.test(t)) { flush(); blocks.push({ type: 'chapter', name: m[1], num: +m[2] }); body = true; return; }
+        const v = /^(\d{1,3}) (.+)$/.exec(t);
+        if (v && body) { if (!para) para = { type: 'verses', items: [] }; para.items.push({ n: v[1], t: v[2] }); return; }
+        if (!body) { flush(); blocks.push({ type: 'head', text: t, big: true }); return; }
+        if (para) para.items[para.items.length - 1].t += ' ' + t; else { para = { type: 'verses', items: [{ n: '', t }] }; }
+        return;
+      }
+      const caps = t === t.toUpperCase() && /[A-Z]{3}/.test(t) && t.length < 110;
+      const sub = !body && /^[A-Z][a-z]+\.$/.test(t);
+      if (caps || sub || (!body && li < 4 && t.length < 50 && !/[.,;:]$/.test(t))) { flush(); blocks.push({ type: sub ? 'sub' : 'head', text: sub ? t.replace(/\.$/, '') : t }); return; }
+      if (!para) para = { type: 'prose', text: '' }; para.text += (para.text ? ' ' : '') + t; body = true;
+    });
+    flush(); return blocks;
+  }
+  function mkTok(runs) { let w = 0; runs.forEach((r) => { w += mw(r.t, r.f); }); return { runs, w }; }
+  function splitLong(tk) { // a word wider than the column (a web address): break it by letters
+    if (tk.w <= TS.W) return [tk]; const out = []; let cur = ''; const r0 = tk.runs[tk.runs.length - 1]; const pre = tk.runs.slice(0, -1);
+    for (const ch of r0.t) { if (mw(cur + ch, r0.f) > TS.W - 12) { out.push(mkTok([...(out.length ? [] : pre), { ...r0, t: cur }])); cur = ch; } else cur += ch; }
+    out.push(mkTok([{ ...r0, t: cur }])); return out;
+  }
+  function tokensOf(block, dropFirst) {
+    const toks = [];
+    if (block.type === 'verses') block.items.forEach((it, k) => { it.t.split(/\s+/).filter(Boolean).forEach((w, wi) => { const runs = []; if (wi === 0 && it.n && !(k === 0 && dropFirst)) { runs.push({ t: it.n, f: F_NUM, c: '#8a1f2c', dy: -6 }, { t: '\u2009', f: F_BODY }); } runs.push({ t: w, f: F_BODY, c: '#2a1c16' }); toks.push(...splitLong(mkTok(runs))); }); });
+    else block.text.split(/\s+/).filter(Boolean).forEach((w) => toks.push(...splitLong(mkTok([{ t: w, f: F_BODY, c: '#2a1c16' }]))));
+    return toks;
+  }
+  function wrapCentered(text, f, sp, width) { const words = text.split(/\s+/); const out = []; let l = ''; words.forEach((w) => { const t = l ? l + ' ' + w : w; if (mw(t, f, sp) > width && l) { out.push(l); l = w; } else l = t; }); out.push(l); return out; }
+  function typeset(raw, bible) {
+    const blocks = parseBlocks(raw, bible); const pages = [[]]; let y = TS.top; const over = []; const lh = TS.lh;
+    const put = (items, keep) => {
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i]; let need = it.h;
+        if (it.ops.length === 0 && y === TS.top) continue;
+        if (i === 0 && items.length > 1 && it.ops.length) need = it.h + (it.dropNeed ? lh * 2 : items[1].h);
+        if (i === items.length - 2 && items.length > 2) need = it.h + items[i + 1].h;
+        if (i === items.length - 1 && keep) need += keep;
+        if (y + need > TS.bottom + 1 && y > TS.top) { pages.push([]); y = TS.top; if (it.ops.length === 0) continue; }
+        it.ops.forEach((o) => { pages[pages.length - 1].push({ ...o, y: y + o.y }); const r = o.x + mw(o.t, o.f, o.sp); if (r > TS.L + TS.W + 1.5 && !o.cap) over.push(o.t + ' ' + Math.round(r)); }); y += it.h;
+      }
+    };
+    const space = (h) => ({ h, ops: [] });
+    let dropNext = true;
+    blocks.forEach((b, bi) => {
+      if (pages.length > 15) return;
+      if (b.type === 'head' || b.type === 'sub') {
+        const big = b.big; const f = b.type === 'sub' ? font(500, 28, true) : font(600, big ? 40 : 27); const sp = b.type === 'sub' ? 0 : (big ? 1 : 2.6); const txt = b.type === 'head' && !big ? b.text.toUpperCase() : b.text;
+        const ls = wrapCentered(txt, f, sp, TS.W); const items = [space(lh * (b.type === 'sub' ? .1 : .6))];
+        ls.forEach((l) => items.push({ h: big ? lh * 1.35 : lh * 1.12, ops: [{ t: l, x: TS.L + (TS.W - mw(l, f, sp)) / 2, y: big ? 40 : 28, f, c: b.type === 'sub' ? '#6b4a2a' : '#2a1c16', sp }] }));
+        if (big) items.push({ h: lh * .9, ops: [{ t: '\u2720', x: TS.L + TS.W / 2 - 9, y: 20, f: font(500, 24), c: '#8a1f2c', sp: 0 }] });
+        items.push(space(lh * .7)); put(items, lh * 3); dropNext = true; return;
+      }
+      if (b.type === 'chapter') {
+        const f1 = font(500, 18, false, FONT_T), f2 = font(600, 40), nm = b.name.toUpperCase(); const sp1 = 4;
+        const items = [space(lh * .9), { h: lh * .8, ops: [{ t: nm, x: TS.L + (TS.W - mw(nm, f1, sp1)) / 2, y: 20, f: f1, c: '#6b4a2a', sp: sp1 }] }, { h: lh * 1.45, ops: [{ t: 'Chapter ' + (ROM[b.num] || b.num), x: TS.L + (TS.W - mw('Chapter ' + (ROM[b.num] || b.num), f2, 0.5)) / 2, y: 44, f: f2, c: '#2a1c16', sp: .5 }] }, { h: lh * .55, ops: [{ t: '\u2766', x: TS.L + TS.W / 2 - 7, y: 16, f: font(500, 20), c: '#8a1f2c', sp: 0 }] }, space(lh * .6)];
+        put(items, lh * 3); dropNext = true; return;
+      }
+      // paragraph
+      let drop = dropNext && /[A-Za-z\u00C0-\u024F]/.test((b.type === 'verses' ? b.items[0].t : b.text)[0] || ''); dropNext = false;
+      const toks = tokensOf(b, drop); let capCh = ''; let dropW = 0;
+      if (drop) { const first = toks[0]; const r = first.runs[first.runs.length - 1]; capCh = r.t[0]; r.t = r.t.slice(1); first.w = mw(first.runs.map((q) => q.t).join(''), F_BODY); const fC = font(600, 102); dropW = mw(capCh, fC) + 12; if (!r.t) toks.shift(); }
+      const indent = !drop && b.type === 'prose' && bi > 0 ? 24 : 0; const lines = []; let cur = [], cw = 0, li = 0; const sw = mw(' ', F_BODY);
+      const avail = (n) => TS.W - (n < 3 && drop ? dropW : 0) - (n === 0 ? indent : 0);
+      toks.forEach((tk) => { const need = cur.length ? cw + sw + tk.w : tk.w; if (need > avail(li) && cur.length) { lines.push({ toks: cur, cw, li }); li++; cur = [tk]; cw = tk.w; } else { cur.push(tk); cw = need; } });
+      if (cur.length) lines.push({ toks: cur, cw, li, last: true });
+      const items = lines.map((ln, n) => {
+        const x0 = TS.L + (ln.li < 3 && drop ? dropW : 0) + (ln.li === 0 ? indent : 0); const aw = avail(ln.li); const gaps = ln.toks.length - 1; const gap = !ln.last && gaps > 0 ? Math.min(sw * 3.2, (aw - ln.toks.reduce((s, t) => s + t.w, 0)) / gaps) : sw;
+        const ops = []; let x = x0; ln.toks.forEach((tk) => { tk.runs.forEach((r) => { ops.push({ t: r.t, x, y: 24 + (r.dy || 0), f: r.f, c: r.c || '#2a1c16', sp: 0 }); x += mw(r.t, r.f); }); x += gap; });
+        if (n === 0 && drop) ops.push({ t: capCh, x: TS.L, y: 24 + lh * 2 + 1, f: font(600, 102), c: '#8a1f2c', sp: 0, cap: true });
+        return { h: lh, ops, dropNeed: n === 0 && drop };
+      });
+      if (items.length) { put(items, 0); y += lh * (b.type === 'prose' ? .35 : 0); }
+    });
+    return { pages: pages.filter((p) => p.length).slice(0, 14), over };
+  }
+
+  function pageCanvas(kind, n, other, ctxData, k) {
     const [c, x] = mk(640, 960); x.fillStyle = '#f4ecda'; x.fillRect(0, 0, 640, 960);
-    for (let k = 0; k < 700; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '120,95,55' : '255,255,255') + ',' + rnd() * .05 + ')'; x.fillRect(rnd() * 640, rnd() * 960, 1 + rnd() * 14, 1); }
+    for (let q = 0; q < 700; q++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '120,95,55' : '255,255,255') + ',' + rnd() * .05 + ')'; x.fillRect(rnd() * 640, rnd() * 960, 1 + rnd() * 14, 1); }
     if (other) { x.save(); x.globalAlpha = .055; x.translate(640, 0); x.scale(-1, 1); x.drawImage(other, 0, 0); x.restore(); } // the other side faintly shows through
     x.textBaseline = 'alphabetic'; x.fillStyle = '#2a1c16';
     if (kind === 'title') {
       const b = ctxData; x.textAlign = 'center'; x.fillStyle = '#8a1f2c'; x.font = font(500, 34); x.fillText('\u2720', 320, 190);
-      x.font = font(600, 56); x.fillStyle = '#2a1c16'; const ls = wrapLines(x, b.title, 470); ls.forEach((l, i) => x.fillText(l, 320, 360 + i * 64));
-      let y = 360 + ls.length * 64 - 10; if (b.sub && b.sub !== b.who) { x.font = font(500, 28, true); x.fillStyle = '#6b4a2a'; x.fillText(b.sub, 320, y + 34); y += 40; }
+      x.font = font(600, 54); x.fillStyle = '#2a1c16'; const ls = wrapLines(x, b.title, 440); ls.forEach((l, i) => x.fillText(l, 320, 360 + i * 62));
+      let y = 360 + ls.length * 62 - 10; if (b.sub && b.sub !== b.who) { x.font = font(500, 28, true); x.fillStyle = '#6b4a2a'; x.fillText(b.sub, 320, y + 34); y += 40; }
       x.strokeStyle = '#8a1f2c'; x.lineWidth = 1.4; x.beginPath(); x.moveTo(260, y + 74); x.lineTo(380, y + 74); x.stroke();
       x.font = font(600, 26); x.fillStyle = '#2a1c16'; spaced(x, b.who.toUpperCase(), 5, 320, y + 124, '#2a1c16');
       x.font = font(500, 23, true); x.fillStyle = '#6b4a2a'; x.fillText('Bibliotheca Catholica edition', 320, 862); x.fillText('Free to read', 320, 892);
     } else if (kind === 'note') {
-      x.textAlign = 'center'; x.font = font(500, 22, true, FONT_T); x.fillStyle = '#6b4a2a'; const t = ctxData; const ls = wrapLines(x, t, 400); ls.forEach((l, i) => x.fillText(l, 320, 560 + i * 32));
+      x.textAlign = 'center'; x.font = font(500, 22, true, FONT_T); x.fillStyle = '#6b4a2a'; const ls = wrapLines(x, ctxData, 400); ls.forEach((l, i) => x.fillText(l, 320, 560 + i * 32));
     } else if (kind === 'text') {
-      const { lines, head } = ctxData; x.textAlign = 'left'; x.font = font(400, 25, false, FONT_T); x.fillStyle = '#2a1c16'; let y = 112;
-      if (head) { x.textAlign = 'center'; x.font = font(500, 22, false, FONT_T); x.letterSpacing = '4px'; x.fillStyle = '#6b4a2a'; x.fillText(head.toUpperCase(), 320, 70); x.letterSpacing = '0px'; x.textAlign = 'left'; x.fillStyle = '#2a1c16'; x.font = font(400, 25, false, FONT_T); }
-      lines.forEach((l) => { if (l.startsWith('\u0001')) { x.font = font(500, 34, false, FONT_D); x.fillText(l.slice(1), 70, y); x.font = font(400, 25, false, FONT_T); } else x.fillText(l, 70, y); y += 34.5; });
+      x.textAlign = 'left';
+      ctxData.ops.forEach((o) => { x.font = o.f; x.fillStyle = o.c; x.letterSpacing = (o.sp || 0) + 'px'; x.fillText(o.t, o.x, o.y); }); x.letterSpacing = '0px';
+      x.textAlign = 'center'; x.font = font(500, 19, false, FONT_T); x.letterSpacing = '4px'; x.fillStyle = '#7a6a58'; x.fillText(((k % 2 === 0) ? ctxData.title : ctxData.who).toUpperCase(), 320 + 2, 78); x.letterSpacing = '0px';
     }
-    if (n >= 0) { x.textAlign = 'center'; x.font = font(400, 20, false, FONT_T); x.fillStyle = '#7a6a58'; x.fillText(String(n), 320, 920); }
-    const gut = x.createLinearGradient(0, 0, 90, 0); gut.addColorStop(0, 'rgba(70,45,20,.34)'); gut.addColorStop(.3, 'rgba(70,45,20,.08)'); gut.addColorStop(1, 'rgba(70,45,20,0)'); // spine side is drawn at the left
-    x.fillStyle = gut; if (kind !== 'verso-only') x.fillRect(0, 0, 90, 960);
+    if (n >= 0) { x.textAlign = 'center'; x.font = font(400, 20, false, FONT_T); x.fillStyle = '#7a6a58'; x.fillText(String(n), 320, 916); }
+    const gut = x.createLinearGradient(0, 0, 90, 0); gut.addColorStop(0, 'rgba(70,45,20,.34)'); gut.addColorStop(.3, 'rgba(70,45,20,.08)'); gut.addColorStop(1, 'rgba(70,45,20,0)');
+    if (k === undefined || k % 2 === 0) { x.fillStyle = gut; x.fillRect(0, 0, 90, 960); }
     return c;
-  }
-  function paginate(text) {
-    const [, x] = mk(10, 10); x.font = font(400, 25, false, FONT_T);
-    const lines = []; text.split('\n').forEach((raw, idx) => { const t = raw.trim(); if (!t) { if (lines.length && lines[lines.length - 1] !== '') lines.push(''); return; } if (idx < 4 && t.length < 60 && !/[.;,:]$/.test(t)) { lines.push('\u0001' + t); lines.push(''); return; } wrapLines(x, t, 500).forEach((l) => lines.push(l)); lines.push(''); });
-    const pages = []; let cur = []; lines.forEach((l) => { if (cur.length >= 22) { pages.push(cur); cur = []; } if (!(cur.length === 0 && l === '')) cur.push(l); }); if (cur.length) pages.push(cur); return pages;
   }
 
   async function loadText(b) {
@@ -204,22 +290,22 @@ async function start() {
 
   async function buildReader(i) {
     const b = BOOKS[i]; const o = books[i]; const text = await loadText(b);
-    const tp = paginate(text).slice(0, 12);
+    const isBible = /^ebible-dra-/.test(b.ed); const ts = typeset(text, isBible); if (ts.over.length) console.warn('overflow', b.id, ts.over); const tp = ts.pages;
     const contents = [{ kind: 'title', data: b }, { kind: 'note', data: 'Set from our hosted edition. Open the whole text with the book icon above.' }];
-    tp.forEach((ls, k) => contents.push({ kind: 'text', data: { lines: ls, head: k % 2 ? b.title : b.who } }));
+    tp.forEach((ops) => contents.push({ kind: 'text', data: { ops, title: b.title, who: b.who } }));
     if (contents.length % 2) contents.push({ kind: 'note', data: '' });
     const N = contents.length / 2; const nums = contents.map((_, k) => (k >= 2 ? k - 1 : -1));
-    const canv = contents.map((c, k) => pageCanvas(c.kind, nums[k], null, c.data));
+    const canv = contents.map((c, k) => pageCanvas(c.kind, nums[k], null, c.data, k));
     // second pass: let each side show the other faintly through the paper
-    const tex2 = contents.map((c, k) => { const side = k % 2 ? k - 1 : k + 1; const cv = pageCanvas(c.kind, nums[k], canv[side], c.data); if (k % 2) { const [, x] = [0, cv.getContext('2d')]; const g = x.createLinearGradient(550, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,0)'); g.addColorStop(1, 'rgba(70,45,20,.3)'); x.fillStyle = g; x.fillRect(550, 0, 90, 960); } return tex(cv); });
+    const tex2 = contents.map((c, k) => { const side = k % 2 ? k - 1 : k + 1; const cv = pageCanvas(c.kind, nums[k], canv[side], c.data, k); if (k % 2) { const [, x] = [0, cv.getContext('2d')]; const g = x.createLinearGradient(550, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,0)'); g.addColorStop(1, 'rgba(70,45,20,.3)'); x.fillStyle = g; x.fillRect(550, 0, 90, 960); } return tex(cv); });
     const group = new THREE.Group(); reader.add(group);
     const leather = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc), map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .8 });
     const [coverTex, coverORM] = coverMaps(imgs[i]);
     const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
-    const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = '#7a2430'; x.fillRect(0, 0, 320, 480); for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
+    const endHex = '#' + new THREE.Color(b.lc).offsetHSL(0, -.04, .07).getHexString(); const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = endHex; x.fillRect(0, 0, 320, 480); for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
     const endMat = new THREE.MeshStandardMaterial({ map: endTex, roughness: .85 });
     // case: back board (right) and the cover board (hinged)
-    const backBoard = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, leather, endMat, leather, leather]); backBoard.position.set(PW / 2 + .015, -.07, 0); backBoard.receiveShadow = backBoard.castShadow = true; group.add(backBoard);
+    const backBoard = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, endMat, leather, leather, leather]); backBoard.position.set(PW / 2 + .015, -.07, 0); backBoard.receiveShadow = backBoard.castShadow = true; group.add(backBoard);
     const spineStrip = new THREE.Mesh(new THREE.BoxGeometry(.05, .03, PH + .05), leather); spineStrip.position.set(0, -.085, 0); group.add(spineStrip);
     const pivot = new THREE.Group(); group.add(pivot);
     const board = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, coverMat, endMat, leather, leather]); board.position.set(PW / 2 + .015, -.01, 0); board.castShadow = board.receiveShadow = true; pivot.add(board);
@@ -233,22 +319,25 @@ async function start() {
       for (let j = 0; j <= SEG; j++) { uv.set([j / SEG, 1, j / SEG, 0], j * 4); }
       geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2)); geo.setIndex(idx);
       const tf = tex2[2 * k]; const tb = tex2[2 * k + 1].clone(); tb.needsUpdate = true; tb.wrapS = THREE.RepeatWrapping; tb.repeat.x = -1; tb.offset.x = 1; tb.colorSpace = THREE.SRGBColorSpace;
-      const mf = new THREE.MeshStandardMaterial({ map: tf, roughness: .95 }); mf.shadowSide = THREE.DoubleSide; const mb = new THREE.MeshStandardMaterial({ map: tb, roughness: .95, side: THREE.BackSide });
+      const mf = new THREE.MeshStandardMaterial({ map: tf, roughness: .95, emissive: 0x6a4a28, emissiveMap: tf, emissiveIntensity: 0 }); mf.shadowSide = THREE.DoubleSide; const mb = new THREE.MeshStandardMaterial({ map: tb, roughness: .95, side: THREE.BackSide, emissive: 0x6a4a28, emissiveMap: tb, emissiveIntensity: 0 });
       const f = new THREE.Mesh(geo, mf), bk = new THREE.Mesh(geo, mb); f.castShadow = true; f.receiveShadow = true; bk.receiveShadow = true; f.frustumCulled = bk.frustumCulled = false; group.add(f, bk);
-      leaves.push({ k, geo, pos, theta: 0, target: 0 });
+      leaves.push({ k, geo, pos, theta: 0, target: 0, mf, mb, moving: false });
     }
     R = { i, b, group, N, leaves, pivot, board, blockR, blockL, backBoard, theta: 0, thetaT: 0, cur: 0, total: contents.length, curSmooth: 0 };
     poseReader(true);
   }
 
   function poseLeaf(L, yR, yL) {
-    const th = L.theta, p = L.pos, ds = PW / SEG, curl = 1.0 * Math.sin(th); let x = 0, y = 0; const k = THREE.MathUtils.clamp(th / Math.PI, 0, 1); const base = THREE.MathUtils.lerp(yR, yL, k);
-    const bow = Math.cos(th) * Math.cos(th);
+    // a page turned by rolling its free edge over a small cylinder: always a visible sheet, never rising far
+    const th = L.theta, p = L.pos; const k = THREE.MathUtils.clamp(th / Math.PI, 0, 1); const base = THREE.MathUtils.lerp(yR, yL, k);
+    const c = Math.max(PW * Math.cos(th), 0); const sn = Math.sin(th); const r = .075 * Math.pow(Math.max(sn, 0), .85) + .00008; const bow = Math.cos(th) * Math.cos(th);
     for (let j = 0; j <= SEG; j++) {
-      const u = j / SEG; if (j > 0) { const ph = th - curl * u * .9; x += ds * Math.cos(ph); y += ds * Math.sin(ph); }
-      const gut = .022 * Math.pow(1 - u, 3) * bow; const X = x, Y = base + y + gut;
+      const u = j / SEG, s = u * PW; let X, Y;
+      if (s <= c) { X = s; Y = 0; } else { const d = s - c, a = d / r; if (a < Math.PI) { X = c + r * Math.sin(a); Y = r * (1 - Math.cos(a)); } else { X = c - (d - Math.PI * r); Y = 2 * r; } }
+      Y += base + .022 * Math.pow(1 - u, 3) * bow;
       p[j * 6] = X; p[j * 6 + 1] = Y; p[j * 6 + 2] = -PH / 2; p[j * 6 + 3] = X; p[j * 6 + 4] = Y; p[j * 6 + 5] = PH / 2;
     }
+    const mv = th > .02 && th < Math.PI - .02; if (mv !== L.moving) { L.moving = mv; [L.mf, L.mb].forEach((m) => { m.transparent = mv; m.opacity = mv ? .9 : 1; m.emissiveIntensity = mv ? .22 : 0; m.needsUpdate = true; }); }
     L.geo.attributes.position.needsUpdate = true; L.geo.computeVertexNormals(); L.geo.computeBoundingSphere();
   }
   function poseReader(snap) {
@@ -272,7 +361,7 @@ async function start() {
   document.querySelectorAll('[data-light]').forEach((bt) => bt.addEventListener('click', () => { setLight(bt.dataset.light); toggleMenu($('#lightmenu'), $('#lampbtn'), false); }));
 
   const LIGHTS = {
-    day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .26, candle: 0 },
+    day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2, candle: 0 },
     lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
     candle: { bg: 0x140a0c, sun: 0, sunC: 0xffffff, hemi: .22, env: .25, expo: 1.3, shadow: 0, candle: 1 },
   };
@@ -319,7 +408,7 @@ async function start() {
     if (candle.visible) { const fl = reduce ? 1 : 1 + .06 * Math.sin(time * 11) + .04 * Math.sin(time * 19.3 + 1.7) + .03 * Math.sin(time * 31 + .4); key.intensity = 16 * fl; flame.scale.set(1 + .06 * (fl - 1) * 6, 1 + .22 * (fl - 1) * 6, 1 + .06 * (fl - 1) * 6); glow.material.opacity = .9 * fl; core.scale.setScalar(.55 * (1 + .1 * (fl - 1) * 6)); if (mode === 'reader') { key.position.set(2, 2.6, 1.2); } else key.position.set(candle.position.x, .78, candle.position.z); }
     if (mode === 'reader' && light === 'candle') key.intensity = 20;
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
-    if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .32; hemi.intensity = L0.hemi * .42; scene.environmentIntensity = L0.env * .3; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
+    if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .26; hemi.intensity = L0.hemi * .36; scene.environmentIntensity = L0.env * .25; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
   }
   const i2r = (o) => (o.i === sel ? 3.4 : 5);
 
@@ -330,13 +419,13 @@ async function start() {
     await buildReader(i); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
     floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
     $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
-    canvas.classList.remove('fade'); fadeBusy = false; updatePager();
+    canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y'; canvas.classList.remove('fade'); fadeBusy = false; updatePager();
     setTimeout(() => { if (R && R.i === i) { R.thetaT = Math.PI; if (snap()) settle(); } }, snap() ? 0 : 450);
   }
   function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
   function closeReader() {
     if (mode !== 'reader' || fadeBusy) return; fadeBusy = true; canvas.classList.add('fade');
-    const done = () => { reader.remove(R.group); R.group.traverse((m) => { if (m.geometry) m.geometry.dispose(); }); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
+    const done = () => { reader.remove(R.group); R.group.traverse((m) => { if (m.geometry) m.geometry.dispose(); }); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
     if (snap()) done(); else setTimeout(done, 330);
   }
   function turn(dir) {
@@ -344,6 +433,17 @@ async function start() {
     if (R.thetaT < Math.PI * .5) { if (dir > 0) { R.thetaT = Math.PI; if (snap()) settle(); } return; }
     n = Math.max(0, Math.min(R.total - 1, n)); if (!portrait && n % 2) n -= 1; R.cur = n; const flipped = Math.floor((n + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < flipped ? Math.PI : 0; }); updatePager(); if (snap()) settle();
   }
+  const flippedCount = () => (R ? Math.floor((R.cur + 1) / 2) : 0);
+  function setFlipped(n) { if (!R) return; n = Math.max(0, Math.min(R.N, n)); R.cur = n * 2; R.leaves.forEach((L) => { L.target = L.k < n ? Math.PI : 0; }); updatePager(); if (snap()) settle(); }
+  const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), hitP = new THREE.Vector3();
+  function pageX(e) { const r = canvas.getBoundingClientRect(); ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); return ray.ray.intersectPlane(plane, hitP) ? hitP.x : 0; }
+  let drag = null;
+  function dragStart(e) { // grab a corner of a page and pull it across (two-page view only)
+    if (mode !== 'reader' || !R || camera.aspect < .8 || R.thetaT < Math.PI * .5) return; const x = pageX(e); const n = flippedCount();
+    if (x > PW * .35 && x < PW * 1.05 && n < R.N) drag = { leaf: R.leaves[n], side: 1, n, moved: false, x0: e.clientX }; else if (x < -PW * .35 && x > -PW * 1.05 && n > 0) drag = { leaf: R.leaves[n - 1], side: -1, n, moved: false, x0: e.clientX };
+  }
+  function dragMove(e) { if (!drag) return; if (Math.abs(e.clientX - drag.x0) > 6) drag.moved = true; if (!drag.moved) return; const x = pageX(e); const th = Math.acos(THREE.MathUtils.clamp(x / PW, -1, 1)); drag.leaf.theta = drag.leaf.target = th; drag.last = x; if (snap()) { poseReader(); render(); } }
+  function dragEnd() { const d = drag; drag = null; if (!d || !d.moved) return false; const x = d.last === undefined ? 0 : d.last; const done = d.side > 0 ? x < PW * .25 : x > -PW * .25; setFlipped(d.side > 0 ? d.n + (done ? 1 : 0) : d.n - (done ? 1 : 0)); return true; }
   function updatePager() { if (!R) return; const p = $('#pager'); const portrait = camera.aspect < .8; const a = R.cur - 1, b = R.cur; p.textContent = R.cur <= 1 ? BOOKS[R.i].title : (portrait ? 'Page ' + (R.cur - 1) : 'Pages ' + Math.max(1, a) + '\u2013' + Math.min(R.total - 2, b)); }
   function settle() { for (let i = 0; i < 4; i++) update(1); render(); }
   function render() { renderer.render(scene, camera); }
@@ -353,10 +453,10 @@ async function start() {
   const meshes = []; books.forEach((o) => o.holder.traverse((m) => { if (m.isMesh) meshes.push(m); }));
   const bookOf = (m) => { while (m && m.userData.book === undefined) m = m.parent; return m ? m.userData.book : -1; };
   function pick(ev) { const r = canvas.getBoundingClientRect(); ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); const h = ray.intersectObjects(meshes, false)[0]; return h ? bookOf(h.object) : -1; }
-  canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; canvas.setPointerCapture(e.pointerId); });
-  canvas.addEventListener('pointermove', (e) => { pointer.x = (e.clientX / innerWidth) * 2 - 1; pointer.y = (e.clientY / innerHeight) * 2 - 1; if (mode === 'shelf' && e.pointerType === 'mouse' && !down) { const h = pick(e); canvas.style.cursor = h >= 0 ? 'pointer' : 'default'; } });
+  canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; canvas.setPointerCapture(e.pointerId); dragStart(e); });
+  canvas.addEventListener('pointermove', (e) => { pointer.x = (e.clientX / innerWidth) * 2 - 1; pointer.y = (e.clientY / innerHeight) * 2 - 1; dragMove(e); if (mode === 'shelf' && e.pointerType === 'mouse' && !down) { const h = pick(e); canvas.style.cursor = h >= 0 ? 'pointer' : 'default'; } });
   canvas.addEventListener('pointerup', (e) => {
-    const d = down; down = null; if (!d) return; const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (dragEnd()) { down = null; return; } drag = null; const d = down; down = null; if (!d) return; const dx = e.clientX - d.x, dy = e.clientY - d.y;
     if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) { if (mode === 'shelf') go(sel + (dx < 0 ? 1 : -1)); else turn(dx < 0 ? 1 : -1); return; }
     if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
     if (mode === 'shelf') { const h = pick(e); if (h === sel) openReader(); else if (h >= 0) go(h); }
@@ -374,7 +474,7 @@ async function start() {
   // start composed, with the neighbours already tucked
   sel = Math.min(BOOKS.length - 1, Math.max(0, +(q.get('book') || 3))); books.forEach((o) => { const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = 'Cover: ' + BOOKS[sel].art + '.';
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
-  window.__shelf = { smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
+  window.__shelf = { sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
   if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }
   if (manual) { settle(); return; }
   let last = performance.now(), run = true; document.addEventListener('visibilitychange', () => { run = !document.hidden; last = performance.now(); if (run) requestAnimationFrame(loop); });

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-esther-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-esther-douay-rheims-ebible-dra-esther-r2.adf605cd1582.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-esther-douay-rheims-ebible-dra-esther-r2.adf605cd1582",
+  "title": "The Book of Esther (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-esther-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-esther-douay-rheims",
+  "editionId": "ebible-dra-esther-r2",
+  "hostedEditionId": "ebible-dra-esther-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-esther-douay-rheims-ebible-dra-esther-r2.adf605cd1582.epub",
+    "bytes": 97352,
+    "sha256": "adf605cd1582e603fffc218f0fa2a9f9fd8953380db6b140f67b36cbc9902c87",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-esther-douay-rheims-ebible-dra-esther-r2.adf605cd1582.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-esther-douay-rheims-ebible-dra-esther-r2.adf605cd1582.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 97352,
+     "sha256": "adf605cd1582e603fffc218f0fa2a9f9fd8953380db6b140f67b36cbc9902c87",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 442,
+  "batch": "batch-1"
+ },
+ "seq": 442
+}

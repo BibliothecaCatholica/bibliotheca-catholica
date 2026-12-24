@@ -90,7 +90,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-2015-r2 | A Miscellany of Men | 94% | map | yes | yes | yes |
 | ia-shilling191600chesuoft-c1 | A Shilling for My Thoughts | 0% | map | yes | yes | yes |
 | pg-20897-r2 | A Short History of England | 97% | map | yes | yes | yes |
-| ia-bub_gb_OccCAAAAQAAJ-r2 | A Treatise on the True Devotion to the Blessed Virgin | 0% | map | yes | yes | yes |
+| ia-atreatiseonthetruedevotion-ne | A Treatise on the True Devotion to the Blessed Virgin | 0% | map | yes | yes | yes |
 | pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 81% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | map | yes | yes | yes |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | map | yes | yes | yes |
@@ -103,7 +103,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-22362-r2 | Appreciations and Criticisms of the Works of Charles Dickens | 92% | map | yes | yes | yes |
 | pga-0500731 | C | 96% | map | yes | yes | yes |
 | pg-30664-r2 | Callista: A Tale of the Third Century | 96% | map | yes | yes | yes |
-| ia-catechismofsumma00pegu-nb3 | Catechism of the Summa Theologica | 0% | map | yes | yes | yes |
+| ia-catechismofsumma00pegu-ne | Catechism of the Summa Theologica | 0% | map | yes | yes | yes |
 | ia-p1catenaaureacomme04thom | Catena Aurea: Commentary on the Four Gospels (St. John, Part I) | 0% | map | yes | yes | yes |
 | ia-p2catenaaureacomme04thom | Catena Aurea: Commentary on the Four Gospels (St. John, Part II) | 0% | map | yes | yes | yes |
 | ia-a6788682p103thomuoft | Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) | 0% | map | yes | yes | yes |
@@ -159,8 +159,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2-r2 | Of the Love of God | 0% | map | yes | yes | yes |
-| ccel-npnf102-doctrine | On Christian Doctrine | 0% | map | yes | yes | yes |
-| ia-onchristiandoctr00augu-cd | On Christian Doctrine (Shaw, 1873 printing) | 0% | map | yes | yes | yes |
+| ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
 | ia-onholyvirginity00ambr-nb3 | On Holy Virginity | 0% | map | yes | yes | yes |
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
 | ia-stathanasiusonth00athauoft-r2 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
@@ -204,7 +203,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-apocalypse | The Apocalypse of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-11605-r2 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-theartofthinking00balmuoft | The Art of Thinking Well | 0% | map | yes | yes | yes |
-| ia-ascentofmountcar00johnuoft | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
+| ia-ascentofmountcar00johnuoft-ne | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
 | ia-stignatiusautobi00ignauoft | The Autobiography of St. Ignatius | 0% | map | yes | yes | yes |
 | pg-5265-r2 | The Ball and the Cross | 98% | map | yes | yes | yes |
 | pg-32167-r2 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
@@ -245,7 +244,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-14328-r2 | The Consolation of Philosophy | 65% | map | yes | yes | yes |
 | ia-coward00bens-0 | The Coward | 0% | map | yes | yes | yes |
 | pg-11554-r2 | The Crimes of England | 88% | map | yes | yes | yes |
-| ia-darknightofsoul00sain | The Dark Night of the Soul | 0% | map | yes | yes | yes |
+| ia-darknightofsoul00sain-ne | The Dark Night of the Soul | 0% | map | yes | yes | yes |
 | ia-thedecreesofthe00unknuoft-r2 | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |
 | pg-12245-r2 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialogueofseraph00cath | The Dialogue of St. Catherine of Siena | 0% | map | yes | yes | yes |
@@ -300,6 +299,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-lifesaintfranci02bonagoog | The Life of Saint Francis | 0% | map | yes | yes | yes |
 | pg-8120-r2 | The Life of Saint Teresa of Jesus | 99% | map | yes | yes | yes |
 | ia-butler-1842-eulalia | The Life of St. Eulalia of Merida | 0% | map | yes | yes | yes |
+| ia-lifeofstjohnofcr00lewi | The Life of St. John of the Cross | 0% | map | yes | yes | yes |
 | pg-45604-r2 | The Lives of the Saints: February | 85% | map | yes | yes | yes |
 | pg-46947-r2 | The Lives of the Saints: January | 86% | map | yes | yes | yes |
 | pg-20450 | The Lives of the Saints: January, February, and March | 77% | map | yes | yes | yes |

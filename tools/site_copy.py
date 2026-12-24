@@ -166,10 +166,12 @@ PAGE_ART = {
              'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
  'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
              'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
+ 'classics': ('classics-rembrandt', 'Aristotle with a Bust of Homer', 'https://www.metmuseum.org/art/collection/search/437394', 3792, 4000,
+             'Painting: Aristotle in a dark cap and gold chain rests a hand on a bust of Homer and gazes at it.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
+PAINTED_ART={'classics', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
 PAINTED_SIZES={'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
@@ -186,6 +188,9 @@ PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order<
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'classics': '<cite>Aristotle with a Bust of Homer</cite>, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0 (Open Access), '
+  'via <a href="https://www.metmuseum.org/art/collection/search/437394" target="_blank" rel="noopener">the Met</a>. '
+  'Shadows lightened (gamma 0.72 on luminance, colour kept, deepest blacks unchanged); no cropping or retouching.',
  'resources': '<cite>The Adoration of the Magi</cite>, Sebastiano Ricci, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. '
   'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
@@ -197,7 +202,8 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
+PAINTED_SHORT={'classics':'Aristotle with a Bust of Homer, Rembrandt, 1653. The Metropolitan Museum of Art (61.198). CC0. Shadows lightened.',
+ 'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
  'rites':'The First Mass in Brazil: Victor Meirelles painted it in Paris, 1859 to 1861, from Pero Vaz de Caminha\u2019s letter to the king of Portugal. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain.',
  'rites-compare':'Juan Carre\u00f1o de Miranda and Francisco Rizi, The Foundation of the Trinitarian Order, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain.',
 'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',

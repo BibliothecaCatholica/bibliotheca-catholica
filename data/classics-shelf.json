@@ -1,0 +1,179 @@
+{
+ "note": "The classics shelf (/classics/). Every quote is checked word for word against a hosted text by tests/test_classics.py. To flip an author to \"Read here\", set readHere to {\"url\": \"/work/<id>/\", \"label\": \"...\"} once the work is hosted; comingSoon then stops showing.",
+ "authors": [
+  {
+   "id": "aristotle",
+   "name": "Aristotle",
+   "dates": "384 to 322 BC",
+   "works": "Logic, physics, ethics, metaphysics",
+   "usedBy": [
+    "Dante",
+    "Aquinas",
+    "Augustine"
+   ],
+   "comingSoon": "the Oxford translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "The Master I beheld of those who know,\nSit with his philosophic family.\nAll gaze upon him, and all do him honour.",
+     "work": "divine-comedy",
+     "cite": "Dante, Divine Comedy, Inferno IV (Dante’s name for Aristotle)",
+     "url": "/work/divine-comedy/ch/04-inf-the-first-circle-limbo-virtuous-pagans-and-the-unbapt/"
+    }
+   ]
+  },
+  {
+   "id": "plato",
+   "name": "Plato",
+   "dates": "428 to 348 BC",
+   "works": "Dialogues, the Republic",
+   "usedBy": [
+    "Augustine",
+    "Aquinas",
+    "Chesterton"
+   ],
+   "comingSoon": "Jowett’s translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "It is evident that none come nearer to us than the Platonists.",
+     "work": "city-of-god",
+     "cite": "Augustine, City of God, Book VIII",
+     "url": "/work/city-of-god/ch/08-some-account-of-the-socratic-and-platonic-philosophy-and/"
+    }
+   ]
+  },
+  {
+   "id": "cicero",
+   "name": "Cicero",
+   "dates": "106 to 43 BC",
+   "works": "Duty, friendship, the Republic",
+   "usedBy": [
+    "Augustine",
+    "Aquinas",
+    "Newman"
+   ],
+   "comingSoon": "the Loeb editions",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "This book of his contains an exhortation to philosophy, and is called “Hortensius.” But this book altered my affections, and turned my prayers to Thyself O Lord; and made me have other purposes and desires.",
+     "work": "confessions",
+     "cite": "Augustine, Confessions, Book III",
+     "url": "/work/confessions/ch/03-book-iii/"
+    },
+    {
+     "text": "Justice is the most resplendent of the virtues, and gives its name to a good man.",
+     "work": "summa-theologiae",
+     "cite": "Aquinas, Summa Theologiae II-II, Question 58, Article 12, quoting Cicero",
+     "url": "/summa/2-2/q58/a12/"
+    }
+   ]
+  },
+  {
+   "id": "virgil",
+   "name": "Virgil",
+   "dates": "70 to 19 BC",
+   "works": "The Aeneid",
+   "usedBy": [
+    "Dante",
+    "Augustine",
+    "Newman"
+   ],
+   "comingSoon": "Fairclough’s translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "Thou art my master, and my author thou,\nThou art alone the one from whom I took\nThe beautiful style that has done honour to me.",
+     "work": "divine-comedy",
+     "cite": "Dante, Divine Comedy, Inferno I (Dante to Virgil)",
+     "url": "/work/divine-comedy/ch/01-inf-the-dark-forest/"
+    }
+   ]
+  },
+  {
+   "id": "seneca",
+   "name": "Seneca",
+   "dates": "about 4 BC to AD 65",
+   "works": "Letters and moral essays",
+   "usedBy": [
+    "Augustine",
+    "Aquinas",
+    "Francis de Sales"
+   ],
+   "comingSoon": "the Loeb editions",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "Father supreme, Thou ruler of the lofty heavens, Lead me where’er it is Thy pleasure; I will give A prompt obedience, making no delay, Lo! here I am.",
+     "work": "city-of-god",
+     "cite": "Augustine, City of God, Book V, on verses he ascribes to Seneca",
+     "url": "/work/city-of-god/ch/05-of-fate-freewill-and-gods-prescience-and-of-the-source-of/"
+    }
+   ]
+  },
+  {
+   "id": "plotinus",
+   "name": "Plotinus",
+   "dates": "AD 204 to 270",
+   "works": "The Enneads",
+   "usedBy": [
+    "Augustine",
+    "Aquinas",
+    "von Hügel"
+   ],
+   "comingSoon": "MacKenna’s translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "Plotinus, whose memory is quite recent, enjoys the reputation of having understood Plato better than any other of his disciples.",
+     "work": "city-of-god",
+     "cite": "Augustine, City of God, Book IX",
+     "url": "/work/city-of-god/ch/09-of-those-who-allege-a-distinction-among-demons-some-being/"
+    }
+   ]
+  },
+  {
+   "id": "homer",
+   "name": "Homer",
+   "dates": "about 8th century BC",
+   "works": "The Iliad and the Odyssey",
+   "usedBy": [
+    "Dante",
+    "Chesterton",
+    "Newman"
+   ],
+   "comingSoon": "Murray’s Loeb translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "That one is Homer, Poet sovereign;\nHe who comes next is Horace, the satirist;\nThe third is Ovid, and the last is Lucan.",
+     "work": "divine-comedy",
+     "cite": "Dante, Divine Comedy, Inferno IV",
+     "url": "/work/divine-comedy/ch/04-inf-the-first-circle-limbo-virtuous-pagans-and-the-unbapt/"
+    }
+   ]
+  },
+  {
+   "id": "porphyry",
+   "name": "Porphyry",
+   "dates": "AD 234 to 305",
+   "works": "The Introduction (Isagoge)",
+   "usedBy": [
+    "Augustine",
+    "Aquinas",
+    "Eusebius"
+   ],
+   "comingSoon": "Owen’s translation",
+   "readHere": null,
+   "quotes": [
+    {
+     "text": "He is the God whom Porphyry, the most learned of the philosophers, though the bitterest enemy of the Christians, confesses to be a great God.",
+     "work": "city-of-god",
+     "cite": "Augustine, City of God, Book XIX",
+     "url": "/work/city-of-god/ch/19-a-review-of-the-philosophical-opinions-regarding-the-supr/"
+    }
+   ]
+  }
+ ]
+}

@@ -2627,7 +2627,7 @@ main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static
 .rites-page .rites-compare td{font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
 @media(max-width:900px){.rites-page .rites-compare{table-layout:auto}}
 .rites-page .rites-cite{display:block;margin-top:6px;font:italic 13px/1.4 var(--serif);color:var(--ink2)}
-.rites-page .rites-sources{padding-left:1.1em}
+
 @media(max-width:900px){.rites-page .page-head .art-credit{padding:0 var(--pad) 16px}}
 /* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
 .home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
@@ -2705,3 +2705,33 @@ main:has(.page-art.painted) :is(.crumbs,.backlink){position:absolute;z-index:3;t
 main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
 main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}
+
+/* ---------- Rites: credit below the painting, one moment at a time, books first ---------- */
+.rites-page .rites-credit{margin:0;padding:12px var(--pad) 0;font:italic 14px/1.5 var(--serif);color:var(--ink2);max-width:60rem}
+.rites-page .rites-credit a{color:var(--rubric)}
+.rites-page .page-head .art-credit{display:none}
+.rites-page .rites-books,.rites-page .rites-fold,.rites-page .rc{max-width:1180px;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rites-books h2{margin:0 0 10px}
+.rites-page .rites-books>p{max-width:42rem;font-size:18px;line-height:1.6}
+.rites-page .rites-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:16px;margin-top:20px}
+.rites-page .rites-card{display:block;border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;color:inherit;background:var(--bg2,transparent)}
+.rites-page .rites-card:hover{border-color:var(--rubric)}
+.rites-page .rites-card h3{margin:0 0 8px;font-size:21px}
+.rites-page .rites-card p{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+.rites-page .rites-fold>summary{cursor:pointer;font:600 22px var(--serif);padding:14px 0;border-top:1px solid var(--line)}
+.rites-page .rc-radio{position:absolute;opacity:0;pointer-events:none}
+.rites-page .rc-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.rites-page .rc-tab{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:12px 20px;font:600 17px var(--serif);min-height:44px;display:inline-flex;align-items:center}
+.rites-page .rc-panel{display:none}
+.rites-page #rc-creed:checked~.rc-tabs [data-for=rc-creed],.rites-page #rc-our-father:checked~.rc-tabs [data-for=rc-our-father],.rites-page #rc-institution:checked~.rc-tabs [data-for=rc-institution]{background:var(--rubric);color:#fff;border-color:var(--rubric)}
+.rites-page #rc-creed:checked~[data-panel=rc-creed],.rites-page #rc-our-father:checked~[data-panel=rc-our-father],.rites-page #rc-institution:checked~[data-panel=rc-institution]{display:block}
+.rites-page .rc-radio:focus-visible~.rc-tabs .rc-tab{outline:2px solid var(--rubric);outline-offset:2px}
+.rites-page .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:20px}
+.rites-page .rc-card{border-top:2px solid var(--rubric);padding:14px 0 0}
+.rites-page .rc-card h3{margin:0 0 10px;font-size:20px}
+.rites-page .rc-card p{font:19px/1.65 var(--serif);margin:0 0 12px}
+.rites-page .rc-part{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.rites-page .rc-card .rites-cite{font:italic 14px/1.4 var(--serif)}
+.rites-page .rc-note{max-width:44rem;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rc~h2,.rites-page .rc~.rites-sources{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+@media(max-width:900px){.rites-page .rc-grid{grid-template-columns:1fr}.rites-page .rc-card p{font-size:18px}}

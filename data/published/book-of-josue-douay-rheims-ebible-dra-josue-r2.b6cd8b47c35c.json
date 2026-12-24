@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-josue-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-josue-douay-rheims-ebible-dra-josue-r2.b6cd8b47c35c.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-josue-douay-rheims-ebible-dra-josue-r2.b6cd8b47c35c",
+  "title": "The Book of Josue (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-josue-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-josue-douay-rheims",
+  "editionId": "ebible-dra-josue-r2",
+  "hostedEditionId": "ebible-dra-josue-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-josue-douay-rheims-ebible-dra-josue-r2.b6cd8b47c35c.epub",
+    "bytes": 154560,
+    "sha256": "b6cd8b47c35c6e24c89d964600a2fe6b826441bd19439635c086f50917e4fcb1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-josue-douay-rheims-ebible-dra-josue-r2.b6cd8b47c35c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-josue-douay-rheims-ebible-dra-josue-r2.b6cd8b47c35c.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 154560,
+     "sha256": "b6cd8b47c35c6e24c89d964600a2fe6b826441bd19439635c086f50917e4fcb1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 451,
+  "batch": "batch-1"
+ },
+ "seq": 451
+}

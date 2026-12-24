@@ -17,13 +17,17 @@
     "alt": "Saint Peter, an old man in an ochre cloak, looks up with clasped hands against a black ground."
    },
    "prayer": {
-    "kind": "Words of the saint",
+    "kind": "Collect for the Chair of Peter, January 18",
     "lines": [
-     "Lord, thou knowest all things: thou knowest that I love thee."
+     "O God, Who in delivering unto blessed Peter Thine Apostle the keys of the Kingdom of Heaven, didst confer upon him the High Priesthood of binding and of loosing: grant, that by the help of his prayers, we may be delivered from the bonds of our sins."
     ],
-    "source": "Gospel of John 21:17, Douay-Rheims",
-    "workId": "gospel-of-john-douay-rheims",
-    "note": "Peter's answer to Christ, in the Douay-Rheims text hosted here. It is his own words, not a formal prayer."
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 390",
+    "ending": "O Thou that livest and reignest God, world without end. Amen.",
+    "lead": {
+     "text": "Lord, thou knowest all things: thou knowest that I love thee.",
+     "source": "Gospel of John 21:17"
+    },
+    "note": "The collect for the feast of the Chair of Peter at Rome. The Missal prints its ending as \"O Thou that livest &c.\"; it is completed here with the form the Missal prints elsewhere (\"O Thou that livest and reignest God, world without end\")."
    }
   },
   {
@@ -187,13 +191,17 @@
     "alt": "Saint Paul, white bearded, rests his head on his hand over a book, a sword beside him in the dark."
    },
    "prayer": {
-    "kind": "His blessing, in prayer",
+    "kind": "Collect for his Conversion, January 25",
     "lines": [
-     "Now to him who is able to do all things more abundantly than we desire or understand, according to the power that worketh in us; To him be glory in the church, and in Christ Jesus unto all generations, world without end. Amen."
+     "O God, Who by the preaching of the blessed Apostle Paul didst teach the whole world, grant, we beseech Thee, that we, who this day celebrate his Conversion, may, by his example, advance unto Thee."
     ],
-    "source": "Ephesians 3:20 and 21, Douay‑Rheims (Challoner)",
-    "workId": "ephesians-douay-rheims",
-    "note": "Paul's own words, a blessing in the form of a prayer, at the close of the prayer that begins at Ephesians 3:14."
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 396",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "lead": {
+     "text": "To him be glory in the church, and in Christ Jesus unto all generations, world without end. Amen.",
+     "source": "Ephesians 3:21"
+    },
+    "note": "The collect for the feast of his Conversion; the printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before."
    }
   },
   {
@@ -217,7 +225,8 @@
      "O God, Who in blessed Jerome Thy Confessor wert pleased to endow Thy Church with a most eminent Teacher for the expounding of Holy Writ: grant, we beseech Thee, that, his merits interceding, that which he both by word and work did teach, we, by Thy help, may be able to put into practice."
     ],
     "source": "The Roman Missal (Washbourne, London, 1910), p. 525",
-    "note": "A collect from the Roman Missal for his feast. The printed ending, \"Through &c.\", is left out."
+    "note": "A collect from the Roman Missal for his feast. The printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before.",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen."
    }
   },
   {
@@ -241,7 +250,8 @@
      "O God, Who wert pleased to illumine Thy Church by the merits and teachings of blessed Dominic Thy Confessor: do Thou by his intercession grant, that she may never want for temporal help, and ever advance in spiritual progress."
     ],
     "source": "The Roman Missal (Washbourne, London, 1910), p. 490",
-    "note": "A collect from the Roman Missal for his feast. The printed ending, \"Through &c.\", is left out."
+    "note": "A collect from the Roman Missal for his feast. The printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before.",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen."
    }
   },
   {
@@ -263,11 +273,254 @@
    "prayer": {
     "kind": "In his affliction",
     "lines": [
-     "Naked came I out of my mother’s womb, and naked shall I return thither: the Lord gave, and the Lord hath taken away: as it hath pleased the Lord so is it done: blessed be the name of the Lord."
+     "I know that thou canst do all things, and no thought is hid from thee. With the hearing of the ear, I have heard thee, but now my eye seeth thee. Therefore I reprehend myself, and do penance in dust and ashes."
     ],
-    "source": "Job 1:21, Douay-Rheims (Challoner)",
-    "workId": "book-of-job-douay-rheims",
-    "note": "Job’s own words when he lost everything. The Book of Job is hosted here."
+    "source": "Job 42:2, 5 and 6, Douay-Rheims (Challoner)",
+    "lead": {
+     "text": "Naked came I out of my mother’s womb, and naked shall I return thither: the Lord gave, and the Lord hath taken away: as it hath pleased the Lord so is it done: blessed be the name of the Lord.",
+     "source": "Job 1:21"
+    },
+    "note": "Job answers the Lord at the end of the book (verses 2, 5 and 6). His first words of trust, Job 1:21, stand above."
+   }
+  },
+  {
+   "id": "john-the-baptist",
+   "saintId": "john-the-baptist",
+   "name": "John the Baptist",
+   "art": {
+    "title": "Saint John the Baptist",
+    "artist": "Attributed to Matthias Stom",
+    "date": "1630 to 1650",
+    "medium": "oil on canvas",
+    "holder": "Rijksmuseum, Amsterdam",
+    "accession": "SK-A-216",
+    "license": "Public domain",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-216",
+    "alt": "A young John the Baptist in a camel-hair cloak and ochre mantle looks down at a shell of water, a reed cross over his shoulder."
+   },
+   "prayer": {
+    "kind": "Collect for his birthday, June 24",
+    "lines": [
+     "O God, Who hast made this, the birthday of blessed John, a day well worthy of our honour: grant unto Thy people the grace of spiritual joys, and direct the minds of all the faithful into the way of everlasting salvation."
+    ],
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 456",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "lead": {
+     "text": "He must increase, but I must decrease.",
+     "source": "Gospel of John 3:30"
+    },
+    "note": "The collect for his birthday; the printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before."
+   }
+  },
+  {
+   "id": "john-the-apostle",
+   "saintId": "john-the-apostle",
+   "name": "John the Evangelist",
+   "art": {
+    "title": "Saint John the Evangelist on Patmos",
+    "artist": "Titian and Workshop",
+    "date": "about 1553 to 1555",
+    "medium": "oil on canvas",
+    "holder": "National Gallery of Art, Washington",
+    "accession": "1957.14.6",
+    "license": "CC0",
+    "url": "https://www.nga.gov/artworks/43725",
+    "alt": "Saint John in a pink robe and red mantle looks up on Patmos with an arm raised toward God in the clouds, his eagle at his feet.",
+    "note": "Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, December 27",
+    "lines": [
+     "Do Thou, O Lord, in Thy goodness, shine upon Thy Church; that enlightened by the teaching of blessed John, Thine Apostle and Evangelist, she may attain to the everlasting gifts."
+    ],
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 56",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "lead": {
+     "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+     "source": "Gospel of John 1:1"
+    },
+    "note": "The collect for his feast, in the Christmas-tide prayers; the Missal prints no ending, so the usual form is added. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before."
+   },
+   "caption": "SAINT JOHN"
+  },
+  {
+   "id": "thomas-the-apostle",
+   "saintId": "thomas-the-apostle",
+   "name": "Thomas",
+   "art": {
+    "title": "The Incredulity of Thomas",
+    "artist": "Hendrick ter Brugghen",
+    "date": "about 1622",
+    "medium": "oil on canvas",
+    "holder": "Rijksmuseum, Amsterdam",
+    "accession": "SK-A-3908",
+    "license": "Public domain",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-3908",
+    "alt": "By candlelight, Thomas puts his finger into the wound in Christ’s side while Peter looks on.",
+    "note": "Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, December 21",
+    "lines": [
+     "Grant us, we beseech Thee, O Lord, to glory in the solemnity of Thy blessed Apostle Thomas: that we may ever both be helped by his patronage, and also imitate his faith with due devotion."
+    ],
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 387",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "lead": {
+     "text": "My Lord, and my God.",
+     "source": "Gospel of John 20:28"
+    },
+    "note": "The collect for his feast; the printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before."
+   }
+  },
+  {
+   "id": "benedict-of-nursia",
+   "saintId": "benedict-of-nursia",
+   "name": "Benedict",
+   "art": {
+    "title": "Saint Benedict",
+    "artist": "Francisco de Zurbarán",
+    "date": "about 1640 to 1645",
+    "medium": "oil on canvas",
+    "holder": "The Metropolitan Museum of Art, New York",
+    "accession": "1976.100.21",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437970",
+    "alt": "Saint Benedict in a black habit raises one hand over a cup held in the other, against a stormy landscape.",
+    "note": "Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, March 21",
+    "lines": [
+     "Stir up in Thy Church, O Lord, that Spirit which filled our holy Father Saint Benedict the Abbot; that we, full of the same Spirit, may set ourselves to love that which he cherished, and to put into practice that which he taught."
+    ],
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 583",
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "note": "The collect for his feast, from the General Appendix; the printed ending, \"Through &c.\", is completed. The closing is the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\", which there refers to the Holy Ghost named just before."
+   }
+  },
+  {
+   "id": "ignatius-of-loyola",
+   "saintId": "ignatius-of-loyola",
+   "name": "Ignatius of Loyola",
+   "art": {
+    "title": "Saint Ignatius of Loyola",
+    "artist": "Peter Paul Rubens",
+    "date": "about 1620 to 1622",
+    "medium": "oil on canvas",
+    "license": "Public domain",
+    "alt": "Saint Ignatius in a red and gold chasuble stands with a hand on an open book, looking up toward a ray of light.",
+    "noHolder": true,
+    "note": "Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, July 31",
+    "lines": [
+     "O God, Who for the greater spreading of the glory of Thy Name, didst, through blessed Ignatius, reinforce Thy Church militant with a new soldiery: grant that we, who are fighting on earth, may, by following his example, and obtaining his help, deserve to be crowned with him in heaven."
+    ],
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 487",
+    "note": "The collect for his feast, July 31. The printed ending, \"Through &c.\", is completed with the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\"."
+   }
+  },
+  {
+   "id": "bernard-of-clairvaux",
+   "saintId": "bernard-of-clairvaux",
+   "name": "Bernard of Clairvaux",
+   "art": {
+    "title": "Christ Embracing Saint Bernard",
+    "artist": "Francisco Ribalta",
+    "date": "about 1625 to 1627",
+    "medium": "oil on canvas",
+    "license": "Public domain",
+    "alt": "Christ, still on the Cross, bends down and embraces the white-robed Saint Bernard.",
+    "noHolder": true,
+    "note": "Museo del Prado, Madrid. Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, August 20",
+    "lines": [
+     "O God, Who unto Thy people didst give blessed Bernard to be a minister of eternal salvation; grant, we beseech Thee, that whom we have had as a teacher of life on earth, we may attain to have as an intercessor in heaven."
+    ],
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 328",
+    "note": "The Missal gives Bernard the Common of Doctors collect, where it prints \"blessed N.\"; his name is put in, as the Missal directs. The printed ending, \"Through &c.\", is completed with the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\"."
+   }
+  },
+  {
+   "id": "teresa-of-avila",
+   "saintId": "teresa-of-avila",
+   "name": "Teresa of Avila",
+   "art": {
+    "title": "Saint Teresa in Ecstasy",
+    "artist": "Gerard Seghers",
+    "date": "17th century",
+    "medium": "oil on canvas",
+    "license": "Public domain",
+    "alt": "Saint Teresa swoons in ecstasy while an angel holds a golden arrow to her heart.",
+    "noHolder": true,
+    "note": "Royal Museum of Fine Arts, Antwerp. Cropped; colour lightly corrected."
+   },
+   "prayer": {
+    "kind": "Collect for her feast, October 15",
+    "lines": [
+     "Hear us, O God of our salvation: that we who rejoice in the festival of blessed Theresa Thy Virgin, may also feed upon her heavenly doctrine, and be instructed by the affection of her pious devotion."
+    ],
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 532",
+    "note": "The collect for her feast, October 15; the Missal spells her name \"Theresa\". The printed ending, \"Through &c.\", is completed with the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\"."
+   }
+  },
+  {
+   "id": "catherine-of-siena",
+   "saintId": "catherine-of-siena",
+   "name": "Catherine of Siena",
+   "art": {
+    "title": "Saint Catherine of Siena",
+    "artist": "Carlo Dolci",
+    "date": "17th century",
+    "medium": "oil",
+    "license": "Public domain",
+    "alt": "Catherine in a black hood and white veil, a crown of thorns on her head, lowers her eyes as a tear falls.",
+    "noHolder": true,
+    "note": "Cropped; colour lightly corrected."
+   },
+   "prayer": {
+    "kind": "Collect for her feast, April 30",
+    "lines": [
+     "Grant, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Catherine Thy Virgin, may both rejoice on this solemn anniversary, and also profit by the example of so great a virtue."
+    ],
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 428",
+    "note": "The collect for her feast, April 30. The printed ending, \"Through &c.\", is completed with the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\"."
+   }
+  },
+  {
+   "id": "augustine-of-hippo",
+   "saintId": "augustine-of-hippo",
+   "name": "Augustine of Hippo",
+   "art": {
+    "title": "Saint Augustine",
+    "artist": "Philippe de Champaigne",
+    "date": "about 1645 to 1650",
+    "medium": "oil on canvas",
+    "license": "Public domain",
+    "alt": "Saint Augustine in golden vestments, pen in hand, looks up at a light while holding a flaming heart.",
+    "noHolder": true,
+    "note": "Los Angeles County Museum of Art. Cropped."
+   },
+   "prayer": {
+    "kind": "Collect for his feast, August 28",
+    "lines": [
+     "Give ear unto our supplications, O Almighty God: and inasmuch as Thou hast vouchsafed us the hope of Thy compassionate pardon, do Thou, by the intercession of blessed Augustine Thy Confessor and Pontiff, graciously grant us the effect of Thy wonted mercy."
+    ],
+    "ending": "Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. Amen.",
+    "source": "The Roman Missal (Washbourne, London, 1910), p. 507",
+    "note": "The collect for his feast, August 28. The printed ending, \"Through &c.\", is completed with the full form the same Missal prints for Holy Saturday (p. 169), without the word \"same\".",
+    "lead": {
+     "text": "Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+     "source": "Confessions, Book I, chapter 1 (Pusey)"
+    }
    }
   }
  ]

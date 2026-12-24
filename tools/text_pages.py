@@ -1262,11 +1262,11 @@ WORKS = {
    ('13-chapter-13', '13', 'Chapter 13', 'Tobit 13', '1 And Tobias the elder opening his mouth,', 'it for ever and ever, Amen.'),
    ('14-chapter-14', '14', 'Chapter 14', 'Tobit 14', '1 And the words of Tobias were ended.', 'all that dwelt in the land.'),
   ]),
- 'book-of-judith-douay-rheims': dict(edition='ebible-dra-judith', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-judith-douay-rheims': dict(edition='ebible-dra-judith-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF JUDITH ***\nJUDITH',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Judith 1', '1 Now Arphaxad king of the Medes had', 'revenge himself of all those countries.'),
-   ('02-chapter-2', '2', 'Chapter 2', 'Judith 2', '1 In the thirteenth year of the reign', 'alit the inhabitants of the land.'),
+   ('02-chapter-2', '2', 'Chapter 2', 'Judith 2', '1 In the thirteenth year of the reign', 'all the inhabitants of the land.'),
    ('03-chapter-3', '3', 'Chapter 3', 'Judith 3', '1 Then the kings and the princes of', 'of his army to be united.'),
    ('04-chapter-4', '4', 'Chapter 4', 'Judith 4', '1 Then the children of Israel, who dwelt', 'he would visit his people Israel.'),
    ('05-chapter-5', '5', 'Chapter 5', 'Judith 5', '1 And it was told Holofernes the general', 'besides him there is no other.'),
@@ -1282,7 +1282,7 @@ WORKS = {
    ('15-chapter-15', '15', 'Chapter 15', 'Judith 15', '1 And when all the army heard that', 'men, playing on instruments and harps.'),
    ('16-chapter-16', '16', 'Chapter 16', 'Judith 16', '1 Then Judith sung this canticle to the', 'from that time until this day.'),
   ]),
- 'book-of-job-douay-rheims': dict(edition='ebible-dra-job', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-job-douay-rheims': dict(edition='ebible-dra-job-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF JOB ***\nThe Book of\nJob',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Job 1', '1 There was a man in the land', 'he any foolish thing against God.'),
@@ -1328,7 +1328,7 @@ WORKS = {
    ('41-chapter-41', '41', 'Chapter 41', 'Job 41', '1 I will not stir him up, like', 'over all the children of pride.'),
    ('42-chapter-42', '42', 'Chapter 42', 'Job 42', '1 Then Job answered the Lord, and said:', 'old man, and full of days.'),
   ]),
- 'book-of-proverbs-douay-rheims': dict(edition='ebible-dra-proverbs', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-proverbs-douay-rheims': dict(edition='ebible-dra-proverbs-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF PROVERBS ***\nThe Proverbs',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Proverbs 1', '1 The parables of Solomon, the son of', 'enjoy abundance, without fear of evils.'),
@@ -1391,7 +1391,7 @@ WORKS = {
    ('07-chapter-7', '7', 'Chapter 7', 'Song of Solomon 7', '1 What shalt thou see in the Sulamitess', 'beloved, I have kept for thee.'),
    ('08-chapter-8', '8', 'Chapter 8', 'Song of Solomon 8', '1 Who shall give thee to me for', 'upon the mountains of aromatical spices.'),
   ]),
- 'book-of-exodus-douay-rheims': dict(edition='ebible-dra-exodus', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-exodus-douay-rheims': dict(edition='ebible-dra-exodus-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF EXODUS ***\nThe Second Book of Moses,\nExodus',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Exodus 1', '1 These are the names of the children', 'the female, ye shall save alive.'),
@@ -1435,7 +1435,7 @@ WORKS = {
    ('39-chapter-39', '39', 'Chapter 39', 'Exodus 39', '1 And he made, of violet and purple,', 'all things finished, he blessed them.'),
    ('40-chapter-40', '40', 'Chapter 40', 'Exodus 40', '1 And the Lord spoke to Moses, saying:', 'of Israel throughout all their mansions.'),
   ]),
- 'book-of-leviticus-douay-rheims': dict(edition='ebible-dra-leviticus', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-leviticus-douay-rheims': dict(edition='ebible-dra-leviticus-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF LEVITICUS ***\nThe Third Book of Moses,\nLeviticus',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Leviticus 1', '1 And the Lord called Moses, and spoke', 'most sweet savour to the Lord.'),
@@ -1466,7 +1466,7 @@ WORKS = {
    ('26-chapter-26', '26', 'Chapter 26', 'Leviticus 26', '1 I am the Lord your God: you', 'Sinai by the hand of Moses.'),
    ('27-chapter-27', '27', 'Chapter 27', 'Leviticus 27', '1 And the Lord spoke to Moses, saying:', 'children of Israel in mount Sinai.'),
   ]),
- 'book-of-deuteronomy-douay-rheims': dict(edition='ebible-dra-deuteronomy', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-deuteronomy-douay-rheims': dict(edition='ebible-dra-deuteronomy-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF DEUTERONOMY ***\nThe Fifth Book of Moses,\nDeuteronomy',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Deuteronomy 1', '1 These are the words, which Moses spoke', 'abode in Cadesbarne a long time.'),
@@ -1504,7 +1504,7 @@ WORKS = {
    ('33-chapter-33', '33', 'Chapter 33', 'Deuteronomy 33', '1 This is the blessing, wherewith the man', 'thou shalt tread upon their necks.'),
    ('34-chapter-34', '34', 'Chapter 34', 'Deuteronomy 34', '1 Then Moses went up from the plains', 'which Moses did before all Israel.'),
   ]),
- 'book-of-judges-douay-rheims': dict(edition='ebible-dra-judges', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-judges-douay-rheims': dict(edition='ebible-dra-judges-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF JUDGES ***\nThe Book of\nJudges',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Judges 1', '1 After the death of Josue the children', 'the rock, and the higher places.'),
@@ -1583,7 +1583,7 @@ WORKS = {
    ('03-chapter-3', '3', 'Chapter 3', 'Malachi 3', '1 Behold I send my angel, and he', 'and him that serveth him not.'),
    ('04-chapter-4', '4', 'Chapter 4', 'Malachi 4', '1 For behold the day shall come kindled', 'and strike the earth with anathema.'),
   ]),
- 'prophecy-of-osee-douay-rheims': dict(edition='ebible-dra-osee', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-osee-douay-rheims': dict(edition='ebible-dra-osee-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF OSEE ***\nThe Book of\nHosea',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Hosea 1', '1 The word of the Lord, that came', 'great is the day of Jezrahel.'),
@@ -1626,7 +1626,7 @@ WORKS = {
    ('01-chapter-1', '1', 'Chapter 1', 'Haggai 1', '1 In the second year of Darius the', 'the Lord of hosts their God.'),
    ('02-chapter-2', '2', 'Chapter 2', 'Haggai 2', '1 In the four and twentieth day of', 'thee, saith the Lord of hosts.'),
   ]),
- 'prophecy-of-zacharias-douay-rheims': dict(edition='ebible-dra-zacharias', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-zacharias-douay-rheims': dict(edition='ebible-dra-zacharias-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF ZACHARIAS ***\nThe Book of\nZechariah',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Zechariah 1', '1 In the eighth month, in the second', 'land of Juda to scatter it.'),
@@ -1653,7 +1653,7 @@ WORKS = {
    ('04-chapter-4', '4', 'Chapter 4', 'Lamentations 4', '1 Aleph. How is the gold become dim,', 'The Prayer of Jeremias the Prophet.'),
    ('05-chapter-5', '5', 'Chapter 5', 'Lamentations 5', '1 Remember, O Lord, what is come upon', 'thou art exceedingly angry against us.'),
   ]),
- 'prophecy-of-daniel-douay-rheims': dict(edition='ebible-dra-daniel', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-daniel-douay-rheims': dict(edition='ebible-dra-daniel-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF DANIEL ***\nThe Book of\nDaniel',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Daniel 1', '1 In the third year of the reign', 'the first year of king Cyrus.'),
@@ -1671,7 +1671,7 @@ WORKS = {
    ('13-chapter-13', '13', 'Chapter 13', 'Daniel 13', '1 Now there was a man that dwelt', 'Cyrus the Persian received his kingdom.'),
    ('14-chapter-14', '14', 'Chapter 14', 'Daniel 14', '1 And Daniel was the king’s guest, and', 'Daniel out of the lions’ den.'),
   ]),
- 'prophecy-of-isaias-douay-rheims': dict(edition='ebible-dra-isaias', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-isaias-douay-rheims': dict(edition='ebible-dra-isaias-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF ISAIAS ***\nThe Book of the Prophet\nIsaiah',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Isaiah 1', '1 The vision of Isaias the son of', 'shall be none to quench it.'),
@@ -1741,7 +1741,7 @@ WORKS = {
    ('65-chapter-65', '65', 'Chapter 65', 'Isaiah 65', '1 They have sought me that before asked', 'my holy mountain, saith the Lord.'),
    ('66-chapter-66', '66', 'Chapter 66', 'Isaiah 66', '1 Thus saith the Lord: Heaven is my', 'a loathsome sight to all flesh.'),
   ]),
- 'prophecy-of-jeremias-douay-rheims': dict(edition='ebible-dra-jeremias', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-jeremias-douay-rheims': dict(edition='ebible-dra-jeremias-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF JEREMIAS ***\nThe Book of\nJeremiah',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Jeremiah 1', '1 The words of Jeremias the son of', 'saith the Lord, to deliver thee.'),
@@ -1763,7 +1763,7 @@ WORKS = {
    ('17-chapter-17', '17', 'Chapter 17', 'Jeremiah 17', '1 The sin of Juda is written with', 'and it shall not be quenched.'),
    ('18-chapter-18', '18', 'Chapter 18', 'Jeremiah 18', '1 The word that came from Jeremias to', 'thy wrath do thou destroy them.'),
    ('19-chapter-19', '19', 'Chapter 19', 'Jeremiah 19', '1 Thus saith the Lord: Go, and take', 'they might not hear my words.'),
-   ('20-chapter-20', '20', 'Chapter 20', 'Jeremiah 20', '1 Now Phassur the son of Emmur, the', 'days should be spent in confusion?'),
+   ('20-chapter-20', '20', 'Chapter 20', 'Jeremiah 20', '1 Now Phassur the son of Emmer, the', 'days should be spent in confusion?'),
    ('21-chapter-21', '21', 'Chapter 21', 'Jeremiah 21', '1 The word that came to Jeremias from', 'devour all things round about it.'),
    ('22-chapter-22', '22', 'Chapter 22', 'Jeremiah 22', '1 Thus saith the Lord: Go down to', 'have power any more in Juda.'),
    ('23-chapter-23', '23', 'Chapter 23', 'Jeremiah 23', '1 Woe to the pastors, that destroy and', 'shame which shall never be forgotten.'),
@@ -1807,7 +1807,7 @@ WORKS = {
    ('05-chapter-5', '5', 'Chapter 5', 'Baruch 5', '1 Put off, O Jerusalem, the garment of', 'and justice, that cometh from him.'),
    ('06-chapter-6', '6', 'Chapter 6', 'Baruch 6', '1 For the sins that you have committed', 'he shall be far from reproach.'),
   ]),
- 'first-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-1', kind='ch', noun='Chapter', nouns='Chapters',
+ 'first-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-1-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE FIRST BOOK OF KINGS ***\nThe First Book of Samuel',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '1 Samuel 1', '1 There was a man of Ramathaimsophim, of', 'there. And Anna prayed, and said:'),
@@ -1842,7 +1842,7 @@ WORKS = {
    ('30-chapter-30', '30', 'Chapter 30', '1 Samuel 30', '1 Now when David and his men were', 'David had abode with his men.'),
    ('31-chapter-31', '31', 'Chapter 31', '1 Samuel 31', '1 And the Philistines fought against Israel, and', 'of Jabes: and fasted seven days.'),
   ]),
- 'second-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'second-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-2-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE SECOND BOOK OF KINGS ***\nThe Second Book of Samuel',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 Samuel 1', '1 Now it came to pass, after Saul', 'and the weapons of war perished?'),
@@ -1870,7 +1870,7 @@ WORKS = {
    ('23-chapter-23', '23', 'Chapter 23', '2 Samuel 23', '1 Now these are David’s last words. David', 'Hethite, thirty and seven in all.'),
    ('24-chapter-24', '24', 'Chapter 24', '2 Samuel 24', '1 And the anger of the Lord was', 'the plague was stayed from Israel.'),
   ]),
- 'third-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-3', kind='ch', noun='Chapter', nouns='Chapters',
+ 'third-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-3-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE THIRD BOOK OF KINGS ***\nThe First Book of Kings',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '1 Kings 1', '1 Now king David was old, and advanced', 'to him: Go to thy house.'),
@@ -1896,7 +1896,7 @@ WORKS = {
    ('21-chapter-21', '21', 'Chapter 21', '1 Kings 21', '1 And after these things, Naboth the Jezrahelite,', 'bring the evil upon his house.'),
    ('22-chapter-22', '22', 'Chapter 22', '1 Kings 22', '1 And there passed three years without war', 'all that his father had done.'),
   ]),
- 'fourth-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-4', kind='ch', noun='Chapter', nouns='Chapters',
+ 'fourth-book-of-kings-douay-rheims': dict(edition='ebible-dra-kings-4-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE FOURTH BOOK OF KINGS ***\nThe Second Book of Kings',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 Kings 1', '1 And Moab rebelled against Israel, after the', 'days of the kings of Israel?'),
@@ -1925,7 +1925,7 @@ WORKS = {
    ('24-chapter-24', '24', 'Chapter 24', '2 Kings 24', '1 In his days Nabuchodonosor king of Babylon', 'revolted from the king of Babylon.'),
    ('25-chapter-25', '25', 'Chapter 25', '2 Kings 25', '1 And it came to pass in the', 'all the days of his life.'),
   ]),
- 'second-book-of-paralipomenon-douay-rheims': dict(edition='ebible-dra-paralipomenon-2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'second-book-of-paralipomenon-douay-rheims': dict(edition='ebible-dra-paralipomenon-2-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE SECOND BOOK OF PARALIPOMENON ***\nThe Second Book of Chronicles',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 Chronicles 1', '1 And Solomon the son of David was', 'and of the kings of Syria.'),
@@ -1965,7 +1965,7 @@ WORKS = {
    ('35-chapter-35', '35', 'Chapter 35', '2 Chronicles 35', '1 And Josias kept a phase to the', 'the kings of Juda and Israel.'),
    ('36-chapter-36', '36', 'Chapter 36', '2 Chronicles 36', '1 Then the people of the land took', 'him, and let him go up.'),
   ]),
- 'book-of-esther-douay-rheims': dict(edition='ebible-dra-esther', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-esther-douay-rheims': dict(edition='ebible-dra-esther-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF ESTHER ***\nThe Book of\nEsther',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Esther 1', '1 In the days of Assuerus, who reigned', 'should be published to every people.'),
@@ -2005,7 +2005,7 @@ WORKS = {
    ('15-chapter-15', '15', 'Chapter 15', '1 Maccabees 15', '1 And king Antiochus the son of Demetrius', 'as the king had commanded him.'),
    ('16-chapter-16', '16', 'Chapter 16', '1 Maccabees 16', '1 Then John came up from Gazara, and', 'made high priest after his father.'),
   ]),
- 'second-book-of-machabees-douay-rheims': dict(edition='ebible-dra-machabees-2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'second-book-of-machabees-douay-rheims': dict(edition='ebible-dra-machabees-2-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE SECOND BOOK OF MACHABEES ***\nTHE SECOND BOOK OF THE\nMACCABEES',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 Maccabees 1', '1 To the brethren the Jews that are', 'purification. But many call it Nephi.'),
@@ -2078,7 +2078,7 @@ WORKS = {
    ('49-chapter-49', '49', 'Chapter 49', 'Genesis 49', '1 And Jacob called his sons, and said', 'he was gathered to his people.'),
    ('50-chapter-50', '50', 'Chapter 50', 'Genesis 50', '1 And when Joseph saw this, he fell', 'laid in a coffin in Egypt.'),
   ]),
- 'book-of-numbers-douay-rheims': dict(edition='ebible-dra-numbers', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-numbers-douay-rheims': dict(edition='ebible-dra-numbers-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF NUMBERS ***\nThe Fourth Book of Moses,\nNumbers',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Numbers 1', '1 And the Lord spoke to Moses in', 'which the Lord had commanded Moses.'),
@@ -2118,7 +2118,7 @@ WORKS = {
    ('35-chapter-35', '35', 'Chapter 35', 'Numbers 35', '1 And the Lord spoke these things also', 'dwell among the children of Israel.'),
    ('36-chapter-36', '36', 'Chapter 36', 'Numbers 36', '1 And the princes of the families of', 'upon the Jordan over against Jericho.'),
   ]),
- 'book-of-josue-douay-rheims': dict(edition='ebible-dra-josue', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-josue-douay-rheims': dict(edition='ebible-dra-josue-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF JOSUE ***\nThe Book of\nJoshua',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Joshua 1', '1 Now it came to pass after the', 'take thou courage, and do manfully.'),
@@ -2146,7 +2146,7 @@ WORKS = {
    ('23-chapter-23', '23', 'Chapter 23', 'Joshua 23', '1 And when a long time was passed,', 'which he hath delivered to you.'),
    ('24-chapter-24', '24', 'Chapter 24', 'Joshua 24', '1 And Josue gathered together all the tribes', 'was given him in mount Ephraim.'),
   ]),
- 'first-book-of-paralipomenon-douay-rheims': dict(edition='ebible-dra-paralipomenon-1', kind='ch', noun='Chapter', nouns='Chapters',
+ 'first-book-of-paralipomenon-douay-rheims': dict(edition='ebible-dra-paralipomenon-1-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE FIRST BOOK OF PARALIPOMENON ***\nThe First Book of Chronicles',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '1 Chronicles 1', '1 Adam, Seth, Enos,', 'These are the dukes of Edom.'),
@@ -2179,7 +2179,7 @@ WORKS = {
    ('28-chapter-28', '28', 'Chapter 28', '1 Chronicles 28', '1 And David assembled all the chief men', 'how to execute all thy commandments.'),
    ('29-chapter-29', '29', 'Chapter 29', '1 Chronicles 29', '1 And king David said to all the', 'all the kingdoms of the countries.'),
   ]),
- 'first-book-of-esdras-douay-rheims': dict(edition='ebible-dra-esdras-1', kind='ch', noun='Chapter', nouns='Chapters',
+ 'first-book-of-esdras-douay-rheims': dict(edition='ebible-dra-esdras-1-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE FIRST BOOK OF ESDRAS ***\nThe Book of\nEzra',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Ezra 1', '1 In the first year of Cyrus king', 'the captivity of Babylon to Jerusalem.'),
@@ -2193,7 +2193,7 @@ WORKS = {
    ('09-chapter-9', '9', 'Chapter 9', 'Ezra 9', '1 And after these things were accomplished, the', 'standing before thee in this matter.'),
    ('10-chapter-10', '10', 'Chapter 10', 'Ezra 10', '1 Now when Esdras was thus praying, and', 'them women that had borne children.'),
   ]),
- 'second-book-of-esdras-douay-rheims': dict(edition='ebible-dra-nehemias', kind='ch', noun='Chapter', nouns='Chapters',
+ 'second-book-of-esdras-douay-rheims': dict(edition='ebible-dra-nehemias-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF NEHEMIAS (SECOND ESDRAS) ***\nThe Book of\nNehemiah',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Nehemiah 1', '1 The words of Nehemias the son of', 'For I was the king’s cupbearer.'),
@@ -2210,7 +2210,7 @@ WORKS = {
    ('12-chapter-12', '12', 'Chapter 12', 'Nehemiah 12', '1 Now these are the priests and the', 'Levites sanctified the sons of Aaron.'),
    ('13-chapter-13', '13', 'Chapter 13', 'Nehemiah 13', '1 And on that day they read in', 'O my God, unto good. Amen.'),
   ]),
- 'gospel-of-matthew-douay-rheims': dict(edition='ebible-dra-matthew', kind='ch', noun='Chapter', nouns='Chapters',
+ 'gospel-of-matthew-douay-rheims': dict(edition='ebible-dra-matthew-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE GOSPEL ACCORDING TO ST. MATTHEW ***\nThe Good News According to\nMatthew',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Matthew 1', '1 The book of the generation of Jesus', 'and he called his name JESUS.'),
@@ -2242,7 +2242,7 @@ WORKS = {
    ('27-chapter-27', '27', 'Chapter 27', 'Matthew 27', '1 And when morning was come, all the', 'sealing the stone, and setting guards.'),
    ('28-chapter-28', '28', 'Chapter 28', 'Matthew 28', '1 And in the end of the sabbath,', 'to the consummation of the world.'),
   ]),
- 'gospel-of-mark-douay-rheims': dict(edition='ebible-dra-mark', kind='ch', noun='Chapter', nouns='Chapters',
+ 'gospel-of-mark-douay-rheims': dict(edition='ebible-dra-mark-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE GOSPEL ACCORDING TO ST. MARK ***\nThe Good News According to\nMark',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Mark 1', '1 The beginning of the gospel of Jesus', 'flocked to him from all sides.'),
@@ -2262,7 +2262,7 @@ WORKS = {
    ('15-chapter-15', '15', 'Chapter 15', 'Mark 15', '1 And straightway in the morning, the chief', 'Joseph, beheld where he was laid.'),
    ('16-chapter-16', '16', 'Chapter 16', 'Mark 16', '1 And when the sabbath was past, Mary', 'the word with signs that followed.'),
   ]),
- 'gospel-of-luke-douay-rheims': dict(edition='ebible-dra-luke', kind='ch', noun='Chapter', nouns='Chapters',
+ 'gospel-of-luke-douay-rheims': dict(edition='ebible-dra-luke-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE GOSPEL ACCORDING TO ST. LUKE ***\nThe Good News According to\nLuke',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Luke 1', '1 Forasmuch as many have taken in hand', 'day of his manifestation to Israel.'),
@@ -2315,7 +2315,7 @@ WORKS = {
    ('20-chapter-20', '20', 'Chapter 20', 'John 20', '1 And on the first day of the', 'may have life in his name.'),
    ('21-chapter-21', '21', 'Chapter 21', 'John 21', '1 After this, Jesus shewed himself again to', 'the books that should be written.'),
   ]),
- 'acts-douay-rheims': dict(edition='ebible-dra-acts', kind='ch', noun='Chapter', nouns='Chapters',
+ 'acts-douay-rheims': dict(edition='ebible-dra-acts-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE ACTS OF THE APOSTLES ***\nThe Acts of the Apostles',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Acts 1', '1 The former treatise I made, O Theophilus,', 'was numbered with the eleven apostles.'),
@@ -2387,7 +2387,7 @@ WORKS = {
    ('15-chapter-15', '15', 'Chapter 15', '1 Corinthians 15', '1 Now I make known unto you, brethren,', 'not in vain in the Lord.'),
    ('16-chapter-16', '16', 'Chapter 16', '1 Corinthians 16', '1 Now concerning the collections that are made', 'you all in Christ Jesus. Amen.'),
   ]),
- 'corinthians-2-douay-rheims': dict(edition='ebible-dra-corinthians-2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'corinthians-2-douay-rheims': dict(edition='ebible-dra-corinthians-2-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE SECOND EPISTLE OF ST. PAUL TO THE CORINTHIANS ***\nPaul’s Second Letter to the Corinthians',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 Corinthians 1', '1 Paul, an apostle of Jesus Christ by', 'joy: for in faith you stand.'),
@@ -2461,7 +2461,7 @@ WORKS = {
    ('02-chapter-2', '2', 'Chapter 2', 'Titus 2', '1 But speak thou the things that become', 'authority. Let no man despise thee.'),
    ('03-chapter-3', '3', 'Chapter 3', 'Titus 3', '1 Admonish them to be subject to princes', 'God be with you all. Amen.'),
   ]),
- 'hebrews-douay-rheims': dict(edition='ebible-dra-hebrews', kind='ch', noun='Chapter', nouns='Chapters',
+ 'hebrews-douay-rheims': dict(edition='ebible-dra-hebrews-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE EPISTLE OF ST. PAUL TO THE HEBREWS ***\nThe Letter to the Hebrews',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Hebrews 1', '1 God, who, at sundry times and in', 'shall receive the inheritance of salvation?'),
@@ -2515,7 +2515,7 @@ WORKS = {
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Jude 1', '1 Jude, the servant of Jesus Christ, and', 'for all ages of ages. Amen.'),
   ]),
- 'apocalypse-douay-rheims': dict(edition='ebible-dra-apocalypse', kind='ch', noun='Chapter', nouns='Chapters',
+ 'apocalypse-douay-rheims': dict(edition='ebible-dra-apocalypse-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE APOCALYPSE OF ST. JOHN ***\nThe Revelation to John',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Revelation 1', '1 The Revelation of Jesus Christ, which God', 'seven candlesticks are the seven churches.'),
@@ -2541,7 +2541,7 @@ WORKS = {
    ('21-chapter-21', '21', 'Chapter 21', 'Revelation 21', '1 And I saw a new heaven and', 'book of life of the Lamb.'),
    ('22-chapter-22', '22', 'Chapter 22', 'Revelation 22', '1 And he showed me a river of', 'Christ be with you all. Amen.'),
   ]),
- 'prophecy-of-ezechiel-douay-rheims': dict(edition='ebible-dra-ezechiel', kind='ch', noun='Chapter', nouns='Chapters',
+ 'prophecy-of-ezechiel-douay-rheims': dict(edition='ebible-dra-ezechiel-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE PROPHECY OF EZECHIEL ***\nThe Book of\nEzekiel',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Ezekiel 1', '1 Now it came to pass in the', 'appearance of the brightness round about.'),
@@ -2630,7 +2630,7 @@ WORKS = {
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', '2 John 1', '1 The ancient to the lady Elect, and', 'of thy sister Elect salute thee.'),
   ]),
- 'book-of-psalms-douay-rheims': dict(edition='ebible-dra-psalms-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'book-of-psalms-douay-rheims': dict(edition='ebible-dra-psalms-r3', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF PSALMS ***\nThe Psalms',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Psalms 1', '1 Blessed is the man who hath not', 'way of the wicked shall perish.'),
@@ -2807,7 +2807,7 @@ WORKS = {
    ('18-chapter-18', '18', 'Chapter 18', 'Wisdom of Solomon 18', '1 But thy saints had a very great', 'proof only of wrath was enough.'),
    ('19-chapter-19', '19', 'Chapter 19', 'Wisdom of Solomon 19', '1 But as to the wicked, even to', 'all times, and in every place.'),
   ]),
- 'ecclesiasticus-douay-rheims': dict(edition='ebible-dra-ecclesiasticus', kind='ch', noun='Chapter', nouns='Chapters',
+ 'ecclesiasticus-douay-rheims': dict(edition='ebible-dra-ecclesiasticus-r2', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='*** START OF THE HOSTED TEXT: ECCLESIASTICUS ***\nTHE WISDOM OF JESUS THE SON OF SIRACH,\nOR\nECCLESIASTICUS',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Sirach 1', '1 All wisdom is from the Lord God,', 'is full of guile and deceit.'),

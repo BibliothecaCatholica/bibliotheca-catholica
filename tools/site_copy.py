@@ -156,6 +156,8 @@ PAGE_ART = {
              'Painting: Saint Augustine in a bishop\u2019s gold-embroidered cope looks up toward a ray of light, a pen in one hand and a flaming heart in the other, at his desk among books.'),
  'season-christmas': ('season-christmas-ricci', 'The Holy Family with the Infant Saint John', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg', 757, 1002,
              'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
+ 'season-advent': ('season-advent-ricci', 'The Angel of the Annunciation', 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg', 1568, 2000,
+             'Painting: the angel Gabriel, a young man with curling auburn hair and blue robes, looks aside and raises one finger, a white lily in his other hand, against a warm golden ground.'),
  'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
              'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
  'rites': ('rites-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1000, 768,
@@ -168,7 +170,7 @@ PAGE_ART = {
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
 PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
-PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
+PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'season-advent', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
 PAINTED_SIZES={'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
@@ -182,6 +184,8 @@ PAINTED_CREDIT['rites']=('<cite>The First Mass in Brazil</cite>, Victor Meirelle
  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order</cite>, Juan Carre\u00f1o de Miranda and Francisco Rizi, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain. '
  'Photograph via Wikimedia Commons.')
+PAINTED_CREDIT['season-advent']=('<cite>The Angel of the Annunciation</cite>, Sebastiano Ricci, early eighteenth century. Offered at Sotheby\u2019s (lot 190). Public domain. '
+ 'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
@@ -211,6 +215,7 @@ PAINTED_SHORT={'magisterium':'Carlo Saraceni, Saint Gregory the Great. Public do
  'councils':'Orazio Borgianni, Christ among the Doctors, about 1609. Rijksmuseum, Amsterdam (SK-C-1709). Public Domain Mark.',
  'work-confessions':'Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via Wikimedia Commons.',
  'library':'Saint John the Baptist Preaching, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0.',
+ 'season-advent':'Sebastiano Ricci, The Angel of the Annunciation, early eighteenth century. Offered at Sotheby\u2019s (lot 190). Public domain.',
  'season-christmas':'Sebastiano Ricci, The Holy Family with the Infant Saint John, about 1710. Private collection. Public domain; lightly cleaned.',
  'prayers':'Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.'}  # the one-line credit under the band
 def art_credit(key):

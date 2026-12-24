@@ -13,6 +13,7 @@ import html
 import json
 import math
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,28 @@ SITE = 'https://bibliothecacatholica.com/'
 E = html.escape
 TITLE = 'The Shelf: read hosted books as real volumes · Bibliotheca Catholica'
 DESC = 'Choose a book from the shelf and read it open on the page, with painted covers, turning leaves and our own hosted texts. A plain list is one tap away.'
+
+
+def clean_title(title: str) -> str:
+    """The title as the shelf shows it: without '(Douay-Rheims)', which the author line already says."""
+    t = re.sub(r'\s*\((?:the )?Douay[- ]Rheims[^)]*\)', '', title).strip()
+    return re.sub(r'\s+', ' ', t)
+
+
+def short_title(title: str) -> str:
+    """A short form for running heads: the part before a subtitle, at most about 30 characters."""
+    t = clean_title(title)
+    m = re.match(r'(?:The )?(?:Gospel According to|Gospel of) (?:St\. |Saint )?(\w+)$', t)
+    if m:
+        return 'Gospel of St. ' + m.group(1)
+    m = re.match(r'(?:The )?((?:First|Second|Third) )?Epistle (?:of (?:St\. |Saint )?\w+ )?to (?:the )?(\w+)$', t)
+    if m:
+        return (m.group(1) or '') + m.group(2)
+    t = re.split(r'\s*[:;\u2014]\s*|\s+(?:as seen in|as shown in|being|with|translated|together with|and other|or,)\s+', t, maxsplit=1)[0].strip()
+    if len(t) > 32:
+        cut = t[:32].rsplit(' ', 1)[0].rstrip(',;:')
+        t = cut + '\u2026'
+    return t
 
 
 def spine_label(title: str) -> str:
@@ -61,13 +84,21 @@ def books() -> list[dict]:
             size = (ROOT / text).stat().st_size
             hsh = int(hashlib.sha1(w['id'].encode()).hexdigest()[:6], 16)
             out.append({
-                'id': w['id'], 'ed': e['id'], 'title': w['title'], 'spine': spine_label(w['title']), 'who': w['author'],
+                'id': w['id'], 'ed': e['id'], 'title': clean_title(w['title']), 'short': short_title(w['title']), 'spine': spine_label(clean_title(w['title'])), 'who': w['author'],
                 'cat': w.get('category', ''),
                 't': round(.14 + .14 * min(1, max(0, math.log10(max(size, 1) / 20000) / 2.2)), 3),
                 'h': round(1.42 + (hsh % 13) / 100, 2),
                 'lc': cloth_colour(cover),
             })
             break
+    museum = {m['workId'] for m in json.loads((ROOT / 'data/museum-editions.json').read_text(encoding='utf-8'))['editions']}
+    owner = set(json.loads((ROOT / 'data/owner-cover-art.json').read_text(encoding='utf-8'))['editions'])
+    for b in out:
+        b['tier'] = 'museum' if b['id'] in museum and (ROOT / 'assets/shelf/covers' / (b['id'] + '.webp')).is_file() else 'painted' if b['ed'] in owner else 'plain'
+    rank = {'museum': 0, 'painted': 1, 'plain': 2}
+    out.sort(key=lambda b: rank[b['tier']])  # painted books first, so the shelf opens among them
+    pi = next(i for i, b in enumerate(out) if b['id'] == 'peter-1-douay-rheims')
+    out.insert(8, out.pop(pi))  # First Peter sits in the middle of the museum books, painted neighbours on both sides
     share = {}
     for b in out:
         share[b['lc']] = share.get(b['lc'], 0) + 1
@@ -77,7 +108,38 @@ def books() -> list[dict]:
     return out
 
 
+def museum_covers() -> None:
+    """Write assets/shelf/covers/<work>.webp (640x960) for each Museum Edition that has none: a 2:3 crop of its plate,
+    centred where its tall cover-art crop sits. Run once with --covers and commit the files."""
+    import numpy as np
+    from PIL import Image
+    for m in json.loads((ROOT / 'data/museum-editions.json').read_text(encoding='utf-8'))['editions']:
+        wid = m['workId']
+        out = ROOT / 'assets/shelf/covers' / (wid + '.webp')
+        plate, tall = ROOT / 'assets/museum' / (wid + '-plate.webp'), ROOT / 'assets/museum' / (wid + '-cover-art.webp')
+        if out.is_file() or not plate.is_file():
+            continue
+        P = Image.open(plate).convert('RGB')
+        W, H = P.size
+        cx = W / 2
+        if tall.is_file():  # find the tall crop inside the plate to learn where the painter's focus is
+            T = Image.open(tall).convert('L')
+            tw = round(H * T.width / T.height)
+            if tw < W:
+                Tn = np.asarray(T.resize((tw // 4, H // 4)), dtype=float)
+                Pn = np.asarray(P.convert('L').resize((W // 4, H // 4)), dtype=float)
+                best = min(range(0, Pn.shape[1] - Tn.shape[1] + 1), key=lambda x: np.abs(Pn[:, x:x + Tn.shape[1]] - Tn).mean())
+                cx = best * 4 + tw / 2
+        cw = min(W, round(H / 1.5))
+        ch = round(cw * 1.5)
+        x0 = int(min(max(cx - cw / 2, 0), W - cw))
+        P.crop((x0, 0, x0 + cw, min(ch, H))).resize((640, 960), Image.LANCZOS).save(out, 'WEBP', quality=84)
+        print('cover', wid)
+
+
 def main() -> None:
+    if '--covers' in sys.argv:
+        museum_covers()
     bk = books()
     (ROOT / 'data/shelf-books.json').write_text(json.dumps({'books': bk}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     tpl = (ROOT / 'assets/shelf/shelf.html').read_text(encoding='utf-8')

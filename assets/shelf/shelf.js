@@ -6,7 +6,7 @@ import { createCandle } from '/assets/shelf/candle.js';
 
 // the books come from data/shelf-books.json, which tools/build_shelf.py writes from data/library.json
 const BOOKS = await fetch('/data/shelf-books.json').then((r) => r.json()).then((d) => d.books).catch(() => []);
-BOOKS.forEach((b) => { b.img = '/assets/covers/' + b.ed + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; b.sub = b.sub || ''; b.art = b.art || ''; });
+BOOKS.forEach((b) => { b.img = b.tier === 'museum' ? '/assets/shelf/covers/' + b.id + '.webp' : '/assets/covers/' + b.ed + '.webp'; b.plainImg = '/assets/covers/' + b.ed + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; b.sub = b.sub || ''; b.art = b.art || ''; });
 
 const $ = (s) => document.querySelector(s);
 const q = new URLSearchParams(location.search);
@@ -119,8 +119,20 @@ async function start() {
   const ST = .012, shelfGroup = new THREE.Group(); scene.add(shelfGroup);
   const meshes = []; function refreshMeshes() { meshes.length = 0; books.forEach((o) => { if (o.built) o.holder.traverse((m) => { if (m.isMesh) meshes.push(m); }); }); }
   const WIN = lowPower ? 4 : 8; const imgCache = new Map();
-  const loadImg = (b) => { if (!imgCache.has(b.id)) imgCache.set(b.id, new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = b.img; })); return imgCache.get(b.id); };
-  const blankCover = (b) => { const [c, x] = mk(480, 720); x.fillStyle = '#' + new THREE.Color(b.lc).offsetHSL(0, 0, .04).getHexString(); x.fillRect(0, 0, 480, 720); return c; };
+  const loadImg = (b) => { if (b.tier === 'plain') return Promise.resolve(null); if (!imgCache.has(b.id)) imgCache.set(b.id, new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = b.img; })); return imgCache.get(b.id); };
+  // a book with no painted cover is bound in cloth: its spine colour, a faint weave, thin gilt lines, and its title in gilt
+  const blankCover = (b) => {
+    const [c, x] = mk(640, 960); const col = new THREE.Color(b.lc); x.fillStyle = '#' + col.getHexString(); x.fillRect(0, 0, 640, 960);
+    for (let k = 0; k < 5200; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '255,235,200' : '0,0,0') + ',' + (.015 + rnd() * .04) + ')'; if (rnd() > .5) x.fillRect(rnd() * 640, rnd() * 960, 1 + rnd() * 9, 1); else x.fillRect(rnd() * 640, rnd() * 960, 1, 1 + rnd() * 9); }
+    const g = x.createLinearGradient(0, 0, 640, 960); g.addColorStop(0, 'rgba(255,235,200,.07)'); g.addColorStop(1, 'rgba(0,0,0,.18)'); x.fillStyle = g; x.fillRect(0, 0, 640, 960);
+    x.textAlign = 'center'; x.textBaseline = 'alphabetic'; const gold = '#cda24f';
+    x.strokeStyle = gold; x.lineWidth = 1.6; x.strokeRect(54, 54, 532, 852); x.lineWidth = .8; x.strokeRect(62, 62, 516, 836);
+    x.fillStyle = gold; x.font = font(600, 56); const ls = wrapLines(x, b.title.toUpperCase().length > 0 ? b.title : b.title, 440); const y0 = 380 - (ls.length - 1) * 33;
+    ls.forEach((l, i) => { x.font = font(600, ls.length > 3 ? 44 : 54); x.fillText(l.toUpperCase(), 320, y0 + i * 66); });
+    x.strokeStyle = gold; x.lineWidth = 1; const yl = y0 + (ls.length - 1) * 66 + 46; x.beginPath(); x.moveTo(250, yl); x.lineTo(390, yl); x.stroke();
+    x.font = font(500, 28, true); x.fillText(b.who, 320, yl + 60); x.font = font(500, 36); x.fillText('\u2720', 320, 800);
+    return c;
+  };
   const books = BOOKS.map((b, i) => ({ b, i, holder: new THREE.Group(), W: 1, H: b.h, T: b.t, x: 0, y: b.h / 2, z: 0, ry: Math.PI / 2, rz: 0, built: false, busy: false, placed: false }));
   books.forEach((o) => { o.holder.visible = false; shelfGroup.add(o.holder); });
   function buildBook(o, img) {
@@ -173,7 +185,8 @@ async function start() {
     const flush = () => {
       if (para && para.type === 'prose' && para.rows.length >= 4) { // a contents list or a run of short lines keeps its lines
         const avg = para.rows.reduce((n, r) => n + r.length, 0) / para.rows.length; const ends = para.rows.filter((r) => /[.!?:;]["\u201d\u2019]?$/.test(r)).length / para.rows.length;
-        if (avg < 50 && ends < .35) para = { type: 'list', rows: para.rows };
+        const chap = para.rows.filter((r) => /^(CHAPTER|Chapter|BOOK|Book|[IVXLC]{1,6}[.)]|\d{1,3}[.)])\s/.test(r)).length / para.rows.length;
+        if ((avg < 50 && ends < .35) || chap > .4) para = { type: 'list', rows: para.rows };
       }
       if (para) { blocks.push(para); para = null; }
     };
@@ -210,7 +223,7 @@ async function start() {
   }
   function wrapCentered(text, f, sp, width) { const words = text.split(/\s+/); const out = []; let l = ''; words.forEach((w) => { const t = l ? l + ' ' + w : w; if (mw(t, f, sp) > width && l) { out.push(l); l = w; } else l = t; }); out.push(l); return out; }
   function typeset(raw, bible) { const r = typesetBlocks(parseBlocks(raw, bible), 0, 14); return { pages: r.pages, over: r.over }; }
-  function typesetBlocks(blocks, start, maxPages) {
+  function typesetBlocks(blocks, start, maxPages, parity) {
     const pages = [[]]; let y = TS.top; const over = []; const lh = TS.lh; let next = null;
     const put = (items, keep) => {
       if (keep && y > TS.top && y + items.reduce((t, q) => t + q.h, 0) + keep > TS.bottom + 1) { pages.push([]); y = TS.top; }
@@ -228,7 +241,7 @@ async function start() {
     let dropNext = start === 0 || ['head', 'sub', 'chapter'].includes(blocks[start - 1].type);
     for (let bi = start; bi < blocks.length; bi++) {
       const b = blocks[bi];
-      if (bi > start && (pages.length >= maxPages || (pages.length >= maxPages - 4 && b.type === 'chapter'))) { next = bi; break; }
+      if (bi > start && ((pages.length >= maxPages && (parity === undefined || pages.length % 2 === parity || pages.length >= maxPages + 5)) || (pages.length >= maxPages - 4 && b.type === 'chapter' && (parity === undefined || pages.length % 2 === parity)))) { next = bi; break; }
       one: {
       if (b.type === 'head' || b.type === 'sub') {
         const big = b.big; const f = b.type === 'sub' ? font(500, 28, true) : font(600, big ? 40 : 27); const sp = b.type === 'sub' ? 0 : (big ? 1 : 2.6); const txt = b.type === 'head' && !big ? b.text.toUpperCase() : b.text;
@@ -283,7 +296,7 @@ async function start() {
     } else if (kind === 'text') {
       x.textAlign = 'left';
       ctxData.ops.forEach((o) => { x.font = o.f; x.fillStyle = o.c; x.letterSpacing = (o.sp || 0) + 'px'; x.fillText(o.t, o.x, o.y); }); x.letterSpacing = '0px';
-      x.textAlign = 'center'; x.font = font(500, 19, false, FONT_T); x.letterSpacing = '4px'; x.fillStyle = '#7a6a58'; x.fillText(((k % 2 === 0) ? ctxData.title : ctxData.who).toUpperCase(), 320 + 2, 78); x.letterSpacing = '0px';
+      x.textAlign = 'center'; x.font = font(500, 19, false, FONT_T); x.letterSpacing = '4px'; x.fillStyle = '#7a6a58'; { let hd = ((k % 2 === 0) ? ctxData.title : ctxData.who).toUpperCase(); while (hd.length > 8 && x.measureText(hd).width > 430) hd = hd.replace(/\s*\S*$/, '').replace(/[,;:]$/, '') + '\u2026'; x.fillText(hd, 320 + 2, 78); } x.letterSpacing = '0px';
     }
     if (n >= 0) { x.textAlign = 'center'; x.font = font(400, 20, false, FONT_T); x.fillStyle = '#7a6a58'; x.fillText(String(n), 320, 916); }
     const gut = x.createLinearGradient(0, 0, 90, 0); gut.addColorStop(0, 'rgba(70,45,20,.34)'); gut.addColorStop(.3, 'rgba(70,45,20,.08)'); gut.addColorStop(1, 'rgba(70,45,20,0)');
@@ -291,29 +304,59 @@ async function start() {
     return c;
   }
 
+  // the text from where the work really begins: the site's own layout record (data/auto-layout) knows where the body starts
   async function loadText(b) {
-    try { const r = await fetch('/data/texts/' + b.ed + '.txt'); if (!r.ok) throw 0; const s = await r.text(); const i = s.indexOf('*** START OF THE HOSTED TEXT'); return (i >= 0 ? s.slice(s.indexOf('\n', i) + 1) : s).trim(); } catch (e) { return 'The text opens in the reading room.'; }
+    try {
+      const [r, lr] = await Promise.all([fetch('/data/texts/' + b.ed + '.txt'), fetch('/data/auto-layout/' + encodeURIComponent(b.ed) + '.json').then((x) => (x.ok ? x.json() : null)).catch(() => null)]);
+      if (!r.ok) throw 0; let s = await r.text(); const i = s.indexOf('*** START OF THE HOSTED TEXT'); if (i >= 0) s = s.slice(s.indexOf('\n', i) + 1);
+      if (lr && lr.body && /^ebible-dra-/.test(b.ed) === false) {
+        const bl = s.replace(/\r/g, '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean); let a = lr.body[0]; const z = lr.body[1];
+        const ch = ((lr.structure && lr.structure.roles) || []).find((rr) => rr[0] >= a && rr[1] === 'chapter'); if (ch && ch[0] - a <= 8 && bl.slice(a, ch[0]).every((p) => p.length < 90)) a = ch[0];
+        if (a < bl.length && z >= a) return bl.slice(a, z + 1).join('\n\n').trim();
+      }
+      return s.trim();
+    } catch (e) { return 'The text opens in the reading room.'; }
   }
-
+  // drop what is not the work itself from the front: transcription notes, licence text, and a contents list before the first paragraph
+  function trimFront(blocks) {
+    let k = 0; const junk = /Transcribed for Bibliotheca|OCR was cleaned|Public domain in the USA|Project Gutenberg|Internet Archive|Digitized by|transcribed from|Produced by/i;
+    while (k < Math.min(blocks.length, 8) && (blocks[k].type === 'prose' || blocks[k].type === 'list') && junk.test(blocks[k].text || blocks[k].rows.join(' '))) k++;
+    let p = k; while (p < blocks.length && !(blocks[p].type === 'prose' && blocks[p].text.length > 300)) p++;
+    let last = -1; for (let j = k; j < Math.min(p, 14); j++) if (blocks[j].type === 'list' && blocks[j].rows.length >= 6) last = j;
+    if (last >= 0 && p < blocks.length) k = last + 1;
+    const rest = blocks.slice(k); // an editor's introduction before "The First Book" or "Book I" is not the work: begin at the work's own opening
+    const h = rest.findIndex((x, j) => j < 16 && x.type === 'head' && /^(THE )?(FIRST BOOK|BOOK (I|ONE|THE FIRST)|PART (I|ONE)|CHAPTER (I|1))\b/i.test(x.text.trim()));
+    if (h > 0 && rest.slice(0, h).some((x) => x.type === 'prose' && x.text.length > 300)) { let j = h; while (j > 0 && rest[j - 1].type === 'head') j--; return rest.slice(j); }
+    return rest;
+  }
   // a book is typeset one stretch at a time (about a dozen pages): the next stretch is set when the reader reaches the end of this one
   const bookCache = new Map();
   async function chunkOf(b, c) {
     let bc = bookCache.get(b.id);
-    if (!bc) { const text = await loadText(b); bc = { blocks: parseBlocks(text, /^ebible-dra-/.test(b.ed)), chunks: [] }; bookCache.set(b.id, bc); }
+    if (!bc) { const text = await loadText(b); const bl = parseBlocks(text, /^ebible-dra-/.test(b.ed)); bc = { blocks: /^ebible-dra-/.test(b.ed) ? bl : trimFront(bl), chunks: [] }; bookCache.set(b.id, bc); }
     while (bc.chunks.length <= c) {
       const k = bc.chunks.length; const start = k === 0 ? 0 : bc.chunks[k - 1].next; if (start === null || start === undefined) return null;
-      const r = typesetBlocks(bc.blocks, start, k === 0 ? 14 : 16); if (r.over.length) console.warn('overflow', b.id, r.over);
-      const prev = k === 0 ? null : bc.chunks[k - 1]; const n = r.pages.length + (r.pages.length % 2);
-      bc.chunks.push({ pages: r.pages, next: r.next, base: prev ? prev.base + prev.span : 0, span: n });
+      const r = typesetBlocks(bc.blocks, start, k === 0 ? 14 : 16, k === 0 ? 1 : 0); if (r.over.length) console.warn('overflow', b.id, r.over);
+      bc.chunks.push({ pages: r.pages, next: r.next });
     }
     return bc.chunks[c];
   }
+  // the sides of a stretch, in leaf order (front, back, front, back...). A later stretch begins with the last three sides of the one before,
+  // so that it opens on the very spread the reader is looking at, and the next turn is an ordinary page turn.
+  async function contentsOf(b, c) {
+    const ch = await chunkOf(b, c); if (!ch) return null; if (ch.sides) return ch;
+    const blank = { kind: 'note', data: '' };
+    const own = ch.pages.map((ops) => ({ kind: 'text', data: { ops, title: b.short || b.title, who: b.who } }));
+    let sides, nums;
+    if (c === 0) { sides = [{ kind: 'title', data: b }, { kind: 'note', data: 'Set from our hosted edition. For plain reading, use the book icon above.' }, ...own]; nums = sides.map((x, k) => (k >= 2 ? k - 1 : -1)); }
+    else { const pv = await contentsOf(b, c - 1); const t0 = pv.maxCur - 2; const first = pv.lastNum + 1; sides = [0, 1, 2].map((j) => pv.sides[t0 + j] || blank).concat(own); nums = [0, 1, 2].map((j) => (pv.nums[t0 + j] === undefined ? -1 : pv.nums[t0 + j])).concat(own.map((_, j) => first + j)); }
+    if (sides.length % 2) { sides.push(blank); nums.push(-1); }
+    const lastReal = nums.reduce((m, v, k) => (v > 0 ? k : m), 0);
+    ch.sides = sides; ch.nums = nums; ch.maxCur = lastReal + (lastReal % 2); ch.lastNum = nums[lastReal] + (lastReal % 2); ch.more = ch.next !== null && ch.next !== undefined;
+    return ch;
+  }
   async function buildReader(i, c = 0) {
-    const b = BOOKS[i]; const o = books[i]; const ch = await chunkOf(b, c); const tp = ch.pages;
-    const contents = c === 0 ? [{ kind: 'title', data: b }, { kind: 'note', data: 'Set from our hosted edition. For plain reading, use the book icon above.' }] : [];
-    tp.forEach((ops) => contents.push({ kind: 'text', data: { ops, title: b.title, who: b.who } }));
-    if (contents.length % 2) contents.push({ kind: 'note', data: '' });
-    const N = contents.length / 2; const nums = contents.map((cc, k) => (c === 0 ? (k >= 2 && cc.kind === 'text' ? k - 1 : -1) : (cc.kind === 'text' ? ch.base + k + 1 : -1)));
+    const b = BOOKS[i]; const o = books[i]; const ch = await contentsOf(b, c); const contents = ch.sides; const nums = ch.nums; const N = contents.length / 2;
     const canv = contents.map((c, k) => pageCanvas(c.kind, nums[k], null, c.data, k));
     // second pass: let each side show the other faintly through the paper
     const tex2 = contents.map((c, k) => { const side = k % 2 ? k - 1 : k + 1; const cv = pageCanvas(c.kind, nums[k], canv[side], c.data, k); if (k % 2) { const [, x] = [0, cv.getContext('2d')]; const g = x.createLinearGradient(550, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,0)'); g.addColorStop(1, 'rgba(70,45,20,.3)'); x.fillStyle = g; x.fillRect(550, 0, 90, 960); } return tex(cv); });
@@ -342,7 +385,7 @@ async function start() {
       const f = new THREE.Mesh(geo, mf), bk = new THREE.Mesh(geo, mb); f.castShadow = true; f.receiveShadow = true; bk.receiveShadow = true; f.frustumCulled = bk.frustumCulled = false; group.add(f, bk);
       leaves.push({ k, geo, pos, theta: 0, target: 0, mf, mb, moving: false });
     }
-    const lastReal = nums.reduce((m, v, k) => (v > 0 ? k : m), 0); R = { i, b, c, maxCur: lastReal + (lastReal % 2), more: ch.next !== null && ch.next !== undefined, nums, group, N, leaves, pivot, board, blockR, blockL, backBoard, theta: 0, thetaT: 0, cur: 0, total: contents.length, curSmooth: 0 };
+    R = { i, b, c, maxCur: ch.maxCur, minCur: c > 0 ? 2 : 0, more: ch.more, nums, group, N, leaves, pivot, board, blockR, blockL, backBoard, theta: 0, thetaT: 0, cur: 0, total: contents.length, curSmooth: 0 };
     poseReader(true);
   }
 
@@ -438,7 +481,7 @@ async function start() {
     floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
     $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
     canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y'; canvas.classList.remove('fade'); fadeBusy = false; updatePager();
-    if (spot && (spot.c > 0 || spot.cur > 1)) { R.theta = R.thetaT = Math.PI; R.cur = Math.min(spot.cur, R.maxCur); R.leaves.forEach((L) => { L.theta = L.target = L.k < Math.floor((R.cur + 1) / 2) ? Math.PI : 0; }); poseReader(); updatePager(); if (snap()) settle(); } else
+    if (spot && (spot.c > 0 || spot.cur > 1)) { R.theta = R.thetaT = Math.PI; R.cur = Math.max(R.minCur, Math.min(spot.cur, R.maxCur)); R.leaves.forEach((L) => { L.theta = L.target = L.k < Math.floor((R.cur + 1) / 2) ? Math.PI : 0; }); poseReader(); updatePager(); if (snap()) settle(); } else
     setTimeout(() => { if (R && R.i === i) { R.thetaT = Math.PI; if (snap()) settle(); } }, snap() ? 0 : 450);
   }
   function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
@@ -448,27 +491,27 @@ async function start() {
     if (snap()) done(); else setTimeout(done, 330);
   }
   function disposeGroup(g) { g.traverse((m) => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach((x) => { ['map', 'emissiveMap'].forEach((k) => { if (x[k] && !x[k].userData.shared) x[k].dispose(); }); x.dispose(); }); }); }
-  async function switchChunk(c, atEnd, spot) {
-    if (!R || fadeBusy) return; fadeBusy = true; const i = R.i, old = R.group; canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
+  async function switchChunk(c, atEnd) {
+    if (!R || fadeBusy) return; fadeBusy = true; const i = R.i, old = R.group;
     await buildReader(i, c); reader.remove(old); disposeGroup(old);
-    R.theta = R.thetaT = Math.PI; if (atEnd) { R.cur = R.maxCur; R.leaves.forEach((L) => { L.theta = L.target = L.k < R.maxCur / 2 ? Math.PI : 0; }); } else R.cur = 0;
-    poseReader(); updatePager(); if (snap()) settle(); canvas.classList.remove('fade'); fadeBusy = false;
+    const fl = atEnd ? R.maxCur / 2 : 1; R.theta = R.thetaT = Math.PI; R.cur = atEnd ? R.maxCur : 2; R.leaves.forEach((L) => { L.theta = L.target = L.k < fl ? Math.PI : 0; });
+    poseReader(); updatePager(); render(); fadeBusy = false; turn(atEnd ? -1 : 1);  // the new stretch opens on the spread just shown, then turns as any page does
   }
   function turn(dir) {
     if (!R) return; const portrait = camera.aspect < .8; const step = portrait ? 1 : 2; let n = R.cur + dir * step;
     if (R.thetaT < Math.PI * .5) { if (dir > 0) { R.thetaT = Math.PI; if (snap()) settle(); } return; }
     if (dir > 0 && R.more && R.cur >= R.maxCur) { switchChunk(R.c + 1, false); return; }
-    if (dir < 0 && R.c > 0 && flippedCount() === 0) { switchChunk(R.c - 1, true); return; }
-    n = Math.max(0, Math.min(R.maxCur, n)); if (!portrait && n % 2) n -= 1; R.cur = n; const flipped = Math.floor((n + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < flipped ? Math.PI : 0; }); updatePager(); if (snap()) settle();
+    if (dir < 0 && R.c > 0 && R.cur <= R.minCur) { switchChunk(R.c - 1, true); return; }
+    n = Math.max(R.minCur, Math.min(R.maxCur, n)); if (!portrait && n % 2) n -= 1; R.cur = n; const flipped = Math.floor((n + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < flipped ? Math.PI : 0; }); updatePager(); if (snap()) settle();
   }
   const flippedCount = () => (R ? Math.floor((R.cur + 1) / 2) : 0);
-  function setFlipped(n) { if (!R) return; n = Math.max(0, Math.min(R.N, n)); R.cur = n * 2; R.leaves.forEach((L) => { L.target = L.k < n ? Math.PI : 0; }); updatePager(); if (snap()) settle(); }
+  function setFlipped(n) { if (!R) return; n = Math.max(R.minCur / 2, Math.min(R.maxCur / 2, n)); R.cur = n * 2; R.leaves.forEach((L) => { L.target = L.k < n ? Math.PI : 0; }); updatePager(); if (snap()) settle(); }
   const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), hitP = new THREE.Vector3();
   function pageX(e) { const r = canvas.getBoundingClientRect(); ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); return ray.ray.intersectPlane(plane, hitP) ? hitP.x : 0; }
   let drag = null;
   function dragStart(e) { // grab a corner of a page and pull it across (two-page view only)
     if (mode !== 'reader' || !R || camera.aspect < .8 || R.thetaT < Math.PI * .5) return; const x = pageX(e); const n = flippedCount();
-    if (x > PW * .35 && x < PW * 1.05 && n < R.N) drag = { leaf: R.leaves[n], side: 1, n, moved: false, x0: e.clientX }; else if (x < -PW * .35 && x > -PW * 1.05 && n > 0) drag = { leaf: R.leaves[n - 1], side: -1, n, moved: false, x0: e.clientX };
+    if (x > PW * .35 && x < PW * 1.05 && n * 2 < R.maxCur) drag = { leaf: R.leaves[n], side: 1, n, moved: false, x0: e.clientX }; else if (x < -PW * .35 && x > -PW * 1.05 && n * 2 > R.minCur) drag = { leaf: R.leaves[n - 1], side: -1, n, moved: false, x0: e.clientX };
   }
   function dragMove(e) { if (!drag) return; if (Math.abs(e.clientX - drag.x0) > 6) drag.moved = true; if (!drag.moved) return; const x = pageX(e); const th = Math.acos(THREE.MathUtils.clamp(x / PW, -1, 1)); drag.leaf.theta = drag.leaf.target = th; drag.last = x; if (snap()) { poseReader(); render(); } }
   function dragEnd() { const d = drag; drag = null; if (!d || !d.moved) return false; const x = d.last === undefined ? 0 : d.last; const done = d.side > 0 ? x < PW * .25 : x > -PW * .25; setFlipped(d.side > 0 ? d.n + (done ? 1 : 0) : d.n - (done ? 1 : 0)); return true; }
@@ -476,7 +519,7 @@ async function start() {
     if (!R) return; const p = $('#pager'); const portrait = camera.aspect < .8; const lbl = (k) => (k >= 0 && k < R.nums.length && R.nums[k] > 0 ? R.nums[k] : 0);
     const l = lbl(R.cur - 1), r = lbl(R.cur); const n = portrait ? (R.cur % 2 ? l : r) : 0;
     p.textContent = R.c === 0 && R.cur <= 1 ? BOOKS[R.i].title : portrait ? (n ? 'Page ' + n : BOOKS[R.i].title) : (l && r ? 'Pages ' + l + '\u2013' + r : 'Page ' + (l || r || ''));
-    R.shown = Math.max(l, r); saveSpot();
+    R.shown = Math.max(l, r); saveSpot(); if (R.more && R.cur >= R.maxCur - 6) contentsOf(R.b, R.c + 1).catch(() => {});
   }
   // ---- My Shelf: what this reader has open and where, kept only on this device (localStorage), never sent anywhere
   const MY = 'bc-myshelf-v1';
@@ -523,7 +566,7 @@ async function start() {
   if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
   fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas); setLight(light);
   // start composed, with the neighbours already tucked
-  { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); const li = q.has('book') ? -1 : BOOKS.findIndex((x) => x.id === myRead().last); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : li >= 0 ? li : 0)); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
+  { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); const li = q.has('book') ? -1 : BOOKS.findIndex((x) => x.id === myRead().last); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : li >= 0 ? li : Math.max(0, BOOKS.findIndex((x) => x.id === 'peter-1-douay-rheims')))); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
   refreshMy(); hintFor(sel);
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
   window.__shelf = { sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };

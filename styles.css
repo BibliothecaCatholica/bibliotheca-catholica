@@ -2402,9 +2402,9 @@ p:has(>.canon-anchor){scroll-margin-top:5rem}
 .council-about{max-width:36rem;margin:var(--s-4,1.2rem) 0;padding:.9rem 1.1rem;border-left:3px solid var(--oxblood,#8b1e2d);background:rgba(139,30,45,.05)}
 .council-about h2{font-size:1.05rem;margin:0 0 .4rem}.council-about p{margin:.3rem 0}
 /* The councils by subject (/councils/subjects/) */
-main .page-head.has-art.sg-head{padding-right:48px;min-height:0}
+main .page-head.has-art.plain-band.sg-head{min-height:0}
 .sg-body{max-width:46rem;margin:0 auto;padding:0 1.2rem 3rem}
-.sg-nav{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;margin:0 0 2rem;padding-bottom:1rem;border-bottom:1px solid var(--line,#d9cfc2);font-family:var(--sans)}
+.sg-nav{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;margin:0 0 2rem;padding-bottom:1rem;border-bottom:1px solid var(--line,#d9cfc2);font:500 17px/1.4 var(--serif)}
 .sg-subject{margin:0 0 2.4rem;scroll-margin-top:5rem}.sg-subject h2{margin:0 0 .15rem}.sg-desc{margin:0 0 .6rem;font-style:italic;color:var(--muted,#5d5871)}
 .sg-list,.sg-canons{list-style:none;margin:0;padding:0}.sg-row{padding:.8rem 0;border-top:1px solid var(--line,#e4dccf)}
 .sg-where{margin:0 0 .25rem;font:600 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink,#7a5a12)}

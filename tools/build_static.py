@@ -191,7 +191,10 @@ from r2_links import R2Links  # noqa: E402  (Round 8, Job B3: links to verified 
 R2L=R2Links.load()
 COVER_OG={}  # work id -> (edition id, alt text), filled in main() for hosted works with a rendered cover
 ORG_LD={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':'Bibliotheca Catholica','url':SITE,'logo':SITE+'assets/og-image.png','sameAs':['https://github.com/BibliothecaCatholica','https://x.com/BiblioCatholica','https://bibliothecacatholica.substack.com']}
+PLAIN_BAND_ROUTES={'about','editions','rights','credits','support','search','takedown','licensing','policy','disclosure','data'}  # utility pages open on the plain oxblood band (styles.css, a plain band); app.js PLAIN_BAND_KEYS is the browser twin
 def page(tpl,route,title,desc,body,noindex=False,jsonld=()):
+    if route.strip('/') in PLAIN_BAND_ROUTES:
+        body=body.replace('<div class="page-head">','<div class="page-head has-art plain-band">',1)
     url=SITE+(route+'/' if route else '');t=E(title);d=E(desc)
     s=LD_RE.sub('',tpl)
     all_ld=[ORG_LD]+list(jsonld)

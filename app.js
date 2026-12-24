@@ -79,7 +79,8 @@ function copyText(t){/* the Clipboard API, else a hidden textarea and execComman
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.sp-copy');if(!b)return;var st=$('#sp-copy-status');
   function reset(){setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},2500)}
   copyText(b.dataset.q).then(function(){b.textContent='Copied';b.classList.add('done');if(st)st.textContent='Question copied. Paste it into Magisterium AI.';reset()}).catch(function(){b.textContent='Select the text to copy';if(st)st.textContent='Could not copy. Select the question and copy it.';reset()})});
-function render(html,k){main.innerHTML=html;oneDiscl();copyQs(main);if(window.BCSeason)window.BCSeason(main);setNav(k);window.scrollTo(0,0);document.title=(k?($('.page-head h1')||{}).textContent||'':'')+(k?' · ':'')+'Bibliotheca Catholica'}
+var PLAIN_BAND_KEYS=['about','editions','rights','credits','support','search','takedown','licensing','policy','disclosure','data'];  /* utility pages open on the plain oxblood band; tools/build_static.py PLAIN_BAND_ROUTES is the static twin */
+function render(html,k){main.innerHTML=html;oneDiscl();copyQs(main);if(k&&PLAIN_BAND_KEYS.indexOf(k)>=0){var ph=main.querySelector('.page-head:not(.has-art)');if(ph)ph.className+=' has-art plain-band'}if(window.BCSeason)window.BCSeason(main);setNav(k);window.scrollTo(0,0);document.title=(k?($('.page-head h1')||{}).textContent||'':'')+(k?' · ':'')+'Bibliotheca Catholica'}
 
 /* ---------- search index ---------- */
 var IDX=[];

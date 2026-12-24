@@ -29,6 +29,6 @@ test('partial search failures attempt each missing collection once and announce 
   search:()=>[],saintHit:()=>'',esc:String,encodeURIComponent,render:h=>rendered.push(h),document:{title:''},$:()=>({}),
   setTimeout:()=>1,clearTimeout:()=>{},srchT:null,IDX:[],window:{BCSearch:{suggest:()=>null}}};
  vm.runInNewContext(code+"\nresults('test');results('test');",ctx);
- assert.equal(Object.keys(tries).length,4);assert(!('HUB_ISIDORE' in tries));assert(!('books' in tries));assert(Object.values(tries).every(n=>n===1));
+ assert.equal(Object.keys(tries).length,3);assert(!('HUB_ISIDORE' in tries));assert(!('books' in tries));assert(Object.values(tries).every(n=>n===1));
  assert(rendered.at(-1).includes('These results are incomplete'));assert(!rendered.at(-1).includes('(loading books…)'));
 });

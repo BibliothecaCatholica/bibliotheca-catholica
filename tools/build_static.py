@@ -64,13 +64,9 @@ INTRO={
  'saints':'This guide lists every saint in the pilot collection, with feast days labelled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
  'scripture':'Free Bibles, commentaries, and daily readings, each linking to the original site.',
  'magisterium':'The documents of the Church’s teaching office, from catechisms and councils to encyclicals and canon law, linked at vatican.va and other official sources.',
- 'references':'Standard Catholic reference works, linked at their original sites.',
- 'media':'Catholic podcasts, channels, networks, and news outlets, each linked at its own site.',
- 'libraries':'The digital libraries and archives that hold the texts this site points to.',
- 'prayers':'The common prayers and devotions of the Church, with links to daily readings and prayer resources.',
+ 'resources':'A short list of places we send you for what we do not keep here: the day’s readings, a parish near you, and the official texts of the Church.',
+ 'prayers':'The common prayers and devotions of the Church, the Rosary, the saint of the day, and prayers of the saints, all kept on this site.',
  'rare':'Lesser-known Catholic books, tracts, and manuscripts held in digital archives.',
- 'projects':'Open Catholic software, datasets, and digitization projects.',
- 'substacks':'Catholic writers and newsletters published on Substack.',
  'related':'Writers outside the Catholic communion who are widely read alongside the Catholic tradition.',
  'data':'The open data behind Bibliotheca Catholica, dedicated to the public domain under CC0 for anyone to reuse. CC0 covers this data only, not the texts, Wikipedia excerpts, or portraits it points to.',
  'support':'Bibliotheca Catholica is free for everyone and has no ads. Here is how you can help keep it that way.',
@@ -86,17 +82,13 @@ SECTIONS={
  'timeline':('Timeline of Saints & Writers','Saints and Catholic writers through the centuries, linked to their writings, biographies, reading editions, and sources.'),
  'scripture':('Sacred Scripture','Bibles in English, Latin, and the original languages; commentaries ancient and modern; daily readings.'),
  'magisterium':('Church Documents','Catechisms, ecumenical councils, papal encyclicals, canon law, and doctrinal documents, straight from the source.'),
- 'references':('Reference Works','Encyclopedias, dictionaries, the Summa, patristic collections, liturgy, chant, saints, and apologetics.'),
- 'media':('Podcasts & Media','The major Catholic podcasts, YouTube channels, radio and TV networks, and news outlets.'),
- 'libraries':('Digital Libraries','The great Catholic digital libraries, archives, learning institutes, publishers, and homeschool programs.'),
- 'prayers':('Prayers & Devotions','The common prayers of the Church, the Rosary, daily readings, the saint of the day, prayer apps, and parish finders.'),
+ 'resources':('Resources','The few places we send you for what we do not keep: the day’s readings and the Hours, a parish near you, the official texts of the Church, and the great libraries we copy from.'),
+ 'prayers':('Prayers & Devotions','The common prayers of the Church, the Rosary, the saint of the day, and the prayers of the saints, kept on this site.'),
  'rare':('Rare & Obscure','Rare and lesser-known Catholic books and manuscripts that are freely available online.'),
- 'projects':('Projects','Open Catholic software, data, and digitization projects: liturgical calendars, Bible APIs, breviaries, and more.'),
  'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and reading plans, free to reuse.'),
  'support':('Support the Library','How to support Bibliotheca Catholica, an independent, ad-free index of Catholic sources.'),
  'editions':('Editions & Translations','Read a free edition, compare translations, or choose a print copy of the Catholic classics, with EPUB options and recommended picks.'),
  'reading':('Reading Lists','Curated Catholic reading lists: start here, a path for each liturgical season, apologetics, spiritual classics, fiction, philosophy, and Church history.'),
- 'substacks':('Catholic Substacks','Catholic writers and newsletters on Substack, with recent posts.'),
  'saints':('Saints & Hagiography','A sourced guide to 185 saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'),
 }
 # --- Saints & Hagiography (v15): see docs/SAINTS.md ---------------------------------------------
@@ -285,7 +277,7 @@ def content_tokens(s):
     return ASSET_RE.sub(tok,s)
 # Lazy data files app.js loads through lazy(file,...): each gets ?v= from its own bytes via SITE_COPY.dataV (December 22, 2026).
 # A hand token on data/guides.js let a cached older copy render four newer guides as "Not found". Keep in step with lazy() in app.js.
-LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-matches.js','library-desk.js','open.js','projects.js','rare.js','rights-pages.js']
+LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-matches.js','library-desk.js','open.js','rare.js','rights-pages.js']
 def lazy_data_tokens():
     return {f:hashlib.sha256((ROOT/'data'/f).read_bytes()).hexdigest()[:10] for f in LAZY_DATA}
 def write_home(tpl,counts,snapshot):
@@ -918,7 +910,7 @@ def main():
             if bits:out+='<p>'+E(' · '.join(bits))+'</p>'
             if f.get('patron'):out+='<p>Patronage: '+E(', '.join(f['patron']))+'</p>'
             if f.get('disagree'):out+='<p>'+E(f['disagree'])+'</p>'
-            if bits or f.get('patron'):out+='<p>Facts from the calendar credited on the '+a('/references/','Resources')+' page.</p>'
+            if bits or f.get('patron'):out+='<p>Facts from the calendar credited on the '+a('/resources/','Resources')+' page.</p>'
         w=SPF.words(x['id'])
         if w and w['work'] in libw:
             out+='<h2>In their own words</h2><blockquote><p>“'+E(w['quote'])+'”</p></blockquote><p>'+E(libw[w['work']]['title'])+' · '+a('/'+SPF.reader_href(w),'Read it in the text')+'</p>'
@@ -1177,23 +1169,21 @@ def main():
         for md in SC.ALL_DAYS:
             t,dc,body,CAL_N[md]=SC.day_page(md,SC.merged_day(md,CAL,saints,s_href),a)
             out['saints/calendar/'+md]=(t,fit([dc,'One list of the saints kept on this day, with short facts and a note where calendars disagree.'],DESC_EXTRA),crumb_html(('Saints & Hagiography','saints/'),(SC.fmt_day(md),''))+body,[crumbs(('Saints & Hagiography','saints/'),(SC.fmt_day(md),'saints/calendar/'+md+'/'))])
-        cal_body=head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.')+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/references/','Resources')+'</p>'
+        cal_body=head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.')+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
         out['saints/calendar']=('Saints calendar · Bibliotheca Catholica','The full-year saints calendar at Bibliotheca Catholica: every day of the year, with short facts and a note wherever calendars disagree.',crumb_html(('Saints & Hagiography','saints/'),('Calendar',''))+cal_body,[crumbs(('Saints & Hagiography','saints/'),('Calendar','saints/calendar/'))])
     for k,(t,d) in SECTIONS.items():
         extra=''
-        if k in('scripture','magisterium','references','media','libraries','prayers'):
+        if k in('scripture','magisterium','resources','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
-            if k=='prayers':  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
+            if k in('prayers','resources'):  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
             else:extra='<ul>'+''.join(resource_li(r, ask=(k=='magisterium')) for r in rows)+'</ul>'
-            if k=='prayers':extra=saint_prayers.LANDING+extra
+            if k=='prayers':extra=saint_prayers.LANDING+'<p>For today’s Mass readings in the current lectionary, the Hours, or a parish near you, see '+a('/resources/','Resources')+'.</p>'
+            if k=='resources':
+                from library_desk import magisterium_html
+                extra+=magisterium_html()+site_copy.references_saints_credit()
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
-            if k=='references':extra+=site_copy.references_saints_credit()
-        if k=='libraries':
-            from library_desk import desk_html,magisterium_html
-            at=extra.index('</ul>')+len('</ul>')  # the partner block follows the list, ahead of any later disclosure line
-            extra=desk_html()+extra[:at]+magisterium_html()+extra[at:]
         if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
         if k=='scripture':
             extra=('<section class="panel"><h2>Hosted Patristic &amp; Classic Commentaries</h2><ul>'
@@ -1221,7 +1211,6 @@ def main():
             # The Advent plan is listed first through December 24, 2026, then last as a past plan (dated blocks, tools/site_copy.py).
             plan_ul='<ul>'+''.join('<li>'+a('/reading/'+P['id']+'/',P['t']+' ('+str(len(P['days']))+' days, '+PLAN_SPAN(P)+')')+'</li>' for P in plans)+'</ul>'
             extra=site_copy.seasonal('',site_copy.ADVENT_UNTIL,'section','','<h2>Reading plans</h2>'+plan_ul)+'<h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'+site_copy.seasonal(site_copy.LENT_FROM,'','section','','<h2>Past reading plans</h2>'+plan_ul)
-        elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)

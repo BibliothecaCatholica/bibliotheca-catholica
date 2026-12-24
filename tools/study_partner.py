@@ -3,7 +3,7 @@
 The name and URL come only from `partners.magisterium` in data/affiliates.js, and the disclosure line from
 its `line`, so nothing here hard-codes the referral.
 
-Owner-approved placements of 19 November 2026 remain: /libraries/ (its own wording in tools/library_desk.py),
+Owner-approved placements of 19 November 2026 remain: /resources/ (the old /libraries/ placement, moved December 24, 2026; its own wording in tools/library_desk.py),
 /magisterium/, /councils/, the /summa/ landing page, /study/, and /disclosure/. Owner-approved draft of
 21 November 2026 adds Ask blocks on the home page, /scripture/, /saints/ (the index only), /doctors/, and
 /prayers/; Ask-about-this-book questions on selected work pages; Ask buttons beside vatican.va links on
@@ -18,7 +18,7 @@ import html, json, re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];E=html.escape
 # route -> where the link appears; 'disclosure' only describes it
-PAGES=('libraries','magisterium','councils','summa','study','disclosure','scripture','saints','doctors','prayers','about/magisterium-ai','saints/calendar')
+PAGES=('resources','magisterium','councils','summa','study','disclosure','scripture','saints','doctors','prayers','about/magisterium-ai','saints/calendar')
 PANEL_ROUTES=('magisterium','councils','summa','study')
 ASK_ROUTES=('home','scripture','saints','doctors','prayers')
 BOOK_WORKS=('confessions','orthodoxy','dei-verbum','lumen-gentium','sacrosanctum-concilium','gaudium-spes','council-of-trent')
@@ -343,7 +343,7 @@ def disclosure_pages_html(a):
     """The /disclosure/ sentence naming every page that carries the link (a(href,label) builds each link)."""
     names=[('/', 'the home page'),('/scripture/','Sacred Scripture'),('/magisterium/','Church Documents'),('/councils/','Ecumenical Councils'),
            ('/summa/','Summa Theologiae'),('/study/','Study desk'),('/saints/','Saints'),('/saints/calendar/','Saints calendar'),('/doctors/','Doctors of the Church'),
-           ('/prayers/','Prayers & Devotions'),('/libraries/','Digital Libraries'),(WHY_HREF, WHY_LABEL)]
+           ('/prayers/','Prayers & Devotions'),('/resources/','Resources'),(WHY_HREF, WHY_LABEL)]
     links=[a(h,t) for h,t in names]
     guides=a('/guides/magisterium-ai-vs-chatgpt-catholic-research/','Magisterium AI vs. ChatGPT')+', '+a('/guides/verify-church-father-quotes-with-ai/','How to Verify Church Father Quotes with AI')+', and the '+a('/guides/catholic-quote-verification-hub/','quote audits')
     works='selected work pages, including '+a('/work/confessions/','Confessions')+', '+a('/work/orthodoxy/','Orthodoxy')+', and the hosted council documents'

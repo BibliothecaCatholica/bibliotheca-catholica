@@ -4,10 +4,10 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 R=lambda p:(ROOT/p).read_text(encoding='utf-8')
 class V183(unittest.TestCase):
-    def test_ewtn_news_link(self):
-        for p in ['data/catholic-hub.json','data/data.js','media/index.html','tools/resources.py']:  # resources stay in the core data.js
-            with self.subTest(p):
-                s=R(p);self.assertNotIn('catholicnewsagency.com',s);self.assertIn('https://www.ewtnnews.com/',s);self.assertIn('EWTN News',s)
+    def test_no_redirected_cna_link(self):
+        # the Podcasts & Media page (EWTN News among its outlets) was retired on December 24, 2026; the redirected CNA link must not return
+        for p in ['data/catholic-hub.json','data/data.js']:
+            with self.subTest(p):self.assertNotIn('catholicnewsagency.com',R(p))
     def test_gregory_dates(self):
         hub=json.loads(R('data/catholic-hub.json'));A={a['id']:a for a in hub['authors']}
         self.assertEqual((A['gregory-the-great']['born'],A['gregory-the-great']['died']),(540,604))

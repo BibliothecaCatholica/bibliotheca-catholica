@@ -22,12 +22,8 @@ SECTION_LINKS=[
  ('/scripture/','Sacred Scripture','Bibles, commentaries, and daily readings'),
  ('/magisterium/','Church Documents','catechisms, councils, encyclicals, and canon law'),
  ('/prayers/','Prayers & Devotions','the common prayers of the Church and the Rosary'),
- ('/references/','Reference Works','encyclopedias, dictionaries, liturgy, and chant'),
- ('/libraries/','Digital Libraries','the great Catholic archives and online libraries'),
- ('/media/','Podcasts & Media','podcasts, channels, radio, and news'),
+ ('/resources/','Resources','the few places we send you for the day’s readings, a parish, and official texts'),
  ('/rare/','Rare & Obscure','lesser-known books and manuscripts online'),
- ('/projects/','Projects','open Catholic software, data, and translations'),
- ('/substacks/','Catholic Substacks','writers and newsletters worth reading'),
  ('/data/','Open Data','the catalog as JSON and CSV, free to reuse'),
 ]
 INFO_LINKS=[('/about/','About the library'),('/policy/','Fidelity & Editorial Policy'),('/rights/','Rights & Permissions'),('/takedown/','Takedown requests'),('/support/','Support the Library')]
@@ -276,7 +272,7 @@ def about_page(n):
      '<p>The library has three parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
      'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
+     'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/resources/','Resources')+', point to the Church’s own documents and the few outside places we recommend.</p>'
      '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
      '<p>Every hosted text is an edition from a named source, usually Project Gutenberg, with its basis for hosting recorded. We keep the original file, a snapshot of its catalog record, and its SHA-256 checksum, so anyone can check that the text has not been changed, and each reader page shows the source edition, its translator where known, and its license notice. '

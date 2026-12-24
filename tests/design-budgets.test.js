@@ -69,10 +69,10 @@ test('home page: one search (the header), one filled button, and a short link bu
  assert.equal(filled(main),1);
 });
 // Header redesign (December 9, 2026): Read, Explore, Pray with lists, then Search and Support as plain items; everything else is in the footer.
-test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keyboard and no-JS reachable; the rest is in the footer',()=>{
+test('navigation: Library, People, Pray (with lists), Resources, Search, Support; lists keyboard and no-JS reachable; the rest is in the footer',()=>{
  const html=fs.readFileSync('index.html','utf8'),nav=html.slice(html.indexOf('<nav class="mainnav"'),html.indexOf('</nav>',html.indexOf('<nav class="mainnav"')));
  const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
- assert.deepEqual(labels,['Read','Explore','Pray','Search','Support']);assert.ok(!html.includes('nav-more'));
+ assert.deepEqual(labels,['Library','People','Pray','Resources','Search','Support']);assert.ok(!html.includes('nav-more'));
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
  for(const p of ['/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
  // The Advent plan is in the list only through December 24, 2026 (dated block, tools/site_copy.py); after that it is reached from Reading Lists.
@@ -83,7 +83,8 @@ test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keybo
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
- for(const p of ['/timeline/','/editions/','/scripture/','/doctors/','/rites/','/references/','/media/','/rare/','/substacks/','/projects/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/library/','/reading/','/scripture/','/magisterium/','/saints/','/authors/','/prayers/','/rites/','/editions/','/resources/','/support/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/references/','/media/','/libraries/','/substacks/','/projects/'])assert.ok(!foot.includes('href="'+p+'"')&&!nav.includes('href="'+p+'"'),'retired page not linked: '+p);
  assert.ok(!foot.includes('/isidore/'),'no footer link to the Isidore Index');
 });
 test('portraits: every self-hosted file matches its manifest checksum and is a public-domain credited portrait',()=>{

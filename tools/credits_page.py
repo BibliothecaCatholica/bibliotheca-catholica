@@ -17,6 +17,7 @@ Nothing is deleted from data/ or from the build output: what left a page is here
 """
 import html
 import json
+import edition_versions as EV
 import urllib.parse
 from pathlib import Path
 
@@ -139,13 +140,22 @@ def basis_line(e):
 
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
-    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
+    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
             + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>')
 
 
 def source_record(eid):
     p = ROOT / 'data/sources' / (eid + '.json')
     return json.loads(p.read_text()) if p.exists() else {}
+
+
+def review_line(h):
+    """The reviewer line of a translation: hidden (only the plain 'not reviewed' fact shows) until a person has signed with
+    name, role, date and what they checked. It states that the review is one reader's and never suggests Church approval."""
+    if not (h and all(h.get(k) for k in ('reviewer', 'role', 'date', 'scope'))):
+        return 'Not reviewed by a person.'
+    return ('Reviewed in part by ' + E(h['reviewer']) + ', ' + E(h['role']) + ', on ' + E(h['date']) + '. Checked: ' + E(h['scope'])
+            + '. This is one reader\'s review of those pages. It is not an approval by the Church.')
 
 
 def checks(r):
@@ -156,7 +166,7 @@ def checks(r):
                 + ', one for each block of the original. Checked by script for block count, numerals, names, and length, with no flags; '
                 + plural(len(t['backTranslation']['sample']), 'sentence') + ' translated back and compared; '
                 + plural(len(t['uncertain']), 'rendering') + ' marked uncertain in the source record. '
-                + ('Reviewed by ' + E(t['humanReview']['reviewer']) + ', ' + E(t['humanReview']['date']) + '.' if t.get('humanReview') else 'Not reviewed by a person.'))
+                + review_line(t.get('humanReview')))
     if isinstance(r.get('collation'), str):  # a collation written up in words (the Standard Ebooks edition)
         return E(r['collation'])
     if r.get('kind') == 'collation' and isinstance(r.get('collation'), dict):
@@ -178,7 +188,7 @@ def checks(r):
     if r.get('readRate') is not None:
         fixes = len(r.get('handFixes') or [])
         return ('Transcribed from the scan: ' + format(r['readRate'], '.2%') + ' of ' + plural(r['words'], 'word') + ' read, '
-                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected by hand against the page images, ' if fixes else '')
+                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected against the page images, each listed in the source record, ' if fixes else '')
                 + plural(r.get('flaggedBlocks', 0), 'paragraph') + ' flagged for an unread word. Not a manual proofread.')
     return 'The file is kept byte for byte as its source published it, with its own notices; no collation is recorded.'
 
@@ -194,6 +204,12 @@ def book_record(w, e, libw):
             ('SHA-256', '<code>' + E(e['sha256']) + '</code>'),
             ('Checks', checks(r)),
             ('Checked', E(e['checked']))]
+    vi = EV.info(e['id'])
+    rows.insert(0, ('Version', E(EV.line(vi)[:-1])))
+    rows.insert(1, ('Corrections log', '<ol class="corrections-log">' + ''.join(
+        '<li>Version ' + str(x['version']) + (', ' + E(EV.long_date(x['date'])) if x['date'] else '') + ': ' + E(x['what'])
+        + (' Retired ' + E(EV.long_date(x['retired'])) + '; still opens from older links.' if x['retired'] else '') + '</li>' for x in vi['log'])
+        + '</ol>' if vi['log'] else ('See the Retired entry below.' if e.get('retired') else E(EV.NO_LOG))))
     if e.get('retired'):
         rt = e['retired']
         rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="' + URL + '#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '

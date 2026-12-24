@@ -1253,7 +1253,10 @@ def main():
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
         if k=='library':intro='<p class="section-intro lib-counts">'+E(library_counts(counts))+'</p>'+intro
         if k=='magisterium':intro=councils_page.MAGISTERIUM_LINK+intro  # the councils, first on the page (2026-11-17)
-        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,d))+intro+extra,[crumbs((t,k+'/'))])
+        hd=d
+        if k=='reading':  # painted opening (December 23, 2026): a one-sentence lede under the title, the fuller description follows the opening
+            hd='Choose a path, start with one book, and follow its reading links.';intro='<p class="section-intro">'+E(d)+'</p>'+intro
+        out[k]=(t+' · Bibliotheca Catholica',fit([d],DESC_EXTRA),site_copy.with_art(k,head('Bibliotheca Catholica',t,hd))+intro+extra,[crumbs((t,k+'/'))])
     # /data/: a Dataset record for the CC0 open data (December 21, 2026), from data/open/manifest.json, so search engines
     # can list the downloads; the page itself stays the same.
     om=ROOT/'data/open/manifest.json'

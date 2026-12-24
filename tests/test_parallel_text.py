@@ -8,7 +8,16 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import parallel_text as pt  # noqa: E402
 
 
+def live(eid):
+    # a corrected edition (-r2, -r3) takes over its predecessor's pairing: follow it, so a test names the book, not the revision
+    for e in (eid, eid + '-r2', eid[:-3] + '-r3' if eid.endswith('-r2') else eid + '-r3'):
+        if (ROOT / 'data/parallel' / (e + '.json')).exists():
+            return e
+    return eid
+
+
 def load(eid):
+    eid = live(eid)
     align = json.loads((ROOT / 'data/parallel' / (eid + '.json')).read_text())
     en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
     la_raw = (ROOT / align['latin']['path'].lstrip('/')).read_bytes()  # data/parallel/texts/<eid>-la.txt, or the hosted original of a translation of ours
@@ -252,10 +261,10 @@ class DouayBooks(unittest.TestCase):
 
     def test_italic_marks_do_not_run_words_together(self):
         for slug in ('lamentations', 'ecclesiasticus'):
-            la = open(ROOT / ('data/parallel/texts/ebible-dra-%s-la.txt' % slug), encoding='utf-8').read()
+            la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-' + slug)), encoding='utf-8').read()
             self.assertNotIn('PrologusEt', la)
             self.assertNotRegex(la, r'\n\d+ (Beth|Ghimel|Daleth)[A-Z]')
-        la = open(ROOT / 'data/parallel/texts/ebible-dra-lamentations-la.txt', encoding='utf-8').read()
+        la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-lamentations')), encoding='utf-8').read()
         self.assertIn('\n2 Beth Plorans ploravit', la)
 
     def test_isaias_45_46_versification(self):
@@ -281,7 +290,7 @@ class DouayBooks(unittest.TestCase):
         import json
         # Genesis now passes on its own (99.57%, the names of the other hosted books being known words by then)
         for slug in ('numbers', 'josue', 'paralipomenon-1', 'esdras-1', 'nehemias'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             c = rec['readGateConfirmedNames']
             self.assertTrue(c['confirmedNames'] and c['confirmedOccurrences'] >= len(c['confirmedNames']), slug)
             self.assertLess(c['rateBeforeConfirmation'], 0.995, slug)
@@ -305,7 +314,7 @@ class DouayBooks(unittest.TestCase):
     def test_second_scan_witness_for_books_under_the_gate_on_the_first(self):
         import json
         for slug in ('galatians', 'timothy-1', 'philemon', 'peter-2', 'john-2', 'ezechiel', 'psalms'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             self.assertEqual(rec['iaWitness']['identifier'], 'holybibletransla00soui', slug)
             self.assertGreaterEqual(rec['collation']['agreement'], 0.95, slug)
 

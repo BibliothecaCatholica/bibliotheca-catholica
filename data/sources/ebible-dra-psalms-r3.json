@@ -1005,23 +1005,6 @@
       "place": "psalms-r2 line 5132"
     }
   ],
-  "restoredPassages": [
-    {
-      "place": "Psalm 127:3",
-      "after": "3 Thy wife as a fruitful vine, on the sides of thy house.",
-      "restored": "Thy children as olive plants, round about thy table.",
-      "why": "The eBible.org page (https://ebible.org/engDRA/PSA127.htm) gives only the first half of the verse. The Latin Vulgate has both halves (\"Filii tui sicut novellae olivarum in circuitu mensae tuae\"), and both dated scans print the second half as its own line under verse 3.",
-      "witnesses": {
-        "holybibletransla00denv (New York: Benziger Brothers, 1899)": "Thy children as olive plants, round about thy table.",
-        "holybibletransla00soui (Sioux City: M. Fitzgibbon, 1912)": "Thy children as olive plants, round about thy table."
-      },
-      "witnessPlace": "Psalm CXXVII, the line after verse 3, in each scan's OCR text as served by archive.org/stream/ (line 98210 of holybibletransla00denv_djvu.txt, line 107550 of holybibletransla00soui_djvu.txt, counted in the page as served on December 19, 2026).",
-      "approved": {
-        "by": "owner",
-        "date": "2026-12-19"
-      }
-    }
-  ],
   "restorationMethod": "The words were taken from the OCR text of the two scans, which agree letter for letter. Not checked against the page images: the scans' image servers are outside this environment.",
   "text": "data/texts/ebible-dra-psalms-r3.txt",
   "typoCorrectionMethod": "Each word was found by matching the words around it in both Internet Archive scans of the Douay-Rheims Bible (holybibletransla00denv, 1899; holybibletransla00soui, 1912); both OCR texts print the same word, which differs from the eBible text. Not checked against the page images. Ledger: data/sources/ebible-dra-psalms-r3.json (typoCorrections)."

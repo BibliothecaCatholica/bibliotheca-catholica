@@ -288,17 +288,12 @@
     ],
     "method": "difflib word alignment, lower case, letters and digits only; OCR noise counts as disagreement"
   },
-  "sha256": "27baa7365f2d5e58d261124f4eacb7de01286fc80606d5936b58e726fb9fc889",
-  "bytes": 29680,
+  "sha256": "3a2b225cd57e3835e974c15093c6b2763afc17372218e1995fcfea741e20aefb",
+  "bytes": 29678,
   "checked": "2026-12-24",
   "text": "data/texts/ebible-dra-osee-r2.txt",
   "correctedFrom": "ebible-dra-osee",
   "typoCorrections": [
-    {
-      "old": "Osse",
-      "new": "Osee",
-      "place": "osee line 17"
-    },
     {
       "old": "snail",
       "new": "shall",

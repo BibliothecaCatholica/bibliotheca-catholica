@@ -33,10 +33,26 @@ class PageArt(unittest.TestCase):
         self.assertIn('<a href="/credits/#art-library">Image credits</a>', caps[0])
         self.assertIn('Metropolitan Museum of Art', (ROOT / 'credits/index.html').read_text())
 
+    def test_prayers_painting_is_the_ricci_wide_scene_with_museum_credit(self):
+        html = (ROOT / 'prayers/index.html').read_text()
+        self.assertIn('<figure class="page-art painted wide">', html)
+        self.assertIn('/assets/hero/prayers-ricci-1000.webp', html)
+        self.assertNotIn('dore-paradiso-21', html)
+        caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
+        self.assertEqual(len(caps), 1)
+        self.assertIn('Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.', caps[0])
+        self.assertIn('<a href="/credits/#art-prayers">Image credits</a>', caps[0])
+        self.assertIn('Prayers of the saints', html)  # the chips (Essential, Our Lady, Saints, Rosary, Resources) are drawn by app.js
+        # the browser twin (window.withPageArt, data/site-copy.js) ships the same figure as the static page
+        import sys, json
+        sys.path.insert(0, str(ROOT / 'tools'))
+        import site_copy
+        self.assertIn(json.dumps(site_copy.art_figure('prayers'), ensure_ascii=False)[1:-1], (ROOT / 'data/site-copy.js').read_text())
+
     def test_home_painting_keeps_its_credit_line(self):
         home = (ROOT / 'index.html').read_text()
         self.assertIn('<p class="hero-credit">', home)
-        self.assertIn('made with AI', home)
+        self.assertIn('Piazzetta, The Martyrdom of Saint James, 1722', home)
 
 
 if __name__ == '__main__':

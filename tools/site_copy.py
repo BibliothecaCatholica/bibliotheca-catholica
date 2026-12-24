@@ -130,14 +130,14 @@ HOME_PEOPLE=['augustine-of-hippo','thomas-aquinas','teresa-of-avila','john-henry
 HOME_SHELF=['confessions','imitation-of-christ','story-of-a-soul','apologia','orthodoxy']
 HOME_POOL=HOME_PEOPLE+['bede-the-venerable','catherine-of-siena']  # December 9, 2026: with JavaScript the home shows four of these, by day (rotation in app.js)
 HOME_BEGIN={'augustine-of-hippo':'confessions','thomas-aquinas':'summa-theologiae','teresa-of-avila':'life-of-teresa','john-henry-newman':'apologia','bede-the-venerable':'bede-ecclesiastical-history','catherine-of-siena':'catherine-letters'}
-# Painted look (owner's pick, December 22, 2026): the home hero is an original Bibliotheca Catholica painting made with AI in the manner of
-# Baroque tenebrism (Saint Matthew and the angel), baked onto the oxblood ground so its dark edges fade into the page. Records and
-# checksums: data/painted-art.json.
-HERO_IMG=('<img class="hero-art" src="/assets/hero/tolle-lege-matthew-1000.webp" srcset="/assets/hero/tolle-lege-matthew-600.webp 600w, '
-     '/assets/hero/tolle-lege-matthew-1000.webp 1000w, /assets/hero/tolle-lege-matthew-1536.webp 1536w" '
-     'sizes="(max-width: 900px) 100vw, 80vw" width="1536" height="2048" fetchpriority="high" decoding="async" '
-     'alt="Painting: Saint Matthew at a wooden table, pen raised, an angel whispering in his ear, a lamp, scrolls, and shelves of books behind them.">')
-HERO_CREDIT='Saint Matthew and the angel. Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism.'
+# Painted look (owner's pick, December 22, 2026; painting changed December 23, 2026): Piazzetta's Martyrdom of Saint James (1722, San Stae,
+# Venice; public domain), graded by tools/make_home_hero.py and set on the oxblood ground by styles.css ("Home painting") so its edges melt into the page and the title
+# sits on the dark side. Records and checksums: data/painted-art.json.
+HERO_IMG=('<img class="hero-art" src="/assets/hero/home-james-1000.webp" srcset="/assets/hero/home-james-600.webp 600w, '
+     '/assets/hero/home-james-1000.webp 1000w" '
+     'sizes="(max-width: 900px) 112vw, 58vw" width="1000" height="1235" fetchpriority="high" decoding="async" '
+     'alt="Painting: the executioner, at left, pulls a rope across Saint James, an old man with a white beard who looks up toward heaven, in a dark scene lit from the side.">')
+HERO_CREDIT='Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.'
 # Section-header engravings (owner's pick of option A in PR #95, November 20, 2026): the home hero's Doré style carried
 # into five section heads. Each plate is cropped from the 1871 Berlin Göttliche Komödie scan on Wikimedia Commons (public
 # domain) and credited under its own band and on /credits/. Keys are the page keys used by both renderers.
@@ -154,8 +154,10 @@ PAGE_ART = {
  'summa': ('dore-paradiso-12', 'Paradiso, Canto XII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199891%29.jpg', 1235, 1544,
              'Engraving: Dante and Beatrice stand on a cloud between two rings of shining spirits.'),
  # Extended to five more sections (November 21, 2026), no plate repeated
- 'prayers': ('dore-paradiso-21', 'Paradiso, Canto XXI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200170%29.jpg', 805, 1010,
-             'Engraving: Beatrice stands on a cloud beside Dante, with angels above them.'),
+ 'prayers': ('prayers-ricci', 'Christ on the Mount of Olives', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg', 2012, 1523,
+             'Painting: Christ kneels in prayer in the Garden of Gethsemane, his hand raised, while an angel in flight holds out the chalice, under a night sky with a moon.'),
+ 'season-christmas': ('season-christmas-ricci', 'The Holy Family with the Infant Saint John', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg', 757, 1002,
+             'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
  'doctors': ('dore-paradiso-28', 'Paradiso, Canto XXVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200346%29.jpg', 811, 1009,
              'Engraving: Dante and Beatrice look up at vast concentric bands of angels.'),
  'rites': ('dore-paradiso-27', 'Paradiso, Canto XXVII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200320%29.jpg', 779, 981,
@@ -165,9 +167,18 @@ PAGE_ART = {
  'reading': ('dore-paradiso-16', 'Paradiso, Canto XVI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200021%29.jpg', 816, 1017,
              'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
 }
-PAINTED_ART={'library'}  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_ART={'library', 'prayers', 'season-christmas'}
+PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
+PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
+PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint John</cite>, Sebastiano Ricci, about 1710. Private collection. Public domain; lightly cleaned. '
+ 'Scan from the Web Gallery of Art, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
+ 'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_SHORT={'library':'Saint John the Baptist Preaching, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0.',
+ 'season-christmas':'Sebastiano Ricci, The Holy Family with the Infant Saint John, about 1710. Private collection. Public domain; lightly cleaned.',
+ 'prayers':'Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.'}  # the one-line credit under the band
 def art_credit(key):
     f, canto, url, w, h, alt = PAGE_ART[key]
     if key in PAINTED_ART:
@@ -178,13 +189,29 @@ def art_figure(key):
     """The engraving (or painting) and its credit, placed first inside the page's .page-head (styles.css, .page-head.has-art)."""
     f, canto, url, w, h, alt = PAGE_ART[key]
     if key in PAINTED_ART:
-        return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
-                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 66vw" width="' + str(w)
+        if key in PAINTED_TALL:
+            return ('<figure class="page-art painted tall"><img src="/assets/hero/' + f + '-757.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f
+                    + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
+                    '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
+        wide = key in PAINTED_WIDE
+        return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
+                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w' + (', /assets/hero/' + f + '-2000.webp 2000w' if wide else '')
+                + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 66vw') + '" width="' + str(w)
                 + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
-                '<p class="art-credit painted-credit">' + E(canto) + ', Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0. <a href="/credits/#art-' + key + '">Image credits</a></p>')
+                '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '
             '/assets/hero/' + f + '-640.webp 640w" sizes="(max-width: 720px) 100vw, 460px" width="640" height="' + str(round(h * 640 / w))
             + '" decoding="async" alt="' + E(alt) + '"><figcaption class="art-credit"><a href="/credits/#art-' + key + '">Image credits</a></figcaption></figure>')
+SEASON_PLATE = {'christmas': ('season-christmas-epiphany', 1141, 1200,
+    'The Adoration of the Magi by Sebastiano Ricci: the three kings kneel before the Child in Mary\u2019s arms.',
+    'The Epiphany, January 6',
+    'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain.')}
+def season_plate(sid):
+    """A second painting inside a season page, under the dates (the Epiphany shares the Christmas page)."""
+    f, w, h, alt, cap, credit = SEASON_PLATE[sid]
+    return ('<figure class="season-plate"><img src="/assets/hero/' + f + '-1141.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f + '-1141.webp 1141w" '
+            'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
+            '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
 def with_art(key, html_):
     """Puts a section's engraving into its first .page-head; the same rule as withPageArt() in app.js."""
     if key not in PAGE_ART or '<div class="page-head">' not in html_:
@@ -192,7 +219,7 @@ def with_art(key, html_):
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)
 HERO_LINE='Take up and read: two thousand years of Catholic books, free to read here.'
 def home_hero():
-    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and a tall original painting of Saint Matthew at the right,
+    # Painted look (December 22, 2026): an oxblood band, "Tolle Lege" at the left, and Piazzetta's Martyrdom of Saint James at the right,
     # the same picture at every size (above the title on a phone). One gold button, one text link. The h1 keeps the site name for
     # search engines and screen readers (visually hidden); the credit line sits under the button on a phone and under the painting on a wide screen.
     return ('<section class="home-hero"><div class="hero-inner"><div class="hero-text">'

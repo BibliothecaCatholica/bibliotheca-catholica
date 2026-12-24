@@ -1,0 +1,29 @@
+{
+ "edition": "pg-14706",
+ "title": "Greybeards at Play",
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9547,
+ "sourceWords": 1767,
+ "scans": [
+  {
+   "identifier": "greybeardsatpla00chesgoog",
+   "url": "https://archive.org/details/greybeardsatpla00chesgoog",
+   "ocrSha256": "1f2da7a4330ccb149f5a8d21c85657d9c3f4efea6d6f015a95f975a273f0b0c5",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 6,
+ "method": "Cloud run: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 22).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 6 (1-based); title page: Greybeards at Play, Rhymes and Sketches by Gilbert Chesterton, London: R. Brimley Johnson, 8 York Buildings, Adelphi, MCM",
+ "editionEvidence": {
+  "printing": "London: R. Brimley Johnson, 1900. Title page: 8 York Buildings, Adelphi, MCM.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request, under rule 16",
+  "yearBasis": "title page on the page image",
+  "note": "Word agreement 95% or better and the title page confirmed on the page image (publisher, place, year), as PROJECT-RULES rule 16 asks. The Gutenberg text names the same printing."
+ }
+}

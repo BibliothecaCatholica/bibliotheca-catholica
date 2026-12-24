@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='ebda3f8545';
+  var VER='46ba5cd6f1';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -245,10 +245,11 @@
     return facts}
   function pageV2(s){var A=s.art,p=s.pf||{},light=!A,sa=s.start,W=s.words,L=s.life;
     var facts=v2Facts(s);
-    var fig=A?'<figure class="v2-fig"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="400" height="560"><figcaption>'+A.caption+'</figcaption></figure>':'';
-    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'"><div class="v2-in">'+fig+'<div><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',heroYears(facts)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
+    var fig=A?'<figure class="v2-art"><img src="/assets/saint-art/'+esc(A.img)+'" style="object-position:'+esc(A.pos||'50% 30%')+'" alt="" width="1200" height="1200" fetchpriority="high"></figure>':'';
+    var cred=A?'<p class="v2-credit">'+A.caption+'</p>':'';
+    var h='<div class="v2"><header class="v2-hero'+(light?' light':'')+'">'+fig+'<div class="v2-in"><div class="v2-txt"><div class="v2-eye">'+esc([statusLabel(s)!=='Status not recorded'?statusLabel(s):'',heroYears(facts)].filter(Boolean).join(' · '))+'</div><h1>'+esc(s.name)+'</h1>'+
       (facts.length?'<dl class="v2-facts">'+facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>':'')+
-      (p.patron&&p.patron.length?'<div class="v2-patron"><span>Patron of</span><ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+'</div></div></header><div class="v2-body"><div>';
+      (p.patron&&p.patron.length?'<div class="v2-patron"><span>Patron of</span><ul class="v2-chips" aria-label="Patronage">'+p.patron.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')+'</div>'+cred+'</div></header><div class="v2-body"><div>';
     if(W){var wk=work(W.work);if(wk)h+='<section><h2>'+(/^Words attributed/.test(W.by||'')?'In her words, as Augustine records them':'In their own words')+'</h2><blockquote class="v2-q"><p>“'+esc(W.quote)+'”</p><footer><cite>'+esc(wk.title)+'</cite> · <a href="'+readerHref(W)+'">Read it in the text</a></footer></blockquote></section>'}
     if(L){var lw=work(L.work);h+='<section><h2>A short life</h2><p class="v2-life">'+esc(L.text)+'</p><small class="cr">'+esc(L.printing)+'. '+(L.note?esc(L.note)+' ':'')+'<a href="'+readerHref(L)+'">Read the full entry</a></small></section>'}
     if(!L)h+=bioBlock(s);

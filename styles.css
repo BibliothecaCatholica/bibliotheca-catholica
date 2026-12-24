@@ -1529,7 +1529,7 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
    sepia-leaning tone with the home Empyrean. */
 .page-head.has-art{position:relative;max-width:none;background:var(--bg2);min-height:400px;padding:40px calc(min(44%,520px) + 48px) 40px 48px;margin-bottom:56px}
 .page-head.has-art .page-art{position:absolute;right:0;top:0;bottom:0;width:min(44%,520px);margin:0}
-.page-head.has-art .page-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:sepia(.32) saturate(.75) contrast(1.04) brightness(1.06);outline:1px solid color-mix(in srgb,var(--line) 85%,transparent);outline-offset:-8px}
+.page-head.has-art .page-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 6%;filter:sepia(.32) saturate(.75) contrast(1.04) brightness(1.06);outline:1px solid color-mix(in srgb,var(--line) 85%,transparent);outline-offset:-8px}
 .page-head.has-art .art-credit{position:absolute;right:0;top:100%;width:min(44%,520px);max-width:100%;margin-top:8px;font:14px/1.5 var(--sans);color:var(--muted);text-align:right}
 [data-theme=dark] .page-head.has-art .page-art img{filter:sepia(.32) saturate(.7) contrast(1.06) brightness(.92)}
 @media(max-width:720px){
@@ -2379,10 +2379,11 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .museum-cap,.museum-small{font-size:.86rem;line-height:1.4;color:var(--muted,#5c4a3a)}
 .museum-quote{margin:0 0 18px;padding:0 0 0 18px;border-left:2px solid #b8892d;font-family:"Cormorant Garamond",serif;font-size:1.5rem;line-height:1.3}
 .museum-quote footer{font-size:1rem;margin-top:6px}
-.museum-list{list-style:none;display:flex;flex-wrap:wrap;gap:32px;padding:0;margin:24px 0}
+.museum-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:40px 32px;padding:0;margin:24px 0;align-items:stretch}
+.museum-card{display:flex;min-width:0}.museum-card a{flex:1}.museum-card .mcover,.museum-card .mc-small{max-width:none;width:100%}.museum-card .mc-by{margin-top:auto}
 .museum-card a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}.mc-name{font-family:"Cormorant Garamond",serif;font-size:1.2rem}.mc-by{font-size:.9rem;font-style:italic}
 .museum-line{font-size:.92rem;margin:10px 0}
-@media(max-width:700px){.museum-grid{grid-template-columns:1fr}.mcover{max-width:240px}}
+@media(max-width:700px){.museum-grid{grid-template-columns:1fr}.mcover{max-width:240px}.museum-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.museum-card .mc-name{font-size:1.05rem;line-height:1.2}.museum-card .mc-by{font-size:.82rem}}
 .museum-band{background:#211b1b;margin:32px calc(50% - 50vw);padding:56px 20px 44px;display:flex;justify-content:center}
 .museum-plate{margin:0;text-align:center;max-width:min(560px,100%)}.museum-plate img{display:block;margin:0 auto;max-width:100%;max-height:82vh;width:auto;height:auto;box-shadow:0 10px 40px rgba(0,0,0,.55)}
 .museum-plate figcaption{margin-top:18px;font-size:.86rem;line-height:1.5;color:#cbbfa8}
@@ -2412,7 +2413,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .pc-long .pc-text{font-size:1.08rem;line-height:1.34}
 .pc-verse span{display:block}
 .pc-source{margin:0 0 8px;padding-top:9px;border-top:1px solid #d9c9a6;font-family:"EB Garamond",serif;font-size:.8rem;line-height:1.35}
-.pc-credit{margin:0;font-family:"EB Garamond",serif;font-size:.62rem;line-height:1.35;color:#5d5871}
+.pc-credit{margin:0;font-family:"EB Garamond",serif;font-size:.72rem;line-height:1.32;color:#3a3550}
 .pc-note,.pc-art,.pc-small{font-size:.86rem;line-height:1.45;color:var(--muted,#5c4a3a)}
 .pc-links{margin:6px 0}
 .pc-block{margin:26px 0}.pc-block-row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:26px;align-items:start}
@@ -2472,7 +2473,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .qc-lead{max-width:34em;margin:0 0 .9rem;font:500 clamp(1.25rem,1.1rem + .8vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
 .qc-lead + .qf-line{font-size:1.05rem}
 
-
+/* =====================================================================
    The wide scene: the painting fills most of the width, close on the faces; text lies over its dark side
    ===================================================================== */
 body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100svh - 270px),660px)}
@@ -2492,6 +2493,11 @@ body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100
     -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent);
     mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent)}
   body main .page-head.has-art:has(.page-art.painted)>:not(.page-art){text-shadow:0 1px 18px rgba(42,10,18,.95)}
+  /* A tall painting shown near its real size beside the heading (Christmas season page): narrow column, ground fades on every side */
+  body main .page-head.has-art .page-art.painted.tall{width:min(30vw,400px);right:clamp(24px,7vw,120px)}
+  body main .page-head.has-art .page-art.painted.tall img{object-position:50% 20%;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);mask-composite:intersect}
   body main .page-head.has-art:has(.page-art.painted) .eyebrow{padding-top:0}
   body main .page-head.has-art:has(.page-art.painted) h1{font-size:clamp(48px,5.6vw,84px);white-space:nowrap}
   body main .page-head.has-art:has(.page-art.painted) .lede{max-width:28ch}
@@ -2501,7 +2507,7 @@ body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100
 @media(max-width:900px){
   body .home-hero .hero-inner{position:relative}
   body .home-hero .hero-orb{position:absolute;inset:0;order:0}
-  body .home-hero .hero-orb img.hero-art{object-position:58% 0;
+  body .home-hero .hero-orb img.hero-art{object-position:92% 0;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%);
     mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%)}
   body .home-hero .hero-text{padding-top:clamp(330px,92vw,420px);padding-bottom:var(--s-3)}
@@ -2662,6 +2668,116 @@ body main .page-head.has-art .page-art.painted img{width:100%;height:100%;min-he
 
 @media(min-width:901px){
   body .home-hero .hero-inner{position:relative}
+  body .home-hero .hero-text{padding-bottom:76px}
   body .home-hero .hero-credit{position:absolute;grid-area:auto;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);max-width:min(42vw,46rem);padding:0;text-align:left;font-size:13px;opacity:.85}
 }
+/* Prayers: a wide scene (December 23, 2026). Ricci's painting spans the whole width and melts into the oxblood on every side; the title lies over its dark
+   lower left, clear of the angel and of Christ, and the lede and credit sit just under the picture. Both figures (angel and Christ) stay in view. */
+body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
+@media(min-width:901px){
+  body main .page-head.has-art:has(.page-art.wide){display:block;height:auto;min-height:0;position:relative;padding:calc(var(--wb-h) + var(--wb-top) - 130px) 48px 64px 48px;margin-bottom:var(--s-4);background:var(--pv-ox,#2a0a12);color:#faf6ec}
+  body main .page-head.has-art .page-art.wide{position:absolute;top:var(--wb-top);left:0;right:0;bottom:auto;width:100%;max-width:none;height:var(--wb-h);margin:0}
+  body main .page-head.has-art .page-art.wide img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 6%;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
+    mask-composite:intersect}
+  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){text-shadow:0 1px 18px #2a0a12,0 0 6px #2a0a12}
+  body main .page-head.has-art:has(.page-art.wide) .eyebrow{padding-top:0;margin:0}
+  body main .page-head.has-art:has(.page-art.wide) h1{font-size:clamp(48px,4.9vw,86px);white-space:nowrap;margin:0!important;max-width:none}
+  body main .page-head.has-art:has(.page-art.wide) .lede{max-width:46rem;margin:var(--s-5) 0 0!important;padding-left:0;text-shadow:none}
+  body main .page-head.has-art:has(.page-art.wide) .painted-credit{position:absolute;bottom:14px;left:48px;right:auto;top:auto;max-width:min(52rem,90vw);margin:0;padding:0;text-align:left;font-size:12.5px;z-index:1;color:#e8dccb;opacity:1;text-shadow:none}
+  body main .page-head.has-art:has(.page-art.wide) .painted-credit a{color:#f4d58a}
+}
+@media(max-width:900px){
+  body main .page-head.has-art:has(.page-art.wide){height:auto;min-height:0;padding:0 0 var(--s-3);background:var(--pv-ox,#2a0a12)}
+  body main .page-head.has-art .page-art.wide{display:block;position:relative;inset:auto;width:100%;height:auto;margin:calc(var(--pv-tb) - 8px) 0 0;grid-area:auto}
+  body main .page-head.has-art .page-art.wide img{position:static;inset:auto;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1.32;object-fit:cover;object-position:50% 50%;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);mask-composite:intersect}
+  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){padding-left:20px;padding-right:20px}
+  body main .page-head.has-art:has(.page-art.wide) .eyebrow{margin:-44px 0 0!important;padding-top:0;position:relative}
+  body main .page-head.has-art:has(.page-art.wide) h1{margin:0!important;font-size:clamp(44px,12vw,60px);position:relative}
+  body main .page-head.has-art:has(.page-art.wide) :is(.lede,.painted-credit){margin-left:0!important;max-width:none}
+}
+
+/* Reading room: the painting credit sits inside the dark band, bottom left, as on Home (it was spilling onto the cream page, pale and blurred) */
+@media(min-width:901px){
+  body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)){padding-bottom:76px}
+  body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{position:absolute;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);top:auto;margin:0;padding:0;max-width:min(42vw,46rem);z-index:2;color:#e6d5c6;opacity:.9;text-shadow:none;filter:none}
+}
+@media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}
+.season-plate{position:relative;margin:var(--s-5,32px) 0;max-width:none}.season-plate img{display:block;width:100%;height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 38%;border-radius:4px;box-shadow:0 10px 30px rgba(40,10,15,.22)}.season-plate figcaption{margin-top:10px;font:italic 15px/1.4 var(--serif);color:var(--ink2)}.season-plate figcaption b{display:block;font-style:normal;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);font-size:18px}
+@media(min-width:901px){
+  body main .page-head.season-head.has-art:has(.page-art.painted){height:auto;min-height:clamp(640px,calc(100svh - 110px),820px)}
+  body main .page-head.season-head .page-art.painted{width:min(68vw,1400px)}
+  body main .page-head.season-head .page-art.painted img{object-position:50% 24%}
+}
+@media(min-width:901px){
+  body main .page-head.season-head .page-art.painted img{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent);
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent)}
+  body main .page-head.season-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{max-width:none;white-space:nowrap;font-size:13px}
+}
+
 /* ==============================================================
+   Home painting (December 23, 2026): Piazzetta's Saint James shown large at the right, his face clear and lit below the menu. The file
+   is the painting alone (tools/make_home_hero.py); the page feathers its left and bottom into the oxblood ground, and the top just above
+   his head, and lets it run off the right edge. --hj-w is the painting's width, --hj-top where it starts (behind the menu).
+   ============================================================== */
+body{--hj-w:clamp(560px,54vw,800px);--hj-top:84px}
+body .home-hero .hero-orb img.hero-art{position:absolute;top:var(--hj-top);left:0;width:100%;height:auto;min-height:0;aspect-ratio:1000/1235;object-fit:fill;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);-webkit-mask-composite:source-over;mask-composite:add}
+@media(min-width:901px){
+  body .home-hero .hero-orb{position:absolute;top:0;right:0;bottom:0;left:auto;width:var(--hj-w);overflow:hidden;align-self:auto;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
+    -webkit-mask-composite:source-in;mask-composite:intersect}
+  body .home-hero .hero-text{max-width:min(44vw,620px)}
+}
+@media(max-width:900px){
+  body{--hj-w:clamp(380px,112vw,640px);--hj-top:58px}
+  body .home-hero .hero-orb{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:none;mask-image:none}
+  body .home-hero .hero-orb img.hero-art{left:auto;right:-6vw;width:var(--hj-w);
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%)}
+  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.8)}
+}
+
+/* Taller opening (version 2): about a screen high, the painting larger, Saint James's whole figure in view */
+body{--hj-w:min(58vw,920px,calc((100svh - 40px) / 1.235 * 1.06));--hj-top:40px}
+@media(min-width:901px){
+  body .home-hero .hero-inner{height:clamp(600px,100svh,1160px)}
+  body .home-hero .hero-orb{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%)}
+}
+@media(max-width:900px){
+  body{--hj-w:clamp(390px,116vw,660px);--hj-top:52px}
+  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.82)}
+}
+
+/* Saint pages, opening B: the painting fills the right half in true color (no filter, no mask); text on flat oxblood at the left.
+   Solid oxblood bar above it, so the menu never touches the paint. Pages without a painting keep the light opening. */
+.v2-hero:not(.light){--v2-ground:#2a0a12;--v2-text:#faf6ec;--v2-muted:#e6d5c6;--v2-gold:#f4d58a;position:relative;overflow:hidden;padding:0;border-bottom:1px solid rgba(201,162,77,.55)}
+.v2-hero:not(.light) .v2-in{display:block;max-width:1440px;padding:0 clamp(24px,4.4vw,72px);min-height:clamp(540px,calc(100svh - 96px),740px);position:relative;box-sizing:border-box}
+.v2-hero:not(.light) .v2-txt{max-width:min(560px,40vw);padding:clamp(40px,9vh,96px) 0 84px}
+.v2-hero:not(.light) .v2 h1,.v2-hero:not(.light) h1{font-size:clamp(46px,5.6vw,80px);color:#fbf2df}
+.v2-art{position:absolute;top:0;bottom:0;right:0;width:54%;margin:0;border-left:1px solid #c9a24d;line-height:0}
+.v2-art img{display:block;width:100%;height:100%;object-fit:cover;filter:none;-webkit-mask-image:none;mask-image:none}
+.v2-credit{position:absolute;left:clamp(24px,4.4vw,72px);bottom:0;max-width:min(520px,36vw);margin:0;padding:0 0 18px;font:italic 13.5px/1.5 var(--serif);color:var(--v2-muted)}
+.v2-credit a{color:var(--v2-gold)}
+body:has(.v2-hero:not(.light)) .topbar{background:#2a0a12;border-bottom-color:transparent}
+body:has(.v2-hero:not(.light)) .topbar :is(.brand,.brand-name){color:#faf6ec}
+body:has(.v2-hero:not(.light)) .topbar .brand-mark,body:has(.v2-hero:not(.light)) .topbar .brand-sub{color:#f4d58a}
+body:has(.v2-hero:not(.light)) .topbar .mainnav a{color:#faf6ec}
+body:has(.v2-hero:not(.light)) .topbar .mainnav a.on{background:transparent;color:#f4d58a;box-shadow:inset 0 -2px 0 #f4d58a}
+body:has(.v2-hero:not(.light)) .topbar .iconbtn{background:transparent;border-color:rgba(244,213,138,.35);color:#faf6ec}
+body:has(.v2-hero:not(.light)) .topbar .searchwrap input{background:rgba(250,246,236,.06);border-color:rgba(244,213,138,.35);color:#faf6ec}
+@media(max-width:900px){
+  .v2-hero:not(.light) .v2-in{min-height:0;padding:0}
+  .v2-art{position:relative;width:100%;aspect-ratio:1/1.08;border-left:0;border-bottom:1px solid #c9a24d}
+  .v2-hero:not(.light) .v2-txt{max-width:none;padding:26px 24px 0}
+  .v2-credit{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 24px 20px}
+  .v2-hero:not(.light) h1{font-size:clamp(44px,12vw,60px)}
+}
+main:has(>.v2>.v2-hero:not(.light)),main:has(.v2-hero:not(.light)){padding-top:0}
+.v2-hero:not(.light){margin-top:0}

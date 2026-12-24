@@ -321,7 +321,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'pageArt':{k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'pageArt':dict({k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},**{'plate-'+k:site_copy.season_plate(k) for k in site_copy.SEASON_PLATE}),'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -1166,8 +1166,8 @@ def main():
             # Reading paths for the liturgical seasons (tools/seasonal_paths.py, docs/READING-GUIDES.md): hosted texts in a suggested
             # order, the season's next dates (this page is rebuilt on every deploy), where to begin, and the other seasons.
             wl=seasonal_paths.when_line(L)
-            body=(head('A reading path for the season',L['t'],L.get('sub','')).replace('<div class="page-head">','<div class="page-head season-head">',1)
-              +('<p class="season-when">'+E(wl)+'</p>' if wl else '')+'<p class="season-start">'+E(L['start'])+'</p>'
+            body=(site_copy.with_art('season-'+L['id'],head('A reading path for the season',L['t'],L.get('sub',''))).replace('<div class="page-head">','<div class="page-head season-head">',1).replace('<div class="page-head has-art">','<div class="page-head has-art season-head">',1)
+              +('<p class="season-when">'+E(wl)+'</p>' if wl else '')+(site_copy.season_plate(L['id']) if L['id'] in site_copy.SEASON_PLATE else '')+'<p class="season-start">'+E(L['start'])+'</p>'
               +'<ol class="season-path">'+''.join('<li><span class="season-t">'+', '.join(a('/work/'+w['id']+'/',w['title'])+('' if w['author'].startswith('Douay-Rheims') else ', '+E(w['author'])) for w in [libw[x] for x in i['workIds']])+'</span>: <span class="season-b">'+E(i['b'])+'</span></li>' for i in L['items'])+'</ol>'
               +''.join('<p class="season-see">'+a('/'+r+'/',t)+'</p>' for r,t in L.get('see') or [])
               +'<p class="season-nav">'+' · '.join(E(x['t']) if x is L else a('/reading/'+x['id']+'/',x['t']) for x in guide['lists'] if x.get('season'))+'</p>'
@@ -1350,6 +1350,75 @@ def main():
                                       crumb_html(('Quotations checked','quotes/'),(qit['name'],''))+quote_checks.quote_page(qit,qres,qn),[crumbs(('Quotations checked','quotes/'),(qit['name'],'quotes/'+qit['id']+'/'))])
     directory=directory.replace('<h2>Selected reading editions</h2>','<p>'+a('/search-texts/','Search inside the texts')+': find a word or phrase in the hosted editions. '+a('/quote-finder/','Quote finder')+': paste a line to see where it appears. '+a('/quotes/','Quotations checked')+': well-known sayings and what the books show.</p><h2>Selected reading editions</h2>',1)
     out['search']=('Search and browse · Bibliotheca Catholica','Search Bibliotheca Catholica for people and titles, or browse the plain directory of selected reading editions and Catholic authors without JavaScript.',directory,[crumbs(('Search and browse','search/'))])
+    widget_html=(
+        '<section class="guide-page bc-widget-shell" style="max-width:460px;margin:0 auto;padding:18px 20px;background:#FBF8F1;border:2px solid #D8CFC0;border-radius:10px;font-family:Georgia,serif;color:#241E17">'
+        '<div style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#7A6A55;margin-bottom:6px">Saint of the Day</div>'
+        '<h1 id="bc-sotd-title" style="font-size:22px;line-height:1.28;margin:0 0 8px;color:#241E17">Liturgical Calendar</h1>'
+        '<p id="bc-sotd-meta" style="font-size:14px;line-height:1.5;margin:0 0 12px;color:#5C4E3C">View today\'s feast, saint observances, and Mass reading citations on the full calendar.</p>'
+        '<ul id="bc-sotd-list" style="margin:0 0 14px;padding-left:18px;font-size:14px;line-height:1.5;color:#241E17"></ul>'
+        '<div style="border-top:1px solid #E6DFD2;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;color:#6E604C">'
+        '<a href="https://bibliothecacatholica.com/saints/calendar/" target="_blank" rel="noopener" style="color:#5C4E3C;text-decoration:underline">Full Calendar</a>'
+        '<span>Powered by <a href="https://bibliothecacatholica.com/" target="_blank" rel="noopener" style="color:#241E17;font-weight:600;text-decoration:none">Bibliotheca Catholica</a></span>'
+        '</div>'
+        '<script>(function(){'
+        'var d=new Date(),mm=String(d.getMonth()+1).padStart(2,"0"),dd=String(d.getDate()).padStart(2,"0"),key=mm+"-"+dd;'
+        'var months=["January","February","March","April","May","June","July","August","September","October","November","December"];'
+        'var t=document.getElementById("bc-sotd-title"),m=document.getElementById("bc-sotd-meta"),ul=document.getElementById("bc-sotd-list");'
+        'fetch("/data/saint-of-the-day.json").then(function(r){return r.json()}).then(function(j){'
+        'var e=j&&j.days&&j.days[key];if(!e)return;'
+        'if(t)t.textContent=(e.principal&&e.principal.name)||"Saint of the Day";'
+        'if(m){var rank=e.principal&&e.principal.rank?e.principal.rank.replace(/-/g," "):"";'
+        'm.textContent=months[d.getMonth()]+" "+d.getDate()+(rank?" · "+rank.charAt(0).toUpperCase()+rank.slice(1):"");}'
+        'if(ul&&e.observances){ul.innerHTML="";e.observances.slice(0,4).forEach(function(o){if(!o||!o.name)return;var li=document.createElement("li");li.textContent=o.name;ul.appendChild(li);});}'
+        '}).catch(function(){});'
+        '})();</script>'
+        '</section>'
+    )
+    out['widgets/saint-of-the-day']=(
+        'Saint of the Day Embeddable Widget · Bibliotheca Catholica',
+        'Free embeddable Catholic Saint of the Day widget for parishes, schools, blogs, and Newman Centers. Zero ads, zero tracking, updated daily.',
+        widget_html,
+        [crumbs(('Saint of the Day Widget','widgets/saint-of-the-day/'))],
+    )
+    cite_html=(
+        '<div class="guide-page"><div class="page-head"><div class="eyebrow">Free Study Tool</div>'
+        '<h1>Free Catholic Citation and Quote Card Generator</h1>'
+        '<p class="lede">Cost: $0, free, no account required (checked December 2026). Pick any verified public-domain work hosted on Bibliotheca Catholica to generate Chicago, MLA, and Turabian citations, or download a clean parchment PNG Quote Card for X, Instagram, or Substack.</p></div>'
+        '<section class="guide-section">'
+        '<div style="display:grid;gap:14px;max-width:740px">'
+        '<label style="display:grid;gap:6px"><strong>Hosted work</strong>'
+        '<select id="bc-cite-work" style="padding:10px 12px;border:1px solid #C7B9A3;border-radius:6px;background:#FBF8F1;color:#241E17;font-size:16px">'
+        '<option value="">Loading verified editions...</option></select></label>'
+        '<label style="display:grid;gap:6px"><strong>Chapter, book, or article (optional)</strong>'
+        '<input id="bc-cite-part" type="text" placeholder="Example: Book I, ch. 1 or I, q. 2, a. 3" style="padding:10px 12px;border:1px solid #C7B9A3;border-radius:6px;background:#FFFFFF;color:#241E17;font-size:16px"></label>'
+        '<label style="display:grid;gap:6px"><strong>Quote excerpt (optional, for PNG Quote Card)</strong>'
+        '<textarea id="bc-cite-quote" rows="4" placeholder="Paste a verified sentence from the hosted edition..." style="padding:10px 12px;border:1px solid #C7B9A3;border-radius:6px;background:#FFFFFF;color:#241E17;font-size:16px;font-family:Georgia,serif"></textarea></label>'
+        '<div style="padding:14px 16px;background:#FBF8F1;border:1px solid #D8CFC0;border-radius:8px">'
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px"><strong>Chicago</strong><button type="button" class="btn ghost" data-cite-copy="bc-cite-chicago">Copy</button></div>'
+        '<p id="bc-cite-chicago" style="margin:0;font-size:15px;line-height:1.5">Select a hosted work above to generate a citation.</p></div>'
+        '<div style="padding:14px 16px;background:#FBF8F1;border:1px solid #D8CFC0;border-radius:8px">'
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px"><strong>MLA</strong><button type="button" class="btn ghost" data-cite-copy="bc-cite-mla">Copy</button></div>'
+        '<p id="bc-cite-mla" style="margin:0;font-size:15px;line-height:1.5"></p></div>'
+        '<div style="padding:14px 16px;background:#FBF8F1;border:1px solid #D8CFC0;border-radius:8px">'
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px"><strong>Turabian</strong><button type="button" class="btn ghost" data-cite-copy="bc-cite-turabian">Copy</button></div>'
+        '<p id="bc-cite-turabian" style="margin:0;font-size:15px;line-height:1.5"></p></div>'
+        '<div style="padding:14px 16px;background:#F2ECE0;border:1px solid #C7B9A3;border-radius:8px">'
+        '<strong>Parchment PNG Quote Card (1200x675)</strong>'
+        '<p id="bc-cite-preview" style="margin:8px 0 12px;font-family:Georgia,serif;font-size:15px;white-space:pre-line;color:#5C4E3C"></p>'
+        '<button type="button" class="btn" id="bc-cite-png">Download PNG Quote Card</button></div>'
+        '</div>'
+        '<p style="margin-top:20px">Want to verify a quotation before citing it? Use our <a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a> or <a href="/quote-finder/">Quote finder</a>. For parishes and educators, see the <a href="/guides/parish-ocia-and-educator-kit/">Parish, OCIA, and Educator Resource Kit</a>.</p>'
+        '</section>'
+        '<script src="/scripts/cite.js"></script>'
+        '<script src="/scripts/cite-tool.js"></script>'
+        '</div>'
+    )
+    out['cite']=(
+        'Free Catholic Citation and Quote Card Generator · Bibliotheca Catholica',
+        'Generate free Chicago, MLA, and Turabian citations and 1200x675 parchment PNG quote cards for verified Catholic primary sources. No account required.',
+        cite_html,
+        [crumbs(('Citation Generator','cite/'))],
+    )
     extra_pages=ROOT/'tools/static_extra.json'
     if extra_pages.exists():
         for k,v in json.loads(extra_pages.read_text()).items():out[k]=(v['title'],v['desc'],v['body'])

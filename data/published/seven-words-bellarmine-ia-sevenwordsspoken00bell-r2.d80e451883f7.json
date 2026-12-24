@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-sevenwordsspoken00bell-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/seven-words-bellarmine-ia-sevenwordsspoken00bell-r2.d80e451883f7.epub"
+  },
+  "fringe": false,
+  "slug": "seven-words-bellarmine-ia-sevenwordsspoken00bell-r2.d80e451883f7",
+  "title": "The Seven Words Spoken by Christ on the Cross",
+  "author": "Robert Bellarmine",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-sevenwordsspoken00bell-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "seven-words-bellarmine",
+  "editionId": "ia-sevenwordsspoken00bell-r2",
+  "hostedEditionId": "ia-sevenwordsspoken00bell-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/seven-words-bellarmine-ia-sevenwordsspoken00bell-r2.d80e451883f7.epub",
+    "bytes": 411396,
+    "sha256": "d80e451883f7494b0f8d3b9c5ad57cc8b71a9cc2b091ee707a88f44ce1f0aea9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/seven-words-bellarmine-ia-sevenwordsspoken00bell-r2.d80e451883f7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/seven-words-bellarmine-ia-sevenwordsspoken00bell-r2.d80e451883f7.epub",
+    "upload": {
+     "at": "2026-12-23",
+     "batch": "batch-1",
+     "bytes": 411396,
+     "sha256": "d80e451883f7494b0f8d3b9c5ad57cc8b71a9cc2b091ee707a88f44ce1f0aea9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 414,
+  "batch": "batch-1"
+ },
+ "seq": 414
+}

@@ -163,23 +163,29 @@ PAGE_ART = {
              'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
  'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
              'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
- 'rites': ('dore-paradiso-27', 'Paradiso, Canto XXVII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200320%29.jpg', 779, 981,
-             'Engraving: rays of light fall through a host of angels gathered above the clouds.'),
+ 'rites': ('rites-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1000, 768,
+             'Painting: a priest raises the chalice at an altar beneath a tall wooden cross on a Brazilian shore, with Portuguese soldiers and monks kneeling and the native people of the coast looking on among the trees.'),
+ 'rites-compare': ('rites-carreno', 'The Foundation of the Trinitarian Order', 'https://commons.wikimedia.org/wiki/File:La_Fondation_de_l%27ordre_des_Trinitaires_-_Juan_Carre%C3%B1o_de_Miranda_;_Francisco_Rizi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1964_36.jpg', 1000, 697,
+             'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
  'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
              'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
+PAINTED_ART={'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
 PAINTED_SIZES={'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
-PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
 PAINTED_CREDIT['work-confessions']=('<cite>Saint Augustine</cite>, Philippe de Champaigne, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via '
  '<a href="https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint John</cite>, Sebastiano Ricci, about 1710. Private collection. Public domain; lightly cleaned. '
  'Scan from the Web Gallery of Art, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['rites']=('<cite>The First Mass in Brazil</cite>, Victor Meirelles, 1859 to 1861. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain. '
+ 'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
+PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order</cite>, Juan Carre\u00f1o de Miranda and Francisco Rizi, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain. '
+ 'Photograph via Wikimedia Commons.')
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
@@ -192,7 +198,9 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
+PAINTED_SHORT={'rites':'The First Mass in Brazil: Victor Meirelles painted it in Paris, 1859 to 1861, from Pero Vaz de Caminha\u2019s letter to the king of Portugal. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain.',
+ 'rites-compare':'Juan Carre\u00f1o de Miranda and Francisco Rizi, The Foundation of the Trinitarian Order, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain.',
+'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
  'saints':'Giovanni Baglione, The Ecstasy of Saint Francis, 1601. The Art Institute of Chicago (2002.378). CC0.',
  'reading':'Caravaggio, The Inspiration of Saint Matthew, about 1602. San Luigi dei Francesi, Rome. Public domain. Photograph via Wikimedia Commons.',
  'councils':'Orazio Borgianni, Christ among the Doctors, about 1609. Rijksmuseum, Amsterdam (SK-C-1709). Public Domain Mark.',

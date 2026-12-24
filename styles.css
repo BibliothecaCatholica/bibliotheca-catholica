@@ -2613,6 +2613,22 @@ main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static
   main .page-head.has-art:not(:has(.page-art.painted)) h1{font-size:clamp(36px,10vw,48px)}
 }
 
+/* ---------- Rites & Liturgy: the painted bands keep the title at the upper right, clear of the altar and the faces; the line under the title sits below the painting ---------- */
+.rites-page>.lede{max-width:40rem;margin:28px auto 12px;padding:0 var(--pad);font-style:italic}
+.rites-page .rites-compare-link{margin:0 auto 24px;padding:0 var(--pad);max-width:40rem}
+.rites-page .page-art img[src*="rites-meirelles"]{--op:50% 12%}
+.rites-page .page-art img[src*="rites-carreno"]{--op:50% 50%}
+@media(min-width:901px){
+  .rites-page .page-head.has-art:has(.page-art.wide){justify-content:flex-start;align-items:flex-end;text-align:right;padding:calc(var(--hdr) + 36px) var(--pad) 0 var(--pad)}
+  .rites-page .page-head.has-art:has(.page-art.wide)>:not(.page-art){max-width:min(760px,70vw)}
+}
+.rites-page .rites-compare{table-layout:fixed;width:100%}
+.rites-page .rites-compare th:first-child{width:7.5rem}
+.rites-page .rites-compare td{font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:900px){.rites-page .rites-compare{table-layout:auto}}
+.rites-page .rites-cite{display:block;margin-top:6px;font:italic 13px/1.4 var(--serif);color:var(--ink2)}
+
+@media(max-width:900px){.rites-page .page-head .art-credit{padding:0 var(--pad) 16px}}
 /* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
 .home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
 main .page-art.painted img[src*=reading-room-preti]{--op:50% 4%;--opm:50% 12%}
@@ -2690,6 +2706,38 @@ main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-dec
 main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}
 
+/* ---------- Rites: credit below the painting, one moment at a time, books first ---------- */
+.rites-page .rites-credit{margin:0;padding:12px var(--pad) 0;font:italic 14px/1.5 var(--serif);color:var(--ink2);max-width:60rem}
+.rites-page .rites-credit a{color:var(--rubric)}
+.rites-page .page-head .art-credit{display:none}
+.rites-page .rites-books,.rites-page .rites-fold,.rites-page .rc{max-width:1180px;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rites-books h2{margin:0 0 10px}
+.rites-page .rites-books>p{max-width:42rem;font-size:18px;line-height:1.6}
+.rites-page .rites-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:16px;margin-top:20px}
+.rites-page .rites-card{display:block;border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;color:inherit;background:var(--bg2,transparent)}
+.rites-page .rites-card:hover{border-color:var(--rubric)}
+.rites-page .rites-card h3{margin:0 0 8px;font-size:21px}
+.rites-page .rites-card p{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+.rites-page .rites-fold>summary{cursor:pointer;font:600 22px var(--serif);padding:14px 0;border-top:1px solid var(--line)}
+.rites-page .rc-radio{position:absolute;opacity:0;pointer-events:none}
+.rites-page .rc-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.rites-page .rc-tab{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:12px 20px;font:600 17px var(--serif);min-height:44px;display:inline-flex;align-items:center}
+.rites-page .rc-panel{display:none}
+.rites-page #rc-creed:checked~.rc-tabs [data-for=rc-creed],.rites-page #rc-our-father:checked~.rc-tabs [data-for=rc-our-father],.rites-page #rc-institution:checked~.rc-tabs [data-for=rc-institution]{background:var(--rubric);color:#fff;border-color:var(--rubric)}
+.rites-page #rc-creed:checked~[data-panel=rc-creed],.rites-page #rc-our-father:checked~[data-panel=rc-our-father],.rites-page #rc-institution:checked~[data-panel=rc-institution]{display:block}
+.rites-page .rc-radio:focus-visible~.rc-tabs .rc-tab{outline:2px solid var(--rubric);outline-offset:2px}
+.rites-page .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:20px}
+.rites-page .rc-card{border-top:2px solid var(--rubric);padding:14px 0 0}
+.rites-page .rc-card h3{margin:0 0 10px;font-size:20px}
+.rites-page .rc-card p{font:19px/1.65 var(--serif);margin:0 0 12px}
+.rites-page .rc-part{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.rites-page .rc-card .rites-cite{font:italic 14px/1.4 var(--serif)}
+.rites-page .rc-note{max-width:44rem;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rc~h2,.rites-page .rc~.rites-sources{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+@media(max-width:900px){.rites-page .rc-grid{grid-template-columns:1fr}.rites-page .rc-card p{font-size:18px}}
+@media(max-width:900px){
+  main .rites-page .page-head.has-art:has(.page-art.painted) h1{padding-bottom:.18em;line-height:1.15;overflow:visible}
+}
 /* phone: a breadcrumb or back link above a painted band sits in a flat oxblood strip under the header, never over the painting */
 @media(max-width:900px){
   main:has(.page-art.painted) :is(.crumbs,.backlink){position:static;display:block;margin:0 calc(-1*(100vw - 100%)/2);padding:calc(var(--hdr) + 6px) calc((100vw - 100%)/2 + 24px) 14px;background:var(--ox);text-shadow:none;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
@@ -2721,3 +2769,11 @@ main:has(.v2-hero:not(.light)){padding-top:0}
 .v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}
 .v2-art.below{top:var(--hdr,78px);border-top:1px solid #c9a24d}
 @media(max-width:900px){.v2-art.below{top:auto;margin-top:var(--hdr,66px);border-top:1px solid #c9a24d}}
+/* Rites: on desktop the breadcrumb sits under the painting with its credit; on phone the shared strip above the painting is used */
+@media(min-width:901px){
+  main:has(.page-art.painted) .rites-page .rites-crumbs-m{display:none}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d{position:static;display:block;max-width:60rem;margin:6px 0 0;padding:0 var(--pad);margin-left:max(0px,calc((100% - 1180px)/2 + 0px));left:auto;top:auto;color:var(--ink2);text-shadow:none;font:14.5px/1.4 var(--serif)}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d a{color:var(--rubric);border-bottom:1px solid currentColor}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
+}
+@media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}

@@ -4,6 +4,7 @@ Data: data/saint-prayers.json. Only entries with status "live" are shown; "hold"
 Every prayer is copied exactly from a named printing; the label says how sure we are the saint wrote it.
 """
 import html, json
+import site_copy
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,9 +71,9 @@ def index_page(cards):
     nav = ' \u00b7 '.join('<a href="#g-' + str(i) + '">' + E(g) + '</a>' for i, g in enumerate(groups))
     sec = ''.join('<section class="sp-group" id="g-' + str(i) + '"><h2>' + E(g) + '</h2>' + ''.join(_item(p, cards) for p in ps if p['group'] == g) + '</section>'
                   for i, g in enumerate(groups))
-    hero_imgs = ''.join('<img src="/assets/prayer-cards/' + E(i) + '.webp" width="900" height="1260" alt="" decoding="async">' for i in ('aquinas-before-mass', 'aquinas-after-mass') if i in cards)
-    return ('<div class="sp-hero"><div class="sp-hero-cards">' + hero_imgs + '</div><div class="sp-hero-t"><div class="eyebrow">Pray</div><h1>Prayers of the saints</h1>'
+    head = site_copy.with_art('prayers-of-the-saints', '<div class="page-head"><div class="eyebrow">Pray</div><h1>Prayers of the saints</h1>'
             '<p class="lede">Prayers by the saints, or handed down under their names, gathered by the moment you need them. Each is copied exactly from a named printing, '
-            'and each says plainly how sure we are that the saint wrote it.</p><p><a class="sp-go" href="#g-0">Begin with the prayers for Mass</a></p></div></div>'
+            'and each says plainly how sure we are that the saint wrote it.</p><p><a class="btn" href="#g-0">Begin with the prayers for Mass</a></p></div>')
+    return (head +
             '<p class="sp-nav">' + nav + '</p>' + sec + NOT_THEIRS
             + '<p class="pc-small"><a href="/prayer-cards/">Pray with the saints: printable prayer cards</a> \u00b7 <a href="/prayers/">Common prayers and devotions</a></p>')

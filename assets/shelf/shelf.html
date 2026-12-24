@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script>window.BC_PROD=(function(h){return h==='bibliothecacatholica.com'||h==='www.bibliothecacatholica.com'})((location.hostname||'').toLowerCase());if(window.BC_PROD){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-HFG445Y1LT';document.head.appendChild(g)}else{var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(window.BC_PROD)gtag('config', 'G-HFG445Y1LT', {'send_page_view': false});
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>My Shelf (prototype) · Bibliotheca Catholica</title>
@@ -96,7 +104,7 @@ body.is-plain .plain{display:block}
 <ul class="tiles" id="tiles"></ul>
 <p class="more"><button id="to3d" type="button">View as a 3D shelf</button></p>
 </section>
-</main>
+<script>if(window.BC_PROD)gtag('event','page_view');</script></main>
 <noscript><style>.plain{display:block}</style></noscript>
 <script type="module" src="/assets/shelf/shelf.js"></script>
 </body>

@@ -556,23 +556,23 @@ EDITIONS = {
     # Our own machine-assisted translation (docs/PROJECT-RULES.md, rule 13): the hosted English edition is the translation and
     # the "Latin" side is the hosted original itself, block for block.
     'cc-pl24-1845-isaiah-prologue-en': {
-        'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue',
+        'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue', 'lang': 'la',
         'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
     },
     'ia-lavieintellectue00sert-ne-r3-en': {
-        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r3',
+        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r3', 'lang': 'fr',
         'la_label': 'Éditions de la Revue des Jeunes, Paris, 1921',
     },
     'ia-regoledellavitam00cheruoft-ne-en': {
-        'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne',
+        'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne', 'lang': 'it',
         'la_label': 'Fava e Garagnani, Bologna, 1888',
     },
     'ia-viedesaintraymon0000cons-ne-en': {
-        'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne',
+        'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne', 'lang': 'fr',
         'la_label': 'Gaume et Cie, Paris, 1888',
     },
     'ia-lebienheureuxray00corm-ne-en': {
-        'kind': 'translation', 'work': 'le-bienheureux-raymond-de-capoue', 'original': 'ia-lebienheureuxray00corm-ne',
+        'kind': 'translation', 'work': 'le-bienheureux-raymond-de-capoue', 'original': 'ia-lebienheureuxray00corm-ne', 'lang': 'fr',
         'la_label': 'Imprimerie Vaticane, Rome, 1899',
     },
 }
@@ -1443,7 +1443,7 @@ def run(check):
         out = {
             'v': 2, 'edition': eid, 'work': cfg['work'], 'kind': cfg['kind'], 'sha256': sha(en_raw),
             'latin': dict({'path': '/data/parallel/texts/%s-la.txt' % eid, 'sha256': sha(txt_b), 'label': cfg['la_label'],
-                           'lang': 'la', 'source': rec['source'], 'rights': rec['rights'], 'rightsBasis': rec['rightsBasis'],
+                           'lang': cfg.get('lang', 'la'), 'source': rec['source'], 'rights': rec['rights'], 'rightsBasis': rec['rightsBasis'],
                            'record': '/data/parallel/sources/%s.json' % rec['id']}, **left),
             'pairs': groups,
         }

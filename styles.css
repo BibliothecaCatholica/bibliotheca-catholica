@@ -959,10 +959,21 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
 @media(min-width:1100px){.reader-shell .source-headings {display:none}}
 @media(max-width:480px){#reader-find button {flex:1 1 100%}}
 
-/* Parallel text: the Latin verse follows its English block (tools/parallel_text.py); side by side where there is room. */
-.rt-latin{display:flex;align-items:center;gap:8px}
-.reading-text .la-line{color:var(--muted,inherit);margin-top:-.4em;font-feature-settings:"locl" 0;font-language-override:normal}
+/* Parallel text (tools/parallel_text.py) and the Reading | Academic switch (scripts/library.js). Reading is the English alone. Academic sets the
+   original on the left page and the English on the right, passage by passage; on a phone each original passage sits just above its English. */
+.rt-view-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:10px 0 8px}
+.rt-view{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:6px;background:var(--card);font:600 14px var(--sans)}
+.rt-view-btn{font:inherit;min-height:40px;padding:8px 16px;border:0;border-radius:4px;background:none;color:var(--muted);cursor:pointer}
+.rt-view-btn[aria-pressed=true]{background:var(--rubric);color:var(--on-rubric)}
+.rt-view-btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.rt-view-hint{margin:0;color:var(--muted)}
+.rt-cols{display:none}
+.reading-text .la-line{color:var(--muted,inherit);font-feature-settings:"locl" 0;font-language-override:normal}
+.reading-text:not(.academic) .la-line{margin-top:-.4em}
+.reading-text.academic .la-line{margin:0 0 .6em;font-size:.84em;line-height:1.6;padding-left:.8em;border-left:2px solid var(--gold2)}
 .reading-text .la-line .la-head{display:block;font-size:.78em;letter-spacing:.04em;font-style:italic;margin:.9em 0 .25em}.reading-text .la-line .la-head:first-child{margin-top:0}.reading-text .la-line .la-sec{display:block;white-space:pre-line}.reading-text .la-line .la-sec+.la-sec{margin-top:.6em}
+.reading-text.academic>.la-line:not(.acad-open)::first-letter{float:none!important;font:inherit!important;color:inherit!important;padding:0!important;text-shadow:none!important}
+.reading-text.academic .acad-open::first-letter{float:left;font:700 4.1em/.82 var(--display);color:var(--rubric);padding:.06em .1em 0 0}
 @media (min-width:60em){
  .reading-text.parallel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2.5em}
  .reading-text.parallel>*{grid-column:1/-1}
@@ -972,7 +983,19 @@ kbd{font:600 13px ui-monospace,Menlo,monospace;padding:2px 7px;border:1px solid 
  .reading-text.parallel.cols-4{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:1.2em}
  .reading-text.parallel>.la-line[data-col="3"]{grid-column:3}
  .reading-text.parallel>.la-line[data-col="4"]{grid-column:4}
+ /* Academic: an open book. The original is the left page, the English the right; the gutter is shaded and ruled. */
+ .reading-text.parallel.academic{max-width:min(100%,64rem);column-gap:0;position:relative;padding:1.2em 0 1em;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow)}
+ .reading-text.academic::before{content:"";position:absolute;inset:0 calc(50% - 35px);background:linear-gradient(90deg,transparent,rgba(60,40,10,.09) 46%,rgba(60,40,10,.15) 50%,rgba(60,40,10,.09) 54%,transparent);pointer-events:none}
+ [data-theme=dark] .reading-text.academic::before{background:linear-gradient(90deg,transparent,rgba(0,0,0,.28) 50%,transparent)}
+ .reading-text.academic>*{grid-column:1/-1;padding-inline:2.2em}
+ .reading-text.academic>.rt-cols{display:grid;grid-template-columns:1fr 1fr;padding:0;margin:0 0 .6em;font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink)}
+ .reading-text.academic>.rt-cols span{padding-inline:2.2em .4em}.reading-text.academic>.rt-cols span+span{padding-inline:2.2em .4em}
+ .reading-text.academic>.la-line{grid-column:1;align-self:start;margin:0 0 1em;padding-right:2.2em;padding-left:calc(2.2em + .8em);border-left:0;font-size:inherit;line-height:inherit;color:var(--ink);position:relative}
+ .reading-text.academic>.la-line::before{content:"";position:absolute;left:2.2em;top:.3em;bottom:.3em;width:2px;background:var(--gold2)}
+ .reading-text.academic>.la-has,.reading-text.academic>.la-title{grid-column:2;padding-left:2.2em;padding-right:2.2em;border-left:1px solid var(--line)}
+ .reading-text.academic .la-has,.reading-text.academic .la-line{hyphens:auto}
 }
+@media (max-width:59.99em){.reading-text.academic .la-has{margin-bottom:1.1em}}
 /* Paragraph links and citations (scripts/cite.js). The control holds no text, so a paragraph's textContent is unchanged. */
 .reading-text p:target{background:color-mix(in srgb,var(--hl-yellow) 55%,transparent);border-radius:4px;box-shadow:0 0 0 .3em color-mix(in srgb,var(--hl-yellow) 55%,transparent)}
 .reading-text .pmark{display:inline-block;vertical-align:baseline;min-width:24px;min-height:24px;margin-inline-start:.3em;padding:0 .2em;border:0;border-radius:4px;background:none;color:var(--muted);font:400 .85em/24px var(--sans);text-indent:0;cursor:pointer;opacity:0;transition:opacity .15s}

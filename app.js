@@ -9,7 +9,7 @@ var AID={};A.forEach(function(a){AID[a.id]=a});
 var SECTIONS={scripture:{t:'Sacred Scripture',e:'Verbum Dei',d:'Bibles in English, Latin, and the original languages; commentaries ancient and modern; daily readings.',g:'✠'},
  magisterium:{t:'Magisterium',e:'Documents of the Church',d:'Catechisms, ecumenical councils, papal encyclicals, canon law, and doctrinal documents, straight from the source.',g:'☩'},
  resources:{t:'Resources',e:'Subsidia',d:'Almost everything is on our own shelves. These are the few places we send you for what we do not keep: the day\u2019s readings, a parish near you, and the official texts of the Church.',g:'R'},
- prayers:{t:'Prayers & Devotions',e:'Ora et labora',d:'The common prayers of the Church, the Rosary, daily readings, the saint of the day, prayer apps, and parish finders.',g:'✝'}};
+ prayers:{t:'Prayers & Devotions',e:'Ora et labora',d:'The common prayers of the Church, the Rosary, the saint of the day, and prayers of the saints.',g:'✝'}};
 var PR=window.PRAYERS||null;
 var TAGL={father:'Church Father',doctor:'Doctor of the Church',saint:'Saint',pope:'Pope',martyr:'Martyr',bishop:'Bishop',cardinal:'Cardinal',theologian:'Theologian',philosopher:'Philosopher',mystic:'Mystic',apologist:'Apologist',novelist:'Novelist',poet:'Poet',historian:'Historian',spiritual:'Spiritual writer',monastic:'Monastic',scripture:'Scripture scholar',convert:'Convert',founder:'Founder',preacher:'Preacher',liturgist:'Liturgist',scientist:'Scientist',journalist:'Journalist',canonist:'Canonist',catechist:'Catechist'};
 var TAGF=['doctor','father','saint','pope','martyr','theologian','philosopher','mystic','spiritual','apologist','scripture','historian','novelist','poet','monastic','convert','founder','liturgist','scientist'];

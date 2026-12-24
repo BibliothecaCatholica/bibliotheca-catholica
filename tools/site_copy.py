@@ -162,13 +162,13 @@ PAGE_ART = {
              'Engraving: rays of light fall through a host of angels gathered above the clouds.'),
  'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
              'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
- 'resources': ('resources-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1400, 876,
-             'Painting: a priest raises the host before a tall wooden cross on a hilltop altar, with kneeling sailors and monks around him under palms, in the first Mass said in Brazil.'),
+ 'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
+             'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
 PAINTED_ART={'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
-PAINTED_SIZES={'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PAINTED_SIZES={'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
@@ -180,8 +180,8 @@ PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
- 'resources': '<cite>The First Mass in Brazil</cite>, Victor Meirelles, 1861. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain. '
-  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'resources': '<cite>The Adoration of the Magi</cite>, Sebastiano Ricci, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. '
+  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
   'CC0 (Open Access), via <a href="https://www.nga.gov/collection/art-object-page.46151.html" target="_blank" rel="noopener">the National Gallery of Art</a>.',
  'saints': '<cite>The Ecstasy of Saint Francis</cite>, Giovanni Baglione, 1601. The Art Institute of Chicago, Bequest of Suzette Morton Davidson (2002.378). '
@@ -191,7 +191,7 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'resources':'Victor Meirelles, The First Mass in Brazil, 1861. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain. Photograph via Wikimedia Commons.',
+PAINTED_SHORT={'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
  'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
  'saints':'Giovanni Baglione, The Ecstasy of Saint Francis, 1601. The Art Institute of Chicago (2002.378). CC0.',
  'reading':'Caravaggio, The Inspiration of Saint Matthew, about 1602. San Luigi dei Francesi, Rome. Public domain. Photograph via Wikimedia Commons.',

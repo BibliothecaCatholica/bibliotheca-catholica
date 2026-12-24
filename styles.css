@@ -2382,8 +2382,7 @@ main .sg-body .sg-where span,.sg-where span{display:block;margin:.2rem 0 0;font:
 @media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}
 .season-plate{position:relative;margin:var(--s-5,32px) 0;max-width:none}.season-plate img{display:block;width:100%;height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 38%;border-radius:4px;box-shadow:0 10px 30px rgba(40,10,15,.22)}.season-plate figcaption{margin-top:10px;font:italic 15px/1.4 var(--serif);color:var(--ink2)}.season-plate figcaption b{display:block;font-style:normal;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);font-size:18px}
 
-/* =====================================================================
-   One site (direction B, "full bleed, no wash"; owner's pick, December 24, 2026).
+/* ==============================================================   One site (direction B, "full bleed, no wash"; owner's pick, December 24, 2026).
    Paintings show true colour, contrast and edges: no tint, no blend mode, no colour overlay, no mask, no filter.
    Text sits beside a painting on flat oxblood, or over a wide painting with a small neutral shadow behind the words only.
    Two band layouts share one component: the PANEL (text left on flat oxblood, tall painting right, stacked on a phone) and the
@@ -2479,7 +2478,7 @@ main .page-head.has-art a:not(.btn){color:var(--illum)}
   .home-hero .hero-text{position:relative;z-index:1;max-width:calc(min(560px,46vw - var(--pad) - 24px) + var(--pad));transform:none}
   main .page-head.has-art:has(.page-art.painted:not(.wide))>:not(.page-art){position:relative;z-index:1;max-width:min(560px,calc(46vw - var(--pad) - 24px));transform:none}
   .home-hero .hero-text{margin:0;padding:calc(var(--hdr) + 12vh) 0 110px var(--pad)}
-  .home-hero .hero-orb,main .page-head.has-art:has(.page-art.painted:not(.wide)) .page-art.painted{position:absolute;top:0;right:0;bottom:0;left:auto;width:54%;margin:0;border:0;border-left:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:auto;line-height:0}
+  .home-hero .hero-orb,main .page-head.has-art:has(.page-art.painted:not(.wide)) .page-art.painted{position:absolute;top:var(--hdr);right:0;bottom:0;left:auto;width:54%;margin:0;border:0;border-left:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:auto;line-height:0}
   .home-hero .hero-orb img.hero-art,main .page-head.has-art .page-art.painted img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:cover;object-position:var(--op,50% 14%);filter:none;outline:0;border-radius:0}
   .hero-credit,main .page-head.has-art:has(.page-art.painted:not(.wide)) .art-credit{position:absolute;z-index:2;left:var(--pad);bottom:20px;max-width:min(520px,calc(46vw - var(--pad) - 24px));text-align:left}
   main .page-head.has-art:has(.page-art.painted:not(.wide)){min-height:var(--band-h);padding:calc(var(--hdr) + 12vh) 0 110px var(--pad);display:block}
@@ -2487,7 +2486,7 @@ main .page-head.has-art a:not(.btn){color:var(--illum)}
 @media(max-width:900px){
   .home-hero{padding:0}
   .home-hero .hero-inner{display:flex;flex-direction:column;max-width:none;padding:0}
-  .home-hero .hero-orb,main .page-head.has-art .page-art.painted{position:relative;order:-1;width:100%;margin:0;border:0;border-bottom:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:var(--par,1/1.08);line-height:0;left:auto;right:auto;top:auto;bottom:auto}
+  .home-hero .hero-orb,main .page-head.has-art .page-art.painted{position:relative;order:-1;width:100%;margin:var(--hdr) 0 0;border:0;border-bottom:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:var(--par,1/1.08);line-height:0;left:auto;right:auto;top:auto;bottom:auto}
   .home-hero .hero-orb img.hero-art,main .page-head.has-art .page-art.painted img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:cover;object-position:var(--opm,var(--op,50% 14%));filter:none;outline:0;border-radius:0}
   .home-hero .hero-text{padding:26px 24px 0;max-width:none;margin:0;transform:none;text-align:left}
   .hero-credit,main .page-head.has-art .art-credit{position:static;padding:22px 24px 22px;max-width:none;text-align:left;order:9}
@@ -2502,7 +2501,7 @@ main .page-head.has-art a:not(.btn){color:var(--illum)}
 /* ---------- WIDE layout: a landscape painting across the full width, text at the lower left with a small neutral shadow behind the words ---------- */
 @media(min-width:901px){
   main .page-head.has-art:has(.page-art.wide){display:flex;flex-direction:column;justify-content:flex-end;min-height:var(--band-h);padding:var(--hdr) 0 84px var(--pad)}
-  main .page-head.has-art:has(.page-art.wide) .page-art.wide{position:absolute;inset:0;width:auto;height:auto;margin:0;border:0;aspect-ratio:auto;overflow:hidden;line-height:0;box-shadow:none;transform:none}
+  main .page-head.has-art:has(.page-art.wide) .page-art.wide{position:absolute;inset:var(--hdr) 0 0 0;width:auto;height:auto;margin:0;border:0;aspect-ratio:auto;overflow:hidden;line-height:0;box-shadow:none;transform:none}
   main .page-head.has-art:has(.page-art.wide) .page-art.wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 34%);filter:none}
   main .page-head.has-art:has(.page-art.wide)>:not(.page-art){position:relative;z-index:1;max-width:min(600px,48vw);text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 22px rgba(0,0,0,.6)}
   main .page-head.has-art:has(.page-art.wide) .art-credit{position:absolute;right:var(--pad);bottom:20px;left:auto;max-width:260px;text-align:right;color:#f1e6d6;text-shadow:var(--shade)}
@@ -2589,7 +2588,7 @@ body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.ha
 html:not([data-theme=dark]) .guide-page .page-head .eyebrow{color:#7a5a14}
 @media(max-width:900px){body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1{font-size:clamp(34px,9.6vw,46px)}}
 main .page-art.painted img[src*=doctors-vouet]{--op:42% 50%;--opm:40% 50%}
-main .page-art.painted img[src*=saints-baglione]{--op:50% 24%;--opm:50% 20%}
+main .page-art.painted img[src*=saints-baglione]{--op:50% 0%;--opm:50% 0%}
 main .page-art.painted img[src*=reading-caravaggio]{--op:50% 34%;--opm:50% 30%}
 main .page-art.painted img[src*=councils-borgianni]{--op:50% 50%;--opm:48% 40%}
 
@@ -2605,3 +2604,13 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 .friends h2{margin:2px 0 6px;font-size:clamp(26px,3.4vw,36px);color:var(--v2-text,#faf6ec)}
 .friends p{margin:0 0 10px;max-width:42rem;color:var(--v2-muted,#e6d5c6);font-size:19px}
 .friends .btn{margin-top:4px}
+
+/* phone: a breadcrumb or back link above a painted band sits in a flat oxblood strip under the header, never over the painting */
+@media(max-width:900px){
+  main:has(.page-art.painted) :is(.crumbs,.backlink){position:static;display:block;margin:0 calc(-1*(100vw - 100%)/2);padding:calc(var(--hdr) + 6px) calc((100vw - 100%)/2 + 24px) 14px;background:var(--ox);text-shadow:none;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+  main:has(.page-art.painted) :is(.crumbs,.backlink)+.page-head .page-art.painted,main:has(.page-art.painted) :is(.crumbs,.backlink)+.page-head .hero-orb{margin-top:0}
+}
+/* desktop: the breadcrumb stays inside the oxblood text panel, never across the painting */
+@media(min-width:901px){
+  main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
+}

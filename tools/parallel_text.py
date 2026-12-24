@@ -555,7 +555,7 @@ EDITIONS = {
     },
     # Our own machine-assisted translation (docs/PROJECT-RULES.md, rule 13): the hosted English edition is the translation and
     # the "Latin" side is the hosted original itself, block for block.
-    'cc-pl24-1845-isaiah-prologue-en': {
+    'cc-pl24-1845-isaiah-prologue-en-r2': {
         'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue',
         'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
     },

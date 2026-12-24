@@ -437,7 +437,7 @@ class CurDeusHomo(unittest.TestCase):
 
 class OwnTranslation(unittest.TestCase):
     """A machine-assisted translation of ours beside its hosted original (docs/PROJECT-RULES.md, rule 13)."""
-    EID, OID = 'cc-pl24-1845-isaiah-prologue-en', 'cc-pl24-1845-isaiah-prologue'
+    EID, OID = 'cc-pl24-1845-isaiah-prologue-en-r2', 'cc-pl24-1845-isaiah-prologue'
 
     def setUp(self):
         import translation_checks

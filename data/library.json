@@ -7349,8 +7349,36 @@
      "sha256": "b3376e7f0efab33ba56bac20d06b8493305de71df393dbb268d7d5de5d0dfd19"
     },
     {
-     "id": "cc-pl24-1845-isaiah-prologue-en",
+     "id": "cc-pl24-1845-isaiah-prologue-en-r2",
      "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Migne, Patrologia Latina, volume 24 (Paris, 1845)",
+     "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en-r2",
+     "language": "English",
+     "contributors": [
+      {
+       "role": "Translator",
+       "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2, with a second pass by a separate Fable 5.2 reader)"
+      }
+     ],
+     "translationYear": 2026,
+     "checked": "2026-12-24",
+     "access": "full-text",
+     "rightsBasis": "open-license",
+     "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as cc-pl24-1845-isaiah-prologue (Migne, 1845, public domain in the USA by date).",
+     "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+     "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin text, one English paragraph for each Latin paragraph; it was checked by script for paragraph count, numerals, names, and length, and read back against the Latin, but no person has reviewed it. The Latin is shown beside it in the reader. Citations are kept as Migne prints them. Corrected edition of cc-pl24-1845-isaiah-prologue-en (December 24, 2026): a second pass against the Latin changed 4 of 8 paragraphs (an added clause removed, a misattached relative clause, a number slip).",
+     "sourceTitle": "Prologue to the Commentary on Isaiah, English translation by Bibliotheca Catholica (2026)",
+     "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2, with a second pass by a separate Fable 5.2 reader), from Migne, Patrologia Latina, volume 24 (Paris, 1845), columns 17-22",
+     "translation": {
+      "of": "cc-pl24-1845-isaiah-prologue",
+      "model": "Claude Fable 5.2",
+      "humanReviewed": false
+     },
+     "text": "data/texts/cc-pl24-1845-isaiah-prologue-en-r2.txt",
+     "sha256": "c7ae8c1ea7a3b5619d72487132d5c5e9261b6d7c530af5555c8868dd76040b81"
+    },
+    {
+     "id": "cc-pl24-1845-isaiah-prologue-en",
+     "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Migne, Patrologia Latina, volume 24 (Paris, 1845) (retired; replaced by the corrected read)",
      "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en",
      "language": "English",
      "contributors": [
@@ -7374,7 +7402,12 @@
       "humanReviewed": false
      },
      "text": "data/texts/cc-pl24-1845-isaiah-prologue-en.txt",
-     "sha256": "c19adbc6d61d3f0795728672896c564f9a9c76cd49fbd498ada7b2a46febb49d"
+     "sha256": "c19adbc6d61d3f0795728672896c564f9a9c76cd49fbd498ada7b2a46febb49d",
+     "retired": {
+      "date": "2026-12-24",
+      "replacedBy": "cc-pl24-1845-isaiah-prologue-en-r2",
+      "reason": "Replaced by a corrected edition: 4 of 8 paragraphs corrected by a second pass. Kept so that earlier links still open it."
+     }
     }
    ]
   },

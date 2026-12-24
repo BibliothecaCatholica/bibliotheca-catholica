@@ -112,7 +112,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-68682-r2 | Charles Dickens: A Critical Study | 98% | map | yes | yes | yes |
 | pg-15992-r2 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
 | cc-pl24-1845-isaiah-prologue | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
-| cc-pl24-1845-isaiah-prologue-en | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
+| cc-pl24-1845-isaiah-prologue-en-r2 | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
 | ia-disciplinarycouncils | Disciplinary Decrees of the General Councils | 0% | map | yes | yes | yes |
 | ia-disciplinarycouncils-full | Disciplinary Decrees of the General Councils, with History and Commentary | 0% | map | yes | yes | yes |

@@ -549,6 +549,22 @@ EDITIONS = {
                  "and the page numbers. The printing's chapter headings run CAPUT I. to CAPUT XV.; the English translation has the first "
                  "eleven chapters. About one word in a hundred is still misread or not yet checked against the page, mostly in the "
                  "Scripture references; these will be corrected in a later edition. Public domain.")},
+    'ia-disciplinarycouncils': {
+        'kind': 'canons', 'work': 'disciplinary-decrees-of-the-general-councils',
+        'source': 'sources/bc-schroeder-canones-la.txt.gz', 'firstCouncil': 8,
+        'la_label': 'Schroeder, Disciplinary Decrees of the General Councils, "Canones Conciliorum" (Herder, 1937)',
+        'councils': [{'n': 8, 'ratio': (1.0, 12.0)}],
+        'latinTitle': 'CANONES CONCILIORUM',
+        'markTitle': 'CANONES CONCILIORUM',
+        'note': ("Latin originals of the canons of the Eighth General Council (Constantinople IV), "
+                 "a Bibliotheca Catholica edition transcribed from the \"Canones Conciliorum\" printed at the back of Schroeder's "
+                 "Disciplinary Decrees of the General Councils (Herder, 1937), from the scan at %s. The text was read from the page "
+                 "images by three character-recognition engines, and doubtful words were settled on the page image; the record of that "
+                 "work, with its known faults, is data/parallel/sources/%s.json. Left out of this reading text: the footnotes, the "
+                 "page numbers and running heads, and the references to the Corpus Iuris Canonici that close many canons. The English "
+                 "of the Eighth Council is a summary of each canon, so its Latin is longer. Every word the Latin lists did not know was "
+                 "checked against the page image; a few misprints of the printing are kept as printed and named in the record. "
+                 "Public domain.")},
     'pg-3296': {
         'kind': 'section', 'work': 'confessions', 'source': 'sources/bc-augustine-confessions-la.txt.gz', 'own': True,
         'la_label': 'Du Bois and Pusey, Oxford, 1838',
@@ -1269,18 +1285,19 @@ def parse_chapters(raw_text, heading=LA_CHAPTER):
     return out
 
 
-def pair_chapters(en_chapters, la_chapters, elen, llen):
+def pair_chapters(en_chapters, la_chapters, elen, llen, ratios=None):
     """Chapter n pairs with chapter n; inside, blocks are aligned by length. (shown, review) groups of [english, latin]
     indexes into the texts; en_chapters / la_chapters hold those indexes, elen / llen their lengths."""
     shown, review = [], []
-    for E, L in zip(en_chapters, la_chapters):
+    for ci, (E, L) in enumerate(zip(en_chapters, la_chapters)):
+        lo, hi = ratios[ci] if ratios else CHAPTER_RATIO
         for ea, lab in align([elen(i) for i in E], [llen(i) for i in L]):
             g = [[E[x] for x in ea], [L[y] for y in lab]]
             if not g[0] or not g[1]:
                 review.append(g + [None])
                 continue
             r = round(sum(llen(y) for y in g[1]) / sum(elen(x) for x in g[0]), 3)
-            (shown if CHAPTER_RATIO[0] <= r <= CHAPTER_RATIO[1] else review).append(g if CHAPTER_RATIO[0] <= r <= CHAPTER_RATIO[1] else g + [r])
+            (shown if lo <= r <= hi else review).append(g if lo <= r <= hi else g + [r])
     return shown, review
 
 
@@ -1412,8 +1429,122 @@ def build_chapters(eid, cfg, en_raw):
     return txt, rec, shown, review, None, left
 
 
+# ---------------------------------------------------------------- canons (Schroeder, councils 8 to 18)
+
+COUNCIL_HEAD = re.compile(r'CANONES CONCILI')
+CANON_RATIO = (0.5, 2.0)  # canon n is beside canon n, so only a grossly mismatched pair is held for review
+EN_COUNCIL = re.compile(r'THE [A-Z]+ GENERAL COUNCIL \(')
+CANON_NUM = re.compile(r'(?:Can\.?\s+)?(\d+)\.\s')
+
+
+def parse_canons(text, order):
+    """Our transcription of the canons: council headings (CANONES CONCILI...), then numbered canons. A series that starts
+    again at 1 (Lyons I) opens with its own printed heading line. Returns [(heading lines, [(series heading or None, [canon text])])]."""
+    lines = [l.strip() for l in LEAF.sub('\n', text).split('\n') if l.strip()]
+    councils = []
+    for l in lines:
+        if COUNCIL_HEAD.match(l):
+            councils.append(([l], [[None, []]]))
+            continue
+        heads, series = councils[-1]
+        if re.fullmatch(r'SERIES SECUNDA', l):  # the printed heading of a series that starts again at 1
+            series.append([None, []])
+            continue
+        cur = series[-1][1]
+        if not cur and not CANON_NUM.match(l):
+            heads.append(l)  # the rest of the council's printed title
+            continue
+        m = CANON_NUM.match(l)
+        if m and int(m.group(1)) == len(cur) + 1:
+            cur.append(CANON_NUM.sub('', l, count=1))
+        elif m and int(m.group(1)) == 1 and len(cur) > 1:
+            series.append([None, [CANON_NUM.sub('', l, count=1)]])
+        elif cur:
+            cur[-1] += ' ' + l
+        else:
+            heads.append(l)
+    return councils
+
+
+def build_canons(eid, cfg, en_raw):
+    src = gzip.decompress((PAR / cfg['source']).read_bytes())
+    rec = json.loads((PAR / cfg['source'].replace('.txt.gz', '.json')).read_text())
+    if rec['sha256'] != sha(src):
+        raise SystemExit('%s: pinned original does not match its record' % eid)
+    own_latin(rec, src)
+    la = parse_canons(src.decode('utf-8'), cfg['councils'])
+    if len(la) != len(cfg['councils']):
+        raise SystemExit('%s: %d councils in the Latin, %d expected' % (eid, len(la), len(cfg['councils'])))
+    eb = blocks(en_raw.decode('utf-8-sig'))
+    eh = [i for i, b in enumerate(eb) if EN_COUNCIL.search(b)]
+    stop = next(i for i, b in enumerate(eb) if b.startswith('*** END'))
+    lines = [cfg['latinTitle'], '', cfg['note'] % (rec['source'], rec['id']), '', '*** START OF THE HOSTED TEXT: %s ***' % cfg['markTitle'], '']
+    marks = []
+    for (heads, series), c in zip(la, cfg['councils']):
+        lines += ['\n'.join(heads), '']
+        ser = []
+        for k, (title, cans) in enumerate(series):
+            if k:
+                lines += [c['seriesHeading'], '']
+            idx = []
+            for n, t in enumerate(cans, 1):
+                lines += ['%d. %s' % (n, t), '']
+                idx.append(t)
+            ser.append(idx)
+        marks.append(ser)
+    lines += ['*** END OF THE HOSTED TEXT: %s ***' % cfg['markTitle'], '']
+    txt = '\n'.join(lines)
+    lb = blocks(txt)
+    cursor = lb.index('*** START OF THE HOSTED TEXT: %s ***' % cfg['markTitle']) + 1
+    L = []  # per council, per series, per canon: the Latin block index
+    for (heads, series), c in zip(la, cfg['councils']):
+        cursor = next(i for i in range(cursor, len(lb)) if lb[i] == '\n'.join(heads)) + 1
+        sl = []
+        for k, (title, cans) in enumerate(series):
+            if k:
+                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == c['seriesHeading']) + 1
+            idx = []
+            for n, t in enumerate(cans, 1):
+                cursor = next(i for i in range(cursor, len(lb)) if lb[i] == '%d. %s' % (n, t))
+                idx.append(cursor)
+                cursor += 1
+            sl.append(idx)
+        L.append(sl)
+    en_chapters, la_chapters, head_out, ratios = [], [], {}, []
+    for ci, c in enumerate(cfg['councils']):
+        a = eh[c['n'] - cfg['firstCouncil']]
+        z = eh[c['n'] - cfg['firstCouncil'] + 1] if c['n'] - cfg['firstCouncil'] + 1 < len(eh) else stop
+        ecan = []
+        for i in range(a + 1, z):
+            if re.fullmatch(r'CANON \d+', eb[i]):
+                ecan.append([])
+            elif re.fullmatch(r'SECOND SERIES', eb[i]):
+                ecan.append(None)  # a new series starts
+            elif ecan and ecan[-1] is not None:
+                ecan[-1].append(i)
+        series_en, curr = [], []
+        for x in ecan:
+            if x is None:
+                series_en.append(curr)
+                curr = []
+            else:
+                curr.append(x)
+        series_en.append(curr)
+        if len(series_en) != len(L[ci]):
+            raise SystemExit('%s: council %d has %d series in English, %d in Latin' % (eid, c['n'], len(series_en), len(L[ci])))
+        for se, sl in zip(series_en, L[ci]):
+            for k in range(max(len(se), len(sl))):
+                en_chapters.append(se[k] if k < len(se) else [])
+                la_chapters.append([sl[k]] if k < len(sl) else [])
+                ratios.append(c.get('ratio', CANON_RATIO))
+    shown, review = pair_chapters([e for e in en_chapters], la_chapters, lambda i: len(re.sub(r'\s+', ' ', eb[i])), lambda i: len(lb[i]), ratios)
+    left = {'councils': len(la), 'canonsPaired': sum(1 for e, l in zip(en_chapters, la_chapters) if e and l),
+            'groupsShown': len(shown), 'groupsForReview': len(review), 'readGate': rec['readGate']['readRate'], 'heads': head_out}
+    return txt, rec, shown, review, None, left
+
+
 BUILDERS = {'verse': build_verse, 'section': build_section, 'units': build_units, 'dialogue': build_dialogue,
-            'translation': build_translation, 'chapters': build_chapters}
+            'translation': build_translation, 'chapters': build_chapters, 'canons': build_canons}
 
 
 def check_groups(eid, en_raw, txt, groups, review):

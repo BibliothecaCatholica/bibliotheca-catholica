@@ -156,7 +156,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184-r2'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706-r2'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
-                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
+                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ia-onchristiandoctr00augu-cd-ne'), ('baring-c', 'pga-0500731'),
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   # Chapter maps batch 17 (December 19, 2026)
@@ -223,8 +223,6 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r2'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
-                  # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
-                  ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
                   ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r2'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.

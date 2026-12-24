@@ -51,8 +51,41 @@
       "added": "2026-11-09",
       "editions": [
         {
+          "id": "ia-onchristiandoctr00augu-cd-ne",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873), read from the page images",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Shaw, J. F. (Rev. Professor J. F. Shaw, of Londonderry)"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Shaw translation 1873; the scanned printing is of 1873. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian Doctrine",
+          "text": "data/texts/ia-onchristiandoctr00augu-cd-ne.txt",
+          "sha256": "46fe030c23007a207114d8db965b3f198720c3af341fae9983f3b88e4afeb58a",
+          "note": "Bibliotheca Catholica edition. J. F. Shaw's translation (Edinburgh: T. & T. Clark, 1873; Nicene and Post-Nicene Fathers, series I, volume II), the same translation as the CCEL copy this edition replaces. Transcribed by Bibliotheca Catholica from the Internet Archive scan, read from the page images, block by block: running heads and page numbers removed, footnotes kept apart as notes, headings kept, words rejoined across line breaks. 69,270 words, 99.96% of them known words or checked names; this automatic word check is not proofreading. A few small slips may remain, and the Greek words have not yet been checked on the page image. The Enchiridion that shares this scan is its own hosted edition. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)",
+          "translationYear": 1873
+        },
+        {
+          "id": "on-christian-doctrine-newadvent",
+          "label": "New Advent reading edition",
+          "source": "https://www.newadvent.org/fathers/1202.htm",
+          "language": "English",
+          "contributors": [],
+          "rights": "External edition; its source notices apply. Not hosted here.",
+          "checked": "2026-11-09",
+          "note": "Link only. Consult the source page for translation and editorial credits. Do not use New Advent HTML as a hosting source.",
+          "access": "full-text"
+        },
+        {
           "id": "ccel-npnf102-doctrine",
-          "label": "Shaw translation (NPNF Series I, Vol. II)",
+          "label": "Shaw translation (NPNF Series I, Vol. II) (retired; replaced by the Bibliotheca Catholica edition)",
           "translationYear": 1873,
           "source": "https://www.ccel.org/ccel/schaff/npnf102.html",
           "language": "English",
@@ -72,36 +105,16 @@
           "sourceTitle": "On Christian Doctrine",
           "access": "full-text",
           "text": "data/texts/ccel-npnf102-doctrine.txt",
-          "sha256": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad"
+          "sha256": "3d3f5411ae851572805e2a1ee62b0073d27fb85c2cb6af1c852968d1c6e8caad",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-onchristiandoctr00augu-cd-ne",
+            "reason": "Replaced by the Bibliotheca Catholica edition of the same Shaw translation, read from the scan of the 1873 printing: chapter headings, notes and four books in order. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
-          "id": "on-christian-doctrine-newadvent",
-          "label": "New Advent reading edition",
-          "source": "https://www.newadvent.org/fathers/1202.htm",
-          "language": "English",
-          "contributors": [],
-          "rights": "External edition; its source notices apply. Not hosted here.",
-          "checked": "2026-11-09",
-          "note": "Link only. Consult the source page for translation and editorial credits. Do not use New Advent HTML as a hosting source.",
-          "access": "full-text"
-        }
-      ]
-    },
-    {
-      "id": "on-christian-doctrine-shaw-1873",
-      "title": "On Christian Doctrine (Shaw, 1873 printing)",
-      "author": "Augustine of Hippo",
-      "authorId": "augustine-of-hippo",
-      "category": "Church Fathers",
-      "tradition": "Catholic tradition",
-      "description": "Augustine's guide to interpreting Scripture and teaching its meaning, in J. F. Shaw's translation, transcribed from the 1873 Edinburgh printing: things and signs, figurative language, and Christian eloquence, in four books (De Doctrina Christiana).",
-      "reviewStatus": "source-checked",
-      "date": "397 (this printing 1873)",
-      "added": "2026-12-21",
-      "editions": [
-        {
           "id": "ia-onchristiandoctr00augu-cd",
-          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onchristiandoctr00augu",
           "language": "English",
           "contributors": [
@@ -118,9 +131,15 @@
           "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
           "sha256": "77ff675ee8f6ce1343875052ba1d69bc01ea1fa83b21c4ccd1926800fbe3e41e",
           "note": "Augustine's On Christian Doctrine in the Shaw translation; Edinburgh: T. & T. Clark, 1873, leaves 14 to 184 of the volume that also holds the Enchiridion. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 69,370 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-onchristiandoctr00augu-cd-ne",
+            "reason": "Replaced by a new reading of the same scan from its page images, with the City of God index and other debris gone. Kept so that earlier links and reader notes still open it."
+          }
         }
-      ]
+      ],
+      "date": "397"
     },
     {
       "id": "rule-of-benedict",

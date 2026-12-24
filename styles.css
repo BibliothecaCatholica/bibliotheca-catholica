@@ -2858,3 +2858,6 @@ html[data-theme=dark] main :is(.muted,.small.muted,.art-credit,.saint-disagree){
 main .rights-badge,main .rights-page .rights-list .rights-badge{font-size:13px}
 main .page-head.plain-band+*,main .page-head.plain-band+.rule,main .page-head.plain-band+hr{border-top:0}
 main .page-head.plain-band+hr{display:none}
+
+/* Resources: the Friends of the library box is flat oxblood with one gold button (review r15 item 14) */
+main .friends{background:var(--v2-ground,#2a0a12);background-image:none;box-shadow:none;border:0;border-radius:4px}

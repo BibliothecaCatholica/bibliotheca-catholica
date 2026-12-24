@@ -142,9 +142,10 @@ def set_saints(saints):
 
 
 def index_page(libw):
-    return ('<div class="page-head"><div class="eyebrow">Prayer cards</div><h1>Pray with the saints</h1>'
-            '<p class="lede">'+str(len(load()))+' keepsake cards, one for each saint shown here, with a museum painting on the front and a short prayer on the back. The words are copied exactly from a named printing, and most come from books we host. Free to print, as many as you like.</p></div>'
-            '<p class="pc-actions"><button type="button" class="btn ghost" data-print-card="all">Print all cards</button></p>'
+    import site_copy
+    return (site_copy.with_art('prayer-cards', '<div class="page-head"><div class="eyebrow">Prayer cards</div><h1>Pray with the saints</h1>'
+            '<p class="lede">'+str(len(load()))+' keepsake cards, one for each saint shown here, with a museum painting on the front and a short prayer on the back. The words are copied exactly from a named printing, and most come from books we host. Free to print, as many as you like.</p></div>')
+            + '<p class="pc-actions"><button type="button" class="btn ghost" data-print-card="all">Print all cards</button></p>'
             '<div class="pc-grid">' + ''.join(tile(c, libw) for c in load()) + '</div>'
             '<p class="pc-small">Use your browser\u2019s print command (or the buttons) and choose card or A6 size; the front and back print on separate sheets. Museum images are open-access works. The museums do not endorse this site. Credits are on each card and on the <a href="/credits/#images">credits page</a>.</p>')
 

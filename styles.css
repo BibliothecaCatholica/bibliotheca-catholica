@@ -2592,8 +2592,12 @@ mark.slip{background:rgba(139,30,45,.16);color:inherit;padding:0 2px;border-radi
 /* ---------- Rites & Liturgy: the painted bands keep the title at the upper right, clear of the altar and the faces; the line under the title sits below the painting ---------- */
 .rites-page>.lede{max-width:40rem;margin:28px auto 12px;padding:0 var(--pad);font-style:italic}
 .rites-page .rites-compare-link{margin:0 auto 24px;padding:0 var(--pad);max-width:40rem}
-.rites-page .page-art img[src*="rites-altar-meirelles"]{--op:46% 30%;--opm:46% 30%}
-.rites-page .page-art img[src*="rites-carreno"]{--op:30% 50%;--opm:28% 50%}
+.rites-page .page-art img[src*="rites-meirelles"]{--op:50% 12%}
+.rites-page .page-art img[src*="rites-carreno"]{--op:50% 50%}
+@media(min-width:901px){
+  .rites-page .page-head.has-art:has(.page-art.wide){justify-content:flex-start;align-items:flex-end;text-align:right;padding:calc(var(--hdr) + 36px) var(--pad) 0 var(--pad)}
+  .rites-page .page-head.has-art:has(.page-art.wide)>:not(.page-art){max-width:min(760px,70vw)}
+}
 .rites-page .rites-compare{table-layout:fixed;width:100%}
 .rites-page .rites-compare th:first-child{width:7.5rem}
 .rites-page .rites-compare td{font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
@@ -2687,6 +2691,9 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 .friends .btn{margin-top:4px}
 
 /* ---------- Rites: credit below the painting, one moment at a time, books first ---------- */
+.rites-page .rites-credit{margin:0;padding:12px var(--pad) 0;font:italic 14px/1.5 var(--serif);color:var(--ink2);max-width:60rem}
+.rites-page .rites-credit a{color:var(--rubric)}
+.rites-page .page-head .art-credit{display:none}
 .rites-page .rites-books,.rites-page .rites-fold,.rites-page .rc{max-width:1180px;margin:32px auto;padding:0 var(--pad)}
 .rites-page .rites-books h2{margin:0 0 10px}
 .rites-page .rites-books>p{max-width:42rem;font-size:18px;line-height:1.6}
@@ -2746,6 +2753,15 @@ main:has(.v2-hero:not(.light)){padding-top:0}
 .v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}
 .v2-art.below{top:var(--hdr,78px);border-top:1px solid #c9a24d}
 @media(max-width:900px){.v2-art.below{top:auto;margin-top:var(--hdr,66px);border-top:1px solid #c9a24d}}
+/* Rites: on desktop the breadcrumb sits under the painting with its credit; on phone the shared strip above the painting is used */
+@media(min-width:901px){
+  main:has(.page-art.painted) .rites-page .rites-crumbs-m{display:none}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d{position:static;display:block;max-width:60rem;margin:6px 0 0;padding:0 var(--pad);margin-left:max(0px,calc((100% - 1180px)/2 + 0px));left:auto;top:auto;color:var(--ink2);text-shadow:none;font:14.5px/1.4 var(--serif)}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d a{color:var(--rubric);border-bottom:1px solid currentColor}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
+}
+@media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}
+
 /* One gold action per page, on cream pages too (one site, direction B): the page's single primary action is gold, every other button is outlined */
 .btn.gold,.saint-search .btn,.topbar .search-submit{background:var(--illum);color:#2a0a12;border:1px solid var(--gilt);border-radius:4px;font:600 14px/1 var(--sans);box-shadow:none;text-shadow:none}
 .btn.gold:hover,.saint-search .btn:hover,.topbar .search-submit:hover{background:#f8e3a8;color:#2a0a12}

@@ -56,12 +56,13 @@ class SEO(unittest.TestCase):
         s=(ROOT/'index.html').read_text();main=s[s.index('<main'):s.index('</main>')];page=main+s[s.index('<footer'):]
         self.assertNotIn('class="loading"',main)
         for href in('/library/','/authors/','/reading/'):self.assertIn('href="'+href+'"',main,href)  # December 9, 2026: Saints and About are reached through the header and footer
-        for href in('/editions/','/isidore/','/policy/','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
+        for href in('/editions/','/policy/','/rights/','/takedown/','/support/','/timeline/','/doctors/','/data/','/about/'):self.assertIn('href="'+href+'"',page,href)
         self.assertIn('href="/saints/"',s[s.index('<header'):s.index('</header>')])
     def test_home_never_features_flagged_titles(self):
         flags=json.loads((ROOT/'data/editorial-flags.json').read_text())
         s=(ROOT/'index.html').read_text()+(ROOT/'data/site-copy.js').read_text()
         for k in flags['books']:self.assertNotIn('isidore/book/'+k+'"',s)
+        self.assertNotIn('href="/isidore/"',s)
     def test_jsonld_parses_and_is_accurate(self):
         hub={a['id']:a for a in json.loads((ROOT/'data/catholic-hub.json').read_text())['authors']}
         hub.update({a['id']:a for a in json.loads((ROOT/'data/library.json').read_text()).get('relatedAuthors',[])})  # deep-link gaps: related authors' pages
@@ -88,7 +89,7 @@ class SEO(unittest.TestCase):
             pat=r'"(Review|AggregateRating)"' if r in faq_guides else r'"(Review|AggregateRating|FAQPage)"'
             for x in p.ld:self.assertNotRegex(x,pat,r)
     def test_index_pages_have_intro_text(self):
-        for k in('authors','library','editions','reading','saints','doctors','timeline','isidore'):
+        for k in('authors','library','editions','reading','saints','doctors','timeline'):
             s=(ROOT/k/'index.html').read_text();self.assertIn('class="section-intro"',s,k)
     def test_about_page(self):
         s=(ROOT/'about/index.html').read_text();main=s[s.index('<main'):s.index('</main>')]
@@ -150,7 +151,7 @@ class SEO(unittest.TestCase):
         self.assertIn('1819 to 1883',a);self.assertIn('Enchiridion',a);self.assertIn('Heinrich Joseph Dominicus Denzinger',a);self.assertGreaterEqual(len(a),120)
         s=PARSED['author/antonin-dalmace-sertillanges/index.html']
         self.assertIn('Antonin Sertillanges',s.title);self.assertIn('Antonin-Dalmace Sertillanges',s.title)
-        d=s.meta['description'][0];self.assertIn('1863 to 1948',d);self.assertIn('Also known as Antonin Sertillanges',d);self.assertIn('Isidore Index',d)
+        d=s.meta['description'][0];self.assertIn('1863 to 1948',d);self.assertIn('Also known as Antonin Sertillanges',d);self.assertNotIn('Isidore Index',d)
         t=PARSED['author/thomas-aquinas/index.html'].meta['description'][0];self.assertIn('Read here: Summa Theologiae',t)  # a hosted work, by title
     def test_chapter_titles_do_not_repeat_themselves(self):
         self.assertEqual(PARSED['work/confessions/ch/01-book-i/index.html'].title,'Confessions, Book I · Bibliotheca Catholica')

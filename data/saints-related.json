@@ -1,16 +1,993 @@
 {
  "_note": "Hand-sourced relations between guide saints that Wikidata does not carry. Each needs a hosted block that names both: `contains` must appear in that block (tools/saints_profile.py checks it).",
  "francis-of-assisi": [
-  {"with": "clare-of-assisi", "label": "Founded the order of women with him", "work": "life-legends-francis", "edition": "pg-6367-r2", "block": 267, "contains": "Clare made profession of the same poverty"}
+  {
+   "with": "clare-of-assisi",
+   "label": "Founded the order of women with him",
+   "work": "life-legends-francis",
+   "edition": "pg-6367-r2",
+   "block": 267,
+   "contains": "Clare made profession of the same poverty"
+  },
+  {
+   "with": "dominic-de-guzman",
+   "label": "Tradition says they met once, at a chapter of the friars",
+   "work": "chesterton-francis",
+   "edition": "pg-63084-r2",
+   "block": 137,
+   "contains": "St. Francis met St. Dominic for the first and last time"
+  },
+  {
+   "with": "bonaventure",
+   "label": "Entered his order and wrote his Life",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 417,
+   "contains": "St. Bonaventure mentions in his prologue to the life of Saint Francis"
+  }
  ],
  "thomas-aquinas": [
-  {"with": "albert-the-great", "label": "Taught at Cologne, where Thomas was taken", "work": "butler-lives-january-march", "edition": "pg-20450", "block": 1985, "contains": "Albertus Magnus teaching then at Cologne"},
-  {"with": "bonaventure", "label": "Called on him at his cell", "work": "butler-lives-july", "edition": "pg-49604", "block": 417, "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"}
+  {
+   "with": "albert-the-great",
+   "label": "Taught at Cologne, where Thomas was taken",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1985,
+   "contains": "Albertus Magnus teaching then at Cologne"
+  },
+  {
+   "with": "bonaventure",
+   "label": "Called on him at his cell",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 417,
+   "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"
+  },
+  {
+   "with": "dominic-de-guzman",
+   "label": "Founded the order Thomas joined",
+   "work": "walsh-high-points-medieval-culture",
+   "edition": "ia-highpointsofmedi00wals-r2",
+   "block": 682,
+   "contains": "Founded only a short time before by St. Dominic"
+  }
  ],
  "bonaventure": [
-  {"with": "thomas-aquinas", "label": "Visited him", "work": "butler-lives-july", "edition": "pg-49604", "block": 417, "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"}
+  {
+   "with": "thomas-aquinas",
+   "label": "Visited him",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 417,
+   "contains": "St. Thomas Aquinas coming one day to pay a visit to our saint"
+  },
+  {
+   "with": "francis-of-assisi",
+   "label": "Entered the order of St. Francis; wrote his Life",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 417,
+   "contains": "St. Bonaventure mentions in his prologue to the life of Saint Francis"
+  }
  ],
  "augustine-of-hippo": [
-  {"with": "ambrose-of-milan", "label": "Came to him at Milan", "work": "confessions", "edition": "pg-3296", "block": 150, "contains": "To Milan I came, to Ambrose the Bishop"}
+  {
+   "with": "ambrose-of-milan",
+   "label": "Came to him at Milan",
+   "work": "confessions",
+   "edition": "pg-3296",
+   "block": 150,
+   "contains": "To Milan I came, to Ambrose the Bishop"
+  },
+  {
+   "with": "jerome",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "gregory-the-great",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  }
+ ],
+ "clare-of-assisi": [
+  {
+   "with": "francis-of-assisi",
+   "label": "Founder of the poverty she professed",
+   "work": "life-legends-francis",
+   "edition": "pg-6367-r2",
+   "block": 267,
+   "contains": "Clare made profession of the same poverty"
+  }
+ ],
+ "ambrose-of-milan": [
+  {
+   "with": "augustine-of-hippo",
+   "label": "Came to Milan to hear him",
+   "work": "confessions",
+   "edition": "pg-3296",
+   "block": 150,
+   "contains": "To Milan I came, to Ambrose the Bishop"
+  },
+  {
+   "with": "jerome",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "gregory-the-great",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  }
+ ],
+ "dominic-de-guzman": [
+  {
+   "with": "francis-of-assisi",
+   "label": "Tradition says they met once, at a chapter of the friars",
+   "work": "chesterton-francis",
+   "edition": "pg-63084-r2",
+   "block": 137,
+   "contains": "St. Francis met St. Dominic for the first and last time"
+  },
+  {
+   "with": "thomas-aquinas",
+   "label": "Joined the order he founded, at seventeen",
+   "work": "walsh-high-points-medieval-culture",
+   "edition": "ia-highpointsofmedi00wals-r2",
+   "block": 682,
+   "contains": "Founded only a short time before by St. Dominic"
+  },
+  {
+   "with": "raymond-of-penyafort",
+   "label": "Took his habit eight months after Dominic died",
+   "work": "baring-gould-lives-january",
+   "edition": "pg-46947-r2",
+   "block": 1577,
+   "contains": "In 1222 he took the religious habit of S. Dominic"
+  }
+ ],
+ "raymond-of-penyafort": [
+  {
+   "with": "dominic-de-guzman",
+   "label": "Founder whose habit he took",
+   "work": "baring-gould-lives-january",
+   "edition": "pg-46947-r2",
+   "block": 1577,
+   "contains": "In 1222 he took the religious habit of S. Dominic"
+  }
+ ],
+ "irenaeus-of-lyons": [
+  {
+   "with": "polycarp-of-smyrna",
+   "label": "His teacher",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 870,
+   "contains": "He formed many holy disciples, among whom were St. Irenaeus and Papias"
+  }
+ ],
+ "polycarp-of-smyrna": [
+  {
+   "with": "irenaeus-of-lyons",
+   "label": "Formed him as a disciple",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 870,
+   "contains": "He formed many holy disciples, among whom were St. Irenaeus and Papias"
+  },
+  {
+   "with": "ignatius-of-antioch",
+   "label": "Received his letter",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 876,
+   "contains": "in his letter to St. Polycarp"
+  }
+ ],
+ "antony-the-great": [
+  {
+   "with": "macarius-of-egypt",
+   "label": "Came to visit him",
+   "work": "baring-gould-lives-january",
+   "edition": "pg-46947-r2",
+   "block": 1055,
+   "contains": "When Macarius of Egypt came to visit the great Antony"
+  },
+  {
+   "with": "athanasius-of-alexandria",
+   "label": "Wrote his Life, from Antony's own mouth and his disciples",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 568,
+   "contains": "St. Athanasius says, that he only wrote what he had heard from St. Antony's own mouth"
+  },
+  {
+   "with": "benedict-of-nursia",
+   "label": "Revised and digested his provisions in the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  }
+ ],
+ "macarius-of-egypt": [
+  {
+   "with": "antony-the-great",
+   "label": "Went to visit him",
+   "work": "baring-gould-lives-january",
+   "edition": "pg-46947-r2",
+   "block": 1055,
+   "contains": "When Macarius of Egypt came to visit the great Antony"
+  }
+ ],
+ "athanasius-of-alexandria": [
+  {
+   "with": "antony-the-great",
+   "label": "Whose Life he wrote",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 568,
+   "contains": "St. Athanasius says, that he only wrote what he had heard from St. Antony's own mouth"
+  },
+  {
+   "with": "alexander-of-alexandria",
+   "label": "Brought him to the Council of Nicaea",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1742,
+   "contains": "whom St. Alexander had brought with him"
+  },
+  {
+   "with": "john-chrysostom",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "basil-the-great",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "gregory-of-nazianzus",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  }
+ ],
+ "hilary-of-poitiers": [
+  {
+   "with": "martin-of-tours",
+   "label": "His old disciple, who rejoined him at Poitiers",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 546,
+   "contains": "his old disciple, St. Martin, rejoined him"
+  }
+ ],
+ "martin-of-tours": [
+  {
+   "with": "hilary-of-poitiers",
+   "label": "His teacher, whom he rejoined at Poitiers",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 546,
+   "contains": "his old disciple, St. Martin, rejoined him"
+  }
+ ],
+ "gregory-the-great": [
+  {
+   "with": "leander-of-seville",
+   "label": "Wrote to him to congratulate him on his labors for Spain",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1761,
+   "contains": "who wrote to St. Leander to congratulate him"
+  },
+  {
+   "with": "benedict-of-nursia",
+   "label": "Whose Rule he established in his monastery at Rome",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 2321,
+   "contains": "St. Gregory the Great established the Rule of St. Benedict"
+  },
+  {
+   "with": "scholastica",
+   "label": "Told of her last visit to her brother",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1387,
+   "contains": "St. Gregory relates a remarkable circumstance of the last of these visits"
+  },
+  {
+   "with": "jerome",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "ambrose-of-milan",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "augustine-of-hippo",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  }
+ ],
+ "leander-of-seville": [
+  {
+   "with": "gregory-the-great",
+   "label": "Wrote to congratulate him on his labors for Spain",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1761,
+   "contains": "who wrote to St. Leander to congratulate him"
+  }
+ ],
+ "ignatius-of-antioch": [
+  {
+   "with": "polycarp-of-smyrna",
+   "label": "Wrote him a letter",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 876,
+   "contains": "in his letter to St. Polycarp"
+  }
+ ],
+ "ignatius-of-loyola": [
+  {
+   "with": "peter-faber",
+   "label": "His pupil, led through the Spiritual Exercises",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 785,
+   "contains": "which he at length disclosed to Ignatius his holy pupil"
+  },
+  {
+   "with": "francis-xavier",
+   "label": "Won from the vanity of the schools at Paris",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 785,
+   "contains": "was his next conquest"
+  },
+  {
+   "with": "philip-neri",
+   "label": "Often visited him",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 799,
+   "contains": "who often visited St. Ignatius"
+  },
+  {
+   "with": "peter-canisius",
+   "label": "Named with him among the first front-rank saints of the Society of Jesus",
+   "work": "fichter-james-laynez",
+   "edition": "ia-jameslaynezjesui00fich",
+   "block": 20,
+   "contains": "Ignatius Loyola, Francis Xavier, Peter Canisius, and Francis Borgia"
+  }
+ ],
+ "peter-faber": [
+  {
+   "with": "ignatius-of-loyola",
+   "label": "His teacher in the Spiritual Exercises",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 785,
+   "contains": "which he at length disclosed to Ignatius his holy pupil"
+  }
+ ],
+ "francis-xavier": [
+  {
+   "with": "ignatius-of-loyola",
+   "label": "Drew him from the vanity of the schools at Paris",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 785,
+   "contains": "was his next conquest"
+  },
+  {
+   "with": "peter-canisius",
+   "label": "Named with him among the first front-rank saints of the Society of Jesus",
+   "work": "fichter-james-laynez",
+   "edition": "ia-jameslaynezjesui00fich",
+   "block": 20,
+   "contains": "Ignatius Loyola, Francis Xavier, Peter Canisius, and Francis Borgia"
+  }
+ ],
+ "philip-neri": [
+  {
+   "with": "ignatius-of-loyola",
+   "label": "Visited often by him",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 799,
+   "contains": "who often visited St. Ignatius"
+  },
+  {
+   "with": "charles-borromeo",
+   "label": "Named with him among those who prayed for England",
+   "work": "great-encyclical-letters-leo-xiii",
+   "edition": "ia-greatencyclicall00cath",
+   "block": 724,
+   "contains": "St. Charles Borromeo and St. Philip Neri"
+  }
+ ],
+ "peter-canisius": [
+  {
+   "with": "ignatius-of-loyola",
+   "label": "Named with him among the first front-rank saints of the Society of Jesus",
+   "work": "fichter-james-laynez",
+   "edition": "ia-jameslaynezjesui00fich",
+   "block": 20,
+   "contains": "Ignatius Loyola, Francis Xavier, Peter Canisius, and Francis Borgia"
+  },
+  {
+   "with": "francis-xavier",
+   "label": "Named with him among the first front-rank saints of the Society of Jesus",
+   "work": "fichter-james-laynez",
+   "edition": "ia-jameslaynezjesui00fich",
+   "block": 20,
+   "contains": "Ignatius Loyola, Francis Xavier, Peter Canisius, and Francis Borgia"
+  }
+ ],
+ "hildegard-of-bingen": [
+  {
+   "with": "bernard-of-clairvaux",
+   "label": "Urged the pope to bless her writings, hoping she would aid his crusade",
+   "work": "virgin-saints-and-martyrs",
+   "edition": "pg-53841-r2",
+   "block": 774,
+   "contains": "he urged the pope to sanction and bless the prophetess"
+  }
+ ],
+ "bernard-of-clairvaux": [
+  {
+   "with": "hildegard-of-bingen",
+   "label": "Hoped to enlist her in his new crusade, and urged the pope to bless her",
+   "work": "virgin-saints-and-martyrs",
+   "edition": "pg-53841-r2",
+   "block": 774,
+   "contains": "he urged the pope to sanction and bless the prophetess"
+  }
+ ],
+ "john-cassian": [
+  {
+   "with": "john-chrysostom",
+   "label": "Ordained him deacon, after he heard his instructions",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 1129,
+   "contains": "who ordained Cassian deacon"
+  }
+ ],
+ "john-chrysostom": [
+  {
+   "with": "john-cassian",
+   "label": "Ordained him deacon",
+   "work": "butler-lives-july",
+   "edition": "pg-49604",
+   "block": 1129,
+   "contains": "who ordained Cassian deacon"
+  },
+  {
+   "with": "basil-the-great",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "athanasius-of-alexandria",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "gregory-of-nazianzus",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  }
+ ],
+ "alexander-of-alexandria": [
+  {
+   "with": "athanasius-of-alexandria",
+   "label": "Brought him to the Council of Nicaea and treated him with great esteem",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1742,
+   "contains": "whom St. Alexander had brought with him"
+  }
+ ],
+ "jerome": [
+  {
+   "with": "epiphanius-of-salamis",
+   "label": "Fellow guest at Paula's house in Rome",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 878,
+   "contains": "She lodged St. Epiphanius and St. Paulinus of Antioch"
+  },
+  {
+   "with": "catherine-of-alexandria",
+   "label": "Painted with her as patrons of school theology",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "St. Catherine and St. Jerome, the two patrons of school theology"
+  },
+  {
+   "with": "ambrose-of-milan",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "augustine-of-hippo",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  },
+  {
+   "with": "gregory-the-great",
+   "label": "One of the four Latin Doctors, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1307,
+   "contains": "The four Latin Doctors are St. Jerome, St. Ambrose, St. Augustine, and St. Gregory"
+  }
+ ],
+ "epiphanius-of-salamis": [
+  {
+   "with": "jerome",
+   "label": "Fellow guest at Paula's house in Rome",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 878,
+   "contains": "She lodged St. Epiphanius and St. Paulinus of Antioch"
+  }
+ ],
+ "francis-de-sales": [
+  {
+   "with": "jane-frances-de-chantal",
+   "label": "Spiritual partner; their names are held inseparable",
+   "work": "baring-gould-lives-february",
+   "edition": "pg-45604-r2",
+   "block": 905,
+   "contains": "S. Francis of Sales and S. Jeanne Chantal"
+  },
+  {
+   "with": "vincent-de-paul",
+   "label": "Named with him as an heir of More's courtesy and charity",
+   "work": "the-thing",
+   "edition": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+   "block": 190,
+   "contains": "St. Vincent de Paul and St. Francis of Sales have at least as good a right"
+  }
+ ],
+ "jane-frances-de-chantal": [
+  {
+   "with": "francis-de-sales",
+   "label": "Spiritual partner; their names are held inseparable",
+   "work": "baring-gould-lives-february",
+   "edition": "pg-45604-r2",
+   "block": 905,
+   "contains": "S. Francis of Sales and S. Jeanne Chantal"
+  }
+ ],
+ "roch": [
+  {
+   "with": "sebastian",
+   "label": "Painted with him as a patron against the plague",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "St. Sebastian, the patron against pestilence, in company with St. Roch"
+  }
+ ],
+ "sebastian": [
+  {
+   "with": "roch",
+   "label": "Painted with him as a patron against the plague",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "St. Sebastian, the patron against pestilence, in company with St. Roch"
+  }
+ ],
+ "catherine-of-alexandria": [
+  {
+   "with": "jerome",
+   "label": "Painted with him as patrons of school theology",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "St. Catherine and St. Jerome, the two patrons of school theology"
+  },
+  {
+   "with": "barbara",
+   "label": "Often painted with her, as the active and the contemplative life",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "Where St. Catherine and St. Barbara are found together"
+  }
+ ],
+ "barbara": [
+  {
+   "with": "catherine-of-alexandria",
+   "label": "Often painted with her, as the active and the contemplative life",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 190,
+   "contains": "Where St. Catherine and St. Barbara are found together"
+  }
+ ],
+ "stephen-protomartyr": [
+  {
+   "with": "lawrence-of-rome",
+   "label": "Painted with him; the two have become almost inseparable",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 193,
+   "contains": "St. Stephen and St. Laurence have become almost inseparable"
+  }
+ ],
+ "lawrence-of-rome": [
+  {
+   "with": "stephen-protomartyr",
+   "label": "Painted with him; the two have become almost inseparable",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 193,
+   "contains": "St. Stephen and St. Laurence have become almost inseparable"
+  }
+ ],
+ "thomas-more": [
+  {
+   "with": "john-fisher",
+   "label": "Put to death as a traitor with him",
+   "work": "how-the-reformation-happened",
+   "edition": "ia-howreformationha0000bell",
+   "block": 336,
+   "contains": "They were put to death as traitors. They included Fisher"
+  }
+ ],
+ "john-fisher": [
+  {
+   "with": "thomas-more",
+   "label": "Put to death as a traitor with him",
+   "work": "how-the-reformation-happened",
+   "edition": "ia-howreformationha0000bell",
+   "block": 336,
+   "contains": "They were put to death as traitors. They included Fisher"
+  }
+ ],
+ "benedict-of-nursia": [
+  {
+   "with": "gregory-the-great",
+   "label": "Established his Rule in his monastery of St. Andrew at Rome",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 2321,
+   "contains": "St. Gregory the Great established the Rule of St. Benedict"
+  },
+  {
+   "with": "antony-the-great",
+   "label": "His provisions were revised and digested by Benedict into the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  },
+  {
+   "with": "pachomius",
+   "label": "His provisions were revised and digested by Benedict into the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  },
+  {
+   "with": "basil-the-great",
+   "label": "His provisions were revised and digested by Benedict into the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  }
+ ],
+ "scholastica": [
+  {
+   "with": "gregory-the-great",
+   "label": "Told of her last visit to her brother",
+   "work": "butler-lives-january-march",
+   "edition": "pg-20450",
+   "block": 1387,
+   "contains": "St. Gregory relates a remarkable circumstance of the last of these visits"
+  }
+ ],
+ "andrew-the-apostle": [
+  {
+   "with": "john-the-baptist",
+   "label": "His master, whom he followed before Jesus",
+   "work": "gospel-of-john-douay-rheims",
+   "edition": "ebible-dra-john",
+   "block": 45,
+   "contains": "was one of the two who had heard of John, and followed him"
+  }
+ ],
+ "john-the-baptist": [
+  {
+   "with": "andrew-the-apostle",
+   "label": "His disciple, who followed Jesus",
+   "work": "gospel-of-john-douay-rheims",
+   "edition": "ebible-dra-john",
+   "block": 45,
+   "contains": "was one of the two who had heard of John, and followed him"
+  }
+ ],
+ "peter-the-apostle": [
+  {
+   "with": "john-the-apostle",
+   "label": "Went up to the temple with him at the hour of prayer",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 81,
+   "contains": "Now Peter and John went up into the temple"
+  },
+  {
+   "with": "paul-the-apostle",
+   "label": "Shown meeting and embracing him at Rome in sacred art",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1053,
+   "contains": "St. Paul and St. Peter meet at Rome"
+  },
+  {
+   "with": "thomas-the-apostle",
+   "label": "With him at the Sea of Tiberias after the Resurrection",
+   "work": "gospel-of-john-douay-rheims",
+   "edition": "ebible-dra-john",
+   "block": 882,
+   "contains": "There were together Simon Peter, and Thomas"
+  },
+  {
+   "with": "jude-the-apostle",
+   "label": "In the upper room with him after the Ascension",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 18,
+   "contains": "Philip and Thomas, Bartholomew and Matthew, James of Alpheus, and Simon Zelotes, and Jude the brother of James"
+  }
+ ],
+ "john-the-apostle": [
+  {
+   "with": "peter-the-apostle",
+   "label": "Went up to the temple with him at the hour of prayer",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 81,
+   "contains": "Now Peter and John went up into the temple"
+  }
+ ],
+ "paul-the-apostle": [
+  {
+   "with": "peter-the-apostle",
+   "label": "Shown meeting and embracing him at Rome in sacred art",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1053,
+   "contains": "St. Paul and St. Peter meet at Rome"
+  }
+ ],
+ "thomas-the-apostle": [
+  {
+   "with": "peter-the-apostle",
+   "label": "With him at the Sea of Tiberias after the Resurrection",
+   "work": "gospel-of-john-douay-rheims",
+   "edition": "ebible-dra-john",
+   "block": 882,
+   "contains": "There were together Simon Peter, and Thomas"
+  },
+  {
+   "with": "jude-the-apostle",
+   "label": "In the upper room with him after the Ascension",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 18,
+   "contains": "Philip and Thomas, Bartholomew and Matthew, James of Alpheus, and Simon Zelotes, and Jude the brother of James"
+  }
+ ],
+ "jude-the-apostle": [
+  {
+   "with": "thomas-the-apostle",
+   "label": "In the upper room with him after the Ascension",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 18,
+   "contains": "Philip and Thomas, Bartholomew and Matthew, James of Alpheus, and Simon Zelotes, and Jude the brother of James"
+  },
+  {
+   "with": "peter-the-apostle",
+   "label": "In the upper room with him after the Ascension",
+   "work": "acts-douay-rheims",
+   "edition": "ebible-dra-acts",
+   "block": 18,
+   "contains": "Philip and Thomas, Bartholomew and Matthew, James of Alpheus, and Simon Zelotes, and Jude the brother of James"
+  }
+ ],
+ "teresa-of-avila": [
+  {
+   "with": "peter-of-alcantara",
+   "label": "Received her second account of her life, written for him",
+   "work": "life-of-teresa",
+   "edition": "pg-8120-r2",
+   "block": 84,
+   "contains": "The second, written for St. Peter of Alcantara"
+  },
+  {
+   "with": "john-of-the-cross",
+   "label": "Made confessor to the nuns of the Incarnation when she was prioress",
+   "work": "ascent-of-mount-carmel",
+   "edition": "ia-ascentofmountcar00johnuoft",
+   "block": 84,
+   "contains": "When S. Teresa became prioress of the convent of the Incarnation she caused him to be appointed confessor"
+  }
+ ],
+ "peter-of-alcantara": [
+  {
+   "with": "teresa-of-avila",
+   "label": "Wrote her second account of her life for him",
+   "work": "life-of-teresa",
+   "edition": "pg-8120-r2",
+   "block": 84,
+   "contains": "The second, written for St. Peter of Alcantara"
+  }
+ ],
+ "john-of-the-cross": [
+  {
+   "with": "teresa-of-avila",
+   "label": "Had him made confessor to the nuns of the Incarnation as prioress",
+   "work": "ascent-of-mount-carmel",
+   "edition": "ia-ascentofmountcar00johnuoft",
+   "block": 84,
+   "contains": "When S. Teresa became prioress of the convent of the Incarnation she caused him to be appointed confessor"
+  }
+ ],
+ "charles-borromeo": [
+  {
+   "with": "philip-neri",
+   "label": "Named with him among those who prayed for England",
+   "work": "great-encyclical-letters-leo-xiii",
+   "edition": "ia-greatencyclicall00cath",
+   "block": 724,
+   "contains": "St. Charles Borromeo and St. Philip Neri"
+  }
+ ],
+ "vincent-de-paul": [
+  {
+   "with": "francis-de-sales",
+   "label": "Named with him as an heir of More's courtesy and charity",
+   "work": "the-thing",
+   "edition": "ia-thingwhyiamcatho00ches-0-r2-ocr2",
+   "block": 190,
+   "contains": "St. Vincent de Paul and St. Francis of Sales have at least as good a right"
+  }
+ ],
+ "veronica": [
+  {
+   "with": "mary-magdalene",
+   "label": "Compared to her: she anointed Him at the feast, Veronica offered the napkin",
+   "work": "newman-meditations-and-devotions",
+   "edition": "ia-theworksofcardinalnewmanmeditations-nb2",
+   "block": 561,
+   "contains": "As Magdalen had poured the ointment at the Feast, so Veronica now offered Him this napkin"
+  }
+ ],
+ "mary-magdalene": [
+  {
+   "with": "veronica",
+   "label": "Compared to her: she anointed Him at the feast, Veronica offered the napkin",
+   "work": "newman-meditations-and-devotions",
+   "edition": "ia-theworksofcardinalnewmanmeditations-nb2",
+   "block": 561,
+   "contains": "As Magdalen had poured the ointment at the Feast, so Veronica now offered Him this napkin"
+  }
+ ],
+ "basil-the-great": [
+  {
+   "with": "john-chrysostom",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "athanasius-of-alexandria",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "benedict-of-nursia",
+   "label": "Revised and digested his provisions in the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  }
+ ],
+ "gregory-of-nazianzus": [
+  {
+   "with": "john-chrysostom",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  },
+  {
+   "with": "athanasius-of-alexandria",
+   "label": "One of the four Greek Fathers, painted together",
+   "work": "sacred-legendary-art",
+   "edition": "pg-69581",
+   "block": 1494,
+   "contains": "The Four Greek Fathers are St. John Chrysostom, St. Basil the Great, St. Athanasius, and St. Gregory Nazianzen"
+  }
+ ],
+ "pachomius": [
+  {
+   "with": "benedict-of-nursia",
+   "label": "Revised and digested his provisions in the Rule",
+   "work": "development-doctrine",
+   "edition": "pg-35110",
+   "block": 1457,
+   "contains": "Revising and digesting the provisions of St. Antony, St. Pachomius, and St. Basil"
+  }
  ]
 }

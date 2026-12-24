@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Rights status for every Isidore Index record (v16). See AGENTS.md, "Rights badges", and /rights.
+"""Rights page copy and the rights status table kept for the retired Isidore Index records (v16). See AGENTS.md, "Rights badges", and /rights.
+
+The Isidore Index was removed from the site in December 2026: data/books.json and data/rights.json stay in the repository as
+maintenance sources (match_isidore.py and the editorial flags still read the ids), but nothing is shipped from them any more.
 
 Five statuses. Only the first three may show download or reader buttons:
   public_domain_us    Public domain (US): needs written evidence (never a "likely hostable" lead on its own)
   open_license        Open license: CC BY / BY-SA / BY-NC / BY-ND / CC0, with the license link
   permission_granted  Permission granted: a letter on file, with its date
-  link_only           Link only: we link to the record's book page on isidore.co, never to its files
+  link_only           Link only: we link to the source's own page, never to files
   unknown             Unknown: link only until a person reviews it
 
 Two modes:
@@ -16,10 +19,8 @@ Two modes:
       same Project Gutenberg ebook as a text hosted in our reading room (rights checked under the
       hosting rule in tools/rights_rule.py). Hand-checked decisions go in MANUAL below, each with evidence and a date.
   python3 tools/build_rights.py
-      Validate data/rights.json against data/books.json and data/library.json, then write
-      data/rights.js (lazy-loaded by app.js with books.js) and the `r` status on each record in
-      data/isidore-matches.json/.js (used by the work pages' "Other formats" panel).
-Run tools/build_open_data.py afterwards (it adds rights_status, rights_evidence, rights_checked).
+      Validate data/rights.json against data/books.json and data/library.json, then write data/rights-pages.js
+      (the /rights/, /takedown/, and /licensing/ pages). It no longer writes data/rights.js or data/isidore-matches.*.
 This is not legal advice.
 """
 import csv,json,re,sys
@@ -30,7 +31,7 @@ STATUSES={
  'public_domain_us':{'label':'Public domain (US)','hostable':True,'desc':'Public domain in the United States by date of first publication, or by no renewal or a defective notice, with written evidence. It may not be public domain in your country.'},
  'open_license':{'label':'Open license','hostable':True,'desc':'Released under an open license (Creative Commons or CC0). The license is linked in the evidence and its terms apply.'},
  'permission_granted':{'label':'Permission granted','hostable':True,'desc':'The rights holder gave written permission. The date of the permission is in the evidence.'},
- 'link_only':{'label':'Link only','hostable':False,'desc':'In copyright or restricted. We link to the record’s book page on isidore.co, never to its files.'},
+ 'link_only':{'label':'Link only','hostable':False,'desc':'In copyright or restricted. We link to the source’s own page and host nothing.'},
  'unknown':{'label':'Unknown','hostable':False,'desc':'Not yet reviewed, or the evidence is not strong enough. Treated as link only until a person checks it.'},
 }
 HOSTABLE=[k for k,v in STATUSES.items() if v['hostable']]
@@ -125,17 +126,8 @@ def validate(data):
 def main():
     if '--research' in sys.argv:derive(sys.argv[sys.argv.index('--research')+1])
     data=json.loads((D/'rights.json').read_text());validate(data)
-    (D/'rights.js').write_text('window.RIGHTS_DATA='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
-    im=json.loads((D/'isidore-matches.json').read_text())
-    for L in im['matches'].values():
-        for b in L:b['r']=status_of(data,data['records'][str(b['id'])])
-    im['rightsChecked']=data['checked']
-    (D/'isidore-matches.json').write_text(json.dumps(im,ensure_ascii=False,indent=1)+'\n')
-    (D/'isidore-matches.js').write_text('window.ISIDORE_MATCHES='+json.dumps(im,ensure_ascii=False,separators=(',',':'))+';\n')
-    from collections import Counter
-    c=Counter(status_of(data,r) for r in data['records'].values())
     sys.path.insert(0,str(ROOT/'tools'));import rights_pages as RP
-    pages={'rights':RP.rights_html(STATUSES,c,data['checked']),'takedown':RP.takedown_html(),'licensing':RP.licensing_html((ROOT/'LICENSING.md').read_text())}
+    pages={'rights':RP.rights_html(STATUSES),'takedown':RP.takedown_html(),'licensing':RP.licensing_html((ROOT/'LICENSING.md').read_text())}
     (D/'rights-pages.js').write_text('window.RIGHTS_PAGES='+json.dumps(pages,ensure_ascii=False,separators=(',',':'))+';\n')
-    print('rights:',', '.join('%s %d'%(k,c.get(k,0)) for k in STATUSES),'· rights.js',(D/'rights.js').stat().st_size,'bytes')
+    print('rights pages written; rights.json valid for',len(data['records']),'records')
 if __name__=='__main__':main()

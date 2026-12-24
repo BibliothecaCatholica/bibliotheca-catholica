@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-catechismofsumma00pegu-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0.epub"
+  },
+  "fringe": false,
+  "slug": "catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0",
+  "title": "Catechism of the Summa Theologica",
+  "author": "Thomas Pègues",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-catechismofsumma00pegu-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catechism-of-the-summa",
+  "editionId": "ia-catechismofsumma00pegu-ne",
+  "hostedEditionId": "ia-catechismofsumma00pegu-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0.epub",
+    "bytes": 608594,
+    "sha256": "5b9fdadaa8d08a8437071e03f98e3552b5345a2744f4478c4465efe686a4a329",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catechism-of-the-summa-ia-catechismofsumma00pegu-ne.5b9fdadaa8d0.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 608594,
+     "sha256": "5b9fdadaa8d08a8437071e03f98e3552b5345a2744f4478c4465efe686a4a329",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 431,
+  "batch": "batch-1"
+ },
+ "seq": 431
+}

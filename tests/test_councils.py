@@ -55,8 +55,8 @@ class Councils(unittest.TestCase):
         self.assertRegex(app,r"STATIC_SECTIONS=\[[^\]]*'councils'")
         tpl=(ROOT/'index.html').read_text()
         nav=tpl[tpl.index('<nav'):tpl.index('</nav>')]
-        self.assertIn('<li><a href="/councils/">Ecumenical Councils</a></li>',nav)  # P1 (2026-11-29): listed under Explore
-        self.assertEqual(len(re.findall(r'data-nav="',nav)),5)  # five section groups
+        self.assertIn('<li><a href="/councils/">Ecumenical Councils</a></li>',nav)  # listed under Library
+        self.assertEqual(len(re.findall(r'data-nav="',nav)),6)  # six section groups (December 24, 2026: Library, People, Pray, Resources, Search, Support)
         foot=tpl[tpl.index('<footer'):tpl.index('</footer>')];self.assertIn('<a href="/councils/">Ecumenical Councils</a>',foot)
     def test_no_new_analytics(self):
         for f in ('tools/councils_page.py','data/councils.json'):

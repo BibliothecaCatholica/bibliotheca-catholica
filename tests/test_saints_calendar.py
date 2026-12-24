@@ -103,12 +103,12 @@ class Merged(unittest.TestCase):
         a=lambda h,l,ext=False:'<a href="%s">%s</a>'%(h,l)
         t,d,body,n=SC.day_page('01-28',SC.merged_day('01-28',fixture_doc(),GUIDE,href),a)
         self.assertEqual(t,'Saints of 28 January · Saints · Bibliotheca Catholica');self.assertEqual(n,1)
-        self.assertNotRegex(body,r'(?i)catholicsaints|https?://');self.assertIn('/references/',body);self.assertNotIn('\u2014',body)
+        self.assertNotRegex(body,r'(?i)catholicsaints|https?://');self.assertIn('/resources/',body);self.assertNotIn('\u2014',body)
         t,d,body,n=SC.day_page('07-04',[],a);self.assertEqual(n,0);self.assertIn('No saints are listed',body)
 class Built(unittest.TestCase):
     def test_resources_credit_once(self):
         R=[r for r in json.loads((ROOT/'data/catholic-hub.json').read_text())['resources'] if 'catholicsaints' in r['url']]
-        self.assertEqual(len(R),1);self.assertEqual((R[0]['section'],R[0]['category'],R[0]['url']),('references','Saints & hagiography','https://catholicsaints.info/'))
+        self.assertEqual(len(R),1);self.assertEqual((R[0]['section'],R[0]['category'],R[0]['url']),('resources','Saints calendar credit','https://catholicsaints.info/'))
     def test_no_raw_data_in_the_deployed_tree(self):
         tracked=subprocess.run(['git','ls-files'],cwd=ROOT,capture_output=True,text=True).stdout.split()
         self.assertNotIn('data/saints-calendar.json',tracked);self.assertFalse(any(p.startswith('.local/') for p in tracked))

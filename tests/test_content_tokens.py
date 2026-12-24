@@ -49,7 +49,7 @@ class LazyDataTokens(unittest.TestCase):
     def test_every_lazy_file_has_a_content_token(self):
         app = (ROOT / 'app.js').read_text()
         files = set(re.findall(r"lazy\('([a-z-]+\.js)'", app))
-        self.assertGreater(len(files), 8)
+        self.assertGreater(len(files), 6)
         self.assertEqual(files, set(BS.LAZY_DATA), 'LAZY_DATA in build_static.py must list every file app.js lazy-loads')
         tokens = BS.lazy_data_tokens()
         for f in files:

@@ -2599,3 +2599,9 @@ main:has(.page-art.painted) :is(.crumbs,.backlink){position:absolute;z-index:3;t
 main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
 main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}
+/* Friends of the library (December 24, 2026): one wide, quiet card near the top of Resources, words and a link only */
+.friends{max-width:none;margin:var(--s-5,1.6rem) 0;padding:26px 30px;border:1px solid var(--v2-hairline,rgba(244,213,138,.35));border-radius:4px;background:linear-gradient(180deg,var(--v2-ground-2,#561826),var(--v2-ground,#2a0a12));color:var(--v2-text,#faf6ec)}
+.friends .eyebrow{color:var(--v2-gold,#f4d58a)}
+.friends h2{margin:2px 0 6px;font-size:clamp(26px,3.4vw,36px);color:var(--v2-text,#faf6ec)}
+.friends p{margin:0 0 10px;max-width:42rem;color:var(--v2-muted,#e6d5c6);font-size:19px}
+.friends .btn{margin-top:4px}

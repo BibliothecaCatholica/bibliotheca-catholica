@@ -1175,6 +1175,8 @@ def main():
         extra=''
         if k in('scripture','magisterium','resources','prayers'):
             rows=[r for r in hub['resources'] if r['section']==k]
+            friends=''.join(site_copy.friends_card(r) for r in rows if r['category']=='Friends of the library') if k=='resources' else ''
+            if k=='resources':rows=[r for r in rows if r['category']!='Friends of the library']
             if k in('prayers','resources'):  # Pray audit (2026-11-30): one heading per category, as in the app, not one long list of links
                 cats=list(dict.fromkeys(r['category'] for r in rows))
                 extra=''.join('<h2>'+E(c)+'</h2><ul>'+''.join(resource_li(r) for r in rows if r['category']==c)+'</ul>' for c in cats)
@@ -1182,7 +1184,7 @@ def main():
             if k=='prayers':extra=saint_prayers.LANDING+'<p>For today’s Mass readings in the current lectionary, the Hours, or a parish near you, see '+a('/resources/','Resources')+'.</p>'
             if k=='resources':
                 from library_desk import magisterium_html
-                extra+=magisterium_html()+site_copy.references_saints_credit()
+                extra=friends+extra+magisterium_html()+site_copy.references_saints_credit()
             if any(r.get('url')==TAN_REFERRAL for r in rows):extra+=PE['disclosure']
         if k=='magisterium':extra+=study_partner.panel('magisterium')+site_copy.GUIDES_LINE  # below the free resources (rule 7, 2026-11-19); the research guides (December 21, 2026)
         if k=='scripture':

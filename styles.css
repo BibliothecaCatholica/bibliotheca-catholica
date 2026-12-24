@@ -2524,18 +2524,18 @@ body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-s
 }
 /* over a painting: clear at the top of the page, with a small neutral shadow behind the words only (never a tint); the flat bar returns as the page scrolls */
 body:not(.in-reader):has(.home-hero,.page-art.painted){--clear:1}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar .iconbtn{background:rgba(0,0,0,.35)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar .iconbtn{background:rgba(0,0,0,.35)}
 @keyframes pv-bar{from{background-color:rgba(42,10,18,0);border-bottom-color:rgba(201,162,77,0)}to{background-color:#2a0a12;border-bottom-color:rgba(201,162,77,.55)}}
 @supports (animation-timeline:scroll()){
-  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
 }
 @supports not (animation-timeline:scroll()){
-  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{position:relative}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{position:relative}
 }
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
 
 /* ---------- footer: a flat oxblood band on every page ---------- */
 body:not(.in-reader) .footer{background:var(--ox);color:var(--on-ox-soft);border-top:1px solid var(--hair);margin-top:var(--s-8)}
@@ -2699,3 +2699,25 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(min-width:901px){
   main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
 }
+/* Saint pages, opening B: the painting fills the right half in true color (no filter, no mask); text on flat oxblood at the left.
+   The shared header runs clear over the painting; a saint whose face sits near the top (clear:true in data/saints-art.json) starts the painting below the menu. Pages without a painting keep the light opening. */
+.v2-hero:not(.light){--v2-ground:#2a0a12;--v2-text:#faf6ec;--v2-muted:#e6d5c6;--v2-gold:#f4d58a;position:relative;overflow:hidden;padding:0;border-bottom:1px solid rgba(201,162,77,.55)}
+.v2-hero:not(.light) .v2-in{display:block;max-width:1440px;padding:0 clamp(24px,4.4vw,72px);min-height:clamp(540px,calc(100svh - 96px),740px);position:relative;box-sizing:border-box}
+.v2-hero:not(.light) .v2-txt{max-width:min(560px,40vw);padding:calc(var(--hdr,78px) + clamp(24px,7vh,80px)) 0 84px}
+.v2-hero:not(.light) .v2 h1,.v2-hero:not(.light) h1{font-size:clamp(46px,5.6vw,80px);color:#fbf2df}
+.v2-art{position:absolute;top:0;bottom:0;right:0;width:54%;margin:0;border-left:1px solid #c9a24d;line-height:0}
+.v2-art img{display:block;width:100%;height:100%;object-fit:cover;filter:none}
+.v2-credit{position:absolute;left:clamp(24px,4.4vw,72px);bottom:0;max-width:min(520px,36vw);margin:0;padding:0 0 18px;font:italic 13.5px/1.5 var(--serif);color:var(--v2-muted)}
+.v2-credit a{color:var(--v2-gold)}
+@media(max-width:900px){
+  .v2-hero:not(.light) .v2-in{min-height:0;padding:0}
+  .v2-art{position:relative;width:100%;aspect-ratio:1/1.08;border-left:0;border-bottom:1px solid #c9a24d}
+  .v2-hero:not(.light) .v2-txt{max-width:none;padding:26px 24px 0}
+  .v2-credit{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 24px 20px}
+  .v2-hero:not(.light) h1{font-size:clamp(44px,12vw,60px)}
+}
+main:has(.v2-hero:not(.light)){padding-top:0}
+.v2-hero:not(.light){margin-top:0}
+.v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}
+.v2-art.below{top:var(--hdr,78px);border-top:1px solid #c9a24d}
+@media(max-width:900px){.v2-art.below{top:auto;margin-top:var(--hdr,66px);border-top:1px solid #c9a24d}}

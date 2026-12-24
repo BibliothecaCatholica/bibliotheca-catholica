@@ -2682,6 +2682,8 @@ main .page-art.painted img[src*=doctors-vouet]{--op:42% 50%;--opm:40% 50%}
 main .page-art.painted img[src*=saints-baglione]{--op:50% 0%;--opm:50% 0%}
 main .page-art.painted img[src*=reading-caravaggio]{--op:50% 34%;--opm:50% 30%}
 main .page-art.painted img[src*=councils-borgianni]{--op:50% 50%;--opm:48% 40%}
+main .page-art.painted img[src*=magisterium-saraceni]{--op:50% 4%;--opm:50% 16%}
+main .page-art.painted img[src*=summa-rubens]{--op:50% 14%;--opm:50% 12%}
 
 /* a breadcrumb that precedes any painted band sits inside the band, top left, as on book pages */
 main:has(.page-art.painted){position:relative}

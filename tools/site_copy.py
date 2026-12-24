@@ -145,14 +145,14 @@ _PDP = 'https://commons.wikimedia.org/wiki/File:'
 PAGE_ART = {
  'library': ('reading-room-preti', 'Saint John the Baptist Preaching', 'https://www.metmuseum.org/art/collection/search/438824', 1596, 2256,
              'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
- 'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
-             'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
+ 'magisterium': ('magisterium-saraceni', 'Saint Gregory the Great', 'https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg', 770, 1080,
+             'Painting: Saint Gregory the Great, a bald old pope in a red cape, writes with a quill at his desk beside the papal tiara while a white dove hovers above his shoulder.'),
  'councils': ('councils-borgianni', 'Christ among the Doctors', 'https://www.rijksmuseum.nl/en/collection/SK-C-1709', 1000, 743,
              'Painting: the boy Christ in a red tunic and green mantle speaks to a ring of turbaned teachers, one of whom leans over an open book.'),
  'saints': ('saints-baglione', 'The Ecstasy of Saint Francis', 'https://www.artic.edu/artworks/160030', 1000, 1057,
              'Painting: Saint Francis in a brown habit swoons back in the arms of two angels, one hand resting on a skull.'),
- 'summa': ('dore-paradiso-12', 'Paradiso, Canto XII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199891%29.jpg', 1235, 1544,
-             'Engraving: Dante and Beatrice stand on a cloud between two rings of shining spirits.'),
+ 'summa': ('summa-rubens', 'A monk praying, presumably Saint Thomas Aquinas', 'https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg', 1400, 1740,
+             'Painting: a Dominican friar in a black cloak and white habit kneels with his hands pressed together before a small crucifix, a closed book on the table beside him.'),
  # Extended to five more sections (November 21, 2026), no plate repeated
  'prayers': ('prayers-ricci', 'Christ on the Mount of Olives', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg', 2012, 1523,
              'Painting: Christ kneels in prayer in the Garden of Gethsemane, his hand raised, while an angel in flight holds out the chalice, under a night sky with a moon.'),
@@ -170,8 +170,8 @@ PAGE_ART = {
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
-PAINTED_SIZES={'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
+PAINTED_SIZES={'work-confessions': (640, 1000, 1600), 'magisterium': (640, 770)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
@@ -183,6 +183,10 @@ PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'magisterium': '<cite>Saint Gregory the Great</cite>, Carlo Saraceni. Public domain, from the Web Gallery of Art file, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'summa': '<cite>A monk praying, presumably Saint Thomas Aquinas</cite>, circle of Peter Paul Rubens. Public domain, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
   'CC0 (Open Access), via <a href="https://www.nga.gov/collection/art-object-page.46151.html" target="_blank" rel="noopener">the National Gallery of Art</a>.',
  'saints': '<cite>The Ecstasy of Saint Francis</cite>, Giovanni Baglione, 1601. The Art Institute of Chicago, Bequest of Suzette Morton Davidson (2002.378). '
@@ -192,7 +196,9 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
+PAINTED_SHORT={'magisterium':'Carlo Saraceni, Saint Gregory the Great. Public domain, via Wikimedia Commons.',
+ 'summa':'Circle of Peter Paul Rubens, A monk praying, presumably Saint Thomas Aquinas. Public domain, via Wikimedia Commons.',
+ 'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
  'saints':'Giovanni Baglione, The Ecstasy of Saint Francis, 1601. The Art Institute of Chicago (2002.378). CC0.',
  'reading':'Caravaggio, The Inspiration of Saint Matthew, about 1602. San Luigi dei Francesi, Rome. Public domain. Photograph via Wikimedia Commons.',
  'councils':'Orazio Borgianni, Christ among the Doctors, about 1609. Rijksmuseum, Amsterdam (SK-C-1709). Public Domain Mark.',

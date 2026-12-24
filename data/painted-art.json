@@ -297,5 +297,60 @@
     "sha256": "c2cf3a9a2c18b6d7b6badb819dc1a8e839581c219e4317f9a970dac323b19c9a"
    }
   }
+ },
+ "magisterium": {
+  "title": "Saint Gregory the Great",
+  "artist": "Carlo Saraceni",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg",
+  "license": "Public domain (Wikimedia Commons file from the Web Gallery of Art)",
+  "processing": "Whole painting at the Commons file size (770 by 1080), no upscaling; the 640 file is a plain resize. No retouching, no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/magisterium-saraceni-640.webp",
+    "width": 640,
+    "height": 898,
+    "bytes": 61032,
+    "sha256": "9aec742cbd07f41fcc761f530cda0d1ffcc404a4a42611fcc3af8924fa022c29"
+   },
+   "770": {
+    "file": "assets/hero/magisterium-saraceni-770.webp",
+    "width": 770,
+    "height": 1080,
+    "bytes": 83818,
+    "sha256": "119869a7ade818b40d690bf3d77b191fa399815573423414dff242e995483738"
+   }
+  }
+ },
+ "summa": {
+  "title": "A monk praying, presumably Saint Thomas Aquinas",
+  "artist": "Circle of Peter Paul Rubens",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg",
+  "license": "Public domain, via Wikimedia Commons",
+  "processing": "Resized from the 3219 by 4000 pixel file; no retouching and no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/summa-rubens-640.webp",
+    "width": 640,
+    "height": 795,
+    "bytes": 55190,
+    "sha256": "fde3969388585aba2b13b0d5264dc537b978d2abe68a75a94feabe8d210aa0d0"
+   },
+   "1000": {
+    "file": "assets/hero/summa-rubens-1000.webp",
+    "width": 1000,
+    "height": 1243,
+    "bytes": 169778,
+    "sha256": "42bdac748ae8029f1631dc755f00984eee58c35bbe17a8b71c93d1709930d833"
+   },
+   "1400": {
+    "file": "assets/hero/summa-rubens-1400.webp",
+    "width": 1400,
+    "height": 1740,
+    "bytes": 407466,
+    "sha256": "012de7997fd0556d9bb5a47ac643b4ca6c3eba6331c781a63dd81be89662811c"
+   }
+  }
  }
 }

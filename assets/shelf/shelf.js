@@ -247,7 +247,7 @@ async function start() {
         items.push(space(lh * .5)); put(items, 0); dropNext = false; break one;
       }
       // paragraph
-      let drop = dropNext && /[A-Za-z\u00C0-\u024F]/.test((b.type === 'verses' ? b.items[0].t : b.text)[0] || ''); dropNext = false;
+      const plen = b.type === 'verses' ? b.items.reduce((n, it) => n + it.t.length, 0) : b.text.length; let drop = dropNext && plen > 190 && /[A-Za-z\u00C0-\u024F]/.test((b.type === 'verses' ? b.items[0].t : b.text)[0] || ''); dropNext = false;
       const toks = tokensOf(b, drop); let capCh = ''; let dropW = 0;
       if (drop) { const first = toks[0]; const r = first.runs[first.runs.length - 1]; capCh = r.t[0]; r.t = r.t.slice(1); first.w = mw(first.runs.map((q) => q.t).join(''), F_BODY); const fC = font(600, 102); dropW = mw(capCh, fC) + 12; if (!r.t) toks.shift(); }
       const indent = !drop && b.type === 'prose' && bi > 0 ? 24 : 0; const lines = []; let cur = [], cw = 0, li = 0; const sw = mw(' ', F_BODY);
@@ -372,7 +372,7 @@ async function start() {
   // ---- state
   let sel = 0, mode = 'shelf', light = 'day', lightK = { v: 0 }, fadeBusy = false;
   const titles = $('#titles'); const tis = BOOKS.map((b) => { const d = document.createElement('div'); d.className = 'ti'; d.innerHTML = '<h2></h2><p></p>'; d.querySelector('h2').textContent = b.title; d.querySelector('p').textContent = b.sub && b.sub !== b.who ? b.who + ' \u00b7 ' + b.sub : b.who; titles.append(d); return d; });
-  const listmenu = $('#listmenu'); BOOKS.forEach((b, i) => { const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = b.title; bt.addEventListener('click', () => { go(i); toggleMenu(listmenu, $('#listbtn'), false); }); listmenu.append(bt); });
+  const listmenu = $('#listmenu'); { const my = document.createElement('div'); my.id = 'mymenu'; my.hidden = true; listmenu.append(my); } BOOKS.forEach((b, i) => { const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = b.title; bt.addEventListener('click', () => { go(i); toggleMenu(listmenu, $('#listbtn'), false); }); listmenu.append(bt); });
   function placeTitles() { const step = Math.min(innerWidth * .62, 860); tis.forEach((d, i) => { const dx = (i - sel) * step; d.style.transform = 'translateX(calc(-50% + ' + dx + 'px))'; d.classList.toggle('cur', i === sel); d.classList.toggle('side', Math.abs(i - sel) === 1); d.style.display = Math.abs(i - sel) > 2 ? 'none' : ''; }); }
   function toggleMenu(m, btn, on) { const open = on === undefined ? m.hidden : on; m.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
   $('#lampbtn').addEventListener('click', () => { toggleMenu($('#lightmenu'), $('#lampbtn')); toggleMenu(listmenu, $('#listbtn'), false); });
@@ -396,7 +396,7 @@ async function start() {
   }
   const snap = () => (manual && !smooth) || reduce; let smooth = false;
 
-  function go(i, fromUser) { if (mode !== 'shelf' || i < 0 || i >= BOOKS.length) return; sel = i; placeTitles(); stream(); $('#credit').textContent = BOOKS[i].art ? 'Cover: ' + BOOKS[i].art + '.' : ''; if (snap()) { settle(); } void fromUser; }
+  function go(i, fromUser) { if (mode !== 'shelf' || i < 0 || i >= BOOKS.length) return; sel = i; placeTitles(); stream(); hintFor(i); $('#credit').textContent = BOOKS[i].art ? 'Cover: ' + BOOKS[i].art + '.' : ''; if (snap()) { settle(); } void fromUser; }
   const bookW = BOOKS.map((b) => b.t);
 
   function layoutTarget(o) {
@@ -434,10 +434,11 @@ async function start() {
   async function openReader() {
     if (mode !== 'shelf' || fadeBusy) return; fadeBusy = true; const i = sel;
     canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
-    await buildReader(i); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
+    const spot = spotOf(BOOKS[i].id); await buildReader(i, spot ? spot.c : 0); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
     floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
     $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
     canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y'; canvas.classList.remove('fade'); fadeBusy = false; updatePager();
+    if (spot && (spot.c > 0 || spot.cur > 1)) { R.theta = R.thetaT = Math.PI; R.cur = Math.min(spot.cur, R.maxCur); R.leaves.forEach((L) => { L.theta = L.target = L.k < Math.floor((R.cur + 1) / 2) ? Math.PI : 0; }); poseReader(); updatePager(); if (snap()) settle(); } else
     setTimeout(() => { if (R && R.i === i) { R.thetaT = Math.PI; if (snap()) settle(); } }, snap() ? 0 : 450);
   }
   function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
@@ -477,7 +478,25 @@ async function start() {
     p.textContent = R.c === 0 && R.cur <= 1 ? BOOKS[R.i].title : portrait ? (n ? 'Page ' + n : BOOKS[R.i].title) : (l && r ? 'Pages ' + l + '\u2013' + r : 'Page ' + (l || r || ''));
     R.shown = Math.max(l, r); saveSpot();
   }
-  function saveSpot() { /* My Shelf fills this in */ }
+  // ---- My Shelf: what this reader has open and where, kept only on this device (localStorage), never sent anywhere
+  const MY = 'bc-myshelf-v1';
+  const myRead = () => { try { const d = JSON.parse(localStorage.getItem(MY) || '{}'); return d && d.books ? d : { books: {} }; } catch (e) { return { books: {} }; } };
+  const myWrite = (d) => { try { localStorage.setItem(MY, JSON.stringify(d)); } catch (e) { /* private mode or full: reading still works */ } };
+  const spotOf = (id) => myRead().books[id] || null;
+  function saveSpot() {
+    if (!R || (R.c === 0 && R.cur <= 1)) return; const d = myRead(); d.books[R.b.id] = { c: R.c, cur: R.cur, p: R.shown || 0, t: Date.now() }; d.last = R.b.id;
+    const ids = Object.keys(d.books).sort((a, b2) => d.books[b2].t - d.books[a].t); ids.slice(40).forEach((k) => { delete d.books[k]; }); myWrite(d); refreshMy();
+  }
+  function forgetMy() { try { localStorage.removeItem(MY); } catch (e) { /* ignore */ } refreshMy(); }
+  function refreshMy() {
+    const d = myRead(); const ids = Object.keys(d.books).sort((a, b2) => d.books[b2].t - d.books[a].t).slice(0, 5); const box = $('#mymenu'); if (!box) return; box.textContent = '';
+    if (!ids.length) { box.hidden = true; return; } box.hidden = false;
+    const h = document.createElement('div'); h.className = 'mh'; h.textContent = 'Continue reading'; box.append(h);
+    ids.forEach((id) => { const i = BOOKS.findIndex((x) => x.id === id); if (i < 0) return; const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = BOOKS[i].title + (d.books[id].p ? ' \u00b7 page ' + d.books[id].p : ''); bt.addEventListener('click', () => { toggleMenu(listmenu, $('#listbtn'), false); go(i); setTimeout(() => openReader(), snap() ? 0 : 450); }); box.append(bt); });
+    const f = document.createElement('button'); f.type = 'button'; f.className = 'forget'; f.textContent = 'Forget my shelf on this device'; f.addEventListener('click', forgetMy); box.append(f);
+    if (mode === 'shelf') hintFor(sel);
+  }
+  function hintFor(i) { const sp = spotOf(BOOKS[i].id); $('#hint').textContent = sp ? 'Tap to continue at page ' + (sp.p || 1) : 'Tap the book to open it'; }
   function settle() { for (let i = 0; i < 4; i++) update(1); render(); }
   function render() { renderer.render(scene, camera); }
 
@@ -504,7 +523,8 @@ async function start() {
   if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
   fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas); setLight(light);
   // start composed, with the neighbours already tucked
-  { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : 3)); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
+  { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); const li = q.has('book') ? -1 : BOOKS.findIndex((x) => x.id === myRead().last); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : li >= 0 ? li : 0)); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
+  refreshMy(); hintFor(sel);
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
   window.__shelf = { sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
   if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }

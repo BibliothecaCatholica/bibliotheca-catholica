@@ -158,8 +158,8 @@ PAGE_ART = {
              'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
  'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
              'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
- 'rites': ('rites-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1000, 768,
-             'Painting: a priest raises the chalice at an altar beneath a tall wooden cross on a Brazilian shore, with Portuguese soldiers and monks kneeling and the native people of the coast looking on among the trees.'),
+ 'rites': ('rites-altar-meirelles', 'The First Mass in Brazil', 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg', 1040, 980,
+             'Painting: a priest raises the chalice at an altar beneath a tall wooden cross on a Brazilian shore, with a monk and Portuguese soldiers kneeling around him.'),
  'rites-compare': ('rites-carreno', 'The Foundation of the Trinitarian Order', 'https://commons.wikimedia.org/wiki/File:La_Fondation_de_l%27ordre_des_Trinitaires_-_Juan_Carre%C3%B1o_de_Miranda_;_Francisco_Rizi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1964_36.jpg', 1000, 697,
              'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
  'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
@@ -183,9 +183,9 @@ PAGE_ART = {
 }
 PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
 PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
-PAINTED_SIZES={'scripture': (640, 888), 'museum-editions': (640, 957), 'saints-calendar': (572,), 'prayers-of-the-saints': (650,), 'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PAINTED_SIZES={'rites': (640, 1040), 'scripture': (640, 888), 'museum-editions': (640, 957), 'saints-calendar': (572,), 'prayers-of-the-saints': (650,), 'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
-PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
+PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
 PAINTED_CREDIT['work-confessions']=('<cite>Saint Augustine</cite>, Philippe de Champaigne, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via '

@@ -9090,4 +9090,14 @@ WORKS = {
   parts=[
    ('01-the-life-of-st-columban', '1', 'The Life of St. Columban', 'By the monk Jonas.', 'Mabillon: Acta Sanctorum Ordinis S. Benedicti, Vol. I,', 'In Bobbio.]'),
   ]),
+ 'wiseman-lectures-holy-week': dict(edition='ia-a615268500wiseuoft', kind='ch', noun='Part', nouns='Parts',
+  start_after='MDCCCXXX1X.',
+  parts=[
+   ('01-preface', 'Preface', 'Preface', 'PREFACE.', 'THE late lamented Cardinal Weld', 'Plan of the Papal Chapels.'),
+   ('02-lecture-i', 'I', 'Lecture I: External Relations between the Functions of Holy Week and Christian Art', ('LECTURE THE FIRST.', 'EXTERNAL RELATIONS BETWEEN THE FUNC-', 'TIONS OF HOLY WEEK AND CHRISTIAN ART.'), 'Introduction. — General division.', 'relations with Art, through their essential forms.'),
+   ('03-lecture-ii', 'II', 'Lecture II: Essential and Inward Relations of These Offices with Art', ('LECTURE THE SECOND.', 'ESSENTIAL AND INWARD RELATIONS OF THESE', 'OFFICES WITH ART.'), 'Their poetry. — Their dramatic construction.', 'exquisiteness of their poetry and its sister power.'),
+   ('04-lecture-iii', 'III', 'Lecture III: The Ceremonies of Holy Week Considered in Connexion with History', ('LECTURE THE THIRD.', 'THE CEREMONIES OF HOLY WEEK CONSI-', 'DERED IN CONNEXION WITH HISTORY.'), 'Monumental character of church ceremonies', 'the subject of my concluding discourse on Saturday.'),
+   ('05-lecture-iv', 'IV', 'Lecture IV: Religious View of These Functions', ('LECTURE THE FOURTH.', 'RELIGIOUS VIEW OF THESE FUNCTIONS.'), 'The influence of Holy Week upon public morals.', 'simple yet magnificent ceremonials.'),
+   ('06-index', 'Index', 'Index', 'INDEX.', 'GENERAL INFORMATION.', 'CHARING CROSS.'),
+  ]),
 }

@@ -143504,6 +143504,163 @@
     "front": [],
     "em": []
    }
+  },
+  "wiseman-lectures-holy-week": {
+   "partD": {
+    "about": "Internet Archive scan transcription of Nicholas Wiseman's Four Lectures on the Offices and Ceremonies of Holy Week, as Performed in the Papal Chapels, delivered in Rome in Lent 1837 and published in London by Charles Dolman in 1839. The plan of the papal chapels and the page-foot notes are placed after the paragraphs they belong to; the printed plan itself is not reproduced.",
+    "words": 41159,
+    "minutes": 179
+   },
+   "edition": "ia-a615268500wiseuoft",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "7a4f7ff90b04ff67ce8b63871d761d30a6156efb2b5b5fe5160201d8e1ffcb1a",
+   "blocks": 412,
+   "items": [
+    {
+     "slug": "01-preface",
+     "num": "Preface",
+     "title": "Preface",
+     "heading": 18,
+     "start": 19,
+     "end": 31,
+     "section": 0,
+     "words": 653,
+     "firstWords": "THE late lamented Cardinal Weld was in the habit of having occasional"
+    },
+    {
+     "slug": "02-lecture-i",
+     "num": "I",
+     "title": "Lecture I: External Relations between the Functions of Holy Week and Christian Art",
+     "heading": 32,
+     "start": 35,
+     "end": 92,
+     "section": 0,
+     "words": 8419,
+     "firstWords": "Introduction. — General division. — These functions considered in connexion with Art.",
+     "titleBlocks": [
+      33,
+      34
+     ]
+    },
+    {
+     "slug": "03-lecture-ii",
+     "num": "II",
+     "title": "Lecture II: Essential and Inward Relations of These Offices with Art",
+     "heading": 93,
+     "start": 96,
+     "end": 155,
+     "section": 2,
+     "words": 10736,
+     "firstWords": "Their poetry. — Their dramatic construction. — Processions. — The Passion. —",
+     "titleBlocks": [
+      94,
+      95
+     ]
+    },
+    {
+     "slug": "04-lecture-iii",
+     "num": "III",
+     "title": "Lecture III: The Ceremonies of Holy Week Considered in Connexion with History",
+     "heading": 156,
+     "start": 159,
+     "end": 213,
+     "section": 4,
+     "words": 9513,
+     "firstWords": "Monumental character of church ceremonies — Records of the earliest ages. —",
+     "titleBlocks": [
+      157,
+      158
+     ]
+    },
+    {
+     "slug": "05-lecture-iv",
+     "num": "IV",
+     "title": "Lecture IV: Religious View of These Functions",
+     "heading": 214,
+     "start": 216,
+     "end": 287,
+     "section": 6,
+     "words": 10007,
+     "firstWords": "The influence of Holy Week upon public morals. — On the conduct",
+     "titleBlocks": [
+      215
+     ]
+    },
+    {
+     "slug": "06-index",
+     "num": "Index",
+     "title": "Index",
+     "heading": 288,
+     "start": 289,
+     "end": 410,
+     "section": 8,
+     "words": 1831,
+     "firstWords": "GENERAL INFORMATION."
+    }
+   ],
+   "structure": {
+    "sha256": "7a4f7ff90b04ff67ce8b63871d761d30a6156efb2b5b5fe5160201d8e1ffcb1a",
+    "source": "data/structured/wiseman-lectures-holy-week-ia-a615268500wiseuoft.json",
+    "roles": [
+     [
+      18,
+      "chapter"
+     ],
+     [
+      32,
+      "chapter"
+     ],
+     [
+      33,
+      "heading"
+     ],
+     [
+      34,
+      "heading"
+     ],
+     [
+      93,
+      "chapter"
+     ],
+     [
+      94,
+      "heading"
+     ],
+     [
+      95,
+      "heading"
+     ],
+     [
+      156,
+      "chapter"
+     ],
+     [
+      157,
+      "heading"
+     ],
+     [
+      158,
+      "heading"
+     ],
+     [
+      214,
+      "chapter"
+     ],
+     [
+      215,
+      "heading"
+     ],
+     [
+      288,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

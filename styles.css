@@ -2196,7 +2196,7 @@ details.tl-century:before{top:23px}
 main .panel.policy>:is(p,ul,ol,dl,blockquote,h2,h3,h4,details){max-width:760px}
 .guide-toolbar>label{align-items:stretch}
 
-.notfound-ways{font-size:19px;margin:0 0 20vh}
+.notfound-ways{font-size:19px;margin:0}
 
 /* ==== Section 2 audit fixes: resource-card monogram favicon fallback ==== */
 
@@ -2836,3 +2836,14 @@ html main .btn.gold,html[data-theme=dark] main .btn.gold{background:var(--illum)
 :is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn):is(:hover,:focus-visible),
 html[data-theme=dark] :is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn):is(:hover,:focus-visible){background:#f8e3a8;color:#2a0a12}
 .rt-view-btn[aria-pressed=true],html[data-theme=dark] .rt-view-btn[aria-pressed=true]{background:var(--illum);color:#2a0a12;box-shadow:inset 0 0 0 1px var(--gilt)}
+
+/* Search and Page not found: a large search field under the band, a few suggested searches, and the doors (review r15 item 6) */
+.find-body{max-width:46rem;margin:0 auto;padding:var(--s-6,2.4rem) 0 var(--s-6,2.4rem)}
+main .find-big{position:relative;display:flex;gap:10px;align-items:stretch;width:100%;max-width:none;margin:0}
+main .find-big input{flex:1;min-width:0;font:400 20px/1.3 var(--serif);min-height:56px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+main .find-big .btn{min-height:56px;padding:0 26px;font-size:16px}
+.find-tries{margin:18px 0 6px;font:500 18px/1.5 var(--serif);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.find-tries>span{font-variant-caps:all-small-caps;letter-spacing:.08em;color:var(--muted)}
+.find-tries a{color:var(--rubric)}
+.find-body .notfound-ways{margin:22px 0 0;font-size:19px}
+@media(max-width:560px){main .find-big{flex-direction:column}main .find-big .btn{width:100%;justify-content:center}}

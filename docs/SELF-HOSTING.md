@@ -6,9 +6,9 @@ Owner direction (Micah, December 18, 2026): be a true solution site. Host what w
 
 | Place | Size | What we can do |
 | --- | --- | --- |
-| Isidore "Other formats" link on work pages | 27 works matched, 21 of them hosted, 19 with our own EPUB and PDF | Done in this PR: where we host the EPUB, the work page no longer offers Isidore or other outside copies. Works without our EPUB keep the link until we build one. |
+| Isidore "Other formats" link on work pages | 27 works matched, 21 of them hosted, 19 with our own EPUB and PDF | Done: the link is gone from every work page (the Isidore Index was removed in December 2026). |
 | "Other copies" (Project Gutenberg, Standard Ebooks) on work pages | 22 works | Same change. Gutenberg stays credited in each edition's source notice. |
-| Isidore Index records (6,633) | Catalog only, rights-gated links to isidore.co | Stays a discovery layer. Records that match a hosted work already say "Read online here". Next: for matched records, point the Details page at our EPUB and PDF first. |
+| Isidore Index records (6,633) | Catalog only, rights-gated links to isidore.co | Done: the Index was removed in December 2026 and its old links redirect to the reading room. |
 | LibriVox "Listen" links and the Listen dock | 38 works, 50 recordings (33 works are hosted) | Replace with our own audio, work by work, as it exists. Keep LibriVox only for works we have not recorded, labelled as an outside recording. |
 | "Read at source" editions | 61 selected works with no hosted text | Hosting each needs a rights basis and a transcription. This is the main hosting backlog (see `hosting/next-books-2026-12-18.md` in the project files). |
 | "Find in a library" (WorldCat, Open Library) | Every work page | Keep. It is a finding aid for print, not a substitute for a file. |

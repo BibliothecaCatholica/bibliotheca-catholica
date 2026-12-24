@@ -19,8 +19,8 @@ class V183(unittest.TestCase):
         self.assertIn('Gregory the Great, Pope St., O.S.B. (c. 540-604)',names)
         self.assertFalse(any('Gregory' in n and '480-547' in n for n,_ in books['authors']))
         # the only place the old string stays is the folder's actual name on isidore.co (folder lists and the open data folder column)
-        for p in ['author/gregory-the-great/index.html','data/open/isidore-index.csv','data/open/authors.csv','data/data.js','data/authors-detail.js','data/isidore-authors.js']:
+        for p in ['author/gregory-the-great/index.html','data/open/authors.csv','data/data.js','data/authors-detail.js']:
             with self.subTest(p):self.assertEqual(R(p).count('O.S.B. (480-547)'),R(p).count('"isidoreFolder":"Gregory the Great, Pope St., O.S.B. (480-547)"')+R(p).count('"f":"Gregory the Great, Pope St., O.S.B. (480-547)"'))
-        self.assertIn('author=Gregory%20the%20Great%2C%20Pope%20St.%2C%20O.S.B.%20%28c.%20540-604%29',R('author/gregory-the-great/index.html'))
+        a=R('author/gregory-the-great/index.html');m=a[a.index('<main'):a.index('</main>')];self.assertNotIn('/isidore/',m);self.assertNotIn('Isidore Index',m)
         self.assertIn('from catalog_fixes import',R('tools/build_books.py'))
 if __name__=='__main__':unittest.main()

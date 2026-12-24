@@ -1,6 +1,6 @@
 """Phase A item 3 (2026-11): the pre-rendered HTML crawlers read.  Reading-list entries always carry a title;
 work, edition-guide, and author pages link one another by real paths; a hash route with a static page is written as its path,
-and the hash routes with no static page (#/read/..., #/isidore/author=...) sit beside a real fallback link."""
+and the hash routes with no static page (#/read/...) sit beside a real fallback link."""
 import json,re,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -42,6 +42,6 @@ class StaticCrosslinks(unittest.TestCase):
     def test_hash_only_routes_have_a_fallback(self):
         for p in PAGES:
             m=main(p)
-            if '/#/isidore/' in m:self.assertIn('href="/isidore/"',m,p)
+            self.assertNotIn('/isidore/',m,p);self.assertNotIn('#/isidore',m,p)  # the Isidore Index was removed (December 2026)
             if '/#/read/' in m:self.assertRegex(m,r'href="(/work/[^"]+|https?://[^"]+)"',p)
 if __name__=='__main__':unittest.main()

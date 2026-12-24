@@ -17,15 +17,27 @@
     "rule": "Words come from the character-recognition engines (Kraken, Unlimited-OCR-2, Tesseract) and the home machine's reads. Under rule 12 as loosened by Micah on 2026-12-22 doubtful words were corrected from the page image only where a second reader agreed; nothing was typed from memory. The Project Gutenberg Latin was used only to find where a line sits on the page, never as a source of words.",
     "pageCheck": {
       "date": "2026-12-24",
-      "method": "The home machine's cleaned read (a764e7c) was compared with its Tesseract word positions for all 333 pages. Thirty-one places where a line was lost at a page turn were located; twenty were filled from the positioned Tesseract words, trimmed to the lost run. 31 line-end hyphens were joined and word halves removed from the checked forms.",
-      "gapsFilled": 20,
-      "gapsOpen": 10,
-      "numeralsFixed": "Three section numerals misread by the engines were set from the running order (X.43 and XIII.43 read as 48, XIII.37 as 87)."
+      "method": "The home machine's cleaned read (a764e7c) was compared with its Tesseract word positions for all 333 pages. Thirty-one places where a line was lost at a page turn were located; the run at leaf 222 was the editor's note at the end of Book X (cut as apparatus) and the other thirty were restored from the positioned Tesseract words, trimmed to the lost run. 31 line-end hyphens were joined and word halves removed from the checked forms.",
+      "gapsFilled": 30,
+      "gapsOpen": 0,
+      "numeralsFixed": "Three section numerals misread by the engines were set from the running order (X.43 and XIII.43 read as 48, XIII.37 as 87).",
+      "gapLinesReadOnPage": {
+        "71": "page 70",
+        "186": "page 185",
+        "189": "page 188",
+        "225": "page 224",
+        "227": "page 226",
+        "233": "page 233",
+        "245": "page 244",
+        "249": "page 248",
+        "253": "page 253 (top line)"
+      },
+      "gapLinesNote": "On 2026-12-24 the nine runs the first pass could not place were each read whole from the page picture and matched with the Tesseract words (the line at leaf 253 is the top line of its page, which Tesseract had lost, so it was read from the picture alone)."
     },
-    "knownFaults": "Ten short runs (about 100 words in all, at leaves 71, 186, 189, 225, 227, 233, 245, 249, 253 and 275) are still missing at page turns, and about 170 forms (0.2% of the words) are still misread or unchecked, mostly in Scripture references. They are listed in this record's unreadForms and will be restored in a later edition. Some stray quotation marks (left from footnote reference marks) remain in the text, and two lines still carry a Greek word the engines read as Latin letters."
+    "knownFaults": "No page-turn gaps remain. About 160 forms (0.2% of the words) are still misread or unchecked, mostly in Scripture references; they are listed in this record's unreadForms. Some stray quotation marks (left from footnote reference marks) remain in the text, and two lines still carry a Greek word the engines read as Latin letters. These will be corrected in a later edition."
   },
-  "sha256": "968d73904241a8f169a476b0acd275fb7187064e23b7d0377fb85f61bd5c601d",
-  "bytes": 538423,
+  "sha256": "43a562a2fbf63889be3450984ef5452aacf7c21f3e2515ae34d1350c6878f993",
+  "bytes": 539000,
   "verifiedForms": [
     "abditiora",
     "abditioribus",
@@ -544,9 +556,9 @@
     "vorassem"
   ],
   "readGate": {
-    "words": 80301,
-    "unread": 167,
-    "readRate": 0.9979,
+    "words": 80396,
+    "unread": 164,
+    "readRate": 0.998,
     "gate": 0.995,
     "lists": [
       "la-vulgate.txt",
@@ -556,7 +568,6 @@
     "method": "share of words known to the committed Latin lists (with -que, -ne, -ve), Roman numerals, or forms checked against the page image (tools/latin_gate.py)"
   },
   "unreadForms": {
-    "absenillustrando": 1,
     "agen": 1,
     "anvocabo": 1,
     "arctissimo": 1,
@@ -653,7 +664,6 @@
     "proestabis": 1,
     "quaereunde": 1,
     "quaesissem": 1,
-    "quanla": 1,
     "quoerite": 2,
     "quoeritis": 2,
     "quz": 1,
@@ -676,7 +686,6 @@
     "subdolamb": 1,
     "suoe": 1,
     "superbose": 1,
-    "surnon": 1,
     "tan": 1,
     "tejubente": 1,
     "templationis": 1,

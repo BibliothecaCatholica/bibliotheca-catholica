@@ -843,7 +843,7 @@ def build_section(eid, cfg, en_raw):
         note = ('Latin Confessiones, a Bibliotheca Catholica edition transcribed from the Oxford printing of 1838 (Du Bois and '
                 'Pusey, J. H. Parker; scan on the Internet Archive, a545544600auguuoft). Left out: the footnotes, the Scripture '
                 'references in the margins, running heads and page numbers, and the editor\'s note at the end of Book X. About '
-                'one word in five hundred is still misread, and ten short runs lost at page turns are not yet restored; they '
+                'one word in five hundred is still misread or not yet checked against the page, mostly in Scripture references; these '
                 'will be corrected in a later edition (%s). The marginal chapter summaries are carried as chapter headings in '
                 'the alignment file (data/parallel/%s.json).' % (rec['source'], eid))
     else:

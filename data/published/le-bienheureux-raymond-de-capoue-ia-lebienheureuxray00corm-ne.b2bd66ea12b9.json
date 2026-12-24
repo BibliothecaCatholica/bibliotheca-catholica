@@ -27,7 +27,13 @@
     "contentType": "application/epub+zip",
     "cacheControl": "public, max-age=31536000, immutable",
     "url": "https://files.bibliothecacatholica.com/epub/le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.b2bd66ea12b9.epub",
-    "upload": null
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 313697,
+     "sha256": "b2bd66ea12b91b31cf8c09fafb4056af3dea08081cce93f7bab1f4c793c668a1",
+     "verified": true
+    }
    }
   ],
   "tier": 2,
@@ -35,5 +41,5 @@
   "priority": 428,
   "batch": "batch-1"
  },
- "seq": 428
+ "seq": 437
 }

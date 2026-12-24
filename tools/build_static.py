@@ -142,7 +142,7 @@ def s_facts(s):
 def s_years_plain(s):
     """The years as s_years() shows them, written for a sentence: a range reads "c. 291 to 304" (no dash in our copy)."""
     return s_years(s).replace('–',' to ')
-def s_desc(s,works):
+def s_desc(s,works,about=()):
     """Meta description of a saint page, from the structured fields only (status, years, Vatican News feast dates, the tradition
     flag, and the hosted works the page links); no biography text, and nothing the page does not show."""
     st=s_status(s).lower()
@@ -156,6 +156,7 @@ def s_desc(s,works):
     if s_flag(s):parts.append(s_flag(s)+'.')
     ex=[]
     if works:ex.append(('Read here: '+oxford(works[:2])+'.','Read here: '+works[0]+'.'))
+    elif about:ex.append(('Books about this saint: '+oxford(about[:2])+'.','Book about this saint: '+about[0]+'.'))
     return fit(parts,tuple(ex)+(('Sources and links to read more.','Sources and links.'),)+DESC_EXTRA)
 def saint_ld(s):
     """Person JSON-LD for a saint page. Dates only when the record has both years, after the Common Era, and the saint carries no
@@ -1191,7 +1192,7 @@ def main():
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
         body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
-        d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw])
+        d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw],[libw[w]['title'] for w in x.get('works_about',[]) if w in libw])
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[j for j in (saint_ld(x),crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))) if j])
     sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
     out['saints/books']=('The hagiography shelf · Saints · Bibliotheca Catholica','Public-domain lives of the saints, with editions and rights checked: Butler, Baring-Gould, the Golden Legend, the Little Flowers of St. Francis, and more.',head('Saints & Hagiography','The hagiography shelf','Public-domain lives of the saints, each with its edition, imprint, and rights evidence.')+'<ul>'+sh+'</ul>'+site_copy.acta_source()+'<p>'+a('/saints/','Saints & Hagiography')+'</p>',[crumbs(('Saints & Hagiography','saints/'),('The hagiography shelf','saints/books/'))])

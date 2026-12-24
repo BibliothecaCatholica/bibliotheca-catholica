@@ -14365,8 +14365,29 @@
       "date": "390",
       "editions": [
         {
+          "id": "ia-OnThePriesthood-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading), corrected",
+          "source": "https://archive.org/details/OnThePriesthood",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Cowper, B. Harris (Benjamin Harris)"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-OnThePriesthood-ocr2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
+          "text": "data/texts/ia-OnThePriesthood-ocr2-r2.txt",
+          "sha256": "b5f016175e1bc8fd4e77c55f2c7fc9b5081bfb102f68f035e812ebc449e1a8c0",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) and corrected"
+        },
+        {
           "id": "ia-OnThePriesthood-ocr2",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading)",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/OnThePriesthood",
           "language": "English",
           "contributors": [
@@ -14383,7 +14404,11 @@
           "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
           "text": "data/texts/ia-OnThePriesthood-ocr2.txt",
           "sha256": "87a0532e39ecd4f455b8d4d419911f606a446ae954961b68c6069ae515d3d2de",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866)"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-OnThePriesthood-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-OnThePriesthood",
@@ -14406,7 +14431,7 @@
           "sha256": "c0dd54fe09a9d99b3793331ccd82820045c0c4e5ce494440634e450b454aa86a",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-OnThePriesthood-ocr2",
+            "replacedBy": "ia-OnThePriesthood-ocr2-r2",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -14903,8 +14928,24 @@
       "date": "1877",
       "editions": [
         {
+          "id": "ia-spiritualletters00fn-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877), corrected",
+          "source": "https://archive.org/details/spiritualletters00fn",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-24",
+          "note": "First published 1877 (the scanned printing is of 1877). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 35 OCR confusions repaired, and 54 paragraphs that keep a word the OCR could not read (99.88% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-spiritualletters00fn-nb; 3 lines of scan stamp or junk text (not book text) removed, no wording changed.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
+          "text": "data/texts/ia-spiritualletters00fn-nb-r2.txt",
+          "sha256": "7415d1d56e3354793b513c335e04e1242d28972dfae324c5ee8d5e628716ec10",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivington's, 1877) and corrected"
+        },
+        {
           "id": "ia-spiritualletters00fn-nb",
-          "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877)",
+          "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/spiritualletters00fn",
           "language": "English",
           "contributors": [],
@@ -14916,7 +14957,11 @@
           "sourceTitle": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
           "text": "data/texts/ia-spiritualletters00fn-nb.txt",
           "sha256": "1d3e40b17fe787ce71bb6f7f504e381a13d48a9ee11a12db437050bb7c693693",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivington's, 1877)"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-spiritualletters00fn-nb-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"
@@ -16403,8 +16448,24 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916), corrected",
+          "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "MEDITATIONS AND DEVOTIONS OF THE LATE CARDINAL NEWMAN",
+          "text": "data/texts/ia-theworksofcardinalnewmanmeditations-nb2-r2.txt",
+          "sha256": "aa5b723aea83f9e145ac152746a3a520c9e3433ad840bf21667708df5b88dd0c",
+          "note": "A new impression; copyright 1893, first edition June 1893, reprinted 1901 to 1916; New York: Longmans, Green, and Co., 1916. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 82,547 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-theworksofcardinalnewmanmeditations-nb2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from John Henry Newman, Meditations and Devotions of the Late Cardinal Newman (New York: Longmans, Green, and Co., 1916) and corrected"
+        },
+        {
           "id": "ia-theworksofcardinalnewmanmeditations-nb2",
-          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916)",
+          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
           "language": "English",
           "contributors": [],
@@ -16416,7 +16477,11 @@
           "text": "data/texts/ia-theworksofcardinalnewmanmeditations-nb2.txt",
           "sha256": "92919bf74e63123112ac0487eb803263cf7ffb591a3eb938050042ee7a66d824",
           "note": "A new impression; copyright 1893, first edition June 1893, reprinted 1901 to 1916; New York: Longmans, Green, and Co., 1916. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 82,547 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from John Henry Newman, Meditations and Devotions of the Late Cardinal Newman (New York: Longmans, Green, and Co., 1916)"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -16958,8 +17023,24 @@
       "added": "2026-12-23",
       "editions": [
         {
+          "id": "ia-lifeofalllivingp0000fult-r2",
+          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929), corrected",
+          "source": "https://archive.org/details/lifeofalllivingp0000fult",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of All Living",
+          "text": "data/texts/ia-lifeofalllivingp0000fult-r2.txt",
+          "sha256": "56fd4b2d9097dad9c6299ffc2472ce039e55fbae0c756ac27bcbb3588ccd9f90",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1929 printing (New York: The Century Co.). The title page prints no year; the copyright page gives 1929, with the nihil obstat of Arthur J. Scanlan and the imprimatur of Patrick Cardinal Hayes, New York, Feast of the Epiphany, 1929. Our automatic word check read 99.63% of the 40,359 words; 151 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-lifeofalllivingp0000fult; 2 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Fulton J. Sheen, The Life of All Living (New York: The Century Co., 1929; the title page prints no year, and the copyright page gives 1929) and corrected"
+        },
+        {
           "id": "ia-lifeofalllivingp0000fult",
-          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929)",
+          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/lifeofalllivingp0000fult",
           "language": "English",
           "contributors": [],
@@ -16971,7 +17052,11 @@
           "text": "data/texts/ia-lifeofalllivingp0000fult.txt",
           "sha256": "25dc3413bdf732a36e738289b2ebc88c345d340ef3de89148280a924872c8e6f",
           "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1929 printing (New York: The Century Co.). The title page prints no year; the copyright page gives 1929, with the nihil obstat of Arthur J. Scanlan and the imprimatur of Patrick Cardinal Hayes, New York, Feast of the Epiphany, 1929. Our automatic word check read 99.63% of the 40,359 words; 151 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Fulton J. Sheen, The Life of All Living (New York: The Century Co., 1929; the title page prints no year, and the copyright page gives 1929)"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-lifeofalllivingp0000fult-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

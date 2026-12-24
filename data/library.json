@@ -15630,6 +15630,98 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from David Lewis, The Life of St. John of the Cross (New York: Catholic Publication Society, 1873, as the library catalogue gives it; the scan has no title page, and the Notice is dated August 26, 1873)"
         }
       ]
+    },
+    {
+      "id": "on-christian-doctrine-shaw-1873",
+      "title": "On Christian Doctrine (Shaw, 1873 printing)",
+      "author": "Augustine of Hippo",
+      "authorId": "augustine-of-hippo",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Augustine's guide to interpreting Scripture and teaching its meaning, in J. F. Shaw's translation, transcribed from the 1873 Edinburgh printing: things and signs, figurative language, and Christian eloquence, in four books (De Doctrina Christiana).",
+      "reviewStatus": "source-checked",
+      "date": "397 (this printing 1873)",
+      "added": "2026-12-21",
+      "editions": [
+        {
+          "id": "ia-onchristiandoctr00augu-cd",
+          "label": "Transcription of the Internet Archive scan (Edinburgh: T. & T. Clark, 1873)",
+          "source": "https://archive.org/details/onchristiandoctr00augu",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "J. F. Shaw"
+            }
+          ],
+          "checked": "2026-12-21",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "On Christian doctrine ; The enchiridion",
+          "text": "data/texts/ia-onchristiandoctr00augu-cd.txt",
+          "sha256": "77ff675ee8f6ce1343875052ba1d69bc01ea1fa83b21c4ccd1926800fbe3e41e",
+          "note": "Augustine's On Christian Doctrine in the Shaw translation; Edinburgh: T. & T. Clark, 1873, leaves 14 to 184 of the volume that also holds the Enchiridion. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 69,370 words, 99.97% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Augustine of Hippo, On Christian Doctrine, translated by J. F. Shaw (Edinburgh: T. & T. Clark, 1873)"
+        }
+      ]
+    },
+    {
+      "id": "le-bienheureux-raymond-de-capoue",
+      "title": "Le bienheureux Raymond de Capoue",
+      "author": "Hyacinthe-Marie Cormier",
+      "category": "Biography",
+      "tradition": "Catholic tradition",
+      "description": "Raymond of Capua (about 1330 to 1399), Master General of the Dominicans and the confessor and biographer of Catherine of Siena. The French life of 1899, with a new English translation beside it.",
+      "reviewStatus": "source-checked",
+      "added": "2026-12-24",
+      "date": "1899 (this text from the Rome printing of 1899)",
+      "editions": [
+        {
+          "id": "ia-lebienheureuxray00corm-ne",
+          "label": "Transcription of the Internet Archive scan (Rome: Imprimerie Vaticane, 1899), in French",
+          "source": "https://archive.org/details/lebienheureuxray00corm",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Le bienheureux Raymond de Capoue, XXIIIe Maître Général de l'Ordre des Frères-Prêcheurs",
+          "text": "data/texts/ia-lebienheureuxray00corm-ne.txt",
+          "sha256": "ef77937cf3288b91ac78e11266bf6ce31e5d3522fce878c89988a41d7562023a",
+          "note": "H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899), with the Master General's letter, the decree confirming the cult, and the table of contents. French original, read from the Internet Archive scan by the home PC and then corrected on the page images: about 75 whole pages read against the text, each correction applied only where Tesseract agreed or a second reader who had not seen the answer agreed, and 14 more corrections by two readers; every correction is listed in the provenance record. 39,482 words; scored by passage in its own language, French 99.33% and Latin 94.58% known words, 99.06% overall (371 unread), measured before the last 14 corrections; this automatic word check is not proofreading. Not a manual proofread: the headings of chapters II, VI and IX are missing, the title page and some other places carry OCR errors, footnotes sometimes sit inside the sentence they interrupt, and the Latin quotations are weaker than the French.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)"
+        },
+        {
+          "id": "ia-lebienheureuxray00corm-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from H.-M. Cormier, Le bienheureux Raymond de Capoue (Rome, 1899)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-lebienheureuxray00corm-ne-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-lebienheureuxray00corm-ne (Rome, 1899, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted French text and Claude Fable 5.2 revised it in a second pass, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. An earlier English translation exists (Blessed Raymund of Capua, tr. J. Dillon Trant, Boston, 1900); it was not consulted. The French has OCR faults the translation reads through; damaged words are marked [unclear] or put in brackets.",
+          "sourceTitle": "Blessed Raymond of Capua, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from H.-M. Cormier, O.P., Le bienheureux Raymond de Capoue (Rome: Imprimerie Vaticane, 1899)",
+          "translation": {
+            "of": "ia-lebienheureuxray00corm-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-lebienheureuxray00corm-ne-en.txt",
+          "sha256": "77602d89c4f1caeca37f8559df8e63089c449509dc521f9822995dfc9261f630"
+        }
+      ]
     }
   ],
   "series": [

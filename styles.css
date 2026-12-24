@@ -2692,3 +2692,7 @@ main:has(.v2-hero:not(.light)){padding-top:0}
   main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
 }
 @media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}
+
+/* Saint pages: a row of further paintings below the main one (data/saints-more-art.json). Additions only. */
+.v2-more-row{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}.v2-more-row figure{margin:0;flex:0 1 auto}.v2-more-row img{display:block;height:400px;width:auto;max-width:100%;border-radius:3px;outline:1px solid var(--line)}.v2-more-row figcaption{font:italic 13.5px/1.5 var(--serif);color:var(--ink2);margin-top:8px;width:0;min-width:100%}.v2-more-row figcaption a{color:var(--gold-ink)}
+@media(max-width:720px){.v2-more-row figure{flex:1 1 100%}.v2-more-row img{height:auto;width:auto;max-height:420px}.v2-more-row figcaption{max-width:none}}

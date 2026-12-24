@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='38872db5b2';
+  var VER='98d60758e4';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -256,6 +256,7 @@
     if(L){var lw=work(L.work);h+='<section><h2>A short life</h2><p class="v2-life">'+esc(L.text)+'</p><small class="cr">'+esc(L.printing)+'. '+(L.note?esc(L.note)+' ':'')+'<a href="'+readerHref(L)+'">Read the full entry</a></small></section>'}
     if(!L)h+=bioBlock(s);
     h+=emblemBlock(s);
+    if((s.more||[]).length)h+='<section class="v2-more"><h2>More paintings</h2><div class="v2-more-row">'+s.more.map(function(m){return '<figure><img src="/assets/saint-art/more/'+esc(m.img)+'" alt="'+esc(m.alt)+'" loading="lazy" width="'+m.w+'" height="'+m.h+'"><figcaption>'+m.caption+'</figcaption></figure>'}).join('')+'</div></section>';
     if(sa){var w2=work(sa.work),e2=hosted(w2);if(w2&&e2)h+='<section><h2>Start here</h2><a class="v2-start" href="#/read/'+w2.id+'/'+e2.id+'"><img src="/assets/covers/'+esc(e2.id)+'.webp" alt="" width="72" height="108"><div><b>'+esc(w2.title)+'</b><span>'+esc(sa.why)+'</span></div></a></section>'}
     var bk=v2Books(s);if(bk.length)h+='<section><h2>Read here</h2><div class="v2-books">'+bk.map(function(b){return '<a class="v2-b" href="#/read/'+b.w.id+'/'+b.e.id+'"><img src="/assets/covers/'+esc(b.e.id)+'.webp" alt="" loading="lazy" width="104" height="156"><b>'+esc(b.w.title)+'</b>'+esc(b.rel)+'</a>'}).join('')+'</div></section>';
     if((s.related||[]).length)h+='<section><h2>Related saints</h2><div class="v2-rel">'+s.related.map(function(r){var o=D.byId[r.id];return o?'<a href="'+href(o)+'">'+esc(o.name)+'<small>'+esc(r.label)+'</small></a>':''}).join('')+'</div></section>';

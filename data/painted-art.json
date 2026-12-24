@@ -472,35 +472,21 @@
   }
  },
  "prayerCards": {
-  "title": "The Angel of the Annunciation",
-  "artist": "Sebastiano Ricci (1659-1734)",
+  "title": "The Ecstasy of Saint Francis",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
   "date": "date not given by the source",
-  "museum": "Sold at Sotheby's (lot 190); present owner not confirmed",
-  "license": "Public domain (Wikimedia Commons)",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
   "retrieved": "2026-12-24",
-  "processing": "Cropped from the top and bottom of the 1568x2000 photograph and resized; true colour, no retouching.",
-  "sourceFile": "Ricci - THE ANGEL OF THE ANNUNCIATION, lot.190.jpg",
+  "processing": "Cropped below the arched top and the grey corners of the 610x1238 scan, trimmed at the sides to the painted area, kept at native resolution; true colour, no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Ecstasy of St Francis - WGA17423.jpg",
   "files": {
-   "640": {
-    "file": "assets/hero/prayer-cards-ricci-640.webp",
-    "width": 640,
-    "height": 694,
-    "bytes": 43266,
-    "sha256": "8290828bc097d0d07be9770cd7c99d2484f2e3d4f9ed03c8a940197fc40afbd1"
-   },
-   "1000": {
-    "file": "assets/hero/prayer-cards-ricci-1000.webp",
-    "width": 1000,
-    "height": 1084,
-    "bytes": 112474,
-    "sha256": "f06fd8a275ed83ad8901a8086210453aa3aff298df50fd9153c9aacdba40c205"
-   },
-   "1400": {
-    "file": "assets/hero/prayer-cards-ricci-1400.webp",
-    "width": 1400,
-    "height": 1518,
-    "bytes": 206720,
-    "sha256": "6770a9ded797aaceed77e75cf774ef07ebe3aba0a4bdf6d712c95272f4b9b3a4"
+   "594": {
+    "file": "assets/hero/prayer-cards-piazzetta-594.webp",
+    "width": 594,
+    "height": 750,
+    "bytes": 39444,
+    "sha256": "013e041e53dd1932e2f41564c7a2ec5837c691c4536bcd5b6c3445923eb779de"
    }
   }
  },
@@ -511,15 +497,15 @@
   "museum": "location not given by the source",
   "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
   "retrieved": "2026-12-24",
-  "processing": "Cropped below the arched top and the grey corners of the 601x1288 scan, trimmed at the sides to the painted area, and kept at native resolution; true colour, no retouching. (The larger Commons file shows the picture inside its marble frame, so its usable area is smaller.)",
+  "processing": "Cropped below the arched top of the 601x1288 scan, with the angel's face in view; a few pixels of the scan's grey corner edge were filled from the painting beside them. True colour, otherwise no retouching.",
   "sourceFile": "Giovanni Battista Piazzetta - The Guardian Angel with Sts Anthony of Padua and Gaetano Thiene - WGA17425.jpg",
   "files": {
-   "572": {
-    "file": "assets/hero/saints-calendar-piazzetta-572.webp",
-    "width": 572,
-    "height": 718,
-    "bytes": 59518,
-    "sha256": "16efc1e9c60d177a9b2ea7ae865b2ab0aa5aeadda6dcd53e089029384b6dd0a8"
+   "547": {
+    "file": "assets/hero/saints-calendar-piazzetta-547.webp",
+    "width": 547,
+    "height": 693,
+    "bytes": 57906,
+    "sha256": "70ceffb42ef5c326f29d3a13b7b8050601fab8488412a6a54975d0827a2a76c9"
    }
   }
  },

@@ -24,7 +24,7 @@ class PageArt(unittest.TestCase):
         for rel, key, who, img in (('scripture/index.html', 'scripture', 'Sebastiano Ricci, The Sermon on the Mount', 'scripture-ricci'),
                                    ('authors/index.html', 'authors', 'Francisco de Goya, Saint Ambrose', 'authors-goya'),
                                    ('museum-editions/index.html', 'museum-editions', 'Moses Defending the Daughters of Jethro', 'museum-editions-ricci'),
-                                   ('prayer-cards/index.html', 'prayer-cards', 'The Angel of the Annunciation', 'prayer-cards-ricci'),
+                                   ('prayer-cards/index.html', 'prayer-cards', 'The Ecstasy of Saint Francis', 'prayer-cards-piazzetta'),
                                    ('saints/calendar/index.html', 'saints-calendar', 'The Guardian Angel with Saints Anthony of Padua', 'saints-calendar-piazzetta'),
                                    ('prayers-of-the-saints/index.html', 'prayers-of-the-saints', 'The Virgin Appearing to Saint Philip Neri', 'prayers-of-the-saints-piazzetta')):
             html = (ROOT / rel).read_text()

@@ -8929,4 +8929,21 @@ WORKS = {
    ('03-chapitre-ii', '3', 'Chapitre II: du retour à Barcelone à l’élévation au généralat', ('CHAPITRE II', 'DEPUIS LE RETOUR DE SAINT RAYMOND A BARCELONE', 'JUSQU’A SON ÉLÉVATION AU GÉNÉRALAT'), 'Qui se humiliat exaltabitur.', 'qui la pût or atteindre.'),
    ('04-chapitre-iii', '4', 'Chapitre III: de l’élévation au généralat à la mort de saint Raymond', ('CHAPITRE III', 'DEPUIS L’ÉLÉVATION DE SAINT RAYMOND AU GÉNÉRALAT', 'JUSQU’A SA MORT'), 'Justum deduxit per vias rectas', 'au 23 janvier. FIN]'),
   ]),
+ # Hand-made map (December 24, 2026): Le bienheureux Raymond de Capoue (ia-lebienheureuxray00corm-ne), 12 parts. The scan read lost the headings of chapters II, VI and IX, so chapters run together where a heading is missing.
+ 'le-bienheureux-raymond-de-capoue': dict(edition='ia-lebienheureuxray00corm-ne', kind='ch', noun='Part', nouns='Parts',
+  start_after='*** START OF THE TRANSCRIPTION ***',
+  parts=[
+   ('01-au-lecteur', '1', 'Au lecteur', 'AU LECTEUR', "Les annales de l'Eglise et celles de l Ordre des", 'rien la décision du Saint-Siès:e.]'),
+   ('02-chapitres-i-ii', '2', 'Chapitres I et II: naissance, études et vocation de Raymond; la peste noire', ('CHAPITRE I.', 'Naissance illustre, belles qualités, éducation distinguée, études de droit, et vocation religieuse du B. Raymond de Capoue.'), "La ville de Capoue occupe dans l'histoire ancien", 'Î3'),
+   ('03-chapitre-iii', '3', 'Chapitre III: dévotion de Raymond envers Marie; Catherine de Sienne', ('CHAPITRE III.', '-Dévotion filiale de Raymond envers Marie. — La Bienheureuse Vierge le donne pour confesseur à sainte Catherine de Sienne.'), 'La dévotion envers Marie est une des gloires de ', 'rine y est conimuniêe par miracle.'),
+   ('04-chapitre-iv', '4', 'Chapitre IV: la direction de Catherine', ('CHAPITRE IV.', 'Sage direction donnée à Catherine par Raymond. - Ses perplexités. — Lumières et garanties reçues du ciel.'), "Sous la conduite d'un directeur aussi sage et au", 'mond devant Grégoire XI (Avignon).'),
+   ('05-chapitres-v-vi', '5', 'Chapitres V et VI: zèle de Raymond; prieur de la Minerve et le schisme', ('CHAPITRE V.', "-Zèle croissant du B. Raymond pour le salut des âmes. — Ses efforts pour procurer le bien de l'Eglise et la pacification des cités. — Retour du Pape à Rome."), 'En exerçant sa mission providentielle de directe', 'orté par sainte Catherine mourante'),
+   ('06-chapitres-vii-ix', '6', 'Chapitres VII à IX: Maître Général; circulaires; coopérateurs', ('CHAPITRE VII.', "Le B Raymond élu Maître Général. — But qu'il se propose."), 'Plan sagement adopté pour y tendre.', 'Aragon, de Teutonic et de Saxe ».]'),
+   ('07-chapitre-x', '7', 'Chapitre X: l’Ordre et la Papauté', ('CHAPITRE X.', "Estime et bienveillance des Souverains Pontifes pour Raymond. — Appui et faveurs qu'ils lui accordent."), 'Les liens aussi doux que forts entre les Frè-res', 'Armoiries de Boniface IX.'),
+   ('08-chapitres-xi-xii', '8', 'Chapitres XI et XII: les monastères de sœurs et le Tiers-Ordre', ('CHAPITRE XI.', "Sollicitude de Raymond pour les Monastères de Sœurs. — Il y fait régner l'esprit de clôture, d'oraison et de zèle apostolique."), 'On sait la vie admirable des premières religieus', 'onnel et monogramme du B. Raymond.'),
+   ('09-chapitres-xiii-xiv', '9', 'Chapitres XIII et XIV: la gloire de Catherine; derniers progrès, maladie et mort', ('CÉHAPEERE IIT,', 'Travaux de Raymond pour la gloire de Sainte Catherine de Sienne.'), "Le zèle, rassiduité à l'oraison, la charité pour", '(Off. Omnium SS. O. P.)'),
+   ('10-chapitre-xv', '10', 'Chapitre XV: culte et glorification du Bienheureux Raymond', ('CHAPITRE XV.', 'Culte et glorification du Bienheureux Raymond.'), 'Enseignements actuels.', 'AMEN.'),
+   ('11-decret', '11', 'Décret de confirmation du culte', 'DECRETUM', 'ROMANA', 'NICI S. R. C. Secrétaire. -HiMjH-]'),
+   ('12-table-des-matieres', '12', 'Table des matières', 'TABLE DES MATIERES', 'Approbation du Rmc P. André Frùhwirth lxxve Maît', ' de Capoue: XXIIIe BAN-8362 (mcsk)'),
+  ]),
 }

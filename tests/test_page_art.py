@@ -6,19 +6,35 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PageArt(unittest.TestCase):
+    def test_four_openings_are_paintings_with_credits(self):
+        credits = (ROOT / 'credits/index.html').read_text()
+        for rel, key, who, src in (('doctors/index.html', 'doctors', 'Simon Vouet', 'nga.gov'),
+                                   ('saints/index.html', 'saints', 'Giovanni Baglione', 'artic.edu'),
+                                   ('reading/index.html', 'reading', 'Caravaggio', 'The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg'),
+                                   ('councils/index.html', 'councils', 'Orazio Borgianni', 'rijksmuseum.nl')):
+            html = (ROOT / rel).read_text()
+            self.assertIn('<figure class="page-art painted', html, rel)
+            self.assertNotIn('dore-paradiso', html[html.index('<main'):html.index('</main>')], rel)
+            self.assertIn(who, html, rel)
+            self.assertIn('id="art-' + key + '"', credits)
+            self.assertIn(src, credits)
+
     def test_section_heads_span_full_content_width_like_the_home_hero(self):
         css = (ROOT / 'styles.css').read_text()
-        # has-art must cancel the 900px .page-head cap so the band matches the home hero
-        self.assertIn('.page-head.has-art{position:relative;max-width:none;', css)
-        self.assertIn('width:min(44%,520px)', css)  # the same art width as .hero-art
-        self.assertIn('filter:sepia(', css)
+        # One site, direction B: the band is full width on flat oxblood, and paintings are never tinted, masked or filtered
+        self.assertIn('main .page-head.has-art{width:100vw;max-width:none;', css)
+        self.assertNotIn('filter:sepia(', css.split('One site (direction B')[0].split('Section-header')[-1])
+        wash = css.split('One site (direction B')[1]
+        self.assertNotIn('mask-image', wash)
+        self.assertNotIn('mix-blend-mode', wash)
+        self.assertNotIn('sepia(', wash)
 
     def test_visible_section_credit_is_one_short_line_to_credits(self):
         # Full Doré lines stay on /credits/; the heading keeps only "Image credits".
         credits = (ROOT / 'credits/index.html').read_text()
-        self.assertIn('id="art-councils"', credits)
+        self.assertIn('id="art-magisterium"', credits)
         self.assertIn('Göttliche Komödie', credits)
-        for rel, key in (('councils/index.html', 'councils'), ('magisterium/index.html', 'magisterium')):
+        for rel, key in (('magisterium/index.html', 'magisterium'),):
             html = (ROOT / rel).read_text()
             caps = re.findall(r'<figcaption class="art-credit">(.*?)</figcaption>', html)
             self.assertEqual(len(caps), 1, rel)

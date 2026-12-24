@@ -147,36 +147,57 @@ PAGE_ART = {
              'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
  'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
              'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
- 'councils': ('dore-paradiso-03', 'Paradiso, Canto III', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199779%29.jpg', 1220, 1524,
-             'Engraving: Dante and Beatrice meet a gathering of robed spirits among the clouds.'),
- 'saints': ('dore-paradiso-31-madonna', 'Paradiso, Canto XXXI', _PDP + 'Paradiso_Canto_31_-_Madonna_%28148200440%29.jpg', 1843, 2282,
-             'Engraving: the Virgin enthroned in the highest heaven, ringed by countless angels, with saints below.'),
+ 'councils': ('councils-borgianni', 'Christ among the Doctors', 'https://www.rijksmuseum.nl/en/collection/SK-C-1709', 1000, 743,
+             'Painting: the boy Christ in a red tunic and green mantle speaks to a ring of turbaned teachers, one of whom leans over an open book.'),
+ 'saints': ('saints-baglione', 'The Ecstasy of Saint Francis', 'https://www.artic.edu/artworks/160030', 1000, 1057,
+             'Painting: Saint Francis in a brown habit swoons back in the arms of two angels, one hand resting on a skull.'),
  'summa': ('dore-paradiso-12', 'Paradiso, Canto XII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199891%29.jpg', 1235, 1544,
              'Engraving: Dante and Beatrice stand on a cloud between two rings of shining spirits.'),
  # Extended to five more sections (November 21, 2026), no plate repeated
  'prayers': ('prayers-ricci', 'Christ on the Mount of Olives', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg', 2012, 1523,
              'Painting: Christ kneels in prayer in the Garden of Gethsemane, his hand raised, while an angel in flight holds out the chalice, under a night sky with a moon.'),
+ # A book page opens on a painting (data/painted-art.json "confessions"; the page is /work/<id>/ and the key is 'work-<id>')
+ 'work-confessions': ('work-confessions-champaigne', 'Saint Augustine', 'https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg', 1600, 2041,
+             'Painting: Saint Augustine in a bishop\u2019s gold-embroidered cope looks up toward a ray of light, a pen in one hand and a flaming heart in the other, at his desk among books.'),
  'season-christmas': ('season-christmas-ricci', 'The Holy Family with the Infant Saint John', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg', 757, 1002,
              'Painting: the Virgin sits with the Christ Child on her lap, Saint Joseph leaning on his hand behind them, and the young Saint John reaching up, against a dark ground.'),
- 'doctors': ('dore-paradiso-28', 'Paradiso, Canto XXVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200346%29.jpg', 811, 1009,
-             'Engraving: Dante and Beatrice look up at vast concentric bands of angels.'),
+ 'doctors': ('doctors-vouet', 'Saint Jerome and the Angel', 'https://www.nga.gov/collection/art-object-page.46151.html', 1000, 913,
+             'Painting: Saint Jerome, bare-shouldered in a red cloak, looks up from his writing as an angel with a trumpet leans in beside him.'),
  'rites': ('dore-paradiso-27', 'Paradiso, Canto XXVII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200320%29.jpg', 779, 981,
              'Engraving: rays of light fall through a host of angels gathered above the clouds.'),
  'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
              'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
- 'reading': ('dore-paradiso-16', 'Paradiso, Canto XVI', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200021%29.jpg', 816, 1017,
-             'Engraving: a spirit in shining robes stands on a cloud above Dante and Beatrice.'),
+ 'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
+             'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library', 'prayers', 'season-christmas'}
+PAINTED_ART={'library', 'prayers', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils'}
+PAINTED_SIZES={'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
  'Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005. CC0 (Open Access), via <a href="https://www.metmuseum.org/art/collection/search/438824" target="_blank" rel="noopener">the Met</a>.'}
+PAINTED_CREDIT['work-confessions']=('<cite>Saint Augustine</cite>, Philippe de Champaigne, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via '
+ '<a href="https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT['season-christmas']=('<cite>The Holy Family with the Infant Saint John</cite>, Sebastiano Ricci, about 1710. Private collection. Public domain; lightly cleaned. '
  'Scan from the Web Gallery of Art, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
-PAINTED_SHORT={'library':'Saint John the Baptist Preaching, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0.',
+PAINTED_CREDIT.update({
+ 'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
+  'CC0 (Open Access), via <a href="https://www.nga.gov/collection/art-object-page.46151.html" target="_blank" rel="noopener">the National Gallery of Art</a>.',
+ 'saints': '<cite>The Ecstasy of Saint Francis</cite>, Giovanni Baglione, 1601. The Art Institute of Chicago, Bequest of Suzette Morton Davidson (2002.378). '
+  'CC0 (public domain), via <a href="https://www.artic.edu/artworks/160030" target="_blank" rel="noopener">the Art Institute of Chicago</a>.',
+ 'reading': '<cite>The Inspiration of Saint Matthew</cite>, Caravaggio, about 1602. San Luigi dei Francesi, Rome. Public domain. '
+  'Photograph via <a href="https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
+  'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
+})
+PAINTED_SHORT={'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
+ 'saints':'Giovanni Baglione, The Ecstasy of Saint Francis, 1601. The Art Institute of Chicago (2002.378). CC0.',
+ 'reading':'Caravaggio, The Inspiration of Saint Matthew, about 1602. San Luigi dei Francesi, Rome. Public domain. Photograph via Wikimedia Commons.',
+ 'councils':'Orazio Borgianni, Christ among the Doctors, about 1609. Rijksmuseum, Amsterdam (SK-C-1709). Public Domain Mark.',
+ 'work-confessions':'Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via Wikimedia Commons.',
+ 'library':'Saint John the Baptist Preaching, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477). CC0.',
  'season-christmas':'Sebastiano Ricci, The Holy Family with the Infant Saint John, about 1710. Private collection. Public domain; lightly cleaned.',
  'prayers':'Sebastiano Ricci, Christ on the Mount of Olives, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. Photograph: Yorck Project, via Wikimedia Commons.'}  # the one-line credit under the band
 def art_credit(key):
@@ -194,9 +215,11 @@ def art_figure(key):
                     + '-757.webp 757w" sizes="(max-width: 900px) 100vw, 380px" width="' + str(w) + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
                     '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
         wide = key in PAINTED_WIDE
-        return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-1000.webp" srcset="/assets/hero/' + f + '-640.webp 640w, '
-                '/assets/hero/' + f + '-1000.webp 1000w, /assets/hero/' + f + '-1400.webp 1400w' + (', /assets/hero/' + f + '-2000.webp 2000w' if wide else '')
-                + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 66vw') + '" width="' + str(w)
+        sizes = PAINTED_SIZES.get(key) or ((640, 1000, 1400, 2000) if wide else (640, 1000, 1400))
+        srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
+        mid = 1000 if 1000 in sizes else sizes[-1]
+        return ('<figure class="page-art painted' + (' wide' if wide else '') + '"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset
+                + '" sizes="' + ('100vw' if wide else '(max-width: 900px) 100vw, 54vw') + '" width="' + str(w)
                 + '" height="' + str(h) + '" fetchpriority="high" decoding="async" alt="' + E(alt) + '"></figure>'
                 '<p class="art-credit painted-credit">' + E(PAINTED_SHORT[key]) + ' <a href="/credits/#art-' + key + '">Image credits</a></p>')
     return ('<figure class="page-art"><img src="/assets/hero/' + f + '-640.webp" srcset="/assets/hero/' + f + '-360.webp 360w, '

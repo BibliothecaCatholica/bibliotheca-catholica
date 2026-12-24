@@ -173,7 +173,7 @@ def checks(r):
     if r.get('readRate') is not None:
         fixes = len(r.get('handFixes') or [])
         return ('Transcribed from the scan: ' + format(r['readRate'], '.2%') + ' of ' + plural(r['words'], 'word') + ' read, '
-                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected by hand against the page images, ' if fixes else '')
+                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected against the page images, each listed in the source record, ' if fixes else '')
                 + plural(r.get('flaggedBlocks', 0), 'paragraph') + ' flagged for an unread word. Not a manual proofread.')
     return 'The file is kept byte for byte as its source published it, with its own notices; no collation is recorded.'
 

@@ -43,7 +43,7 @@ def versions(lib):
             what = ' '.join(dict.fromkeys(_changed(o['retired']['reason']) for o in olds))
             pc = _page_corrections(eid)
             if pc:
-                what = '%s words and marks corrected against the page images of the same scan (%s).' % (format(pc['count'], ','), pc.get('readers', 'read by two readers who agreed'))
+                what = '%s corrected against the page images of the same scan (%s).' % ('1 word or mark' if pc['count'] == 1 else format(pc['count'], ',') + ' words and marks', pc.get('readers', 'a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed'))
             mine = {'version': n, 'date': olds[0]['retired']['date'], 'what': what, 'retired': retired_on}
         else:
             mine = {'version': n, 'date': '', 'what': 'First hosted edition. The date it went up is not recorded.', 'retired': retired_on}

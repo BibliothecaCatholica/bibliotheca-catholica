@@ -41,7 +41,7 @@ def main():
     text = Path(a.corrected).read_text(encoding='utf-8')
     assert START in text, old_id + ': no start marker'
     note = ('Corrected edition (%s): replaces %s. %s corrected against the page images of the same scan, '
-            'each read by two readers who agreed, and the earlier edition is kept as a retired edition so that earlier links and '
+            'each confirmed because a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed, and the earlier edition is kept as a retired edition so that earlier links and '
             'reader notes still open it. Not a manual proofread.\n\n' % (a.date, old_id, nw))
     text = text.replace(START, note + START, 1)
     data = text.encode('utf-8')
@@ -52,12 +52,12 @@ def main():
     rec['correctedFrom'] = {'edition': old_id, 'text': old['text'], 'sha256': old['sha256'],
                             'note': 'The earlier edition, kept unchanged as the retired edition.'}
     rec['pageCorrections'] = {'count': a.count, 'date': a.date,
-                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/%s.json.' % old_id}
+                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/%s.json.' % old_id}
     (ROOT / ('data/sources/%s.json' % new_id)).write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n')
     ne = {k: v for k, v in old.items() if k not in ('retired',)}
     label = re.sub(r' \(retired[^)]*\)$', '', old['label'])
     ne.update({'id': new_id, 'label': label + ', corrected', 'checked': a.date, 'text': 'data/texts/%s.txt' % new_id, 'sha256': sha,
-               'note': (old.get('note') or '').strip() + ' Corrected edition (%s): replaces %s; %s corrected against the page images of the same scan (read by two readers who agreed).' % (a.date, old_id, nw.replace(' were', '').replace(' was', ''))})
+               'note': (old.get('note') or '').strip() + ' Corrected edition (%s): replaces %s; %s corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).' % (a.date, old_id, nw.replace(' were', '').replace(' was', ''))})
     if old.get('editionCredit'):
         ne['editionCredit'] = old['editionCredit'] + ' and corrected'
     old['label'] += ' (retired; replaced by the corrected edition)'

@@ -39,3 +39,21 @@ class Versions(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Wording(unittest.TestCase):
+    """The page-image readings are machine readings; no displayed record may suggest a person made them."""
+    BAD = ('two readers who agreed', 'corrected by hand', 'blind reader')
+
+    def test_display_sources_do_not_suggest_people(self):
+        for rel in ('data/library.json', 'tools/credits_page.py', 'tools/edition_versions.py', 'tools/make_corrected_edition.py',
+                    'tools/editions_guide.py'):
+            s = (ROOT / rel).read_text()
+            for bad in self.BAD:
+                if bad == 'corrected by hand' and rel == 'data/library.json':
+                    continue  # older hand-pass notes, whose reader is not recorded; not changed without a source
+                self.assertNotIn(bad, s, rel)
+        for f in (ROOT / 'data/sources').glob('*-r2.json'):
+            pc = json.loads(f.read_text()).get('pageCorrections') or {}
+            for bad in self.BAD:
+                self.assertNotIn(bad, pc.get('method', ''), f.name)

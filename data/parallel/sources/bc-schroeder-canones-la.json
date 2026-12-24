@@ -1,7 +1,7 @@
 {
   "id": "bc-schroeder-canones-la",
   "kind": "bibliotheca-catholica-transcription",
-  "title": "The Disciplinary Decrees of the General Councils: Text, Translation, and Commentary, by the Rev. H. J. Schroeder, O.P. (St. Louis and London: B. Herder Book Co., 1937), Latin text of the canons of councils 8 to 15",
+  "title": "The Disciplinary Decrees of the General Councils: Text, Translation, and Commentary, by the Rev. H. J. Schroeder, O.P. (St. Louis and London: B. Herder Book Co., 1937), Latin text of the canons of councils 8 to 16",
   "source": "https://archive.org/details/DisciplinaryCouncils",
   "sourceName": "Internet Archive (scan of Schroeder, Disciplinary Decrees of the General Councils, Herder, 1937)",
   "edition": "Bibliotheca Catholica edition, transcribed from Schroeder's Latin text of the canons (St. Louis: B. Herder, 1937)",
@@ -10,7 +10,7 @@
   "retrieved": "2026-12-24",
   "pinned": "bc-schroeder-canones-la.txt.gz (deterministic gzip of the page-checked text)",
   "transcription": {
-    "leaves": "538-628 of the scan (Latin canons of councils 8 to 15: Constantinople IV to Vienne)",
+    "leaves": "538-631 of the scan (Latin canons of councils 8 to 16: Constantinople IV to Constance)",
     "notTranscribed": "running heads, page numbers, footnotes and the citations to the Corpus Iuris Canonici that follow many canons",
     "rule": "Words come from three character-recognition engines run on the home machine (Kraken, Unlimited-OCR-2 and Tesseract). Under rule 12 as loosened by Micah on 2026-12-22, Claude settled a doubtful word from the page image only where a second reading agreed, and every change is logged by leaf; nothing was typed from memory.",
     "method": "Unlimited-OCR-2 was the base text. A word was replaced where Kraken and Tesseract agreed against it, or where only one reading was a word in the committed Latin lists. Disputed and unresolved words (103 places) were settled from whole printed lines on the page image. Where the engines confused c with e or n with m and exactly one choice gave a known word, that choice was taken (126 places, each looked at on the page afterward). Line-end hyphens were joined. Canon numerals read as letters were set to the numbers in order (II. to 11). Afterwards the footnote reference marks (24) and three citations that a line break had hidden from the first cut were removed. Councils 15 to 18 (leaves 614-656) were read the same way from the home machine's reads of 24 December: 51 disputed or unresolved places settled on the page image, 28 c/e and n/m engine confusions looked at on the page (one reverted, uberriman as printed), then every unknown word checked (377 places, 275 forms), and footnote marks cut. Lateran V's bulls are kept under their printed headings ('Ex Bulla ...'); its unnumbered decrees carry no number.",
@@ -34,8 +34,8 @@
     }
   },
   "knownFaults": "Every unknown spelling was compared with the page, so what remains are the printing's own slips and odd forms (kept as printed, listed under pageCheck.keptAsPrinted) and any word where two engines and the reader all misread the same way. Corpus Iuris citations and footnotes are not part of this text.",
-  "sha256": "8d323a06c67b5b522f0065636a675eba6177af40dec27e452a1f5c75090d4bca",
-  "bytes": 326380,
+  "sha256": "2e0cd7fabea01620d0782c702a25fa4a6b4fe72ab8c5eabd2eb60580d2b327bb",
+  "bytes": 333721,
   "verifiedForms": [
     "abdicarunt",
     "acquisierit",
@@ -79,6 +79,7 @@
     "beguinagii",
     "beguinarum",
     "beneventum",
+    "bonifacii",
     "bonifacio",
     "bonifacius",
     "bononiensi",
@@ -98,6 +99,7 @@
     "cistercienis",
     "coatione",
     "consequutus",
+    "constantiensis",
     "constantinopoleos",
     "constantinopolitana",
     "constantinopolitani",
@@ -171,6 +173,7 @@
     "fidejubeat",
     "florensi",
     "foderaturis",
+    "fodraturis",
     "foenebrem",
     "foenerandi",
     "foeneratores",
@@ -220,6 +223,7 @@
     "incontinentiae",
     "inconvulsa",
     "indecimata",
+    "indecisa",
     "indeguerint",
     "indeguerit",
     "indemnitati",
@@ -466,6 +470,8 @@
     "serventis",
     "similitudinariam",
     "simoniaca",
+    "simoniacae",
+    "simoniacam",
     "simoniace",
     "simoniacum",
     "simonian",
@@ -489,6 +495,7 @@
     "subdiaconibus",
     "submissione",
     "submissiones",
+    "subscriptione",
     "subscriptionibus",
     "subventio",
     "subventione",
@@ -501,6 +508,7 @@
     "superhumeralibus",
     "superindumentis",
     "superinfundat",
+    "superpelliciis",
     "superseminante",
     "suspectivum",
     "suspensio",
@@ -550,7 +558,7 @@
     "zelatores"
   ],
   "readGate": {
-    "words": 42323,
+    "words": 43230,
     "unread": 0,
     "readRate": 1.0,
     "gate": 0.995,
@@ -558,7 +566,7 @@
       "la-vulgate.txt",
       "la-whitaker.txt"
     ],
-    "verifiedForms": 511,
+    "verifiedForms": 519,
     "method": "share of words known to the committed Latin lists (with -que, -ne, -ve), Roman numerals, or forms checked against the page image (tools/latin_gate.py)"
   },
   "unreadForms": {}

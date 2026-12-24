@@ -53,8 +53,8 @@ function routeWork(hash){var m=/^#\/(?:work|read)\/([a-z0-9-]+)/i.exec(str(hash)
    counted every view as '/'. For every page with a static entry page this is the path of its <link rel=canonical>
    (canonicalFor() in app.js and build_static.py use the same /<route>/ form). One form per view whatever URL served it
    (/#/author/x and /work/y/#/author/x both give /author/x/; a static page with no hash uses its BC_BOOT route). App-only
-   routes keep the same form (/read/<work>/<edition>/<section>/, /saints/calendar/11-09/, /isidore/book/N/). Search and
-   Isidore Index filters are free text, so they collapse to /search/ and /isidore/; a segment that is not a plain slug
+   routes keep the same form (/read/<work>/<edition>/<section>/, /saints/calendar/11-09/). Search is free text, so it
+   collapses to /search/, and the retired #/isidore routes to /isidore/; a segment that is not a plain slug
    ends the path. */
 var ORIGIN='https://bibliothecacatholica.com';
 function isRouteHash(hash){return /^#\//.test(str(hash))}
@@ -65,7 +65,8 @@ function pagePath(hash,boot){var h=isRouteHash(hash)?str(hash):'';var raw=h.repl
   var p=raw.split('/').filter(Boolean),out=[];
   if(!p.length)return '/';
   if(p[0]==='search')return '/search/';
-  if(p[0]==='isidore'||p[0]==='books'){if(p[1]==='book'&&/^\d+$/.test(p[2]||''))return '/isidore/book/'+p[2]+'/';if(p[1]==='folders')return '/isidore/folders/';return '/isidore/'}
+  /* retired Isidore Index routes (December 2026): app.js redirects them at once; until then they log as /isidore/ so no term or id reaches a page view */
+  if(p[0]==='isidore'||p[0]==='books')return '/isidore/';
   for(var i=0;i<p.length&&i<6;i++){if(!/^[a-z0-9_.-]{1,80}$/i.test(p[i]))break;out.push(p[i])}
   return out.length?'/'+out.join('/')+'/':'/'}
 /* pageLocation(path, search): ORIGIN + path (+ the kept utm query; a path that still holds a '#' gets the query before it). Only the landing page_view passes location.search (app.js gaPageView()); from
@@ -106,7 +107,7 @@ function campaignUrl(route,tags){var r=str(route||'/'),u=new URL(r.charAt(0)==='
 /* pageTitle(path, docTitle): search and Index routes get a fixed title; elsewhere the document title, which on
    those routes is built from catalog data only. */
 var SITE_NAME='Bibliotheca Catholica';
-function pageTitle(path,docTitle){if(path==='/search/')return 'Search · '+SITE_NAME;if(path==='/isidore/')return 'The Isidore Index · '+SITE_NAME;
+function pageTitle(path,docTitle){if(path==='/search/')return 'Search · '+SITE_NAME;if(path==='/isidore/')return SITE_NAME;
   return str(docTitle||SITE_NAME).slice(0,MAX)}
 /* once(key): true the first time a key is seen in a scope; reset(scope) forgets it */
 var SEEN={};

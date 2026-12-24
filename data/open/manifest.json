@@ -1,54 +1,9 @@
 {
  "title": "Bibliotheca Catholica open data",
  "license": "CC0-1.0",
- "generated": "2026-12-22",
+ "generated": "2026-12-24",
  "homepage": "https://bibliothecacatholica.com/#/data",
  "datasets": [
-  {
-   "name": "isidore-index",
-   "description": "Every book record in the St. Isidore (isidore.co) Calibre library, normalized: canonical languages, author era, rights status, and deep links. Files stay on isidore.co; file links are given only for public-domain, openly licensed, or permitted records.",
-   "count": 6633,
-   "json": "data/open/isidore-index.json",
-   "csv": "data/open/isidore-index.csv",
-   "fields": {
-    "id": "isidore.co Calibre book id",
-    "title": "title as catalogued",
-    "authors": "author names as catalogued (Calibre \"Surname, Forename\")",
-    "curated_author_ids": "ids of matching pages in authors.json",
-    "catalog_year": "Calibre pubdate year; often a scan or reprint date, NOT evidence of copyright status",
-    "era": "era id (see authors.json eras)",
-    "era_source": "\"curated author page\" or \"catalog life dates\" (inferred)",
-    "languages": "canonical language names",
-    "language_codes": "ISO 639-2/3 codes after normalization",
-    "formats": "file formats on isidore.co",
-    "subjects": "Calibre tags (up to 6, most common first)",
-    "series": "series",
-    "series_index": "number in series",
-    "publisher": "publisher",
-    "isidore_book_url": "book page on isidore.co",
-    "isidore_files_url": "folder of files on isidore.co; empty unless rights_status is public_domain_us, open_license, or permission_granted",
-    "download_urls": "per-format download URLs on isidore.co; empty unless rights_status is public_domain_us, open_license, or permission_granted",
-    "rights_status": "public_domain_us, open_license, permission_granted, link_only, or unknown (see /rights; not legal advice). Only the first three may be downloaded or read here",
-    "rights_evidence": "why the record has that status: a lead to check, a presumption, or written evidence",
-    "rights_checked": "date the status was last checked (YYYY-MM-DD)",
-    "page_url": "detail page on Bibliotheca Catholica",
-    "editorial_flag": "editorial category if the record carries a context note (see #/policy); listing is not endorsement",
-    "context_note": "short factual context note shown on the record page"
-   }
-  },
-  {
-   "name": "isidore-folders",
-   "description": "Every author name in the isidore.co catalog, with a link to its Isidore Index search and to curated author pages where confident. Raw folder listings are not linked.",
-   "count": 3352,
-   "json": "data/open/isidore-folders.json",
-   "csv": "data/open/isidore-folders.csv",
-   "fields": {
-    "name": "author name as catalogued on isidore.co",
-    "folder": "the catalog folder name (text only; folder listings are not linked)",
-    "index_url": "this author in the Isidore Index on bibliothecacatholica.com, where rights badges decide which links each book gets",
-    "curated_author_id": "matching page in authors.json, if any"
-   }
-  },
   {
    "name": "authors",
    "description": "Curated Catholic authors (476) in 12 eras, with Wikidata QIDs and cross-links.",
@@ -70,7 +25,6 @@
     "wikidata_qid": "Wikidata item for the person, verified via the enwiki sitelink",
     "wikidata_work_qid": "for anonymous authors: Wikidata item of the work",
     "wikipedia_url": "English Wikipedia article",
-    "isidore_index_url": "this author in the Isidore Index (v18; replaces isidore_folder_url)",
     "catholic_encyclopedia_url": "New Advent Catholic Encyclopedia article",
     "gutenberg_url": "Project Gutenberg author page",
     "ccel_url": "CCEL author page",

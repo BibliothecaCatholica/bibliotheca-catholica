@@ -12,29 +12,29 @@ Cloudflare Pages deploys `main` to https://bibliothecacatholica.com and gives ev
 
 ## What readers will find
 
-- **The reading room** is the selected collection: 346 individual work records, including 296 hosted reading editions. A *work* is the title; an *edition* is a particular translation, printing, or source copy. Some works have a text to read here; others point to an external text, scan, or bibliographic reference. The reader provides contents navigation, text search, display controls, saved place, notes, and source/download links.
+- **The reading room** is the selected collection: 347 individual work records, including 298 hosted reading editions. A *work* is the title; an *edition* is a particular translation, printing, or source copy. Some works have a text to read here; others point to an external text, scan, or bibliographic reference. The reader provides contents navigation, text search, display controls, saved place, notes, and source/download links.
 - **Saints & Hagiography** has sourced profiles, a calendar, and the hagiography shelf at [/saints/](https://bibliothecacatholica.com/saints/).
 - **Authors, Saints, Timeline, Editions & Translations, and Reading Lists** connect people, writings, editions, and paths through the collection. An author or saint page can point to a work without claiming that the work is hosted here.
 - **Rites & Liturgy** ([/rites/](https://bibliothecacatholica.com/rites/)) offers sourced pages for 24 Churches sui iuris and seven Latin rites and uses, with an interactive map and visible source and uncertainty notes.
 - **Seasonal reading plans** connect day-by-day readings to the hosted texts. [Advent with the Fathers 2026](https://bibliothecacatholica.com/reading/advent-2026/) has 26 daily readings, November 29 to December 24, all from hosted pre-1931 editions; reading progress is saved in the reader's browser.
-- **The Isidore Index** is a separate discovery layer for the St. Isidore e-book library. It contains 6,633 imported catalog records. Those records have not each been reviewed; a listing is not a recommendation, a full-text copy, or confirmation that an outside file is available. Every record and every reading-room edition shows one of five rights badges (Public domain (US), Open license, Permission granted, Link only, or Unknown), explained at [/rights/](https://bibliothecacatholica.com/rights/). The site links to files only for the first three; otherwise it sends readers to the book's page at isidore.co. Rights holders can use [/takedown/](https://bibliothecacatholica.com/takedown/).
+- **Rights badges.** Every reading-room edition shows one of five rights badges (Public domain (US), Open license, Permission granted, Link only, or Unknown), explained at [/rights/](https://bibliothecacatholica.com/rights/). The site offers files only for the first three; otherwise it sends readers to the source's own page. Rights holders can use [/takedown/](https://bibliothecacatholica.com/takedown/). The Isidore Index (a catalog of the St. Isidore e-book library at isidore.co) was removed in December 2026; the site does not host, and does not vouch for, any file at isidore.co.
 - **Related Christian Writers** includes C. S. Lewis, identified as Anglican. His eight title records link to external excerpts or previews; they are not hosted complete books. More generally, a title record does not promise a free online edition.
 - **Digital Libraries, Scripture, Church Documents, Prayer, Reference Works, Podcasts & Media, Rare & Obscure, and Projects** are curated directories that help readers continue to original publishers and source libraries.
 
-Search defaults to **Everything**. Readers can narrow it to the **Selected library** or the **Isidore Index**; the selected scope excludes the imported Isidore book records. Search and the on-site reader need JavaScript. The static pages and `/search/` directory still provide useful links if JavaScript does not run.
+Search defaults to **Everything**. Search and the on-site reader need JavaScript. The static pages and `/search/` directory still provide useful links if JavaScript does not run.
 
 ## What this repository contains
 
 This repository is the source for the main website: its static app, catalog, reading texts, generators, tests, and documentation. It deploys as static files; there is no production database, login, or server-side search service.
 
-The 296 hosted text editions are also published at [texts.bibliothecacatholica.com](https://texts.bibliothecacatholica.com) from the separate [bibliotheca-texts repository](https://github.com/BibliothecaCatholica/bibliotheca-texts). The main repository remains authoritative for the catalog, source evidence, reader, and export tool. The text repository is a checked copy for delivery, not a place to add unreviewed downloads.
+The 298 hosted text editions are also published at [texts.bibliothecacatholica.com](https://texts.bibliothecacatholica.com) from the separate [bibliotheca-texts repository](https://github.com/BibliothecaCatholica/bibliotheca-texts). The main repository remains authoritative for the catalog, source evidence, reader, and export tool. The text repository is a checked copy for delivery, not a place to add unreviewed downloads.
 
 | Path | Purpose |
 |---|---|
 | `index.html`, `app.js`, `scripts/`, `styles/` | Site shell, browser application, and presentation |
 | `data/library.json` | Maintained reading-room work and edition records |
 | `data/texts/`, `data/sources/` | Hosted text copies and source/provenance snapshots |
-| `data/books.json`, `data/books.js`, `data/isidore-matches.json` | Imported Isidore catalog snapshots and curated matches; see the catalog and rights notes before changing them |
+| `data/books.json`, `data/rights.json`, `data/isidore-matches.json` | Isidore catalog snapshot, its rights table, and curated matches, kept as maintenance sources (the Index is no longer on the site; `data/isidore-matches.js` only redirects old book links to their work pages); see the catalog and rights notes before changing them |
 | `data/open/` | Generated JSON/CSV exports and their reuse terms |
 | `tools/`, `tests/` | Data builders, static-page generation, validation, and regression checks |
 | `docs/` | Catalog rules, editorial and rights details (`RIGHTS.md`), Rites & Liturgy (`RITES.md`), saints (`SAINTS.md`), SEO (`SEO.md`), reading guides and plans (`READING-GUIDES.md`), source reviews, and maintenance notes |
@@ -71,7 +71,7 @@ Some older import scripts expect source material such as `metadata.db` or a hist
 - The site is an independent index and reading room, not the publisher or host of every linked work. Prefer primary sources and identify the edition readers will reach.
 - Catalog records distinguish hosted reading editions, external full-text sources, and references. Never describe a reference or a scan link as a text hosted by this site.
 - Hosted editions require a recorded, edition-specific basis and retain their original source notices. Public domain in the US by date is the usual basis (in 2026, first published 1930 or earlier, moving each January 1); later editions need written evidence of no renewal, a defective notice, an open license, or permission ([rule 1](docs/PROJECT-RULES.md)). This is a United States designation, not worldwide legal clearance. Unknown rights fail closed.
-- Isidore catalog rows are imported and unreviewed as a whole; automated author associations can be imperfect. CatholicSaints.Info remains link-only; do not copy or crawl it.
+- CatholicSaints.Info remains link-only; do not copy or crawl it.
 - Current terms differ by material: code is AGPL-3.0-or-later; open data and reading-catalog metadata are CC0; site writing is CC BY 4.0; hosted texts carry their source terms and no blanket license from this project. See [LICENSING.md](LICENSING.md) and the live [licensing note](https://bibliothecacatholica.com/licensing/).
 
 For broken links, metadata corrections, search/reader problems, or accessibility reports, use the [site problem form](https://github.com/BibliothecaCatholica/bibliotheca-catholica/issues/new?template=site_problem.yml). Do not include private reader notes or credentials in public issues. See [SECURITY.md](SECURITY.md) for private vulnerability reporting.

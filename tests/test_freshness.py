@@ -17,9 +17,8 @@ class Counts(unittest.TestCase):
         self.assertIn('%d works in the catalog, with %d editions to read on this site.'%(c['works'],c['hosted']),text('library/index.html'))
         lib=(ROOT/'scripts/library.js').read_text()
         self.assertIn("' works in the catalog, with '+h+' editions to read on this site.'",lib)  # the same words in the app
-    def test_isidore_totals_come_from_the_catalog(self):
-        nb,nl=build_info.books_counts()
-        self.assertIn('window.BOOKS_COUNT=%d;window.BOOKS_LANGS=%d'%(nb,nl),(ROOT/'index.html').read_text())
+    def test_saints_totals_come_from_the_catalog(self):
+        self.assertNotIn('BOOKS_COUNT',(ROOT/'index.html').read_text())  # the Isidore Index totals were removed (December 2026)
         saints=len(json.loads((ROOT/'data/saints.json').read_text())['saints'])
         self.assertIn('A sourced guide to %d saints'%saints,(ROOT/'saints/index.html').read_text())
 

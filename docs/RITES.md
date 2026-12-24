@@ -25,7 +25,7 @@ Phases 1 (editorial review) and 2 (section and map) are built. Phase 3 (populati
 - Both classifications are shown: CCEO can. 28 §2 tradition and the Catechism (CCC 1203) wording.
 - Heads: "as listed by GCatholic on <date>", without ages. Re-check every six months.
 - The 1962 books are described in the words of Traditionis custodes (2021) arts. 1 to 3 and 8. Never "Ordinary Form" or "Extraordinary Form".
-- Cross-links only to existing pages on the approved lists (`AUTHORS`, `WORKS`, `SAINTS`, `BYZ_LINKS`, `RELATED`); no Isidore links, no Orthodoxy or Sheen changes.
+- Cross-links only to existing pages on the approved lists (`AUTHORS`, `WORKS`, `SAINTS`, `BYZ_LINKS`, `RELATED`); no Orthodoxy or Sheen changes.
 - Site text: Oxford commas, no em-dashes (`clean()` rewrites them), no population numbers.
 
 ## The map

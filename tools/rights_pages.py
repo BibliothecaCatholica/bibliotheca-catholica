@@ -9,19 +9,17 @@ NOT_LEGAL='<p class="notice"><b>This is not legal advice.</b> It explains how th
 ORDER=['public_domain_us','open_license','permission_granted','link_only','unknown']
 def badge(st,label):
     return '<span class="rights-badge rb-'+st.replace('_','-')+'"><span class="rb-k">Rights:</span> '+E(label)+'</span>'
-def rights_html(statuses,counts,checked):
-    items=''.join('<li>'+badge(k,statuses[k]['label'])+' <span class="rights-count">('+format(counts.get(k,0),',')+' Index records)</span><br>'+E(statuses[k]['desc'])+
+def rights_html(statuses):
+    items=''.join('<li>'+badge(k,statuses[k]['label'])+' <br>'+E(statuses[k]['desc'])+
                   (' <b>Download and reader buttons are shown.</b>' if statuses[k]['hostable'] else ' <b>No download or reader buttons.</b>')+'</li>' for k in ORDER)
     return ('<div class="rights-page"><div class="page-head"><div class="eyebrow">Rights &amp; Permissions</div><h1>Rights &amp; Permissions</h1>'
-     '<p class="lede">Every record in the Isidore Index, and every edition in the reading room, carries a rights badge. The badge says whether we can offer the book’s files, and why.</p></div>'
+     '<p class="lede">Every edition in the reading room carries a rights badge. The badge says whether we can offer the book’s files, and why.</p></div>'
      +NOT_LEGAL+
      '<section class="panel policy"><h2>The five badges</h2><ul class="rights-list">'+items+'</ul>'
-     '<p>For <b>Link only</b> and <b>Unknown</b> records we link only to the record’s book page on isidore.co, never to its files or to isidore.co’s folder listings. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co. Hover over or tap a badge to see the evidence and the date it was checked; a record’s own page shows the same details.</p>'
+     '<p>For <b>Link only</b> and <b>Unknown</b> editions we link only to the source’s own page, and host nothing. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co or any other outside library. Hover over or tap a badge to see the evidence and the date it was checked; an edition’s own page shows the same details.</p>'
      '<h2>How the status is decided</h2>'
      '<ul><li><b>Reading-room texts.</b> Each text we host was checked edition by edition before it was added, and the basis for hosting it is recorded with the edition: usually public domain in the United States by date, otherwise written evidence of no renewal, a defective notice, an open license, or the holder’s permission. The badge names the basis.</li>'
-     '<li><b>Isidore Index records.</b> Each record was classified on '+E(checked)+' from its catalog year, ISBN, publisher, and an automated match against the NYPL transcription of US copyright renewals. Records presumed in copyright (for example, a 1978 or later edition, an ISBN with no year, a renewed 1931–63 book, or a post-'+pd_year_copy()+' papal or curial text) are <b>Link only</b>.</li>'
-     '<li><b>A clue is not proof.</b> An early catalog year, a public-domain source named in the catalog, or “no renewal found” only tells a person what to check. Catalog years are often scan or reprint dates, and a modern reprint can add a protected translation, introduction, or notes. Until someone checks the title page and the evidence, these records are <b>Unknown</b>.</li>'
-     '<li><b>The only automatic public-domain records</b> in the Index are the same Project Gutenberg texts that our reading room hosts after a rights check.</li>'
+     '<li><b>A clue is not proof.</b> An early catalog year, a public-domain source named in the catalog, or “no renewal found” only tells a person what to check. Catalog years are often scan or reprint dates, and a modern reprint can add a protected translation, introduction, or notes. Until someone checks the title page and the evidence, the edition is <b>Unknown</b>.</li>'
      '<li>When in doubt, the status is <b>Unknown</b>. A status changes only with written evidence (a URL, a quotation, or a renewal-record citation) and the date it was checked.</li></ul>'
      '<h2>The checked date</h2><p>Each badge shows when its status was last checked. Copyright status changes over time (each 1 January more US works enter the public domain), and our evidence can improve, so an older date means “as of then”.</p>'
      '<h2>What we host</h2><p>'+rule_copy()+' Anything without a recorded basis is a link to its source. A badge of <b>Public domain (US)</b> refers to the United States; the book may not be in the public domain in your country.</p>'
@@ -33,14 +31,14 @@ def takedown_html():
      '<p class="lede">How a rights holder can ask us to remove a text, a link, or a record’s file links.</p></div>'
      +NOT_LEGAL+
      '<section class="panel policy"><h2>What this site holds</h2>'
-     '<p>Bibliotheca Catholica hosts only the reading-room texts, each an edition whose basis for hosting was checked and recorded. The books listed in the Isidore Index are held by isidore.co, not by us: we show their catalog records and link to their book pages. To have a file removed from isidore.co itself, contact isidore.co. We can remove or change our own record, badge, or link.</p>'
+     '<p>Bibliotheca Catholica hosts only the reading-room texts, each an edition whose basis for hosting was checked and recorded. Other books are held by their own libraries and publishers, not by us: we link to their pages. To have a file removed from an outside site such as isidore.co, contact that site. We can remove or change our own record, badge, or link.</p>'
      '<h2>Where to send a request</h2>'
      # Takedown contact. No name or postal address is given until the owner decides them; none may be invented.
      '<p class="takedown-contact">Email takedown requests to <a href="mailto:micahwatson@bibliothecacatholica.com">micahwatson@bibliothecacatholica.com</a> and put “Takedown request” in the subject line.</p>'
      '<h2>What to include</h2><p>A notice is easiest to act on when it has the elements listed in US law (17 U.S.C. § 512(c)(3)):</p><ol>'
      '<li>your physical or electronic signature, as the rights holder or someone authorized to act for them;</li>'
      '<li>the copyrighted work you believe is infringed;</li>'
-     '<li>the material on this site, with its page link (for example, an Isidore Index record number or a reading-room address);</li>'
+     '<li>the material on this site, with its page link (for example, a reading-room address);</li>'
      '<li>your name, postal address, telephone number, and email address;</li>'
      '<li>a statement that you believe in good faith that the use is not authorized by the rights holder, its agent, or the law; and</li>'
      '<li>a statement that the information in your notice is accurate and, under penalty of perjury, that you are authorized to act for the rights holder.</li></ol>'

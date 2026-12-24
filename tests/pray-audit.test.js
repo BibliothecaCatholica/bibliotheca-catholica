@@ -88,21 +88,20 @@ function prayersCtx(){const c={window:{}};vm.runInNewContext(fs.readFileSync('da
  const f=new Function('PR','esc',[fn(APP,'season'),fn(APP,'dailyPanel'),fn(APP,'prayersJump'),fn(APP,'prayerText'),fn(APP,'prayersBlock')].join('\n')+';return {dailyPanel,prayersJump,prayersBlock};')(PR,esc);
  return {PR,R:hub.resources.filter(r=>r.section==='prayers'),f}}
 
-test('/prayers/: Hodie draws the Daily resources once, and the directory below leaves them out',()=>{
- const {R,f}=prayersCtx();const h=f.dailyPanel(R);const daily=R.filter(r=>r.category==='Daily');
- assert.ok(daily.length>=5);for(const r of daily)assert.ok(h.includes('>'+r.name.replace(/&/g,'&amp;')+'</a>'),r.name);
- assert.match(h,/catholicculture\.org\/culture\/liturgicalyear\/calendar\/day\.cfm\?date=\d{4}-\d\d-\d\d/);
- assert.match(APP,/if\(k==='prayers'\)\{h\+=prayersJump\(\)\+dailyPanel\(R\)\+prayersBlock\(\);R=R\.filter\(function\(r\)\{return r\.category!=='Daily'\}\);cats=cats\.filter/);
+test('/prayers/: Hodie shows the day and season, and sends readings to Resources instead of listing outside sites',()=>{
+ const {R,f}=prayersCtx();const h=f.dailyPanel();
+ assert.equal(R.length,0,'no outside prayer links are kept on the prayers page');
+ assert.match(h,/id="hodie-saints"/);assert.match(h,/href="\/resources\/"/);assert.doesNotMatch(h,/target="_blank"/);
+ assert.match(APP,/if\(k==='prayers'\)\{h\+=prayersJump\(\)\+dailyPanel\(\)\+prayersBlock\(\)/);
  assert.doesNotMatch(APP,/\['Today’s Mass readings','USCCB'/,'no second hardcoded list of daily links');
 });
 
 test('/prayers/: a jump bar of buttons (Essential · Our Lady · Saints · Rosary · Resources) with real targets',()=>{
  const {f}=prayersCtx();const j=f.prayersJump(),b=f.prayersBlock();
- assert.deepEqual([...j.matchAll(/data-jump="[^"]+">([^<]+)</g)].map(x=>x[1]),['Essential','Our Lady','Saints','Rosary','Resources']);
+ assert.deepEqual([...j.matchAll(/data-jump="[^"]+">([^<]+)</g)].map(x=>x[1]),['Essential','Our Lady','Saints','Rosary']);
  assert.match(j,/^<nav class="pr-jump" aria-label="On this page">/);assert.doesNotMatch(j,/href="#/,'no #anchors: the hash router reads them as routes');
  for(const id of ['pr-g-0','pr-g-1','pr-g-2','pr-rosary'])assert.ok(b.includes('id="'+id+'"'),id);
- assert.match(APP,/' id="pr-res"'/);
- assert.match(APP,/aria-label="Filter '\+esc\(s\.t\)\+'"/,'the filter field has a label');
+ assert.match(APP,/aria-label="Filter '\+esc\(s\.t\)\+'"/,'the filter field has a label (Scripture, Church Documents, Resources)');
 });
 
 test('Regina Caeli ends with its collect, like the Angelus',()=>{

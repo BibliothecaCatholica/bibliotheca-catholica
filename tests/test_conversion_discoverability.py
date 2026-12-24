@@ -78,7 +78,7 @@ class AdventPage(unittest.TestCase):
         self.assertEqual(' hidden>' in c[:200], S.season_today() < S.LENT_FROM)
 
     def test_dates_agree(self):
-        # the plan, the footer line, and /substacks/ all say November 29 to December 24
+        # the plan, the footer line, and the retired /substacks/ page said November 29 to December 24
         plan = json.loads((ROOT / 'data/advent-2026.json').read_text())
         self.assertEqual((plan['start'], plan['end']), ('2026-11-29', '2026-12-24'))
         self.assertIn('Nov 29 to Dec 24', S.NEWSLETTER_LINE)
@@ -90,7 +90,7 @@ class Guides(unittest.TestCase):
             m = main_of(page(route))
             for g in GUIDES:
                 self.assertIn('href="' + g + '"', m, route or 'home')
-        for route in ('', 'data', 'work/confessions', 'substacks'):
+        for route in ('', 'data', 'work/confessions', 'resources'):
             foot = page(route)[page(route).index('<footer'):]
             for g in GUIDES:
                 self.assertIn('href="' + g + '"', foot, route or 'home')

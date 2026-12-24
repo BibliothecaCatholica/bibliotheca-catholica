@@ -70,10 +70,6 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .page-head p{margin:.2em 0 0}
 /* hero */
 
-
-
-
-
 .hero-search{display:flex;gap:10px;max-width:680px}
 .hero-search input{flex:1;font:500 17px var(--sans);padding:15px 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);outline:none}
 .hero-search input:focus{border-color:var(--gold)}
@@ -81,9 +77,6 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .btn:hover{background:var(--rubric2);color:var(--on-rubric)}
 .btn.ghost{background:transparent;color:var(--rubric)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-
-
-
 
 /* grid of sections */
 .grid{display:grid;gap:16px}
@@ -101,8 +94,7 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .chip{font:500 13px var(--sans);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink2);cursor:pointer;white-space:nowrap}
 .chip:hover{border-color:var(--gold)}
 .chip.on{background:var(--rubric);border-color:var(--rubric);color:var(--on-rubric)}
-.filter-row{width:100%;display:flex;gap:10px;align-items:flex-start}
-.filter-row>label{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.3;font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;color:var(--muted);padding-top:7px;min-width:54px}
+
 .result-meta{font:500 13px var(--sans);color:var(--muted);margin:0 0 12px}
 /* author cards */
 
@@ -115,16 +107,11 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .avatar{flex-shrink:0;width:62px;height:62px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--line);color:var(--rubric);font:600 30px/1 var(--display)}
 /* author rows: portrait, name, dates and era, one-line description */
 
-
-
-
 .badges{display:flex;flex-wrap:wrap;margin-top:7px}
 .badge{text-transform:uppercase;}
 .badge.doctor{background:color-mix(in srgb,var(--gold2) 40%,var(--card));}
 [data-theme=dark] .badge.doctor{color:#f3dc9c;background:rgba(217,180,90,.18)}
 .badge.saint{background:color-mix(in srgb,var(--rubric) 14%,var(--card));}
-
-
 
 /* author detail */
 .detail{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
@@ -169,14 +156,7 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .timeline:before{content:"";position:absolute;left:96px;top:0;bottom:0;width:2px;background:linear-gradient(var(--gold),var(--rubric),var(--gold))}
 .century{position:relative;margin:0 0 22px}
 .century:before{content:"";position:absolute;left:-28px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--gold)}
-/* isidore */
-.letters{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
-.letters a{font:500 17px var(--serif);width:28px;height:28px;display:grid;place-items:center;text-decoration:none;color:var(--muted)}
-.letters a:hover{border-color:var(--rubric);color:var(--rubric)}
-.iso-list{columns:3 260px;column-gap:32px;font-family:var(--serif);font-size:17px}
-.iso-list a{display:block;padding:3px 0;color:var(--ink);text-decoration:none;break-inside:avoid}
-.iso-list a:hover{color:var(--rubric)}
-.iso-list h3{font-size:24px;color:var(--rubric);margin:14px 0 4px;break-after:avoid}
+
 .callout{margin:0 0 18px;font-size:16.5px;max-width:66ch}
 /* search page */
 .sr-group{margin-bottom:26px}
@@ -218,33 +198,15 @@ main .sr-none h1::after{margin-inline:auto}
   .g-res{grid-template-columns:1fr}
 }
 @media (max-width:720px){
-  .filter-row{flex-direction:column;gap:4px}
-  .filter-row .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}
+
   .toolbar{gap:10px}
 }
 /* ---------- v2: Books catalog ---------- */
-.blist{display:flex;flex-direction:column;gap:10px;margin-top:6px}
-.brow{display:flex;gap:18px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding:14px 0}
-.b-main{min-width:0;flex:1}
-.b-title{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2;color:var(--ink);text-decoration:none}
-.b-title:hover{color:var(--rubric)}
-.b-meta{font-family:var(--sans);font-size:13.5px;color:var(--ink2);margin-top:4px;line-height:1.5}
-.b-meta .dot{color:var(--gold-ink);margin:0 2px}.b-meta i{font-family:var(--serif);font-size:15px}
-.b-au{color:var(--ink2);text-decoration:none;border:0}
-.b-au.linked{color:var(--ink);font-weight:600;border:0}
-.b-au:hover,.b-au:focus-visible{color:var(--rubric)}.amp{color:var(--muted)}.muted{color:var(--muted)}
-.b-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.b-tag{font:500 11.5px var(--sans);padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink2);cursor:pointer}
-.b-tag:hover{border-color:var(--gold);color:var(--ink)}
-.b-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
-.b-fmts{display:flex;flex-direction:column;align-items:flex-end;gap:2px;max-width:230px;font:500 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.b-fmts .lang{font:italic 15px var(--serif);letter-spacing:0;text-transform:none;text-align:right}
-.b-links{display:flex;gap:10px;font:500 16px var(--serif)}
-.b-links a{text-decoration:none;white-space:nowrap}
-.blist.compact .brow{padding:10px 0}.blist.compact .b-title{font-size:18px}
+
+.amp{color:var(--muted)}.muted{color:var(--muted)}
+
 .bk-more-wrap{text-align:center;margin:22px 0}
-.cat-title .cat-more{order:3;font:600 13px var(--sans);text-decoration:none;white-space:nowrap}
-@media (max-width:700px){.brow{flex-direction:column;gap:8px}.b-side{align-items:flex-start}.b-fmts{justify-content:flex-start}.b-fmts .lang{text-align:left}.b-title{font-size:19px}}
+
 /* ---------- v3: editions guide, reading lists, substacks, buy links ---------- */
 .ed-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr));gap:18px}
 .ed-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;transition:border-color .2s,box-shadow .2s;scroll-margin-top:140px}
@@ -313,14 +275,7 @@ main .sr-none h1::after{margin-inline:auto}
 
 /* ---------- v4: centered hero ---------- */
 
-
-
 .hero-trans{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(24px,3.3vw,38px);line-height:1.15;color:var(--rubric);margin:8px 0 0}
-
-
-
-
-
 
 /* ---------- v4: daily panel ---------- */
 /* Pray audit (2026-11-30): /prayers/ jump bar, a row of text-link buttons (DESIGN.md control 3) */
@@ -394,27 +349,8 @@ main .sr-none h1::after{margin-inline:auto}
 @media (min-width:721px){.mainnav{flex-wrap:wrap;justify-content:center;overflow:visible;row-gap:2px}}
 .chips .chip{max-width:100%;white-space:normal;text-align:left}
 
-/* ---------- v5: Isidore Index flagship ---------- */
-
-.isx-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.isx-tabs a{font:600 13.5px var(--sans);padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);text-decoration:none;background:var(--card)}
-.isx-tabs a.on{background:var(--rubric);border-color:var(--rubric);color:var(--on-rubric)}
-.isx-sel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
-.isx-sel label{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.3;font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;display:flex;flex-direction:column;gap:4px;color:var(--muted)}
-.isx-sel select{width:100%;min-width:0;font:500 14px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink)}
-.isx-tools #bk-q{width:100%}
-.era-tag{font:italic 15px var(--serif);color:var(--muted)}
-.isx-note{margin-top:18px}
-.bookd h1{font-size:clamp(28px,4vw,44px);overflow-wrap:anywhere}
-.b-meta.big{font-size:16px;margin-bottom:12px}
-.bk-dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:14px 0 20px;font:500 15px var(--sans)}
-.bk-dl dt{color:var(--muted);font-weight:600}
-.bk-dl dd{margin:0;color:var(--ink2);overflow-wrap:anywhere}
-.bk-dl a{color:var(--rubric)}
 .dl-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
-.mini-au{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-bottom:8px}
-.mini-au span{font:500 12.5px var(--sans);color:var(--muted);margin-left:auto}
-.mini-au .avatar{width:44px;height:44px;flex:none}
+
 .od-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
 .od{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;min-width:0}
 .od h3{margin:0 0 6px;font-size:21px}
@@ -423,9 +359,8 @@ main .sr-none h1::after{margin-inline:auto}
 .od-f{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font:500 12.5px var(--sans);margin:8px 0 0}
 .od-f dt{font-family:ui-monospace,monospace;color:var(--ink)}
 .od-f dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
-@media (max-width:900px){.isx-sel{grid-template-columns:1fr 1fr}}
-@media (max-width:720px){.bk-dl{grid-template-columns:1fr;gap:2px}.bk-dl dd{margin-bottom:8px}.od-f{grid-template-columns:1fr}}
-@media (max-width:720px){.isx-tools .filter-row .chips{flex-wrap:wrap;overflow:visible}.isx-tools #bk-fmt .chip{white-space:nowrap;padding:5px 10px}.isx-tools .filter-row .chips .chip{flex:none}}
+
+@media (max-width:720px){.od-f{grid-template-columns:1fr}}
 
 /* ---------- v6: tabbed author profile ---------- */
 .au-page{max-width:1080px;margin:0 auto}
@@ -446,7 +381,7 @@ main .sr-none h1::after{margin-inline:auto}
 .au-tabs a.empty .tc{border:1px dashed var(--line)}
 .au-panel{padding:22px 0 34px;min-height:240px}
 /* author Works tab (design part 2 fix): book rows, and every list link or control at least 24 px tall (WCAG 2.5.8) */
-.au-book{padding:8px 0}.au-book-t{font:600 18px/1.35 var(--serif)}.au-book-m{display:block;font-size:15px;color:var(--muted)}.au-book-l{font:14px var(--sans)}
+
 .au-panel li a,.saint-panel li a,.au-panel button,.au-panel summary,.au-tabs a,.au-head a,.au-panel .linklist a,.au-panel .rf-w a{display:inline-block;min-height:24px;line-height:24px}
 .au-panel h2,.au-panel h3{font-size:22px;margin:22px 0 10px}
 .au-panel>h2:first-child,.au-panel>h3:first-child,.au-panel>#au-free:first-child .rule:first-child+h2,.au-panel>#au-free:first-child .rule:first-child+h3{margin-top:6px}
@@ -588,11 +523,6 @@ details.au-credit summary{cursor:pointer}details.au-credit p{margin:4px 0 0}
 
 /* quiet notice: one style for credits, disclaimers and source notes */
 .notice{max-width:68ch;margin:var(--s-4) 0;font:italic 15px/1.55 var(--serif);color:var(--muted)}
-.isx-refine{width:100%}.isx-refine>summary{cursor:pointer;list-style:none;font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);padding:6px 0}
-.isx-refine>summary::-webkit-details-marker{display:none}
-.isx-refine>*+*{margin-top:var(--s-3)}
-.isx-tools{background:none;padding-left:0;padding-right:0}
-.isx-tools #bk-q{font:400 19px var(--serif);padding:14px 18px;border-radius:999px}
 
 /* ==== timeline ==== */
 /* Shared historical view; uses the site's established light/dark palette. */
@@ -654,7 +584,7 @@ select,input,button{max-width:100%}.reader-tools select{background:var(--card);b
 .way-body p{margin:0 0 4px}.way-body .rows{border-top:0}.way-body .rows>li{padding:6px 0;border-bottom:0}
 .work-refs{margin:24px 0 0}
 @media(max-width:600px){.way{grid-template-columns:1fr}}
-.read-here{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+
 /* v9 LibriVox listen buttons */
 .listen{margin:.5rem 0}
 .listen-lbl{color:var(--muted)}.way .listen-lbl{display:none}
@@ -1085,7 +1015,6 @@ main{padding-top:36px}.btn{border-radius:6px}.sec-card,.ed-card,.panel{box-shado
 @media(max-width:720px){main{padding-top:22px}.topbar-inner{padding:13px 16px;gap:12px}.mainnav{overflow:visible}.mainnav.open{align-items:stretch}.footer-inner{grid-template-columns:1fr;gap:25px}.toolbar label{width:100%}.toolbar input[type=search]{width:100%}.reading-text p{scroll-margin-top:190px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;}}
 
-
 input::placeholder{color:var(--muted);opacity:1}
 [data-theme=dark] .btn:not(.ghost),[data-theme=dark] .mainnav a.on{color:var(--bg)}
 
@@ -1099,10 +1028,6 @@ input::placeholder{color:var(--muted);opacity:1}
 .ed-list>.ed-card:only-child{grid-column:1/-1;max-width:900px}.library-finders{font:500 12px var(--sans);line-height:1.6;margin-top:14px}.library-finders a{overflow-wrap:anywhere}
 
 /* Hero engraving (2026-11-15): Doré's Empyrean beside the text; below it on phones. The site mark ornament is hidden. */
-
-
-
-
 
 /* Navigation and footer (design refresh, owner's pick of November 17, 2026: "Masthead"; docs/DESIGN.md "Navigation and footer").
    The header stays sticky at about its old height (the reader and author tabs measure it): a centered wordmark between the
@@ -1372,8 +1297,7 @@ main .page-head.has-art p.art-credit{color:var(--muted)}main .page-head.has-art 
 [data-theme=dark] .rb-permission-granted{color:#d7baee;background:#281c35;border-color:#6c4d88}
 [data-theme=dark] .rb-link-only{color:#d3cec5;background:#29282a;border-color:#5a5650}
 [data-theme=dark] .rb-unknown{color:#e8d197;background:#2e2716;border-color:#77673a}
-.rights-line{margin:.9rem 0 .4rem}.rights-line .rights-badge{margin-left:0;font-size:.8rem}
-.rights-line p{margin:.35rem 0 0;color:var(--ink2)}
+
 .rights-hold{margin:.4rem 0 1rem}
 .rights-page .rights-list{list-style:none;padding:0;margin:.6rem 0 1rem}
 .rights-page .rights-list li{margin:0 0 .8rem;padding:0}
@@ -1624,12 +1548,12 @@ main .eyebrow:not(.page-head .eyebrow):not(.au-head .eyebrow):not(.detail-head .
 /* pills and chips become plain text */
 .au-key a.chip,.saint-links a.chip,.refs a.chip{border:0;background:none;padding:0;border-radius:0;font:inherit;color:var(--rubric)}
 .au-key a.chip+a.chip::before,.saint-links a.chip+a.chip::before{content:" · ";color:var(--muted);text-decoration:none;display:inline-block;margin-right:.3em}
-.saint-status,.saint-flag,.rights-badge,.b-tag,.pdb,.tl-status,.rites-unv,.k.listen,.ef-badge,.ef-cat,.pd-today{border:0;background:none;padding:0;border-radius:0;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.saint-status,.saint-flag,.rights-badge,.pdb,.tl-status,.rites-unv,.k.listen,.ef-badge,.ef-cat,.pd-today{border:0;background:none;padding:0;border-radius:0;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .saint-status.s-saint,.pd-today,.ef-cat{color:var(--rubric)}
 .tl-status.tl-doctor{color:var(--gold-ink)}
 .related a,.free a{border:0;background:none;padding:0;border-radius:0;font:inherit;color:var(--rubric)}
-.isx-tabs a,.az-bar a{border:0;background:none;border-radius:0;padding:6px 4px;margin-right:var(--s-3);color:var(--ink2);min-width:0}
-.isx-tabs a.on,.az-bar a[aria-current]{background:none;color:var(--rubric);font-weight:700;text-underline-offset:.25em}
+.az-bar a{border:0;background:none;border-radius:0;padding:6px 4px;margin-right:var(--s-3);color:var(--ink2);min-width:0}
+.az-bar a[aria-current]{background:none;color:var(--rubric);font-weight:700;text-underline-offset:.25em}
 .btn,.pill,.cr-clear,.searchwrap input,.au-bar input,.au-bar select,.lib-facets input,.lib-facets select{border-radius:6px}
 /* authors directory filter bar: serif small-caps labels on a clean hairline bar */
 .au-bar{padding:var(--s-3) 0;border-block:1px solid var(--line);gap:var(--s-3) var(--s-4)}
@@ -1685,7 +1609,7 @@ main>section+section,main .home-body>section+section,.au-panel>section+section{m
 main .page-head:not(.has-art) h1::after,main .au-head h1::after{content:"";display:block;width:44px;height:1px;margin-top:var(--s-3);background:var(--gold)}
 .page-head .lede,.page-head>p{font-family:var(--serif)}
 /* serif for what is read: breadcrumbs, back links, tabs, notes, result counts, saint facts */
-.backlink,.crumbs,.crumbs a,.result-meta,.au-tabs a,.au-book-l,.buy-what,.chips .chip,.pr-nav a,.anchors a,.host,.ro-d,.season,.tl-status,.tl-connection,.saint dt,.saint dd,main dl dt,main dl dd,.az-bar a,.isx-tabs a{font-family:var(--serif)}
+.backlink,.crumbs,.crumbs a,.result-meta,.au-tabs a,.buy-what,.chips .chip,.pr-nav a,.anchors a,.host,.ro-d,.season,.tl-status,.tl-connection,.saint dt,.saint dd,main dl dt,main dl dd,.az-bar a{font-family:var(--serif)}
 .backlink{font-size:16px;font-variant-caps:normal;letter-spacing:0;text-transform:none}
 .au-tabs a{font-size:17px;font-weight:500}
 .au-tabs a.on{font-weight:600}
@@ -1781,7 +1705,7 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .tl-person>summary{list-style:none;position:relative;padding-right:28px}
 .tl-person>summary::-webkit-details-marker{display:none}
 .tl-person>summary::before{content:none}
-@media(prefers-reduced-motion:reduce){}
+
 /* footer: a quiet colophon with a gold hairline, serif headings, two-column long lists, a smaller credit line */
 .footer{border-top:0;position:relative;margin-top:var(--s-8,64px);padding-top:var(--s-6)}
 .footer::before{content:"";display:block;width:44px;height:1px;background:var(--gold);margin:0 auto var(--s-6)}
@@ -1807,7 +1731,7 @@ details.au-grp{margin-bottom:var(--s-3)}
 .study-partner{max-width:46rem;margin-top:var(--s-7)}
 .study-partner h2{font-size:22px}
 }
-@media(prefers-reduced-motion:no-preference){}
+
 @media screen{
 /* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
 main a,.footer a,.topbar a{text-decoration:none}
@@ -1822,8 +1746,8 @@ main a:focus-visible{text-decoration:none}
 main a:hover{text-decoration:none}
 .wrow-t:hover,.au-list a:hover,.saint-row-t>a:hover,.text-parts a:hover,.footer-links a:hover,.tl-overview .chip:hover,.daily-links a:hover{text-decoration:none;box-shadow:0 1px 0 0 var(--gold)}
 /* link groups that were underlined: chips, pills, section jumps, filters, tabs */
-.tl-overview .chip,main .pill,.chips .chip,.pr-nav a,.anchors a,.az-bar a,.isx-tabs a,.au-key a.chip,.saint-links a.chip,.refs a.chip,.related a,.free a,.au-j,.daily-more>summary{text-decoration:none}
-.chips .chip.on,.chips .chip[aria-current],.az-bar a[aria-current],.isx-tabs a.on{text-decoration:none;box-shadow:inset 0 -1px 0 var(--gold)}
+.tl-overview .chip,main .pill,.chips .chip,.pr-nav a,.anchors a,.az-bar a,.au-key a.chip,.saint-links a.chip,.refs a.chip,.related a,.free a,.au-j,.daily-more>summary{text-decoration:none}
+.chips .chip.on,.chips .chip[aria-current],.az-bar a[aria-current]{text-decoration:none;box-shadow:inset 0 -1px 0 var(--gold)}
 .au-jump a,.au-jump button{text-decoration:none}
 .au-j{background:none;border:0;padding:0;color:var(--rubric);font:inherit;cursor:pointer}
 .au-j:hover{box-shadow:0 1px 0 0 var(--gold)}
@@ -1947,15 +1871,6 @@ main a:hover{text-decoration:none}
 .empty{font-family:var(--serif);font-size:18px;font-style:italic;color:var(--muted)}
 }
 
-/* Row 4 (design sweep batch 11): the Isidore book page has one filled button; the source link is quiet, and the byline and kind labels read in serif. */
-@media screen{
-.bookd .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
-.bookd .btn.ghost:hover,.bookd .btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.bookd .b-meta,.bookd .b-meta *{font-family:var(--serif)}
-.bookd .b-meta.big{font-size:19px}
-.bookd .linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;color:var(--gold-ink);min-width:0;margin-right:var(--s-3)}
-.bookd .b-tag{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em}
-}
 /* Header search: serif field, quiet submit, hairline suggestion list (row 38) */
 @media screen{
 .searchwrap input{font-family:var(--serif);font-weight:400;font-size:17px;box-shadow:none}
@@ -1976,7 +1891,7 @@ body,main{background:#fff!important;color:#000!important}
 .hero-cta,.hero-credit .hero-link,.hero-orb,.page-art,.hero-art,.novena-card .btn,.closeout-card .btn,.btn.ghost,.btn,.pill,.chips,.tab-row,.rl-tabs{display:none!important}
 .page-head h1::after{display:none!important}
 *{box-shadow:none!important}
-.bookd .cover,.b-cover,.ed-card img{box-shadow:none!important}
+.b-cover,.ed-card img{box-shadow:none!important}
 }
 /* Links that sit inside a line of text carry a quiet gold underline so they are not told apart by colour alone (WCAG 1.4.1) */
 @media screen{
@@ -2013,10 +1928,10 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 }
 /* One disclosure marker everywhere: a gold plus that becomes a minus. No arrows, chevrons or triangles (Micah, December 18, 2026) */
 @media screen{
-:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary{list-style:none}
-:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::-webkit-details-marker{display:none}
-:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::after{content:"+";margin-left:.5em;font:500 1.2em/1 var(--serif);color:var(--gold-ink)}
-:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)[open]>summary::after{content:"\2013"}
+:is(.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary{list-style:none}
+:is(.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::-webkit-details-marker{display:none}
+:is(.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::after{content:"+";margin-left:.5em;font:500 1.2em/1 var(--serif);color:var(--gold-ink)}
+:is(.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)[open]>summary::after{content:"\2013"}
 :is(.tl-person,.au-grp,.daily-more)>summary::after{content:"+";position:absolute;right:6px;top:50%;width:auto;height:auto;border:0;transform:translateY(-50%);transition:none;font:500 22px/1 var(--serif);color:var(--gold-ink)}
 :is(.tl-person,.au-grp,.daily-more)[open]>summary::after{content:"\2013";transform:translateY(-50%)}
 .side-cover,.reader-cover{display:block;line-height:0}
@@ -2039,7 +1954,6 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .ed-card>a.small{display:inline-block;margin-top:var(--s-2);font:italic 16px var(--serif);color:var(--gold-ink)}
 .ed-card .listen{margin:var(--s-3) 0 0}
 }
-
 
 /* ==== reading lists index: grouped shelves ==== */
 .rl-shelves{max-width:860px;margin:var(--s-5) 0}
@@ -2116,9 +2030,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 /* ==== serif for every label that is not a button, field, or the navigation (docs/DESIGN.md; December 19, 2026) ==== */
 main .au-grp h2 span,main .result-meta,main .council-more,main .council-more a,main .tl-method p,main .tl-method p a,main .rsrc,main .rsrc a{font-family:var(--serif);font-size:16px}
 main .au-grp h2 span{font-style:italic;letter-spacing:0;text-transform:none;font-variant-caps:normal;color:var(--muted)}
-main .b-meta,main .b-meta :is(span,a){font-family:var(--serif);font-size:16px}
-main .b-fmts{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
-main :is(.saint-status,.saint-flag,.rights-badge,.b-tag,.pdb,.tl-status,.rites-unv,.ef-badge,.ef-cat,.pd-today){font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
+
+main :is(.saint-status,.saint-flag,.rights-badge,.pdb,.tl-status,.rites-unv,.ef-badge,.ef-cat,.pd-today){font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
 main .cal-d,main .cal-key,main .cal-key .cal-d{font-family:var(--serif);font-size:16px}
 main .cal-d.has{font-weight:600}
 main .pr-tools .chip{font-family:var(--serif);font-size:16px}
@@ -2201,7 +2114,7 @@ main .rare-l a{font:500 16px var(--serif);text-decoration:underline;text-decorat
 main .rare-l a:hover{text-decoration-color:currentColor}
 main .rites-facts dt{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.05em}
 main .rites-when{font:600 17px var(--serif)}
-main .cat-title .cat-more{font:italic 16px var(--serif)}
+
 [data-theme=dark] main .rights-badge{color:var(--muted);background:none;text-decoration:none}
 [data-theme=dark] main .rights-badge:hover{text-decoration:underline}
 .tl-century h2{font-variant-numeric:lining-nums}
@@ -2241,15 +2154,14 @@ details.tl-century:before{top:23px}
 .season-nav a{color:var(--gold-ink)}
 .season-nav a:hover,.season-nav a:focus-visible{color:var(--rubric)}
 .season-t{font-size:1.08em}
-/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, filter labels at the left edge, phone Isidore rows, the not-found page ==== */
+/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, the not-found page ==== */
 main .panel.policy>:is(p,ul,ol,dl,blockquote,h2,h3,h4,details){max-width:760px}
 .guide-toolbar>label{align-items:stretch}
-@media (max-width:700px){.b-fmts{align-items:flex-start;max-width:none}}
+
 .notfound-ways{font-size:19px;margin:0 0 20vh}
 
-/* ==== Section 2 audit fixes: Isidore "Read here" link and resource-card monogram favicon fallback ==== */
-.b-links .b-read-here{color:var(--rubric);font-weight:600}
-.b-links .b-read-here:hover,.b-links .b-read-here:focus-visible{color:var(--bronze);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+/* ==== Section 2 audit fixes: resource-card monogram favicon fallback ==== */
+
 .fav-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:20px;height:20px}
 .sscard .fav-wrap{width:22px;height:22px}
 .fav-wrap .fav-fb{display:inline-flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:4px;background:var(--bg2);border:1px solid var(--line);color:var(--rubric);font:600 12px/1 var(--display)}
@@ -2268,8 +2180,6 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .colophon-verify summary:hover,.colophon-verify summary:focus-visible{color:var(--rubric)}
 .colophon-verify p{margin:6px 0 0}
 .colophon-hash{word-break:break-all;font-size:12px}
-
-
 
 /* Quote finder (/quote-finder/): rows on hairlines, status as small tracked text, never a colored pill. Serif for reading, sans only on the controls. */
 .qf-form textarea{display:block;width:100%;max-width:66ch;box-sizing:border-box;padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:1.08rem/1.5 var(--serif);resize:vertical}
@@ -2472,8 +2382,7 @@ main .sg-body .sg-where span,.sg-where span{display:block;margin:.2rem 0 0;font:
 @media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}
 .season-plate{position:relative;margin:var(--s-5,32px) 0;max-width:none}.season-plate img{display:block;width:100%;height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 38%;border-radius:4px;box-shadow:0 10px 30px rgba(40,10,15,.22)}.season-plate figcaption{margin-top:10px;font:italic 15px/1.4 var(--serif);color:var(--ink2)}.season-plate figcaption b{display:block;font-style:normal;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);font-size:18px}
 
-/* =====================================================================
-   One site (direction B, "full bleed, no wash"; owner's pick, December 24, 2026).
+/* ==============================================================   One site (direction B, "full bleed, no wash"; owner's pick, December 24, 2026).
    Paintings show true colour, contrast and edges: no tint, no blend mode, no colour overlay, no mask, no filter.
    Text sits beside a painting on flat oxblood, or over a wide painting with a small neutral shadow behind the words only.
    Two band layouts share one component: the PANEL (text left on flat oxblood, tall painting right, stacked on a phone) and the
@@ -2524,18 +2433,18 @@ body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-s
 }
 /* over a painting: clear at the top of the page, with a small neutral shadow behind the words only (never a tint); the flat bar returns as the page scrolls */
 body:not(.in-reader):has(.home-hero,.page-art.painted){--clear:1}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar .iconbtn{background:rgba(0,0,0,.35)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar .iconbtn{background:rgba(0,0,0,.35)}
 @keyframes pv-bar{from{background-color:rgba(42,10,18,0);border-bottom-color:rgba(201,162,77,0)}to{background-color:#2a0a12;border-bottom-color:rgba(201,162,77,.55)}}
 @supports (animation-timeline:scroll()){
-  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
 }
 @supports not (animation-timeline:scroll()){
-  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar{position:relative}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{position:relative}
 }
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
-body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
 
 /* ---------- footer: a flat oxblood band on every page ---------- */
 body:not(.in-reader) .footer{background:var(--ox);color:var(--on-ox-soft);border-top:1px solid var(--hair);margin-top:var(--s-8)}
@@ -2613,6 +2522,41 @@ main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static
   main .page-head.has-art:not(:has(.page-art.painted)) h1{font-size:clamp(36px,10vw,48px)}
 }
 
+/* How we make our editions (guide page, December 22, 2026): one book from old printing to reader, calm and plain */
+.make-page{max-width:46rem}
+.make-cover{float:right;margin:4px 0 16px 28px;width:min(34%,210px);text-align:center}
+.make-cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:var(--shadow)}
+.make-cover figcaption,.make-fig figcaption{font-size:var(--t-xs);line-height:1.45;color:var(--muted);margin-top:8px}
+.make-steps{list-style:none;margin:0;padding:0;counter-reset:mk;clear:none}
+.make-steps>li{counter-increment:mk;position:relative;padding:0 0 var(--s-5) 52px;margin:0 0 var(--s-5);border-bottom:1px solid var(--line)}
+.make-steps>li::before{content:counter(mk);position:absolute;left:0;top:2px;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font:500 17px/1 var(--display);color:var(--gold-ink)}
+.make-steps>li h2{margin:0 0 var(--s-2);font-size:var(--t-lg)}
+.make-steps>li p{margin:0 0 var(--s-3)}
+.make-steps .make-caution{border-left:2px solid var(--rubric);padding-left:var(--s-3);color:var(--ink2)}
+.make-fig{margin:var(--s-4) 0 var(--s-4);clear:both}
+.make-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4);align-items:start}
+.make-scan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#f4ecd8}
+.make-text{margin:0;font-size:var(--t-xs);line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:var(--s-3) var(--s-4)}
+.make-text p{margin:0 0 var(--s-2);font-variant-numeric:lining-nums}
+mark.slip{background:rgba(139,30,45,.16);color:inherit;padding:0 2px;border-radius:2px;box-shadow:0 0 0 1px var(--rubric)}
+[data-theme=dark] mark.slip{background:rgba(232,131,140,.22)}
+@media(max-width:640px){.make-pair{grid-template-columns:1fr}.make-cover{float:none;margin:0 auto var(--s-4);width:150px}.make-steps>li{padding-left:44px}}
+/* ---------- Rites & Liturgy: the painted bands keep the title at the upper right, clear of the altar and the faces; the line under the title sits below the painting ---------- */
+.rites-page>.lede{max-width:40rem;margin:28px auto 12px;padding:0 var(--pad);font-style:italic}
+.rites-page .rites-compare-link{margin:0 auto 24px;padding:0 var(--pad);max-width:40rem}
+.rites-page .page-art img[src*="rites-meirelles"]{--op:50% 12%}
+.rites-page .page-art img[src*="rites-carreno"]{--op:50% 50%}
+@media(min-width:901px){
+  .rites-page .page-head.has-art:has(.page-art.wide){justify-content:flex-start;align-items:flex-end;text-align:right;padding:calc(var(--hdr) + 36px) var(--pad) 0 var(--pad)}
+  .rites-page .page-head.has-art:has(.page-art.wide)>:not(.page-art){max-width:min(760px,70vw)}
+}
+.rites-page .rites-compare{table-layout:fixed;width:100%}
+.rites-page .rites-compare th:first-child{width:7.5rem}
+.rites-page .rites-compare td{font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:900px){.rites-page .rites-compare{table-layout:auto}}
+.rites-page .rites-cite{display:block;margin-top:6px;font:italic 13px/1.4 var(--serif);color:var(--ink2)}
+
+@media(max-width:900px){.rites-page .page-head .art-credit{padding:0 var(--pad) 16px}}
 /* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
 .home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
 main .page-art.painted img[src*=reading-room-preti]{--op:50% 4%;--opm:50% 12%}
@@ -2689,7 +2633,45 @@ main:has(.page-art.painted) :is(.crumbs,.backlink){position:absolute;z-index:3;t
 main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
 main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}
+/* Friends of the library (December 24, 2026): one wide, quiet card near the top of Resources, words and a link only */
+.friends{max-width:none;margin:var(--s-5,1.6rem) 0;padding:26px 30px;border:1px solid var(--v2-hairline,rgba(244,213,138,.35));border-radius:4px;background:linear-gradient(180deg,var(--v2-ground-2,#561826),var(--v2-ground,#2a0a12));color:var(--v2-text,#faf6ec)}
+.friends .eyebrow{color:var(--v2-gold,#f4d58a)}
+.friends h2{margin:2px 0 6px;font-size:clamp(26px,3.4vw,36px);color:var(--v2-text,#faf6ec)}
+.friends p{margin:0 0 10px;max-width:42rem;color:var(--v2-muted,#e6d5c6);font-size:19px}
+.friends .btn{margin-top:4px}
 
+/* ---------- Rites: credit below the painting, one moment at a time, books first ---------- */
+.rites-page .rites-credit{margin:0;padding:12px var(--pad) 0;font:italic 14px/1.5 var(--serif);color:var(--ink2);max-width:60rem}
+.rites-page .rites-credit a{color:var(--rubric)}
+.rites-page .page-head .art-credit{display:none}
+.rites-page .rites-books,.rites-page .rites-fold,.rites-page .rc{max-width:1180px;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rites-books h2{margin:0 0 10px}
+.rites-page .rites-books>p{max-width:42rem;font-size:18px;line-height:1.6}
+.rites-page .rites-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:16px;margin-top:20px}
+.rites-page .rites-card{display:block;border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;color:inherit;background:var(--bg2,transparent)}
+.rites-page .rites-card:hover{border-color:var(--rubric)}
+.rites-page .rites-card h3{margin:0 0 8px;font-size:21px}
+.rites-page .rites-card p{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+.rites-page .rites-fold>summary{cursor:pointer;font:600 22px var(--serif);padding:14px 0;border-top:1px solid var(--line)}
+.rites-page .rc-radio{position:absolute;opacity:0;pointer-events:none}
+.rites-page .rc-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.rites-page .rc-tab{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:12px 20px;font:600 17px var(--serif);min-height:44px;display:inline-flex;align-items:center}
+.rites-page .rc-panel{display:none}
+.rites-page #rc-creed:checked~.rc-tabs [data-for=rc-creed],.rites-page #rc-our-father:checked~.rc-tabs [data-for=rc-our-father],.rites-page #rc-institution:checked~.rc-tabs [data-for=rc-institution]{background:var(--rubric);color:#fff;border-color:var(--rubric)}
+.rites-page #rc-creed:checked~[data-panel=rc-creed],.rites-page #rc-our-father:checked~[data-panel=rc-our-father],.rites-page #rc-institution:checked~[data-panel=rc-institution]{display:block}
+.rites-page .rc-radio:focus-visible~.rc-tabs .rc-tab{outline:2px solid var(--rubric);outline-offset:2px}
+.rites-page .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:20px}
+.rites-page .rc-card{border-top:2px solid var(--rubric);padding:14px 0 0}
+.rites-page .rc-card h3{margin:0 0 10px;font-size:20px}
+.rites-page .rc-card p{font:19px/1.65 var(--serif);margin:0 0 12px}
+.rites-page .rc-part{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.rites-page .rc-card .rites-cite{font:italic 14px/1.4 var(--serif)}
+.rites-page .rc-note{max-width:44rem;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rc~h2,.rites-page .rc~.rites-sources{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+@media(max-width:900px){.rites-page .rc-grid{grid-template-columns:1fr}.rites-page .rc-card p{font-size:18px}}
+@media(max-width:900px){
+  main .rites-page .page-head.has-art:has(.page-art.painted) h1{padding-bottom:.18em;line-height:1.15;overflow:visible}
+}
 /* phone: a breadcrumb or back link above a painted band sits in a flat oxblood strip under the header, never over the painting */
 @media(max-width:900px){
   main:has(.page-art.painted) :is(.crumbs,.backlink){position:static;display:block;margin:0 calc(-1*(100vw - 100%)/2);padding:calc(var(--hdr) + 6px) calc((100vw - 100%)/2 + 24px) 14px;background:var(--ox);text-shadow:none;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
@@ -2699,23 +2681,33 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 @media(min-width:901px){
   main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
 }
-
-/* How we make our editions (guide page, December 22, 2026): one book from old printing to reader, calm and plain */
-.make-page{max-width:46rem}
-.make-cover{float:right;margin:4px 0 16px 28px;width:min(34%,210px);text-align:center}
-.make-cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:var(--shadow)}
-.make-cover figcaption,.make-fig figcaption{font-size:var(--t-xs);line-height:1.45;color:var(--muted);margin-top:8px}
-.make-steps{list-style:none;margin:0;padding:0;counter-reset:mk;clear:none}
-.make-steps>li{counter-increment:mk;position:relative;padding:0 0 var(--s-5) 52px;margin:0 0 var(--s-5);border-bottom:1px solid var(--line)}
-.make-steps>li::before{content:counter(mk);position:absolute;left:0;top:2px;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font:500 17px/1 var(--display);color:var(--gold-ink)}
-.make-steps>li h2{margin:0 0 var(--s-2);font-size:var(--t-lg)}
-.make-steps>li p{margin:0 0 var(--s-3)}
-.make-steps .make-caution{border-left:2px solid var(--rubric);padding-left:var(--s-3);color:var(--ink2)}
-.make-fig{margin:var(--s-4) 0 var(--s-4);clear:both}
-.make-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4);align-items:start}
-.make-scan img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;background:#f4ecd8}
-.make-text{margin:0;font-size:var(--t-xs);line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:var(--s-3) var(--s-4)}
-.make-text p{margin:0 0 var(--s-2);font-variant-numeric:lining-nums}
-mark.slip{background:rgba(139,30,45,.16);color:inherit;padding:0 2px;border-radius:2px;box-shadow:0 0 0 1px var(--rubric)}
-[data-theme=dark] mark.slip{background:rgba(232,131,140,.22)}
-@media(max-width:640px){.make-pair{grid-template-columns:1fr}.make-cover{float:none;margin:0 auto var(--s-4);width:150px}.make-steps>li{padding-left:44px}}
+/* Saint pages, opening B: the painting fills the right half in true color (no filter, no mask); text on flat oxblood at the left.
+   The shared header runs clear over the painting; a saint whose face sits near the top (clear:true in data/saints-art.json) starts the painting below the menu. Pages without a painting keep the light opening. */
+.v2-hero:not(.light){--v2-ground:#2a0a12;--v2-text:#faf6ec;--v2-muted:#e6d5c6;--v2-gold:#f4d58a;position:relative;overflow:hidden;padding:0;border-bottom:1px solid rgba(201,162,77,.55)}
+.v2-hero:not(.light) .v2-in{display:block;max-width:1440px;padding:0 clamp(24px,4.4vw,72px);min-height:clamp(540px,calc(100svh - 96px),740px);position:relative;box-sizing:border-box}
+.v2-hero:not(.light) .v2-txt{max-width:min(560px,40vw);padding:calc(var(--hdr,78px) + clamp(24px,7vh,80px)) 0 84px}
+.v2-hero:not(.light) .v2 h1,.v2-hero:not(.light) h1{font-size:clamp(46px,5.6vw,80px);color:#fbf2df}
+.v2-art{position:absolute;top:0;bottom:0;right:0;width:54%;margin:0;border-left:1px solid #c9a24d;line-height:0}
+.v2-art img{display:block;width:100%;height:100%;object-fit:cover;filter:none}
+.v2-credit{position:absolute;left:clamp(24px,4.4vw,72px);bottom:0;max-width:min(520px,36vw);margin:0;padding:0 0 18px;font:italic 13.5px/1.5 var(--serif);color:var(--v2-muted)}
+.v2-credit a{color:var(--v2-gold)}
+@media(max-width:900px){
+  .v2-hero:not(.light) .v2-in{min-height:0;padding:0}
+  .v2-art{position:relative;width:100%;aspect-ratio:1/1.08;border-left:0;border-bottom:1px solid #c9a24d}
+  .v2-hero:not(.light) .v2-txt{max-width:none;padding:26px 24px 0}
+  .v2-credit{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 24px 20px}
+  .v2-hero:not(.light) h1{font-size:clamp(44px,12vw,60px)}
+}
+main:has(.v2-hero:not(.light)){padding-top:0}
+.v2-hero:not(.light){margin-top:0}
+.v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}
+.v2-art.below{top:var(--hdr,78px);border-top:1px solid #c9a24d}
+@media(max-width:900px){.v2-art.below{top:auto;margin-top:var(--hdr,66px);border-top:1px solid #c9a24d}}
+/* Rites: on desktop the breadcrumb sits under the painting with its credit; on phone the shared strip above the painting is used */
+@media(min-width:901px){
+  main:has(.page-art.painted) .rites-page .rites-crumbs-m{display:none}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d{position:static;display:block;max-width:60rem;margin:6px 0 0;padding:0 var(--pad);margin-left:max(0px,calc((100% - 1180px)/2 + 0px));left:auto;top:auto;color:var(--ink2);text-shadow:none;font:14.5px/1.4 var(--serif)}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d a{color:var(--rubric);border-bottom:1px solid currentColor}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
+}
+@media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}

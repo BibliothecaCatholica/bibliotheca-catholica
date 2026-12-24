@@ -80,6 +80,7 @@ def facts(doc,guide,sid):
     if lead:
         low={x.lower():x for x in pat}
         pat=lead+[x for x in pat if x.lower() not in {y.lower() for y in lead}]
+    if 'Women\'s Army Corps' in pat:pat=[x for x in pat if x!='WACs']  # same body, two names in the source
     if pat:r['patron']=pat[:8]
     days=sorted({md for md,e in E}|{o for md,e in E for o in e.get('o',[])})
     r['days']=days

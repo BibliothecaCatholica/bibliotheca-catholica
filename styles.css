@@ -2771,3 +2771,9 @@ body:not(.in-reader) .footer .footer-newsletter .nl-btn{display:inline-flex;alig
 main:has(.au-page) .backlinks{display:block;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);box-sizing:border-box;padding:16px var(--pad) 0;background:var(--ox);font:500 15px/1.4 var(--serif)}
 main:has(.au-page) .backlinks .backlink{display:inline;margin:0 18px 0 0;padding:0;color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5);min-height:0}
 main:has(.au-page){padding-top:0}
+.v2-pan-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start;margin-top:14px}
+.v2-pan figure{margin:0;flex:0 1 auto}
+.v2-pan img{display:block;height:300px;width:auto;max-width:100%;border:1px solid #c9a24d}
+.v2-pan figcaption{margin-top:10px;font:500 16px/1.4 var(--serif)}
+.v2-pan figcaption small{display:block;margin-top:6px;font:italic 13px/1.45 var(--serif);color:var(--ink2,#5d4b43)}
+@media(max-width:640px){.v2-pan-row{display:block}.v2-pan figure{margin-bottom:26px}.v2-pan img{height:auto;width:100%}.v2-pan figcaption{max-width:none}}

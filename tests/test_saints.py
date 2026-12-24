@@ -31,9 +31,9 @@ sys.path.insert(0,str(ROOT/'tools'))
 import build_saints
 class SaintSchemaTests(unittest.TestCase):
     def test_counts_and_required_fields(self):
-        self.assertEqual(len(S),185)
-        self.assertEqual(sorted(__import__('collections').Counter(s['tier'] for s in S).items()),[(1,139),(2,34),(3,12)])
-        self.assertEqual(len({s['id'] for s in S}),185)
+        self.assertEqual(len(S),186)
+        self.assertEqual(sorted(__import__('collections').Counter(s['tier'] for s in S).items()),[(1,139),(2,35),(3,12)])
+        self.assertEqual(len({s['id'] for s in S}),186)
         for s in S:
             for f in REQ:self.assertIn(f,s,s['id']+' '+f)
             self.assertRegex(s['id'],r'^[a-z0-9-]+$');self.assertRegex(s['qid'],r'^Q\d+$')
@@ -104,7 +104,7 @@ class SaintAliasTests(unittest.TestCase):
     def test_alias_table_matches_generated_js(self):
         al=json.loads((ROOT/'data/saints-aliases.json').read_text());js=js_obj('data/saints.js','SAINTS_DATA')
         self.assertEqual(al['aliases'],js['aliases']);self.assertEqual(al['collisions'],js['collisions'])
-        self.assertEqual(len(js['saints']),185)
+        self.assertEqual(len(js['saints']),186)
     def test_aliases_unique_and_resolve(self):
         al=json.loads((ROOT/'data/saints-aliases.json').read_text());ids={s['id'] for s in S}
         self.assertFalse(set(al['aliases'])&set(al['collisions']),'a key is either unique or a collision')

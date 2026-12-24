@@ -535,7 +535,7 @@ EDITIONS = {
         'source': 'sources/bc-anselm-cur-deus-homo-la.txt.gz',
         'la_label': 'Bibliotheca Catholica edition, transcribed from the Fritzsche printing, Zurich, 1886',
     },
-    'ia-saintbernardlove00bernuoft': {
+    'ia-saintbernardlove00bernuoft-r2': {
         'kind': 'chapters', 'work': 'bernard-on-the-love-of-god',
         'source': 'sources/bc-bernard-de-diligendo-deo-la.txt.gz',
         'la_label': 'Bibliotheca Catholica edition, transcribed from Migne, Patrologia Latina, volume 182, Paris',

@@ -353,7 +353,7 @@ class DouayBooks(unittest.TestCase):
 class BernardOnTheLoveOfGod(unittest.TestCase):
     """Our own Latin of De diligendo Deo: hosted below the read gate on the owner's waiver, so the waiver and the faults stay on record."""
     def setUp(self):
-        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft')
+        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft-r2')
         self.rec = json.loads((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.json').read_text())
         self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.txt.gz').read_bytes()).decode('utf-8')
 

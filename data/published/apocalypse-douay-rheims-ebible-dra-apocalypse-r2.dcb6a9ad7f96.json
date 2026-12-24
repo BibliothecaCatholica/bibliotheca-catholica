@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-apocalypse-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/apocalypse-douay-rheims-ebible-dra-apocalypse-r2.dcb6a9ad7f96.epub"
+  },
+  "fringe": false,
+  "slug": "apocalypse-douay-rheims-ebible-dra-apocalypse-r2.dcb6a9ad7f96",
+  "title": "The Apocalypse of St. John (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-apocalypse-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "apocalypse-douay-rheims",
+  "editionId": "ebible-dra-apocalypse-r2",
+  "hostedEditionId": "ebible-dra-apocalypse-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/apocalypse-douay-rheims-ebible-dra-apocalypse-r2.dcb6a9ad7f96.epub",
+    "bytes": 120033,
+    "sha256": "dcb6a9ad7f9639819f44b2435edede1064751b2d306a40ff8ee4537ed4f72678",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/apocalypse-douay-rheims-ebible-dra-apocalypse-r2.dcb6a9ad7f96.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/apocalypse-douay-rheims-ebible-dra-apocalypse-r2.dcb6a9ad7f96.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 436,
+  "batch": "batch-1"
+ },
+ "seq": 436
+}

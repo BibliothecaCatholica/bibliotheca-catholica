@@ -123,7 +123,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-dogmaticcanonsan00unknuoft-r2 | Dogmatic Canons and Decrees | 0% | map | yes | yes | yes |
 | ebible-dra-ecclesiastes | Ecclesiastes (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-38326 | Ecclesiastical History of the English People | 68% | map | yes | yes | yes |
-| ebible-dra-ecclesiasticus | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-ecclesiasticus-r2 | Ecclesiasticus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-dli-ernet-476361-essays | Essays and Addresses on the Philosophy of Religion (First Series) | 0% | map | yes | yes | yes |
 | pg-25308-r2 | Eugenics and Other Evils | 82% | map | yes | yes | yes |
 | pg-8442-r2 | Europe and the Faith | 98% | map | yes | yes | yes |
@@ -200,8 +200,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-69185 | Tales of the Long Bow | 98% | map | yes | yes | yes |
 | pg-61764 | Tennyson (Bookman Booklets) | 83% | map | yes | yes | yes |
 | pg-62086 | Thackeray (Bookman Booklets) | 86% | map | yes | yes | yes |
-| ebible-dra-acts | The Acts of the Apostles (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-apocalypse | The Apocalypse of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-acts-r2 | The Acts of the Apostles (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-apocalypse-r2 | The Apocalypse of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-11605-r2 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-theartofthinking00balmuoft | The Art of Thinking Well | 0% | map | yes | yes | yes |
 | ia-ascentofmountcar00johnuoft | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
@@ -212,19 +212,19 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-11560-r2 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
 | ia-beliefofcatholic0000knox | The Belief of Catholics | 0% | map | yes | yes | yes |
 | pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
-| ebible-dra-deuteronomy | The Book of Deuteronomy (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-esther | The Book of Esther (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-exodus | The Book of Exodus (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-deuteronomy-r2 | The Book of Deuteronomy (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-esther-r2 | The Book of Esther (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-exodus-r2 | The Book of Exodus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-genesis | The Book of Genesis (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-job | The Book of Job (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-josue | The Book of Josue (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-judges | The Book of Judges (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-judith | The Book of Judith (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-leviticus | The Book of Leviticus (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-nehemias | The Book of Nehemias (Second Esdras) (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-numbers | The Book of Numbers (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-proverbs | The Book of Proverbs (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-psalms-r2 | The Book of Psalms (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-job-r2 | The Book of Job (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-josue-r2 | The Book of Josue (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-judges-r2 | The Book of Judges (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-judith-r2 | The Book of Judith (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-leviticus-r2 | The Book of Leviticus (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-nehemias-r2 | The Book of Nehemias (Second Esdras) (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-numbers-r2 | The Book of Numbers (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-proverbs-r2 | The Book of Proverbs (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-psalms-r3 | The Book of Psalms (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-ruth | The Book of Ruth (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-bookofloverbelov00lluluoft-nb3 | The Book of the Lover and the Beloved | 0% | map | yes | yes | yes |
 | ebible-dra-tobias | The Book of Tobias (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -260,15 +260,15 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-colossians | The Epistle of St. Paul to the Colossians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-ephesians | The Epistle of St. Paul to the Ephesians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-galatians | The Epistle of St. Paul to the Galatians (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-hebrews | The Epistle of St. Paul to the Hebrews (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-hebrews-r2 | The Epistle of St. Paul to the Hebrews (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-philippians | The Epistle of St. Paul to the Philippians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-romans | The Epistle of St. Paul to the Romans (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-titus | The Epistle of St. Paul to Titus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-65688-r2 | The Everlasting Man | 98% | map | yes | yes | yes |
-| ebible-dra-esdras-1 | The First Book of Esdras (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-kings-1 | The First Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-esdras-1-r2 | The First Book of Esdras (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-kings-1-r2 | The First Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-machabees-1 | The First Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-paralipomenon-1 | The First Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-paralipomenon-1-r2 | The First Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-john-1 | The First Epistle of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-corinthians-1 | The First Epistle of St. Paul to the Corinthians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-thessalonians-1 | The First Epistle of St. Paul to the Thessalonians (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -276,13 +276,13 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-peter-1 | The First Epistle of St. Peter (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-59239 | The Flying Inn | 93% | map | yes | yes | yes |
 | fp-20090501 | The Footsteps at the Lock | 99% | map | yes | yes | yes |
-| ebible-dra-kings-4 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-kings-4-r2 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-friendshipofchri00bens-nb | The Friendship of Christ | 0% | map | yes | yes | yes |
 | pg-72411-r2 | The Glories of Mary | 97% | map | yes | yes | yes |
 | ebible-dra-john | The Gospel According to St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-luke | The Gospel According to St. Luke (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-mark | The Gospel According to St. Mark (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-matthew | The Gospel According to St. Matthew (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-luke-r2 | The Gospel According to St. Luke (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-mark-r2 | The Gospel According to St. Mark (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-matthew-r2 | The Gospel According to St. Matthew (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-thegreatcommenta05lapiuoft-r2 | The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI | 0% | map | yes | yes | yes |
 | ia-thegreatcommenta04lapiuoft-r2 | The Great Commentary of Cornelius a Lapide: S. Luke's Gospel | 0% | map | yes | yes | yes |
 | ia-thegreatcomment02lapiuoft-r2 | The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI | 0% | map | yes | yes | yes |
@@ -320,29 +320,29 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ebible-dra-aggeus | The Prophecy of Aggeus (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-amos | The Prophecy of Amos (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-baruch | The Prophecy of Baruch (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-daniel | The Prophecy of Daniel (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-ezechiel | The Prophecy of Ezechiel (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-daniel-r2 | The Prophecy of Daniel (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-ezechiel-r2 | The Prophecy of Ezechiel (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-habacuc | The Prophecy of Habacuc (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-isaias | The Prophecy of Isaias (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-jeremias | The Prophecy of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-isaias-r2 | The Prophecy of Isaias (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-jeremias-r2 | The Prophecy of Jeremias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-joel | The Prophecy of Joel (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-jonas | The Prophecy of Jonas (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-malachias | The Prophecy of Malachias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-micheas | The Prophecy of Micheas (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-nahum | The Prophecy of Nahum (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-osee | The Prophecy of Osee (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-osee-r2 | The Prophecy of Osee (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-sophonias | The Prophecy of Sophonias (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-zacharias | The Prophecy of Zacharias (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-zacharias-r2 | The Prophecy of Zacharias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ia-queenofsevenswor0000ches | The Queen of Seven Swords | 0% | map | yes | yes | yes |
 | ia-resurrectionofro0000gilb-r2-ocr2 | The Resurrection of Rome | 0% | map | yes | yes | yes |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
 | ia-rhythmoflifeando00meynuoft | The Rhythm of Life and Other Essays | 0% | map | yes | yes | yes |
 | ia-scaleorladderofp00hilt | The Scale of Perfection | 0% | map | yes | yes | yes |
-| ebible-dra-kings-2 | The Second Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-machabees-2 | The Second Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-paralipomenon-2 | The Second Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-kings-2-r2 | The Second Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-machabees-2-r2 | The Second Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-paralipomenon-2-r2 | The Second Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-john-2 | The Second Epistle of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ebible-dra-corinthians-2 | The Second Epistle of St. Paul to the Corinthians (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-corinthians-2-r2 | The Second Epistle of St. Paul to the Corinthians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-thessalonians-2 | The Second Epistle of St. Paul to the Thessalonians (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-timothy-2 | The Second Epistle of St. Paul to Timothy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-peter-2 | The Second Epistle of St. Peter (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -355,7 +355,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-superstitionsofs0000unse-q9f6 | The Superstitions of the Sceptic | 0% | map | yes | yes | yes |
 | pga-0900731 | The Sword of Wood | 86% | map | yes | yes | yes |
 | ia-thingwhyiamcatho00ches-0-r2-ocr2 | The Thing | 0% | map | yes | yes | yes |
-| ebible-dra-kings-3 | The Third Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
+| ebible-dra-kings-3-r2 | The Third Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-john-3 | The Third Epistle of St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | pg-1721 | The Trees of Pride | 98% | map | yes | yes | yes |
 | pg-70690-r2 | The Trial of John Jasper for the Murder of Edwin Drood | 97% | map | yes | yes | yes |

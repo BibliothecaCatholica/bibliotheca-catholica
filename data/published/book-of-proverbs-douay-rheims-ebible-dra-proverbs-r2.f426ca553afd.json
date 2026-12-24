@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-proverbs-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-proverbs-douay-rheims-ebible-dra-proverbs-r2.f426ca553afd.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-proverbs-douay-rheims-ebible-dra-proverbs-r2.f426ca553afd",
+  "title": "The Book of Proverbs (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-proverbs-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-proverbs-douay-rheims",
+  "editionId": "ebible-dra-proverbs-r2",
+  "hostedEditionId": "ebible-dra-proverbs-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-proverbs-douay-rheims-ebible-dra-proverbs-r2.f426ca553afd.epub",
+    "bytes": 149602,
+    "sha256": "f426ca553afdc23541d9c0557f40d530d529063abcb929dffb7c4b6b430c8eff",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-proverbs-douay-rheims-ebible-dra-proverbs-r2.f426ca553afd.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-proverbs-douay-rheims-ebible-dra-proverbs-r2.f426ca553afd.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 440,
+  "batch": "batch-1"
+ },
+ "seq": 440
+}

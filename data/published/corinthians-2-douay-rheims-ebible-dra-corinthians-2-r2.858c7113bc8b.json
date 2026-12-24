@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-corinthians-2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2-r2.858c7113bc8b.epub"
+  },
+  "fringe": false,
+  "slug": "corinthians-2-douay-rheims-ebible-dra-corinthians-2-r2.858c7113bc8b",
+  "title": "The Second Epistle of St. Paul to the Corinthians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-corinthians-2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "corinthians-2-douay-rheims",
+  "editionId": "ebible-dra-corinthians-2-r2",
+  "hostedEditionId": "ebible-dra-corinthians-2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2-r2.858c7113bc8b.epub",
+    "bytes": 89961,
+    "sha256": "858c7113bc8b7bd51162a75f678f7cfb9a7870d9215247deccbb5fe59d445315",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2-r2.858c7113bc8b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/corinthians-2-douay-rheims-ebible-dra-corinthians-2-r2.858c7113bc8b.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 431,
+  "batch": "batch-1"
+ },
+ "seq": 431
+}

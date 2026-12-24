@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-acts-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/acts-douay-rheims-ebible-dra-acts-r2.216348aa4d27.epub"
+  },
+  "fringe": false,
+  "slug": "acts-douay-rheims-ebible-dra-acts-r2.216348aa4d27",
+  "title": "The Acts of the Apostles (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-acts-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "acts-douay-rheims",
+  "editionId": "ebible-dra-acts-r2",
+  "hostedEditionId": "ebible-dra-acts-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/acts-douay-rheims-ebible-dra-acts-r2.216348aa4d27.epub",
+    "bytes": 195067,
+    "sha256": "216348aa4d2745985d1b19c86cddfdb54729e978fcd0277781c79d2a7b946f51",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/acts-douay-rheims-ebible-dra-acts-r2.216348aa4d27.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/acts-douay-rheims-ebible-dra-acts-r2.216348aa4d27.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 450,
+  "batch": "batch-1"
+ },
+ "seq": 450
+}

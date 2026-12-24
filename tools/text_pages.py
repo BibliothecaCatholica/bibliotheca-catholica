@@ -1266,7 +1266,7 @@ WORKS = {
   start_after='*** START OF THE HOSTED TEXT: THE BOOK OF JUDITH ***\nJUDITH',
   parts=[
    ('01-chapter-1', '1', 'Chapter 1', 'Judith 1', '1 Now Arphaxad king of the Medes had', 'revenge himself of all those countries.'),
-   ('02-chapter-2', '2', 'Chapter 2', 'Judith 2', '1 In the thirteenth year of the reign', 'alit the inhabitants of the land.'),
+   ('02-chapter-2', '2', 'Chapter 2', 'Judith 2', '1 In the thirteenth year of the reign', 'all the inhabitants of the land.'),
    ('03-chapter-3', '3', 'Chapter 3', 'Judith 3', '1 Then the kings and the princes of', 'of his army to be united.'),
    ('04-chapter-4', '4', 'Chapter 4', 'Judith 4', '1 Then the children of Israel, who dwelt', 'he would visit his people Israel.'),
    ('05-chapter-5', '5', 'Chapter 5', 'Judith 5', '1 And it was told Holofernes the general', 'besides him there is no other.'),
@@ -1763,7 +1763,7 @@ WORKS = {
    ('17-chapter-17', '17', 'Chapter 17', 'Jeremiah 17', '1 The sin of Juda is written with', 'and it shall not be quenched.'),
    ('18-chapter-18', '18', 'Chapter 18', 'Jeremiah 18', '1 The word that came from Jeremias to', 'thy wrath do thou destroy them.'),
    ('19-chapter-19', '19', 'Chapter 19', 'Jeremiah 19', '1 Thus saith the Lord: Go, and take', 'they might not hear my words.'),
-   ('20-chapter-20', '20', 'Chapter 20', 'Jeremiah 20', '1 Now Phassur the son of Emmur, the', 'days should be spent in confusion?'),
+   ('20-chapter-20', '20', 'Chapter 20', 'Jeremiah 20', '1 Now Phassur the son of Emmer, the', 'days should be spent in confusion?'),
    ('21-chapter-21', '21', 'Chapter 21', 'Jeremiah 21', '1 The word that came to Jeremias from', 'devour all things round about it.'),
    ('22-chapter-22', '22', 'Chapter 22', 'Jeremiah 22', '1 Thus saith the Lord: Go down to', 'have power any more in Juda.'),
    ('23-chapter-23', '23', 'Chapter 23', 'Jeremiah 23', '1 Woe to the pastors, that destroy and', 'shame which shall never be forgotten.'),

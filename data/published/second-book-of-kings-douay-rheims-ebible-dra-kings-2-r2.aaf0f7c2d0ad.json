@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-kings-2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/second-book-of-kings-douay-rheims-ebible-dra-kings-2-r2.aaf0f7c2d0ad.epub"
+  },
+  "fringe": false,
+  "slug": "second-book-of-kings-douay-rheims-ebible-dra-kings-2-r2.aaf0f7c2d0ad",
+  "title": "The Second Book of Kings (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-kings-2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "second-book-of-kings-douay-rheims",
+  "editionId": "ebible-dra-kings-2-r2",
+  "hostedEditionId": "ebible-dra-kings-2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/second-book-of-kings-douay-rheims-ebible-dra-kings-2-r2.aaf0f7c2d0ad.epub",
+    "bytes": 168042,
+    "sha256": "aaf0f7c2d0ade46c6c3ca7e9f2be62655919fc0fc2d4e320553f34a96b845e3a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/second-book-of-kings-douay-rheims-ebible-dra-kings-2-r2.aaf0f7c2d0ad.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/second-book-of-kings-douay-rheims-ebible-dra-kings-2-r2.aaf0f7c2d0ad.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 443,
+  "batch": "batch-1"
+ },
+ "seq": 443
+}

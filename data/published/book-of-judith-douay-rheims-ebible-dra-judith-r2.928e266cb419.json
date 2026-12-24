@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-judith-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-judith-douay-rheims-ebible-dra-judith-r2.928e266cb419.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-judith-douay-rheims-ebible-dra-judith-r2.928e266cb419",
+  "title": "The Book of Judith (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-judith-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-judith-douay-rheims",
+  "editionId": "ebible-dra-judith-r2",
+  "hostedEditionId": "ebible-dra-judith-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-judith-douay-rheims-ebible-dra-judith-r2.928e266cb419.epub",
+    "bytes": 101033,
+    "sha256": "928e266cb419a7fc3c2a418f8d524f8fe067e2346c822b92d2cdd8b0d76a1bb3",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-judith-douay-rheims-ebible-dra-judith-r2.928e266cb419.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-judith-douay-rheims-ebible-dra-judith-r2.928e266cb419.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 434,
+  "batch": "batch-1"
+ },
+ "seq": 434
+}

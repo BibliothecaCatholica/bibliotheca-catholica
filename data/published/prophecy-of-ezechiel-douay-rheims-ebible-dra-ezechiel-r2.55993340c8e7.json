@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-ezechiel-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel-r2.55993340c8e7.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel-r2.55993340c8e7",
+  "title": "The Prophecy of Ezechiel (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-ezechiel-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-ezechiel-douay-rheims",
+  "editionId": "ebible-dra-ezechiel-r2",
+  "hostedEditionId": "ebible-dra-ezechiel-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel-r2.55993340c8e7.epub",
+    "bytes": 287872,
+    "sha256": "55993340c8e7ca0a6a1ae3e7f0c0d9b29ec3d50185cef623fdc4211802852bc9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel-r2.55993340c8e7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-ezechiel-douay-rheims-ebible-dra-ezechiel-r2.55993340c8e7.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 459,
+  "batch": "batch-1"
+ },
+ "seq": 459
+}

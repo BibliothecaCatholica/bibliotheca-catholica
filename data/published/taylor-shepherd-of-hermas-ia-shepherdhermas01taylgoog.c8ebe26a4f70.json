@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-shepherdhermas01taylgoog",
+   "url": "https://bibliothecacatholica.com/downloads/epub/taylor-shepherd-of-hermas-ia-shepherdhermas01taylgoog.c8ebe26a4f70.epub"
+  },
+  "fringe": false,
+  "slug": "taylor-shepherd-of-hermas-ia-shepherdhermas01taylgoog.c8ebe26a4f70",
+  "title": "The Shepherd of Hermas",
+  "author": "Hermas (translated by Charles Taylor)",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-shepherdhermas01taylgoog (data/library.json)",
+  "readGate": "hosted",
+  "workId": "taylor-shepherd-of-hermas",
+  "editionId": "ia-shepherdhermas01taylgoog",
+  "hostedEditionId": "ia-shepherdhermas01taylgoog",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/taylor-shepherd-of-hermas-ia-shepherdhermas01taylgoog.c8ebe26a4f70.epub",
+    "bytes": 248196,
+    "sha256": "c8ebe26a4f70d39660acbaf9fb9984f2cfed47183248403b67e7614e7f85a3cb",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/taylor-shepherd-of-hermas-ia-shepherdhermas01taylgoog.c8ebe26a4f70.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/taylor-shepherd-of-hermas-ia-shepherdhermas01taylgoog.c8ebe26a4f70.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 442,
+  "batch": "batch-1"
+ },
+ "seq": 443
+}

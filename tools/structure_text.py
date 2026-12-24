@@ -255,6 +255,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),
                   ('knox-spiritual-aeneid', 'ia-spiritualaeneid00knoxuoft'),
                   ('maritain-prayer-and-intelligence', 'ia-prayerintelligen0000mari'),
+                  ('taylor-shepherd-of-hermas', 'ia-shepherdhermas01taylgoog'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),

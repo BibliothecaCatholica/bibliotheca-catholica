@@ -8,10 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 class PageArt(unittest.TestCase):
     def test_section_heads_span_full_content_width_like_the_home_hero(self):
         css = (ROOT / 'styles.css').read_text()
-        # has-art must cancel the 900px .page-head cap so the band matches the home hero
-        self.assertIn('.page-head.has-art{position:relative;max-width:none;', css)
-        self.assertIn('width:min(44%,520px)', css)  # the same art width as .hero-art
-        self.assertIn('filter:sepia(', css)
+        # One site, direction B: the band is full width on flat oxblood, and paintings are never tinted, masked or filtered
+        self.assertIn('main .page-head.has-art{width:100vw;max-width:none;', css)
+        self.assertNotIn('filter:sepia(', css.split('One site (direction B')[0].split('Section-header')[-1])
+        wash = css.split('One site (direction B')[1]
+        self.assertNotIn('mask-image', wash)
+        self.assertNotIn('mix-blend-mode', wash)
+        self.assertNotIn('sepia(', wash)
 
     def test_visible_section_credit_is_one_short_line_to_credits(self):
         # Full Doré lines stay on /credits/; the heading keeps only "Image credits".

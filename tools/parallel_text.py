@@ -56,7 +56,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org', 'la_chapter': 'SAPIENTIÆ SOLOMONIS',
         'vmap': {},  # (chapter, english verse) -> [(chapter, latin verse), ...]; none needed for Wisdom
     },
-    'ebible-dra-ecclesiasticus': {
+    'ebible-dra-ecclesiasticus-r2': {
         'kind': 'verse', 'work': 'ecclesiasticus-douay-rheims', 'usfm': 'sources/ebible-latVUC-46-SIR.usfm.gz',
         'en_heading': r'^Sirach (\d+)$', 'la_title': 'LIBER ECCLESIASTICI', 'la_chapter': 'ECCLESIASTICI',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -79,7 +79,7 @@ EDITIONS = {
         # Tobias 7: the Douay-Rheims divides the Latin verse 3 into its verses 3 and 4 and joins the Latin 6 and 7 in its 7.
         'groups': [([(7, 3), (7, 4)], [(7, 3)]), ([(7, 5)], [(7, 4)]), ([(7, 6)], [(7, 5)]), ([(7, 7)], [(7, 6), (7, 7)])],
     },
-    'ebible-dra-judith': {
+    'ebible-dra-judith-r2': {
         'kind': 'verse', 'work': 'book-of-judith-douay-rheims', 'usfm': 'sources/ebible-latVUC-42-JDT.usfm.gz',
         'en_heading': r'^Judith (\d+)$', 'la_title': 'LIBER JUDITH', 'la_chapter': 'JUDITH',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -87,13 +87,13 @@ EDITIONS = {
 
         'vmap': dict([((4, 5), [(4, 5), (4, 6)])] + [((4, n), [(4, n + 1)]) for n in range(6, 17)]),
     },
-    'ebible-dra-job': {
+    'ebible-dra-job-r2': {
         'kind': 'verse', 'work': 'book-of-job-douay-rheims', 'usfm': 'sources/ebible-latVUC-19-JOB.usfm.gz',
         'en_heading': r'^Job (\d+)$', 'la_title': 'LIBER JOB', 'la_chapter': 'JOB',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-proverbs': {
+    'ebible-dra-proverbs-r2': {
         'kind': 'verse', 'work': 'book-of-proverbs-douay-rheims', 'usfm': 'sources/ebible-latVUC-21-PRO.usfm.gz',
         'en_heading': r'^Proverbs (\d+)$', 'la_title': 'LIBER PROVERBIORUM', 'la_chapter': 'PROVERBIORUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -111,26 +111,26 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-exodus': {
+    'ebible-dra-exodus-r2': {
         'kind': 'verse', 'work': 'book-of-exodus-douay-rheims', 'usfm': 'sources/ebible-latVUC-03-EXO.usfm.gz',
         'en_heading': r'^Exodus (\d+)$', 'la_title': 'LIBER EXODUS', 'la_chapter': 'EXODUS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-leviticus': {
+    'ebible-dra-leviticus-r2': {
         'kind': 'verse', 'work': 'book-of-leviticus-douay-rheims', 'usfm': 'sources/ebible-latVUC-04-LEV.usfm.gz',
         'en_heading': r'^Leviticus (\d+)$', 'la_title': 'LIBER LEVITICUS', 'la_chapter': 'LEVITICUS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'groups': [([(6, 21), (6, 22)], [(6, 21), (6, 22)])],
         'vmap': {},
     },
-    'ebible-dra-deuteronomy': {
+    'ebible-dra-deuteronomy-r2': {
         'kind': 'verse', 'work': 'book-of-deuteronomy-douay-rheims', 'usfm': 'sources/ebible-latVUC-06-DEU.usfm.gz',
         'en_heading': r'^Deuteronomy (\d+)$', 'la_title': 'LIBER DEUTERONOMII', 'la_chapter': 'DEUTERONOMII',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-judges': {
+    'ebible-dra-judges-r2': {
         'kind': 'verse', 'work': 'book-of-judges-douay-rheims', 'usfm': 'sources/ebible-latVUC-08-JDG.usfm.gz',
         'en_heading': r'^Judges (\d+)$', 'la_title': 'LIBER JUDICUM', 'la_chapter': 'JUDICUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -179,7 +179,7 @@ EDITIONS = {
         'groups': [([(1, 6), (1, 7)], [(1, 6), (1, 7)])],
         'vmap': {},
     },
-    'ebible-dra-osee': {
+    'ebible-dra-osee-r2': {
         'kind': 'verse', 'work': 'prophecy-of-osee-douay-rheims', 'usfm': 'sources/ebible-latVUC-29-HOS.usfm.gz',
         'en_heading': r'^Hosea (\d+)$', 'la_title': 'OSEE PROPHETA', 'la_chapter': 'OSEE',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -203,7 +203,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-zacharias': {
+    'ebible-dra-zacharias-r2': {
         'kind': 'verse', 'work': 'prophecy-of-zacharias-douay-rheims', 'usfm': 'sources/ebible-latVUC-39-ZEC.usfm.gz',
         'en_heading': r'^Zechariah (\d+)$', 'la_title': 'ZACCHARIAS PROPHETA', 'la_chapter': 'ZACHARIAS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -216,13 +216,13 @@ EDITIONS = {
         'prologue_marker': 'Aleph Quomodo sedet',
         'vmap': {},
     },
-    'ebible-dra-daniel': {
+    'ebible-dra-daniel-r2': {
         'kind': 'verse', 'work': 'prophecy-of-daniel-douay-rheims', 'usfm': 'sources/ebible-latVUC-28-DAN.usfm.gz',
         'en_heading': r'^Daniel (\d+)$', 'la_title': 'DANIHELIS PROPHETÆ', 'la_chapter': 'DANIEL',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-isaias': {
+    'ebible-dra-isaias-r2': {
         'kind': 'verse', 'work': 'prophecy-of-isaias-douay-rheims', 'usfm': 'sources/ebible-latVUC-24-ISA.usfm.gz',
         'en_heading': r'^Isaiah (\d+)$', 'la_title': 'ISAIÆ PROPHETA', 'la_chapter': 'ISAIAS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -230,7 +230,7 @@ EDITIONS = {
                    ([(46, 11)], [(46, 11), (46, 12)]), ([(46, 12)], [(46, 13)])],
         'vmap': {},
     },
-    'ebible-dra-jeremias': {
+    'ebible-dra-jeremias-r2': {
         'kind': 'verse', 'work': 'prophecy-of-jeremias-douay-rheims', 'usfm': 'sources/ebible-latVUC-25-JER.usfm.gz',
         'en_heading': r'^Jeremiah (\d+)$', 'la_title': 'JEREMIÆ PROPHETA', 'la_chapter': 'JEREMIAS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -242,38 +242,38 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-kings-1': {
+    'ebible-dra-kings-1-r2': {
         'kind': 'verse', 'work': 'first-book-of-kings-douay-rheims', 'usfm': 'sources/ebible-latVUC-10-1SA.usfm.gz',
         'en_heading': r'^1 Samuel (\d+)$', 'la_title': 'I SAMUELIS', 'la_chapter': 'I SAMUELIS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'groups': [([(24, 14), (24, 15)], [(24, 14), (24, 15)])],
         'vmap': {},
     },
-    'ebible-dra-kings-2': {
+    'ebible-dra-kings-2-r2': {
         'kind': 'verse', 'work': 'second-book-of-kings-douay-rheims', 'usfm': 'sources/ebible-latVUC-11-2SA.usfm.gz',
         'en_heading': r'^2 Samuel (\d+)$', 'la_title': 'II SAMUELIS', 'la_chapter': 'II SAMUELIS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-kings-3': {
+    'ebible-dra-kings-3-r2': {
         'kind': 'verse', 'work': 'third-book-of-kings-douay-rheims', 'usfm': 'sources/ebible-latVUC-12-1KI.usfm.gz',
         'en_heading': r'^1 Kings (\d+)$', 'la_title': 'I REGUM', 'la_chapter': 'I REGUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-kings-4': {
+    'ebible-dra-kings-4-r2': {
         'kind': 'verse', 'work': 'fourth-book-of-kings-douay-rheims', 'usfm': 'sources/ebible-latVUC-13-2KI.usfm.gz',
         'en_heading': r'^2 Kings (\d+)$', 'la_title': 'II REGUM', 'la_chapter': 'II REGUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-paralipomenon-2': {
+    'ebible-dra-paralipomenon-2-r2': {
         'kind': 'verse', 'work': 'second-book-of-paralipomenon-douay-rheims', 'usfm': 'sources/ebible-latVUC-15-2CH.usfm.gz',
         'en_heading': r'^2 Chronicles (\d+)$', 'la_title': 'II PARALIPOMENON', 'la_chapter': 'II PARALIPOMENON',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-esther': {
+    'ebible-dra-esther-r2': {
         'kind': 'verse', 'work': 'book-of-esther-douay-rheims', 'usfm': 'sources/ebible-latVUC-18-EST.usfm.gz',
         'en_heading': r'^Esther (\d+)$', 'la_title': 'ESTHER', 'la_chapter': 'ESTHER',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -285,7 +285,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-machabees-2': {
+    'ebible-dra-machabees-2-r2': {
         'kind': 'verse', 'work': 'second-book-of-machabees-douay-rheims', 'usfm': 'sources/ebible-latVUC-53-2MA.usfm.gz',
         'en_heading': r'^2 Maccabees (\d+)$', 'la_title': 'MACCHABEORUM SECUNDUS', 'la_chapter': 'II MACCHABEORUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -298,38 +298,38 @@ EDITIONS = {
         'groups': [([(5, 31), (5, 32)], [(5, 31)]), ([(7, 2), (7, 3)], [(7, 2), (7, 3)])],
         'vmap': {},
     },
-    'ebible-dra-numbers': {
+    'ebible-dra-numbers-r2': {
         'kind': 'verse', 'work': 'book-of-numbers-douay-rheims', 'usfm': 'sources/ebible-latVUC-05-NUM.usfm.gz',
         'en_heading': r'^Numbers (\d+)$', 'la_title': 'LIBER NUMERI', 'la_chapter': 'LIBER NUMERI',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'groups': [([(4, 4), (4, 5)], [(4, 4), (4, 5)])],
         'vmap': {},
     },
-    'ebible-dra-josue': {
+    'ebible-dra-josue-r2': {
         'kind': 'verse', 'work': 'book-of-josue-douay-rheims', 'usfm': 'sources/ebible-latVUC-07-JOS.usfm.gz',
         'en_heading': r'^Joshua (\d+)$', 'la_title': 'IOSUE', 'la_chapter': 'IOSUE',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-paralipomenon-1': {
+    'ebible-dra-paralipomenon-1-r2': {
         'kind': 'verse', 'work': 'first-book-of-paralipomenon-douay-rheims', 'usfm': 'sources/ebible-latVUC-14-1CH.usfm.gz',
         'en_heading': r'^1 Chronicles (\d+)$', 'la_title': 'I PARALIPOMENON', 'la_chapter': 'I PARALIPOMENON',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-esdras-1': {
+    'ebible-dra-esdras-1-r2': {
         'kind': 'verse', 'work': 'first-book-of-esdras-douay-rheims', 'usfm': 'sources/ebible-latVUC-16-EZR.usfm.gz',
         'en_heading': r'^Ezra (\d+)$', 'la_title': 'ESDRÆ', 'la_chapter': 'ESDRÆ',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-nehemias': {
+    'ebible-dra-nehemias-r2': {
         'kind': 'verse', 'work': 'second-book-of-esdras-douay-rheims', 'usfm': 'sources/ebible-latVUC-17-NEH.usfm.gz',
         'en_heading': r'^Nehemiah (\d+)$', 'la_title': 'NEHEMIÆ', 'la_chapter': 'NEHEMIÆ',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-matthew': {
+    'ebible-dra-matthew-r2': {
         'kind': 'verse', 'work': 'gospel-of-matthew-douay-rheims', 'usfm': 'sources/ebible-latVUC-70-MAT.usfm.gz',
         'en_heading': r'^Matthew (\d+)$', 'la_title': 'MATTHEUM', 'la_chapter': 'MATTHEUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -337,13 +337,13 @@ EDITIONS = {
                    ([(16, 3), (16, 4)], [(16, 3), (16, 4)])],
         'vmap': {},
     },
-    'ebible-dra-mark': {
+    'ebible-dra-mark-r2': {
         'kind': 'verse', 'work': 'gospel-of-mark-douay-rheims', 'usfm': 'sources/ebible-latVUC-71-MRK.usfm.gz',
         'en_heading': r'^Mark (\d+)$', 'la_title': 'MARCUM', 'la_chapter': 'MARCUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-luke': {
+    'ebible-dra-luke-r2': {
         'kind': 'verse', 'work': 'gospel-of-luke-douay-rheims', 'usfm': 'sources/ebible-latVUC-72-LUK.usfm.gz',
         'en_heading': r'^Luke (\d+)$', 'la_title': 'LUCAM', 'la_chapter': 'LUCAM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -356,7 +356,7 @@ EDITIONS = {
         'groups': [([(11, 56), (11, 57)], [(11, 56)])],
         'vmap': {},
     },
-    'ebible-dra-acts': {
+    'ebible-dra-acts-r2': {
         'kind': 'verse', 'work': 'acts-douay-rheims', 'usfm': 'sources/ebible-latVUC-74-ACT.usfm.gz',
         'en_heading': r'^Acts (\d+)$', 'la_title': 'ACTUUM APOSTOLORUM', 'la_chapter': 'ACTUUM APOSTOLORUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -376,7 +376,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-corinthians-2': {
+    'ebible-dra-corinthians-2-r2': {
         'kind': 'verse', 'work': 'corinthians-2-douay-rheims', 'usfm': 'sources/ebible-latVUC-77-2CO.usfm.gz',
         'en_heading': r'^2 Corinthians (\d+)$', 'la_title': 'CORINTHIOS II', 'la_chapter': 'CORINTHIOS II',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -439,7 +439,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-hebrews': {
+    'ebible-dra-hebrews-r2': {
         'kind': 'verse', 'work': 'hebrews-douay-rheims', 'usfm': 'sources/ebible-latVUC-88-HEB.usfm.gz',
         'en_heading': r'^Hebrews (\d+)$', 'la_title': 'HEBRÆOS', 'la_chapter': 'HEBRÆOS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -475,13 +475,13 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-apocalypse': {
+    'ebible-dra-apocalypse-r2': {
         'kind': 'verse', 'work': 'apocalypse-douay-rheims', 'usfm': 'sources/ebible-latVUC-96-REV.usfm.gz',
         'en_heading': r'^Revelation (\d+)$', 'la_title': 'APOCALYPSIS', 'la_chapter': 'APOCALYPSIS',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-ezechiel': {
+    'ebible-dra-ezechiel-r2': {
         'kind': 'verse', 'work': 'prophecy-of-ezechiel-douay-rheims', 'usfm': 'sources/ebible-latVUC-27-EZK.usfm.gz',
         'en_heading': r'^Ezekiel (\d+)$', 'la_title': 'HIEZECHIELIS PROPHETÆ', 'la_chapter': 'HIEZECHIELIS PROPHETÆ',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
@@ -517,7 +517,7 @@ EDITIONS = {
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',
         'vmap': {},
     },
-    'ebible-dra-psalms-r2': {
+    'ebible-dra-psalms-r3': {
         'kind': 'verse', 'work': 'book-of-psalms-douay-rheims', 'usfm': 'sources/ebible-latVUC-20-PSA.usfm.gz',
         'en_heading': r'^Psalms (\d+)$', 'la_title': 'PSALMORUM', 'la_chapter': 'PSALMORUM',
         'la_label': 'Clementine Vulgate (1598), Latin text from eBible.org',

@@ -100,5 +100,38 @@
     "sha256": "14f8a4f1441bb7990b9d9ec0894cf455900d2d9ca17469e8444972bc2c1b45d4"
    }
   }
+ },
+ "confessions": {
+  "title": "Saint Augustine",
+  "artist": "Philippe de Champaigne (1602 to 1674)",
+  "date": "about 1645 to 1650",
+  "museum": "Los Angeles County Museum of Art (LACMA)",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
+  "license": "public domain, as given on the Wikimedia Commons file page (the museum's online database entry 171584 is the source line named there)",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 3135x4000 from Wikimedia Commons; resized with Lanczos and encoded as WebP. No retouching, no colour change.",
+  "files": {
+   "champaigne-640": {
+    "file": "assets/hero/work-confessions-champaigne-640.webp",
+    "width": 640,
+    "height": 817,
+    "bytes": 55768,
+    "sha256": "e0762f75dd8d8fad3c1a175fa8a1cd611eb5adde13eb4e95640fb11aed0b2813"
+   },
+   "champaigne-1000": {
+    "file": "assets/hero/work-confessions-champaigne-1000.webp",
+    "width": 1000,
+    "height": 1276,
+    "bytes": 130558,
+    "sha256": "4c67f71fca314382ed2f1151bf9011a4c581254b4585beff7f111062667f3415"
+   },
+   "champaigne-1600": {
+    "file": "assets/hero/work-confessions-champaigne-1600.webp",
+    "width": 1600,
+    "height": 2041,
+    "bytes": 276942,
+    "sha256": "a04c1337c7b8dcc6e354ef6e3c1502243b77624064c2d024201b140123ee68a2"
+   }
+  }
  }
 }

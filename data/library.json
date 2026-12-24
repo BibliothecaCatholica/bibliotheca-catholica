@@ -8369,8 +8369,36 @@
           "sha256": "b3376e7f0efab33ba56bac20d06b8493305de71df393dbb268d7d5de5d0dfd19"
         },
         {
-          "id": "cc-pl24-1845-isaiah-prologue-en",
+          "id": "cc-pl24-1845-isaiah-prologue-en-r2",
           "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Migne, Patrologia Latina, volume 24 (Paris, 1845)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Fable 5.2, with a second pass by a separate Fable 5.2 reader)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Latin it translates is hosted as cc-pl24-1845-isaiah-prologue (Migne, 1845, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Fable 5.2) drafted it from the hosted Latin text, one English paragraph for each Latin paragraph; it was checked by script for paragraph count, numerals, names, and length, and read back against the Latin, but no person has reviewed it. The Latin is shown beside it in the reader. Citations are kept as Migne prints them. Corrected edition of cc-pl24-1845-isaiah-prologue-en (December 24, 2026): a second pass against the Latin changed 4 of 8 paragraphs (an added clause removed, a misattached relative clause, a number slip).",
+          "sourceTitle": "Prologue to the Commentary on Isaiah, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2, with a second pass by a separate Fable 5.2 reader), from Migne, Patrologia Latina, volume 24 (Paris, 1845), columns 17-22",
+          "translation": {
+            "of": "cc-pl24-1845-isaiah-prologue",
+            "model": "Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/cc-pl24-1845-isaiah-prologue-en-r2.txt",
+          "sha256": "c7ae8c1ea7a3b5619d72487132d5c5e9261b6d7c530af5555c8868dd76040b81"
+        },
+        {
+          "id": "cc-pl24-1845-isaiah-prologue-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Migne, Patrologia Latina, volume 24 (Paris, 1845) (retired; replaced by the corrected read)",
           "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en",
           "language": "English",
           "contributors": [
@@ -8394,7 +8422,12 @@
             "humanReviewed": false
           },
           "text": "data/texts/cc-pl24-1845-isaiah-prologue-en.txt",
-          "sha256": "c19adbc6d61d3f0795728672896c564f9a9c76cd49fbd498ada7b2a46febb49d"
+          "sha256": "c19adbc6d61d3f0795728672896c564f9a9c76cd49fbd498ada7b2a46febb49d",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "cc-pl24-1845-isaiah-prologue-en-r2",
+            "reason": "Replaced by a corrected edition: 4 of 8 paragraphs corrected by a second pass. Kept so that earlier links still open it."
+          }
         }
       ]
     },
@@ -15661,8 +15694,52 @@
       "date": "1921 (this text from the Paris printing of 1921)",
       "editions": [
         {
-          "id": "ia-lavieintellectue00sert-ne-r3",
+          "id": "ia-lavieintellectue00sert-ne-r4",
           "label": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French",
+          "source": "https://archive.org/details/lavieintellectue00sert",
+          "language": "French",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "LA VIE INTELLECTUELLE",
+          "text": "data/texts/ia-lavieintellectue00sert-ne-r4.txt",
+          "sha256": "90a326d49d3cb324e22d1446549283f03456cf5a47a882a513b951d3a2279ee0",
+          "note": "Corrected edition of ia-lavieintellectue00sert-ne-r3 (December 24, 2026): ten places settled against the page images while the English was checked against the French (a lost line and a lost sentence restored, damaged words read, a debris block and the chapter II contents line joined; each is listed in the provenance record). Earlier, on December 22, 2026, fourteen split or misread words were settled (such as \"labo-reuses\", \"commer-cants\"), and the -r2 read rejoined line-end hyphens with the French dictionary and corrected misreads. A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes. The title page carries no date; the imprimatur of 9 March 1921 and the line \"Copyright by Revue des Jeunes 1921\" on the next leaf date it to 1921. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, unread words and 177 lines checked against the page images. 59,960 words, 99.98% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread: a few split words may remain, and the contents lines of the chapters still break words at line ends. An English translation of this text made for this site is listed as its own edition once it is hosted.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)"
+        },
+        {
+          "id": "ia-lavieintellectue00sert-ne-r4-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r4-en",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The French it translates is hosted as ia-lavieintellectue00sert-ne-r4 (Paris, 1921, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the French original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted French text alone and a second model (Claude Fable 5.2) checked every paragraph against the French and changed 130 of them, one English paragraph for each French paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the French, but no person has reviewed it. The French is shown beside it in the reader. The French has OCR faults the translation reads through; unreadable places are marked. Corrected edition of ia-lavieintellectue00sert-ne-r3-en (December 24, 2026): 130 paragraphs corrected (mistranslations, false friends, invented or cut-off sentences), beside the corrected French (-r4).",
+          "sourceTitle": "The Intellectual Life, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+          "translation": {
+            "of": "ia-lavieintellectue00sert-ne-r4",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-lavieintellectue00sert-ne-r4-en.txt",
+          "sha256": "2bb0acd003b7a7dde594f1e820fec65d8ecc9bd2850aea1976363748d9dab027"
+        },
+        {
+          "id": "ia-lavieintellectue00sert-ne-r3",
+          "label": "Transcription of the Internet Archive scan (Paris: Éditions de la Revue des Jeunes, 1921), in French (retired; replaced by the corrected read)",
           "source": "https://archive.org/details/lavieintellectue00sert",
           "language": "French",
           "contributors": [],
@@ -15674,11 +15751,16 @@
           "text": "data/texts/ia-lavieintellectue00sert-ne-r3.txt",
           "sha256": "656c7c3487aa0a0a6066309d203420e61f35ea34415230b7618034de701a1a46",
           "note": "Corrected edition of ia-lavieintellectue00sert-ne-r2 (December 22, 2026): fourteen split or misread words (such as \"labo-reuses\", \"commer-cants\", \"sim-pKfier\") settled against the page images. Before that, the -r2 read rejoined line-end hyphens with the French dictionary and corrected misreads. A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes. The title page carries no date; the imprimatur of 9 March 1921 and the line \"Copyright by Revue des Jeunes 1921\" on the next leaf date it to 1921. French original, transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, OCR confusions repaired, unread words and 177 lines checked against the page images. 59,960 words, 99.98% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread: one smudged word on leaf 218 is left as read and a few split words may remain. An English translation of this text made for this site is listed as its own edition once it is hosted.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)"
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r4",
+            "reason": "Replaced by a corrected edition: ten places settled against the page images. Kept so that earlier links still open it."
+          }
         },
         {
           "id": "ia-lavieintellectue00sert-ne-r3-en",
-          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921)",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Sertillanges, La vie intellectuelle (Paris, 1921) (retired; replaced by the corrected read)",
           "source": "https://bibliothecacatholica.com/credits/#tr-ia-lavieintellectue00sert-ne-r3-en",
           "language": "English",
           "contributors": [
@@ -15702,7 +15784,12 @@
             "humanReviewed": false
           },
           "text": "data/texts/ia-lavieintellectue00sert-ne-r3-en.txt",
-          "sha256": "de3efd355085d8253659491453313923e135727b990ba0acf426091078143e78"
+          "sha256": "de3efd355085d8253659491453313923e135727b990ba0acf426091078143e78",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r4-en",
+            "reason": "Replaced by a corrected edition: ten places settled against the page images in the French and 130 paragraphs of the English corrected by a second pass. Kept so that earlier links still open it."
+          }
         },
         {
           "id": "ia-lavieintellectue00sert-ne-r2",
@@ -15721,7 +15808,7 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
           "retired": {
             "date": "2026-12-22",
-            "replacedBy": "ia-lavieintellectue00sert-ne-r3",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r4",
             "reason": "Replaced by a corrected edition: fourteen split or misread words settled against the page images. Kept so that earlier links still open it."
           }
         },
@@ -15754,7 +15841,7 @@
           "sha256": "deaf4b912a3f52a2eea1f7d67adeaccb355b251dd81212c202717fd1113babee",
           "retired": {
             "date": "2026-12-22",
-            "replacedBy": "ia-lavieintellectue00sert-ne-r3-en",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r4-en",
             "reason": "Replaced by a corrected edition: fourteen split or misread words settled against the page images. Kept so that earlier links still open it."
           }
         },
@@ -15775,7 +15862,7 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from A.-D. Sertillanges, La vie intellectuelle, son esprit, ses conditions, ses méthodes (Paris: Éditions de la Revue des Jeunes, 1921)",
           "retired": {
             "date": "2026-12-22",
-            "replacedBy": "ia-lavieintellectue00sert-ne-r3",
+            "replacedBy": "ia-lavieintellectue00sert-ne-r4",
             "reason": "Replaced by a corrected read: line-end hyphens rejoined with the French dictionary, hyphenated words checked, and misreads corrected against the page images. Kept so that earlier links still open it."
           }
         }
@@ -16128,8 +16215,36 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)"
         },
         {
-          "id": "ia-regoledellavitam00cheruoft-ne-en",
+          "id": "ia-regoledellavitam00cheruoft-ne-en-r2",
           "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888)",
+          "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "Translator",
+              "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+            }
+          ],
+          "translationYear": 2026,
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rightsBasis": "open-license",
+          "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-regoledellavitam00cheruoft-ne (Bologna, 1888, public domain in the USA by date).",
+          "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+          "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Italian text alone, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the Italian, but no person has reviewed it. The Italian is shown beside it in the reader. The Italian has OCR faults the translation reads through; unreadable places are marked. Corrected edition of ia-regoledellavitam00cheruoft-ne-en (December 24, 2026): a second pass by Claude Fable 5.2 changed 28 of 111 paragraphs (a heading read from the printed table of contents, an invented oath removed, a subject reversed, glossary terms). Translator's note: 'nonno' and 'nonna' in the seventh conclusion are rendered godfather and godmother, because the passage lists spiritual kin and glosses them 'santoli'.",
+          "sourceTitle": "Rules of Married Life, English translation by Bibliotheca Catholica (2026)",
+          "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)",
+          "translation": {
+            "of": "ia-regoledellavitam00cheruoft-ne",
+            "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+            "humanReviewed": false
+          },
+          "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en-r2.txt",
+          "sha256": "56dfa2deae9049a29398b310899549cdd05998a0c15219a416d344dc42ba56f3"
+        },
+        {
+          "id": "ia-regoledellavitam00cheruoft-ne-en",
+          "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888) (retired; replaced by the corrected read)",
           "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en",
           "language": "English",
           "contributors": [
@@ -16153,7 +16268,12 @@
             "humanReviewed": false
           },
           "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en.txt",
-          "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b"
+          "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-regoledellavitam00cheruoft-ne-en-r2",
+            "reason": "Replaced by a corrected edition: 28 of 111 paragraphs corrected by a second pass. Kept so that earlier links still open it."
+          }
         }
       ]
     },

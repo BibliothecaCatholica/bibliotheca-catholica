@@ -144,7 +144,7 @@ class Confessions(unittest.TestCase):
         left = self.align['latin']
         self.assertEqual(left['groupsShown'], len(self.align['pairs']))
         self.assertEqual(left['groupsForReview'], len(self.align['review']))
-        self.assertGreater(left['marginalSummaries'], 900)
+        self.assertGreaterEqual(left['marginalSummaries'], 278)
 
     def test_chapter_headings(self):
         heads = self.align['heads']
@@ -157,11 +157,18 @@ class Confessions(unittest.TestCase):
         self.assertEqual(heads[str(next(int(k) for k in heads))], 'I. Deum vult laudare ab ipso excitatus')
         self.assertIn('VIII. Evodii conversio', heads.values())
 
+    def test_latin_is_our_own_transcription(self):
+        rec = json.loads((ROOT / 'data/parallel/sources/bc-augustine-confessions-la.json').read_text())
+        self.assertEqual(rec['kind'], 'bibliotheca-catholica-transcription')
+        self.assertGreaterEqual(rec['readGate']['readRate'], 0.995)
+        self.assertEqual(self.align['latin']['record'], '/data/parallel/sources/bc-augustine-confessions-la.json')
+        self.assertIn('knownFaults', rec['transcription'])
+
     def test_a_known_pair(self):
         # Book I, section 1 (Magnus es, Domine) pairs with the English paragraph that begins "Great art Thou".
         for en_g, la_g in self.align['pairs']:
             if self.en[en_g[0]].startswith('Great art Thou, O Lord'):
-                self.assertTrue(self.la[la_g[0]].startswith('1. _Magnus es, Domine'))
+                self.assertTrue(self.la[la_g[0]].startswith('1. Magnus es, Domine'))
                 return
         self.fail('Book I opening not paired')
 

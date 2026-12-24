@@ -177,7 +177,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-stanselmeproslog00anseuoft-r2 | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
 | ia-regoledellavitam00cheruoft-ne | Regole della vita matrimoniale | 0% | map | yes | yes | yes |
-| ia-regoledellavitam00cheruoft-ne-en | Regole della vita matrimoniale | 0% | · | · | yes | · |
+| ia-regoledellavitam00cheruoft-ne-en-r2 | Regole della vita matrimoniale | 0% | · | · | yes | · |
 | pg-52958 | Revelations of Divine Love | 85% | map | yes | yes | yes |
 | ia-rightswrongsinin00haas-ocr2 | Rights and Wrongs in Industry | 0% | map | yes | yes | yes |
 | pg-13342-r2 | Robert Browning | 80% | map | yes | yes | yes |

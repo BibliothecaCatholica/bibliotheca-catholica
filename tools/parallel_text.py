@@ -563,7 +563,7 @@ EDITIONS = {
         'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r4',
         'la_label': 'Éditions de la Revue des Jeunes, Paris, 1921',
     },
-    'ia-regoledellavitam00cheruoft-ne-en': {
+    'ia-regoledellavitam00cheruoft-ne-en-r2': {
         'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne',
         'la_label': 'Fava e Garagnani, Bologna, 1888',
     },

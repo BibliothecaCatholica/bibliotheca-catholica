@@ -15162,8 +15162,36 @@
      "editionCredit": "Bibliotheca Catholica edition, transcribed from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)"
     },
     {
-     "id": "ia-regoledellavitam00cheruoft-ne-en",
+     "id": "ia-regoledellavitam00cheruoft-ne-en-r2",
      "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888)",
+     "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en-r2",
+     "language": "English",
+     "contributors": [
+      {
+       "role": "Translator",
+       "name": "Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2)"
+      }
+     ],
+     "translationYear": 2026,
+     "checked": "2026-12-24",
+     "access": "full-text",
+     "rightsBasis": "open-license",
+     "rightsEvidence": "The translation was written for this site in December 2026 and is site writing under LICENSING.md, section 3: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode. The Italian it translates is hosted as ia-regoledellavitam00cheruoft-ne (Bologna, 1888, public domain in the USA by date).",
+     "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Italian original is in the public domain in the USA.",
+     "note": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original. A language model (Claude Sonnet 5.5) drafted it from the hosted Italian text alone, one English paragraph for each Italian paragraph; it was checked by script for paragraph count, numerals, names, and length and sampled against the Italian, but no person has reviewed it. The Italian is shown beside it in the reader. The Italian has OCR faults the translation reads through; unreadable places are marked. Corrected edition of ia-regoledellavitam00cheruoft-ne-en (December 24, 2026): a second pass by Claude Fable 5.2 changed 28 of 111 paragraphs (a heading read from the printed table of contents, an invented oath removed, a subject reversed, glossary terms). Translator's note: 'nonno' and 'nonna' in the seventh conclusion are rendered godfather and godmother, because the passage lists spiritual kin and glosses them 'santoli'.",
+     "sourceTitle": "Rules of Married Life, English translation by Bibliotheca Catholica (2026)",
+     "editionCredit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Sonnet 5.5 and Claude Fable 5.2), from Cherubino da Siena, Regole della vita matrimoniale, ristampate per cura di Francesco Zambrini e di Carlo Negroni (Bologna: Fava e Garagnani, 1888)",
+     "translation": {
+      "of": "ia-regoledellavitam00cheruoft-ne",
+      "model": "Claude Sonnet 5.5 and Claude Fable 5.2",
+      "humanReviewed": false
+     },
+     "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en-r2.txt",
+     "sha256": "56dfa2deae9049a29398b310899549cdd05998a0c15219a416d344dc42ba56f3"
+    },
+    {
+     "id": "ia-regoledellavitam00cheruoft-ne-en",
+     "label": "English translation by Bibliotheca Catholica, machine-assisted (2026), from Cherubino da Siena, Regole della vita matrimoniale (Bologna, 1888) (retired; replaced by the corrected read)",
      "source": "https://bibliothecacatholica.com/credits/#tr-ia-regoledellavitam00cheruoft-ne-en",
      "language": "English",
      "contributors": [
@@ -15187,7 +15215,12 @@
       "humanReviewed": false
      },
      "text": "data/texts/ia-regoledellavitam00cheruoft-ne-en.txt",
-     "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b"
+     "sha256": "8a236db55ad368ebc60ab91e55682acb4325ac73772f504bfab65beac174282b",
+     "retired": {
+      "date": "2026-12-24",
+      "replacedBy": "ia-regoledellavitam00cheruoft-ne-en-r2",
+      "reason": "Replaced by a corrected edition: 28 of 111 paragraphs corrected by a second pass. Kept so that earlier links still open it."
+     }
     }
    ]
   },

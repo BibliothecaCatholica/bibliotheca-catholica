@@ -252,6 +252,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
                   ('hannay-wisdom-of-the-desert', 'ia-wisdomofdesert00birmrich'),
                   ('roper-life-of-sir-thomas-more', 'ia-lifeofsirthomasm00ropeuoft'),
+                  ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),

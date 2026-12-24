@@ -283,7 +283,7 @@ window.addEventListener('resize',hsInit);
 var AF={q:'',eras:{},tags:{},sort:'chron'};
 function authors(opts){
   opts=opts||{};var doctorsOnly=opts.doctors;
-  var h=(doctorsOnly?window.withPageArt('doctors','<div class="page-head">'):'<div class="page-head">')+'<div class="eyebrow">'+(doctorsOnly?'Doctores Ecclesiae':'Auctores')+'</div><h1>'+(doctorsOnly?'Doctors of the Church':'Catholic Authors')+'</h1><p class="lede">'+(doctorsOnly?'The saints proclaimed Doctors of the Church for their eminent learning and holiness, from St. Irenaeus in the second century to St. John Henry Newman, proclaimed in 2025.':'From the Apostolic Fathers to the present day. Filter by era or vocation, or type to narrow instantly.')+'</p></div>';
+  var h=window.withPageArt(doctorsOnly?'doctors':'authors','<div class="page-head">')+'<div class="eyebrow">'+(doctorsOnly?'Doctores Ecclesiae':'Auctores')+'</div><h1>'+(doctorsOnly?'Doctors of the Church':'Catholic Authors')+'</h1><p class="lede">'+(doctorsOnly?'The saints proclaimed Doctors of the Church for their eminent learning and holiness, from St. Irenaeus in the second century to St. John Henry Newman, proclaimed in 2025.':'From the Apostolic Fathers to the present day. Filter by era or vocation, or type to narrow instantly.')+'</p></div>';
   // Design refresh (owner's pick, November 17, 2026: printed shelf list): one filter bar (find, era, type, order), a jump line of
   // eras, and names with dates in two columns per era; no portraits or descriptions here (they stay on each author page).
   var one=function(o){var k=Object.keys(o).filter(function(x){return o[x]});return k.length?k[0]:''};

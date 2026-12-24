@@ -1174,7 +1174,7 @@ def main():
         for md in SC.ALL_DAYS:
             t,dc,body,CAL_N[md]=SC.day_page(md,SC.merged_day(md,CAL,saints,s_href),a)
             out['saints/calendar/'+md]=(t,fit([dc,'One list of the saints kept on this day, with short facts and a note where calendars disagree.'],DESC_EXTRA),crumb_html(('Saints & Hagiography','saints/'),(SC.fmt_day(md),''))+body,[crumbs(('Saints & Hagiography','saints/'),(SC.fmt_day(md),'saints/calendar/'+md+'/'))])
-        cal_body=head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.')+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
+        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
         out['saints/calendar']=('Saints calendar · Bibliotheca Catholica','The full-year saints calendar at Bibliotheca Catholica: every day of the year, with short facts and a note wherever calendars disagree.',crumb_html(('Saints & Hagiography','saints/'),('Calendar',''))+cal_body,[crumbs(('Saints & Hagiography','saints/'),('Calendar','saints/calendar/'))])
     for k,(t,d) in SECTIONS.items():
         extra=''

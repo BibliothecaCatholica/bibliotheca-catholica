@@ -166,10 +166,24 @@ PAGE_ART = {
              'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
+
+ # Seven more doors on the shared painted band (December 24, 2026), each a painting the owner approved for the site; no plate repeats
+ 'scripture': ('scripture-ricci', 'The Sermon on the Mount', 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg', 888, 623,
+             'Painting: Christ sits among his disciples on a hillside, one hand raised as he teaches, while the men around him kneel, stand and listen and a small angel flies above.'),
+ 'authors': ('authors-goya', 'Saint Ambrose', 'https://clevelandart.org/art/1969.23', 1000, 1072,
+             'Painting: Saint Ambrose, a bearded bishop in a white mitre and gold and white vestments, looks up from the book on his knee, pen in hand, against a dark ground.'),
+ 'museum-editions': ('museum-editions-ricci', 'Moses Defending the Daughters of Jethro', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Moses_Defending_the_Daughters_of_Jethro_-_WGA19429.jpg', 957, 626,
+             'Painting: Moses in an orange tunic swings a staff at shepherds who crowd the well, as two young women step back at the left.'),
+ 'prayer-cards': ('prayer-cards-ricci', 'The Angel of the Annunciation', 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg', 1000, 1084,
+             'Painting: the angel of the Annunciation, a young face with curling hair turned aside, holds a lily and a palm and raises one finger.'),
+ 'saints-calendar': ('saints-calendar-piazzetta', 'The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene', 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Guardian_Angel_with_Sts_Anthony_of_Padua_and_Gaetano_Thiene_-_WGA17425.jpg', 572, 718,
+             'Painting: a guardian angel with one arm stretched out points across a stormy sky above two kneeling saints, a cherub\u2019s head in the clouds behind.'),
+ 'prayers-of-the-saints': ('prayers-of-the-saints-piazzetta', 'The Virgin Appearing to Saint Philip Neri', 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Virgin_Appearing_to_St_Philip_Neri_-_WGA17415.jpg', 650, 1262,
+             'Painting: the Virgin with the Child appears among angels in a dark sky above Saint Philip Neri, who kneels with his hands open toward her.'),
 }
 PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
-PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
-PAINTED_SIZES={'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare', 'scripture', 'authors', 'museum-editions', 'prayer-cards', 'saints-calendar', 'prayers-of-the-saints'}
+PAINTED_SIZES={'scripture': (640, 888), 'museum-editions': (640, 957), 'saints-calendar': (572,), 'prayers-of-the-saints': (650,), 'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
@@ -185,6 +199,18 @@ PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order<
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'scripture': '<cite>The Sermon on the Mount</cite>, Sebastiano Ricci, about 1725. Sold at Sotheby\u2019s (lot 175); present owner not confirmed. Public domain. Photograph via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'authors': '<cite>Saint Ambrose</cite>, Francisco de Goya, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0 (Open Access), via '
+  '<a href="https://clevelandart.org/art/1969.23" target="_blank" rel="noopener">the Cleveland Museum of Art</a>.',
+ 'museum-editions': '<cite>Moses Defending the Daughters of Jethro</cite>, Sebastiano Ricci, between 1708 and 1711. Private collection. Public domain. Scan from the Web Gallery of Art, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Moses_Defending_the_Daughters_of_Jethro_-_WGA19429.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'prayer-cards': '<cite>The Angel of the Annunciation</cite>, Sebastiano Ricci. Sold at Sotheby\u2019s (lot 190); present owner not confirmed. Public domain. Photograph via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'saints-calendar': '<cite>The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene</cite>, Giovanni Battista Piazzetta. Public domain. Scan from the Web Gallery of Art, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Guardian_Angel_with_Sts_Anthony_of_Padua_and_Gaetano_Thiene_-_WGA17425.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'prayers-of-the-saints': '<cite>The Virgin Appearing to Saint Philip Neri</cite>, Giovanni Battista Piazzetta. Public domain. Scan from the Web Gallery of Art, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Virgin_Appearing_to_St_Philip_Neri_-_WGA17415.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'magisterium': '<cite>Saint Gregory the Great</cite>, Carlo Saraceni. Public domain, from the Web Gallery of Art file, via '
   '<a href="https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'summa': '<cite>A monk praying, presumably Saint Thomas Aquinas</cite>, circle of Peter Paul Rubens. Public domain, via '
@@ -200,7 +226,12 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'magisterium':'Carlo Saraceni, Saint Gregory the Great. Public domain, via Wikimedia Commons.',
+PAINTED_SHORT={'scripture':'Sebastiano Ricci, The Sermon on the Mount, about 1725. Sold at Sotheby\u2019s (lot 175). Public domain, via Wikimedia Commons.',
+ 'authors':'Francisco de Goya, Saint Ambrose, about 1796 to 1799. Cleveland Museum of Art (1969.23). CC0.',
+ 'museum-editions':'Sebastiano Ricci, Moses Defending the Daughters of Jethro, between 1708 and 1711. Private collection. Public domain, via Wikimedia Commons.',
+ 'prayer-cards':'Sebastiano Ricci, The Angel of the Annunciation. Sold at Sotheby\u2019s (lot 190). Public domain, via Wikimedia Commons.',
+ 'saints-calendar':'Giovanni Battista Piazzetta, The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene. Public domain, via Wikimedia Commons.',
+ 'prayers-of-the-saints':'Giovanni Battista Piazzetta, The Virgin Appearing to Saint Philip Neri. Public domain, via Wikimedia Commons.','magisterium':'Carlo Saraceni, Saint Gregory the Great. Public domain, via Wikimedia Commons.',
  'summa':'Circle of Peter Paul Rubens, A monk praying, presumably Saint Thomas Aquinas. Public domain, via Wikimedia Commons.',
  'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
  'rites':'The First Mass in Brazil: Victor Meirelles painted it in Paris, 1859 to 1861, from Pero Vaz de Caminha\u2019s letter to the king of Portugal. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain.',

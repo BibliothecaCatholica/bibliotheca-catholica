@@ -19,6 +19,24 @@ class PageArt(unittest.TestCase):
             self.assertIn('id="art-' + key + '"', credits)
             self.assertIn(src, credits)
 
+    def test_six_more_doors_open_on_their_own_painting_with_credits(self):
+        credits = (ROOT / 'credits/index.html').read_text()
+        for rel, key, who, img in (('scripture/index.html', 'scripture', 'Sebastiano Ricci, The Sermon on the Mount', 'scripture-ricci'),
+                                   ('authors/index.html', 'authors', 'Francisco de Goya, Saint Ambrose', 'authors-goya'),
+                                   ('museum-editions/index.html', 'museum-editions', 'Moses Defending the Daughters of Jethro', 'museum-editions-ricci'),
+                                   ('prayer-cards/index.html', 'prayer-cards', 'The Angel of the Annunciation', 'prayer-cards-ricci'),
+                                   ('saints/calendar/index.html', 'saints-calendar', 'The Guardian Angel with Saints Anthony of Padua', 'saints-calendar-piazzetta'),
+                                   ('prayers-of-the-saints/index.html', 'prayers-of-the-saints', 'The Virgin Appearing to Saint Philip Neri', 'prayers-of-the-saints-piazzetta')):
+            html = (ROOT / rel).read_text()
+            self.assertIn('<figure class="page-art painted">', html, rel)
+            self.assertIn('/assets/hero/' + img, html, rel)
+            caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
+            self.assertEqual(len(caps), 1, rel)
+            self.assertIn(who, caps[0], rel)
+            self.assertIn('<a href="/credits/#art-' + key + '">Image credits</a>', caps[0], rel)
+            self.assertIn('id="art-' + key + '"', credits)
+        self.assertNotIn('sp-hero', (ROOT / 'prayers-of-the-saints/index.html').read_text())
+
     def test_section_heads_span_full_content_width_like_the_home_hero(self):
         css = (ROOT / 'styles.css').read_text()
         # One site, direction B: the band is full width on flat oxblood, and paintings are never tinted, masked or filtered

@@ -187,6 +187,8 @@ function enhance(ctx){
  var col=document.createElement('div');col.className='reader-col';
  while(main.firstChild)col.appendChild(main.firstChild);
  shell.appendChild(side);shell.appendChild(col);main.appendChild(shell);R.root=shell;
+ // the title, author and edition line open the page on the slim oxblood band above the sidebar and text (one site, direction B)
+ var rbk=col.querySelector(':scope>.backlink'),rhd=col.querySelector(':scope>.page-head');if(rhd){rhd.className+=' has-art plain-band reader-band';if(rbk)rhd.insertBefore(rbk,rhd.firstChild);main.insertBefore(rhd,shell)}
  // Banner
  var line=editionLine(w,e),banner=document.createElement('div');banner.className='reader-banner';banner.setAttribute('role','region');banner.setAttribute('aria-label','Edition and progress');banner.style.setProperty('--rb-pct',pr.percent+'%');
  banner.innerHTML='<button type="button" class="rb-chip" aria-expanded="false" aria-controls="rb-full" title="Show the full edition line"><span class="rb-chip-t">'+esc(w.title)+'</span><span class="rb-chip-p">§'+pr.section+'/'+pr.total+'</span></button>'+
@@ -201,7 +203,6 @@ function enhance(ctx){
   '<details class="rb-print"><summary class="rb-btn">Print</summary><div class="rb-menu"><button type="button" data-act="print-section">This section</button><button type="button" data-act="print-work">Whole work</button></div></details><button type="button" class="rb-btn rb-help" data-act="help" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button></div>'+
   '<div class="print-edition">'+esc(w.author)+'. Reading: '+esc(line)+'. Section '+pr.section+' of '+pr.total+'. bibliothecacatholica.com/'+esc(ctx.base)+'</div>';
  var head=col.querySelector('.page-head');col.insertBefore(banner,head?head.nextSibling:col.firstChild);
- if(pr.section===1)col.insertBefore((function(){var a=document.createElement('a');a.className='reader-cover';a.href='#/work/'+w.id;a.setAttribute('aria-label','About '+w.title);a.innerHTML=cvImg('reader-cover-img',320);return a})(),banner.nextSibling);
  banner.querySelector('.rb-chip').onclick=function(){var o=banner.classList.toggle('expanded');this.setAttribute('aria-expanded',o?'true':'false')};
  banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');if(d)d.open=false;act(b.getAttribute('data-act'),b)});
  Array.prototype.forEach.call(banner.querySelectorAll('details'),function(d){d.addEventListener('toggle',function(){if(!d.open)return;closeMenus(d);if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false)})});

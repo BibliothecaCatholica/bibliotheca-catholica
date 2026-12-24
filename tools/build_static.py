@@ -1424,7 +1424,8 @@ def main():
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
         study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
-    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
+    import build_shelf;build_shelf.main()  # /shelf/ and data/shelf-books.json, from data/library.json
+    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else [])+['shelf'])]  # noindex pages stay out
     write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'

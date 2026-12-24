@@ -2,22 +2,11 @@
 // A bright quiet room, one book facing out at the centre with its neighbours tucked beside it,
 // and a reader that opens the book from above with our own text on curved, turning pages.
 import * as THREE from '/assets/shelf/three.module.min.js';
+import { createCandle } from '/assets/shelf/candle.js';
 
-const BOOKS = [
-  { id: 'jerome-isaiah-prologue', ed: 'cc-pl24-1845-isaiah-prologue-en', title: 'Commentary on Isaiah', sub: 'Prologue', spine: 'Isaiah', who: 'Saint Jerome', art: 'Saint Jerome, Jusepe de Ribera', t: .22, h: 1.52, lc: 0x5e2a2c },
-  { id: 'ambrose-on-holy-virginity', ed: 'ia-onholyvirginity00ambr-nb3', title: 'On Holy Virginity', sub: '', spine: 'Holy Virginity', who: 'Saint Ambrose', art: 'Saint Ambrose, Francisco de Goya', t: .25, h: 1.46, lc: 0x34452f },
-  { id: 'book-of-judges-douay-rheims', ed: 'ebible-dra-judges', title: 'The Book of Judges', sub: 'Douay-Rheims', spine: 'Judges', who: 'Douay-Rheims', art: 'Samson Captured by the Philistines, Guercino', t: .2, h: 1.5, lc: 0x4a3626 },
-  { id: 'book-of-tobias-douay-rheims', ed: 'ebible-dra-tobias', title: 'The Book of Tobias', sub: 'Douay-Rheims', spine: 'Tobias', who: 'Douay-Rheims', art: 'Tobias Curing His Father\u2019s Blindness, Bernardo Strozzi', t: .18, h: 1.44, lc: 0x3a4654 },
-  { id: 'fourth-book-of-kings-douay-rheims', ed: 'ebible-dra-kings-4', title: 'The Fourth Book of Kings', sub: 'Douay-Rheims', spine: 'Fourth Kings', who: 'Douay-Rheims', art: 'Elijah Taken Up in a Chariot of Fire, Giuseppe Angeli', t: .23, h: 1.49, lc: 0x5b3a34 },
-  { id: 'book-of-wisdom-douay-rheims', ed: 'ebible-dra-wisdom', title: 'The Book of Wisdom', sub: 'Douay-Rheims', spine: 'Wisdom', who: 'Douay-Rheims', art: 'The Martyrdom of Saint Gennaro, Mattia Preti', t: .19, h: 1.47, lc: 0x6b5a3e },
-  { id: 'ecclesiastes-douay-rheims', ed: 'ebible-dra-ecclesiastes', title: 'Ecclesiastes', sub: 'Douay-Rheims', spine: 'Ecclesiastes', who: 'Douay-Rheims', art: 'Saint Jerome, Hendrick ter Brugghen', t: .16, h: 1.43, lc: 0x2f3f38 },
-  { id: 'prophecy-of-micheas-douay-rheims', ed: 'ebible-dra-micheas', title: 'The Prophecy of Micheas', sub: 'Douay-Rheims', spine: 'Micheas', who: 'Douay-Rheims', art: 'The Adoration of the Shepherds, Giovanni Girolamo Savoldo', t: .17, h: 1.46, lc: 0x4f3038 },
-  { id: 'peter-1-douay-rheims', ed: 'ebible-dra-peter-1', title: 'First Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'First Peter', who: 'Douay-Rheims', art: 'The Tears of Saint Peter, Jusepe de Ribera', t: .17, h: 1.5, lc: 0x6e4a2e },
-  { id: 'peter-2-douay-rheims', ed: 'ebible-dra-peter-2', title: 'Second Epistle of St. Peter', sub: 'Douay-Rheims', spine: 'Second Peter', who: 'Douay-Rheims', art: 'Saint Peter Repentant, Georges de La Tour', t: .16, h: 1.48, lc: 0x2b2420 },
-  { id: 'corinthians-1-douay-rheims', ed: 'ebible-dra-corinthians-1', title: 'First Epistle to the Corinthians', sub: 'Douay-Rheims', spine: 'First Corinthians', who: 'Douay-Rheims', art: 'The Resurrection, Cecco del Caravaggio', t: .24, h: 1.52, lc: 0x3c4a4c },
-  { id: 'apocalypse-douay-rheims', ed: 'ebible-dra-apocalypse', title: 'The Apocalypse of St. John', sub: 'Douay-Rheims', spine: 'Apocalypse', who: 'Douay-Rheims', art: 'The Immaculate Conception, Guido Reni', t: .27, h: 1.53, lc: 0x41485a },
-];
-BOOKS.forEach((b) => { b.img = '/assets/shelf/covers/' + b.id + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; });
+// the books come from data/shelf-books.json, which tools/build_shelf.py writes from data/library.json
+const BOOKS = await fetch('/data/shelf-books.json').then((r) => r.json()).then((d) => d.books).catch(() => []);
+BOOKS.forEach((b) => { b.img = '/assets/covers/' + b.ed + '.webp'; b.read = '/#/read/' + b.id + '/' + b.ed; b.sub = b.sub || ''; b.art = b.art || ''; });
 
 const $ = (s) => document.querySelector(s);
 const q = new URLSearchParams(location.search);
@@ -32,7 +21,7 @@ let started = false;
 BOOKS.forEach((b) => {
   const li = document.createElement('li'); li.className = 'tile';
   const a = document.createElement('a'); a.href = b.read;
-  const im = new Image(); im.src = b.img; im.width = 640; im.height = 960; im.loading = 'lazy'; im.alt = 'Painted cover of ' + b.title;
+  const im = new Image(); im.src = b.img; im.width = 480; im.height = 720; im.loading = 'lazy'; im.alt = 'Painted cover of ' + b.title;
   const t = document.createElement('b'); t.textContent = b.title; const w = document.createElement('i'); w.textContent = b.who;
   a.append(im, t, w); li.append(a); $('#tiles').append(li);
 });
@@ -46,7 +35,6 @@ async function start() {
   const t0 = performance.now();
   const canvas = $('#gl'); const body = document.body;
   try { await Promise.all([document.fonts.load('600 40px "Cormorant Garamond"'), document.fonts.load('italic 30px "Cormorant Garamond"'), document.fonts.load('26px "EB Garamond"'), document.fonts.load('italic 26px "EB Garamond"')]); } catch (e) { /* system serif */ }
-  const imgs = await Promise.all(BOOKS.map((b) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = b.img; })));
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !lowPower, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2));
@@ -128,9 +116,16 @@ async function start() {
 
   // ---- books
   const ST = .012, shelfGroup = new THREE.Group(); scene.add(shelfGroup);
-  const books = BOOKS.map((b, i) => {
+  const meshes = []; function refreshMeshes() { meshes.length = 0; books.forEach((o) => { if (o.built) o.holder.traverse((m) => { if (m.isMesh) meshes.push(m); }); }); }
+  const WIN = lowPower ? 4 : 8; const imgCache = new Map();
+  const loadImg = (b) => { if (!imgCache.has(b.id)) imgCache.set(b.id, new Promise((res) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = b.img; })); return imgCache.get(b.id); };
+  const blankCover = (b) => { const [c, x] = mk(480, 720); x.fillStyle = '#' + new THREE.Color(b.lc).offsetHSL(0, 0, .04).getHexString(); x.fillRect(0, 0, 480, 720); return c; };
+  const books = BOOKS.map((b, i) => ({ b, i, holder: new THREE.Group(), W: 1, H: b.h, T: b.t, x: 0, y: b.h / 2, z: 0, ry: Math.PI / 2, rz: 0, built: false, busy: false, placed: false }));
+  books.forEach((o) => { o.holder.visible = false; shelfGroup.add(o.holder); });
+  function buildBook(o, img) {
+    const b = o.b, i = o.i;
     const color = new THREE.Color(b.lc);
-    const [coverTex, coverORM] = coverMaps(imgs[i]); const [spineTex, spineORM] = spineMaps(b, color);
+    const [coverTex, coverORM] = coverMaps(img || blankCover(b)); const [spineTex, spineORM] = spineMaps(b, color);
     const cloth = new THREE.MeshStandardMaterial({ color, map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .78 });
     const W = 1, H = b.h, T = b.t, B = .022;
     const g = new THREE.Group();
@@ -145,28 +140,20 @@ async function start() {
     const endpaper = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc).offsetHSL(0, -.04, .07), roughness: .85 });
     const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
     const front = new THREE.Mesh(new THREE.BoxGeometry(W, H, B), [cloth, cloth, cloth, cloth, coverMat, endpaper]); front.position.x = W / 2; front.castShadow = front.receiveShadow = true; hinge.add(front);
-    const holder = new THREE.Group(); holder.add(g); shelfGroup.add(holder);
-    const o = { b, i, holder, W, H, T, x: 0, y: H / 2, z: 0, ry: Math.PI / 2, rz: 0 };
-    holder.traverse((m) => { m.userData.book = i; });
-    return o;
-  });
+    const holder = o.holder; holder.add(g); holder.traverse((m) => { m.userData.book = i; });
+    o.own = [coverTex, coverORM, spineTex, spineORM]; o.built = true; holder.visible = true; refreshMeshes();
+  }
+  function disposeBook(o) {
+    o.holder.traverse((m) => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach((x) => x.dispose()); }); o.own.forEach((t) => t && t.dispose()); o.holder.clear(); o.holder.visible = false; o.built = false; o.placed = false; refreshMeshes();
+  }
+  function stream() {
+    books.forEach((o) => { const d = Math.abs(o.i - sel); if (d <= WIN && !o.built && !o.busy) { o.busy = true; loadImg(o.b).then((img) => { o.busy = false; if (!o.built && Math.abs(o.i - sel) <= WIN + 2) buildBook(o, img); }); } else if (d > WIN + 3 && o.built) disposeBook(o); });
+  }
+  const streamNow = () => { stream(); return Promise.all(books.filter((o) => o.busy).map((o) => loadImg(o.b))).then(() => new Promise((r) => setTimeout(r, 0))); };
   const lean = (i) => (i % 5 === 3 ? -.05 : 0);
 
-  // ---- candle: only in the candle light
-  const candle = new THREE.Group(); candle.visible = false; scene.add(candle);
-  const brass = new THREE.MeshStandardMaterial({ color: 0xc9a24b, roughness: .3, metalness: 1 });
-  { const pts = [[0, 0], [.17, 0], [.18, .012], [.165, .03], [.1, .04], [.06, .06], [.04, .1], [.034, .16], [.05, .2], [.07, .215], [.06, .235], [.052, .24]].map(([r, y]) => new THREE.Vector2(r, y)); const holder = new THREE.Mesh(new THREE.LatheGeometry(pts, 40), brass); holder.castShadow = false; candle.add(holder);
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(.085, .011, 10, 28), brass); ring.position.set(-.2, .09, 0); ring.rotation.y = 0; ring.rotation.x = 0; candle.add(ring); }
-  const wax = new THREE.Mesh(new THREE.CylinderGeometry(.04, .044, .42, 28), new THREE.MeshStandardMaterial({ color: 0xf0dfb8, roughness: .5, emissive: 0x9a5f20, emissiveIntensity: .85 })); wax.position.y = .45; candle.add(wax);
-  const flameGeo = (() => { const pts = []; for (let i = 0; i <= 14; i++) { const t = i / 14; const r = Math.sin(Math.PI * Math.pow(t, .62)) * .03 * (1 - .15 * t); pts.push(new THREE.Vector2(Math.max(r, 0), t * .13)); } return new THREE.LatheGeometry(pts, 18); })();
-  const flameCols = (g, top, mid, base) => { const pos = g.attributes.position, cols = []; for (let i = 0; i < pos.count; i++) { const t = Math.min(Math.max(pos.getY(i) / .13, 0), 1); const c = t < .18 ? base.clone().lerp(mid, t / .18) : mid.clone().lerp(top, (t - .18) / .82); cols.push(c.r, c.g, c.b); } g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(cols), 3)); return g; };
-  const flame = new THREE.Mesh(flameCols(flameGeo.clone(), new THREE.Color(2.2, .16, .01), new THREE.Color(2.2, .5, .04), new THREE.Color(.15, .3, 1.5)), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .82, toneMapped: false })); flame.position.y = .67; candle.add(flame);
-  const core = new THREE.Mesh(flameCols(flameGeo.clone(), new THREE.Color(2.6, 1.5, .4), new THREE.Color(3, 2.4, 1.2), new THREE.Color(1.2, 1.4, 2.2)), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .95, toneMapped: false })); core.scale.set(.5, .6, .5); core.position.y = .672; candle.add(core);
-  const wick = new THREE.Mesh(new THREE.CylinderGeometry(.0035, .004, .05, 8), new THREE.MeshStandardMaterial({ color: 0x120c0a, roughness: 1 })); wick.position.y = .675; candle.add(wick);
-  { const rim = new THREE.Mesh(new THREE.TorusGeometry(.041, .009, 10, 28), new THREE.MeshStandardMaterial({ color: 0xf6e8c6, roughness: .5, emissive: 0xb87a2c, emissiveIntensity: .7 })); rim.rotation.x = Math.PI / 2; rim.position.y = .657; candle.add(rim);
-    const topGlow = new THREE.Mesh(new THREE.CylinderGeometry(.0415, .043, .07, 28, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.25, .72, .28), transparent: true, opacity: .55, toneMapped: false })); topGlow.position.y = .62; candle.add(topGlow); }
-  const gc = (() => { const [c, x] = mk(128, 128); const g = x.createRadialGradient(64, 64, 1, 64, 64, 64); g.addColorStop(0, 'rgba(255,170,70,.75)'); g.addColorStop(.35, 'rgba(255,120,30,.25)'); g.addColorStop(1, 'rgba(255,90,10,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
-  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: gc, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, toneMapped: false })); glow.scale.set(1.6, 1.6, 1); glow.position.y = .74; candle.add(glow);
+  // ---- candle: its look lives in candle.js (a replaceable module)
+  const candleObj = createCandle({ THREE, mk, key, reduce }); const candle = candleObj.group; candle.visible = false; scene.add(candle);
 
   // ---- reader: a book laid open under the camera
   const reader = new THREE.Group(); reader.visible = false; scene.add(reader);
@@ -305,7 +292,7 @@ async function start() {
     const tex2 = contents.map((c, k) => { const side = k % 2 ? k - 1 : k + 1; const cv = pageCanvas(c.kind, nums[k], canv[side], c.data, k); if (k % 2) { const [, x] = [0, cv.getContext('2d')]; const g = x.createLinearGradient(550, 0, 640, 0); g.addColorStop(0, 'rgba(70,45,20,0)'); g.addColorStop(1, 'rgba(70,45,20,.3)'); x.fillStyle = g; x.fillRect(550, 0, 90, 960); } return tex(cv); });
     const group = new THREE.Group(); reader.add(group);
     const leather = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc), map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .8 });
-    const [coverTex, coverORM] = coverMaps(imgs[i]);
+    const [coverTex, coverORM] = coverMaps((await loadImg(b)) || blankCover(b));
     const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
     const endHex = '#' + new THREE.Color(b.lc).offsetHSL(0, -.04, .07).getHexString(); const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = endHex; x.fillRect(0, 0, 320, 480); for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
     const endMat = new THREE.MeshStandardMaterial({ map: endTex, roughness: .85 });
@@ -359,7 +346,7 @@ async function start() {
   let sel = 0, mode = 'shelf', light = 'day', lightK = { v: 0 }, fadeBusy = false;
   const titles = $('#titles'); const tis = BOOKS.map((b) => { const d = document.createElement('div'); d.className = 'ti'; d.innerHTML = '<h2></h2><p></p>'; d.querySelector('h2').textContent = b.title; d.querySelector('p').textContent = b.sub && b.sub !== b.who ? b.who + ' \u00b7 ' + b.sub : b.who; titles.append(d); return d; });
   const listmenu = $('#listmenu'); BOOKS.forEach((b, i) => { const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = b.title; bt.addEventListener('click', () => { go(i); toggleMenu(listmenu, $('#listbtn'), false); }); listmenu.append(bt); });
-  function placeTitles() { const step = Math.min(innerWidth * .62, 860); tis.forEach((d, i) => { const dx = (i - sel) * step; d.style.transform = 'translateX(calc(-50% + ' + dx + 'px))'; d.classList.toggle('cur', i === sel); d.classList.toggle('side', Math.abs(i - sel) === 1); }); }
+  function placeTitles() { const step = Math.min(innerWidth * .62, 860); tis.forEach((d, i) => { const dx = (i - sel) * step; d.style.transform = 'translateX(calc(-50% + ' + dx + 'px))'; d.classList.toggle('cur', i === sel); d.classList.toggle('side', Math.abs(i - sel) === 1); d.style.display = Math.abs(i - sel) > 2 ? 'none' : ''; }); }
   function toggleMenu(m, btn, on) { const open = on === undefined ? m.hidden : on; m.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
   $('#lampbtn').addEventListener('click', () => { toggleMenu($('#lightmenu'), $('#lampbtn')); toggleMenu(listmenu, $('#listbtn'), false); });
   $('#listbtn').addEventListener('click', () => { toggleMenu(listmenu, $('#listbtn')); toggleMenu($('#lightmenu'), $('#lampbtn'), false); });
@@ -382,7 +369,7 @@ async function start() {
   }
   const snap = () => (manual && !smooth) || reduce; let smooth = false;
 
-  function go(i, fromUser) { if (mode !== 'shelf' || i < 0 || i >= BOOKS.length) return; sel = i; placeTitles(); $('#credit').textContent = 'Cover: ' + BOOKS[i].art + '.'; if (snap()) { settle(); } void fromUser; }
+  function go(i, fromUser) { if (mode !== 'shelf' || i < 0 || i >= BOOKS.length) return; sel = i; placeTitles(); stream(); $('#credit').textContent = BOOKS[i].art ? 'Cover: ' + BOOKS[i].art + '.' : ''; if (snap()) { settle(); } void fromUser; }
   const bookW = BOOKS.map((b) => b.t);
 
   function layoutTarget(o) {
@@ -403,20 +390,14 @@ async function start() {
   function update(dt) {
     time += dt;
     const a = kk(4.6, dt);
-    books.forEach((o) => { const t = layoutTarget(o); const rr = kk(i2r(o), dt); o.x += (t.x - o.x) * a; o.y += (t.y - o.y) * a; o.z += (t.z - o.z) * a; o.ry += (t.ry - o.ry) * rr; o.rz += (t.rz - o.rz) * a; o.holder.position.set(o.x, o.y, o.z); o.holder.rotation.set(0, o.ry, o.rz); });
+    books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); if (!o.placed) { o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; } const rr = kk(i2r(o), dt); o.x += (t.x - o.x) * a; o.y += (t.y - o.y) * a; o.z += (t.z - o.z) * a; o.ry += (t.ry - o.ry) * rr; o.rz += (t.rz - o.rz) * a; o.holder.position.set(o.x, o.y, o.z); o.holder.rotation.set(0, o.ry, o.rz); });
     // camera
     if (mode === 'shelf') { const tx = 0, ty = 1.0, tz = cam.dShelf; camState.x += (tx - camState.x) * a; camState.y += (ty - camState.y) * a; camState.z += (tz - camState.z) * a; camState.lx = camState.x; camState.ly = camera.aspect < .8 ? .55 : .98; camState.lz = 0; camState.up = 0; const px = reduce ? 0 : pointer.x * .12; camera.up.set(0, 1, 0); camera.position.set(camState.x + px, camState.y + 0.1, camState.z); camera.lookAt(camState.lx, camState.ly, camState.lz); }
     else { const portrait = camera.aspect < .8; const d = portrait ? cam.dReadSingle : cam.dRead; const kb0 = R ? THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1) : 1; const cx = portrait ? (R && R.cur % 2 === 0 ? PW / 2 : -PW / 2) : PW / 2 * (1 - kb0); const b = kk(4, dt); camState.x += (cx - camState.x) * b; camState.y += (d - camState.y) * b; camState.z = 0; camera.up.set(0, 0, -1); camera.position.set(camState.x, camState.y, camState.y * .16); camera.lookAt(camState.x, 0, 0); }
     // reader animation
     if (R) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
     // candle flicker and light
-    if (candle.visible) {
-      const t = time; const slow = .5 + .5 * Math.sin(t * 1.7 + 1.3 * Math.sin(t * .63)); const gust = Math.max(0, Math.sin(t * .37 + 2.1 * Math.sin(t * .21))) ** 6;
-      const fl = reduce ? 1 : 1 + .045 * Math.sin(t * 2.3 + Math.sin(t * .9) * 2) + .035 * (slow - .5) * 2 - .09 * gust + .012 * Math.sin(t * 13.1) * (1 - gust);
-      const k = camera.aspect < .8 ? .4 : 1; const sway = reduce ? 0 : Math.sin(t * 1.1 + Math.sin(t * .5)) * .035 + gust * .03;
-      flame.scale.set(1 - .05 * (fl - 1) * 6 - gust * .15, 1 + .5 * (fl - 1), 1 - .05 * (fl - 1) * 6); flame.rotation.z = sway * 3; core.scale.setScalar(.55 * (1 + .25 * (fl - 1))); core.rotation.z = sway * 3; glow.material.opacity = .85 * fl;
-      if (mode === 'reader') { key.position.set(2 + sway * 2, 2.6, 1.2); key.intensity = 20 * fl; } else { key.position.set(candle.position.x + sway, .78, candle.position.z); key.intensity = 15 * k * fl; }
-    }
+    if (candle.visible) candleObj.update({ time, reading: mode === 'reader', aspect: camera.aspect });
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
     if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .26; hemi.intensity = L0.hemi * .36; scene.environmentIntensity = L0.env * .25; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
   }
@@ -460,7 +441,6 @@ async function start() {
 
   // ---- input
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); const pointer = { x: 0, y: 0 }; let down = null; let wheelAcc = 0, wheelT = 0;
-  const meshes = []; books.forEach((o) => o.holder.traverse((m) => { if (m.isMesh) meshes.push(m); }));
   const bookOf = (m) => { while (m && m.userData.book === undefined) m = m.parent; return m ? m.userData.book : -1; };
   function pick(ev) { const r = canvas.getBoundingClientRect(); ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); const h = ray.intersectObjects(meshes, false)[0]; return h ? bookOf(h.object) : -1; }
   canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; canvas.setPointerCapture(e.pointerId); dragStart(e); });
@@ -482,7 +462,7 @@ async function start() {
   if (q.get('light') && LIGHTS[q.get('light')]) light = q.get('light');
   fit(); new ResizeObserver(() => { fit(); if (manual) render(); }).observe(canvas); setLight(light);
   // start composed, with the neighbours already tucked
-  sel = Math.min(BOOKS.length - 1, Math.max(0, +(q.get('book') || 3))); books.forEach((o) => { const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = 'Cover: ' + BOOKS[sel].art + '.';
+  { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : 3)); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
   window.__shelf = { sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
   if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }

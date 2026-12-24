@@ -28,6 +28,7 @@ SKIP_DIRS = {
 BUILT_ROOT_FILES = (
     'index.html',
     'study/index.html',
+    'shelf/index.html',
     '404.html',
     'sitemap.xml',
     'feed.xml',
@@ -85,7 +86,7 @@ PUBLIC_ROOT_FILES = frozenset({
 })
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study
 # bundles and search index, EPUBs), the app's data, the atproto DID file, and the two routes not in the manifest.
-PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts')
+PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts', 'shelf')
 # Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com;
 # data/published holds the per-edition hosting records, about 650 files, that only the build reads. Pages allows
 # 20,000 files in a deployment on this plan).

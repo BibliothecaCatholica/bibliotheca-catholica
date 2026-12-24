@@ -51,7 +51,7 @@ test('once() dedupes within a scope until reset',()=>{
  assert.equal(A.once('reader_section','a/b/1'),true);assert.equal(A.once('reader_section','a/b/1'),false);
  assert.equal(A.once('reader_section','a/b/2'),true);A.reset('reader_section');assert.equal(A.once('reader_section','a/b/1'),true);
 });
-test('v18: page_path never carries a search term or Index filter, and one view has one path',()=>{
+test('v18: page_path never carries a search term or a retired Isidore route term, and one view has one path',()=>{
  const {A}=load(false);
  assert.equal(A.pagePath('#/search/augustine%20confessions?scope=all'),'/search/');
  assert.equal(A.pagePath('#/search/my private query'),'/search/');
@@ -59,8 +59,8 @@ test('v18: page_path never carries a search term or Index filter, and one view h
  assert.equal(A.pagePath('#/isidore/Chesterton%2C%20G.%20K.'),'/isidore/');
  assert.equal(A.pagePath('#/isidore/lang=eng'),'/isidore/');
  assert.equal(A.pagePath('#/books/garrigou'),'/isidore/');
- assert.equal(A.pagePath('#/isidore/book/6229'),'/isidore/book/6229/');
- assert.equal(A.pagePath('#/isidore/folders'),'/isidore/folders/');
+ assert.equal(A.pagePath('#/isidore/book/6229'),'/isidore/');
+ assert.equal(A.pagePath('#/isidore/folders'),'/isidore/');
  assert.equal(A.pagePath('#/author/g-k-chesterton'),'/author/g-k-chesterton/');
  assert.equal(A.pagePath('#/author/g-k-chesterton','work/orthodoxy'),'/author/g-k-chesterton/');
  assert.equal(A.pagePath('','work/orthodoxy'),'/work/orthodoxy/');
@@ -274,7 +274,7 @@ test('2026-11-09: page_path is the real path GA4 can store, never a #/ route',()
  for(const [h,b,want] of cases){const p=A.pagePath(h,b);assert.equal(p,want,h+' '+b);assert.doesNotMatch(p,/#/);
   const u=new URL(A.pageLocation(p));assert.equal(u.pathname,want);assert.equal(u.hash,'');assert.equal(u.href,O+want)}
  assert.equal(A.pageLocation(A.pagePath('','author/karl-adam')),'https://bibliothecacatholica.com/author/karl-adam/');
- assert.equal(A.pageTitle('/search/','Search — x'),'Search · Bibliotheca Catholica');assert.equal(A.pageTitle('/isidore/','x'),'The Isidore Index · Bibliotheca Catholica');
+ assert.equal(A.pageTitle('/search/','Search — x'),'Search · Bibliotheca Catholica');assert.equal(A.pageTitle('/isidore/','Search: secret'),'Bibliotheca Catholica');
 });
 test('2026-11-09: on every static page, page_path equals the path of its <link rel=canonical>',()=>{
  const {A}=load(false),path=require('path');

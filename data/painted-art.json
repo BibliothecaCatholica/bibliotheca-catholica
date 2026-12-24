@@ -6,24 +6,24 @@
   "date": "1722",
   "location": "San Stae, Venice",
   "license": "public domain (artist died 1754)",
-  "source": "Wikimedia Commons: Giovanni Battista Piazzetta, Martyrdom of Saint James (file name to confirm; delivered as piazzetta-james.jpg)",
+  "source": "Wikimedia Commons",
   "credit": "Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.",
-  "processing": "Shown at the right of the opening on the site's oxblood (#2a0a12), its left, top, and bottom edges feathered into the ground by the page, and running off the right edge. Gentle tone curves lift the midtones and highlights, a touch of vibrance warms the reds and browns, and the darkest tones are drawn slightly toward oxblood; a very light grain prevents banding. No repainting; faces natural.",
+  "processing": "Shown at the right of the opening below the header bar on the site's oxblood (#2a0a12). True colour: the scan is resized only, with no tone curves, vibrance, warm balance, ground tint, or grain. The only retouch is a small green scan-mark ring (about 12 px) near the middle of the picture, filled from its surroundings.",
   "placeholder": false,
   "files": {
    "james-600": {
     "file": "assets/hero/home-james-600.webp",
     "width": 600,
     "height": 741,
-    "bytes": 20642,
-    "sha256": "31d103980cd284b0dadc521bfeca321cc9ba2d5f9c41b0f49e6c707432e4af3f"
+    "bytes": 17742,
+    "sha256": "8d09648d481a5d8e4edc9429cd078111a482f811cb4bf31574bbcd2bd02a2988"
    },
    "james-1000": {
     "file": "assets/hero/home-james-1000.webp",
     "width": 1000,
     "height": 1235,
-    "bytes": 68772,
-    "sha256": "7ca0bfe0667dcd9ec0b224c1bef41167499a08154610ef337fc2382fda58fba3"
+    "bytes": 59086,
+    "sha256": "2759ea9594d45ad5b6215c1dcf27887e3ba15812ecbb5054bc6eb3462caad8ba"
    }
   }
  },
@@ -98,6 +98,236 @@
     "height": 1514,
     "bytes": 121242,
     "sha256": "14f8a4f1441bb7990b9d9ec0894cf455900d2d9ca17469e8444972bc2c1b45d4"
+   }
+  }
+ },
+ "confessions": {
+  "title": "Saint Augustine",
+  "artist": "Philippe de Champaigne (1602 to 1674)",
+  "date": "about 1645 to 1650",
+  "museum": "Los Angeles County Museum of Art (LACMA)",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
+  "license": "public domain, as given on the Wikimedia Commons file page (the museum's online database entry 171584 is the source line named there)",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 3135x4000 from Wikimedia Commons; resized with Lanczos and encoded as WebP. No retouching, no colour change.",
+  "files": {
+   "champaigne-640": {
+    "file": "assets/hero/work-confessions-champaigne-640.webp",
+    "width": 640,
+    "height": 817,
+    "bytes": 55768,
+    "sha256": "e0762f75dd8d8fad3c1a175fa8a1cd611eb5adde13eb4e95640fb11aed0b2813"
+   },
+   "champaigne-1000": {
+    "file": "assets/hero/work-confessions-champaigne-1000.webp",
+    "width": 1000,
+    "height": 1276,
+    "bytes": 130558,
+    "sha256": "4c67f71fca314382ed2f1151bf9011a4c581254b4585beff7f111062667f3415"
+   },
+   "champaigne-1600": {
+    "file": "assets/hero/work-confessions-champaigne-1600.webp",
+    "width": 1600,
+    "height": 2041,
+    "bytes": 276942,
+    "sha256": "a04c1337c7b8dcc6e354ef6e3c1502243b77624064c2d024201b140123ee68a2"
+   }
+  }
+ },
+ "doctors": {
+  "title": "Saint Jerome and the Angel",
+  "artist": "Simon Vouet (1590-1649)",
+  "date": "about 1622 to 1625",
+  "museum": "National Gallery of Art, Washington, accession 1961.9.52",
+  "creditLine": "Samuel H. Kress Collection",
+  "source": "https://www.nga.gov/collection/art-object-page.46151.html",
+  "license": "CC0 (National Gallery of Art Open Access; open data marks the image openaccess 1)",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped from the left and right sides to the right 87 percent of the museum file (so the angel's far hand runs off into the dark), then resized; no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/doctors-vouet-640.webp",
+    "width": 640,
+    "height": 585,
+    "bytes": 22048,
+    "sha256": "7956fbce276d28937ac4694cb52f4b1c03a4f9345ef72d423e949e402859a059"
+   },
+   "1000": {
+    "file": "assets/hero/doctors-vouet-1000.webp",
+    "width": 1000,
+    "height": 913,
+    "bytes": 50240,
+    "sha256": "608eab043212daca6d703f2d722addad0e5acae54f86b1c27ed61a636580cfa3"
+   },
+   "1400": {
+    "file": "assets/hero/doctors-vouet-1400.webp",
+    "width": 1400,
+    "height": 1279,
+    "bytes": 88480,
+    "sha256": "d9bfd9ac41d4efe62631f07baf77b6d923f5c4a43e0d1439e7614209837b1a59"
+   },
+   "2000": {
+    "file": "assets/hero/doctors-vouet-2000.webp",
+    "width": 2000,
+    "height": 1827,
+    "bytes": 159992,
+    "sha256": "dd4b8674415ce48eaa16502c8abb8ffe39910a29cadd9a997d2a89a94f0321cd"
+   }
+  }
+ },
+ "saints": {
+  "title": "The Ecstasy of Saint Francis",
+  "artist": "Giovanni Baglione (1566-1643)",
+  "date": "1601",
+  "museum": "The Art Institute of Chicago, accession 2002.378",
+  "creditLine": "Bequest of Suzette Morton Davidson",
+  "source": "https://www.artic.edu/artworks/160030",
+  "license": "CC0 (Art Institute of Chicago public domain; the API reports is_public_domain true)",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped to the top 80 percent of the museum file (the saint, the angels, and the skull) and resized; no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/saints-baglione-640.webp",
+    "width": 640,
+    "height": 676,
+    "bytes": 22468,
+    "sha256": "d66425088f186fe03ab50a6e4cdd328656a64913361b74d19574477f05a90fc1"
+   },
+   "1000": {
+    "file": "assets/hero/saints-baglione-1000.webp",
+    "width": 1000,
+    "height": 1057,
+    "bytes": 49990,
+    "sha256": "f2a4ebae8a8b5fed252da252872db5b023f7c93858b2e9182316244a75ba904c"
+   },
+   "1400": {
+    "file": "assets/hero/saints-baglione-1400.webp",
+    "width": 1400,
+    "height": 1480,
+    "bytes": 81252,
+    "sha256": "9c5aedccd8a9f1c9fdc873766dcea495909983c2fcf1fd6abfcb3d98114e2853"
+   },
+   "2000": {
+    "file": "assets/hero/saints-baglione-2000.webp",
+    "width": 2000,
+    "height": 2114,
+    "bytes": 125286,
+    "sha256": "c293d0a32d52ffaea6d51d21363a1955405efee05acf1b227102c4eee48cbf63"
+   }
+  }
+ },
+ "readingLists": {
+  "title": "The Inspiration of Saint Matthew",
+  "artist": "Caravaggio (1571-1610)",
+  "date": "1602",
+  "museum": "Contarelli Chapel, San Luigi dei Francesi, Rome",
+  "creditLine": "",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg",
+  "license": "Public domain (the painter died in 1610); photograph via Wikimedia Commons",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped to the top 70 percent of the 6911 by 10816 pixel photograph (the angel, the saint, and his book) and resized; no retouching. The page URL is the one confirmed by the owner's brief; the source file name recorded when the crop was made was File:Caravaggio_-_Inspiration_of_Saint_Matthew_-_San_Luigi_dei_Francesi.jpg.",
+  "files": {
+   "640": {
+    "file": "assets/hero/reading-caravaggio-640.webp",
+    "width": 640,
+    "height": 701,
+    "bytes": 29486,
+    "sha256": "84174b587f81f6dcb2b1613be1f99ac46f33bdccf85ed7f528b2795e788e8b32"
+   },
+   "1000": {
+    "file": "assets/hero/reading-caravaggio-1000.webp",
+    "width": 1000,
+    "height": 1095,
+    "bytes": 80970,
+    "sha256": "8bc93d4ad18df09e9f7e506f0b2d511a28fc45900d88a2bcb57549d22434a6f9"
+   },
+   "1400": {
+    "file": "assets/hero/reading-caravaggio-1400.webp",
+    "width": 1400,
+    "height": 1534,
+    "bytes": 168276,
+    "sha256": "ac2f670864987635b8a4abdaac89412f12ff20d691011f7f4eb111e568710e8d"
+   },
+   "2000": {
+    "file": "assets/hero/reading-caravaggio-2000.webp",
+    "width": 2000,
+    "height": 2191,
+    "bytes": 329472,
+    "sha256": "2e6c1576485dbbfb56e23053036c0819b51208214014d389d8dfc6ca7e38e0bd"
+   }
+  }
+ },
+ "councils": {
+  "title": "Christ among the Doctors",
+  "artist": "Orazio Borgianni (about 1574-1616)",
+  "date": "about 1609",
+  "museum": "Rijksmuseum, Amsterdam, SK-C-1709",
+  "creditLine": "On loan from the Broere Charitable Foundation",
+  "source": "https://www.rijksmuseum.nl/en/collection/SK-C-1709",
+  "license": "Public Domain Mark 1.0 (Rijksmuseum data record https://id.rijksmuseum.nl/200546455)",
+  "retrieved": "2026-12-23",
+  "processing": "Whole painting, resized from the 3400 pixel museum file; no crop and no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/councils-borgianni-640.webp",
+    "width": 640,
+    "height": 476,
+    "bytes": 25306,
+    "sha256": "e66ca535bb8cdbf1f140bbaad87d38fe579d6dc70f7df5dca12a848e2ad6bff7"
+   },
+   "1000": {
+    "file": "assets/hero/councils-borgianni-1000.webp",
+    "width": 1000,
+    "height": 743,
+    "bytes": 68668,
+    "sha256": "98f5c6f9d74c2620fa06de32b2f80852b99be07e8f21c413e416007a904bea04"
+   },
+   "1400": {
+    "file": "assets/hero/councils-borgianni-1400.webp",
+    "width": 1400,
+    "height": 1041,
+    "bytes": 141552,
+    "sha256": "feb630f0b11cd60691fd52a3a27b4a3a78d11005c598c05e3be6d6389be705da"
+   },
+   "2000": {
+    "file": "assets/hero/councils-borgianni-2000.webp",
+    "width": 2000,
+    "height": 1486,
+    "bytes": 273638,
+    "sha256": "c2cf3a9a2c18b6d7b6badb819dc1a8e839581c219e4317f9a970dac323b19c9a"
+   }
+  }
+ },
+ "resources": {
+  "title": "The Adoration of the Magi",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1726",
+  "museum": "The Courtauld, London (P.1978.PG.342)",
+  "source": "https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg",
+  "license": "public domain; photograph via Wikimedia Commons",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 1141x1200, full painting, resized only; no cropping, retouching or colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/resources-ricci-640.webp",
+    "width": 640,
+    "height": 673,
+    "bytes": 62220,
+    "sha256": "426140ffe9660d53766a6eaf9f2f47cdbf1c0038327286f7d5c88fbf1bcf324f"
+   },
+   "1000": {
+    "file": "assets/hero/resources-ricci-1000.webp",
+    "width": 1000,
+    "height": 1052,
+    "bytes": 126092,
+    "sha256": "83f02328fcc3171611d3029a6012b099da8cfc5c7faece568c523974c8467340"
+   },
+   "1141": {
+    "file": "assets/hero/resources-ricci-1141.webp",
+    "width": 1141,
+    "height": 1200,
+    "bytes": 156862,
+    "sha256": "51fd56eeadbc74e13ae03c712a76fe35d871ac8d93ecd7145b1289607e22c50f"
    }
   }
  }

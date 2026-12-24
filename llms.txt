@@ -10,9 +10,10 @@
 - [Authors](https://bibliothecacatholica.com/authors/): Biographies, Doctors of the Church, and linked primary works.
 - [Saints & Calendar](https://bibliothecacatholica.com/saints/): Saints guide and liturgical feast calendar (`/saints/calendar/`).
 - [Reading Lists](https://bibliothecacatholica.com/reading/): Curated reading paths including seasonal plans such as Advent with the Fathers (`/reading/advent-2026/`).
-- [Isidore Index](https://bibliothecacatholica.com/isidore/): Normalized catalog of the St. Isidore e-book library with explicit rights badges.
 - [Scripture](https://bibliothecacatholica.com/scripture/): Curated directory of Catholic Bible texts, commentaries, and daily readings.
 - [Prayers & Devotions](https://bibliothecacatholica.com/prayers/): Traditional prayers with Latin toggles and Rosary guide.
+- [Citation & Quote Card Generator](https://bibliothecacatholica.com/cite/): Free Chicago, MLA, and Turabian citations and PNG quote cards.
+- [Saint of the Day Widget](https://bibliothecacatholica.com/widgets/saint-of-the-day/): Free embeddable iframe widget for today's saint.
 
 ## Full Machine-Readable Catalog
 
@@ -36,7 +37,7 @@
 - [Mary in the Early Church](https://bibliothecacatholica.com/guides/mary-in-the-early-church/): Primary texts on Mary as New Eve and Theotokos.
 - [The Papacy and Apostolic Succession](https://bibliothecacatholica.com/guides/papacy-and-apostolic-succession/): Primary texts from Clement of Rome to Vatican I.
 - [Scripture and Tradition](https://bibliothecacatholica.com/guides/scripture-and-tradition/): Primary texts on Scripture, the rule of faith, and apostolic tradition.
-- [The Verified Edition Standard](https://bibliothecacatholica.com/guides/verified-edition-standard/): What we check before hosting an edition: US public-domain rights, a read score for transcribed texts, SHA-256 checksums, provenance records, and what those checks do not prove.
+- [The Verified Edition Standard](https://bibliothecacatholica.com/guides/verified-edition-standard/): Rights, OCR checks, checksums, and provenance records.
 - [Did St. Thomas Aquinas Really Say That?](https://bibliothecacatholica.com/guides/misattributed-thomas-aquinas-quotes/): Audit of viral Aquinas quotes against the Summa Theologiae.
 - [Did G. K. Chesterton Really Say That?](https://bibliothecacatholica.com/guides/misattributed-chesterton-quotes/): Audit of viral Chesterton attributions against hosted editions.
 - [Did St. Francis of Assisi Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-francis-quotes/): Audit of the Peace Prayer and famous quotes against early Franciscan texts.
@@ -61,12 +62,11 @@
 
 ## How to Cite
 
-- Work page: `https://bibliothecacatholica.com/work/<id>/` (for example `/work/confessions/`). The id is stable.
-- Chapter or story page of an edition with a chapter map: `/work/<id>/ch/<slug>/` (stories: `/work/<id>/story/<slug>/`), for example `/work/confessions/ch/01-book-i/`.
-- Summa Theologiae article: `/summa/<part>/q<N>/a<N>/`, where part is `1`, `1-2`, `2-2`, `3`, or `supp`, for example `/summa/1/q2/a3/`. Summa pages have no paragraph anchors.
-- Paragraph anchors: on chapter and story pages each paragraph has `id="reading-p-N"`, so `/work/<id>/ch/<slug>/#reading-p-N` links to one paragraph. N is the paragraph's block number in the hosted text. Each paragraph offers Copy link and Copy citation.
-- Edition label: a citation names the edition as its page credits it, such as "Bibliotheca Catholica edition (Place: Publisher, Year)" for a text we prepared, or the source record such as "Project Gutenberg #3296".
-- Every hosted edition has a record on [Sources & Credits](https://bibliothecacatholica.com/credits/) with its rights basis, source, edition note, SHA-256 checksum, and a provenance JSON link.
+- Work page: `https://bibliothecacatholica.com/work/<id>/` (stable id, e.g. `/work/confessions/`).
+- Chapter/story page: `/work/<id>/ch/<slug>/` or `/story/<slug>/`.
+- Summa article: `/summa/<part>/q<N>/a<N>/` (`1`, `1-2`, `2-2`, `3`, `supp`).
+- Paragraph anchors: `/work/<id>/ch/<slug>/#reading-p-N` (with Copy link/citation buttons).
+- Edition records, rights basis, SHA-256 checksums, and provenance JSON: [Sources & Credits](https://bibliothecacatholica.com/credits/).
 
 ## Verification & Provenance
 
@@ -76,7 +76,7 @@
 
 ## Open Data & Feeds
 
-- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets (Isidore Index, authors, editions, Doctors free texts, rare works, projects), CC0 1.0.
+- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets (authors, editions, Doctors free texts, rare works, projects), CC0 1.0.
 - Dataset manifest: `https://bibliothecacatholica.com/data/open/manifest.json`
 - Master catalog JSON (works, editions, rights labels, checksums; CC0 1.0): `https://bibliothecacatholica.com/data/library.json`
 - Atom feed of recently added works: `https://bibliothecacatholica.com/feed.xml`

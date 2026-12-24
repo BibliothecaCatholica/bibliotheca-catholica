@@ -11,8 +11,8 @@
   --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
 }
 [data-theme=dark]{
-  --bg:#1c1a2e; --bg2:#25223c; --card:#2a2744; --ink:#faf6ec; --ink2:#e3dccd; --muted:#b9b3c8;
-  --rubric:#e8838c; --rubric2:#f2919a; --on-rubric:#1c1a2e; --gold:#d9b45a; --gold-ink:#f4d58a; --gold2:#e9c46a; --line:#3d3959; --field:#84796a; --blue:#8fb3e0;
+  --bg:#170a0e; --bg2:#1e1015; --card:#221017; --ink:#f1e8d8; --ink2:#e3dccd; --muted:#c5b3a4;
+  --rubric:#f0cf86; --rubric2:#f6dfa6; --on-rubric:#2a0a12; --gold:#d9b45a; --gold-ink:#f4d58a; --gold2:#e9c46a; --line:#43302f; --field:#84796a; --blue:#8fb3e0;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.35);
 }
 *{box-sizing:border-box}
@@ -70,10 +70,6 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .page-head p{margin:.2em 0 0}
 /* hero */
 
-
-
-
-
 .hero-search{display:flex;gap:10px;max-width:680px}
 .hero-search input{flex:1;font:500 17px var(--sans);padding:15px 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);outline:none}
 .hero-search input:focus{border-color:var(--gold)}
@@ -81,9 +77,6 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .btn:hover{background:var(--rubric2);color:var(--on-rubric)}
 .btn.ghost{background:transparent;color:var(--rubric)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-
-
-
 
 /* grid of sections */
 .grid{display:grid;gap:16px}
@@ -101,8 +94,7 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .chip{font:500 13px var(--sans);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink2);cursor:pointer;white-space:nowrap}
 .chip:hover{border-color:var(--gold)}
 .chip.on{background:var(--rubric);border-color:var(--rubric);color:var(--on-rubric)}
-.filter-row{width:100%;display:flex;gap:10px;align-items:flex-start}
-.filter-row>label{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.3;font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;color:var(--muted);padding-top:7px;min-width:54px}
+
 .result-meta{font:500 13px var(--sans);color:var(--muted);margin:0 0 12px}
 /* author cards */
 
@@ -115,16 +107,11 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .avatar{flex-shrink:0;width:62px;height:62px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--bg2);box-shadow:inset 0 0 0 1px var(--line);color:var(--rubric);font:600 30px/1 var(--display)}
 /* author rows: portrait, name, dates and era, one-line description */
 
-
-
-
 .badges{display:flex;flex-wrap:wrap;margin-top:7px}
 .badge{text-transform:uppercase;}
 .badge.doctor{background:color-mix(in srgb,var(--gold2) 40%,var(--card));}
 [data-theme=dark] .badge.doctor{color:#f3dc9c;background:rgba(217,180,90,.18)}
 .badge.saint{background:color-mix(in srgb,var(--rubric) 14%,var(--card));}
-
-
 
 /* author detail */
 .detail{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
@@ -169,14 +156,7 @@ h1{font-size:clamp(34px,5vw,56px)} h2{font-size:clamp(26px,3.2vw,36px)} h3{font-
 .timeline:before{content:"";position:absolute;left:96px;top:0;bottom:0;width:2px;background:linear-gradient(var(--gold),var(--rubric),var(--gold))}
 .century{position:relative;margin:0 0 22px}
 .century:before{content:"";position:absolute;left:-28px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--gold)}
-/* isidore */
-.letters{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 14px}
-.letters a{font:500 17px var(--serif);width:28px;height:28px;display:grid;place-items:center;text-decoration:none;color:var(--muted)}
-.letters a:hover{border-color:var(--rubric);color:var(--rubric)}
-.iso-list{columns:3 260px;column-gap:32px;font-family:var(--serif);font-size:17px}
-.iso-list a{display:block;padding:3px 0;color:var(--ink);text-decoration:none;break-inside:avoid}
-.iso-list a:hover{color:var(--rubric)}
-.iso-list h3{font-size:24px;color:var(--rubric);margin:14px 0 4px;break-after:avoid}
+
 .callout{margin:0 0 18px;font-size:16.5px;max-width:66ch}
 /* search page */
 .sr-group{margin-bottom:26px}
@@ -218,33 +198,15 @@ main .sr-none h1::after{margin-inline:auto}
   .g-res{grid-template-columns:1fr}
 }
 @media (max-width:720px){
-  .filter-row{flex-direction:column;gap:4px}
-  .filter-row .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}
+
   .toolbar{gap:10px}
 }
 /* ---------- v2: Books catalog ---------- */
-.blist{display:flex;flex-direction:column;gap:10px;margin-top:6px}
-.brow{display:flex;gap:18px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding:14px 0}
-.b-main{min-width:0;flex:1}
-.b-title{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2;color:var(--ink);text-decoration:none}
-.b-title:hover{color:var(--rubric)}
-.b-meta{font-family:var(--sans);font-size:13.5px;color:var(--ink2);margin-top:4px;line-height:1.5}
-.b-meta .dot{color:var(--gold-ink);margin:0 2px}.b-meta i{font-family:var(--serif);font-size:15px}
-.b-au{color:var(--ink2);text-decoration:none;border:0}
-.b-au.linked{color:var(--ink);font-weight:600;border:0}
-.b-au:hover,.b-au:focus-visible{color:var(--rubric)}.amp{color:var(--muted)}.muted{color:var(--muted)}
-.b-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.b-tag{font:500 11.5px var(--sans);padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink2);cursor:pointer}
-.b-tag:hover{border-color:var(--gold);color:var(--ink)}
-.b-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
-.b-fmts{display:flex;flex-direction:column;align-items:flex-end;gap:2px;max-width:230px;font:500 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.b-fmts .lang{font:italic 15px var(--serif);letter-spacing:0;text-transform:none;text-align:right}
-.b-links{display:flex;gap:10px;font:500 16px var(--serif)}
-.b-links a{text-decoration:none;white-space:nowrap}
-.blist.compact .brow{padding:10px 0}.blist.compact .b-title{font-size:18px}
+
+.amp{color:var(--muted)}.muted{color:var(--muted)}
+
 .bk-more-wrap{text-align:center;margin:22px 0}
-.cat-title .cat-more{order:3;font:600 13px var(--sans);text-decoration:none;white-space:nowrap}
-@media (max-width:700px){.brow{flex-direction:column;gap:8px}.b-side{align-items:flex-start}.b-fmts{justify-content:flex-start}.b-fmts .lang{text-align:left}.b-title{font-size:19px}}
+
 /* ---------- v3: editions guide, reading lists, substacks, buy links ---------- */
 .ed-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr));gap:18px}
 .ed-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;transition:border-color .2s,box-shadow .2s;scroll-margin-top:140px}
@@ -313,14 +275,7 @@ main .sr-none h1::after{margin-inline:auto}
 
 /* ---------- v4: centered hero ---------- */
 
-
-
 .hero-trans{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(24px,3.3vw,38px);line-height:1.15;color:var(--rubric);margin:8px 0 0}
-
-
-
-
-
 
 /* ---------- v4: daily panel ---------- */
 /* Pray audit (2026-11-30): /prayers/ jump bar, a row of text-link buttons (DESIGN.md control 3) */
@@ -394,27 +349,8 @@ main .sr-none h1::after{margin-inline:auto}
 @media (min-width:721px){.mainnav{flex-wrap:wrap;justify-content:center;overflow:visible;row-gap:2px}}
 .chips .chip{max-width:100%;white-space:normal;text-align:left}
 
-/* ---------- v5: Isidore Index flagship ---------- */
-
-.isx-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.isx-tabs a{font:600 13.5px var(--sans);padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);text-decoration:none;background:var(--card)}
-.isx-tabs a.on{background:var(--rubric);border-color:var(--rubric);color:var(--on-rubric)}
-.isx-sel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
-.isx-sel label{font-family:var(--serif);font-weight:500;font-size:16px;line-height:1.3;font-variant-caps:all-small-caps;font-variant-numeric:oldstyle-nums;letter-spacing:.06em;display:flex;flex-direction:column;gap:4px;color:var(--muted)}
-.isx-sel select{width:100%;min-width:0;font:500 14px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink)}
-.isx-tools #bk-q{width:100%}
-.era-tag{font:italic 15px var(--serif);color:var(--muted)}
-.isx-note{margin-top:18px}
-.bookd h1{font-size:clamp(28px,4vw,44px);overflow-wrap:anywhere}
-.b-meta.big{font-size:16px;margin-bottom:12px}
-.bk-dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;margin:14px 0 20px;font:500 15px var(--sans)}
-.bk-dl dt{color:var(--muted);font-weight:600}
-.bk-dl dd{margin:0;color:var(--ink2);overflow-wrap:anywhere}
-.bk-dl a{color:var(--rubric)}
 .dl-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
-.mini-au{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-bottom:8px}
-.mini-au span{font:500 12.5px var(--sans);color:var(--muted);margin-left:auto}
-.mini-au .avatar{width:44px;height:44px;flex:none}
+
 .od-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
 .od{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;min-width:0}
 .od h3{margin:0 0 6px;font-size:21px}
@@ -423,9 +359,8 @@ main .sr-none h1::after{margin-inline:auto}
 .od-f{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font:500 12.5px var(--sans);margin:8px 0 0}
 .od-f dt{font-family:ui-monospace,monospace;color:var(--ink)}
 .od-f dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
-@media (max-width:900px){.isx-sel{grid-template-columns:1fr 1fr}}
-@media (max-width:720px){.bk-dl{grid-template-columns:1fr;gap:2px}.bk-dl dd{margin-bottom:8px}.od-f{grid-template-columns:1fr}}
-@media (max-width:720px){.isx-tools .filter-row .chips{flex-wrap:wrap;overflow:visible}.isx-tools #bk-fmt .chip{white-space:nowrap;padding:5px 10px}.isx-tools .filter-row .chips .chip{flex:none}}
+
+@media (max-width:720px){.od-f{grid-template-columns:1fr}}
 
 /* ---------- v6: tabbed author profile ---------- */
 .au-page{max-width:1080px;margin:0 auto}
@@ -446,7 +381,7 @@ main .sr-none h1::after{margin-inline:auto}
 .au-tabs a.empty .tc{border:1px dashed var(--line)}
 .au-panel{padding:22px 0 34px;min-height:240px}
 /* author Works tab (design part 2 fix): book rows, and every list link or control at least 24 px tall (WCAG 2.5.8) */
-.au-book{padding:8px 0}.au-book-t{font:600 18px/1.35 var(--serif)}.au-book-m{display:block;font-size:15px;color:var(--muted)}.au-book-l{font:14px var(--sans)}
+
 .au-panel li a,.saint-panel li a,.au-panel button,.au-panel summary,.au-tabs a,.au-head a,.au-panel .linklist a,.au-panel .rf-w a{display:inline-block;min-height:24px;line-height:24px}
 .au-panel h2,.au-panel h3{font-size:22px;margin:22px 0 10px}
 .au-panel>h2:first-child,.au-panel>h3:first-child,.au-panel>#au-free:first-child .rule:first-child+h2,.au-panel>#au-free:first-child .rule:first-child+h3{margin-top:6px}
@@ -588,11 +523,6 @@ details.au-credit summary{cursor:pointer}details.au-credit p{margin:4px 0 0}
 
 /* quiet notice: one style for credits, disclaimers and source notes */
 .notice{max-width:68ch;margin:var(--s-4) 0;font:italic 15px/1.55 var(--serif);color:var(--muted)}
-.isx-refine{width:100%}.isx-refine>summary{cursor:pointer;list-style:none;font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);padding:6px 0}
-.isx-refine>summary::-webkit-details-marker{display:none}
-.isx-refine>*+*{margin-top:var(--s-3)}
-.isx-tools{background:none;padding-left:0;padding-right:0}
-.isx-tools #bk-q{font:400 19px var(--serif);padding:14px 18px;border-radius:999px}
 
 /* ==== timeline ==== */
 /* Shared historical view; uses the site's established light/dark palette. */
@@ -654,7 +584,7 @@ select,input,button{max-width:100%}.reader-tools select{background:var(--card);b
 .way-body p{margin:0 0 4px}.way-body .rows{border-top:0}.way-body .rows>li{padding:6px 0;border-bottom:0}
 .work-refs{margin:24px 0 0}
 @media(max-width:600px){.way{grid-template-columns:1fr}}
-.read-here{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+
 /* v9 LibriVox listen buttons */
 .listen{margin:.5rem 0}
 .listen-lbl{color:var(--muted)}.way .listen-lbl{display:none}
@@ -1085,7 +1015,6 @@ main{padding-top:36px}.btn{border-radius:6px}.sec-card,.ed-card,.panel{box-shado
 @media(max-width:720px){main{padding-top:22px}.topbar-inner{padding:13px 16px;gap:12px}.mainnav{overflow:visible}.mainnav.open{align-items:stretch}.footer-inner{grid-template-columns:1fr;gap:25px}.toolbar label{width:100%}.toolbar input[type=search]{width:100%}.reading-text p{scroll-margin-top:190px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;}}
 
-
 input::placeholder{color:var(--muted);opacity:1}
 [data-theme=dark] .btn:not(.ghost),[data-theme=dark] .mainnav a.on{color:var(--bg)}
 
@@ -1099,10 +1028,6 @@ input::placeholder{color:var(--muted);opacity:1}
 .ed-list>.ed-card:only-child{grid-column:1/-1;max-width:900px}.library-finders{font:500 12px var(--sans);line-height:1.6;margin-top:14px}.library-finders a{overflow-wrap:anywhere}
 
 /* Hero engraving (2026-11-15): Doré's Empyrean beside the text; below it on phones. The site mark ornament is hidden. */
-
-
-
-
 
 /* Navigation and footer (design refresh, owner's pick of November 17, 2026: "Masthead"; docs/DESIGN.md "Navigation and footer").
    The header stays sticky at about its old height (the reader and author tabs measure it): a centered wordmark between the
@@ -1174,24 +1099,6 @@ html.js .topbar.search-open .searchwrap{display:block}
 /* Touch tablets (721 px and wider, no hover): the first tap on a group opens its list, the second follows the link (app.js, .nav-open) */
 @media(min-width:721px){.nav-g.nav-open>.nav-sub{display:block}}
 
-/* Site-wide extension of the home identity (owner brief, December 10, 2026; docs/DESIGN.md "Inner pages"): oxblood bands where a section
-   has an engraving, arched author portraits, quiet tracked tags, one gold illumination for focus, and hairline parchment surfaces. */
-:root{--oxblood:linear-gradient(165deg,#2a0a12 0%,#561826 62%,#8a3a30 100%);--illum:#f4d58a;--glow:0 0 0 3px rgba(244,213,138,.42)}
-main .page-head.has-art{background:var(--oxblood);color:#faf6ec;min-height:280px;padding:40px calc(min(34%,360px) + 72px) 40px 48px;margin-bottom:48px;display:flex;flex-direction:column;justify-content:center}
-main .page-head.has-art .eyebrow{color:var(--illum)}
-main .page-head.has-art h1{color:#faf6ec}
-main .page-head.has-art .lede,main .page-head.has-art p{color:#efe3d0}
-main .page-head.has-art .lede{font-style:italic}
-main .page-head.has-art a{color:var(--illum)}
-main .page-head.has-art .page-art{top:50%;bottom:auto;right:48px;width:min(34%,264px);aspect-ratio:1;transform:translateY(-50%);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(244,213,138,.65),0 0 44px rgba(244,213,138,.22)}
-main .page-head.has-art .page-art img{outline:0;filter:sepia(.25) saturate(.8) contrast(1.05) brightness(1)}
-[data-theme=dark] main .page-head.has-art .page-art img{filter:sepia(.25) saturate(.75) contrast(1.06) brightness(.92)}
-@media(max-width:720px){
-  main .page-head.has-art{min-height:0;padding:28px 20px;margin-bottom:16px;align-items:flex-start}
-  main .page-head.has-art .page-art{position:static;transform:none;order:-1;width:112px;margin:0 0 16px}
-  main .page-head.has-art .page-art img{height:100%}
-}
-@media(prefers-reduced-motion:no-preference){main .page-head.has-art .page-art{transition:box-shadow 1.2s ease}}
 /* author portrait: the home's tall arch, a gold hairline, the initial as the fallback */
 .detail-head .avatar{width:110px;height:154px;border-radius:999px 999px 10px 10px;box-shadow:inset 0 0 0 1px var(--line),0 0 0 1px color-mix(in srgb,var(--gold) 55%,transparent)}
 @media(max-width:720px){.detail-head .avatar{width:76px;height:106px}}
@@ -1390,8 +1297,7 @@ main .page-head.has-art p.art-credit{color:var(--muted)}main .page-head.has-art 
 [data-theme=dark] .rb-permission-granted{color:#d7baee;background:#281c35;border-color:#6c4d88}
 [data-theme=dark] .rb-link-only{color:#d3cec5;background:#29282a;border-color:#5a5650}
 [data-theme=dark] .rb-unknown{color:#e8d197;background:#2e2716;border-color:#77673a}
-.rights-line{margin:.9rem 0 .4rem}.rights-line .rights-badge{margin-left:0;font-size:.8rem}
-.rights-line p{margin:.35rem 0 0;color:var(--ink2)}
+
 .rights-hold{margin:.4rem 0 1rem}
 .rights-page .rights-list{list-style:none;padding:0;margin:.6rem 0 1rem}
 .rights-page .rights-list li{margin:0 0 .8rem;padding:0}
@@ -1438,11 +1344,11 @@ main .page-head.has-art p.art-credit{color:var(--muted)}main .page-head.has-art 
    circle, an ivory body, four saints in arched frames, and one Magisterium AI block. The ivory and ink palette is now site-wide (:root in styles.css, owner, December 9, 2026). Dark mode inverts it:
    the ink (#1c1a2e) becomes the page and the ivory (#faf6ec) the text. */
 main:has(.home-hero){max-width:none;margin:0;padding:0}
-.home-hero{position:relative;color:#faf6ec;background:linear-gradient(165deg,#2a0a12 0%,#561826 62%,#8a3a30 100%);padding:var(--s-8) var(--s-5) var(--s-5);overflow:hidden}
+.home-hero{position:relative;color:#faf6ec;background:#2a0a12;padding:0;overflow:hidden}
 .hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"text orb";align-items:center;gap:var(--s-7)}
 .hero-text{grid-area:text;max-width:40rem}
 .hero-orb{grid-area:orb;position:relative;margin:0;width:min(380px,36vw);aspect-ratio:1}
-.hero-orb::before{content:"";position:absolute;inset:-16%;border-radius:50%;background:radial-gradient(circle,rgba(244,213,138,.62) 0,rgba(244,213,138,.26) 46%,rgba(244,213,138,0) 70%);opacity:.3;animation:orb-glow 14s ease-in-out forwards}
+.hero-orb::before{display:none;content:"";position:absolute;inset:-16%;border-radius:50%;background:radial-gradient(circle,rgba(244,213,138,.62) 0,rgba(244,213,138,.26) 46%,rgba(244,213,138,0) 70%);opacity:.3;animation:orb-glow 14s ease-in-out forwards}
 .hero-orb img.hero-art{position:relative;display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 80%;box-shadow:0 0 0 2px rgba(244,213,138,.7),0 0 42px 8px rgba(244,213,138,.3)}
 @keyframes orb-glow{from{opacity:.3}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hero-orb::before{animation:none;opacity:.65}}
@@ -1466,8 +1372,8 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
 .people-gallery li{position:relative;text-align:center}
 .people-gallery p{margin:0}
 .people-gallery .arch{display:block;width:min(100%,200px);aspect-ratio:3/4.2;margin:0 auto var(--s-4);border-radius:999px 999px 6px 6px;border:1px solid var(--gold-ink);outline:1px solid var(--line);outline-offset:5px;overflow:hidden}
-.people-gallery .arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:sepia(.12) contrast(1.03)}
-[data-theme=dark] .people-gallery .arch img{filter:sepia(.1) contrast(1.03) brightness(.94)}
+.people-gallery .arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+
 .people-gallery li:hover .arch,.people-gallery li:focus-within .arch{border-color:var(--rubric);outline-color:var(--rubric)}
 .people-gallery .nm{font:600 var(--t-lg)/1.2 var(--display)}
 .people-gallery .nm a{color:var(--ink);text-decoration:none}
@@ -1523,21 +1429,6 @@ main:has(.home-hero){max-width:none;margin:0;padding:0}
 @media(prefers-reduced-motion:no-preference){.hscroll{scroll-behavior:smooth}}
 @media(max-width:720px){.hscroll{--hs-fade:28px}}
 
-/* Section-header engravings (PR #95 option A, extended in #106; Micah's 21 November 2026 brief): the band
-   spans the same full content width as the home hero, the engraving fills the right side with no empty strip,
-   a one-line Image credits link sits under the plate (full credit on /credits/), and the plates share a warm
-   sepia-leaning tone with the home Empyrean. */
-.page-head.has-art{position:relative;max-width:none;background:var(--bg2);min-height:400px;padding:40px calc(min(44%,520px) + 48px) 40px 48px;margin-bottom:56px}
-.page-head.has-art .page-art{position:absolute;right:0;top:0;bottom:0;width:min(44%,520px);margin:0}
-.page-head.has-art .page-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 6%;filter:sepia(.32) saturate(.75) contrast(1.04) brightness(1.06);outline:1px solid color-mix(in srgb,var(--line) 85%,transparent);outline-offset:-8px}
-.page-head.has-art .art-credit{position:absolute;right:0;top:100%;width:min(44%,520px);max-width:100%;margin-top:8px;font:14px/1.5 var(--sans);color:var(--muted);text-align:right}
-[data-theme=dark] .page-head.has-art .page-art img{filter:sepia(.32) saturate(.7) contrast(1.06) brightness(.92)}
-@media(max-width:720px){
-  .page-head.has-art{display:flex;flex-direction:column;min-height:0;padding:0 16px 24px;margin-bottom:16px}
-  .page-head.has-art .page-art{position:static;order:-1;width:auto;margin:0 -16px 16px}
-  .page-head.has-art .page-art img{height:200px;object-position:50% 30%}
-  .page-head.has-art .art-credit{position:static;width:auto;max-width:none;text-align:left;padding:8px 16px 0}
-}
 
 /* Advent novena: one quiet featured block under the hero; the page has no other box */
 .home-novena{max-width:62ch;margin:var(--s-7) auto var(--s-5);text-align:center}
@@ -1657,12 +1548,12 @@ main .eyebrow:not(.page-head .eyebrow):not(.au-head .eyebrow):not(.detail-head .
 /* pills and chips become plain text */
 .au-key a.chip,.saint-links a.chip,.refs a.chip{border:0;background:none;padding:0;border-radius:0;font:inherit;color:var(--rubric)}
 .au-key a.chip+a.chip::before,.saint-links a.chip+a.chip::before{content:" · ";color:var(--muted);text-decoration:none;display:inline-block;margin-right:.3em}
-.saint-status,.saint-flag,.rights-badge,.b-tag,.pdb,.tl-status,.rites-unv,.k.listen,.ef-badge,.ef-cat,.pd-today{border:0;background:none;padding:0;border-radius:0;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.saint-status,.saint-flag,.rights-badge,.pdb,.tl-status,.rites-unv,.k.listen,.ef-badge,.ef-cat,.pd-today{border:0;background:none;padding:0;border-radius:0;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .saint-status.s-saint,.pd-today,.ef-cat{color:var(--rubric)}
 .tl-status.tl-doctor{color:var(--gold-ink)}
 .related a,.free a{border:0;background:none;padding:0;border-radius:0;font:inherit;color:var(--rubric)}
-.isx-tabs a,.az-bar a{border:0;background:none;border-radius:0;padding:6px 4px;margin-right:var(--s-3);color:var(--ink2);min-width:0}
-.isx-tabs a.on,.az-bar a[aria-current]{background:none;color:var(--rubric);font-weight:700;text-underline-offset:.25em}
+.az-bar a{border:0;background:none;border-radius:0;padding:6px 4px;margin-right:var(--s-3);color:var(--ink2);min-width:0}
+.az-bar a[aria-current]{background:none;color:var(--rubric);font-weight:700;text-underline-offset:.25em}
 .btn,.pill,.cr-clear,.searchwrap input,.au-bar input,.au-bar select,.lib-facets input,.lib-facets select{border-radius:6px}
 /* authors directory filter bar: serif small-caps labels on a clean hairline bar */
 .au-bar{padding:var(--s-3) 0;border-block:1px solid var(--line);gap:var(--s-3) var(--s-4)}
@@ -1718,7 +1609,7 @@ main>section+section,main .home-body>section+section,.au-panel>section+section{m
 main .page-head:not(.has-art) h1::after,main .au-head h1::after{content:"";display:block;width:44px;height:1px;margin-top:var(--s-3);background:var(--gold)}
 .page-head .lede,.page-head>p{font-family:var(--serif)}
 /* serif for what is read: breadcrumbs, back links, tabs, notes, result counts, saint facts */
-.backlink,.crumbs,.crumbs a,.result-meta,.au-tabs a,.au-book-l,.buy-what,.chips .chip,.pr-nav a,.anchors a,.host,.ro-d,.season,.tl-status,.tl-connection,.saint dt,.saint dd,main dl dt,main dl dd,.az-bar a,.isx-tabs a{font-family:var(--serif)}
+.backlink,.crumbs,.crumbs a,.result-meta,.au-tabs a,.buy-what,.chips .chip,.pr-nav a,.anchors a,.host,.ro-d,.season,.tl-status,.tl-connection,.saint dt,.saint dd,main dl dt,main dl dd,.az-bar a{font-family:var(--serif)}
 .backlink{font-size:16px;font-variant-caps:normal;letter-spacing:0;text-transform:none}
 .au-tabs a{font-size:17px;font-weight:500}
 .au-tabs a.on{font-weight:600}
@@ -1814,7 +1705,7 @@ details.tl-century[open]>summary::after{content:"\2212"}
 .tl-person>summary{list-style:none;position:relative;padding-right:28px}
 .tl-person>summary::-webkit-details-marker{display:none}
 .tl-person>summary::before{content:none}
-@media(prefers-reduced-motion:reduce){}
+
 /* footer: a quiet colophon with a gold hairline, serif headings, two-column long lists, a smaller credit line */
 .footer{border-top:0;position:relative;margin-top:var(--s-8,64px);padding-top:var(--s-6)}
 .footer::before{content:"";display:block;width:44px;height:1px;background:var(--gold);margin:0 auto var(--s-6)}
@@ -1840,7 +1731,7 @@ details.au-grp{margin-bottom:var(--s-3)}
 .study-partner{max-width:46rem;margin-top:var(--s-7)}
 .study-partner h2{font-size:22px}
 }
-@media(prefers-reduced-motion:no-preference){}
+
 @media screen{
 /* PR 10: no underlines. Links read by colour and position; running-text links carry a gold hairline (a second cue beyond colour, WCAG 1.4.1) that deepens on hover and focus. */
 main a,.footer a,.topbar a{text-decoration:none}
@@ -1855,8 +1746,8 @@ main a:focus-visible{text-decoration:none}
 main a:hover{text-decoration:none}
 .wrow-t:hover,.au-list a:hover,.saint-row-t>a:hover,.text-parts a:hover,.footer-links a:hover,.tl-overview .chip:hover,.daily-links a:hover{text-decoration:none;box-shadow:0 1px 0 0 var(--gold)}
 /* link groups that were underlined: chips, pills, section jumps, filters, tabs */
-.tl-overview .chip,main .pill,.chips .chip,.pr-nav a,.anchors a,.az-bar a,.isx-tabs a,.au-key a.chip,.saint-links a.chip,.refs a.chip,.related a,.free a,.au-j,.daily-more>summary{text-decoration:none}
-.chips .chip.on,.chips .chip[aria-current],.az-bar a[aria-current],.isx-tabs a.on{text-decoration:none;box-shadow:inset 0 -1px 0 var(--gold)}
+.tl-overview .chip,main .pill,.chips .chip,.pr-nav a,.anchors a,.az-bar a,.au-key a.chip,.saint-links a.chip,.refs a.chip,.related a,.free a,.au-j,.daily-more>summary{text-decoration:none}
+.chips .chip.on,.chips .chip[aria-current],.az-bar a[aria-current]{text-decoration:none;box-shadow:inset 0 -1px 0 var(--gold)}
 .au-jump a,.au-jump button{text-decoration:none}
 .au-j{background:none;border:0;padding:0;color:var(--rubric);font:inherit;cursor:pointer}
 .au-j:hover{box-shadow:0 1px 0 0 var(--gold)}
@@ -1980,15 +1871,6 @@ main a:hover{text-decoration:none}
 .empty{font-family:var(--serif);font-size:18px;font-style:italic;color:var(--muted)}
 }
 
-/* Row 4 (design sweep batch 11): the Isidore book page has one filled button; the source link is quiet, and the byline and kind labels read in serif. */
-@media screen{
-.bookd .btn.ghost{border:0;background:none;box-shadow:none;padding:0 var(--s-2);min-height:44px;font:500 17px var(--serif);color:var(--rubric)}
-.bookd .btn.ghost:hover,.bookd .btn.ghost:focus-visible{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.bookd .b-meta,.bookd .b-meta *{font-family:var(--serif)}
-.bookd .b-meta.big{font-size:19px}
-.bookd .linklist .k{font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;background:none;padding:0;color:var(--gold-ink);min-width:0;margin-right:var(--s-3)}
-.bookd .b-tag{font-family:var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em}
-}
 /* Header search: serif field, quiet submit, hairline suggestion list (row 38) */
 @media screen{
 .searchwrap input{font-family:var(--serif);font-weight:400;font-size:17px;box-shadow:none}
@@ -2009,7 +1891,7 @@ body,main{background:#fff!important;color:#000!important}
 .hero-cta,.hero-credit .hero-link,.hero-orb,.page-art,.hero-art,.novena-card .btn,.closeout-card .btn,.btn.ghost,.btn,.pill,.chips,.tab-row,.rl-tabs{display:none!important}
 .page-head h1::after{display:none!important}
 *{box-shadow:none!important}
-.bookd .cover,.b-cover,.ed-card img{box-shadow:none!important}
+.b-cover,.ed-card img{box-shadow:none!important}
 }
 /* Links that sit inside a line of text carry a quiet gold underline so they are not told apart by colour alone (WCAG 1.4.1) */
 @media screen{
@@ -2046,10 +1928,10 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 }
 /* One disclosure marker everywhere: a gold plus that becomes a minus. No arrows, chevrons or triangles (Micah, December 18, 2026) */
 @media screen{
-:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary{list-style:none}
-:is(.isx-refine,.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::-webkit-details-marker{display:none}
-:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::after{content:"+";margin-left:.5em;font:500 1.2em/1 var(--serif);color:var(--gold-ink)}
-:is(.isx-refine,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)[open]>summary::after{content:"\2013"}
+:is(.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary{list-style:none}
+:is(.tl-person,.au-grp,.daily-more,.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::-webkit-details-marker{display:none}
+:is(.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)>summary::after{content:"+";margin-left:.5em;font:500 1.2em/1 var(--serif);color:var(--gold-ink)}
+:is(.ed-details,.tl-method,.rmap-list,.print-editions,.related-reading,.rec-buy,.work-refs,.edition-help,.source-headings,.passage-search,.reader-source)[open]>summary::after{content:"\2013"}
 :is(.tl-person,.au-grp,.daily-more)>summary::after{content:"+";position:absolute;right:6px;top:50%;width:auto;height:auto;border:0;transform:translateY(-50%);transition:none;font:500 22px/1 var(--serif);color:var(--gold-ink)}
 :is(.tl-person,.au-grp,.daily-more)[open]>summary::after{content:"\2013";transform:translateY(-50%)}
 .side-cover,.reader-cover{display:block;line-height:0}
@@ -2072,7 +1954,6 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 .ed-card>a.small{display:inline-block;margin-top:var(--s-2);font:italic 16px var(--serif);color:var(--gold-ink)}
 .ed-card .listen{margin:var(--s-3) 0 0}
 }
-
 
 /* ==== reading lists index: grouped shelves ==== */
 .rl-shelves{max-width:860px;margin:var(--s-5) 0}
@@ -2149,9 +2030,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--rubric)}
 /* ==== serif for every label that is not a button, field, or the navigation (docs/DESIGN.md; December 19, 2026) ==== */
 main .au-grp h2 span,main .result-meta,main .council-more,main .council-more a,main .tl-method p,main .tl-method p a,main .rsrc,main .rsrc a{font-family:var(--serif);font-size:16px}
 main .au-grp h2 span{font-style:italic;letter-spacing:0;text-transform:none;font-variant-caps:normal;color:var(--muted)}
-main .b-meta,main .b-meta :is(span,a){font-family:var(--serif);font-size:16px}
-main .b-fmts{font:500 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
-main :is(.saint-status,.saint-flag,.rights-badge,.b-tag,.pdb,.tl-status,.rites-unv,.ef-badge,.ef-cat,.pd-today){font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
+
+main :is(.saint-status,.saint-flag,.rights-badge,.pdb,.tl-status,.rites-unv,.ef-badge,.ef-cat,.pd-today){font:500 14px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.08em;text-transform:none}
 main .cal-d,main .cal-key,main .cal-key .cal-d{font-family:var(--serif);font-size:16px}
 main .cal-d.has{font-weight:600}
 main .pr-tools .chip{font-family:var(--serif);font-size:16px}
@@ -2234,7 +2114,7 @@ main .rare-l a{font:500 16px var(--serif);text-decoration:underline;text-decorat
 main .rare-l a:hover{text-decoration-color:currentColor}
 main .rites-facts dt{font:500 16px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.05em}
 main .rites-when{font:600 17px var(--serif)}
-main .cat-title .cat-more{font:italic 16px var(--serif)}
+
 [data-theme=dark] main .rights-badge{color:var(--muted);background:none;text-decoration:none}
 [data-theme=dark] main .rights-badge:hover{text-decoration:underline}
 .tl-century h2{font-variant-numeric:lining-nums}
@@ -2274,15 +2154,14 @@ details.tl-century:before{top:23px}
 .season-nav a{color:var(--gold-ink)}
 .season-nav a:hover,.season-nav a:focus-visible{color:var(--rubric)}
 .season-t{font-size:1.08em}
-/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, filter labels at the left edge, phone Isidore rows, the not-found page ==== */
+/* ==== Fresh-eyes review, second batch (December 20, 2026): one reading measure on prose pages, the not-found page ==== */
 main .panel.policy>:is(p,ul,ol,dl,blockquote,h2,h3,h4,details){max-width:760px}
 .guide-toolbar>label{align-items:stretch}
-@media (max-width:700px){.b-fmts{align-items:flex-start;max-width:none}}
+
 .notfound-ways{font-size:19px;margin:0 0 20vh}
 
-/* ==== Section 2 audit fixes: Isidore "Read here" link and resource-card monogram favicon fallback ==== */
-.b-links .b-read-here{color:var(--rubric);font-weight:600}
-.b-links .b-read-here:hover,.b-links .b-read-here:focus-visible{color:var(--bronze);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+/* ==== Section 2 audit fixes: resource-card monogram favicon fallback ==== */
+
 .fav-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:20px;height:20px}
 .sscard .fav-wrap{width:22px;height:22px}
 .fav-wrap .fav-fb{display:inline-flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:4px;background:var(--bg2);border:1px solid var(--line);color:var(--rubric);font:600 12px/1 var(--display)}
@@ -2301,8 +2180,6 @@ body.in-reader .reading-text p{scroll-margin-top:70px}
 .colophon-verify summary:hover,.colophon-verify summary:focus-visible{color:var(--rubric)}
 .colophon-verify p{margin:6px 0 0}
 .colophon-hash{word-break:break-all;font-size:12px}
-
-
 
 /* Quote finder (/quote-finder/): rows on hairlines, status as small tracked text, never a colored pill. Serif for reading, sans only on the controls. */
 .qf-form textarea{display:block;width:100%;max-width:66ch;box-sizing:border-box;padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:1.08rem/1.5 var(--serif);resize:vertical}
@@ -2478,66 +2355,6 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .qc-lead{max-width:34em;margin:0 0 .9rem;font:500 clamp(1.25rem,1.1rem + .8vw,1.5rem)/1.45 var(--serif);color:var(--ink)}
 .qc-lead + .qf-line{font-size:1.05rem}
 
-/* =====================================================================
-   The wide scene: the painting fills most of the width, close on the faces; text lies over its dark side
-   ===================================================================== */
-body{--pv-h:clamp(520px,calc(100svh - 180px),780px);--pv-hl:clamp(470px,calc(100svh - 270px),660px)}
-@media(min-width:901px){
-  body .home-hero .hero-inner{position:relative;height:var(--pv-h);grid-template-columns:minmax(0,1fr);grid-template-areas:"text";grid-template-rows:minmax(0,1fr)}
-  body .home-hero .hero-orb{position:absolute;top:0;right:0;bottom:0;width:min(80vw,1400px);grid-area:auto}
-  body .home-hero .hero-orb img.hero-art{object-position:50% 23%;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 42%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent);
-    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 42%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent)}
-  body .home-hero .hero-text{padding-top:calc(var(--pv-tb) + 8px);align-self:center;max-width:min(46vw,640px)}
-  body .home-hero .hero-title{font-size:clamp(60px,7.4vw,112px);margin-bottom:var(--s-4);text-shadow:0 2px 28px rgba(42,10,18,.9)}
-  body .home-hero .hero-trans{max-width:24ch;margin-bottom:var(--s-5);text-shadow:0 1px 16px rgba(42,10,18,.95)}
-
-  body main .page-head.has-art:has(.page-art.painted){height:var(--pv-hl);grid-template-columns:minmax(0,1fr);padding-top:var(--pv-tb);align-content:center}
-  body main .page-head.has-art .page-art.painted{position:absolute;top:0;right:0;bottom:0;left:auto;grid-area:auto;width:min(66vw,1180px)}
-  body main .page-head.has-art .page-art.painted img{object-position:50% 4%;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent);
-    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.22) 16%,#000 44%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 64%,transparent)}
-  body main .page-head.has-art:has(.page-art.painted)>:not(.page-art){text-shadow:0 1px 18px rgba(42,10,18,.95)}
-  /* A tall painting shown near its real size beside the heading (Christmas season page): narrow column, ground fades on every side */
-  body main .page-head.has-art .page-art.painted.tall{width:min(30vw,400px);right:clamp(24px,7vw,120px)}
-  body main .page-head.has-art .page-art.painted.tall img{object-position:50% 20%;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent),linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent);mask-composite:intersect}
-  body main .page-head.has-art:has(.page-art.painted) .eyebrow{padding-top:0}
-  body main .page-head.has-art:has(.page-art.painted) h1{font-size:clamp(48px,5.6vw,84px);white-space:nowrap}
-  body main .page-head.has-art:has(.page-art.painted) .lede{max-width:28ch}
-  body main .page-head.has-art:has(.page-art.painted) .section-intro{padding-bottom:var(--s-4)}
-  
-}
-@media(max-width:900px){
-  body .home-hero .hero-inner{position:relative}
-  body .home-hero .hero-orb{position:absolute;inset:0;order:0}
-  body .home-hero .hero-orb img.hero-art{object-position:92% 0;
-    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%);
-    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.4) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 44%,rgba(0,0,0,.3) 62%,transparent 76%)}
-  body .home-hero .hero-text{padding-top:clamp(330px,92vw,420px);padding-bottom:var(--s-3)}
-  body .home-hero .hero-title{font-size:clamp(56px,15.5vw,76px);margin-bottom:var(--s-3);text-shadow:0 2px 24px rgba(42,10,18,.9)}
-  body .home-hero .hero-trans{margin-bottom:var(--s-4);font-size:20px}
-  body .home-hero .hero-cta{gap:var(--s-1)}
-  body .home-hero .hero-credit{font-size:12.5px;padding-bottom:var(--s-4)}
-
-  body main .page-head.has-art .page-art.painted img{position:absolute;inset:0;order:0;object-position:62% 0;
-    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.35) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 40%,rgba(0,0,0,.3) 56%,transparent 70%);
-    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.35) calc(var(--pv-tb)*.6),#000 calc(var(--pv-tb) + 40px),#000 40%,rgba(0,0,0,.3) 56%,transparent 70%)}
-  body main .page-head.has-art:has(.page-art.painted) h1{margin-top:clamp(290px,80vw,380px)}
-  body main .page-head.has-art:has(.page-art.painted) h1{font-size:clamp(44px,12vw,60px);margin-bottom:var(--s-3)}
-  body main .page-head.has-art:has(.page-art.painted) .lede{font-size:20px}
-  body main .page-head.has-art:has(.page-art.painted) .section-intro{padding-bottom:var(--s-3)}
-  body main .page-head.has-art .page-art.painted .art-credit{font-size:12.5px;padding-bottom:var(--s-4);position:relative;inset:auto;z-index:1}
-}
-
-
-/* reading room: the museum credit sits in the text column, under the text, as on the home page */
-main .page-head.has-art:has(.page-art.painted) .painted-credit{order:9;font:italic 13px/1.5 var(--serif);color:var(--v2-muted);opacity:.85;max-width:34rem;margin-top:var(--s-4);padding-bottom:var(--s-4)}
-main .page-head.has-art:has(.page-art.painted) .painted-credit a{color:var(--v2-gold)}
-main .page-head.has-art:has(.page-art.painted){height:auto;min-height:var(--pv-hl)}
-body main .page-head.has-art:has(.page-art.painted){height:auto;min-height:var(--pv-hl)}
-body main .page-head.has-art:has(.page-art.painted) .painted-credit{padding:0 0 var(--s-4);position:static;width:auto;text-align:left}
 .canon-index{max-width:36rem;margin:var(--s-4,1.2rem) 0 var(--s-5,1.6rem);font-family:var(--sans)}
 .canon-index h2{font-size:1rem;margin:0 0 .4rem}
 .canon-index h3{font-size:.82rem;font-weight:600;margin:.7rem 0 .25rem;color:var(--ink2);letter-spacing:.03em}
@@ -2567,195 +2384,316 @@ main .sg-body .sg-where a,main .sg-body .sg-canons a,main .sg-body .sg-quote a{b
 main .sg-body .sg-where span,.sg-where span{display:block;margin:.2rem 0 0;font:400 1.1rem/1.3 "EB Garamond",Georgia,serif;font-style:normal;letter-spacing:0;text-transform:none;color:var(--ink,#1c1b2e)}
 .sg-form{margin:.6rem 0 0;font-style:italic;color:#efe3d0}
 
-/* Painted look (owner's pick, December 22, 2026): oxblood grounds, one painting per hero, serif type, few choices.
-   The --v2-* names are shared with the saint pages (.v2-hero); the saint pages switch to these values in a later change. */
-:root{--v2-ground:#2a0a12;--v2-ground-2:#561826;--v2-text:#faf6ec;--v2-muted:#e6d5c6;--v2-gold:#f4d58a;--v2-glow:0 0 60px rgba(244,213,138,.14);--v2-hairline:rgba(244,213,138,.35)}
-html,body{overflow-x:clip}
-body:has(.home-hero,.page-art.painted) .topbar{background:var(--v2-ground);border-bottom-color:transparent}
-body:has(.home-hero,.page-art.painted) .topbar :is(.brand,.brand-name){color:var(--v2-text)}
-body:has(.home-hero,.page-art.painted) .topbar .brand-mark{color:var(--v2-gold)}
-body:has(.home-hero,.page-art.painted) .topbar .brand-sub{color:var(--v2-gold)}
-body:has(.home-hero,.page-art.painted) .topbar .mainnav a{color:var(--v2-text)}
-body:has(.home-hero,.page-art.painted) .topbar .mainnav a:hover{background:rgba(250,246,236,.08);color:#fff}
-body:has(.home-hero,.page-art.painted) .topbar .mainnav a.on{background:transparent;color:var(--v2-gold);box-shadow:inset 0 -2px 0 var(--v2-gold)}
-body:has(.home-hero,.page-art.painted) .topbar .iconbtn{background:transparent;border-color:var(--v2-hairline);color:var(--v2-text)}
-body:has(.home-hero,.page-art.painted) .topbar .searchwrap input{background:rgba(250,246,236,.06);border-color:var(--v2-hairline);color:var(--v2-text)}
-body:has(.home-hero,.page-art.painted) .topbar .searchwrap input::placeholder,body:has(.home-hero,.page-art.painted) .topbar .search-ico{color:var(--v2-muted)}
-/* Home hero: "Tolle Lege" at the left, a tall original painting at the right (the same picture at every size) */
-.home-hero{background:var(--v2-ground);padding:0;overflow:hidden;color:var(--v2-text)}
-.home-hero .hero-inner{max-width:none;margin:0;display:grid;grid-template-columns:minmax(0,1fr) min(54vw,820px);grid-template-areas:"text orb" "credit orb";grid-template-rows:1fr auto;gap:0;align-items:center}
-.home-hero .hero-text{grid-area:text;max-width:none;padding:var(--s-7) var(--s-5) 0 clamp(24px,4.4vw,72px);transform:translateY(-6vw)}
-.home-hero .eyebrow{color:var(--v2-gold);font-variant-caps:normal;text-transform:uppercase;letter-spacing:.16em;font-size:14px;font-weight:600;margin:0 0 var(--s-3)}
-.home-hero .hero-title{font:500 clamp(64px,8vw,116px)/.95 var(--display);letter-spacing:0;margin:0 0 var(--s-5);color:#fbf2df}
-.home-hero .hero-trans{font:italic 500 clamp(21px,2.2vw,26px)/1.4 var(--display);color:#f0dfc4;max-width:22ch;margin:0 0 var(--s-6)}
-.home-hero .hero-orb{grid-area:orb;margin:0;width:auto;aspect-ratio:auto;position:relative;align-self:stretch;line-height:0}
-.home-hero .hero-orb::before{display:none}
-.home-hero .hero-orb img.hero-art{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:0;box-shadow:none;object-fit:cover;object-position:right top;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0,#000 22%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);mask-composite:intersect}
-.home-hero .hero-credit{grid-area:credit;align-self:end;max-width:44ch;margin:0;padding:0 var(--s-5) var(--s-5) clamp(24px,4.4vw,72px);text-align:left;color:var(--v2-muted);font:italic 14px/1.5 var(--serif);opacity:.8}
-@media(max-width:900px){
-  .home-hero .hero-inner{display:flex;flex-direction:column;align-items:stretch}
-  .home-hero .hero-orb{order:-1}
-  .home-hero .hero-orb img.hero-art{aspect-ratio:1/1.1;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent)}
-  .home-hero .hero-text{text-align:left;padding:var(--s-3) var(--s-5) var(--s-5);transform:none}
-  .home-hero .hero-trans{max-width:none}
-  .home-hero .hero-cta{justify-content:flex-start;flex-direction:column;align-items:flex-start}
-  .home-hero .hero-credit{max-width:none;padding:0 var(--s-5) var(--s-5);text-align:left}
-}
-/* Reading room head: Preti's Saint John the Baptist (Met Open Access, CC0) as a full-width oxblood band, the same picture at every size */
-main:has(.page-art.painted){padding-top:0}
-main .page-head.has-art:has(.page-art.painted){position:relative;display:grid;grid-template-columns:minmax(0,1fr) min(54vw,720px);grid-template-columns:minmax(0,1fr) min(54vw,720px);align-content:center;align-items:start;
-  width:100vw;max-width:none;margin:0 0 var(--s-7) calc(50% - 50vw);padding:0;min-height:0;background:var(--v2-ground);color:var(--v2-text)}
-main .page-head.has-art:has(.page-art.painted)>:not(.page-art){grid-column:1;margin-left:clamp(24px,4.4vw,72px);margin-right:var(--s-5);max-width:34rem}
-main .page-head.has-art:has(.page-art.painted) .eyebrow{color:var(--v2-gold);text-transform:uppercase;font-variant-caps:normal;letter-spacing:.16em;font-size:14px;font-weight:600;margin-bottom:var(--s-3);padding-top:var(--s-7)}
-main .page-head.has-art:has(.page-art.painted) h1{font:500 clamp(52px,6.4vw,88px)/.98 var(--display);color:#fbf2df;margin:0 0 var(--s-4)}
-main .page-head.has-art:has(.page-art.painted) h1::after{display:none}
-main .page-head.has-art:has(.page-art.painted) .lede{font:italic 500 clamp(21px,2.2vw,26px)/1.4 var(--display);color:#f0dfc4;max-width:24ch}
-main .page-head.has-art:has(.page-art.painted) .lede a{color:var(--v2-gold)}
-main .page-head.has-art:has(.page-art.painted) .section-intro{color:var(--v2-muted);padding-bottom:var(--s-7)}
-main .page-head.has-art .page-art.painted{position:relative;grid-column:2;grid-row:1/span 6;right:auto;top:auto;bottom:auto;width:auto;margin:0;transform:none;border-radius:0;box-shadow:none;overflow:visible;line-height:0;align-self:stretch}
-main .page-head.has-art .page-art.painted img{display:block;width:100%;height:100%;min-height:520px;max-height:620px;object-fit:cover;object-position:50% 22%;outline:0;filter:none;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 12%,#000 34%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 12%,#000 34%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);mask-composite:intersect}
-[data-theme=dark] main .page-head.has-art .page-art.painted img{filter:none}
-main .page-head.has-art .page-art.painted .art-credit{position:absolute;right:var(--s-5);bottom:var(--s-3);top:auto;width:auto;max-width:34rem;margin:0;padding:0;text-align:right;color:var(--v2-muted);font:italic 14px/1.5 var(--serif);opacity:.85;line-height:1.5}
-main .page-head.has-art .page-art.painted .art-credit a{color:var(--v2-gold)}
-@media(max-width:900px){
-  main .page-head.has-art:has(.page-art.painted){display:flex;flex-direction:column;align-items:stretch;margin-bottom:var(--s-5)}
-  main .page-head.has-art .page-art.painted{display:contents}
-  main .page-head.has-art .page-art.painted img{order:-1}
-  main .page-head.has-art .page-art.painted img{min-height:0;max-height:none;height:auto;aspect-ratio:1.15;object-position:50% 22%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent)}
-  main .page-head.has-art:has(.page-art.painted)>:not(.page-art){margin-left:var(--s-5);margin-right:var(--s-5);max-width:none}
-  main .page-head.has-art:has(.page-art.painted) .eyebrow{padding-top:var(--s-3)}
-  main .page-head.has-art:has(.page-art.painted) .section-intro{padding-bottom:var(--s-4)}
-  main .page-head.has-art .page-art.painted .art-credit{position:static;order:9;text-align:left;padding:0 var(--s-5) var(--s-5);max-width:none}
-}
-
-/* Oxblood ground in dark mode on the painted pages, so nothing below the painting turns navy */
-html[data-theme=dark] body:has(.home-hero,.page-art.painted){--bg:#2a0a12;--bg2:#36101a;--card:#36101a;--line:#5a2a36;--field:#9b8268;--ink:#faf6ec;--ink2:#e8dccb;--muted:#d2c4b2;--rubric:#f0959c;--rubric2:#f6a8ae}
-.home-hero .hero-link{box-shadow:none;text-decoration-thickness:1px}
-.home-hero .hero-orb img.hero-art{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 97%,transparent),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 97%,transparent),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent)}
-@media(max-width:900px){.home-hero .hero-orb img.hero-art{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent 0,#000 8%,#000 80%,transparent)}}
-/* reading room: the search and filters sit directly under the painting; Recently added leads the results column */
-main:has(.page-art.painted) .lib-hosted{margin-top:0}
-
-/* Opening scene (December 22, 2026): the painting rises behind the header and melts into it, and the opening is a band (about 650 px on a laptop)
-   so the next section shows below it. The solid header returns as the page scrolls. */
-
-/* ---------- shared by all three: header becomes part of the picture ---------- */
-body{--pv-ox:#2a0a12;--pv-tb:122px}
-@media(max-width:720px){body{--pv-tb:71px}}
-
-/* at the top of the page the bar is clear with a soft oxblood veil; text keeps AA because the picture is also masked out toward the top */
-body:has(.home-hero,.page-art.painted) .topbar{
-  background:linear-gradient(180deg,rgba(42,10,18,.9) 0,rgba(42,10,18,.62) 62%,rgba(42,10,18,0) 100%);
-  background-color:transparent;background-repeat:no-repeat;border-bottom-color:transparent}
-/* once the page moves, the solid oxblood bar returns (pure CSS, scroll-driven); browsers without it get a bar that scrolls away */
-@keyframes pv-bar{from{background-color:rgba(42,10,18,0);box-shadow:0 1px 0 rgba(244,213,138,0)}to{background-color:#2a0a12;box-shadow:0 1px 0 rgba(244,213,138,.22)}}
-@supports (animation-timeline:scroll()){
-  body:has(.home-hero,.page-art.painted) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
-}
-@supports not (animation-timeline:scroll()){
-  body:has(.home-hero,.page-art.painted) .topbar{position:relative}
-}
-/* phone menu or search open: always solid */
-body:has(.home-hero,.page-art.painted) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
-
-/* the hero slides up under the bar */
-body .home-hero{margin-top:calc(-1*var(--pv-tb))}
-body main .page-head.has-art:has(.page-art.painted){margin-top:calc(-1*var(--pv-tb))}
-body .home-hero .hero-text{transform:none}
-body .home-hero :is(.hero-text,.hero-credit),
-body main .page-head.has-art:has(.page-art.painted)>:not(.page-art){position:relative;z-index:1}
-body .home-hero .hero-orb img.hero-art,
-body main .page-head.has-art .page-art.painted img{width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto;object-fit:cover;-webkit-mask-composite:source-in;mask-composite:intersect}
-
-@media(min-width:901px){
-  body .home-hero .hero-inner{position:relative}
-  body .home-hero .hero-text{padding-bottom:76px}
-  body .home-hero .hero-credit{position:absolute;grid-area:auto;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);max-width:min(42vw,46rem);padding:0;text-align:left;font-size:13px;opacity:.85}
-}
-/* Prayers: a wide scene (December 23, 2026). Ricci's painting spans the whole width and melts into the oxblood on every side; the title lies over its dark
-   lower left, clear of the angel and of Christ, and the lede and credit sit just under the picture. Both figures (angel and Christ) stay in view. */
-body{--wb-h:clamp(540px,46vw,760px);--wb-top:112px}
-@media(min-width:901px){
-  body main .page-head.has-art:has(.page-art.wide){display:block;height:auto;min-height:0;position:relative;padding:calc(var(--wb-h) + var(--wb-top) - 130px) 48px 64px 48px;margin-bottom:var(--s-4);background:var(--pv-ox,#2a0a12);color:#faf6ec}
-  body main .page-head.has-art .page-art.wide{position:absolute;top:var(--wb-top);left:0;right:0;bottom:auto;width:100%;max-width:none;height:var(--wb-h);margin:0}
-  body main .page-head.has-art .page-art.wide img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 6%;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
-    -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 78%,transparent);
-    mask-composite:intersect}
-  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){text-shadow:0 1px 18px #2a0a12,0 0 6px #2a0a12}
-  body main .page-head.has-art:has(.page-art.wide) .eyebrow{padding-top:0;margin:0}
-  body main .page-head.has-art:has(.page-art.wide) h1{font-size:clamp(48px,4.9vw,86px);white-space:nowrap;margin:0!important;max-width:none}
-  body main .page-head.has-art:has(.page-art.wide) .lede{max-width:46rem;margin:var(--s-5) 0 0!important;padding-left:0;text-shadow:none}
-  body main .page-head.has-art:has(.page-art.wide) .painted-credit{position:absolute;bottom:14px;left:48px;right:auto;top:auto;max-width:min(52rem,90vw);margin:0;padding:0;text-align:left;font-size:12.5px;z-index:1;color:#e8dccb;opacity:1;text-shadow:none}
-  body main .page-head.has-art:has(.page-art.wide) .painted-credit a{color:#f4d58a}
-}
-@media(max-width:900px){
-  body main .page-head.has-art:has(.page-art.wide){height:auto;min-height:0;padding:0 0 var(--s-3);background:var(--pv-ox,#2a0a12)}
-  body main .page-head.has-art .page-art.wide{display:block;position:relative;inset:auto;width:100%;height:auto;margin:calc(var(--pv-tb) - 8px) 0 0;grid-area:auto}
-  body main .page-head.has-art .page-art.wide img{position:static;inset:auto;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1.32;object-fit:cover;object-position:50% 50%;
-    -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);
-    -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(180deg,transparent 0,#000 14%,#000 80%,transparent);mask-composite:intersect}
-  body main .page-head.has-art:has(.page-art.wide)>:not(.page-art){padding-left:20px;padding-right:20px}
-  body main .page-head.has-art:has(.page-art.wide) .eyebrow{margin:-44px 0 0!important;padding-top:0;position:relative}
-  body main .page-head.has-art:has(.page-art.wide) h1{margin:0!important;font-size:clamp(44px,12vw,60px);position:relative}
-  body main .page-head.has-art:has(.page-art.wide) :is(.lede,.painted-credit){margin-left:0!important;max-width:none}
-}
-
-/* Reading room: the painting credit sits inside the dark band, bottom left, as on Home (it was spilling onto the cream page, pale and blurred) */
-@media(min-width:901px){
-  body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)){padding-bottom:76px}
-  body main .page-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{position:absolute;left:clamp(24px,4.4vw,72px);right:auto;bottom:var(--s-4);top:auto;margin:0;padding:0;max-width:min(42vw,46rem);z-index:2;color:#e6d5c6;opacity:.9;text-shadow:none;filter:none}
-}
 @media (max-width:700px){main .page-head.season-head .eyebrow{display:none}}
 .season-plate{position:relative;margin:var(--s-5,32px) 0;max-width:none}.season-plate img{display:block;width:100%;height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 38%;border-radius:4px;box-shadow:0 10px 30px rgba(40,10,15,.22)}.season-plate figcaption{margin-top:10px;font:italic 15px/1.4 var(--serif);color:var(--ink2)}.season-plate figcaption b{display:block;font-style:normal;font-weight:500;font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--gold-ink);font-size:18px}
-@media(min-width:901px){
-  body main .page-head.season-head.has-art:has(.page-art.painted){height:auto;min-height:clamp(640px,calc(100svh - 110px),820px)}
-  body main .page-head.season-head .page-art.painted{width:min(68vw,1400px)}
-  body main .page-head.season-head .page-art.painted img{object-position:50% 24%}
-}
-@media(min-width:901px){
-  body main .page-head.season-head .page-art.painted img{
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent);
-    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.05) 5%,rgba(0,0,0,.2) 11%,rgba(0,0,0,.55) 17%,rgba(0,0,0,.88) 22%,#000 26%,#000 95%,transparent),linear-gradient(180deg,transparent 0,rgba(0,0,0,.25) calc(var(--pv-tb)*.55),#000 calc(var(--pv-tb) + 70px),#000 88%,transparent)}
-  body main .page-head.season-head.has-art:has(.page-art.painted):not(:has(.page-art.wide)) .painted-credit{max-width:none;white-space:nowrap;font-size:13px}
-}
 
-/* ==============================================================
-   Home painting (December 23, 2026): Piazzetta's Saint James shown large at the right, his face clear and lit below the menu. The file
-   is the painting alone (tools/make_home_hero.py); the page feathers its left and bottom into the oxblood ground, and the top just above
-   his head, and lets it run off the right edge. --hj-w is the painting's width, --hj-top where it starts (behind the menu).
-   ============================================================== */
-body{--hj-w:clamp(560px,54vw,800px);--hj-top:84px}
-body .home-hero .hero-orb img.hero-art{position:absolute;top:var(--hj-top);left:0;width:100%;height:auto;min-height:0;aspect-ratio:1000/1235;object-fit:fill;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%);-webkit-mask-composite:source-over;mask-composite:add}
+/* ==============================================================   One site (direction B, "full bleed, no wash"; owner's pick, December 24, 2026).
+   Paintings show true colour, contrast and edges: no tint, no blend mode, no colour overlay, no mask, no filter.
+   Text sits beside a painting on flat oxblood, or over a wide painting with a small neutral shadow behind the words only.
+   Two band layouts share one component: the PANEL (text left on flat oxblood, tall painting right, stacked on a phone) and the
+   WIDE band (a landscape painting fills the full width, text at the lower left). Tokens: docs/DESIGN.md.
+   ===================================================================== */
+:root{--illum:#f4d58a;--glow:0 0 0 3px rgba(244,213,138,.42);
+  --ox:#2a0a12;--ox-raise:#3a111b;--on-ox:#faf6ec;--on-ox-soft:#e6d5c6;--gilt:#c9a24d;--hair:rgba(201,162,77,.55);
+  --gut:clamp(22px,5vw,72px);--pad:max(var(--gut),calc((100vw - 1440px)/2 + var(--gut)));
+  --hdr:78px;--band-h:clamp(540px,calc(100svh - 120px),880px);
+  --shade:0 1px 2px rgba(0,0,0,.95),0 0 9px rgba(0,0,0,.75)}
+@media(max-width:900px){:root{--hdr:66px}}
+html,body{overflow-x:clip}
+
+/* ---------- header: one row (brand left, menu right), a flat oxblood bar in both themes; clear over a painting at the top of the page ---------- */
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar{position:sticky;top:0;z-index:30;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:36px;
+  min-height:var(--hdr);padding:0 var(--pad);background:var(--ox);color:var(--on-ox);border-bottom:1px solid var(--hair);backdrop-filter:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar-inner{display:contents}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand{grid-column:1;grid-row:1;color:var(--on-ox);margin:0;gap:11px}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand-name{font:600 27px/1 var(--display);color:var(--on-ox);white-space:nowrap}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand-sub{display:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand-mark{width:34px;height:34px;color:var(--illum)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .top-actions{grid-column:3;grid-row:1;justify-self:end;display:flex;gap:8px;align-items:center}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .iconbtn{width:40px;height:40px;border-radius:6px;background:transparent;border:1px solid rgba(244,213,138,.38);color:var(--on-ox)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .iconbtn:hover{background:rgba(250,246,236,.08);color:#fff}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav{grid-column:2;grid-row:1;justify-self:end;max-width:none;width:auto;margin:0;padding:0;border:0;overflow:visible;background:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .nav-row{display:flex;gap:28px;justify-content:flex-end;align-items:center}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav a.nav-gl{font:500 14.5px/1 var(--serif);font-variant-caps:normal;text-transform:uppercase;letter-spacing:.14em;color:var(--on-ox);min-height:var(--hdr);padding:0;display:inline-flex;align-items:center;border-bottom:0;background:none;border-radius:0;box-shadow:inset 0 -2px 0 transparent}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav a.nav-gl:hover{color:#fff;background:none}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav a.nav-gl[aria-current=page],body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav a.nav-gl.on{color:var(--illum);background:none;box-shadow:inset 0 -2px 0 var(--illum)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .searchwrap{grid-column:1/-1;grid-row:2;padding:0 0 12px}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .searchwrap input{background:rgba(250,246,236,.06);border:1px solid rgba(244,213,138,.38);color:var(--on-ox)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .searchwrap input::placeholder,body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .search-ico{color:var(--on-ox-soft)}
+/* the dropdown lists: flat oxblood, gilt edge */
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .nav-sub{background:var(--ox-raise);border:1px solid var(--hair);border-radius:4px;text-shadow:none;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-sub a,body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-sub a:hover{color:var(--on-ox);font-size:17px;background:none;min-height:40px}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-sub a:hover,body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav .nav-sub a:focus-visible{color:var(--illum);background:rgba(250,246,236,.06)}
+@media(max-width:900px){
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar{grid-template-columns:minmax(0,1fr) auto;padding:0 16px;column-gap:10px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand-name{font-size:20px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .brand-mark{width:28px;height:28px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .top-actions{grid-column:2}
+  html.js body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .menu-btn{display:grid}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav{display:none;grid-column:1/-1;grid-row:2;justify-self:stretch;padding:0 0 14px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav.open{display:block;max-height:calc(100dvh - var(--hdr));overflow-y:auto}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .nav-row{display:block}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .mainnav a.nav-gl{min-height:48px;width:100%;border-top:1px solid rgba(244,213,138,.22);font-size:16px}
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)) .topbar .nav-sub{position:static;display:grid;grid-template-columns:1fr 1fr;transform:none;border:0;background:none;box-shadow:none;padding:0 0 8px 12px;min-width:0}
+}
+/* over a painting: clear at the top of the page, with a small neutral shadow behind the words only (never a tint); the flat bar returns as the page scrolls */
+body:not(.in-reader):has(.home-hero,.page-art.painted){--clear:1}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{margin-bottom:calc(-1*var(--hdr));background-color:transparent;border-bottom-color:transparent}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar :is(.brand-name,a.nav-gl){text-shadow:var(--shade)}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar .iconbtn{background:rgba(0,0,0,.35)}
+@keyframes pv-bar{from{background-color:rgba(42,10,18,0);border-bottom-color:rgba(201,162,77,0)}to{background-color:#2a0a12;border-bottom-color:rgba(201,162,77,.55)}}
+@supports (animation-timeline:scroll()){
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{animation:pv-bar linear both;animation-timeline:scroll(root block);animation-range:16px 96px}
+}
+@supports not (animation-timeline:scroll()){
+  body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar{position:relative}
+}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)){background-color:#2a0a12!important}
+body:not(.in-reader):not(:has(.ch-layout,.reader-shell)):has(.home-hero,.page-art.painted,.v2-hero:not(.light)) .topbar:is(.search-open,:has(.mainnav.open)) :is(.brand-name,a.nav-gl){text-shadow:none}
+
+/* ---------- footer: a flat oxblood band on every page ---------- */
+body:not(.in-reader) .footer{background:var(--ox);color:var(--on-ox-soft);border-top:1px solid var(--hair);margin-top:var(--s-8)}
+body:not(.in-reader) .footer :is(.footer-title,.footer-links h2){color:var(--on-ox)}
+body:not(.in-reader) .footer :is(.footer-description,.small,.footer-credit-line,.footer-about summary,.footer-about .small,.footer-newsletter .nl-line){color:var(--on-ox-soft)}
+body:not(.in-reader) .footer a{color:var(--on-ox)}
+body:not(.in-reader) .footer a:hover{color:var(--illum)}
+body:not(.in-reader) .footer .footer-lower{border-top-color:rgba(244,213,138,.28)}
+body:not(.in-reader) .footer .nl-btn{border-color:rgba(244,213,138,.6);color:var(--on-ox)}
+
+/* ---------- the band: shared ---------- */
+main:has(.page-head.has-art){padding-top:0}
+.home-hero,main .page-head.has-art{position:relative;background:var(--ox);color:var(--on-ox);overflow:hidden;border-bottom:1px solid var(--hair)}
+main .page-head.has-art{width:100vw;max-width:none;margin:0 0 var(--s-7) calc(50% - 50vw);box-shadow:none;border-radius:0}
+.home-hero :is(.eyebrow),main .page-head.has-art .eyebrow{color:var(--illum);font:600 13px/1.3 var(--serif);letter-spacing:.16em;text-transform:uppercase;font-variant-caps:normal;margin:0 0 12px;padding:0}
+.home-hero .hero-title,main .page-head.has-art h1{font:500 clamp(46px,5.6vw,80px)/.98 var(--display);letter-spacing:0;color:#fbf2df;margin:0}
+main .page-head.has-art h1::after{display:none}
+.home-hero .hero-trans,main .page-head.has-art .lede{font:italic 500 clamp(20px,1.7vw,24px)/1.4 var(--display);color:#f0dfc4;margin:18px 0 0;max-width:30em}
+main .page-head.has-art :is(p,.section-intro){color:#f0dfc4}
+main .page-head.has-art a:not(.btn){color:var(--illum)}
+.home-hero .hero-cta,main .page-head.has-art .btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.home-hero .btn,main .page-head.has-art .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font:600 15px/1 var(--sans);text-decoration:none;white-space:nowrap;background:var(--illum);color:#2a0a12;border:1px solid var(--gilt);box-shadow:none;text-shadow:none}
+.home-hero .hero-link,main .home-hero .hero-link,main .page-head.has-art .btn:is(.ghost,.alt),main .page-head.has-art .btn~.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:4px;font:600 15px/1 var(--sans);text-decoration:none;background:rgba(0,0,0,.28);color:var(--on-ox);border:1px solid rgba(244,213,138,.6);text-shadow:none;box-shadow:none}
+.hero-credit,main .page-head.has-art .art-credit,main .page-head.has-art p.art-credit{font:italic 13.5px/1.5 var(--serif);color:var(--on-ox-soft);opacity:1;margin:0;padding:0}
+.hero-credit a,main .page-head.has-art .art-credit a{color:var(--illum)}
+
+/* ---------- PANEL layout: text on flat oxblood at the left, a tall painting at the right ---------- */
 @media(min-width:901px){
-  body .home-hero .hero-orb{position:absolute;top:0;right:0;bottom:0;left:auto;width:var(--hj-w);overflow:hidden;align-self:auto;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
-    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 66%,transparent 100%);
-    -webkit-mask-composite:source-in;mask-composite:intersect}
-  body .home-hero .hero-text{max-width:min(44vw,620px)}
+  .home-hero{margin:0}
+  .home-hero .hero-inner{position:relative;display:block;max-width:none;margin:0;padding:0;min-height:var(--band-h)}
+  .home-hero .hero-text{position:relative;z-index:1;max-width:calc(min(560px,46vw - var(--pad) - 24px) + var(--pad));transform:none}
+  main .page-head.has-art:has(.page-art.painted:not(.wide))>:not(.page-art){position:relative;z-index:1;max-width:min(560px,calc(46vw - var(--pad) - 24px));transform:none}
+  .home-hero .hero-text{margin:0;padding:calc(var(--hdr) + 12vh) 0 110px var(--pad)}
+  .home-hero .hero-orb,main .page-head.has-art:has(.page-art.painted:not(.wide)) .page-art.painted{position:absolute;top:var(--hdr);right:0;bottom:0;left:auto;width:54%;margin:0;border:0;border-left:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:auto;line-height:0}
+  .home-hero .hero-orb img.hero-art,main .page-head.has-art .page-art.painted img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:cover;object-position:var(--op,50% 14%);filter:none;outline:0;border-radius:0}
+  .hero-credit,main .page-head.has-art:has(.page-art.painted:not(.wide)) .art-credit{position:absolute;z-index:2;left:var(--pad);bottom:20px;max-width:min(520px,calc(46vw - var(--pad) - 24px));text-align:left}
+  main .page-head.has-art:has(.page-art.painted:not(.wide)){min-height:var(--band-h);padding:calc(var(--hdr) + 12vh) 0 110px var(--pad);display:block}
 }
 @media(max-width:900px){
-  body{--hj-w:clamp(380px,112vw,640px);--hj-top:58px}
-  body .home-hero .hero-orb{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:none;mask-image:none}
-  body .home-hero .hero-orb img.hero-art{left:auto;right:-6vw;width:var(--hj-w);
-    -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.55) 2.8%,#000 5.6%,#000 64%,transparent 98%)}
-  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.8)}
+  .home-hero{padding:0}
+  .home-hero .hero-inner{display:flex;flex-direction:column;max-width:none;padding:0}
+  .home-hero .hero-orb,main .page-head.has-art .page-art.painted{position:relative;order:-1;width:100%;margin:var(--hdr) 0 0;border:0;border-bottom:1px solid var(--gilt);border-radius:0;overflow:hidden;box-shadow:none;transform:none;aspect-ratio:var(--par,1/1.08);line-height:0;left:auto;right:auto;top:auto;bottom:auto}
+  .home-hero .hero-orb img.hero-art,main .page-head.has-art .page-art.painted img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:auto;object-fit:cover;object-position:var(--opm,var(--op,50% 14%));filter:none;outline:0;border-radius:0}
+  .home-hero .hero-text{padding:26px 24px 0;max-width:none;margin:0;transform:none;text-align:left}
+  .hero-credit,main .page-head.has-art .art-credit{position:static;padding:22px 24px 22px;max-width:none;text-align:left;order:9}
+  .home-hero .hero-title,main .page-head.has-art h1{font-size:clamp(40px,11vw,56px)}
+  .home-hero .hero-cta{flex-direction:column;align-items:stretch;justify-content:flex-start}
+  .home-hero .btn,.home-hero .hero-link{width:100%}
+  main .page-head.has-art{display:flex;flex-direction:column;min-height:0;padding:0;margin-bottom:var(--s-5)}
+  main .page-head.has-art>:not(.page-art):not(.art-credit){margin-left:24px;margin-right:24px;max-width:none}
+  main .page-head.has-art .eyebrow{margin-top:26px}
 }
 
-/* Taller opening (version 2): about a screen high, the painting larger, Saint James's whole figure in view */
-body{--hj-w:min(58vw,920px,calc((100svh - 40px) / 1.235 * 1.06));--hj-top:40px}
+/* ---------- WIDE layout: a landscape painting across the full width, text at the lower left with a small neutral shadow behind the words ---------- */
 @media(min-width:901px){
-  body .home-hero .hero-inner{height:clamp(600px,100svh,1160px)}
-  body .home-hero .hero-orb{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.14) 7%,rgba(0,0,0,.6) 22%,#000 41%),linear-gradient(180deg,#000 0,#000 90%,transparent 100%)}
+  main .page-head.has-art:has(.page-art.wide){display:flex;flex-direction:column;justify-content:flex-end;min-height:var(--band-h);padding:var(--hdr) 0 84px var(--pad)}
+  main .page-head.has-art:has(.page-art.wide) .page-art.wide{position:absolute;inset:var(--hdr) 0 0 0;width:auto;height:auto;margin:0;border:0;aspect-ratio:auto;overflow:hidden;line-height:0;box-shadow:none;transform:none}
+  main .page-head.has-art:has(.page-art.wide) .page-art.wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 34%);filter:none}
+  main .page-head.has-art:has(.page-art.wide)>:not(.page-art){position:relative;z-index:1;max-width:min(600px,48vw);text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 22px rgba(0,0,0,.6)}
+  main .page-head.has-art:has(.page-art.wide) .art-credit{position:absolute;right:var(--pad);bottom:20px;left:auto;max-width:260px;text-align:right;color:#f1e6d6;text-shadow:var(--shade)}
+  main .page-head.has-art:has(.page-art.wide) .btn{text-shadow:none}
 }
+
+/* ---------- a quiet band: no painting (an engraving as a small arch, or nothing) ---------- */
+main .page-head.has-art:not(:has(.page-art.painted)){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:56px;align-items:center;min-height:0;padding:56px var(--pad) 52px}
+main .page-head.has-art:not(:has(.page-art.painted))>:not(.page-art){grid-column:1;max-width:44rem}
+main .page-head.has-art:not(:has(.page-art.painted)) .page-art{position:static;grid-column:2;grid-row:1/span 6;width:170px;margin:0;transform:none;aspect-ratio:auto;border-radius:0;overflow:visible;box-shadow:none;text-align:center}
+main .page-head.has-art:not(:has(.page-art.painted)) .page-art img{display:block;width:100%;aspect-ratio:3/4.1;height:auto;object-fit:cover;object-position:50% 20%;filter:none;border:2px solid var(--gilt);outline:1px solid var(--hair);outline-offset:6px;border-radius:999px 999px 8px 8px;margin:6px 0}
+main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static;width:auto;max-width:none;margin:16px 0 0;text-align:center;font:italic 13px/1.4 var(--serif)}
 @media(max-width:900px){
-  body{--hj-w:clamp(390px,116vw,660px);--hj-top:52px}
-  body .home-hero .hero-text{padding-top:calc(var(--hj-top) + var(--hj-w)*.82)}
+  main .page-head.has-art:not(:has(.page-art.painted)){display:flex;flex-direction:column;padding:34px 24px 30px}
+  main .page-head.has-art:not(:has(.page-art.painted))>:not(.page-art){max-width:none;margin:0}
+  main .page-head.has-art:not(:has(.page-art.painted)) .page-art{order:-1;width:100px;margin:0 0 22px}
+  main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{text-align:left;padding:0}
+  main .page-head.has-art:not(:has(.page-art.painted)) h1{font-size:clamp(36px,10vw,48px)}
 }
+
+/* ---------- Rites & Liturgy: the painted bands keep the title at the upper right, clear of the altar and the faces; the line under the title sits below the painting ---------- */
+.rites-page>.lede{max-width:40rem;margin:28px auto 12px;padding:0 var(--pad);font-style:italic}
+.rites-page .rites-compare-link{margin:0 auto 24px;padding:0 var(--pad);max-width:40rem}
+.rites-page .page-art img[src*="rites-meirelles"]{--op:50% 12%}
+.rites-page .page-art img[src*="rites-carreno"]{--op:50% 50%}
+@media(min-width:901px){
+  .rites-page .page-head.has-art:has(.page-art.wide){justify-content:flex-start;align-items:flex-end;text-align:right;padding:calc(var(--hdr) + 36px) var(--pad) 0 var(--pad)}
+  .rites-page .page-head.has-art:has(.page-art.wide)>:not(.page-art){max-width:min(760px,70vw)}
+}
+.rites-page .rites-compare{table-layout:fixed;width:100%}
+.rites-page .rites-compare th:first-child{width:7.5rem}
+.rites-page .rites-compare td{font-size:15.5px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:900px){.rites-page .rites-compare{table-layout:auto}}
+.rites-page .rites-cite{display:block;margin-top:6px;font:italic 13px/1.4 var(--serif);color:var(--ink2)}
+
+@media(max-width:900px){.rites-page .page-head .art-credit{padding:0 var(--pad) 16px}}
+/* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
+.home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
+main .page-art.painted img[src*=reading-room-preti]{--op:50% 4%;--opm:50% 12%}
+main .page-art.painted.wide img[src*=prayers-ricci]{--op:50% 34%;--opm:62% 45%}
+@media(max-width:900px){
+  main .page-head.has-art:has(.page-art.painted) h1{margin-top:26px}
+  main .page-head.has-art:has(.page-art.painted) .eyebrow+h1{margin-top:0}
+  main .page-head.has-art:has(.page-art.painted) :is(p.art-credit,p.painted-credit){padding:22px 24px;margin:0}
+  main .page-head.has-art .page-art.painted.wide{--par:4/3}
+  main .page-head.has-art:has(.page-art.painted) .lede+*{margin-top:12px}
+}
+
+/* ---------- book pages: a sub-opening band (the painting panel when the book has a painting, a plain oxblood band with the cover otherwise); chapter and reader pages are not touched ---------- */
+main:has(.page-head.work-head){position:relative;padding-top:0}
+main:has(.page-head.work-head) :is(.crumbs,.backlink){position:absolute;z-index:3;top:18px;left:calc(var(--pad) - (100vw - 100%)/2);margin:0;color:var(--on-ox-soft);font:500 15px/1.3 var(--serif);text-shadow:none}
+main:has(.page-head.work-head.has-art) :is(.crumbs,.backlink){top:calc(var(--hdr) + 18px);text-shadow:var(--shade)}
+main:has(.page-head.work-head) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
+main:has(.page-head.work-head) .crumbs [aria-current]{color:var(--on-ox-soft)}
+main .page-head.work-head{--band-h:clamp(500px,calc(100svh - 300px),600px);--op:50% 18%}
+main .page-head.work-head h1{font-size:clamp(40px,4.3vw,60px);line-height:1.02}
+main .page-head.work-head .lede{font:500 22px/1.3 var(--serif);color:#f0dfc4;margin:14px 0 0}
+main .page-head.work-head .work-desc{font:italic 500 clamp(19px,1.6vw,22px)/1.45 var(--display);color:#f0dfc4;max-width:30em;margin:16px 0 0}
+main .page-head.work-head .work-facts{font:500 16px/1.5 var(--serif);color:var(--on-ox-soft);margin:16px 0 0}
+main .page-head.work-head .work-cta{margin:22px 0 0;gap:10px 12px}
+main .page-head.work-head .work-cta .btn{min-height:46px}
+main .page-head.work-head :is(.notice,.small,.muted){color:var(--on-ox-soft)}
+main .page-head.work-head .choice{color:var(--on-ox);text-decoration-color:rgba(244,213,138,.6)}
+@media(min-width:901px){
+  main .page-head.work-head:has(.page-art.painted){padding-top:calc(var(--hdr) + 54px);padding-bottom:96px}
+}
+/* the cover stays as a book object in the plain band; the painted band hides it (the cover is on the listing and the reader) */
+main .page-head.work-head.has-art .work-cover{display:none}
+main .page-head.work-head:not(.has-art){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:56px;align-items:center;width:100vw;max-width:none;margin:0 0 var(--s-7) calc(50% - 50vw);padding:calc(18px + 38px) var(--pad) 52px;background:var(--ox);color:var(--on-ox);border-bottom:1px solid var(--hair);position:relative;overflow:visible}
+main .page-head.work-head:not(.has-art)>:not(.work-cover){grid-column:1;max-width:44rem}
+main .page-head.work-head:not(.has-art) .work-cover{grid-column:2;grid-row:1/span 8;float:none;width:200px;margin:0;border:1px solid var(--gilt);outline:0;box-shadow:0 14px 34px rgba(0,0,0,.45);justify-self:end}
+main .page-head.work-head:not(.has-art) .eyebrow{margin-top:0}
+main .page-head.work-head:not(.has-art) h1::after{display:none}
+@media(max-width:900px){
+  main:has(.page-head.work-head:not(.has-art)) :is(.crumbs,.backlink){position:static;display:block;background:var(--ox);padding:14px 24px 0;font-size:14.5px}
+  main:has(.page-head.work-head:not(.has-art)) .page-head.work-head{padding-top:10px}
+  main .page-head.work-head:not(.has-art){display:flex;flex-direction:column;padding:12px 24px 30px}
+  main .page-head.work-head:not(.has-art)>:not(.work-cover){max-width:none}
+  main .page-head.work-head:not(.has-art) .work-cover{order:-1;width:112px;margin:8px 0 20px;align-self:flex-start}
+  main .page-head.work-head .page-art.painted{--par:1/1.02}
+}
+main .page-art.painted img[src*=champaigne]{--op:50% 16%;--opm:50% 14%}
+
+main .page-head.work-head{background:var(--ox);color:var(--on-ox)}
+main .page-head.work-head .eyebrow{color:var(--illum);font:600 13px/1.3 var(--serif);letter-spacing:.16em;text-transform:uppercase;font-variant-caps:normal;margin:0 0 12px}
+main .page-head.work-head h1{color:#fbf2df;font-family:var(--display);font-weight:500;margin:0}
+main .page-head.work-head :is(p,.lede,.work-desc){color:#f0dfc4}
+main .page-head.work-head a:not(.btn){color:var(--illum)}
+main .page-head.work-head .btn{background:var(--illum);color:#2a0a12;border:1px solid var(--gilt);border-radius:4px;font:600 15px/1 var(--sans);box-shadow:none}
+main .page-head.work-head .btn~.btn,main .page-head.work-head .btn.ghost{background:rgba(0,0,0,.28);color:var(--on-ox);border:1px solid rgba(244,213,138,.6)}
+main .page-head.work-head .work-cta .small,main .page-head.work-head .work-cta span{color:var(--on-ox-soft)}
+@media(max-width:900px){main .page-head.work-head:has(.page-art.painted) .eyebrow{margin-top:26px}}
+
+/* ---------- reading pages (guides and every plain page head): the cream ground stays calm under the oxblood header; the page opening uses the one type scale ---------- */
+body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head){padding:30px 0 26px;margin:0 0 var(--s-5);border-bottom:1px solid var(--hair-soft,rgba(122,90,20,.22))}
+body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) .eyebrow{font:600 13px/1.3 var(--serif);letter-spacing:.16em;text-transform:uppercase;font-variant-caps:normal;color:var(--gold-ink);margin:0 0 10px}
+body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1{font:500 clamp(40px,4.3vw,60px)/1.04 var(--display);letter-spacing:0;margin:0}
+body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1::after{display:none}
+body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) .lede{font:italic 500 clamp(20px,1.7vw,24px)/1.4 var(--display);color:var(--ink2);margin:16px 0 0;max-width:32em}
+html:not([data-theme=dark]) .guide-page .page-head .eyebrow{color:#7a5a14}
+@media(max-width:900px){body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1{font-size:clamp(34px,9.6vw,46px)}}
+main .page-art.painted img[src*=doctors-vouet]{--op:42% 50%;--opm:40% 50%}
+main .page-art.painted img[src*=saints-baglione]{--op:50% 0%;--opm:50% 0%}
+main .page-art.painted img[src*=reading-caravaggio]{--op:50% 34%;--opm:50% 30%}
+main .page-art.painted img[src*=councils-borgianni]{--op:50% 50%;--opm:48% 40%}
+
+/* a breadcrumb that precedes any painted band sits inside the band, top left, as on book pages */
+main:has(.page-art.painted){position:relative}
+main:has(.page-art.painted) :is(.crumbs,.backlink){position:absolute;z-index:3;top:calc(var(--hdr) + 18px);left:calc(var(--pad) - (100vw - 100%)/2);margin:0;padding:0;width:auto;max-width:none;color:var(--on-ox-soft);font:500 15px/1.3 var(--serif);text-shadow:var(--shade)}
+main:has(.page-art.painted) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
+main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
+@media(max-width:900px){main .page-head.has-art:not(:has(.page-art.painted)){text-align:left;align-items:flex-start}main .page-head.has-art:not(:has(.page-art.painted)) .eyebrow{margin-bottom:10px}}
+/* Friends of the library (December 24, 2026): one wide, quiet card near the top of Resources, words and a link only */
+.friends{max-width:none;margin:var(--s-5,1.6rem) 0;padding:26px 30px;border:1px solid var(--v2-hairline,rgba(244,213,138,.35));border-radius:4px;background:linear-gradient(180deg,var(--v2-ground-2,#561826),var(--v2-ground,#2a0a12));color:var(--v2-text,#faf6ec)}
+.friends .eyebrow{color:var(--v2-gold,#f4d58a)}
+.friends h2{margin:2px 0 6px;font-size:clamp(26px,3.4vw,36px);color:var(--v2-text,#faf6ec)}
+.friends p{margin:0 0 10px;max-width:42rem;color:var(--v2-muted,#e6d5c6);font-size:19px}
+.friends .btn{margin-top:4px}
+
+/* ---------- Rites: credit below the painting, one moment at a time, books first ---------- */
+.rites-page .rites-credit{margin:0;padding:12px var(--pad) 0;font:italic 14px/1.5 var(--serif);color:var(--ink2);max-width:60rem}
+.rites-page .rites-credit a{color:var(--rubric)}
+.rites-page .page-head .art-credit{display:none}
+.rites-page .rites-books,.rites-page .rites-fold,.rites-page .rc{max-width:1180px;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rites-books h2{margin:0 0 10px}
+.rites-page .rites-books>p{max-width:42rem;font-size:18px;line-height:1.6}
+.rites-page .rites-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr));gap:16px;margin-top:20px}
+.rites-page .rites-card{display:block;border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;color:inherit;background:var(--bg2,transparent)}
+.rites-page .rites-card:hover{border-color:var(--rubric)}
+.rites-page .rites-card h3{margin:0 0 8px;font-size:21px}
+.rites-page .rites-card p{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+.rites-page .rites-fold>summary{cursor:pointer;font:600 22px var(--serif);padding:14px 0;border-top:1px solid var(--line)}
+.rites-page .rc-radio{position:absolute;opacity:0;pointer-events:none}
+.rites-page .rc-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.rites-page .rc-tab{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:12px 20px;font:600 17px var(--serif);min-height:44px;display:inline-flex;align-items:center}
+.rites-page .rc-panel{display:none}
+.rites-page #rc-creed:checked~.rc-tabs [data-for=rc-creed],.rites-page #rc-our-father:checked~.rc-tabs [data-for=rc-our-father],.rites-page #rc-institution:checked~.rc-tabs [data-for=rc-institution]{background:var(--rubric);color:#fff;border-color:var(--rubric)}
+.rites-page #rc-creed:checked~[data-panel=rc-creed],.rites-page #rc-our-father:checked~[data-panel=rc-our-father],.rites-page #rc-institution:checked~[data-panel=rc-institution]{display:block}
+.rites-page .rc-radio:focus-visible~.rc-tabs .rc-tab{outline:2px solid var(--rubric);outline-offset:2px}
+.rites-page .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:20px}
+.rites-page .rc-card{border-top:2px solid var(--rubric);padding:14px 0 0}
+.rites-page .rc-card h3{margin:0 0 10px;font-size:20px}
+.rites-page .rc-card p{font:19px/1.65 var(--serif);margin:0 0 12px}
+.rites-page .rc-part{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.rites-page .rc-card .rites-cite{font:italic 14px/1.4 var(--serif)}
+.rites-page .rc-note{max-width:44rem;margin:32px auto;padding:0 var(--pad)}
+.rites-page .rc~h2,.rites-page .rc~.rites-sources{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+@media(max-width:900px){.rites-page .rc-grid{grid-template-columns:1fr}.rites-page .rc-card p{font-size:18px}}
+@media(max-width:900px){
+  main .rites-page .page-head.has-art:has(.page-art.painted) h1{padding-bottom:.18em;line-height:1.15;overflow:visible}
+}
+/* phone: a breadcrumb or back link above a painted band sits in a flat oxblood strip under the header, never over the painting */
+@media(max-width:900px){
+  main:has(.page-art.painted) :is(.crumbs,.backlink){position:static;display:block;margin:0 calc(-1*(100vw - 100%)/2);padding:calc(var(--hdr) + 6px) calc((100vw - 100%)/2 + 24px) 14px;background:var(--ox);text-shadow:none;white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+  main:has(.page-art.painted) :is(.crumbs,.backlink)+.page-head .page-art.painted,main:has(.page-art.painted) :is(.crumbs,.backlink)+.page-head .hero-orb{margin-top:0}
+}
+/* desktop: the breadcrumb stays inside the oxblood text panel, never across the painting */
+@media(min-width:901px){
+  main:has(.page-art.painted:not(.wide)) :is(.crumbs,.backlink){max-width:min(560px,calc(46vw - var(--pad) - 24px));white-space:normal}
+}
+/* Saint pages, opening B: the painting fills the right half in true color (no filter, no mask); text on flat oxblood at the left.
+   The shared header runs clear over the painting; a saint whose face sits near the top (clear:true in data/saints-art.json) starts the painting below the menu. Pages without a painting keep the light opening. */
+.v2-hero:not(.light){--v2-ground:#2a0a12;--v2-text:#faf6ec;--v2-muted:#e6d5c6;--v2-gold:#f4d58a;position:relative;overflow:hidden;padding:0;border-bottom:1px solid rgba(201,162,77,.55)}
+.v2-hero:not(.light) .v2-in{display:block;max-width:1440px;padding:0 clamp(24px,4.4vw,72px);min-height:clamp(540px,calc(100svh - 96px),740px);position:relative;box-sizing:border-box}
+.v2-hero:not(.light) .v2-txt{max-width:min(560px,40vw);padding:calc(var(--hdr,78px) + clamp(24px,7vh,80px)) 0 84px}
+.v2-hero:not(.light) .v2 h1,.v2-hero:not(.light) h1{font-size:clamp(46px,5.6vw,80px);color:#fbf2df}
+.v2-art{position:absolute;top:0;bottom:0;right:0;width:54%;margin:0;border-left:1px solid #c9a24d;line-height:0}
+.v2-art img{display:block;width:100%;height:100%;object-fit:cover;filter:none}
+.v2-credit{position:absolute;left:clamp(24px,4.4vw,72px);bottom:0;max-width:min(520px,36vw);margin:0;padding:0 0 18px;font:italic 13.5px/1.5 var(--serif);color:var(--v2-muted)}
+.v2-credit a{color:var(--v2-gold)}
+@media(max-width:900px){
+  .v2-hero:not(.light) .v2-in{min-height:0;padding:0}
+  .v2-art{position:relative;width:100%;aspect-ratio:1/1.08;border-left:0;border-bottom:1px solid #c9a24d}
+  .v2-hero:not(.light) .v2-txt{max-width:none;padding:26px 24px 0}
+  .v2-credit{position:relative;left:auto;bottom:auto;max-width:none;padding:22px 24px 20px}
+  .v2-hero:not(.light) h1{font-size:clamp(44px,12vw,60px)}
+}
+main:has(.v2-hero:not(.light)){padding-top:0}
+.v2-hero:not(.light){margin-top:0}
+.v2-hero:not(.light) h1{font-family:var(--display);font-weight:500}
+.v2-art.below{top:var(--hdr,78px);border-top:1px solid #c9a24d}
+@media(max-width:900px){.v2-art.below{top:auto;margin-top:var(--hdr,66px);border-top:1px solid #c9a24d}}
+/* Rites: on desktop the breadcrumb sits under the painting with its credit; on phone the shared strip above the painting is used */
+@media(min-width:901px){
+  main:has(.page-art.painted) .rites-page .rites-crumbs-m{display:none}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d{position:static;display:block;max-width:60rem;margin:6px 0 0;padding:0 var(--pad);margin-left:max(0px,calc((100% - 1180px)/2 + 0px));left:auto;top:auto;color:var(--ink2);text-shadow:none;font:14.5px/1.4 var(--serif)}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d a{color:var(--rubric);border-bottom:1px solid currentColor}
+  main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
+}
+@media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}

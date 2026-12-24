@@ -1661,7 +1661,7 @@ main dl dt,main dl dd{font-size:17px}
 /* code never breaks the column */
 main code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;overflow-wrap:anywhere;word-break:break-word}
 /* a primary button in dark mode keeps the oxblood, not a pink fill */
-html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn):not(:is(.home-hero,.hero-cta) .btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
+html[data-theme=dark] main .btn:not(.ghost):not(.gold):not(.sup-btn):not(:is(.home-hero,.hero-cta,.work-cta,.reading-actions,.dl-row,.rites-compare-link,.saint-search,.friends,.page-head) .btn){background:#8b1e2d;border-color:#a8323f;color:#fff8ea}
 /* illuminated focus for every control, quiet and only on keyboard focus */
 :is(a,button,.btn,summary):focus-visible{outline:2px solid var(--focus,var(--blue));outline-offset:3px;border-radius:3px}
 [data-theme=dark] :is(a,button,.btn,summary):focus-visible{box-shadow:0 0 0 4px rgba(244,213,138,.25)}
@@ -2828,3 +2828,11 @@ main>.page-head.reader-band .backlink{justify-self:start;display:inline-block;ma
 main>.page-head.reader-band .tr-label{color:#e6d5c6}
 @media(max-width:900px){main>.page-head.reader-band{padding:16px 18px 18px}}
 @media(max-width:760px){main:has(.reader-band){padding-top:0}}
+
+/* One primary button, gold filled in both themes on every background (review r15 item 4): the reading actions, the work page's Read, the Summa and Rites links, the saint search, the friends card; a pressed Reading | Academic switch is gold too. Every other button is the outlined secondary. */
+:is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn),
+html[data-theme=dark] :is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn),
+html main .btn.gold,html[data-theme=dark] main .btn.gold{background:var(--illum);border-color:var(--gilt);color:#2a0a12;border-radius:4px;box-shadow:none;text-shadow:none}
+:is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn):is(:hover,:focus-visible),
+html[data-theme=dark] :is(main .work-cta,main .reading-actions,main .dl-row,main .rites-compare-link,main .saint-search,main .friends,main .page-head) .btn:not(.ghost):not(.alt):not(.sup-btn):is(:hover,:focus-visible){background:#f8e3a8;color:#2a0a12}
+.rt-view-btn[aria-pressed=true],html[data-theme=dark] .rt-view-btn[aria-pressed=true]{background:var(--illum);color:#2a0a12;box-shadow:inset 0 0 0 1px var(--gilt)}

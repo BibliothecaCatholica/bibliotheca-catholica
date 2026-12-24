@@ -210,7 +210,7 @@ function enhance(ctx){
  Array.prototype.forEach.call(col.querySelectorAll('.reader-pagination a'),function(a){a.setAttribute('aria-label',/Previous/.test(a.textContent)?'Previous section':'Next section');a.setAttribute('rel',/Previous/.test(a.textContent)?'prev':'next')});
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
  var tools=col.querySelector('.reader-tools');if(tools){tools.setAttribute('aria-label','Display settings');banner.querySelector('.rb-aa-menu').appendChild(tools)}else{var aa=banner.querySelector('.rb-aa');aa.parentNode.removeChild(aa)}
- var lb=col.querySelector('#reader-listen');if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
+ var lb=main.querySelector('#reader-listen');  /* the Listen button sits in the page head, which is now the band above the shell, so look in main, not only in the column */if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Highlights
  paintAll();

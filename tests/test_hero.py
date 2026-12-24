@@ -8,6 +8,18 @@ H = json.loads((ROOT / 'data/painted-art.json').read_text())
 
 
 class Hero(unittest.TestCase):
+    def test_confessions_book_painting(self):
+        rec = H['confessions']
+        self.assertIn('LACMA', rec['museum'])
+        self.assertIn('Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg', rec['source'])
+        self.assertLess(rec['files']['champaigne-640']['bytes'], 60_000)
+        for f in rec['files'].values():
+            self.assertEqual(hashlib.sha256((ROOT / f['file']).read_bytes()).hexdigest(), f['sha256'])
+        html = (ROOT / 'work/confessions/index.html').read_text()
+        self.assertIn('class="page-head work-head has-cover has-art"', html)
+        self.assertIn('work-confessions-champaigne-1600.webp 1600w', html)
+        self.assertIn('Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art.', html)
+
     def test_records_and_files(self):
         self.assertIn('public domain', H['home']['license'])
         self.assertEqual(H['home']['date'], '1722')

@@ -347,6 +347,7 @@ PART_D={
     'knox-spiritual-aeneid':{'about':"Internet Archive scan transcription of Ronald A. Knox, A Spiritual Aeneid (London: Longmans, Green and Co., 1918): his religious autobiography from boyhood, through Eton, Balliol and Anglican orders, to his reception into the Catholic Church, in fourteen chapters with an epilogue and a prologue, each headed by lines of Virgil."},
     'maritain-prayer-and-intelligence':{'about':"Internet Archive scan transcription of Jacques and Raïssa Maritain, Prayer and Intelligence, translated by Algar Thorold (London: Sheed & Ward, 1929, third impression): twelve short sections on prayer, theology and the spiritual life, each headed by a verse of Scripture, followed by notes on contemplation."},
     'taylor-shepherd-of-hermas':{'about':"Internet Archive scan transcription of The Shepherd of Hermas in C. Taylor's English translation, with introduction and notes (Early Church Classics, Vol. I; London: S.P.C.K., 1903): the introduction, the five visions and the twelve mandates, with the translator's footnotes, and an index."},
+    'belloc-path-to-rome':{'about':"Internet Archive scan transcription of Hilaire Belloc, The Path to Rome (New York: Longmans, Green and Co., 1902): his account of walking from Lorraine to Rome in 1901, preceded by the author's Praise of This Book. The drawings and maps are not reproduced."},
 }
 def part_d(wid,d):
     """Facts for the title page: total words of the parts (rounded to the thousand) and reading time at 230 words a minute."""

@@ -9064,4 +9064,10 @@ WORKS = {
    ('19-twelfth-mandate', '19', 'Twelfth Mandate', 'TWELFTH MANDATE', 'I. He said to me, Put away from', 'they were held together" (Westcott).]'),
    ('20-index', '20', 'Index', 'INDEX', 'Allegorical interpretation, of Creation, 62 f., 77; of', 'Writing, purpose of, 108'),
   ]),
+ 'belloc-path-to-rome': dict(edition='ia-pathtorome00bell', kind='ch', noun='Part', nouns='Parts',
+  start_after='MISS R. H. BUSK',
+  parts=[
+   ('01-praise-of-this-book', '1', 'Praise of This Book', 'PRAISE OF THIS BOOK', 'To every honest reader that may purchase, hire,', 'of Switzerland upon a fan.'),
+   ('02-the-path-to-rome', '2', 'The Path to Rome', 'THE PATH TO ROME', 'When that first Proverb- Maker who has imposed', 'FINIS'),
+  ]),
 }

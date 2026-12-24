@@ -143222,6 +143222,60 @@
     "front": [],
     "em": []
    }
+  },
+  "belloc-path-to-rome": {
+   "partD": {
+    "about": "Internet Archive scan transcription of Hilaire Belloc, The Path to Rome (New York: Longmans, Green and Co., 1902): his account of walking from Lorraine to Rome in 1901, preceded by the author's Praise of This Book. The drawings and maps are not reproduced.",
+    "words": 98238,
+    "minutes": 427
+   },
+   "edition": "ia-pathtorome00bell",
+   "kind": "ch",
+   "editionLine": "",
+   "noun": "Part",
+   "nouns": "Parts",
+   "sha256": "e123b4d6b0e5a117d35188f633dfab63d5225ecf7fdaa1a0eec9da50ea8511dd",
+   "blocks": 1189,
+   "items": [
+    {
+     "slug": "01-praise-of-this-book",
+     "num": "1",
+     "title": "Praise of This Book",
+     "heading": 19,
+     "start": 20,
+     "end": 46,
+     "section": 0,
+     "words": 1737,
+     "firstWords": "To every honest reader that may purchase, hire, or receive this book,"
+    },
+    {
+     "slug": "02-the-path-to-rome",
+     "num": "2",
+     "title": "The Path to Rome",
+     "heading": 47,
+     "start": 48,
+     "end": 1187,
+     "section": 1,
+     "words": 96501,
+     "firstWords": "When that first Proverb- Maker who has imposed upon all peoples by"
+    }
+   ],
+   "structure": {
+    "sha256": "e123b4d6b0e5a117d35188f633dfab63d5225ecf7fdaa1a0eec9da50ea8511dd",
+    "source": "data/structured/belloc-path-to-rome-ia-pathtorome00bell.json",
+    "roles": [
+     [
+      19,
+      "chapter"
+     ],
+     [
+      47,
+      "chapter"
+     ]
+    ],
+    "front": [],
+    "em": []
+   }
   }
  }
 }

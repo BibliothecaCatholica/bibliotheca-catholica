@@ -279,6 +279,22 @@ def season_plate(sid):
     return ('<figure class="season-plate"><img src="/assets/hero/' + f + '-1141.webp" srcset="/assets/hero/' + f + '-640.webp 640w, /assets/hero/' + f + '-1141.webp 1141w" '
             'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
             '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
+def author_art_all():
+    """data/author-art.json: the authors whose page opens on a painting (every other author keeps the compact band)."""
+    import json
+    d = json.loads(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'author-art.json'), encoding='utf-8').read())
+    return {k: v for k, v in d.items() if not k.startswith('_')}
+def author_art_figure(aid, A=None):
+    """The painting and its credit line for an author page; the same markup in the static page and in app.js (SITE_COPY.authorArt)."""
+    A = A or author_art_all().get(aid)
+    if not A:
+        return ''
+    f, sizes = A['file'], A['sizes']
+    srcset = ', '.join('/assets/hero/' + f + '-' + str(n) + '.webp ' + str(n) + 'w' for n in sizes)
+    mid = 1000 if 1000 in sizes else sizes[-1]
+    return ('<figure class="page-art painted"><img src="/assets/hero/' + f + '-' + str(mid) + '.webp" srcset="' + srcset + '" sizes="(max-width: 900px) 100vw, 54vw" width="' + str(A['width'])
+            + '" height="' + str(A['height']) + '" style="--op:' + A['crop'] + ';--opm:' + A['cropMobile'] + '" fetchpriority="high" decoding="async" alt="' + E(A['alt']) + '"></figure>'
+            '<p class="art-credit painted-credit">' + E(A['credit']) + ' <a href="/credits/#' + A['creditId'] + '">Image credits</a></p>')
 def with_art(key, html_):
     """Puts a section's painting (or a plain band, for PLAIN_BAND keys) into its first .page-head; the same rule as withPageArt() in app.js."""
     if key in PLAIN_BAND:

@@ -147,6 +147,10 @@ PAINTINGS = [
      'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
      'source': 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Virgin_Appearing_to_St_Philip_Neri_-_WGA17415.jpg',
      'note': 'The whole scan, resized; no retouching.'},
+    {'id': 'art-author-jerome', 'used': 'Jerome (author page)', 'href': '/author/jerome/', 'title': 'Saint Jerome',
+     'artist': 'Jusepe de Ribera (1591 to 1652)', 'date': 'about 1638 to 1640', 'museum': 'Cleveland Museum of Art (1961.219), Mr. and Mrs. William H. Marlatt Fund',
+     'license': 'CC0 (Cleveland Museum of Art Open Access).', 'source': 'https://clevelandart.org/art/1961.219',
+     'note': 'Cropped to the saint and his book from the museum\u2019s print file and resized; no retouching.'},
 ]
 PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'license')
 

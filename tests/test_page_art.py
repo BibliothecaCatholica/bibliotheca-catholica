@@ -37,6 +37,19 @@ class PageArt(unittest.TestCase):
             self.assertIn('id="art-' + key + '"', credits)
         self.assertNotIn('sp-hero', (ROOT / 'prayers-of-the-saints/index.html').read_text())
 
+    def test_authors_with_an_approved_painting_open_on_the_split_band(self):
+        import json
+        A = {k: v for k, v in json.loads((ROOT / 'data/author-art.json').read_text()).items() if not k.startswith('_')}
+        self.assertEqual(sorted(A), ['augustine-of-hippo', 'jerome'])
+        credits = (ROOT / 'credits/index.html').read_text()
+        for aid, v in A.items():
+            html = (ROOT / 'author' / aid / 'index.html').read_text()
+            self.assertIn('<div class="page-head has-art"><figure class="page-art painted">', html, aid)
+            self.assertIn(v['credit'], html, aid)
+            self.assertIn('id="' + v['creditId'] + '"', credits)
+            self.assertIn(json.dumps(v['alt'], ensure_ascii=False)[1:-1], (ROOT / 'data/site-copy.js').read_text())
+        self.assertNotIn('page-art painted', (ROOT / 'author/ambrose-of-milan/index.html').read_text())
+
     def test_section_heads_span_full_content_width_like_the_home_hero(self):
         css = (ROOT / 'styles.css').read_text()
         # One site, direction B: the band is full width on flat oxblood, and paintings are never tinted, masked or filtered

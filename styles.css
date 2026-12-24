@@ -2851,3 +2851,18 @@ main .page-art.painted img[src*=museum-editions-ricci]{--op:58% 50%;--opm:56% 50
 main .page-art.painted img[src*=prayer-cards-ricci]{--op:50% 20%;--opm:50% 20%}
 main .page-art.painted img[src*=saints-calendar-piazzetta]{--op:50% 4%;--opm:50% 8%}
 main .page-art.painted img[src*=prayers-of-the-saints-piazzetta]{--op:50% 20%;--opm:50% 20%}
+/* author pages with a painting (data/author-art.json): the split band; a second back link sits on its own line in the panel */
+main .page-head.au-art .backlinks{position:absolute!important;z-index:3;top:calc(var(--hdr) + 18px)!important;left:var(--pad)!important;margin:0!important;transform:none!important;display:flex;gap:6px 20px;flex-wrap:wrap;margin:0;padding:0;max-width:min(560px,calc(46vw - var(--pad) - 24px))}
+main .page-head.au-art .backlinks .backlink{position:static;display:inline;margin:0;padding:0;min-height:0;line-height:1.3;color:var(--on-ox);font:500 15px/1.3 var(--serif);text-shadow:var(--shade);border-bottom:1px solid rgba(244,213,138,.5)}
+@media(max-width:900px){
+  main .page-head.au-art .backlinks{position:static!important;top:auto!important;left:auto!important;order:-2;display:block;max-width:none;margin:0!important;padding:calc(var(--hdr) + 6px) 24px 14px;background:var(--ox)}
+  main .page-head.au-art .backlinks .backlink{display:inline-block;margin:0 18px 0 0;text-shadow:none}
+  main .page-head.au-art .backlinks+.page-art.painted{margin-top:0}
+}
+.au-page>.au-head>.page-head.has-art{margin-bottom:var(--s-5)}
+.au-page .page-head.has-art h1::after{display:none}
+.au-page .page-head.has-art .dates{color:#f0dfc4}
+.au-page .page-head.has-art.au-art :is(.au-feast,.au-feast *,.dates){color:#f0dfc4}
+.au-page .page-head.has-art.au-art :is(.badge,.badge.saint,.badge.doctor){color:#e6d5c6}
+.au-page .page-head.has-art.au-art a:not(.btn){color:var(--illum)}
+.au-page .page-head.has-art.au-art h1{line-height:1.12;margin-bottom:10px}

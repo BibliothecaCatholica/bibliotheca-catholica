@@ -1535,6 +1535,15 @@ def _quote_help(slug):
 import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py); also run at the end of pages(), because build_static reads PAGES without calling pages()
 import editions_guide as _eg
 PAGES[_eg.SLUG]={'title':_eg.TITLE,'desc':_eg.DESC,'html':None}
+def guide_band(slug, html_):
+    """Every guide opens on the shared oxblood band (styles.css, a plain band). A guide listed in data/guide-art.json also shows
+    its small framed image at the right of the title, with the credit under it; the others have no picture (none is invented)."""
+    art=_json.loads((_Path(__file__).resolve().parents[1]/'data/guide-art.json').read_text(encoding='utf-8'))['guides'].get(slug)
+    fig=''
+    if art:
+        fig=('<figure class="page-art guide-frame"><img src="/'+art['file']+'" width="'+str(art['width'])+'" height="'+str(art['height'])+'" decoding="async" alt="'+E(art['alt'])+'">'
+             '<figcaption class="art-credit">'+art['credit']+'</figcaption></figure>')
+    return html_.replace('<div class="page-head">','<div class="page-head has-art plain-band">'+fig,1)
 def pages():
     PAGES[_eg.SLUG]['html']=_eg.html()
     PAGES['epub-on-your-device']['html']=epub_html()
@@ -1583,4 +1592,6 @@ def pages():
         h=PAGES[slug]['html'];assert h.endswith('</section></div>'),slug
         PAGES[slug]['html']=h[:-len('</section></div>')]+_quote_help(slug)+'</section></div>'
     import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py)
+    for slug,g in PAGES.items():
+        g['html']=guide_band(slug,g['html'])
     return PAGES

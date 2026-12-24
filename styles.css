@@ -2508,18 +2508,28 @@ main .page-head.has-art a:not(.btn){color:var(--illum)}
   main .page-head.has-art:has(.page-art.wide) .btn{text-shadow:none}
 }
 
-/* ---------- a quiet band: no painting (an engraving as a small arch, or nothing) ---------- */
-main .page-head.has-art:not(:has(.page-art.painted)){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:56px;align-items:center;min-height:0;padding:56px var(--pad) 52px}
-main .page-head.has-art:not(:has(.page-art.painted))>:not(.page-art){grid-column:1;max-width:44rem}
-main .page-head.has-art:not(:has(.page-art.painted)) .page-art{position:static;grid-column:2;grid-row:1/span 6;width:170px;margin:0;transform:none;aspect-ratio:auto;border-radius:0;overflow:visible;box-shadow:none;text-align:center}
-main .page-head.has-art:not(:has(.page-art.painted)) .page-art img{display:block;width:100%;aspect-ratio:3/4.1;height:auto;object-fit:cover;object-position:50% 20%;filter:none;border:2px solid var(--gilt);outline:1px solid var(--hair);outline-offset:6px;border-radius:999px 999px 8px 8px;margin:6px 0}
-main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static;width:auto;max-width:none;margin:16px 0 0;text-align:center;font:italic 13px/1.4 var(--serif)}
+/* ---------- a plain band: the same oxblood band and type, no painting yet (or a small framed image at the right, as on a guide) ---------- */
+main .page-head.plain-band{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:56px;align-items:center;min-height:0;padding:56px var(--pad) 52px}
+main .page-head.plain-band>:not(.page-art){grid-column:1;max-width:46rem}
+main .page-head.plain-band h1{font:500 clamp(40px,4.3vw,60px)/1.04 var(--display);max-width:20em}
+main .page-head.plain-band .page-art{position:static;grid-column:2;grid-row:1/span 6;width:170px;margin:0;transform:none;aspect-ratio:auto;border-radius:0;overflow:visible;box-shadow:none;text-align:center}
+main .page-head.plain-band .page-art img{display:block;width:100%;aspect-ratio:3/4.1;height:auto;object-fit:cover;object-position:50% 20%;filter:none;border:2px solid var(--gilt);outline:1px solid var(--hair);outline-offset:6px;border-radius:999px 999px 8px 8px;margin:6px 0}
+main .page-head.plain-band .art-credit{position:static;width:auto;max-width:none;margin:16px 0 0;text-align:center;font:italic 13px/1.4 var(--serif)}
+/* a breadcrumb above a plain band sits in the same oxblood, so the band has no cream strip over it */
+main:has(.page-head.plain-band) :is(.crumbs,.backlink){display:block;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);box-sizing:border-box;padding:16px var(--pad) 0;background:var(--ox);color:var(--on-ox-soft);font:500 15px/1.4 var(--serif)}
+main:has(.page-head.plain-band) :is(.crumbs,.backlink) a{color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5)}
+main:has(.page-head.plain-band) .crumbs+.page-head.plain-band{padding-top:30px}
+main .page-head.has-art.plain-band .lede{margin:18px 0 0}
+main .page-head.has-art.plain-band>:not(.page-art){margin-left:0;margin-right:0}
+main .page-head.has-art.plain-band .eyebrow{margin:0 0 12px}
+main .page-head.has-art.plain-band h1{margin:0}
 @media(max-width:900px){
-  main .page-head.has-art:not(:has(.page-art.painted)){display:flex;flex-direction:column;padding:34px 24px 30px}
-  main .page-head.has-art:not(:has(.page-art.painted))>:not(.page-art){max-width:none;margin:0}
-  main .page-head.has-art:not(:has(.page-art.painted)) .page-art{order:-1;width:100px;margin:0 0 22px}
-  main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{text-align:left;padding:0}
-  main .page-head.has-art:not(:has(.page-art.painted)) h1{font-size:clamp(36px,10vw,48px)}
+  main .page-head.plain-band{display:flex;flex-direction:column;padding:34px 24px 30px}
+  main .page-head.plain-band>:not(.page-art){max-width:none;margin:0}
+  main .page-head.plain-band .page-art{order:-1;width:100px;margin:0 0 22px}
+  main .page-head.plain-band .art-credit{text-align:left;padding:0}
+  main .page-head.plain-band h1{font-size:clamp(34px,9.6vw,46px)}
+  main:has(.page-head.plain-band) :is(.crumbs,.backlink){padding:14px 24px 0}
 }
 
 /* How we make our editions (guide page, December 22, 2026): one book from old printing to reader, calm and plain */
@@ -2620,12 +2630,14 @@ body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.ha
 body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1{font:500 clamp(40px,4.3vw,60px)/1.04 var(--display);letter-spacing:0;margin:0}
 body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1::after{display:none}
 body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) .lede{font:italic 500 clamp(20px,1.7vw,24px)/1.4 var(--display);color:var(--ink2);margin:16px 0 0;max-width:32em}
-html:not([data-theme=dark]) .guide-page .page-head .eyebrow{color:#7a5a14}
+html:not([data-theme=dark]) .guide-page .page-head:not(.has-art) .eyebrow{color:#7a5a14}
 @media(max-width:900px){body:not(.in-reader) main:not(:has(.ch-layout,.reader-shell)) .page-head:not(.has-art):not(.work-head) h1{font-size:clamp(34px,9.6vw,46px)}}
 main .page-art.painted img[src*=doctors-vouet]{--op:42% 50%;--opm:40% 50%}
 main .page-art.painted img[src*=saints-baglione]{--op:50% 0%;--opm:50% 0%}
 main .page-art.painted img[src*=reading-caravaggio]{--op:50% 34%;--opm:50% 30%}
 main .page-art.painted img[src*=councils-borgianni]{--op:50% 50%;--opm:48% 40%}
+main .page-art.painted img[src*=magisterium-saraceni]{--op:50% 4%;--opm:50% 16%}
+main .page-art.painted img[src*=summa-rubens]{--op:50% 14%;--opm:50% 12%}
 
 /* a breadcrumb that precedes any painted band sits inside the band, top left, as on book pages */
 main:has(.page-art.painted){position:relative}
@@ -2711,3 +2723,51 @@ main:has(.v2-hero:not(.light)){padding-top:0}
   main:has(.page-art.painted) .rites-page .rites-crumbs-d [aria-current]{color:var(--ink2)}
 }
 @media(max-width:900px){main:has(.page-art.painted) .rites-page .rites-crumbs-d{display:none}}
+
+/* One gold action per page, on cream pages too (one site, direction B): the page's single primary action is gold, every other button is outlined */
+.btn.gold,.saint-search .btn,.topbar .search-submit{background:var(--illum);color:#2a0a12;border:1px solid var(--gilt);border-radius:4px;font:600 14px/1 var(--sans);box-shadow:none;text-shadow:none}
+.btn.gold:hover,.saint-search .btn:hover,.topbar .search-submit:hover{background:#f8e3a8;color:#2a0a12}
+.topbar .search-submit{padding:0 14px;font-style:normal;top:5px;bottom:auto;height:34px;min-height:0}
+.study-partner-link.btn:not(.ghost){background:transparent;color:var(--rubric);border-color:var(--rubric)}
+.study-partner-link.btn:not(.ghost):hover{background:color-mix(in srgb,var(--rubric) 10%,transparent);color:var(--rubric)}
+
+/* a link inside a guide's list or table is underlined too, so it is told apart from the text by more than colour */
+.guide-page :is(li,td) a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
+
+/* ---------- footer polish: one typeface, one left edge, a quiet notes row, a readable credit ---------- */
+body:not(.in-reader) .footer .footer-lower{max-width:1152px;margin:var(--s-6) auto 0;padding:var(--s-5) 0 var(--s-6);display:block;font-family:var(--serif)}
+body:not(.in-reader) .footer .footer-notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:var(--s-3) var(--s-7);align-items:start;margin:0 0 var(--s-5)}
+body:not(.in-reader) .footer :is(.footer-guides,.footer-guides a,.non-affiliation,.footer-credit-line,.footer-credit-line a,.social-links,.social-links a){font:400 15px/1.6 var(--serif);font-style:normal}
+body:not(.in-reader) .footer .footer-guides{margin:0;max-width:none;color:var(--on-ox-soft)}
+body:not(.in-reader) .footer .footer-guides a{background:none;border:0;box-shadow:none;display:block;color:var(--on-ox);min-height:28px;padding:2px 0}
+body:not(.in-reader) .footer .footer-guides-label{display:block;font:600 15px/1.3 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.1em;color:var(--on-ox);margin:0 0 8px}
+body:not(.in-reader) .footer .non-affiliation{margin:0;max-width:60ch;color:var(--on-ox-soft);opacity:1}
+body:not(.in-reader) .footer .footer-credit-line{max-width:none;margin:0 0 6px;text-align:left;color:var(--on-ox-soft);opacity:1}
+body:not(.in-reader) .footer .footer-credit-line a{display:inline;min-height:0;line-height:inherit;color:var(--on-ox);text-decoration:underline;text-decoration-color:rgba(244,213,138,.5);text-underline-offset:3px;background:none}
+body:not(.in-reader) .footer .social-links{margin:14px 0 0;max-width:34ch;color:var(--on-ox-soft);font-style:normal}
+body:not(.in-reader) .footer .social-links a{text-decoration:underline;text-decoration-color:rgba(244,213,138,.5);text-underline-offset:3px}
+body:not(.in-reader) .footer .footer-description{font:400 17px/1.55 var(--serif);max-width:32ch;margin:10px 0 18px}
+body:not(.in-reader) .footer .footer-newsletter .nl-line{font:400 16px/1.5 var(--serif);max-width:32ch;margin:0 0 12px}
+body:not(.in-reader) .footer .footer-newsletter .nl-btn{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid rgba(244,213,138,.6);border-radius:4px;font:600 15px/1 var(--serif);text-decoration:none}
+@media(max-width:1250px){body:not(.in-reader) .footer .footer-lower{margin-inline:48px}}
+@media(max-width:720px){body:not(.in-reader) .footer .footer-notes{grid-template-columns:1fr;gap:var(--s-4)}body:not(.in-reader) .footer .footer-lower{margin-inline:20px}}
+
+/* ---------- Resources: one typeface and one rhythm top to bottom ---------- */
+.friends .btn{font:600 16px/1 var(--serif);background:var(--v2-gold,#f4d58a);color:#2a0a12;border:1px solid var(--gilt,#c9a24a);border-radius:4px;min-height:46px;padding:0 22px;display:inline-flex;align-items:center;text-decoration:none}
+.library-affiliate{margin:var(--s-7,48px) 0 var(--s-5,28px);padding:24px 0 0;border-top:1px solid var(--hair,rgba(138,98,40,.35))}
+.library-affiliate h2{font:500 clamp(26px,2.6vw,32px)/1.2 var(--display);margin:0 0 10px}
+.library-affiliate p{font:400 18px/1.6 var(--serif);max-width:44rem;margin:0 0 10px}
+.references-saints-credit,.saints-credit{font:400 15px/1.6 var(--serif);font-style:normal;color:var(--ink2)}
+
+/* ---------- author pages: the opening (portrait, name, dates) is the same oxblood band; the text below stays on cream; the back links above sit in the same oxblood ---------- */
+.au-page>.au-head{padding-top:0}
+.au-page>.au-head>.detail-head{width:100vw;max-width:none;box-sizing:border-box;margin:0 0 var(--s-5) calc(50% - 50vw);padding:30px var(--pad) 38px;background:var(--ox);color:var(--on-ox);border-bottom:1px solid var(--hair)}
+.au-page>.au-head>.detail-head h1{font:500 clamp(36px,4vw,56px)/1.05 var(--display);color:#fbf2df;margin:0 0 6px}
+.au-page>.au-head>.detail-head h1::after{display:none}
+.au-page>.au-head>.detail-head .eyebrow{display:block;color:var(--illum);font:600 13px/1.3 var(--serif);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}
+.au-page>.au-head>.detail-head :is(.dates,.au-feast,.au-feast *){color:#f0dfc4}
+.au-page>.au-head>.detail-head :is(.badge,.badges *,.badges span){color:#e6d5c6}
+.au-page>.au-head>.detail-head a:not(.btn){color:var(--illum)}
+main:has(.au-page) .backlinks{display:block;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);box-sizing:border-box;padding:16px var(--pad) 0;background:var(--ox);font:500 15px/1.4 var(--serif)}
+main:has(.au-page) .backlinks .backlink{display:inline;margin:0 18px 0 0;padding:0;color:var(--on-ox);text-decoration:none;border-bottom:1px solid rgba(244,213,138,.5);min-height:0}
+main:has(.au-page){padding-top:0}

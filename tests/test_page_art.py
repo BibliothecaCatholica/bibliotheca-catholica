@@ -32,14 +32,14 @@ class PageArt(unittest.TestCase):
     def test_visible_section_credit_is_one_short_line_to_credits(self):
         # Full Doré lines stay on /credits/; the heading keeps only "Image credits".
         credits = (ROOT / 'credits/index.html').read_text()
-        self.assertIn('id="art-magisterium"', credits)
-        self.assertIn('Göttliche Komödie', credits)
-        for rel, key in (('magisterium/index.html', 'magisterium'),):
+        for rel, key, who in (('magisterium/index.html', 'magisterium', 'Carlo Saraceni'), ('summa/index.html', 'summa', 'Circle of Peter Paul Rubens')):
             html = (ROOT / rel).read_text()
-            caps = re.findall(r'<figcaption class="art-credit">(.*?)</figcaption>', html)
+            self.assertIn('id="art-' + key + '"', credits)
+            caps = re.findall(r'<p class="art-credit painted-credit">(.*?)</p>', html)
             self.assertEqual(len(caps), 1, rel)
-            self.assertEqual(caps[0], '<a href="/credits/#art-' + key + '">Image credits</a>', rel)
-            self.assertNotIn('Göttliche Komödie', caps[0])
+            self.assertIn(who, caps[0], rel)
+            self.assertIn('<a href="/credits/#art-' + key + '">Image credits</a>', caps[0], rel)
+            self.assertNotIn('dore-paradiso', html[html.index('<main'):html.index('</main>')], rel)
 
     def test_reading_room_painting_carries_museum_credit(self):
         html = (ROOT / 'library/index.html').read_text()
@@ -73,3 +73,19 @@ class PageArt(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PlainBands(unittest.TestCase):
+    def test_pages_without_a_painting_use_the_plain_oxblood_band(self):
+        for rel in ('timeline/index.html', 'guides/aquinas-five-ways/index.html'):
+            html = (ROOT / rel).read_text()
+            main = html[html.index('<main'):html.index('</main>')]
+            self.assertIn('<div class="page-head has-art plain-band">', main, rel)
+            self.assertNotIn('<figure class="page-art', main, rel)
+            self.assertNotIn('dore-paradiso', main, rel)
+
+    def test_guide_image_comes_from_data_when_listed(self):
+        import sys
+        sys.path.insert(0, str(ROOT / 'tools'))
+        import guide_pages
+        self.assertEqual(guide_pages.guide_band('nope', '<div class="page-head">x</div>'), '<div class="page-head has-art plain-band">x</div>')

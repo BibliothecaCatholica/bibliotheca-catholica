@@ -78,6 +78,16 @@ PAINTINGS = [
      'license': 'Public domain, via Wikimedia Commons. The Commons file page names the museum\u2019s online database, entry 171584, as its source.',
      'source': 'https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg',
      'note': 'Resized from the 3135 by 4000 pixel file; no retouching and no colour change.'},
+    {'id': 'art-magisterium', 'used': 'Church Documents', 'href': '/magisterium/', 'title': 'Saint Gregory the Great',
+     'artist': 'Carlo Saraceni', 'date': 'date not confirmed', 'museum': 'Holding museum not confirmed (the Commons file comes from the Web Gallery of Art)',
+     'license': 'Public domain, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg',
+     'note': 'The whole painting at the Commons file size (770 by 1080 pixels), shown at about that size; no retouching and no colour change.'},
+    {'id': 'art-summa', 'used': 'Summa Theologiae', 'href': '/summa/', 'title': 'A monk praying, presumably Saint Thomas Aquinas',
+     'artist': 'Circle of Peter Paul Rubens', 'date': 'date not confirmed', 'museum': 'Holding museum not confirmed',
+     'license': 'Public domain, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg',
+     'note': 'Resized from the 3219 by 4000 pixel file; no retouching and no colour change.'},
     {'id': 'art-doctors', 'used': 'Doctors of the Church', 'href': '/doctors/', 'title': 'Saint Jerome and the Angel',
      'artist': 'Simon Vouet (1590 to 1649)', 'date': 'about 1622 to 1625',
      'museum': 'National Gallery of Art, Washington (accession 1961.9.52), Samuel H. Kress Collection',
@@ -255,8 +265,8 @@ def hosted_authors(lib):
 
 
 ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), ('councils', 'Councils'), ('saints', 'Saints'),
-              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'), ('rites', 'Rites & Liturgy'),
-              ('timeline', 'Timeline'), ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
+              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'),
+              ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
 
 
 def page_html(lib, hub, hero_credit):
@@ -281,7 +291,6 @@ def page_html(lib, hub, hero_credit):
             + '<h2 id="paintings">Paintings</h2><p>The paintings shown at the top of a page, with where each is kept and its license.</p><ul class="credit-list">'
             + ''.join(painting_item(p) for p in PAINTINGS) + '</ul>'
             + '<h2 id="images">Other images</h2><ul class="credit-list">'
-            + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS if k not in site_copy.PAINTED_ART)
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'

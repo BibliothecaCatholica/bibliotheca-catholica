@@ -140,14 +140,14 @@ _PDP = 'https://commons.wikimedia.org/wiki/File:'
 PAGE_ART = {
  'library': ('reading-room-preti', 'Saint John the Baptist Preaching', 'https://www.metmuseum.org/art/collection/search/438824', 1596, 2256,
              'Painting: Saint John the Baptist, bare-shouldered, one arm raised, a cross-topped staff against his chest, a banner and an evening sky behind him.'),
- 'magisterium': ('dore-paradiso-18', 'Paradiso, Canto XVIII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200062%29.jpg', 1254, 1545,
-             'Engraving: Dante and Beatrice stand on a cloud inside spiralling bands of winged spirits.'),
+ 'magisterium': ('magisterium-saraceni', 'Saint Gregory the Great', 'https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg', 770, 1080,
+             'Painting: Saint Gregory the Great, a bald old pope in a red cape, writes with a quill at his desk beside the papal tiara while a white dove hovers above his shoulder.'),
  'councils': ('councils-borgianni', 'Christ among the Doctors', 'https://www.rijksmuseum.nl/en/collection/SK-C-1709', 1000, 743,
              'Painting: the boy Christ in a red tunic and green mantle speaks to a ring of turbaned teachers, one of whom leans over an open book.'),
  'saints': ('saints-baglione', 'The Ecstasy of Saint Francis', 'https://www.artic.edu/artworks/160030', 1000, 1057,
              'Painting: Saint Francis in a brown habit swoons back in the arms of two angels, one hand resting on a skull.'),
- 'summa': ('dore-paradiso-12', 'Paradiso, Canto XII', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148199891%29.jpg', 1235, 1544,
-             'Engraving: Dante and Beatrice stand on a cloud between two rings of shining spirits.'),
+ 'summa': ('summa-rubens', 'A monk praying, presumably Saint Thomas Aquinas', 'https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg', 1400, 1740,
+             'Painting: a Dominican friar in a black cloak and white habit kneels with his hands pressed together before a small crucifix, a closed book on the table beside him.'),
  # Extended to five more sections (November 21, 2026), no plate repeated
  'prayers': ('prayers-ricci', 'Christ on the Mount of Olives', 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg', 2012, 1523,
              'Painting: Christ kneels in prayer in the Garden of Gethsemane, his hand raised, while an angel in flight holds out the chalice, under a night sky with a moon.'),
@@ -162,15 +162,14 @@ PAGE_ART = {
              'Painting: a priest raises the chalice at an altar beneath a tall wooden cross on a Brazilian shore, with Portuguese soldiers and monks kneeling and the native people of the coast looking on among the trees.'),
  'rites-compare': ('rites-carreno', 'The Foundation of the Trinitarian Order', 'https://commons.wikimedia.org/wiki/File:La_Fondation_de_l%27ordre_des_Trinitaires_-_Juan_Carre%C3%B1o_de_Miranda_;_Francisco_Rizi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1964_36.jpg', 1000, 697,
              'Painting: a priest in a gold vestment lifts the Host at an altar with the Virgin above it, while servers and a deacon kneel and look up at it.'),
- 'timeline': ('dore-paradiso-19', 'Paradiso, Canto XIX', _PDP + 'Gottliche_Komodie._T._3%2C_Das_Paradies_1871_%28148200104%29.jpg', 822, 1022,
-             'Engraving: Dante and Beatrice watch a great flight of shining spirits gathering in the sky.'),
  'resources': ('resources-ricci', 'The Adoration of the Magi', 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg', 1141, 1200,
              'Painting: the three kings kneel before the Child in Mary\u2019s arms, a ray of light falling from angels above a ruined arch.'),
  'reading': ('reading-caravaggio', 'The Inspiration of Saint Matthew', 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg', 1000, 1095,
              'Painting: Saint Matthew in an orange cloak, a halo above him, looks up from his open book as an angel swoops down out of the dark to guide his hand.'),
 }
-PAINTED_ART={'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
-PAINTED_SIZES={'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
+PLAIN_BAND=('timeline',)  # sections whose band is plain oxblood with no picture until a painting is chosen (styles.css, a plain band)
+PAINTED_ART={'magisterium', 'summa', 'library', 'prayers', 'resources', 'season-christmas', 'work-confessions', 'doctors', 'saints', 'reading', 'councils', 'rites', 'rites-compare'}
+PAINTED_SIZES={'magisterium': (640, 770), 'resources': (640, 1000, 1141), 'work-confessions': (640, 1000, 1600)}  # file widths when they differ from the default
 PAINTED_TALL=set()  # a tall painting shown near its real size beside the heading, its dark ground fading into the page (styles.css, .page-art.tall); ships 640 and 757 px files only
 PAINTED_WIDE={'prayers', 'rites', 'rites-compare'}  # painted bands whose picture spans the whole width, with the title over its dark middle (styles.css, .page-art.wide), and which also ship a 2000 px file  # keys whose art is a painting (Met Open Access, CC0), shown as a full-width band (styles.css, .page-art.painted)
 PAINTED_CREDIT={'library':'<cite>Saint John the Baptist Preaching</cite>, Mattia Preti, about 1650. The Metropolitan Museum of Art (2005.477), '
@@ -186,6 +185,10 @@ PAINTED_CREDIT['rites-compare']=('<cite>The Foundation of the Trinitarian Order<
 PAINTED_CREDIT['prayers']=('<cite>Christ on the Mount of Olives</cite>, Sebastiano Ricci, about 1730. Kunsthistorisches Museum, Vienna (inv. 9134). Public domain. '
  'Photograph: Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.')
 PAINTED_CREDIT.update({
+ 'magisterium': '<cite>Saint Gregory the Great</cite>, Carlo Saraceni. Public domain, from the Web Gallery of Art file, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
+ 'summa': '<cite>A monk praying, presumably Saint Thomas Aquinas</cite>, circle of Peter Paul Rubens. Public domain, via '
+  '<a href="https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'resources': '<cite>The Adoration of the Magi</cite>, Sebastiano Ricci, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. '
   'Photograph via <a href="https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.',
  'doctors': '<cite>Saint Jerome and the Angel</cite>, Simon Vouet, about 1622 to 1625. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.52). '
@@ -197,7 +200,9 @@ PAINTED_CREDIT.update({
  'councils': '<cite>Christ among the Doctors</cite>, Orazio Borgianni, about 1609. Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation. '
   'Public Domain Mark 1.0, via <a href="https://www.rijksmuseum.nl/en/collection/SK-C-1709" target="_blank" rel="noopener">the Rijksmuseum</a>.',
 })
-PAINTED_SHORT={'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
+PAINTED_SHORT={'magisterium':'Carlo Saraceni, Saint Gregory the Great. Public domain, via Wikimedia Commons.',
+ 'summa':'Circle of Peter Paul Rubens, A monk praying, presumably Saint Thomas Aquinas. Public domain, via Wikimedia Commons.',
+ 'resources':'Sebastiano Ricci, The Adoration of the Magi, about 1726. The Courtauld, London (P.1978.PG.342). Public domain. Photograph via Wikimedia Commons.',
  'rites':'The First Mass in Brazil: Victor Meirelles painted it in Paris, 1859 to 1861, from Pero Vaz de Caminha\u2019s letter to the king of Portugal. Museu Nacional de Belas Artes, Rio de Janeiro. Public domain.',
  'rites-compare':'Juan Carre\u00f1o de Miranda and Francisco Rizi, The Foundation of the Trinitarian Order, signed and dated 1666. Mus\u00e9e du Louvre (RF 1964 36). Public domain.',
 'doctors':'Simon Vouet, Saint Jerome and the Angel, about 1622 to 1625. National Gallery of Art, Washington (1961.9.52). CC0.',
@@ -244,7 +249,9 @@ def season_plate(sid):
             'sizes="(max-width: 1200px) 100vw, 1160px" width="' + str(w) + '" height="' + str(h) + '" loading="lazy" decoding="async" alt="' + E(alt) + '">'
             '<figcaption><b>' + E(cap) + '</b> ' + E(credit) + ' <a href="/credits/#art-' + sid + '-epiphany">Image credits</a></figcaption></figure>')
 def with_art(key, html_):
-    """Puts a section's engraving into its first .page-head; the same rule as withPageArt() in app.js."""
+    """Puts a section's painting (or a plain band, for PLAIN_BAND keys) into its first .page-head; the same rule as withPageArt() in app.js."""
+    if key in PLAIN_BAND:
+        return html_.replace('<div class="page-head">', '<div class="page-head has-art plain-band">', 1)
     if key not in PAGE_ART or '<div class="page-head">' not in html_:
         return html_
     return html_.replace('<div class="page-head">', '<div class="page-head has-art">' + art_figure(key), 1)

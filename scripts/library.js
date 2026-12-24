@@ -39,7 +39,6 @@ var SHELF_OF={'Fiction':'Literature','Essays':'Literature','Monastic life':'Spir
 function shelfOf(w){return SHELF_OF[w.category]||w.category}
 // Unfiltered, each shelf shows four works and a link that opens that subject; any filter shows every match.
 function shelves(works,brief){var cats=[];works.forEach(function(w){if(cats.indexOf(shelfOf(w))<0)cats.push(shelfOf(w))});return cats.map(function(c){var L=works.filter(function(w){return shelfOf(w)===c}),more=brief&&L.length>4;return '<section class="shelf"><h2>'+esc(c)+' <span class="shelf-n">'+L.length+'</span></h2>'+cards(more?L.slice(0,4):L)+(more?'<p class="see-all"><a href="#/library/'+encodeURIComponent(c)+'">See all '+L.length+' in '+esc(c)+'</a></p>':'')+'</section>'}).join('')}
-var IM=window.ISIDORE_MATCHES||{matches:{}};
 
 var RO=window.READING_OPTIONS||{options:{}};
 function formats(w){var list=[];if(w.editions.some(function(e){return e.text}))list.push('Online');if(w.editions.some(function(e){return e.access==='full-text'}))list.push('Source');if((w.readingLinks||[]).length)list.push('Sample');(RO.options[w.id]||[]).forEach(function(o){if(!list.includes(o.format))list.push(o.format)});(IM.matches[w.id]||[]).forEach(function(b){b.f.forEach(function(f){if(!list.includes(f))list.push(f)})});return list}
@@ -114,13 +113,6 @@ function listenDock(w){var recs=audioFor(w.id);if(!recs.length){closeDock();retu
 if(window.addEventListener)window.addEventListener('hashchange',function(){if(DOCK.work&&location.hash.indexOf('#/read/'+DOCK.work+'/')!==0)closeDock();if(location.hash.indexOf('#/read/')!==0){gaReset('open_text');gaReset('reader_section')}});
 function listen(list,compact){if(!list||!list.length)return '';
  return '<p class="listen'+(compact?' compact':'')+'"><span class="listen-lbl">Listen free on LibriVox:</span> '+list.map(function(r){return '<a class="listen-btn" target="_blank" rel="noopener" href="'+esc(r.url)+'" title="'+esc(r.title)+(r.time?' · '+esc(r.time):'')+'">'+esc(list.length>1||compact?r.title:'Listen')+(r.lang&&r.lang!=='English'?' ('+esc(r.lang)+')':'')+'</a>'}).join(' · ')+'</p>'}
-var EFB=(window.EDITORIAL_FLAGS||{books:{}}).books;function unflagged(b){return !EFB[String(b.id)]}
-// Design part 2 review fix: one text link to the Isidore Index record (several records: one link to the Index search
-// for this title). The record page carries the rights badge and gates every file link (rights rule 10).
-function otherFormats(w){var L=(IM.matches[w.id]||[]).filter(unflagged);if(!L||!L.length)return '';
- return L.length===1?'<a href="#/isidore/book/'+Number(L[0].id)+'">Isidore Index record</a>':'<a href="#/isidore/q='+encodeURIComponent(w.title)+'">'+L.length+' records in the Isidore Index</a>'}
-function readHere(bookId){var hit=null;if(EFB[String(bookId)])return '';Object.keys(IM.matches).some(function(wid){if(IM.matches[wid].some(function(b){return b.id===bookId})){var w=C.works.find(function(x){return x.id===wid});var e=w&&w.editions.find(function(x){return x.text});if(e){hit={w:w,e:e};return true}}return false});
- if(!hit)return '';return '<div class="callout read-here"><span><b>'+esc(hit.w.title)+'</b> is in our reading room, free to read in your browser.</span><a class="btn" href="#/read/'+hit.w.id+'/'+hit.e.id+'">Read online here</a><a href="/work/'+hit.w.id+'/">Edition details</a><span class="small muted">The reading edition may be a different translation from this file.</span></div>'}
 function authorWorks(id){var works=C.works.filter(function(w){return w.authorId===id});return works.length?'<h2>Selected works &amp; reading editions</h2>'+cards(works):''}
 // The same words as library_counts() in tools/build_static.py; hosted = editions with a text, not retired (tools/hosted_counts.py)
 function libraryCounts(){var h=0;C.works.forEach(function(w){w.editions.forEach(function(e){if(e.text&&!e.retired)h++})});return C.works.length+' works in the catalog, with '+h+' editions to read on this site.'}
@@ -229,8 +221,6 @@ function work(render,id){var w=C.works.find(function(x){return x.id===id});if(!w
  var byPart=ep&&ep.part?w.editions.filter(function(x){return x.text&&!x.retired&&(window.EPUBS[x.id]||{}).part}).map(function(x){var b=window.EPUBS[x.id];return esc(b.part)+': <a download href="'+esc(b.url||'/'+b.path)+'">EPUB</a>'+(b.pdf?' · <a download href="'+esc(b.pdf.url)+'">PDF</a>':'')+' · <a download href="'+esc(x.text)+'">Plain text</a>'}):null;
  // Where we host the EPUB ourselves, no outside copies are offered (owner, December 18, 2026: host rather than send readers away).
  if(!ep)opts.forEach(function(o){dl.push('<a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+(o.access==='source-page'?'EPUB at ':'EPUB · ')+esc(o.provider)+'</a>')});
- var iso=otherFormats(w);
- if(iso&&!ep)(dl.length?elsewhere:dl).push(iso);
  var dlRow=dl.length?'<p>'+(byPart?byPart.join('<br>')+'<br>':dl.join(' · ')+(ep||opts.length?' · ':''))+(ep||opts.length?'<a href="/guides/epub-on-your-device/">EPUB help</a>':'')+'</p>'+(elsewhere.length?'<p class="small muted">Other copies: '+elsewhere.join(' · ')+'</p>':''):'';
  var buy=printEditions(w).replace('<h2>Buy in print</h2>','');
  var q=encodeURIComponent(w.title+' '+(w.author||''));
@@ -420,5 +410,5 @@ function read(render,id,editionId,part,anchor){
   }
  }).catch(function(){if(location.hash===requestedHash)render('<h1>The reading edition could not load</h1><p>Please try again, or '+link(e.source,'read at the source')+'.</p><a href="/work/'+w.id+'/">Edition details</a>','library')});
 }
-window.BCLibrary={recentlyAdded:recentlyAdded,isNew:isNew,listenDock:listenDock,closeDock:closeDock,textUrl:textUrl,fetchReadingText:fetchReadingText,listen:listen,audioFor:audioFor,listenEdition:function(id){return listen(LV.edition[id])},sampleLinks:sampleLinks,libraryLinks:libraryLinks,formatLinks:formatLinks,readHere:readHere,library:library,work:work,read:read,related:related,authorWorks:authorWorks,entries:C.works.map(function(w){return {type:'Selected work',t:w.title,s:w.author+' · '+w.category+' · '+w.tradition,h:'#/work/'+w.id,x:w.title+' '+w.author+' '+w.category+' '+(w.description||''),w:4}}).concat([{type:'Author',t:'C. S. Lewis',s:'Anglican · related Christian writer',h:'#/related',x:'C. S. Lewis cs lewis clive staples anglican apologetics',w:4}])};
+window.BCLibrary={recentlyAdded:recentlyAdded,isNew:isNew,listenDock:listenDock,closeDock:closeDock,textUrl:textUrl,fetchReadingText:fetchReadingText,listen:listen,audioFor:audioFor,listenEdition:function(id){return listen(LV.edition[id])},sampleLinks:sampleLinks,libraryLinks:libraryLinks,formatLinks:formatLinks,library:library,work:work,read:read,related:related,authorWorks:authorWorks,entries:C.works.map(function(w){return {type:'Selected work',t:w.title,s:w.author+' · '+w.category+' · '+w.tradition,h:'#/work/'+w.id,x:w.title+' '+w.author+' '+w.category+' '+(w.description||''),w:4}}).concat([{type:'Author',t:'C. S. Lewis',s:'Anglican · related Christian writer',h:'#/related',x:'C. S. Lewis cs lewis clive staples anglican apologetics',w:4}])};
 })();

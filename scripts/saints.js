@@ -5,7 +5,7 @@
    never as the General Roman Calendar. See AGENTS.md and docs/SAINTS.md. */
 (function(root){
   'use strict';
-  var VER='8e8066baf6';
+  var VER='784a9c98db';
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var HON={saint:1,st:1,sts:1,saints:1,blessed:1,bl:1,bd:1,pope:1,the:1};
   /* Same normalization as tools/build_saints.py key(): NFKD, strip diacritics, lowercase, drop apostrophes,
@@ -187,7 +187,7 @@
     return '<div class="saint-facts-line">'+(bits.length?'<p class="saint-factline">'+bits.join(' · ')+'</p>':'')+
       (p.patron&&p.patron.length?'<p class="saint-patron"><b>Patronage</b> '+esc(p.patron.join(', '))+'</p>':'')+
       (p.disagree?'<p class="small muted saint-disagree">'+esc(p.disagree)+'</p>':'')+
-      '<p class="small muted">Facts from the calendar credited on the <a href="/references/">Resources</a> page.</p></div>'}
+      '<p class="small muted">Facts from the calendar credited on the <a href="/resources/">Resources</a> page.</p></div>'}
   /* A life in our own words (data/saints-bio.json): shown only once a separate reader has checked each sentence against its sources. */
   var BIO_SRC={ce:'Catholic Encyclopedia (1913)',wd:'Wikidata',cal:'the saints calendar',hosted:'a hosted text in our library',vat:'the Holy See (vatican.va)'};
   function bioBlock(s,ht){var b=s.bio;if(!b)return '';var h=ht||'h2',seen={},hs=(b.hosted||[]).map(function(r){var ed=r.split(':')[1],w=lib().find(function(x){return(x.editions||[]).some(function(e){return e.id===ed})});if(!w||seen[w.id])return '';seen[w.id]=1;return '<a href="#/read/'+w.id+'/'+ed+'"><i>'+esc(w.title)+'</i></a>'+(w.author?', by '+esc(w.author):'')}).filter(Boolean),
@@ -269,7 +269,7 @@
     if(s.catholicsaints&&s.catholicsaints.url)el.push('<a href="'+esc(s.catholicsaints.url)+'" target="_blank" rel="noopener">CatholicSaints.Info</a>');
     h+='<section class="v2-else"><h2>Elsewhere</h2><p>'+el.join(' · ')+'</p></section></div>';
     h+=(A&&A.card)?'<aside class="v2-side"><div class="v2-pcard"><span class="k">Prayer card</span><p>'+esc(A.card.prayer)+'</p><span class="by">'+esc(A.card.by)+'</span></div></aside>':'<aside class="v2-side"></aside>';
-    h+='</div><details class="v2-fold"><summary>Sources and where dates differ</summary>'+(p.disagree?'<p>'+esc(p.disagree)+'</p>':'')+'<p>'+esc(VN_NOTE)+' Dates and patronage come from the saints calendar credited on the <a href="/references/">Resources</a> page; other facts are labelled with their source. <a href="#/saints/about">How the guide is built</a>.</p></details></div>';
+    h+='</div><details class="v2-fold"><summary>Sources and where dates differ</summary>'+(p.disagree?'<p>'+esc(p.disagree)+'</p>':'')+'<p>'+esc(VN_NOTE)+' Dates and patronage come from the saints calendar credited on the <a href="/resources/">Resources</a> page; other facts are labelled with their source. <a href="#/saints/about">How the guide is built</a>.</p></details></div>';
     return h}
   /* Saint panel on a writer's author page (tier 1). Returns HTML or ''. */
   function authorPanel(aid){if(!D)return '';var s=D.byId[aid];if(!s||s.tier!==1)return '';

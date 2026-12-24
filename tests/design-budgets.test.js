@@ -6,7 +6,7 @@ function load(){
  const win={};
  const ctx={window:win,document:{getElementById:()=>null,addEventListener(){},querySelector:()=>null,body:{classList:{add(){},remove(){}}}},location:{hash:''},localStorage:{getItem:()=>null,setItem(){}},console};
  win.document=ctx.document;win.location=ctx.location;
- for(const f of ['data/library.js','data/reading-options.js','data/isidore-matches.js','data/librivox.js','data/print-editions.js','data/text-pages.js','data/editorial-flags.js','scripts/rights.js','scripts/library.js'])
+ for(const f of ['data/library.js','data/reading-options.js','data/librivox.js','data/print-editions.js','data/text-pages.js','data/editorial-flags.js','scripts/rights.js','scripts/library.js'])
   vm.runInNewContext(fs.readFileSync(f,'utf8'),ctx,{filename:f});
  return win;
 }
@@ -69,20 +69,23 @@ test('home page: one search (the header), one filled button, and a short link bu
  assert.equal(filled(main),1);
 });
 // Header redesign (December 9, 2026): Read, Explore, Pray with lists, then Search and Support as plain items; everything else is in the footer.
-test('navigation: Read, Explore, Pray (with lists), Search, Support; lists keyboard and no-JS reachable; the rest is in the footer',()=>{
+test('navigation: Library, People, Pray (with lists), Resources, Search, Support; lists keyboard and no-JS reachable; the rest is in the footer',()=>{
  const html=fs.readFileSync('index.html','utf8'),nav=html.slice(html.indexOf('<nav class="mainnav"'),html.indexOf('</nav>',html.indexOf('<nav class="mainnav"')));
  const labels=[...nav.matchAll(/<a class="nav-gl[^"]*"[^>]*>([^<]+)<\/a>/g)].map(x=>x[1]);
- assert.deepEqual(labels,['Read','Explore','Pray','Search','Support']);assert.ok(!html.includes('nav-more'));
+ assert.deepEqual(labels,['Library','People','Pray','Resources','Search','Support']);assert.ok(!html.includes('nav-more'));
  assert.equal((nav.match(/<ul class="nav-sub" aria-label="[^"]+">/g)||[]).length,3);
- for(const p of ['/isidore/','/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
+ for(const p of ['/study/','/timeline/','/doctors/','/editions/','/saints/','/saints/calendar/'])assert.ok(nav.includes('<li><a href="'+p+'">'),p);
  // The Advent plan is in the list only through December 24, 2026 (dated block, tools/site_copy.py); after that it is reached from Reading Lists.
  const adv='<li data-show-until="2026-12-24"><a href="/reading/advent-2026/">';assert.ok(nav.includes(adv)||!nav.includes('/reading/advent-2026/'),'/reading/advent-2026/');
+ assert.ok(!nav.includes('/isidore/'),'the Isidore Index is not in the menu');
  assert.ok(nav.includes('href="/search/" data-nav="search"')&&nav.includes('href="/support/" data-nav="support" data-support="header"'),'Search and Support items; Support keeps its support_click target');
  const css=fs.readFileSync('styles.css','utf8');
  assert.match(css,/\.nav-g:hover>\.nav-sub,\.nav-g:focus-within>\.nav-sub\{display:block\}/);assert.match(css,/\.nav-g\.nav-shut>\.nav-sub\{display:none\}/);
  const app=fs.readFileSync('app.js','utf8');assert.ok(app.includes("g.classList.add('nav-shut')"),'Escape closes a list');
  const foot=html.slice(html.indexOf('<footer'));
- for(const p of ['/timeline/','/editions/','/isidore/','/scripture/','/doctors/','/rites/','/references/','/media/','/rare/','/substacks/','/projects/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/library/','/reading/','/scripture/','/magisterium/','/saints/','/authors/','/prayers/','/rites/','/editions/','/resources/','/support/','/rights/','/disclosure/','/about/'])assert.ok(foot.includes('href="'+p+'"'),p);
+ for(const p of ['/references/','/media/','/libraries/','/substacks/','/projects/'])assert.ok(!foot.includes('href="'+p+'"')&&!nav.includes('href="'+p+'"'),'retired page not linked: '+p);
+ assert.ok(!foot.includes('/isidore/'),'no footer link to the Isidore Index');
 });
 test('portraits: every self-hosted file matches its manifest checksum and is a public-domain credited portrait',()=>{
  const crypto=require('crypto'),m=JSON.parse(fs.readFileSync('data/portraits.json','utf8')),hub=JSON.parse(fs.readFileSync('data/catholic-hub.json','utf8'));
@@ -95,9 +98,8 @@ test('portraits: every self-hosted file matches its manifest checksum and is a p
 test('author pages: works are rows without format chips, and list links and controls are at least 24 px tall',()=>{
  const app=fs.readFileSync('app.js','utf8'),css=fs.readFileSync('styles.css','utf8');
  const fn=name=>{const i=app.indexOf('function '+name+'(');assert.ok(i>=0,name);return app.slice(i,app.indexOf('\nfunction ',i+1))};
- const works=fn('auWorks'),book=fn('auBook');
- assert.ok(works.includes('auBook')&&!works.includes('brow(')&&!works.includes('au-fmt'),'author works use book rows, no format filter');
- assert.ok(!/fmt fmt-|b-fmts|b-tag/.test(book),'no format or tag chips in author book rows');
+ const works=fn('auWorks');
+ assert.ok(!/isidore/i.test(works)&&!works.includes('brow(')&&!works.includes('au-fmt'),'author works list no Isidore books and no format filter');
  // the CSS guarantee measured in the browser (0 targets under 24 px on emulated iPhone 13 author pages)
  const rule=css.match(/\.au-panel li a,[^{]*\{[^}]*\}/);assert.ok(rule,'tap-target rule');
  for(const sel of ['.au-panel li a','.saint-panel li a','.au-panel button','.au-tabs a','.au-panel .linklist a'])assert.ok(rule[0].includes(sel),sel);

@@ -571,6 +571,10 @@ EDITIONS = {
         'kind': 'translation', 'work': 'vie-de-saint-raymond-de-pennafort', 'original': 'ia-viedesaintraymon0000cons-ne',
         'la_label': 'Gaume et Cie, Paris, 1888',
     },
+    'ia-lebienheureuxray00corm-ne-en': {
+        'kind': 'translation', 'work': 'le-bienheureux-raymond-de-capoue', 'original': 'ia-lebienheureuxray00corm-ne',
+        'la_label': 'Imprimerie Vaticane, Rome, 1899',
+    },
 }
 
 

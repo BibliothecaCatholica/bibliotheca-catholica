@@ -6,24 +6,24 @@
   "date": "1722",
   "location": "San Stae, Venice",
   "license": "public domain (artist died 1754)",
-  "source": "Wikimedia Commons: Giovanni Battista Piazzetta, Martyrdom of Saint James (file name to confirm; delivered as piazzetta-james.jpg)",
+  "source": "Wikimedia Commons",
   "credit": "Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.",
-  "processing": "Shown at the right of the opening on the site's oxblood (#2a0a12), its left, top, and bottom edges feathered into the ground by the page, and running off the right edge. Gentle tone curves lift the midtones and highlights, a touch of vibrance warms the reds and browns, and the darkest tones are drawn slightly toward oxblood; a very light grain prevents banding. No repainting; faces natural.",
+  "processing": "Shown at the right of the opening below the header bar on the site's oxblood (#2a0a12). True colour: the scan is resized only, with no tone curves, vibrance, warm balance, ground tint, or grain. The only retouch is a small green scan-mark ring (about 12 px) near the middle of the picture, filled from its surroundings.",
   "placeholder": false,
   "files": {
    "james-600": {
     "file": "assets/hero/home-james-600.webp",
     "width": 600,
     "height": 741,
-    "bytes": 20642,
-    "sha256": "31d103980cd284b0dadc521bfeca321cc9ba2d5f9c41b0f49e6c707432e4af3f"
+    "bytes": 17742,
+    "sha256": "8d09648d481a5d8e4edc9429cd078111a482f811cb4bf31574bbcd2bd02a2988"
    },
    "james-1000": {
     "file": "assets/hero/home-james-1000.webp",
     "width": 1000,
     "height": 1235,
-    "bytes": 68772,
-    "sha256": "7ca0bfe0667dcd9ec0b224c1bef41167499a08154610ef337fc2382fda58fba3"
+    "bytes": 59086,
+    "sha256": "2759ea9594d45ad5b6215c1dcf27887e3ba15812ecbb5054bc6eb3462caad8ba"
    }
   }
  },
@@ -295,6 +295,39 @@
     "height": 1486,
     "bytes": 273638,
     "sha256": "c2cf3a9a2c18b6d7b6badb819dc1a8e839581c219e4317f9a970dac323b19c9a"
+   }
+  }
+ },
+ "resources": {
+  "title": "The Adoration of the Magi",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1726",
+  "museum": "The Courtauld, London (P.1978.PG.342)",
+  "source": "https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg",
+  "license": "public domain; photograph via Wikimedia Commons",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 1141x1200, full painting, resized only; no cropping, retouching or colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/resources-ricci-640.webp",
+    "width": 640,
+    "height": 673,
+    "bytes": 62220,
+    "sha256": "426140ffe9660d53766a6eaf9f2f47cdbf1c0038327286f7d5c88fbf1bcf324f"
+   },
+   "1000": {
+    "file": "assets/hero/resources-ricci-1000.webp",
+    "width": 1000,
+    "height": 1052,
+    "bytes": 126092,
+    "sha256": "83f02328fcc3171611d3029a6012b099da8cfc5c7faece568c523974c8467340"
+   },
+   "1141": {
+    "file": "assets/hero/resources-ricci-1141.webp",
+    "width": 1141,
+    "height": 1200,
+    "bytes": 156862,
+    "sha256": "51fd56eeadbc74e13ae03c712a76fe35d871ac8d93ecd7145b1289607e22c50f"
    }
   }
  }

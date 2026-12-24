@@ -93,7 +93,7 @@ class TestAnalytics(unittest.TestCase):
                 self.assertNotIn('dataLayer', js)
         app = (ROOT / 'app.js').read_text()
         lib = (ROOT / 'scripts/library.js').read_text()
-        for ev in ('page_view', 'search', 'filter_use', 'theme_toggle'):
+        for ev in ('page_view', 'search', 'theme_toggle'):
             self.assertIn("track('" + ev + "'", app)
         for ev in ('open_text', 'reader_section', 'listen_play', 'listen_complete', 'filter_use'):
             self.assertIn("track('" + ev + "'", lib)

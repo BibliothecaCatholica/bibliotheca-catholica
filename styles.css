@@ -2616,6 +2616,7 @@ main .page-head.has-art:not(:has(.page-art.painted)) .art-credit{position:static
 /* hand-picked crops (desktop --op, phone --opm), one per painting so faces and the key action stay in view */
 .home-hero .hero-orb img.hero-art{--op:50% 8%;--opm:62% 0%}
 main .page-art.painted img[src*=reading-room-preti]{--op:50% 4%;--opm:50% 12%}
+main .page-art.painted.wide img[src*=prayers-ricci]{--op:50% 34%;--opm:62% 45%}
 @media(max-width:900px){
   main .page-head.has-art:has(.page-art.painted) h1{margin-top:26px}
   main .page-head.has-art:has(.page-art.painted) .eyebrow+h1{margin-top:0}

@@ -387,6 +387,22 @@ async function start() {
     ch.sides = sides; ch.nums = nums; ch.maxCur = lastReal + (lastReal % 2); ch.lastNum = nums[lastReal] + (lastReal % 2); ch.more = ch.next !== null && ch.next !== undefined;
     return ch;
   }
+  // endpapers: combed marbling in oxblood and ivory, a pen-line of gilt, and a turn-in of the book's own cloth round the edge
+  function marbled(lc) {
+    const w = 256, h = 384; const [sc, sx] = mk(w, h); const im = sx.createImageData(w, h); const d = im.data; const ph = rnd() * 6, sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+    const fb = (u, v, k) => Math.sin(u * 5.3 + v * 2.1 + k) * .5 + Math.sin(u * 11.7 - v * 7.9 + k * 1.7) * .27 + Math.sin(u * 23.1 + v * 19.3 - k * 2.3) * .13 + Math.sin(u * 41 - v * 37 + k) * .06;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const u = x / w, v = y / h; const wu = u + .16 * fb(u, v, ph), wv = v + .16 * fb(v + 3.1, u, ph + 1); const w2u = wu + .09 * fb(wv, wu, ph + 2), w2v = wv + .09 * fb(wu + 1.3, wv, ph + 3);
+      const t = Math.sin((w2v * 2.2 + w2u * .8) * 46); const t2 = Math.sin((w2u * 1.6 - w2v * .7) * 70 + 2 * fb(w2u, w2v, ph + 4));
+      const m = Math.min(1, Math.max(0, sm(-.35, .45, t) * .8 + .2 * sm(.1, .9, t2))); const n = (rnd() - .5) * 9; const gold = Math.max(0, 1 - Math.abs(t2 - .55) / .05) * .6;
+      let r = 70 + (240 - 70) * m, g = 14 + (228 - 14) * m * m, bl = 24 + (204 - 24) * m * m; r += (200 - r) * gold; g += (158 - g) * gold; bl += (78 - bl) * gold;
+      const o = (y * w + x) * 4; d[o] = r + n; d[o + 1] = g + n; d[o + 2] = bl + n; d[o + 3] = 255;
+    }
+    sx.putImageData(im, 0, 0); const [c, x] = mk(512, 768); x.imageSmoothingEnabled = true; x.drawImage(sc, 0, 0, 512, 768);
+    const col = '#' + new THREE.Color(lc).getHexString(); x.fillStyle = col; const e = 34; x.fillRect(0, 0, 512, e); x.fillRect(0, 768 - e, 512, e); x.fillRect(0, 0, e, 768); x.fillRect(512 - e, 0, e, 768);
+    x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(e - 5, e - 5, 512 - 2 * e + 10, 768 - 2 * e + 10);
+    return tex(c);
+  }
   async function buildReader(i, c = 0) {
     const b = BOOKS[i]; const o = books[i]; const ch = await contentsOf(b, c); const contents = ch.sides; const nums = ch.nums; const N = contents.length / 2;
     const canv = contents.map((c, k) => pageCanvas(c.kind, nums[k], null, c.data, k));
@@ -396,13 +412,13 @@ async function start() {
     const leather = new THREE.MeshStandardMaterial({ color: new THREE.Color(b.lc), map: weaveColor, bumpMap: weave, bumpScale: 1.4, roughness: .8 });
     const [coverTex, coverORM] = coverMaps((await loadImg(b)) || blankCover(b));
     const coverMat = new THREE.MeshPhysicalMaterial({ map: coverTex, roughnessMap: coverORM, metalnessMap: coverORM, metalness: 1, roughness: 1, clearcoat: .25, clearcoatRoughness: .45 });
-    const endHex = '#' + new THREE.Color(b.lc).offsetHSL(0, -.04, .07).getHexString(); const endTex = (() => { const [c, x] = mk(320, 480); x.fillStyle = endHex; x.fillRect(0, 0, 320, 480); for (let k = 0; k < 900; k++) { x.fillStyle = 'rgba(' + (rnd() > .5 ? '40,5,12' : '170,70,80') + ',' + rnd() * .08 + ')'; x.fillRect(rnd() * 320, rnd() * 480, 3 + rnd() * 24, 1 + rnd() * 3); } x.strokeStyle = '#c9a24b'; x.lineWidth = 2; x.strokeRect(18, 18, 284, 444); x.lineWidth = 1; x.strokeRect(26, 26, 268, 428); return tex(c); })();
+    const endTex = marbled(b.lc);
     const endMat = new THREE.MeshStandardMaterial({ map: endTex, roughness: .85 });
     // case: back board (right) and the cover board (hinged)
-    const backBoard = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, endMat, leather, leather, leather]); backBoard.position.set(PW / 2 + .015, -.07, 0); backBoard.receiveShadow = backBoard.castShadow = true; group.add(backBoard);
+    const backBoard = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .03, PH + .05), [leather, leather, endMat, leather, leather, leather]); backBoard.position.set(PW / 2 + .015, -.07, 0); backBoard.receiveShadow = backBoard.castShadow = true; group.add(backBoard);
     const spineStrip = new THREE.Mesh(new THREE.BoxGeometry(.05, .03, PH + .05), leather); spineStrip.position.set(0, -.085, 0); group.add(spineStrip);
     const pivot = new THREE.Group(); group.add(pivot);
-    const board = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .02, PH + .05), [leather, leather, coverMat, endMat, leather, leather]); board.position.set(PW / 2 + .015, -.01, 0); board.castShadow = board.receiveShadow = true; pivot.add(board);
+    const board = new THREE.Mesh(new THREE.BoxGeometry(PW + .05, .03, PH + .05), [leather, leather, coverMat, endMat, leather, leather]); board.position.set(PW / 2 + .015, -.01, 0); board.castShadow = board.receiveShadow = true; pivot.add(board);
     const edgeMat = [new THREE.MeshStandardMaterial({ map: stripV, roughness: .95 }), new THREE.MeshStandardMaterial({ map: stripV, roughness: .95 }), new THREE.MeshStandardMaterial({ color: 0xf2e9d4 }), new THREE.MeshStandardMaterial({ color: 0xcfc3a8 }), new THREE.MeshStandardMaterial({ map: stripH, roughness: .95 }), new THREE.MeshStandardMaterial({ map: stripH, roughness: .95 })];
     const blockR = new THREE.Mesh(new THREE.BoxGeometry(PW, 1, PH), edgeMat); blockR.receiveShadow = true; blockR.castShadow = true; group.add(blockR);
     const blockL = new THREE.Mesh(new THREE.BoxGeometry(PW, 1, PH), edgeMat); blockL.receiveShadow = true; blockL.castShadow = true; group.add(blockL);
@@ -436,10 +452,10 @@ async function start() {
   }
   function poseReader(snap) {
     if (!R) return; const N = R.N; let sum = 0; R.leaves.forEach((L) => { sum += L.theta; }); const f = sum / (Math.PI * N);
-    const tR = .006 + .054 * (1 - f), tL = .006 + .054 * f; const topR = -.06 + tR, topL = -.06 + tL;
-    R.blockL.visible = R.theta > 2.3; R.blockR.scale.y = tR; R.blockR.position.set(PW / 2, -.06 + tR / 2, 0); R.blockL.scale.y = tL; R.blockL.position.set(-PW / 2, -.06 + tL / 2, 0);
+    const tR = .006 + .074 * (1 - f), tL = .074 * f; const topR = -.055 + tR, topL = -.055 + tL;
+    R.blockL.visible = R.theta > 2.3 && tL > .004; R.blockR.scale.y = tR; R.blockR.position.set(PW / 2, -.055 + tR / 2, 0); R.blockL.scale.y = tL; R.blockL.position.set(-PW / 2, -.055 + tL / 2, 0);
     R.leaves.forEach((L) => { poseLeaf(L, topR + .0006 * (N - L.k), topL + .0006 * (L.k + 1)); });
-    const kb = THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1); R.pivot.position.y = THREE.MathUtils.lerp(.03, -.08, kb); R.pivot.rotation.z = R.theta;
+    const kb = THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1); R.pivot.position.y = THREE.MathUtils.lerp(.05, -.08, kb); R.pivot.rotation.z = R.theta;
     // keep the open cover flat on the left: its inside face sits at the base of the left block
     void snap;
   }
@@ -494,22 +510,84 @@ async function start() {
     const a = kk(4.6, dt);
     books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); if (!o.placed) { o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; } const rr = kk(i2r(o), dt); o.x += (t.x - o.x) * a; o.y += (t.y - o.y) * a; o.z += (t.z - o.z) * a; o.ry += (t.ry - o.ry) * rr; o.rz += (t.rz - o.rz) * a; o.holder.position.set(o.x, o.y, o.z); o.holder.rotation.set(0, o.ry, o.rz); });
     // camera
-    if (mode === 'shelf') { const tx = 0, ty = 1.0, tz = cam.dShelf; camState.x += (tx - camState.x) * a; camState.y += (ty - camState.y) * a; camState.z += (tz - camState.z) * a; camState.lx = camState.x; camState.ly = camera.aspect < .8 ? .55 : .98; camState.lz = 0; camState.up = 0; const px = reduce ? 0 : pointer.x * .12; camera.up.set(0, 1, 0); camera.position.set(camState.x + px, camState.y + 0.1, camState.z); camera.lookAt(camState.lx, camState.ly, camState.lz); }
+    if (OP.on) stepOP(dt);
+    else if (mode === 'shelf') { const tx = 0, ty = 1.0, tz = cam.dShelf; camState.x += (tx - camState.x) * a; camState.y += (ty - camState.y) * a; camState.z += (tz - camState.z) * a; camState.lx = camState.x; camState.ly = camera.aspect < .8 ? .55 : .98; camState.lz = 0; camState.up = 0; const px = reduce ? 0 : pointer.x * .12; camera.up.set(0, 1, 0); camera.position.set(camState.x + px, camState.y + 0.1, camState.z); camera.lookAt(camState.lx, camState.ly, camState.lz); }
     else { const portrait = camera.aspect < .8; const d = portrait ? cam.dReadSingle : cam.dRead; const kb0 = R ? THREE.MathUtils.clamp(R.theta / Math.PI, 0, 1) : 1; const cx = portrait ? (R && R.cur % 2 === 0 ? PW / 2 : -PW / 2) : PW / 2 * (1 - kb0); const b = kk(4, dt); camState.x += (cx - camState.x) * b; camState.y += (d - camState.y) * b; camState.z = 0; camera.up.set(0, 0, -1); camera.position.set(camState.x, camState.y, camState.y * .16); camera.lookAt(camState.x, 0, 0); }
     // reader animation
-    if (R) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
+    if (R && !OP.on) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
     // candle flicker and light
     if (candle.visible) candleObj.update({ time, reading: mode === 'reader', aspect: camera.aspect });
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
-    if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .26; hemi.intensity = L0.hemi * .36; scene.environmentIntensity = L0.env * .25; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
+    const rl = OP.on ? OP.rl : mode === 'reader' ? 1 : 0; const lr = THREE.MathUtils.lerp; sun.position.set(lr(-2.2, -1.6, rl), lr(6.4, 4.4, rl), lr(3.0, 2.4, rl));
+    if (!L0.candle) { sun.intensity = L0.sun * lr(1, .26, rl); hemi.intensity = L0.hemi * lr(1, .36, rl); scene.environmentIntensity = L0.env * lr(1, .25, rl); }
   }
   const i2r = (o) => (o.i === sel ? 3.4 : 5);
 
+
+  // ---- opening and closing: one continuous movement of the same book.
+  // The reading book starts exactly where the shelf book stands (face out, spine left), lies down under the rising camera,
+  // then its cover lifts from the right edge and turns on the spine. Everything is a pure function of progress u (0 shelf, 1 open),
+  // so closing is the same movement run backwards.
+  const OP = { on: false, dir: 1, t: 0, dur: 2, f: 0, rl: 0, skip: false };
+  const cl = THREE.MathUtils.clamp, lerp = THREE.MathUtils.lerp; const seg = (u, a, b) => cl((u - a) / (b - a), 0, 1);
+  const eIO = (x) => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const PHI_F = Math.atan(.16), PHI_M = .52, CX = .49, CY = -.0325, TH = .155; // reading tilt, mid tilt, closed-book centre and thickness in the reader's own units
+  const tmpV = new THREE.Vector3(), upV = new THREE.Vector3();
+  function poseBook(k) {
+    const o = books[R.i], sx = 1 / (PW + .05), sy = o.T / TH, sz = o.H / (PH + .05), g = R.group;
+    g.rotation.set(lerp(Math.PI / 2, 0, k), 0, 0); g.scale.set(lerp(sx, 1, k), lerp(sy, 1, k), lerp(sz, 1, k));
+    g.position.set(lerp(-CX * sx, 0, k), lerp(o.H / 2, 0, k) + .45 * Math.sin(Math.PI * k), lerp(.85 - CY * sy, 0, k));
+  }
+  function opApply(u) {
+    const portrait = camera.aspect < .8, d = portrait ? cam.dReadSingle : cam.dRead, f = OP.f, N = R.N;
+    const kc = eIO(seg(u, 0, .37)), c = seg(u, .45, .9), kb = eIO(c);
+    poseBook(kc); R.theta = Math.PI * kb; R.thetaT = Math.PI;
+    R.leaves.forEach((L) => {
+      let th = 0;
+      if (L.k < f) th = Math.PI * eIO(seg(seg(u, .7, 1), (L.k / f) * .6, (L.k / f) * .6 + .4));          // a saved place: the pages already read fall to the left after the cover
+      else if (f === 0 && L.k < 3) th = [.2, .12, .07][L.k] * Math.sin(Math.PI * seg(c, .08 + .05 * L.k, .95)); // the first leaves lift a little with the cover and settle after it
+      L.theta = L.target = th;
+    });
+    poseReader();
+    // camera: from the shelf view, around the book, to the reading view
+    const ly0 = camera.aspect < .8 ? .55 : .98, rel0y = 1.1 - ly0, D0 = Math.hypot(rel0y, cam.dShelf), phi0 = Math.atan2(cam.dShelf, rel0y);
+    const cx = portrait ? lerp(PW / 2 * (1 - kb), PW / 2, eIO(seg(kb, .6, 1))) : PW / 2 * (1 - kb);
+    const Dh = d * (portrait ? 1.15 : 1.2), Dpk = portrait ? cam.dRead : d * 1.45; const Dc = kb < .5 ? lerp(Dh, Dpk, eIO(kb / .5)) : lerp(Dpk, d / Math.cos(PHI_F), eIO((kb - .5) / .5));
+    const D = lerp(D0, Dc, kc), phi = lerp(lerp(phi0, PHI_M, kc), PHI_F, kb), tx = lerp(0, cx, kc), ty = lerp(ly0, 0, kc);
+    camera.position.set(tx, ty + D * Math.cos(phi), D * Math.sin(phi)); upV.set(0, Math.sin(phi), -Math.cos(phi)); camera.up.copy(upV); camera.lookAt(tx, ty, 0);
+    // the shelf softly fades back (fog closes in behind the book), and the room dims to reading light
+    tmpV.set(CX, CY, 0); R.group.localToWorld(tmpV); const dist = camera.position.distanceTo(tmpV); scene.fog.near = dist + .8; const kf = eIO(cl(kc * 2.2, 0, 1)); scene.fog.far = dist + .8 + lerp(16, 1.6, kf); shelfGroup.position.set(0, -.25 * kf, -1.4 * kf);
+    shelfGroup.visible = kc < .999; floor.visible = kc < .3; groundShadow.visible = kc < .3 && !LIGHTS[light].candle; OP.rl = kc;
+    if (candle.visible) { candle.position.set(lerp(camera.aspect < .8 ? .62 : 1.35, 2.2, kc), 0, lerp(1.4, 1.0, kc)); key.position.set(candle.position.x, .78, candle.position.z); }
+    if (u > .4 && OP.dir > 0) body.classList.add('reading'); if (u < .4 && OP.dir < 0) body.classList.remove('reading');
+  }
+  function stepOP(dt) {
+    if (OP.skip) OP.t = OP.dir > 0 ? OP.dur : 0; else OP.t = cl(OP.t + OP.dir * dt, 0, OP.dur);
+    opApply(OP.t / OP.dur);
+    if (OP.dir > 0 ? OP.t >= OP.dur : OP.t <= 0) opFinish();
+  }
+  function opFinish() {
+    OP.on = false; OP.skip = false; const o = books[R.i]; o.holder.visible = o.built;
+    if (OP.dir > 0) {
+      body.classList.remove('opening'); body.classList.add('reading'); shelfGroup.visible = false; shelfGroup.position.set(0, 0, 0); floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; camState.x = camera.aspect < .8 ? PW / 2 : 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; camState.z = 0;
+      candle.position.set(2.2, 0, 1.0); R.theta = R.thetaT = Math.PI; fadeBusy = false; updatePager();
+    } else {
+      $('#tocmenu').hidden = true; reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading', 'opening'); shelfGroup.visible = true; shelfGroup.position.set(0, 0, 0); reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor();
+      canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; fadeBusy = false; if (candle.visible) { candle.position.set(camera.aspect < .8 ? .62 : 1.35, 0, 1.4); key.position.set(candle.position.x, .78, candle.position.z); }
+    }
+  }
+
   // ---- reader control
   async function openReader() {
-    if (mode !== 'shelf' || fadeBusy) return; fadeBusy = true; const i = sel;
-    canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
-    const spot = spotOf(BOOKS[i].id); await buildReader(i, spot ? spot.c : 0); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
+    if (mode !== 'shelf' || fadeBusy) return; fadeBusy = true; const i = sel; const spot = spotOf(BOOKS[i].id);
+    if (!snap()) {
+      body.classList.add('opening'); await buildReader(i, spot ? spot.c : 0); const saved = spot && (spot.c > 0 || spot.cur > 1);
+      mode = 'reader'; reader.visible = true; $('#fullbtn').href = BOOKS[i].read; canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y';
+      R.cur = saved ? Math.max(R.minCur, Math.min(spot.cur, R.maxCur)) : 0; const f = Math.floor((R.cur + 1) / 2); R.theta = 0; R.thetaT = Math.PI;
+      books[i].holder.visible = false; Object.assign(OP, { on: true, dir: 1, t: 0, dur: saved ? 2.5 : 2, f: saved ? f : 0, skip: false, rl: 0 }); opApply(0); return;
+    }
+    canvas.classList.add('fade'); if (reduce) await new Promise((r) => setTimeout(r, 330));
+    await buildReader(i, spot ? spot.c : 0); mode = 'reader'; body.classList.add('reading'); shelfGroup.visible = false; reader.visible = true; candle.position.set(2.2, 0, 1.0);
     floor.visible = false; groundShadow.visible = false; scene.fog.near = 30; scene.fog.far = 60; refloor();
     $('#fullbtn').href = BOOKS[i].read; R.cur = 0; R.thetaT = 0; R.theta = 0; poseReader(); camState.x = 0; camState.y = camera.aspect < .8 ? cam.dReadSingle : cam.dRead; if (snap()) { settle(); }
     canvas.style.touchAction = camera.aspect >= .8 ? 'none' : 'pan-y'; canvas.classList.remove('fade'); fadeBusy = false; updatePager();
@@ -518,9 +596,14 @@ async function start() {
   }
   function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
   function closeReader() {
-    if (mode !== 'reader' || fadeBusy) return; fadeBusy = true; canvas.classList.add('fade');
+    if (OP.on) { OP.skip = true; return; } if (mode !== 'reader' || fadeBusy) return; fadeBusy = true;
+    if (!snap()) { // the same movement, run backwards: pages close, the cover comes down, the book goes back to its place
+      $('#tocmenu').hidden = true; OP.f = flippedCount(); R.cur = Math.max(R.minCur, R.cur); body.classList.add('opening'); body.classList.remove('reading');
+      shelfGroup.visible = true; books[R.i].holder.visible = false; Object.assign(OP, { on: true, dir: -1, t: OP.f > 0 ? 2.5 : 2, dur: OP.f > 0 ? 2.5 : 2, skip: false }); return;
+    }
+    canvas.classList.add('fade');
     const done = () => { $('#tocmenu').hidden = true; reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
-    if (snap()) done(); else setTimeout(done, 330);
+    if (snap() && !reduce) done(); else setTimeout(done, 330);
   }
   function disposeGroup(g) { g.traverse((m) => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach((x) => { ['map', 'emissiveMap'].forEach((k) => { if (x[k] && !x[k].userData.shared) x[k].dispose(); }); x.dispose(); }); }); }
   async function switchChunk(c, atEnd) {
@@ -530,7 +613,7 @@ async function start() {
     poseReader(); updatePager(); render(); fadeBusy = false; turn(atEnd ? -1 : 1);  // the new stretch opens on the spread just shown, then turns as any page does
   }
   async function gotoSpot(c, cur) {
-    if (!R || fadeBusy) return;
+    if (!R || fadeBusy || OP.on) return;
     if (c === R.c) { R.cur = Math.max(R.minCur, Math.min(cur, R.maxCur)); const f = Math.floor((R.cur + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < f ? Math.PI : 0; }); updatePager(); if (snap()) settle(); return; }
     fadeBusy = true; const i = R.i, old = R.group; canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
     await buildReader(i, c); reader.remove(old); disposeGroup(old);
@@ -549,7 +632,7 @@ async function start() {
   }
   $('#tocbtn').addEventListener('click', async () => { const box = $('#tocmenu'); const open = box.hidden; box.hidden = !open; $('#tocbtn').setAttribute('aria-expanded', String(open)); toggleMenu($('#lightmenu'), $('#lampbtn'), false); if (open && R) await fillToc(); });
   function turn(dir) {
-    if (!R) return; const portrait = camera.aspect < .8; const step = portrait ? 1 : 2; let n = R.cur + dir * step;
+    if (!R || OP.on) return; const portrait = camera.aspect < .8; const step = portrait ? 1 : 2; let n = R.cur + dir * step;
     if (R.thetaT < Math.PI * .5) { if (dir > 0) { R.thetaT = Math.PI; if (snap()) settle(); } return; }
     if (dir > 0 && R.more && R.cur >= R.maxCur) { switchChunk(R.c + 1, false); return; }
     if (dir < 0 && R.c > 0 && R.cur <= R.minCur) { switchChunk(R.c - 1, true); return; }
@@ -561,7 +644,7 @@ async function start() {
   function pageX(e) { const r = canvas.getBoundingClientRect(); ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); return ray.ray.intersectPlane(plane, hitP) ? hitP.x : 0; }
   let drag = null;
   function dragStart(e) { // grab a corner of a page and pull it across (two-page view only)
-    if (mode !== 'reader' || !R || camera.aspect < .8 || R.thetaT < Math.PI * .5) return; const x = pageX(e); const n = flippedCount();
+    if (mode !== 'reader' || !R || OP.on || camera.aspect < .8 || R.thetaT < Math.PI * .5) return; const x = pageX(e); const n = flippedCount();
     if (x > PW * .35 && x < PW * 1.05 && n * 2 < R.maxCur) drag = { leaf: R.leaves[n], side: 1, n, moved: false, x0: e.clientX }; else if (x < -PW * .35 && x > -PW * 1.05 && n * 2 > R.minCur) drag = { leaf: R.leaves[n - 1], side: -1, n, moved: false, x0: e.clientX };
   }
   function dragMove(e) { if (!drag) return; if (Math.abs(e.clientX - drag.x0) > 6) drag.moved = true; if (!drag.moved) return; const x = pageX(e); const th = Math.acos(THREE.MathUtils.clamp(x / PW, -1, 1)); drag.leaf.theta = drag.leaf.target = th; drag.last = x; if (snap()) { poseReader(); render(); } }
@@ -601,6 +684,7 @@ async function start() {
   canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; canvas.setPointerCapture(e.pointerId); dragStart(e); });
   canvas.addEventListener('pointermove', (e) => { pointer.x = (e.clientX / innerWidth) * 2 - 1; pointer.y = (e.clientY / innerHeight) * 2 - 1; dragMove(e); if (mode === 'shelf' && e.pointerType === 'mouse' && !down) { const h = pick(e); canvas.style.cursor = h >= 0 ? 'pointer' : 'default'; } });
   canvas.addEventListener('pointerup', (e) => {
+    if (OP.on) { OP.skip = true; down = null; drag = null; return; } // a tap during the movement skips to its end
     if (dragEnd()) { down = null; return; } drag = null; const d = down; down = null; if (!d) return; const dx = e.clientX - d.x, dy = e.clientY - d.y;
     if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) { if (mode === 'shelf') go(sel + (dx < 0 ? 1 : -1)); else turn(dx < 0 ? 1 : -1); return; }
     if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;

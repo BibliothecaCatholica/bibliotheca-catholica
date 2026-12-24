@@ -31,6 +31,8 @@ canvas.fade{opacity:0}
 .tl{top:calc(10px + env(safe-area-inset-top));left:12px}
 .tl2{top:calc(10px + env(safe-area-inset-top));left:62px}
 .tl3{top:calc(10px + env(safe-area-inset-top));left:112px}
+.tl4{top:calc(10px + env(safe-area-inset-top));left:162px}
+#tocmenu{left:12px;top:calc(60px + env(safe-area-inset-top));min-width:240px;max-width:min(86vw,420px)}#tocmenu .mh{padding:8px 12px;color:var(--soft)}#tocmenu button{font-size:1.02rem;padding:6px 12px}
 .tr{top:calc(10px + env(safe-area-inset-top));right:12px}
 .navb{top:50%;margin-top:-22px}
 .prev{left:8px}.next{right:8px}
@@ -67,7 +69,7 @@ body:not(.reading) .readonly{display:none}
 .plain .more{text-align:center;margin-top:26px}
 .plain .more button{font:inherit;font-size:1.1rem;color:var(--ink);background:none;border:1px solid var(--line);border-radius:3px;padding:8px 18px;cursor:pointer;min-height:44px}
 body.is-plain .plain{display:block}
-@media(max-width:600px){.ti.side{opacity:0}.ti h2{font-size:clamp(1.9rem,9.5vw,3rem)}.credit{display:none}.navb{display:none}.tl2{left:56px}.tl3{left:100px}}
+@media(max-width:600px){.ti.side{opacity:0}.ti h2{font-size:clamp(1.9rem,9.5vw,3rem)}.credit{display:none}.navb{display:none}.tl2{left:56px}.tl3{left:100px}.tl4{left:144px}}
 #mymenu{border-bottom:1px solid var(--line);margin-bottom:6px;padding-bottom:6px}#mymenu .mh{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding:6px 14px}#mymenu .forget{font-size:.85rem;color:var(--soft)}#listmenu{max-height:min(70vh,560px);overflow:auto}#listmenu [aria-current=true]{font-weight:600}
 </style>
 </head>
@@ -77,6 +79,8 @@ body.is-plain .plain{display:block}
 <a class="ico tl" href="/" aria-label="Back to the library" title="Library"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></a>
 <button class="ico tl2 shelfonly" id="listbtn" type="button" aria-label="All books" aria-haspopup="true" aria-expanded="false" title="All books"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
 <button class="ico tl2 readonly" id="closebtn" type="button" aria-label="Close the book" title="Close the book"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<button class="ico tl4 readonly" id="tocbtn" type="button" aria-label="Contents" aria-haspopup="true" aria-expanded="false" title="Contents"><svg viewBox="0 0 24 24"><path d="M9 7h10M9 12h10M9 17h10M5 7h.01M5 12h.01M5 17h.01"/></svg></button>
+<div class="menu readonly" id="tocmenu" role="menu" hidden aria-label="Contents"></div>
 <a class="ico tl3 readonly" id="fullbtn" href="#" aria-label="Read the whole text" title="Read the whole text"><svg viewBox="0 0 24 24"><path d="M4 5.5c3-1.2 5.5-1 8 .8 2.5-1.8 5-2 8-.8v12c-3-1.2-5.5-1-8 .8-2.5-1.8-5-2-8-.8z"/><path d="M12 6.3v12"/></svg></a>
 <button class="ico tr" id="lampbtn" type="button" aria-label="Light" aria-haspopup="true" aria-expanded="false" title="Light"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>
 <div class="menu" id="lightmenu" role="menu" hidden aria-label="Light"><button role="menuitemradio" data-light="day" aria-checked="true">Daylight</button><button role="menuitemradio" data-light="lamp" aria-checked="false">Lamp</button><button role="menuitemradio" data-light="candle" aria-checked="false">Candle</button></div>

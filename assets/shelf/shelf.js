@@ -180,7 +180,7 @@ async function start() {
   const F_BODY = font(400, TS.body, false, FONT_T), F_NUM = font(600, 13.5, false, FONT_T);
   const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
   function parseBlocks(raw, bible) {
-    const lines = raw.split('\n').map((s) => s.trim()).filter((s) => !/^\*{3}.*\*{3}$/.test(s));
+    const lines = raw.split('\n').map((s) => s.trim().replace(/_/g, '')).filter((s) => !/^\*{3}.*\*{3}$/.test(s));
     const blocks = []; let para = null; let body = false;
     const flush = () => {
       if (para && para.type === 'prose' && para.rows.length >= 4) { // a contents list or a run of short lines keeps its lines
@@ -224,23 +224,23 @@ async function start() {
   function wrapCentered(text, f, sp, width) { const words = text.split(/\s+/); const out = []; let l = ''; words.forEach((w) => { const t = l ? l + ' ' + w : w; if (mw(t, f, sp) > width && l) { out.push(l); l = w; } else l = t; }); out.push(l); return out; }
   function typeset(raw, bible) { const r = typesetBlocks(parseBlocks(raw, bible), 0, 14); return { pages: r.pages, over: r.over }; }
   function typesetBlocks(blocks, start, maxPages, parity) {
-    const pages = [[]]; let y = TS.top; const over = []; const lh = TS.lh; let next = null;
+    const pages = [[]]; const starts = [{ bi: start, fresh: true }]; let curBi = start; let y = TS.top; const over = []; const lh = TS.lh; let next = null;
     const put = (items, keep) => {
-      if (keep && y > TS.top && y + items.reduce((t, q) => t + q.h, 0) + keep > TS.bottom + 1) { pages.push([]); y = TS.top; }
+      if (keep && y > TS.top && y + items.reduce((t, q) => t + q.h, 0) + keep > TS.bottom + 1) { pages.push([]); starts.push({ bi: curBi, fresh: true }); y = TS.top; }
       for (let i = 0; i < items.length; i++) {
         const it = items[i]; let need = it.h;
         if (it.ops.length === 0 && y === TS.top) continue;
         if (i === 0 && items.length > 1 && it.ops.length) need = it.h + (it.dropNeed ? lh * 2 : items[1].h);
         if (i === items.length - 2 && items.length > 2) need = it.h + items[i + 1].h;
         if (i === items.length - 1 && keep) need += keep;
-        if (y + need > TS.bottom + 1 && y > TS.top) { pages.push([]); y = TS.top; if (it.ops.length === 0) continue; }
+        if (y + need > TS.bottom + 1 && y > TS.top) { pages.push([]); starts.push({ bi: curBi, fresh: items.slice(0, i).every((q) => q.ops.length === 0) }); y = TS.top; if (it.ops.length === 0) continue; }
         it.ops.forEach((o) => { pages[pages.length - 1].push({ ...o, y: y + o.y }); const r = o.x + mw(o.t, o.f, o.sp); if (r > TS.L + TS.W + 1.5 && !o.cap) over.push(o.t + ' ' + Math.round(r)); }); y += it.h;
       }
     };
     const space = (h) => ({ h, ops: [] });
     let dropNext = start === 0 || ['head', 'sub', 'chapter'].includes(blocks[start - 1].type);
     for (let bi = start; bi < blocks.length; bi++) {
-      const b = blocks[bi];
+      const b = blocks[bi]; curBi = bi;
       if (bi > start && ((pages.length >= maxPages && (parity === undefined || pages.length % 2 === parity || pages.length >= maxPages + 5)) || (pages.length >= maxPages - 4 && b.type === 'chapter' && (parity === undefined || pages.length % 2 === parity)))) { next = bi; break; }
       one: {
       if (b.type === 'head' || b.type === 'sub') {
@@ -276,7 +276,7 @@ async function start() {
       if (items.length) { put(items, 0); y += lh * (b.type === 'prose' ? .35 : 0); }
       }
     }
-    return { pages: pages.filter((p) => p.length), over, next };
+    const keepIdx = pages.map((p, k) => (p.length ? k : -1)).filter((k) => k >= 0); return { pages: keepIdx.map((k) => pages[k]), starts: keepIdx.map((k) => starts[k]), over, next };
   }
 
   function pageCanvas(kind, n, other, ctxData, k) {
@@ -317,27 +317,52 @@ async function start() {
       return s.trim();
     } catch (e) { return 'The text opens in the reading room.'; }
   }
+  // an editor's footnotes (a block that begins "(1) ...") are left out of the shelf view, with their marks in the text; the plain page keeps them
+  function dropNotes(blocks) {
+    const noteRe = /^[\[(]\d{1,2}[\])]\s/; if (!blocks.some((b) => b.type === 'prose' && noteRe.test(b.text))) return blocks;
+    return blocks.filter((b) => !(b.type === 'prose' && noteRe.test(b.text))).map((b) => (b.type === 'prose' ? { ...b, text: b.text.replace(/(?<=[\w.,;:'"\u201d\u2019])[\[(]\d{1,2}[\])](?=[\s.,;])/g, '') } : b));
+  }
   // drop what is not the work itself from the front: transcription notes, licence text, and a contents list before the first paragraph
   function trimFront(blocks) {
-    let k = 0; const junk = /Transcribed for Bibliotheca|OCR was cleaned|Public domain in the USA|Project Gutenberg|Internet Archive|Digitized by|transcribed from|Produced by/i;
-    while (k < Math.min(blocks.length, 8) && (blocks[k].type === 'prose' || blocks[k].type === 'list') && junk.test(blocks[k].text || blocks[k].rows.join(' '))) k++;
-    let p = k; while (p < blocks.length && !(blocks[p].type === 'prose' && blocks[p].text.length > 300)) p++;
-    let last = -1; for (let j = k; j < Math.min(p, 14); j++) if (blocks[j].type === 'list' && blocks[j].rows.length >= 6) last = j;
+    const txt = (x) => (x.text || (x.rows ? x.rows.join(' ') : '') || '');
+    const junk = /First published \d|Public domain in the USA|copyrighted in|Transcriber.?s? Notes?|map was apparently created|Variations in spelling|typographical errors|Produced by|^Title:|^Author:|^Editor:|Release date|^Credits:|^Language:|Transcribed for Bibliotheca|OCR was cleaned|Project Gutenberg|Internet Archive|Digitized by|^\[Illustration|transcribed from|^Corrected edition \(|Google.? books|Digitized by Google|^Other information and formats|Copyright laws are changing|This eBook is made available|^COPYRIGHT, \d{4}|Printed in Great Britain|printed edition used as the base|^First published by|by the Internet Archive|^Language: |^MCM[A-Z]+$/i;
+    let k = 0; for (let q = 0; q < Math.min(blocks.length, 12); q++) if (junk.test(txt(blocks[q]))) k = q + 1;   // title lines, the "First published" line, notes: the title page already says them
+    const firstLong = (from) => { let p = from; while (p < blocks.length && !(blocks[p].type === 'prose' && blocks[p].text.length > 300)) p++; return p; };
+    const ci = blocks.findIndex((x, j) => j >= k && j < k + 12 && x.type === 'head' && /^(TABLE OF )?CONTENTS\.?$/i.test(x.text.trim()));
+    if (ci >= 0) { // a contents page set as headings: begin at the first paragraph after it, with the heading just above it
+      const p = firstLong(ci + 1); if (p < blocks.length) { let j = p; while (j > ci + 1 && j > p - 2 && blocks[j - 1].type === 'head') j--; k = j; }
+    }
+    let p = firstLong(k);
+    let last = -1; for (let j = k; j < Math.min(p, 14); j++) if (blocks[j].type === 'list' && (blocks[j].rows.length >= 6 || blocks[j].rows.filter((r) => /\s\d{1,3}$/.test(r)).length >= 3)) last = j;
     if (last >= 0 && p < blocks.length) k = last + 1;
     const rest = blocks.slice(k); // an editor's introduction before "The First Book" or "Book I" is not the work: begin at the work's own opening
     const h = rest.findIndex((x, j) => j < 16 && x.type === 'head' && /^(THE )?(FIRST BOOK|BOOK (I|ONE|THE FIRST)|PART (I|ONE)|CHAPTER (I|1))\b/i.test(x.text.trim()));
     if (h > 0 && rest.slice(0, h).some((x) => x.type === 'prose' && x.text.length > 300)) { let j = h; while (j > 0 && rest[j - 1].type === 'head') j--; return rest.slice(j); }
     return rest;
   }
+  // the contents menu: the book's own headings, each with the block it starts at
+  function headsOf(blocks) {
+    const out = []; blocks.forEach((x, bi) => {
+      const prev = blocks[bi - 1]; if (x.type === 'chapter') out.push({ bi, label: 'Chapter ' + x.num });
+      else if (x.type === 'head' && x.text.trim().length > 2 && !/^by\b/i.test(x.text.trim()) && !(prev && prev.type === 'head')) out.push({ bi, label: x.text.replace(/\s+/g, ' ').replace(/[\s.,;:]+$/, '').slice(0, 64) });
+    });
+    return out.slice(0, 600);
+  }
   // a book is typeset one stretch at a time (about a dozen pages): the next stretch is set when the reader reaches the end of this one
   const bookCache = new Map();
   async function chunkOf(b, c) {
     let bc = bookCache.get(b.id);
-    if (!bc) { const text = await loadText(b); const bl = parseBlocks(text, /^ebible-dra-/.test(b.ed)); bc = { blocks: /^ebible-dra-/.test(b.ed) ? bl : trimFront(bl), chunks: [] }; bookCache.set(b.id, bc); }
+    if (!bc) { const text = await loadText(b); const bl = parseBlocks(text, /^ebible-dra-/.test(b.ed)); bc = { blocks: /^ebible-dra-/.test(b.ed) ? bl : trimFront(dropNotes(bl)), chunks: [] }; bc.heads = headsOf(bc.blocks); bookCache.set(b.id, bc); }
     while (bc.chunks.length <= c) {
       const k = bc.chunks.length; const start = k === 0 ? 0 : bc.chunks[k - 1].next; if (start === null || start === undefined) return null;
-      const r = typesetBlocks(bc.blocks, start, k === 0 ? 14 : 16, k === 0 ? 1 : 0); if (r.over.length) console.warn('overflow', b.id, r.over);
-      bc.chunks.push({ pages: r.pages, next: r.next });
+      const want = k === 0 ? 1 : 0; const r = typesetBlocks(bc.blocks, start, k === 0 ? 15 : 17); if (r.over.length) console.warn('overflow', b.id, r.over);
+      let pages = r.pages, starts = r.starts, next = r.next;
+      if (next !== null) { // end the stretch on a full page: the next stretch begins at the block that began the page after the last full one
+        let cut = -1; for (let p = pages.length - 1; p >= Math.max(2, pages.length - 10); p--) if (starts[p].fresh && starts[p].bi > start && (p % 2 === want)) { cut = p; break; }
+        if (cut < 0) for (let p = pages.length - 1; p >= Math.max(2, pages.length - 10); p--) if (starts[p].fresh && starts[p].bi > start) { cut = p; break; }
+        if (cut > 0) { next = starts[cut].bi; pages = pages.slice(0, cut); starts = starts.slice(0, cut); }
+      }
+      bc.chunks.push({ pages, starts, next, startBlock: start });
     }
     return bc.chunks[c];
   }
@@ -487,7 +512,7 @@ async function start() {
   function refloor() { const L = LIGHTS[light]; floor.visible = mode === 'shelf'; groundShadow.visible = mode === 'shelf' && !L.candle; }
   function closeReader() {
     if (mode !== 'reader' || fadeBusy) return; fadeBusy = true; canvas.classList.add('fade');
-    const done = () => { reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
+    const done = () => { $('#tocmenu').hidden = true; reader.remove(R.group); disposeGroup(R.group); R = null; mode = 'shelf'; body.classList.remove('reading'); shelfGroup.visible = true; reader.visible = false; scene.fog.near = 9; scene.fog.far = 26; refloor(); canvas.style.touchAction = ''; camera.up.set(0, 1, 0); camState.x = 0; camState.y = 1.0; camState.z = cam.dShelf; canvas.classList.remove('fade'); fadeBusy = false; if (snap()) settle(); };
     if (snap()) done(); else setTimeout(done, 330);
   }
   function disposeGroup(g) { g.traverse((m) => { if (m.geometry) m.geometry.dispose(); if (m.material) [].concat(m.material).forEach((x) => { ['map', 'emissiveMap'].forEach((k) => { if (x[k] && !x[k].userData.shared) x[k].dispose(); }); x.dispose(); }); }); }
@@ -497,6 +522,25 @@ async function start() {
     const fl = atEnd ? R.maxCur / 2 : 1; R.theta = R.thetaT = Math.PI; R.cur = atEnd ? R.maxCur : 2; R.leaves.forEach((L) => { L.theta = L.target = L.k < fl ? Math.PI : 0; });
     poseReader(); updatePager(); render(); fadeBusy = false; turn(atEnd ? -1 : 1);  // the new stretch opens on the spread just shown, then turns as any page does
   }
+  async function gotoSpot(c, cur) {
+    if (!R || fadeBusy) return;
+    if (c === R.c) { R.cur = Math.max(R.minCur, Math.min(cur, R.maxCur)); const f = Math.floor((R.cur + 1) / 2); R.leaves.forEach((L) => { L.target = L.k < f ? Math.PI : 0; }); updatePager(); if (snap()) settle(); return; }
+    fadeBusy = true; const i = R.i, old = R.group; canvas.classList.add('fade'); if (!snap()) await new Promise((r) => setTimeout(r, 330));
+    await buildReader(i, c); reader.remove(old); disposeGroup(old);
+    R.theta = R.thetaT = Math.PI; R.cur = Math.max(R.minCur, Math.min(cur, R.maxCur)); const f = Math.floor((R.cur + 1) / 2); R.leaves.forEach((L) => { L.theta = L.target = L.k < f ? Math.PI : 0; });
+    poseReader(); updatePager(); if (snap()) settle(); canvas.classList.remove('fade'); fadeBusy = false;
+  }
+  async function gotoBlock(bi) {
+    if (!R) return; const b = R.b; let c = 0; for (;;) { const ch = await chunkOf(b, c); if (ch.next === null || ch.next === undefined || bi < ch.next) break; c++; }
+    const ch = await contentsOf(b, c); let p = 0; ch.starts.forEach((st, j) => { if (st.bi <= bi) p = j; });
+    const idx = (c === 0 ? 2 : 3) + p; await gotoSpot(c, idx % 2 ? idx + 1 : idx);
+  }
+  async function fillToc() {
+    const box = $('#tocmenu'); box.textContent = ''; await chunkOf(R.b, 0); const bc = bookCache.get(R.b.id);
+    if (!bc.heads.length) { const d = document.createElement('div'); d.className = 'mh'; d.textContent = 'This book has no chapter headings'; box.append(d); return; }
+    bc.heads.forEach((h) => { const bt = document.createElement('button'); bt.type = 'button'; bt.setAttribute('role', 'menuitem'); bt.textContent = h.label; bt.addEventListener('click', () => { box.hidden = true; $('#tocbtn').setAttribute('aria-expanded', 'false'); gotoBlock(h.bi); }); box.append(bt); });
+  }
+  $('#tocbtn').addEventListener('click', async () => { const box = $('#tocmenu'); const open = box.hidden; box.hidden = !open; $('#tocbtn').setAttribute('aria-expanded', String(open)); toggleMenu($('#lightmenu'), $('#lampbtn'), false); if (open && R) await fillToc(); });
   function turn(dir) {
     if (!R) return; const portrait = camera.aspect < .8; const step = portrait ? 1 : 2; let n = R.cur + dir * step;
     if (R.thetaT < Math.PI * .5) { if (dir > 0) { R.thetaT = Math.PI; if (snap()) settle(); } return; }
@@ -557,7 +601,7 @@ async function start() {
     else { const r = canvas.getBoundingClientRect(); turn(e.clientX - r.left > r.width / 2 ? 1 : -1); }
   });
   canvas.addEventListener('wheel', (e) => { const v = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY; if (!v) return; e.preventDefault(); wheelAcc += v; const now = performance.now(); if (now - wheelT < 350) return; if (Math.abs(wheelAcc) > 30) { const dir = wheelAcc > 0 ? 1 : -1; wheelAcc = 0; wheelT = now; if (mode === 'shelf') go(sel + dir); else turn(dir); } }, { passive: false });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('#lightmenu').hidden || !listmenu.hidden) { toggleMenu($('#lightmenu'), $('#lampbtn'), false); toggleMenu(listmenu, $('#listbtn'), false); } else closeReader(); return; } if (e.target.closest && e.target.closest('.menu')) return; if (e.key === 'ArrowRight') { mode === 'shelf' ? go(sel + 1) : turn(1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { mode === 'shelf' ? go(sel - 1) : turn(-1); e.preventDefault(); } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === canvas && mode === 'shelf') { openReader(); e.preventDefault(); } });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('#lightmenu').hidden || !listmenu.hidden || !$('#tocmenu').hidden) { toggleMenu($('#lightmenu'), $('#lampbtn'), false); toggleMenu(listmenu, $('#listbtn'), false); $('#tocmenu').hidden = true; } else closeReader(); return; } if (e.target.closest && e.target.closest('.menu')) return; if (e.key === 'ArrowRight') { mode === 'shelf' ? go(sel + 1) : turn(1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { mode === 'shelf' ? go(sel - 1) : turn(-1); e.preventDefault(); } else if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === canvas && mode === 'shelf') { openReader(); e.preventDefault(); } });
   $('#prev').addEventListener('click', () => go(sel - 1)); $('#next').addEventListener('click', () => (mode === 'shelf' ? go(sel + 1) : turn(1)));
   $('#closebtn').addEventListener('click', closeReader);
 
@@ -569,7 +613,7 @@ async function start() {
   { const bq = q.get('book'); const bi = /^\d+$/.test(bq || '') ? +bq : BOOKS.findIndex((x) => x.id === bq); const li = q.has('book') ? -1 : BOOKS.findIndex((x) => x.id === myRead().last); sel = Math.min(BOOKS.length - 1, Math.max(0, bi >= 0 ? bi : li >= 0 ? li : Math.max(0, BOOKS.findIndex((x) => x.id === 'peter-1-douay-rheims')))); } await streamNow(); books.forEach((o) => { if (!o.built) return; const t = layoutTarget(o); o.x = t.x; o.y = t.y; o.z = t.z; o.ry = t.ry; o.rz = t.rz; o.placed = true; }); camState.z = cam.dShelf; placeTitles(); $('#credit').textContent = BOOKS[sel].art ? 'Cover: ' + BOOKS[sel].art + '.' : '';
   refreshMy(); hintFor(sel);
   const stats = { init: Math.round(performance.now() - t0), frames: 0, ms: 0 };
-  window.__shelf = { sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
+  window.__shelf = { gotoBlock, fillToc, trimFront, dropNotes, opening: async (i) => { const b = BOOKS[i]; await chunkOf(b, 0); const bc = bookCache.get(b.id); return bc.blocks.slice(0, 8).map((x) => x.type + ': ' + (x.text || (x.rows ? x.rows.join(' | ') : x.items ? x.items.map((q) => q.t).join(' ') : '')).slice(0, 110)); }, sheet: async (i) => { const b = BOOKS[i]; const text = await loadText(b); const ts = typeset(text, /^ebible-dra-/.test(b.ed)); const [c, x] = mk(Math.min(ts.pages.length, 7) * 330, Math.ceil(ts.pages.length / 7) * 490); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height); ts.pages.forEach((ops, k) => { x.drawImage(pageCanvas('text', k + 1, null, { ops, title: b.title, who: b.who }, k + 2), (k % 7) * 330, Math.floor(k / 7) * 490, 320, 480); }); return { url: c.toDataURL('image/jpeg', .8), over: ts.over, pages: ts.pages.length }; }, typeset, dragStart, dragMove, dragEnd, setFlipped, parseBlocks, loadText, smooth: (v) => { smooth = v; }, go, openReader, closeReader, turn, setLight, update, render, settle, stats, books, THREE, get R() { return R; }, get mode() { return mode; }, scene, camera, renderer };
   if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }
   if (manual) { settle(); return; }
   let last = performance.now(), run = true; document.addEventListener('visibilitychange', () => { run = !document.hidden; last = performance.now(); if (run) requestAnimationFrame(loop); });

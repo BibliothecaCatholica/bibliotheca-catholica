@@ -406,8 +406,13 @@ async function start() {
     // reader animation
     if (R) { const b = kk(3.2, dt); R.theta += (R.thetaT - R.theta) * b; R.leaves.forEach((L) => { L.theta += (L.target - L.theta) * kk(4.2, dt); }); poseReader(); }
     // candle flicker and light
-    if (candle.visible) { const fl = reduce ? 1 : 1 + .06 * Math.sin(time * 11) + .04 * Math.sin(time * 19.3 + 1.7) + .03 * Math.sin(time * 31 + .4); key.intensity = 16 * fl; flame.scale.set(1 + .06 * (fl - 1) * 6, 1 + .22 * (fl - 1) * 6, 1 + .06 * (fl - 1) * 6); glow.material.opacity = .9 * fl; core.scale.setScalar(.55 * (1 + .1 * (fl - 1) * 6)); if (mode === 'reader') { key.position.set(2, 2.6, 1.2); } else key.position.set(candle.position.x, .78, candle.position.z); }
-    if (mode === 'reader' && light === 'candle') key.intensity = 20;
+    if (candle.visible) {
+      const t = time; const slow = .5 + .5 * Math.sin(t * 1.7 + 1.3 * Math.sin(t * .63)); const gust = Math.max(0, Math.sin(t * .37 + 2.1 * Math.sin(t * .21))) ** 6;
+      const fl = reduce ? 1 : 1 + .045 * Math.sin(t * 2.3 + Math.sin(t * .9) * 2) + .035 * (slow - .5) * 2 - .09 * gust + .012 * Math.sin(t * 13.1) * (1 - gust);
+      const k = camera.aspect < .8 ? .4 : 1; const sway = reduce ? 0 : Math.sin(t * 1.1 + Math.sin(t * .5)) * .035 + gust * .03;
+      flame.scale.set(1 - .05 * (fl - 1) * 6 - gust * .15, 1 + .5 * (fl - 1), 1 - .05 * (fl - 1) * 6); flame.rotation.z = sway * 3; core.scale.setScalar(.55 * (1 + .25 * (fl - 1))); core.rotation.z = sway * 3; glow.material.opacity = .85 * fl;
+      if (mode === 'reader') { key.position.set(2 + sway * 2, 2.6, 1.2); key.intensity = 20 * fl; } else { key.position.set(candle.position.x + sway, .78, candle.position.z); key.intensity = 15 * k * fl; }
+    }
     sun.position.set(-2.2, 6.4, 3.0); const L0 = LIGHTS[light];
     if (mode === 'reader') { sun.position.set(-1.6, 4.4, 2.4); if (!L0.candle) { sun.intensity = L0.sun * .26; hemi.intensity = L0.hemi * .36; scene.environmentIntensity = L0.env * .25; } } else if (!L0.candle) { sun.intensity = L0.sun; hemi.intensity = L0.hemi; scene.environmentIntensity = L0.env; }
   }

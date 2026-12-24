@@ -173,7 +173,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-16309-r2 | Paradoxes of Catholicism | 99% | map | yes | yes | yes |
 | ia-parochialplainse07newm | Parochial and Plain Sermons, Volume VII | 0% | map | yes | yes | yes |
 | pg-31184-r2 | Poems | 1% | map | yes | yes | yes |
-| pg-22403 | Poems of Gerard Manley Hopkins | excluded (verse) | map | yes | yes | yes |
+| pg-22403-r2 | Poems of Gerard Manley Hopkins | excluded (verse) | map | yes | yes | yes |
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-stanselmeproslog00anseuoft-r2 | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
 | ia-regoledellavitam00cheruoft-ne | Regole della vita matrimoniale | 0% | map | yes | yes | yes |

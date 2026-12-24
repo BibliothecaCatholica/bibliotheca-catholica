@@ -1268,8 +1268,28 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-22403-r2",
+          "label": "Project Gutenberg #22403, corrected",
+          "source": "https://www.gutenberg.org/ebooks/22403",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Bridges, Robert, 1844-1930"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-24",
+          "note": "The early collected edition, not a modern complete scholarly edition. Corrected edition (2026-12-24): replaces pg-22403; 7 words wrong in the Gutenberg text (8 places) were corrected from the page images of an Internet Archive scan. Poems 73 and 74, described in the editor's notes, are missing from the source.",
+          "sourceTitle": "Poems of Gerard Manley Hopkins Now First Published",
+          "digitalRelease": "Aug 26, 2007",
+          "access": "full-text",
+          "text": "data/texts/pg-22403-r2.txt",
+          "sha256": "d0939a2c951a5f0aa7a39e8ec4830f4d59f81ffc5b7b13e3114a9cfbc20e981b"
+        },
+        {
           "id": "pg-22403",
-          "label": "Project Gutenberg #22403",
+          "label": "Project Gutenberg #22403 (retired; replaced by the corrected edition)",
           "source": "https://www.gutenberg.org/ebooks/22403",
           "language": "English",
           "contributors": [
@@ -1285,7 +1305,12 @@
           "digitalRelease": "Aug 26, 2007",
           "access": "full-text",
           "text": "data/texts/pg-22403.txt",
-          "sha256": "7be6edff06b1894903c104ef500d1c2206a708a72f3509ae51fde405b8daab84"
+          "sha256": "7be6edff06b1894903c104ef500d1c2206a708a72f3509ae51fde405b8daab84",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "pg-22403-r2",
+            "reason": "Replaced by the corrected edition, in which 7 misread words (8 places) are corrected from the page images of an Internet Archive scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },

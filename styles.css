@@ -2866,3 +2866,5 @@ main .page-head.au-art .backlinks .backlink{position:static;display:inline;margi
 .au-page .page-head.has-art.au-art :is(.badge,.badge.saint,.badge.doctor){color:#e6d5c6}
 .au-page .page-head.has-art.au-art a:not(.btn){color:var(--illum)}
 .au-page .page-head.has-art.au-art h1{line-height:1.12;margin-bottom:10px}
+/* small notes inside a band title (Latin name, source of a date) keep the band's light ink */
+main .page-head.has-art.plain-band :is(h1,.eyebrow) .small{color:var(--on-ox-soft)}

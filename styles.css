@@ -2696,3 +2696,6 @@ main:has(.v2-hero:not(.light)){padding-top:0}
 /* Saint pages: a row of further paintings below the main one (data/saints-more-art.json). Additions only. */
 .v2-more-row{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}.v2-more-row figure{margin:0;flex:0 1 auto}.v2-more-row img{display:block;height:400px;width:auto;max-width:100%;border-radius:3px;outline:1px solid var(--line)}.v2-more-row figcaption{font:italic 13.5px/1.5 var(--serif);color:var(--ink2);margin-top:8px;width:0;min-width:100%}.v2-more-row figcaption a{color:var(--gold-ink)}
 @media(max-width:720px){.v2-more-row figure{flex:1 1 100%}.v2-more-row img{height:auto;width:auto;max-height:420px}.v2-more-row figcaption{max-width:none}}
+
+/* Paintings brought to light (tools/forgotten_paintings.py): full-size paintings, true color, no wash. */
+.fp-list{max-width:1000px;margin:8px auto 0;display:grid;gap:64px}.fp-item{margin:0}.fp-item img{display:block;width:auto;max-width:100%;max-height:86vh;margin:0 auto;border-radius:2px;outline:1px solid var(--line)}.fp-item figcaption{max-width:640px;margin:14px auto 0}.fp-credit{font:italic 15px/1.55 var(--serif);color:var(--ink2);margin:0 0 6px}.fp-credit a{color:var(--gold-ink)}.fp-note{font:17px/1.6 var(--serif);margin:0 0 6px}.fp-saints{font:14px/1.5 var(--serif);color:var(--ink2);margin:0}

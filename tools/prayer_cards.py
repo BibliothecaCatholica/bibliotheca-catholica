@@ -115,7 +115,7 @@ def tile(c, libw):
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 
-LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a></p>'
+LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a> · <a href="/paintings-brought-to-light/">Paintings brought to light</a></p>'
 _SAINTS = {}
 
 

@@ -69,7 +69,7 @@
   var VN_NOTE='Vatican News “Saint of the day” lists also include saints of the Roman Martyrology who are not in the General Roman Calendar, so these dates are shown as Vatican News lists them, not as the official calendar.';
 
   /* Prayer cards (tools/prayer_cards.py is the static twin): the card block on a saint's page, drawn from D.cards. */
-  var PC_LINE='<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a></p>';
+  var PC_LINE='<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a> · <a href="/paintings-brought-to-light/">Paintings brought to light</a></p>';
   function cardBlock(s,ht){var cs=(D.cards||{})[s.id];if(!cs||!cs.length)return '';var h=ht||'h2';
     return '<section class="pc-block" aria-label="Prayer cards"><'+h+'>Pray with '+esc(cs[0].name)+'</'+h+'>'+cs.map(function(c){var L=c.lines;
       return '<div class="pc-block-row"><div class="pc-face pc-front"><img src="/assets/prayer-cards/'+esc(c.id)+'.webp" width="900" height="1260" alt="'+esc(c.alt)+'" decoding="async" loading="lazy"><span class="pc-cap">'+esc(c.caption||('SAINT '+c.name.toUpperCase()))+'</span></div>'+

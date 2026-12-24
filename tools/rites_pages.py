@@ -40,10 +40,12 @@ def head_plain(eyebrow,h1,lede):return head(eyebrow,h1,lede).replace('<div class
 def head_band(eyebrow,h1):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1></div>'
 CREDIT_RE=re.compile(r'<p class="art-credit[^"]*">.*?</p>',re.S)
 def band(key,eyebrow,h1,cr=''):
-    import site_copy  # the shared split band: the painting at the right, the credit and the breadcrumb in the oxblood panel (styles.css)
-    return site_copy.with_art(key,head_band(eyebrow,h1)).replace('<div class="eyebrow">',cr+'<div class="eyebrow">',1)
+    import site_copy
+    h=site_copy.with_art(key,head_band(eyebrow,h1));h=h.replace('<div class="eyebrow">',cr+'<div class="eyebrow">',1);m=CREDIT_RE.search(h)
+    return (CREDIT_RE.sub('',h,1)+('<p class="rites-credit">'+re.sub(r'^<p[^>]*>|</p>$','',m.group(0))+'</p>' if m else ''))
 def dual(items,key,eyebrow,h1):
-    return crumbs(*items)+band(key,eyebrow,h1)
+    c=crumbs(*items)
+    return c.replace('class="crumbs small"','class="crumbs small rites-crumbs-m"')+band(key,eyebrow,h1)+c.replace('class="crumbs small"','class="crumbs small rites-crumbs-d"')
 def fit(cands):
     for c in cands:
         c=re.sub(r'\s+',' ',c).strip()

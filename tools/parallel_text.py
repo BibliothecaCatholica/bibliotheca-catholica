@@ -553,10 +553,10 @@ EDITIONS = {
         'kind': 'canons', 'work': 'disciplinary-decrees-of-the-general-councils',
         'source': 'sources/bc-schroeder-canones-la.txt.gz', 'firstCouncil': 8,
         'la_label': 'Schroeder, Disciplinary Decrees of the General Councils, "Canones Conciliorum" (Herder, 1937)',
-        'councils': [{'n': 8, 'ratio': (1.0, 12.0)}],
+        'councils': [{'n': 8, 'ratio': (1.0, 12.0)}, {'n': 9}],
         'latinTitle': 'CANONES CONCILIORUM',
         'markTitle': 'CANONES CONCILIORUM',
-        'note': ("Latin originals of the canons of the Eighth General Council (Constantinople IV), "
+        'note': ("Latin originals of the canons of the Eighth to the Ninth General Councils (Constantinople IV to Lateran I), "
                  "a Bibliotheca Catholica edition transcribed from the \"Canones Conciliorum\" printed at the back of Schroeder's "
                  "Disciplinary Decrees of the General Councils (Herder, 1937), from the scan at %s. The text was read from the page "
                  "images by three character-recognition engines, and doubtful words were settled on the page image; the record of that "

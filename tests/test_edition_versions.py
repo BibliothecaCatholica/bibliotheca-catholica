@@ -50,8 +50,6 @@ class Wording(unittest.TestCase):
                     'tools/editions_guide.py'):
             s = (ROOT / rel).read_text()
             for bad in self.BAD:
-                if bad == 'corrected by hand' and rel == 'data/library.json':
-                    continue  # older hand-pass notes, whose reader is not recorded; not changed without a source
                 self.assertNotIn(bad, s, rel)
         for f in (ROOT / 'data/sources').glob('*-r2.json'):
             pc = json.loads(f.read_text()).get('pageCorrections') or {}

@@ -160,7 +160,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-theworksofcardinalnewmanmeditations-nb2 | Meditations and Devotions of the Late Cardinal Newman | 0% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
-| ia-oftheloveofgod-nb-ocr2-r2 | Of the Love of God | 0% | map | yes | yes | yes |
+| ia-oftheloveofgod-nb-ocr2-r3 | Of the Love of God | 0% | map | yes | yes | yes |
 | ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
 | ia-onholyvirginity00ambr-nb3 | On Holy Virginity | 0% | map | yes | yes | yes |
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
@@ -310,7 +310,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-1720 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
 | ia-minorworksofstte00tere-nb | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
-| ia-themirrorofperfection-nb-r2 | The Mirror of Perfection | 0% | map | yes | yes | yes |
+| ia-themirrorofperfection-nb-r3 | The Mirror of Perfection | 0% | map | yes | yes | yes |
 | pg-18482-r2 | The Most Ancient Lives of Saint Patrick | 84% | map | yes | yes | yes |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
 | pg-20058-r2 | The Napoleon of Notting Hill | 97% | map | yes | yes | yes |

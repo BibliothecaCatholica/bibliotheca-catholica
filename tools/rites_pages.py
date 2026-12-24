@@ -153,7 +153,7 @@ def landing(D):
         lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(((UNV+' ') if r['books'].get('unv') else '')+E(r['books']['v']) if r.get('books') else '<span class="small">Not listed</span>')+'</td></tr>')
     ltable=('<div class="table-wrap" role="region" aria-labelledby="rites-t2" tabindex="0"><table class="rites-table"><caption id="rites-t2">Rites and uses within the Latin Church</caption><thead><tr><th scope="col">Rite or use</th><th scope="col">Where</th><th scope="col">Current books</th></tr></thead><tbody>'+lrows+'</tbody></table></div>')
     import site_copy  # the section-header engraving (tools/site_copy.py PAGE_ART)
-    body=(band('rites','Rites & Liturgy','Rites & Liturgy',crumbs(('Rites & Liturgy','/rites/')))+
+    body=(crumbs(('Rites & Liturgy','/rites/'))+band('rites','Rites & Liturgy','Rites & Liturgy')+
           '<p class="lede">'+E(lede)+'</p>'
           '<p class="rites-compare-link"><a class="btn" href="/rites/compare/">Compare the Mass across the rites</a></p>'
           +BOOKS+
@@ -176,7 +176,7 @@ def compare_page(D):
             cards+='<article class="rc-card"><h3>'+E(c['label'])+'</h3>'+ps+'<p class="rites-cite">'+E(c['source'])+', p. '+E(cell['page'])+'</p></article>'
         panels+='<div class="rc-panel" data-panel="'+rid+'" id="rcp-'+m['id']+'"><div class="rc-grid">'+cards+'</div></div>'
     srcs_='<ul class="rites-sources">'+''.join('<li><b>'+E(c['label'])+'</b>: '+ext(c['url'],c['source'])+'</li>' for c in cols)+'</ul>'
-    body=(band('rites-compare','Rites & Liturgy','The same Mass, rite by rite',crumbs(('Rites & Liturgy','/rites/'),('Compare the rites','/rites/compare/')))+
+    body=(crumbs(('Rites & Liturgy','/rites/'),('Compare the rites','/rites/compare/'))+band('rites-compare','Rites & Liturgy','The same Mass, rite by rite')+
           '<p class="lede">'+E(lede)+'</p>'
           '<div class="rc">'+radios+'<div class="rc-tabs" role="group" aria-label="Choose a moment of the Mass">'+labels+'</div>'+panels+'</div>'
           '<p class="small rc-note">Each passage is quoted as printed in the named book and page. The Armenian rite prints the Lord\'s Prayer as "Our Father, etc.", shown as printed. The Byzantine column is a 1906 printing made for the Orthodox, standing in until a Catholic text of the Divine Liturgy is hosted here. The Anaphora of Addai and Mari, of the Chaldean tradition, has no narrative of institution in its oldest text, so it is not here. Opening, readings, and Communion will follow when each has a quoted text in every column.</p>'

@@ -316,7 +316,7 @@ def write_home(tpl,counts,snapshot):
     org={'@context':'https://schema.org','@type':'Organization','@id':SITE+'#organization','name':NAME,'url':SITE,'logo':OG_IMAGE,'sameAs':SAME_AS}
     web={'@context':'https://schema.org','@type':'WebSite','@id':SITE+'#website','name':NAME,'url':SITE,'description':HOME_DESC,'inLanguage':'en','publisher':{'@id':SITE+'#organization'}}
     s=LD_RE.sub('',s).replace('</head>','<!-- jsonld:start -->'+ld(web)+ld(org)+'<!-- jsonld:end -->\n</head>',1)
-    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'pageArt':dict({k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},**{'plate-'+k:site_copy.season_plate(k) for k in site_copy.SEASON_PLATE},**{k:'' for k in site_copy.PLAIN_BAND}),'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
+    js='window.SITE_COPY='+json.dumps({'homeTitle':HOME_TITLE,'homeDesc':HOME_DESC,'acta':site_copy.acta_source(),'hero':hero,'paths':paths,'homePool':pool,'about':site_copy.about_page(counts),'newsletter':site_copy.newsletter_box(),'novena':site_copy.novena_card(),'adventCloseout':site_copy.advent_closeout(),'guidesLine':site_copy.GUIDES_LINE,'disclosure':disclosure_html(),'studyPartner':study_partner.panel('magisterium'),'saintsCalAffiliate':study_partner.calendar_mention(),'referencesSaintsCredit':site_copy.references_saints_credit(),'supportTools':study_partner.support_note(),'studyAsks':study_partner.ask_blocks(),'bookAsks':study_partner.book_panels(),'contextualCtas':{'text_inline':study_partner.contextual_cta('text_inline',prompt_kind='author'),'reading_guide_box':study_partner.contextual_cta('reading_guide_box',prompt_kind='reading'),'search_helper':study_partner.contextual_cta('search_helper')},'whyMagisterium':study_partner.why_page(),'askButton':study_partner.ask_button(),'portraits':portrait_ids(),'quoteAuthors':sorted({i['author'] for i in json.loads((ROOT/'data/quote-checks.json').read_text(encoding='utf-8'))['items'] if i['author']}),'authorArt':{k:site_copy.author_art_figure(k) for k in site_copy.author_art_all()},'pageArt':dict({k:site_copy.art_figure(k) for k in site_copy.PAGE_ART},**{'plate-'+k:site_copy.season_plate(k) for k in site_copy.SEASON_PLATE},**{k:'' for k in site_copy.PLAIN_BAND}),'dataV':lazy_data_tokens()},ensure_ascii=False,separators=(',',':'))+';\n'
     (ROOT/'data/site-copy.js').write_text(js)
     s=re.sub(r'data/site-copy\.js\?v=[0-9a-f]*','data/site-copy.js?v='+hashlib.sha256(js.encode()).hexdigest()[:10],s)
     s=re.sub(r'data/text-pages\.js\?v=[0-9a-f]*','data/text-pages.js?v='+hashlib.sha256((ROOT/'data/text-pages.js').read_bytes()).hexdigest()[:10],s)  # deep-link gaps: content token
@@ -555,7 +555,7 @@ def part_pages(out,lib,by_html,author_ld):
                 head_html=('<header class="ch-opener"><p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else '')+'<h1>'+E(x['title'])+'</h1>'
                            +'<p class="ch-orn" aria-hidden="true">❦</p></header>')
             else:
-                head_html=(''+'<div class="page-head"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
+                head_html=(''+'<div class="page-head has-art plain-band"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'
                        +'<p class="lede">'+by_html(w)+', <cite>'+a('/work/'+wid+'/',w['title'])+'</cite>, '+E(part_label(d,x,True))+(part_of(d,x) if x['num'][:1].isdigit() or d['kind']=='ch' else '')+'. About '+str(max(1,round(x['words']/200)))+' min.</p></div>'
                        +'<p class="dl-row"><a class="btn" href="'+E(reader)+'">Read in the reading room</a> '+a('/work/'+wid+'/','Work page and editions')+'</p>')
             cont=''
@@ -679,7 +679,7 @@ def summa_pages(out,lib):
             pro='<h2>Prologue</h2>'+''.join(para(P,B,i) for i in range(P['prologue'][0],P['prologue'][1]+1))
         nav='<nav class="reader-pagination" aria-label="Parts">'+(a('/summa/'+S['parts'][pi-1]['slug']+'/',''+S['parts'][pi-1]['name']).replace('<a ','<a class="btn ghost" rel="prev" ',1) if pi else '')+'<span>'+('Part '+str(pi+1)+' of 4' if P['slug']!='supp' else 'Supplement to the Third Part')+'</span>'+(a('/summa/'+S['parts'][pi+1]['slug']+'/',S['parts'][pi+1]['name']+'').replace('<a ','<a class="btn" rel="next" ',1) if pi<len(S['parts'])-1 else '')+'</nav>'
         na_=sum(len(q['articles']) for q in P['questions'])
-        body=(crumb_html(*C,('Summa','summa/'),(P['name'],''))+'<div class="page-head"><div class="eyebrow">Summa Theologiae · '+E(P['token'])+'</div><h1>'+E(P['name'])+' <span class="small">('+E(P['latin'])+')</span></h1>'
+        body=(crumb_html(*C,('Summa','summa/'),(P['name'],''))+'<div class="page-head has-art plain-band"><div class="eyebrow">Summa Theologiae · '+E(P['token'])+'</div><h1>'+E(P['name'])+' <span class="small">('+E(P['latin'])+')</span></h1>'
               +'<p class="lede">'+by+', <cite>'+a('/summa/','Summa Theologiae')+'</cite>. '+str(len(P['questions']))+' questions, '+str(na_)+' articles.</p></div>'
               +'<p class="dl-row"><a class="btn" href="'+E(reader(P,P['start']))+'">Read in the reading room</a> '+a('/work/'+w['id']+'/','Work page and editions')+'</p>'
               +(ABOUT_SUPP+'<p class="small">'+str(len(P['ocrFlags']))+' passages in the Supplement are marked “OCR uncertain” where the scan could not be read with confidence; each links to its scan page.</p>' if P['slug']=='supp' else '')
@@ -971,6 +971,7 @@ def main():
             body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+intro+AP.books_html(au,E,a)+lib_html+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+gd_html+of_html+'<p>'+a('/authors/','All authors')+'</p>'
         else:
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
+        if au['id'] in site_copy.author_art_all():body=body.replace('<div class="page-head">','<div class="page-head has-art">'+site_copy.author_art_figure(au['id']),1)  # data/author-art.json: an author with an approved painting opens on the split band
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
         sa=saints_by_author.get(au['id'])
         if sa:body=body.replace('<p>'+a('/authors/','All authors')+'</p>','<h2>Saint</h2><p>'+E(s_facts(sa))+' '+a('/saints/','Saints & Hagiography')+'</p>'+profile_extra(sa)+cal_line(sa['id'])+prayer_cards.saint_block(sa['id'],'h3')+(lambda sh,ab:('<h2>Writings in shared volumes</h2><ul>'+sh+'</ul>' if sh else '')+('<h2>Read about this saint</h2><ul>'+ab+'</ul>' if ab else ''))(''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in sa.get('reading_room_works',[]) if w in libw and libw[w].get('authorId')!=au['id']),s_about(sa))+'<p>'+a('/authors/','All authors')+'</p>')
@@ -1154,8 +1155,9 @@ def main():
     # v20 dated reading plans (data/reading-plans.json from tools/build_reading_plans.py); see docs/READING-GUIDES.md
     for P in plans:
         out['reading/'+P['id']]=(P['t']+' '+str(P['year'])+': a daily reading plan · Bibliotheca Catholica',PLAN_DESC[P['id']],plan_html(P),[crumbs(('Reading Lists','reading/'),(P['t'],'reading/'+P['id']+'/'))])
+    SAINT_ART=json.loads((ROOT/'data/saints-art.json').read_text())
     for x in saints:
-        if x['tier']==1 and x['id'] not in json.loads((ROOT/'data/saints-art.json').read_text()):continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
+        if x['tier']==1 and x['id'] not in SAINT_ART:continue  # writers' pages are their author pages, unless the saint has the painted page (data/saints-art.json)
         L=[]
         if x.get('catholic_encyclopedia'):L.append(a(x['catholic_encyclopedia']['url'],'Catholic Encyclopedia (New Advent)',True))
         if x['feasts']['vatican_news']:L.append(a(x['feasts']['vatican_news'][0]['source_url'],'Vatican News',True))
@@ -1163,7 +1165,9 @@ def main():
         L.append(a(x['wikidata'],'Wikidata '+x['qid'],True))
         rw=''.join('<li>'+a('/work/'+w+'/',libw[w]['title'])+'</li>' for w in x.get('reading_room_works',[]) if w in libw)
         ws=s_about(x)
-        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))+profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
+        body=head(s_status(x)+(' · '+s_years(x) if s_years(x) else ''),x['name'],s_facts(x))
+        if x['id'] not in SAINT_ART:body=body.replace('<div class="page-head">','<div class="page-head has-art plain-band">',1)  # the simple saint look opens on the plain band; painted saints keep their own page
+        body+=profile_extra(x)+'<p>'+' · '.join(L)+'</p>'+cal_line(x['id'])+('<h2>Read here</h2><ul>'+rw+'</ul>' if rw else '')+prayer_cards.saint_block(x['id'])+('<h2>Read about this saint</h2><ul>'+ws+'</ul>' if ws else '')+'<p>'+a('/saints/','Saints & Hagiography')+'</p>'
         d=s_desc(x,[libw[w]['title'] for w in x.get('reading_room_works',[]) if w in libw],[libw[w]['title'] for w in x.get('works_about',[]) if w in libw])
         out['saints/'+x['id']]=(x['name']+' · Saints · Bibliotheca Catholica',d,crumb_html(('Saints & Hagiography','saints/'),(x['name'],''))+body,[j for j in (saint_ld(x),crumbs(('Saints & Hagiography','saints/'),(x['name'],'saints/'+x['id']+'/'))) if j])
     sh=''.join('<li>'+a(b['url'],b['title'],True)+' by '+E(b['author'])+'; '+E(b['edition'] or b['imprint'])+(' (novel)' if b.get('fiction') else '')+'</li>' for b in SD['shelf'])
@@ -1174,7 +1178,7 @@ def main():
         for md in SC.ALL_DAYS:
             t,dc,body,CAL_N[md]=SC.day_page(md,SC.merged_day(md,CAL,saints,s_href),a)
             out['saints/calendar/'+md]=(t,fit([dc,'One list of the saints kept on this day, with short facts and a note where calendars disagree.'],DESC_EXTRA),crumb_html(('Saints & Hagiography','saints/'),(SC.fmt_day(md),''))+body,[crumbs(('Saints & Hagiography','saints/'),(SC.fmt_day(md),'saints/calendar/'+md+'/'))])
-        cal_body=head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.')+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
+        cal_body=site_copy.with_art('saints-calendar',head('Sancti · the calendar','Saints calendar','Every day of the year, with the saints, blessed, and feasts kept on it, short facts, and a note wherever calendars disagree.'))+study_partner.calendar_mention()+SC.months_html(CAL_N,a)+'<p>'+a('/saints/','Saints & Hagiography')+' · '+a('/saints/about/','Sources & method')+' · '+a('/resources/','Resources')+'</p>'
         out['saints/calendar']=('Saints calendar · Bibliotheca Catholica','The full-year saints calendar at Bibliotheca Catholica: every day of the year, with short facts and a note wherever calendars disagree.',crumb_html(('Saints & Hagiography','saints/'),('Calendar',''))+cal_body,[crumbs(('Saints & Hagiography','saints/'),('Calendar','saints/calendar/'))])
     for k,(t,d) in SECTIONS.items():
         extra=''

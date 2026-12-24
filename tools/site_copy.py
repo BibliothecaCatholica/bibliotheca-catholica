@@ -19,7 +19,6 @@ SECTION_LINKS=[
  ('/editions/','Editions & Translations','which translation of each classic to read or buy'),
  ('/reading/','Reading Lists','curated paths for beginners, apologetics, spiritual classics, and more'),
  ('/reading/advent-2026/','Advent with the Fathers','a daily reading plan for Advent 2026, November 29 to December 24'),
- ('/isidore/','The Isidore Index','e-books and PDFs in the St. Isidore library, each with a rights badge'),
  ('/scripture/','Sacred Scripture','Bibles, commentaries, and daily readings'),
  ('/magisterium/','Church Documents','catechisms, councils, encyclicals, and canon law'),
  ('/prayers/','Prayers & Devotions','the common prayers of the Church and the Rosary'),
@@ -274,10 +273,9 @@ def about_page(n):
     return ('<div class="page-head"><div class="eyebrow">De bibliotheca</div><h1>About the library</h1>'
      '<p class="lede">A free Catholic library of libraries: a selected reading room and a curated resource index, with links to original Church sources and digital libraries. Coverage is selective, not exhaustive.</p></div>'
      '<section class="panel policy"><h2>What is here</h2>'
-     '<p>The library has four parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
+     '<p>The library has three parts. The '+a('/library/','reading room')+' holds '+str(n['hosted'])+' hosted editions of '+str(n['hosted_works'])+' classic works, which you can read on this site. '
      'They are drawn from a catalog of '+str(n['works'])+' work records and '+str(n['editions'])+' editions, published as '+a('/data/','open data')+'. '
      'The '+a('/authors/','author pages')+' ('+str(n['authors'])+' authors), the '+a('/saints/','saints guide')+' ('+str(n['saints'])+' saints), the '+a('/editions/','edition guides')+', and the '+a('/reading/','reading lists')+' are our own curated shelves. '
-     'The '+a('/isidore/','Isidore Index')+' catalogs '+format(n['books'],',')+' books in the St. Isidore e-book library (isidore.co). '
      'The section pages, such as '+a('/scripture/','Scripture')+', '+a('/magisterium/','Church Documents')+', and '+a('/libraries/','Digital Libraries')+', point to the Church’s own documents and the great Catholic digital libraries.</p>'
      '<p>Two research guides show how to check an AI answer against the sources themselves: '+GUIDE_LINKS+'.</p>'
      '<h2>Where the texts come from</h2>'
@@ -285,17 +283,17 @@ def about_page(n):
      +rule_copy()+' The rule applies to the text, not always to the printing that was transcribed: a file can come from a later reprint of an earlier text, for example a 1952 reprint of a 1920 book. For some hosted editions our records do not yet note the year of the specific translation; we are adding that evidence. Works without a recorded basis are linked at their publishers or libraries, never copied.</p>'
      '<h2>Dates, files, and sections</h2>'
      '<p>Dates for a work, its translation, and a digital release are distinct, and source editions retain their own notices and credits. '
-     'Ebook files, Isidore Index files, and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
+     'Ebook files and library-copy searches are served by the original libraries; their formatting and editorial details may differ from the online text, and holdings, borrowing, and digital availability depend on the library and edition. '
      'In the reader, sections divide a source into manageable reading lengths; they are navigation aids, not editorial chapters or scholarly paragraph numbers.</p>'
      '<h2>Licensing &amp; credits</h2>'
      '<p>The site’s code is under the GNU Affero General Public License (AGPL), the '+a('/data/','open data')+' is dedicated to the public domain under CC0, and the writing on these pages is under CC BY 4.0. Hosted texts carry no license from us: they are public domain in the United States, and each keeps its source’s notice. Author excerpts from Wikipedia are shortened and shared under CC BY-SA 4.0, and each excerpt, portrait, and hosted book is credited in full on '+a('/credits/','Sources and credits')+'. The details are in our <a href="'+LICENSING_URL+'">licensing note</a>, a summary rather than legal advice.</p>'
      '<h2>Our name</h2>'
      '<p>Bibliotheca Catholica (bibliothecacatholica.com) is an independent project. It is not affiliated with IntraText’s “Bibliotheca Catholica” collection (intratext.com) or with Minha Biblioteca Católica (bibliotecacatolica.com.br), and it does not speak for them.</p>'
      '<h2>Rights badges</h2>'
-     '<p>Every record carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
+     '<p>Every edition carries one of five '+a('/rights/','rights badges')+': public domain (US), open license, permission granted, link only, or unknown, with its evidence and the date it was checked. Download and reader buttons appear only for the first three. '
      'A rights holder who wants a text or link removed can follow the '+a('/takedown/','takedown process')+'.</p>'
      '<h2>Editorial policy</h2>'
-     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement: some records in the Isidore Index carry calm, factual context notes, and they are never featured. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
+     '<p>Bibliotheca Catholica intends to be faithful to the Magisterium of the Catholic Church. Listing a book is not endorsement. The '+a('/policy/','Fidelity & Editorial Policy')+' explains this and includes the privacy notice.</p>'
      '<h2>Goals</h2>'
      '<p>To make the Catholic tradition easy to find and pleasant to read: clean editions, honest sources, careful rights checks, and links that lead back to the libraries that did the work. The catalog is also published as '+a('/data/','open data')+' for anyone to reuse.</p>'
      '<h2>Help the library</h2>'

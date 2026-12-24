@@ -7,7 +7,7 @@ Open Graph and Twitter tags, and real content HTML inside <main>, plus `window.B
 app.js boots straight into the same view.  It also writes sitemap.xml, robots.txt, and 404.html, then tools/build_drafts.py writes the unlisted /drafts/ pages (kept out of the sitemap)
 (which forwards /author/x style paths that have no static page to /#/author/x).
 
-Isidore Index book pages are not pre-rendered, and nothing listed in data/editorial-flags.json is
+Nothing listed in data/editorial-flags.json is
 pre-rendered or put in the sitemap.  Run after data changes and commit the output:
     python3 tools/build_static.py
 """
@@ -62,7 +62,6 @@ INTRO={
  'editions':'Each guide below answers one question: which edition or translation of a Catholic classic to read. Guides list the recommended translations, free editions, and print copies, with a short note on why each pick is recommended.',
  'reading':'Reading lists are curated paths through the library. Pick a list, start with its first book, and follow the links to edition guides and free texts.',
  'saints':'This guide lists every saint in the pilot collection, with feast days labelled by their source. Writers who are saints open their author pages; other saints have their own profiles with sources and the lives written about them.',
- 'isidore':'The Isidore Index catalogues the St. Isidore e-book library (isidore.co). Search or filter by title, author, language, era, or format; each record shows a rights badge that decides whether it links to isidore.co’s book page or offers a download. Bibliotheca Catholica does not host, and does not vouch for, any file at isidore.co.',
  'scripture':'Free Bibles, commentaries, and daily readings, each linking to the original site.',
  'magisterium':'The documents of the Church’s teaching office, from catechisms and councils to encyclicals and canon law, linked at vatican.va and other official sources.',
  'references':'Standard Catholic reference works, linked at their original sites.',
@@ -93,8 +92,7 @@ SECTIONS={
  'prayers':('Prayers & Devotions','The common prayers of the Church, the Rosary, daily readings, the saint of the day, prayer apps, and parish finders.'),
  'rare':('Rare & Obscure','Rare and lesser-known Catholic books and manuscripts that are freely available online.'),
  'projects':('Projects','Open Catholic software, data, and digitization projects: liturgical calendars, Bible APIs, breviaries, and more.'),
- 'isidore':('The Isidore Index: e-book catalog','A searchable index of more than 6,600 books in the St. Isidore e-book library (isidore.co), with formats, rights badges, and links to isidore.co.'),
- 'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and the Isidore catalogue, free to reuse.'),
+ 'data':('Open Data','The open data behind Bibliotheca Catholica: authors, resources, editions, and reading plans, free to reuse.'),
  'support':('Support the Library','How to support Bibliotheca Catholica, an independent, ad-free index of Catholic sources.'),
  'editions':('Editions & Translations','Read a free edition, compare translations, or choose a print copy of the Catholic classics, with EPUB options and recommended picks.'),
  'reading':('Reading Lists','Curated Catholic reading lists: start here, a path for each liturgical season, apologetics, spiritual classics, fiction, philosophy, and Church history.'),
@@ -287,7 +285,7 @@ def content_tokens(s):
     return ASSET_RE.sub(tok,s)
 # Lazy data files app.js loads through lazy(file,...): each gets ?v= from its own bytes via SITE_COPY.dataV (December 22, 2026).
 # A hand token on data/guides.js let a cached older copy render four newer guides as "Not found". Keep in step with lazy() in app.js.
-LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-authors.js','library-desk.js','open.js','projects.js','rare.js','rights-pages.js']
+LAZY_DATA=['authors-detail.js','authorx.js','doctors.js','guides.js','isidore-matches.js','library-desk.js','open.js','projects.js','rare.js','rights-pages.js']
 def lazy_data_tokens():
     return {f:hashlib.sha256((ROOT/'data'/f).read_bytes()).hexdigest()[:10] for f in LAZY_DATA}
 def write_home(tpl,counts,snapshot):
@@ -328,7 +326,6 @@ def write_home(tpl,counts,snapshot):
     s=re.sub(r'data/epubs\.js\?v=[0-9a-f]*','data/epubs.js?v='+hashlib.sha256((ROOT/'data/epubs.js').read_bytes()).hexdigest()[:10],s)  # published EPUBs: content token
     s=re.sub(r'data/print-editions\.js\?v=[0-9a-f]*','data/print-editions.js?v='+hashlib.sha256((ROOT/'data/print-editions.js').read_bytes()).hexdigest()[:10],s)  # affiliate preview: content token
     s=content_tokens(s)  # every local script and stylesheet: a token from its bytes (Search Console fix, December 20, 2026)
-    s=re.sub(r'window\.BOOKS_COUNT=\d+;window\.BOOKS_LANGS=\d+',lambda m:'window.BOOKS_COUNT=%d;window.BOOKS_LANGS=%d'%(counts['books'],counts['langs']),s,count=1)
     (ROOT/'index.html').write_text(build_info.stamp(site_copy.apply_season(s),snapshot))
 # --- Affiliate links (owner-approved preview 2026-11-09): data/print-editions.json from tools/build_print_editions.py
 def print_editions():return json.loads((ROOT/'data/print-editions.json').read_text())
@@ -930,29 +927,16 @@ def main():
     def same_author(w):
         k=w.get('authorId') or w['author']
         return [v for v in lib['works'] if v['id']!=w['id'] and (v.get('authorId') or v['author'])==k]
-    BK=json.loads((ROOT/'data/books.json').read_text())
-    iso_names={}  # hub author id -> the name its Isidore books carry most often
-    for bk in BK['books']:
-        for ai in bk[2]:
-            nm,hid=BK['authors'][ai][0],BK['authors'][ai][1]
-            if hid:iso_names.setdefault(hid,{});iso_names[hid][nm]=iso_names[hid].get(nm,0)+1
     head=lambda eyebrow,h1,lede:'<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1><p class="lede">'+E(lede)+'</p></div>'
     authors=[x for x in hub['authors'] if x['id'] not in skip_auth]
     # Counts in prose come from the data, never typed in (P0, November 29, 2026): /, /about/, /library/, and the
-    # Isidore and saints descriptions all read this one dict; hosted = editions with a text, not retired (tools/hosted_counts.py).
-    nb,nl=build_info.books_counts()
-    counts={'authors':len(authors),'saints':len(saints),'books':nb,'langs':nl,'works':len(lib['works']),'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired')),'editions':sum(len(w['editions']) for w in lib['works']),'hosted_works':sum(1 for w in lib['works'] if any(e.get('text') and not e.get('retired') for e in w['editions']))}
+    # the saints descriptions all read this one dict; hosted = editions with a text, not retired (tools/hosted_counts.py).
+    counts={'authors':len(authors),'saints':len(saints),'works':len(lib['works']),'hosted':sum(1 for w in lib['works'] for e in w['editions'] if e.get('text') and not e.get('retired')),'editions':sum(len(w['editions']) for w in lib['works']),'hosted_works':sum(1 for w in lib['works'] if any(e.get('text') and not e.get('retired') for e in w['editions']))}
     SECTIONS['saints']=(SECTIONS['saints'][0],'A sourced guide to %d saints: feast days as Vatican News lists them, the writers in the library, saints of legend, and the old lives of the saints.'%counts['saints'])
-    SECTIONS['isidore']=(SECTIONS['isidore'][0],'A searchable index of more than %s books in the St. Isidore e-book library (isidore.co), with formats, rights badges, and links to isidore.co.'%format(nb//100*100,','))
     # Phase A item 2: authors with no hosted work get tools/author_pages.py sections instead of the Wikipedia excerpt
     import author_pages as AP
     hosted_auth={w['authorId'] for w in lib['works'] if w.get('authorId') and any(e.get('text') for e in w['editions'])}
-    RJ=json.loads((ROOT/'data/rights.json').read_text());AX=jsvar('data/authorx.js','AUTHORX')['by'];BSID=AP.bookshop_id(ROOT);DISCL=AP.disclosure(ROOT);PE=print_editions()
-    fbooks=set((flags.get('books') or {}).keys());books_by={}
-    for bk in BK['books']:
-        for ai in bk[2]:
-            hid=BK['authors'][ai][1]
-            if hid and str(bk[0]) not in fbooks:books_by.setdefault(hid,[]).append(bk)  # as app.js B.by, flagged books left out
+    AX=jsvar('data/authorx.js','AUTHORX')['by'];BSID=AP.bookshop_id(ROOT);DISCL=AP.disclosure(ROOT);PE=print_editions()
     for au in authors:
         desc=au.get('desc') or au.get('wikiDesc') or ''
         lede=desc
@@ -965,22 +949,15 @@ def main():
               '<p class="small wiki-credit"><a href="/credits/#wiki-'+E(au['id'])+'" aria-label="Text credit: Wikipedia excerpt, CC BY-SA 4.0">Text credit</a></p>')  # rule 11: the full attribution is on /credits/
         works=''.join('<li>'+a(w['url'],w['title'],True)+'</li>' for w in au.get('works') or [] if w.get('url'))
         mine=[w for w in lib['works'] if w.get('authorId')==au['id']]
-        # v18.1: the 211 former isidore.co folder links became internal Isidore Index searches (#/isidore/<catalog name>)
-        # v18.2: the search uses the author name as the books carry it (hub.isidore `a`, else `n`) and shows all subjects
-        iso_n=next((i.get('a') or i['n'] for i in hub['isidore'] if i['f']==au.get('isidoreFolder')),None) if au.get('isidoreFolder') else None
-        if not iso_n and iso_names.get(au['id']):iso_n=max(iso_names[au['id']].items(),key=lambda kv:(kv[1],kv[0]))[0]  # Phase A: mapped books, no folder
-        # Phase A item 3: the hash search has no static page, so /isidore/ (pre-rendered) is the crawlable fallback beside it
-        iso_link=('<p>'+a('/#/isidore/author='+urllib.parse.quote(iso_n,safe=''),'All their books in the Isidore Index')+' · '+a('/isidore/','Browse the Isidore Index')+'</p>') if iso_n else ''
+        iso_link=''
         au_guides=[e for e in guide['editions'] if e.get('aid')==au['id']]
         if au_guides:iso_link=('<h2>Edition guides</h2><ul>'+''.join('<li>'+a('/editions/'+e['id']+'/',e['t'])+'</li>' for e in au_guides)+'</ul>')+iso_link
-        official=[];bks=[]
+        official=[]
         if au['id'] not in hosted_auth:
             wiki_block=''  # no Wikipedia excerpt; the Wikipedia link stays in More sources
-            bks=sorted(books_by.get(au['id'],[]),key=lambda b:(re.sub(r'^(the|a|an) ','',b[1].casefold()),b[0]))
             n_online=sum(1 for w in au.get('works') or [] if w.get('url'))
-            intro='<p class="au-intro">'+E(AP.intro(au,eras.get(au.get('era'),''),len(bks),len(au_guides),n_online))+'</p>'
+            intro='<p class="au-intro">'+E(AP.intro(au,eras.get(au.get('era'),''),len(au_guides),n_online))+'</p>'
             lib_html=('<h2>In our library (read at the source)</h2><ul>'+''.join('<li>'+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else ''
-            bk_html=('<h2>Books in the Isidore Index</h2><p class="small">Each title opens its catalog record on isidore.co. We do not host these books.</p><ul class="au-books">'+''.join('<li>'+a(BK['server']+'legacy/book/'+str(b[0])+'/CalibreLibrary',b[1],True)+(' ('+str(b[3])+')' if b[3] else '')+'</li>' for b in bks)+'</ul>') if bks else ''
             gd_html=''
             if au_guides:
                 buys=0;li=[]
@@ -994,8 +971,7 @@ def main():
                 gd_html='<h2>Edition guides</h2><ul>'+''.join(li)+'</ul>'+(DISCL if buys else '')
             official=AP.official(au,AX.get(au['id'],{}))
             of_html=('<h2>Official site, talks, and podcasts</h2><ul>'+''.join('<li>'+a(u,t,True)+'</li>' for t,u,k in official)+'</ul>') if official else ''
-            iso_only=('<p>'+a('/#/isidore/author='+urllib.parse.quote(iso_n,safe=''),'All their books in the Isidore Index')+' · '+a('/isidore/','Browse the Isidore Index')+'</p>') if iso_n else ''
-            body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+intro+AP.books_html(au,E,a)+lib_html+bk_html+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+gd_html+of_html+iso_only+'<p>'+a('/authors/','All authors')+'</p>'
+            body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+intro+AP.books_html(au,E,a)+lib_html+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+gd_html+of_html+'<p>'+a('/authors/','All authors')+'</p>'
         else:
           body=head(eras.get(au.get('era'),'Catholic author'),au['name']+years(au),lede)+wiki_block+(('<h2>Read here</h2><ul class="cover-list">'+''.join('<li>'+cover_img(hosted_ed(w),'list-cover',48)+a('/work/'+w['id']+'/',w['title'])+'</li>' for w in mine)+'</ul>') if mine else '')+(('<h2>Works online</h2><ul>'+works+'</ul>') if works else '')+iso_link+'<p>'+a('/authors/','All authors')+'</p>'
         if au['id'] in PE['authors']:body=body.replace('<p>'+a('/authors/','All authors')+'</p>',PE['authors'][au['id']]['html']+'<p>'+a('/authors/','All authors')+'</p>')  # affiliate preview: Browse TAN Books
@@ -1022,7 +998,7 @@ def main():
         offer=()
         if mine_t:offer=(('Read here: '+oxford(mine_t[:2])+('' if len(mine_t)<=2 else ', and '+str(len(mine_t)-2)+' more')+'.','Read here: '+oxford(mine_t[:2])+'.','Read here: '+mine_t[0]+'.'),)
         else:
-            oc=[x for x in ((len(bks),'book in the Isidore Index','books in the Isidore Index'),(len(au_guides),'edition guide','edition guides'),(sum(1 for w in au.get('works') or [] if w.get('url')),'work to read at outside sources','works to read at outside sources')) if x[0]]
+            oc=[x for x in ((len(au_guides),'edition guide','edition guides'),(sum(1 for w in au.get('works') or [] if w.get('url')),'work to read at outside sources','works to read at outside sources')) if x[0]]
             if oc:offer=(('Lists '+oxford([str(n)+' '+(o if n==1 else m) for n,o,m in oc])+'.','Lists '+str(oc[0][0])+' '+(oc[0][1] if oc[0][0]==1 else oc[0][2])+'.',str(oc[0][0])+' '+(oc[0][1] if oc[0][0]==1 else oc[0][2])+'.'),)
         d=fit([au['name']+years_plain(au)+':',(role.rstrip('.')+'.') if role else 'Catholic author.'],
               (('Also known as '+nv+'.',) if nv else ())+offer+(
@@ -1247,7 +1223,6 @@ def main():
             extra=site_copy.seasonal('',site_copy.ADVENT_UNTIL,'section','','<h2>Reading plans</h2>'+plan_ul)+'<h2>Reading by season</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+': '+E(L['sub'])+'</li>' for L in guide['lists'] if L.get('season'))+'</ul><h2>Reading lists</h2><ul>'+''.join('<li>'+a('/reading/'+L['id']+'/',L['t'])+'</li>' for L in guide['lists'] if not L.get('season'))+'</ul>'+site_copy.seasonal(site_copy.LENT_FROM,'','section','','<h2>Past reading plans</h2>'+plan_ul)
         elif k=='substacks':extra=guide['own']['html']  # our own newsletter first (tools/substacks_src.py OWN, 2026-11-09)
         elif k=='doctors':extra='<ul>'+''.join('<li>'+a('/author/'+x['id']+'/',x['name']+years(x))+'</li>' for x in authors if x.get('doctor'))+'</ul>'
-        if k=='isidore':extra=(extra or '')+study_partner.contextual_cta('text_inline',prompt_kind='author')
         if k in study_partner.ASK_ROUTES and k!='home':
             extra=(extra or '')+study_partner.ask_block(k)
         intro='<p class="section-intro">'+E(INTRO[k])+'</p>' if k in INTRO else ''
@@ -1365,7 +1340,7 @@ def main():
     write_home(tpl,counts,build_info.snapshot(hub,lib))
     tpl=(ROOT/'index.html').read_text()
     # Phase A item 3: a hash route that has a pre-rendered page becomes its real path (#/policy -> /policy/), so crawlers follow it.
-    # Hash routes with no static page (#/read/..., #/isidore/author=...) stay, each beside a real fallback link.
+    # Hash routes with no static page (#/read/...) stay, each beside a real fallback link.
     unhash=lambda body:re.sub(r'href="/?#/([a-z0-9/-]+?)/?"',lambda m:'href="/'+m.group(1)+'/"' if m.group(1) in out else m.group(0),body)
     for route,v in out.items():
         t,d,body=v[:3];body=unhash(body);f=ROOT/route/'index.html';f.parent.mkdir(parents=True,exist_ok=True);f.write_text(page(tpl,route,t,d,body,noindex=len(v)>4 and v[4],jsonld=v[3] if len(v)>3 else ()))

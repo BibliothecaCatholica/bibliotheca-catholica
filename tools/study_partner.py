@@ -353,7 +353,7 @@ def placement_files():
     files={r+'/index.html' for r in PAGES}
     files.add('index.html')  # the home page
     files.update('work/'+wid+'/index.html' for wid in BOOK_WORKS)
-    files.update({'isidore/index.html','search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html','quote-finder/index.html'})
+    files.update({'search/index.html','guides/magisterium-ai-vs-chatgpt-catholic-research/index.html','guides/verify-church-father-quotes-with-ai/index.html','quote-finder/index.html'})
     import guide_pages
     files.update('guides/'+g+'/index.html' for g in guide_pages.QUOTE_GUIDES)  # quote-audit pages (December 22, 2026)
     sp=ROOT/'docs/static-pages.txt'

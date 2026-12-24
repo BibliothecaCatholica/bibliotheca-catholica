@@ -57,8 +57,7 @@ function view(render,id){
     main.querySelector('.plan-days').addEventListener('change',function(e){var t=e.target;if(!t.matches||!t.matches('input[data-day]'))return;var n=Number(t.dataset.day);read[n]=t.checked;if(!t.checked)delete read[n];t.closest('.plan-day').classList.toggle('is-read',t.checked);sync()});
     document.getElementById('plan-reset').onclick=function(){read={};main.querySelectorAll('input[data-day]').forEach(function(x){x.checked=false;x.closest('.plan-day').classList.remove('is-read')});sync()};
     document.getElementById('plan-print').onclick=function(){root.print()};
-    var j=document.getElementById('plan-jump');if(j)j.onclick=function(e){e.preventDefault();var el=document.getElementById('day-'+cur.day);if(el){el.scrollIntoView({block:'start'});el.setAttribute('tabindex','-1');el.focus({preventScroll:true})}};
-    if(root.BCRights&&root.BCRights.load)root.BCRights.load()})}
+    var j=document.getElementById('plan-jump');if(j)j.onclick=function(e){e.preventDefault();var el=document.getElementById('day-'+cur.day);if(el){el.scrollIntoView({block:'start'});el.setAttribute('tabindex','-1');el.focus({preventScroll:true})}};})}
 root.BCPlans={IDS:IDS,has:has,view:view,dayHtml:dayHtml,excerptHtml:excerptHtml,longDate:longDate,todayIso:todayIso,getRead:getRead,setRead:setRead,key:key};
 if(typeof module!=='undefined')module.exports=root.BCPlans;
 })(typeof window!=='undefined'?window:globalThis);

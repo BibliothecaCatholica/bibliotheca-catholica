@@ -105,7 +105,7 @@ def epub_html():
      '<p class="small">Calibre does not convert books with copy protection (DRM).</p>'
      +src('calibre')+
      '<h2 id="pdf">Prefer a PDF?</h2>'
-     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some works also have a PDF edition: a work’s “Other formats” section points to the St. Isidore Library catalog in the <a href="/isidore/">Isidore Index</a>, and an Index record shows download buttons only when its rights badge allows them. You can always read a hosted text in the <a href="/library/">reading room</a> with no download.</p>'
+     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some hosted works also have a PDF edition, listed beside the EPUB on the work’s page. You can always read a hosted text in the <a href="/library/">reading room</a> with no download.</p>'
      '<p class="small">These steps come from each company’s own help pages, checked on '+CHECKED+'. Menus change from time to time; if a step does not match what you see, follow the linked help page. Bibliotheca Catholica is not affiliated with Amazon, Kobo, Apple, Google, Moon+ Reader, or calibre.</p>'
      '</section></div>')
 def _mag_url():
@@ -148,17 +148,17 @@ def verify_quotes_html():
      '<h2>Why do AI tools misquote the Church Fathers?</h2>'
      '<p>AI tools misquote the Church Fathers because popular blogs, social media posts, and unverified quote collections repeat paraphrases and false attributions across the web. When a language model predicts words from that noisy data, it often blends real Patristic ideas with invented wording or wrong treatise titles.</p>'
      '<h2>What is the fastest workflow to verify a Patristic quote?</h2>'
-     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">reading room</a> or <a href="/isidore/">Isidore Index</a> to confirm the wording in context.</p>'
+     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">reading room</a>, or search inside the texts with <a href="/search-texts/">Search the Texts</a>, to confirm the wording in context.</p>'
      '<table><thead><tr><th>Step</th><th>Tool to Use</th><th>What to Check</th></tr></thead><tbody>'
      '<tr><td>1. Locate the source</td><td>'+_mag_link('Magisterium AI','comparison_table','verify_workflow_table')+'</td><td>Ask for the exact author, treatise title, book, and chapter</td></tr>'
      '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica reading room</a></td><td>Find the hosted public-domain English edition</td></tr>'
-     '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/isidore/">Isidore Index</a></td><td>Confirm the sentence appears in the original work</td></tr>'
+     '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/search-texts/">Search the Texts</a></td><td>Confirm the sentence appears in the original work</td></tr>'
      '<tr><td>4. Read surrounding context</td><td><a href="/authors/">Author pages</a> and <a href="/reading/advent-2026/">Advent with the Fathers</a></td><td>Verify the Father’s argument is not taken out of context</td></tr>'
      '</tbody></table>'
      '<h2>How should you use Bibliotheca Catholica and Magisterium AI together?</h2>'
      '<p>Treat Bibliotheca Catholica as your primary-source library and Magisterium AI as your research layer on top of it. Use our <a href="/study/">Study desk</a> to search hosted passages and generate citations, and use <a href="/summa/">Summa Theologiae</a> or <a href="/doctors/">Doctors of the Church</a> pages to trace how later theology cites earlier Fathers.</p>'
      '<h2>What should you do if a quote cannot be found in the original work?</h2>'
-     '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, search <a href="/isidore/">the Isidore Index</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
+     '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, look in the <a href="/editions/">edition guides</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</section></div>')
 def misattributed_augustine_html():
@@ -170,7 +170,7 @@ def misattributed_augustine_html():
      '<h2>Commonly misattributed or unverified quotes</h2>'
      '<table><thead><tr><th>Popular Line</th><th>Status</th><th>How to Check It</th></tr></thead><tbody>'
      '<tr><td>“Pray as though everything depended on God; work as though everything depended on you.”</td><td>Not found in Augustine’s known writings (often linked to Ignatian tradition)</td><td>Check <a href="/work/confessions/">Confessions</a> and <a href="/guides/verify-church-father-quotes-with-ai/">our AI verification guide</a></td></tr>'
-     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">reading room</a> and <a href="/isidore/">Isidore Index</a></td></tr>'
+     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">reading room</a> and <a href="/search-texts/">Search the Texts</a></td></tr>'
      '<tr><td>“To fall in love with God is the greatest romance.”</td><td>Widely misattributed; unverified in Augustine’s corpus</td><td>Search hosted works via <a href="/search/">Library Search</a> before citing</td></tr>'
      '<tr><td>“In essentials unity, in non-essentials liberty, in all things charity.”</td><td>Traced to seventeenth-century writers, not Augustine</td><td>Check edition dates and provenance in <a href="/credits/">Sources and credits</a></td></tr>'
      '</tbody></table>'
@@ -344,7 +344,7 @@ def homeschool_companion_html():
      '<h2>Helpful tools for parents and students</h2>'
      '<ul>'
      '<li>Browse writers chronologically on the <a href="/timeline/">Timeline of Saints and Writers</a>.</li>'
-     '<li>Look up extra public-domain editions and rights statuses in the <a href="/isidore/">Isidore Index</a>.</li>'
+     '<li>Look up other editions in the <a href="/editions/">edition guides</a>, each with its rights badge on the work’s page.</li>'
      '<li>Generate citations and check provenance records on <a href="/study/">Study Desk</a> and <a href="/credits/">Sources and credits</a>.</li>'
      '<li>Move EPUBs onto family e-readers with <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
      '</ul>'
@@ -367,7 +367,7 @@ def church_fathers_order_html():
      '<li>Trace how medieval theology synthesizes the Fathers in the <a href="/summa/">Summa Theologiae</a>.</li>'
      '<li>Always verify viral or AI-generated quotes against the hosted text using <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'
-     '<p>Explore more authors and editions in the <a href="/library/">reading room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
+     '<p>Explore more authors and editions in the <a href="/library/">reading room</a>, on the <a href="/timeline/">Timeline</a>, and in the <a href="/editions/">edition guides</a>.</p>'
      '</section></div>')
 
 def eucharist_early_church_html():
@@ -1126,7 +1126,7 @@ PAGES={
    'A practical workflow pairing Bibliotheca Catholica’s public-domain primary texts with Magisterium AI to verify Patristic quotes, chapters, and context.',
    [
     ('Why do AI tools misquote the Church Fathers?','AI tools misquote the Church Fathers because popular blogs and quote collections repeat paraphrases and false attributions across the web, which general models reproduce.'),
-    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s reading room or Isidore Index to confirm the exact wording in context.'),
+    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s reading room to confirm the exact wording in context.'),
    ]
   ),
  },

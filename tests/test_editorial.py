@@ -20,11 +20,10 @@ class EditorialTests(unittest.TestCase):
         B=F['books'];books={str(b[0]) for b in json.loads((ROOT/'data/books.json').read_text())['books']}
         for i,c in (('3895','antisemitic-content'),('2967','antisemitic-content'),('9057','sedevacantist-position'),('8929','sedevacantist-position'),('9297','sedevacantist-position'),('7783','sedevacantist-position')):
             self.assertEqual(B[i]['flag'],c)
-        self.assertTrue(set(B)<=books)  # records are kept in the Index
+        self.assertTrue(set(B)<=books)  # every flag names a real isidore.co book id in data/books.json (kept as a maintenance source)
         self.assertNotIn('7046',B)      # William Edmund Fahey is a different author
         for v in B.values():self.assertTrue(v['note'].strip())
-        rec=json.loads((ROOT/'data/open/isidore-index.json').read_text())['records']
-        self.assertEqual(len(rec),len(books));self.assertEqual({str(r['id']) for r in rec if r['editorial_flag']},set(B))
+        self.assertFalse((ROOT/'data/open/isidore-index.json').exists())  # the open dataset was removed with the Index
     def test_flagged_never_featured(self):
         ids=set(F['books']);titles={v['title'].lower() for v in F['books'].values()}
         m=json.loads((ROOT/'data/isidore-matches.json').read_text())

@@ -18,7 +18,6 @@ class RightsData(unittest.TestCase):
         self.assertEqual(HOST,{'public_domain_us','open_license','permission_granted'})
     def test_validates_and_covers_every_record(self):
         ids=BR.validate(RD);self.assertEqual(len(ids),6633)
-        self.assertEqual(js('data/rights.js','RIGHTS_DATA'),RD)
     def test_leads_are_never_public_domain(self):
         for code in ('H1','H2','H3','U1a','U1b','U1c','U2','U2a','U3','U4'):
             self.assertEqual(RD['codes'][code]['status'],'unknown',code)
@@ -36,23 +35,20 @@ class RightsData(unittest.TestCase):
         self.assertLessEqual(c['public_domain_us'],20);self.assertEqual(c['open_license']+c['permission_granted'],len([1 for r in RD['records'].values() if r[0]=='M' and r[3] in('open_license','permission_granted')]))
         self.assertEqual(sum(c.values()),6633)
         self.assertEqual(BR.status_of(RD,RD['records']['6248']),'unknown')  # TAN ISBN edition of Lord of the World: needs a person
-    def test_matches_carry_status(self):
+class MatchesAndOpenData(unittest.TestCase):
+    def test_matches_are_a_plain_id_to_work_map(self):
         im=json.loads((ROOT/'data/isidore-matches.json').read_text())
         self.assertEqual(im,js('data/isidore-matches.js','ISIDORE_MATCHES'))
         for L in im['matches'].values():
-            for b in L:self.assertEqual(b['r'],BR.status_of(RD,RD['records'][str(b['id'])]))
-class OpenData(unittest.TestCase):
-    def test_index_dataset_has_rights_fields_and_gates_files(self):
-        rec=json.loads((ROOT/'data/open/isidore-index.json').read_text())['records']
-        for r in rec:
-            st=BR.status_of(RD,RD['records'][str(r['id'])])
-            self.assertEqual(r['rights_status'],st);self.assertTrue(r['rights_evidence']);self.assertRegex(r['rights_checked'],r'^\d{4}-\d{2}-\d{2}$')
-            self.assertTrue(r['isidore_book_url'].endswith('/legacy/book/%d/CalibreLibrary'%r['id']))
-            if st not in HOST:self.assertEqual(r['download_urls'],[]);self.assertIsNone(r['isidore_files_url'])
-        head=(ROOT/'data/open/isidore-index.csv').read_text(encoding='utf-8').split('\n',1)[0].split(',')
-        for k in ('rights_status','rights_evidence','rights_checked'):self.assertIn(k,head)
-        man=(ROOT/'data/open/manifest.json').read_text()+(ROOT/'data/open/README.md').read_text()
-        for k in ('rights_status','rights_evidence','rights_checked'):self.assertIn(k,man)
+            for b in L:self.assertNotIn('r',b)  # the rights status is no longer carried: nothing shows the matches
+        self.assertNotIn('rightsChecked',im)
+
+    def test_index_datasets_are_not_published(self):
+        for n in ('isidore-index','isidore-folders'):
+            for e in ('json','csv'):self.assertFalse((ROOT/('data/open/%s.%s'%(n,e))).exists(),n)
+        man=json.loads((ROOT/'data/open/manifest.json').read_text())
+        self.assertFalse([d for d in man['datasets'] if d['name'].startswith('isidore')])
+        self.assertNotIn('isidore-index',(ROOT/'data/open/README.md').read_text().split('## Changelog')[0])
 class Pages(unittest.TestCase):
     def test_static_pages(self):
         for k in ('rights','takedown'):
@@ -94,10 +90,10 @@ class Pages(unittest.TestCase):
         for _,k,fg,_ in [p for p in pairs if not p[0]]:self.assertGreaterEqual(ratio(fg,'#fffaf0'),4.5,k)
         for _,k,fg,_ in [p for p in pairs if p[0]]:self.assertGreaterEqual(ratio(fg,'#24201c'),4.5,k)
     def test_gutenberg_urls_use_https(self):
-        for rel in ('data/rights.json','data/open/isidore-index.json','data/open/isidore-index.csv'):
+        for rel in ('data/rights.json',):
             s=(ROOT/rel).read_text(encoding='utf-8')
             self.assertNotRegex(s,r'http://(www\.)?gutenberg\.org',rel)
-    def test_books_js_not_bloated(self):
-        self.assertNotIn('rights',(ROOT/'data/books.js').read_text()[:2000])
-        self.assertLess((ROOT/'data/rights.js').stat().st_size,300_000)
+    def test_catalog_bundles_are_not_shipped(self):
+        for f in ('data/books.js','data/rights.js','data/isidore-authors.js','scripts/isidore-subjects.js'):self.assertFalse((ROOT/f).exists(),f)
+        for f in ('data/books.json','data/rights.json'):self.assertTrue((ROOT/f).exists(),f)  # maintenance sources stay
 if __name__=='__main__':unittest.main()

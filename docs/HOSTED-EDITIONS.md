@@ -158,12 +158,13 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-24574-r2 | Loss and Gain: The Story of a Convert | 98% | map | yes | yes | yes |
 | pg-19094 | Magic: A Fantastic Comedy | 88% | map | yes | yes | yes |
 | pg-1718-r2 | Manalive | 97% | map | yes | yes | yes |
+| ia-marymotherofjes00meynuoft | Mary, the Mother of Jesus: An Essay | 0% | map | yes | yes | yes |
 | ia-theworksofcardinalnewmanmeditations-nb2-r2 | Meditations and Devotions of the Late Cardinal Newman | 0% | map | yes | yes | yes |
 | ia-moldersofmedieva00cass | Molders of the Medieval Mind | 0% | map | yes | yes | yes |
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2-r3 | Of the Love of God | 0% | map | yes | yes | yes |
 | ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
-| ia-onholyvirginity00ambr-nb3 | On Holy Virginity | 0% | map | yes | yes | yes |
+| ia-onholyvirginity00ambr-nb3-r2 | On Holy Virginity | 0% | map | yes | yes | yes |
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
 | ia-stathanasiusonth00athauoft-r2 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
@@ -213,7 +214,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-32167-r2 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
 | pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
 | pg-11560-r2 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
-| ia-beliefofcatholic0000knox | The Belief of Catholics | 0% | map | yes | yes | yes |
+| ia-beliefofcatholic0000knox-r2 | The Belief of Catholics | 0% | map | yes | yes | yes |
 | pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
 | ebible-dra-deuteronomy-r2 | The Book of Deuteronomy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-esther-r2 | The Book of Esther (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -252,7 +253,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-thedecreesofthe00unknuoft-r2 | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |
 | pg-12245-r2 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialogueofseraph00cath | The Dialogue of St. Catherine of Siena | 0% | map | yes | yes | yes |
-| ia-dialoguesofsaint00greg-ocr2 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
+| ia-dialoguesofsaint00greg-ocr2-r2 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
 | ia-divineeuchariste00eyma-r2 | The Divine Eucharist: The Eucharist and Christian Perfection | 0% | map | yes | yes | yes |
 | ia-thedivinemotherh00voniuoft-nb3 | The Divine Motherhood | 0% | map | yes | yes | yes |
 | ia-cu31924029359332-vatican-i-english | The Dogmatic Constitutions of the First Vatican Council | 0% | map | yes | yes | yes |
@@ -281,7 +282,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-a580635100fabeuoft | The Foot of the Cross; or, The Sorrows of Mary | 0% | map | yes | yes | yes |
 | fp-20090501 | The Footsteps at the Lock | 99% | map | yes | yes | yes |
 | ebible-dra-kings-4-r2 | The Fourth Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
-| ia-friendshipofchri00bens-nb | The Friendship of Christ | 0% | map | yes | yes | yes |
+| ia-friendshipofchri00bens-nb-r2 | The Friendship of Christ | 0% | map | yes | yes | yes |
 | pg-72411-r2 | The Glories of Mary | 97% | map | yes | yes | yes |
 | ebible-dra-john | The Gospel According to St. John (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-luke-r2 | The Gospel According to St. Luke (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -313,7 +314,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-48395-r2 | The Lives of the Saints: March | 89% | map | yes | yes | yes |
 | pg-1720-r2 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
-| ia-minorworksofstte00tere-nb | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
+| ia-minorworksofstte00tere-nb-r2 | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
 | ia-themirrorofperfection-nb-r3 | The Mirror of Perfection | 0% | map | yes | yes | yes |
 | pg-18482-r2 | The Most Ancient Lives of Saint Patrick | 84% | map | yes | yes | yes |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |
@@ -321,6 +322,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-13468 | The New Jerusalem | 68% | map | yes | yes | yes |
 | ia-newlifelavitanuo00dantrich | The New Life (La Vita Nuova) | 0% | map | yes | yes | yes |
 | ia-outlineofsanity0000ches | The Outline of Sanity | 0% | map | yes | yes | yes |
+| ia-pathtorome00bell | The Path to Rome | 0% | map | yes | yes | yes |
 | pga-0900711 | The Poet and the Lunatics | 100% | map | yes | yes | yes |
 | ebible-dra-abdias | The Prophecy of Abdias (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-aggeus | The Prophecy of Aggeus (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -356,6 +358,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-64882-r2 | The Servile State | 96% | map | yes | yes | yes |
 | ia-sevenecumenicalc00perc | The Seven Ecumenical Councils | 0% | map | yes | yes | yes |
 | ia-sevenwordsspoken00bell-r2 | The Seven Words Spoken by Christ on the Cross | 0% | map | yes | yes | yes |
+| ia-shepherdhermas01taylgoog | The Shepherd of Hermas | 0% | map | yes | yes | yes |
 | ia-thespiritualcombat-nb-ocr2 | The Spiritual Combat | 0% | map | yes | yes | yes |
 | pg-62680-r2 | The Superstition of Divorce | 92% | map | yes | yes | yes |
 | ia-superstitionsofs0000unse-q9f6 | The Superstitions of the Sceptic | 0% | map | yes | yes | yes |

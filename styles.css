@@ -2846,3 +2846,7 @@ main .find-big .btn{min-height:56px;padding:0 26px;font-size:16px}
 .find-tries a{color:var(--rubric)}
 .find-body .notfound-ways{margin:22px 0 0;font-size:19px}
 @media(max-width:560px){main .find-big{flex-direction:column}main .find-big .btn{width:100%;justify-content:center}}
+
+/* Running text is in the body serif; the sans stays inside buttons and inputs (review r15 item 9). The affiliate disclosure keeps its one rule (.disclosure, pinned by tests/test_affiliate_links.py). */
+main :is(.saint-factline,.saint-patron,.saint-disagree,.saint-factline :is(span,b),.saint-patron b,p.small,span.small,.small.muted,blockquote footer,blockquote footer :is(a,cite),.au-panel .linklist .ll-n,.reader-pagination>span,.cal-jump .btn):not(.disclosure):not(.btn.gold){font-family:var(--serif)}
+main .cal-jump .btn{font-weight:500;font-size:17px}

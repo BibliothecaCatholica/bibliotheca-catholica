@@ -157,10 +157,14 @@ async function start() {
   const brass = new THREE.MeshStandardMaterial({ color: 0xc9a24b, roughness: .3, metalness: 1 });
   { const pts = [[0, 0], [.17, 0], [.18, .012], [.165, .03], [.1, .04], [.06, .06], [.04, .1], [.034, .16], [.05, .2], [.07, .215], [.06, .235], [.052, .24]].map(([r, y]) => new THREE.Vector2(r, y)); const holder = new THREE.Mesh(new THREE.LatheGeometry(pts, 40), brass); holder.castShadow = false; candle.add(holder);
     const ring = new THREE.Mesh(new THREE.TorusGeometry(.085, .011, 10, 28), brass); ring.position.set(-.2, .09, 0); ring.rotation.y = 0; ring.rotation.x = 0; candle.add(ring); }
-  const wax = new THREE.Mesh(new THREE.CylinderGeometry(.04, .044, .42, 28), new THREE.MeshStandardMaterial({ color: 0xf3e6c8, roughness: .45, emissive: 0x6a4a1c, emissiveIntensity: .35 })); wax.position.y = .45; candle.add(wax);
+  const wax = new THREE.Mesh(new THREE.CylinderGeometry(.04, .044, .42, 28), new THREE.MeshStandardMaterial({ color: 0xf0dfb8, roughness: .5, emissive: 0x9a5f20, emissiveIntensity: .85 })); wax.position.y = .45; candle.add(wax);
   const flameGeo = (() => { const pts = []; for (let i = 0; i <= 14; i++) { const t = i / 14; const r = Math.sin(Math.PI * Math.pow(t, .62)) * .03 * (1 - .15 * t); pts.push(new THREE.Vector2(Math.max(r, 0), t * .13)); } return new THREE.LatheGeometry(pts, 18); })();
-  const flameMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 1.3, .35), transparent: true, opacity: .95, toneMapped: false }); const flame = new THREE.Mesh(flameGeo, flameMat); flame.position.y = .67; candle.add(flame);
-  const core = new THREE.Mesh(flameGeo, new THREE.MeshBasicMaterial({ color: new THREE.Color(2.5, 2.2, 1.4), transparent: true, opacity: .9, toneMapped: false })); core.scale.set(.55, .55, .55); core.position.y = .672; candle.add(core);
+  const flameCols = (g, top, mid, base) => { const pos = g.attributes.position, cols = []; for (let i = 0; i < pos.count; i++) { const t = Math.min(Math.max(pos.getY(i) / .13, 0), 1); const c = t < .18 ? base.clone().lerp(mid, t / .18) : mid.clone().lerp(top, (t - .18) / .82); cols.push(c.r, c.g, c.b); } g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(cols), 3)); return g; };
+  const flame = new THREE.Mesh(flameCols(flameGeo.clone(), new THREE.Color(2.2, .16, .01), new THREE.Color(2.2, .5, .04), new THREE.Color(.15, .3, 1.5)), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .82, toneMapped: false })); flame.position.y = .67; candle.add(flame);
+  const core = new THREE.Mesh(flameCols(flameGeo.clone(), new THREE.Color(2.6, 1.5, .4), new THREE.Color(3, 2.4, 1.2), new THREE.Color(1.2, 1.4, 2.2)), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .95, toneMapped: false })); core.scale.set(.5, .6, .5); core.position.y = .672; candle.add(core);
+  const wick = new THREE.Mesh(new THREE.CylinderGeometry(.0035, .004, .05, 8), new THREE.MeshStandardMaterial({ color: 0x120c0a, roughness: 1 })); wick.position.y = .675; candle.add(wick);
+  { const rim = new THREE.Mesh(new THREE.TorusGeometry(.041, .009, 10, 28), new THREE.MeshStandardMaterial({ color: 0xf6e8c6, roughness: .5, emissive: 0xb87a2c, emissiveIntensity: .7 })); rim.rotation.x = Math.PI / 2; rim.position.y = .657; candle.add(rim);
+    const topGlow = new THREE.Mesh(new THREE.CylinderGeometry(.0415, .043, .07, 28, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.25, .72, .28), transparent: true, opacity: .55, toneMapped: false })); topGlow.position.y = .62; candle.add(topGlow); }
   const gc = (() => { const [c, x] = mk(128, 128); const g = x.createRadialGradient(64, 64, 1, 64, 64, 64); g.addColorStop(0, 'rgba(255,170,70,.75)'); g.addColorStop(.35, 'rgba(255,120,30,.25)'); g.addColorStop(1, 'rgba(255,90,10,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
   const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: gc, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, toneMapped: false })); glow.scale.set(1.6, 1.6, 1); glow.position.y = .74; candle.add(glow);
 
@@ -364,7 +368,7 @@ async function start() {
   const LIGHTS = {
     day: { bg: 0xe8e4db, sun: 2.4, sunC: 0xfff3e0, hemi: .8, env: 1.1, expo: 1, shadow: .2, candle: 0 },
     lamp: { bg: 0xd8c4a2, sun: 1.9, sunC: 0xffd8a0, hemi: .7, env: .55, expo: 1, shadow: .3, candle: 0 },
-    candle: { bg: 0x140a0c, sun: 0, sunC: 0xffffff, hemi: .22, env: .25, expo: 1.3, shadow: 0, candle: 1 },
+    candle: { bg: 0x140a0c, sun: 0, sunC: 0xffffff, hemi: .34, env: .36, expo: 1.3, shadow: 0, candle: 1 },
   };
   function setLight(m) {
     light = m; body.classList.remove('m-day', 'm-lamp', 'm-candle'); body.classList.add('m-' + m);

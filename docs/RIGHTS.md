@@ -9,17 +9,17 @@ Not legal advice. This explains how the site labels and links books.
 | `public_domain_us` | Public domain (US) | yes | hosted reading-room editions whose basis was checked under the hosting rule (PROJECT-RULES rule 1); Index records only via `P1` (same PG ebook as a hosted edition, no modern ISBN edition) or a hand-checked `MANUAL` entry |
 | `open_license` | Open license | yes | `MANUAL` entry naming the license (none yet); hosted editions whose `rights` begins "Open license" |
 | `permission_granted` | Permission granted | yes | `MANUAL` entry citing written permission (none yet); hosted editions whose `rights` begins "Permission granted" |
-| `link_only` | Link only | no; link to the isidore.co book page | research codes L1–L6 (1978+, ISBN, renewed, post-1930 Church texts, and similar) |
-| `unknown` | Unknown | no; link to the isidore.co book page | research codes H1–H3 and U1a–U4, including every "likely hostable" lead |
+| `link_only` | Link only | no; link to the source's own page | research codes L1–L6 (1978+, ISBN, renewed, post-1930 Church texts, and similar) |
+| `unknown` | Unknown | no; link to the source's own page | research codes H1–H3 and U1a–U4, including every "likely hostable" lead |
 
-Counts on 2026-10-25 (unchanged on 2026-11-02): public domain (US) 6, open license 0, permission granted 0, link only 4,149, unknown 2,478 (6,633 records).
+Counts for the retired Index records on 2026-10-25: public domain (US) 6, open license 0, permission granted 0, link only 4,149, unknown 2,478 (6,633 records).
 
 ## Files
 
-- `data/rights.json` → `data/rights.js`: `{v, checked, note, statuses, codes, records:{id:[code, detail?]}}`; `MANUAL` records are `["M", evidence, checked, status, checked_by]`.
-- `tools/build_rights.py --research <dir>` derives `rights.json` from `<dir>/hosting-classification.csv`; without `--research` it validates and regenerates `rights.js`, the `r` field in `data/isidore-matches.*`, and `data/rights-pages.js`.
+- `data/rights.json` (not shipped): `{v, checked, note, statuses, codes, records:{id:[code, detail?]}}`; `MANUAL` records are `["M", evidence, checked, status, checked_by]`.
+- `tools/build_rights.py --research <dir>` derives `rights.json` from `<dir>/hosting-classification.csv`; without `--research` it validates `rights.json` and regenerates `data/rights-pages.js`. `rights.json` is a maintenance source for the retired Isidore Index records: nothing ships it (`data/rights.js` was removed in December 2026).
 - `tools/rights_pages.py`: the `/rights` and `/takedown` HTML (one source for the app and the static pages).
-- Open data: `isidore-index` has `rights_status`, `rights_evidence`, and `rights_checked`; file links only when hostable.
+- Open data: the `isidore-index` dataset (with `rights_status`) was removed in December 2026; it stays in git history.
 
 ## Open decisions for the owner
 

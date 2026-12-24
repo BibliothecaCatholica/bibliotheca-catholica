@@ -7,10 +7,24 @@
 /author/ /authors/ 301
 /work /library/ 301
 /work/ /library/ 301
-/isidore/book /isidore/ 301
-/isidore/book/ /isidore/ 301
-/isidore/folders /isidore/ 301
-/isidore/folders/ /isidore/ 301
+# The Isidore Index was removed in December 2026: every old path goes straight to the reading room (no chains).
+/isidore /library/ 301
+/isidore/ /library/ 301
+/isidore/book /library/ 301
+/isidore/book/ /library/ 301
+/isidore/folders /library/ 301
+/isidore/folders/ /library/ 301
+# Retired sections (December 24, 2026): their outside lists moved to one short Resources page.
+/media /resources/ 301
+/media/ /resources/ 301
+/substacks /resources/ 301
+/substacks/ /resources/ 301
+/projects /resources/ 301
+/projects/ /resources/ 301
+/libraries /resources/ 301
+/libraries/ /resources/ 301
+/references /resources/ 301
+/references/ /resources/ 301
 /guides /reading/ 301
 /guides/ /reading/ 301
 

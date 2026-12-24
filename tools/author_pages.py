@@ -4,8 +4,7 @@ Each such page gets, from data already in the repo (nothing invented, nothing ho
   - a short intro: the hand-written `intro` on the hub record (Trent Horn, Thomas E. Woods, Warren H. Carroll,
     Scott Hahn; sources in docs/AUTHOR-PAGES.md), else `intro()` below, a neutral sentence built from fields.
     app.js `auIntro()` builds the same text in the browser (tests/author_pages.test.js compares them);
-  - their reading-room works (link only) and their Isidore Index books, each with its rights badge and a link to
-    the record page only (rights rule 10: never files, folder listings, or the viewer);
+  - their reading-room works (link only);
   - their edition guides (Bookshop.org buttons switched off on author pages until the owner approves: AUTHOR_GUIDE_BOOKSHOP_BUTTONS);
   - their official site, talks, and podcasts: hub `links` of kind `site` and AUTHORX `own`, shown only when the URL
     is in CHECKED (it answered 200 on that date; rerun tools/check_author_links.py to refresh).
@@ -23,7 +22,7 @@ def oxford(xs):
     xs=list(xs)
     return xs[0] if len(xs)==1 else ' and '.join(xs) if len(xs)==2 else ', '.join(xs[:-1])+', and '+xs[-1]
 def plural(n,one,many):return str(n)+' '+(one if n==1 else many)
-def intro(au,era_label,n_books,n_guides,n_online):
+def intro(au,era_label,n_guides,n_online):
     """Two neutral sentences from fields: name, years, era, roles, and what the page lists."""
     if au.get('intro'):return au['intro']
     f=lambda y:str(-y)+' BC' if y<0 else str(y)
@@ -34,20 +33,10 @@ def intro(au,era_label,n_books,n_guides,n_online):
     parts=[]
     if n_guides:parts.append(plural(n_guides,'edition guide','edition guides'))
     if n_online:parts.append(plural(n_online,'work','works')+' to read at outside sources')
-    if n_books:parts.append(plural(n_books,'book','books')+' in the Isidore Index, each linked to its catalog record with a rights badge')
     return s+' '+('This page lists '+oxford(parts)+'.' if parts else 'This page links outside sources about '+au['name']+'.')
-# --- rights badges (a port of scripts/rights.js resolve(), edition(), title(), and badge()) ---
+# --- rights badges (a port of scripts/rights.js edition(), title(), and badge()) ---
 STATUSES={'public_domain_us':('Public domain (US)',True),'open_license':('Open license',True),'permission_granted':('Permission granted',True),
           'link_only':('Link only',False),'unknown':('Unknown',False)}
-def resolve(R,id):
-    r=(R.get('records') or {}).get(str(id))
-    if not r:return {'status':'unknown','evidence':'Not yet reviewed.','checked':''}
-    c=R['codes'].get(r[0]) or {};st=r[3] if r[0]=='M' else c.get('status')
-    extra=r[1] if len(r)>1 and r[1] else ''
-    ev=((c.get('text') or '')+(' '+extra if extra else '')).strip()
-    if st not in STATUSES:st='unknown'
-    if STATUSES[st][1] and not len(extra)>20:st='unknown'
-    return {'status':st,'evidence':ev,'checked':r[2] if r[0]=='M' else R.get('checked','')}
 def edition(e):
     if not e or e.get('access')=='reference':return None
     if e.get('text') and re.match(r'Public domain in the USA',e.get('rights') or '') and e.get('checked'):

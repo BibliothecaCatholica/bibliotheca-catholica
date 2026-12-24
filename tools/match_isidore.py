@@ -1,5 +1,6 @@
-"""Match selected-library works to Isidore Index books (title + author, conservative).
-Writes data/isidore-matches.json. Then run tools/build_rights.py to add each match's rights status (`r`). Review the printout before committing; no network."""
+"""Match selected-library works to books in the isidore.co catalog (title + author, conservative). Maintenance tool: the Isidore
+Index is no longer on the site, and data/isidore-matches.js is read only to send an old #/isidore/book/<id> link to its work page.
+Writes data/isidore-matches.json and .js (no rights status). Review the printout before committing; no network."""
 import json,re,unicodedata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

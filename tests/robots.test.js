@@ -26,21 +26,17 @@ test('a real search query is noindex',()=>{
  assert.equal(R('','search','?lookup=augustine'),N);
  assert.equal(R('#/search/x','search','?lookup=augustine'),N);
 });
-test('Isidore Index: base and A to Z pages indexable, filters and queries noindex, flagged books noindex',()=>{
- assert(sitemap.includes('<loc>https://bibliothecacatholica.com/isidore/</loc>'));
- assert.equal(R('#/isidore','',''),I);
- assert.equal(R('','isidore',''),I);
- assert.equal(R('#/isidore/folders','',''),I);
- assert.equal(R('#/isidore/book/12','',''),I);
- assert.equal(R('#/isidore/book/3895','','',true),N);
- for(const h of ['#/isidore/q=newman','#/isidore/author=Newman, John Henry','#/isidore/newman','#/isidore/lang=eng','#/isidore/era=medieval','#/books/newman'])assert.equal(R(h,'',''),N,h);
+test('the retired Isidore Index is not in the sitemap, and its routes carry no special robots rule',()=>{
+ assert(!sitemap.includes('bibliothecacatholica.com/isidore/')&&!sitemap.includes('bibliothecacatholica.com/isidore<'));
+ assert.equal(R('#/search/x','',''),N);
+ assert.ok(!/isidore/i.test(src[0]),'robotsFor() has no Isidore branch');
 });
 test('other routes stay indexable',()=>{
  for(const h of ['','#/','#/authors','#/author/thomas-aquinas','#/work/confessions','#/rites/latin-ambrosian','#/reading/advent-2026'])assert.equal(R(h,'',''),I,h);
  assert.equal(R('','author/thomas-aquinas',''),I);
 });
 test('updateMeta uses robotsFor and the empty search page keeps the static title',()=>{
- assert(app.includes("setMeta('meta[name=robots]','content',robotsFor(location.hash,window.BC_BOOT,location.search,bk))"));
+ assert(app.includes("setMeta('meta[name=robots]','content',robotsFor(location.hash,window.BC_BOOT,location.search,false))"));
  assert(!app.includes("raw[0]==='search'?'noindex,follow'"));
  const title=fs.readFileSync('search/index.html','utf8').match(/<title>([^<]*)<\/title>/)[1];
  assert(app.includes("document.title='"+title+"'"),title);

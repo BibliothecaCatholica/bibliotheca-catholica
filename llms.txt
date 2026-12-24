@@ -10,7 +10,6 @@
 - [Authors](https://bibliothecacatholica.com/authors/): Biographies, Doctors of the Church, and linked primary works.
 - [Saints & Calendar](https://bibliothecacatholica.com/saints/): Saints guide and liturgical feast calendar (`/saints/calendar/`).
 - [Reading Lists](https://bibliothecacatholica.com/reading/): Curated reading paths including seasonal plans such as Advent with the Fathers (`/reading/advent-2026/`).
-- [Isidore Index](https://bibliothecacatholica.com/isidore/): Normalized catalog of the St. Isidore e-book library with explicit rights badges.
 - [Scripture](https://bibliothecacatholica.com/scripture/): Curated directory of Catholic Bible texts, commentaries, and daily readings.
 - [Prayers & Devotions](https://bibliothecacatholica.com/prayers/): Traditional prayers with Latin toggles and Rosary guide.
 - [Citation & Quote Card Generator](https://bibliothecacatholica.com/cite/): Free Chicago, MLA, and Turabian citations and PNG quote cards.
@@ -77,7 +76,7 @@
 
 ## Open Data & Feeds
 
-- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets (Isidore Index, authors, editions, Doctors free texts, rare works, projects), CC0 1.0.
+- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets (authors, editions, Doctors free texts, rare works, projects), CC0 1.0.
 - Dataset manifest: `https://bibliothecacatholica.com/data/open/manifest.json`
 - Master catalog JSON (works, editions, rights labels, checksums; CC0 1.0): `https://bibliothecacatholica.com/data/library.json`
 - Atom feed of recently added works: `https://bibliothecacatholica.com/feed.xml`

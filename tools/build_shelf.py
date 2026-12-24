@@ -70,6 +70,8 @@ CLOTH = (0x5e2a2c, 0x34452f, 0x4a3626, 0x3a4654, 0x5b3a34, 0x6b5a3e, 0x2f3f38, 0
 
 
 def books() -> list[dict]:
+    cf = ROOT / 'data/shelf-colours.json'
+    colours = json.loads(cf.read_text(encoding='utf-8')) if cf.is_file() else {}
     lib = json.loads((ROOT / 'data/library.json').read_text(encoding='utf-8'))
     out, seen = [], set()
     for w in lib['works']:
@@ -88,7 +90,7 @@ def books() -> list[dict]:
                 'cat': w.get('category', ''),
                 't': round(.14 + .14 * min(1, max(0, math.log10(max(size, 1) / 20000) / 2.2)), 3),
                 'h': round(1.42 + (hsh % 13) / 100, 2),
-                'lc': cloth_colour(cover),
+                'lc': colours.get(e['id'], 0x5e2a2c),
             })
             break
     museum = {m['workId'] for m in json.loads((ROOT / 'data/museum-editions.json').read_text(encoding='utf-8'))['editions']}
@@ -137,9 +139,22 @@ def museum_covers() -> None:
         print('cover', wid)
 
 
+def colours_file() -> None:
+    """Cloth colours taken from the covers (needs Pillow, so it is run by hand with --covers and the file is committed)."""
+    lib = json.loads((ROOT / 'data/library.json').read_text(encoding='utf-8'))
+    out = {}
+    for w in lib['works']:
+        for e in w['editions']:
+            cover = ROOT / 'assets/covers' / (e['id'] + '.webp')
+            if cover.is_file():
+                out[e['id']] = cloth_colour(cover)
+    (ROOT / 'data/shelf-colours.json').write_text(json.dumps(out, separators=(',', ':')), encoding='utf-8')
+
+
 def main() -> None:
     if '--covers' in sys.argv:
         museum_covers()
+        colours_file()
     bk = books()
     (ROOT / 'data/shelf-books.json').write_text(json.dumps({'books': bk}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     tpl = (ROOT / 'assets/shelf/shelf.html').read_text(encoding='utf-8')

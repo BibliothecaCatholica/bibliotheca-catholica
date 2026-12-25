@@ -5993,7 +5993,7 @@ WORKS = {
   parts=[
    ('01-the-sword-of-wood', 'I', 'The Sword of Wood', 'The Sword of Wood', 'by', 'full of FREE ebooks - Project Gutenberg Australia'),
   ]),
- 'discourses-to-mixed-congregations': dict(edition='ia-discoursesaddres00newm-nb-r2', kind='ch', noun='Discourse', nouns='Discourses',
+ 'discourses-to-mixed-congregations': dict(edition='ia-discoursesaddres00newm-nb-r3', kind='ch', noun='Discourse', nouns='Discourses',
   start_after='Page 130, line I, for " if we may have grace," read "if we have grace," — 211, — 6, for "hearing through the word of God." read "hearing through the word of Christ."',
   end_before='PUBLISHED BY',
   parts=[
@@ -8444,7 +8444,7 @@ WORKS = {
    ('02-the-book-of-the-lover-and-the-beloved', '2', 'The Book of the Lover and the Beloved', ('THE BOOK OF THE LOVER', 'AND THE BELOVED'), 'i The Lover asked his Beloved if there remain', 'Co: LTD. Colchester, London & Eton]'),
   ]),
  # Hand-checked map (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 89 chapters in seven groups (Book I Parts I to III, Book II Parts I to III, the Treatise); the headings come from the PC's restored text.
- 'hilton-scale-of-perfection': dict(edition='ia-scaleorladderofp00hilt-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'hilton-scale-of-perfection': dict(edition='ia-scaleorladderofp00hilt-r3', kind='ch', noun='Chapter', nouns='Chapters',
   books=[('03-book-i-part-i-chapter-i', 'Book I, Part I'), ('21-book-i-part-ii-chapter-i', 'Book I, Part II'), ('24-book-i-part-iii-chapter-i', 'Book I, Part III'), ('38-book-ii-part-i-chapter-i', 'Book II, Part I'), ('50-book-ii-part-ii-chapter-i', 'Book II, Part II'), ('61-book-ii-part-iii-chapter-i', 'Book II, Part III'), ('76-treatise-chapter-i', 'Treatise written to a devout man')],
   start_after='Pontifical Institute of Mediaeval Studies',
   parts=[

@@ -162,7 +162,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r2'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r2'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r3'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r2'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
@@ -238,7 +238,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
                   ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
                   # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
-                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r2'),
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r3'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.

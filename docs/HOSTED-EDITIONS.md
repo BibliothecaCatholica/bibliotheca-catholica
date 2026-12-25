@@ -116,7 +116,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
 | ia-disciplinarycouncils | Disciplinary Decrees of the General Councils | 0% | map | yes | yes | yes |
 | ia-disciplinarycouncils-full | Disciplinary Decrees of the General Councils, with History and Commentary | 0% | map | yes | yes | yes |
-| ia-discoursesaddres00newm-nb-r2 | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
+| ia-discoursesaddres00newm-nb-r3 | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
 | pg-1004-r2 | Divine Comedy | excluded (verse) | map | yes | yes | yes |
 | pg-62467-r2 | Divorce versus Democracy | 76% | map | yes | yes | yes |
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
@@ -339,7 +339,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-resurrectionofro0000gilb-r2-ocr2 | The Resurrection of Rome | 0% | map | yes | yes | yes |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
 | ia-rhythmoflifeando00meynuoft | The Rhythm of Life and Other Essays | 0% | map | yes | yes | yes |
-| ia-scaleorladderofp00hilt-r2 | The Scale of Perfection | 0% | map | yes | yes | yes |
+| ia-scaleorladderofp00hilt-r3 | The Scale of Perfection | 0% | map | yes | yes | yes |
 | ebible-dra-kings-2 | The Second Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-machabees-2 | The Second Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-paralipomenon-2 | The Second Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |

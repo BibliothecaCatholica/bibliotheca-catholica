@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-minorworksofstte00tere-nb-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb-r2.5c705c1c4afc.epub"
+  },
+  "fringe": false,
+  "slug": "minor-works-of-st-teresa-ia-minorworksofstte00tere-nb-r2.5c705c1c4afc",
+  "title": "The Minor Works of St. Teresa",
+  "author": "Teresa of Ávila",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-minorworksofstte00tere-nb-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "minor-works-of-st-teresa",
+  "editionId": "ia-minorworksofstte00tere-nb-r2",
+  "hostedEditionId": "ia-minorworksofstte00tere-nb-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb-r2.5c705c1c4afc.epub",
+    "bytes": 682405,
+    "sha256": "5c705c1c4afca407a4b3cc40931e826aadc89a4735ff15cede9f831f0207ee5d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb-r2.5c705c1c4afc.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/minor-works-of-st-teresa-ia-minorworksofstte00tere-nb-r2.5c705c1c4afc.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 440,
+  "batch": "batch-1"
+ },
+ "seq": 496
+}

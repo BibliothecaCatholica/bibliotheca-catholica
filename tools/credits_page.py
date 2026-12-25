@@ -61,7 +61,7 @@ PAINTINGS = [
      'artist': 'Victor Meirelles (1832 to 1903)', 'date': '1859 to 1861 (Wikimedia Commons gives 1860)',
      'museum': 'Museu Nacional de Belas Artes, Rio de Janeiro',
      'license': 'Public domain. Photograph via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg',
-     'note': 'Trimmed 1% off two dark scan edges and resized; no retouching and no tint.'},
+     'note': 'Trimmed 1% off two dark scan edges and resized; no retouching and no tint. The page band shows a close crop around the altar, the cross and the priest.'},
     {'id': 'art-rites-compare', 'used': 'Compare the rites', 'href': '/rites/compare/', 'title': 'The Foundation of the Trinitarian Order',
      'artist': 'Juan Carre\u00f1o de Miranda (1614 to 1685) and Francisco Rizi', 'date': '1666 (signed and dated on the painting)',
      'museum': 'Mus\u00e9e du Louvre, Paris (RF 1964 36)',

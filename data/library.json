@@ -14838,8 +14838,24 @@
       "date": "1849",
       "editions": [
         {
+          "id": "ia-discoursesaddres00newm-nb-r3",
+          "label": "Transcription of the Internet Archive scan (London: Longman, Brown, Green, and Longmans, 1849), corrected, corrected",
+          "source": "https://archive.org/details/discoursesaddres00newm",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-24",
+          "note": "First published 1849 (the scanned printing is of 1849). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 31 OCR confusions repaired, and 266 paragraphs that keep a word the OCR could not read (99.65% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-discoursesaddres00newm-nb; 130 words and marks corrected against the page images of the same scan (read by two readers who agreed). Corrected edition (2026-12-24): replaces ia-discoursesaddres00newm-nb-r2; 67 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Discourses Addressed to Mixed Congregations",
+          "text": "data/texts/ia-discoursesaddres00newm-nb-r3.txt",
+          "sha256": "996b4e17ee13dc29da724b7ad3b9562b7de83081a8622a81d54e99ff72fc2d20",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Longman, Brown, Green, and Longmans, 1849) and corrected and corrected"
+        },
+        {
           "id": "ia-discoursesaddres00newm-nb-r2",
-          "label": "Transcription of the Internet Archive scan (London: Longman, Brown, Green, and Longmans, 1849), corrected",
+          "label": "Transcription of the Internet Archive scan (London: Longman, Brown, Green, and Longmans, 1849), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/discoursesaddres00newm",
           "language": "English",
           "contributors": [],
@@ -14851,7 +14867,11 @@
           "sourceTitle": "Discourses Addressed to Mixed Congregations",
           "text": "data/texts/ia-discoursesaddres00newm-nb-r2.txt",
           "sha256": "59a6ab132e9c030ad01fbbdbb6759a8aa394769d0d38266287e94fdbda14d980",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Longman, Brown, Green, and Longmans, 1849) and corrected"
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-discoursesaddres00newm-nb-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-discoursesaddres00newm-nb",
@@ -14869,7 +14889,7 @@
           "sha256": "ede72f2059ae6246a53616168f349f4b0b0ae1bd3e39ab93d2633b87f96c4561",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-discoursesaddres00newm-nb-r2",
+            "replacedBy": "ia-discoursesaddres00newm-nb-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -16578,8 +16598,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-scaleorladderofp00hilt-r3",
+          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected, corrected",
+          "source": "https://archive.org/details/scaleorladderofp00hilt",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "J. B. Dalgairns (essay on the spiritual life of mediaeval England)"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Scale of Perfection",
+          "text": "data/texts/ia-scaleorladderofp00hilt-r3.txt",
+          "sha256": "c572d7863e8dfa8bd5b1c6e11361fae445ab12397e9c777a81ef92a90d32eb82",
+          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (read by two readers who agreed). Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt-r2; 188 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Walter Hilton, The Scale of Perfection (London: Westminster Art and Book Company, 1908) and corrected and corrected"
+        },
+        {
           "id": "ia-scaleorladderofp00hilt-r2",
-          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected",
+          "label": "Transcription of the Internet Archive scan (London: Westminster Art and Book Company, 1908), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/scaleorladderofp00hilt",
           "language": "English",
           "contributors": [
@@ -16595,8 +16636,12 @@
           "sourceTitle": "The Scale of Perfection",
           "text": "data/texts/ia-scaleorladderofp00hilt-r2.txt",
           "sha256": "313a222bce67415e8b9545d81e24547ba69c9e408e30f59f84eba9c5b5e66bfd",
-          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Walter Hilton, The Scale of Perfection (London: Westminster Art and Book Company, 1908) and corrected"
+          "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-scaleorladderofp00hilt; 215 words and marks corrected against the page images of the same scan (read by two readers who agreed).",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-scaleorladderofp00hilt-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-scaleorladderofp00hilt",
@@ -16619,7 +16664,7 @@
           "note": "A new edition, with an essay on the spiritual life of mediaeval England by Father J. B. Dalgairns; London: Westminster Art and Book Company, 1908. The nihil obstat and re-imprimatur are dated 20 March 1901. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 126,113 words, 99.58% of them known words or checked names; the read gate is a floor and not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-scaleorladderofp00hilt-r2",
+            "replacedBy": "ia-scaleorladderofp00hilt-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }

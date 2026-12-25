@@ -162,13 +162,13 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r2'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r2'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r2'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403-r2'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r3'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r3'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r3'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
@@ -220,7 +220,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Mark) (ia-catenaaureacomm02thom), 17 parts.
                   ('catena-aurea-mark', 'ia-catenaaureacomm02thom'),
                   # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
-                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r2'),
+                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r3'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
@@ -238,7 +238,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
                   ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
                   # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
-                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r2'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
                   ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
@@ -266,7 +266,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
                   ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),
                   ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox-r2'),
-                  ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft'),
+                  ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft-r2'),
                   # Hand-made map (December 22, 2026; -r4 December 24): La vie intellectuelle (ia-lavieintellectue00sert-ne-r4), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r4'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.

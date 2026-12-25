@@ -117,7 +117,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
 | ia-disciplinarycouncils | Disciplinary Decrees of the General Councils | 0% | map | yes | yes | yes |
 | ia-disciplinarycouncils-full | Disciplinary Decrees of the General Councils, with History and Commentary | 0% | map | yes | yes | yes |
-| ia-discoursesaddres00newm-nb | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
+| ia-discoursesaddres00newm-nb-r2 | Discourses Addressed to Mixed Congregations | 0% | map | yes | yes | yes |
 | pg-1004-r2 | Divine Comedy | excluded (verse) | map | yes | yes | yes |
 | pg-62467-r2 | Divorce versus Democracy | 76% | map | yes | yes | yes |
 | ia-doweagree0000gkch | Do We Agree? A Debate between G. K. Chesterton and Bernard Shaw | 0% | map | yes | yes | yes |
@@ -168,9 +168,9 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
 | ia-onholyvirginity00ambr-nb3-r2 | On Holy Virginity | 0% | map | yes | yes | yes |
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
-| ia-stathanasiusonth00athauoft-r2 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
+| ia-stathanasiusonth00athauoft-r3 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
-| ia-OnThePriesthood-ocr2-r2 | On the Priesthood | 0% | map | yes | yes | yes |
+| ia-OnThePriesthood-ocr2-r3 | On the Priesthood | 0% | map | yes | yes | yes |
 | ia-worksofaureliusa07augu | On the Trinity | 0% | map | yes | yes | yes |
 | pg-130-r2 | Orthodoxy | 85% | HTML | yes | yes | yes |
 | ia-oxfordconference00mcna | Oxford Conferences on Prayer | 0% | map | yes | yes | yes |
@@ -211,7 +211,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-11605-r2 | The Appetite of Tyranny | 96% | map | yes | yes | yes |
 | ia-theartofthinking00balmuoft | The Art of Thinking Well | 0% | map | yes | yes | yes |
 | ia-ascentofmountcar00johnuoft-ne | The Ascent of Mount Carmel | 0% | map | yes | yes | yes |
-| ia-stignatiusautobi00ignauoft | The Autobiography of St. Ignatius | 0% | map | yes | yes | yes |
+| ia-stignatiusautobi00ignauoft-r2 | The Autobiography of St. Ignatius | 0% | map | yes | yes | yes |
 | pg-5265-r2 | The Ball and the Cross | 98% | map | yes | yes | yes |
 | pg-32167-r2 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
 | pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
@@ -348,7 +348,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-resurrectionofro0000gilb-r2-ocr2 | The Resurrection of Rome | 0% | map | yes | yes | yes |
 | pga-0900401 | The Return of Don Quixote | 100% | map | yes | yes | yes |
 | ia-rhythmoflifeando00meynuoft | The Rhythm of Life and Other Essays | 0% | map | yes | yes | yes |
-| ia-scaleorladderofp00hilt | The Scale of Perfection | 0% | map | yes | yes | yes |
+| ia-scaleorladderofp00hilt-r2 | The Scale of Perfection | 0% | map | yes | yes | yes |
 | ebible-dra-kings-2-r2 | The Second Book of Kings (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-machabees-2-r2 | The Second Book of Machabees (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-paralipomenon-2-r2 | The Second Book of Paralipomenon (Douay-Rheims) | 0% | map | yes | yes | yes |

@@ -112,7 +112,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-68682-r2 | Charles Dickens: A Critical Study | 98% | map | yes | yes | yes |
 | pg-15992-r2 | Come Rack! Come Rope! | 100% | map | yes | yes | yes |
 | cc-pl24-1845-isaiah-prologue | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
-| cc-pl24-1845-isaiah-prologue-en | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
+| cc-pl24-1845-isaiah-prologue-en-r2 | Commentary on Isaiah, Prologue | excluded (verse) | · | · | yes | · |
 | pg-3296 | Confessions | 99% | map | yes | yes | yes |
 | ia-disciplinarycouncils | Disciplinary Decrees of the General Councils | 0% | map | yes | yes | yes |
 | ia-disciplinarycouncils-full | Disciplinary Decrees of the General Councils, with History and Commentary | 0% | map | yes | yes | yes |
@@ -144,8 +144,8 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-61758-r2 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne-r3 | La vie intellectuelle | 0% | map | yes | yes | yes |
-| ia-lavieintellectue00sert-ne-r3-en | La vie intellectuelle | 0% | · | · | yes | · |
+| ia-lavieintellectue00sert-ne-r4 | La vie intellectuelle | 0% | map | yes | yes | yes |
+| ia-lavieintellectue00sert-ne-r4-en | La vie intellectuelle | 0% | · | · | yes | · |
 | ia-lebienheureuxray00corm-ne | Le bienheureux Raymond de Capoue | 0% | map | yes | yes | yes |
 | ia-lebienheureuxray00corm-ne-en | Le bienheureux Raymond de Capoue | 0% | · | · | yes | · |
 | pg-12047-r2 | Legends of the Madonna | 91% | map | yes | yes | yes |
@@ -177,7 +177,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-prayer00moor-ocr2 | Prayer | 0% | map | yes | yes | yes |
 | ia-stanselmeproslog00anseuoft-r2 | Proslogium, Monologium, In Behalf of the Fool, and Cur Deus Homo | 0% | map | yes | yes | yes |
 | ia-regoledellavitam00cheruoft-ne | Regole della vita matrimoniale | 0% | map | yes | yes | yes |
-| ia-regoledellavitam00cheruoft-ne-en | Regole della vita matrimoniale | 0% | · | · | yes | · |
+| ia-regoledellavitam00cheruoft-ne-en-r2 | Regole della vita matrimoniale | 0% | · | · | yes | · |
 | pg-52958 | Revelations of Divine Love | 85% | map | yes | yes | yes |
 | ia-rightswrongsinin00haas-ocr2 | Rights and Wrongs in Industry | 0% | map | yes | yes | yes |
 | pg-13342-r2 | Robert Browning | 80% | map | yes | yes | yes |

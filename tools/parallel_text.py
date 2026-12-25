@@ -555,15 +555,15 @@ EDITIONS = {
     },
     # Our own machine-assisted translation (docs/PROJECT-RULES.md, rule 13): the hosted English edition is the translation and
     # the "Latin" side is the hosted original itself, block for block.
-    'cc-pl24-1845-isaiah-prologue-en': {
+    'cc-pl24-1845-isaiah-prologue-en-r2': {
         'kind': 'translation', 'work': 'jerome-isaiah-prologue', 'original': 'cc-pl24-1845-isaiah-prologue', 'lang': 'la',
         'la_label': 'Migne, Patrologia Latina, volume 24, Paris, 1845',
     },
-    'ia-lavieintellectue00sert-ne-r3-en': {
-        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r3', 'lang': 'fr',
+    'ia-lavieintellectue00sert-ne-r4-en': {
+        'kind': 'translation', 'work': 'la-vie-intellectuelle-sertillanges', 'original': 'ia-lavieintellectue00sert-ne-r4', 'lang': 'fr',
         'la_label': 'Éditions de la Revue des Jeunes, Paris, 1921',
     },
-    'ia-regoledellavitam00cheruoft-ne-en': {
+    'ia-regoledellavitam00cheruoft-ne-en-r2': {
         'kind': 'translation', 'work': 'regole-della-vita-matrimoniale', 'original': 'ia-regoledellavitam00cheruoft-ne', 'lang': 'it',
         'la_label': 'Fava e Garagnani, Bologna, 1888',
     },

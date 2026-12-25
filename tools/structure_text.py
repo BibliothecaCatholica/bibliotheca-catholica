@@ -256,8 +256,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),
                   ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox'),
                   ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft'),
-                  # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r3), 10 parts.
-                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
+                  # Hand-made map (December 22, 2026; -r4 December 24): La vie intellectuelle (ia-lavieintellectue00sert-ne-r4), 10 parts.
+                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r4'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.
                   ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
                   # Hand-made map (December 23, 2026): Vie de saint Raymond de Pennafort (ia-viedesaintraymon0000cons-ne), 4 parts.

@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-wisdomofdesert00birmrich",
+   "url": "https://bibliothecacatholica.com/downloads/epub/hannay-wisdom-of-the-desert-ia-wisdomofdesert00birmrich.faeba03fba3f.epub"
+  },
+  "fringe": false,
+  "slug": "hannay-wisdom-of-the-desert-ia-wisdomofdesert00birmrich.faeba03fba3f",
+  "title": "The Wisdom of the Desert",
+  "author": "James O. Hannay",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-wisdomofdesert00birmrich (data/library.json)",
+  "readGate": "hosted",
+  "workId": "hannay-wisdom-of-the-desert",
+  "editionId": "ia-wisdomofdesert00birmrich",
+  "hostedEditionId": "ia-wisdomofdesert00birmrich",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/hannay-wisdom-of-the-desert-ia-wisdomofdesert00birmrich.faeba03fba3f.epub",
+    "bytes": 342456,
+    "sha256": "faeba03fba3fa077c0732d312b42ebd63ac047bcc968e3210749f1daec643935",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/hannay-wisdom-of-the-desert-ia-wisdomofdesert00birmrich.faeba03fba3f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/hannay-wisdom-of-the-desert-ia-wisdomofdesert00birmrich.faeba03fba3f.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 438,
+  "batch": "batch-1"
+ },
+ "seq": 474
+}

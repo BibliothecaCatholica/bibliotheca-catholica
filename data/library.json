@@ -1268,6 +1268,26 @@
       "reviewStatus": "source-checked",
       "editions": [
         {
+          "id": "pg-22403-r2",
+          "label": "Project Gutenberg #22403, corrected",
+          "source": "https://www.gutenberg.org/ebooks/22403",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "editor",
+              "name": "Bridges, Robert, 1844-1930"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
+          "checked": "2026-12-24",
+          "note": "The early collected edition, not a modern complete scholarly edition. Corrected edition (2026-12-24): replaces pg-22403; 7 words wrong in the Gutenberg text (8 places) were corrected from the page images of an Internet Archive scan. Poems 73 and 74, described in the editor's notes, are missing from the source.",
+          "sourceTitle": "Poems of Gerard Manley Hopkins Now First Published",
+          "digitalRelease": "Aug 26, 2007",
+          "access": "full-text",
+          "text": "data/texts/pg-22403-r2.txt",
+          "sha256": "d0939a2c951a5f0aa7a39e8ec4830f4d59f81ffc5b7b13e3114a9cfbc20e981b"
+        },
+        {
           "id": "pg-22403",
           "label": "Project Gutenberg #22403 (retired; replaced by the corrected edition)",
           "source": "https://www.gutenberg.org/ebooks/22403",
@@ -1291,26 +1311,6 @@
             "replacedBy": "pg-22403-r2",
             "reason": "Replaced by the corrected edition, in which 7 misread words (8 places) are corrected from the page images of an Internet Archive scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-22403-r2",
-          "label": "Project Gutenberg #22403, corrected",
-          "source": "https://www.gutenberg.org/ebooks/22403",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "editor",
-              "name": "Bridges, Robert, 1844-1930"
-            }
-          ],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Project Gutenberg notices retained.",
-          "checked": "2026-12-24",
-          "note": "The early collected edition, not a modern complete scholarly edition. Corrected edition (2026-12-24): replaces pg-22403; 7 words wrong in the Gutenberg text (8 places) were corrected from the page images of an Internet Archive scan. Poems 73 and 74, described in the editor's notes, are missing from the source.",
-          "sourceTitle": "Poems of Gerard Manley Hopkins Now First Published",
-          "digitalRelease": "Aug 26, 2007",
-          "access": "full-text",
-          "text": "data/texts/pg-22403-r2.txt",
-          "sha256": "d0939a2c951a5f0aa7a39e8ec4830f4d59f81ffc5b7b13e3114a9cfbc20e981b"
         }
       ]
     },
@@ -2450,6 +2450,26 @@
       ],
       "editions": [
         {
+          "id": "pg-38326-r2",
+          "label": "Bibliotheca Catholica edition (London: George Bell and Sons, 1907)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-38326-r2",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "A. M. Sellar"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "A revised translation with introduction, life, and notes by A. M. Sellar, London: George Bell and Sons, 1907. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Bede's Ecclesiastical History of England",
+          "access": "full-text",
+          "text": "data/texts/pg-38326-r2.txt",
+          "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: George Bell and Sons, 1907)"
+        },
+        {
           "id": "pg-38326",
           "label": "Project Gutenberg #38326 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/38326",
@@ -2473,26 +2493,6 @@
             "replacedBy": "pg-38326-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-38326-r2",
-          "label": "Bibliotheca Catholica edition (London: George Bell and Sons, 1907)",
-          "source": "https://bibliothecacatholica.com/credits/#ed-pg-38326-r2",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "translator",
-              "name": "A. M. Sellar"
-            }
-          ],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
-          "checked": "2026-12-24",
-          "note": "A revised translation with introduction, life, and notes by A. M. Sellar, London: George Bell and Sons, 1907. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
-          "sourceTitle": "Bede's Ecclesiastical History of England",
-          "access": "full-text",
-          "text": "data/texts/pg-38326-r2.txt",
-          "sha256": "e30c6ec8a9f558004046095c62a801c0edeb201f6f8bddc2b11f9a6d2656f300",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: George Bell and Sons, 1907)"
         }
       ]
     },
@@ -10203,6 +10203,22 @@
       "date": "1922",
       "editions": [
         {
+          "id": "pg-1720-r2",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper and Brothers, 1922)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1720-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1922. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "The Man Who Knew Too Much",
+          "access": "full-text",
+          "text": "data/texts/pg-1720-r2.txt",
+          "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York and London: Harper and Brothers, 1922)"
+        },
+        {
           "id": "pg-1720",
           "label": "Project Gutenberg #1720 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/1720",
@@ -10222,22 +10238,6 @@
             "replacedBy": "pg-1720-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-1720-r2",
-          "label": "Bibliotheca Catholica edition (New York and London: Harper and Brothers, 1922)",
-          "source": "https://bibliothecacatholica.com/credits/#ed-pg-1720-r2",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
-          "checked": "2026-12-24",
-          "note": "First published 1922. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
-          "sourceTitle": "The Man Who Knew Too Much",
-          "access": "full-text",
-          "text": "data/texts/pg-1720-r2.txt",
-          "sha256": "7ac77e1df525b8448da8b67f300b2169027faf8fd0fa0dea2e466a49d627e096",
-          "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (New York and London: Harper and Brothers, 1922)"
         }
       ]
     },
@@ -10407,6 +10407,22 @@
       "date": "1910",
       "editions": [
         {
+          "id": "pg-9656-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., fifth edition, 1927)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-9656-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1910. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Alarms and Discursions",
+          "access": "full-text",
+          "text": "data/texts/pg-9656-r2.txt",
+          "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., fifth edition, 1927)"
+        },
+        {
           "id": "pg-9656",
           "label": "Project Gutenberg #9656 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/9656",
@@ -10426,22 +10442,6 @@
             "replacedBy": "pg-9656-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-9656-r2",
-          "label": "Bibliotheca Catholica edition (London: Methuen and Co., fifth edition, 1927)",
-          "source": "https://bibliothecacatholica.com/credits/#ed-pg-9656-r2",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
-          "checked": "2026-12-24",
-          "note": "First published 1910. The file does not name the printing it follows. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
-          "sourceTitle": "Alarms and Discursions",
-          "access": "full-text",
-          "text": "data/texts/pg-9656-r2.txt",
-          "sha256": "d9786dfb009b581170bb85867879c7862f5e238c69dfe4c435de64ded6bb98ac",
-          "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., fifth edition, 1927)"
         }
       ]
     },
@@ -10880,6 +10880,22 @@
       "date": "1923",
       "editions": [
         {
+          "id": "pg-60164-r2",
+          "label": "Bibliotheca Catholica edition (London: Methuen and Co., 1923)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-60164-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1923. The transcribed copy is a Methuen & Co., London printing; the file does not give its year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Fancies Versus Fads",
+          "access": "full-text",
+          "text": "data/texts/pg-60164-r2.txt",
+          "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., 1923)"
+        },
+        {
           "id": "pg-60164",
           "label": "Project Gutenberg #60164 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/60164",
@@ -10899,22 +10915,6 @@
             "replacedBy": "pg-60164-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-60164-r2",
-          "label": "Bibliotheca Catholica edition (London: Methuen and Co., 1923)",
-          "source": "https://bibliothecacatholica.com/credits/#ed-pg-60164-r2",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
-          "checked": "2026-12-24",
-          "note": "First published 1923. The transcribed copy is a Methuen & Co., London printing; the file does not give its year. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
-          "sourceTitle": "Fancies Versus Fads",
-          "access": "full-text",
-          "text": "data/texts/pg-60164-r2.txt",
-          "sha256": "31173abfdee874648f8c8923ec887b625ada8f6598245bb462efbb3a447eddf0",
-          "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London: Methuen and Co., 1923)"
         }
       ]
     },
@@ -11184,6 +11184,22 @@
       "date": "1917",
       "editions": [
         {
+          "id": "pg-25795-r2",
+          "label": "Bibliotheca Catholica edition (London, 1917)",
+          "source": "https://bibliothecacatholica.com/credits/#ed-pg-25795-r2",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
+          "checked": "2026-12-24",
+          "note": "First published 1917. The file names London, 1917. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
+          "sourceTitle": "Lord Kitchener",
+          "access": "full-text",
+          "text": "data/texts/pg-25795-r2.txt",
+          "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
+          "rightsBasis": "pd-date",
+          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London, 1917)"
+        },
+        {
           "id": "pg-25795",
           "label": "Project Gutenberg #25795 (retired; replaced by our own edition)",
           "source": "https://www.gutenberg.org/ebooks/25795",
@@ -11203,22 +11219,6 @@
             "replacedBy": "pg-25795-r2",
             "reason": "Replaced by our own edition, which carries no Gutenberg header or licence and names the printing it was checked against. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "pg-25795-r2",
-          "label": "Bibliotheca Catholica edition (London, 1917)",
-          "source": "https://bibliothecacatholica.com/credits/#ed-pg-25795-r2",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules. Bibliotheca Catholica edition notices retained.",
-          "checked": "2026-12-24",
-          "note": "First published 1917. The file names London, 1917. Bibliotheca Catholica edition. The earlier edition of this text, with its original header, is kept as a retired edition so that earlier links and reader notes still open it.",
-          "sourceTitle": "Lord Kitchener",
-          "access": "full-text",
-          "text": "data/texts/pg-25795-r2.txt",
-          "sha256": "88b74de1c728399257a41e66ea39ec9ee2353632ef74412c2e069ddca0997263",
-          "rightsBasis": "pd-date",
-          "editionCredit": "Bibliotheca Catholica edition, checked against the printing (London, 1917)"
         }
       ]
     },
@@ -13637,23 +13637,39 @@
       "date": "1609",
       "editions": [
         {
-          "id": "ia-introductiontodefran-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected (retired; replaced by the corrected edition)",
+          "id": "ia-introductiontodefran-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected",
           "source": "https://archive.org/details/introductiontodefran",
           "language": "English",
           "contributors": [],
-          "checked": "2026-12-23",
+          "checked": "2026-12-24",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-introductiontodefran-ocr2-r2; 155 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "rightsBasis": "pd-date",
           "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
-          "text": "data/texts/ia-introductiontodefran-ocr2-r2.txt",
-          "sha256": "bd692c93533aaf9f2085c8aed58d8fe5987cec515a7c85afa475fe01567f7053",
+          "text": "data/texts/ia-introductiontodefran-ocr2-r3.txt",
+          "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900) and corrected and corrected"
+        },
+        {
+          "id": "ia-introductiontodefran",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (retired; replaced by the second reading)",
+          "source": "https://archive.org/details/introductiontodefran",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
+          "text": "data/texts/ia-introductiontodefran.txt",
+          "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
           "retired": {
-            "date": "2026-12-24",
+            "date": "2026-12-19",
             "replacedBy": "ia-introductiontodefran-ocr2-r3",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
         {
@@ -13677,40 +13693,24 @@
           }
         },
         {
-          "id": "ia-introductiontodefran",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (retired; replaced by the second reading)",
+          "id": "ia-introductiontodefran-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/introductiontodefran",
           "language": "English",
           "contributors": [],
-          "checked": "2026-12-11",
+          "checked": "2026-12-23",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date.",
+          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "rightsBasis": "pd-date",
           "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
-          "text": "data/texts/ia-introductiontodefran.txt",
-          "sha256": "2734737f7575a802626eb992181f4fa2ebc580e28319dcd5daab841d1abcd4f3",
+          "text": "data/texts/ia-introductiontodefran-ocr2-r2.txt",
+          "sha256": "bd692c93533aaf9f2085c8aed58d8fe5987cec515a7c85afa475fe01567f7053",
           "retired": {
-            "date": "2026-12-19",
+            "date": "2026-12-24",
             "replacedBy": "ia-introductiontodefran-ocr2-r3",
-            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-introductiontodefran-ocr2-r3",
-          "label": "Transcription of the Internet Archive scan (F. Pustet & Co., undated, c. 1900) (second reading), corrected, corrected",
-          "source": "https://archive.org/details/introductiontodefran",
-          "language": "English",
-          "contributors": [],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "No translator is named in the transcribed pages (the title page reads only \"from the French of St. Francis de Sales\"), so none is recorded here. Transcribed by Bibliotheca Catholica from the Internet Archive scan (F. Pustet & Co. (Ratisbon, Rome, New York and Cincinnati), undated; the Internet Archive catalogue gives [190-?]): running heads and page numbers removed, 157 hand fixes against the page images (stray marks and ornament debris from the OCR, a handful of misread words, and a few debris lines dropped), plus 2 marks that keep a printed body line, chapter heading or chapter summary out of the footnote block, 61 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 382 lines and a third (Unlimited-OCR-2) that supplied 123 lines where each read more words. 95,940 words, 99.97% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it, and a few words that the printer set in large initial capitals are missing. Not a manual proofread. The scan is the University of North Carolina at Chapel Hill library copy; the printing is undated, so its date rests on the catalogue's [190-?], which is well within the public domain by date. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-introductiontodefran, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-introductiontodefran-ocr2; 1 word corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-introductiontodefran-ocr2-r2; 155 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "Introduction to a devout life : from the French of St. Francis de Sales",
-          "text": "data/texts/ia-introductiontodefran-ocr2-r3.txt",
-          "sha256": "56860b107871dcecb47956118b9644171ae42b388541a03ed397431d34f86013",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (F. Pustet & Co., undated, c. 1900) and corrected and corrected"
         }
       ]
     },
@@ -14039,8 +14039,8 @@
       "date": "1583",
       "editions": [
         {
-          "id": "ia-thewayofperfecti00tereuoft-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected (retired; replaced by the corrected edition)",
+          "id": "ia-thewayofperfecti00tereuoft-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected, corrected",
           "source": "https://archive.org/details/thewayofperfecti00tereuoft",
           "language": "English",
           "contributors": [
@@ -14053,18 +14053,43 @@
               "name": "Zimmerman, Benedict (Prior), O.C.D."
             }
           ],
-          "checked": "2026-12-23",
+          "checked": "2026-12-24",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-thewayofperfecti00tereuoft-ocr2-r2; 72 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "rightsBasis": "pd-date",
           "sourceTitle": "The way of perfection",
-          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r2.txt",
-          "sha256": "39029ba19659e673b06d3011f13be954a16d42f3c2a2f0ced8f5e7253f75a0cd",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r3.txt",
+          "sha256": "cea0aad1e63c4d392bcf3d480d0ce1773fc445099af6831f4b949ce776a2bd63",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition) and corrected and corrected"
+        },
+        {
+          "id": "ia-thewayofperfecti00tereuoft",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (retired; replaced by the second reading)",
+          "source": "https://archive.org/details/thewayofperfecti00tereuoft",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "The Benedictines of Stanbrook"
+            },
+            {
+              "role": "reviser and annotator",
+              "name": "Zimmerman, Benedict (Prior), O.C.D."
+            }
+          ],
+          "checked": "2026-12-11",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The way of perfection",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft.txt",
+          "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
           "retired": {
-            "date": "2026-12-24",
+            "date": "2026-12-19",
             "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r3",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
         {
@@ -14097,8 +14122,8 @@
           }
         },
         {
-          "id": "ia-thewayofperfecti00tereuoft",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (retired; replaced by the second reading)",
+          "id": "ia-thewayofperfecti00tereuoft-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/thewayofperfecti00tereuoft",
           "language": "English",
           "contributors": [
@@ -14111,44 +14136,19 @@
               "name": "Zimmerman, Benedict (Prior), O.C.D."
             }
           ],
-          "checked": "2026-12-11",
+          "checked": "2026-12-23",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription.",
+          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "rightsBasis": "pd-date",
           "sourceTitle": "The way of perfection",
-          "text": "data/texts/ia-thewayofperfecti00tereuoft.txt",
-          "sha256": "7ce7846adeab97d82f4a75b7517214cd3b106b3dee7295c13777589f644cd14b",
+          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r2.txt",
+          "sha256": "39029ba19659e673b06d3011f13be954a16d42f3c2a2f0ced8f5e7253f75a0cd",
           "retired": {
-            "date": "2026-12-19",
+            "date": "2026-12-24",
             "replacedBy": "ia-thewayofperfecti00tereuoft-ocr2-r3",
-            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-thewayofperfecti00tereuoft-ocr2-r3",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1919, second edition) (second reading), corrected, corrected",
-          "source": "https://archive.org/details/thewayofperfecti00tereuoft",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "translator",
-              "name": "The Benedictines of Stanbrook"
-            },
-            {
-              "role": "reviser and annotator",
-              "name": "Zimmerman, Benedict (Prior), O.C.D."
-            }
-          ],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated from the autograph by the Benedictines of Stanbrook, including the variants of the Escorial and Valladolid editions, and revised with notes and an introduction by Prior Benedict Zimmerman, O.C.D. (second edition, 1919). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Thomas Baker (London), 1919): running heads and page numbers removed, 33 hand fixes against the page images (stray marks and ornament debris from the OCR), 17 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 209 lines and a third (Unlimited-OCR-2) that supplied 238 lines where each read more words. 86,161 words, 99.90% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The printed footnotes, many of them cross-references and Spanish and Latin citations, are kept as [Note: ...] paragraphs and are the least certain part of the text; the printers' drop capitals at chapter openings are sometimes lost. Not a manual proofread. The index (leaves 308 to 312, pages 267 to 271) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-thewayofperfecti00tereuoft, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-thewayofperfecti00tereuoft-ocr2; 12 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-thewayofperfecti00tereuoft-ocr2-r2; 72 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "The way of perfection",
-          "text": "data/texts/ia-thewayofperfecti00tereuoft-ocr2-r3.txt",
-          "sha256": "cea0aad1e63c4d392bcf3d480d0ce1773fc445099af6831f4b949ce776a2bd63",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1919, second edition) and corrected and corrected"
         }
       ]
     },
@@ -14365,8 +14365,8 @@
       "date": "390",
       "editions": [
         {
-          "id": "ia-OnThePriesthood-ocr2",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading) (retired; replaced by the corrected edition)",
+          "id": "ia-OnThePriesthood-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading), corrected",
           "source": "https://archive.org/details/OnThePriesthood",
           "language": "English",
           "contributors": [
@@ -14375,19 +14375,15 @@
               "name": "Cowper, B. Harris (Benjamin Harris)"
             }
           ],
-          "checked": "2026-12-19",
+          "checked": "2026-12-24",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread.",
+          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-OnThePriesthood-ocr2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
           "rightsBasis": "pd-date",
           "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
-          "text": "data/texts/ia-OnThePriesthood-ocr2.txt",
-          "sha256": "87a0532e39ecd4f455b8d4d419911f606a446ae954961b68c6069ae515d3d2de",
-          "retired": {
-            "date": "2026-12-24",
-            "replacedBy": "ia-OnThePriesthood-ocr2-r2",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
-          }
+          "text": "data/texts/ia-OnThePriesthood-ocr2-r2.txt",
+          "sha256": "b5f016175e1bc8fd4e77c55f2c7fc9b5081bfb102f68f035e812ebc449e1a8c0",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) and corrected"
         },
         {
           "id": "ia-OnThePriesthood",
@@ -14415,8 +14411,8 @@
           }
         },
         {
-          "id": "ia-OnThePriesthood-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading), corrected",
+          "id": "ia-OnThePriesthood-ocr2",
+          "label": "Transcription of the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/OnThePriesthood",
           "language": "English",
           "contributors": [
@@ -14425,15 +14421,19 @@
               "name": "Cowper, B. Harris (Benjamin Harris)"
             }
           ],
-          "checked": "2026-12-24",
+          "checked": "2026-12-19",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-OnThePriesthood-ocr2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
+          "note": "Translated from the original Greek by B. Harris Cowper (London and Edinburgh: Williams and Norgate, 1866). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Williams and Norgate (London and Edinburgh), 1866): running heads and page numbers removed, 106 hand fixes against the page images (stray marks and ornament debris from the OCR), 22 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 52 lines and a third (Unlimited-OCR-2) that supplied 30 lines where each read more words. 45,027 words, 99.96% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. A few Greek words in the notes and the margin are read badly by the OCR and are left as it gave them; the page image is the authority. Not a manual proofread. The Google watermark lines (\"Digitized by Google\") on the pages of the scan were deleted. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings placed from the page images; replaces ia-OnThePriesthood, which is kept as a retired edition. Still not a manual proofread.",
           "rightsBasis": "pd-date",
           "sourceTitle": "S. John Chrysostom On the Priesthood: in six books",
-          "text": "data/texts/ia-OnThePriesthood-ocr2-r2.txt",
-          "sha256": "b5f016175e1bc8fd4e77c55f2c7fc9b5081bfb102f68f035e812ebc449e1a8c0",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan, a Google Books copy (London and Edinburgh: Williams and Norgate, 1866) and corrected"
+          "text": "data/texts/ia-OnThePriesthood-ocr2.txt",
+          "sha256": "87a0532e39ecd4f455b8d4d419911f606a446ae954961b68c6069ae515d3d2de",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-OnThePriesthood-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14548,8 +14548,8 @@
       "date": "593",
       "editions": [
         {
-          "id": "ia-dialoguesofsaint00greg-ocr2",
-          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading) (retired; replaced by the corrected edition)",
+          "id": "ia-dialoguesofsaint00greg-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected",
           "source": "https://archive.org/details/dialoguesofsaint00greg",
           "language": "English",
           "contributors": [
@@ -14562,19 +14562,15 @@
               "name": "Gardner, Edmund G."
             }
           ],
-          "checked": "2026-12-19",
+          "checked": "2026-12-24",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread.",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-dialoguesofsaint00greg-ocr2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "rightsBasis": "pd-date",
           "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
-          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2.txt",
-          "sha256": "526eb095e7edbe59eb2e97b78002dbbb803be87135154210edae7bb0cdbd8274",
-          "retired": {
-            "date": "2026-12-24",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r2",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
-          }
+          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r2.txt",
+          "sha256": "6187b1d7dcae6e873f3db61560a12750e57f0f34ba6265e3cef2d19d056435e3",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected"
         },
         {
           "id": "ia-dialoguesofsaint00greg",
@@ -14606,8 +14602,8 @@
           }
         },
         {
-          "id": "ia-dialoguesofsaint00greg-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected",
+          "id": "ia-dialoguesofsaint00greg-ocr2",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dialoguesofsaint00greg",
           "language": "English",
           "contributors": [
@@ -14620,15 +14616,19 @@
               "name": "Gardner, Edmund G."
             }
           ],
-          "checked": "2026-12-24",
+          "checked": "2026-12-19",
           "access": "full-text",
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-dialoguesofsaint00greg-ocr2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread.",
           "rightsBasis": "pd-date",
           "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
-          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r2.txt",
-          "sha256": "6187b1d7dcae6e873f3db61560a12750e57f0f34ba6265e3cef2d19d056435e3",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected"
+          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2.txt",
+          "sha256": "526eb095e7edbe59eb2e97b78002dbbb803be87135154210edae7bb0cdbd8274",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r2",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ]
     },
@@ -14817,6 +14817,22 @@
       "date": "1912",
       "editions": [
         {
+          "id": "ia-friendshipofchri00bens-nb-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1914), corrected",
+          "source": "https://archive.org/details/friendshipofchri00bens",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-24",
+          "note": "First published 1912 (the scanned printing is of 1914). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 39 OCR confusions repaired, and 29 paragraphs that keep a word the OCR could not read (99.90% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-friendshipofchri00bens-nb; 18 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Friendship of Christ",
+          "text": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
+          "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: Longmans, Green, and Co., 1914) and corrected"
+        },
+        {
           "id": "ia-friendshipofchri00bens-nb",
           "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1914) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/friendshipofchri00bens",
@@ -14835,22 +14851,6 @@
             "replacedBy": "ia-friendshipofchri00bens-nb-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-friendshipofchri00bens-nb-r2",
-          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1914), corrected",
-          "source": "https://archive.org/details/friendshipofchri00bens",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-24",
-          "note": "First published 1912 (the scanned printing is of 1914). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 39 OCR confusions repaired, and 29 paragraphs that keep a word the OCR could not read (99.90% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-friendshipofchri00bens-nb; 18 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "access": "full-text",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "The Friendship of Christ",
-          "text": "data/texts/ia-friendshipofchri00bens-nb-r2.txt",
-          "sha256": "1d207c675a815c2f302b1253cc554c7a5a51fec9c54d6451f41fedc7182ae234",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (New York: Longmans, Green, and Co., 1914) and corrected"
         }
       ],
       "added": "2026-12-19"
@@ -14867,8 +14867,8 @@
       "date": "1616",
       "editions": [
         {
-          "id": "ia-oftheloveofgod-nb-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading), corrected (retired; replaced by the corrected edition)",
+          "id": "ia-oftheloveofgod-nb-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading), corrected, corrected",
           "source": "https://archive.org/details/OfTheLoveOfGod",
           "language": "English",
           "contributors": [
@@ -14878,17 +14878,38 @@
             }
           ],
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-23",
-          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-oftheloveofgod-nb-ocr2; 68 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "checked": "2026-12-24",
+          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-oftheloveofgod-nb-ocr2; 68 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-oftheloveofgod-nb-ocr2-r2; 15 Google scan stamps and stray marks (not book text) were removed, no wording changed.",
           "access": "full-text",
           "rightsBasis": "pd-date",
           "sourceTitle": "Of the Love of God",
-          "text": "data/texts/ia-oftheloveofgod-nb-ocr2-r2.txt",
-          "sha256": "87cd6183b5a192116f2aa6bc49351cbeb614a20ceffef8e5f3a7d3afeecb20a9",
+          "text": "data/texts/ia-oftheloveofgod-nb-ocr2-r3.txt",
+          "sha256": "e64dfe2f2685b5720b2841f5709ddf527d658fcdec98d07ce6ecb07300944966",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888) and corrected and corrected"
+        },
+        {
+          "id": "ia-oftheloveofgod-nb",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (retired; replaced by the second reading)",
+          "source": "https://archive.org/details/OfTheLoveOfGod",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "Lear, H. L. Sidney"
+            }
+          ],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-19",
+          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Of the Love of God",
+          "text": "data/texts/ia-oftheloveofgod-nb.txt",
+          "sha256": "c42c4ddd1f549e974ee2809922eba58c15c5d2c60890f382de2d4ddecf7b6190",
           "retired": {
-            "date": "2026-12-24",
+            "date": "2026-12-19",
             "replacedBy": "ia-oftheloveofgod-nb-ocr2-r3",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
         {
@@ -14917,8 +14938,8 @@
           }
         },
         {
-          "id": "ia-oftheloveofgod-nb",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (retired; replaced by the second reading)",
+          "id": "ia-oftheloveofgod-nb-ocr2-r2",
+          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/OfTheLoveOfGod",
           "language": "English",
           "contributors": [
@@ -14928,39 +14949,18 @@
             }
           ],
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-19",
-          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread.",
+          "checked": "2026-12-23",
+          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-oftheloveofgod-nb-ocr2; 68 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "access": "full-text",
           "rightsBasis": "pd-date",
           "sourceTitle": "Of the Love of God",
-          "text": "data/texts/ia-oftheloveofgod-nb.txt",
-          "sha256": "c42c4ddd1f549e974ee2809922eba58c15c5d2c60890f382de2d4ddecf7b6190",
+          "text": "data/texts/ia-oftheloveofgod-nb-ocr2-r2.txt",
+          "sha256": "87cd6183b5a192116f2aa6bc49351cbeb614a20ceffef8e5f3a7d3afeecb20a9",
           "retired": {
-            "date": "2026-12-19",
+            "date": "2026-12-24",
             "replacedBy": "ia-oftheloveofgod-nb-ocr2-r3",
-            "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-oftheloveofgod-nb-ocr2-r3",
-          "label": "Transcription of the Internet Archive scan (London: Rivingtons, 1888) (second reading), corrected, corrected",
-          "source": "https://archive.org/details/OfTheLoveOfGod",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "translator",
-              "name": "Lear, H. L. Sidney"
-            }
-          ],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-24",
-          "note": "First published 1888 (the scanned printing is of 1888). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 28 OCR confusions repaired, and 224 paragraphs that keep a word the OCR could not read (99.74% of words read). Not a manual proofread. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the titles checked against the page images; replaces ia-oftheloveofgod-nb, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-23): replaces ia-oftheloveofgod-nb-ocr2; 68 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-oftheloveofgod-nb-ocr2-r2; 15 Google scan stamps and stray marks (not book text) were removed, no wording changed.",
-          "access": "full-text",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "Of the Love of God",
-          "text": "data/texts/ia-oftheloveofgod-nb-ocr2-r3.txt",
-          "sha256": "e64dfe2f2685b5720b2841f5709ddf527d658fcdec98d07ce6ecb07300944966",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivingtons, 1888) and corrected and corrected"
         }
       ],
       "added": "2026-12-19"
@@ -14976,6 +14976,22 @@
       "reviewStatus": "source-checked",
       "date": "1877",
       "editions": [
+        {
+          "id": "ia-spiritualletters00fn-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877), corrected",
+          "source": "https://archive.org/details/spiritualletters00fn",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-24",
+          "note": "First published 1877 (the scanned printing is of 1877). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 35 OCR confusions repaired, and 54 paragraphs that keep a word the OCR could not read (99.88% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-spiritualletters00fn-nb; 3 lines of scan stamp or junk text (not book text) removed, no wording changed.",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
+          "text": "data/texts/ia-spiritualletters00fn-nb-r2.txt",
+          "sha256": "7415d1d56e3354793b513c335e04e1242d28972dfae324c5ee8d5e628716ec10",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivington's, 1877) and corrected"
+        },
         {
           "id": "ia-spiritualletters00fn-nb",
           "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877) (retired; replaced by the corrected edition)",
@@ -14995,22 +15011,6 @@
             "replacedBy": "ia-spiritualletters00fn-nb-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-spiritualletters00fn-nb-r2",
-          "label": "Transcription of the Internet Archive scan (London: Rivington's, 1877), corrected",
-          "source": "https://archive.org/details/spiritualletters00fn",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-24",
-          "note": "First published 1877 (the scanned printing is of 1877). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 35 OCR confusions repaired, and 54 paragraphs that keep a word the OCR could not read (99.88% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-spiritualletters00fn-nb; 3 lines of scan stamp or junk text (not book text) removed, no wording changed.",
-          "access": "full-text",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "Spiritual Letters of Archbishop Fénelon: Letters to Women",
-          "text": "data/texts/ia-spiritualletters00fn-nb-r2.txt",
-          "sha256": "7415d1d56e3354793b513c335e04e1242d28972dfae324c5ee8d5e628716ec10",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Rivington's, 1877) and corrected"
         }
       ],
       "added": "2026-12-19"
@@ -15026,8 +15026,8 @@
       "date": "1902",
       "editions": [
         {
-          "id": "ia-themirrorofperfection-nb-r2",
-          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902), corrected (retired; replaced by the corrected edition)",
+          "id": "ia-themirrorofperfection-nb-r3",
+          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902), corrected, corrected",
           "source": "https://archive.org/details/TheMirrorOfPerfection",
           "language": "English",
           "contributors": [
@@ -15037,18 +15037,14 @@
             }
           ],
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-23",
-          "note": "First published 1902 (the scanned printing is of 1902). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 3 OCR confusions repaired, and 45 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-themirrorofperfection-nb; 59 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "checked": "2026-12-24",
+          "note": "First published 1902 (the scanned printing is of 1902). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 3 OCR confusions repaired, and 45 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-themirrorofperfection-nb; 59 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-themirrorofperfection-nb-r2; 28 Google scan stamps and stray marks (not book text) were removed, no wording changed.",
           "access": "full-text",
           "rightsBasis": "pd-date",
           "sourceTitle": "The Mirror of Perfection",
-          "text": "data/texts/ia-themirrorofperfection-nb-r2.txt",
-          "sha256": "e8a2b54525b7d5c46ede325904c919454bb0d3321f474a93f51945f7c7b1818e",
-          "retired": {
-            "date": "2026-12-24",
-            "replacedBy": "ia-themirrorofperfection-nb-r3",
-            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
-          }
+          "text": "data/texts/ia-themirrorofperfection-nb-r3.txt",
+          "sha256": "5525c5724242651160c854d3c5cdfced7dc10e98b2353b0e20d151c9be0906e6",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902) and corrected and corrected"
         },
         {
           "id": "ia-themirrorofperfection-nb",
@@ -15076,8 +15072,8 @@
           }
         },
         {
-          "id": "ia-themirrorofperfection-nb-r3",
-          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902), corrected, corrected",
+          "id": "ia-themirrorofperfection-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/TheMirrorOfPerfection",
           "language": "English",
           "contributors": [
@@ -15087,14 +15083,18 @@
             }
           ],
           "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-24",
-          "note": "First published 1902 (the scanned printing is of 1902). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 3 OCR confusions repaired, and 45 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-themirrorofperfection-nb; 59 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-24): replaces ia-themirrorofperfection-nb-r2; 28 Google scan stamps and stray marks (not book text) were removed, no wording changed.",
+          "checked": "2026-12-23",
+          "note": "First published 1902 (the scanned printing is of 1902). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 3 OCR confusions repaired, and 45 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-23): replaces ia-themirrorofperfection-nb; 59 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
           "access": "full-text",
           "rightsBasis": "pd-date",
           "sourceTitle": "The Mirror of Perfection",
-          "text": "data/texts/ia-themirrorofperfection-nb-r3.txt",
-          "sha256": "5525c5724242651160c854d3c5cdfced7dc10e98b2353b0e20d151c9be0906e6",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London; New York; Cincinnati: Burns and Oates; Benziger, 1902) and corrected and corrected"
+          "text": "data/texts/ia-themirrorofperfection-nb-r2.txt",
+          "sha256": "e8a2b54525b7d5c46ede325904c919454bb0d3321f474a93f51945f7c7b1818e",
+          "retired": {
+            "date": "2026-12-24",
+            "replacedBy": "ia-themirrorofperfection-nb-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         }
       ],
       "added": "2026-12-19"
@@ -15161,6 +15161,22 @@
       "date": "1913",
       "editions": [
         {
+          "id": "ia-minorworksofstte00tere-nb-r2",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected",
+          "source": "https://archive.org/details/minorworksofstte00tere",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-24",
+          "note": "First published 1913 (the scanned printing is of 1913). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 40 OCR confusions repaired, and 72 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-minorworksofstte00tere-nb; 7 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Minor Works of St. Teresa",
+          "text": "data/texts/ia-minorworksofstte00tere-nb-r2.txt",
+          "sha256": "f2e2bbdb5ee5ccbdcf7fbb367007311e98eb9171dc3b0f40555a1133fd032eb5",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected"
+        },
+        {
           "id": "ia-minorworksofstte00tere-nb",
           "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/minorworksofstte00tere",
@@ -15179,22 +15195,6 @@
             "replacedBy": "ia-minorworksofstte00tere-nb-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-minorworksofstte00tere-nb-r2",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected",
-          "source": "https://archive.org/details/minorworksofstte00tere",
-          "language": "English",
-          "contributors": [],
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "checked": "2026-12-24",
-          "note": "First published 1913 (the scanned printing is of 1913). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 40 OCR confusions repaired, and 72 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-minorworksofstte00tere-nb; 7 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "access": "full-text",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "The Minor Works of St. Teresa",
-          "text": "data/texts/ia-minorworksofstte00tere-nb-r2.txt",
-          "sha256": "f2e2bbdb5ee5ccbdcf7fbb367007311e98eb9171dc3b0f40555a1133fd032eb5",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected"
         }
       ],
       "added": "2026-12-19"
@@ -15882,6 +15882,27 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-onholyvirginity00ambr-nb3-r2",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected",
+          "source": "https://archive.org/details/onholyvirginity00ambr",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "Albany J. Christie (account of the life of St. Ambrose)"
+            }
+          ],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "ON HOLY VIRGINITY",
+          "text": "data/texts/ia-onholyvirginity00ambr-nb3-r2.txt",
+          "sha256": "65957a523b2c6f121a6f600838f905d3caea8afe80a37c70f82a69664ee34c50",
+          "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected"
+        },
+        {
           "id": "ia-onholyvirginity00ambr-nb3",
           "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onholyvirginity00ambr",
@@ -15905,27 +15926,6 @@
             "replacedBy": "ia-onholyvirginity00ambr-nb3-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-onholyvirginity00ambr-nb3-r2",
-          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected",
-          "source": "https://archive.org/details/onholyvirginity00ambr",
-          "language": "English",
-          "contributors": [
-            {
-              "role": "other",
-              "name": "Albany J. Christie (account of the life of St. Ambrose)"
-            }
-          ],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "ON HOLY VIRGINITY",
-          "text": "data/texts/ia-onholyvirginity00ambr-nb3-r2.txt",
-          "sha256": "65957a523b2c6f121a6f600838f905d3caea8afe80a37c70f82a69664ee34c50",
-          "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected"
         }
       ]
     },
@@ -16542,6 +16542,22 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916), corrected",
+          "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "MEDITATIONS AND DEVOTIONS OF THE LATE CARDINAL NEWMAN",
+          "text": "data/texts/ia-theworksofcardinalnewmanmeditations-nb2-r2.txt",
+          "sha256": "aa5b723aea83f9e145ac152746a3a520c9e3433ad840bf21667708df5b88dd0c",
+          "note": "A new impression; copyright 1893, first edition June 1893, reprinted 1901 to 1916; New York: Longmans, Green, and Co., 1916. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 82,547 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-theworksofcardinalnewmanmeditations-nb2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from John Henry Newman, Meditations and Devotions of the Late Cardinal Newman (New York: Longmans, Green, and Co., 1916) and corrected"
+        },
+        {
           "id": "ia-theworksofcardinalnewmanmeditations-nb2",
           "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
@@ -16560,22 +16576,6 @@
             "replacedBy": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
-          "label": "Transcription of the Internet Archive scan (New York: Longmans, Green, and Co., 1916), corrected",
-          "source": "https://archive.org/details/TheWorksOfCardinalNewmanMeditations",
-          "language": "English",
-          "contributors": [],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "MEDITATIONS AND DEVOTIONS OF THE LATE CARDINAL NEWMAN",
-          "text": "data/texts/ia-theworksofcardinalnewmanmeditations-nb2-r2.txt",
-          "sha256": "aa5b723aea83f9e145ac152746a3a520c9e3433ad840bf21667708df5b88dd0c",
-          "note": "A new impression; copyright 1893, first edition June 1893, reprinted 1901 to 1916; New York: Longmans, Green, and Co., 1916. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 82,547 words, 99.70% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-theworksofcardinalnewmanmeditations-nb2; 1 line of scan stamp or junk text (not book text) removed, no wording changed.",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from John Henry Newman, Meditations and Devotions of the Late Cardinal Newman (New York: Longmans, Green, and Co., 1916) and corrected"
         }
       ]
     },
@@ -16990,6 +16990,22 @@
       "added": "2026-12-23",
       "editions": [
         {
+          "id": "ia-beliefofcatholic0000knox-r2",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927), corrected",
+          "source": "https://archive.org/details/beliefofcatholic0000knox",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Belief of Catholics",
+          "text": "data/texts/ia-beliefofcatholic0000knox-r2.txt",
+          "sha256": "32abf6c525fa2477e97a52845fffde6f76003ec632150506b252aa8c13ad27c3",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-beliefofcatholic0000knox; 5 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ronald A. Knox, The Belief of Catholics (New York and London: Harper & Brothers, 1927; the title page prints no year, and 1927 is the date of the author's preface and of the library catalogue) and corrected"
+        },
+        {
           "id": "ia-beliefofcatholic0000knox",
           "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/beliefofcatholic0000knox",
@@ -17008,22 +17024,6 @@
             "replacedBy": "ia-beliefofcatholic0000knox-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-beliefofcatholic0000knox-r2",
-          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927), corrected",
-          "source": "https://archive.org/details/beliefofcatholic0000knox",
-          "language": "English",
-          "contributors": [],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "The Belief of Catholics",
-          "text": "data/texts/ia-beliefofcatholic0000knox-r2.txt",
-          "sha256": "32abf6c525fa2477e97a52845fffde6f76003ec632150506b252aa8c13ad27c3",
-          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-beliefofcatholic0000knox; 5 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ronald A. Knox, The Belief of Catholics (New York and London: Harper & Brothers, 1927; the title page prints no year, and 1927 is the date of the author's preface and of the library catalogue) and corrected"
         }
       ]
     },
@@ -17137,6 +17137,22 @@
       "added": "2026-12-23",
       "editions": [
         {
+          "id": "ia-lifeofalllivingp0000fult-r2",
+          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929), corrected",
+          "source": "https://archive.org/details/lifeofalllivingp0000fult",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-24",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Life of All Living",
+          "text": "data/texts/ia-lifeofalllivingp0000fult-r2.txt",
+          "sha256": "56fd4b2d9097dad9c6299ffc2472ce039e55fbae0c756ac27bcbb3588ccd9f90",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1929 printing (New York: The Century Co.). The title page prints no year; the copyright page gives 1929, with the nihil obstat of Arthur J. Scanlan and the imprimatur of Patrick Cardinal Hayes, New York, Feast of the Epiphany, 1929. Our automatic word check read 99.63% of the 40,359 words; 151 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-lifeofalllivingp0000fult; 2 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Fulton J. Sheen, The Life of All Living (New York: The Century Co., 1929; the title page prints no year, and the copyright page gives 1929) and corrected"
+        },
+        {
           "id": "ia-lifeofalllivingp0000fult",
           "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929) (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/lifeofalllivingp0000fult",
@@ -17155,22 +17171,6 @@
             "replacedBy": "ia-lifeofalllivingp0000fult-r2",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
-        },
-        {
-          "id": "ia-lifeofalllivingp0000fult-r2",
-          "label": "Bibliotheca Catholica edition (New York: The Century Co., 1929), corrected",
-          "source": "https://archive.org/details/lifeofalllivingp0000fult",
-          "language": "English",
-          "contributors": [],
-          "checked": "2026-12-24",
-          "access": "full-text",
-          "rights": "Public domain in the USA. First published 1929; the scanned printing is of 1929.",
-          "rightsBasis": "pd-date",
-          "sourceTitle": "The Life of All Living",
-          "text": "data/texts/ia-lifeofalllivingp0000fult-r2.txt",
-          "sha256": "56fd4b2d9097dad9c6299ffc2472ce039e55fbae0c756ac27bcbb3588ccd9f90",
-          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1929 printing (New York: The Century Co.). The title page prints no year; the copyright page gives 1929, with the nihil obstat of Arthur J. Scanlan and the imprimatur of Patrick Cardinal Hayes, New York, Feast of the Epiphany, 1929. Our automatic word check read 99.63% of the 40,359 words; 151 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-lifeofalllivingp0000fult; 2 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Fulton J. Sheen, The Life of All Living (New York: The Century Co., 1929; the title page prints no year, and the copyright page gives 1929) and corrected"
         }
       ]
     },

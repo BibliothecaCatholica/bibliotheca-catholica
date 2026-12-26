@@ -166,7 +166,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-cathencyc-1911-o-antiphons | O Antiphons (The Catholic Encyclopedia, 1911) | 0% | map | yes | yes | yes |
 | ia-oftheloveofgod-nb-ocr2-r3 | Of the Love of God | 0% | map | yes | yes | yes |
 | ia-onchristiandoctr00augu-cd-ne | On Christian Doctrine | 0% | map | yes | yes | yes |
-| ia-onholyvirginity00ambr-nb3-r2 | On Holy Virginity | 0% | map | yes | yes | yes |
+| ia-onholyvirginity00ambr-nb3-r3 | On Holy Virginity | 0% | map | yes | yes | yes |
 | pg-22295-r2 | On Prayer and the Contemplative Life | 83% | map | yes | yes | yes |
 | ia-stathanasiusonth00athauoft-r3 | On the Incarnation of the Word | 0% | map | yes | yes | yes |
 | ia-saintbernardlove00bernuoft-r2 | On the Love of God | 0% | map | yes | yes | yes |
@@ -216,7 +216,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-32167-r2 | The Ballad of St. Barbara and Other Verses | 0% | map | yes | yes | yes |
 | pg-1719-r2 | The Ballad of the White Horse | excluded (verse) | map | yes | yes | yes |
 | pg-11560-r2 | The Barbarism of Berlin | 100% | map | yes | yes | yes |
-| ia-beliefofcatholic0000knox-r2 | The Belief of Catholics | 0% | map | yes | yes | yes |
+| ia-beliefofcatholic0000knox-r3 | The Belief of Catholics | 0% | map | yes | yes | yes |
 | pg-35155-r2 | The Betrothed | 100% | map | yes | yes | yes |
 | ebible-dra-deuteronomy-r2 | The Book of Deuteronomy (Douay-Rheims) | 0% | map | yes | yes | yes |
 | ebible-dra-esther-r2 | The Book of Esther (Douay-Rheims) | 0% | map | yes | yes | yes |
@@ -255,7 +255,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-thedecreesofthe00unknuoft-r2 | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |
 | pg-12245-r2 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialogueofseraph00cath | The Dialogue of St. Catherine of Siena | 0% | map | yes | yes | yes |
-| ia-dialoguesofsaint00greg-ocr2-r2 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
+| ia-dialoguesofsaint00greg-ocr2-r3 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
 | ia-divineeuchariste00eyma-r2 | The Divine Eucharist: The Eucharist and Christian Perfection | 0% | map | yes | yes | yes |
 | ia-thedivinemotherh00voniuoft-nb3 | The Divine Motherhood | 0% | map | yes | yes | yes |
 | ia-cu31924029359332-vatican-i-english | The Dogmatic Constitutions of the First Vatican Council | 0% | map | yes | yes | yes |
@@ -317,7 +317,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-48395-r2 | The Lives of the Saints: March | 89% | map | yes | yes | yes |
 | pg-1720-r2 | The Man Who Knew Too Much | 100% | map | yes | yes | yes |
 | pg-1695-r2 | The Man Who Was Thursday | 98% | map | yes | yes | yes |
-| ia-minorworksofstte00tere-nb-r2 | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
+| ia-minorworksofstte00tere-nb-r3 | The Minor Works of St. Teresa | 0% | map | yes | yes | yes |
 | ia-themirrorofperfection-nb-r3 | The Mirror of Perfection | 0% | map | yes | yes | yes |
 | pg-18482-r2 | The Most Ancient Lives of Saint Patrick | 84% | map | yes | yes | yes |
 | ia-mysteryofiniquit00furf | The Mystery of Iniquity | 0% | map | yes | yes | yes |

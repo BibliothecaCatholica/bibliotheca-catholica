@@ -6377,7 +6377,7 @@ WORKS = {
    ('12-love-for-creatures', 'XII', 'Of His Love for Creatures, and the Love of Creatures for Him', ('CHAPTER XII', 'OF HIS LOVE FOR CREATURES, AND THE LOVE', 'OF CREATURES FOR HIM.'), 'First, of the special love he had for', 'Him, And serve Him ever with great Humility.'),
    ('13-his-death', 'XIII', 'Of His Death, and the Joy He Showed When He Knew for Certain His Death Was Near', ('CHAPTER XIII', 'OF HIS DEATH, AND THE JOY HE SHOWED WHEN HE', 'KNEW FOR CERTAIN HIS DEATH WAS NEAR.'), 'First, of the answer he gave Brother Elias', 'YEAR OF OUR LORD 1228.'),
   ]),
- 'minor-works-of-st-teresa': dict(edition='ia-minorworksofstte00tere-nb-r2', kind='story', noun='Piece', nouns='Pieces',
+ 'minor-works-of-st-teresa': dict(edition='ia-minorworksofstte00tere-nb-r3', kind='story', noun='Piece', nouns='Pieces',
   start_after='INTRODUCTION.',
   end_before="I. Man's mind is like good ground which, left untilled, grows thorns and thistles.",
   divisions=['EXCLAMATIONS, OR MEDITATIONS OF', 'THE SOUL ON ITS GOD.', 'WRITTEN BY THE HOLY MOTHER TERESA OF JESUS ON', 'DIFFERENT OCCASIONS, ACCORDING TO THE DEVOTION', 'IMPARTED TO HER BY OUR LORD AFTER HOLY COM-', 'MUNION. A.D. 1569.', 'CONCEPTIONS OF THE LOVE OF GOD ON', 'SOME VERSES OF THE CANTICLE.'],
@@ -6443,7 +6443,7 @@ WORKS = {
    ('58-chapter-iii-of-true-peace', '58', 'Chapter III: Of True Peace', 'CHAPTER in.', 'Of the genuine peace, oneness with Christ, and', 'are better" and more delicious " than wine."'),
    ('59-chapter-iv-of-the-love-of-god-and-the-prayer-of-qu', '59', 'Chapter IV: Of the Love of God, and the Prayer of Quiet', 'CHAPTER IV.', 'Of the sweet and tender love of God', 'it Thee, to serve Thee by my actions.'),
    ('60-chapter-v-of-the-love-of-souls-protected-beneath-t', '60', 'Chapter V: Of the Love of Souls Protected beneath the Shadow of God', 'CHAPTER V.', 'The strong, trustful and faithful love born in', 'us now see what else the bride says.'),
-   ('61-chapter-vi-of-the-ecstasy-of-love-and-raptures', '61', 'Chapter VI: Of the Ecstasy of Love, and Raptures', 'CHAPTER VL', 'Treats of the ecstasy of love, and of', 'me floribus, stipate me malis, quia amore lan^ueo.]'),
+   ('61-chapter-vi-of-the-ecstasy-of-love-and-raptures', '61', 'Chapter VI: Of the Ecstasy of Love, and Raptures', 'CHAPTER VL', 'Treats of the ecstasy of love, and of', 'me floribus, stipate me malis, quia amore langueo.]'),
    ('62-chapter-vii-great-deeds-done-and-heavy-crosses-bor', '62', 'Chapter VII: Great Deeds Done and Heavy Crosses Borne for the Love of God', 'CHAPTER VII.', 'Of a zealous love for God, which belongs', '[Note: 13 Life, ch. xiii.]'),
   ]),
  'confessions-of-a-convert': dict(edition='ia-confessionsofaco00bensuoft-nb-r2', kind='story', noun='Chapter', nouns='Chapters',
@@ -7017,7 +7017,7 @@ WORKS = {
    ('03-papal-teaching-on-wages-and-hours', 'III', 'Papal Teaching on Wages and Hours', ('III.', 'PAPAL TEACHING ON WAGES AND HOURS'), 'No discussion of the teaching of the Catholic', 'firmly on understanding, justice, and charity?'),
   ]),
  # batch 22 (Dec 19 2026)
- 'dialogues-of-saint-gregory': dict(edition='ia-dialoguesofsaint00greg-ocr2-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'dialogues-of-saint-gregory': dict(edition='ia-dialoguesofsaint00greg-ocr2-r3', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='August 15, 1 911 The Dialogues of Saint Gregory, surnamed the Great The First Book The Dialogues of Saint Gregory the Great, pope of Rome The First Book',
   end_before='€ here end the Dialogues of Saint Gregory.',
   divisions=['(Italian Gallery, Rome)', 'ST. BENEDICT', 'Che End of the first Book', 'The end of the Second Book', 'The Fourth Book', 'The end of the Third Book'],
@@ -7052,7 +7052,7 @@ WORKS = {
    ('13-b2-of-the-brother-of-valentinian-the-monk-whom-the-man-of', 'XIII', 'Of the brother of Valentinian the Monk, whom the man of God blamed for eating in his journey', 'Chapter Thirteen: of the brother of Valentinian the Monk, whom the man of God blamed for eating in his journey.', 'A brother also of Valentinian the monk, of', 'Giezi, being then absent from him.'),
    ('14-b2-how-the-dissimulation-of-king-totilas-was-discovered-a', 'XIV', 'How the dissimulation of king Totilas was discovered and found out by venerable Bennet', 'Chapter Fourteen: how the dissimulation of king Totilas was discovered and found out by venerable Bennet.', '€ Gregory, You must, good Peter, for a', 'fear, how quickly they were discovered.'),
    ('15-b2-how-venerable-bennet-prophesied-to-king-totilas-and-al', 'XV', 'How venerable Bennet prophesied to king Totilas, and also to the Bishop of Camisina, such things as were afterward to fall out', 'Chapter Fifteen: how venerable Bennet prophesied to king Totilas, and also to the Bishop of Camisina, such things as were afterward to fall out.', '*I Then Totilas himself in person went unto', 'monks, which did hear it themselves.'),
-   ('16-b2-of-a-certain-clergyman-whom-venerable-bennet-for-a-tim', 'XVI', 'Of a certain clergyman, whom venerable Bennet for a time delivered from a devil', 'Chapter Sixteen: of a certain clergyman, whom venerable Bennet for a time delivered from a devil.', '(Q At the same time a certain clergyman,', 'told of his virtue and miracles.'),
+   ('16-b2-of-a-certain-clergyman-whom-venerable-bennet-for-a-tim', 'XVI', 'Of a certain clergyman, whom venerable Bennet for a time delivered from a devil', 'Chapter Sixteen: of a certain clergyman, whom venerable Bennet for a time delivered from a devil.', '¶ At the same time a certain clergyman, ', 'told of his virtue and miracles.'),
    ('17-b2-how-the-man-of-god-bennet-did-foretell-the-suppression', 'XVII', 'How the man of God, Bennet, did foretell the suppression of one of his own Abbeys', 'Chapter Seventeen: how the man of God, Bennet, did foretell the suppression of one of his own Abbeys.', '¶ Gregory. A certain noble man called Theoprobus', 'no one man was cast away.'),
    ('18-b2-how-blessed-bennet-knew-the-hiding-away-of-a-flagon-of', 'XVIII', 'How blessed Bennet knew the hiding away of a flagon of wine', 'Chapter Eighteen: how blessed Bennet knew the hiding away of a flagon of wine.', 'Upon a certain time, Exhilaratus our monk, a', 'that wickedness which he had committed.'),
    ('19-b2-how-the-man-of-god-knew-that-one-of-his-monks-had-rece', 'XIX', 'How the man of God knew that one of his monks had received certain handkerchiefs', 'Chapter Nineteen: how the man of God knew that one of his monks had received certain hand-kerchiefs.', 'Not far from his Abbey, there was a', 'bosom, and threw them all away.'),
@@ -7998,7 +7998,7 @@ WORKS = {
    ('03-love', 'III', 'Love (Chapters CXVII to CXXII)', 'Chap. cxvii.—Love, which is greater than faith and hope, is shed abroad in our hearts by the Holy Ghost.', 'And now as to love, which the apostle declare', '^ John XV. 13.'),
   ]),
  # auto_map draft (December 21, 2026): On Holy Virginity (ia-onholyvirginity00ambr-nb3), 16 parts.
- 'ambrose-on-holy-virginity': dict(edition='ia-onholyvirginity00ambr-nb3-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'ambrose-on-holy-virginity': dict(edition='ia-onholyvirginity00ambr-nb3-r3', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='O quam pulchra est casta generatio cum claritate! immortalis enim est memoria illius: quoniam apud Deum nota est et aptid homines.',
   parts=[
    ('01-life-of-st-ambrose', '1', 'Life of St. Ambrose', 'Life of St. Ambrose.', 'The following Tract is derived from a work wr', "On Holy Virginity."),
@@ -8808,7 +8808,7 @@ WORKS = {
    ('14-the-educational-plan-of-st-ignatius', '14', 'The Educational Plan of St. Ignatius', ('THE EDUCATIONAL PLAN OF', 'ST. IGNATIUS'), 'St. Ignatius had gathered about him a body of picked men.', 'it goes on just as he made it.'),
   ]),
  # Knox: each chapter heading is two blocks, "Chapter N." and the printed title. Page-corrected text of 2026-12-23.
- 'knox-belief-of-catholics': dict(edition='ia-beliefofcatholic0000knox-r2', kind='ch', noun='Chapter', nouns='Chapters',
+ 'knox-belief-of-catholics': dict(edition='ia-beliefofcatholic0000knox-r3', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='VIII. Our Lord’s Claim Stated...104 IX. Our Lord’s Claim Justified...114 X. Where Protestantism goes Wrong. 130 XI. The Foundation of the Church.. 145 XII. The Object and the Act of Faith.. 163 XIII. The Air Catholics breathe...176 XIV. The Truths Catholics hold...186 XV. The Rules Catholics acknowledge. 196 XVI. The Strength Catholics receive.. 206 XVII. The Ambitions Catholics honour. 220 XVIII. Catholics and those Outside... 232 XIX. Catholicism and the Future... 244',
   parts=[
    ('01-chapter-i', 'I', 'The Modern Distaste for Religion', ('Chapter I.', 'The Modern Distaste for Religion'), 'In a too crowded age —', 'the area of its appeal.'),

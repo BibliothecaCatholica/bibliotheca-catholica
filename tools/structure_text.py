@@ -172,7 +172,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
-                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2-r3'),
+                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2-r4'),
                   # batch 23 (Dec 19 2026)
                   ('true-devotion-to-the-blessed-virgin', 'ia-atreatiseonthetruedevotion-ne'),
                   # batch 24 (Dec 19 2026)

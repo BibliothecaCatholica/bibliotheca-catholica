@@ -255,7 +255,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | ia-thedecreesofthe00unknuoft-r2 | The Decrees of the Vatican Council | 0% | map | yes | yes | yes |
 | pg-12245-r2 | The Defendant | 95% | map | yes | yes | yes |
 | ia-dialogueofseraph00cath | The Dialogue of St. Catherine of Siena | 0% | map | yes | yes | yes |
-| ia-dialoguesofsaint00greg-ocr2-r3 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
+| ia-dialoguesofsaint00greg-ocr2-r4 | The Dialogues of Saint Gregory | 0% | map | yes | yes | yes |
 | ia-divineeuchariste00eyma-r2 | The Divine Eucharist: The Eucharist and Christian Perfection | 0% | map | yes | yes | yes |
 | ia-thedivinemotherh00voniuoft-nb3 | The Divine Motherhood | 0% | map | yes | yes | yes |
 | ia-cu31924029359332-vatican-i-english | The Dogmatic Constitutions of the First Vatican Council | 0% | map | yes | yes | yes |

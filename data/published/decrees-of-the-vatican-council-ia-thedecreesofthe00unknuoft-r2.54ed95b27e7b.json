@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thedecreesofthe00unknuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/decrees-of-the-vatican-council-ia-thedecreesofthe00unknuoft-r2.54ed95b27e7b.epub"
+  },
+  "fringe": false,
+  "slug": "decrees-of-the-vatican-council-ia-thedecreesofthe00unknuoft-r2.54ed95b27e7b",
+  "title": "The Decrees of the Vatican Council",
+  "author": "First Vatican Council",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thedecreesofthe00unknuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "decrees-of-the-vatican-council",
+  "editionId": "ia-thedecreesofthe00unknuoft-r2",
+  "hostedEditionId": "ia-thedecreesofthe00unknuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/decrees-of-the-vatican-council-ia-thedecreesofthe00unknuoft-r2.54ed95b27e7b.epub",
+    "bytes": 100254,
+    "sha256": "54ed95b27e7be3f6170463844b946c37f126166c035090b3e9d539ba15efed22",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/decrees-of-the-vatican-council-ia-thedecreesofthe00unknuoft-r2.54ed95b27e7b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/decrees-of-the-vatican-council-ia-thedecreesofthe00unknuoft-r2.54ed95b27e7b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 100254,
+     "sha256": "54ed95b27e7be3f6170463844b946c37f126166c035090b3e9d539ba15efed22",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 519,
+  "batch": "batch-1"
+ },
+ "seq": 558
+}

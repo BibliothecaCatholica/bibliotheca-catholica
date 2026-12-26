@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-dialogueofseraph00cath",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catherine-dialogue-ia-dialogueofseraph00cath.fc19248dc212.epub"
+  },
+  "fringe": false,
+  "slug": "catherine-dialogue-ia-dialogueofseraph00cath.fc19248dc212",
+  "title": "The Dialogue of St. Catherine of Siena",
+  "author": "Catherine of Siena",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-dialogueofseraph00cath (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catherine-dialogue",
+  "editionId": "ia-dialogueofseraph00cath",
+  "hostedEditionId": "ia-dialogueofseraph00cath",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catherine-dialogue-ia-dialogueofseraph00cath.fc19248dc212.epub",
+    "bytes": 550272,
+    "sha256": "fc19248dc212b2ccf0a05505513592b947a7c9547abd3bd11466b1a735d96ff6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catherine-dialogue-ia-dialogueofseraph00cath.fc19248dc212.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catherine-dialogue-ia-dialogueofseraph00cath.fc19248dc212.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 550272,
+     "sha256": "fc19248dc212b2ccf0a05505513592b947a7c9547abd3bd11466b1a735d96ff6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 674,
+  "batch": "batch-1"
+ },
+ "seq": 713
+}

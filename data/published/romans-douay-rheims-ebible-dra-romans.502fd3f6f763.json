@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-romans",
+   "url": "https://bibliothecacatholica.com/downloads/epub/romans-douay-rheims-ebible-dra-romans.502fd3f6f763.epub"
+  },
+  "fringe": false,
+  "slug": "romans-douay-rheims-ebible-dra-romans.502fd3f6f763",
+  "title": "The Epistle of St. Paul to the Romans (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-romans (data/library.json)",
+  "readGate": "hosted",
+  "workId": "romans-douay-rheims",
+  "editionId": "ebible-dra-romans",
+  "hostedEditionId": "ebible-dra-romans",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/romans-douay-rheims-ebible-dra-romans.502fd3f6f763.epub",
+    "bytes": 111800,
+    "sha256": "502fd3f6f7635e5a02f0ce8dcf3e06771360274bc754c5c8cee97b4fcb33c1d1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/romans-douay-rheims-ebible-dra-romans.502fd3f6f763.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/romans-douay-rheims-ebible-dra-romans.502fd3f6f763.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 111800,
+     "sha256": "502fd3f6f7635e5a02f0ce8dcf3e06771360274bc754c5c8cee97b4fcb33c1d1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 524,
+  "batch": "batch-1"
+ },
+ "seq": 563
+}

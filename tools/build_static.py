@@ -14,7 +14,7 @@ pre-rendered or put in the sitemap.  Run after data changes and commit the outpu
 import hashlib,html,json,re,shutil,sys,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE='https://bibliothecacatholica.com/';E=html.escape
-sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
+sys.path.insert(0,str(ROOT/'tools'));import museum_editions,prayer_cards,forgotten_paintings,saint_prayers,site_copy,build_info,councils_page,credits_page,study_partner,seasonal_paths
 from reader_formatting import reading_block, formatting_note, with_structure, with_auto_layout
 from auto_layout import LABEL as AUTO_LABEL
 import canon_anchors
@@ -22,6 +22,7 @@ import edition_versions
 import council_intro
 import council_subjects
 from lang_codes import lang_attr
+import edition_credit
 # --- v17 SEO: see docs/SEO.md ---------------------------------------------------------------------
 NAME='Bibliotheca Catholica';OG_IMAGE=SITE+'assets/og-image.png'
 # Profiles we can verify belong to the project: the GitHub organization (this repo) and
@@ -177,6 +178,7 @@ def one_disclosure(body):
     def keep(m):
         n[0]+=1;return m.group(0) if n[0]==1 else ''
     return DISCL_RE.sub(keep,body)
+def txt_download(e):return edition_credit.credited_path(e) if edition_credit.kind(e) else e['text']  # the credited copy (tools/assemble_dist.py) where the edition has a credit; the stored text is never edited
 def epub_href(ep):return ep.get('url') or '/'+ep['path']  # R2 copy when recorded (tools/build_epub.py), else the file in downloads/epub/
 EPUBS=json.loads((ROOT/'data/epubs.json').read_text())['epubs'] if (ROOT/'data/epubs.json').exists() else {}  # published EPUBs (tools/build_epub.py --publish)
 from r2_links import R2Links  # noqa: E402  (Round 8, Job B3: links to verified R2 uploads only)
@@ -802,9 +804,9 @@ def reading_actions(w,PE,pd):
     dl=[]
     if e and e['id'] in EPUBS:dl.append('<a download href="'+E(epub_href(EPUBS[e['id']]))+'">EPUB</a>')
     if e and e['id'] in EPUBS and EPUBS[e['id']].get('pdf'):dl.append('<a download href="'+E(EPUBS[e['id']]['pdf']['url'])+'">PDF</a>')
-    if e:dl.append('<a download href="/'+E(e['text'])+'">Plain text</a>')
+    if e:dl.append('<a download href="/'+E(txt_download(e))+'">Plain text</a>')
     # A work published as several books (the Summa, one per part): a line per book, each with its own files. Mirror: work() in scripts/library.js.
-    by_part=[E(EPUBS[x['id']]['part'])+': <a download href="'+E(epub_href(EPUBS[x['id']]))+'">EPUB</a>'+(' · <a download href="'+E(EPUBS[x['id']]['pdf']['url'])+'">PDF</a>' if EPUBS[x['id']].get('pdf') else '')+' · <a download href="/'+E(x['text'])+'">Plain text</a>'
+    by_part=[E(EPUBS[x['id']]['part'])+': <a download href="'+E(epub_href(EPUBS[x['id']]))+'">EPUB</a>'+(' · <a download href="'+E(EPUBS[x['id']]['pdf']['url'])+'">PDF</a>' if EPUBS[x['id']].get('pdf') else '')+' · <a download href="/'+E(txt_download(x))+'">Plain text</a>'
              for x in w['editions'] if x.get('text') and not x.get('retired') and EPUBS.get(x['id'],{}).get('part')] if e and EPUBS.get(e['id'],{}).get('part') else None
     download=('<p>'+('<br>'.join(by_part)+'<br>' if by_part else ' · '.join(dl)+(' · ' if e and e['id'] in EPUBS else ''))+(a('/guides/epub-on-your-device/','EPUB help') if e and e['id'] in EPUBS else '')+'</p>') if dl else ''
     q=urllib.parse.quote(w['title']+' '+(w.get('author') or ''))
@@ -1076,6 +1078,7 @@ def main():
         langs=sorted({e['language'] for e in w['editions'] if e.get('language')})
         if langs:book['inLanguage']=langs[0] if len(langs)==1 else langs
         if hosted:book['isAccessibleForFree']=True
+        if live_hosted and edition_credit.kind(live_hosted[0]):book.update(edition_credit.jsonld(w,live_hosted[0]))  # creditText, publisher, isBasedOn, translator: credited editions only
         md=fit([w['title']+' by '+w['author']+':',d.rstrip('.')+'.'],(('Read it free online, with source and rights notes.','Read it free online.') if hosted else ('Editions and sources, with rights notes.','Editions and sources.'),)+DESC_EXTRA)
         if w['id']=='jerome-isaiah-prologue':
             body=body.replace('<h2>Reading editions &amp; sources</h2>',
@@ -1267,6 +1270,10 @@ def main():
     # Prayer cards (tools/prayer_cards.py, data/prayer-cards.json): static page only
     if prayer_cards.load():
         out['prayer-cards']=('Prayer cards: pray with the saints · Bibliotheca Catholica','Free printable prayer cards for the saints: a museum painting on the front and a short prayer, copied exactly from a named source, on the back.',prayer_cards.index_page({w['id']:w for w in lib['works']}),[crumbs(('Prayer cards','prayer-cards/'))])
+    # Paintings brought to light (tools/forgotten_paintings.py, data/forgotten-paintings.json): static page only
+    _fpbad=forgotten_paintings.validate()
+    if _fpbad:raise SystemExit('forgotten paintings: '+'; '.join(_fpbad))
+    out['paintings-brought-to-light']=('Paintings brought to light: little-known sacred paintings · Bibliotheca Catholica','Little-known sacred paintings from small churches, private collections and overlooked museums, shown full size with painter, holder and license.',forgotten_paintings.index_page(),[crumbs(('Paintings brought to light','paintings-brought-to-light/'))])
     if saint_prayers.load():
         saint_prayers.validate({w['id']:w for w in lib['works']},{c['id'] for c in prayer_cards.load()})
         out['prayers-of-the-saints']=('Prayers of the saints, by the moment you need them · Bibliotheca Catholica','Prayers of the saints gathered by the moment you need them, each copied exactly from a named printing, with an honest note on whether the saint wrote it.',saint_prayers.index_page(prayer_cards.load()),[crumbs(('Prayers of the saints','prayers-of-the-saints/'))])

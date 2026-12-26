@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-osee-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-osee-douay-rheims-ebible-dra-osee-r2.1cbb3398b23d.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-osee-douay-rheims-ebible-dra-osee-r2.1cbb3398b23d",
+  "title": "The Prophecy of Osee (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-osee-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-osee-douay-rheims",
+  "editionId": "ebible-dra-osee-r2",
+  "hostedEditionId": "ebible-dra-osee-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-osee-douay-rheims-ebible-dra-osee-r2.1cbb3398b23d.epub",
+    "bytes": 81106,
+    "sha256": "1cbb3398b23d34d2477d67852294cfcaecb94b4a15008d9a357c3cf65295f9b4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-osee-douay-rheims-ebible-dra-osee-r2.1cbb3398b23d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-osee-douay-rheims-ebible-dra-osee-r2.1cbb3398b23d.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 81106,
+     "sha256": "1cbb3398b23d34d2477d67852294cfcaecb94b4a15008d9a357c3cf65295f9b4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 509,
+  "batch": "batch-1"
+ },
+ "seq": 548
+}

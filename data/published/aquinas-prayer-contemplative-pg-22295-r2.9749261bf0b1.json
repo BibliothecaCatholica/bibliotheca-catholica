@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-22295-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.9749261bf0b1.epub"
+  },
+  "fringe": false,
+  "slug": "aquinas-prayer-contemplative-pg-22295-r2.9749261bf0b1",
+  "title": "On Prayer and the Contemplative Life",
+  "author": "Thomas Aquinas",
+  "year": 1914,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-22295-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "aquinas-prayer-contemplative",
+  "editionId": "pg-22295-r2",
+  "hostedEditionId": "pg-22295-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/aquinas-prayer-contemplative-pg-22295-r2.9749261bf0b1.epub",
+    "bytes": 610063,
+    "sha256": "9749261bf0b1234612abeb14ce8233d6eca28a70f2781a5381af491efb6b78a1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/aquinas-prayer-contemplative-pg-22295-r2.9749261bf0b1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/aquinas-prayer-contemplative-pg-22295-r2.9749261bf0b1.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 610063,
+     "sha256": "9749261bf0b1234612abeb14ce8233d6eca28a70f2781a5381af491efb6b78a1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 690,
+  "batch": "batch-1"
+ },
+ "seq": 729
+}

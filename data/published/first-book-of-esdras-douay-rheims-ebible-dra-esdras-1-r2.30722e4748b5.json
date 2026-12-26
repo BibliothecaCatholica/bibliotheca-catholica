@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-esdras-1-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1-r2.30722e4748b5.epub"
+  },
+  "fringe": false,
+  "slug": "first-book-of-esdras-douay-rheims-ebible-dra-esdras-1-r2.30722e4748b5",
+  "title": "The First Book of Esdras (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-esdras-1-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "first-book-of-esdras-douay-rheims",
+  "editionId": "ebible-dra-esdras-1-r2",
+  "hostedEditionId": "ebible-dra-esdras-1-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1-r2.30722e4748b5.epub",
+    "bytes": 91958,
+    "sha256": "30722e4748b5b4b714ef5357f5dd1498da7448ffc6a666c168a537ab58a24505",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1-r2.30722e4748b5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/first-book-of-esdras-douay-rheims-ebible-dra-esdras-1-r2.30722e4748b5.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 91958,
+     "sha256": "30722e4748b5b4b714ef5357f5dd1498da7448ffc6a666c168a537ab58a24505",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 514,
+  "batch": "batch-1"
+ },
+ "seq": 553
+}

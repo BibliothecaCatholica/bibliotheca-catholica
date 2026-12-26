@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-bookofloverbelov00lluluoft-nb3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/llull-book-of-the-lover-and-the-beloved-ia-bookofloverbelov00lluluoft-nb3.3692bf3ca300.epub"
+  },
+  "fringe": false,
+  "slug": "llull-book-of-the-lover-and-the-beloved-ia-bookofloverbelov00lluluoft-nb3.3692bf3ca300",
+  "title": "The Book of the Lover and the Beloved",
+  "author": "Ramon Llull",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-bookofloverbelov00lluluoft-nb3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "llull-book-of-the-lover-and-the-beloved",
+  "editionId": "ia-bookofloverbelov00lluluoft-nb3",
+  "hostedEditionId": "ia-bookofloverbelov00lluluoft-nb3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/llull-book-of-the-lover-and-the-beloved-ia-bookofloverbelov00lluluoft-nb3.3692bf3ca300.epub",
+    "bytes": 176208,
+    "sha256": "3692bf3ca30070e0bdc35775d59db6500e07e710e840070d7281451cb61b6f6e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/llull-book-of-the-lover-and-the-beloved-ia-bookofloverbelov00lluluoft-nb3.3692bf3ca300.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/llull-book-of-the-lover-and-the-beloved-ia-bookofloverbelov00lluluoft-nb3.3692bf3ca300.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 176208,
+     "sha256": "3692bf3ca30070e0bdc35775d59db6500e07e710e840070d7281451cb61b6f6e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 556,
+  "batch": "batch-1"
+ },
+ "seq": 595
+}

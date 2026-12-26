@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-malachias",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-malachias-douay-rheims-ebible-dra-malachias.846e5c45298b.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-malachias-douay-rheims-ebible-dra-malachias.846e5c45298b",
+  "title": "The Prophecy of Malachias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-malachias (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-malachias-douay-rheims",
+  "editionId": "ebible-dra-malachias",
+  "hostedEditionId": "ebible-dra-malachias",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-malachias-douay-rheims-ebible-dra-malachias.846e5c45298b.epub",
+    "bytes": 55122,
+    "sha256": "846e5c45298bcaa9f7d50399844c7b626b91917434a113604e6d96b53965d502",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-malachias-douay-rheims-ebible-dra-malachias.846e5c45298b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-malachias-douay-rheims-ebible-dra-malachias.846e5c45298b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 55122,
+     "sha256": "846e5c45298bcaa9f7d50399844c7b626b91917434a113604e6d96b53965d502",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 486,
+  "batch": "batch-1"
+ },
+ "seq": 525
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-0900401",
+   "url": "https://bibliothecacatholica.com/downloads/epub/return-don-quixote-pga-0900401.6d1c15ca51e7.epub"
+  },
+  "fringe": false,
+  "slug": "return-don-quixote-pga-0900401.6d1c15ca51e7",
+  "title": "The Return of Don Quixote",
+  "author": "G. K. Chesterton",
+  "year": 1927,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0900401 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "return-don-quixote",
+  "editionId": "pga-0900401",
+  "hostedEditionId": "pga-0900401",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/return-don-quixote-pga-0900401.6d1c15ca51e7.epub",
+    "bytes": 502859,
+    "sha256": "6d1c15ca51e71b3959c4e4597644be1fedd32c8fd39c3c5c930b5b590aed19a0",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/return-don-quixote-pga-0900401.6d1c15ca51e7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/return-don-quixote-pga-0900401.6d1c15ca51e7.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 502859,
+     "sha256": "6d1c15ca51e71b3959c4e4597644be1fedd32c8fd39c3c5c930b5b590aed19a0",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 666,
+  "batch": "batch-1"
+ },
+ "seq": 705
+}

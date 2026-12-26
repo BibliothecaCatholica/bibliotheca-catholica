@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-generallyspeakin00ches-r2-ocr2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2.9e07bc8c7cec.epub"
+  },
+  "fringe": false,
+  "slug": "generally-speaking-ia-generallyspeakin00ches-r2-ocr2.9e07bc8c7cec",
+  "title": "Generally Speaking",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-generallyspeakin00ches-r2-ocr2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "generally-speaking",
+  "editionId": "ia-generallyspeakin00ches-r2-ocr2",
+  "hostedEditionId": "ia-generallyspeakin00ches-r2-ocr2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2.9e07bc8c7cec.epub",
+    "bytes": 452545,
+    "sha256": "9e07bc8c7cec9f5cf4f4bade5e173c3c3992e3892edf216162f77b3d301b461c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2.9e07bc8c7cec.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/generally-speaking-ia-generallyspeakin00ches-r2-ocr2.9e07bc8c7cec.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 452545,
+     "sha256": "9e07bc8c7cec9f5cf4f4bade5e173c3c3992e3892edf216162f77b3d301b461c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 651,
+  "batch": "batch-1"
+ },
+ "seq": 690
+}

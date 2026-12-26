@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-viedesaintraymon0000cons-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/vie-de-saint-raymond-de-pennafort-ia-viedesaintraymon0000cons-ne.31e44ad87ae3.epub"
+  },
+  "fringe": false,
+  "slug": "vie-de-saint-raymond-de-pennafort-ia-viedesaintraymon0000cons-ne.31e44ad87ae3",
+  "title": "Vie de saint Raymond de Pennafort",
+  "author": "J. Constant",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-viedesaintraymon0000cons-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "vie-de-saint-raymond-de-pennafort",
+  "editionId": "ia-viedesaintraymon0000cons-ne",
+  "hostedEditionId": "ia-viedesaintraymon0000cons-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/vie-de-saint-raymond-de-pennafort-ia-viedesaintraymon0000cons-ne.31e44ad87ae3.epub",
+    "bytes": 147000,
+    "sha256": "31e44ad87ae3e6eb032c1fd6c1b594967779b76b8cdc9da8dfb6ab2c13577ec4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/vie-de-saint-raymond-de-pennafort-ia-viedesaintraymon0000cons-ne.31e44ad87ae3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/vie-de-saint-raymond-de-pennafort-ia-viedesaintraymon0000cons-ne.31e44ad87ae3.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 147000,
+     "sha256": "31e44ad87ae3e6eb032c1fd6c1b594967779b76b8cdc9da8dfb6ab2c13577ec4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 539,
+  "batch": "batch-1"
+ },
+ "seq": 578
+}

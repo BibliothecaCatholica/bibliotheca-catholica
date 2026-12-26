@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-6367-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/life-legends-francis-pg-6367-r2.8c2ef5ab26b3.epub"
+  },
+  "fringe": false,
+  "slug": "life-legends-francis-pg-6367-r2.8c2ef5ab26b3",
+  "title": "The Life and Legends of Saint Francis of Assisi",
+  "author": "Candide Chalippe, O.F.M.",
+  "year": 1918,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-6367-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "life-legends-francis",
+  "editionId": "pg-6367-r2",
+  "hostedEditionId": "pg-6367-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/life-legends-francis-pg-6367-r2.8c2ef5ab26b3.epub",
+    "bytes": 1192722,
+    "sha256": "8c2ef5ab26b38fabf39e1460adf1bbccf8e6d5adeea11767576a62f5cd78e832",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/life-legends-francis-pg-6367-r2.8c2ef5ab26b3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/life-legends-francis-pg-6367-r2.8c2ef5ab26b3.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1192722,
+     "sha256": "8c2ef5ab26b38fabf39e1460adf1bbccf8e6d5adeea11767576a62f5cd78e832",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 749,
+  "batch": "batch-1"
+ },
+ "seq": 788
+}

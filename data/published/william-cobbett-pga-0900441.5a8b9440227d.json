@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-0900441",
+   "url": "https://bibliothecacatholica.com/downloads/epub/william-cobbett-pga-0900441.5a8b9440227d.epub"
+  },
+  "fringe": false,
+  "slug": "william-cobbett-pga-0900441.5a8b9440227d",
+  "title": "William Cobbett",
+  "author": "G. K. Chesterton",
+  "year": 1925,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0900441 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "william-cobbett",
+  "editionId": "pga-0900441",
+  "hostedEditionId": "pga-0900441",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/william-cobbett-pga-0900441.5a8b9440227d.epub",
+    "bytes": 302008,
+    "sha256": "5a8b9440227d416b959c4ee1682acd41b625946c569727d4ee3575370df27aac",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/william-cobbett-pga-0900441.5a8b9440227d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/william-cobbett-pga-0900441.5a8b9440227d.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 302008,
+     "sha256": "5a8b9440227d416b959c4ee1682acd41b625946c569727d4ee3575370df27aac",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 607,
+  "batch": "batch-1"
+ },
+ "seq": 646
+}

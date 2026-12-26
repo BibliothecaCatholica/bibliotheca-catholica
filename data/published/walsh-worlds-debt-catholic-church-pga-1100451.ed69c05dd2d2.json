@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-1100451",
+   "url": "https://bibliothecacatholica.com/downloads/epub/walsh-worlds-debt-catholic-church-pga-1100451.ed69c05dd2d2.epub"
+  },
+  "fringe": false,
+  "slug": "walsh-worlds-debt-catholic-church-pga-1100451.ed69c05dd2d2",
+  "title": "The World's Debt to the Catholic Church",
+  "author": "James J. Walsh",
+  "year": 1924,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-1100451 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "walsh-worlds-debt-catholic-church",
+  "editionId": "pga-1100451",
+  "hostedEditionId": "pga-1100451",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/walsh-worlds-debt-catholic-church-pga-1100451.ed69c05dd2d2.epub",
+    "bytes": 590522,
+    "sha256": "ed69c05dd2d21cd09e86b46c5f26bde359be9d151795d5381d51f0c115aba323",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/walsh-worlds-debt-catholic-church-pga-1100451.ed69c05dd2d2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/walsh-worlds-debt-catholic-church-pga-1100451.ed69c05dd2d2.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 590522,
+     "sha256": "ed69c05dd2d21cd09e86b46c5f26bde359be9d151795d5381d51f0c115aba323",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 685,
+  "batch": "batch-1"
+ },
+ "seq": 724
+}

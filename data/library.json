@@ -17867,6 +17867,40 @@
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Flowers of the Passion: Thoughts of St. Paul of the Cross, gathered from his letters by Louis Th. de Jesus-Agonisant, translated from the French by Ella A. Mulligan (New York: Benziger Brothers, 1893)"
         }
       ]
+    },
+    {
+      "id": "sienkiewicz-knights-of-the-cross",
+      "title": "The Knights of the Cross",
+      "author": "Henryk Sienkiewicz",
+      "category": "Fiction",
+      "tradition": "Catholic tradition",
+      "description": "Sienkiewicz's historical romance of fourteenth-century Poland, the young knight Zbyszko, and the war with the Teutonic Order that ends at Grunwald, in the English translation edited by John Manson.",
+      "reviewStatus": "source-checked",
+      "date": "1902",
+      "added": "2026-12-26",
+      "editions": [
+        {
+          "id": "ia-theknightsofthecross",
+          "label": "Bibliotheca Catholica edition (London: Sands & Company)",
+          "source": "https://archive.org/details/TheKnightsOfTheCross",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "John Manson",
+              "role": "editor"
+            }
+          ],
+          "checked": "2026-12-26",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Knights of the Cross",
+          "text": "data/texts/ia-theknightsofthecross.txt",
+          "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the Sands & Company printing, London, with the translation edited by John Manson. No year is printed on the pages we checked; the catalogue gives 1902 and the translation is certainly earlier than 1930. 232,454 words, 99.24% of them recognised by the automatic word check after 98 character and place names (Zbyszko, Macko, Jurand and others) were checked against the page images. The Part and Chapter headings were restored from the page images, and the first word of about 20 chapter openings was corrected. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Knights of the Cross: An Historical Romance, by Henryk Sienkiewicz, translated from the Polish, edited by John Manson (London: Sands & Company; printed by William Hodge and Company, Glasgow and Edinburgh)"
+        }
+      ]
     }
   ],
   "series": [

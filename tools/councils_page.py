@@ -33,6 +33,7 @@ def body(lib=None):
     D=load();hosted=hosted_works(lib);libw={w['id']:w for w in lib['works']}
     import site_copy  # the section-header engraving (PR #95, option A)
     h=site_copy.with_art('councils','<div class="page-head"><div class="eyebrow">Church Documents</div><h1>'+E(TITLE)+'</h1><p class="lede">'+E(LEDE)+'</p></div>')
+    h+='<p class="councils-link"><a href="/councils/subjects/">The councils by subject</a> <span class="small">Baptism, the Eucharist, penance, marriage, grace and more, each canon linked.</span></p>'
     # no in-page #anchor links: app.js reads location.hash as the route
     for e in D['eras']:
         rows=[c for c in D['councils'] if c['era']==e['id']]

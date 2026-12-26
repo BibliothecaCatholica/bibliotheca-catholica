@@ -112,6 +112,20 @@ def lines_class(fragment, text, width, verse_book=False):
     return head + '>' + rest
 
 
+def without_screen_only(e):
+    """Layout that tools/auto_layout.py marks for the screen only (screenOnly blocks, 'argument' and 'summary') is left out,
+    so the published files keep the file's lines there until a batched rebuild takes it up."""
+    a = e.get('autoLayout')
+    if not a or not a.get('screenOnly'):
+        return e
+    skip = set(a['screenOnly'])
+    flow = AL.ranges_of([i for lo, hi in a['reflow'] for i in range(lo, hi + 1) if i not in skip])
+    kinds = {k: list(v) for k, v in a.get('kinds', {}).items() if k not in ('argument', 'summary')}
+    for i, k in a.get('unflowedKinds', {}).items():
+        kinds.setdefault(k, []).append([int(i), int(i)])
+    return dict(e, autoLayout=dict(a, reflow=flow, kinds=kinds))
+
+
 def fold_marks(s):
     """The curled quotation marks and em dashes the display layer writes (reader_formatting.typo_marks) folded back to the file's
     straight marks and double hyphen, on both sides of the text check; every other character must match exactly."""
@@ -154,7 +168,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     e = with_structure(next(x for x in w['editions'] if x['id'] == edition))
     global LANG
     LANG = lang_code(e) or 'en'
-    if DISPLAY: e = with_auto_layout(e)
+    if DISPLAY: e = without_screen_only(with_auto_layout(e))
     S = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text())
     raw = (ROOT / e['text']).read_bytes()
     assert hashlib.sha256(raw).hexdigest() == e['sha256'] == S['txt']['sha256'], 'TXT changed since the structure was built'
@@ -303,7 +317,24 @@ def publish():
     out = ROOT / 'downloads/epub'
     out.mkdir(parents=True, exist_ok=True)
     rows, keep = {}, set()
-    with tempfile.TemporaryDirectory() as tmp:
+    if os.environ.get('BC_EPUB_FROM_FILES'):
+        # The live build (tools/deploy_build.sh): the EPUBs in downloads/epub/ are committed and CI rebuilds every one on each pull
+        # request (git diff --exit-code), so read them back instead of building all of them again (about 3 minutes).
+        # A missing file or a name whose hash does not match its bytes stops the build.
+        for (work, edition) in sorted(ST.EDITIONS):
+            found = sorted(out.glob('%s-%s.????????????.epub' % (work, edition)))
+            if len(found) != 1:
+                raise SystemExit('BC_EPUB_FROM_FILES: expected one EPUB for %s %s in downloads/epub/, found %d' % (work, edition, len(found)))
+            data = found[0].read_bytes()
+            digest = hashlib.sha256(data).hexdigest()
+            if found[0].name != '%s-%s.%s.epub' % (work, edition, digest[:12]):
+                raise SystemExit('BC_EPUB_FROM_FILES: %s does not match its own hash' % found[0].name)
+            keep.add(found[0].name)
+            rows[edition] = {'work': work, 'path': 'downloads/epub/' + found[0].name, 'sha256': digest, 'size': len(data)}
+            part = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text()).get('part')
+            if part: rows[edition]['part'] = part
+    else:
+      with tempfile.TemporaryDirectory() as tmp:
         for (work, edition) in sorted(ST.EDITIONS):
             r = build(work, edition, Path(tmp))
             name = '%s-%s.%s.epub' % (work, edition, r['sha256'][:12])
@@ -312,7 +343,7 @@ def publish():
             rows[edition] = {'work': work, 'path': 'downloads/epub/' + name, 'sha256': r['sha256'], 'size': r['bytes']}
             part = json.loads((ROOT / ST.EDITIONS[(work, edition)]['out']).read_text()).get('part')
             if part: rows[edition]['part'] = part  # one book of a work published in several (the Summa): the site names it beside the link
-    for p in out.glob('*.epub'):
+      for p in out.glob('*.epub'):
         if p.name not in keep:
             p.unlink()
     # Served from R2 (files.bibliothecacatholica.com) once the manifest (data/published/) records a verified upload of these exact bytes;

@@ -29,7 +29,8 @@ def _first_sentence(text: str | None, limit: int = 240) -> str:
     s = _clean(text)
     if not s:
         return ''
-    m = re.match(r'^(.+?[.!?])(\s|$)', s)
+    # not after citation abbreviations such as "q." and "a." (II-II, q. 64, a. 7)
+    m = re.match(r'^(.+?(?<!\bq)(?<!\ba)(?<!\bQ)(?<!\bA)(?<!\bSt)(?<!\bch)[.!?])(\s|$)', s)
     out = m.group(1) if m else s
     if len(out) > limit:
         out = out[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:-') + '...'
@@ -85,7 +86,25 @@ def build(root: Path = ROOT) -> Path:
         f'- Sitemap: {SITE}/sitemap.xml',
         f'- Sources and credits (checksums and rights basis): {SITE}/credits/',
         f'- Open data (CC0 1.0): {SITE}/data/',
+        f'- Licensing split (code AGPL, open data CC0, site writing CC BY 4.0, hosted texts public domain in the USA): {SITE}/licensing/',
         f'- Total hosted works listed below: {len(hosted_works)}',
+        '',
+        '## How to Cite',
+        '',
+        f'- Work: {SITE}/work/<id>/ (stable id, as listed below).',
+        f'- Chapter or story page of an edition with a chapter map: {SITE}/work/<id>/ch/<slug>/ or {SITE}/work/<id>/story/<slug>/.',
+        f'- Summa Theologiae article: {SITE}/summa/<part>/q<N>/a<N>/ (part is 1, 1-2, 2-2, 3, or supp). Summa pages have no paragraph anchors.',
+        '- Paragraph: on chapter and story pages each paragraph has id="reading-p-N" (N is its block number in the hosted text), so a link ends in #reading-p-N.',
+        '- Edition label: name the edition as its page credits it, for example "Bibliotheca Catholica edition (Place: Publisher, Year)" or "Project Gutenberg #3296". The Edition field of each work below is that label.',
+        f'- Each hosted edition has a record on {SITE}/credits/ with its rights basis, source, SHA-256 checksum, and provenance JSON link ({PROV_BASE}<edition-id>.json).',
+        '',
+        '## Open Data and Feeds',
+        '',
+        f'- Open data hub (CC0 1.0): {SITE}/data/',
+        f'- Dataset manifest: {SITE}/data/open/manifest.json',
+        f'- Master catalog JSON (CC0 1.0): {SITE}/data/library.json',
+        f'- Atom feed of recently added works: {SITE}/feed.xml',
+        f'- OPDS catalog of published EPUBs: {SITE}/opds.xml',
         '',
         '## Guides',
         '',

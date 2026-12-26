@@ -1,7 +1,7 @@
 """Search Console fix (December 20, 2026): every local script and stylesheet the page template loads gets a ?v= token
 from its own bytes (content_tokens() in tools/build_static.py), so Google's renderer never runs a work page on an old
 cached catalog. A hand token such as data/library.js?v=20261115-... is the failure this guards against."""
-import hashlib, re, sys, unittest
+import hashlib, json, re, sys, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,6 +43,27 @@ class ContentTokens(unittest.TestCase):
                 self.assertIn('?v=' + token(m.group(3)) + '"', m.group(0))
         self.assertGreater(seen, 20)
         self.assertNotRegex(out, r'data/library\.js\?v=2026')
+
+
+class LazyDataTokens(unittest.TestCase):
+    def test_every_lazy_file_has_a_content_token(self):
+        app = (ROOT / 'app.js').read_text()
+        files = set(re.findall(r"lazy\('([a-z-]+\.js)'", app))
+        self.assertGreater(len(files), 6)
+        self.assertEqual(files, set(BS.LAZY_DATA), 'LAZY_DATA in build_static.py must list every file app.js lazy-loads')
+        tokens = BS.lazy_data_tokens()
+        for f in files:
+            self.assertEqual(tokens[f], token('data/' + f))
+
+    def test_lazy_prefers_site_copy_token(self):
+        app = (ROOT / 'app.js').read_text()
+        self.assertIn("(((window.SITE_COPY||{}).dataV||{})[file]||ver", app)
+
+    def test_site_copy_carries_data_tokens(self):
+        js = (ROOT / 'data/site-copy.js').read_text()
+        m = re.search(r'"dataV":(\{[^}]*\})', js)
+        self.assertIsNotNone(m, 'run python3 tools/build_static.py')
+        self.assertEqual(json.loads(m.group(1)), BS.lazy_data_tokens())
 
 
 if __name__ == '__main__':

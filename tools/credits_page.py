@@ -12,11 +12,13 @@ Nothing is deleted from data/ or from the build output: what left a page is here
     portrait the author pages show. Author pages show only an "Image credit" link.
   * Wikipedia excerpts (anchor `wiki-<author id>`): article link, "shortened", and CC BY-SA 4.0 with its link, for
     every author page that shows an excerpt. Those pages show only a "Text credit" link.
-  * The home page engraving (anchor `home-engraving`); its credit line also stays on the home page.
+  * Paintings: the pictures shown at the top of a page, one entry each in the PAINTINGS list below (anchor = the entry's `id`).
+  * The home page painting (anchor `home-engraving`); its credit line also stays on the home page.
 """
 import html
 import json
 import sys
+import edition_versions as EV
 import urllib.parse
 from pathlib import Path
 
@@ -27,6 +29,145 @@ OWNER_ART = json.loads((ROOT / 'data/owner-cover-art.json').read_text())['editio
 CC_BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 PROVENANCE = 'https://texts.bibliothecacatholica.com/provenance/'
 URL = '/credits/'
+
+# ======================= PAINTINGS: ADD A CREDIT BY ADDING ONE ENTRY TO THIS LIST =======================
+# Every painting used on the site is credited here, in the "Paintings" section of /credits/. To credit a new one, append ONE dict
+# to PAINTINGS (nothing else in this file changes) with these keys, all plain text (no HTML, no dashes or en-dashes in our wording):
+#   id       the anchor, e.g. 'art-prayers' (keep the existing ones: art-library, art-prayers, home-engraving)
+#   used     the page where it is shown, e.g. 'Prayers'
+#   href     that page's path, e.g. '/prayers/'
+#   title    the work's title
+#   artist   the painter, with dates if known
+#   date     e.g. 'about 1730'
+#   museum   the museum with its accession or inventory number, e.g. 'Kunsthistorisches Museum, Vienna (inv. 9134)'
+#   license  the license and the source line, e.g. 'Public domain. Photograph: Yorck Project, via Wikimedia Commons.'
+#   source   (optional) the URL of the file page, shown as a link
+#   note     (optional) one more sentence, e.g. how the image was cropped or cleaned
+# tests/test_credits_page.py checks that every entry has the required keys and appears on /credits/.
+PAINTINGS = [
+    {'id': 'home-engraving', 'used': 'Home', 'href': '/', 'title': 'Saint Matthew and the angel',
+     'artist': 'Original Bibliotheca Catholica image, made with AI, in the manner of Baroque tenebrism (not credited to any painter)',
+     'date': '2026', 'museum': 'Not a museum work',
+     'license': 'Our own image, shown under the site\u2019s licences.',
+     'note': 'The dark ground was lifted to the site\u2019s oxblood and the edges fade into the page.'},
+    {'id': 'art-library', 'used': 'Reading room', 'href': '/library/', 'title': 'Saint John the Baptist Preaching',
+     'artist': 'Mattia Preti (1613 to 1699)', 'date': 'about 1650',
+     'museum': 'The Metropolitan Museum of Art, New York (accession 2005.477), gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005',
+     'license': 'CC0 (Metropolitan Museum of Art Open Access).', 'source': 'https://www.metmuseum.org/art/collection/search/438824',
+     'note': 'Cropped to remove the photograph\u2019s border and resized; no retouching.'},
+    {'id': 'art-prayers', 'used': 'Prayers', 'href': '/prayers/', 'title': 'Christ on the Mount of Olives',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1730',
+     'museum': 'Kunsthistorisches Museum, Vienna, Gem\u00e4ldegalerie (inv. 9134)',
+     'license': 'Public domain. Photograph: Yorck Project, via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg',
+     'note': 'Cropped at the edges, resized, and lightly cleaned: the shadows were deepened and a little warmth returned with a gentle tone curve; no repainting.'},
+    {'id': 'art-rites', 'used': 'Rites & Liturgy', 'href': '/rites/', 'title': 'The First Mass in Brazil (Primeira Missa no Brasil)',
+     'artist': 'Victor Meirelles (1832 to 1903)', 'date': '1859 to 1861 (Wikimedia Commons gives 1860)',
+     'museum': 'Museu Nacional de Belas Artes, Rio de Janeiro',
+     'license': 'Public domain. Photograph via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg',
+     'note': 'Trimmed 1% off two dark scan edges and resized; no retouching and no tint. The page band shows a close crop around the altar, the cross and the priest.'},
+    {'id': 'art-rites-compare', 'used': 'Compare the rites', 'href': '/rites/compare/', 'title': 'The Foundation of the Trinitarian Order',
+     'artist': 'Juan Carre\u00f1o de Miranda (1614 to 1685) and Francisco Rizi', 'date': '1666 (signed and dated on the painting)',
+     'museum': 'Mus\u00e9e du Louvre, Paris (RF 1964 36)',
+     'license': 'Public domain. Photograph via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:La_Fondation_de_l%27ordre_des_Trinitaires_-_Juan_Carre%C3%B1o_de_Miranda_;_Francisco_Rizi_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1964_36.jpg',
+     'note': 'Cropped to the altar and the priest and resized; no retouching and no tint.'},
+    {'id': 'art-resources', 'used': 'Resources', 'href': '/resources/', 'title': 'The Adoration of the Magi',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1726',
+     'museum': 'The Courtauld, London (P.1978.PG.342)',
+     'license': 'Public domain. Photograph via Wikimedia Commons.', 'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg',
+     'note': 'The whole painting, resized; no cropping, retouching, or colour change.'},
+    {'id': 'art-work-confessions', 'used': 'Confessions (book page)', 'href': '/work/confessions/', 'title': 'Saint Augustine',
+     'artist': 'Philippe de Champaigne (1602 to 1674)', 'date': 'about 1645 to 1650',
+     'museum': 'Los Angeles County Museum of Art (LACMA)',
+     'license': 'Public domain, via Wikimedia Commons. The Commons file page names the museum\u2019s online database, entry 171584, as its source.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg',
+     'note': 'Resized from the 3135 by 4000 pixel file; no retouching and no colour change.'},
+    {'id': 'art-magisterium', 'used': 'Church Documents', 'href': '/magisterium/', 'title': 'Saint Gregory the Great',
+     'artist': 'Carlo Saraceni', 'date': 'date not confirmed', 'museum': 'Holding museum not confirmed (the Commons file comes from the Web Gallery of Art)',
+     'license': 'Public domain, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg',
+     'note': 'The whole painting at the Commons file size (770 by 1080 pixels), shown at about that size; no retouching and no colour change.'},
+    {'id': 'art-summa', 'used': 'Summa Theologiae', 'href': '/summa/', 'title': 'A monk praying, presumably Saint Thomas Aquinas',
+     'artist': 'Circle of Peter Paul Rubens', 'date': 'date not confirmed', 'museum': 'Holding museum not confirmed',
+     'license': 'Public domain, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg',
+     'note': 'Resized from the 3219 by 4000 pixel file; no retouching and no colour change.'},
+    {'id': 'art-doctors', 'used': 'Doctors of the Church', 'href': '/doctors/', 'title': 'Saint Jerome and the Angel',
+     'artist': 'Simon Vouet (1590 to 1649)', 'date': 'about 1622 to 1625',
+     'museum': 'National Gallery of Art, Washington (accession 1961.9.52), Samuel H. Kress Collection',
+     'license': 'CC0 (National Gallery of Art Open Access).', 'source': 'https://www.nga.gov/collection/art-object-page.46151.html',
+     'note': 'Cropped from the left and right to the right 87 percent of the museum file, then resized; no retouching.'},
+    {'id': 'art-saints', 'used': 'Saints', 'href': '/saints/', 'title': 'The Ecstasy of Saint Francis',
+     'artist': 'Giovanni Baglione (1566 to 1643)', 'date': '1601',
+     'museum': 'The Art Institute of Chicago (accession 2002.378), Bequest of Suzette Morton Davidson',
+     'license': 'CC0 (Art Institute of Chicago public domain).', 'source': 'https://www.artic.edu/artworks/160030',
+     'note': 'Cropped to the top 80 percent of the museum file and resized; no retouching.'},
+    {'id': 'art-reading', 'used': 'Reading Lists', 'href': '/reading/', 'title': 'The Inspiration of Saint Matthew',
+     'artist': 'Caravaggio (1571 to 1610)', 'date': 'about 1602', 'museum': 'San Luigi dei Francesi, Rome',
+     'license': 'Public domain. Photograph via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg',
+     'note': 'Cropped to the top 70 percent of the photograph and resized; no retouching.'},
+    {'id': 'art-councils', 'used': 'Ecumenical Councils', 'href': '/councils/', 'title': 'Christ among the Doctors',
+     'artist': 'Orazio Borgianni (about 1574 to 1616)', 'date': 'about 1609',
+     'museum': 'Rijksmuseum, Amsterdam (SK-C-1709), on loan from the Broere Charitable Foundation',
+     'license': 'Public Domain Mark 1.0.', 'source': 'https://www.rijksmuseum.nl/en/collection/SK-C-1709',
+     'note': 'The whole painting, resized from the museum file; no crop and no retouching.'},
+    {'id': 'art-season-advent', 'used': 'Advent season', 'href': '/reading/advent/', 'title': 'The Angel of the Annunciation',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'early eighteenth century', 'museum': 'Offered at Sotheby\u2019s, lot 190; present owner not given',
+     'license': 'Public domain. Photograph from Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_ANGEL_OF_THE_ANNUNCIATION,_lot.190.jpg',
+     'note': 'Resized for the page; no retouching.'},
+    {'id': 'art-season-christmas', 'used': 'Christmas season', 'href': '/reading/christmas/', 'title': 'The Holy Family with the Infant Saint John',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1710', 'museum': 'Private collection',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Holy_Family_with_the_Infant_St_John_the_Baptist_-_WGA19419.jpg',
+     'note': 'Resized for the page and lightly cleaned: dust specks and a few scratches were retouched out, the canvas grain was softened a little, and the tone and colour were lifted slightly. No repainting, and no detail added.'},
+    {'id': 'art-season-christmas-epiphany', 'used': 'Christmas season (the Epiphany)', 'href': '/reading/christmas/', 'title': 'The Adoration of the Magi',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1726', 'museum': 'The Courtauld, London (Samuel Courtauld Trust, P.1978.PG.342)',
+     'license': 'Public domain. Photograph from Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg',
+     'note': 'Resized for the page; no retouching.'},
+    {'id': 'art-scripture', 'used': 'Sacred Scripture', 'href': '/scripture/', 'title': 'The Sermon on the Mount',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'about 1725', 'museum': 'Sold at Sotheby\u2019s (lot 175); the present owner is not confirmed',
+     'license': 'Public domain. Photograph via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg',
+     'note': 'The white border of the auction photograph was cropped away and the picture resized; no retouching.'},
+    {'id': 'art-authors', 'used': 'Catholic Authors', 'href': '/authors/', 'title': 'Saint Ambrose',
+     'artist': 'Francisco de Goya (1746 to 1828)', 'date': 'about 1796 to 1799', 'museum': 'Cleveland Museum of Art (1969.23)',
+     'license': 'CC0 (Cleveland Museum of Art Open Access).', 'source': 'https://clevelandart.org/art/1969.23',
+     'note': 'Cropped to the bishop and his book from the museum\u2019s print file and resized; no retouching.'},
+    {'id': 'art-museum-editions', 'used': 'Museum Editions', 'href': '/museum-editions/', 'title': 'Moses Defending the Daughters of Jethro',
+     'artist': 'Sebastiano Ricci (1659 to 1734)', 'date': 'between 1708 and 1711', 'museum': 'Private collection',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_-_Moses_Defending_the_Daughters_of_Jethro_-_WGA19429.jpg',
+     'note': 'The whole scan, resized; no retouching.'},
+    {'id': 'art-prayer-cards', 'used': 'Prayer cards', 'href': '/prayer-cards/', 'title': 'The Ecstasy of Saint Francis',
+     'artist': 'Giovanni Battista Piazzetta (1682 to 1754)', 'date': 'date not given by the source', 'museum': 'Location not given by the source',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Ecstasy_of_St_Francis_-_WGA17423.jpg',
+     'note': 'Cropped below the arched top and resized; no retouching.'},
+    {'id': 'art-saints-calendar', 'used': 'Saints\u2019 calendar', 'href': '/saints/calendar/', 'title': 'The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene',
+     'artist': 'Giovanni Battista Piazzetta (1682 to 1754)', 'date': 'date not given by the source', 'museum': 'Location not given by the source',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Guardian_Angel_with_Sts_Anthony_of_Padua_and_Gaetano_Thiene_-_WGA17425.jpg',
+     'note': 'Cropped below the arched top and resized; no retouching.'},
+    {'id': 'art-prayers-of-the-saints', 'used': 'Prayers of the saints', 'href': '/prayers-of-the-saints/', 'title': 'The Virgin Appearing to Saint Philip Neri',
+     'artist': 'Giovanni Battista Piazzetta (1682 to 1754)', 'date': 'date not given by the source', 'museum': 'Location not given by the source',
+     'license': 'Public domain. Scan from the Web Gallery of Art, via Wikimedia Commons.',
+     'source': 'https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piazzetta_-_The_Virgin_Appearing_to_St_Philip_Neri_-_WGA17415.jpg',
+     'note': 'The whole scan, resized; no retouching.'},
+    {'id': 'art-author-jerome', 'used': 'Jerome (author page)', 'href': '/author/jerome/', 'title': 'Saint Jerome',
+     'artist': 'Jusepe de Ribera (1591 to 1652)', 'date': 'about 1638 to 1640', 'museum': 'Cleveland Museum of Art (1961.219), Mr. and Mrs. William H. Marlatt Fund',
+     'license': 'CC0 (Cleveland Museum of Art Open Access).', 'source': 'https://clevelandart.org/art/1961.219',
+     'note': 'Cropped to the saint and his book from the museum\u2019s print file and resized; no retouching.'},
+]
+PAINTING_FIELDS = ('id', 'used', 'href', 'title', 'artist', 'date', 'museum', 'license')
+
+
+def painting_item(p):
+    return ('<li id="' + E(p['id']) + '"><a href="' + E(p['href']) + '">' + E(p['used']) + '</a>: <cite>' + E(p['title']) + '</cite>, ' + E(p['artist'])
+            + ', ' + E(p['date']) + '. ' + E(p['museum']) + '. ' + E(p['license'])
+            + (' <a href="' + E(p['source']) + '" target="_blank" rel="noopener">Source</a>.' if p.get('source') else '')
+            + (' ' + E(p['note']) if p.get('note') else '') + '</li>')
 E = lambda s: html.escape(str(s), quote=True)
 
 
@@ -50,13 +191,22 @@ def basis_line(e):
 
 def colophon(e):
     """The short colophon at the end of a hosted book: rights in one line, the source, the checked date, and the record link."""
-    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + E(basis_line(e)) + (' ' + E(edition_credit.reuse_sentence(e)) if e.get('editionCredit') else '') + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
-            + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>.</p>')
+    return ('<p class="small colophon">' + (E(e['editionCredit']) + '. ' if e.get('editionCredit') else '') + EV.line(EV.info(e['id'])) + ' ' + E(basis_line(e)) + (' ' + E(edition_credit.reuse_sentence(e)) if e.get('editionCredit') else '') + ' Source: ' + ext(e['source'], E(e['label'])) + '. Checked '
+            + E(e['checked']) + '. <a href="' + URL + '#ed-' + E(e['id']) + '">Full record in Sources and credits</a>. <a href="/guides/how-we-make-our-editions/">How we make our editions</a>.</p>')
 
 
 def source_record(eid):
     p = ROOT / 'data/sources' / (eid + '.json')
     return json.loads(p.read_text()) if p.exists() else {}
+
+
+def review_line(h):
+    """The reviewer line of a translation: hidden (only the plain 'not reviewed' fact shows) until a person has signed with
+    name, role, date and what they checked. It states that the review is one reader's and never suggests Church approval."""
+    if not (h and all(h.get(k) for k in ('reviewer', 'role', 'date', 'scope'))):
+        return 'Not reviewed by a person.'
+    return ('Reviewed in part by ' + E(h['reviewer']) + ', ' + E(h['role']) + ', on ' + E(h['date']) + '. Checked: ' + E(h['scope'])
+            + '. This is one reader\'s review of those pages. It is not an approval by the Church.')
 
 
 def checks(r):
@@ -67,7 +217,7 @@ def checks(r):
                 + ', one for each block of the original. Checked by script for block count, numerals, names, and length, with no flags; '
                 + plural(len(t['backTranslation']['sample']), 'sentence') + ' translated back and compared; '
                 + plural(len(t['uncertain']), 'rendering') + ' marked uncertain in the source record. '
-                + ('Reviewed by ' + E(t['humanReview']['reviewer']) + ', ' + E(t['humanReview']['date']) + '.' if t.get('humanReview') else 'Not reviewed by a person.'))
+                + review_line(t.get('humanReview')))
     if isinstance(r.get('collation'), str):  # a collation written up in words (the Standard Ebooks edition)
         return E(r['collation'])
     if r.get('kind') == 'collation' and isinstance(r.get('collation'), dict):
@@ -85,11 +235,11 @@ def checks(r):
     if r.get('scanException'):  # owner-approved, per edition (November 20, 2026)
         x = r['scanException']
         return ('Not compared with a scan: ' + E(x['reason']) + ' Hosted by an owner-approved exception (' + E(x['date']) + '); '
-                + format(r['readGate']['readRate'], '.2%') + ' of ' + plural(r['readGate']['words'], 'word') + ' pass the read gate.')
+                + format(r['readGate']['readRate'], '.2%') + ' of ' + plural(r['readGate']['words'], 'word') + ' pass our automatic word check.')
     if r.get('readRate') is not None:
         fixes = len(r.get('handFixes') or [])
         return ('Transcribed from the scan: ' + format(r['readRate'], '.2%') + ' of ' + plural(r['words'], 'word') + ' read, '
-                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected by hand against the page images, ' if fixes else '')
+                + plural(r.get('corrections', 0), 'OCR confusion') + ' repaired, ' + (plural(fixes, 'misreading') + ' corrected against the page images, each listed in the source record, ' if fixes else '')
                 + plural(r.get('flaggedBlocks', 0), 'paragraph') + ' flagged for an unread word. Not a manual proofread.')
     return 'The file is kept byte for byte as its source published it, with its own notices; no collation is recorded.'
 
@@ -105,6 +255,12 @@ def book_record(w, e, libw):
             ('SHA-256', '<code>' + E(e['sha256']) + '</code>'),
             ('Checks', checks(r)),
             ('Checked', E(e['checked']))]
+    vi = EV.info(e['id'])
+    rows.insert(0, ('Version', E(EV.line(vi)[:-1])))
+    rows.insert(1, ('Corrections log', '<ol class="corrections-log">' + ''.join(
+        '<li>Version ' + str(x['version']) + (', ' + E(EV.long_date(x['date'])) if x['date'] else '') + ': ' + E(x['what'])
+        + (' Retired ' + E(EV.long_date(x['retired'])) + '; still opens from older links.' if x['retired'] else '') + '</li>' for x in vi['log'])
+        + '</ol>' if vi['log'] else ('See the Retired entry below.' if e.get('retired') else E(EV.NO_LOG))))
     if e.get('retired'):
         rt = e['retired']
         rows.insert(0, ('Retired', 'On ' + E(rt['date']) + ', replaced by <a href="' + URL + '#ed-' + E(rt['replacedBy']) + '">the corrected edition</a>: '
@@ -150,8 +306,8 @@ def hosted_authors(lib):
 
 
 ART_LABELS = (('library', 'Reading room'), ('magisterium', 'Church Documents'), ('councils', 'Councils'), ('saints', 'Saints'),
-              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'), ('rites', 'Rites & Liturgy'),
-              ('timeline', 'Timeline'), ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
+              ('summa', 'Summa'), ('prayers', 'Prayer'), ('doctors', 'Doctors of the Church'),
+              ('reading', 'Reading Lists'))  # section-header engravings (tools/site_copy.py PAGE_ART)
 
 
 def page_html(lib, hub, hero_credit):
@@ -163,18 +319,19 @@ def page_html(lib, hub, hero_credit):
     return ('<div class="page-head"><div class="eyebrow">Bibliotheca Catholica</div><h1>Sources and credits</h1>'
             '<p class="lede">Where every hosted book, portrait, and excerpt comes from, and why each may be shown here.</p></div>'
             '<p>Each reading page ends with a short colophon and each author page with small credit links. They point to the full '
-            'record on this page. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
+            'record on this page. How a book is made, from the named printing to the credit line, is on <a href="/guides/how-we-make-our-editions/">How we make our editions</a>. How rights are decided is on ' + '<a href="/rights/">Rights &amp; Permissions</a>' + '; the site’s own '
             'licences are on <a href="/licensing/">Licensing &amp; credits</a>. To report a problem with a credit or a text, use '
             '<a href="/takedown/">Takedown requests</a>.</p>'
             '<nav class="credits-toc" aria-label="On this page"><a href="' + URL + '#books">Books (' + str(len(books)) + ')</a> · <a href="' + URL + '#portraits">Portraits ('
-            + str(len(P)) + ')</a> · <a href="' + URL + '#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="' + URL + '#images">Other images</a></nav>'
+            + str(len(P)) + ')</a> · <a href="' + URL + '#wikipedia">Wikipedia excerpts (' + str(len(W)) + ')</a> · <a href="' + URL + '#paintings">Paintings</a> · <a href="' + URL + '#images">Other images</a></nav>'
             '<h2 id="books">Books</h2><p>Every hosted edition, including retired editions kept for earlier links. A SHA-256 identifies the exact file served.</p>'
             + ''.join(book_record(w, e, libw) for w, e in books)
             + '<h2 id="portraits">Portraits</h2><ul class="credit-list">' + ''.join(portrait_entry(a) for a in P) + '</ul>'
             + '<h2 id="wikipedia">Wikipedia excerpts</h2><p>These excerpts are shortened from Wikipedia and shared under CC BY-SA 4.0; they are '
             'not covered by the site’s own licences.</p><ul class="credit-list">' + ''.join(wiki_entry(a) for a in W) + '</ul>'
-            + '<h2 id="images">Other images</h2><ul class="credit-list"><li id="home-engraving">Home page engraving: ' + hero_credit + '</li>'
-            + ''.join('<li id="art-' + k + '">' + label + ' engraving: ' + site_copy.art_credit(k) + '</li>' for k, label in ART_LABELS)
+            + '<h2 id="paintings">Paintings</h2><p>The paintings shown at the top of a page, with where each is kept and its license.</p><ul class="credit-list">'
+            + ''.join(painting_item(p) for p in PAINTINGS) + '</ul>'
+            + '<h2 id="images">Other images</h2><ul class="credit-list">'
             + museum_editions.credit_items(libw)
             + prayer_cards.credit_items(libw)
             + '<li>Book covers are Bibliotheca Catholica’s own typographic designs' + ('' if not OWNER_ART else ', except where a cover names a painting or photograph supplied by the site’s owner') + '.</li>'

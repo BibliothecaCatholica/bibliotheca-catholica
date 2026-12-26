@@ -60,7 +60,7 @@ class AutoLayout(unittest.TestCase):
         self.assertNotIn('underHalf', REPORT)  # the 50% cut-off was dropped (owner, November 14); coverage is listed
         on = set(REPORT['editions'])
         self.assertEqual(on | set(REPORT['excluded']), set(EDITIONS))
-        for k in ('pg-38326', 'pg-45305'):  # Bede and City of God XIV-XXII switched on
+        for k in ('pg-38326-r2', 'pg-45305'):  # Bede and City of God XIV-XXII switched on
             self.assertIn(k, on)
         for (ed, i) in A.KEEP:  # known verse keeps the file's own line breaks
             lay = json.loads((ROOT / 'data/auto-layout' / (ed + '.json')).read_text())
@@ -134,6 +134,20 @@ process.stdout.write(JSON.stringify(jobs.map(j=>j.blocks.map((b,i)=>c.render(j.e
         self.assertTrue(pages)
         html = pages[0].read_text()
         self.assertGreater(html.index('text-auto-layout'), html.index('</article>'))
+
+
+class HangingProse(unittest.TestCase):
+    def test_argument_and_italic_heading_flow_on_screen_only(self):
+        arg = '  AUGUSTINE CENSURES THE PAGANS, WHO ATTRIBUTED THE CALAMITIES OF THE\n      WORLD TO THE CHRISTIAN RELIGION.'
+        head = "1. _Of the adversaries of the name of Christ, whom the barbarians for\n           Christ's sake spared._"
+        self.assertEqual(A.hanging_prose(arg.strip(), arg, 'ARGUMENT.', 71), 'argument')
+        self.assertEqual(A.hanging_prose(arg.strip(), arg, 'BOOK FIRST.', 71), '')
+        self.assertEqual(A.hanging_prose(head, head, '', 71), 'heading')
+        self.assertEqual(A.hanging_prose('1. _A line_\n   _b_', '1. _A line_\n   _b_', '', 71), '')
+        from build_epub import without_screen_only
+        layout = {'reflow': [[3, 5]], 'screenOnly': [4], 'kinds': {'argument': [[4, 4]]}, 'unflowedKinds': {4: 'caps'}}
+        out = without_screen_only({'autoLayout': layout})['autoLayout']
+        self.assertEqual((out['reflow'], out['kinds']), ([[3, 3], [5, 5]], {'caps': [[4, 4]]}))
 
 
 if __name__ == '__main__':

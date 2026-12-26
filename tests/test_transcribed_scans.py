@@ -1081,7 +1081,12 @@ class Records(unittest.TestCase):
             self.assertTrue(text.rstrip().endswith(T.END), r['id'])
             self.assertIn('Not a manual proofread.', text, r['id'])
             self.assertIn('*** START OF THE TRANSCRIPTION ***', text, r['id'])
-            self.assertGreaterEqual(r['readRate'], 0.995, r['id'])  # unread words stay flagged; this is the gate
+            # unread words stay flagged; this is the gate. A record with a `nearMiss` basis (December 23, 2026: a complete, readable book at
+            # 99.0% or better, hosted with a note) may sit under 99.5%, never under 99.0%.
+            self.assertGreaterEqual(r['readRate'], r['nearMiss']['floor'] if r.get('nearMiss') else 0.995, r['id'])
+            if r.get('nearMiss'):
+                self.assertGreaterEqual(r['nearMiss']['floor'], 0.99, r['id'])
+                self.assertEqual(r['nearMiss']['readRate'], r['readRate'], r['id'])
             if 'readGate' in r:  # recorded with every score since November 22, 2026
                 self.assertEqual((r['readGate']['readRate'], r['readGate']['gate']), (r['readRate'], 0.995), r['id'])
                 self.assertEqual(r['unknownWords'], sum(f.get('n', len(f['words'])) for f in r['flagged']), r['id'])
@@ -1103,6 +1108,9 @@ class Records(unittest.TestCase):
             rs = T.rescore_record(r, HOSTED_V)  # Greek and Hebrew counted: each script, and the whole text, reaches the gate
             if r['id'] in BELOW_GATE_V2:  # the owner decides these (docs/research/greek-hebrew-gate-2026-12/); the list must stay true
                 self.assertFalse(rs['passes'], (r['id'], 'now passes: remove it from BELOW_GATE_V2'))
+            elif r.get('nearMiss'):  # hosted with a note at 99.0% or better: the rescore must still reach the floor, overall and per script
+                fl = r['nearMiss']['floor']
+                self.assertTrue(rs['readRate'] >= fl and all(d['readRate'] >= fl for d in rs['scripts'].values()), (r['id'], rs['scripts']))
             else:
                 self.assertTrue(rs['passes'], (r['id'], rs['failing'], rs['scripts']))
             self.assertEqual(r['corrections'], len(r['correctionList']), r['id'])
@@ -1117,6 +1125,66 @@ class Records(unittest.TestCase):
                     self.assertEqual((v['identifier'], v['year']), (r['nonRenewal']['scan'], r['nonRenewal']['firstPublicationYear']))
                 self.assertEqual(v['url'], 'https://archive.org/details/' + v['identifier'])
                 self.assertRegex(v['ocrSha256'], r'^[0-9a-f]{64}$')
+
+
+class TwoColumnPages(unittest.TestCase):
+    """Percival, Seven Ecumenical Councils, Ephesus (leaves 236-252): two columns at x 50-990 and 1057-2006 on a 2217-wide page,
+    a full-width paragraph above them, and lines near the foot that the OCR ran across both columns as one line."""
+
+    @staticmethod
+    def _page(rows, width=2217, height=3300):
+        lines = ''
+        for x_left, top, words in rows:
+            xs = x_left; ws = ''
+            for w in words.split():
+                if w == '|':  # the right column starts here (a small gap, as when the columns sit close together)
+                    xs = 1060
+                    continue
+                x2 = xs + 30 + 22 * len(w)
+                ws += '<WORD coords="%d,%d,%d,%d">%s</WORD>' % (xs, top + 44, x2, top, w)
+                xs = x2 + 14
+            lines += '<LINE>%s</LINE>' % ws
+        import xml.etree.ElementTree as ET
+        return ET.fromstring('<OBJECT width="%d" height="%d"><HIDDENTEXT><PAGECOLUMN><REGION><PARAGRAPH>%s</PARAGRAPH></REGION></PAGECOLUMN></HIDDENTEXT></OBJECT>' % (width, height, lines))
+
+    def test_columns_that_sit_close_together_are_read_one_after_the_other(self):
+        rows = [(53, 400, 'A paragraph that runs the whole width of the page and is not set in columns at all here')]
+        for i in range(12):  # left column, then right column, as archive.org lists them
+            rows.append((50, 1300 + 52 * i, 'left column line %02d of the text' % i))
+        for i in range(12):
+            rows.append((1060, 1300 + 52 * i, 'right column line %02d of the text' % i))
+        # two lines where the OCR read straight across both columns (the gap is an ordinary space)
+        for i, (a, b) in enumerate([('only to their profit this man as', 'over the words of holy Fathers'), ('or of the blind and needy and that', 'ourselves whether we be in the faith')]):
+            rows.append((60, 1700 + 60 * i, a + ' | ' + b))
+        got = [l['text'] for l in T.page_lines(self._page(rows))]
+        self.assertEqual(got[0].split()[0], 'A')
+        left = [i for i, t in enumerate(got) if t.startswith('left column')]
+        right = [i for i, t in enumerate(got) if t.startswith('right column')]
+        self.assertLess(max(left), min(right))  # the left column is finished before the right one starts
+        i_l = next(i for i, t in enumerate(got) if t.startswith('only to their profit'))
+        i_r = next(i for i, t in enumerate(got) if t.startswith('over the words'))
+        self.assertLess(i_l, got.index('or of the blind and needy and that'))
+        self.assertLess(got.index('or of the blind and needy and that'), i_r)  # left half of every crossing line, then the right halves
+        self.assertNotIn('only to their profit this man as over the words of holy Fathers', got)
+
+    def test_a_full_width_paragraph_between_columns_is_not_cut(self):
+        rows = []
+        for i in range(8):
+            rows.append((50, 300 + 52 * i, 'left column line %02d of the text' % i))
+        for i in range(8):
+            rows.append((1060, 300 + 52 * i, 'right column line %02d of the text' % i))
+        rows.append((53, 1100, 'THE WHOLE WIDTH OF THE PAGE SET AS ONE LINE OF ORDINARY PROSE WITH NO COLUMN AT ALL IN IT HERE'))
+        got = [l['text'] for l in T.page_lines(self._page(rows))]
+        self.assertIn('THE WHOLE WIDTH OF THE PAGE SET AS ONE LINE OF ORDINARY PROSE WITH NO COLUMN AT ALL IN IT HERE', got)
+
+    def test_percival_ephesus_leaf_238_real_page(self):
+        """The real archive.org page object (Percival, leaf 238): the left column's last lines run across both columns as single
+        lines. The left halves must read straight on from the left column, and the right halves from the right column."""
+        import xml.etree.ElementTree as ET
+        obj = ET.parse(str(Path(__file__).parent / 'fixtures' / 'percival-leaf-238-page-object.xml')).getroot()
+        txt = ' '.join(l['text'] for l in T.page_lines(obj))
+        self.assertIn('suffered no injustice at my hands, but have been exposed by me only to their profit', txt)
+        self.assertIn('But this we shall ac- complisli most excellently if we shall turn over the words of the holy Fathers', txt)
 
 
 if __name__ == '__main__':

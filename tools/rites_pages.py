@@ -3,7 +3,9 @@ tools/build_rites.py) and the static pages (tools/build_static.py). Links are cr
 Rules (docs/RITES.md): every fact carries its source link; a low-confidence field is never shown as
 plain fact ("Unverified" marker or "Not yet verified"); no population numbers; no em-dashes."""
 from html import escape
-import re
+import re,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
 def E(s):return escape(str(s),quote=True)
 NYV='<span class="rites-nyv">Not yet verified</span>'
 UNV='<span class="rites-unv" title="Low confidence in our sources. Shown with its source; check before relying on it.">Unverified</span>'
@@ -34,6 +36,14 @@ def crumbs(*items):
     L=[('Bibliotheca Catholica','/')]+list(items[:-1])
     return '<nav class="crumbs small" aria-label="Breadcrumb">'+' › '.join('<a href="'+E(u)+'">'+E(n)+'</a>' for n,u in L)+' › <span aria-current="page">'+E(items[-1][0])+'</span></nav>'
 def head(eyebrow,h1,lede):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1><p class="lede">'+E(lede)+'</p></div>'
+def head_plain(eyebrow,h1,lede):return head(eyebrow,h1,lede).replace('<div class="page-head">','<div class="page-head has-art plain-band">',1)  # rite pages without a painting open on the plain oxblood band (styles.css)
+def head_band(eyebrow,h1):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1></div>'
+CREDIT_RE=re.compile(r'<p class="art-credit[^"]*">.*?</p>',re.S)
+def band(key,eyebrow,h1,cr=''):
+    import site_copy  # the shared split band: the painting at the right, the credit and the breadcrumb in the oxblood panel (styles.css)
+    return site_copy.with_art(key,head_band(eyebrow,h1)).replace('<div class="eyebrow">',cr+'<div class="eyebrow">',1)
+def dual(items,key,eyebrow,h1):
+    return crumbs(*items)+band(key,eyebrow,h1)
 def fit(cands):
     for c in cands:
         c=re.sub(r'\s+',' ',c).strip()
@@ -116,9 +126,16 @@ VARIANTS=('<section class="panel"><h2>Where lists differ</h2><ul>'
  '<li><b>Albanian Greek Catholic Church.</b> Included in lists derived from the Annuario Pontificio, as here; GCatholic omits it. Its present country list is not verified.</li>'
  '<li><b>Kazakhstan and Central Asia.</b> GCatholic lists a "Byzantine Church in Kazakhstan and Central Asia", which is not one of the 24 here. It is mentioned only; it has no entry or shading.</li>'
  '<li><b>Ruthenian Greek Catholic Church.</b> CNEWA describes three jurisdictions whose relationship "has not been clarified"; see <a href="/rites/ruthenian/">its page</a>.</li></ul>'+srcs(['https://gcatholic.org/dioceses/rites.htm','https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/'])+'</section>')
+BOOKS=('<section class="rites-books"><h2>Read each rite in its book</h2><p>The Catholic Church is a communion of 24 Churches sui iuris, each with its own tradition. Their rites are their own, not variants of the Roman one. Choose a rite to read about it, or <a href="/rites/compare/">compare the same moments of the Mass</a> in the books below.</p><div class="rites-cards">'
+ '<a class="rites-card" href="/rites/latin-roman/"><h3>Roman Rite</h3><p>The Missale Romanum (1882) in Latin, beside an English missal for the laity (1861).</p></a>'
+ '<a class="rites-card" href="/rites/compare/"><h3>Sarum Use</h3><p>Warren, The Sarum Missal in English (1911): the medieval English use of the Latin Church.</p></a>'
+ '<a class="rites-card" href="/rites/compare/"><h3>Byzantine Rite</h3><p>The Divine Liturgy of St John Chrysostom, in a 1906 English printing, until a Catholic text is hosted here.</p></a>'
+ '<a class="rites-card" href="/rites/armenian/"><h3>Armenian Rite</h3><p>The Badarak in English, from Hammond (1878).</p></a>'
+ '<a class="rites-card" href="/rites/chaldean/"><h3>Chaldean tradition</h3><p>The Anaphora of Addai and Mari in English (Brightman, 1896).</p></a>'
+ '</div></section>')
 def landing(D):
     R=D['records'];ch=[r for r in R if r['kind']=='church'];lat=[r for r in R if r['kind']!='church']
-    lede='The 24 Churches sui iuris of the Catholic Church and the rites and uses of the Latin Church, with a shaded map of where each Church has its own jurisdiction.';lede=fit([lede])
+    lede=fit(['The Mass as each Church of the Catholic communion prays it, read in its own book, with the texts side by side, and a table of the 24 Churches and where each is.'])
     rows=''
     for r in ch:
         L=D['layers'].get(r['id']) or {};n=len(L.get('present') or [])
@@ -138,11 +155,36 @@ def landing(D):
         lrows+=('<tr><th scope="row"><a href="/rites/'+r['id']+'/">'+E(r['name'])+'</a></th><td data-label="Where">'+(where or '<span class="small">Not mapped</span>')+'</td><td data-label="Current books">'+(((UNV+' ') if r['books'].get('unv') else '')+E(r['books']['v']) if r.get('books') else '<span class="small">Not listed</span>')+'</td></tr>')
     ltable=('<div class="table-wrap" role="region" aria-labelledby="rites-t2" tabindex="0"><table class="rites-table"><caption id="rites-t2">Rites and uses within the Latin Church</caption><thead><tr><th scope="col">Rite or use</th><th scope="col">Where</th><th scope="col">Current books</th></tr></thead><tbody>'+lrows+'</tbody></table></div>')
     import site_copy  # the section-header engraving (tools/site_copy.py PAGE_ART)
-    body=(crumbs(('Rites & Liturgy','/rites/'))+site_copy.with_art('rites',head('Rites & Liturgy','Rites & Liturgy',lede))+
-          '<p class="section-intro">The Catholic Church is a communion of Churches. Alongside the Latin Church are 23 Eastern Catholic Churches, each with its own hierarchy and liturgical tradition. This guide lists them in a table, with a map of the countries where each has its own jurisdiction, and links to public-domain liturgical texts.</p>'
-          '<div class="rites-layout"><div class="rites-main">'+table+ltable+'</div><aside class="rites-aside" aria-label="Map">'+slot('fam-ant',True)+'</aside></div>'+CANON+VARIANTS+
+    body=(dual((('Rites & Liturgy','/rites/'),),'rites','Rites & Liturgy','Rites & Liturgy')+
+          '<p class="lede">'+E(lede)+'</p>'
+          '<p class="rites-compare-link"><a class="btn" href="/rites/compare/">Compare the Mass across the rites</a></p>'
+          +BOOKS+
+          '<details class="rites-fold"><summary>The 24 Churches and where they are</summary><p class="section-intro">The Catholic Church is a communion of Churches. Alongside the Latin Church are 23 Eastern Catholic Churches, each with its own hierarchy and liturgical tradition. The table lists them, with a map of the countries where each has its own jurisdiction.</p>'
+          '<div class="rites-layout"><div class="rites-main">'+table+ltable+'</div><aside class="rites-aside" aria-label="Map">'+slot('fam-ant',True)+'</aside></div>'+CANON+VARIANTS+'</details>'
           '<p class="rites-more"><a href="/rites/sources/">Sources and method</a> · <a href="/rights/">Rights badges</a> · <a href="/saints/">Saints &amp; Hagiography</a></p>')
     return {'title':'Rites & Liturgy','h1':'Rites & Liturgy','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
+def compare_page(D):
+    C=json.loads((ROOT/'data/rites-compare.json').read_text(encoding='utf-8'))
+    cols=C['columns'];lede=fit(['The Creed, the Our Father, and the words of institution set side by side in the Roman, Sarum, Byzantine, and Armenian rites, quoted exactly from named scans.'])
+    radios='';labels='';panels=''
+    for i,m in enumerate(C['moments']):
+        rid='rc-'+m['id']
+        radios+='<input type="radio" class="rc-radio" name="rc" id="'+rid+'"'+(' checked' if i==0 else '')+'>'
+        labels+='<label class="rc-tab" for="'+rid+'" data-for="'+rid+'">'+E(m['label'])+'</label>'
+        cards=''
+        for c in cols:
+            cell=C['cells'][m['id']][c['id']]
+            ps=''.join('<p>'+('<b class="rc-part">'+E(x['label'])+'</b> ' if x.get('label') else '')+E(x['text'])+'</p>' for x in cell['parts'])
+            cards+='<article class="rc-card"><h3>'+E(c['label'])+'</h3>'+ps+'<p class="rites-cite">'+E(c['source'])+', p. '+E(cell['page'])+'</p></article>'
+        panels+='<div class="rc-panel" data-panel="'+rid+'" id="rcp-'+m['id']+'"><div class="rc-grid">'+cards+'</div></div>'
+    srcs_='<ul class="rites-sources">'+''.join('<li><b>'+E(c['label'])+'</b>: '+ext(c['url'],c['source'])+'</li>' for c in cols)+'</ul>'
+    body=(dual((('Rites & Liturgy','/rites/'),('Compare the rites','/rites/compare/')),'rites-compare','Rites & Liturgy','The same Mass, rite by rite')+
+          '<p class="lede">'+E(lede)+'</p>'
+          '<div class="rc">'+radios+'<div class="rc-tabs" role="group" aria-label="Choose a moment of the Mass">'+labels+'</div>'+panels+'</div>'
+          '<p class="small rc-note">Each passage is quoted as printed in the named book and page. The Armenian rite prints the Lord\'s Prayer as "Our Father, etc.", shown as printed. The Byzantine column is a 1906 printing made for the Orthodox, standing in until a Catholic text of the Divine Liturgy is hosted here. The Anaphora of Addai and Mari, of the Chaldean tradition, has no narrative of institution in its oldest text, so it is not here. Opening, readings, and Communion will follow when each has a quoted text in every column.</p>'
+          '<h2>Printings quoted</h2>'+srcs_+
+          '<p class="rites-more"><a href="/rites/">Rites &amp; Liturgy</a> · <a href="/rites/sources/">Sources and method</a></p>')
+    return {'title':'The same Mass, rite by rite','h1':'The same Mass, rite by rite','desc':lede,'html':'<div class="rites-page">'+body+'</div>'}
 def record_page(D,r):
     F=D['families'][r['family']];d=rec_desc(r,F);L=D['layers'].get(r['id'])
     eb=('Church sui iuris · '+(F['label']+' tradition' if r['family']!='lat' else 'Latin Church')) if r['kind']=='church' else 'Rite or use · Latin Church'
@@ -164,7 +206,7 @@ def record_page(D,r):
         if L['heartland']:dl+=row('Approximate historical heartland',E(L['hdesc'])+' ('+E(', '.join(names(D,L['heartland'])))+')'+srcs([L['hsrc']]))
     elif r['id']=='latin':dl+=row('Own jurisdiction in','Worldwide. The Latin Church is not shaded on the map.')
     if r.get('note'):dl+=row('Note',fact(r['note']))
-    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head(eb,r['name'],d)+'<dl class="rites-facts panel">'+dl+'</dl>'
+    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],d)+'<dl class="rites-facts panel">'+dl+'</dl>'
     if r.get('status_magisterial'):
         h+='<section class="panel"><h2>Legislation in force</h2><p>The wording follows Traditionis custodes (2021): the liturgical books promulgated by Saint Paul VI and Saint John Paul II are "the unique expression of the lex orandi of the Roman Rite" (art. 1); the diocesan bishop authorizes "the use of the 1962 Roman Missal" (art. 2), "the Missal antecedent to the reform of 1970" (art. 3).</p><ul>'+''.join('<li>'+E(s['v'])+srcs(s['s'])+'</li>' for s in r['status_magisterial'])+'</ul></section>'
     if r.get('sub'):
@@ -188,7 +230,7 @@ def sources_page(D):
         for k,lab in (('status','canonical status'),('head','head')):
             if r['kind']=='church' and r['id']!='latin' and not r.get(k):nyv.append((r['name'],lab))
     g=D['geo_meta']
-    h=(crumbs(('Rites & Liturgy','/rites/'),('Sources and method','/rites/sources/'))+head('Rites & Liturgy','Rites & Liturgy: sources and method',fit([lede]))+
+    h=(crumbs(('Rites & Liturgy','/rites/'),('Sources and method','/rites/sources/'))+head_plain('Rites & Liturgy','Rites & Liturgy: sources and method',fit([lede]))+
        '<section class="panel prose"><h2>Sources</h2><ul>'
        '<li><b>Canon law and the Catechism</b>: the Code of Canons of the Eastern Churches (CCEO) and the Catechism, at vatican.va.</li>'
        '<li><b>Country lists and heads</b>: '+ext('https://gcatholic.org/dioceses/rites.htm','GCatholic')+', cited and linked, never copied. Heads are given as listed on the date shown and are re-checked every six months.</li>'
@@ -199,15 +241,14 @@ def sources_page(D):
        '<li>Dates are ranges or centuries unless a document with a date is cited.</li><li>No population figures are shown.</li></ul>'
        '<h2>Not yet verified</h2><ul>'+''.join('<li>'+E(n)+': '+E(l)+'</li>' for n,l in nyv)+'<li>Albanian Greek Catholic Church: its present see and present country list</li><li>Russian Greek Catholic Church: its historical centre and present see</li><li>Belarusian Greek Catholic Church: its present see (there is no eparchy)</li>'
        '<li>Current editions of the liturgical books of the Alexandrian, Syriac, Armenian, and Chaldean Churches</li><li>The date of the undated Roman Missal for the laity (badge: Unknown)</li><li>The religious orders\' rites, order by order</li></ul>'
-       '<h2>The map</h2><p>The map is drawn at build time as plain SVG from '+ext('https://www.naturalearthdata.com/','Natural Earth')+' Admin 0 country boundaries (1:110m for the world, 1:50m for the insets and for Guam) and, for the Kerala outline only, Admin 1 boundaries (1:50m). Countries are joined on Natural Earth\'s ISO_A2_EH code. '
-       '<b>Natural Earth is in the public domain</b>: "All versions of Natural Earth raster + vector map data found on this website are in the public domain" ('+ext(g['terms'],'terms of use')+'). Made with Natural Earth.</p>'
+       '<h2>The map</h2><p>The map uses country and state boundaries from '+ext('https://www.naturalearthdata.com/','Natural Earth')+', which are in the public domain ('+ext(g['terms'],'terms of use')+'). Made with Natural Earth.</p>'
        '<p>'+E(DISCLAIMER)+' Shading is by whole country, so a Church present in one region of a large country shades all of it. There are no pins, no diocesan boundaries, and no layer of a "main" rite per country.</p>'
-       '<p>Colors are the Okabe and Ito color-blind-safe set '+ext('https://jfly.uni-koeln.de/color/','(jfly.uni-koeln.de)')+', darkened or lightened to reach 3:1 against the map in each theme, and always paired with a hatch pattern and a text list.</p>'
-       '<h2>Data</h2><p>The compiled records, with every source link, are in <a href="/data/rites.json">data/rites.json</a>. Our own wording and structure are CC0; the facts belong to no one, and GCatholic and CNEWA are cited and linked, not copied. See <a href="/licensing/">Licensing &amp; credits</a>.</p></section>')
+       '<p>Colors are the Okabe and Ito color-blind-safe set '+ext('https://jfly.uni-koeln.de/color/','(jfly.uni-koeln.de)')+', and are always paired with a hatch pattern and a text list.</p>'
+       '<h2>Data</h2><p>The compiled records, with every source link, are in <a href="/data/rites.json">a data file you can download</a>. Our own wording and structure are CC0; the facts belong to no one, and GCatholic and CNEWA are cited and linked, not copied. See <a href="/licensing/">Licensing &amp; credits</a>.</p></section>')
     return {'title':'Rites & Liturgy: sources and method','h1':'Rites & Liturgy: sources and method','desc':fit([lede]),'html':'<div class="rites-page">'+h+'</div>'}
 def build(D):
     D=dict(D);D['order_fam']=['lat','alex','ant','arm','chal','byz'];D['titles']={r['id']:r['name'] for r in D['records']}
-    pages={'':landing(D),'sources':sources_page(D)}
+    pages={'':landing(D),'compare':compare_page(D),'sources':sources_page(D)}
     for r in D['records']:pages[r['id']]=record_page(D,r)
     info_map={lid+'|'+v:info(D,lid,v) for lid in D['layers'] for v in('present','heartland')}
     status={lid+'|'+v:status_text(D,lid,v) for lid in D['layers'] for v in('present','heartland')}

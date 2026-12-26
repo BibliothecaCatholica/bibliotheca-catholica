@@ -1,0 +1,531 @@
+{
+ "note": "Painted look, December 22, 2026. Pictures used by the home hero and the reading-room head. Files are resized WebP with the checksums below.",
+ "home": {
+  "title": "The Martyrdom of Saint James",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "1722",
+  "location": "San Stae, Venice",
+  "license": "public domain (artist died 1754)",
+  "source": "Wikimedia Commons",
+  "credit": "Giovanni Battista Piazzetta, The Martyrdom of Saint James, 1722. San Stae, Venice. Public domain. Photograph via Wikimedia Commons.",
+  "processing": "Shown at the right of the opening below the header bar on the site's oxblood (#2a0a12). True colour: the scan is resized only, with no tone curves, vibrance, warm balance, ground tint, or grain. The only retouch is a small green scan-mark ring (about 12 px) near the middle of the picture, filled from its surroundings.",
+  "placeholder": false,
+  "files": {
+   "james-600": {
+    "file": "assets/hero/home-james-600.webp",
+    "width": 600,
+    "height": 741,
+    "bytes": 17742,
+    "sha256": "8d09648d481a5d8e4edc9429cd078111a482f811cb4bf31574bbcd2bd02a2988"
+   },
+   "james-1000": {
+    "file": "assets/hero/home-james-1000.webp",
+    "width": 1000,
+    "height": 1235,
+    "bytes": 59086,
+    "sha256": "2759ea9594d45ad5b6215c1dcf27887e3ba15812ecbb5054bc6eb3462caad8ba"
+   }
+  }
+ },
+ "readingRoom": {
+  "title": "Saint John the Baptist Preaching",
+  "artist": "Mattia Preti (1613-1699)",
+  "date": "about 1650",
+  "museum": "The Metropolitan Museum of Art, accession 2005.477",
+  "creditLine": "Gift of Melissa O. Aronson, in memory of Thomas P. Miller, 2005",
+  "source": "https://www.metmuseum.org/art/collection/search/438824",
+  "license": "CC0 (Metropolitan Museum of Art Open Access; the API reports isPublicDomain true)",
+  "retrieved": "2026-12-22",
+  "processing": "Cropped to remove the photograph's border and resized; no retouching.",
+  "files": {
+   "preti-640": {
+    "file": "assets/hero/reading-room-preti-640.webp",
+    "width": 640,
+    "height": 905,
+    "bytes": 37332,
+    "sha256": "bb264da1ffc53ddd04aa1ff005bcbc05dd5772181d49feb16123d6fec5fcd994"
+   },
+   "preti-1000": {
+    "file": "assets/hero/reading-room-preti-1000.webp",
+    "width": 1000,
+    "height": 1414,
+    "bytes": 124516,
+    "sha256": "2097aac2842773ca170b9f3cabee6b5e7678de6f59886ed1799884168b279f5d"
+   },
+   "preti-1400": {
+    "file": "assets/hero/reading-room-preti-1400.webp",
+    "width": 1400,
+    "height": 1979,
+    "bytes": 261454,
+    "sha256": "ce112317bfba4f8f693aaffaad96816226b04cdfd229241fbd94c2b212833ba0"
+   }
+  }
+ },
+ "prayers": {
+  "title": "Christ on the Mount of Olives (Christus am Oelberg)",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1730",
+  "museum": "Kunsthistorisches Museum, Vienna, Gemaldegalerie, inventory 9134",
+  "source": "https://commons.wikimedia.org/wiki/File:Sebastiano_Ricci_031.jpg",
+  "license": "public domain (artist died 1734); photograph from the Yorck Project DVD via Wikimedia Commons",
+  "retrieved": "2026-12-23",
+  "processing": "Source file 2024x1535 (Yorck Project). Cropped 6 px at each edge to remove the scan border. Light cleaning, no repainting: a gentle luminance curve (gamma 1.22 blended in toward the shadows only) deepened the flat gray darks, especially the trees at right, and a slight warm grade (red +3.5%, green +0.8%, blue -4.5%, strongest in the shadows) returned warmth; no sharpening; faces untouched beyond the same curve. Resized with Lanczos and encoded as WebP.",
+  "files": {
+   "ricci-640": {
+    "file": "assets/hero/prayers-ricci-640.webp",
+    "width": 640,
+    "height": 484,
+    "bytes": 23352,
+    "sha256": "187190cf98202fbfd561a80905277750f51ba74b3b41435e48aa9af4e08dfb3c"
+   },
+   "ricci-1000": {
+    "file": "assets/hero/prayers-ricci-1000.webp",
+    "width": 1000,
+    "height": 757,
+    "bytes": 49030,
+    "sha256": "c71eef0034d1b1798e651814303740ba0d97fb15febadee2da2a0c788fceec64"
+   },
+   "ricci-1400": {
+    "file": "assets/hero/prayers-ricci-1400.webp",
+    "width": 1400,
+    "height": 1060,
+    "bytes": 76698,
+    "sha256": "aac67fc24f488212e3719ecbab869bcb83c76ea27064bfb3b4cf59492e2be36e"
+   },
+   "ricci-2000": {
+    "file": "assets/hero/prayers-ricci-2000.webp",
+    "width": 2000,
+    "height": 1514,
+    "bytes": 121242,
+    "sha256": "14f8a4f1441bb7990b9d9ec0894cf455900d2d9ca17469e8444972bc2c1b45d4"
+   }
+  }
+ },
+ "confessions": {
+  "title": "Saint Augustine",
+  "artist": "Philippe de Champaigne (1602 to 1674)",
+  "date": "about 1645 to 1650",
+  "museum": "Los Angeles County Museum of Art (LACMA)",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
+  "license": "public domain, as given on the Wikimedia Commons file page (the museum's online database entry 171584 is the source line named there)",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 3135x4000 from Wikimedia Commons; resized with Lanczos and encoded as WebP. No retouching, no colour change.",
+  "files": {
+   "champaigne-640": {
+    "file": "assets/hero/work-confessions-champaigne-640.webp",
+    "width": 640,
+    "height": 817,
+    "bytes": 55768,
+    "sha256": "e0762f75dd8d8fad3c1a175fa8a1cd611eb5adde13eb4e95640fb11aed0b2813"
+   },
+   "champaigne-1000": {
+    "file": "assets/hero/work-confessions-champaigne-1000.webp",
+    "width": 1000,
+    "height": 1276,
+    "bytes": 130558,
+    "sha256": "4c67f71fca314382ed2f1151bf9011a4c581254b4585beff7f111062667f3415"
+   },
+   "champaigne-1600": {
+    "file": "assets/hero/work-confessions-champaigne-1600.webp",
+    "width": 1600,
+    "height": 2041,
+    "bytes": 276942,
+    "sha256": "a04c1337c7b8dcc6e354ef6e3c1502243b77624064c2d024201b140123ee68a2"
+   }
+  }
+ },
+ "doctors": {
+  "title": "Saint Jerome and the Angel",
+  "artist": "Simon Vouet (1590-1649)",
+  "date": "about 1622 to 1625",
+  "museum": "National Gallery of Art, Washington, accession 1961.9.52",
+  "creditLine": "Samuel H. Kress Collection",
+  "source": "https://www.nga.gov/collection/art-object-page.46151.html",
+  "license": "CC0 (National Gallery of Art Open Access; open data marks the image openaccess 1)",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped from the left and right sides to the right 87 percent of the museum file (so the angel's far hand runs off into the dark), then resized; no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/doctors-vouet-640.webp",
+    "width": 640,
+    "height": 585,
+    "bytes": 22048,
+    "sha256": "7956fbce276d28937ac4694cb52f4b1c03a4f9345ef72d423e949e402859a059"
+   },
+   "1000": {
+    "file": "assets/hero/doctors-vouet-1000.webp",
+    "width": 1000,
+    "height": 913,
+    "bytes": 50240,
+    "sha256": "608eab043212daca6d703f2d722addad0e5acae54f86b1c27ed61a636580cfa3"
+   },
+   "1400": {
+    "file": "assets/hero/doctors-vouet-1400.webp",
+    "width": 1400,
+    "height": 1279,
+    "bytes": 88480,
+    "sha256": "d9bfd9ac41d4efe62631f07baf77b6d923f5c4a43e0d1439e7614209837b1a59"
+   },
+   "2000": {
+    "file": "assets/hero/doctors-vouet-2000.webp",
+    "width": 2000,
+    "height": 1827,
+    "bytes": 159992,
+    "sha256": "dd4b8674415ce48eaa16502c8abb8ffe39910a29cadd9a997d2a89a94f0321cd"
+   }
+  }
+ },
+ "saints": {
+  "title": "The Ecstasy of Saint Francis",
+  "artist": "Giovanni Baglione (1566-1643)",
+  "date": "1601",
+  "museum": "The Art Institute of Chicago, accession 2002.378",
+  "creditLine": "Bequest of Suzette Morton Davidson",
+  "source": "https://www.artic.edu/artworks/160030",
+  "license": "CC0 (Art Institute of Chicago public domain; the API reports is_public_domain true)",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped to the top 80 percent of the museum file (the saint, the angels, and the skull) and resized; no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/saints-baglione-640.webp",
+    "width": 640,
+    "height": 676,
+    "bytes": 22468,
+    "sha256": "d66425088f186fe03ab50a6e4cdd328656a64913361b74d19574477f05a90fc1"
+   },
+   "1000": {
+    "file": "assets/hero/saints-baglione-1000.webp",
+    "width": 1000,
+    "height": 1057,
+    "bytes": 49990,
+    "sha256": "f2a4ebae8a8b5fed252da252872db5b023f7c93858b2e9182316244a75ba904c"
+   },
+   "1400": {
+    "file": "assets/hero/saints-baglione-1400.webp",
+    "width": 1400,
+    "height": 1480,
+    "bytes": 81252,
+    "sha256": "9c5aedccd8a9f1c9fdc873766dcea495909983c2fcf1fd6abfcb3d98114e2853"
+   },
+   "2000": {
+    "file": "assets/hero/saints-baglione-2000.webp",
+    "width": 2000,
+    "height": 2114,
+    "bytes": 125286,
+    "sha256": "c293d0a32d52ffaea6d51d21363a1955405efee05acf1b227102c4eee48cbf63"
+   }
+  }
+ },
+ "readingLists": {
+  "title": "The Inspiration of Saint Matthew",
+  "artist": "Caravaggio (1571-1610)",
+  "date": "1602",
+  "museum": "Contarelli Chapel, San Luigi dei Francesi, Rome",
+  "creditLine": "",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Inspiration_of_Saint_Matthew-Caravaggio_(1602).jpg",
+  "license": "Public domain (the painter died in 1610); photograph via Wikimedia Commons",
+  "retrieved": "2026-12-23",
+  "processing": "Cropped to the top 70 percent of the 6911 by 10816 pixel photograph (the angel, the saint, and his book) and resized; no retouching. The page URL is the one confirmed by the owner's brief; the source file name recorded when the crop was made was File:Caravaggio_-_Inspiration_of_Saint_Matthew_-_San_Luigi_dei_Francesi.jpg.",
+  "files": {
+   "640": {
+    "file": "assets/hero/reading-caravaggio-640.webp",
+    "width": 640,
+    "height": 701,
+    "bytes": 29486,
+    "sha256": "84174b587f81f6dcb2b1613be1f99ac46f33bdccf85ed7f528b2795e788e8b32"
+   },
+   "1000": {
+    "file": "assets/hero/reading-caravaggio-1000.webp",
+    "width": 1000,
+    "height": 1095,
+    "bytes": 80970,
+    "sha256": "8bc93d4ad18df09e9f7e506f0b2d511a28fc45900d88a2bcb57549d22434a6f9"
+   },
+   "1400": {
+    "file": "assets/hero/reading-caravaggio-1400.webp",
+    "width": 1400,
+    "height": 1534,
+    "bytes": 168276,
+    "sha256": "ac2f670864987635b8a4abdaac89412f12ff20d691011f7f4eb111e568710e8d"
+   },
+   "2000": {
+    "file": "assets/hero/reading-caravaggio-2000.webp",
+    "width": 2000,
+    "height": 2191,
+    "bytes": 329472,
+    "sha256": "2e6c1576485dbbfb56e23053036c0819b51208214014d389d8dfc6ca7e38e0bd"
+   }
+  }
+ },
+ "councils": {
+  "title": "Christ among the Doctors",
+  "artist": "Orazio Borgianni (about 1574-1616)",
+  "date": "about 1609",
+  "museum": "Rijksmuseum, Amsterdam, SK-C-1709",
+  "creditLine": "On loan from the Broere Charitable Foundation",
+  "source": "https://www.rijksmuseum.nl/en/collection/SK-C-1709",
+  "license": "Public Domain Mark 1.0 (Rijksmuseum data record https://id.rijksmuseum.nl/200546455)",
+  "retrieved": "2026-12-23",
+  "processing": "Whole painting, resized from the 3400 pixel museum file; no crop and no retouching.",
+  "files": {
+   "640": {
+    "file": "assets/hero/councils-borgianni-640.webp",
+    "width": 640,
+    "height": 476,
+    "bytes": 25306,
+    "sha256": "e66ca535bb8cdbf1f140bbaad87d38fe579d6dc70f7df5dca12a848e2ad6bff7"
+   },
+   "1000": {
+    "file": "assets/hero/councils-borgianni-1000.webp",
+    "width": 1000,
+    "height": 743,
+    "bytes": 68668,
+    "sha256": "98f5c6f9d74c2620fa06de32b2f80852b99be07e8f21c413e416007a904bea04"
+   },
+   "1400": {
+    "file": "assets/hero/councils-borgianni-1400.webp",
+    "width": 1400,
+    "height": 1041,
+    "bytes": 141552,
+    "sha256": "feb630f0b11cd60691fd52a3a27b4a3a78d11005c598c05e3be6d6389be705da"
+   },
+   "2000": {
+    "file": "assets/hero/councils-borgianni-2000.webp",
+    "width": 2000,
+    "height": 1486,
+    "bytes": 273638,
+    "sha256": "c2cf3a9a2c18b6d7b6badb819dc1a8e839581c219e4317f9a970dac323b19c9a"
+   }
+  }
+ },
+ "resources": {
+  "title": "The Adoration of the Magi",
+  "artist": "Sebastiano Ricci (1659 to 1734)",
+  "date": "about 1726",
+  "museum": "The Courtauld, London (P.1978.PG.342)",
+  "source": "https://commons.wikimedia.org/wiki/File:Ricci_-_Adoration_of_the_Magi,_c.1726,_P.1978.PG.342,_The_Courtauld,_London_(Samuel_Courtauld_Trust).jpg",
+  "license": "public domain; photograph via Wikimedia Commons",
+  "retrieved": "2026-12-24",
+  "processing": "Source file 1141x1200, full painting, resized only; no cropping, retouching or colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/resources-ricci-640.webp",
+    "width": 640,
+    "height": 673,
+    "bytes": 62220,
+    "sha256": "426140ffe9660d53766a6eaf9f2f47cdbf1c0038327286f7d5c88fbf1bcf324f"
+   },
+   "1000": {
+    "file": "assets/hero/resources-ricci-1000.webp",
+    "width": 1000,
+    "height": 1052,
+    "bytes": 126092,
+    "sha256": "83f02328fcc3171611d3029a6012b099da8cfc5c7faece568c523974c8467340"
+   },
+   "1141": {
+    "file": "assets/hero/resources-ricci-1141.webp",
+    "width": 1141,
+    "height": 1200,
+    "bytes": 156862,
+    "sha256": "51fd56eeadbc74e13ae03c712a76fe35d871ac8d93ecd7145b1289607e22c50f"
+   }
+  }
+ },
+ "magisterium": {
+  "title": "Saint Gregory the Great",
+  "artist": "Carlo Saraceni",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg",
+  "license": "Public domain (Wikimedia Commons file from the Web Gallery of Art)",
+  "processing": "Whole painting at the Commons file size (770 by 1080), no upscaling; the 640 file is a plain resize. No retouching, no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/magisterium-saraceni-640.webp",
+    "width": 640,
+    "height": 898,
+    "bytes": 61032,
+    "sha256": "9aec742cbd07f41fcc761f530cda0d1ffcc404a4a42611fcc3af8924fa022c29"
+   },
+   "770": {
+    "file": "assets/hero/magisterium-saraceni-770.webp",
+    "width": 770,
+    "height": 1080,
+    "bytes": 83818,
+    "sha256": "119869a7ade818b40d690bf3d77b191fa399815573423414dff242e995483738"
+   }
+  }
+ },
+ "summa": {
+  "title": "A monk praying, presumably Saint Thomas Aquinas",
+  "artist": "Circle of Peter Paul Rubens",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg",
+  "license": "Public domain, via Wikimedia Commons",
+  "processing": "Resized from the 3219 by 4000 pixel file; no retouching and no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/summa-rubens-640.webp",
+    "width": 640,
+    "height": 795,
+    "bytes": 55190,
+    "sha256": "fde3969388585aba2b13b0d5264dc537b978d2abe68a75a94feabe8d210aa0d0"
+   },
+   "1000": {
+    "file": "assets/hero/summa-rubens-1000.webp",
+    "width": 1000,
+    "height": 1243,
+    "bytes": 169778,
+    "sha256": "42bdac748ae8029f1631dc755f00984eee58c35bbe17a8b71c93d1709930d833"
+   },
+   "1400": {
+    "file": "assets/hero/summa-rubens-1400.webp",
+    "width": 1400,
+    "height": 1740,
+    "bytes": 407466,
+    "sha256": "012de7997fd0556d9bb5a47ac643b4ca6c3eba6331c781a63dd81be89662811c"
+   }
+  }
+ },
+ "scripture": {
+  "title": "The Sermon on the Mount",
+  "artist": "Sebastiano Ricci (1659-1734)",
+  "date": "about 1725",
+  "museum": "Sold at Sotheby's (lot 175); present owner not confirmed",
+  "license": "Public domain (Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped to the painting (the white border of the auction photograph removed) and resized; no tone changes or retouching.",
+  "sourceFile": "Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/scripture-ricci-640.webp",
+    "width": 640,
+    "height": 449,
+    "bytes": 63896,
+    "sha256": "1ae7a25c715852eb4868f905799ae2f36acff0b1c2b7794b24f8506a805f5981"
+   },
+   "888": {
+    "file": "assets/hero/scripture-ricci-888.webp",
+    "width": 888,
+    "height": 623,
+    "bytes": 166014,
+    "sha256": "34426cb26d3666787b33622bc59984f1e23cb36f2c02fc040a4191c611d1b503"
+   }
+  }
+ },
+ "authors": {
+  "title": "Saint Ambrose",
+  "artist": "Francisco de Goya (1746-1828)",
+  "date": "about 1796 to 1799",
+  "museum": "Cleveland Museum of Art, 1969.23",
+  "license": "CC0 (Cleveland Museum of Art Open Access)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped to the bishop and his book from the 2006x3400 museum print file, then resized; true colour, no retouching.",
+  "sourceFile": "goya.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/authors-goya-640.webp",
+    "width": 640,
+    "height": 686,
+    "bytes": 29588,
+    "sha256": "a9cad36e9b46ad5769548ea8ee2473eb873a998a56ce57ad4aef29b1170e9ff5"
+   },
+   "1000": {
+    "file": "assets/hero/authors-goya-1000.webp",
+    "width": 1000,
+    "height": 1072,
+    "bytes": 80918,
+    "sha256": "82f64ee00c6d178a1b4381f8966d9aea713b8cf0800cd4723f62215f990a9a11"
+   },
+   "1400": {
+    "file": "assets/hero/authors-goya-1400.webp",
+    "width": 1400,
+    "height": 1500,
+    "bytes": 182788,
+    "sha256": "0792a16bd0cd2ab161df3539baa7b5a6835bf6aa87abdedc80145584b2263321"
+   }
+  }
+ },
+ "museumEditions": {
+  "title": "Moses Defending the Daughters of Jethro",
+  "artist": "Sebastiano Ricci (1659-1734)",
+  "date": "between 1708 and 1711",
+  "museum": "Private collection",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Whole 957x626 scan, resized for the phone file only; true colour. (The larger Commons file is a black-and-white photograph and was not used.)",
+  "sourceFile": "Sebastiano Ricci - Moses Defending the Daughters of Jethro - WGA19429.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/museum-editions-ricci-640.webp",
+    "width": 640,
+    "height": 419,
+    "bytes": 53218,
+    "sha256": "89a9071be770a0b4ca196c2f4c6c0dffe1c8db025df906795ce6ea4b6f11965c"
+   },
+   "957": {
+    "file": "assets/hero/museum-editions-ricci-957.webp",
+    "width": 957,
+    "height": 626,
+    "bytes": 117680,
+    "sha256": "c74f029412fdb25e298ccee7e7cc3007cfeb39a7d6fb15c9dab692e5126aaf62"
+   }
+  }
+ },
+ "prayerCards": {
+  "title": "The Ecstasy of Saint Francis",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped below the arched top and the grey corners of the 610x1238 scan, trimmed at the sides to the painted area, kept at native resolution; true colour, no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Ecstasy of St Francis - WGA17423.jpg",
+  "files": {
+   "594": {
+    "file": "assets/hero/prayer-cards-piazzetta-594.webp",
+    "width": 594,
+    "height": 750,
+    "bytes": 39444,
+    "sha256": "013e041e53dd1932e2f41564c7a2ec5837c691c4536bcd5b6c3445923eb779de"
+   }
+  }
+ },
+ "saintsCalendar": {
+  "title": "The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped below the arched top of the 601x1288 scan, with the angel's face in view; a few pixels of the scan's grey corner edge were filled from the painting beside them. True colour, otherwise no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Guardian Angel with Sts Anthony of Padua and Gaetano Thiene - WGA17425.jpg",
+  "files": {
+   "547": {
+    "file": "assets/hero/saints-calendar-piazzetta-547.webp",
+    "width": 547,
+    "height": 693,
+    "bytes": 57906,
+    "sha256": "70ceffb42ef5c326f29d3a13b7b8050601fab8488412a6a54975d0827a2a76c9"
+   }
+  }
+ },
+ "prayersOfTheSaints": {
+  "title": "The Virgin Appearing to Saint Philip Neri",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Whole 650x1262 scan at native width; true colour, no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Virgin Appearing to St Philip Neri - WGA17415.jpg",
+  "files": {
+   "650": {
+    "file": "assets/hero/prayers-of-the-saints-piazzetta-650.webp",
+    "width": 650,
+    "height": 1262,
+    "bytes": 58790,
+    "sha256": "821aace85eaf4ecf9a56513171a689ccc206990f25f4ba0580fd23b0b8d1867e"
+   }
+  }
+ }
+}

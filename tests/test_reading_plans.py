@@ -110,7 +110,9 @@ class ReadingPlans(unittest.TestCase):
     def test_listed_and_linked(self):
         self.assertIn('<loc>https://bibliothecacatholica.com/reading/advent-2026/</loc>',(ROOT/'sitemap.xml').read_text())
         self.assertIn('href="/reading/advent-2026/"',(ROOT/'reading/index.html').read_text())
-        self.assertIn('href="/reading/advent-2026/"',(ROOT/'index.html').read_text())
+        # The home page's Advent card is a seasonal block that ends on December 24 (Chicago time), so the home link is only expected through then.
+        import site_copy
+        if site_copy.season_today()<='2026-12-24':self.assertIn('href="/reading/advent-2026/"',(ROOT/'index.html').read_text())
         self.assertIn("#/reading/advent-2026",(ROOT/'app.js').read_text())
         self.assertIn('scripts/plans.js',(ROOT/'index.html').read_text())
     def test_static_page_lists_every_day_without_a_today_highlight(self):

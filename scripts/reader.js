@@ -146,10 +146,16 @@ function download(name,text,type){var b=new Blob([text],{type:type||'text/plain'
 
 // ---------- Continue reading ----------
 function recentList(){return (lsGet(RECENT_KEY,[])||[]).filter(function(r){return r&&findWE(r.w,r.e)})}
-function continueRow(){
- var L=recentList().slice(0,6);if(!L.length)return '';
- return '<section class="continue-reading" aria-labelledby="cr-h"><div class="cr-head"><div><div class="eyebrow">Your reading</div><h2 id="cr-h">Continue reading</h2></div><button type="button" class="btn ghost cr-clear" data-bc-clear-recent>Clear list</button></div><ul class="cr-list">'+L.map(function(r){var x=findWE(r.w,r.e),pr=progress(r.p,r.n);
-  return '<li><a href="#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)+'"><b>'+esc(x.w.title)+'</b><span>'+esc(x.w.author)+'</span><span class="cr-pos">Section '+pr.section+' of '+pr.total+' · '+pr.percent+'%</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span></a><button type="button" class="cr-x" data-bc-remove-recent="'+esc(r.w+'|'+r.e)+'" aria-label="Remove '+esc(x.w.title)+' from Continue reading">×</button></li>'}).join('')+'</ul><p class="small cr-note">Saved only in this browser. Nothing leaves this device.</p></section>';
+function resumeCard(r,x){
+ var pr=progress(r.p,r.n),he=(x.w.editions||[]).filter(function(y){return y.text&&!y.retired})[0]||x.e,href='#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1);
+ return '<a class="cr-lead" href="'+href+'" aria-label="Return to '+esc(x.w.title)+', section '+pr.section+' of '+pr.total+'"><img class="cr-lead-art" src="/assets/covers/'+esc(he.id)+'.webp" alt="" width="200" height="300" decoding="async" onerror="this.parentNode.className+=\' no-art\';this.remove()"><span class="cr-lead-text"><b>'+esc(x.w.title)+'</b><span class="cr-lead-by">'+esc(x.w.author)+'</span><span class="cr-pos">Section '+pr.section+' of '+pr.total+' · '+pr.percent+'%</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span><span class="cr-lead-go">Return to your page</span></span></a>';
+}
+function continueRow(mode){
+ var L=recentList().slice(0,6),lead='';if(!L.length)return '';
+ if(mode==='home'){lead=resumeCard(L[0],findWE(L[0].w,L[0].e));L=L.slice(1)}
+ var list=L.length?'<ul class="cr-list">'+L.map(function(r){var x=findWE(r.w,r.e),pr=progress(r.p,r.n);
+  return '<li><a href="#/read/'+esc(r.w)+'/'+esc(r.e)+'/'+(pr.section-1)+'"><b>'+esc(x.w.title)+'</b><span>'+esc(x.w.author)+'</span><span class="cr-pos">Section '+pr.section+' of '+pr.total+' · '+pr.percent+'%</span><span class="bc-bar" role="progressbar" aria-label="Progress in '+esc(x.w.title)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span></a><button type="button" class="cr-x" data-bc-remove-recent="'+esc(r.w+'|'+r.e)+'" aria-label="Remove '+esc(x.w.title)+' from Continue reading">×</button></li>'}).join('')+'</ul>':'';
+ return '<section class="continue-reading'+(lead?' has-lead':'')+'" aria-labelledby="cr-h"><div class="cr-head"><div><div class="eyebrow">'+(lead?'Welcome back':'Your reading')+'</div><h2 id="cr-h">Continue reading</h2></div><button type="button" class="btn ghost cr-clear" data-bc-clear-recent>Clear list</button></div>'+lead+list+'<p class="small cr-note">Saved only in this browser. Nothing leaves this device.</p></section>';
 }
 document.addEventListener('click',function(ev){
  var c=ev.target.closest&&ev.target.closest('[data-bc-clear-recent]');
@@ -181,6 +187,8 @@ function enhance(ctx){
  var col=document.createElement('div');col.className='reader-col';
  while(main.firstChild)col.appendChild(main.firstChild);
  shell.appendChild(side);shell.appendChild(col);main.appendChild(shell);R.root=shell;
+ // the title, author and edition line open the page on the slim oxblood band above the sidebar and text (one site, direction B)
+ var rbk=col.querySelector(':scope>.backlink'),rhd=col.querySelector(':scope>.page-head');if(rhd){rhd.className+=' has-art plain-band reader-band';if(rbk)rhd.insertBefore(rbk,rhd.firstChild);main.insertBefore(rhd,shell)}
  // Banner
  var line=editionLine(w,e),banner=document.createElement('div');banner.className='reader-banner';banner.setAttribute('role','region');banner.setAttribute('aria-label','Edition and progress');banner.style.setProperty('--rb-pct',pr.percent+'%');
  banner.innerHTML='<button type="button" class="rb-chip" aria-expanded="false" aria-controls="rb-full" title="Show the full edition line"><span class="rb-chip-t">'+esc(w.title)+'</span><span class="rb-chip-p">§'+pr.section+'/'+pr.total+'</span></button>'+
@@ -195,7 +203,6 @@ function enhance(ctx){
   '<details class="rb-print"><summary class="rb-btn">Print</summary><div class="rb-menu"><button type="button" data-act="print-section">This section</button><button type="button" data-act="print-work">Whole work</button></div></details><button type="button" class="rb-btn rb-help" data-act="help" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button></div>'+
   '<div class="print-edition">'+esc(w.author)+'. Reading: '+esc(line)+'. Section '+pr.section+' of '+pr.total+'. bibliothecacatholica.com/'+esc(ctx.base)+'</div>';
  var head=col.querySelector('.page-head');col.insertBefore(banner,head?head.nextSibling:col.firstChild);
- if(pr.section===1)col.insertBefore((function(){var a=document.createElement('a');a.className='reader-cover';a.href='#/work/'+w.id;a.setAttribute('aria-label','About '+w.title);a.innerHTML=cvImg('reader-cover-img',320);return a})(),banner.nextSibling);
  banner.querySelector('.rb-chip').onclick=function(){var o=banner.classList.toggle('expanded');this.setAttribute('aria-expanded',o?'true':'false')};
  banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');if(d)d.open=false;act(b.getAttribute('data-act'),b)});
  Array.prototype.forEach.call(banner.querySelectorAll('details'),function(d){d.addEventListener('toggle',function(){if(!d.open)return;closeMenus(d);if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false)})});
@@ -203,7 +210,7 @@ function enhance(ctx){
  Array.prototype.forEach.call(col.querySelectorAll('.reader-pagination a'),function(a){a.setAttribute('aria-label',/Previous/.test(a.textContent)?'Previous section':'Next section');a.setAttribute('rel',/Previous/.test(a.textContent)?'prev':'next')});
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
  var tools=col.querySelector('.reader-tools');if(tools){tools.setAttribute('aria-label','Display settings');banner.querySelector('.rb-aa-menu').appendChild(tools)}else{var aa=banner.querySelector('.rb-aa');aa.parentNode.removeChild(aa)}
- var lb=col.querySelector('#reader-listen');if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
+ var lb=main.querySelector('#reader-listen');  /* the Listen button sits in the page head, which is now the band above the shell, so look in main, not only in the column */if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Highlights
  paintAll();

@@ -52,6 +52,10 @@ BUILT_DIRS = (
     'pagefind',
     'downloads/epub',
 )
+# Cloudflare Pages allows 100,000 files per deployment on the Pro plan with PAGES_WRANGLER_MAJOR_VERSION=4 (proved on December 23, 2026 by a
+# preview of 20,922 files; the Free plan stopped at 20,000). tests/test_assemble_dist.py fails the checks above MAX_DIST_FILES, so a pull
+# request shows the problem before it merges.
+MAX_DIST_FILES = 90000
 REQUIRED_DIST_FILES = (
     'CNAME',
     '.nojekyll',
@@ -75,7 +79,7 @@ REQUIRED_DIST_FILES = (
 
 # Never published: repository-only paths (assemble() fails if one reaches dist/).
 REPO_ONLY = ('tools', 'tests', 'src', '.github', 'docs/static-pages.txt', 'docs/PROJECT-RULES.md', 'data/sources',
-             'data/structured', 'data/rites-src', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
+             'data/structured', 'data/rites-src', 'data/published', 'AGENTS.md', 'CLAUDE.md', 'CENTRAL.md', 'HOLDS.md', 'README.md', 'CONTRIBUTING.md',
              'SECURITY.md', 'LICENSING.md', 'LICENSE', 'package.json', 'package-lock.json', '.gitattributes', '.gitignore')
 # Root files that ship: the site shell, crawl files, and host and verification files.
 PUBLIC_ROOT_FILES = frozenset({
@@ -86,8 +90,10 @@ PUBLIC_ROOT_FILES = frozenset({
 # Directories whose whole contents ship: loaded by the pages (images, covers, fonts, scripts, styles, the Study
 # bundles and search index, EPUBs), the app's data, the atproto DID file, and the two routes not in the manifest.
 PUBLIC_DIRS = ('.well-known', 'assets', 'fonts', 'scripts', 'styles', 'pagefind', 'downloads', 'data', 'study', 'drafts')
-# Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com).
-BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src')
+# Inside data/: build inputs no page links or fetches (source records live on texts.bibliothecacatholica.com;
+# data/published holds the per-edition hosting records, about 650 files, that only the build reads. Pages allows
+# 20,000 files in a deployment on this plan).
+BUILD_ONLY_DIRS = ('data/sources', 'data/structured', 'data/rites-src', 'data/published')
 # Single files outside those directories that the site links.
 PUBLIC_EXTRA_FILES = frozenset({
     'docs/CATALOG.md',  # "Sources & editorial notes" on the Open Data page (openData() in app.js)
@@ -109,6 +115,8 @@ def is_public(rel: Path, routes: frozenset[str]) -> bool:
         return True
     if any(posix == d or posix.startswith(d + '/') for d in BUILD_ONLY_DIRS):
         return False
+    if posix.startswith('assets/covers/') and posix.endswith('.svg'):
+        return False  # the cover sources (389 files): pages load the .webp and -og.jpg rendered from them, nothing links the .svg
     top = rel.parts[0] if rel.parts else ''
     return len(rel.parts) > 1 and (top in PUBLIC_DIRS or top in routes)
 

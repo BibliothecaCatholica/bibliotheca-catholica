@@ -1,7 +1,7 @@
 """The "Sources and credits" page (/credits/) and the colophon at the end of each book (owner direction, November 15, 2026;
 docs/PROJECT-RULES.md rules 2, 10, and 11; docs/DESIGN.md "Notices"). Credits leave the reading and author pages for one
 page generated from data; every item keeps its full credit there, and each page links to it. Nothing is deleted."""
-import json, re, sys, unittest
+import html, json, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -19,8 +19,9 @@ class CreditsPage(unittest.TestCase):
         self.assertIn('<h1>Sources and credits</h1>', CREDITS)
         self.assertEqual(PAGE.count('G-HFG445Y1LT'), R('about/index.html').count('G-HFG445Y1LT'))  # one GA4 tag, as on every page
         self.assertIn('<loc>https://bibliothecacatholica.com/credits/</loc>', R('sitemap.xml'))
-        for p in ('index.html', 'about/index.html', 'credits/index.html'):
-            self.assertIn('<a href="/credits/">Sources &amp; credits</a>', R(p), p)
+        for p in ('index.html', 'about/index.html', 'credits/index.html'):  # one footer link for the pair (December 22, 2026)
+            self.assertIn('<a href="/licensing/">Licensing &amp; credits</a>', R(p), p)
+        self.assertIn('<a href="/credits/">Sources and credits</a>', main(R('licensing/index.html')))
         self.assertIn("if(path==='credits')return true;", R('app.js'))  # the app keeps the static page as the view
         self.assertNotIn('—', ''.join(re.findall(r"'([^']*)'", R('tools/credits_page.py'))))  # our copy: no em-dashes
 
@@ -93,6 +94,23 @@ class CreditsPage(unittest.TestCase):
         self.assertIn('<p class="hero-credit">', R('index.html'))  # the home engraving keeps its line; its entry is on /credits/ too
         self.assertIn('id="home-engraving"', CREDITS)
 
+
+    def test_paintings_section_is_driven_by_one_list(self):
+        self.assertIn('<h2 id="paintings">Paintings</h2>', CREDITS)
+        self.assertGreaterEqual(len(CP.PAINTINGS), 3)
+        ids = [p['id'] for p in CP.PAINTINGS]
+        self.assertEqual(len(ids), len(set(ids)))
+        for p in CP.PAINTINGS:
+            for k in CP.PAINTING_FIELDS:
+                self.assertTrue(str(p.get(k, '')).strip(), (p.get('id'), k))
+            self.assertTrue(p['href'].startswith('/'), p['id'])
+            self.assertNotRegex(' '.join(str(v) for v in p.values()), '[\u2013\u2014]', p['id'])  # no dashes or en-dashes in our copy
+            self.assertIn('<li id="' + p['id'] + '">', CREDITS)
+            self.assertIn(html.escape(p['title'], quote=True), CREDITS)
+            self.assertIn(html.escape(p['museum'], quote=True), CREDITS)
+        for anchor in ('home-engraving', 'art-library', 'art-prayers'):
+            self.assertIn('id="' + anchor + '"', CREDITS)
+        self.assertIn('inv. 9134', CREDITS); self.assertIn('Yorck Project', CREDITS)
 
     def test_counts_agree_with_their_nouns(self):
         # QA, November 21, 2026: "1 OCR confusions" and "1 paragraphs" (Do We Agree?)

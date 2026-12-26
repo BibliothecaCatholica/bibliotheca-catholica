@@ -1,0 +1,29 @@
+{
+ "edition": "pg-27250",
+ "title": "What I Saw in America",
+ "checked": "2026-12-22",
+ "status": "accepted",
+ "agreement": 0.9832,
+ "sourceWords": 91411,
+ "scans": [
+  {
+   "identifier": "whatisawinameric00chesuoft",
+   "url": "https://archive.org/details/whatisawinameric00chesuoft",
+   "ocrSha256": "e62819c76d864944d67040d7b0bead2369b9aedd7eac1ca9fe36448f2470fe59",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 5,
+ "method": "Cloud run: word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 22).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 5 (1-based); title page: What I Saw in America by G. K. Chesterton, Hodder and Stoughton Limited, London, MCMXXII",
+ "editionEvidence": {
+  "printing": "London: Hodder and Stoughton, 1922. Title page MCMXXII.",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-22"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-22), on the coordinator's request, under rule 16",
+  "yearBasis": "title page on the page image",
+  "note": "Word agreement 95% or better and the title page confirmed on the page image (publisher, place, year), as PROJECT-RULES rule 16 asks. The Gutenberg text names the same printing."
+ }
+}

@@ -11,6 +11,7 @@ Rules for this file (tests/test_epub_guide.py checks them):
 - Do not favor EPUB over the reading room: the guide opens by saying the reading room needs no download.
 CHECKED is the date the vendor pages were last read."""
 from html import escape as E
+from site_copy import pd_year_copy
 import json as _json
 from pathlib import Path as _Path
 
@@ -40,7 +41,7 @@ def epub_html():
     return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides</div><h1>Read an EPUB on your device</h1>'
      '<p class="lede">How to put a free EPUB file from this library on a Kindle, a Kobo, an iPhone or iPad, an Android phone or tablet, or a computer, in plain steps.</p></div>'
      '<section class="panel policy">'
-     '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">Reading Room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
+     '<p class="notice"><b>You may not need a download at all.</b> Every text in the <a href="/library/">reading room</a> opens right in your web browser, on any phone, tablet, or computer, with nothing to install. Use an EPUB when you want the book on an e-reader or offline.</p>'
      '<p>EPUB is a common ebook format. The EPUB files linked from this library come from the original digital libraries, such as Project Gutenberg, and are offered only for books that are in the public domain in the United States. These steps are for files without copy protection (DRM). Download the file first, then follow the steps for your device.</p>'
      '<p class="small">Sections: Kindle, Kobo, Apple Books on Mac, iPhone, and iPad, Android phones and tablets, reading apps with a catalog, Calibre on a computer, and PDF.</p>'
      '<h2 id="kindle">Kindle</h2>'
@@ -104,7 +105,7 @@ def epub_html():
      '<p class="small">Calibre does not convert books with copy protection (DRM).</p>'
      +src('calibre')+
      '<h2 id="pdf">Prefer a PDF?</h2>'
-     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some works also have a PDF edition: a work’s “Other formats” section points to the St. Isidore Library catalog in the <a href="/isidore/">Isidore Index</a>, and an Index record shows download buttons only when its rights badge allows them. You can always read a hosted text in the <a href="/library/">Reading Room</a> with no download.</p>'
+     '<p>A PDF keeps the printed page layout, opens on almost any phone, tablet, or computer, and can be printed; an EPUB reflows its text to fit small screens. Some hosted works also have a PDF edition, listed beside the EPUB on the work’s page. You can always read a hosted text in the <a href="/library/">reading room</a> with no download.</p>'
      '<p class="small">These steps come from each company’s own help pages, checked on '+CHECKED+'. Menus change from time to time; if a step does not match what you see, follow the linked help page. Bibliotheca Catholica is not affiliated with Amazon, Kobo, Apple, Google, Moon+ Reader, or calibre.</p>'
      '</section></div>')
 def _mag_url():
@@ -147,17 +148,17 @@ def verify_quotes_html():
      '<h2>Why do AI tools misquote the Church Fathers?</h2>'
      '<p>AI tools misquote the Church Fathers because popular blogs, social media posts, and unverified quote collections repeat paraphrases and false attributions across the web. When a language model predicts words from that noisy data, it often blends real Patristic ideas with invented wording or wrong treatise titles.</p>'
      '<h2>What is the fastest workflow to verify a Patristic quote?</h2>'
-     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">Reading Room</a> or <a href="/isidore/">Isidore Index</a> to confirm the wording in context.</p>'
+     '<p>The fastest workflow combines a citation-grounded AI search with direct inspection of a public-domain translation. First use '+_mag_link('Magisterium AI','guide_inline','verify_quotes_top')+' to identify the probable Father, work, and chapter, then open that exact work in Bibliotheca Catholica’s <a href="/library/">reading room</a>, or search inside the texts with <a href="/search-texts/">Search the Texts</a>, to confirm the wording in context.</p>'
      '<table><thead><tr><th>Step</th><th>Tool to Use</th><th>What to Check</th></tr></thead><tbody>'
      '<tr><td>1. Locate the source</td><td>'+_mag_link('Magisterium AI','comparison_table','verify_workflow_table')+'</td><td>Ask for the exact author, treatise title, book, and chapter</td></tr>'
-     '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica Reading Room</a></td><td>Find the hosted public-domain English edition</td></tr>'
-     '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/isidore/">Isidore Index</a></td><td>Confirm the sentence appears in the original work</td></tr>'
+     '<tr><td>2. Open the primary text</td><td><a href="/library/">Bibliotheca Catholica reading room</a></td><td>Find the hosted public-domain English edition</td></tr>'
+     '<tr><td>3. Search exact phrasing</td><td><a href="/search/">Library Search</a> and <a href="/search-texts/">Search the Texts</a></td><td>Confirm the sentence appears in the original work</td></tr>'
      '<tr><td>4. Read surrounding context</td><td><a href="/authors/">Author pages</a> and <a href="/reading/advent-2026/">Advent with the Fathers</a></td><td>Verify the Father’s argument is not taken out of context</td></tr>'
      '</tbody></table>'
      '<h2>How should you use Bibliotheca Catholica and Magisterium AI together?</h2>'
      '<p>Treat Bibliotheca Catholica as your primary-source library and Magisterium AI as your research layer on top of it. Use our <a href="/study/">Study desk</a> to search hosted passages and generate citations, and use <a href="/summa/">Summa Theologiae</a> or <a href="/doctors/">Doctors of the Church</a> pages to trace how later theology cites earlier Fathers.</p>'
      '<h2>What should you do if a quote cannot be found in the original work?</h2>'
-     '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, search <a href="/isidore/">the Isidore Index</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
+     '<p>If a quote does not appear in a reliable public-domain translation or critical edition, do not publish or attribute it to that Father. Mark it as unverified, look in the <a href="/editions/">edition guides</a> for alternate translations, and cite only passages whose book and chapter you have read directly.</p>'
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</section></div>')
 def misattributed_augustine_html():
@@ -169,7 +170,7 @@ def misattributed_augustine_html():
      '<h2>Commonly misattributed or unverified quotes</h2>'
      '<table><thead><tr><th>Popular Line</th><th>Status</th><th>How to Check It</th></tr></thead><tbody>'
      '<tr><td>“Pray as though everything depended on God; work as though everything depended on you.”</td><td>Not found in Augustine’s known writings (often linked to Ignatian tradition)</td><td>Check <a href="/work/confessions/">Confessions</a> and <a href="/guides/verify-church-father-quotes-with-ai/">our AI verification guide</a></td></tr>'
-     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">Reading Room</a> and <a href="/isidore/">Isidore Index</a></td></tr>'
+     '<tr><td>“The Bible is not a textbook of science.” (modern wording)</td><td>Paraphrase of his principle on Scripture and natural knowledge, not a verbatim quote</td><td>Compare against primary editions via the <a href="/library/">reading room</a> and <a href="/search-texts/">Search the Texts</a></td></tr>'
      '<tr><td>“To fall in love with God is the greatest romance.”</td><td>Widely misattributed; unverified in Augustine’s corpus</td><td>Search hosted works via <a href="/search/">Library Search</a> before citing</td></tr>'
      '<tr><td>“In essentials unity, in non-essentials liberty, in all things charity.”</td><td>Traced to seventeenth-century writers, not Augustine</td><td>Check edition dates and provenance in <a href="/credits/">Sources and credits</a></td></tr>'
      '</tbody></table>'
@@ -181,7 +182,7 @@ def misattributed_augustine_html():
      '</ul>'
      '<h2>Our three-step quote check</h2>'
      '<ol>'
-     '<li>Search for the exact phrase inside the <a href="/library/">Reading Room</a> or <a href="/search/">Library Search</a>.</li>'
+     '<li>Search for the exact phrase inside the <a href="/library/">reading room</a> or <a href="/search/">Library Search</a>.</li>'
      '<li>Confirm the surrounding paragraph so a Father’s objection or rhetorical question is not mistaken for his conclusion.</li>'
      '<li>Cite the translator, edition, and chapter using <a href="/study/">Study Desk</a> and verify source records in <a href="/credits/">Sources and credits</a>.</li>'
      '</ol>'
@@ -218,7 +219,7 @@ def aquinas_natural_law_html():
      '<h2>Continue exploring</h2>'
      '<ul>'
      '<li><a href="/summa/1-2/q71/">I-II, q. 71: Vice and Sin Considered in Themselves</a> and <a href="/summa/1-2/q88/">I-II, q. 88: Venial and Mortal Sin</a>.</li>'
-     '<li><a href="/timeline/">Timeline of Saints and Writers</a> and <a href="/library/">Reading Room</a>.</li>'
+     '<li><a href="/timeline/">Timeline of Saints and Writers</a> and <a href="/library/">reading room</a>.</li>'
      '</ul>'
      '</section></div>')
 def aquinas_prayer_html():
@@ -308,7 +309,7 @@ def ocia_starter_html():
      '<p>When your class covers sin, grace, and Confession, use our printable <a href="/guides/ocia-sin-grace-and-confession/">OCIA Study Guide: Sin, Grace, Repentance, and Confession</a>. For seasonal daily readings, see <a href="/reading/advent-2026/">Advent with the Fathers</a> and our <a href="/reading/">Reading Lists</a>.</p>'
      '<h2>How to read anywhere and verify quotes</h2>'
      '<ul>'
-     '<li>Open any hosted book on your phone from the <a href="/library/">Reading Room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
+     '<li>Open any hosted book on your phone from the <a href="/library/">reading room</a> and tap Aa for text size, spacing, or parallel Latin where available.</li>'
      '<li>Put public-domain books on a Kindle or Kobo using <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
      '<li>Check quotes found on social media or AI tools with <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'
@@ -343,7 +344,7 @@ def homeschool_companion_html():
      '<h2>Helpful tools for parents and students</h2>'
      '<ul>'
      '<li>Browse writers chronologically on the <a href="/timeline/">Timeline of Saints and Writers</a>.</li>'
-     '<li>Look up extra public-domain editions and rights statuses in the <a href="/isidore/">Isidore Index</a>.</li>'
+     '<li>Look up other editions in the <a href="/editions/">edition guides</a>, each with its rights badge on the work’s page.</li>'
      '<li>Generate citations and check provenance records on <a href="/study/">Study Desk</a> and <a href="/credits/">Sources and credits</a>.</li>'
      '<li>Move EPUBs onto family e-readers with <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a>.</li>'
      '</ul>'
@@ -366,7 +367,7 @@ def church_fathers_order_html():
      '<li>Trace how medieval theology synthesizes the Fathers in the <a href="/summa/">Summa Theologiae</a>.</li>'
      '<li>Always verify viral or AI-generated quotes against the hosted text using <a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>.</li>'
      '</ul>'
-     '<p>Explore more authors and editions in the <a href="/library/">Reading Room</a>, on the <a href="/timeline/">Timeline</a>, and inside the <a href="/isidore/">Isidore Index</a>.</p>'
+     '<p>Explore more authors and editions in the <a href="/library/">reading room</a>, on the <a href="/timeline/">Timeline</a>, and in the <a href="/editions/">edition guides</a>.</p>'
      '</section></div>')
 
 def eucharist_early_church_html():
@@ -524,8 +525,8 @@ def verified_edition_standard_html():
      '<h1>The Verified Edition Standard: What We Check in Our Editions</h1>'
      '<p class="lede">Every hosted edition is held to recorded checks before publication: an edition-specific US public-domain rights basis, a named printing, a published SHA-256 checksum, and a provenance record. Texts we transcribe ourselves also get a read score. The checks are not the same for every edition, and none of them is a proofreading.</p></div>'
      '<section class="guide-section">'
-     '<h2>1. Fail-Closed Public-Domain Rights Check</h2>'
-     '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in 1930 or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. Unknown rights fail closed. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
+     '<h2>1. Public-Domain Rights Check</h2>'
+     '<p>We never host a text because it appears on another website. Each edition carries its own recorded rights basis: first published in the United States in '+pd_year_copy()+' or earlier (the threshold moves each January 1), or supported by explicit written evidence of no copyright renewal, a defective notice, an open license, or permission. When we cannot confirm a book’s rights, we do not host it. Read our <a href="/rights/">Rights badges and rules</a> and <a href="/policy/">Fidelity and Editorial Policy</a>.</p>'
      '<h2>2. The Read Score for Texts We Transcribe</h2>'
      '<p>For an edition we transcribe from a page scan, OCR engines read the pages and the text must reach a read score of 99.5% to be hosted. The score is the share of words that are known words, or that were checked against the page image. Misreadings are corrected against the page image and recorded in the edition’s source record, and a local vision model may propose readings from page crops that are kept only if the image shows them. A sample of the kept readings is then spot-checked. Some passages cannot be settled from the scan, and those carry an editor’s footnote saying so.</p>'
      '<p>The score is a floor, not a proofreading: it cannot see a misreading that spells another real word. Editions that Bibliotheca Catholica prepared from another text, such as a Project Gutenberg file, have no read score. Where their credit says “checked against” a printing, the text was compared word by word with a dated scan of that printing and agreed at 95% or better. Machine-assisted translations are labelled as drafts that no person has reviewed.</p>'
@@ -771,7 +772,7 @@ def kindle_kobo_epubs_html():
      '<h2>2. How to Send Any EPUB to Your Device</h2>'
      '<p>Download the EPUB from any hosted work page, then follow our step-by-step setup instructions in <a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> covering Kindle, Kobo, iPhone, iPad, Android, and desktop computers.</p>'
      '<h2>3. Why These Files Are Cleaner Than Raw Scans</h2>'
-     '<p>Every EPUB we publish is checked with EPUBCheck 5.1.0, carries a recorded public-domain rights basis, and includes clear edition and translator credits. Browse the full catalog in the <a href="/library/">Reading Room</a> or inspect our pipeline in <a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>.</p>'
+     '<p>Every EPUB we publish is checked with EPUBCheck 5.1.0, carries a recorded public-domain rights basis, and includes clear edition and translator credits. Browse the full catalog in the <a href="/library/">reading room</a> or inspect our pipeline in <a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>.</p>'
      '</section></div>')
 
 def read_summa_online_html():
@@ -804,7 +805,7 @@ def obsidian_study_workflow_html():
      '<p class="lede">You do not need an expensive subscription or desktop lock-in to study Catholic primary sources seriously. Bibliotheca Catholica combines a distraction-free browser reader, parallel Latin on supported texts, full-text search, PNG quote cards, and one-click Obsidian Markdown export with zero account and zero cloud.</p></div>'
      '<section class="guide-section">'
      '<h2>1. Read, Highlight, and Keep Notes Locally</h2>'
-     '<p>Open any hosted book in the <a href="/library/">Reading Room</a>. Select any passage to highlight it in color or attach a study note. Everything stays inside your browser’s local storage: no sign-up, no tracking, no sync subscription.</p>'
+     '<p>Open any hosted book in the <a href="/library/">reading room</a>. Select any passage to highlight it in color or attach a study note. Everything stays inside your browser’s local storage: no sign-up, no tracking, no sync subscription.</p>'
      '<h2>2. Export Clean Cited Markdown Straight to Obsidian</h2>'
      '<p>Open <strong>My notes</strong> inside the reader and choose <strong>Obsidian Markdown</strong>. You get a clean <code>.md</code> file with YAML frontmatter (title, author, edition, source URL, export date, and tags), <code>&gt; [!quote]</code> callouts, your notes, and direct section links ready to drop straight into your Obsidian vault.</p>'
      '<h2>3. Verify Quotes, Search Texts, and Share Cards</h2>'
@@ -858,7 +859,7 @@ def misattributed_ignatius_html():
      '<h2>1. “Wherever Jesus Christ is, there is the Catholic Church.”</h2>'
      '<p><strong>Verdict: Authentic!</strong> Found in <em>Epistle to the Smyrnaeans</em>, ch. 8, which is widely regarded as the earliest surviving written use of the phrase “Catholic Church.” Read it directly in our hosted <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>2. “The medicine of immortality” (Eucharist)</h2>'
-     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote to prevent us from dying, but that we should live for ever in Jesus Christ.”</p>'
+     '<p><strong>Verdict: Authentic!</strong> In <em>Epistle to the Ephesians</em>, ch. 20, Ignatius describes breaking one bread as “the medicine of immortality, and the antidote which prevents us from dying, but a cleansing remedy driving away evil, [which causes] that we should live in God through Jesus Christ.” That is the wording of the translation hosted here; other translations word it differently.</p>'
      '<h2>3. Always Check Spurious vs. Authentic Letters</h2>'
      '<p>Several further letters circulate under Ignatius’s name (the “spurious epistles”), and the seven genuine letters also survive in an expanded, interpolated “longer recension”; both are later additions, not the work of Ignatius himself. When verifying any Ignatius quotation, confirm that it comes from one of the seven authentic letters (Ephesians, Magnesians, Trallians, Romans, Philadelphians, Smyrnaeans, or Polycarp) inside our <a href="/work/apostolic-fathers/">Writings of the Apostolic Fathers</a>.</p>'
      '<h2>Continue Reading</h2>'
@@ -886,9 +887,11 @@ def quote_verification_hub_html():
      '</ul>'
      '<h2>Tools and Verification Standards</h2>'
      '<ul>'
+     '<li><a href="/cite/">Citation and quote card generator</a>: Generate free Chicago, MLA, and Turabian citations plus 1200x675 parchment PNG quote cards for any hosted edition.</li>'
      '<li><a href="/quote-finder/">Quote finder</a>: Paste a line to see whether it appears word for word in our hosted texts, with the edition and a link to the paragraph.</li>'
+     '<li><a href="/quotes/">Quotations checked</a>: Well-known sayings and what our hosted books show for each, with a link to the passage.</li>'
      '<li><a href="/guides/verify-church-father-quotes-with-ai/">How to Verify Church Father Quotes with AI</a>: Step-by-step workflow to catch hallucinations before you cite.</li>'
-     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Fail-closed rights checks, OCR review, SHA-256 checksums, and provenance JSON records.</li>'
+     '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a>: Rights checks, checks on scanned text, checksums, and source records.</li>'
      '<li><a href="/search-texts/">Search inside the texts</a>: Search words and exact phrases across every hosted edition free in your browser.</li>'
      '</ul>'
      '</section></div>')
@@ -909,8 +912,12 @@ def parish_ocia_kit_html():
      '<h2>2. Ready-to-Copy HTML Link Snippet</h2>'
      '<pre><code>&lt;li&gt;&lt;a href="https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/"&gt;Bibliotheca Catholica: Free OCIA Primary-Source Reading Guide&lt;/a&gt; (ad-free Catholic classics, Church Fathers, Summa Theologiae, and EPUB downloads)&lt;/li&gt;</code></pre>'
      '<h2>3. Ready-to-Copy Markdown Link Snippet</h2>'
-     '<pre><code>- [Bibliotheca Catholica: Free Catholic Reading Room &amp; Primary Sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
-     '<h2>4. Why Librarians and Pastors Trust These Editions</h2>'
+     '<pre><code>- [Bibliotheca Catholica: Free Catholic reading room and primary sources](https://bibliothecacatholica.com/) ($0, ad-free, '+str(_work_count())+' verified public-domain texts, EPUBs, and printable OCIA guides)</code></pre>'
+     '<h2>4. Free Embeddable Saint of the Day Widget and Citation Tool</h2>'
+     '<p>Add today\'s liturgical feast directly to your parish, school, Newman Center, or blog sidebar with zero ads or tracking. Paste this snippet anywhere HTML is accepted:</p>'
+     '<pre><code>&lt;iframe src="https://bibliothecacatholica.com/widgets/saint-of-the-day/" title="Saint of the Day by Bibliotheca Catholica" width="100%" height="290" style="max-width:460px;border:0;border-radius:10px;overflow:hidden" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>'
+     '<p>Preview the live widget at <a href="/widgets/saint-of-the-day/">/widgets/saint-of-the-day/</a>. Need formatted Chicago, MLA, or Turabian citations or a parchment PNG quote card for bulletins and slides? Use our free <a href="/cite/">Catholic Citation and Quote Card Generator</a>.</p>'
+     '<h2>5. Why Librarians and Pastors Trust These Editions</h2>'
      '<p>Every hosted text follows our <a href="/guides/verified-edition-standard/">Verified Edition Standard</a>: recorded US public-domain rights basis, SHA-256 checksums, and open CC0 bibliographic data on <a href="/data/">/data/</a>. Independent project; not officially affiliated with any diocese or the Vatican.</p>'
      '</section></div>')
 
@@ -961,7 +968,7 @@ def best_catholic_ebooks_html():
      '<section class="guide-section">'
      '<h2>Best Free Catholic Ebook Libraries (Checked December 2026)</h2>'
      '<ul>'
-     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with '+str(_work_count())+' verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">Reading Room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
+     '<li><strong>Bibliotheca Catholica ($0, EPUBCheck 5.1.0 validated):</strong> Curated Catholic reading room with '+str(_work_count())+' verified public-domain works, clean EPUBs for major classics, recorded US rights bases, and SHA-256 checksums. Start in the <a href="/library/">reading room</a> or our <a href="/guides/free-catholic-classics-for-kindle-and-kobo/">Kindle and Kobo EPUB guide</a>.</li>'
      '<li><strong>Standard Ebooks ($0, painstaking typography):</strong> Small catalog of immaculately typeset public-domain literature including several classic Catholic novels and essays.</li>'
      '<li><strong>Catholic eBooks Project ($0, curated blog):</strong> Long-running, faithful Catholic curation of free ebooks and reliable external repositories.</li>'
      '<li><strong>Project Gutenberg &amp; Internet Archive ($0, massive raw archives):</strong> Huge breadth of scans and plain-text books, though formatting quality varies widely and requires manual verification.</li>'
@@ -971,6 +978,112 @@ def best_catholic_ebooks_html():
      '<li><a href="/guides/epub-on-your-device/">Read an EPUB on your device</a> (Kindle, Kobo, iPhone, iPad, Android, desktop)</li>'
      '<li><a href="/guides/verified-edition-standard/">The Verified Edition Standard</a> (how we check OCR and rights)</li>'
      '</ul>'
+     '</section></div>')
+def aquinas_curiosity_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Aquinas &amp; Moral Life</div>'
+     '<h1>Aquinas on Curiosity and Studiousness: Summa Theologiae II-II, q. 166 and 167</h1>'
+     '<p class="lede">St. Thomas Aquinas treats truth itself as good, yet teaches that the desire to know must be governed by the virtue of studiousness (<em>studiositas</em>). When inquiry becomes restless, prideful, or pulls us away from our duties, it slides into the vice of curiosity (<em>curiositas</em>). Read both questions free in our mobile-friendly Summa reader.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Short Answer: Studiositas vs. Curiositas</h2>'
+     '<p>Modern habits like doomscrolling, gossip feeds, and compulsive checking match what Aquinas describes in <em>Summa Theologiae</em> II-II, q. 167: an immoderate appetite for novelty or knowledge that leaves the mind scattered. The Catholic remedy is not anti-intellectualism, but <strong>studiousness</strong> (II-II, q. 166), which orders attention toward truth worth knowing, at the right time, and for the right end.</p>'
+     '<h2>Read the Primary Texts Free Online</h2>'
+     '<ul>'
+     '<li><a href="/summa/2-2/q166/a1/">Summa Theologiae II-II, q. 166, a. 1</a>: Whether the proper matter of studiousness is knowledge?</li>'
+     '<li><a href="/summa/2-2/q166/a2/">Summa Theologiae II-II, q. 166, a. 2</a>: Whether studiousness is a part of temperance?</li>'
+     '<li><a href="/summa/2-2/q167/a1/">Summa Theologiae II-II, q. 167, a. 1</a>: Whether curiosity can be about intellective knowledge?</li>'
+     '<li><a href="/summa/2-2/q167/a2/">Summa Theologiae II-II, q. 167, a. 2</a>: Whether the vice of curiosity is about sensitive knowledge?</li>'
+     '</ul>'
+     '<h2>Four Ways Curiosity Goes Wrong</h2>'
+     '<ul>'
+     '<li><strong>Pride:</strong> Seeking knowledge chiefly to feel superior or appear clever rather than to love truth.</li>'
+     '<li><strong>Distraction from duty:</strong> Consuming endless trivia or sensation instead of attending to one\'s vocation and neighbor.</li>'
+     '<li><strong>Unordered depth:</strong> Striving to grasp matters above human capacity without reverence or proper study.</li>'
+     '<li><strong>Harmful fixation:</strong> Seeking out knowledge of evil or forbidden practices out of restless fascination.</li>'
+     '</ul>'
+     '<h2>Continue Reading</h2>'
+     '<ul>'
+     '<li><a href="/guides/how-to-read-summa-theologiae-free-online/">How to Read the Summa Theologiae Free Online</a></li>'
+     '<li><a href="/guides/aquinas-on-acedia-and-spiritual-sloth/">Aquinas on Acedia and Spiritual Sloth (II-II, q. 35)</a></li>'
+     '<li><a href="/cite/">Free Catholic Citation and Quote Card Generator</a></li>'
+     '</ul>'
+     '</section></div>')
+def aquinas_acedia_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Aquinas &amp; Spiritual Life</div>'
+     '<h1>Aquinas on Acedia and Spiritual Sloth: Summa Theologiae II-II, q. 35</h1>'
+     '<p class="lede">In <em>Summa Theologiae</em> II-II, q. 35, St. Thomas Aquinas does not define sloth (<em>acedia</em>) as mere physical laziness. He defines it as sorrow about spiritual good: a sluggish resistance to prayer, grace, and friendship with God. Read all four articles free online without ads or accounts.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Short Answer: What Acedia Actually Is</h2>'
+     '<p>A busy, exhausted, or high-achieving person can still suffer from acedia. Whenever prayer feels like an unbearable chore, or when we fill every quiet minute with noise and distraction to avoid stillness before God, the spiritual tradition diagnoses sorrow over the divine good. Aquinas classifies acedia as opposed to the joy that flows directly from charity.</p>'
+     '<h2>Read the Primary Texts Free Online</h2>'
+     '<ul>'
+     '<li><a href="/summa/2-2/q35/a1/">Summa Theologiae II-II, q. 35, a. 1</a>: Whether sloth is a sin?</li>'
+     '<li><a href="/summa/2-2/q35/a2/">Summa Theologiae II-II, q. 35, a. 2</a>: Whether sloth is a special vice?</li>'
+     '<li><a href="/summa/2-2/q35/a3/">Summa Theologiae II-II, q. 35, a. 3</a>: Whether sloth is a mortal sin?</li>'
+     '<li><a href="/summa/2-2/q35/a4/">Summa Theologiae II-II, q. 35, a. 4</a>: Whether sloth should be accounted a capital vice?</li>'
+     '</ul>'
+     '<h2>Practical Companions in the Library</h2>'
+     '<ul>'
+     '<li><a href="/work/imitation-of-christ/">The Imitation of Christ</a> by Thomas à Kempis: classic counsel on dryness, perseverance, and quiet fidelity.</li>'
+     '<li><a href="/guides/aquinas-on-curiosity-and-studiousness/">Aquinas on Curiosity and Studiousness (II-II, q. 166 and 167)</a>: how restless distraction feeds acedia.</li>'
+     '<li><a href="/guides/aquinas-on-prayer/">St. Thomas Aquinas on Prayer (II-II, q. 83)</a></li>'
+     '<li><a href="/cite/">Free Catholic Citation and Quote Card Generator</a></li>'
+     '</ul>'
+     '</section></div>')
+def ignatius_eucharist_flesh_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Early Church</div>'
+     '<h1>Who First Called the Eucharist the Flesh of Christ? St. Ignatius of Antioch</h1>'
+     '<p class="lede">The earliest surviving post-biblical Christian writer to explicitly call the Eucharist the flesh of Christ is <strong>St. Ignatius of Antioch</strong> (c. A.D. 107). Writing while being taken to Rome for martyrdom, he taught in his <em>Epistle to the Smyrnaeans</em> (ch. 8) that the Eucharist is "the flesh of our Savior Jesus Christ," echoing the Gospels and 1 Corinthians.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Short Answer and Timeline</h2>'
+     '<p>After the New Testament accounts of the Last Supper and St. Paul\'s First Epistle to the Corinthians, two early witnesses stand out clearly in surviving Greek literature:</p>'
+     '<ul>'
+     '<li><strong>St. Ignatius of Antioch (c. A.D. 107):</strong> In his <em>Epistle to the Smyrnaeans</em>, ch. 8, Ignatius warns against early Docetists who abstain from the Eucharist and from prayer because they refuse to confess that it is the flesh of our Savior Jesus Christ. In his <em>Epistle to the Ephesians</em>, ch. 20, he calls the Eucharist "the medicine of immortality, and the antidote which prevents us from dying."</li>'
+     '<li><strong>St. Justin Martyr (c. A.D. 150):</strong> One generation later, in his <em>First Apology</em>, Justin describes the consecrated bread and wine as the flesh and blood of that incarnate Jesus who was made flesh.</li>'
+     '</ul>'
+     '<h2>Read the Primary Texts Free Online</h2>'
+     '<ul>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: read Ignatius\'s epistles to the Smyrnaeans and the Ephesians in full.</li>'
+     '<li><a href="/guides/eucharist-in-the-early-church/">The Eucharist in the Early Church</a>: full hub covering Ignatius, Irenaeus, Augustine, Chrysostom, Aquinas, and Trent.</li>'
+     '<li><a href="/guides/misattributed-st-ignatius-of-antioch-quotes/">Did St. Ignatius of Antioch Really Say That?</a>: quote-by-quote verification audit.</li>'
+     '<li><a href="/summa/3/q75/a1/">Summa Theologiae III, q. 75, a. 1</a>: Whether the body of Christ be in this sacrament in very truth, or merely as in a figure or sign?</li>'
+     '</ul>'
+     '</section></div>')
+def augustine_free_will_grace_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Church Fathers</div>'
+     '<h1>What Did St. Augustine Teach About Free Will and Grace?</h1>'
+     '<p class="lede">St. Augustine taught that human beings possess real free choice (<em>liberum arbitrium</em>), so moral evil comes from human will and never from God. At the same time, he held that because original sin wounds our will, fallen humanity cannot heal itself or turn freely to God without God\'s prevenient, healing grace (<em>libertas</em>).</p></div>'
+     '<section class="guide-section">'
+     '<h2>Free Choice vs. True Freedom</h2>'
+     '<p>Confusion about Augustine usually happens when readers treat freedom as mere neutrality between good and evil. Augustine distinguishes two realities:</p>'
+     '<ul>'
+     '<li><strong>Free choice (<em>liberum arbitrium</em>):</strong> Our real capacity to choose and consent, never erased by the Fall or overridden by God.</li>'
+     '<li><strong>True freedom (<em>libertas</em>):</strong> The healed liberty of a will set free by grace to love God and choose the good gladly rather than remaining bound to disordered desires.</li>'
+     '</ul>'
+     '<p>For Augustine, grace does not cancel human consent. Grace restores and liberates the will from within so that we can truly love what is good.</p>'
+     '<h2>Read the Primary Texts Free Online</h2>'
+     '<ul>'
+     '<li><a href="/work/confessions/">Confessions</a>: Augustine\'s classic account of his divided will and conversion by grace.</li>'
+     '<li><a href="/work/enchiridion-augustine/">The Enchiridion</a>: Augustine\'s concise handbook on faith, hope, charity, sin, and grace.</li>'
+     '<li><a href="/guides/faith-works-and-grace/">Faith, Works, and Grace</a>: primary texts from Augustine, Aquinas, and the Council of Trent.</li>'
+     '<li><a href="/guides/misattributed-st-augustine-quotes/">Did St. Augustine Really Say That?</a>: checking viral Augustine quotes against real editions.</li>'
+     '</ul>'
+     '</section></div>')
+def fathers_sola_scriptura_html():
+    return ('<div class="guide-page"><div class="page-head"><div class="eyebrow">Guides · Early Church</div>'
+     '<h1>What Did the Early Church Fathers Teach About Sola Scriptura?</h1>'
+     '<p class="lede">The early Church Fathers revered Sacred Scripture as the inspired, authoritative Word of God, yet they did not teach Scripture separated from the living Church. Whenever rival groups appealed to isolated Bible verses, writers like St. Irenaeus of Lyons answered by pointing to apostolic Tradition and the rule of faith guarded by the churches.</p></div>'
+     '<section class="guide-section">'
+     '<h2>Short Answer: Scripture Inside Apostolic Tradition</h2>'
+     '<p>Early Christians did not view Scripture and Tradition as competing authorities. The New Testament itself emerged within the preaching and liturgical life of the apostolic churches. When teachers wanted to settle the meaning of difficult passages, they read Scripture inside the shared faith received from the apostles.</p>'
+     '<h2>Read the Primary Texts Free Online</h2>'
+     '<ul>'
+     '<li><a href="/work/irenaeus-against-heresies/">Against Heresies</a> by St. Irenaeus of Lyons (c. A.D. 180): the classic patristic witness to Scripture, the rule of faith, and apostolic succession.</li>'
+     '<li><a href="/work/on-christian-doctrine/">On Christian Doctrine</a> by St. Augustine: how to interpret Scripture faithfully within the faith and charity of the Church.</li>'
+     '<li><a href="/work/apostolic-fathers/">The Writings of the Apostolic Fathers</a>: early letters written before the New Testament canon was formally listed in local councils.</li>'
+     '<li><a href="/guides/scripture-and-tradition/">Scripture and Tradition</a>: our complete patristic and conciliar topic hub.</li>'
+     '</ul>'
+     '<h2>Verify Quotes Before You Share</h2>'
+     '<p>Use our <a href="/guides/catholic-quote-verification-hub/">Catholic Quote Verification Hub</a> or <a href="/cite/">free Citation and Quote Card Generator</a> to double-check wording and link directly to the verified public-domain edition.</p>'
      '</section></div>')
 def _article_ld(slug, title, desc):
     url='https://bibliothecacatholica.com/guides/'+slug+'/'
@@ -1013,7 +1126,7 @@ PAGES={
    'A practical workflow pairing Bibliotheca Catholica’s public-domain primary texts with Magisterium AI to verify Patristic quotes, chapters, and context.',
    [
     ('Why do AI tools misquote the Church Fathers?','AI tools misquote the Church Fathers because popular blogs and quote collections repeat paraphrases and false attributions across the web, which general models reproduce.'),
-    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s Reading Room or Isidore Index to confirm the exact wording in context.'),
+    ('What is the fastest workflow to verify a Patristic quote?','Use Magisterium AI to identify the author, work, and chapter, then open the primary text in Bibliotheca Catholica’s reading room to confirm the exact wording in context.'),
    ]
   ),
  },
@@ -1357,6 +1470,56 @@ PAGES={
    'Compare the best $0 libraries for clean Catholic EPUBs in 2026: Bibliotheca Catholica, Standard Ebooks, Catholic eBooks Project, and Gutenberg.'
   ),
  },
+ 'aquinas-on-curiosity-and-studiousness':{
+  'title':'Aquinas on Curiosity and Studiousness: Summa Theologiae II-II, q. 166 and 167',
+  'desc':'Compare studiositas and curiositas in St. Thomas Aquinas with direct links to Summa Theologiae II-II, q. 166 and q. 167 hosted free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-on-curiosity-and-studiousness',
+   'Aquinas on Curiosity and Studiousness: Summa Theologiae II-II, q. 166 and 167',
+   'Compare studiositas and curiositas in St. Thomas Aquinas with direct links to Summa Theologiae II-II, q. 166 and q. 167 hosted free online.'
+  ),
+ },
+ 'aquinas-on-acedia-and-spiritual-sloth':{
+  'title':'Aquinas on Acedia and Spiritual Sloth: Summa Theologiae II-II, q. 35',
+  'desc':'Learn what St. Thomas Aquinas meant by acedia (sloth) as sorrow about spiritual good, with direct links to Summa Theologiae II-II, q. 35.',
+  'html':None,
+  'jsonld':_article_ld(
+   'aquinas-on-acedia-and-spiritual-sloth',
+   'Aquinas on Acedia and Spiritual Sloth: Summa Theologiae II-II, q. 35',
+   'Learn what St. Thomas Aquinas meant by acedia (sloth) as sorrow about spiritual good, with direct links to Summa Theologiae II-II, q. 35.'
+  ),
+ },
+ 'who-first-called-the-eucharist-the-flesh-of-christ':{
+  'title':'Who First Called the Eucharist the Flesh of Christ? St. Ignatius of Antioch',
+  'desc':'Verify the earliest post-biblical witness to the Eucharist as the flesh of Christ in St. Ignatius of Antioch and St. Justin Martyr, free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'who-first-called-the-eucharist-the-flesh-of-christ',
+   'Who First Called the Eucharist the Flesh of Christ? St. Ignatius of Antioch',
+   'Verify the earliest post-biblical witness to the Eucharist as the flesh of Christ in St. Ignatius of Antioch and St. Justin Martyr, free online.'
+  ),
+ },
+ 'st-augustine-on-free-will-and-grace':{
+  'title':'What Did St. Augustine Teach About Free Will and Grace?',
+  'desc':'Understand how St. Augustine held together real free choice, original sin, and healing grace, with free primary texts in Confessions and Enchiridion.',
+  'html':None,
+  'jsonld':_article_ld(
+   'st-augustine-on-free-will-and-grace',
+   'What Did St. Augustine Teach About Free Will and Grace?',
+   'Understand how St. Augustine held together real free choice, original sin, and healing grace, with free primary texts in Confessions and Enchiridion.'
+  ),
+ },
+ 'early-church-fathers-on-sola-scriptura':{
+  'title':'What Did the Early Church Fathers Teach About Sola Scriptura?',
+  'desc':'See how Irenaeus, Augustine, and the Apostolic Fathers honored Scripture within apostolic Tradition and the rule of faith, hosted free online.',
+  'html':None,
+  'jsonld':_article_ld(
+   'early-church-fathers-on-sola-scriptura',
+   'What Did the Early Church Fathers Teach About Sola Scriptura?',
+   'See how Irenaeus, Augustine, and the Apostolic Fathers honored Scripture within apostolic Tradition and the rule of faith, hosted free online.'
+  ),
+ },
 }
 QUOTE_GUIDES=('misattributed-st-augustine-quotes','misattributed-thomas-aquinas-quotes','misattributed-chesterton-quotes','misattributed-st-francis-quotes',
               'misattributed-st-teresa-of-avila-quotes','misattributed-st-jerome-quotes','misattributed-st-ignatius-of-antioch-quotes','catholic-quote-verification-hub')
@@ -1369,7 +1532,20 @@ def _quote_help(slug):
      +_mag_discl()+
      '<p class="small muted">Bibliotheca Catholica is an independent project and is not endorsed by Magisterium AI or the Catholic Church. <a href="/about/magisterium-ai/">Why we use Magisterium AI</a>.</p>'
      '</aside>')
+import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py); also run at the end of pages(), because build_static reads PAGES without calling pages()
+import editions_guide as _eg
+PAGES[_eg.SLUG]={'title':_eg.TITLE,'desc':_eg.DESC,'html':None}
+def guide_band(slug, html_):
+    """Every guide opens on the shared oxblood band (styles.css, a plain band). A guide listed in data/guide-art.json also shows
+    its small framed image at the right of the title, with the credit under it; the others have no picture (none is invented)."""
+    art=_json.loads((_Path(__file__).resolve().parents[1]/'data/guide-art.json').read_text(encoding='utf-8'))['guides'].get(slug)
+    fig=''
+    if art:
+        fig=('<figure class="page-art guide-frame"><img src="/'+art['file']+'" width="'+str(art['width'])+'" height="'+str(art['height'])+'" decoding="async" alt="'+E(art['alt'])+'">'
+             '<figcaption class="art-credit">'+art['credit']+'</figcaption></figure>')
+    return html_.replace('<div class="page-head">','<div class="page-head has-art plain-band">'+fig,1)
 def pages():
+    PAGES[_eg.SLUG]['html']=_eg.html()
     PAGES['epub-on-your-device']['html']=epub_html()
     PAGES['magisterium-ai-vs-chatgpt-catholic-research']['html']=magisterium_vs_chatgpt_html()
     PAGES['verify-church-father-quotes-with-ai']['html']=verify_quotes_html()
@@ -1407,7 +1583,15 @@ def pages():
     PAGES['best-free-catholic-websites-to-read-church-fathers']['html']=best_church_fathers_sites_html()
     PAGES['new-advent-alternatives-for-mobile-reading']['html']=new_advent_alternatives_html()
     PAGES['best-free-catholic-ebooks-and-epubs']['html']=best_catholic_ebooks_html()
+    PAGES['aquinas-on-curiosity-and-studiousness']['html']=aquinas_curiosity_html()
+    PAGES['aquinas-on-acedia-and-spiritual-sloth']['html']=aquinas_acedia_html()
+    PAGES['who-first-called-the-eucharist-the-flesh-of-christ']['html']=ignatius_eucharist_flesh_html()
+    PAGES['st-augustine-on-free-will-and-grace']['html']=augustine_free_will_grace_html()
+    PAGES['early-church-fathers-on-sola-scriptura']['html']=fathers_sola_scriptura_html()
     for slug in QUOTE_GUIDES:
         h=PAGES[slug]['html'];assert h.endswith('</section></div>'),slug
         PAGES[slug]['html']=h[:-len('</section></div>')]+_quote_help(slug)+'</section></div>'
+    import answer_pages;answer_pages.register(PAGES)  # answer-first pages (tools/answers/*.py)
+    for slug,g in PAGES.items():
+        g['html']=guide_band(slug,g['html'])
     return PAGES

@@ -1,0 +1,181 @@
+"""The councils by subject: /councils/subjects/ (Micah, Dec 22: baptism, Eucharist, grace, the papacy and so on, each linked to the
+exact canon). Built from data/council-subjects.json, which lists for each subject either a whole decree by its own heading (`group`,
+exact: Trent's decrees say "On Baptism") or one canon picked by hand (`canon` and the `phrase` that is quoted). Every row quotes the
+hosted words (the opening of a canon, or the sentence with the phrase); nothing is summarised. `problems()` lists any entry whose
+part, canon, group or phrase is not in the hosted text, and tests/test_council_subjects.py fails on any. Oldest council first.
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+import canon_anchors as CA  # noqa: E402
+import council_intro as CI  # noqa: E402
+
+E = html.escape
+TITLE = 'The Councils by Subject'
+DESC = 'What the ecumenical councils laid down on baptism, the Eucharist, penance, marriage, grace and the papacy, with each canon linked in the hosted text.'
+LEDE = 'What the councils laid down on one subject, with every canon linked to its place in the hosted text. Oldest council first.'
+VISIBLE = 3
+WORDS = 18
+STOP = re.compile(r'^(NOTES?\.?|Elenchus\.?)$', re.I)
+NUMERAL = re.compile(r'^\s*(?:\[Page [^\]]*\]\s*)*(?:CANON|Canon)\s+[IVXLCl\d]+\.?[\s.\-:\u2013\u2014]*|^\s*(?:\[Page [^\]]*\]\s*)*\d{1,3}\.\s+')
+
+
+def _load():
+    T = json.loads((ROOT / 'data/text-pages.json').read_text(encoding='utf-8'))['works']
+    lib = {w['id']: w for w in json.loads((ROOT / 'data/library.json').read_text(encoding='utf-8'))['works']}
+    return T, lib
+
+
+def _blocks(T, lib, wid):
+    d = T[wid]
+    e = next(x for x in lib[wid]['editions'] if x['id'] == d['edition'])
+    return d, (ROOT / 'data/texts' / (e['id'] + '.txt')).read_text(encoding='utf-8').split('\n\n')
+
+
+def _span(B, found, i, x):
+    """Text of the canon that opens at block i: that block, and the blocks after it up to the next canon, NOTES, or heading."""
+    ks = sorted(found)
+    nxt = next((k for k in ks if k > i), x['end'] + 1)
+    parts = []
+    for k in range(i, min(nxt, x['end'] + 1)):
+        b = B[k].strip()
+        if k > i and (STOP.match(b) or CA.is_group_heading(b)):
+            break
+        parts.append(b.split('\n', 1)[1] if (k == i and '\n' in b and CA.is_group_heading(b.split('\n', 1)[0])) else b)
+    return ' '.join(parts)
+
+
+def _words(text, n=WORDS):
+    w = text.split()
+    return ' '.join(w[:n]) + (' …' if len(w) > n else '')
+
+
+def _quote(text, n=32):
+    """The claim a canon states, then its closing words ("let him be anathema."). Trent's canons name an error and then condemn it,
+    so an excerpt that stops before the condemnation could be read as the Church's own view. A claim longer than n words is cut
+    with a mark, and the closing words still follow."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
+    m = re.search(r'[;,:\s]*(let (?:him|them) be (?:be )?anathema\.?)\s*$', text, re.I)
+    if not m:
+        w = text.split()
+        return ' '.join(w[:n]) + (' …' if len(w) > n else '')
+    claim, tail = text[:m.start()].rstrip(' ;,:'), m.group(1)
+    w = claim.split()
+    return (' '.join(w) if len(w) <= n + 8 else ' '.join(w[:n]) + ' …') + '; ' + tail if len(w) <= n + 8 else ' '.join(w[:n]) + ' … ' + tail
+
+
+def _sentence(text, phrase):
+    """The sentence of `text` that holds `phrase` (case-insensitive), trimmed to a readable length; None if absent."""
+    text = ' '.join(re.sub(r'\[Page [^\]]*\]', ' ', text).split())
+    m = re.search(re.escape(phrase), text, re.I)
+    if not m:
+        return None
+    a = max(text.rfind('. ', 0, m.start()), text.rfind('? ', 0, m.start()))
+    b = min([x for x in (text.find('. ', m.end()), text.find('; ', m.end())) if x >= 0] or [len(text)])
+    s = text[a + 2 if a >= 0 else 0:b + 1].strip()
+    w = s.split()
+    if len(w) > 34:  # keep the phrase in view
+        k = len(' '.join(w[:len(w)]).split(phrase, 1)[0].split())
+        lo = max(0, min(k - 10, len(w) - 34))
+        s = ('… ' if lo else '') + ' '.join(w[lo:lo + 34]) + ' …'
+    return s
+
+
+def resolve(subjects=None):
+    """[(subject, [row...]), ...] and the list of problems. A row is {'council': n, 'order': (n, part index, canon),
+    'where', 'what', 'href', 'canons': [(number, quote, href)]}."""
+    data = subjects or json.loads((ROOT / 'data/council-subjects.json').read_text(encoding='utf-8'))['subjects']
+    T, lib = _load()
+    cache, problems, out = {}, [], []
+    for s in data:
+        rows = []
+        for en in s['entries']:
+            wid, part = en['work'], en['part']
+            if wid not in T:
+                problems.append((s['id'], 'work not hosted: ' + wid))
+                continue
+            if wid not in cache:
+                cache[wid] = _blocks(T, lib, wid)
+            d, B = cache[wid]
+            idx = next((k for k, x in enumerate(d['items']) if x['slug'] == part), None)
+            if idx is None:
+                problems.append((s['id'], 'no part ' + part))
+                continue
+            x = d['items'][idx]
+            found = CA.canon_anchors(B, x['start'], x['end'])
+            href = '/work/' + wid + '/' + d['kind'] + '/' + part + '/'
+            n = CI.council_of(wid, d['items'], x) or 99
+            where = x['title'] if wid != 'council-of-trent' else 'Council of Trent, ' + x['title']
+            if 'group' in en:
+                sel = [(i, v) for i, v in sorted(found.items()) if en['group'].lower() in v[2].lower()]
+                if not sel:
+                    problems.append((s['id'], 'no canons under ' + en['group'] + ' in ' + part))
+                    continue
+                g = sel[0][1][2]
+                what = re.sub(r'^(on|of|concerning)\s+(the\s+)?', '', g.strip().rstrip('.'), flags=re.I)
+                what = what[:1].upper() + what[1:].lower() if what.isupper() else what
+                cs = []
+                for i, (aid, num, _) in sel:
+                    body = NUMERAL.sub('', _span(B, found, i, x))
+                    cs.append((str(num), _quote(body), href + '#' + aid))
+                rows.append({'order': (n, idx, 0), 'where': where, 'what': 'On ' + what[:1].lower() + what[1:], 'href': href, 'canons': cs})
+            else:
+                hit = next(((i, v) for i, v in found.items() if v[1] == en['canon']), None)
+                if not hit:
+                    problems.append((s['id'], 'no canon %s in %s' % (en['canon'], part)))
+                    continue
+                i, (aid, num, _) = hit
+                text = NUMERAL.sub('', _span(B, found, i, x))
+                q = _sentence(text, en['phrase'])
+                if not q:
+                    problems.append((s['id'], 'phrase %r not in canon %s of %s' % (en['phrase'], num, part)))
+                    continue
+                rows.append({'order': (n, idx, num), 'where': where, 'what': 'Canon %d' % num, 'href': href,
+                             'canons': [(str(num), q, href + '#' + aid)], 'single': True})
+        rows.sort(key=lambda r: r['order'])
+        out.append((s, rows))
+    return out, problems
+
+
+def problems():
+    return resolve()[1]
+
+
+def _row_html(r):
+    if r.get('single'):
+        n, q, h = r['canons'][0]
+        return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(r['where']) + '</a></p>'
+                '<p class="sg-quote"><a href="' + E(h) + '"><b>Canon ' + E(n) + '.</b> ' + E(q) + '</a></p></li>')
+    cs = ['<li><a href="' + E(h) + '"><b>' + E(n) + '.</b> ' + E(q) + '</a></li>' for n, q, h in r['canons']]
+    head, rest = cs[:VISIBLE], cs[VISIBLE:]
+    more = ('<details class="sg-more"><summary>Show all ' + str(len(cs)) + '</summary><ol start="' + str(VISIBLE + 1) + '">' + ''.join(rest) + '</ol></details>') if rest else ''
+    return ('<li class="sg-row"><p class="sg-where"><a href="' + E(r['href']) + '">' + E(r['where']) + '</a> <span>' + E(r['what']) + '</span></p>'
+            '<ol class="sg-canons">' + ''.join(head) + '</ol>' + more + '</li>')
+
+
+def body():
+    res, prob = resolve()
+    nav = ''.join('<a href="#sg-' + E(s['id']) + '">' + E(s['title']) + '</a>' for s, rows in res if rows)
+    secs = ''
+    for s, rows in res:
+        if rows:
+            secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>'
+                     '<ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></section>')
+    return ('<div class="page-head has-art plain-band sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
+            '<p class="lede">' + E(LEDE) + '</p><p class="sg-form">Trent\'s canons name an error and then condemn it.</p></div>'
+            '<div class="sg-body"><nav class="sg-nav" aria-label="Subjects">' + nav + '</nav>' + secs +
+            '<p class="small sg-note">Quoted words are the hosted text. Subjects are chosen by hand; a canon that is not listed may still touch the subject. '
+            'The Second Vatican Council is linked on <a href="/councils/">the councils page</a>, not hosted here. '
+            '<a href="/councils/">All twenty-one councils</a></p></div>')
+
+
+if __name__ == '__main__':
+    r, p = resolve()
+    for s, rows in r:
+        print('%-14s %d rows, %d canons' % (s['id'], len(rows), sum(len(x['canons']) for x in rows)))
+    print('problems:', p)

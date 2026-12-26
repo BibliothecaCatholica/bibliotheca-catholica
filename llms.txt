@@ -1,6 +1,6 @@
 # Bibliotheca Catholica
 
-> A free, independent digital Catholic reading room and curated resource index hosting verified public-domain editions of classic Catholic works, Church documents, the Summa Theologiae, Ecumenical Councils, and open bibliographic datasets. Not officially affiliated with the Vatican or any diocese.
+> A free, independent digital Catholic reading room and curated resource index hosting verified public-domain editions of classic Catholic works, Church documents, the Summa Theologiae, Ecumenical Councils, and open bibliographic datasets. Not affiliated with the Vatican or any diocese.
 
 ## Core Canonical Hubs
 
@@ -10,9 +10,10 @@
 - [Authors](https://bibliothecacatholica.com/authors/): Biographies, Doctors of the Church, and linked primary works.
 - [Saints & Calendar](https://bibliothecacatholica.com/saints/): Saints guide and liturgical feast calendar (`/saints/calendar/`).
 - [Reading Lists](https://bibliothecacatholica.com/reading/): Curated reading paths including seasonal plans such as Advent with the Fathers (`/reading/advent-2026/`).
-- [Isidore Index](https://bibliothecacatholica.com/isidore/): Normalized catalog of the St. Isidore e-book library with explicit rights badges.
 - [Scripture](https://bibliothecacatholica.com/scripture/): Curated directory of Catholic Bible texts, commentaries, and daily readings.
 - [Prayers & Devotions](https://bibliothecacatholica.com/prayers/): Traditional prayers with Latin toggles and Rosary guide.
+- [Citation & Quote Card Generator](https://bibliothecacatholica.com/cite/): Free Chicago, MLA, and Turabian citations and PNG quote cards.
+- [Saint of the Day Widget](https://bibliothecacatholica.com/widgets/saint-of-the-day/): Free embeddable iframe widget for today's saint.
 
 ## Full Machine-Readable Catalog
 
@@ -20,7 +21,7 @@
 
 ## Guides & Topic Hubs
 
-- [How to Verify Church Father Quotes with AI](https://bibliothecacatholica.com/guides/verify-church-father-quotes-with-ai/): Step-by-step workflow for checking AI-generated quotes against primary sources.
+- [How to Verify Church Father Quotes with AI](https://bibliothecacatholica.com/guides/verify-church-father-quotes-with-ai/): Checking AI-generated quotes against primary sources.
 - [Did St. Augustine Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-augustine-quotes/): Checking famous St. Augustine quotes against primary texts and provenance records.
 - [Magisterium AI vs. ChatGPT for Catholic Research](https://bibliothecacatholica.com/guides/magisterium-ai-vs-chatgpt-catholic-research/): Comparison of citation accuracy, Patristic grounding, and anti-hallucination.
 - [How to Read the Church Fathers](https://bibliothecacatholica.com/guides/church-fathers-reading-order/): A practical four-step primary-source reading order.
@@ -30,42 +31,65 @@
 - [OCIA Primary-Source Reading Guide](https://bibliothecacatholica.com/guides/ocia-primary-source-starter-packet/): Starter packet of hosted primary texts for OCIA.
 - [OCIA Study Guide: Sin, Grace, Repentance, and Confession](https://bibliothecacatholica.com/guides/ocia-sin-grace-and-confession/): Primary-source guide on sin, grace, and confession.
 - [Classical Catholic Homeschool Reading Companion](https://bibliothecacatholica.com/guides/classical-catholic-homeschool-reading-companion/): Age-grouped public-domain Catholic reading paths.
-- [Read an EPUB on Your Device](https://bibliothecacatholica.com/guides/epub-on-your-device/): Setup instructions for Kindle, Kobo, iPhone, iPad, Android, and desktop.
+- [Read an EPUB on Your Device](https://bibliothecacatholica.com/guides/epub-on-your-device/): Setup for Kindle, Kobo, iPhone, iPad, Android, and desktop.
 - [The Eucharist in the Early Church](https://bibliothecacatholica.com/guides/eucharist-in-the-early-church/): Primary texts from Ignatius, Irenaeus, Augustine, Chrysostom, Aquinas, and Trent.
 - [Baptism in the Church Fathers](https://bibliothecacatholica.com/guides/baptism-in-the-church-fathers/): Primary texts on regeneration, grace, and baptism from the Fathers, Councils, and Aquinas.
-- [Mary in the Early Church](https://bibliothecacatholica.com/guides/mary-in-the-early-church/): Primary texts on Mary as New Eve and Theotokos from Ignatius, Irenaeus, Ephesus, Aquinas, Newman, and St. Alphonsus.
-- [The Papacy and Apostolic Succession](https://bibliothecacatholica.com/guides/papacy-and-apostolic-succession/): Primary texts from Clement of Rome, Ignatius, Irenaeus, Chalcedon, Newman, and Vatican I.
-- [Scripture and Tradition](https://bibliothecacatholica.com/guides/scripture-and-tradition/): Primary texts on Scripture, the rule of faith, and apostolic tradition from Irenaeus, Jerome, Augustine, Aquinas, Trent, and Vatican I.
-- [The Verified Edition Standard](https://bibliothecacatholica.com/guides/verified-edition-standard/): What Bibliotheca Catholica checks before hosting an edition: US public-domain rights, a read score for texts we transcribe, SHA-256 checksums, and provenance records, and what those checks do not prove.
+- [Mary in the Early Church](https://bibliothecacatholica.com/guides/mary-in-the-early-church/): Primary texts on Mary as New Eve and Theotokos.
+- [The Papacy and Apostolic Succession](https://bibliothecacatholica.com/guides/papacy-and-apostolic-succession/): Primary texts from Clement of Rome to Vatican I.
+- [Scripture and Tradition](https://bibliothecacatholica.com/guides/scripture-and-tradition/): Primary texts on Scripture, the rule of faith, and apostolic tradition.
+- [The Verified Edition Standard](https://bibliothecacatholica.com/guides/verified-edition-standard/): Rights, OCR checks, checksums, and provenance records.
 - [Did St. Thomas Aquinas Really Say That?](https://bibliothecacatholica.com/guides/misattributed-thomas-aquinas-quotes/): Audit of viral Aquinas quotes against the Summa Theologiae.
 - [Did G. K. Chesterton Really Say That?](https://bibliothecacatholica.com/guides/misattributed-chesterton-quotes/): Audit of viral Chesterton attributions against hosted editions.
 - [Did St. Francis of Assisi Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-francis-quotes/): Audit of the Peace Prayer and famous quotes against early Franciscan texts.
-- [Confession and Penance in the Early Church](https://bibliothecacatholica.com/guides/confession-and-penance-in-the-early-church/): Primary texts from the Apostolic Fathers, Chrysostom, Aquinas, and Trent.
+- [Confession and Penance in the Early Church](https://bibliothecacatholica.com/guides/confession-and-penance-in-the-early-church/): Primary texts from the Apostolic Fathers to Trent.
 - [Purgatory and Praying for the Dead](https://bibliothecacatholica.com/guides/purgatory-and-praying-for-the-dead/): Primary texts from Augustine, Gregory the Great, Aquinas, and Trent.
 - [Faith, Works, and Grace](https://bibliothecacatholica.com/guides/faith-works-and-grace/): Primary texts on justification from Augustine, Aquinas, and the Council of Trent.
-- [The Intercession of the Saints](https://bibliothecacatholica.com/guides/intercession-of-the-saints-in-the-early-church/): Early Church primary texts from Polycarp, Augustine, Nicaea II, Aquinas, and Trent.
+- [The Intercession of the Saints](https://bibliothecacatholica.com/guides/intercession-of-the-saints-in-the-early-church/): Early Church primary texts on the saints' intercession.
 - [The Five Ways of St. Thomas Aquinas](https://bibliothecacatholica.com/guides/aquinas-five-ways/): Guided reading of Summa Theologiae I, q. 2.
-- [Best Free Translations of St. Augustine's Confessions](https://bibliothecacatholica.com/guides/best-free-translations-of-augustine-confessions/): Comparison of Pusey, Pilkington, and Watts public-domain translations.
+- [Best Free Translations of St. Augustine's Confessions](https://bibliothecacatholica.com/guides/best-free-translations-of-augustine-confessions/): Pusey, Pilkington, and Watts compared.
 - [Free Catholic Classics for Kindle and Kobo](https://bibliothecacatholica.com/guides/free-catholic-classics-for-kindle-and-kobo/): Clean EPUBCheck-validated public-domain Catholic EPUBs.
 - [How to Read the Summa Theologiae Free Online](https://bibliothecacatholica.com/guides/how-to-read-summa-theologiae-free-online/): Mobile-friendly guide to the Question and Article structure of the Summa.
-- [Free Catholic Study Workflow (Obsidian)](https://bibliothecacatholica.com/guides/free-catholic-study-workflow-obsidian/): Account-free browser reader, parallel Latin, PNG quote cards, and Obsidian Markdown export.
+- [Free Catholic Study Workflow (Obsidian)](https://bibliothecacatholica.com/guides/free-catholic-study-workflow-obsidian/): Account-free reader, parallel Latin, quote cards, and Obsidian Markdown export.
 - [Did St. Teresa of Ávila Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-teresa-of-avila-quotes/): Audit of viral St. Teresa attributions against authentic primary texts.
 - [Did St. Jerome Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-jerome-quotes/): Audit of St. Jerome quotes linked to the parallel Latin Isaiah Prologue.
 - [Did St. Ignatius of Antioch Really Say That?](https://bibliothecacatholica.com/guides/misattributed-st-ignatius-of-antioch-quotes/): Audit of Ignatius quotes against the hosted Apostolic Fathers.
 - [Catholic Quote Verification Hub](https://bibliothecacatholica.com/guides/catholic-quote-verification-hub/): Master index uniting all 7 saint and Father quote audits and AI verification workflow.
-- [Parish, OCIA, and Educator Resource Kit](https://bibliothecacatholica.com/guides/parish-ocia-and-educator-kit/): Free ($0) printable handouts and copy-paste HTML/Markdown links for parishes, Newman Centers, and homeschoolers.
-- [Best Free Websites to Read the Church Fathers Online (2026)](https://bibliothecacatholica.com/guides/best-free-catholic-websites-to-read-church-fathers/): Free ($0) comparison of Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org.
-- [Best New Advent Alternatives for Mobile Reading](https://bibliothecacatholica.com/guides/new-advent-alternatives-for-mobile-reading/): Free ($0) comparison for reading the Summa and Church Fathers on phones.
-- [Best Free Catholic Ebooks and Clean EPUBs Online (2026)](https://bibliothecacatholica.com/guides/best-free-catholic-ebooks-and-epubs/): Free ($0) comparison of clean Catholic EPUB libraries.
+- [Parish, OCIA, and Educator Resource Kit](https://bibliothecacatholica.com/guides/parish-ocia-and-educator-kit/): Free printable handouts and copy-paste links for parishes, Newman Centers, and homeschoolers.
+- [Best Free Websites to Read the Church Fathers Online (2026)](https://bibliothecacatholica.com/guides/best-free-catholic-websites-to-read-church-fathers/): Comparison of Bibliotheca Catholica, New Advent, CCEL, and ChurchFathers.org.
+- [Best New Advent Alternatives for Mobile Reading](https://bibliothecacatholica.com/guides/new-advent-alternatives-for-mobile-reading/): Comparison for reading the Summa and Church Fathers on phones.
+- [Best Free Catholic Ebooks and Clean EPUBs Online (2026)](https://bibliothecacatholica.com/guides/best-free-catholic-ebooks-and-epubs/): Comparison of clean Catholic EPUB libraries.
+- Answer guides: each answers one question with a verbatim quotation from a hosted text and a link to it. They are listed under Guides in [llms-full.txt](https://bibliothecacatholica.com/llms-full.txt) and live at `/guides/<slug>/`.
 
-## Verification, Provenance & Citation
+## How to Cite
 
-- [Sources & Credits](https://bibliothecacatholica.com/credits/): Full edition-specific rights basis, source URL, collation or read-rate notes, provenance JSON links, and SHA-256 checksums for every hosted edition.
+- Work page: `https://bibliothecacatholica.com/work/<id>/` (stable id, e.g. `/work/confessions/`).
+- Chapter/story page: `/work/<id>/ch/<slug>/` or `/story/<slug>/`.
+- Summa article: `/summa/<part>/q<N>/a<N>/` (`1`, `1-2`, `2-2`, `3`, `supp`).
+- Paragraph anchors: `/work/<id>/ch/<slug>/#reading-p-N` (with Copy link/citation buttons).
+- Edition records, rights basis, SHA-256 checksums, and provenance JSON: [Sources & Credits](https://bibliothecacatholica.com/credits/).
+
+## Verification & Provenance
+
+- [Sources & Credits](https://bibliothecacatholica.com/credits/): Edition-specific rights basis, source, notes, provenance JSON links, and SHA-256 checksums for every hosted edition.
 - Provenance JSON records: `https://texts.bibliothecacatholica.com/provenance/<edition-id>.json`
 - [Fidelity & Editorial Policy](https://bibliothecacatholica.com/policy/): Editorial standards, fail-closed rights policy, and privacy policy.
 
-## Open Data (CC0 1.0)
+## Open Data & Feeds
 
-- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets released under CC0 1.0 (Isidore Index, authors, editions, Doctors free texts, rare works, and projects).
-- Master catalog JSON: `https://bibliothecacatholica.com/data/library.json`
-- [Licensing](https://bibliothecacatholica.com/licensing/): Clear separation of code (MIT), open data (CC0), site writing (CC BY 4.0), hosted texts (public domain in the USA), and Wikipedia excerpts (CC BY-SA 4.0).
+- [Open Data Hub](https://bibliothecacatholica.com/data/): Documented JSON and CSV datasets (authors, editions, Doctors free texts, rare works, projects), CC0 1.0.
+- Dataset manifest: `https://bibliothecacatholica.com/data/open/manifest.json`
+- Master catalog JSON (works, editions, rights labels, checksums; CC0 1.0): `https://bibliothecacatholica.com/data/library.json`
+- Atom feed of recently added works: `https://bibliothecacatholica.com/feed.xml`
+- OPDS 1.2 catalog of every published EPUB, for e-reader apps: `https://bibliothecacatholica.com/opds.xml`
+- Sitemap: `https://bibliothecacatholica.com/sitemap.xml`
+
+## Licensing
+
+As stated on [Licensing & Credits](https://bibliothecacatholica.com/licensing/) (a draft summary, not legal advice; a notice in a file or on a source page governs that material):
+
+- Code: GNU AGPL 3.0 or later. Versions published before December 17, 2026 were MIT.
+- Open data in `data/open/` and the catalog metadata in `data/library.json`: CC0 1.0. CC0 does not extend to the texts the records point to.
+- Site writing (About, introductions, edition guides, reading-list notes, rights and policy pages): CC BY 4.0; credit "Bibliotheca Catholica" with a link.
+- Hosted texts: public domain in the USA; we claim no rights and add no license. Project Gutenberg files keep the Project Gutenberg License. Outside the USA, check local law. A translation we make from a hosted original is site writing (CC BY 4.0), labeled machine-assisted.
+- Wikipedia author excerpts: CC BY-SA 4.0, not AGPL and not CC0, and not part of the open data.
+- Portraits: the license on each image's file page, credited on the page. The name, logo, wordmark, and look of the site are not licensed.

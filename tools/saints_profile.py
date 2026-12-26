@@ -71,11 +71,18 @@ def facts(doc,guide,sid):
     for k,name in(('Born','born'),('Died','died'),('Canonized','canonized'),('Beatified','beatified')):
         v=next((p[k] for p in P if p.get(k)),None)
         if v and k=='Born' and re.match(r'c\.?\s*1(?!\d)',v):v=None  # "c.1": a placeholder year, not a source's claim
-        if v:r[name]=short(v)
+        if v:r[name]=re.sub(r'^noon\s+','',short(v))  # a time of day is not shown unless a source we cite states it
     pat=[]
     for p in P:
         for x in patron_list(p.get('Patronage')):
             if x not in pat:pat.append(x)
+    lead_row=(json.loads((ROOT/'data/saints-patron-lead.json').read_text()) if (ROOT/'data/saints-patron-lead.json').exists() else {}).get(sid,{})
+    lead=lead_row.get('lead',[])
+    if lead_row.get('only'):pat=list(lead)  # the calendar list is replaced by what the cited source states
+    elif lead:
+        low={x.lower():x for x in pat}
+        pat=lead+[x for x in pat if x.lower() not in {y.lower() for y in lead}]
+    if 'Women\'s Army Corps' in pat:pat=[x for x in pat if x!='WACs']  # same body, two names in the source
     if pat:r['patron']=pat[:8]
     days=sorted({md for md,e in E}|{o for md,e in E for o in e.get('o',[])})
     r['days']=days
@@ -87,7 +94,7 @@ def facts(doc,guide,sid):
     for k,label in(('born','birth'),('died','death')):
         # the guide's own life years come from Wikidata; say so when the calendar gives a different year
         g=(s.get(k) or {}).get('year');m=re.search(r'(?<!\d)(\d{3,4})(?!\d)',r.get(k,''))
-        if g and m and 'c.' not in r.get(k,'')[:m.start()+1] and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
+        if g and m and ('c.' not in r.get(k,'')[:m.start()+1] or abs(int(m.group(1))-g)>5) and int(m.group(1))!=g and 'differ on the details of the '+label not in ' '.join(why):
             why.append('The year of the '+label+' differs between sources: %s in this calendar, %d in Wikidata.'%(m.group(1),g))
     if why:r['disagree']=' '.join(why)
     return r if len(r)>1 else None

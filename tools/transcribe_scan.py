@@ -309,6 +309,9 @@ def known(w, V, depth=1):
 
 
 
+RECUR = collections.Counter()
+
+
 def repair(tok, V):
     """Return (fixed token, changed?) for one whitespace token; only a unique known repair is accepted."""
     m = re.match(f"^([^{LETTERS}]*)([{LETTERS}][{LETTERS}0-9'*]*?)([^{LETTERS}]*)$", tok)
@@ -334,6 +337,8 @@ def repair(tok, V):
     ranked = sorted(cands, key=lambda c: -V.get(c.lower(), 0))
     if ranked and (len(ranked) == 1 or V.get(ranked[0].lower(), 0) >= 20 * max(1, V.get(ranked[1].lower(), 0))):
         c = ranked[0]
+        if (os.environ.get('BIB_ORDER') != '0') and RECUR.get(core.lower(), 0) >= 3 and RECUR.get(c.lower(), 0) < RECUR.get(core.lower(), 0):
+            return tok, 'unknown'  # the book spells it this way throughout: kept as printed and flagged, never changed silently
         return pre + c + post, (core, c)
     return tok, 'unknown'  # names included: kept as printed and flagged, never accepted silently
 
@@ -426,13 +431,22 @@ def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract'):
             vx = min(a['x2'], t['x2']) - max(a['x'], t['x'])
             if vy <= 0 or vx <= 0:
                 continue
+            if (os.environ.get('BIB_ORDER') != '0') and (t['x2'] - t['x']) > 1.5 * (a['x2'] - a['x']) + 3 * a['h']:
+                continue  # an engine line much wider than this one ran across a column gutter: not the same line
             ov = vy / max(1, min(a['y'] - a['top'], t['y'] - t['top']))
             if ov > best_ov:
                 best, best_ov = t, ov
         na = len(a['text'].split())
         if best is not None and best_ov >= 0.5 and abs(len(best['text'].split()) - na) <= max(1, na // 5) \
                 and unread(best['text'], V, verified) < unread(a['text'], V, verified):
-            out.append(dict(a, text=re.sub(r'\s+', ' ', best['text']), engine=engine))
+            new_t = re.sub(r'\s+', ' ', best['text'])
+            if (os.environ.get('BIB_ORDER') != '0') and out:
+                # the engine's line starts with the whole word whose first half ends the line before ("par" / "particular"
+                # where the page has "par-" / "ticular"): keep the printed line's own first piece, so the word is joined once
+                fa = re.sub(r'[^A-Za-z]+$', '', a['text'].split(' ', 1)[0]); fb = re.sub(r'[^A-Za-z]+$', '', new_t.split(' ', 1)[0]); pt = out[-1]['text'].rstrip('-\u00ac ').rsplit(' ', 1)[-1]
+                if fa.isalpha() and fa.islower() and len(fb) > len(fa) + 1 and fb.endswith(fa) and pt.isalpha() and pt + fa == fb:
+                    new_t = fa + new_t[len(fb):]
+            out.append(dict(a, text=new_t, engine=engine))
             counts[engine] += 1
         else:
             out.append(a)
@@ -442,17 +456,100 @@ def choose_lines(arch, tess, V, verified=frozenset(), engine='tesseract'):
 
 def page_lines(obj):
     out = []
+    pend = []
     for p_i, para in enumerate(obj.iter('PARAGRAPH')):
         for l_i, line in enumerate(para.iter('LINE')):
             ws = line.findall('WORD')
             if not ws:
                 continue
             boxes = [[int(x) for x in w.get('coords').split(',')[:4]] for w in ws]
-            text = html.unescape(' '.join((w.text or '').strip() for w in ws).strip())  # some OCR files double-escape quotes
+            toks = [html.unescape((w.text or '').strip()) for w in ws]
+            pend.append((p_i, l_i, boxes, toks))
+    split_x = None
+    if (os.environ.get('BIB_ORDER') != '0') and pend:
+        # a two-column page whose lines the OCR ran across the gutter: when most lines have a wide gap at the same place near
+        # the middle, each line is cut there into its left and right parts (the columns are then read one after the other)
+        Wd = int(obj.get('width') or 0) or max(b[2] for _, _, bx, _ in pend for b in bx)
+        gaps = []
+        for p_i, l_i, bx, tk in pend:
+            h = statistics.median(b[1] - b[3] for b in bx) or 1
+            for k in range(len(bx) - 1):
+                g = bx[k + 1][0] - bx[k][2]
+                if 0.4 * Wd < bx[k][2] < 0.6 * Wd and g > 1.2 * h:
+                    gaps.append((bx[k][2] + bx[k + 1][0]) / 2); break
+        if len(gaps) >= 10 and len(gaps) >= 0.4 * len(pend) and max(gaps) - min(gaps) < 0.06 * Wd:
+            split_x = statistics.median(gaps)
+    band_ = None
+    if (os.environ.get('BIB_ORDER') != '0') and split_x is None and len(pend) >= 12:
+        # two columns that sit close together: the OCR sometimes lists a line across both as one. The gutter band lies between
+        # the right edge of the left-column lines and the left edge of the right-column lines; inside the stretch of the page
+        # where the columns run, a line that crosses the band is cut at its middle (a full-width paragraph above or below stays whole)
+        Wd = int(obj.get('width') or 0) or max(b[2] for _, _, bx, _ in pend for b in bx)
+        lines_ = [(min(b[0] for b in bx), max(b[2] for b in bx), min(b[3] for b in bx), max(b[1] for b in bx)) for _, _, bx, _ in pend]
+        Ls = [l for l in lines_ if l[1] < 0.62 * Wd and l[1] > 0.3 * Wd]; Rs = [l for l in lines_ if l[0] > 0.38 * Wd and l[0] < 0.7 * Wd]
+        if len(Ls) >= 6 and len(Rs) >= 6:
+            Lr = statistics.median(sorted(l[1] for l in Ls)); Rl = statistics.median(sorted(l[0] for l in Rs))
+            if Rl > Lr:
+                zt = min(min(l[2] for l in Ls), min(l[2] for l in Rs)); zb = max(max(l[3] for l in Ls), max(l[3] for l in Rs))
+                band_ = ((Lr + Rl) / 2, zt, zb, Lr, Rl)
+    for p_i, l_i, boxes, toks in pend:
+        parts = [(boxes, toks)]
+        if split_x is None and band_ is not None:
+            mx_, zt_, zb_, Lr_, Rl_ = band_
+            x0_ = min(b[0] for b in boxes); x1_ = max(b[2] for b in boxes); t_ = min(b[3] for b in boxes); y_ = max(b[1] for b in boxes)
+            if x0_ < Lr_ and x1_ > Rl_ and t_ >= zt_ - 5 and y_ <= zb_ + 5:
+                lb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 < mx_]; rb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 >= mx_]
+                if len(lb) >= 2 and len(rb) >= 2:
+                    parts = [([b for b, _ in lb], [t for _, t in lb]), ([b for b, _ in rb], [t for _, t in rb])]
+        if split_x is not None:
+            lb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 < split_x]; rb = [(b, t) for b, t in zip(boxes, toks) if (b[0] + b[2]) / 2 >= split_x]
+            if lb and rb:
+                parts = [([b for b, _ in lb], [t for _, t in lb]), ([b for b, _ in rb], [t for _, t in rb])]
+        for bx, tk in parts:
+            text = ' '.join(tk).strip()
             if text:
-                out.append({'x': min(b[0] for b in boxes), 'x2': max(b[2] for b in boxes), 'top': min(b[3] for b in boxes),
-                            'y': max(b[1] for b in boxes), 'h': statistics.median(b[1] - b[3] for b in boxes),
-                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i})
+                out.append({'x': min(b[0] for b in bx), 'x2': max(b[2] for b in bx), 'top': min(b[3] for b in bx),
+                            'y': max(b[1] for b in bx), 'h': statistics.median(b[1] - b[3] for b in bx),
+                            'text': re.sub(r'\s+', ' ', text), 'paraStart': l_i == 0, 'para': p_i, 'cut': (('L' if bx is parts[0][0] else 'R') if len(parts) == 2 else None)})
+    if (os.environ.get('BIB_ORDER') != '0'):  # scan stamps and the Internet Archive colophon are not printed text of the book
+        out = [l for l in out if not re.search(r'(?i)digiti[sz]ed\s+by\s+the\s+internet|archive\.org/details|^\W*in\s+20\d\d\s+with\s+funding\s+from', l['text'])]
+    if (os.environ.get('BIB_ORDER') != '0') and len(out) > 2:
+        # reading order by page position, only on a page whose lines come out of order (archive.org sometimes lists a
+        # footnote or a line from the next page early). A page with two columns or a side note keeps its order.
+        H_ = int(obj.get('height') or 0) or 10**9
+        inv = any(b['top'] < a['top'] - 1.2 * max(a['h'], b['h']) and len(b['text']) > 4 for a, b in zip(out, out[1:]))
+        cols = sum(1 for i, a in enumerate(out) for b in out[i + 1:]
+                   if min(a['y'], b['y']) - max(a['top'], b['top']) > 0.5 * min(a['h'], b['h']) and (a['x2'] < b['x'] or b['x2'] < a['x'])) >= 4
+        if cols:  # two real columns: each column read top to bottom, the left one first; a line across both stays where it is
+            Wd = int(obj.get('width') or 0) or max(l['x2'] for l in out)
+            # the gutter: the x in the middle of the page that the fewest lines cross (the columns need not be centred on the page width)
+            lo_, hi_ = min(l['x'] for l in out), max(l['x2'] for l in out)
+            cand_ = range(int(lo_ + 0.3 * (hi_ - lo_)), int(lo_ + 0.7 * (hi_ - lo_)) + 1, 4)
+            gx_ = min(cand_, key=lambda s_: (sum(1 for l in out if l['x'] < s_ < l['x2']), abs(s_ - (lo_ + hi_) / 2)))
+            mid = gx_ / 1.0
+            Lc = [l for l in out if l['x2'] <= gx_]; Rc = [l for l in out if l['x'] >= gx_]
+            ok = len(Lc) >= 6 and len(Rc) >= 6 and sum(l['x2'] - l['x'] for l in Lc) / len(Lc) > 0.125 * Wd and sum(l['x2'] - l['x'] for l in Rc) / len(Rc) > 0.125 * Wd
+            if ok:
+                new_, seg = [], []
+                def flush():
+                    seg.sort(key=lambda l: (not (re.fullmatch(r'\W*\d{1,4}\W*', l['text']) and l['y'] < 0.12 * H_), (l['cut'] == 'R') if l.get('cut') else l['x'] >= gx_, l['y']))  # a page number at the top stays first
+                    new_.extend(seg); seg.clear()
+                for l in sorted(out, key=lambda l: l['y']):
+                    if l['x'] < gx_ < l['x2'] and not l.get('cut'):
+                        flush(); new_.append(l)
+                    else:
+                        seg.append(l)
+                flush(); out = new_
+        if inv and not cols:
+            out.sort(key=lambda l: l['y'])
+            rows, cur = [], [out[0]]
+            for l in out[1:]:  # fragments of one printed line (a line split in two by the layout) stay left to right
+                if abs(l['y'] - cur[0]['y']) < 0.5 * max(l['h'], cur[0]['h']):
+                    cur.append(l)
+                else:
+                    rows.append(cur); cur = [l]
+            rows.append(cur)
+            out = [l for r in rows for l in sorted(r, key=lambda l: l['x'])]
     return out
 
 
@@ -717,6 +814,10 @@ def leaf_at(e, pos):
 
 
 def apply_hand_fixes(raw_pages, e):
+    if os.environ.get('BIB_DROP_LINES'):  # a per-book list of printed running heads and scan noise to leave out (checked against the pages)
+        D_ = json.load(open(os.environ['BIB_DROP_LINES'], encoding='utf-8'))
+        for _, ls_ in raw_pages:
+            ls_[:] = [l for l in ls_ if l.get('hand') or not (l['text'].strip() in D_['exact'] or any(re.search(r, l['text']) for r in D_['regex']))]
     for f in e.get('handFixes', []):
         lines = raw_pages[leaf_pos(e, f['leaf'])][1]
         hits = [l for l in lines if l['text'] == f['ocr']] or [l for l in lines if f['ocr'] in l['text']]
@@ -756,7 +857,7 @@ def verse_paras(raw_pages, e, heads, stamps, V):
     for height, ls in raw_pages:
         ls = [l for l in ls if not is_stamp(l['text'], stamps)]
         ls = body(ls, height, heads, keep_roman=True)  # no vocabulary: a Latin heading would look unread and be dropped as a rule
-        if e.get('dropScanStamps'):
+        if drop_stamps_on(e):
             ls = drop_scan_stamps(ls)
         ls = explode_newlines(ls)
         if not ls:
@@ -932,7 +1033,7 @@ def _third_ocr_page(task):
     raw = Path(raw_path_s).read_text(encoding='utf-8')
     pages = uocr_parse(raw)
     lines = uocr_lines(pages[0] if pages else [], width, obj_h)
-    if e.get('dropScanStamps'):
+    if drop_stamps_on(e):
         lines = drop_scan_stamps(lines)
     inserts, read_all = [], lines
     there = 0
@@ -953,6 +1054,11 @@ def _third_ocr_page(task):
     chosen, c = choose_lines(ls, lines, V, verified, engine='unlimited-ocr')
     for at, new in reversed(inserts):  # from the end, so earlier positions stay right
         chosen[at:at] = new
+    if os.environ.get('BIB_SUBS'):  # readings from two blind readers of the page crop, applied to the engine's own text (never new words from a model)
+        for sub_ in json.load(open(os.environ['BIB_SUBS'], encoding='utf-8')):
+            for l_ in chosen:
+                if sub_[0] in l_['text']:
+                    l_['text'] = l_['text'].replace(sub_[0], sub_[1]); l_['hand'] = True
     is_short = False
     is_lost = False
     if not_blank:
@@ -995,9 +1101,17 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
         _THIRD_CTX = None
     counts = collections.Counter()
     kept, total, short, leaf_text, lost_text = collections.Counter(), 0, [], [], []
+    order_bad = []
     for i, (height, chosen, u_cnt, kept_d, there, ltext, is_short, is_lost) in enumerate(results):
         leaf = e.get('firstLeaf', 0) + i
         raw_pages[i] = (height, chosen)
+        if (os.environ.get('BIB_ORDER') != '0'):  # order check: lines of a one-column page that run against the page position
+            g_ = [l for l in chosen if 'top' in l and 'x2' in l and len(l.get('text', '')) > 4]
+            if len(g_) > 3:
+                colp_ = sum(1 for p_, a_ in enumerate(g_) for b_ in g_[p_ + 1:]
+                            if min(a_['y'], b_['y']) - max(a_['top'], b_['top']) > 0.5 * min(a_['h'], b_['h']) and (a_['x2'] < b_['x'] or b_['x2'] < a_['x']))
+                if colp_ < 4 and any(b_['top'] < a_['top'] - 1.2 * max(a_['h'], b_['h']) for a_, b_ in zip(g_, g_[1:])):
+                    order_bad.append(leaf)
         counts['unlimited-ocr'] += u_cnt
         if kept_d != (0, 0, 0):
             kept['blocks'] += kept_d[0]
@@ -1012,7 +1126,7 @@ def third_ocr(e, objs, raw_pages, cache, V, verified, endpoint, client=None):
             lost_text.append(leaf)
     return {'engine': 'unlimited-ocr-2 (SGLang, OpenAI-compatible API)', 'lineChoices': dict(counts),
             **({'keptOnly': {k: kept[k] for k in ('blocks', 'linesReplaced', 'wordsAdded')}} if e.get('keepOcr2Only') else {}),
-            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leavesLostText': lost_text, 'leafText': leaf_text}}
+            'completeness': {'ocr2Words': total, 'shortLeaves': short, 'leavesLostText': lost_text, 'leafText': leaf_text, 'leavesOutOfOrder': order_bad}}
 
 
 def count_words(text):
@@ -1057,6 +1171,13 @@ def completeness(e, words, report, out=()):
 
 # The Google logo as OCR reads it: "L^ooQle", "kjOOQle", "wooqIc", "CjOO^Ic", or the word itself
 LOGO = r'(?:[oO0]{2}[\^gqGQ]{1,2}[lI]?[ecCE]|[Gg][oOaA0]{2}g[lI][ec]|OOQ)'
+
+
+def drop_stamps_on(e):
+    """Scan stamps are dropped (after the footnotes are found) unless the spec says dropScanStamps false or BIB_ORDER=0."""
+    if 'dropScanStamps' in e:
+        return bool(e['dropScanStamps'])
+    return os.environ.get('BIB_ORDER') != '0'
 
 
 def strip_scan_stamp(text):
@@ -1126,13 +1247,17 @@ def build(e, cache, V, unlimited=None):
         if ahead:
             ahead.result()
         info['thirdOcr'] = third_ocr(e, objs, raw_pages, cache, V, verified, unlimited)
-    if e.get('dropScanStamps'):
+    if drop_stamps_on(e):
         # only counted here: they are taken out after body() has judged the page foot, or a footnote's short last line
         # becomes the bottom line and goes as a running foot (Trent, Dolman 1848, December 12, 2026)
         for _, ls in raw_pages:
             drop_scan_stamps(ls, stamps_found)
         info['scanStamps'] = {'linesDropped': len(stamps_found['dropped']), 'cutFromLines': stamps_found['cut']}
     apply_hand_fixes(raw_pages, e)
+    global RECUR
+    # how often each form stands in the lines of this book: a form that recurs and is commoner than the word it would be
+    # repaired to is the book's own spelling (Barcelone, a Latin abbreviation "D. Thom."), not an OCR slip
+    RECUR = collections.Counter(re.sub(r"^[^\w]+|[^\w]+$", '', t).lower() for _, ls_ in raw_pages for l in ls_ for t in l['text'].split())
     firsts = collections.Counter(norm_head(ls[0]['text']) for _, ls in raw_pages if ls and len(ls[0]['text']) < 70)
     heads = {h for h, n in firsts.items() if n >= 3 and h}
     # keepRepeatedCapitals: a volume of several works repeats its own headings ("CANON III."), which are not a library's stamp
@@ -1161,7 +1286,7 @@ def build(e, cache, V, unlimited=None):
                 dropped_body.append([leaf_at(e, n_page), gone[:70]])
             if canons and canons.rescue:  # a heading at the top of a page can look like a running head to body(): put it back
                 ls = [l for l in all_ls if any(l is k for k in ls) or canons.rescue.match(l['text'].strip())]
-            if e.get('dropScanStamps'):
+            if drop_stamps_on(e):
                 ls = drop_scan_stamps(ls)
             ls = explode_newlines(ls)  # a handFix reading with a newline restores a printed line the OCR lost (a numeral above a title)
             if notes_off(e, leaf_at(e, n_page)):  # a decree set in smaller type is not a footnote (Trent, Session XXI, chapter VI)
@@ -1225,7 +1350,7 @@ def build(e, cache, V, unlimited=None):
             j = k
             while j < len(raw_pages) and in_verse(j) == in_verse(k):
                 j += 1
-            run = verse_paras(raw_pages[k:j], {'dropScanStamps': e.get('dropScanStamps')}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
+            run = verse_paras(raw_pages[k:j], {'dropScanStamps': drop_stamps_on(e)}, heads, stamps, V) if in_verse(k) else prose_paras(raw_pages[k:j])
             paras += run
             kinds += [in_verse(k)] * len(run)
             k = j
@@ -1290,6 +1415,9 @@ def build(e, cache, V, unlimited=None):
             text = re.sub(r'\s+([,;:.!?])', r'\1', re.sub(r'\s+', ' ', text))
             text, nj = re.subn(r'(?<=[A-Za-z]) j(?= [a-z])', ';', text)  # a semicolon the OCR read as a lone "j"
             corrections.extend({'ocr': 'j', 'reading': ';'} for _ in range(nj))
+            if os.environ.get('BIB_SUBS'):  # the same per-book readings, applied after lines are joined (a word split in two pieces across a line end)
+                for old_, new_ in json.load(open(os.environ['BIB_SUBS'], encoding='utf-8')):
+                    text = text.replace(old_, new_)
             text = score_line(text, bad)
             out.append(text)
         if bad:  # the first 8 unread words are listed; n counts them all (a cap here once hid unread words)

@@ -73,12 +73,12 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('virgin-saints-and-martyrs', 'pg-53841-r2'),
                   # Chesterton editions (November 15, 2026)
                   ('catholic-church-conversion', 'pg-76305-r2'), ('ballad-white-horse', 'pg-1719-r2'), ('whats-wrong-world', 'pg-1717-r2'),
-                  ('manalive', 'pg-1718-r2'), ('club-queer-trades', 'pg-1696'), ('short-history-england', 'pg-20897'),
-                  ('man-who-knew-too-much', 'pg-1720'), ('flying-inn', 'pg-59239'), ('trees-of-pride', 'pg-1721'),
+                  ('manalive', 'pg-1718-r2'), ('club-queer-trades', 'pg-1696'), ('short-history-england', 'pg-20897-r2'),
+                  ('man-who-knew-too-much', 'pg-1720-r2'), ('flying-inn', 'pg-59239'), ('trees-of-pride', 'pg-1721'),
                   # Orthodoxy flow batch 1 (November 19, 2026)
                   ('confessions', 'pg-3296'), ('betrothed', 'pg-35155-r2'), ('revelations-divine-love', 'pg-52958'),
                   # Orthodoxy flow batch 2 (November 19, 2026)
-                  ('bede-ecclesiastical-history', 'pg-38326'), ('consolation-philosophy', 'pg-14328-r2'), ('abandonment', 'pg-52057-r2'),
+                  ('bede-ecclesiastical-history', 'pg-38326-r2'), ('consolation-philosophy', 'pg-14328-r2'), ('abandonment', 'pg-52057-r2'),
                   # Orthodoxy flow batch 3 (November 20, 2026)
                   ('catherine-letters', 'pg-7403-r2'), ('apostolic-fathers', 'pg-77576'), ('europe-faith', 'pg-8442-r2'),
                   # Orthodoxy flow batch 4 (November 20, 2026)
@@ -96,27 +96,27 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chesterton polish batch 5 (November 21, 2026)
                   ('eugenics-other-evils', 'pg-25308-r2'), ('tales-long-bow', 'pg-69185'),
                   # Douay-Rheims Wisdom and Ecclesiasticus (November 21, 2026)
-                  ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus'),
-                  ('prophecy-of-ezechiel-douay-rheims', 'ebible-dra-ezechiel'), ('galatians-douay-rheims', 'ebible-dra-galatians'), ('timothy-1-douay-rheims', 'ebible-dra-timothy-1'), ('philemon-douay-rheims', 'ebible-dra-philemon'), ('peter-2-douay-rheims', 'ebible-dra-peter-2'), ('john-2-douay-rheims', 'ebible-dra-john-2'), ('book-of-psalms-douay-rheims', 'ebible-dra-psalms-r2'),
-                  ('gospel-of-matthew-douay-rheims', 'ebible-dra-matthew'), ('gospel-of-mark-douay-rheims', 'ebible-dra-mark'), ('gospel-of-luke-douay-rheims', 'ebible-dra-luke'), ('gospel-of-john-douay-rheims', 'ebible-dra-john'), ('acts-douay-rheims', 'ebible-dra-acts'), ('romans-douay-rheims', 'ebible-dra-romans'), ('corinthians-1-douay-rheims', 'ebible-dra-corinthians-1'), ('corinthians-2-douay-rheims', 'ebible-dra-corinthians-2'), ('ephesians-douay-rheims', 'ebible-dra-ephesians'), ('philippians-douay-rheims', 'ebible-dra-philippians'), ('colossians-douay-rheims', 'ebible-dra-colossians'), ('thessalonians-1-douay-rheims', 'ebible-dra-thessalonians-1'), ('thessalonians-2-douay-rheims', 'ebible-dra-thessalonians-2'), ('timothy-2-douay-rheims', 'ebible-dra-timothy-2'), ('titus-douay-rheims', 'ebible-dra-titus'), ('hebrews-douay-rheims', 'ebible-dra-hebrews'), ('james-douay-rheims', 'ebible-dra-james'), ('peter-1-douay-rheims', 'ebible-dra-peter-1'), ('john-1-douay-rheims', 'ebible-dra-john-1'), ('john-3-douay-rheims', 'ebible-dra-john-3'), ('jude-douay-rheims', 'ebible-dra-jude'), ('apocalypse-douay-rheims', 'ebible-dra-apocalypse'),
-                  ('book-of-genesis-douay-rheims', 'ebible-dra-genesis'), ('book-of-numbers-douay-rheims', 'ebible-dra-numbers'), ('book-of-josue-douay-rheims', 'ebible-dra-josue'), ('first-book-of-paralipomenon-douay-rheims', 'ebible-dra-paralipomenon-1'), ('first-book-of-esdras-douay-rheims', 'ebible-dra-esdras-1'), ('second-book-of-esdras-douay-rheims', 'ebible-dra-nehemias'),
-                  ('first-book-of-kings-douay-rheims', 'ebible-dra-kings-1'), ('second-book-of-kings-douay-rheims', 'ebible-dra-kings-2'), ('third-book-of-kings-douay-rheims', 'ebible-dra-kings-3'), ('fourth-book-of-kings-douay-rheims', 'ebible-dra-kings-4'), ('second-book-of-paralipomenon-douay-rheims', 'ebible-dra-paralipomenon-2'), ('book-of-esther-douay-rheims', 'ebible-dra-esther'), ('first-book-of-machabees-douay-rheims', 'ebible-dra-machabees-1'), ('second-book-of-machabees-douay-rheims', 'ebible-dra-machabees-2'),
-                  ('prophecy-of-isaias-douay-rheims', 'ebible-dra-isaias'), ('prophecy-of-jeremias-douay-rheims', 'ebible-dra-jeremias'), ('prophecy-of-baruch-douay-rheims', 'ebible-dra-baruch'),
-                  ('prophecy-of-osee-douay-rheims', 'ebible-dra-osee'), ('prophecy-of-jonas-douay-rheims', 'ebible-dra-jonas'), ('prophecy-of-micheas-douay-rheims', 'ebible-dra-micheas'), ('prophecy-of-aggeus-douay-rheims', 'ebible-dra-aggeus'), ('prophecy-of-zacharias-douay-rheims', 'ebible-dra-zacharias'), ('lamentations-of-jeremias-douay-rheims', 'ebible-dra-lamentations'), ('prophecy-of-daniel-douay-rheims', 'ebible-dra-daniel'),
+                  ('book-of-wisdom-douay-rheims', 'ebible-dra-wisdom'), ('ecclesiasticus-douay-rheims', 'ebible-dra-ecclesiasticus-r2'),
+                  ('prophecy-of-ezechiel-douay-rheims', 'ebible-dra-ezechiel-r2'), ('galatians-douay-rheims', 'ebible-dra-galatians'), ('timothy-1-douay-rheims', 'ebible-dra-timothy-1'), ('philemon-douay-rheims', 'ebible-dra-philemon'), ('peter-2-douay-rheims', 'ebible-dra-peter-2'), ('john-2-douay-rheims', 'ebible-dra-john-2'), ('book-of-psalms-douay-rheims', 'ebible-dra-psalms-r3'),
+                  ('gospel-of-matthew-douay-rheims', 'ebible-dra-matthew-r2'), ('gospel-of-mark-douay-rheims', 'ebible-dra-mark-r2'), ('gospel-of-luke-douay-rheims', 'ebible-dra-luke-r2'), ('gospel-of-john-douay-rheims', 'ebible-dra-john'), ('acts-douay-rheims', 'ebible-dra-acts-r2'), ('romans-douay-rheims', 'ebible-dra-romans'), ('corinthians-1-douay-rheims', 'ebible-dra-corinthians-1'), ('corinthians-2-douay-rheims', 'ebible-dra-corinthians-2-r2'), ('ephesians-douay-rheims', 'ebible-dra-ephesians'), ('philippians-douay-rheims', 'ebible-dra-philippians'), ('colossians-douay-rheims', 'ebible-dra-colossians'), ('thessalonians-1-douay-rheims', 'ebible-dra-thessalonians-1'), ('thessalonians-2-douay-rheims', 'ebible-dra-thessalonians-2'), ('timothy-2-douay-rheims', 'ebible-dra-timothy-2'), ('titus-douay-rheims', 'ebible-dra-titus'), ('hebrews-douay-rheims', 'ebible-dra-hebrews-r2'), ('james-douay-rheims', 'ebible-dra-james'), ('peter-1-douay-rheims', 'ebible-dra-peter-1'), ('john-1-douay-rheims', 'ebible-dra-john-1'), ('john-3-douay-rheims', 'ebible-dra-john-3'), ('jude-douay-rheims', 'ebible-dra-jude'), ('apocalypse-douay-rheims', 'ebible-dra-apocalypse-r2'),
+                  ('book-of-genesis-douay-rheims', 'ebible-dra-genesis'), ('book-of-numbers-douay-rheims', 'ebible-dra-numbers-r2'), ('book-of-josue-douay-rheims', 'ebible-dra-josue-r2'), ('first-book-of-paralipomenon-douay-rheims', 'ebible-dra-paralipomenon-1-r2'), ('first-book-of-esdras-douay-rheims', 'ebible-dra-esdras-1-r2'), ('second-book-of-esdras-douay-rheims', 'ebible-dra-nehemias-r2'),
+                  ('first-book-of-kings-douay-rheims', 'ebible-dra-kings-1-r2'), ('second-book-of-kings-douay-rheims', 'ebible-dra-kings-2-r2'), ('third-book-of-kings-douay-rheims', 'ebible-dra-kings-3-r2'), ('fourth-book-of-kings-douay-rheims', 'ebible-dra-kings-4-r2'), ('second-book-of-paralipomenon-douay-rheims', 'ebible-dra-paralipomenon-2-r2'), ('book-of-esther-douay-rheims', 'ebible-dra-esther-r2'), ('first-book-of-machabees-douay-rheims', 'ebible-dra-machabees-1'), ('second-book-of-machabees-douay-rheims', 'ebible-dra-machabees-2-r2'),
+                  ('prophecy-of-isaias-douay-rheims', 'ebible-dra-isaias-r2'), ('prophecy-of-jeremias-douay-rheims', 'ebible-dra-jeremias-r2'), ('prophecy-of-baruch-douay-rheims', 'ebible-dra-baruch'),
+                  ('prophecy-of-osee-douay-rheims', 'ebible-dra-osee-r2'), ('prophecy-of-jonas-douay-rheims', 'ebible-dra-jonas'), ('prophecy-of-micheas-douay-rheims', 'ebible-dra-micheas'), ('prophecy-of-aggeus-douay-rheims', 'ebible-dra-aggeus'), ('prophecy-of-zacharias-douay-rheims', 'ebible-dra-zacharias-r2'), ('lamentations-of-jeremias-douay-rheims', 'ebible-dra-lamentations'), ('prophecy-of-daniel-douay-rheims', 'ebible-dra-daniel-r2'),
                   ('prophecy-of-joel-douay-rheims', 'ebible-dra-joel'), ('prophecy-of-amos-douay-rheims', 'ebible-dra-amos'), ('prophecy-of-abdias-douay-rheims', 'ebible-dra-abdias'), ('prophecy-of-nahum-douay-rheims', 'ebible-dra-nahum'), ('prophecy-of-habacuc-douay-rheims', 'ebible-dra-habacuc'), ('prophecy-of-sophonias-douay-rheims', 'ebible-dra-sophonias'), ('prophecy-of-malachias-douay-rheims', 'ebible-dra-malachias'),
-                  ('book-of-exodus-douay-rheims', 'ebible-dra-exodus'), ('book-of-leviticus-douay-rheims', 'ebible-dra-leviticus'), ('book-of-deuteronomy-douay-rheims', 'ebible-dra-deuteronomy'), ('book-of-judges-douay-rheims', 'ebible-dra-judges'),
+                  ('book-of-exodus-douay-rheims', 'ebible-dra-exodus-r2'), ('book-of-leviticus-douay-rheims', 'ebible-dra-leviticus-r2'), ('book-of-deuteronomy-douay-rheims', 'ebible-dra-deuteronomy-r2'), ('book-of-judges-douay-rheims', 'ebible-dra-judges-r2'),
                   # Douay-Rheims books (December 18, 2026)
-                  ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith'), ('book-of-job-douay-rheims', 'ebible-dra-job'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),
+                  ('book-of-ruth-douay-rheims', 'ebible-dra-ruth'), ('book-of-tobias-douay-rheims', 'ebible-dra-tobias'), ('book-of-judith-douay-rheims', 'ebible-dra-judith-r2'), ('book-of-job-douay-rheims', 'ebible-dra-job-r2'), ('book-of-proverbs-douay-rheims', 'ebible-dra-proverbs-r2'), ('ecclesiastes-douay-rheims', 'ebible-dra-ecclesiastes'), ('canticle-of-canticles-douay-rheims', 'ebible-dra-canticle'),
                   # Chesterton polish batch 6 (November 22, 2026)
-                  ('robert-browning', 'pg-13342-r2'), ('superstition-divorce', 'pg-62680-r2'), ('the-defendant', 'pg-12245'),
+                  ('robert-browning', 'pg-13342-r2'), ('superstition-divorce', 'pg-62680-r2'), ('the-defendant', 'pg-12245-r2'),
                   # Chesterton polish batch 7 (November 23, 2026)
-                  ('twelve-types', 'pg-12491-r2'), ('george-bernard-shaw', 'pg-19535'), ('varied-types', 'pg-14203'),
+                  ('twelve-types', 'pg-12491-r2'), ('george-bernard-shaw', 'pg-19535-r2'), ('varied-types', 'pg-14203-r2'),
                   # Chesterton polish batch 8 (November 23, 2026)
-                  ('all-things-considered', 'pg-11505'), ('alarms-discursions', 'pg-9656'), ('miscellany-of-men', 'pg-2015-r2'),
+                  ('all-things-considered', 'pg-11505-r2'), ('alarms-discursions', 'pg-9656-r2'), ('miscellany-of-men', 'pg-2015-r2'),
                   # Chesterton polish batch 9 (November 23, 2026)
-                  ('crimes-of-england', 'pg-11554-r2'), ('uses-of-diversity', 'pg-60057-r2'), ('fancies-versus-fads', 'pg-60164'),
+                  ('crimes-of-england', 'pg-11554-r2'), ('uses-of-diversity', 'pg-60057-r2'), ('fancies-versus-fads', 'pg-60164-r2'),
                   # Chesterton hand map: What I Saw in America (November 23, 2026)
-                  ('what-i-saw-america', 'pg-27250'),
+                  ('what-i-saw-america', 'pg-27250-r2'),
                   # Chapter maps batch 1 (December 10, 2026)
                   ('callista', 'pg-30664-r2'), ('barbarism-of-berlin', 'pg-11560-r2'), ('jesuit-martyrs-of-canada', 'ia-jesuitmartyrsofc0000devi'),
                   # Chapter maps batch 2 (December 10, 2026)
@@ -124,7 +124,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 3 (December 10, 2026)
                   ('walsh-worlds-debt-catholic-church', 'pga-1100451'), ('utopia-usurers', 'pg-2134-r2'),
                   # Chapter maps batch 4 (December 11, 2026)
-                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'fp-20170322'),
+                  ('loss-and-gain', 'pg-24574-r2'), ('lord-world', 'pg-14021-r2'), ('come-rack', 'pg-15992-r2'), ('the-coward', 'ia-coward00bens-0'),
                   # Chapter maps batch 5: scan transcriptions that passed the read gate (December 11, 2026)
                   ('cassidy-molders-of-the-medieval-mind', 'ia-moldersofmedieva00cass'), ('fichter-james-laynez', 'ia-jameslaynezjesui00fich'),
                   ('walsh-high-points-medieval-culture', 'ia-highpointsofmedi00wals-r2'),
@@ -136,45 +136,45 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('disciplinary-decrees-with-history-and-commentary', 'ia-disciplinarycouncils-full'),
                   ('dogmatic-constitutions-of-the-first-vatican-council', 'ia-cu31924029359332-vatican-i-english'),
                   ('true-story-of-the-vatican-council', 'ia-a592027600mannuoft'),
-                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft'),
+                  ('dogmatic-canons-and-decrees', 'ia-dogmaticcanonsan00unknuoft-r2'),
                   # Chapter maps batch 6 (December 13, 2026)
                   ('sabatier-francis', 'pg-18787'), ('life-legends-francis', 'pg-6367-r2'),
                   # Chapter maps batch 7 (December 14, 2026)
                   ('legends-of-the-madonna', 'pg-12047-r2'), ('von-hugel-essays-addresses', 'ia-dli-ernet-476361-essays'),
                   # Chapter maps batch 8 (December 17, 2026)
-                  ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft'),
-                  ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft'),
-                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain'),
+                  ('ayscough-faustula', 'ia-cu31924013588847'), ('catechism-of-the-council-of-trent', 'ia-thecatechismofth00donouoft-r2'),
+                  ('irenaeus-against-heresies', 'ia-fivebooksofsiren42iren'), ('bernard-on-the-love-of-god', 'ia-saintbernardlove00bernuoft-r2'),
+                  ('ascent-of-mount-carmel', 'ia-ascentofmountcar00johnuoft-ne'), ('dark-night-of-the-soul', 'ia-darknightofsoul00sain-ne'),
                   # Chapter maps batch 9 (December 17, 2026)
                   ('spiritual-exercises-adapted', 'pg-70790-r2'), ('sacred-legendary-art', 'pg-69581'), ('generally-speaking', 'ia-generallyspeakin00ches-r2-ocr2'),
                   # Chapter maps batch 12 (December 18, 2026)
-                  ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft'),
+                  ('interior-castle', 'ia-interiorcastleor00tere'), ('catholic-church-history', 'pg-78085-r2'), ('ancient-lives-saint-patrick', 'pg-18482-r2'), ('child-book-of-saints', 'pg-22112-r2'), ('trial-of-john-jasper', 'pg-70690-r2'), ('anselm-proslogium-monologium-cur-deus-homo', 'ia-stanselmeproslog00anseuoft-r2'),
                   # Chapter maps batch 13 (December 18, 2026)
                   ('gkc-as-mc', 'ia-gkcasmcbeingcoll0000gkch'), ('grant-john-england', 'ia-johnenglandameri00gran'), ('meyer-ancient-irish-poetry', 'ia-selectancientiri00meye'), ('samuel-johnson-meynell', 'ia-samueljohnson00chesuoft'), ('simplicity-and-tolstoy', 'ia-simplicitytolsto00chesuoft'),
                   ('butler-eulalia-merida', 'ia-butler-1842-eulalia'),
                   # Chapter maps batch 14 (December 18, 2026)
-                  ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
+                  ('servile-state', 'pg-64882-r2'), ('dickens-appreciations-criticisms', 'pg-22362-r2'), ('legends-of-saint-patrick', 'pg-7165-r2'), ('poems-1915', 'pg-31184-r2'), ('wild-knight', 'pg-12037-r2'), ('ballad-st-barbara', 'pg-32167-r2'), ('wine-water-song', 'pg-35115-r2'), ('greybeards-at-play', 'pg-14706-r2'), ('magic-fantastic-comedy', 'pg-19094'), ('lord-kitchener', 'pg-25795-r2'), ('divorce-versus-democracy', 'pg-62467-r2'), ('london-chesterton', 'pg-62048-r2'), ('do-we-agree', 'ia-doweagree0000gkch'),
                   # Chapter maps batch 16 (December 18, 2026)
                   ('catholic-encyclopedia-advent', 'ia-cathencyc-1907-advent'), ('catholic-encyclopedia-o-antiphons', 'ia-cathencyc-1911-o-antiphons'), ('chesterton-robert-louis-stevenson', 'ia-robertlouisstev00nicogoog'), ('william-blake', 'pg-67639'), ('g-f-watts', 'pg-64074-r2'),
-                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ccel-npnf102-doctrine'), ('baring-c', 'pga-0500731'),
+                  ('butler-lives-january-march', 'pg-20450'), ('butler-lives-july', 'pg-49604'), ('on-christian-doctrine', 'ia-onchristiandoctr00augu-cd-ne'), ('baring-c', 'pga-0500731'),
                   # Chapter maps batch 15 (December 18, 2026)
                   ('charles-dickens-bookman', 'pg-61760'), ('thomas-carlyle-bookman', 'pg-71159'), ('leo-tolstoy-bookman', 'pg-62045'), ('thackeray-bookman', 'pg-62086'), ('tennyson-bookman', 'pg-61764'), ('chesterton-calendar', 'pg-45811'), ('superstitions-of-the-sceptic', 'ia-superstitionsofs0000unse-q9f6'),
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r3'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r2'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
                   # Chapter maps batch 19 (December 19, 2026)
-                  ('hopkins-poems', 'pg-22403'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
+                  ('hopkins-poems', 'pg-22403-r2'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
                   ('the-thing', 'ia-thingwhyiamcatho00ches-0-r2-ocr2'), ('resurrection-of-rome', 'ia-resurrectionofro0000gilb-r2-ocr2'),
                   # batch 21 (Dec 19 2026): second readings with restored headings
-                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
+                  ('introduction-to-the-devout-life', 'ia-introductiontodefran-ocr2-r3'), ('on-the-priesthood', 'ia-OnThePriesthood-ocr2-r3'), ('moore-prayer', 'ia-prayer00moor-ocr2'),
                   # batch 21, second part
-                  ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
+                  ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
-                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2'),
+                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2-r2'),
                   # batch 23 (Dec 19 2026)
-                  ('true-devotion-to-the-blessed-virgin', 'ia-bub_gb_OccCAAAAQAAJ-r2'),
+                  ('true-devotion-to-the-blessed-virgin', 'ia-atreatiseonthetruedevotion-ne'),
                   # batch 24 (Dec 19 2026)
                   ('divine-comedy', 'pg-1004-r2'),
                   # Batch 25 (December 19, 2026): The Dream of Gerontius, corrected edition pg-48927-r2 (seventeen characters restored).
@@ -184,7 +184,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Batch 27 (December 20, 2026): The City of God, both volumes joined as one edition (tools/join_volumes.py), one page per book.
                   ('city-of-god', 'pg-45304-45305-r2'),
                   # Eusebius Ecclesiastical History (Cruse, Stanford 1856): map built from auto_map chapters with books and front/back matter by hand.
-                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse'),
+                  ('ecclesiastical-history-of-eusebius', 'ia-ecclesiasticalhi00euse-r2'),
                   # auto_map draft (December 21, 2026): The Great Encyclical Letters of Pope Leo XIII (ia-greatencyclicall00cath), 25 parts.
                   ('great-encyclical-letters-leo-xiii', 'ia-greatencyclicall00cath'),
                   # auto_map draft (December 21, 2026): The Life of Saint Francis (ia-lifesaintfranci02bonagoog), 17 parts.
@@ -194,9 +194,9 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Parochial and Plain Sermons, Volume VII (ia-parochialplainse07newm), 17 parts.
                   ('parochial-plain-sermons-vii', 'ia-parochialplainse07newm'),
                   # auto_map draft (December 21, 2026): An Explanation of the Baltimore Catechism of Christian Doctrine (ia-explanationofbal00kink), 48 parts.
-                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink'),
+                  ('explanation-baltimore-catechism', 'ia-explanationofbal00kink-r2'),
                   # auto_map draft (December 21, 2026): The Decrees of the Vatican Council (ia-thedecreesofthe00unknuoft), 4 parts.
-                  ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft'),
+                  ('decrees-of-the-vatican-council', 'ia-thedecreesofthe00unknuoft-r2'),
                   # auto_map draft (December 21, 2026): How the Reformation Happened (ia-howreformationha0000bell), 9 parts.
                   ('how-the-reformation-happened', 'ia-howreformationha0000bell'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Luke, Part I) (ia-a6788682p103thomuoft), 10 parts.
@@ -206,27 +206,25 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. John, Part I) (ia-p1catenaaureacomme04thom), 10 parts.
                   ('catena-aurea-john-part-1', 'ia-p1catenaaureacomme04thom'),
                   # auto_map draft (December 21, 2026): Catechism of the Summa Theologica (ia-catechismofsumma00pegu-nb3), 3 parts.
-                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-nb3'),
+                  ('catechism-of-the-summa', 'ia-catechismofsumma00pegu-ne'),
                   # auto_map draft (December 21, 2026): The Wit and Wisdom of G. K. Chesterton (ia-witwisdomofgkche00ches-c1), 10 parts.
                   ('chesterton-wit-and-wisdom', 'ia-witwisdomofgkche00ches-c1'),
                   # auto_map draft (December 21, 2026): The Collected Poems of G. K. Chesterton (ia-collectedpoemsof0000ches-c1), 3 parts.
                   ('chesterton-collected-poems-1927', 'ia-collectedpoemsof0000ches-c1'),
                   # auto_map draft (December 21, 2026): The Enchiridion (ia-onchristiandoctr00augu), 3 parts.
-                  ('enchiridion-augustine', 'ia-onchristiandoctr00augu'),
+                  ('enchiridion-augustine', 'ia-onchristiandoctr00augu-r2'),
                   # auto_map draft (December 21, 2026): On Holy Virginity (ia-onholyvirginity00ambr-nb3), 16 parts.
-                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3'),
+                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3-r2'),
                   # auto_map draft (December 21, 2026): A Shilling for My Thoughts (ia-shilling191600chesuoft-c1), 26 parts.
                   ('chesterton-shilling-for-my-thoughts', 'ia-shilling191600chesuoft-c1'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Mark) (ia-catenaaureacomm02thom), 17 parts.
                   ('catena-aurea-mark', 'ia-catenaaureacomm02thom'),
                   # auto_map draft (December 21, 2026): On the Incarnation of the Word (ia-stathanasiusonth00athauoft), 58 parts.
-                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft'),
+                  ('athanasius-of-alexandria-on-the-incarnation-of-the-word', 'ia-stathanasiusonth00athauoft-r3'),
                   # auto_map draft (December 21, 2026): The Catholic Controversy (ia-libraryofstfranc03fran_0), 13 parts.
                   ('catholic-controversy-francis-de-sales', 'ia-libraryofstfranc03fran_0'),
-                  # auto_map draft (December 21, 2026): On Christian Doctrine (Shaw, 1873 printing) (ia-onchristiandoctr00augu-cd), 7 parts.
-                  ('on-christian-doctrine-shaw-1873', 'ia-onchristiandoctr00augu-cd'),
                   # auto_map draft (December 22, 2026): The Seven Words Spoken by Christ on the Cross (ia-sevenwordsspoken00bell), 33 parts.
-                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell'),
+                  ('seven-words-bellarmine', 'ia-sevenwordsspoken00bell-r2'),
                   # auto_map draft (December 22, 2026): Five Types (ia-30081003676057-c1), 6 parts.
                   ('chesterton-five-types', 'ia-30081003676057-c1'),
                   # auto_map draft (December 22, 2026): The Art of Thinking Well (ia-theartofthinking00balmuoft), 21 parts.
@@ -234,27 +232,49 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 22, 2026): The Divine Motherhood (ia-thedivinemotherh00voniuoft-nb3), 13 parts.
                   ('vonier-divine-motherhood', 'ia-thedivinemotherh00voniuoft-nb3'),
                   # auto_map draft (December 22, 2026): The Divine Eucharist: The Eucharist and Christian Perfection (ia-divineeuchariste00eyma), 15 parts.
-                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma'),
+                  ('divine-eucharist-eymard', 'ia-divineeuchariste00eyma-r2'),
                   # auto_map draft (December 22, 2026): The Collected Poems of Alice Meynell (ia-collectedpoemsof00meyniala-nb2), 9 parts.
                   ('meynell-collected-poems-1914', 'ia-collectedpoemsof00meyniala-nb2'),
                   # auto_map draft (December 22, 2026): The Book of the Lover and the Beloved (ia-bookofloverbelov00lluluoft-nb3), 2 parts.
                   ('llull-book-of-the-lover-and-the-beloved', 'ia-bookofloverbelov00lluluoft-nb3'),
                   # auto_map draft (December 22, 2026): The Scale of Perfection (ia-scaleorladderofp00hilt), 3 parts.
-                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt'),
+                  ('hilton-scale-of-perfection', 'ia-scaleorladderofp00hilt-r3'),
                   # auto_map draft (December 22, 2026): Meditations and Devotions of the Late Cardinal Newman (ia-theworksofcardinalnewmanmeditations-nb2), 60 parts.
-                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2'),
+                  ('newman-meditations-and-devotions', 'ia-theworksofcardinalnewmanmeditations-nb2-r2'),
                   # auto_map draft (December 22, 2026): On the Trinity (ia-worksofaureliusa07augu), 33 parts.
                   ('on-the-trinity-augustine', 'ia-worksofaureliusa07augu'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI (ia-thegreatcomment02lapiuoft), 23 parts.
-                  ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft'),
+                  ('lapide-matthew-chapters-10-21', 'ia-thegreatcomment02lapiuoft-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. Luke's Gospel (ia-thegreatcommenta04lapiuoft), 24 parts.
-                  ('lapide-luke', 'ia-thegreatcommenta04lapiuoft'),
+                  ('lapide-luke', 'ia-thegreatcommenta04lapiuoft-r2'),
                   # auto_map draft (December 22, 2026): The Great Commentary of Cornelius a Lapide: S. John's Gospel, Chapters I to XI (ia-thegreatcommenta05lapiuoft), 11 parts.
-                  ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft'),
-                  # Hand-made map (December 22, 2026): La vie intellectuelle (ia-lavieintellectue00sert-ne-r3), 10 parts.
-                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r3'),
+                  ('lapide-john-chapters-1-11', 'ia-thegreatcommenta05lapiuoft-r2'),
+                  ('lewis-life-of-st-john-of-the-cross', 'ia-lifeofstjohnofcr00lewi'),
+                  ('hannay-wisdom-of-the-desert', 'ia-wisdomofdesert00birmrich'),
+                  ('roper-life-of-sir-thomas-more', 'ia-lifeofsirthomasm00ropeuoft'),
+                  ('faber-foot-of-the-cross', 'ia-a580635100fabeuoft'),
+                  ('knox-spiritual-aeneid', 'ia-spiritualaeneid00knoxuoft'),
+                  ('maritain-prayer-and-intelligence', 'ia-prayerintelligen0000mari'),
+                  ('taylor-shepherd-of-hermas', 'ia-shepherdhermas01taylgoog'),
+                  ('belloc-path-to-rome', 'ia-pathtorome00bell'),
+                  ('meynell-mary-mother-of-jesus', 'ia-marymotherofjes00meynuoft'),
+                  ('jonas-life-of-st-columban', 'ia-lifeofstcolumban0207jona'),
+                  ('wiseman-lectures-holy-week', 'ia-a615268500wiseuoft'),
+                  ('paul-of-the-cross-flowers-of-the-passion', 'ia-flowersofthepassionthoughts'),
+                  ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult-r2'),
+                  ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
+                  ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
+                  ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),
+                  ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox-r2'),
+                  ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft-r2'),
+                  # Hand-made map (December 22, 2026; -r4 December 24): La vie intellectuelle (ia-lavieintellectue00sert-ne-r4), 10 parts.
+                  ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r4'),
                   # Hand-made map (December 22, 2026): Regole della vita matrimoniale (ia-regoledellavitam00cheruoft-ne), 8 parts.
                   ('regole-della-vita-matrimoniale', 'ia-regoledellavitam00cheruoft-ne'),
+                  # Hand-made map (December 23, 2026): Vie de saint Raymond de Pennafort (ia-viedesaintraymon0000cons-ne), 4 parts.
+                  ('vie-de-saint-raymond-de-pennafort', 'ia-viedesaintraymon0000cons-ne'),
+                  # Hand-made map (December 24, 2026): Le bienheureux Raymond de Capoue (ia-lebienheureuxray00corm-ne), 12 parts.
+                  ('le-bienheureux-raymond-de-capoue', 'ia-lebienheureuxray00corm-ne'),
                   ('baring-gould-lives-january', 'pg-46947-r2'), ('baring-gould-lives-february', 'pg-45604-r2'), ('baring-gould-lives-march', 'pg-48395-r2')):
     EDITIONS[(_wid, _ed)] = {'mode': 'map', 'out': 'data/structured/%s-%s.json' % (_wid, _ed)}
 

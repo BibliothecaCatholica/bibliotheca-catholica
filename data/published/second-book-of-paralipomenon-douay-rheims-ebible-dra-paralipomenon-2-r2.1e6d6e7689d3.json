@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-paralipomenon-2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2-r2.1e6d6e7689d3.epub"
+  },
+  "fringe": false,
+  "slug": "second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2-r2.1e6d6e7689d3",
+  "title": "The Second Book of Paralipomenon (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-paralipomenon-2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "second-book-of-paralipomenon-douay-rheims",
+  "editionId": "ebible-dra-paralipomenon-2-r2",
+  "hostedEditionId": "ebible-dra-paralipomenon-2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2-r2.1e6d6e7689d3.epub",
+    "bytes": 218278,
+    "sha256": "1e6d6e7689d39f7ebba8dbbd37d535e87f5c6908456651bd4f62bddcac187414",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2-r2.1e6d6e7689d3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/second-book-of-paralipomenon-douay-rheims-ebible-dra-paralipomenon-2-r2.1e6d6e7689d3.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 218278,
+     "sha256": "1e6d6e7689d39f7ebba8dbbd37d535e87f5c6908456651bd4f62bddcac187414",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 581,
+  "batch": "batch-1"
+ },
+ "seq": 620
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-64074-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/g-f-watts-pg-64074-r2.7d23524a4122.epub"
+  },
+  "fringe": false,
+  "slug": "g-f-watts-pg-64074-r2.7d23524a4122",
+  "title": "G. F. Watts",
+  "author": "G. K. Chesterton",
+  "year": 1904,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-64074-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "g-f-watts",
+  "editionId": "pg-64074-r2",
+  "hostedEditionId": "pg-64074-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/g-f-watts-pg-64074-r2.7d23524a4122.epub",
+    "bytes": 166501,
+    "sha256": "7d23524a41227e743336dbe091e9291da8e5e31d56de227e5ad1ea292610d812",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/g-f-watts-pg-64074-r2.7d23524a4122.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/g-f-watts-pg-64074-r2.7d23524a4122.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 166501,
+     "sha256": "7d23524a41227e743336dbe091e9291da8e5e31d56de227e5ad1ea292610d812",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 549,
+  "batch": "batch-1"
+ },
+ "seq": 588
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-48395-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/baring-gould-lives-march-pg-48395-r2.a10c474ec70f.epub"
+  },
+  "fringe": false,
+  "slug": "baring-gould-lives-march-pg-48395-r2.a10c474ec70f",
+  "title": "The Lives of the Saints: March",
+  "author": "Sabine Baring-Gould",
+  "year": 1897,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-48395-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "baring-gould-lives-march",
+  "editionId": "pg-48395-r2",
+  "hostedEditionId": "pg-48395-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/baring-gould-lives-march-pg-48395-r2.a10c474ec70f.epub",
+    "bytes": 1423762,
+    "sha256": "a10c474ec70f65276a3b3f54b033f6c9c9bf3122dda50cf7e5c5537cca71fd85",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/baring-gould-lives-march-pg-48395-r2.a10c474ec70f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/baring-gould-lives-march-pg-48395-r2.a10c474ec70f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1423762,
+     "sha256": "a10c474ec70f65276a3b3f54b033f6c9c9bf3122dda50cf7e5c5537cca71fd85",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 762,
+  "batch": "batch-1"
+ },
+ "seq": 801
+}

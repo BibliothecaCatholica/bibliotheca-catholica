@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-69185",
+   "url": "https://bibliothecacatholica.com/downloads/epub/tales-long-bow-pg-69185.6ae690402a0c.epub"
+  },
+  "fringe": false,
+  "slug": "tales-long-bow-pg-69185.6ae690402a0c",
+  "title": "Tales of the Long Bow",
+  "author": "G. K. Chesterton",
+  "year": 1925,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-69185 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "tales-long-bow",
+  "editionId": "pg-69185",
+  "hostedEditionId": "pg-69185",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/tales-long-bow-pg-69185.6ae690402a0c.epub",
+    "bytes": 437488,
+    "sha256": "6ae690402a0c2e8c38207e49c890879aa2f93ec4d73038e8177a89fd1ce5f719",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/tales-long-bow-pg-69185.6ae690402a0c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/tales-long-bow-pg-69185.6ae690402a0c.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 437488,
+     "sha256": "6ae690402a0c2e8c38207e49c890879aa2f93ec4d73038e8177a89fd1ce5f719",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 648,
+  "batch": "batch-1"
+ },
+ "seq": 687
+}

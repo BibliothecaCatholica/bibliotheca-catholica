@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-dogmaticcanonsan00unknuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft-r2.898d4da89238.epub"
+  },
+  "fringe": false,
+  "slug": "dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft-r2.898d4da89238",
+  "title": "Dogmatic Canons and Decrees",
+  "author": "Catholic Church",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-dogmaticcanonsan00unknuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dogmatic-canons-and-decrees",
+  "editionId": "ia-dogmaticcanonsan00unknuoft-r2",
+  "hostedEditionId": "ia-dogmaticcanonsan00unknuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft-r2.898d4da89238.epub",
+    "bytes": 306750,
+    "sha256": "898d4da892382d61e758340fea93fc9ab36906cb296059a42e2f119ecc844f05",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft-r2.898d4da89238.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dogmatic-canons-and-decrees-ia-dogmaticcanonsan00unknuoft-r2.898d4da89238.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 306750,
+     "sha256": "898d4da892382d61e758340fea93fc9ab36906cb296059a42e2f119ecc844f05",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 609,
+  "batch": "batch-1"
+ },
+ "seq": 648
+}

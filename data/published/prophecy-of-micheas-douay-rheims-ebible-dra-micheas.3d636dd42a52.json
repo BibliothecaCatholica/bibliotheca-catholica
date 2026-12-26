@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-micheas",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-micheas-douay-rheims-ebible-dra-micheas.3d636dd42a52.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-micheas-douay-rheims-ebible-dra-micheas.3d636dd42a52",
+  "title": "The Prophecy of Micheas (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-micheas (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-micheas-douay-rheims",
+  "editionId": "ebible-dra-micheas",
+  "hostedEditionId": "ebible-dra-micheas",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-micheas-douay-rheims-ebible-dra-micheas.3d636dd42a52.epub",
+    "bytes": 64667,
+    "sha256": "3d636dd42a52f9a5833abb6c5e3aa60d5f9b9dfd1ef6d3400de8d7b049dc80f4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-micheas-douay-rheims-ebible-dra-micheas.3d636dd42a52.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-micheas-douay-rheims-ebible-dra-micheas.3d636dd42a52.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 64667,
+     "sha256": "3d636dd42a52f9a5833abb6c5e3aa60d5f9b9dfd1ef6d3400de8d7b049dc80f4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 500,
+  "batch": "batch-1"
+ },
+ "seq": 539
+}

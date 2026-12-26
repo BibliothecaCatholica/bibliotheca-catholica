@@ -24,6 +24,15 @@ class Summa(unittest.TestCase):
         for P in S['parts']:
             self.assertEqual([q['n'] for q in P['questions']],list(range(1,len(P['questions'])+1)))
             for q in P['questions']:self.assertEqual([x['n'] for x in q['articles']],list(range(1,len(q['articles'])+1)))
+    def test_no_question_title_ends_mid_phrase(self):
+        # tools/build_summa.py joins the wrapped second line of a long title in the contents list (I q.62, "... Grace and of Glory")
+        for P in S['parts']:
+            for q in P['questions']:
+                self.assertNotRegex(q['title'], r'\b(of|and|the|in)$', (P['slug'], q['n'], q['title']))
+        t = {(P['slug'], q['n']): q['title'] for P in S['parts'] for q in P['questions']}
+        self.assertEqual(t[('1', 62)], 'Of the Perfection of the Angels in the Order of Grace and of Glory')
+        self.assertTrue(t[('1-2', 85)].endswith('of the Corruption of the Good of Nature'))
+        self.assertTrue(t[('2-2', 118)].endswith('in the First Place, of Covetousness'))
     def test_block_ranges_match_the_reader_split(self):
         P=S['parts'][0];B=blocks('data/texts/pg-17611-r2.txt')
         q2=P['questions'][1];self.assertEqual(B[q2['heading']],'QUESTION 2');a3=q2['articles'][2]

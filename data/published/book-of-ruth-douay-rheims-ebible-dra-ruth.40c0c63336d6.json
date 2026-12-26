@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-ruth",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-ruth-douay-rheims-ebible-dra-ruth.40c0c63336d6.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-ruth-douay-rheims-ebible-dra-ruth.40c0c63336d6",
+  "title": "The Book of Ruth (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-ruth (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-ruth-douay-rheims",
+  "editionId": "ebible-dra-ruth",
+  "hostedEditionId": "ebible-dra-ruth",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-ruth-douay-rheims-ebible-dra-ruth.40c0c63336d6.epub",
+    "bytes": 57964,
+    "sha256": "40c0c63336d60f40607bc41f821cc03735d4485778c559633d08eff39b70d3f8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-ruth-douay-rheims-ebible-dra-ruth.40c0c63336d6.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-ruth-douay-rheims-ebible-dra-ruth.40c0c63336d6.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 57964,
+     "sha256": "40c0c63336d60f40607bc41f821cc03735d4485778c559633d08eff39b70d3f8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 488,
+  "batch": "batch-1"
+ },
+ "seq": 527
+}

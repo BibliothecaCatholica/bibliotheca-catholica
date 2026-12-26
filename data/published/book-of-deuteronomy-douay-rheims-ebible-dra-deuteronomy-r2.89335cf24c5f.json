@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-deuteronomy-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy-r2.89335cf24c5f.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy-r2.89335cf24c5f",
+  "title": "The Book of Deuteronomy (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-deuteronomy-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-deuteronomy-douay-rheims",
+  "editionId": "ebible-dra-deuteronomy-r2",
+  "hostedEditionId": "ebible-dra-deuteronomy-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy-r2.89335cf24c5f.epub",
+    "bytes": 216754,
+    "sha256": "89335cf24c5fbc49e13cbeae2954f164a7c5b97f97a2011a2193ce5040b162ca",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy-r2.89335cf24c5f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-deuteronomy-douay-rheims-ebible-dra-deuteronomy-r2.89335cf24c5f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 216754,
+     "sha256": "89335cf24c5fbc49e13cbeae2954f164a7c5b97f97a2011a2193ce5040b162ca",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 580,
+  "batch": "batch-1"
+ },
+ "seq": 619
+}

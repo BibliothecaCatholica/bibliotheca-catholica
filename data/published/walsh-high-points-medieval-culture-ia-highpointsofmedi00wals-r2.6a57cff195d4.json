@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-highpointsofmedi00wals-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.6a57cff195d4.epub"
+  },
+  "fringe": false,
+  "slug": "walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.6a57cff195d4",
+  "title": "High Points of Medieval Culture",
+  "author": "James J. Walsh",
+  "year": 1937,
+  "rightsBasis": "pd-nonrenewal",
+  "rightsEvidence": "the hosted edition ia-highpointsofmedi00wals-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "walsh-high-points-medieval-culture",
+  "editionId": "ia-highpointsofmedi00wals-r2",
+  "hostedEditionId": "ia-highpointsofmedi00wals-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.6a57cff195d4.epub",
+    "bytes": 841665,
+    "sha256": "6a57cff195d47fb439bae201ecbd1338aec28c998c61498f3f1fa7499f7edf92",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.6a57cff195d4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/walsh-high-points-medieval-culture-ia-highpointsofmedi00wals-r2.6a57cff195d4.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 841665,
+     "sha256": "6a57cff195d47fb439bae201ecbd1338aec28c998c61498f3f1fa7499f7edf92",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 721,
+  "batch": "batch-1"
+ },
+ "seq": 760
+}

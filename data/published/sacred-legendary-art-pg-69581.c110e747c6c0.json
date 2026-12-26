@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-69581",
+   "url": "https://bibliothecacatholica.com/downloads/epub/sacred-legendary-art-pg-69581.c110e747c6c0.epub"
+  },
+  "fringe": false,
+  "slug": "sacred-legendary-art-pg-69581.c110e747c6c0",
+  "title": "Sacred and Legendary Art",
+  "author": "Anna Jameson",
+  "year": 1848,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-69581 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "sacred-legendary-art",
+  "editionId": "pg-69581",
+  "hostedEditionId": "pg-69581",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/sacred-legendary-art-pg-69581.c110e747c6c0.epub",
+    "bytes": 1043528,
+    "sha256": "c110e747c6c027472e0556a1695bc7af00e677e316d92348c3d334b996ad31d7",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/sacred-legendary-art-pg-69581.c110e747c6c0.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/sacred-legendary-art-pg-69581.c110e747c6c0.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1043528,
+     "sha256": "c110e747c6c027472e0556a1695bc7af00e677e316d92348c3d334b996ad31d7",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 742,
+  "batch": "batch-1"
+ },
+ "seq": 781
+}

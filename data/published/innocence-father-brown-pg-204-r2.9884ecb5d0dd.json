@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-204-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/innocence-father-brown-pg-204-r2.9884ecb5d0dd.epub"
+  },
+  "fringe": false,
+  "slug": "innocence-father-brown-pg-204-r2.9884ecb5d0dd",
+  "title": "The Innocence of Father Brown",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-204-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "innocence-father-brown",
+  "editionId": "pg-204-r2",
+  "hostedEditionId": "pg-204-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/innocence-father-brown-pg-204-r2.9884ecb5d0dd.epub",
+    "bytes": 532067,
+    "sha256": "9884ecb5d0dde56caa786a0f48b1edbd962047f59ea3f9d4b5de4f4dae62908f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/innocence-father-brown-pg-204-r2.9884ecb5d0dd.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/innocence-father-brown-pg-204-r2.9884ecb5d0dd.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 532067,
+     "sha256": "9884ecb5d0dde56caa786a0f48b1edbd962047f59ea3f9d4b5de4f4dae62908f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 670,
+  "batch": "batch-1"
+ },
+ "seq": 709
+}

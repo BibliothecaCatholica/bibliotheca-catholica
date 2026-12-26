@@ -162,7 +162,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # Chapter maps batch 17 (December 19, 2026)
                   ('queen-of-seven-swords', 'ia-queenofsevenswor0000ches'), ('sword-of-wood', 'pga-0900731'),
                   # Chapter maps batch 18 (December 19, 2026)
-                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r3'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r2'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
+                  ('discourses-to-mixed-congregations', 'ia-discoursesaddres00newm-nb-r3'), ('friendship-of-christ', 'ia-friendshipofchri00bens-nb-r2'), ('of-the-love-of-god', 'ia-oftheloveofgod-nb-ocr2-r3'), ('spiritual-combat', 'ia-thespiritualcombat-nb-ocr2'), ('mirror-of-perfection', 'ia-themirrorofperfection-nb-r3'), ('minor-works-of-st-teresa', 'ia-minorworksofstte00tere-nb-r3'), ('confessions-of-a-convert', 'ia-confessionsofaco00bensuoft-nb-r2'), ('fenelon-letters-to-women', 'ia-spiritualletters00fn-nb-r2'),
                   # Chapter maps batch 19 (December 19, 2026)
                   ('hopkins-poems', 'pg-22403-r2'), ('prudentius-eulalia', 'ia-thackeray-1890-eulalia'),
                   # Chapter maps batch 20 (December 19, 2026): second readings with the printed chapter headings placed (home PC)
@@ -172,7 +172,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # batch 21, second part
                   ('way-of-perfection', 'ia-thewayofperfecti00tereuoft-ocr2-r3'), ('haas-rights-and-wrongs-in-industry', 'ia-rightswrongsinin00haas-ocr2'),
                   # batch 22 (Dec 19 2026)
-                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2-r2'),
+                  ('dialogues-of-saint-gregory', 'ia-dialoguesofsaint00greg-ocr2-r3'),
                   # batch 23 (Dec 19 2026)
                   ('true-devotion-to-the-blessed-virgin', 'ia-atreatiseonthetruedevotion-ne'),
                   # batch 24 (Dec 19 2026)
@@ -214,7 +214,7 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   # auto_map draft (December 21, 2026): The Enchiridion (ia-onchristiandoctr00augu), 3 parts.
                   ('enchiridion-augustine', 'ia-onchristiandoctr00augu-r2'),
                   # auto_map draft (December 21, 2026): On Holy Virginity (ia-onholyvirginity00ambr-nb3), 16 parts.
-                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3-r2'),
+                  ('ambrose-on-holy-virginity', 'ia-onholyvirginity00ambr-nb3-r3'),
                   # auto_map draft (December 21, 2026): A Shilling for My Thoughts (ia-shilling191600chesuoft-c1), 26 parts.
                   ('chesterton-shilling-for-my-thoughts', 'ia-shilling191600chesuoft-c1'),
                   # auto_map draft (December 21, 2026): Catena Aurea: Commentary on the Four Gospels (St. Mark) (ia-catenaaureacomm02thom), 17 parts.
@@ -261,11 +261,12 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('jonas-life-of-st-columban', 'ia-lifeofstcolumban0207jona'),
                   ('wiseman-lectures-holy-week', 'ia-a615268500wiseuoft'),
                   ('paul-of-the-cross-flowers-of-the-passion', 'ia-flowersofthepassionthoughts'),
+                  ('sienkiewicz-knights-of-the-cross', 'ia-theknightsofthecross'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult-r2'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),
                   ('meynell-rhythm-of-life', 'ia-rhythmoflifeando00meynuoft'),
-                  ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox-r2'),
+                  ('knox-belief-of-catholics', 'ia-beliefofcatholic0000knox-r3'),
                   ('autobiography-ignatius-loyola', 'ia-stignatiusautobi00ignauoft-r2'),
                   # Hand-made map (December 22, 2026; -r4 December 24): La vie intellectuelle (ia-lavieintellectue00sert-ne-r4), 10 parts.
                   ('la-vie-intellectuelle-sertillanges', 'ia-lavieintellectue00sert-ne-r4'),

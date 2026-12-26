@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-lebienheureuxray00corm-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.3eada7ade481.epub"
+  },
+  "fringe": false,
+  "slug": "le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.3eada7ade481",
+  "title": "Le bienheureux Raymond de Capoue",
+  "author": "Hyacinthe-Marie Cormier",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-lebienheureuxray00corm-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "le-bienheureux-raymond-de-capoue",
+  "editionId": "ia-lebienheureuxray00corm-ne",
+  "hostedEditionId": "ia-lebienheureuxray00corm-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.3eada7ade481.epub",
+    "bytes": 317258,
+    "sha256": "3eada7ade481050c0dfe9e57a11c3aba338171ba279033e6ed439dfa689a15d6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.3eada7ade481.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/le-bienheureux-raymond-de-capoue-ia-lebienheureuxray00corm-ne.3eada7ade481.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 317258,
+     "sha256": "3eada7ade481050c0dfe9e57a11c3aba338171ba279033e6ed439dfa689a15d6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 612,
+  "batch": "batch-1"
+ },
+ "seq": 651
+}

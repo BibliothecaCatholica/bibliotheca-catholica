@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-22112-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/child-book-of-saints-pg-22112-r2.0b7e09d2d845.epub"
+  },
+  "fringe": false,
+  "slug": "child-book-of-saints-pg-22112-r2.0b7e09d2d845",
+  "title": "A Child's Book of Saints",
+  "author": "William Canton",
+  "year": 1907,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-22112-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "child-book-of-saints",
+  "editionId": "pg-22112-r2",
+  "hostedEditionId": "pg-22112-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/child-book-of-saints-pg-22112-r2.0b7e09d2d845.epub",
+    "bytes": 563162,
+    "sha256": "0b7e09d2d84574d64669305d6b72a70f84c205d1bf69b07ace049fcf32fc6fdf",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/child-book-of-saints-pg-22112-r2.0b7e09d2d845.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/child-book-of-saints-pg-22112-r2.0b7e09d2d845.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 563162,
+     "sha256": "0b7e09d2d84574d64669305d6b72a70f84c205d1bf69b07ace049fcf32fc6fdf",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 675,
+  "batch": "batch-1"
+ },
+ "seq": 714
+}

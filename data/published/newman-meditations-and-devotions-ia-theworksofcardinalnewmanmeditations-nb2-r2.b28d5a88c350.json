@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/newman-meditations-and-devotions-ia-theworksofcardinalnewmanmeditations-nb2-r2.b28d5a88c350.epub"
+  },
+  "fringe": false,
+  "slug": "newman-meditations-and-devotions-ia-theworksofcardinalnewmanmeditations-nb2-r2.b28d5a88c350",
+  "title": "Meditations and Devotions of the Late Cardinal Newman",
+  "author": "John Henry Newman",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-theworksofcardinalnewmanmeditations-nb2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "newman-meditations-and-devotions",
+  "editionId": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+  "hostedEditionId": "ia-theworksofcardinalnewmanmeditations-nb2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/newman-meditations-and-devotions-ia-theworksofcardinalnewmanmeditations-nb2-r2.b28d5a88c350.epub",
+    "bytes": 620651,
+    "sha256": "b28d5a88c350165a5b9453fb41d88f5d29c5d8058fb262b5508b6b868088eecc",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/newman-meditations-and-devotions-ia-theworksofcardinalnewmanmeditations-nb2-r2.b28d5a88c350.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/newman-meditations-and-devotions-ia-theworksofcardinalnewmanmeditations-nb2-r2.b28d5a88c350.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 620651,
+     "sha256": "b28d5a88c350165a5b9453fb41d88f5d29c5d8058fb262b5508b6b868088eecc",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 692,
+  "batch": "batch-1"
+ },
+ "seq": 731
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-onholyvirginity00ambr-nb3-r3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ambrose-on-holy-virginity-ia-onholyvirginity00ambr-nb3-r3.ec29b5789ebd.epub"
+  },
+  "fringe": false,
+  "slug": "ambrose-on-holy-virginity-ia-onholyvirginity00ambr-nb3-r3.ec29b5789ebd",
+  "title": "On Holy Virginity",
+  "author": "Ambrose of Milan",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-onholyvirginity00ambr-nb3-r3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ambrose-on-holy-virginity",
+  "editionId": "ia-onholyvirginity00ambr-nb3-r3",
+  "hostedEditionId": "ia-onholyvirginity00ambr-nb3-r3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ambrose-on-holy-virginity-ia-onholyvirginity00ambr-nb3-r3.ec29b5789ebd.epub",
+    "bytes": 196851,
+    "sha256": "ec29b5789ebdfa464169c50e2540c70fdf7db8141a8d9b0e555c4b4562112d52",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ambrose-on-holy-virginity-ia-onholyvirginity00ambr-nb3-r3.ec29b5789ebd.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ambrose-on-holy-virginity-ia-onholyvirginity00ambr-nb3-r3.ec29b5789ebd.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 196851,
+     "sha256": "ec29b5789ebdfa464169c50e2540c70fdf7db8141a8d9b0e555c4b4562112d52",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 775,
+  "batch": "batch-1"
+ },
+ "seq": 818
+}

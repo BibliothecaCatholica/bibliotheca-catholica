@@ -1,0 +1,8617 @@
+{
+ "id": "ia-theknightsofthecross",
+ "kind": "ocr-transcription",
+ "title": "The Knights of the Cross",
+ "author": "Henryk Sienkiewicz",
+ "rights": "Public domain in the USA. First published 1902; the scanned printing is of 1902.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "TheKnightsOfTheCross",
+   "url": "https://archive.org/details/TheKnightsOfTheCross",
+   "year": 1902,
+   "publisher": null,
+   "ocr": "TheKnightsOfTheCross_djvu.xml",
+   "ocrSha256": "0fbd31beb560975687bac531008af8506d73d9a239d2553370e055cbf45e874c",
+   "leaves": [
+    0,
+    654
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 25684,
+     "tesseract": 2155
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (2155 of 27839 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned on Dec 25, 2026 (log in docs/research/near-miss-2026-12-23/): printed contents, running heads and pronunciation-table debris cut; Part and Chapter headings restored from the PC's page images; the first word of 20 chapter openings corrected from the page images. Proper names listed in verifiedWords were checked on the page images.",
+ "words": 232454,
+ "unknownWords": 1777,
+ "readRate": 0.9924,
+ "flaggedBlocks": 1098,
+ "flagged": [
+  {
+   "block": 12,
+   "words": [
+    "cz"
+   ]
+  },
+  {
+   "block": 15,
+   "words": [
+    "Ashchurch.”"
+   ]
+  },
+  {
+   "block": 20,
+   "words": [
+    "rz"
+   ]
+  },
+  {
+   "block": 23,
+   "words": [
+    "pron.",
+    "pron."
+   ]
+  },
+  {
+   "block": 28,
+   "words": [
+    "Banusia"
+   ]
+  },
+  {
+   "block": 29,
+   "words": [
+    "-ov."
+   ]
+  },
+  {
+   "block": 30,
+   "words": [
+    "Bobrzyn"
+   ]
+  },
+  {
+   "block": 31,
+   "words": [
+    "®^^Cheet'"
+   ]
+  },
+  {
+   "block": 33,
+   "words": [
+    "I'aczew",
+    "Taoh'"
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "-noosh."
+   ]
+  },
+  {
+   "block": 41,
+   "words": [
+    "^Beesh'"
+   ]
+  },
+  {
+   "block": 45,
+   "words": [
+    "Zeec^."
+   ]
+  },
+  {
+   "block": 54,
+   "words": [
+    "Gamroth,”"
+   ]
+  },
+  {
+   "block": 55,
+   "words": [
+    "Eyertreter\\"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "Gamroth"
+   ]
+  },
+  {
+   "block": 62,
+   "words": [
+    "Bogdanim",
+    "'Tempa"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "Olesnical",
+    "Janko",
+    "Tulcza,",
+    "Olesnioa.”"
+   ]
+  },
+  {
+   "block": 74,
+   "words": [
+    "Mikola;"
+   ]
+  },
+  {
+   "block": 79,
+   "words": [
+    "Gamroth."
+   ]
+  },
+  {
+   "block": 80,
+   "words": [
+    "Waclaw,"
+   ]
+  },
+  {
+   "block": 83,
+   "words": [
+    "Wloszczowa,",
+    "Waszmimtow;",
+    "Zdakow",
+    "Jaros",
+    "Czechow"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "Gamroth"
+   ]
+  },
+  {
+   "block": 91,
+   "words": [
+    "abstinent"
+   ]
+  },
+  {
+   "block": 92,
+   "words": [
+    "Eyertreter,"
+   ]
+  },
+  {
+   "block": 94,
+   "words": [
+    "Ryngalla?"
+   ]
+  },
+  {
+   "block": 95,
+   "words": [
+    "Ryngalla?”",
+    "Henryk",
+    "Plook,"
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "CWit^",
+    "Henryk,",
+    "Kyterswerder."
+   ]
+  },
+  {
+   "block": 97,
+   "words": [
+    "Kyngalla.",
+    "Suraa,",
+    "Sluck,",
+    "Ryngalla"
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "Ryngalla"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "Ryngalla"
+   ]
+  },
+  {
+   "block": 106,
+   "words": [
+    "Dobko",
+    "Zlodziej",
+    "Naszan,",
+    "Abdank",
+    "Gora,",
+    "Brochocice,",
+    "Ostrow,",
+    "Kobylin."
+   ]
+  },
+  {
+   "block": 114,
+   "words": [
+    "ungingen)"
+   ]
+  },
+  {
+   "block": 117,
+   "words": [
+    "thrumming,"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "inTKfakowior",
+    "Zator",
+    "Gamroth,”"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "rybalts,*",
+    "genslaf"
+   ]
+  },
+  {
+   "block": 137,
+   "words": [
+    "Wlodyka*"
+   ]
+  },
+  {
+   "block": 149,
+   "words": [
+    "Spytko",
+    "Mielsztyn,"
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "Danusial",
+    "Zator.”"
+   ]
+  },
+  {
+   "block": 160,
+   "words": [
+    "rybalts"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Panusia,"
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "rybalts",
+    "gensla,"
+   ]
+  },
+  {
+   "block": 164,
+   "words": [
+    "rybalts"
+   ]
+  },
+  {
+   "block": 165,
+   "words": [
+    "rybalts",
+    "rybalt"
+   ]
+  },
+  {
+   "block": 167,
+   "words": [
+    "Panusia."
+   ]
+  },
+  {
+   "block": 175,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 177,
+   "words": [
+    "Wladvslaw"
+   ]
+  },
+  {
+   "block": 183,
+   "words": [
+    "rybalts,"
+   ]
+  },
+  {
+   "block": 190,
+   "words": [
+    "“Danusial",
+    "Danusial"
+   ]
+  },
+  {
+   "block": 203,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 215,
+   "words": [
+    "yaka",
+    "chessboard."
+   ]
+  },
+  {
+   "block": 216,
+   "words": [
+    "rybalts,"
+   ]
+  },
+  {
+   "block": 219,
+   "words": [
+    "wlodyka,”"
+   ]
+  },
+  {
+   "block": 221,
+   "words": [
+    "Jndwiga,"
+   ]
+  },
+  {
+   "block": 224,
+   "words": [
+    "Obuch,"
+   ]
+  },
+  {
+   "block": 233,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 236,
+   "words": [
+    "yaka"
+   ]
+  },
+  {
+   "block": 239,
+   "words": [
+    "rybalts’",
+    "rybalts'"
+   ]
+  },
+  {
+   "block": 247,
+   "words": [
+    "Danusia's"
+   ]
+  },
+  {
+   "block": 251,
+   "words": [
+    "Mielsztyn"
+   ]
+  },
+  {
+   "block": 257,
+   "words": [
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 258,
+   "words": [
+    "Byngalla?"
+   ]
+  },
+  {
+   "block": 259,
+   "words": [
+    "“Eyngalla"
+   ]
+  },
+  {
+   "block": 268,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 273,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 277,
+   "words": [
+    "Nalenczs,"
+   ]
+  },
+  {
+   "block": 288,
+   "words": [
+    "Tynieo,"
+   ]
+  },
+  {
+   "block": 289,
+   "words": [
+    "Wdaly,"
+   ]
+  },
+  {
+   "block": 290,
+   "words": [
+    "Hidulf"
+   ]
+  },
+  {
+   "block": 296,
+   "words": [
+    "Hidulf"
+   ]
+  },
+  {
+   "block": 302,
+   "words": [
+    "Hidulf,",
+    "Wdaly.",
+    "wlodykas.",
+    "Opole,",
+    "Sandomierz,"
+   ]
+  },
+  {
+   "block": 304,
+   "words": [
+    "Helgunda,",
+    "Helgunda's",
+    "Wislica,",
+    "Wislaw",
+    "Pienkny,",
+    "Wdaly",
+    "Wislaw",
+    "Wislaw,"
+   ],
+   "n": 15
+  },
+  {
+   "block": 306,
+   "words": [
+    "Hidulf"
+   ]
+  },
+  {
+   "block": 312,
+   "words": [
+    "Kazimierz,"
+   ]
+  },
+  {
+   "block": 313,
+   "words": [
+    "Tolomeia,"
+   ]
+  },
+  {
+   "block": 317,
+   "words": [
+    "komthurs,*",
+    "knechts",
+    "knechts"
+   ]
+  },
+  {
+   "block": 328,
+   "words": [
+    "Alvastra",
+    "Linkoping"
+   ]
+  },
+  {
+   "block": 336,
+   "words": [
+    "JDlugglas,",
+    "Qbuch."
+   ]
+  },
+  {
+   "block": 339,
+   "words": [
+    "Wlodyka"
+   ]
+  },
+  {
+   "block": 343,
+   "words": [
+    "Zbysizko,"
+   ]
+  },
+  {
+   "block": 344,
+   "words": [
+    "Ptolemseus,"
+   ]
+  },
+  {
+   "block": 347,
+   "words": [
+    "Maoko",
+    "Ofka,",
+    "Jarzombkow,",
+    "Ptolemseus"
+   ]
+  },
+  {
+   "block": 352,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 357,
+   "words": [
+    "linden"
+   ]
+  },
+  {
+   "block": 358,
+   "words": [
+    "Kazimierz."
+   ]
+  },
+  {
+   "block": 359,
+   "words": [
+    "Jarzombkow,",
+    "Wdaly,",
+    "Tynieo,"
+   ]
+  },
+  {
+   "block": 366,
+   "words": [
+    "wlodykas",
+    "Ofka",
+    "Jarzombkow"
+   ]
+  },
+  {
+   "block": 369,
+   "words": [
+    "Ofka."
+   ]
+  },
+  {
+   "block": 377,
+   "words": [
+    "rybalts,"
+   ]
+  },
+  {
+   "block": 378,
+   "words": [
+    "tranquilise"
+   ]
+  },
+  {
+   "block": 380,
+   "words": [
+    "rybalts."
+   ]
+  },
+  {
+   "block": 382,
+   "words": [
+    "rybalt;"
+   ]
+  },
+  {
+   "block": 391,
+   "words": [
+    "Tyniecl”"
+   ]
+  },
+  {
+   "block": 407,
+   "words": [
+    "Taezew.”"
+   ]
+  },
+  {
+   "block": 408,
+   "words": [
+    "Eadom,",
+    "Eybalts"
+   ]
+  },
+  {
+   "block": 426,
+   "words": [
+    "Maoko",
+    "yow."
+   ]
+  },
+  {
+   "block": 427,
+   "words": [
+    "Wilnol"
+   ]
+  },
+  {
+   "block": 429,
+   "words": [
+    "komthur"
+   ]
+  },
+  {
+   "block": 430,
+   "words": [
+    "Krzyzakl”*",
+    "wlodyka.”"
+   ]
+  },
+  {
+   "block": 431,
+   "words": [
+    "Taozew"
+   ]
+  },
+  {
+   "block": 435,
+   "words": [
+    "Maoko.",
+    "komthur"
+   ]
+  },
+  {
+   "block": 441,
+   "words": [
+    "Wlodyka"
+   ]
+  },
+  {
+   "block": 445,
+   "words": [
+    "kpave!",
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 476,
+   "words": [
+    "rybalt"
+   ]
+  },
+  {
+   "block": 478,
+   "words": [
+    "rybalt,"
+   ]
+  },
+  {
+   "block": 488,
+   "words": [
+    "Ardenian"
+   ]
+  },
+  {
+   "block": 489,
+   "words": [
+    "Zawissa",
+    "Garbowl"
+   ]
+  },
+  {
+   "block": 491,
+   "words": [
+    "Dobko",
+    "Torun"
+   ]
+  },
+  {
+   "block": 492,
+   "words": [
+    "Staszko",
+    "Ciolek,",
+    "Dobko."
+   ]
+  },
+  {
+   "block": 494,
+   "words": [
+    "marby"
+   ]
+  },
+  {
+   "block": 495,
+   "words": [
+    "Ofka",
+    "Jarzombkow;"
+   ]
+  },
+  {
+   "block": 497,
+   "words": [
+    "^rincess.",
+    ")anusia;"
+   ]
+  },
+  {
+   "block": 498,
+   "words": [
+    "Kazimierz",
+    "taszko",
+    "Ciolek,",
+    "Ciolek.’",
+    "Ciolek",
+    "Ciolek"
+   ]
+  },
+  {
+   "block": 501,
+   "words": [
+    "dness,"
+   ]
+  },
+  {
+   "block": 502,
+   "words": [
+    "Ziemowit,",
+    "Krahow;"
+   ]
+  },
+  {
+   "block": 507,
+   "words": [
+    "rybalts."
+   ]
+  },
+  {
+   "block": 509,
+   "words": [
+    "JagielLo.”"
+   ]
+  },
+  {
+   "block": 511,
+   "words": [
+    "rybalt."
+   ]
+  },
+  {
+   "block": 522,
+   "words": [
+    "Maoko,",
+    "Swidnica;",
+    "depdts",
+    "mercatorium,'^",
+    "breweries,",
+    "Schrotamto."
+   ]
+  },
+  {
+   "block": 523,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 530,
+   "words": [
+    "wlodykas",
+    "Toporczyk,"
+   ]
+  },
+  {
+   "block": 531,
+   "words": [
+    "Zawisa",
+    "Olestiica,",
+    "Naszan,"
+   ]
+  },
+  {
+   "block": 532,
+   "words": [
+    "Aral."
+   ]
+  },
+  {
+   "block": 533,
+   "words": [
+    "Tochtamysh",
+    "Kapchak,"
+   ]
+  },
+  {
+   "block": 537,
+   "words": [
+    "Azovian,",
+    "Tamerlane.",
+    "exterminator"
+   ]
+  },
+  {
+   "block": 538,
+   "words": [
+    "Tochtamysh",
+    "Aral"
+   ]
+  },
+  {
+   "block": 539,
+   "words": [
+    "Kazko",
+    "Jaglow,"
+   ]
+  },
+  {
+   "block": 540,
+   "words": [
+    "Tochtamysh",
+    "Kiitluk"
+   ]
+  },
+  {
+   "block": 541,
+   "words": [
+    "Tochtamysh"
+   ]
+  },
+  {
+   "block": 544,
+   "words": [
+    "Toporczyk,",
+    "Spytko",
+    "Mielsztyn,"
+   ]
+  },
+  {
+   "block": 545,
+   "words": [
+    "Naszan;"
+   ]
+  },
+  {
+   "block": 547,
+   "words": [
+    "Toporczyk,"
+   ]
+  },
+  {
+   "block": 550,
+   "words": [
+    "Kazko",
+    "Jaglow,"
+   ]
+  },
+  {
+   "block": 553,
+   "words": [
+    "Czechs"
+   ]
+  },
+  {
+   "block": 554,
+   "words": [
+    "Toporczyk;",
+    "KunO'"
+   ]
+  },
+  {
+   "block": 555,
+   "words": [
+    "ecsolaimed",
+    "svirprise."
+   ]
+  },
+  {
+   "block": 558,
+   "words": [
+    "Toporczyk;"
+   ]
+  },
+  {
+   "block": 559,
+   "words": [
+    "ZbyszkO',",
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 563,
+   "words": [
+    "Piasts,"
+   ]
+  },
+  {
+   "block": 564,
+   "words": [
+    "JagieUo."
+   ]
+  },
+  {
+   "block": 569,
+   "words": [
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 570,
+   "words": [
+    "Kniaz"
+   ]
+  },
+  {
+   "block": 573,
+   "words": [
+    "sanctificetur"
+   ]
+  },
+  {
+   "block": 575,
+   "words": [
+    "Zbyszto",
+    "Wlodyka"
+   ]
+  },
+  {
+   "block": 583,
+   "words": [
+    "rancorously."
+   ]
+  },
+  {
+   "block": 588,
+   "words": [
+    "Ziemowita,",
+    "Wojciech",
+    "Jastrzembiec,",
+    "Gniezno,",
+    "“kropidlo,”",
+    "Kropidlo,”",
+    "Grapidla.”",
+    "Gniezno"
+   ],
+   "n": 11
+  },
+  {
+   "block": 589,
+   "words": [
+    "ZbyszkO',"
+   ]
+  },
+  {
+   "block": 590,
+   "words": [
+    "Ciaruszek,",
+    "Kropidlo,"
+   ]
+  },
+  {
+   "block": 594,
+   "words": [
+    "Kropidlo;"
+   ]
+  },
+  {
+   "block": 598,
+   "words": [
+    "Zlodziej"
+   ]
+  },
+  {
+   "block": 599,
+   "words": [
+    "Torun",
+    "Chelmno,"
+   ]
+  },
+  {
+   "block": 601,
+   "words": [
+    "Plowcef"
+   ]
+  },
+  {
+   "block": 602,
+   "words": [
+    "Kropidlo."
+   ]
+  },
+  {
+   "block": 603,
+   "words": [
+    "Kurow",
+    "Kujawian",
+    "Kurozwenki"
+   ]
+  },
+  {
+   "block": 611,
+   "words": [
+    "Czamy",
+    "Sulimczyk,"
+   ]
+  },
+  {
+   "block": 616,
+   "words": [
+    "Topor"
+   ]
+  },
+  {
+   "block": 627,
+   "words": [
+    "Topor"
+   ]
+  },
+  {
+   "block": 628,
+   "words": [
+    "wlodyka,"
+   ]
+  },
+  {
+   "block": 631,
+   "words": [
+    "Bogdaniecl”"
+   ]
+  },
+  {
+   "block": 634,
+   "words": [
+    "Jamontl"
+   ]
+  },
+  {
+   "block": 635,
+   "words": [
+    "Jamonb",
+    "Topor"
+   ]
+  },
+  {
+   "block": 643,
+   "words": [
+    "myseK",
+    "wlodyka,"
+   ]
+  },
+  {
+   "block": 648,
+   "words": [
+    "ZbyszkO’,"
+   ]
+  },
+  {
+   "block": 653,
+   "words": [
+    "Ziemowitowa"
+   ]
+  },
+  {
+   "block": 658,
+   "words": [
+    "Wilnol”"
+   ]
+  },
+  {
+   "block": 672,
+   "words": [
+    "Zbiyszko."
+   ]
+  },
+  {
+   "block": 675,
+   "words": [
+    "Teno2yn,"
+   ]
+  },
+  {
+   "block": 676,
+   "words": [
+    "permitte",
+    "wh"
+   ]
+  },
+  {
+   "block": 700,
+   "words": [
+    "Teno2yn,"
+   ]
+  },
+  {
+   "block": 704,
+   "words": [
+    "Tenezyn."
+   ]
+  },
+  {
+   "block": 708,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 737,
+   "words": [
+    "Zbysizko,"
+   ]
+  },
+  {
+   "block": 752,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 757,
+   "words": [
+    "ZbyszkO',"
+   ]
+  },
+  {
+   "block": 762,
+   "words": [
+    "Ziemowitowa"
+   ]
+  },
+  {
+   "block": 774,
+   "words": [
+    "Januszowna"
+   ]
+  },
+  {
+   "block": 775,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 791,
+   "words": [
+    "Topor",
+    "Wawel,"
+   ]
+  },
+  {
+   "block": 793,
+   "words": [
+    "townswomen"
+   ]
+  },
+  {
+   "block": 794,
+   "words": [
+    "Bonifacia"
+   ]
+  },
+  {
+   "block": 795,
+   "words": [
+    "lambr,"
+   ]
+  },
+  {
+   "block": 797,
+   "words": [
+    "Wawel,"
+   ]
+  },
+  {
+   "block": 798,
+   "words": [
+    "Wawel.",
+    "Wawel"
+   ]
+  },
+  {
+   "block": 799,
+   "words": [
+    "Marya."
+   ]
+  },
+  {
+   "block": 812,
+   "words": [
+    "Mackoi"
+   ]
+  },
+  {
+   "block": 828,
+   "words": [
+    "Ziemowitowa",
+    "roust"
+   ]
+  },
+  {
+   "block": 840,
+   "words": [
+    "Chelminczyk",
+    "Lentz,"
+   ]
+  },
+  {
+   "block": 844,
+   "words": [
+    "‘^Lichten",
+    "Lentz;"
+   ]
+  },
+  {
+   "block": 851,
+   "words": [
+    "Kus.”"
+   ]
+  },
+  {
+   "block": 881,
+   "words": [
+    "Obuch,"
+   ]
+  },
+  {
+   "block": 899,
+   "words": [
+    "Marienhnrg?\""
+   ]
+  },
+  {
+   "block": 902,
+   "words": [
+    "Toporczyk,"
+   ]
+  },
+  {
+   "block": 914,
+   "words": [
+    "Krewo,",
+    "kubrak.*",
+    "kubrak"
+   ]
+  },
+  {
+   "block": 917,
+   "words": [
+    "kubrak,"
+   ]
+  },
+  {
+   "block": 918,
+   "words": [
+    "kubrak."
+   ]
+  },
+  {
+   "block": 930,
+   "words": [
+    "Pfui"
+   ]
+  },
+  {
+   "block": 932,
+   "words": [
+    "Kniaz"
+   ]
+  },
+  {
+   "block": 939,
+   "words": [
+    "Wojciech",
+    "Jastrzembiec,"
+   ]
+  },
+  {
+   "block": 940,
+   "words": [
+    "townswomen,",
+    "kubrak,",
+    "Floryan",
+    "Korytnica",
+    "Marcin",
+    "Wrocimowice."
+   ]
+  },
+  {
+   "block": 942,
+   "words": [
+    "elkskin"
+   ]
+  },
+  {
+   "block": 943,
+   "words": [
+    "jaka,",
+    "galooned"
+   ]
+  },
+  {
+   "block": 949,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 955,
+   "words": [
+    "Podhale,"
+   ]
+  },
+  {
+   "block": 959,
+   "words": [
+    "townswomen",
+    "townswomen",
+    "Wojcieoh",
+    "Jastrzembiec"
+   ]
+  },
+  {
+   "block": 968,
+   "words": [
+    "Spyohow.”"
+   ]
+  },
+  {
+   "block": 971,
+   "words": [
+    "Cybek,",
+    "Ostrow."
+   ]
+  },
+  {
+   "block": 972,
+   "words": [
+    "wlodykas",
+    "Tempa",
+    "Podkowa,",
+    "wlodykas",
+    "Plowce,",
+    "Wojoiech,",
+    "Lokietek,",
+    "Wojcieoh"
+   ]
+  },
+  {
+   "block": 973,
+   "words": [
+    "Szlonsk",
+    "Wojciech",
+    "wlodykas."
+   ]
+  },
+  {
+   "block": 974,
+   "words": [
+    "Kachna",
+    "Spalenioa.",
+    "Szlonsk",
+    "wlodykas"
+   ]
+  },
+  {
+   "block": 976,
+   "words": [
+    "Grzymalits",
+    "Nalenczs,"
+   ]
+  },
+  {
+   "block": 977,
+   "words": [
+    "Zbysizko,"
+   ]
+  },
+  {
+   "block": 979,
+   "words": [
+    "Marcin",
+    "Polkoza.\""
+   ]
+  },
+  {
+   "block": 984,
+   "words": [
+    "Cybek"
+   ]
+  },
+  {
+   "block": 987,
+   "words": [
+    "Chelminsko.”"
+   ]
+  },
+  {
+   "block": 991,
+   "words": [
+    "Amylejowna"
+   ]
+  },
+  {
+   "block": 992,
+   "words": [
+    "grodek"
+   ]
+  },
+  {
+   "block": 995,
+   "words": [
+    "grodek.”"
+   ]
+  },
+  {
+   "block": 996,
+   "words": [
+    "grodek"
+   ]
+  },
+  {
+   "block": 997,
+   "words": [
+    "grodek",
+    "Cieohanow.”"
+   ]
+  },
+  {
+   "block": 1010,
+   "words": [
+    "Chelminsko."
+   ]
+  },
+  {
+   "block": 1014,
+   "words": [
+    "Janko",
+    "Tuleza"
+   ]
+  },
+  {
+   "block": 1028,
+   "words": [
+    "Brussa.”"
+   ]
+  },
+  {
+   "block": 1031,
+   "words": [
+    "Pasko",
+    "Zlodziej",
+    "caparison,",
+    "Pasko",
+    "TargO'Wisko,",
+    "Krzon",
+    "Kozieglowy,",
+    "Marcin"
+   ],
+   "n": 9
+  },
+  {
+   "block": 1032,
+   "words": [
+    "Cybek"
+   ]
+  },
+  {
+   "block": 1033,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 1035,
+   "words": [
+    "Targowisko."
+   ]
+  },
+  {
+   "block": 1037,
+   "words": [
+    "Krzyzak,",
+    "komthur,"
+   ]
+  },
+  {
+   "block": 1041,
+   "words": [
+    "Edyga;"
+   ]
+  },
+  {
+   "block": 1042,
+   "words": [
+    "Spytko"
+   ]
+  },
+  {
+   "block": 1043,
+   "words": [
+    "Zlodziej"
+   ]
+  },
+  {
+   "block": 1046,
+   "words": [
+    "Worskla,",
+    "bojars"
+   ]
+  },
+  {
+   "block": 1047,
+   "words": [
+    "Spytko",
+    "Mielsztyn,",
+    "kolpak,*"
+   ]
+  },
+  {
+   "block": 1048,
+   "words": [
+    "Podolia",
+    "AVladyslaw."
+   ]
+  },
+  {
+   "block": 1049,
+   "words": [
+    "Dobko',",
+    "Tamerlane,"
+   ]
+  },
+  {
+   "block": 1055,
+   "words": [
+    "Edyga,"
+   ]
+  },
+  {
+   "block": 1069,
+   "words": [
+    "Juraud",
+    "Spyohow."
+   ]
+  },
+  {
+   "block": 1070,
+   "words": [
+    "Spyohow,",
+    "Spyohow"
+   ]
+  },
+  {
+   "block": 1072,
+   "words": [
+    "quaggy,",
+    "duckweed,",
+    "grodek"
+   ]
+  },
+  {
+   "block": 1117,
+   "words": [
+    "Starosta*"
+   ]
+  },
+  {
+   "block": 1130,
+   "words": [
+    "wlodyka",
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 1147,
+   "words": [
+    "Wlodykas"
+   ]
+  },
+  {
+   "block": 1165,
+   "words": [
+    "Olkus"
+   ]
+  },
+  {
+   "block": 1182,
+   "words": [
+    "Kazimierz,",
+    "Lokietek."
+   ]
+  },
+  {
+   "block": 1183,
+   "words": [
+    "Olkus",
+    "Szlonsk,",
+    "hazelnut",
+    "Germanised",
+    "Szlonsk,",
+    "Naderspraw",
+    "Opolczyk,"
+   ]
+  },
+  {
+   "block": 1208,
+   "words": [
+    "“Rety!"
+   ]
+  },
+  {
+   "block": 1216,
+   "words": [
+    "Malgochna,”"
+   ]
+  },
+  {
+   "block": 1217,
+   "words": [
+    "Malgochna",
+    "Malgochna"
+   ]
+  },
+  {
+   "block": 1221,
+   "words": [
+    "Malgochna"
+   ]
+  },
+  {
+   "block": 1222,
+   "words": [
+    "cleyer."
+   ]
+  },
+  {
+   "block": 1224,
+   "words": [
+    "helve"
+   ]
+  },
+  {
+   "block": 1229,
+   "words": [
+    "Worskla?”"
+   ]
+  },
+  {
+   "block": 1230,
+   "words": [
+    "Edyga.",
+    "bojars",
+    "otroks,"
+   ]
+  },
+  {
+   "block": 1232,
+   "words": [
+    "Spytko",
+    "Mielsztyn"
+   ]
+  },
+  {
+   "block": 1233,
+   "words": [
+    "Bernat,",
+    "Prokop,",
+    "Przeclaw,",
+    "Dobrogost,",
+    "Lazewice,",
+    "Pilik",
+    "Warsz",
+    "Michow,"
+   ],
+   "n": 16
+  },
+  {
+   "block": 1237,
+   "words": [
+    "hazelnut",
+    "Tavanian",
+    "Edyga"
+   ]
+  },
+  {
+   "block": 1239,
+   "words": [
+    "Edyga",
+    "Edyga!",
+    "Tavania"
+   ]
+  },
+  {
+   "block": 1247,
+   "words": [
+    "Jagna,"
+   ]
+  },
+  {
+   "block": 1257,
+   "words": [
+    "Tulcza.”"
+   ]
+  },
+  {
+   "block": 1316,
+   "words": [
+    "Jagna,",
+    "Jagna!”"
+   ]
+  },
+  {
+   "block": 1317,
+   "words": [
+    "strobiles;",
+    "serdak.*"
+   ]
+  },
+  {
+   "block": 1319,
+   "words": [
+    "tatulo!"
+   ]
+  },
+  {
+   "block": 1320,
+   "words": [
+    "Zj6h,",
+    "Jagulal",
+    "Jagulal"
+   ]
+  },
+  {
+   "block": 1321,
+   "words": [
+    "Jagula!”"
+   ]
+  },
+  {
+   "block": 1344,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 1352,
+   "words": [
+    "matula*"
+   ]
+  },
+  {
+   "block": 1365,
+   "words": [
+    "Jagi",
+    "nka."
+   ]
+  },
+  {
+   "block": 1368,
+   "words": [
+    "Plowce,",
+    "Szlonsk",
+    "Nalenczs",
+    "Grzymalits,",
+    "Xrzesnia,"
+   ]
+  },
+  {
+   "block": 1369,
+   "words": [
+    "caparisons"
+   ]
+  },
+  {
+   "block": 1370,
+   "words": [
+    "Zyoh"
+   ]
+  },
+  {
+   "block": 1371,
+   "words": [
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 1396,
+   "words": [
+    "tatulo,”"
+   ]
+  },
+  {
+   "block": 1397,
+   "words": [
+    "Krzyzak"
+   ]
+  },
+  {
+   "block": 1408,
+   "words": [
+    "footgear."
+   ]
+  },
+  {
+   "block": 1419,
+   "words": [
+    "Zyoh"
+   ]
+  },
+  {
+   "block": 1428,
+   "words": [
+    "Zyoh"
+   ]
+  },
+  {
+   "block": 1429,
+   "words": [
+    "Moozydoly"
+   ]
+  },
+  {
+   "block": 1430,
+   "words": [
+    "Moozydoly"
+   ]
+  },
+  {
+   "block": 1435,
+   "words": [
+    "wlodyka."
+   ]
+  },
+  {
+   "block": 1436,
+   "words": [
+    "aka"
+   ]
+  },
+  {
+   "block": 1437,
+   "words": [
+    "peppermint,",
+    "wolfskins,",
+    "foxskins,",
+    "beaverskins,",
+    "martenskins.",
+    "cowhouses,"
+   ]
+  },
+  {
+   "block": 1445,
+   "words": [
+    "Jagienka's"
+   ]
+  },
+  {
+   "block": 1452,
+   "words": [
+    "wlodykas."
+   ]
+  },
+  {
+   "block": 1483,
+   "words": [
+    "hig"
+   ]
+  },
+  {
+   "block": 1486,
+   "words": [
+    "Zbszko,"
+   ]
+  },
+  {
+   "block": 1494,
+   "words": [
+    "Wroclaw,"
+   ]
+  },
+  {
+   "block": 1501,
+   "words": [
+    "ZbyszkO':"
+   ]
+  },
+  {
+   "block": 1522,
+   "words": [
+    "Bezduch"
+   ]
+  },
+  {
+   "block": 1530,
+   "words": [
+    "Radzikow."
+   ]
+  },
+  {
+   "block": 1532,
+   "words": [
+    "Wawrek,",
+    "Podhalan"
+   ]
+  },
+  {
+   "block": 1533,
+   "words": [
+    "Wawrek"
+   ]
+  },
+  {
+   "block": 1538,
+   "words": [
+    "Radzik,",
+    "Wawrek,"
+   ]
+  },
+  {
+   "block": 1541,
+   "words": [
+    "momen"
+   ]
+  },
+  {
+   "block": 1545,
+   "words": [
+    "thrumming"
+   ]
+  },
+  {
+   "block": 1548,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 1554,
+   "words": [
+    "Zbyszk",
+    "straine"
+   ]
+  },
+  {
+   "block": 1555,
+   "words": [
+    "Zbyszkc"
+   ]
+  },
+  {
+   "block": 1557,
+   "words": [
+    "Zbyszk"
+   ]
+  },
+  {
+   "block": 1563,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 1565,
+   "words": [
+    "Jagienkal”"
+   ]
+  },
+  {
+   "block": 1574,
+   "words": [
+    "Bezduch"
+   ]
+  },
+  {
+   "block": 1578,
+   "words": [
+    "Radzikow"
+   ]
+  },
+  {
+   "block": 1602,
+   "words": [
+    "Jagieooka"
+   ]
+  },
+  {
+   "block": 1603,
+   "words": [
+    "Zbilud",
+    "Ostrog"
+   ]
+  },
+  {
+   "block": 1606,
+   "words": [
+    "Apolonia"
+   ]
+  },
+  {
+   "block": 1625,
+   "words": [
+    "Jadwigal"
+   ]
+  },
+  {
+   "block": 1626,
+   "words": [
+    "pus"
+   ]
+  },
+  {
+   "block": 1629,
+   "words": [
+    "Odstajny",
+    "wlodykas"
+   ]
+  },
+  {
+   "block": 1633,
+   "words": [
+    "underprop"
+   ]
+  },
+  {
+   "block": 1634,
+   "words": [
+    "underprop"
+   ]
+  },
+  {
+   "block": 1636,
+   "words": [
+    "tatulo?"
+   ]
+  },
+  {
+   "block": 1648,
+   "words": [
+    "Moozydoly,”",
+    "Zyck"
+   ]
+  },
+  {
+   "block": 1657,
+   "words": [
+    "grodek"
+   ]
+  },
+  {
+   "block": 1663,
+   "words": [
+    "Jagienkal"
+   ]
+  },
+  {
+   "block": 1665,
+   "words": [
+    "wlodyka",
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 1668,
+   "words": [
+    "Eogow,”"
+   ]
+  },
+  {
+   "block": 1672,
+   "words": [
+    "tatulo,"
+   ]
+  },
+  {
+   "block": 1682,
+   "words": [
+    "Zbvazko,"
+   ]
+  },
+  {
+   "block": 1702,
+   "words": [
+    "Odstajny"
+   ]
+  },
+  {
+   "block": 1705,
+   "words": [
+    "Odstajny"
+   ]
+  },
+  {
+   "block": 1706,
+   "words": [
+    "lapwings."
+   ]
+  },
+  {
+   "block": 1748,
+   "words": [
+    "Ebyszko"
+   ]
+  },
+  {
+   "block": 1755,
+   "words": [
+    "Zbjszko,",
+    "Zgorzelioe."
+   ]
+  },
+  {
+   "block": 1756,
+   "words": [
+    "rybalts;",
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 1765,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 1766,
+   "words": [
+    "jaka."
+   ]
+  },
+  {
+   "block": 1773,
+   "words": [
+    "rybalts;"
+   ]
+  },
+  {
+   "block": 1775,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 1789,
+   "words": [
+    "rybalts,"
+   ]
+  },
+  {
+   "block": 1793,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 1795,
+   "words": [
+    "Zbyszko'j"
+   ]
+  },
+  {
+   "block": 1796,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 1797,
+   "words": [
+    "Beyhard"
+   ]
+  },
+  {
+   "block": 1810,
+   "words": [
+    "Tulcza.",
+    "omniaque",
+    "repellere",
+    "cunotisque",
+    "defensare",
+    "permittunt!"
+   ]
+  },
+  {
+   "block": 1824,
+   "words": [
+    "Sxmday?"
+   ]
+  },
+  {
+   "block": 1832,
+   "words": [
+    "Kxzesnia,",
+    "Kogow.",
+    "Zgorzelioe"
+   ]
+  },
+  {
+   "block": 1833,
+   "words": [
+    "Zyoh,"
+   ]
+  },
+  {
+   "block": 1835,
+   "words": [
+    "Henryk"
+   ]
+  },
+  {
+   "block": 1836,
+   "words": [
+    "fomicarium",
+    "bibulam",
+    "Bachum,",
+    "adorabat,",
+    "adultera,"
+   ]
+  },
+  {
+   "block": 1837,
+   "words": [
+    "‘Pomus",
+    "arbore.^"
+   ]
+  },
+  {
+   "block": 1870,
+   "words": [
+    "madcaps"
+   ]
+  },
+  {
+   "block": 1874,
+   "words": [
+    "Zbyszko's",
+    "panna?"
+   ]
+  },
+  {
+   "block": 1876,
+   "words": [
+    "Zychowna"
+   ]
+  },
+  {
+   "block": 1879,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 1881,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 1886,
+   "words": [
+    "Zbysko"
+   ]
+  },
+  {
+   "block": 1887,
+   "words": [
+    "Krzesnial"
+   ]
+  },
+  {
+   "block": 1922,
+   "words": [
+    "Lysa",
+    "Gora"
+   ]
+  },
+  {
+   "block": 1979,
+   "words": [
+    "Zgorzelioe",
+    "Zycb.”"
+   ]
+  },
+  {
+   "block": 2013,
+   "words": [
+    "Zyoh;"
+   ]
+  },
+  {
+   "block": 2016,
+   "words": [
+    "Tatus",
+    "wlodyka,"
+   ]
+  },
+  {
+   "block": 2027,
+   "words": [
+    "Zbyszkoj"
+   ]
+  },
+  {
+   "block": 2043,
+   "words": [
+    "Sulimczyl"
+   ]
+  },
+  {
+   "block": 2044,
+   "words": [
+    "%chowna"
+   ]
+  },
+  {
+   "block": 2049,
+   "words": [
+    "Boleslawiec,",
+    "wlodyka.”"
+   ]
+  },
+  {
+   "block": 2051,
+   "words": [
+    "wolfskins,"
+   ]
+  },
+  {
+   "block": 2055,
+   "words": [
+    "wlodyka,"
+   ]
+  },
+  {
+   "block": 2058,
+   "words": [
+    "ZbyszkO'",
+    "wolfskin,"
+   ]
+  },
+  {
+   "block": 2065,
+   "words": [
+    "wolfskin,"
+   ]
+  },
+  {
+   "block": 2079,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 2100,
+   "words": [
+    "Torun;"
+   ]
+  },
+  {
+   "block": 2104,
+   "words": [
+    "Januszowna"
+   ]
+  },
+  {
+   "block": 2121,
+   "words": [
+    "Cylia;"
+   ]
+  },
+  {
+   "block": 2141,
+   "words": [
+    "Mazoyian"
+   ]
+  },
+  {
+   "block": 2153,
+   "words": [
+    "splays"
+   ]
+  },
+  {
+   "block": 2165,
+   "words": [
+    "sm’6"
+   ]
+  },
+  {
+   "block": 2171,
+   "words": [
+    "Lenczyca,"
+   ]
+  },
+  {
+   "block": 2173,
+   "words": [
+    "Plowce!"
+   ]
+  },
+  {
+   "block": 2174,
+   "words": [
+    "Wielko",
+    "Malopolska"
+   ]
+  },
+  {
+   "block": 2176,
+   "words": [
+    "Socha,",
+    "Worska."
+   ]
+  },
+  {
+   "block": 2177,
+   "words": [
+    "komthnrs,"
+   ]
+  },
+  {
+   "block": 2179,
+   "words": [
+    "Socha"
+   ]
+  },
+  {
+   "block": 2180,
+   "words": [
+    "Nasielsk,"
+   ]
+  },
+  {
+   "block": 2192,
+   "words": [
+    "Jendrek",
+    "Kropiwnica,",
+    "Fulko",
+    "Kiejstut."
+   ]
+  },
+  {
+   "block": 2193,
+   "words": [
+    "Zbyszko's",
+    "Jendrek",
+    "Kropiwmca"
+   ]
+  },
+  {
+   "block": 2194,
+   "words": [
+    "Jansbork"
+   ]
+  },
+  {
+   "block": 2199,
+   "words": [
+    "Jendrek",
+    "Kropiwnica."
+   ]
+  },
+  {
+   "block": 2202,
+   "words": [
+    "Ciecbanow"
+   ]
+  },
+  {
+   "block": 2207,
+   "words": [
+    "Jendrek"
+   ]
+  },
+  {
+   "block": 2209,
+   "words": [
+    "xmder"
+   ]
+  },
+  {
+   "block": 2213,
+   "words": [
+    "Jendrek",
+    "Kropiwnica"
+   ]
+  },
+  {
+   "block": 2223,
+   "words": [
+    "Jendrek",
+    "Kropiwnica"
+   ]
+  },
+  {
+   "block": 2225,
+   "words": [
+    "Jendrek"
+   ]
+  },
+  {
+   "block": 2226,
+   "words": [
+    "Kropiwnica"
+   ]
+  },
+  {
+   "block": 2227,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 2229,
+   "words": [
+    "Ziemowit."
+   ]
+  },
+  {
+   "block": 2231,
+   "words": [
+    "Jendrek",
+    "Kjopiwnica."
+   ]
+  },
+  {
+   "block": 2245,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 2256,
+   "words": [
+    "“XJlryka",
+    "Elner,”",
+    "Fulko",
+    "Jendrek"
+   ]
+  },
+  {
+   "block": 2262,
+   "words": [
+    "Jendrek",
+    "Kropiwnica"
+   ]
+  },
+  {
+   "block": 2271,
+   "words": [
+    "Komthurs",
+    "Jansbork,"
+   ]
+  },
+  {
+   "block": 2274,
+   "words": [
+    "Jendrek",
+    "Kropiwnica"
+   ]
+  },
+  {
+   "block": 2275,
+   "words": [
+    "Cieohanow",
+    "Podlasie,",
+    "Turobojo."
+   ]
+  },
+  {
+   "block": 2276,
+   "words": [
+    "Ulryka",
+    "Elner"
+   ]
+  },
+  {
+   "block": 2285,
+   "words": [
+    "foxskin,",
+    "woKskin,",
+    "bearskin,"
+   ]
+  },
+  {
+   "block": 2290,
+   "words": [
+    "wolfskins"
+   ]
+  },
+  {
+   "block": 2291,
+   "words": [
+    "rybaits"
+   ]
+  },
+  {
+   "block": 2298,
+   "words": [
+    "Danyeld,",
+    "starosta",
+    "Ortelsburg,",
+    "Jansbork.",
+    "Danyeld",
+    "Henryk,",
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 2304,
+   "words": [
+    "Szo2ytno"
+   ]
+  },
+  {
+   "block": 2314,
+   "words": [
+    "Jansbork"
+   ]
+  },
+  {
+   "block": 2315,
+   "words": [
+    "starosta"
+   ]
+  },
+  {
+   "block": 2318,
+   "words": [
+    "Kiejstut"
+   ]
+  },
+  {
+   "block": 2342,
+   "words": [
+    "Sambia.",
+    "SzczytnO'."
+   ]
+  },
+  {
+   "block": 2345,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 2376,
+   "words": [
+    "spunk"
+   ]
+  },
+  {
+   "block": 2385,
+   "words": [
+    "Dziewanna,"
+   ]
+  },
+  {
+   "block": 2386,
+   "words": [
+    "Hercynski"
+   ]
+  },
+  {
+   "block": 2394,
+   "words": [
+    "wlodyka,"
+   ]
+  },
+  {
+   "block": 2396,
+   "words": [
+    "Bogandiec"
+   ]
+  },
+  {
+   "block": 2402,
+   "words": [
+    "Cieohanow,"
+   ]
+  },
+  {
+   "block": 2405,
+   "words": [
+    "knechts.",
+    "Szlonsk",
+    "knechts",
+    "knechts,"
+   ]
+  },
+  {
+   "block": 2409,
+   "words": [
+    "Jxirand",
+    "knechts"
+   ]
+  },
+  {
+   "block": 2411,
+   "words": [
+    "knechts"
+   ]
+  },
+  {
+   "block": 2423,
+   "words": [
+    "Siedmiogrod,"
+   ]
+  },
+  {
+   "block": 2444,
+   "words": [
+    "Lcewe,",
+    "Eotgier,"
+   ]
+  },
+  {
+   "block": 2473,
+   "words": [
+    "Szcisytno,",
+    "Insburk,",
+    "Chelminsk"
+   ]
+  },
+  {
+   "block": 2481,
+   "words": [
+    "Opolczyk."
+   ]
+  },
+  {
+   "block": 2483,
+   "words": [
+    "Markward",
+    "Salzbach",
+    "Witold's",
+    "Yerily,"
+   ]
+  },
+  {
+   "block": 2491,
+   "words": [
+    "DuchumI\""
+   ]
+  },
+  {
+   "block": 2497,
+   "words": [
+    "Schombcrg"
+   ]
+  },
+  {
+   "block": 2498,
+   "words": [
+    "Zlotorjal",
+    "Mazo"
+   ]
+  },
+  {
+   "block": 2505,
+   "words": [
+    "Salzbaoh"
+   ]
+  },
+  {
+   "block": 2507,
+   "words": [
+    "Gdansk",
+    "knechts"
+   ]
+  },
+  {
+   "block": 2511,
+   "words": [
+    "Szoaytno,"
+   ]
+  },
+  {
+   "block": 2512,
+   "words": [
+    "Majzovia:",
+    "crawfish"
+   ]
+  },
+  {
+   "block": 2530,
+   "words": [
+    "knechts"
+   ]
+  },
+  {
+   "block": 2549,
+   "words": [
+    "Zmudz,",
+    "Borgow,"
+   ]
+  },
+  {
+   "block": 2562,
+   "words": [
+    "commandaries"
+   ]
+  },
+  {
+   "block": 2587,
+   "words": [
+    "'VVhoever"
+   ]
+  },
+  {
+   "block": 2590,
+   "words": [
+    "riderless"
+   ]
+  },
+  {
+   "block": 2600,
+   "words": [
+    "scurvily"
+   ]
+  },
+  {
+   "block": 2621,
+   "words": [
+    "Zbjszko,"
+   ]
+  },
+  {
+   "block": 2622,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 2648,
+   "words": [
+    "cinctus"
+   ]
+  },
+  {
+   "block": 2659,
+   "words": [
+    "starosta"
+   ]
+  },
+  {
+   "block": 2670,
+   "words": [
+    "Panienkal"
+   ]
+  },
+  {
+   "block": 2715,
+   "words": [
+    "Wyszoniekl\""
+   ]
+  },
+  {
+   "block": 2722,
+   "words": [
+    "Matuchna!"
+   ]
+  },
+  {
+   "block": 2742,
+   "words": [
+    "Kurdwanow",
+    "Mamphiolus,"
+   ]
+  },
+  {
+   "block": 2743,
+   "words": [
+    "Kurdwanow"
+   ]
+  },
+  {
+   "block": 2744,
+   "words": [
+    "^hml",
+    "artioulo"
+   ]
+  },
+  {
+   "block": 2746,
+   "words": [
+    "Plook."
+   ]
+  },
+  {
+   "block": 2749,
+   "words": [
+    "yoxir"
+   ]
+  },
+  {
+   "block": 2760,
+   "words": [
+    "jaka"
+   ]
+  },
+  {
+   "block": 2768,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 2770,
+   "words": [
+    "Aquisgranum-,"
+   ]
+  },
+  {
+   "block": 2772,
+   "words": [
+    "tSke"
+   ]
+  },
+  {
+   "block": 2773,
+   "words": [
+    "Zbysako,"
+   ]
+  },
+  {
+   "block": 2774,
+   "words": [
+    "Zbysizko"
+   ]
+  },
+  {
+   "block": 2784,
+   "words": [
+    "Zbysciko,"
+   ]
+  },
+  {
+   "block": 2785,
+   "words": [
+    "Lorche's"
+   ]
+  },
+  {
+   "block": 2793,
+   "words": [
+    "thhim"
+   ]
+  },
+  {
+   "block": 2796,
+   "words": [
+    "“Danusial"
+   ]
+  },
+  {
+   "block": 2815,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 2822,
+   "words": [
+    "Cieohanowl”"
+   ]
+  },
+  {
+   "block": 2826,
+   "words": [
+    "snowfalls"
+   ]
+  },
+  {
+   "block": 2837,
+   "words": [
+    "Sanderua"
+   ]
+  },
+  {
+   "block": 2845,
+   "words": [
+    "Orun,",
+    "Torun,",
+    "Grabow,"
+   ]
+  },
+  {
+   "block": 2853,
+   "words": [
+    "Jxirand"
+   ]
+  },
+  {
+   "block": 2854,
+   "words": [
+    "Jiuand"
+   ]
+  },
+  {
+   "block": 2857,
+   "words": [
+    "CJiechanow,"
+   ]
+  },
+  {
+   "block": 2899,
+   "words": [
+    "Wielgolas,",
+    "Wielgolas;"
+   ]
+  },
+  {
+   "block": 2912,
+   "words": [
+    "Wielgolas"
+   ]
+  },
+  {
+   "block": 2913,
+   "words": [
+    "Jnrand",
+    "Sochaozew."
+   ]
+  },
+  {
+   "block": 2916,
+   "words": [
+    "Radom"
+   ]
+  },
+  {
+   "block": 2917,
+   "words": [
+    "Sochaezew,"
+   ]
+  },
+  {
+   "block": 2926,
+   "words": [
+    "Radzanow."
+   ]
+  },
+  {
+   "block": 2934,
+   "words": [
+    "Wkra,"
+   ]
+  },
+  {
+   "block": 2946,
+   "words": [
+    "Spychowl”"
+   ]
+  },
+  {
+   "block": 2952,
+   "words": [
+    "Spyohow.”"
+   ]
+  },
+  {
+   "block": 2953,
+   "words": [
+    "Gcd"
+   ]
+  },
+  {
+   "block": 2958,
+   "words": [
+    "Dmusia,"
+   ]
+  },
+  {
+   "block": 2959,
+   "words": [
+    "wifi"
+   ]
+  },
+  {
+   "block": 2964,
+   "words": [
+    "Zelecb.",
+    "Zelech"
+   ]
+  },
+  {
+   "block": 2976,
+   "words": [
+    "Zelech",
+    "Jmrand"
+   ]
+  },
+  {
+   "block": 2982,
+   "words": [
+    "Spyohow.”"
+   ]
+  },
+  {
+   "block": 2992,
+   "words": [
+    "bearskins."
+   ]
+  },
+  {
+   "block": 3005,
+   "words": [
+    "Ciechanowl”"
+   ]
+  },
+  {
+   "block": 3016,
+   "words": [
+    "Ciechanowr^"
+   ]
+  },
+  {
+   "block": 3018,
+   "words": [
+    "Elrakow?”"
+   ]
+  },
+  {
+   "block": 3054,
+   "words": [
+    "Semko"
+   ]
+  },
+  {
+   "block": 3057,
+   "words": [
+    "Krzyzak,"
+   ]
+  },
+  {
+   "block": 3064,
+   "words": [
+    "Geldryj,"
+   ]
+  },
+  {
+   "block": 3075,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3078,
+   "words": [
+    "Eotgier,”"
+   ]
+  },
+  {
+   "block": 3079,
+   "words": [
+    "Spyohow,”"
+   ]
+  },
+  {
+   "block": 3084,
+   "words": [
+    "Insbiuk,"
+   ]
+  },
+  {
+   "block": 3101,
+   "words": [
+    "Radzanow,"
+   ]
+  },
+  {
+   "block": 3105,
+   "words": [
+    "Spyohow"
+   ]
+  },
+  {
+   "block": 3152,
+   "words": [
+    "Bergowl”"
+   ]
+  },
+  {
+   "block": 3162,
+   "words": [
+    "Nalencz",
+    "Kozmin."
+   ]
+  },
+  {
+   "block": 3201,
+   "words": [
+    "iNlOmS"
+   ]
+  },
+  {
+   "block": 3223,
+   "words": [
+    "Markward"
+   ]
+  },
+  {
+   "block": 3233,
+   "words": [
+    "Markward"
+   ]
+  },
+  {
+   "block": 3238,
+   "words": [
+    "Spyohow.”"
+   ]
+  },
+  {
+   "block": 3243,
+   "words": [
+    "Juraud,"
+   ]
+  },
+  {
+   "block": 3245,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3246,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3271,
+   "words": [
+    "Markward,”"
+   ]
+  },
+  {
+   "block": 3273,
+   "words": [
+    "chidren"
+   ]
+  },
+  {
+   "block": 3274,
+   "words": [
+    "komthurs’"
+   ]
+  },
+  {
+   "block": 3275,
+   "words": [
+    "komthurs’",
+    "wiU,”",
+    "Markward"
+   ]
+  },
+  {
+   "block": 3287,
+   "words": [
+    "Dahusia?”"
+   ]
+  },
+  {
+   "block": 3298,
+   "words": [
+    "Xaleb,"
+   ]
+  },
+  {
+   "block": 3331,
+   "words": [
+    "komthur"
+   ]
+  },
+  {
+   "block": 3344,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3352,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3360,
+   "words": [
+    "Jiirand",
+    "knechts."
+   ]
+  },
+  {
+   "block": 3363,
+   "words": [
+    "knechts"
+   ]
+  },
+  {
+   "block": 3368,
+   "words": [
+    "knechts"
+   ]
+  },
+  {
+   "block": 3369,
+   "words": [
+    "Spychowl"
+   ]
+  },
+  {
+   "block": 3374,
+   "words": [
+    "Spyohow"
+   ]
+  },
+  {
+   "block": 3378,
+   "words": [
+    "Spyohow,"
+   ]
+  },
+  {
+   "block": 3395,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3397,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3401,
+   "words": [
+    "Juraaad",
+    "knecht"
+   ]
+  },
+  {
+   "block": 3402,
+   "words": [
+    "SpyohowT'"
+   ]
+  },
+  {
+   "block": 3411,
+   "words": [
+    "Starosta"
+   ]
+  },
+  {
+   "block": 3412,
+   "words": [
+    "splints.",
+    "Lcewe",
+    "Insburk,"
+   ]
+  },
+  {
+   "block": 3429,
+   "words": [
+    "Spyohow,"
+   ]
+  },
+  {
+   "block": 3432,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3446,
+   "words": [
+    "Kotgier,"
+   ]
+  },
+  {
+   "block": 3449,
+   "words": [
+    "Komthurl”"
+   ]
+  },
+  {
+   "block": 3453,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3459,
+   "words": [
+    "breakbones?”"
+   ]
+  },
+  {
+   "block": 3462,
+   "words": [
+    "knecht"
+   ]
+  },
+  {
+   "block": 3465,
+   "words": [
+    "Szc2ytno.”"
+   ]
+  },
+  {
+   "block": 3466,
+   "words": [
+    "Danusia's"
+   ]
+  },
+  {
+   "block": 3468,
+   "words": [
+    "Juraad",
+    "Spyohow."
+   ]
+  },
+  {
+   "block": 3470,
+   "words": [
+    "trickster"
+   ]
+  },
+  {
+   "block": 3477,
+   "words": [
+    "Hecht,"
+   ]
+  },
+  {
+   "block": 3484,
+   "words": [
+    "Szczyino*"
+   ]
+  },
+  {
+   "block": 3485,
+   "words": [
+    "Rolgier"
+   ]
+  },
+  {
+   "block": 3488,
+   "words": [
+    "fumigated"
+   ]
+  },
+  {
+   "block": 3492,
+   "words": [
+    "iimen!"
+   ]
+  },
+  {
+   "block": 3508,
+   "words": [
+    "Maiienburg."
+   ]
+  },
+  {
+   "block": 3509,
+   "words": [
+    "Spyohow,"
+   ]
+  },
+  {
+   "block": 3510,
+   "words": [
+    "Bergow's"
+   ]
+  },
+  {
+   "block": 3511,
+   "words": [
+    "Hecht,"
+   ]
+  },
+  {
+   "block": 3515,
+   "words": [
+    "Rotgior,"
+   ]
+  },
+  {
+   "block": 3530,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 3541,
+   "words": [
+    "'Insburk?”"
+   ]
+  },
+  {
+   "block": 3542,
+   "words": [
+    "Insburk"
+   ]
+  },
+  {
+   "block": 3560,
+   "words": [
+    "Komthurs"
+   ]
+  },
+  {
+   "block": 3566,
+   "words": [
+    "Jklazovian"
+   ]
+  },
+  {
+   "block": 3571,
+   "words": [
+    "Insburk"
+   ]
+  },
+  {
+   "block": 3572,
+   "words": [
+    "Szcfizytno:",
+    "Heoht,",
+    "IiLSulter",
+    "innooent"
+   ]
+  },
+  {
+   "block": 3577,
+   "words": [
+    "Jagielnica,"
+   ]
+  },
+  {
+   "block": 3608,
+   "words": [
+    "akimbo*,"
+   ]
+  },
+  {
+   "block": 3612,
+   "words": [
+    "Rottgier's"
+   ]
+  },
+  {
+   "block": 3624,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 3634,
+   "words": [
+    "Kotgier"
+   ]
+  },
+  {
+   "block": 3635,
+   "words": [
+    "Daunta,"
+   ]
+  },
+  {
+   "block": 3642,
+   "words": [
+    "ouish",
+    "Krist,"
+   ]
+  },
+  {
+   "block": 3646,
+   "words": [
+    "tbe"
+   ]
+  },
+  {
+   "block": 3647,
+   "words": [
+    "Krist",
+    "armlet,"
+   ]
+  },
+  {
+   "block": 3648,
+   "words": [
+    "Krist"
+   ]
+  },
+  {
+   "block": 3651,
+   "words": [
+    "helve,",
+    "Botgier."
+   ]
+  },
+  {
+   "block": 3652,
+   "words": [
+    "Krist.",
+    "Botgier",
+    "^yszko,",
+    "Botgier"
+   ]
+  },
+  {
+   "block": 3653,
+   "words": [
+    "Botgier",
+    "Krist,"
+   ]
+  },
+  {
+   "block": 3655,
+   "words": [
+    "Botgier"
+   ]
+  },
+  {
+   "block": 3659,
+   "words": [
+    "Zbyszko's",
+    "threatful"
+   ]
+  },
+  {
+   "block": 3660,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 3663,
+   "words": [
+    "Danusial"
+   ]
+  },
+  {
+   "block": 3667,
+   "words": [
+    "Eotgier,",
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 3673,
+   "words": [
+    "Danuaia"
+   ]
+  },
+  {
+   "block": 3683,
+   "words": [
+    "Komthurs/^"
+   ]
+  },
+  {
+   "block": 3691,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3692,
+   "words": [
+    "Zbsyzko,"
+   ]
+  },
+  {
+   "block": 3698,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 3704,
+   "words": [
+    "Marienbxxrg"
+   ]
+  },
+  {
+   "block": 3706,
+   "words": [
+    "Wyszoniok",
+    "XJlryka",
+    "Elner,"
+   ]
+  },
+  {
+   "block": 3711,
+   "words": [
+    "Zgorzelicel"
+   ]
+  },
+  {
+   "block": 3716,
+   "words": [
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 3724,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 3759,
+   "words": [
+    "Rotgier's"
+   ]
+  },
+  {
+   "block": 3791,
+   "words": [
+    "Krist?”"
+   ]
+  },
+  {
+   "block": 3823,
+   "words": [
+    "Kotgier"
+   ]
+  },
+  {
+   "block": 3828,
+   "words": [
+    "Jurandl^'"
+   ]
+  },
+  {
+   "block": 3829,
+   "words": [
+    "Komthurs,"
+   ]
+  },
+  {
+   "block": 3830,
+   "words": [
+    "Diederioh,"
+   ]
+  },
+  {
+   "block": 3833,
+   "words": [
+    "inculpate"
+   ]
+  },
+  {
+   "block": 3837,
+   "words": [
+    "Diederioh",
+    "Jnrand."
+   ]
+  },
+  {
+   "block": 3838,
+   "words": [
+    "Diederioh"
+   ]
+  },
+  {
+   "block": 3840,
+   "words": [
+    "Diederioh",
+    "Diederioh,"
+   ]
+  },
+  {
+   "block": 3851,
+   "words": [
+    "bre"
+   ]
+  },
+  {
+   "block": 3857,
+   "words": [
+    "Diederioh,"
+   ]
+  },
+  {
+   "block": 3862,
+   "words": [
+    "Diederioh's",
+    "gatekeeper"
+   ]
+  },
+  {
+   "block": 3880,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 3881,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 3883,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 3902,
+   "words": [
+    "Gradys"
+   ]
+  },
+  {
+   "block": 3909,
+   "words": [
+    "urand"
+   ]
+  },
+  {
+   "block": 3912,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 3916,
+   "words": [
+    "Kniaz"
+   ]
+  },
+  {
+   "block": 3925,
+   "words": [
+    "Zyob",
+    "Przemko",
+    "Oswiecim,",
+    "Nosak,",
+    "Cieszyn.",
+    "Raciborz,",
+    "Przemko,",
+    "Chrzan."
+   ],
+   "n": 10
+  },
+  {
+   "block": 3926,
+   "words": [
+    "Bbleslawiec"
+   ]
+  },
+  {
+   "block": 3958,
+   "words": [
+    "Sieciechowa"
+   ]
+  },
+  {
+   "block": 3962,
+   "words": [
+    "Bogvianiec,"
+   ]
+  },
+  {
+   "block": 3965,
+   "words": [
+    "EQawa."
+   ]
+  },
+  {
+   "block": 3968,
+   "words": [
+    "Spyohow"
+   ]
+  },
+  {
+   "block": 3973,
+   "words": [
+    "Panieiika!"
+   ]
+  },
+  {
+   "block": 3975,
+   "words": [
+    "Bogdardec"
+   ]
+  },
+  {
+   "block": 3983,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4009,
+   "words": [
+    "akimbo,"
+   ]
+  },
+  {
+   "block": 4042,
+   "words": [
+    "prondse"
+   ]
+  },
+  {
+   "block": 4051,
+   "words": [
+    "Zgorzelioe"
+   ]
+  },
+  {
+   "block": 4054,
+   "words": [
+    "ZgorzeHce,"
+   ]
+  },
+  {
+   "block": 4066,
+   "words": [
+    "youl"
+   ]
+  },
+  {
+   "block": 4071,
+   "words": [
+    "Sieciechowa,”"
+   ]
+  },
+  {
+   "block": 4087,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 4092,
+   "words": [
+    "Bzura.",
+    "Leczyca",
+    "Boruta,"
+   ]
+  },
+  {
+   "block": 4093,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4112,
+   "words": [
+    "quaggy"
+   ]
+  },
+  {
+   "block": 4116,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4138,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4154,
+   "words": [
+    "oaten",
+    "Leczyca"
+   ]
+  },
+  {
+   "block": 4155,
+   "words": [
+    "Leczyca,"
+   ]
+  },
+  {
+   "block": 4156,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4157,
+   "words": [
+    "Plowce,",
+    "Lokietek,"
+   ]
+  },
+  {
+   "block": 4162,
+   "words": [
+    "Leczyca"
+   ]
+  },
+  {
+   "block": 4164,
+   "words": [
+    "Leczyca"
+   ]
+  },
+  {
+   "block": 4178,
+   "words": [
+    "Kurdwanow,"
+   ]
+  },
+  {
+   "block": 4179,
+   "words": [
+    "Gradys",
+    "JagienJka"
+   ]
+  },
+  {
+   "block": 4186,
+   "words": [
+    "Eotgier."
+   ]
+  },
+  {
+   "block": 4188,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 4189,
+   "words": [
+    "Eotgier"
+   ]
+  },
+  {
+   "block": 4200,
+   "words": [
+    "Marcin",
+    "Wrocimowioe,",
+    "Pasko",
+    "Zlodziej,",
+    "Targowisko"
+   ]
+  },
+  {
+   "block": 4208,
+   "words": [
+    "Marienbtirg,^^"
+   ]
+  },
+  {
+   "block": 4209,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 4212,
+   "words": [
+    "Danzig,"
+   ]
+  },
+  {
+   "block": 4214,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4217,
+   "words": [
+    "ZbyszkO',"
+   ]
+  },
+  {
+   "block": 4219,
+   "words": [
+    "Maoko",
+    "Brodnica"
+   ]
+  },
+  {
+   "block": 4223,
+   "words": [
+    "Zbyazko"
+   ]
+  },
+  {
+   "block": 4233,
+   "words": [
+    "Brodnica,"
+   ]
+  },
+  {
+   "block": 4234,
+   "words": [
+    "Brodnica.",
+    "Gorezenica,"
+   ]
+  },
+  {
+   "block": 4236,
+   "words": [
+    "Szczytnov"
+   ]
+  },
+  {
+   "block": 4240,
+   "words": [
+    "Eotgier,",
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 4245,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 4253,
+   "words": [
+    "Wdaly,"
+   ]
+  },
+  {
+   "block": 4311,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 4319,
+   "words": [
+    "Bogdaniee?"
+   ]
+  },
+  {
+   "block": 4320,
+   "words": [
+    "Maoko;"
+   ]
+  },
+  {
+   "block": 4322,
+   "words": [
+    "Spycbow?”"
+   ]
+  },
+  {
+   "block": 4344,
+   "words": [
+    "Jtiraiid"
+   ]
+  },
+  {
+   "block": 4348,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 4350,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 4353,
+   "words": [
+    "ZbyszkO'",
+    "congrmuB,"
+   ]
+  },
+  {
+   "block": 4357,
+   "words": [
+    "tMs,",
+    "ZbyszkO'"
+   ]
+  },
+  {
+   "block": 4362,
+   "words": [
+    "congressus,"
+   ]
+  },
+  {
+   "block": 4368,
+   "words": [
+    "Spyohow."
+   ]
+  },
+  {
+   "block": 4376,
+   "words": [
+    "Spyobow.",
+    "Sucharz,"
+   ]
+  },
+  {
+   "block": 4381,
+   "words": [
+    "sunrays,"
+   ]
+  },
+  {
+   "block": 4382,
+   "words": [
+    "Sucharz,"
+   ]
+  },
+  {
+   "block": 4388,
+   "words": [
+    "Jnrand"
+   ]
+  },
+  {
+   "block": 4389,
+   "words": [
+    "Jurandl”"
+   ]
+  },
+  {
+   "block": 4390,
+   "words": [
+    "Szcztyno"
+   ]
+  },
+  {
+   "block": 4394,
+   "words": [
+    "ITlawa;"
+   ]
+  },
+  {
+   "block": 4402,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4404,
+   "words": [
+    "Jurand's",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4417,
+   "words": [
+    "Szc2ytno,"
+   ]
+  },
+  {
+   "block": 4434,
+   "words": [
+    "erer"
+   ]
+  },
+  {
+   "block": 4439,
+   "words": [
+    "lindens"
+   ]
+  },
+  {
+   "block": 4458,
+   "words": [
+    "ZbysKko's",
+    "Zbysjsko."
+   ]
+  },
+  {
+   "block": 4468,
+   "words": [
+    "Samogxtians"
+   ]
+  },
+  {
+   "block": 4474,
+   "words": [
+    "Lekawioa,"
+   ]
+  },
+  {
+   "block": 4477,
+   "words": [
+    "Boleslawiec"
+   ]
+  },
+  {
+   "block": 4486,
+   "words": [
+    "Panienkal"
+   ]
+  },
+  {
+   "block": 4488,
+   "words": [
+    "Anxilka"
+   ]
+  },
+  {
+   "block": 4495,
+   "words": [
+    "Lekawica"
+   ]
+  },
+  {
+   "block": 4496,
+   "words": [
+    "Eds"
+   ]
+  },
+  {
+   "block": 4499,
+   "words": [
+    "Czersk,",
+    "Szezytno",
+    "Rzeniew,"
+   ]
+  },
+  {
+   "block": 4500,
+   "words": [
+    "WOno,",
+    "Sayn,",
+    "Graudenz,",
+    "Schwartzburg,",
+    "gyrfalcons"
+   ]
+  },
+  {
+   "block": 4501,
+   "words": [
+    "Hlawa's",
+    "Bronisz",
+    "Ciasnocie,",
+    "Jannaz,",
+    "knechts",
+    "SkirwoiUo,",
+    "SkirwoiUo",
+    "demolisMng"
+   ]
+  },
+  {
+   "block": 4502,
+   "words": [
+    "Bronisz",
+    "Ciasnocie."
+   ]
+  },
+  {
+   "block": 4503,
+   "words": [
+    "bojars",
+    "Bronisz",
+    "Ciasnocie"
+   ]
+  },
+  {
+   "block": 4505,
+   "words": [
+    "Maoko",
+    "Jagicnka"
+   ]
+  },
+  {
+   "block": 4506,
+   "words": [
+    "ZgorzeHco;"
+   ]
+  },
+  {
+   "block": 4516,
+   "words": [
+    "Zbysaiko",
+    "Rus,"
+   ]
+  },
+  {
+   "block": 4518,
+   "words": [
+    "bearskin,"
+   ]
+  },
+  {
+   "block": 4523,
+   "words": [
+    "Zbysssko.",
+    "Kotoo,"
+   ]
+  },
+  {
+   "block": 4545,
+   "words": [
+    "quaggy",
+    "SkirwoiHo"
+   ]
+  },
+  {
+   "block": 4546,
+   "words": [
+    "bojars"
+   ]
+  },
+  {
+   "block": 4547,
+   "words": [
+    "Livonian"
+   ]
+  },
+  {
+   "block": 4548,
+   "words": [
+    "bojars",
+    "JagieUo"
+   ]
+  },
+  {
+   "block": 4549,
+   "words": [
+    "Skirwoillo's"
+   ]
+  },
+  {
+   "block": 4553,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4563,
+   "words": [
+    "bearskin,"
+   ]
+  },
+  {
+   "block": 4564,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4566,
+   "words": [
+    "Marienburgl"
+   ]
+  },
+  {
+   "block": 4568,
+   "words": [
+    "Maoko",
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 4579,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 4581,
+   "words": [
+    "Gerdau",
+    "Heideck"
+   ]
+  },
+  {
+   "block": 4588,
+   "words": [
+    "MazoYian"
+   ]
+  },
+  {
+   "block": 4592,
+   "words": [
+    "Ko'wno."
+   ]
+  },
+  {
+   "block": 4593,
+   "words": [
+    "Niemen?"
+   ]
+  },
+  {
+   "block": 4597,
+   "words": [
+    "bojars"
+   ]
+  },
+  {
+   "block": 4600,
+   "words": [
+    "Niewiaza",
+    "Niemen."
+   ]
+  },
+  {
+   "block": 4614,
+   "words": [
+    "ZbyszkO'."
+   ]
+  },
+  {
+   "block": 4617,
+   "words": [
+    "Szezytno"
+   ]
+  },
+  {
+   "block": 4619,
+   "words": [
+    "SzczytnO',"
+   ]
+  },
+  {
+   "block": 4640,
+   "words": [
+    "BQawa,",
+    "wlodykas",
+    "Lekawioa,"
+   ]
+  },
+  {
+   "block": 4645,
+   "words": [
+    "Tandaradei!",
+    "Tandaradei"
+   ]
+  },
+  {
+   "block": 4646,
+   "words": [
+    "rdsen",
+    "wol",
+    "Tandaradei!"
+   ]
+  },
+  {
+   "block": 4647,
+   "words": [
+    "Merken",
+    "wa",
+    "houlet"
+   ]
+  },
+  {
+   "block": 4651,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 4652,
+   "words": [
+    "gyrfalcon",
+    "wlodykas",
+    "hisi",
+    "bojars"
+   ]
+  },
+  {
+   "block": 4653,
+   "words": [
+    "wlodyka",
+    "Lekawica",
+    "wlodyka"
+   ]
+  },
+  {
+   "block": 4654,
+   "words": [
+    "bojars",
+    "bojars"
+   ]
+  },
+  {
+   "block": 4655,
+   "words": [
+    "frontlets,"
+   ]
+  },
+  {
+   "block": 4667,
+   "words": [
+    "Lorohe",
+    "Zbysjzko",
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 4669,
+   "words": [
+    "wlodykas",
+    "Lekawioa,",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4674,
+   "words": [
+    "^thusl”"
+   ]
+  },
+  {
+   "block": 4693,
+   "words": [
+    "Mazo'vian,"
+   ]
+  },
+  {
+   "block": 4697,
+   "words": [
+    "Lorohe"
+   ]
+  },
+  {
+   "block": 4703,
+   "words": [
+    "Lorohe"
+   ]
+  },
+  {
+   "block": 4709,
+   "words": [
+    "Hlawa's",
+    "komthurs"
+   ]
+  },
+  {
+   "block": 4727,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 4733,
+   "words": [
+    "koumiss"
+   ]
+  },
+  {
+   "block": 4735,
+   "words": [
+    "trarelled'?”",
+    "tt",
+    "SanderuB*"
+   ]
+  },
+  {
+   "block": 4743,
+   "words": [
+    "koumiss"
+   ]
+  },
+  {
+   "block": 4747,
+   "words": [
+    "commandery",
+    "commandery.”"
+   ]
+  },
+  {
+   "block": 4751,
+   "words": [
+    "Starosta",
+    "Eotgier's"
+   ]
+  },
+  {
+   "block": 4752,
+   "words": [
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 4760,
+   "words": [
+    "Komthnr",
+    "Komthur's"
+   ]
+  },
+  {
+   "block": 4770,
+   "words": [
+    "Geldem!"
+   ]
+  },
+  {
+   "block": 4771,
+   "words": [
+    "he*had"
+   ]
+  },
+  {
+   "block": 4775,
+   "words": [
+    "Sandenis"
+   ]
+  },
+  {
+   "block": 4800,
+   "words": [
+    "Sandsrus",
+    "beekeeper,"
+   ]
+  },
+  {
+   "block": 4816,
+   "words": [
+    "Sandems."
+   ]
+  },
+  {
+   "block": 4823,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 4829,
+   "words": [
+    "“Danusial"
+   ]
+  },
+  {
+   "block": 4844,
+   "words": [
+    "Dfinusia,"
+   ]
+  },
+  {
+   "block": 4895,
+   "words": [
+    "Zbyszko's",
+    "Danveld's",
+    "Danusia's",
+    "Jurand's"
+   ]
+  },
+  {
+   "block": 4899,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4902,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 4906,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 4912,
+   "words": [
+    "Zgorzelioe.”"
+   ]
+  },
+  {
+   "block": 4927,
+   "words": [
+    "Slacko,"
+   ]
+  },
+  {
+   "block": 4928,
+   "words": [
+    "seraent"
+   ]
+  },
+  {
+   "block": 4930,
+   "words": [
+    "Banusia"
+   ]
+  },
+  {
+   "block": 4940,
+   "words": [
+    "Plook?”"
+   ]
+  },
+  {
+   "block": 4970,
+   "words": [
+    "Tken,"
+   ]
+  },
+  {
+   "block": 4981,
+   "words": [
+    "commandery,"
+   ]
+  },
+  {
+   "block": 4985,
+   "words": [
+    "Czluchowa",
+    "Czluchowa.”"
+   ]
+  },
+  {
+   "block": 4994,
+   "words": [
+    "Maoko'."
+   ]
+  },
+  {
+   "block": 4995,
+   "words": [
+    "Diuiusia,"
+   ]
+  },
+  {
+   "block": 5014,
+   "words": [
+    "MackO'"
+   ]
+  },
+  {
+   "block": 5016,
+   "words": [
+    "bearskin,"
+   ]
+  },
+  {
+   "block": 5020,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 5021,
+   "words": [
+    "knigkt!",
+    "tkat"
+   ]
+  },
+  {
+   "block": 5027,
+   "words": [
+    "MackO'"
+   ]
+  },
+  {
+   "block": 5042,
+   "words": [
+    "'‘Wokilil”"
+   ]
+  },
+  {
+   "block": 5066,
+   "words": [
+    "urand",
+    "EQawa"
+   ]
+  },
+  {
+   "block": 5101,
+   "words": [
+    "visionsi"
+   ]
+  },
+  {
+   "block": 5117,
+   "words": [
+    "Oztan"
+   ]
+  },
+  {
+   "block": 5118,
+   "words": [
+    "Elawa"
+   ]
+  },
+  {
+   "block": 5144,
+   "words": [
+    "Jagienka's"
+   ]
+  },
+  {
+   "block": 5148,
+   "words": [
+    "whetting"
+   ]
+  },
+  {
+   "block": 5180,
+   "words": [
+    "quaggy"
+   ]
+  },
+  {
+   "block": 5181,
+   "words": [
+    "Jurandl,",
+    "Zbystzko"
+   ]
+  },
+  {
+   "block": 5186,
+   "words": [
+    "Dannsia"
+   ]
+  },
+  {
+   "block": 5189,
+   "words": [
+    "Spycho'W"
+   ]
+  },
+  {
+   "block": 5190,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 5194,
+   "words": [
+    "commandery,",
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 5197,
+   "words": [
+    "Marienbxirgj"
+   ]
+  },
+  {
+   "block": 5199,
+   "words": [
+    "sutler",
+    "komthur"
+   ]
+  },
+  {
+   "block": 5203,
+   "words": [
+    "Geldem",
+    "Geldem.”"
+   ]
+  },
+  {
+   "block": 5204,
+   "words": [
+    "ZbyszkO'"
+   ]
+  },
+  {
+   "block": 5214,
+   "words": [
+    "Lorcho."
+   ]
+  },
+  {
+   "block": 5218,
+   "words": [
+    "Lorchei,"
+   ]
+  },
+  {
+   "block": 5227,
+   "words": [
+    "Czarny"
+   ]
+  },
+  {
+   "block": 5228,
+   "words": [
+    "Lorclie"
+   ]
+  },
+  {
+   "block": 5229,
+   "words": [
+    "Plook"
+   ]
+  },
+  {
+   "block": 5231,
+   "words": [
+    "Witold's"
+   ]
+  },
+  {
+   "block": 5233,
+   "words": [
+    "Plook",
+    "Starosta",
+    "Brodnioa,",
+    "Komthurs",
+    "Brodnioa"
+   ]
+  },
+  {
+   "block": 5234,
+   "words": [
+    "Drweoa.",
+    "Plook"
+   ]
+  },
+  {
+   "block": 5235,
+   "words": [
+    "didi"
+   ]
+  },
+  {
+   "block": 5236,
+   "words": [
+    "Drweoa",
+    "Vistula,”"
+   ]
+  },
+  {
+   "block": 5239,
+   "words": [
+    "Spycbow."
+   ]
+  },
+  {
+   "block": 5243,
+   "words": [
+    "Spycbow"
+   ]
+  },
+  {
+   "block": 5247,
+   "words": [
+    "agienika",
+    "Spyokow",
+    "Spyckow"
+   ]
+  },
+  {
+   "block": 5249,
+   "words": [
+    "Zgorzelioe.”"
+   ]
+  },
+  {
+   "block": 5250,
+   "words": [
+    "Zgorzelioe,",
+    "Fanienka"
+   ]
+  },
+  {
+   "block": 5251,
+   "words": [
+    "Spyckow?”"
+   ]
+  },
+  {
+   "block": 5261,
+   "words": [
+    "Skirgiell,",
+    "Skirgiell"
+   ]
+  },
+  {
+   "block": 5265,
+   "words": [
+    "JanusE",
+    "Wizna.."
+   ]
+  },
+  {
+   "block": 5269,
+   "words": [
+    "SkirgieU,"
+   ]
+  },
+  {
+   "block": 5272,
+   "words": [
+    "Jasienieo,"
+   ]
+  },
+  {
+   "block": 5273,
+   "words": [
+    "anusz;"
+   ]
+  },
+  {
+   "block": 5282,
+   "words": [
+    "wiU",
+    "Kretkow"
+   ]
+  },
+  {
+   "block": 5289,
+   "words": [
+    "Raciazek,"
+   ]
+  },
+  {
+   "block": 5295,
+   "words": [
+    "LorcKe",
+    "Agnieszka"
+   ]
+  },
+  {
+   "block": 5296,
+   "words": [
+    "Agnieszka,"
+   ]
+  },
+  {
+   "block": 5298,
+   "words": [
+    "Kropidlo"
+   ]
+  },
+  {
+   "block": 5302,
+   "words": [
+    "Zyoh"
+   ]
+  },
+  {
+   "block": 5313,
+   "words": [
+    "Wenden,",
+    "Schoenfeld,",
+    "Osterode,",
+    "Janusiz"
+   ]
+  },
+  {
+   "block": 5315,
+   "words": [
+    "Taozew."
+   ]
+  },
+  {
+   "block": 5316,
+   "words": [
+    "Schoenfeld"
+   ]
+  },
+  {
+   "block": 5319,
+   "words": [
+    "Wenden,"
+   ]
+  },
+  {
+   "block": 5322,
+   "words": [
+    "Raciazek.”",
+    "Ziemewit,"
+   ]
+  },
+  {
+   "block": 5324,
+   "words": [
+    "Ziemowit"
+   ]
+  },
+  {
+   "block": 5328,
+   "words": [
+    "blessi",
+    "tb©"
+   ]
+  },
+  {
+   "block": 5330,
+   "words": [
+    "Lorcbe"
+   ]
+  },
+  {
+   "block": 5334,
+   "words": [
+    "Spyohow",
+    "Plook;",
+    "Plook,",
+    "Agnieszka"
+   ]
+  },
+  {
+   "block": 5336,
+   "words": [
+    "Agnieszka",
+    "Czersk,"
+   ]
+  },
+  {
+   "block": 5338,
+   "words": [
+    "Czersk"
+   ]
+  },
+  {
+   "block": 5339,
+   "words": [
+    "Zbyszkoi"
+   ]
+  },
+  {
+   "block": 5341,
+   "words": [
+    "Taozew"
+   ]
+  },
+  {
+   "block": 5347,
+   "words": [
+    "Janufiiz,",
+    "Zbyseko"
+   ]
+  },
+  {
+   "block": 5349,
+   "words": [
+    "Wenden,",
+    "tbe"
+   ]
+  },
+  {
+   "block": 5367,
+   "words": [
+    "Zgorzelioe."
+   ]
+  },
+  {
+   "block": 5370,
+   "words": [
+    "Taozew"
+   ]
+  },
+  {
+   "block": 5371,
+   "words": [
+    "Raoiazek"
+   ]
+  },
+  {
+   "block": 5372,
+   "words": [
+    "Kruszek,",
+    "Krzon",
+    "Kozieglowy,",
+    "Stach",
+    "Charbimowice,",
+    "Biskupic©,",
+    "Targowisko"
+   ]
+  },
+  {
+   "block": 5377,
+   "words": [
+    "Raciazek,",
+    "Dohrzyn,",
+    "Opole.",
+    "Dohrzyn,",
+    "Skirgiell"
+   ]
+  },
+  {
+   "block": 5378,
+   "words": [
+    "Kretkow,"
+   ]
+  },
+  {
+   "block": 5379,
+   "words": [
+    "Taozew",
+    "Dobek",
+    "Targowisko"
+   ]
+  },
+  {
+   "block": 5380,
+   "words": [
+    "Felde,"
+   ]
+  },
+  {
+   "block": 5381,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5385,
+   "words": [
+    "Wenden,"
+   ]
+  },
+  {
+   "block": 5390,
+   "words": [
+    "Winrioh",
+    "Kndprode,",
+    "Wallenrod,",
+    "into'xicated",
+    "komthurs"
+   ]
+  },
+  {
+   "block": 5391,
+   "words": [
+    "komthurs."
+   ]
+  },
+  {
+   "block": 5393,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 5397,
+   "words": [
+    "Chelmza",
+    "Graudenz,",
+    "starosta",
+    "Vistula.",
+    "Nogat",
+    "Graudenz"
+   ]
+  },
+  {
+   "block": 5409,
+   "words": [
+    "Wawel.”"
+   ]
+  },
+  {
+   "block": 5410,
+   "words": [
+    "Wawel"
+   ]
+  },
+  {
+   "block": 5414,
+   "words": [
+    "Rumpenheim,",
+    "Burghard",
+    "Wobeoke,",
+    "Jaigiello,"
+   ]
+  },
+  {
+   "block": 5415,
+   "words": [
+    "Helfenstein"
+   ]
+  },
+  {
+   "block": 5416,
+   "words": [
+    "Tetlingen?"
+   ]
+  },
+  {
+   "block": 5417,
+   "words": [
+    "Tetlingen"
+   ]
+  },
+  {
+   "block": 5418,
+   "words": [
+    "Helfenstein,"
+   ]
+  },
+  {
+   "block": 5420,
+   "words": [
+    "komthur"
+   ]
+  },
+  {
+   "block": 5421,
+   "words": [
+    "Taozew,",
+    "Zyndraan"
+   ]
+  },
+  {
+   "block": 5422,
+   "words": [
+    "komthur"
+   ]
+  },
+  {
+   "block": 5423,
+   "words": [
+    "komthur,"
+   ]
+  },
+  {
+   "block": 5425,
+   "words": [
+    "komthur,"
+   ]
+  },
+  {
+   "block": 5426,
+   "words": [
+    "komthur",
+    "foundries,",
+    "prisonsi",
+    "Nogat."
+   ]
+  },
+  {
+   "block": 5428,
+   "words": [
+    "footrsoldiers;",
+    "Plowce,",
+    "Lokietek,",
+    "Vistula,",
+    "Tczew,",
+    "Swiec.",
+    "Livonian",
+    "Ruthenian"
+   ],
+   "n": 9
+  },
+  {
+   "block": 5429,
+   "words": [
+    "Erakow.",
+    "Ruthenian",
+    "Olgierd"
+   ]
+  },
+  {
+   "block": 5430,
+   "words": [
+    "Nogat,"
+   ]
+  },
+  {
+   "block": 5431,
+   "words": [
+    "Kasimier'z:"
+   ]
+  },
+  {
+   "block": 5432,
+   "words": [
+    "komthur"
+   ]
+  },
+  {
+   "block": 5442,
+   "words": [
+    "Piotrowin.”"
+   ]
+  },
+  {
+   "block": 5470,
+   "words": [
+    "komthur,"
+   ]
+  },
+  {
+   "block": 5475,
+   "words": [
+    "surei",
+    "Spyohow,”"
+   ]
+  },
+  {
+   "block": 5480,
+   "words": [
+    "Danusia's"
+   ]
+  },
+  {
+   "block": 5481,
+   "words": [
+    "Kestrain"
+   ]
+  },
+  {
+   "block": 5485,
+   "words": [
+    "Ziemowitowa."
+   ]
+  },
+  {
+   "block": 5488,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 5489,
+   "words": [
+    "Zyndriam"
+   ]
+  },
+  {
+   "block": 5503,
+   "words": [
+    "komthurs",
+    "Oliwa"
+   ]
+  },
+  {
+   "block": 5510,
+   "words": [
+    "eaddleirgirth"
+   ]
+  },
+  {
+   "block": 5514,
+   "words": [
+    "Maoko'"
+   ]
+  },
+  {
+   "block": 5517,
+   "words": [
+    "Komthm-,"
+   ]
+  },
+  {
+   "block": 5519,
+   "words": [
+    "Winrich",
+    "Kniprode",
+    "Altleben."
+   ]
+  },
+  {
+   "block": 5528,
+   "words": [
+    "Skarbek,",
+    "Skarbek",
+    "Hundsfeld.”"
+   ]
+  },
+  {
+   "block": 5529,
+   "words": [
+    "Hundsfeld?”"
+   ]
+  },
+  {
+   "block": 5538,
+   "words": [
+    "Helfenstein"
+   ]
+  },
+  {
+   "block": 5543,
+   "words": [
+    "Czersk"
+   ]
+  },
+  {
+   "block": 5549,
+   "words": [
+    "Mariemburg,"
+   ]
+  },
+  {
+   "block": 5566,
+   "words": [
+    "SpyohO'W."
+   ]
+  },
+  {
+   "block": 5570,
+   "words": [
+    "Bogdianiec,"
+   ]
+  },
+  {
+   "block": 5571,
+   "words": [
+    "Banusia"
+   ]
+  },
+  {
+   "block": 5597,
+   "words": [
+    "Spyohow,"
+   ]
+  },
+  {
+   "block": 5601,
+   "words": [
+    "MackO'"
+   ]
+  },
+  {
+   "block": 5603,
+   "words": [
+    "Hawa,"
+   ]
+  },
+  {
+   "block": 5606,
+   "words": [
+    "Pandenka"
+   ]
+  },
+  {
+   "block": 5615,
+   "words": [
+    "Anulkai,",
+    "Sieciech,"
+   ]
+  },
+  {
+   "block": 5621,
+   "words": [
+    "sldrt."
+   ]
+  },
+  {
+   "block": 5623,
+   "words": [
+    "Panienkal”"
+   ]
+  },
+  {
+   "block": 5644,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5646,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 5647,
+   "words": [
+    "Sypchow"
+   ]
+  },
+  {
+   "block": 5649,
+   "words": [
+    "gudgeonsi"
+   ]
+  },
+  {
+   "block": 5651,
+   "words": [
+    "Cziaai"
+   ]
+  },
+  {
+   "block": 5662,
+   "words": [
+    "Plook",
+    "Zgorzelioe"
+   ]
+  },
+  {
+   "block": 5664,
+   "words": [
+    "Jagionka"
+   ]
+  },
+  {
+   "block": 5666,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5668,
+   "words": [
+    "C'ztan"
+   ]
+  },
+  {
+   "block": 5673,
+   "words": [
+    "Wysoki",
+    "Brzeg"
+   ]
+  },
+  {
+   "block": 5675,
+   "words": [
+    "Jagienkal"
+   ]
+  },
+  {
+   "block": 5676,
+   "words": [
+    "Lawioa,",
+    "Piask,"
+   ]
+  },
+  {
+   "block": 5677,
+   "words": [
+    "Bogandieo"
+   ]
+  },
+  {
+   "block": 5678,
+   "words": [
+    "Gradys",
+    "rufous"
+   ]
+  },
+  {
+   "block": 5679,
+   "words": [
+    "Kondrat,"
+   ]
+  },
+  {
+   "block": 5684,
+   "words": [
+    "Zbyszko's"
+   ]
+  },
+  {
+   "block": 5685,
+   "words": [
+    "Jadwigau”"
+   ]
+  },
+  {
+   "block": 5692,
+   "words": [
+    "itchingi"
+   ]
+  },
+  {
+   "block": 5701,
+   "words": [
+    "Germanised",
+    "Tacziew",
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 5702,
+   "words": [
+    "Marionburg,"
+   ]
+  },
+  {
+   "block": 5703,
+   "words": [
+    "Miicko",
+    "Zyndraan",
+    "Marionburg,"
+   ]
+  },
+  {
+   "block": 5707,
+   "words": [
+    "^loo'k",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5715,
+   "words": [
+    "Zgorzelic©",
+    "Moo2ydoly,"
+   ]
+  },
+  {
+   "block": 5716,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 5721,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5727,
+   "words": [
+    "Agtiinst"
+   ]
+  },
+  {
+   "block": 5732,
+   "words": [
+    "wull"
+   ]
+  },
+  {
+   "block": 5735,
+   "words": [
+    "Maoko",
+    "Brzojzowa."
+   ]
+  },
+  {
+   "block": 5737,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5742,
+   "words": [
+    "Zbyszkoi"
+   ]
+  },
+  {
+   "block": 5754,
+   "words": [
+    "Zgorzelioe"
+   ]
+  },
+  {
+   "block": 5760,
+   "words": [
+    "Maeko"
+   ]
+  },
+  {
+   "block": 5763,
+   "words": [
+    "laindrails",
+    "Kieijstut",
+    "Nowe",
+    "Zgorzelica"
+   ]
+  },
+  {
+   "block": 5764,
+   "words": [
+    "deimoilition."
+   ]
+  },
+  {
+   "block": 5766,
+   "words": [
+    "SkirwoiUo'"
+   ]
+  },
+  {
+   "block": 5767,
+   "words": [
+    "Jagiehkai"
+   ]
+  },
+  {
+   "block": 5769,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5772,
+   "words": [
+    "Maoko",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5779,
+   "words": [
+    "Zbyszko's."
+   ]
+  },
+  {
+   "block": 5790,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5804,
+   "words": [
+    "Danusiai"
+   ]
+  },
+  {
+   "block": 5824,
+   "words": [
+    "pillion."
+   ]
+  },
+  {
+   "block": 5829,
+   "words": [
+    "wlodykas"
+   ]
+  },
+  {
+   "block": 5830,
+   "words": [
+    "Maoko",
+    "sometimesi",
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 5838,
+   "words": [
+    "fo*r"
+   ]
+  },
+  {
+   "block": 5839,
+   "words": [
+    "Ibyszko,",
+    "Sbyszko",
+    "Maoko."
+   ]
+  },
+  {
+   "block": 5840,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5846,
+   "words": [
+    "Zbysizko"
+   ]
+  },
+  {
+   "block": 5849,
+   "words": [
+    "Zbysizko"
+   ]
+  },
+  {
+   "block": 5851,
+   "words": [
+    "neiver"
+   ]
+  },
+  {
+   "block": 5855,
+   "words": [
+    "Maoko'."
+   ]
+  },
+  {
+   "block": 5860,
+   "words": [
+    "Jesusi"
+   ]
+  },
+  {
+   "block": 5863,
+   "words": [
+    "sidle,"
+   ]
+  },
+  {
+   "block": 5866,
+   "words": [
+    "Zgorzelicei,”"
+   ]
+  },
+  {
+   "block": 5873,
+   "words": [
+    "Postrzyzyny,*"
+   ]
+  },
+  {
+   "block": 5879,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5880,
+   "words": [
+    "ceiasedl"
+   ]
+  },
+  {
+   "block": 5896,
+   "words": [
+    "Maoko-",
+    "hei"
+   ]
+  },
+  {
+   "block": 5903,
+   "words": [
+    "Jagietaka!"
+   ]
+  },
+  {
+   "block": 5905,
+   "words": [
+    "yoiurself,"
+   ]
+  },
+  {
+   "block": 5906,
+   "words": [
+    "Jagicihka"
+   ]
+  },
+  {
+   "block": 5914,
+   "words": [
+    "Gradys"
+   ]
+  },
+  {
+   "block": 5916,
+   "words": [
+    "Spyohow"
+   ]
+  },
+  {
+   "block": 5918,
+   "words": [
+    "Zbyszkoi"
+   ]
+  },
+  {
+   "block": 5923,
+   "words": [
+    "timesi"
+   ]
+  },
+  {
+   "block": 5924,
+   "words": [
+    "Zgorzelioe",
+    "Maoko",
+    "Gradys"
+   ]
+  },
+  {
+   "block": 5928,
+   "words": [
+    "wlodykas",
+    "Kogow"
+   ]
+  },
+  {
+   "block": 5933,
+   "words": [
+    "Pakosz",
+    "Sulislawice",
+    "Therei"
+   ]
+  },
+  {
+   "block": 5935,
+   "words": [
+    "Jagienkai",
+    "kitchensi,"
+   ]
+  },
+  {
+   "block": 5937,
+   "words": [
+    "Grzymalits",
+    "Nalenozs,",
+    "doiwn",
+    "bmldings,"
+   ]
+  },
+  {
+   "block": 5946,
+   "words": [
+    "^^fOztan,"
+   ]
+  },
+  {
+   "block": 5947,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 5949,
+   "words": [
+    "Spyohow,",
+    "Koniecpole",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 5950,
+   "words": [
+    "headband",
+    "Jagieinka",
+    "Koniecpole,",
+    "Sierad'z,"
+   ]
+  },
+  {
+   "block": 5958,
+   "words": [
+    "Spyohow,",
+    "Czersk"
+   ]
+  },
+  {
+   "block": 5959,
+   "words": [
+    "Maoko",
+    "Spyohow,"
+   ]
+  },
+  {
+   "block": 5961,
+   "words": [
+    "Plook.”"
+   ]
+  },
+  {
+   "block": 5962,
+   "words": [
+    "Maeko"
+   ]
+  },
+  {
+   "block": 5965,
+   "words": [
+    "Marienb'urg"
+   ]
+  },
+  {
+   "block": 5968,
+   "words": [
+    "oompletoiJy"
+   ]
+  },
+  {
+   "block": 5981,
+   "words": [
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 5983,
+   "words": [
+    "Maiiienburg."
+   ]
+  },
+  {
+   "block": 5989,
+   "words": [
+    "hTo,"
+   ]
+  },
+  {
+   "block": 5990,
+   "words": [
+    "Zbysko"
+   ]
+  },
+  {
+   "block": 5992,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 6000,
+   "words": [
+    "Kunoi",
+    "ouish"
+   ]
+  },
+  {
+   "block": 6001,
+   "words": [
+    "saddi",
+    "Maoko"
+   ]
+  },
+  {
+   "block": 6012,
+   "words": [
+    "andi"
+   ]
+  },
+  {
+   "block": 6014,
+   "words": [
+    "Sderadz",
+    "Bogdaniao,",
+    "Maoko",
+    "wlodykas,"
+   ]
+  },
+  {
+   "block": 6015,
+   "words": [
+    "exneri-"
+   ]
+  },
+  {
+   "block": 6016,
+   "words": [
+    "encedi"
+   ]
+  },
+  {
+   "block": 6017,
+   "words": [
+    "wlodykas"
+   ]
+  },
+  {
+   "block": 6019,
+   "words": [
+    "Wladlyslaw"
+   ]
+  },
+  {
+   "block": 6023,
+   "words": [
+    "Zyndraan"
+   ]
+  },
+  {
+   "block": 6026,
+   "words": [
+    "Bogdlaniec.\""
+   ]
+  },
+  {
+   "block": 6037,
+   "words": [
+    "Maoko"
+   ]
+  },
+  {
+   "block": 6039,
+   "words": [
+    "Koniecpolei,"
+   ]
+  },
+  {
+   "block": 6044,
+   "words": [
+    "Drezdenkol’"
+   ]
+  },
+  {
+   "block": 6046,
+   "words": [
+    "Neumark,"
+   ]
+  },
+  {
+   "block": 6053,
+   "words": [
+    "Santok,"
+   ]
+  },
+  {
+   "block": 6054,
+   "words": [
+    "Jagieilo;"
+   ]
+  },
+  {
+   "block": 6056,
+   "words": [
+    "Jagionka",
+    "Wioi!",
+    "wioi"
+   ]
+  },
+  {
+   "block": 6057,
+   "words": [
+    "wioi,”"
+   ]
+  },
+  {
+   "block": 6068,
+   "words": [
+    "Wici,’’"
+   ]
+  },
+  {
+   "block": 6070,
+   "words": [
+    "ZbyszkO'."
+   ]
+  },
+  {
+   "block": 6076,
+   "words": [
+    "IMacko"
+   ]
+  },
+  {
+   "block": 6078,
+   "words": [
+    "Hunrays",
+    "wici"
+   ]
+  },
+  {
+   "block": 6079,
+   "words": [
+    "Jnsko",
+    "Zgorzolico-,"
+   ]
+  },
+  {
+   "block": 6083,
+   "words": [
+    "Bobrowniki,",
+    "Waclaw,"
+   ]
+  },
+  {
+   "block": 6085,
+   "words": [
+    "Czerwiensk,,",
+    "Swieo",
+    "Drweoa",
+    "Kurzetnik",
+    "Dzialdowo",
+    "Dabrowno",
+    "Gilgenburg"
+   ]
+  },
+  {
+   "block": 6086,
+   "words": [
+    "Dabrowno."
+   ]
+  },
+  {
+   "block": 6089,
+   "words": [
+    "Gilgenburg.",
+    "Jakob",
+    "Koniecpole,"
+   ]
+  },
+  {
+   "block": 6091,
+   "words": [
+    "Ruthenians,",
+    "Bessarabians,",
+    "Ziemowit,"
+   ]
+  },
+  {
+   "block": 6094,
+   "words": [
+    "Biskupioe."
+   ]
+  },
+  {
+   "block": 6097,
+   "words": [
+    "ZawiS'za"
+   ]
+  },
+  {
+   "block": 6099,
+   "words": [
+    "MackO',"
+   ]
+  },
+  {
+   "block": 6101,
+   "words": [
+    "Gilgenburg"
+   ]
+  },
+  {
+   "block": 6102,
+   "words": [
+    "B'Ogdaniec!"
+   ]
+  },
+  {
+   "block": 6106,
+   "words": [
+    "Gdldem"
+   ]
+  },
+  {
+   "block": 6107,
+   "words": [
+    "Mikola;"
+   ]
+  },
+  {
+   "block": 6108,
+   "words": [
+    "Mikola;",
+    "Agnieszka"
+   ]
+  },
+  {
+   "block": 6110,
+   "words": [
+    "MackO',"
+   ]
+  },
+  {
+   "block": 6117,
+   "words": [
+    "ecsclaimedl",
+    "Zbys2ko."
+   ]
+  },
+  {
+   "block": 6118,
+   "words": [
+    "Sianderus!"
+   ]
+  },
+  {
+   "block": 6119,
+   "words": [
+    "Diugolas."
+   ]
+  },
+  {
+   "block": 6120,
+   "words": [
+    "Sandenis"
+   ]
+  },
+  {
+   "block": 6121,
+   "words": [
+    "Hlawai,"
+   ]
+  },
+  {
+   "block": 6122,
+   "words": [
+    "Lorohe,"
+   ]
+  },
+  {
+   "block": 6125,
+   "words": [
+    "Geldern?",
+    "Geldem,"
+   ]
+  },
+  {
+   "block": 6127,
+   "words": [
+    "Agnieszka"
+   ]
+  },
+  {
+   "block": 6128,
+   "words": [
+    "Thereh"
+   ]
+  },
+  {
+   "block": 6130,
+   "words": [
+    "Lorchei,",
+    "Jadfwiga"
+   ]
+  },
+  {
+   "block": 6134,
+   "words": [
+    "Lorohei."
+   ]
+  },
+  {
+   "block": 6136,
+   "words": [
+    "mj",
+    "ZbyszkO',"
+   ]
+  },
+  {
+   "block": 6140,
+   "words": [
+    "Mlaoko"
+   ]
+  },
+  {
+   "block": 6143,
+   "words": [
+    "Taozew."
+   ]
+  },
+  {
+   "block": 6151,
+   "words": [
+    "thrummed",
+    "horseflesh",
+    "sweaty",
+    "quieten"
+   ]
+  },
+  {
+   "block": 6152,
+   "words": [
+    "Bessarabians",
+    "Wallacians"
+   ]
+  },
+  {
+   "block": 6153,
+   "words": [
+    "S'kirwoillo,"
+   ]
+  },
+  {
+   "block": 6158,
+   "words": [
+    "Ruthenian",
+    "Smolensk,"
+   ]
+  },
+  {
+   "block": 6159,
+   "words": [
+    "Lorohe,"
+   ]
+  },
+  {
+   "block": 6161,
+   "words": [
+    "Korzhog,”"
+   ]
+  },
+  {
+   "block": 6163,
+   "words": [
+    "Witold's"
+   ]
+  },
+  {
+   "block": 6164,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 6167,
+   "words": [
+    "Lorsche,"
+   ]
+  },
+  {
+   "block": 6168,
+   "words": [
+    "Yoice",
+    "tk©"
+   ]
+  },
+  {
+   "block": 6170,
+   "words": [
+    "Klobuck."
+   ]
+  },
+  {
+   "block": 6171,
+   "words": [
+    "Lorcke.”"
+   ]
+  },
+  {
+   "block": 6172,
+   "words": [
+    "tk©"
+   ]
+  },
+  {
+   "block": 6178,
+   "words": [
+    "Maoko."
+   ]
+  },
+  {
+   "block": 6179,
+   "words": [
+    "otheirs"
+   ]
+  },
+  {
+   "block": 6180,
+   "words": [
+    "Klobuck"
+   ]
+  },
+  {
+   "block": 6186,
+   "words": [
+    "Maoko,"
+   ]
+  },
+  {
+   "block": 6189,
+   "words": [
+    "PowaJa."
+   ]
+  },
+  {
+   "block": 6192,
+   "words": [
+    "Mazoivians"
+   ]
+  },
+  {
+   "block": 6193,
+   "words": [
+    "Ho'W"
+   ]
+  },
+  {
+   "block": 6198,
+   "words": [
+    "Maroin",
+    "Wrocimowice,",
+    "Polkozy,\""
+   ]
+  },
+  {
+   "block": 6199,
+   "words": [
+    "Przemysl,",
+    "Lemberg,",
+    "Halicz,",
+    "Ziemowit,",
+    "Tamow,",
+    "Jendrek",
+    "Spytko",
+    "Leliwa,"
+   ],
+   "n": 24
+  },
+  {
+   "block": 6201,
+   "words": [
+    "Logdau",
+    "Dabrowa,",
+    "Lubicz,",
+    "Griinwald,",
+    "Griinwald",
+    "Lubicz,"
+   ]
+  },
+  {
+   "block": 6202,
+   "words": [
+    "Scibor",
+    "Gara,",
+    "Korzbog,",
+    "Wende,",
+    "Gniew,"
+   ]
+  },
+  {
+   "block": 6203,
+   "words": [
+    "agiello"
+   ]
+  },
+  {
+   "block": 6205,
+   "words": [
+    "Klobuck",
+    "Jarosz,",
+    "Kalisz,",
+    "Hanko",
+    "Ostojczyk"
+   ]
+  },
+  {
+   "block": 6209,
+   "words": [
+    "Griinwald,”",
+    "Hanko"
+   ]
+  },
+  {
+   "block": 6211,
+   "words": [
+    "Hanko,"
+   ]
+  },
+  {
+   "block": 6214,
+   "words": [
+    "Oksza",
+    "Wlostow,"
+   ]
+  },
+  {
+   "block": 6218,
+   "words": [
+    "Kalisz"
+   ]
+  },
+  {
+   "block": 6219,
+   "words": [
+    "sunrays",
+    "Griinwald"
+   ]
+  },
+  {
+   "block": 6226,
+   "words": [
+    "Ziemowit",
+    "Zygmunt",
+    "Korybut,",
+    "Mezyk",
+    "Dabrowa,",
+    "Blask;",
+    "Zolawa,",
+    "Sokol,"
+   ],
+   "n": 19
+  },
+  {
+   "block": 6228,
+   "words": [
+    "Griinwald"
+   ]
+  },
+  {
+   "block": 6229,
+   "words": [
+    "Wallenrod;"
+   ]
+  },
+  {
+   "block": 6230,
+   "words": [
+    "Koniecpole,",
+    "helves"
+   ]
+  },
+  {
+   "block": 6232,
+   "words": [
+    "Gilgenburg,"
+   ]
+  },
+  {
+   "block": 6233,
+   "words": [
+    "Gniew,"
+   ]
+  },
+  {
+   "block": 6239,
+   "words": [
+    "Tetlingen),"
+   ]
+  },
+  {
+   "block": 6240,
+   "words": [
+    "Tetlingen"
+   ]
+  },
+  {
+   "block": 6242,
+   "words": [
+    "Wende."
+   ]
+  },
+  {
+   "block": 6243,
+   "words": [
+    "Czluchow,"
+   ]
+  },
+  {
+   "block": 6246,
+   "words": [
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 6247,
+   "words": [
+    "Gersdorf",
+    "komthurs"
+   ]
+  },
+  {
+   "block": 6253,
+   "words": [
+    "caparisoned",
+    "Stettin,"
+   ]
+  },
+  {
+   "block": 6256,
+   "words": [
+    "Mezyk",
+    "Dabrowa"
+   ]
+  },
+  {
+   "block": 6258,
+   "words": [
+    "Mezyk"
+   ]
+  },
+  {
+   "block": 6271,
+   "words": [
+    "komthurs"
+   ]
+  },
+  {
+   "block": 6272,
+   "words": [
+    "Wende,",
+    "Czluchow."
+   ]
+  },
+  {
+   "block": 6276,
+   "words": [
+    "komthurs,"
+   ]
+  },
+  {
+   "block": 6283,
+   "words": [
+    "Wallenrod,"
+   ]
+  },
+  {
+   "block": 6286,
+   "words": [
+    "Wallenrod."
+   ]
+  },
+  {
+   "block": 6289,
+   "words": [
+    "Wojcieche."
+   ]
+  },
+  {
+   "block": 6311,
+   "words": [
+    "ody",
+    ")udly",
+    "leir"
+   ]
+  },
+  {
+   "block": 6314,
+   "words": [
+    "Bessarabians,",
+    "Wallachians"
+   ]
+  },
+  {
+   "block": 6315,
+   "words": [
+    "Lubicz,"
+   ]
+  },
+  {
+   "block": 6316,
+   "words": [
+    "Smolensk",
+    "Smolensk,",
+    "Smolensk"
+   ]
+  },
+  {
+   "block": 6317,
+   "words": [
+    "Smolensk,"
+   ]
+  },
+  {
+   "block": 6318,
+   "words": [
+    "Jendrek",
+    "Brochocice,"
+   ]
+  },
+  {
+   "block": 6321,
+   "words": [
+    "Targowisko",
+    "Gamrat,",
+    "Osterode,",
+    "armlet",
+    "Osterode",
+    "Staszko",
+    "Charbimowice",
+    "Domarat"
+   ],
+   "n": 9
+  },
+  {
+   "block": 6322,
+   "words": [
+    "Zlodziej",
+    "Kunz",
+    "Adelsbach,",
+    "Kunz",
+    "Mingenstein,",
+    "Helmsdorf,",
+    "Limpach",
+    "Nachterwitz"
+   ]
+  },
+  {
+   "block": 6323,
+   "words": [
+    "Jendrek",
+    "Brochocice,"
+   ]
+  },
+  {
+   "block": 6325,
+   "words": [
+    "Dienheim,",
+    "Jendrek",
+    "Dienheim",
+    "Dienheim,",
+    "Sumik",
+    "Madbroze,",
+    "Plomykow,",
+    "Dobko"
+   ],
+   "n": 11
+  },
+  {
+   "block": 6326,
+   "words": [
+    "Ciolek",
+    "Zelichowo,",
+    "Leszko",
+    "Goraj,",
+    "Wyhucz,",
+    "Mscislaw",
+    "Skrzynew,",
+    "Sokol"
+   ],
+   "n": 10
+  },
+  {
+   "block": 6327,
+   "words": [
+    "Floryan",
+    "Pelitozyk",
+    "Korytnica,",
+    "Skarbek",
+    "Targowisko,",
+    "Zlodziej,",
+    "Nalecz,",
+    "Stach"
+   ],
+   "n": 9
+  },
+  {
+   "block": 6336,
+   "words": [
+    "Marcin",
+    "Wrocimowice,"
+   ]
+  },
+  {
+   "block": 6339,
+   "words": [
+    "riderless"
+   ]
+  },
+  {
+   "block": 6356,
+   "words": [
+    "Lyck"
+   ]
+  },
+  {
+   "block": 6360,
+   "words": [
+    "^^Ughr'"
+   ]
+  },
+  {
+   "block": 6363,
+   "words": [
+    "Zolawa"
+   ]
+  },
+  {
+   "block": 6366,
+   "words": [
+    "Zbigniew",
+    "Kielbasa."
+   ]
+  },
+  {
+   "block": 6367,
+   "words": [
+    "Zbigniew."
+   ]
+  },
+  {
+   "block": 6368,
+   "words": [
+    "Kielbasa,"
+   ]
+  },
+  {
+   "block": 6370,
+   "words": [
+    "Zbigniew,"
+   ]
+  },
+  {
+   "block": 6373,
+   "words": [
+    "Zbigniew",
+    "Zbigniew,"
+   ]
+  },
+  {
+   "block": 6374,
+   "words": [
+    "Diepold",
+    "Kikieritz",
+    "Dieber.",
+    "Diepold,",
+    "pacifier"
+   ]
+  },
+  {
+   "block": 6375,
+   "words": [
+    "Chelm"
+   ]
+  },
+  {
+   "block": 6376,
+   "words": [
+    "Kielbasa"
+   ]
+  },
+  {
+   "block": 6377,
+   "words": [
+    "Dobko",
+    "Olesnioa"
+   ]
+  },
+  {
+   "block": 6378,
+   "words": [
+    "Dobko."
+   ]
+  },
+  {
+   "block": 6379,
+   "words": [
+    "Kielbasa"
+   ]
+  },
+  {
+   "block": 6380,
+   "words": [
+    "Chelm,"
+   ]
+  },
+  {
+   "block": 6386,
+   "words": [
+    "komthurs,",
+    "Tetlingen"
+   ]
+  },
+  {
+   "block": 6393,
+   "words": [
+    "Tetlingen"
+   ]
+  },
+  {
+   "block": 6395,
+   "words": [
+    "Chelm"
+   ]
+  },
+  {
+   "block": 6402,
+   "words": [
+    "Sulima"
+   ]
+  },
+  {
+   "block": 6405,
+   "words": [
+    "Czluchow,",
+    "komthur,",
+    "komthur."
+   ]
+  },
+  {
+   "block": 6406,
+   "words": [
+    "Maoko",
+    "Kuho"
+   ]
+  },
+  {
+   "block": 6425,
+   "words": [
+    "agiello"
+   ]
+  },
+  {
+   "block": 6427,
+   "words": [
+    "Abdank",
+    "Sharbek",
+    "Kasimir,",
+    "Stettin;",
+    "Trocnowski,",
+    "Olesnicaj",
+    "Przedpelko",
+    "Kopidlowski,"
+   ],
+   "n": 10
+  },
+  {
+   "block": 6434,
+   "words": [
+    "Wallenrod,",
+    "Schwartzberg,",
+    "Mercheim,",
+    "Wende,",
+    "Taezew;",
+    "komthurs",
+    "ineffaceably"
+   ]
+  },
+  {
+   "block": 6441,
+   "words": [
+    "Griinwald"
+   ]
+  },
+  {
+   "block": 6444,
+   "words": [
+    "Slavonian"
+   ]
+  }
+ ],
+ "corrections": 290,
+ "correctionList": [
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "Slie",
+   "reading": "She"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "groimd",
+   "reading": "ground"
+  },
+  {
+   "ocr": "cither",
+   "reading": "either"
+  },
+  {
+   "ocr": "Nursja",
+   "reading": "Nursia"
+  },
+  {
+   "ocr": "sumamed",
+   "reading": "surnamed"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "fiushed",
+   "reading": "flushed"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "Burgimdy",
+   "reading": "Burgundy"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "tliin",
+   "reading": "thin"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "Wlien",
+   "reading": "When"
+  },
+  {
+   "ocr": "kuight",
+   "reading": "knight"
+  },
+  {
+   "ocr": "liave",
+   "reading": "have"
+  },
+  {
+   "ocr": "sliow",
+   "reading": "show"
+  },
+  {
+   "ocr": "conimunicate",
+   "reading": "communicate"
+  },
+  {
+   "ocr": "tmderstand",
+   "reading": "understand"
+  },
+  {
+   "ocr": "speU",
+   "reading": "spell"
+  },
+  {
+   "ocr": "otberwise",
+   "reading": "otherwise"
+  },
+  {
+   "ocr": "fiocks",
+   "reading": "flocks"
+  },
+  {
+   "ocr": "imderstand",
+   "reading": "understand"
+  },
+  {
+   "ocr": "wlio",
+   "reading": "who"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imcle",
+   "reading": "uncle"
+  },
+  {
+   "ocr": "tmcle",
+   "reading": "uncle"
+  },
+  {
+   "ocr": "reacli",
+   "reading": "reach"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "kmghts",
+   "reading": "knights"
+  },
+  {
+   "ocr": "imderstood",
+   "reading": "understood"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "tlirough",
+   "reading": "through"
+  },
+  {
+   "ocr": "tliere",
+   "reading": "there"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "afrai",
+   "reading": "afra"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "fiight",
+   "reading": "flight"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "fiUed",
+   "reading": "filled"
+  },
+  {
+   "ocr": "flrst",
+   "reading": "first"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "wlien",
+   "reading": "when"
+  },
+  {
+   "ocr": "Wlio",
+   "reading": "Who"
+  },
+  {
+   "ocr": "shaU",
+   "reading": "shall"
+  },
+  {
+   "ocr": "wbat",
+   "reading": "what"
+  },
+  {
+   "ocr": "imderstand",
+   "reading": "understand"
+  },
+  {
+   "ocr": "tbis",
+   "reading": "this"
+  },
+  {
+   "ocr": "figbt",
+   "reading": "fight"
+  },
+  {
+   "ocr": "involimtarily",
+   "reading": "involuntarily"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "meani",
+   "reading": "meam"
+  },
+  {
+   "ocr": "aimour",
+   "reading": "amour"
+  },
+  {
+   "ocr": "beet",
+   "reading": "beef"
+  },
+  {
+   "ocr": "Eveiywhere",
+   "reading": "Everywhere"
+  },
+  {
+   "ocr": "spcars",
+   "reading": "spears"
+  },
+  {
+   "ocr": "Coiut",
+   "reading": "Court"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "smeU",
+   "reading": "smell"
+  },
+  {
+   "ocr": "mous",
+   "reading": "mons"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "writlied",
+   "reading": "writhed"
+  },
+  {
+   "ocr": "testimomes",
+   "reading": "testimonies"
+  },
+  {
+   "ocr": "eveiything",
+   "reading": "everything"
+  },
+  {
+   "ocr": "foUowed",
+   "reading": "followed"
+  },
+  {
+   "ocr": "slie",
+   "reading": "she"
+  },
+  {
+   "ocr": "piiy",
+   "reading": "puy"
+  },
+  {
+   "ocr": "fiower",
+   "reading": "flower"
+  },
+  {
+   "ocr": "soimd",
+   "reading": "sound"
+  },
+  {
+   "ocr": "niglit",
+   "reading": "night"
+  },
+  {
+   "ocr": "tliem",
+   "reading": "them"
+  },
+  {
+   "ocr": "leam",
+   "reading": "learn"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "taiken",
+   "reading": "taken"
+  },
+  {
+   "ocr": "fiie",
+   "reading": "file"
+  },
+  {
+   "ocr": "Coimt",
+   "reading": "Count"
+  },
+  {
+   "ocr": "niglit",
+   "reading": "night"
+  },
+  {
+   "ocr": "pumshment",
+   "reading": "punishment"
+  },
+  {
+   "ocr": "Tbey",
+   "reading": "They"
+  },
+  {
+   "ocr": "conditious",
+   "reading": "conditions"
+  },
+  {
+   "ocr": "wonld",
+   "reading": "would"
+  },
+  {
+   "ocr": "stona",
+   "reading": "storia"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "otlierwise",
+   "reading": "otherwise"
+  },
+  {
+   "ocr": "fiUed",
+   "reading": "filled"
+  },
+  {
+   "ocr": "distinguislied",
+   "reading": "distinguished"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "stiUness",
+   "reading": "stillness"
+  },
+  {
+   "ocr": "bolduess",
+   "reading": "boldness"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "botb",
+   "reading": "both"
+  },
+  {
+   "ocr": "leam",
+   "reading": "learn"
+  },
+  {
+   "ocr": "profiigacy",
+   "reading": "profligacy"
+  },
+  {
+   "ocr": "Wliat",
+   "reading": "What"
+  },
+  {
+   "ocr": "otlier",
+   "reading": "other"
+  },
+  {
+   "ocr": "nevertheiess",
+   "reading": "nevertheless"
+  },
+  {
+   "ocr": "dain",
+   "reading": "dan"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imquestionably",
+   "reading": "unquestionably"
+  },
+  {
+   "ocr": "gaimtlet",
+   "reading": "gauntlet"
+  },
+  {
+   "ocr": "bimself",
+   "reading": "himself"
+  },
+  {
+   "ocr": "featbers",
+   "reading": "feathers"
+  },
+  {
+   "ocr": "witb",
+   "reading": "with"
+  },
+  {
+   "ocr": "belm",
+   "reading": "helm"
+  },
+  {
+   "ocr": "fiashed",
+   "reading": "flashed"
+  },
+  {
+   "ocr": "feUow",
+   "reading": "fellow"
+  },
+  {
+   "ocr": "extoUing",
+   "reading": "extolling"
+  },
+  {
+   "ocr": "Toiir",
+   "reading": "Tour"
+  },
+  {
+   "ocr": "thieket",
+   "reading": "thicket"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "kniglits",
+   "reading": "knights"
+  },
+  {
+   "ocr": "StiU",
+   "reading": "Still"
+  },
+  {
+   "ocr": "Witli",
+   "reading": "With"
+  },
+  {
+   "ocr": "liave",
+   "reading": "have"
+  },
+  {
+   "ocr": "wliom",
+   "reading": "whom"
+  },
+  {
+   "ocr": "cnough",
+   "reading": "enough"
+  },
+  {
+   "ocr": "feUow",
+   "reading": "fellow"
+  },
+  {
+   "ocr": "weUs",
+   "reading": "wells"
+  },
+  {
+   "ocr": "firehght",
+   "reading": "firelight"
+  },
+  {
+   "ocr": "simk",
+   "reading": "sunk"
+  },
+  {
+   "ocr": "coimsels",
+   "reading": "counsels"
+  },
+  {
+   "ocr": "Wliy",
+   "reading": "Why"
+  },
+  {
+   "ocr": "soimd",
+   "reading": "sound"
+  },
+  {
+   "ocr": "htmg",
+   "reading": "hung"
+  },
+  {
+   "ocr": "theni",
+   "reading": "them"
+  },
+  {
+   "ocr": "leam",
+   "reading": "learn"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tbem",
+   "reading": "them"
+  },
+  {
+   "ocr": "Tbat",
+   "reading": "That"
+  },
+  {
+   "ocr": "saiy",
+   "reading": "say"
+  },
+  {
+   "ocr": "affiiction",
+   "reading": "affliction"
+  },
+  {
+   "ocr": "speU",
+   "reading": "spell"
+  },
+  {
+   "ocr": "straimng",
+   "reading": "straining"
+  },
+  {
+   "ocr": "conflrmation",
+   "reading": "confirmation"
+  },
+  {
+   "ocr": "imable",
+   "reading": "unable"
+  },
+  {
+   "ocr": "tliem",
+   "reading": "them"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "tliere",
+   "reading": "there"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "beheved",
+   "reading": "believed"
+  },
+  {
+   "ocr": "fiood",
+   "reading": "flood"
+  },
+  {
+   "ocr": "fioated",
+   "reading": "floated"
+  },
+  {
+   "ocr": "siirrender",
+   "reading": "surrender"
+  },
+  {
+   "ocr": "imder",
+   "reading": "under"
+  },
+  {
+   "ocr": "lier",
+   "reading": "her"
+  },
+  {
+   "ocr": "coimtry",
+   "reading": "country"
+  },
+  {
+   "ocr": "oceupied",
+   "reading": "occupied"
+  },
+  {
+   "ocr": "raiscd",
+   "reading": "raised"
+  },
+  {
+   "ocr": "bimdles",
+   "reading": "bundles"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "thern",
+   "reading": "them"
+  },
+  {
+   "ocr": "foimd",
+   "reading": "found"
+  },
+  {
+   "ocr": "sucb",
+   "reading": "such"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "froni",
+   "reading": "from"
+  },
+  {
+   "ocr": "eveiything",
+   "reading": "everything"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "imcle",
+   "reading": "uncle"
+  },
+  {
+   "ocr": "eveiything",
+   "reading": "everything"
+  },
+  {
+   "ocr": "flgure",
+   "reading": "figure"
+  },
+  {
+   "ocr": "Knigbt",
+   "reading": "Knight"
+  },
+  {
+   "ocr": "fleld",
+   "reading": "field"
+  },
+  {
+   "ocr": "Surroimding",
+   "reading": "Surrounding"
+  },
+  {
+   "ocr": "fiowers",
+   "reading": "flowers"
+  },
+  {
+   "ocr": "closiug",
+   "reading": "closing"
+  },
+  {
+   "ocr": "heheld",
+   "reading": "beheld"
+  },
+  {
+   "ocr": "insensihle",
+   "reading": "insensible"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "boimd",
+   "reading": "bound"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "considerahle",
+   "reading": "considerable"
+  },
+  {
+   "ocr": "pnest",
+   "reading": "priest"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "seenied",
+   "reading": "seemed"
+  },
+  {
+   "ocr": "knigbt",
+   "reading": "knight"
+  },
+  {
+   "ocr": "knigbts",
+   "reading": "knights"
+  },
+  {
+   "ocr": "bave",
+   "reading": "have"
+  },
+  {
+   "ocr": "laugbed",
+   "reading": "laughed"
+  },
+  {
+   "ocr": "Wben",
+   "reading": "When"
+  },
+  {
+   "ocr": "Knigbts",
+   "reading": "Knights"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "shonld",
+   "reading": "should"
+  },
+  {
+   "ocr": "kniglit",
+   "reading": "knight"
+  },
+  {
+   "ocr": "fiash",
+   "reading": "flash"
+  },
+  {
+   "ocr": "mystcrious",
+   "reading": "mysterious"
+  },
+  {
+   "ocr": "siiffering",
+   "reading": "suffering"
+  },
+  {
+   "ocr": "Kmghts",
+   "reading": "Knights"
+  },
+  {
+   "ocr": "Pohsh",
+   "reading": "Polish"
+  },
+  {
+   "ocr": "flrst",
+   "reading": "first"
+  },
+  {
+   "ocr": "siays",
+   "reading": "slays"
+  },
+  {
+   "ocr": "witb",
+   "reading": "with"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "fiowers",
+   "reading": "flowers"
+  },
+  {
+   "ocr": "yo*ur",
+   "reading": "your"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "himdred",
+   "reading": "hundred"
+  },
+  {
+   "ocr": "foimd",
+   "reading": "found"
+  },
+  {
+   "ocr": "teaiches",
+   "reading": "teaches"
+  },
+  {
+   "ocr": "tlie",
+   "reading": "the"
+  },
+  {
+   "ocr": "froni",
+   "reading": "from"
+  },
+  {
+   "ocr": "fioors",
+   "reading": "floors"
+  },
+  {
+   "ocr": "tliat",
+   "reading": "that"
+  },
+  {
+   "ocr": "hefall",
+   "reading": "befall"
+  },
+  {
+   "ocr": "ailready",
+   "reading": "already"
+  },
+  {
+   "ocr": "caime",
+   "reading": "came"
+  },
+  {
+   "ocr": "Chureh",
+   "reading": "Church"
+  },
+  {
+   "ocr": "tbey",
+   "reading": "they"
+  },
+  {
+   "ocr": "infiuenced",
+   "reading": "influenced"
+  },
+  {
+   "ocr": "quarreisome",
+   "reading": "quarrelsome"
+  },
+  {
+   "ocr": "thimder",
+   "reading": "thunder"
+  },
+  {
+   "ocr": "hesides",
+   "reading": "besides"
+  },
+  {
+   "ocr": "liorses",
+   "reading": "horses"
+  },
+  {
+   "ocr": "valuaible",
+   "reading": "valuable"
+  },
+  {
+   "ocr": "timiC",
+   "reading": "tuniC"
+  },
+  {
+   "ocr": "buman",
+   "reading": "human"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "connsel",
+   "reading": "counsel"
+  },
+  {
+   "ocr": "graduaUy",
+   "reading": "gradually"
+  },
+  {
+   "ocr": "memoiy",
+   "reading": "memory"
+  },
+  {
+   "ocr": "nioment",
+   "reading": "moment"
+  },
+  {
+   "ocr": "to*gether",
+   "reading": "together"
+  },
+  {
+   "ocr": "aiffection",
+   "reading": "affection"
+  },
+  {
+   "ocr": "ione",
+   "reading": "lone"
+  },
+  {
+   "ocr": "biis",
+   "reading": "bus"
+  },
+  {
+   "ocr": "tlue",
+   "reading": "flue"
+  },
+  {
+   "ocr": "thorouglily",
+   "reading": "thoroughly"
+  },
+  {
+   "ocr": "trembie",
+   "reading": "tremble"
+  },
+  {
+   "ocr": "eould",
+   "reading": "could"
+  },
+  {
+   "ocr": "moimd",
+   "reading": "mound"
+  },
+  {
+   "ocr": "waiS",
+   "reading": "waS"
+  },
+  {
+   "ocr": "Tliey",
+   "reading": "They"
+  },
+  {
+   "ocr": "witli",
+   "reading": "with"
+  },
+  {
+   "ocr": "Triily",
+   "reading": "Truly"
+  },
+  {
+   "ocr": "tbeir",
+   "reading": "their"
+  },
+  {
+   "ocr": "retumed",
+   "reading": "returned"
+  },
+  {
+   "ocr": "theni",
+   "reading": "them"
+  },
+  {
+   "ocr": "hini",
+   "reading": "him"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "graisp",
+   "reading": "grasp"
+  },
+  {
+   "ocr": "Hungairy",
+   "reading": "Hungary"
+  },
+  {
+   "ocr": "faivour",
+   "reading": "favour"
+  },
+  {
+   "ocr": "surronnded",
+   "reading": "surrounded"
+  },
+  {
+   "ocr": "Tlie",
+   "reading": "The"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "j",
+   "reading": ";"
+  },
+  {
+   "ocr": "unahle",
+   "reading": "unable"
+  },
+  {
+   "ocr": "baving",
+   "reading": "having"
+  },
+  {
+   "ocr": "Pohsh",
+   "reading": "Polish"
+  },
+  {
+   "ocr": "stubbomness",
+   "reading": "stubbornness"
+  },
+  {
+   "ocr": "tbey",
+   "reading": "they"
+  },
+  {
+   "ocr": "daimtless",
+   "reading": "dauntless"
+  },
+  {
+   "ocr": "infiuences",
+   "reading": "influences"
+  },
+  {
+   "ocr": "stiU",
+   "reading": "still"
+  },
+  {
+   "ocr": "imtil",
+   "reading": "until"
+  },
+  {
+   "ocr": "victoiy",
+   "reading": "victory"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tbat",
+   "reading": "that"
+  },
+  {
+   "ocr": "tliese",
+   "reading": "these"
+  },
+  {
+   "ocr": "Tlie",
+   "reading": "The"
+  }
+ ],
+ "text": "data/texts/ia-theknightsofthecross.txt",
+ "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 232454,
+  "unknown": 1777,
+  "readRate": 0.9924,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 25684,
+   "tesseract": 2155
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 169
+   },
+   "completeness": {
+    "ocr2Words": 230558,
+    "shortLeaves": [],
+    "leavesLostText": [
+     280
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 232561,
+    "ratio": 1.0087,
+    "leavesMissingRuns": [
+     4
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 232454,
+    "unread": 1777,
+    "readRate": 0.9924
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 232454,
+    "unread": 1777,
+    "readByList": 0,
+    "readRate": 0.9924
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   654
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 64,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-L109: printing to be read from the title page (catalog year 1902) (catalog record, unchecked); read the title page before using the credit",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9924,
+  "namesCountedAsRead": 0.9983,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 1777 unread words, 1387 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ },
+ "verifiedWords": [
+  "Zbyszko",
+  "Macko",
+  "Jurand",
+  "Jagienka",
+  "Danusia",
+  "Spychow",
+  "Hlawa",
+  "Witold",
+  "Bogdaniec",
+  "Krakow",
+  "Lorche",
+  "Danveld",
+  "Powala",
+  "Marienburg",
+  "Rotgier",
+  "Zgorzelice",
+  "Wilk",
+  "Zych",
+  "Mazovian",
+  "Komthur",
+  "Szczytno",
+  "Cztan",
+  "Jasko",
+  "Kaleb",
+  "Czech",
+  "Mazovia",
+  "Sanderus",
+  "Mikolaj",
+  "Wyszoniek",
+  "Ciechanow",
+  "Tolima",
+  "Taczew",
+  "Dlugolas",
+  "Bogdanieo",
+  "Zyndram",
+  "Bergow",
+  "Zawisza",
+  "Plock",
+  "Jagiello",
+  "Loewe",
+  "Anulka",
+  "Samogitians",
+  "Tyniec",
+  "Kuno",
+  "Janusz",
+  "Danuta",
+  "Maszkow",
+  "Krzesnia",
+  "Panienka",
+  "Jurandowna",
+  "Panna",
+  "Skirwoillo",
+  "Wilno",
+  "Konrad",
+  "Brzozowa",
+  "Sieradz",
+  "Mazovians",
+  "Rogow",
+  "Walgierz",
+  "Moczydoly",
+  "Diederich",
+  "Zhyszko",
+  "Samogitian",
+  "Jamont",
+  "Grady",
+  "Paszko",
+  "Timur",
+  "Drezdenko",
+  "Tenczyn",
+  "Przasnysz",
+  "Schomberg",
+  "Dobrzyn",
+  "Stanislaw",
+  "Zlotorja",
+  "Mrokota",
+  "Lubowa",
+  "Kowno",
+  "Wladyslaw",
+  "Tatulo",
+  "Niedzborz",
+  "Ragnet",
+  "Jadwiga",
+  "Olesnica",
+  "Jungingen",
+  "Kurpie",
+  "Meineger",
+  "Krzyzaks",
+  "Tannenberg",
+  "Garbow",
+  "Biskupice",
+  "Amylej",
+  "Wysz",
+  "Skarbimierz",
+  "Mocarzew",
+  "Turoboje",
+  "Szozytno",
+  "Gotteswerder",
+  "Farurej"
+ ],
+ "verifiedWordsNote": "Dec 25, 2026: 98 proper-name forms (for example Zbyszko, Macko, Jurand, Jagienka, Danusia, Spychow) were confirmed against the page images: each form also reads the same, at least twice, in a second OCR read of 323 page images supplied by the home PC, and the opening pages were viewed. They are counted as read."
+}

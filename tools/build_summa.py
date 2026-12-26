@@ -80,9 +80,13 @@ def parse(slug,token,ed,expect_q):
     start=next(i for i,b in enumerate(B) if ('\n["'+token+',"') in b)
     toc={}
     for b in B[:start]:
+        last=None  # the question whose title the previous line began: a long title wraps onto indented lines below it
         for line in b.split('\n'):
             m=re.match(r'^(\d+)\.\s+(.+)$',line.strip())
-            if m:toc[int(m.group(1))]=one(m.group(2))
+            if m:last=int(m.group(1));toc[last]=one(m.group(2));continue
+            s=line.strip()
+            if last is not None and line[:1].isspace() and s and not s.isupper() and not set(s)<={'_'}:toc[last]=one(toc[last]+' '+s)
+            else:last=None
     treatises,questions=[],[];cur_t=None;q=None;art=None;i=start+1;problems=[];prologue=None
     def close(upto):
         nonlocal art

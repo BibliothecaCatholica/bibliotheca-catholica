@@ -14599,8 +14599,33 @@
       "date": "593",
       "editions": [
         {
+          "id": "ia-dialoguesofsaint00greg-ocr2-r3",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected",
+          "source": "https://archive.org/details/dialoguesofsaint00greg",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "P. W. (early seventeenth-century English version)"
+            },
+            {
+              "role": "editor",
+              "name": "Gardner, Edmund G."
+            }
+          ],
+          "checked": "2026-12-25",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-dialoguesofsaint00greg-ocr2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-dialoguesofsaint00greg-ocr2-r2; 34 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
+          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r3.txt",
+          "sha256": "0d95fd3e6044b634158eb6847660e047442b434b49386fd3a194875af7deda50",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected and corrected"
+        },
+        {
           "id": "ia-dialoguesofsaint00greg-ocr2-r2",
-          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dialoguesofsaint00greg",
           "language": "English",
           "contributors": [
@@ -14621,7 +14646,11 @@
           "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
           "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r2.txt",
           "sha256": "6187b1d7dcae6e873f3db61560a12750e57f0f34ba6265e3cef2d19d056435e3",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected"
+          "retired": {
+            "date": "2026-12-25",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-dialoguesofsaint00greg",
@@ -14648,7 +14677,7 @@
           "sha256": "4e0e1f12b9d829ed6820f74ad0ff9e1fd0175a9f9c4ec617c00049d96ebd1c7b",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r2",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -14677,7 +14706,7 @@
           "sha256": "526eb095e7edbe59eb2e97b78002dbbb803be87135154210edae7bb0cdbd8274",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r2",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15252,8 +15281,24 @@
       "date": "1913",
       "editions": [
         {
+          "id": "ia-minorworksofstte00tere-nb-r3",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected, corrected",
+          "source": "https://archive.org/details/minorworksofstte00tere",
+          "language": "English",
+          "contributors": [],
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "checked": "2026-12-25",
+          "note": "First published 1913 (the scanned printing is of 1913). Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, 40 OCR confusions repaired, and 72 paragraphs that keep a word the OCR could not read (99.87% of words read). Not a manual proofread. Corrected edition (2026-12-24): replaces ia-minorworksofstte00tere-nb; 7 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-minorworksofstte00tere-nb-r2; 14 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "access": "full-text",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Minor Works of St. Teresa",
+          "text": "data/texts/ia-minorworksofstte00tere-nb-r3.txt",
+          "sha256": "156cb9732b218eea882a930e35089fb5ca05c010e769016852dfef4c2281aefd",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected and corrected"
+        },
+        {
           "id": "ia-minorworksofstte00tere-nb-r2",
-          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected",
+          "label": "Transcription of the Internet Archive scan (London: Thomas Baker, 1913), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/minorworksofstte00tere",
           "language": "English",
           "contributors": [],
@@ -15265,7 +15310,11 @@
           "sourceTitle": "The Minor Works of St. Teresa",
           "text": "data/texts/ia-minorworksofstte00tere-nb-r2.txt",
           "sha256": "f2e2bbdb5ee5ccbdcf7fbb367007311e98eb9171dc3b0f40555a1133fd032eb5",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Thomas Baker, 1913) and corrected"
+          "retired": {
+            "date": "2026-12-25",
+            "replacedBy": "ia-minorworksofstte00tere-nb-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-minorworksofstte00tere-nb",
@@ -15283,7 +15332,7 @@
           "sha256": "5e45740234c26b5c769461e57b1c922f682c4d0333a82ecc54b0892b3673b16f",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-minorworksofstte00tere-nb-r2",
+            "replacedBy": "ia-minorworksofstte00tere-nb-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -15973,8 +16022,29 @@
       "added": "2026-12-21",
       "editions": [
         {
+          "id": "ia-onholyvirginity00ambr-nb3-r3",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected, corrected",
+          "source": "https://archive.org/details/onholyvirginity00ambr",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "other",
+              "name": "Albany J. Christie (account of the life of St. Ambrose)"
+            }
+          ],
+          "checked": "2026-12-25",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "ON HOLY VIRGINITY",
+          "text": "data/texts/ia-onholyvirginity00ambr-nb3-r3.txt",
+          "sha256": "b828f978bfa3ff449fb54bfc27bfc3feaa606a24ade73c5b1fda84a7e093bb00",
+          "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-onholyvirginity00ambr-nb3-r2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected and corrected"
+        },
+        {
           "id": "ia-onholyvirginity00ambr-nb3-r2",
-          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected",
+          "label": "Transcription of the Internet Archive scan (Oxford: John Henry Parker, 1843), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/onholyvirginity00ambr",
           "language": "English",
           "contributors": [
@@ -15991,7 +16061,11 @@
           "text": "data/texts/ia-onholyvirginity00ambr-nb3-r2.txt",
           "sha256": "65957a523b2c6f121a6f600838f905d3caea8afe80a37c70f82a69664ee34c50",
           "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread. Corrected edition (2026-12-24): replaces ia-onholyvirginity00ambr-nb3; 9 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ambrose of Milan, On Holy Virginity (Oxford: John Henry Parker, 1843) and corrected"
+          "retired": {
+            "date": "2026-12-25",
+            "replacedBy": "ia-onholyvirginity00ambr-nb3-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-onholyvirginity00ambr-nb3",
@@ -16014,7 +16088,7 @@
           "note": "The Oxford Library of the Fathers printing, with a brief account of the life of Saint Ambrose by Albany J. Christie; Oxford: John Henry Parker, 1843. Transcribed by Bibliotheca Catholica from the Internet Archive scan: running heads and page numbers removed, words rejoined across line breaks, OCR confusions repaired, unread words and headings checked against the page images. 24,463 words, 99.72% of them known words or checked names; this automatic word check is not proofreading. Not a manual proofread.",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-onholyvirginity00ambr-nb3-r2",
+            "replacedBy": "ia-onholyvirginity00ambr-nb3-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -17156,8 +17230,24 @@
       "added": "2026-12-23",
       "editions": [
         {
+          "id": "ia-beliefofcatholic0000knox-r3",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927), corrected, corrected",
+          "source": "https://archive.org/details/beliefofcatholic0000knox",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-25",
+          "access": "full-text",
+          "rights": "Public domain in the USA. First published 1927; the scanned printing is of 1927.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Belief of Catholics",
+          "text": "data/texts/ia-beliefofcatholic0000knox-r3.txt",
+          "sha256": "813fec35881f0b64b4e0da6634832941da8c5e6ad6b900fe4ec6249354ab26ab",
+          "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-beliefofcatholic0000knox; 5 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-beliefofcatholic0000knox-r2; 5 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ronald A. Knox, The Belief of Catholics (New York and London: Harper & Brothers, 1927; the title page prints no year, and 1927 is the date of the author's preface and of the library catalogue) and corrected and corrected"
+        },
+        {
           "id": "ia-beliefofcatholic0000knox-r2",
-          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927), corrected",
+          "label": "Bibliotheca Catholica edition (New York and London: Harper & Brothers, 1927), corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/beliefofcatholic0000knox",
           "language": "English",
           "contributors": [],
@@ -17169,7 +17259,11 @@
           "text": "data/texts/ia-beliefofcatholic0000knox-r2.txt",
           "sha256": "32abf6c525fa2477e97a52845fffde6f76003ec632150506b252aa8c13ad27c3",
           "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain). Corrected edition (2026-12-24): replaces ia-beliefofcatholic0000knox; 5 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from Ronald A. Knox, The Belief of Catholics (New York and London: Harper & Brothers, 1927; the title page prints no year, and 1927 is the date of the author's preface and of the library catalogue) and corrected"
+          "retired": {
+            "date": "2026-12-25",
+            "replacedBy": "ia-beliefofcatholic0000knox-r3",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-beliefofcatholic0000knox",
@@ -17187,7 +17281,7 @@
           "note": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan of the 1927 printing (New York and London: Harper & Brothers). The title page prints no year; the author's preface is dated The Old Palace, Oxford, July 1927, and the library catalogue gives 1927. Our automatic word check read 99.84% of the 68,395 words; 108 words it could not read are kept as printed. The text was then corrected against the page images (a first pass; some small defects remain).",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-beliefofcatholic0000knox-r2",
+            "replacedBy": "ia-beliefofcatholic0000knox-r3",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -17771,6 +17865,40 @@
           "sha256": "79a49e630fc0a3170fe3631435e414ea3c40d189868284aca7f4a7cc6caaf854",
           "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the 1893 New York printing by Benziger Brothers (date read on the title page and imprimatur). 27,794 words, 99.97% of them recognised by the automatic word check. Chapter headings and the title page were restored from the page images; the publisher's catalogue at the back and the printed contents are not reproduced. A few opening letters of chapters, set as large initials, were restored. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Flowers of the Passion: Thoughts of St. Paul of the Cross, gathered from his letters by Louis Th. de Jesus-Agonisant, translated from the French by Ella A. Mulligan (New York: Benziger Brothers, 1893)"
+        }
+      ]
+    },
+    {
+      "id": "sienkiewicz-knights-of-the-cross",
+      "title": "The Knights of the Cross",
+      "author": "Henryk Sienkiewicz",
+      "category": "Fiction",
+      "tradition": "Catholic tradition",
+      "description": "Sienkiewicz's historical romance of fourteenth-century Poland, the young knight Zbyszko, and the war with the Teutonic Order that ends at Grunwald, in the English translation edited by John Manson.",
+      "reviewStatus": "source-checked",
+      "date": "1902",
+      "added": "2026-12-26",
+      "editions": [
+        {
+          "id": "ia-theknightsofthecross",
+          "label": "Bibliotheca Catholica edition (London: Sands & Company)",
+          "source": "https://archive.org/details/TheKnightsOfTheCross",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "John Manson",
+              "role": "editor"
+            }
+          ],
+          "checked": "2026-12-26",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Knights of the Cross",
+          "text": "data/texts/ia-theknightsofthecross.txt",
+          "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the Sands & Company printing, London, with the translation edited by John Manson. No year is printed on the pages we checked; the catalogue gives 1902 and the translation is certainly earlier than 1930. 232,454 words, 99.24% of them recognised by the automatic word check after 98 character and place names (Zbyszko, Macko, Jurand and others) were checked against the page images. The Part and Chapter headings were restored from the page images, and the first word of about 20 chapter openings was corrected. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Knights of the Cross: An Historical Romance, by Henryk Sienkiewicz, translated from the Polish, edited by John Manson (London: Sands & Company; printed by William Hodge and Company, Glasgow and Edinburgh)"
         }
       ]
     }

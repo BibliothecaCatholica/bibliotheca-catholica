@@ -9,6 +9,7 @@ from pathlib import Path
 
 from build_library import ROOT, validate
 from rights_rule import TERM, pd_last_year
+import edition_credit
 
 ARCHIVE = 'https://texts.bibliothecacatholica.com'
 SITE = 'https://bibliothecacatholica.com'
@@ -27,10 +28,15 @@ def export(output):
                 continue
             raw = (ROOT / edition['text']).read_bytes()
             filename = Path(edition['text']).name
+            credit = edition_credit.archive_record(work, edition, raw)  # None for an edition with no editionCredit
+            provenance = (ROOT / 'data/sources' / (edition['id'] + '.json')).read_bytes()
+            if credit:  # the credit travels in the record; the text file above is never touched
+                record = json.loads(provenance)
+                record['credit'] = credit
+                provenance = (json.dumps(record, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
             for relative, content in [
                 ('texts/' + filename, raw),
-                ('provenance/' + edition['id'] + '.json',
-                 (ROOT / 'data/sources' / (edition['id'] + '.json')).read_bytes()),
+                ('provenance/' + edition['id'] + '.json', provenance),
             ]:
                 destination = output / relative
                 destination.parent.mkdir(parents=True, exist_ok=True)
@@ -50,6 +56,7 @@ def export(output):
                 'provenance': 'provenance/' + edition['id'] + '.json',
                 'read': SITE + '/#/read/' + work['id'] + '/' + edition['id'],
                 'details': SITE + '/work/' + work['id'] + '/',
+                **({'credit': credit} if credit else {}),
             })
     manifest = {'schemaVersion': 1, 'origin': ARCHIVE,
                 'sourceCommit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),

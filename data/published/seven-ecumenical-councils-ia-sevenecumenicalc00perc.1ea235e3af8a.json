@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-sevenecumenicalc00perc",
+   "url": "https://bibliothecacatholica.com/downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.1ea235e3af8a.epub"
+  },
+  "fringe": false,
+  "slug": "seven-ecumenical-councils-ia-sevenecumenicalc00perc.1ea235e3af8a",
+  "title": "The Seven Ecumenical Councils",
+  "author": "Henry R. Percival",
+  "year": 1900,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-sevenecumenicalc00perc (data/library.json)",
+  "readGate": "hosted",
+  "workId": "seven-ecumenical-councils",
+  "editionId": "ia-sevenecumenicalc00perc",
+  "hostedEditionId": "ia-sevenecumenicalc00perc",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.1ea235e3af8a.epub",
+    "bytes": 1562950,
+    "sha256": "1ea235e3af8ae680353200a83e048cb7394222623f97732b2b7bca134252376a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.1ea235e3af8a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/seven-ecumenical-councils-ia-sevenecumenicalc00perc.1ea235e3af8a.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1562950,
+     "sha256": "1ea235e3af8ae680353200a83e048cb7394222623f97732b2b7bca134252376a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 767,
+  "batch": "batch-1"
+ },
+ "seq": 806
+}

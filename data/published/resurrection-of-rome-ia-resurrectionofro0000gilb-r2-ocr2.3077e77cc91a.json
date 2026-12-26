@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-resurrectionofro0000gilb-r2-ocr2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/resurrection-of-rome-ia-resurrectionofro0000gilb-r2-ocr2.3077e77cc91a.epub"
+  },
+  "fringe": false,
+  "slug": "resurrection-of-rome-ia-resurrectionofro0000gilb-r2-ocr2.3077e77cc91a",
+  "title": "The Resurrection of Rome",
+  "author": "G. K. Chesterton",
+  "year": 1930,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-resurrectionofro0000gilb-r2-ocr2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "resurrection-of-rome",
+  "editionId": "ia-resurrectionofro0000gilb-r2-ocr2",
+  "hostedEditionId": "ia-resurrectionofro0000gilb-r2-ocr2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/resurrection-of-rome-ia-resurrectionofro0000gilb-r2-ocr2.3077e77cc91a.epub",
+    "bytes": 699135,
+    "sha256": "3077e77cc91a8c8559cf42935368800b319f5e4f79a3964c50c0899cde2aa90e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/resurrection-of-rome-ia-resurrectionofro0000gilb-r2-ocr2.3077e77cc91a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/resurrection-of-rome-ia-resurrectionofro0000gilb-r2-ocr2.3077e77cc91a.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 699135,
+     "sha256": "3077e77cc91a8c8559cf42935368800b319f5e4f79a3964c50c0899cde2aa90e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 709,
+  "batch": "batch-1"
+ },
+ "seq": 748
+}

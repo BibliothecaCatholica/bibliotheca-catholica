@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-isaias-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-isaias-douay-rheims-ebible-dra-isaias-r2.aa8e5b096206.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-isaias-douay-rheims-ebible-dra-isaias-r2.aa8e5b096206",
+  "title": "The Prophecy of Isaias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-isaias-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-isaias-douay-rheims",
+  "editionId": "ebible-dra-isaias-r2",
+  "hostedEditionId": "ebible-dra-isaias-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-isaias-douay-rheims-ebible-dra-isaias-r2.aa8e5b096206.epub",
+    "bytes": 297647,
+    "sha256": "aa8e5b096206cb1fd5620efe5cedcfbd9581d147648aca7b6be254ee0ccb7e77",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-isaias-douay-rheims-ebible-dra-isaias-r2.aa8e5b096206.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-isaias-douay-rheims-ebible-dra-isaias-r2.aa8e5b096206.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 297647,
+     "sha256": "aa8e5b096206cb1fd5620efe5cedcfbd9581d147648aca7b6be254ee0ccb7e77",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 606,
+  "batch": "batch-1"
+ },
+ "seq": 645
+}

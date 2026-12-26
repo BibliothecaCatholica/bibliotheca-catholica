@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-cu31924029359332-vatican-i-english",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.eb3ca4357d40.epub"
+  },
+  "fringe": false,
+  "slug": "dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.eb3ca4357d40",
+  "title": "The Dogmatic Constitutions of the First Vatican Council",
+  "author": "First Vatican Council",
+  "year": 1870,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-cu31924029359332-vatican-i-english (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dogmatic-constitutions-of-the-first-vatican-council",
+  "editionId": "ia-cu31924029359332-vatican-i-english",
+  "hostedEditionId": "ia-cu31924029359332-vatican-i-english",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.eb3ca4357d40.epub",
+    "bytes": 96394,
+    "sha256": "eb3ca4357d407791ee7f03101526432d134c527d08ff0f3403f65ca3856a6874",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.eb3ca4357d40.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dogmatic-constitutions-of-the-first-vatican-council-ia-cu31924029359332-vatican-i-english.eb3ca4357d40.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 96394,
+     "sha256": "eb3ca4357d407791ee7f03101526432d134c527d08ff0f3403f65ca3856a6874",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 517,
+  "batch": "batch-1"
+ },
+ "seq": 556
+}

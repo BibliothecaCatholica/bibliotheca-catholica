@@ -6,12 +6,16 @@ folders), and docs/CATALOG.md, which the Open Data page links. Tools, tests, not
 in the repository and are not published."""
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+import edition_credit  # noqa: E402
 DIST = ROOT / 'dist'
 SKIP_DIRS = {
     '.git',
@@ -175,6 +179,24 @@ def collect_paths() -> list[Path]:
     return sorted(rel for rel in chosen if is_public(rel, routes))
 
 
+def write_credited_texts(dist: Path = DIST) -> int:
+    """The plain-text downloads of credited editions: <dist>/downloads/credited/<edition id>.txt, the credit block at the top
+    and bottom with the stored text between them byte for byte (tools/edition_credit.py). data/texts/ is never changed, and
+    these copies exist only in dist/ (the "Download TXT" links point here; data/texts/ stays the archived original)."""
+    lib = json.loads((ROOT / 'data/library.json').read_text())
+    n = 0
+    for w in lib['works']:
+        for e in w['editions']:
+            if not e.get('text') or not edition_credit.kind(e):
+                continue
+            body = edition_credit.credited_text(w, e, (ROOT / e['text']).read_bytes())
+            dst = dist / edition_credit.credited_path(e)
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(body)
+            n += 1
+    return n
+
+
 def assemble() -> int:
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -186,6 +208,8 @@ def assemble() -> int:
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / rel, dst)
 
+    credited = write_credited_texts()
+
     missing = [req for req in REQUIRED_DIST_FILES if not (DIST / req).is_file()]
     if missing:
         raise RuntimeError(f'dist/ is missing required files: {missing}')
@@ -193,7 +217,7 @@ def assemble() -> int:
     if leaked:
         raise RuntimeError(f'dist/ holds repository-only paths: {leaked}')
 
-    print(f'Assembled {len(files)} files into {DIST}')
+    print(f'Assembled {len(files)} files into {DIST} (and {credited} credited text downloads)')
     return len(files)
 
 

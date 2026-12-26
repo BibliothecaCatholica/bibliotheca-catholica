@@ -261,6 +261,8 @@ for _wid, _ed in (('innocence-father-brown', 'pg-204-r2'), ('wisdom-father-brown
                   ('jonas-life-of-st-columban', 'ia-lifeofstcolumban0207jona'),
                   ('wiseman-lectures-holy-week', 'ia-a615268500wiseuoft'),
                   ('paul-of-the-cross-flowers-of-the-passion', 'ia-flowersofthepassionthoughts'),
+                  ('belloc-french-revolution', 'ia-frenchrevolution00bellrich'),
+                  ('cyprian-on-the-lords-prayer', 'ia-stcyprianonlords00cypruoft'),
                   ('sheen-life-of-all-living', 'ia-lifeofalllivingp0000fult-r2'),
                   ('dante-new-life', 'ia-newlifelavitanuo00dantrich'),
                   ('oxford-conferences-on-prayer', 'ia-oxfordconference00mcna'),

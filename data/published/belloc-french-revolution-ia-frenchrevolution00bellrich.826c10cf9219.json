@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-frenchrevolution00bellrich",
+   "url": "https://bibliothecacatholica.com/downloads/epub/belloc-french-revolution-ia-frenchrevolution00bellrich.826c10cf9219.epub"
+  },
+  "fringe": false,
+  "slug": "belloc-french-revolution-ia-frenchrevolution00bellrich.826c10cf9219",
+  "title": "The French Revolution",
+  "author": "Hilaire Belloc",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-frenchrevolution00bellrich (data/library.json)",
+  "readGate": "hosted",
+  "workId": "belloc-french-revolution",
+  "editionId": "ia-frenchrevolution00bellrich",
+  "hostedEditionId": "ia-frenchrevolution00bellrich",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/belloc-french-revolution-ia-frenchrevolution00bellrich.826c10cf9219.epub",
+    "bytes": 404173,
+    "sha256": "826c10cf92198b7d260c17da800f099d9bfd69a401f015944f43a5cd81efb385",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/belloc-french-revolution-ia-frenchrevolution00bellrich.826c10cf9219.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/belloc-french-revolution-ia-frenchrevolution00bellrich.826c10cf9219.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 473,
+  "batch": "batch-1"
+ },
+ "seq": 512
+}

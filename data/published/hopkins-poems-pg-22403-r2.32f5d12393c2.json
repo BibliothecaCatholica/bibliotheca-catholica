@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-22403-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/hopkins-poems-pg-22403-r2.32f5d12393c2.epub"
+  },
+  "fringe": false,
+  "slug": "hopkins-poems-pg-22403-r2.32f5d12393c2",
+  "title": "Poems of Gerard Manley Hopkins",
+  "author": "Gerard Manley Hopkins",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-22403-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "hopkins-poems",
+  "editionId": "pg-22403-r2",
+  "hostedEditionId": "pg-22403-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/hopkins-poems-pg-22403-r2.32f5d12393c2.epub",
+    "bytes": 291845,
+    "sha256": "32f5d12393c2791d1ff2c4cafafc8156c922becd0530888764ec60329ef7c4ad",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/hopkins-poems-pg-22403-r2.32f5d12393c2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/hopkins-poems-pg-22403-r2.32f5d12393c2.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 291845,
+     "sha256": "32f5d12393c2791d1ff2c4cafafc8156c922becd0530888764ec60329ef7c4ad",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 437,
+  "batch": "batch-1"
+ },
+ "seq": 498
+}

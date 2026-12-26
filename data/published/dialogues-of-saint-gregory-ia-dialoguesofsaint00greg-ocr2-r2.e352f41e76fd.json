@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-dialoguesofsaint00greg-ocr2-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2-r2.e352f41e76fd.epub"
+  },
+  "fringe": false,
+  "slug": "dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2-r2.e352f41e76fd",
+  "title": "The Dialogues of Saint Gregory",
+  "author": "Gregory the Great",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-dialoguesofsaint00greg-ocr2-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dialogues-of-saint-gregory",
+  "editionId": "ia-dialoguesofsaint00greg-ocr2-r2",
+  "hostedEditionId": "ia-dialoguesofsaint00greg-ocr2-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2-r2.e352f41e76fd.epub",
+    "bytes": 847033,
+    "sha256": "e352f41e76fd3e776166d24fe509521ad1b41dec7588c5c52eb7e89e7e0db97b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2-r2.e352f41e76fd.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dialogues-of-saint-gregory-ia-dialoguesofsaint00greg-ocr2-r2.e352f41e76fd.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 847033,
+     "sha256": "e352f41e76fd3e776166d24fe509521ad1b41dec7588c5c52eb7e89e7e0db97b",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 441,
+  "batch": "batch-1"
+ },
+ "seq": 497
+}

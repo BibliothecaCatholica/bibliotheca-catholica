@@ -94,6 +94,18 @@ class AudioTests(unittest.TestCase):
             self.assertEqual(secs[2][1][0], lead)
 
 
+class MediaPolicy(unittest.TestCase):
+    def test_media_src_allows_the_host_our_recordings_are_served_from(self):
+        # The Listen player was silent site-wide when media-src left out our file host.
+        hosts = {t['mp3'].split('/')[2] for f in (ROOT / 'data/audio').glob('bc-*.json')
+                 for t in json.loads(f.read_text())['sections'] if t.get('mp3', '').startswith('https://')}
+        policy = [l for l in (ROOT / '_headers').read_text().splitlines()
+                  if 'Content-Security-Policy' in l and 'media-src' in l and 'default-src \'self\'; script-src \'self\' \'unsafe-inline\' \'wasm' in l][0]
+        media = policy.split('media-src', 1)[1].split(';')[0].split()
+        for h in hosts:
+            self.assertIn('https://' + h, media, h)
+
+
 if __name__ == '__main__':
     unittest.main()
 

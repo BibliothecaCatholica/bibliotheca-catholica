@@ -1,0 +1,545 @@
+{
+ "id": "ia-marymotherofjes00meynuoft",
+ "kind": "ocr-transcription",
+ "title": "Mary, the Mother of Jesus",
+ "author": "Alice Meynell",
+ "rights": "Public domain in the USA. First published 1912; the scanned printing is of 1912.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "marymotherofjes00meynuoft",
+   "url": "https://archive.org/details/marymotherofjes00meynuoft",
+   "year": 1912,
+   "publisher": "London : P.L. Warner",
+   "ocr": "marymotherofjes00meynuoft_djvu.xml",
+   "ocrSha256": "06486dc4795ba1bc0ee9c64b48beab852df5dfd2f7899200555381332c72826e",
+   "leaves": [
+    0,
+    243
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 2875,
+     "tesseract": 24
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (24 of 2899 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+ "words": 25323,
+ "unknownWords": 134,
+ "readRate": 0.9947,
+ "flaggedBlocks": 54,
+ "flagged": [
+  {
+   "block": 15,
+   "words": [
+    "publick"
+   ]
+  },
+  {
+   "block": 41,
+   "words": [
+    "Morwenstow,",
+    "Aishah",
+    "Aishah..."
+   ]
+  },
+  {
+   "block": 46,
+   "words": [
+    "Aishah,",
+    "Aishah?"
+   ]
+  },
+  {
+   "block": 48,
+   "words": [
+    "recitative"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "Elagabalus,"
+   ]
+  },
+  {
+   "block": 65,
+   "words": [
+    "Godolphin.\""
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "benedictory"
+   ]
+  },
+  {
+   "block": 83,
+   "words": [
+    "gala,"
+   ]
+  },
+  {
+   "block": 88,
+   "words": [
+    "Venturi,",
+    "Mariee",
+    "Nascenti."
+   ]
+  },
+  {
+   "block": 90,
+   "words": [
+    "Fredi,"
+   ]
+  },
+  {
+   "block": 91,
+   "words": [
+    "Saphora,",
+    "Abigea,",
+    "Zaele."
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "Peire",
+    "Corbiac,",
+    "quan",
+    "solelha",
+    "fenestra",
+    "veirina\""
+   ]
+  },
+  {
+   "block": 99,
+   "words": [
+    "Zelomi"
+   ]
+  },
+  {
+   "block": 104,
+   "words": [
+    "Pilati"
+   ]
+  },
+  {
+   "block": 109,
+   "words": [
+    "Eppur"
+   ]
+  },
+  {
+   "block": 114,
+   "words": [
+    "monosyllabic,",
+    "Cordelia"
+   ]
+  },
+  {
+   "block": 115,
+   "words": [
+    "Perdita",
+    "praedicanda,",
+    "admirabilis,",
+    "intemerata;",
+    "Desdemona,",
+    "Imogen",
+    "honorabile,"
+   ]
+  },
+  {
+   "block": 117,
+   "words": [
+    "bidst"
+   ]
+  },
+  {
+   "block": 122,
+   "words": [
+    "argot.",
+    "Divinae"
+   ]
+  },
+  {
+   "block": 124,
+   "words": [
+    "utter'd"
+   ]
+  },
+  {
+   "block": 128,
+   "words": [
+    "disemparadised!"
+   ]
+  },
+  {
+   "block": 131,
+   "words": [
+    "Mind'st",
+    "wroughtest"
+   ]
+  },
+  {
+   "block": 137,
+   "words": [
+    "Daintied",
+    "savannah"
+   ]
+  },
+  {
+   "block": 138,
+   "words": [
+    "Danae"
+   ]
+  },
+  {
+   "block": 152,
+   "words": [
+    "Virgilia,",
+    "Cordelia,",
+    "Perdita,",
+    "Imogen,"
+   ]
+  },
+  {
+   "block": 154,
+   "words": [
+    "Tabb:"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "Fledgeling's"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "Fledgeling"
+   ]
+  },
+  {
+   "block": 159,
+   "words": [
+    "\"Aishah",
+    "Schechinah\":"
+   ]
+  },
+  {
+   "block": 161,
+   "words": [
+    "Schechinah"
+   ]
+  },
+  {
+   "block": 163,
+   "words": [
+    "intergathering"
+   ]
+  },
+  {
+   "block": 173,
+   "words": [
+    "uncrosst",
+    "Sanfta",
+    "plainsong"
+   ]
+  },
+  {
+   "block": 185,
+   "words": [
+    "lay't"
+   ]
+  },
+  {
+   "block": 187,
+   "words": [
+    "makeless;"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "stille",
+    "Aprile"
+   ]
+  },
+  {
+   "block": 190,
+   "words": [
+    "stille",
+    "Aprile"
+   ]
+  },
+  {
+   "block": 191,
+   "words": [
+    "stille",
+    "Aprile"
+   ]
+  },
+  {
+   "block": 193,
+   "words": [
+    "Goddes"
+   ]
+  },
+  {
+   "block": 194,
+   "words": [
+    "Ceeli,",
+    "Conditor;",
+    "uccel",
+    "Lcetare."
+   ]
+  },
+  {
+   "block": 196,
+   "words": [
+    "discese,",
+    "Rispose",
+    "cantilena"
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "Figliuol",
+    "Carcar"
+   ]
+  },
+  {
+   "block": 201,
+   "words": [
+    "contenta",
+    "cantar"
+   ]
+  },
+  {
+   "block": 202,
+   "words": [
+    "Osanne,",
+    "deere"
+   ]
+  },
+  {
+   "block": 205,
+   "words": [
+    "litel",
+    "homicyde,\"",
+    "litel",
+    "clergeon,",
+    "litel",
+    "litel",
+    "lerninge,\""
+   ]
+  },
+  {
+   "block": 206,
+   "words": [
+    "seyde",
+    "wol",
+    "conne",
+    "Cristemasse",
+    "shent",
+    "thrygs",
+    "houre.\"",
+    "litel"
+   ],
+   "n": 27
+  },
+  {
+   "block": 211,
+   "words": [
+    "Adolfo",
+    "Venturi",
+    "Vicenzo",
+    "Martorana",
+    "Venturi"
+   ]
+  },
+  {
+   "block": 212,
+   "words": [
+    ".*rttrt"
+   ]
+  },
+  {
+   "block": 213,
+   "words": [
+    "Vicenzo,"
+   ]
+  },
+  {
+   "block": 214,
+   "words": [
+    "Plebi"
+   ]
+  },
+  {
+   "block": 216,
+   "words": [
+    "Buoninsegna,",
+    "Barnaba",
+    "benedictory"
+   ]
+  },
+  {
+   "block": 217,
+   "words": [
+    "frontlets"
+   ]
+  },
+  {
+   "block": 222,
+   "words": [
+    "Bouguereau",
+    "Bouguereau",
+    "Bouguereau"
+   ]
+  },
+  {
+   "block": 223,
+   "words": [
+    "forthright",
+    "suggestible,"
+   ]
+  },
+  {
+   "block": 241,
+   "words": [
+    "bookless."
+   ]
+  }
+ ],
+ "corrections": 3,
+ "correctionList": [
+  {
+   "ocr": "facl",
+   "reading": "fad"
+  },
+  {
+   "ocr": "bour",
+   "reading": "hour"
+  },
+  {
+   "ocr": "Cceli",
+   "reading": "Cccli"
+  }
+ ],
+ "text": "data/texts/ia-marymotherofjes00meynuoft.txt",
+ "sha256": "795b67131f67a6d779f27f265b917b462dacb31b765c5b2ef9df384843acf41a",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 25323,
+  "unknown": 134,
+  "readRate": 0.9947,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 2875,
+   "tesseract": 24
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 4
+   },
+   "completeness": {
+    "ocr2Words": 31413,
+    "shortLeaves": [
+     8
+    ],
+    "leavesLostText": [
+     6,
+     8,
+     12
+    ],
+    "leavesOutOfOrder": [
+     14
+    ],
+    "outputWords": 25545,
+    "ratio": 0.8132,
+    "leavesMissingRuns": [
+     8
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 25323,
+    "unread": 134,
+    "readRate": 0.9947
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 25302,
+    "unread": 134,
+    "readByList": 0,
+    "readRate": 0.9947
+   },
+   "it": {
+    "name": "Italian",
+    "words": 21,
+    "unread": 0,
+    "readByList": 2,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   243
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "backlog bl-E068: London: P.L. Warner, 1912 (catalog record, unchecked); read the title page before using the credit",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9947,
+  "namesCountedAsRead": 0.9972,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 134 unread words, 64 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}

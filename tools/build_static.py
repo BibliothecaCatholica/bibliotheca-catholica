@@ -1103,7 +1103,7 @@ def main():
             +head('A line from Jerome',quote+'.','From the prologue to the Commentary on Isaiah, in the 1845 Migne Latin text.')
             +'<p>Jerome is writing to Eustochium at the opening of his commentary on Isaiah. After recalling Christ as the power and wisdom of God, he adds:</p>'
             +'<blockquote><p lang="la">'+E(passage)+'</p></blockquote>'
-            # The English words are the hosted translation's own rendering of the last clause (data/texts/cc-pl24-1845-isaiah-prologue-en.txt).
+            # The English words are the hosted translation's own rendering of the last clause (data/texts/cc-pl24-1845-isaiah-prologue-en-r2.txt).
             +'<p>In English, the last clause reads “Ignorance of the Scriptures is ignorance of Christ.” This is from the site’s machine-assisted translation, which no person has reviewed.</p>'
             +'<p>The sentence stands in the '+a('/work/jerome-isaiah-prologue/','work page')+' and in the full prologue, which you can '+a('/#/read/'+jw['id']+'/'+je['id'],'read here')+'.</p>'
             +'<p>No English translation published before 1931 is known. An English translation made for this site with a language model, not reviewed by a person, can be '+a('/#/read/'+jw['id']+'/'+jw['editions'][-1]['id'],'read beside the Latin')+'.</p>'

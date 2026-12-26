@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script>window.BC_PROD=(function(h){return h==='bibliothecacatholica.com'||h==='www.bibliothecacatholica.com'})((location.hostname||'').toLowerCase());if(window.BC_PROD){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-HFG445Y1LT';document.head.appendChild(g)}else{var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(window.BC_PROD)gtag('config', 'G-HFG445Y1LT', {'send_page_view': false});
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My Shelf (prototype) · Bibliotheca Catholica</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A prototype shelf: hosted books standing as real volumes with painted covers, opening to their own pages.">
+<link rel="preload" href="/assets/shelf/cormorantgaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/shelf/cormorantgaramond-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:300 700;font-display:swap;src:url(/assets/shelf/cormorantgaramond-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/shelf/ebgaramond-normal-latin.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400 800;font-display:swap;src:url(/assets/shelf/ebgaramond-italic-latin.woff2) format("woff2")}
+:root{--bg:#e8e4db;--ink:#241915;--soft:rgba(36,25,21,.58);--line:rgba(36,25,21,.22);--accent:#7a1f2b;--panel:rgba(250,246,238,.94)}
+body.m-lamp{--bg:#d8c4a2;--ink:#2a1a10;--soft:rgba(42,26,16,.62);--line:rgba(42,26,16,.25)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;transition:background .6s,color .6s}
+body{display:flex;flex-direction:column;height:100dvh}
+#stage{position:relative;flex:1;min-height:0}
+canvas{display:block;width:100%;height:100%;touch-action:pan-y;outline:none;transition:opacity .35s}
+canvas.fade{opacity:0}
+.ico{position:absolute;z-index:6;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:var(--ink);cursor:pointer;border-radius:50%;opacity:.8;text-decoration:none}
+.ico:hover{opacity:1;background:rgba(127,127,127,.12)}
+.ico:focus-visible{outline:2px solid var(--accent);outline-offset:2px;opacity:1}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.tl{top:calc(10px + env(safe-area-inset-top));left:12px}
+.tl2{top:calc(10px + env(safe-area-inset-top));left:62px}
+.tl3{top:calc(10px + env(safe-area-inset-top));left:112px}
+.tl4{top:calc(10px + env(safe-area-inset-top));left:162px}
+#tocmenu{left:12px;top:calc(60px + env(safe-area-inset-top));min-width:240px;max-width:min(86vw,420px)}#tocmenu .mh{padding:8px 12px;color:var(--soft)}#tocmenu button{font-size:1.02rem;padding:6px 12px}
+.tr{top:calc(10px + env(safe-area-inset-top));right:12px}
+.navb{top:50%;margin-top:-22px}
+.prev{left:8px}.next{right:8px}
+.menu{position:absolute;z-index:8;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px;min-width:190px;max-height:70vh;overflow:auto;box-shadow:0 12px 36px rgba(0,0,0,.25);color:var(--ink)}
+.menu[hidden]{display:none}
+.menu button{display:block;width:100%;text-align:left;font:inherit;font-size:1.15rem;color:var(--ink);background:none;border:0;border-radius:4px;padding:8px 12px;cursor:pointer}
+.menu button:hover,.menu button[aria-checked=true]{background:rgba(127,127,127,.16)}
+.menu button:focus-visible{outline:2px solid var(--accent)}
+#lightmenu{top:calc(58px + env(safe-area-inset-top));right:12px}
+#listmenu{top:calc(58px + env(safe-area-inset-top));left:12px}
+.titles{position:absolute;z-index:4;left:0;right:0;top:calc(52px + env(safe-area-inset-top));height:clamp(96px,17vh,170px);pointer-events:none;overflow:hidden;transition:opacity .4s}
+.ti{position:absolute;left:50%;top:0;width:max-content;max-width:90vw;text-align:center;transform:translateX(-50%);transition:transform .75s cubic-bezier(.2,.7,.2,1),opacity .6s;opacity:0}
+.ti h2{margin:0;font-weight:500;font-size:clamp(2.1rem,6.2vw,5.4rem);line-height:1;letter-spacing:-.005em}
+.ti p{margin:.4em 0 0;font-style:italic;font-size:clamp(1rem,1.8vw,1.35rem);color:var(--soft);transition:opacity .4s}
+.ti.cur{opacity:1}
+.ti.side{opacity:.2}
+.ti.side h2{font-style:italic;font-weight:400}
+.ti.side p{opacity:0}
+body.reading .titles,body.opening .titles,body.opening .hint{opacity:0}
+.hint{position:absolute;z-index:4;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;font-style:italic;font-size:1.1rem;color:var(--soft);pointer-events:none;transition:opacity .4s}
+.pager{position:absolute;z-index:4;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:1rem;letter-spacing:.14em;color:var(--soft);pointer-events:none;opacity:0;transition:opacity .4s}
+body.reading .pager{opacity:1}
+body.reading .hint,body.reading .shelfonly,body.reading .credit{display:none}
+body:not(.reading) .readonly{display:none}
+.credit{position:absolute;z-index:3;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));font-size:.85rem;color:var(--soft);max-width:34ch;text-align:right;line-height:1.25;pointer-events:none}
+.plain{display:none;position:absolute;inset:0;overflow:auto;padding:70px 18px 40px;background:var(--bg);z-index:9}
+.plain h1{font-weight:500;font-size:clamp(1.8rem,5vw,3rem);text-align:center;margin:0 0 6px}
+.plain .lede{text-align:center;font-style:italic;color:var(--soft);margin:0 0 26px;font-size:1.2rem}
+.tiles{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;max-width:1000px}
+.tile a{display:block;text-decoration:none;color:inherit}
+.tile img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:2px 5px 5px 2px;box-shadow:0 10px 24px rgba(0,0,0,.35),inset 4px 0 6px rgba(0,0,0,.4)}
+.tile b{display:block;margin-top:8px;font-weight:500;font-size:1.1rem;line-height:1.15}
+.tile i{display:block;color:var(--soft);font-size:.95rem}
+.plain .more{text-align:center;margin-top:26px}
+.plain .more button{font:inherit;font-size:1.1rem;color:var(--ink);background:none;border:1px solid var(--line);border-radius:3px;padding:8px 18px;cursor:pointer;min-height:44px}
+body.is-plain .plain{display:block}
+@media(max-width:600px){.ti.side{opacity:0}.ti h2{font-size:clamp(1.9rem,9.5vw,3rem)}.credit{display:none}.navb{display:none}.tl2{left:56px}.tl3{left:100px}.tl4{left:144px}}
+#mymenu{border-bottom:1px solid var(--line);margin-bottom:6px;padding-bottom:6px}#mymenu .mh{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding:6px 14px}#mymenu .forget{font-size:.85rem;color:var(--soft)}#listmenu{max-height:min(70vh,560px);overflow:auto}#listmenu [aria-current=true]{font-weight:600}
+</style>
+</head>
+<body class="m-day">
+<main id="stage" aria-label="Shelf of books">
+<canvas id="gl" tabindex="0" aria-label="A shelf of books. Left and right arrow keys choose a book, Enter opens it."></canvas>
+<a class="ico tl" href="/" aria-label="Back to the library" title="Library"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></a>
+<button class="ico tl2 shelfonly" id="listbtn" type="button" aria-label="All books" aria-haspopup="true" aria-expanded="false" title="All books"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+<button class="ico tl2 readonly" id="closebtn" type="button" aria-label="Close the book" title="Close the book"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<button class="ico tl4 readonly" id="tocbtn" type="button" aria-label="Contents" aria-haspopup="true" aria-expanded="false" title="Contents"><svg viewBox="0 0 24 24"><path d="M9 7h10M9 12h10M9 17h10M5 7h.01M5 12h.01M5 17h.01"/></svg></button>
+<div class="menu readonly" id="tocmenu" role="menu" hidden aria-label="Contents"></div>
+<a class="ico tl3 readonly" id="fullbtn" href="#" aria-label="Read the whole text" title="Read the whole text"><svg viewBox="0 0 24 24"><path d="M4 5.5c3-1.2 5.5-1 8 .8 2.5-1.8 5-2 8-.8v12c-3-1.2-5.5-1-8 .8-2.5-1.8-5-2-8-.8z"/><path d="M12 6.3v12"/></svg></a>
+<button class="ico tr" id="lampbtn" type="button" aria-label="Light" aria-haspopup="true" aria-expanded="false" title="Light"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></button>
+<div class="menu" id="lightmenu" role="menu" hidden aria-label="Light"><button role="menuitemradio" data-light="day" aria-checked="true">Daylight</button><button role="menuitemradio" data-light="lamp" aria-checked="false">Lamp</button></div>
+<div class="menu" id="listmenu" role="menu" hidden aria-label="All books"></div>
+<button class="ico navb prev shelfonly" id="prev" type="button" aria-label="Previous book"><svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+<button class="ico navb next" id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+<div class="titles" id="titles" aria-live="polite"></div>
+<div class="hint" id="hint">Tap the book to open it</div>
+<div class="pager" id="pager"></div>
+<div class="credit" id="credit"></div>
+<section class="plain" id="plain" aria-label="The shelf, as a plain list">
+<h1>My Shelf</h1><p class="lede">Hosted books with painted covers.</p>
+<ul class="tiles" id="tiles"></ul>
+<p class="more"><button id="to3d" type="button">View as a 3D shelf</button></p>
+</section>
+<script>if(window.BC_PROD)gtag('event','page_view');</script></main>
+<noscript><style>.plain{display:block}</style></noscript>
+<script type="module" src="/assets/shelf/shelf.js"></script>
+</body>
+</html>

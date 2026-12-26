@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-stcyprianonlords00cypruoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/cyprian-on-the-lords-prayer-ia-stcyprianonlords00cypruoft.2266214cb338.epub"
+  },
+  "fringe": false,
+  "slug": "cyprian-on-the-lords-prayer-ia-stcyprianonlords00cypruoft.2266214cb338",
+  "title": "On the Lord's Prayer",
+  "author": "Cyprian of Carthage",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-stcyprianonlords00cypruoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "cyprian-on-the-lords-prayer",
+  "editionId": "ia-stcyprianonlords00cypruoft",
+  "hostedEditionId": "ia-stcyprianonlords00cypruoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/cyprian-on-the-lords-prayer-ia-stcyprianonlords00cypruoft.2266214cb338.epub",
+    "bytes": 166469,
+    "sha256": "2266214cb3382e0a5dfa20987175a6f22d7af5b4d794e1f10a861b55dfe0df47",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/cyprian-on-the-lords-prayer-ia-stcyprianonlords00cypruoft.2266214cb338.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/cyprian-on-the-lords-prayer-ia-stcyprianonlords00cypruoft.2266214cb338.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 780,
+  "batch": "batch-1"
+ },
+ "seq": 824
+}

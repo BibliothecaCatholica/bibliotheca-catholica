@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-spiritualaeneid00knoxuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/knox-spiritual-aeneid-ia-spiritualaeneid00knoxuoft.b2efaf44207e.epub"
+  },
+  "fringe": false,
+  "slug": "knox-spiritual-aeneid-ia-spiritualaeneid00knoxuoft.b2efaf44207e",
+  "title": "A Spiritual Aeneid",
+  "author": "Ronald A. Knox",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-spiritualaeneid00knoxuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "knox-spiritual-aeneid",
+  "editionId": "ia-spiritualaeneid00knoxuoft",
+  "hostedEditionId": "ia-spiritualaeneid00knoxuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/knox-spiritual-aeneid-ia-spiritualaeneid00knoxuoft.b2efaf44207e.epub",
+    "bytes": 464960,
+    "sha256": "b2efaf44207ecfb4f15f29b2a07d57321be66855f6e7edb700b7d0e591b97550",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/knox-spiritual-aeneid-ia-spiritualaeneid00knoxuoft.b2efaf44207e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/knox-spiritual-aeneid-ia-spiritualaeneid00knoxuoft.b2efaf44207e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 464960,
+     "sha256": "b2efaf44207ecfb4f15f29b2a07d57321be66855f6e7edb700b7d0e591b97550",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 657,
+  "batch": "batch-1"
+ },
+ "seq": 696
+}

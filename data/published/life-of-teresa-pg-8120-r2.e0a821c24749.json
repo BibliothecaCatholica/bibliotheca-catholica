@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-8120-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/life-of-teresa-pg-8120-r2.e0a821c24749.epub"
+  },
+  "fringe": false,
+  "slug": "life-of-teresa-pg-8120-r2.e0a821c24749",
+  "title": "The Life of Saint Teresa of Jesus",
+  "author": "Teresa of Ávila",
+  "year": 1904,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-8120-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "life-of-teresa",
+  "editionId": "pg-8120-r2",
+  "hostedEditionId": "pg-8120-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/life-of-teresa-pg-8120-r2.e0a821c24749.epub",
+    "bytes": 1269855,
+    "sha256": "e0a821c24749c197803438c89bf209bf680eab42d1ef59718e5071fb128f89ec",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/life-of-teresa-pg-8120-r2.e0a821c24749.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/life-of-teresa-pg-8120-r2.e0a821c24749.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1269855,
+     "sha256": "e0a821c24749c197803438c89bf209bf680eab42d1ef59718e5071fb128f89ec",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 758,
+  "batch": "batch-1"
+ },
+ "seq": 797
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-lifeofstjohnofcr00lewi",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lewis-life-of-st-john-of-the-cross-ia-lifeofstjohnofcr00lewi.ec1c717a1d7a.epub"
+  },
+  "fringe": false,
+  "slug": "lewis-life-of-st-john-of-the-cross-ia-lifeofstjohnofcr00lewi.ec1c717a1d7a",
+  "title": "The Life of St. John of the Cross",
+  "author": "David Lewis",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-lifeofstjohnofcr00lewi (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lewis-life-of-st-john-of-the-cross",
+  "editionId": "ia-lifeofstjohnofcr00lewi",
+  "hostedEditionId": "ia-lifeofstjohnofcr00lewi",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lewis-life-of-st-john-of-the-cross-ia-lifeofstjohnofcr00lewi.ec1c717a1d7a.epub",
+    "bytes": 465972,
+    "sha256": "ec1c717a1d7a0385a995536d8dd2e9a548a455cfa0d9cc63a130fab28f287ed8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lewis-life-of-st-john-of-the-cross-ia-lifeofstjohnofcr00lewi.ec1c717a1d7a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lewis-life-of-st-john-of-the-cross-ia-lifeofstjohnofcr00lewi.ec1c717a1d7a.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 465972,
+     "sha256": "ec1c717a1d7a0385a995536d8dd2e9a548a455cfa0d9cc63a130fab28f287ed8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 659,
+  "batch": "batch-1"
+ },
+ "seq": 698
+}

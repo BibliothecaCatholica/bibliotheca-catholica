@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-confessionsofaco00bensuoft-nb-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.1981494f9490.epub"
+  },
+  "fringe": false,
+  "slug": "confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.1981494f9490",
+  "title": "The Confessions of a Convert",
+  "author": "Robert Hugh Benson",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-confessionsofaco00bensuoft-nb-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "confessions-of-a-convert",
+  "editionId": "ia-confessionsofaco00bensuoft-nb-r2",
+  "hostedEditionId": "ia-confessionsofaco00bensuoft-nb-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.1981494f9490.epub",
+    "bytes": 400625,
+    "sha256": "1981494f949077ef52afadcd4dfbb4a4b9dab4aeb5ede8df1d819a44f8805447",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.1981494f9490.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/confessions-of-a-convert-ia-confessionsofaco00bensuoft-nb-r2.1981494f9490.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 400625,
+     "sha256": "1981494f949077ef52afadcd4dfbb4a4b9dab4aeb5ede8df1d819a44f8805447",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 631,
+  "batch": "batch-1"
+ },
+ "seq": 670
+}

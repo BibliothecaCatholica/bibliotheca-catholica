@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-0900711",
+   "url": "https://bibliothecacatholica.com/downloads/epub/poet-and-lunatics-pga-0900711.4d88759c85bf.epub"
+  },
+  "fringe": false,
+  "slug": "poet-and-lunatics-pga-0900711.4d88759c85bf",
+  "title": "The Poet and the Lunatics",
+  "author": "G. K. Chesterton",
+  "year": 1929,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0900711 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "poet-and-lunatics",
+  "editionId": "pga-0900711",
+  "hostedEditionId": "pga-0900711",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/poet-and-lunatics-pga-0900711.4d88759c85bf.epub",
+    "bytes": 437854,
+    "sha256": "4d88759c85bf233c44f494cbf30d64f23802530cb865fca78534aa14fb4a468e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/poet-and-lunatics-pga-0900711.4d88759c85bf.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/poet-and-lunatics-pga-0900711.4d88759c85bf.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 437854,
+     "sha256": "4d88759c85bf233c44f494cbf30d64f23802530cb865fca78534aa14fb4a468e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 649,
+  "batch": "batch-1"
+ },
+ "seq": 688
+}

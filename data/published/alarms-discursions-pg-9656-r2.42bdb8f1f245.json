@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-9656-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/alarms-discursions-pg-9656-r2.42bdb8f1f245.epub"
+  },
+  "fringe": false,
+  "slug": "alarms-discursions-pg-9656-r2.42bdb8f1f245",
+  "title": "Alarms and Discursions",
+  "author": "G. K. Chesterton",
+  "year": 1910,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-9656-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "alarms-discursions",
+  "editionId": "pg-9656-r2",
+  "hostedEditionId": "pg-9656-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/alarms-discursions-pg-9656-r2.42bdb8f1f245.epub",
+    "bytes": 356807,
+    "sha256": "42bdb8f1f24537ad07a08003d53e91b9f41508356d7bce4a298e45c9fa0d6314",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/alarms-discursions-pg-9656-r2.42bdb8f1f245.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/alarms-discursions-pg-9656-r2.42bdb8f1f245.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 356807,
+     "sha256": "42bdb8f1f24537ad07a08003d53e91b9f41508356d7bce4a298e45c9fa0d6314",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 620,
+  "batch": "batch-1"
+ },
+ "seq": 659
+}

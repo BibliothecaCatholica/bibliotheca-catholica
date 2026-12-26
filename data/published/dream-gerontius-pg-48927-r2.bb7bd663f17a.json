@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-48927-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dream-gerontius-pg-48927-r2.bb7bd663f17a.epub"
+  },
+  "fringe": false,
+  "slug": "dream-gerontius-pg-48927-r2.bb7bd663f17a",
+  "title": "The Dream of Gerontius",
+  "author": "John Henry Newman",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-48927-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dream-gerontius",
+  "editionId": "pg-48927-r2",
+  "hostedEditionId": "pg-48927-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dream-gerontius-pg-48927-r2.bb7bd663f17a.epub",
+    "bytes": 152877,
+    "sha256": "bb7bd663f17a923a8d3c02cf49fddee3983789e64686fae8229c32d267b88b69",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dream-gerontius-pg-48927-r2.bb7bd663f17a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dream-gerontius-pg-48927-r2.bb7bd663f17a.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 152877,
+     "sha256": "bb7bd663f17a923a8d3c02cf49fddee3983789e64686fae8229c32d267b88b69",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 542,
+  "batch": "batch-1"
+ },
+ "seq": 581
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-65688-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/everlasting-man-pg-65688-r2.1977a11e614e.epub"
+  },
+  "fringe": false,
+  "slug": "everlasting-man-pg-65688-r2.1977a11e614e",
+  "title": "The Everlasting Man",
+  "author": "G. K. Chesterton",
+  "year": 1928,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-65688-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "everlasting-man",
+  "editionId": "pg-65688-r2",
+  "hostedEditionId": "pg-65688-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/everlasting-man-pg-65688-r2.1977a11e614e.epub",
+    "bytes": 827071,
+    "sha256": "1977a11e614e62bac554a8022bd4fd42d20fdc60d6ca8c7e33099d55a3ce87e2",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/everlasting-man-pg-65688-r2.1977a11e614e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/everlasting-man-pg-65688-r2.1977a11e614e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 827071,
+     "sha256": "1977a11e614e62bac554a8022bd4fd42d20fdc60d6ca8c7e33099d55a3ce87e2",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 718,
+  "batch": "batch-1"
+ },
+ "seq": 757
+}

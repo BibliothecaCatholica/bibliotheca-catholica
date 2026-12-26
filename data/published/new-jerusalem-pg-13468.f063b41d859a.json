@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-13468",
+   "url": "https://bibliothecacatholica.com/downloads/epub/new-jerusalem-pg-13468.f063b41d859a.epub"
+  },
+  "fringe": false,
+  "slug": "new-jerusalem-pg-13468.f063b41d859a",
+  "title": "The New Jerusalem",
+  "author": "G. K. Chesterton",
+  "year": 1920,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-13468 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "new-jerusalem",
+  "editionId": "pg-13468",
+  "hostedEditionId": "pg-13468",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/new-jerusalem-pg-13468.f063b41d859a.epub",
+    "bytes": 587239,
+    "sha256": "f063b41d859ac108c3363464f9406dc9550199eb1fb9f445724aed32189038df",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/new-jerusalem-pg-13468.f063b41d859a.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/new-jerusalem-pg-13468.f063b41d859a.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 587239,
+     "sha256": "f063b41d859ac108c3363464f9406dc9550199eb1fb9f445724aed32189038df",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 684,
+  "batch": "batch-1"
+ },
+ "seq": 723
+}

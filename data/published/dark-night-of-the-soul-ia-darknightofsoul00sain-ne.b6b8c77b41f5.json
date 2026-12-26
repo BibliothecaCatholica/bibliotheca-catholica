@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-darknightofsoul00sain-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.b6b8c77b41f5.epub"
+  },
+  "fringe": false,
+  "slug": "dark-night-of-the-soul-ia-darknightofsoul00sain-ne.b6b8c77b41f5",
+  "title": "The Dark Night of the Soul",
+  "author": "John of the Cross",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-darknightofsoul00sain-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dark-night-of-the-soul",
+  "editionId": "ia-darknightofsoul00sain-ne",
+  "hostedEditionId": "ia-darknightofsoul00sain-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.b6b8c77b41f5.epub",
+    "bytes": 454429,
+    "sha256": "b6b8c77b41f5b06a4fd5f5a3a71f8e494623bb90f0be4203ca2e6ec53f5913ce",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.b6b8c77b41f5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dark-night-of-the-soul-ia-darknightofsoul00sain-ne.b6b8c77b41f5.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 454429,
+     "sha256": "b6b8c77b41f5b06a4fd5f5a3a71f8e494623bb90f0be4203ca2e6ec53f5913ce",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 653,
+  "batch": "batch-1"
+ },
+ "seq": 692
+}

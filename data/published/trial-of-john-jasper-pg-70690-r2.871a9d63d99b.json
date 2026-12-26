@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-70690-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/trial-of-john-jasper-pg-70690-r2.871a9d63d99b.epub"
+  },
+  "fringe": false,
+  "slug": "trial-of-john-jasper-pg-70690-r2.871a9d63d99b",
+  "title": "The Trial of John Jasper for the Murder of Edwin Drood",
+  "author": "G. K. Chesterton and others",
+  "year": 1914,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-70690-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "trial-of-john-jasper",
+  "editionId": "pg-70690-r2",
+  "hostedEditionId": "pg-70690-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/trial-of-john-jasper-pg-70690-r2.871a9d63d99b.epub",
+    "bytes": 362742,
+    "sha256": "871a9d63d99b5afaa2ddf5f45e385a3bf13274c1ad353f7427487ccc985a0d2c",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/trial-of-john-jasper-pg-70690-r2.871a9d63d99b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/trial-of-john-jasper-pg-70690-r2.871a9d63d99b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 362742,
+     "sha256": "871a9d63d99b5afaa2ddf5f45e385a3bf13274c1ad353f7427487ccc985a0d2c",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 621,
+  "batch": "batch-1"
+ },
+ "seq": 660
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-parochialplainse07newm",
+   "url": "https://bibliothecacatholica.com/downloads/epub/parochial-plain-sermons-vii-ia-parochialplainse07newm.417e76594b53.epub"
+  },
+  "fringe": false,
+  "slug": "parochial-plain-sermons-vii-ia-parochialplainse07newm.417e76594b53",
+  "title": "Parochial and Plain Sermons, Volume VII",
+  "author": "John Henry Newman",
+  "year": 1842,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-parochialplainse07newm (data/library.json)",
+  "readGate": "hosted",
+  "workId": "parochial-plain-sermons-vii",
+  "editionId": "ia-parochialplainse07newm",
+  "hostedEditionId": "ia-parochialplainse07newm",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/parochial-plain-sermons-vii-ia-parochialplainse07newm.417e76594b53.epub",
+    "bytes": 429771,
+    "sha256": "417e76594b53f35dfc41ee8c744b6621ec5cab128a4c387c111a03bab4915c5d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/parochial-plain-sermons-vii-ia-parochialplainse07newm.417e76594b53.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/parochial-plain-sermons-vii-ia-parochialplainse07newm.417e76594b53.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 429771,
+     "sha256": "417e76594b53f35dfc41ee8c744b6621ec5cab128a4c387c111a03bab4915c5d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 645,
+  "batch": "batch-1"
+ },
+ "seq": 684
+}

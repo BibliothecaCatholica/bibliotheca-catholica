@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from lang_codes import lang_code  # noqa: E402
+import edition_credit as EC  # noqa: E402
 E = html.escape
 CSS = """
 @page{size:148mm 210mm;margin:20mm 17mm 22mm}
@@ -55,6 +56,11 @@ em.u .us{display:none}
 sup.nc{font-size:.65em;line-height:0;vertical-align:super}sup.nc.sym{font-size:inherit;vertical-align:baseline}
 .pg-line{font-size:8.5pt;margin-top:10mm;text-align:center}
 section.notice,section.colophon{page-break-before:always;font-size:8.5pt}
+.edition-line{display:none}  /* the credit's short line is the PDF page footer (render_pdf.js), not a line under each chapter */
+section.about-edition{page-break-before:always;page-break-after:always;padding-top:30mm}
+section.about-edition h1{font-size:14pt;font-weight:400;text-align:center;font-variant:small-caps;letter-spacing:.05em;margin:0 0 8mm}
+.edition-credit{margin:0 0 .6em;text-align:left}
+.edition-cite{font-size:8.5pt;margin-top:8mm;padding-top:3mm;border-top:.6pt solid #b08d3c;overflow-wrap:anywhere}
 section.notice h1,section.colophon h1{font-size:12pt;font-weight:400;text-align:center;font-variant:small-caps}
 section.notice p,section.colophon p{text-align:left;overflow-wrap:anywhere}
 section.notice pre{white-space:pre-wrap;font:inherit}
@@ -130,7 +136,8 @@ def build(edition, out_dir, full_notice=False):
     (out_dir / (edition + '-cover.html')).write_text(head.replace(css, cover_css) + parts[0] + '</body></html>', encoding='utf-8')
     (out_dir / (edition + '.html')).write_text(head + ''.join(parts[1:]) + '</body></html>', encoding='utf-8')
     subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '-cover.html')), str(out_dir / (edition + '-cover.pdf')), 'nofooter'], check=True, cwd=ROOT)
-    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf'))], check=True, cwd=ROOT)
+    cr = EC.credit(w, ed)  # page number, then the short credit line, in the foot of every page after the cover
+    subprocess.run(['node', str(ROOT / 'tools/render_pdf.js'), str(out_dir / (edition + '.html')), str(out_dir / (edition + '-body.pdf')), '', cr['footer'] if cr else ''], check=True, cwd=ROOT)
     subprocess.run(['pdfunite', str(out_dir / (edition + '-cover.pdf')), str(out_dir / (edition + '-body.pdf')), str(pdf)], check=True)
     try:
         from pypdf import PdfReader, PdfWriter

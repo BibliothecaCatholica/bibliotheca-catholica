@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-mark-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/gospel-of-mark-douay-rheims-ebible-dra-mark-r2.df1ca0d7b7f2.epub"
+  },
+  "fringe": false,
+  "slug": "gospel-of-mark-douay-rheims-ebible-dra-mark-r2.df1ca0d7b7f2",
+  "title": "The Gospel According to St. Mark (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-mark-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "gospel-of-mark-douay-rheims",
+  "editionId": "ebible-dra-mark-r2",
+  "hostedEditionId": "ebible-dra-mark-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/gospel-of-mark-douay-rheims-ebible-dra-mark-r2.df1ca0d7b7f2.epub",
+    "bytes": 141391,
+    "sha256": "df1ca0d7b7f2567a6b67bd82610857b92023fff8b4112ee937091974742667b8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/gospel-of-mark-douay-rheims-ebible-dra-mark-r2.df1ca0d7b7f2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/gospel-of-mark-douay-rheims-ebible-dra-mark-r2.df1ca0d7b7f2.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 141391,
+     "sha256": "df1ca0d7b7f2567a6b67bd82610857b92023fff8b4112ee937091974742667b8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 536,
+  "batch": "batch-1"
+ },
+ "seq": 575
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-62680-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/superstition-divorce-pg-62680-r2.8c5f15b1094e.epub"
+  },
+  "fringe": false,
+  "slug": "superstition-divorce-pg-62680-r2.8c5f15b1094e",
+  "title": "The Superstition of Divorce",
+  "author": "G. K. Chesterton",
+  "year": 1920,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-62680-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "superstition-divorce",
+  "editionId": "pg-62680-r2",
+  "hostedEditionId": "pg-62680-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/superstition-divorce-pg-62680-r2.8c5f15b1094e.epub",
+    "bytes": 183263,
+    "sha256": "8c5f15b1094e38ea84a088c871423196cb24b0199b789c2abd5a1d3ca925bd82",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/superstition-divorce-pg-62680-r2.8c5f15b1094e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/superstition-divorce-pg-62680-r2.8c5f15b1094e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 183263,
+     "sha256": "8c5f15b1094e38ea84a088c871423196cb24b0199b789c2abd5a1d3ca925bd82",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 562,
+  "batch": "batch-1"
+ },
+ "seq": 601
+}

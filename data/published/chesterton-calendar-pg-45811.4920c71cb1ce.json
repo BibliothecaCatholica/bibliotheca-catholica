@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-45811",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-calendar-pg-45811.4920c71cb1ce.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-calendar-pg-45811.4920c71cb1ce",
+  "title": "A Chesterton Calendar",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-45811 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-calendar",
+  "editionId": "pg-45811",
+  "hostedEditionId": "pg-45811",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-calendar-pg-45811.4920c71cb1ce.epub",
+    "bytes": 341585,
+    "sha256": "4920c71cb1ce8cd3b989c58c531cc1209b2c0f1069fe52015ad03ffc97e776c6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-calendar-pg-45811.4920c71cb1ce.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-calendar-pg-45811.4920c71cb1ce.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 341585,
+     "sha256": "4920c71cb1ce8cd3b989c58c531cc1209b2c0f1069fe52015ad03ffc97e776c6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 616,
+  "batch": "batch-1"
+ },
+ "seq": 655
+}

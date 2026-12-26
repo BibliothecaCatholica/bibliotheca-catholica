@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-49604",
+   "url": "https://bibliothecacatholica.com/downloads/epub/butler-lives-july-pg-49604.fcaa6f2e90a3.epub"
+  },
+  "fringe": false,
+  "slug": "butler-lives-july-pg-49604.fcaa6f2e90a3",
+  "title": "The Lives of the Saints: July",
+  "author": "Alban Butler",
+  "year": 1756,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-49604 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "butler-lives-july",
+  "editionId": "pg-49604",
+  "hostedEditionId": "pg-49604",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/butler-lives-july-pg-49604.fcaa6f2e90a3.epub",
+    "bytes": 1220219,
+    "sha256": "fcaa6f2e90a30d1e98b59b6e3027ba75ea9dc5ddf490a3d7555ca3da8d6d5dbe",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/butler-lives-july-pg-49604.fcaa6f2e90a3.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/butler-lives-july-pg-49604.fcaa6f2e90a3.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1220219,
+     "sha256": "fcaa6f2e90a30d1e98b59b6e3027ba75ea9dc5ddf490a3d7555ca3da8d6d5dbe",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 754,
+  "batch": "batch-1"
+ },
+ "seq": 793
+}

@@ -132,7 +132,7 @@ def main():
     rt['saints']=[dict(x) for x in rt['saints']]
     import saints_lives
     LIVES=json.loads((ROOT/'data/saints-lives.json').read_text());REL=json.loads((ROOT/'data/saints-related.json').read_text())
-    ART=json.loads((ROOT/'data/saints-art.json').read_text());START=json.loads((ROOT/'data/saints-start.json').read_text())
+    ART=json.loads((ROOT/'data/saints-art.json').read_text());MORE={k:v for k,v in json.loads((ROOT/'data/saints-more-art.json').read_text()).items() if not k.startswith('_')};START=json.loads((ROOT/'data/saints-start.json').read_text())
     import saints_emblems,saints_bio
     BIO=json.loads((ROOT/'data/saints-bio.json').read_text())
     bad=saints_bio.check(saints={x['id'] for x in rt['saints']})
@@ -176,6 +176,7 @@ def main():
         if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}
         if WD.get(x['id']):x['wd']=WD[x['id']]
         if x['id'] in ART:x['art']=ART[x['id']]
+        if x['id'] in MORE:x['more']=MORE[x['id']]
         if x['id'] in START:x['start']=START[x['id']]
         if BIO.get(x['id'],{}).get('verified')=='checked':
             ce=(next((s for s in G_ if s['id']==x['id']),{}).get('catholic_encyclopedia') or {}).get('url','')

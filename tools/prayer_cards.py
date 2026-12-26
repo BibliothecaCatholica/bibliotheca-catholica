@@ -50,19 +50,26 @@ def validate(saints, libw):
             raise SystemExit('prayer_cards: %s unknown work %s' % (i, p['workId']))
 
 
+def _acc(a, esc=False):
+    n = a.get('accession')
+    if not n or n in ('-', 'no number given'):
+        return ''
+    return ' (' + (E(n) if esc else n) + ')'
+
+
 def credit_line(c):
     a = c['art']
     if a.get('noHolder'):
-        return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '')
+        return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '') + ((' <a href="' + E(a['photoUrl']) + '" target="_blank" rel="noopener">Photo file page</a>.') if a.get('photoUrl') else '')
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a>' + _acc(a, True) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
 
 
 def plain_credit(c):
     a = c['art']
     if a.get('noHolder'):
         return '%s. %s, %s. %s.%s' % (a['title'], a['artist'], a['date'], a['license'], (' ' + a['note']) if a.get('note') else '')
-    return '%s. %s, %s. %s (%s). %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'], (' ' + a['note']) if a.get('note') else '')
+    return '%s. %s, %s. %s%s. %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], _acc(a), a['license'], (' ' + a['note']) if a.get('note') else '')
 
 
 def prayer_html(c):
@@ -127,7 +134,7 @@ def tile(c, libw):
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 
-LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a></p>'
+LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a> · <a href="/paintings-brought-to-light/">Paintings brought to light</a></p>'
 _SAINTS = {}
 
 

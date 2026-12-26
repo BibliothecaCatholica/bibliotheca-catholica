@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-2015-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/miscellany-of-men-pg-2015-r2.ee5bd7248f19.epub"
+  },
+  "fringe": false,
+  "slug": "miscellany-of-men-pg-2015-r2.ee5bd7248f19",
+  "title": "A Miscellany of Men",
+  "author": "G. K. Chesterton",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-2015-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "miscellany-of-men",
+  "editionId": "pg-2015-r2",
+  "hostedEditionId": "pg-2015-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/miscellany-of-men-pg-2015-r2.ee5bd7248f19.epub",
+    "bytes": 368784,
+    "sha256": "ee5bd7248f19fda2a6d11958affd2dc7470296a560db33d409e4dadcf27233d1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/miscellany-of-men-pg-2015-r2.ee5bd7248f19.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/miscellany-of-men-pg-2015-r2.ee5bd7248f19.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 368784,
+     "sha256": "ee5bd7248f19fda2a6d11958affd2dc7470296a560db33d409e4dadcf27233d1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 623,
+  "batch": "batch-1"
+ },
+ "seq": 662
+}

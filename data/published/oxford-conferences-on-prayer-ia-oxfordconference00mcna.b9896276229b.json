@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-oxfordconference00mcna",
+   "url": "https://bibliothecacatholica.com/downloads/epub/oxford-conferences-on-prayer-ia-oxfordconference00mcna.b9896276229b.epub"
+  },
+  "fringe": false,
+  "slug": "oxford-conferences-on-prayer-ia-oxfordconference00mcna.b9896276229b",
+  "title": "Oxford Conferences on Prayer",
+  "author": "Vincent McNabb",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-oxfordconference00mcna (data/library.json)",
+  "readGate": "hosted",
+  "workId": "oxford-conferences-on-prayer",
+  "editionId": "ia-oxfordconference00mcna",
+  "hostedEditionId": "ia-oxfordconference00mcna",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/oxford-conferences-on-prayer-ia-oxfordconference00mcna.b9896276229b.epub",
+    "bytes": 247526,
+    "sha256": "b9896276229bc515bfd1f6140643a7464056c0120d02d54fa72fb78f01e109a9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/oxford-conferences-on-prayer-ia-oxfordconference00mcna.b9896276229b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/oxford-conferences-on-prayer-ia-oxfordconference00mcna.b9896276229b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 247526,
+     "sha256": "b9896276229bc515bfd1f6140643a7464056c0120d02d54fa72fb78f01e109a9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 589,
+  "batch": "batch-1"
+ },
+ "seq": 628
+}

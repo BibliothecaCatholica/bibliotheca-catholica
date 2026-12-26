@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-pathtorome00bell",
+   "url": "https://bibliothecacatholica.com/downloads/epub/belloc-path-to-rome-ia-pathtorome00bell.61c7a417ece4.epub"
+  },
+  "fringe": false,
+  "slug": "belloc-path-to-rome-ia-pathtorome00bell.61c7a417ece4",
+  "title": "The Path to Rome",
+  "author": "Hilaire Belloc",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-pathtorome00bell (data/library.json)",
+  "readGate": "hosted",
+  "workId": "belloc-path-to-rome",
+  "editionId": "ia-pathtorome00bell",
+  "hostedEditionId": "ia-pathtorome00bell",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/belloc-path-to-rome-ia-pathtorome00bell.61c7a417ece4.epub",
+    "bytes": 582776,
+    "sha256": "61c7a417ece4bda7765cca6ae13674b903f3e2ca66f81de3704ae029e3a62191",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/belloc-path-to-rome-ia-pathtorome00bell.61c7a417ece4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/belloc-path-to-rome-ia-pathtorome00bell.61c7a417ece4.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 582776,
+     "sha256": "61c7a417ece4bda7765cca6ae13674b903f3e2ca66f81de3704ae029e3a62191",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 682,
+  "batch": "batch-1"
+ },
+ "seq": 721
+}

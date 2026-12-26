@@ -31,6 +31,15 @@ Each hosted book should read as a designed edition, not a text file in a web pag
 
 Scan-verified features (verse lines and exact emphasis spans checked on a named printing's page) are a separate layer: `readerFormatting` in `data/library.json`, bound to the TXT checksum and validated by `tools/reader_formatting.py`. Orthodoxy Chapter IV is the only one so far (page 99 of the 1909 John Lane printing). The structure pipeline carries this layer over unchanged and never invents more.
 
+## The credit mark (December 2026)
+
+Every edition with an `editionCredit` carries a quiet credit, written in one place, `tools/edition_credit.py` (wording approved in the mockup of December 2026; `docs/PROJECT-RULES.md` rule 16 still decides what it may claim). It is never put inside the book's sentences: no hidden characters, nothing in `data/texts/`. An edition with no `editionCredit` has no credit text and says nothing about a printing.
+
+- **Three versions.** "Ours": "Text read from a scan of the <year> printing (<printing>), then checked and corrected" only when `editionCredit` begins "transcribed from"; "checked against", "edited from", and "prepared from" (not Gutenberg) say only what `editionCredit` says. Gutenberg: "Prepared by Bibliotheca Catholica from Project Gutenberg eBook #N (transcribed by <the 'Credits:' name>)", with the license and notices staying with the text. Translation: the existing label, `editionCredit`, and the CC BY 4.0 request, with the actual source language; no license changes.
+- **Where it appears.** The full block (with a "Cite as" line) on a front page right after the cover and in the colophon of each EPUB, and so in the PDF; one short line under each EPUB chapter (class `edition-line`, a `div`, never a `<p>` the text check counts); the PDF page footer, after the page number; one quiet sentence in the reading page's end-of-book colophon (`creditReuse()` in `scripts/library.js`, `colophon()` in `tools/credits_page.py`); `creditText`, `publisher`, and where recorded `isBasedOn` and `translator` in the work page's Book JSON-LD.
+- **Plain text.** `data/texts/<id>.txt` is never edited (SHA-256 unchanged). `tools/assemble_dist.py` writes a second copy to `downloads/credited/<id>.txt` in `dist/` only, with the credit at the top and bottom and the stored text between them byte for byte; "Download TXT" and "Plain text" link to it. The `bibliotheca-texts` export keeps the original bytes and adds a `credit` field to `manifest.json` and to each credited edition's provenance record.
+- **A request, not a license term** ([LICENSING](../LICENSING.md), section 4). If someone strips the credit, we do nothing about it. Tests: `tests/test_edition_credit.py`.
+
 ## Automatic display-only layout (all hosted editions)
 
 `tools/auto_layout.py` runs in `npm run build` and writes `data/auto-layout/<edition>.json` (bound to the TXT checksum) and `data/auto-layout/report.json`. The reader fetches the edition's file with its text; the static chapter pages use the same data. Rules:

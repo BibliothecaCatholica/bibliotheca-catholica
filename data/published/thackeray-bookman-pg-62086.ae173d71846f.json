@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-62086",
+   "url": "https://bibliothecacatholica.com/downloads/epub/thackeray-bookman-pg-62086.ae173d71846f.epub"
+  },
+  "fringe": false,
+  "slug": "thackeray-bookman-pg-62086.ae173d71846f",
+  "title": "Thackeray (Bookman Booklets)",
+  "author": "G. K. Chesterton",
+  "year": 1903,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-62086 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "thackeray-bookman",
+  "editionId": "pg-62086",
+  "hostedEditionId": "pg-62086",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/thackeray-bookman-pg-62086.ae173d71846f.epub",
+    "bytes": 129601,
+    "sha256": "ae173d71846f56c6f9da959ca1c976edddbf3426d5cab8d90000850975654e1d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/thackeray-bookman-pg-62086.ae173d71846f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/thackeray-bookman-pg-62086.ae173d71846f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 129601,
+     "sha256": "ae173d71846f56c6f9da959ca1c976edddbf3426d5cab8d90000850975654e1d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 532,
+  "batch": "batch-1"
+ },
+ "seq": 571
+}

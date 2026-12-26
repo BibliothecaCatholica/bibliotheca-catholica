@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-habacuc",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.9dd6e93e2975.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.9dd6e93e2975",
+  "title": "The Prophecy of Habacuc (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-habacuc (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-habacuc-douay-rheims",
+  "editionId": "ebible-dra-habacuc",
+  "hostedEditionId": "ebible-dra-habacuc",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.9dd6e93e2975.epub",
+    "bytes": 52682,
+    "sha256": "9dd6e93e2975b106d49973294d1222bd18ddb59672e21db27955421298192e04",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.9dd6e93e2975.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-habacuc-douay-rheims-ebible-dra-habacuc.9dd6e93e2975.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 52682,
+     "sha256": "9dd6e93e2975b106d49973294d1222bd18ddb59672e21db27955421298192e04",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 483,
+  "batch": "batch-1"
+ },
+ "seq": 522
+}

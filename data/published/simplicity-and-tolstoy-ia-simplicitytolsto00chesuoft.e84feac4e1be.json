@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-simplicitytolsto00chesuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.e84feac4e1be.epub"
+  },
+  "fringe": false,
+  "slug": "simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.e84feac4e1be",
+  "title": "Simplicity and Tolstoy",
+  "author": "G. K. Chesterton",
+  "year": 1912,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-simplicitytolsto00chesuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "simplicity-and-tolstoy",
+  "editionId": "ia-simplicitytolsto00chesuoft",
+  "hostedEditionId": "ia-simplicitytolsto00chesuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.e84feac4e1be.epub",
+    "bytes": 277465,
+    "sha256": "e84feac4e1be46a74924303782819a6577cb9546bf12faebaa1b8740349a4a95",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.e84feac4e1be.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/simplicity-and-tolstoy-ia-simplicitytolsto00chesuoft.e84feac4e1be.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 277465,
+     "sha256": "e84feac4e1be46a74924303782819a6577cb9546bf12faebaa1b8740349a4a95",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 597,
+  "batch": "batch-1"
+ },
+ "seq": 636
+}

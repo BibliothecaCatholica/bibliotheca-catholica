@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-onchristiandoctr00augu-cd-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.7408d14fac9e.epub"
+  },
+  "fringe": false,
+  "slug": "on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.7408d14fac9e",
+  "title": "On Christian Doctrine",
+  "author": "Augustine of Hippo",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-onchristiandoctr00augu-cd-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "on-christian-doctrine",
+  "editionId": "ia-onchristiandoctr00augu-cd-ne",
+  "hostedEditionId": "ia-onchristiandoctr00augu-cd-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.7408d14fac9e.epub",
+    "bytes": 568831,
+    "sha256": "7408d14fac9e7d357ade09647d8acdfc58a03ec82f315138acb68c6eeda5eb96",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.7408d14fac9e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/on-christian-doctrine-ia-onchristiandoctr00augu-cd-ne.7408d14fac9e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 568831,
+     "sha256": "7408d14fac9e7d357ade09647d8acdfc58a03ec82f315138acb68c6eeda5eb96",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 678,
+  "batch": "batch-1"
+ },
+ "seq": 717
+}

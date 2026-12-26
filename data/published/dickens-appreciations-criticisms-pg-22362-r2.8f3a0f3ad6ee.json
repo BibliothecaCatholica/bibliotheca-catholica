@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-22362-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.8f3a0f3ad6ee.epub"
+  },
+  "fringe": false,
+  "slug": "dickens-appreciations-criticisms-pg-22362-r2.8f3a0f3ad6ee",
+  "title": "Appreciations and Criticisms of the Works of Charles Dickens",
+  "author": "G. K. Chesterton",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-22362-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "dickens-appreciations-criticisms",
+  "editionId": "pg-22362-r2",
+  "hostedEditionId": "pg-22362-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/dickens-appreciations-criticisms-pg-22362-r2.8f3a0f3ad6ee.epub",
+    "bytes": 532806,
+    "sha256": "8f3a0f3ad6eea95e7fb344aeec65642626a676a3b19883a7f87eb978fb1674a0",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/dickens-appreciations-criticisms-pg-22362-r2.8f3a0f3ad6ee.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/dickens-appreciations-criticisms-pg-22362-r2.8f3a0f3ad6ee.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 532806,
+     "sha256": "8f3a0f3ad6eea95e7fb344aeec65642626a676a3b19883a7f87eb978fb1674a0",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 671,
+  "batch": "batch-1"
+ },
+ "seq": 710
+}

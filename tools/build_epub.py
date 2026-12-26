@@ -32,6 +32,7 @@ import structure_text as ST  # noqa: E402
 import auto_layout as AL  # noqa: E402
 from notices import PG_LINE, SE_NOTICE  # noqa: E402
 from lang_codes import lang_code  # noqa: E402
+import edition_credit as EC  # noqa: E402
 
 E = html.escape
 STAMP = (2026, 11, 14, 0, 0, 0)
@@ -61,6 +62,9 @@ p{margin:0 0 .9em;text-indent:0}
 .colophon{font-size:.85em}
 .cover{text-align:center;margin:0}.cover img{max-width:100%;max-height:100%}
 .pg-line{font-size:.8em;margin-top:2em}
+.edition-line{font-size:.78em;font-style:italic;text-align:center;margin:3em 0 0;padding-top:.6em;border-top:1px solid #c9bda8}
+.about-edition h1{font-size:1.25em;font-variant:small-caps;letter-spacing:.04em;margin:2em 0 1.2em}
+.edition-credit{margin:0 0 .9em}.edition-cite{font-size:.82em;margin-top:1.6em;padding-top:.8em;border-top:1px solid #c9bda8}
 """ + (DISPLAY_CSS if DISPLAY else '')
 
 
@@ -151,6 +155,13 @@ def extra_metadata(w, e):
     return ''.join(out)
 
 
+def credit_block(cr):
+    """The full credit block (the mockup's first column): paragraphs and the 'Cite as' line. Divs, not <p>, so the text check
+    below, which compares every <p> of a book document with the TXT, never counts our own words as the book's."""
+    return (''.join('<div class="edition-credit">' + E(x) + '</div>' for x in cr['para'])
+            + '<div class="edition-cite">' + EC.cite_html(cr, E) + '</div>')
+
+
 def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     lib = json.loads((ROOT / 'data/library.json').read_text())
     w = next(x for x in lib['works'] if x['id'] == work)
@@ -176,6 +187,8 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     GROUPS = {x['heading']: x['group'] for x in tp['items'] if x.get('group')} if tp else {}  # a book, part or volume a chapter opens
     TITLES = {x['heading']: x['title'] for x in tp['items']} if tp else {}  # the site's chapter titles where it has chapter pages
     pg = re.search(r'gutenberg\.org/ebooks/(\d+)', e['source'])
+    cr = EC.credit(w, e)  # the credit mark (tools/edition_credit.py); None for an edition with no editionCredit
+    end_line = '<div class="edition-line">' + E(cr['line']) + '</div>' if cr else ''
 
     docs = []  # (id, file, title, xhtml, blocks it carries)
     subs = {}  # file -> the anchors inside it that the contents list names under it
@@ -184,6 +197,9 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     cover = (ROOT / 'assets/covers' / (edition + '-epub.jpg')).read_bytes()  # JPEG: a core EPUB media type, unlike WebP
     docs.append(('cover', 'cover.xhtml', 'Cover', xhtml('Cover', '<section epub:type="cover" class="cover"><img src="cover.jpg" alt="Cover of '
                  + E(w['title']) + ' by ' + E(w['author']) + '"/></section>'), []))
+    if cr:  # the credit's front page, right after the cover (not in the contents list)
+        docs.append(('about', 'about.xhtml', 'About this edition', xhtml('About this edition',
+                     '<section epub:type="frontmatter" class="about-edition"><h1>About this edition</h1>' + credit_block(cr) + '</section>'), []))
     first_ch = S['chapters'][0]['heading']
     moved = (S.get('presentation') or {}).get('front', [])  # step 2b: e.g. the proofreader's credit, with the notices
     front = [i for i in range(lo, first_ch) if i not in moved]
@@ -195,7 +211,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
         title = c['num'] + '. ' + TITLES.get(c['heading'], c['title'])
         marks = {x['block']: x for x in c.get('anchors', [])}  # the articles of a Summa question: a contents entry each
         body = ('<section epub:type="chapter" aria-labelledby="h"><h2 id="h">' + E(title) + '</h2>'
-                + ''.join(block(i).replace('<p', '<p id="%s"' % marks[i]['id'], 1) if i in marks else block(i) for i in ids) + '</section>')
+                + ''.join(block(i).replace('<p', '<p id="%s"' % marks[i]['id'], 1) if i in marks else block(i) for i in ids) + end_line + '</section>')
         docs.append(('ch%02d' % (n + 1), 'ch%02d.xhtml' % (n + 1), title, xhtml(title, body), ids))
         if marks: subs[docs[-1][1]] = [(x['id'], x['title']) for x in c['anchors']]
         if c['heading'] in GROUPS or c.get('group'): group_of[docs[-1][1]] = GROUPS.get(c['heading']) or c['group']
@@ -220,7 +236,7 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
     docs.append(('notice', 'notice.xhtml', 'Source notice and license', xhtml('Source notice and license', notice), []))
     f = e.get('readerFormatting')
     colophon = ('<section class="colophon"><h1>About this edition</h1>'
-                + ('<p class="edition-credit">' + E(e['editionCredit']) + '.</p>' if e.get('editionCredit') else '')
+                + (credit_block(cr) if cr else '')
                 + '<p>' + E(w['author']) + ', <i>' + E(book) + '</i>. ' + E(e['label']) + '. Source: ' + E(e['source']) + '.</p>'
                 '<p>' + E(e['rights']) + '</p>'
                 '<p>Prepared by Bibliotheca Catholica from the hosted text (SHA-256 ' + e['sha256'] + '), with '
@@ -241,6 +257,8 @@ def build(work='orthodoxy', edition='pg-130-r2', out_dir=ROOT / '.epub-build'):
 
     items, open_group = [], False
     for did, fn, t, doc, ids in docs:
+        if did == 'about':
+            continue  # beside the cover, not a contents entry
         if fn in group_of:
             items.append(('</ol></li>' if open_group else '') + '<li><span>%s</span><ol>' % E(group_of[fn])); open_group = True
         elif open_group and did in ('back', 'notice', 'colophon'):

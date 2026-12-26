@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-68682-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/charles-dickens-critical-study-pg-68682-r2.563048933bef.epub"
+  },
+  "fringe": false,
+  "slug": "charles-dickens-critical-study-pg-68682-r2.563048933bef",
+  "title": "Charles Dickens: A Critical Study",
+  "author": "G. K. Chesterton",
+  "year": 1906,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-68682-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "charles-dickens-critical-study",
+  "editionId": "pg-68682-r2",
+  "hostedEditionId": "pg-68682-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/charles-dickens-critical-study-pg-68682-r2.563048933bef.epub",
+    "bytes": 434264,
+    "sha256": "563048933befa607c80247e133e5abf74cbffc4f21854b114376bab8aa2f824d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/charles-dickens-critical-study-pg-68682-r2.563048933bef.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/charles-dickens-critical-study-pg-68682-r2.563048933bef.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 434264,
+     "sha256": "563048933befa607c80247e133e5abf74cbffc4f21854b114376bab8aa2f824d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 647,
+  "batch": "batch-1"
+ },
+ "seq": 686
+}

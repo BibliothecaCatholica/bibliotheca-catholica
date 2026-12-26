@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-70790-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/spiritual-exercises-adapted-pg-70790-r2.4f5a0e0201ae.epub"
+  },
+  "fringe": false,
+  "slug": "spiritual-exercises-adapted-pg-70790-r2.4f5a0e0201ae",
+  "title": "Spiritual Exercises: adapted retreat edition",
+  "author": "Ignatius of Loyola",
+  "year": 1916,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-70790-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "spiritual-exercises-adapted",
+  "editionId": "pg-70790-r2",
+  "hostedEditionId": "pg-70790-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/spiritual-exercises-adapted-pg-70790-r2.4f5a0e0201ae.epub",
+    "bytes": 634431,
+    "sha256": "4f5a0e0201ae113642a7b263fe19bc04d4cb10b98b1e5d9ec19e21ae706d5bfb",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/spiritual-exercises-adapted-pg-70790-r2.4f5a0e0201ae.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/spiritual-exercises-adapted-pg-70790-r2.4f5a0e0201ae.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 634431,
+     "sha256": "4f5a0e0201ae113642a7b263fe19bc04d4cb10b98b1e5d9ec19e21ae706d5bfb",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 694,
+  "batch": "batch-1"
+ },
+ "seq": 733
+}

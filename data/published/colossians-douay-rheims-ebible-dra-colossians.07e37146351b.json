@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-colossians",
+   "url": "https://bibliothecacatholica.com/downloads/epub/colossians-douay-rheims-ebible-dra-colossians.07e37146351b.epub"
+  },
+  "fringe": false,
+  "slug": "colossians-douay-rheims-ebible-dra-colossians.07e37146351b",
+  "title": "The Epistle of St. Paul to the Colossians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-colossians (data/library.json)",
+  "readGate": "hosted",
+  "workId": "colossians-douay-rheims",
+  "editionId": "ebible-dra-colossians",
+  "hostedEditionId": "ebible-dra-colossians",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/colossians-douay-rheims-ebible-dra-colossians.07e37146351b.epub",
+    "bytes": 62077,
+    "sha256": "07e37146351bfdd6f4f736e9a03bd5a2e20f8bbc7ed8c5fe8cf7f05d5756f2fa",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/colossians-douay-rheims-ebible-dra-colossians.07e37146351b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/colossians-douay-rheims-ebible-dra-colossians.07e37146351b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 62077,
+     "sha256": "07e37146351bfdd6f4f736e9a03bd5a2e20f8bbc7ed8c5fe8cf7f05d5756f2fa",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 494,
+  "batch": "batch-1"
+ },
+ "seq": 533
+}

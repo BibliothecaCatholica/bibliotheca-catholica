@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-stathanasiusonth00athauoft-r3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/athanasius-of-alexandria-on-the-incarnation-of-the-word-ia-stathanasiusonth00athauoft-r3.af3690c9bdbe.epub"
+  },
+  "fringe": false,
+  "slug": "athanasius-of-alexandria-on-the-incarnation-of-the-word-ia-stathanasiusonth00athauoft-r3.af3690c9bdbe",
+  "title": "On the Incarnation of the Word",
+  "author": "Athanasius of Alexandria",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-stathanasiusonth00athauoft-r3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "athanasius-of-alexandria-on-the-incarnation-of-the-word",
+  "editionId": "ia-stathanasiusonth00athauoft-r3",
+  "hostedEditionId": "ia-stathanasiusonth00athauoft-r3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/athanasius-of-alexandria-on-the-incarnation-of-the-word-ia-stathanasiusonth00athauoft-r3.af3690c9bdbe.epub",
+    "bytes": 292729,
+    "sha256": "af3690c9bdbeb89b267aedc16c175f5cf35d64fe6bf292a3dd724fb75654c8a7",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/athanasius-of-alexandria-on-the-incarnation-of-the-word-ia-stathanasiusonth00athauoft-r3.af3690c9bdbe.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/athanasius-of-alexandria-on-the-incarnation-of-the-word-ia-stathanasiusonth00athauoft-r3.af3690c9bdbe.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 292729,
+     "sha256": "af3690c9bdbeb89b267aedc16c175f5cf35d64fe6bf292a3dd724fb75654c8a7",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 603,
+  "batch": "batch-1"
+ },
+ "seq": 642
+}

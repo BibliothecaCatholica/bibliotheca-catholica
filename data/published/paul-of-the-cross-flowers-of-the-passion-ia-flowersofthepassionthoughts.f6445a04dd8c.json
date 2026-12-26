@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-flowersofthepassionthoughts",
+   "url": "https://bibliothecacatholica.com/downloads/epub/paul-of-the-cross-flowers-of-the-passion-ia-flowersofthepassionthoughts.f6445a04dd8c.epub"
+  },
+  "fringe": false,
+  "slug": "paul-of-the-cross-flowers-of-the-passion-ia-flowersofthepassionthoughts.f6445a04dd8c",
+  "title": "Flowers of the Passion",
+  "author": "Paul of the Cross",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-flowersofthepassionthoughts (data/library.json)",
+  "readGate": "hosted",
+  "workId": "paul-of-the-cross-flowers-of-the-passion",
+  "editionId": "ia-flowersofthepassionthoughts",
+  "hostedEditionId": "ia-flowersofthepassionthoughts",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/paul-of-the-cross-flowers-of-the-passion-ia-flowersofthepassionthoughts.f6445a04dd8c.epub",
+    "bytes": 232613,
+    "sha256": "f6445a04dd8c8e0389f1bce20125b0dfc2b4495d8d0d7f0317f38108614e9a0e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/paul-of-the-cross-flowers-of-the-passion-ia-flowersofthepassionthoughts.f6445a04dd8c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/paul-of-the-cross-flowers-of-the-passion-ia-flowersofthepassionthoughts.f6445a04dd8c.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 232613,
+     "sha256": "f6445a04dd8c8e0389f1bce20125b0dfc2b4495d8d0d7f0317f38108614e9a0e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 583,
+  "batch": "batch-1"
+ },
+ "seq": 622
+}

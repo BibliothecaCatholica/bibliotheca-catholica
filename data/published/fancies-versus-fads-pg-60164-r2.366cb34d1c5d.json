@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-60164-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/fancies-versus-fads-pg-60164-r2.366cb34d1c5d.epub"
+  },
+  "fringe": false,
+  "slug": "fancies-versus-fads-pg-60164-r2.366cb34d1c5d",
+  "title": "Fancies Versus Fads",
+  "author": "G. K. Chesterton",
+  "year": 1923,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-60164-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "fancies-versus-fads",
+  "editionId": "pg-60164-r2",
+  "hostedEditionId": "pg-60164-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/fancies-versus-fads-pg-60164-r2.366cb34d1c5d.epub",
+    "bytes": 469290,
+    "sha256": "366cb34d1c5d3f62dfaf93474476e7ee18359316b370f27700347f05fecff2d2",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/fancies-versus-fads-pg-60164-r2.366cb34d1c5d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/fancies-versus-fads-pg-60164-r2.366cb34d1c5d.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 469290,
+     "sha256": "366cb34d1c5d3f62dfaf93474476e7ee18359316b370f27700347f05fecff2d2",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 660,
+  "batch": "batch-1"
+ },
+ "seq": 699
+}

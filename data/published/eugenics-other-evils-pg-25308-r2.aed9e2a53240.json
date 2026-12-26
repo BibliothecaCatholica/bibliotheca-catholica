@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-25308-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/eugenics-other-evils-pg-25308-r2.aed9e2a53240.epub"
+  },
+  "fringe": false,
+  "slug": "eugenics-other-evils-pg-25308-r2.aed9e2a53240",
+  "title": "Eugenics and Other Evils",
+  "author": "G. K. Chesterton",
+  "year": 1922,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-25308-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "eugenics-other-evils",
+  "editionId": "pg-25308-r2",
+  "hostedEditionId": "pg-25308-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/eugenics-other-evils-pg-25308-r2.aed9e2a53240.epub",
+    "bytes": 341030,
+    "sha256": "aed9e2a532406272fac9db3939d9e8b554be01b4a9ac378d3d5998dbe30a0c25",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/eugenics-other-evils-pg-25308-r2.aed9e2a53240.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/eugenics-other-evils-pg-25308-r2.aed9e2a53240.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 341030,
+     "sha256": "aed9e2a532406272fac9db3939d9e8b554be01b4a9ac378d3d5998dbe30a0c25",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 615,
+  "batch": "batch-1"
+ },
+ "seq": 654
+}

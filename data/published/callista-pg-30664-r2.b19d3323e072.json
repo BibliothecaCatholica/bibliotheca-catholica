@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-30664-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/callista-pg-30664-r2.b19d3323e072.epub"
+  },
+  "fringe": false,
+  "slug": "callista-pg-30664-r2.b19d3323e072",
+  "title": "Callista: A Tale of the Third Century",
+  "author": "John Henry Newman",
+  "year": 1898,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-30664-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "callista",
+  "editionId": "pg-30664-r2",
+  "hostedEditionId": "pg-30664-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/callista-pg-30664-r2.b19d3323e072.epub",
+    "bytes": 843759,
+    "sha256": "b19d3323e072f12cc43a475831705dd6346104e25cc55bfc6143cef2fcdcfebe",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/callista-pg-30664-r2.b19d3323e072.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/callista-pg-30664-r2.b19d3323e072.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 843759,
+     "sha256": "b19d3323e072f12cc43a475831705dd6346104e25cc55bfc6143cef2fcdcfebe",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 723,
+  "batch": "batch-1"
+ },
+ "seq": 762
+}

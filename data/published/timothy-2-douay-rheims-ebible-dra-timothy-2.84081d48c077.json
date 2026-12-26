@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-timothy-2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/timothy-2-douay-rheims-ebible-dra-timothy-2.84081d48c077.epub"
+  },
+  "fringe": false,
+  "slug": "timothy-2-douay-rheims-ebible-dra-timothy-2.84081d48c077",
+  "title": "The Second Epistle of St. Paul to Timothy (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-timothy-2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "timothy-2-douay-rheims",
+  "editionId": "ebible-dra-timothy-2",
+  "hostedEditionId": "ebible-dra-timothy-2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/timothy-2-douay-rheims-ebible-dra-timothy-2.84081d48c077.epub",
+    "bytes": 60091,
+    "sha256": "84081d48c077a3a1db9a2f813b533861c9cfb1f4fbd964494ece32810b7a6ea9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/timothy-2-douay-rheims-ebible-dra-timothy-2.84081d48c077.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/timothy-2-douay-rheims-ebible-dra-timothy-2.84081d48c077.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 60091,
+     "sha256": "84081d48c077a3a1db9a2f813b533861c9cfb1f4fbd964494ece32810b7a6ea9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 491,
+  "batch": "batch-1"
+ },
+ "seq": 530
+}

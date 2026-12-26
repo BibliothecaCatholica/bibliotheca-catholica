@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-59239",
+   "url": "https://bibliothecacatholica.com/downloads/epub/flying-inn-pg-59239.3cfe26feb85d.epub"
+  },
+  "fringe": false,
+  "slug": "flying-inn-pg-59239.3cfe26feb85d",
+  "title": "The Flying Inn",
+  "author": "G. K. Chesterton",
+  "year": 1914,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-59239 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "flying-inn",
+  "editionId": "pg-59239",
+  "hostedEditionId": "pg-59239",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/flying-inn-pg-59239.3cfe26feb85d.epub",
+    "bytes": 621431,
+    "sha256": "3cfe26feb85df9fd54d55181d2190b1d816a14c147e8f144f489cf51c52e084f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/flying-inn-pg-59239.3cfe26feb85d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/flying-inn-pg-59239.3cfe26feb85d.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 621431,
+     "sha256": "3cfe26feb85df9fd54d55181d2190b1d816a14c147e8f144f489cf51c52e084f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 693,
+  "batch": "batch-1"
+ },
+ "seq": 732
+}

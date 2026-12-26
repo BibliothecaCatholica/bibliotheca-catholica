@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-worksofaureliusa07augu",
+   "url": "https://bibliothecacatholica.com/downloads/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.609db820efde.epub"
+  },
+  "fringe": false,
+  "slug": "on-the-trinity-augustine-ia-worksofaureliusa07augu.609db820efde",
+  "title": "On the Trinity",
+  "author": "Augustine of Hippo",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-worksofaureliusa07augu (data/library.json)",
+  "readGate": "hosted",
+  "workId": "on-the-trinity-augustine",
+  "editionId": "ia-worksofaureliusa07augu",
+  "hostedEditionId": "ia-worksofaureliusa07augu",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.609db820efde.epub",
+    "bytes": 1109069,
+    "sha256": "609db820efde7f67522c63f349a5a5ae3c3394954009fb8ff53f5ec8debec0c0",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.609db820efde.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/on-the-trinity-augustine-ia-worksofaureliusa07augu.609db820efde.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1109069,
+     "sha256": "609db820efde7f67522c63f349a5a5ae3c3394954009fb8ff53f5ec8debec0c0",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 747,
+  "batch": "batch-1"
+ },
+ "seq": 786
+}

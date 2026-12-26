@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-31184-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/poems-1915-pg-31184-r2.7e3ba25d9adf.epub"
+  },
+  "fringe": false,
+  "slug": "poems-1915-pg-31184-r2.7e3ba25d9adf",
+  "title": "Poems",
+  "author": "G. K. Chesterton",
+  "year": 1915,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-31184-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "poems-1915",
+  "editionId": "pg-31184-r2",
+  "hostedEditionId": "pg-31184-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/poems-1915-pg-31184-r2.7e3ba25d9adf.epub",
+    "bytes": 151097,
+    "sha256": "7e3ba25d9adf72aeebc961d8afe721f7b69cfaf01274dae79e9ecfb6ea1b6d10",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/poems-1915-pg-31184-r2.7e3ba25d9adf.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/poems-1915-pg-31184-r2.7e3ba25d9adf.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 151097,
+     "sha256": "7e3ba25d9adf72aeebc961d8afe721f7b69cfaf01274dae79e9ecfb6ea1b6d10",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 541,
+  "batch": "batch-1"
+ },
+ "seq": 580
+}

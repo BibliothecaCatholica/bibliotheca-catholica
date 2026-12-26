@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-joel",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-joel-douay-rheims-ebible-dra-joel.97dbce03ecc4.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-joel-douay-rheims-ebible-dra-joel.97dbce03ecc4",
+  "title": "The Prophecy of Joel (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-joel (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-joel-douay-rheims",
+  "editionId": "ebible-dra-joel",
+  "hostedEditionId": "ebible-dra-joel",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-joel-douay-rheims-ebible-dra-joel.97dbce03ecc4.epub",
+    "bytes": 54146,
+    "sha256": "97dbce03ecc42a8397cf6f53ddefc2a18b3d63c09211a977aad259d5342edc8f",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-joel-douay-rheims-ebible-dra-joel.97dbce03ecc4.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-joel-douay-rheims-ebible-dra-joel.97dbce03ecc4.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 54146,
+     "sha256": "97dbce03ecc42a8397cf6f53ddefc2a18b3d63c09211a977aad259d5342edc8f",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 484,
+  "batch": "batch-1"
+ },
+ "seq": 523
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-selectancientiri00meye",
+   "url": "https://bibliothecacatholica.com/downloads/epub/meyer-ancient-irish-poetry-ia-selectancientiri00meye.f71bb94eada2.epub"
+  },
+  "fringe": false,
+  "slug": "meyer-ancient-irish-poetry-ia-selectancientiri00meye.f71bb94eada2",
+  "title": "Selections from Ancient Irish Poetry",
+  "author": "Kuno Meyer",
+  "year": 1911,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-selectancientiri00meye (data/library.json)",
+  "readGate": "hosted",
+  "workId": "meyer-ancient-irish-poetry",
+  "editionId": "ia-selectancientiri00meye",
+  "hostedEditionId": "ia-selectancientiri00meye",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/meyer-ancient-irish-poetry-ia-selectancientiri00meye.f71bb94eada2.epub",
+    "bytes": 418385,
+    "sha256": "f71bb94eada2e45b3e436732f5f7726fe4a77279e4d7d05b9bbcc08ade177de8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/meyer-ancient-irish-poetry-ia-selectancientiri00meye.f71bb94eada2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/meyer-ancient-irish-poetry-ia-selectancientiri00meye.f71bb94eada2.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 418385,
+     "sha256": "f71bb94eada2e45b3e436732f5f7726fe4a77279e4d7d05b9bbcc08ade177de8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 642,
+  "batch": "batch-1"
+ },
+ "seq": 681
+}

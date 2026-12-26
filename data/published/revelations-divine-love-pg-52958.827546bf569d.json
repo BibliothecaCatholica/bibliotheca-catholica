@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-52958",
+   "url": "https://bibliothecacatholica.com/downloads/epub/revelations-divine-love-pg-52958.827546bf569d.epub"
+  },
+  "fringe": false,
+  "slug": "revelations-divine-love-pg-52958.827546bf569d",
+  "title": "Revelations of Divine Love",
+  "author": "Julian of Norwich",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-52958 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "revelations-divine-love",
+  "editionId": "pg-52958",
+  "hostedEditionId": "pg-52958",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/revelations-divine-love-pg-52958.827546bf569d.epub",
+    "bytes": 674473,
+    "sha256": "827546bf569d868dd62a721d4bdbdad190a3187217a2ca30c2f0da575b41bf53",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/revelations-divine-love-pg-52958.827546bf569d.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/revelations-divine-love-pg-52958.827546bf569d.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 674473,
+     "sha256": "827546bf569d868dd62a721d4bdbdad190a3187217a2ca30c2f0da575b41bf53",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 704,
+  "batch": "batch-1"
+ },
+ "seq": 743
+}

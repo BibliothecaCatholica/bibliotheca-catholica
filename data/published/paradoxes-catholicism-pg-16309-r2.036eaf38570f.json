@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-16309-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/paradoxes-catholicism-pg-16309-r2.036eaf38570f.epub"
+  },
+  "fringe": false,
+  "slug": "paradoxes-catholicism-pg-16309-r2.036eaf38570f",
+  "title": "Paradoxes of Catholicism",
+  "author": "Robert Hugh Benson",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-16309-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "paradoxes-catholicism",
+  "editionId": "pg-16309-r2",
+  "hostedEditionId": "pg-16309-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/paradoxes-catholicism-pg-16309-r2.036eaf38570f.epub",
+    "bytes": 399669,
+    "sha256": "036eaf38570f9b17ae1c929b86f44662a81abf605d997eace78bed13e7d10a59",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/paradoxes-catholicism-pg-16309-r2.036eaf38570f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/paradoxes-catholicism-pg-16309-r2.036eaf38570f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 399669,
+     "sha256": "036eaf38570f9b17ae1c929b86f44662a81abf605d997eace78bed13e7d10a59",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 630,
+  "batch": "batch-1"
+ },
+ "seq": 669
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-ascentofmountcar00johnuoft-ne",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.1d782cd70d14.epub"
+  },
+  "fringe": false,
+  "slug": "ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.1d782cd70d14",
+  "title": "The Ascent of Mount Carmel",
+  "author": "John of the Cross",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-ascentofmountcar00johnuoft-ne (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ascent-of-mount-carmel",
+  "editionId": "ia-ascentofmountcar00johnuoft-ne",
+  "hostedEditionId": "ia-ascentofmountcar00johnuoft-ne",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.1d782cd70d14.epub",
+    "bytes": 1046157,
+    "sha256": "1d782cd70d14e261ab1ea0d6f3d02bcc69aaaec0f87b590bfee599eb6df36ec1",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.1d782cd70d14.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ascent-of-mount-carmel-ia-ascentofmountcar00johnuoft-ne.1d782cd70d14.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1046157,
+     "sha256": "1d782cd70d14e261ab1ea0d6f3d02bcc69aaaec0f87b590bfee599eb6df36ec1",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 743,
+  "batch": "batch-1"
+ },
+ "seq": 782
+}

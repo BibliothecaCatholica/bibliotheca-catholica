@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-marymotherofjes00meynuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/meynell-mary-mother-of-jesus-ia-marymotherofjes00meynuoft.a24553d99518.epub"
+  },
+  "fringe": false,
+  "slug": "meynell-mary-mother-of-jesus-ia-marymotherofjes00meynuoft.a24553d99518",
+  "title": "Mary, the Mother of Jesus: An Essay",
+  "author": "Alice Meynell",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-marymotherofjes00meynuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "meynell-mary-mother-of-jesus",
+  "editionId": "ia-marymotherofjes00meynuoft",
+  "hostedEditionId": "ia-marymotherofjes00meynuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/meynell-mary-mother-of-jesus-ia-marymotherofjes00meynuoft.a24553d99518.epub",
+    "bytes": 194918,
+    "sha256": "a24553d995181f3f23202cd1412fa136b6d2ce6d3d8ba4d818e5e8deae067fe9",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/meynell-mary-mother-of-jesus-ia-marymotherofjes00meynuoft.a24553d99518.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/meynell-mary-mother-of-jesus-ia-marymotherofjes00meynuoft.a24553d99518.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 194918,
+     "sha256": "a24553d995181f3f23202cd1412fa136b6d2ce6d3d8ba4d818e5e8deae067fe9",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 568,
+  "batch": "batch-1"
+ },
+ "seq": 607
+}

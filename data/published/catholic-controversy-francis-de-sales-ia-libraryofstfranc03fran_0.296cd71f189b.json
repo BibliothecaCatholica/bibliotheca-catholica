@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-libraryofstfranc03fran_0",
+   "url": "https://bibliothecacatholica.com/downloads/epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.296cd71f189b.epub"
+  },
+  "fringe": false,
+  "slug": "catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.296cd71f189b",
+  "title": "The Catholic Controversy",
+  "author": "Francis de Sales",
+  "year": 1672,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-libraryofstfranc03fran_0 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "catholic-controversy-francis-de-sales",
+  "editionId": "ia-libraryofstfranc03fran_0",
+  "hostedEditionId": "ia-libraryofstfranc03fran_0",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.296cd71f189b.epub",
+    "bytes": 836111,
+    "sha256": "296cd71f189b070f265158c93d7882d5249b3d867c2ab3308fe073ef53f37373",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.296cd71f189b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/catholic-controversy-francis-de-sales-ia-libraryofstfranc03fran_0.296cd71f189b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 836111,
+     "sha256": "296cd71f189b070f265158c93d7882d5249b3d867c2ab3308fe073ef53f37373",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 719,
+  "batch": "batch-1"
+ },
+ "seq": 758
+}

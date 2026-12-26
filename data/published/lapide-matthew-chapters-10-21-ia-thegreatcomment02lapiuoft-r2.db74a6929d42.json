@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thegreatcomment02lapiuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft-r2.db74a6929d42.epub"
+  },
+  "fringe": false,
+  "slug": "lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft-r2.db74a6929d42",
+  "title": "The Great Commentary of Cornelius a Lapide: S. Matthew's Gospel, Chapters X to XXI",
+  "author": "Cornelius a Lapide",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thegreatcomment02lapiuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lapide-matthew-chapters-10-21",
+  "editionId": "ia-thegreatcomment02lapiuoft-r2",
+  "hostedEditionId": "ia-thegreatcomment02lapiuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft-r2.db74a6929d42.epub",
+    "bytes": 1074496,
+    "sha256": "db74a6929d422bf15241e82299b5d1231723f6a5158b55b91bdbd4cc4e10ab75",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft-r2.db74a6929d42.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lapide-matthew-chapters-10-21-ia-thegreatcomment02lapiuoft-r2.db74a6929d42.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1074496,
+     "sha256": "db74a6929d422bf15241e82299b5d1231723f6a5158b55b91bdbd4cc4e10ab75",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 744,
+  "batch": "batch-1"
+ },
+ "seq": 783
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-14203-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/varied-types-pg-14203-r2.a4fffb65a031.epub"
+  },
+  "fringe": false,
+  "slug": "varied-types-pg-14203-r2.a4fffb65a031",
+  "title": "Varied Types",
+  "author": "G. K. Chesterton",
+  "year": 1903,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-14203-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "varied-types",
+  "editionId": "pg-14203-r2",
+  "hostedEditionId": "pg-14203-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/varied-types-pg-14203-r2.a4fffb65a031.epub",
+    "bytes": 279832,
+    "sha256": "a4fffb65a031f3f720eadbc34f8d5e3bb90c51b24f0051133c517d65b66c61b5",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/varied-types-pg-14203-r2.a4fffb65a031.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/varied-types-pg-14203-r2.a4fffb65a031.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 279832,
+     "sha256": "a4fffb65a031f3f720eadbc34f8d5e3bb90c51b24f0051133c517d65b66c61b5",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 599,
+  "batch": "batch-1"
+ },
+ "seq": 638
+}

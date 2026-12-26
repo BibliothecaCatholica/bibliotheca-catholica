@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-5265-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ball-and-cross-pg-5265-r2.6a62c6076fa7.epub"
+  },
+  "fringe": false,
+  "slug": "ball-and-cross-pg-5265-r2.6a62c6076fa7",
+  "title": "The Ball and the Cross",
+  "author": "G. K. Chesterton",
+  "year": 1909,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-5265-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ball-and-cross",
+  "editionId": "pg-5265-r2",
+  "hostedEditionId": "pg-5265-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ball-and-cross-pg-5265-r2.6a62c6076fa7.epub",
+    "bytes": 695555,
+    "sha256": "6a62c6076fa7294c11ed7357c0bc50b3364b8a7b9a46c0b90477892242ac34e4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ball-and-cross-pg-5265-r2.6a62c6076fa7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ball-and-cross-pg-5265-r2.6a62c6076fa7.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 695555,
+     "sha256": "6a62c6076fa7294c11ed7357c0bc50b3364b8a7b9a46c0b90477892242ac34e4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 708,
+  "batch": "batch-1"
+ },
+ "seq": 747
+}

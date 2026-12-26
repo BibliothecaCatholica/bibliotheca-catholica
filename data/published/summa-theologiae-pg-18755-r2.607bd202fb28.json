@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-18755-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-pg-18755-r2.607bd202fb28.epub"
+  },
+  "fringe": false,
+  "slug": "summa-theologiae-pg-18755-r2.607bd202fb28",
+  "title": "Summa Theologiae",
+  "author": "Thomas Aquinas",
+  "year": 1920,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-18755-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "summa-theologiae",
+  "editionId": "pg-18755-r2",
+  "hostedEditionId": "pg-18755-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/summa-theologiae-pg-18755-r2.607bd202fb28.epub",
+    "bytes": 4947497,
+    "sha256": "607bd202fb284930eff96ff81bf3e60ddf4e41ba3c1db11438cbfcbf111763bc",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/summa-theologiae-pg-18755-r2.607bd202fb28.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-pg-18755-r2.607bd202fb28.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 4947497,
+     "sha256": "607bd202fb284930eff96ff81bf3e60ddf4e41ba3c1db11438cbfcbf111763bc",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 774,
+  "batch": "batch-1"
+ },
+ "seq": 813
+}

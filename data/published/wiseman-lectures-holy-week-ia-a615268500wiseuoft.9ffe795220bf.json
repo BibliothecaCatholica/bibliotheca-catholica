@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a615268500wiseuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/wiseman-lectures-holy-week-ia-a615268500wiseuoft.9ffe795220bf.epub"
+  },
+  "fringe": false,
+  "slug": "wiseman-lectures-holy-week-ia-a615268500wiseuoft.9ffe795220bf",
+  "title": "Four Lectures on the Offices and Ceremonies of Holy Week",
+  "author": "Nicholas Wiseman",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a615268500wiseuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "wiseman-lectures-holy-week",
+  "editionId": "ia-a615268500wiseuoft",
+  "hostedEditionId": "ia-a615268500wiseuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/wiseman-lectures-holy-week-ia-a615268500wiseuoft.9ffe795220bf.epub",
+    "bytes": 307380,
+    "sha256": "9ffe795220bf26ac5a614e41756300e5cb93de2ee5339f279b72116baa67a807",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/wiseman-lectures-holy-week-ia-a615268500wiseuoft.9ffe795220bf.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/wiseman-lectures-holy-week-ia-a615268500wiseuoft.9ffe795220bf.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 307380,
+     "sha256": "9ffe795220bf26ac5a614e41756300e5cb93de2ee5339f279b72116baa67a807",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 611,
+  "batch": "batch-1"
+ },
+ "seq": 650
+}

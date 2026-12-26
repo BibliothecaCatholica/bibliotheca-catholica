@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-shilling191600chesuoft-c1",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-shilling-for-my-thoughts-ia-shilling191600chesuoft-c1.2ad8751dc56e.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-shilling-for-my-thoughts-ia-shilling191600chesuoft-c1.2ad8751dc56e",
+  "title": "A Shilling for My Thoughts",
+  "author": "G. K. Chesterton",
+  "year": 1916,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-shilling191600chesuoft-c1 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-shilling-for-my-thoughts",
+  "editionId": "ia-shilling191600chesuoft-c1",
+  "hostedEditionId": "ia-shilling191600chesuoft-c1",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-shilling-for-my-thoughts-ia-shilling191600chesuoft-c1.2ad8751dc56e.epub",
+    "bytes": 426173,
+    "sha256": "2ad8751dc56e36d637dbf02941ef4f11afd0b56e21e1358e08118fabba17ff5e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-shilling-for-my-thoughts-ia-shilling191600chesuoft-c1.2ad8751dc56e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-shilling-for-my-thoughts-ia-shilling191600chesuoft-c1.2ad8751dc56e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 426173,
+     "sha256": "2ad8751dc56e36d637dbf02941ef4f11afd0b56e21e1358e08118fabba17ff5e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 644,
+  "batch": "batch-1"
+ },
+ "seq": 683
+}

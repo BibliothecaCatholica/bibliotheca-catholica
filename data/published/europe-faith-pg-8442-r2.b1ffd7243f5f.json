@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-8442-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/europe-faith-pg-8442-r2.b1ffd7243f5f.epub"
+  },
+  "fringe": false,
+  "slug": "europe-faith-pg-8442-r2.b1ffd7243f5f",
+  "title": "Europe and the Faith",
+  "author": "Hilaire Belloc",
+  "year": 1921,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-8442-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "europe-faith",
+  "editionId": "pg-8442-r2",
+  "hostedEditionId": "pg-8442-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/europe-faith-pg-8442-r2.b1ffd7243f5f.epub",
+    "bytes": 656197,
+    "sha256": "b1ffd7243f5f59f87b86a2e492a5a288b9c7953640455ac382386c434408366a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/europe-faith-pg-8442-r2.b1ffd7243f5f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/europe-faith-pg-8442-r2.b1ffd7243f5f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 656197,
+     "sha256": "b1ffd7243f5f59f87b86a2e492a5a288b9c7953640455ac382386c434408366a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 700,
+  "batch": "batch-1"
+ },
+ "seq": 739
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-explanationofbal00kink-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/explanation-baltimore-catechism-ia-explanationofbal00kink-r2.8fb32099cdab.epub"
+  },
+  "fringe": false,
+  "slug": "explanation-baltimore-catechism-ia-explanationofbal00kink-r2.8fb32099cdab",
+  "title": "An Explanation of the Baltimore Catechism of Christian Doctrine",
+  "author": "Thomas L. Kinkead",
+  "year": 1891,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-explanationofbal00kink-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "explanation-baltimore-catechism",
+  "editionId": "ia-explanationofbal00kink-r2",
+  "hostedEditionId": "ia-explanationofbal00kink-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/explanation-baltimore-catechism-ia-explanationofbal00kink-r2.8fb32099cdab.epub",
+    "bytes": 843392,
+    "sha256": "8fb32099cdabc69951cf5147c108a050d5571b07924647a59ad60ddc2b1c8343",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/explanation-baltimore-catechism-ia-explanationofbal00kink-r2.8fb32099cdab.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/explanation-baltimore-catechism-ia-explanationofbal00kink-r2.8fb32099cdab.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 843392,
+     "sha256": "8fb32099cdabc69951cf5147c108a050d5571b07924647a59ad60ddc2b1c8343",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 722,
+  "batch": "batch-1"
+ },
+ "seq": 761
+}

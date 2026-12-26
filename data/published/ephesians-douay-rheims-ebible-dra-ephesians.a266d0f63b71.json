@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-ephesians",
+   "url": "https://bibliothecacatholica.com/downloads/epub/ephesians-douay-rheims-ebible-dra-ephesians.a266d0f63b71.epub"
+  },
+  "fringe": false,
+  "slug": "ephesians-douay-rheims-ebible-dra-ephesians.a266d0f63b71",
+  "title": "The Epistle of St. Paul to the Ephesians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-ephesians (data/library.json)",
+  "readGate": "hosted",
+  "workId": "ephesians-douay-rheims",
+  "editionId": "ebible-dra-ephesians",
+  "hostedEditionId": "ebible-dra-ephesians",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/ephesians-douay-rheims-ebible-dra-ephesians.a266d0f63b71.epub",
+    "bytes": 69086,
+    "sha256": "a266d0f63b7190d8f2d8e6a7ed47e29abd0eae7432be9640bb4f0790eb3de23a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/ephesians-douay-rheims-ebible-dra-ephesians.a266d0f63b71.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/ephesians-douay-rheims-ebible-dra-ephesians.a266d0f63b71.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 69086,
+     "sha256": "a266d0f63b7190d8f2d8e6a7ed47e29abd0eae7432be9640bb4f0790eb3de23a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 504,
+  "batch": "batch-1"
+ },
+ "seq": 543
+}

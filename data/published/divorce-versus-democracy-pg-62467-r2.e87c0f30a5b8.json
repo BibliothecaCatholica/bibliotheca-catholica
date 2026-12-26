@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-62467-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/divorce-versus-democracy-pg-62467-r2.e87c0f30a5b8.epub"
+  },
+  "fringe": false,
+  "slug": "divorce-versus-democracy-pg-62467-r2.e87c0f30a5b8",
+  "title": "Divorce versus Democracy",
+  "author": "G. K. Chesterton",
+  "year": 1916,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-62467-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "divorce-versus-democracy",
+  "editionId": "pg-62467-r2",
+  "hostedEditionId": "pg-62467-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/divorce-versus-democracy-pg-62467-r2.e87c0f30a5b8.epub",
+    "bytes": 63868,
+    "sha256": "e87c0f30a5b8a9dd515844df1871be7a77edf06f379924720e2dc9c9dad3e928",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/divorce-versus-democracy-pg-62467-r2.e87c0f30a5b8.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/divorce-versus-democracy-pg-62467-r2.e87c0f30a5b8.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 63868,
+     "sha256": "e87c0f30a5b8a9dd515844df1871be7a77edf06f379924720e2dc9c9dad3e928",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 498,
+  "batch": "batch-1"
+ },
+ "seq": 537
+}

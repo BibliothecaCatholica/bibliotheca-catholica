@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-14706-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/greybeards-at-play-pg-14706-r2.faec3793457b.epub"
+  },
+  "fringe": false,
+  "slug": "greybeards-at-play-pg-14706-r2.faec3793457b",
+  "title": "Greybeards at Play",
+  "author": "G. K. Chesterton",
+  "year": 1900,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-14706-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "greybeards-at-play",
+  "editionId": "pg-14706-r2",
+  "hostedEditionId": "pg-14706-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/greybeards-at-play-pg-14706-r2.faec3793457b.epub",
+    "bytes": 51681,
+    "sha256": "faec3793457b0f067d86912ac0b90a5c02b80021058bd77342f5719ae5066cff",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/greybeards-at-play-pg-14706-r2.faec3793457b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/greybeards-at-play-pg-14706-r2.faec3793457b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 51681,
+     "sha256": "faec3793457b0f067d86912ac0b90a5c02b80021058bd77342f5719ae5066cff",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 482,
+  "batch": "batch-1"
+ },
+ "seq": 521
+}

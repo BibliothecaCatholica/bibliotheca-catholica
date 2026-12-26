@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-galatians",
+   "url": "https://bibliothecacatholica.com/downloads/epub/galatians-douay-rheims-ebible-dra-galatians.9ba130e002ce.epub"
+  },
+  "fringe": false,
+  "slug": "galatians-douay-rheims-ebible-dra-galatians.9ba130e002ce",
+  "title": "The Epistle of St. Paul to the Galatians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-galatians (data/library.json)",
+  "readGate": "hosted",
+  "workId": "galatians-douay-rheims",
+  "editionId": "ebible-dra-galatians",
+  "hostedEditionId": "ebible-dra-galatians",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/galatians-douay-rheims-ebible-dra-galatians.9ba130e002ce.epub",
+    "bytes": 68844,
+    "sha256": "9ba130e002ced59a407fac9e00f72da12abf4ea8c9e90e222f5f6caaa8411d86",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/galatians-douay-rheims-ebible-dra-galatians.9ba130e002ce.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/galatians-douay-rheims-ebible-dra-galatians.9ba130e002ce.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 68844,
+     "sha256": "9ba130e002ced59a407fac9e00f72da12abf4ea8c9e90e222f5f6caaa8411d86",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 503,
+  "batch": "batch-1"
+ },
+ "seq": 542
+}

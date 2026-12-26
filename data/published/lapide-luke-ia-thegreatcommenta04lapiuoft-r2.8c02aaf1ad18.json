@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-thegreatcommenta04lapiuoft-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lapide-luke-ia-thegreatcommenta04lapiuoft-r2.8c02aaf1ad18.epub"
+  },
+  "fringe": false,
+  "slug": "lapide-luke-ia-thegreatcommenta04lapiuoft-r2.8c02aaf1ad18",
+  "title": "The Great Commentary of Cornelius a Lapide: S. Luke's Gospel",
+  "author": "Cornelius a Lapide",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-thegreatcommenta04lapiuoft-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lapide-luke",
+  "editionId": "ia-thegreatcommenta04lapiuoft-r2",
+  "hostedEditionId": "ia-thegreatcommenta04lapiuoft-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lapide-luke-ia-thegreatcommenta04lapiuoft-r2.8c02aaf1ad18.epub",
+    "bytes": 1311615,
+    "sha256": "8c02aaf1ad18fdb058761691611715dd13d59239350510b89cee1009c30244a4",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lapide-luke-ia-thegreatcommenta04lapiuoft-r2.8c02aaf1ad18.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lapide-luke-ia-thegreatcommenta04lapiuoft-r2.8c02aaf1ad18.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1311615,
+     "sha256": "8c02aaf1ad18fdb058761691611715dd13d59239350510b89cee1009c30244a4",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 759,
+  "batch": "batch-1"
+ },
+ "seq": 798
+}

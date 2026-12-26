@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-summa-supplement",
+   "url": "https://bibliothecacatholica.com/downloads/epub/summa-theologiae-ia-summa-supplement.2c4eb2dd05a1.epub"
+  },
+  "fringe": false,
+  "slug": "summa-theologiae-ia-summa-supplement.2c4eb2dd05a1",
+  "title": "Summa Theologiae",
+  "author": "Thomas Aquinas",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-summa-supplement (data/library.json)",
+  "readGate": "hosted",
+  "workId": "summa-theologiae",
+  "editionId": "ia-summa-supplement",
+  "hostedEditionId": "ia-summa-supplement",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/summa-theologiae-ia-summa-supplement.2c4eb2dd05a1.epub",
+    "bytes": 2528052,
+    "sha256": "2c4eb2dd05a184aa002d0df527f300547b1d0d1ce6f7c6b6705c37351ad68478",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/summa-theologiae-ia-summa-supplement.2c4eb2dd05a1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/summa-theologiae-ia-summa-supplement.2c4eb2dd05a1.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 2528052,
+     "sha256": "2c4eb2dd05a184aa002d0df527f300547b1d0d1ce6f7c6b6705c37351ad68478",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 768,
+  "batch": "batch-1"
+ },
+ "seq": 807
+}

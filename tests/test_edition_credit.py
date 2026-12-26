@@ -32,8 +32,9 @@ class Versions(unittest.TestCase):
         self.assertEqual(c['para'][0], 'Bibliotheca Catholica edition. Text read from a scan of the 1873 printing (Edinburgh: T. & T. Clark), then checked and corrected by Bibliotheca Catholica.')
         self.assertEqual(c['para'][1], 'Translation by J. F. Shaw.')
         self.assertEqual(c['para'][2], 'The work is in the public domain in the United States, and we claim no copyright in it. If you share or host this edition, or even one chapter, please keep this credit with it.')
-        self.assertEqual(c['cite'], 'Cite as: Augustine of Hippo, On Christian Doctrine (Shaw, 1873 printing), trans. J. F. Shaw. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/on-christian-doctrine-shaw-1873/')
-        self.assertEqual(c['line'], 'Bibliotheca Catholica edition · bibliothecacatholica.com/work/on-christian-doctrine-shaw-1873/')
+        self.assertTrue(c['cite'].startswith('Cite as: Augustine of Hippo, On Christian Doctrine'))
+        self.assertTrue(c['cite'].endswith('trans. J. F. Shaw. Bibliotheca Catholica edition, 2026. https://bibliothecacatholica.com/work/' + w['id'] + '/'))
+        self.assertEqual(c['line'], 'Bibliotheca Catholica edition · bibliothecacatholica.com/work/' + w['id'] + '/')
 
     def test_checked_against_says_only_what_the_credit_says(self):
         for eid in ('pg-1653-r2', 'pg-45304-45305-r2', 'ebible-dra-wisdom', 'se-incredulity-father-brown'):

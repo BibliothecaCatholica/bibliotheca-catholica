@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-robertlouisstev00nicogoog",
+   "url": "https://bibliothecacatholica.com/downloads/epub/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.ea29b17507e9.epub"
+  },
+  "fringe": false,
+  "slug": "chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.ea29b17507e9",
+  "title": "Robert Louis Stevenson (Bookman Booklet)",
+  "author": "G. K. Chesterton and W. Robertson Nicoll",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-robertlouisstev00nicogoog (data/library.json)",
+  "readGate": "hosted",
+  "workId": "chesterton-robert-louis-stevenson",
+  "editionId": "ia-robertlouisstev00nicogoog",
+  "hostedEditionId": "ia-robertlouisstev00nicogoog",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.ea29b17507e9.epub",
+    "bytes": 238125,
+    "sha256": "ea29b17507e99f8687f9106d6e67bdbc2bc83b92a065472a9e36650f45dd2bb5",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.ea29b17507e9.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/chesterton-robert-louis-stevenson-ia-robertlouisstev00nicogoog.ea29b17507e9.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 238125,
+     "sha256": "ea29b17507e99f8687f9106d6e67bdbc2bc83b92a065472a9e36650f45dd2bb5",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 586,
+  "batch": "batch-1"
+ },
+ "seq": 625
+}

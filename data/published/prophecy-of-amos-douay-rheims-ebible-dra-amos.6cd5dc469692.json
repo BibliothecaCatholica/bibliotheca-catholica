@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-amos",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-amos-douay-rheims-ebible-dra-amos.6cd5dc469692.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-amos-douay-rheims-ebible-dra-amos.6cd5dc469692",
+  "title": "The Prophecy of Amos (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-amos (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-amos-douay-rheims",
+  "editionId": "ebible-dra-amos",
+  "hostedEditionId": "ebible-dra-amos",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-amos-douay-rheims-ebible-dra-amos.6cd5dc469692.epub",
+    "bytes": 70513,
+    "sha256": "6cd5dc469692eefe52c4e9ac3b7db9c624562be6fbd76ea0d450a8fd6a9b9c49",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-amos-douay-rheims-ebible-dra-amos.6cd5dc469692.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-amos-douay-rheims-ebible-dra-amos.6cd5dc469692.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 70513,
+     "sha256": "6cd5dc469692eefe52c4e9ac3b7db9c624562be6fbd76ea0d450a8fd6a9b9c49",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 505,
+  "batch": "batch-1"
+ },
+ "seq": 544
+}

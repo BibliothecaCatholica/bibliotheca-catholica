@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-0300781",
+   "url": "https://bibliothecacatholica.com/downloads/epub/four-faultless-felons-pga-0300781.b7cc9f3cc1ec.epub"
+  },
+  "fringe": false,
+  "slug": "four-faultless-felons-pga-0300781.b7cc9f3cc1ec",
+  "title": "Four Faultless Felons",
+  "author": "G. K. Chesterton",
+  "year": 1930,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0300781 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "four-faultless-felons",
+  "editionId": "pga-0300781",
+  "hostedEditionId": "pga-0300781",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/four-faultless-felons-pga-0300781.b7cc9f3cc1ec.epub",
+    "bytes": 484505,
+    "sha256": "b7cc9f3cc1ec6dc65ee9c16efad2f39c2f828271e7d0bbbddbb4a444bf5f1ff6",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/four-faultless-felons-pga-0300781.b7cc9f3cc1ec.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/four-faultless-felons-pga-0300781.b7cc9f3cc1ec.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 484505,
+     "sha256": "b7cc9f3cc1ec6dc65ee9c16efad2f39c2f828271e7d0bbbddbb4a444bf5f1ff6",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 664,
+  "batch": "batch-1"
+ },
+ "seq": 703
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-thessalonians-2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/thessalonians-2-douay-rheims-ebible-dra-thessalonians-2.6d3027207547.epub"
+  },
+  "fringe": false,
+  "slug": "thessalonians-2-douay-rheims-ebible-dra-thessalonians-2.6d3027207547",
+  "title": "The Second Epistle of St. Paul to the Thessalonians (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-thessalonians-2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "thessalonians-2-douay-rheims",
+  "editionId": "ebible-dra-thessalonians-2",
+  "hostedEditionId": "ebible-dra-thessalonians-2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/thessalonians-2-douay-rheims-ebible-dra-thessalonians-2.6d3027207547.epub",
+    "bytes": 58541,
+    "sha256": "6d3027207547093724397484ee90c995d0a3a8e90bb73a3efe8092804beb51bc",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/thessalonians-2-douay-rheims-ebible-dra-thessalonians-2.6d3027207547.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/thessalonians-2-douay-rheims-ebible-dra-thessalonians-2.6d3027207547.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 58541,
+     "sha256": "6d3027207547093724397484ee90c995d0a3a8e90bb73a3efe8092804beb51bc",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 489,
+  "batch": "batch-1"
+ },
+ "seq": 528
+}

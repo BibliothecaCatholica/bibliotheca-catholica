@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-genesis",
+   "url": "https://bibliothecacatholica.com/downloads/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.dd6feecd73e2.epub"
+  },
+  "fringe": false,
+  "slug": "book-of-genesis-douay-rheims-ebible-dra-genesis.dd6feecd73e2",
+  "title": "The Book of Genesis (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-genesis (data/library.json)",
+  "readGate": "hosted",
+  "workId": "book-of-genesis-douay-rheims",
+  "editionId": "ebible-dra-genesis",
+  "hostedEditionId": "ebible-dra-genesis",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/book-of-genesis-douay-rheims-ebible-dra-genesis.dd6feecd73e2.epub",
+    "bytes": 279428,
+    "sha256": "dd6feecd73e29bceee2b169e709895b74f11baeb30921b03eac1eec1b4e66fe8",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.dd6feecd73e2.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/book-of-genesis-douay-rheims-ebible-dra-genesis.dd6feecd73e2.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 279428,
+     "sha256": "dd6feecd73e29bceee2b169e709895b74f11baeb30921b03eac1eec1b4e66fe8",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 598,
+  "batch": "batch-1"
+ },
+ "seq": 637
+}

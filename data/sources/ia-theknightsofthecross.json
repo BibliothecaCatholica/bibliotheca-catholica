@@ -29,7 +29,7 @@
   }
  ],
  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (2155 of 27839 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned on Dec 25, 2026 (log in docs/research/near-miss-2026-12-23/): printed contents, running heads and pronunciation-table debris cut; Part and Chapter headings restored from the PC's page images; the first word of 20 chapter openings corrected from the page images. Proper names listed in verifiedWords were checked on the page images.",
- "words": 232453,
+ "words": 232454,
  "unknownWords": 1777,
  "readRate": 0.9924,
  "flaggedBlocks": 1098,
@@ -8421,11 +8421,11 @@
   }
  ],
  "text": "data/texts/ia-theknightsofthecross.txt",
- "sha256": "8a459ddfb90b9e9e784565f706a8d17c6064b541bafde1d4389fd8f310518a68",
+ "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
  "checked": "2026-12-23",
  "readGate": {
   "gate": 0.995,
-  "words": 232453,
+  "words": 232454,
   "unknown": 1777,
   "readRate": 0.9924,
   "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
@@ -8455,7 +8455,7 @@
   },
   "scripts": {
    "latin": {
-    "words": 232453,
+    "words": 232454,
     "unread": 1777,
     "readRate": 0.9924
    }
@@ -8465,7 +8465,7 @@
   "languages": {
    "en": {
     "name": "English",
-    "words": 232453,
+    "words": 232454,
     "unread": 1777,
     "readByList": 0,
     "readRate": 0.9924

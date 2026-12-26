@@ -1,0 +1,39 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-theknightsofthecross",
+   "url": "https://bibliothecacatholica.com/downloads/epub/sienkiewicz-knights-of-the-cross-ia-theknightsofthecross.a9b84f683e07.epub"
+  },
+  "fringe": false,
+  "slug": "sienkiewicz-knights-of-the-cross-ia-theknightsofthecross.a9b84f683e07",
+  "title": "The Knights of the Cross",
+  "author": "Henryk Sienkiewicz",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-theknightsofthecross (data/library.json)",
+  "readGate": "hosted",
+  "workId": "sienkiewicz-knights-of-the-cross",
+  "editionId": "ia-theknightsofthecross",
+  "hostedEditionId": "ia-theknightsofthecross",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/sienkiewicz-knights-of-the-cross-ia-theknightsofthecross.a9b84f683e07.epub",
+    "bytes": 1490921,
+    "sha256": "a9b84f683e07f04b2ab6593f5878c4e131a88a7d2a063c3419bd45145e0c1ecf",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/sienkiewicz-knights-of-the-cross-ia-theknightsofthecross.a9b84f683e07.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/sienkiewicz-knights-of-the-cross-ia-theknightsofthecross.a9b84f683e07.epub",
+    "upload": null
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 474,
+  "batch": "batch-1"
+ },
+ "seq": 513
+}

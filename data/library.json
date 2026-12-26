@@ -2275,7 +2275,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Marcus Dods"
             },
             {
@@ -2305,7 +2305,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Marcus Dods"
             },
             {
@@ -2339,7 +2339,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Marcus Dods"
             },
             {
@@ -2373,7 +2373,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Marcus Dods"
             },
             {
@@ -2407,7 +2407,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Marcus Dods"
             },
             {
@@ -2515,7 +2515,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Vida D. Scudder"
             }
           ],
@@ -2536,7 +2536,7 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Vida D. Scudder"
             }
           ],
@@ -2631,11 +2631,11 @@
           "language": "English",
           "contributors": [
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "Alexander Roberts"
             },
             {
-              "role": "translator and editor",
+              "role": "editor",
               "name": "James Donaldson"
             },
             {
@@ -17771,6 +17771,40 @@
           "sha256": "79a49e630fc0a3170fe3631435e414ea3c40d189868284aca7f4a7cc6caaf854",
           "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the 1893 New York printing by Benziger Brothers (date read on the title page and imprimatur). 27,794 words, 99.97% of them recognised by the automatic word check. Chapter headings and the title page were restored from the page images; the publisher's catalogue at the back and the printed contents are not reproduced. A few opening letters of chapters, set as large initials, were restored. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from Flowers of the Passion: Thoughts of St. Paul of the Cross, gathered from his letters by Louis Th. de Jesus-Agonisant, translated from the French by Ella A. Mulligan (New York: Benziger Brothers, 1893)"
+        }
+      ]
+    },
+    {
+      "id": "sienkiewicz-knights-of-the-cross",
+      "title": "The Knights of the Cross",
+      "author": "Henryk Sienkiewicz",
+      "category": "Fiction",
+      "tradition": "Catholic tradition",
+      "description": "Sienkiewicz's historical romance of fourteenth-century Poland, the young knight Zbyszko, and the war with the Teutonic Order that ends at Grunwald, in the English translation edited by John Manson.",
+      "reviewStatus": "source-checked",
+      "date": "1902",
+      "added": "2026-12-26",
+      "editions": [
+        {
+          "id": "ia-theknightsofthecross",
+          "label": "Bibliotheca Catholica edition (London: Sands & Company)",
+          "source": "https://archive.org/details/TheKnightsOfTheCross",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "John Manson",
+              "role": "editor"
+            }
+          ],
+          "checked": "2026-12-26",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The Knights of the Cross",
+          "text": "data/texts/ia-theknightsofthecross.txt",
+          "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the Sands & Company printing, London, with the translation edited by John Manson. No year is printed on the pages we checked; the catalogue gives 1902 and the translation is certainly earlier than 1930. 232,454 words, 99.24% of them recognised by the automatic word check after 98 character and place names (Zbyszko, Macko, Jurand and others) were checked against the page images. The Part and Chapter headings were restored from the page images, and the first word of about 20 chapter openings was corrected. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from The Knights of the Cross: An Historical Romance, by Henryk Sienkiewicz, translated from the Polish, edited by John Manson (London: Sands & Company; printed by William Hodge and Company, Glasgow and Edinburgh)"
         }
       ]
     }

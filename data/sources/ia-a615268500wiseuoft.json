@@ -1,0 +1,1024 @@
+{
+ "id": "ia-a615268500wiseuoft",
+ "kind": "ocr-transcription",
+ "title": "Four Lectures on the Offices and Ceremonies of Holy Week",
+ "author": "Nicholas Wiseman",
+ "rights": "Public domain in the USA. First published 1839; the scanned printing is of 1839.",
+ "rightsBasis": "pd-date",
+ "volumes": [
+  {
+   "identifier": "a615268500wiseuoft",
+   "url": "https://archive.org/details/a615268500wiseuoft",
+   "year": 1839,
+   "publisher": "London : C. Dolman",
+   "ocr": "a615268500wiseuoft_djvu.xml",
+   "ocrSha256": "d8a69d8b06e084c7682b6fa7a05711d63145c6ff76ab24be8695e4d33b1cf63e",
+   "leaves": [
+    0,
+    217
+   ],
+   "secondOcr": {
+    "engine": "tesseract 5.5.0",
+    "langs": "eng+lat",
+    "scale": 1,
+    "lineChoices": {
+     "archive.org": 5409,
+     "tesseract": 115
+    }
+   }
+  }
+ ],
+ "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (115 of 5524 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps). Cleaned on Dec 24, 2026 (log in docs/research/near-miss-2026-12-23/): scan debris, signature marks and library-card lines cut; page-foot footnotes that the scan had run into sentences were moved after their paragraphs, 26 by rule and 11 after reading the page images, with no word changed.",
+ "words": 40746,
+ "unknownWords": 224,
+ "readRate": 0.9945,
+ "flaggedBlocks": 122,
+ "flagged": [
+  {
+   "block": 15,
+   "words": [
+    "Baggs,"
+   ]
+  },
+  {
+   "block": 16,
+   "words": [
+    "Griiner,",
+    "Furse,",
+    "Giorgioli,"
+   ]
+  },
+  {
+   "block": 19,
+   "words": [
+    "Corlile",
+    "Maresciallo"
+   ]
+  },
+  {
+   "block": 22,
+   "words": [
+    "Sixline"
+   ]
+  },
+  {
+   "block": 24,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 25,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 31,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 35,
+   "words": [
+    "hebdomeda),",
+    "Charwoche",
+    "kar,",
+    "woche,",
+    "Wachter,"
+   ]
+  },
+  {
+   "block": 37,
+   "words": [
+    "Sixtine,\""
+   ]
+  },
+  {
+   "block": 38,
+   "words": [
+    "Sistina"
+   ]
+  },
+  {
+   "block": 40,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 42,
+   "words": [
+    "Improperia,"
+   ]
+  },
+  {
+   "block": 43,
+   "words": [
+    "Maggiordomo,"
+   ]
+  },
+  {
+   "block": 46,
+   "words": [
+    "Sitientes\""
+   ]
+  },
+  {
+   "block": 52,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 54,
+   "words": [
+    "rivetting",
+    "Fuseli",
+    "Sixtine",
+    "Opie,"
+   ]
+  },
+  {
+   "block": 56,
+   "words": [
+    "Sixtine",
+    "Petrarca,",
+    "Uccello"
+   ]
+  },
+  {
+   "block": 59,
+   "words": [
+    "Appenines.",
+    "Fuligno,"
+   ]
+  },
+  {
+   "block": 60,
+   "words": [
+    "Signo-",
+    "relli,"
+   ]
+  },
+  {
+   "block": 63,
+   "words": [
+    "Beschreibung"
+   ]
+  },
+  {
+   "block": 64,
+   "words": [
+    "lavanda,",
+    "Ducale."
+   ]
+  },
+  {
+   "block": 65,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 66,
+   "words": [
+    "Crocefissi.\"",
+    "Dalmasio,"
+   ]
+  },
+  {
+   "block": 67,
+   "words": [
+    "Sixtine",
+    "earthlier,"
+   ]
+  },
+  {
+   "block": 70,
+   "words": [
+    "Beschreibung,\""
+   ]
+  },
+  {
+   "block": 78,
+   "words": [
+    "batie,\""
+   ]
+  },
+  {
+   "block": 83,
+   "words": [
+    "Rezzonico",
+    "Cav.",
+    "Rezzonico,"
+   ]
+  },
+  {
+   "block": 84,
+   "words": [
+    "convivialities"
+   ]
+  },
+  {
+   "block": 93,
+   "words": [
+    "lauream",
+    "certaminis;\""
+   ]
+  },
+  {
+   "block": 95,
+   "words": [
+    "Bozra?\""
+   ]
+  },
+  {
+   "block": 96,
+   "words": [
+    "Poesi,\""
+   ]
+  },
+  {
+   "block": 98,
+   "words": [
+    "eii",
+    "cumstances"
+   ]
+  },
+  {
+   "block": 99,
+   "words": [
+    "wickmercy",
+    "edness"
+   ]
+  },
+  {
+   "block": 100,
+   "words": [
+    "Improperia"
+   ]
+  },
+  {
+   "block": 102,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 106,
+   "words": [
+    "antistrophe"
+   ]
+  },
+  {
+   "block": 111,
+   "words": [
+    "Sixtine",
+    "semibreves,",
+    "mildened"
+   ]
+  },
+  {
+   "block": 120,
+   "words": [
+    "figurato,\""
+   ]
+  },
+  {
+   "block": 123,
+   "words": [
+    "diatonic;",
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 125,
+   "words": [
+    "lauream",
+    "certaminis,\"",
+    "Improperia\"",
+    "Eximeno,"
+   ]
+  },
+  {
+   "block": 126,
+   "words": [
+    "Dubbio;\""
+   ]
+  },
+  {
+   "block": 127,
+   "words": [
+    "motett",
+    "Capranira",
+    "Franchi",
+    "Gualtt",
+    "“Pongono",
+    "l'altro",
+    "l'altro",
+    "alcuni"
+   ],
+   "n": 12
+  },
+  {
+   "block": 129,
+   "words": [
+    "Chiare,",
+    "fresche",
+    "dolci",
+    "acque,\"",
+    "Forse",
+    "1'altro",
+    "caccera",
+    "nido.\""
+   ]
+  },
+  {
+   "block": 132,
+   "words": [
+    "Pierluigi,",
+    "Pierluigi,",
+    "Improperia\"",
+    "Trisagion,"
+   ]
+  },
+  {
+   "block": 134,
+   "words": [
+    "Improperia",
+    "Trisagion,",
+    "mildened"
+   ]
+  },
+  {
+   "block": 135,
+   "words": [
+    "Vitelozzi"
+   ]
+  },
+  {
+   "block": 137,
+   "words": [
+    "Vitellozzi."
+   ]
+  },
+  {
+   "block": 139,
+   "words": [
+    "Sixtine",
+    "Pirani,",
+    "Serbelloni,",
+    "tempra,",
+    "dolcezza",
+    "puo",
+    "gioir",
+    "s'insempra.\"*"
+   ]
+  },
+  {
+   "block": 141,
+   "words": [
+    "Risponda",
+    "dunque;",
+    "fortunata"
+   ]
+  },
+  {
+   "block": 142,
+   "words": [
+    "liisponda",
+    "cantilena."
+   ]
+  },
+  {
+   "block": 143,
+   "words": [
+    "sid"
+   ]
+  },
+  {
+   "block": 145,
+   "words": [
+    "sostenuto",
+    "riempitura,"
+   ]
+  },
+  {
+   "block": 146,
+   "words": [
+    "encrease"
+   ]
+  },
+  {
+   "block": 147,
+   "words": [
+    "motett"
+   ]
+  },
+  {
+   "block": 149,
+   "words": [
+    "Dentice,",
+    "Bai,",
+    "Guiseppe",
+    "Bai's",
+    "Baini's,",
+    "////////-iuita,"
+   ]
+  },
+  {
+   "block": 151,
+   "words": [
+    "Bai"
+   ]
+  },
+  {
+   "block": 155,
+   "words": [
+    "Trisagion"
+   ]
+  },
+  {
+   "block": 157,
+   "words": [
+    "lachrymals",
+    "continuities"
+   ]
+  },
+  {
+   "block": 158,
+   "words": [
+    "Macabees,"
+   ]
+  },
+  {
+   "block": 162,
+   "words": [
+    "parsimony"
+   ]
+  },
+  {
+   "block": 168,
+   "words": [
+    "Symphosius,"
+   ]
+  },
+  {
+   "block": 170,
+   "words": [
+    "Martene,",
+    "Aravalo"
+   ]
+  },
+  {
+   "block": 173,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 176,
+   "words": [
+    "Ferras.",
+    "Varii",
+    "Amalar.",
+    "Fortun."
+   ]
+  },
+  {
+   "block": 178,
+   "words": [
+    "Oceanum."
+   ]
+  },
+  {
+   "block": 180,
+   "words": [
+    "neophites."
+   ]
+  },
+  {
+   "block": 182,
+   "words": [
+    "Naironus,",
+    "Trisagion,"
+   ]
+  },
+  {
+   "block": 185,
+   "words": [
+    "chuse"
+   ]
+  },
+  {
+   "block": 186,
+   "words": [
+    "Flecte",
+    "lignumque",
+    "venerabilc",
+    "adora.\""
+   ]
+  },
+  {
+   "block": 188,
+   "words": [
+    "mony"
+   ]
+  },
+  {
+   "block": 189,
+   "words": [
+    "Corrieris",
+    "Sessorianis"
+   ]
+  },
+  {
+   "block": 191,
+   "words": [
+    "Martene",
+    "Tonnnasi,",
+    "Meratus,",
+    "Martene"
+   ]
+  },
+  {
+   "block": 193,
+   "words": [
+    "Trittagion,"
+   ]
+  },
+  {
+   "block": 194,
+   "words": [
+    "Trisagion,"
+   ]
+  },
+  {
+   "block": 199,
+   "words": [
+    "siphon.",
+    "Casalius",
+    "Volzius"
+   ]
+  },
+  {
+   "block": 200,
+   "words": [
+    "Rhenani,"
+   ]
+  },
+  {
+   "block": 202,
+   "words": [
+    "Batelli,",
+    "Ixxvi."
+   ]
+  },
+  {
+   "block": 204,
+   "words": [
+    "Trisagion,",
+    "disuetude"
+   ]
+  },
+  {
+   "block": 205,
+   "words": [
+    "Cancelliere,",
+    "Descrizione",
+    "Settimana"
+   ]
+  },
+  {
+   "block": 230,
+   "words": [
+    "Vogt,",
+    "Rhenische",
+    "Morus,"
+   ]
+  },
+  {
+   "block": 231,
+   "words": [
+    "medicating"
+   ]
+  },
+  {
+   "block": 236,
+   "words": [
+    "Savill."
+   ]
+  },
+  {
+   "block": 237,
+   "words": [
+    "Breteuil",
+    "Balalard,",
+    "Balalard'",
+    "Baignart,"
+   ]
+  },
+  {
+   "block": 243,
+   "words": [
+    "Helgaldus"
+   ]
+  },
+  {
+   "block": 244,
+   "words": [
+    "Rymer"
+   ]
+  },
+  {
+   "block": 247,
+   "words": [
+    "Tarracona,"
+   ]
+  },
+  {
+   "block": 248,
+   "words": [
+    "Ludovici",
+    "Grossi:"
+   ]
+  },
+  {
+   "block": 249,
+   "words": [
+    "Tabarie"
+   ]
+  },
+  {
+   "block": 250,
+   "words": [
+    "Boucicaut,"
+   ]
+  },
+  {
+   "block": 253,
+   "words": [
+    "Tancredus,"
+   ]
+  },
+  {
+   "block": 256,
+   "words": [
+    "Lillebonne,"
+   ]
+  },
+  {
+   "block": 257,
+   "words": [
+    "Glabri",
+    "Rodulphi"
+   ]
+  },
+  {
+   "block": 264,
+   "words": [
+    "Theodulph,"
+   ]
+  },
+  {
+   "block": 266,
+   "words": [
+    "justest",
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 269,
+   "words": [
+    "Aaschoor,",
+    "Hussein's"
+   ]
+  },
+  {
+   "block": 272,
+   "words": [
+    "Thevenot,"
+   ]
+  },
+  {
+   "block": 273,
+   "words": [
+    "trumperies,"
+   ]
+  },
+  {
+   "block": 278,
+   "words": [
+    "Gorres",
+    "leastwise"
+   ]
+  },
+  {
+   "block": 280,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 287,
+   "words": [
+    "ivliitcrture,"
+   ]
+  },
+  {
+   "block": 289,
+   "words": [
+    "columnar"
+   ]
+  },
+  {
+   "block": 290,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 293,
+   "words": [
+    "figurato,",
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 295,
+   "words": [
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 296,
+   "words": [
+    "Eximeno,"
+   ]
+  },
+  {
+   "block": 297,
+   "words": [
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 311,
+   "words": [
+    "Buonaroti",
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 314,
+   "words": [
+    "Opie,",
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 315,
+   "words": [
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 318,
+   "words": [
+    "Sixtine",
+    "Crocefissi,"
+   ]
+  },
+  {
+   "block": 321,
+   "words": [
+    "linijnn,",
+    "Olliees"
+   ]
+  },
+  {
+   "block": 328,
+   "words": [
+    "Sixtine,"
+   ]
+  },
+  {
+   "block": 332,
+   "words": [
+    "Boucicaut"
+   ]
+  },
+  {
+   "block": 340,
+   "words": [
+    "Vogt's"
+   ]
+  },
+  {
+   "block": 349,
+   "words": [
+    "Sitientes"
+   ]
+  },
+  {
+   "block": 352,
+   "words": [
+    "Symphosius,"
+   ]
+  },
+  {
+   "block": 353,
+   "words": [
+    "Sixtine"
+   ]
+  },
+  {
+   "block": 359,
+   "words": [
+    "objtrt,"
+   ]
+  },
+  {
+   "block": 364,
+   "words": [
+    "Tenebrte."
+   ]
+  },
+  {
+   "block": 372,
+   "words": [
+    "Bai,"
+   ]
+  },
+  {
+   "block": 385,
+   "words": [
+    "Improperia,"
+   ]
+  },
+  {
+   "block": 399,
+   "words": [
+    "theSixtine",
+    "Sixtine,"
+   ]
+  }
+ ],
+ "corrections": 8,
+ "correctionList": [
+  {
+   "ocr": "npon",
+   "reading": "upon"
+  },
+  {
+   "ocr": "pathetie",
+   "reading": "pathetic"
+  },
+  {
+   "ocr": "Domcnico",
+   "reading": "Domenico"
+  },
+  {
+   "ocr": "tuat",
+   "reading": "that"
+  },
+  {
+   "ocr": "wliich",
+   "reading": "which"
+  },
+  {
+   "ocr": "eustom",
+   "reading": "custom"
+  },
+  {
+   "ocr": "witli",
+   "reading": "with"
+  },
+  {
+   "ocr": "wreek",
+   "reading": "wreck"
+  }
+ ],
+ "text": "data/texts/ia-a615268500wiseuoft.txt",
+ "sha256": "7a4f7ff90b04ff67ce8b63871d761d30a6156efb2b5b5fe5160201d8e1ffcb1a",
+ "checked": "2026-12-23",
+ "readGate": {
+  "gate": 0.995,
+  "words": 40746,
+  "unknown": 224,
+  "readRate": 0.9945,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 5409,
+   "tesseract": 115
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 24
+   },
+   "completeness": {
+    "ocr2Words": 45034,
+    "shortLeaves": [
+     15,
+     17,
+     209
+    ],
+    "leavesLostText": [
+     7,
+     15,
+     17,
+     109,
+     153,
+     209,
+     210
+    ],
+    "leavesOutOfOrder": [],
+    "outputWords": 40772,
+    "ratio": 0.9054,
+    "leavesMissingRuns": [
+     15,
+     17,
+     109,
+     209,
+     210
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 40744,
+    "unread": 224,
+    "readRate": 0.9945
+   },
+   "grc": {
+    "words": 2,
+    "unread": 0,
+    "unreadForms": {},
+    "readRate": 1.0
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 40730,
+    "unread": 224,
+    "readByList": 0,
+    "readRate": 0.9945
+   },
+   "it": {
+    "name": "Italian",
+    "words": 14,
+    "unread": 0,
+    "readByList": 4,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   0,
+   217
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 1,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "note": "London: Charles Dolman, 1839 (title page read: MDCCCXXXIX)",
+ "nearMiss": {
+  "floor": 0.99,
+  "readRate": 0.9945,
+  "namesCountedAsRead": 0.9982,
+  "basis": "Dec 24, 2026: Micah kept 99.5% as the general bar; the coordinator's reading allows a complete, readable book at 99.0% or better to be hosted with a short note. Of the 224 unread words, 152 are capitalised names; the rest are mostly Latin, Italian and early spellings. Three page turns, the title page and the start and end of the text were checked against the page images and the scan debris was cut (log in docs/research/near-miss-2026-12-23/). Not a manual proofread.",
+  "checked": "2026-12-23"
+ }
+}

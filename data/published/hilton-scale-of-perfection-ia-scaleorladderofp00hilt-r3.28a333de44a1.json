@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-scaleorladderofp00hilt-r3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/hilton-scale-of-perfection-ia-scaleorladderofp00hilt-r3.28a333de44a1.epub"
+  },
+  "fringe": false,
+  "slug": "hilton-scale-of-perfection-ia-scaleorladderofp00hilt-r3.28a333de44a1",
+  "title": "The Scale of Perfection",
+  "author": "Walter Hilton",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-scaleorladderofp00hilt-r3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "hilton-scale-of-perfection",
+  "editionId": "ia-scaleorladderofp00hilt-r3",
+  "hostedEditionId": "ia-scaleorladderofp00hilt-r3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/hilton-scale-of-perfection-ia-scaleorladderofp00hilt-r3.28a333de44a1.epub",
+    "bytes": 795690,
+    "sha256": "28a333de44a1007fae3d29c936a6ce13e69c950289ec3ffc41bc3ef7bea434df",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/hilton-scale-of-perfection-ia-scaleorladderofp00hilt-r3.28a333de44a1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/hilton-scale-of-perfection-ia-scaleorladderofp00hilt-r3.28a333de44a1.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 795690,
+     "sha256": "28a333de44a1007fae3d29c936a6ce13e69c950289ec3ffc41bc3ef7bea434df",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 444,
+  "batch": "batch-1"
+ },
+ "seq": 509
+}

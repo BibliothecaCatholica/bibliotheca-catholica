@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-a580635100fabeuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/faber-foot-of-the-cross-ia-a580635100fabeuoft.fad33ebd1557.epub"
+  },
+  "fringe": false,
+  "slug": "faber-foot-of-the-cross-ia-a580635100fabeuoft.fad33ebd1557",
+  "title": "The Foot of the Cross; or, The Sorrows of Mary",
+  "author": "Frederick William Faber",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-a580635100fabeuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "faber-foot-of-the-cross",
+  "editionId": "ia-a580635100fabeuoft",
+  "hostedEditionId": "ia-a580635100fabeuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/faber-foot-of-the-cross-ia-a580635100fabeuoft.fad33ebd1557.epub",
+    "bytes": 948285,
+    "sha256": "fad33ebd1557d5aa9111ab2ef97484c413715332dbeef7758e62dbd333eb0870",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/faber-foot-of-the-cross-ia-a580635100fabeuoft.fad33ebd1557.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/faber-foot-of-the-cross-ia-a580635100fabeuoft.fad33ebd1557.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 948285,
+     "sha256": "fad33ebd1557d5aa9111ab2ef97484c413715332dbeef7758e62dbd333eb0870",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 439,
+  "batch": "batch-1"
+ },
+ "seq": 475
+}

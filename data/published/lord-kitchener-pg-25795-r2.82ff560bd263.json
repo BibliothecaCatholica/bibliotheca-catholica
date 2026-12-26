@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-25795-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lord-kitchener-pg-25795-r2.82ff560bd263.epub"
+  },
+  "fringe": false,
+  "slug": "lord-kitchener-pg-25795-r2.82ff560bd263",
+  "title": "Lord Kitchener",
+  "author": "G. K. Chesterton",
+  "year": 1917,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-25795-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lord-kitchener",
+  "editionId": "pg-25795-r2",
+  "hostedEditionId": "pg-25795-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lord-kitchener-pg-25795-r2.82ff560bd263.epub",
+    "bytes": 82930,
+    "sha256": "82ff560bd263e326a4c562fbe4e8ea8a62cd74682514dd7c009dd87fc7d4a14a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lord-kitchener-pg-25795-r2.82ff560bd263.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lord-kitchener-pg-25795-r2.82ff560bd263.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 82930,
+     "sha256": "82ff560bd263e326a4c562fbe4e8ea8a62cd74682514dd7c009dd87fc7d4a14a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 437,
+  "batch": "batch-1"
+ },
+ "seq": 499
+}

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-38326-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/bede-ecclesiastical-history-pg-38326-r2.511d0494781c.epub"
+  },
+  "fringe": false,
+  "slug": "bede-ecclesiastical-history-pg-38326-r2.511d0494781c",
+  "title": "Ecclesiastical History of the English People",
+  "author": "Bede the Venerable",
+  "year": 1907,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-38326-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "bede-ecclesiastical-history",
+  "editionId": "pg-38326-r2",
+  "hostedEditionId": "pg-38326-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/bede-ecclesiastical-history-pg-38326-r2.511d0494781c.epub",
+    "bytes": 1211619,
+    "sha256": "511d0494781c807cd98f0a63c40d2594a815492a5280ec82f72e8e91d862c7ae",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/bede-ecclesiastical-history-pg-38326-r2.511d0494781c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/bede-ecclesiastical-history-pg-38326-r2.511d0494781c.epub",
+    "upload": {
+     "at": "2026-12-24",
+     "batch": "batch-1",
+     "bytes": 1211619,
+     "sha256": "511d0494781c807cd98f0a63c40d2594a815492a5280ec82f72e8e91d862c7ae",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 441,
+  "batch": "batch-1"
+ },
+ "seq": 503
+}

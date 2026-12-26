@@ -36,15 +36,14 @@ def crumbs(*items):
     L=[('Bibliotheca Catholica','/')]+list(items[:-1])
     return '<nav class="crumbs small" aria-label="Breadcrumb">'+' › '.join('<a href="'+E(u)+'">'+E(n)+'</a>' for n,u in L)+' › <span aria-current="page">'+E(items[-1][0])+'</span></nav>'
 def head(eyebrow,h1,lede):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1><p class="lede">'+E(lede)+'</p></div>'
+def head_plain(eyebrow,h1,lede):return head(eyebrow,h1,lede).replace('<div class="page-head">','<div class="page-head has-art plain-band">',1)  # rite pages without a painting open on the plain oxblood band (styles.css)
 def head_band(eyebrow,h1):return '<div class="page-head"><div class="eyebrow">'+E(eyebrow)+'</div><h1>'+E(h1)+'</h1></div>'
 CREDIT_RE=re.compile(r'<p class="art-credit[^"]*">.*?</p>',re.S)
 def band(key,eyebrow,h1,cr=''):
-    import site_copy
-    h=site_copy.with_art(key,head_band(eyebrow,h1));h=h.replace('<div class="eyebrow">',cr+'<div class="eyebrow">',1);m=CREDIT_RE.search(h)
-    return (CREDIT_RE.sub('',h,1)+('<p class="rites-credit">'+re.sub(r'^<p[^>]*>|</p>$','',m.group(0))+'</p>' if m else ''))
+    import site_copy  # the shared split band: the painting at the right, the credit and the breadcrumb in the oxblood panel (styles.css)
+    return site_copy.with_art(key,head_band(eyebrow,h1)).replace('<div class="eyebrow">',cr+'<div class="eyebrow">',1)
 def dual(items,key,eyebrow,h1):
-    c=crumbs(*items)
-    return c.replace('class="crumbs small"','class="crumbs small rites-crumbs-m"')+band(key,eyebrow,h1)+c.replace('class="crumbs small"','class="crumbs small rites-crumbs-d"')
+    return crumbs(*items)+band(key,eyebrow,h1)
 def fit(cands):
     for c in cands:
         c=re.sub(r'\s+',' ',c).strip()
@@ -207,7 +206,7 @@ def record_page(D,r):
         if L['heartland']:dl+=row('Approximate historical heartland',E(L['hdesc'])+' ('+E(', '.join(names(D,L['heartland'])))+')'+srcs([L['hsrc']]))
     elif r['id']=='latin':dl+=row('Own jurisdiction in','Worldwide. The Latin Church is not shaded on the map.')
     if r.get('note'):dl+=row('Note',fact(r['note']))
-    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head(eb,r['name'],d)+'<dl class="rites-facts panel">'+dl+'</dl>'
+    h=crumbs(('Rites & Liturgy','/rites/'),(r['name'],'/rites/'+r['id']+'/'))+'<article class="rites-record">'+head_plain(eb,r['name'],d)+'<dl class="rites-facts panel">'+dl+'</dl>'
     if r.get('status_magisterial'):
         h+='<section class="panel"><h2>Legislation in force</h2><p>The wording follows Traditionis custodes (2021): the liturgical books promulgated by Saint Paul VI and Saint John Paul II are "the unique expression of the lex orandi of the Roman Rite" (art. 1); the diocesan bishop authorizes "the use of the 1962 Roman Missal" (art. 2), "the Missal antecedent to the reform of 1970" (art. 3).</p><ul>'+''.join('<li>'+E(s['v'])+srcs(s['s'])+'</li>' for s in r['status_magisterial'])+'</ul></section>'
     if r.get('sub'):
@@ -231,7 +230,7 @@ def sources_page(D):
         for k,lab in (('status','canonical status'),('head','head')):
             if r['kind']=='church' and r['id']!='latin' and not r.get(k):nyv.append((r['name'],lab))
     g=D['geo_meta']
-    h=(crumbs(('Rites & Liturgy','/rites/'),('Sources and method','/rites/sources/'))+head('Rites & Liturgy','Rites & Liturgy: sources and method',fit([lede]))+
+    h=(crumbs(('Rites & Liturgy','/rites/'),('Sources and method','/rites/sources/'))+head_plain('Rites & Liturgy','Rites & Liturgy: sources and method',fit([lede]))+
        '<section class="panel prose"><h2>Sources</h2><ul>'
        '<li><b>Canon law and the Catechism</b>: the Code of Canons of the Eastern Churches (CCEO) and the Catechism, at vatican.va.</li>'
        '<li><b>Country lists and heads</b>: '+ext('https://gcatholic.org/dioceses/rites.htm','GCatholic')+', cited and linked, never copied. Heads are given as listed on the date shown and are re-checked every six months.</li>'

@@ -14599,8 +14599,33 @@
       "date": "593",
       "editions": [
         {
+          "id": "ia-dialoguesofsaint00greg-ocr2-r4",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected, corrected",
+          "source": "https://archive.org/details/dialoguesofsaint00greg",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "P. W. (early seventeenth-century English version)"
+            },
+            {
+              "role": "editor",
+              "name": "Gardner, Edmund G."
+            }
+          ],
+          "checked": "2026-12-26",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-dialoguesofsaint00greg-ocr2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-dialoguesofsaint00greg-ocr2-r2; 34 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-26): replaces ia-dialoguesofsaint00greg-ocr2-r3; 61 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
+          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r4.txt",
+          "sha256": "05116276fa962792a0f18b20e9199c42c5b942cfcd03369b3f55319907cd51d6",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected and corrected and corrected"
+        },
+        {
           "id": "ia-dialoguesofsaint00greg-ocr2-r3",
-          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dialoguesofsaint00greg",
           "language": "English",
           "contributors": [
@@ -14621,7 +14646,11 @@
           "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
           "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r3.txt",
           "sha256": "0d95fd3e6044b634158eb6847660e047442b434b49386fd3a194875af7deda50",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected and corrected"
+          "retired": {
+            "date": "2026-12-26",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-dialoguesofsaint00greg-ocr2-r2",
@@ -14648,7 +14677,7 @@
           "sha256": "6187b1d7dcae6e873f3db61560a12750e57f0f34ba6265e3cef2d19d056435e3",
           "retired": {
             "date": "2026-12-25",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -14677,7 +14706,7 @@
           "sha256": "4e0e1f12b9d829ed6820f74ad0ff9e1fd0175a9f9c4ec617c00049d96ebd1c7b",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -14706,7 +14735,7 @@
           "sha256": "526eb095e7edbe59eb2e97b78002dbbb803be87135154210edae7bb0cdbd8274",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }

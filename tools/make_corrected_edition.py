@@ -13,7 +13,7 @@ old edition is kept, retired, with `replacedBy`. The tool:
      listing (data/owner-cover-art.json, assets/cover-art/) to the new id.
 Then `python3 tools/covers.py --build` and `npm run build` regenerate structure, covers, layout, EPUB and text pages.
 """
-import argparse, hashlib, json, re, shutil, subprocess, sys
+import re, argparse, hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,7 +30,7 @@ def main():
     ap.add_argument('--date', default='2026-12-23')
     a = ap.parse_args()
     old_id = a.edition
-    new_id = old_id[:-3] + '-r3' if old_id.endswith('-r2') else old_id + '-r2'  # a second correction of an -r2 edition is -r3
+    new_id = old_id[:-3] + '-r%d' % (int(old_id[-1]) + 1) if re.search(r'-r\d$', old_id) else old_id + '-r2'  # a second correction of an -r2 edition is -r3
     nw = '1 word was' if a.count == 1 else '%d words and marks were' % a.count
     lib = json.loads((ROOT / 'data/library.json').read_text())
     old = work = None

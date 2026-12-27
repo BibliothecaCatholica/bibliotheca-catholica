@@ -14599,8 +14599,33 @@
       "date": "593",
       "editions": [
         {
+          "id": "ia-dialoguesofsaint00greg-ocr2-r4",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected, corrected",
+          "source": "https://archive.org/details/dialoguesofsaint00greg",
+          "language": "English",
+          "contributors": [
+            {
+              "role": "translator",
+              "name": "P. W. (early seventeenth-century English version)"
+            },
+            {
+              "role": "editor",
+              "name": "Gardner, Edmund G."
+            }
+          ],
+          "checked": "2026-12-26",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "note": "Translated into English by P. W. and printed at Paris in the early seventeenth century, re-edited with an introduction and notes by Edmund G. Gardner (London: Philip Lee Warner, 1911). Transcribed by Bibliotheca Catholica from the Internet Archive scan (Philip Lee Warner (London), 1911): running heads and page numbers removed, 59 hand fixes against the page images (stray marks and ornament debris from the OCR), 74 names and words checked against the images (kept as printed), a second OCR (Tesseract) that supplied 610 lines and a third (Unlimited-OCR-2) that supplied 426 lines where each read more words. 100,804 words, 99.59% of them known words or checked names; this automatic word check is not proofreading, because a misread that spells another real word passes it. The title page, in large ornamental type, and some headings in black letter were read badly by the OCR and are garbled; the captions of the illustrations are kept as read. The old English spellings are the translation's own. Not a manual proofread. The index (leaves 352 to 358, pages 269 to 275) is left out of the transcription. Corrected edition (December 19, 2026), a second reading: re-read from the same scan so that the printed chapter headings are restored, with the headings read and placed from the page images; replaces ia-dialoguesofsaint00greg, which is kept as a retired edition. Still not a manual proofread. Corrected edition (2026-12-24): replaces ia-dialoguesofsaint00greg-ocr2; 11 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-25): replaces ia-dialoguesofsaint00greg-ocr2-r2; 34 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed). Corrected edition (2026-12-26): replaces ia-dialoguesofsaint00greg-ocr2-r3; 61 words and marks corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
+          "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r4.txt",
+          "sha256": "05116276fa962792a0f18b20e9199c42c5b942cfcd03369b3f55319907cd51d6",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected and corrected and corrected"
+        },
+        {
           "id": "ia-dialoguesofsaint00greg-ocr2-r3",
-          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected",
+          "label": "Transcription of the Internet Archive scan (London: Philip Lee Warner, 1911) (second reading), corrected, corrected (retired; replaced by the corrected edition)",
           "source": "https://archive.org/details/dialoguesofsaint00greg",
           "language": "English",
           "contributors": [
@@ -14621,7 +14646,11 @@
           "sourceTitle": "The dialogues of Saint Gregory, surnamed the Great",
           "text": "data/texts/ia-dialoguesofsaint00greg-ocr2-r3.txt",
           "sha256": "0d95fd3e6044b634158eb6847660e047442b434b49386fd3a194875af7deda50",
-          "editionCredit": "Bibliotheca Catholica edition, transcribed from the Internet Archive scan (London: Philip Lee Warner, 1911) and corrected and corrected"
+          "retired": {
+            "date": "2026-12-26",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
+            "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
+          }
         },
         {
           "id": "ia-dialoguesofsaint00greg-ocr2-r2",
@@ -14648,7 +14677,7 @@
           "sha256": "6187b1d7dcae6e873f3db61560a12750e57f0f34ba6265e3cef2d19d056435e3",
           "retired": {
             "date": "2026-12-25",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -14677,7 +14706,7 @@
           "sha256": "4e0e1f12b9d829ed6820f74ad0ff9e1fd0175a9f9c4ec617c00049d96ebd1c7b",
           "retired": {
             "date": "2026-12-19",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by a second reading of the same scan that restores the printed chapter headings. Kept so that earlier links and reader notes still open it."
           }
         },
@@ -14706,7 +14735,7 @@
           "sha256": "526eb095e7edbe59eb2e97b78002dbbb803be87135154210edae7bb0cdbd8274",
           "retired": {
             "date": "2026-12-24",
-            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r3",
+            "replacedBy": "ia-dialoguesofsaint00greg-ocr2-r4",
             "reason": "Replaced by the corrected edition, checked against the page images of the same scan. Kept so that earlier links and reader notes still open it."
           }
         }
@@ -17899,6 +17928,69 @@
           "sha256": "cf3fd094e08815b150b26d8f87f33dbd1239389947cd55f1fa661f5626249e6d",
           "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the Sands & Company printing, London, with the translation edited by John Manson. No year is printed on the pages we checked; the catalogue gives 1902 and the translation is certainly earlier than 1930. 232,454 words, 99.24% of them recognised by the automatic word check after 98 character and place names (Zbyszko, Macko, Jurand and others) were checked against the page images. The Part and Chapter headings were restored from the page images, and the first word of about 20 chapter openings was corrected. Not a manual proofread.",
           "editionCredit": "Bibliotheca Catholica edition, transcribed from The Knights of the Cross: An Historical Romance, by Henryk Sienkiewicz, translated from the Polish, edited by John Manson (London: Sands & Company; printed by William Hodge and Company, Glasgow and Edinburgh)"
+        }
+      ]
+    },
+    {
+      "id": "belloc-french-revolution",
+      "title": "The French Revolution",
+      "author": "Hilaire Belloc",
+      "category": "History",
+      "tradition": "Catholic tradition",
+      "description": "Hilaire Belloc's short Home University Library study of the French Revolution: its political theory, its leading characters, its phases, its wars and its quarrel with the Catholic Church.",
+      "reviewStatus": "source-checked",
+      "date": "1911",
+      "added": "2026-12-27",
+      "editions": [
+        {
+          "id": "ia-frenchrevolution00bellrich",
+          "label": "Bibliotheca Catholica edition (New York: Henry Holt and Company, 1911)",
+          "source": "https://archive.org/details/frenchrevolution00bellrich",
+          "language": "English",
+          "contributors": [],
+          "checked": "2026-12-27",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "The French Revolution",
+          "text": "data/texts/ia-frenchrevolution00bellrich.txt",
+          "sha256": "a8d3d478613469f979cec8541d0fef2cdfdb7c7e058f3bb9a10d86658018a811",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of the Home University Library printing (London: Williams and Norgate; New York: Henry Holt and Company). The title page prints no year; 1911 comes from the catalogue record and from the preface, which the author dated January 1911. Library stamps, running heads, signature marks, the partial contents and index and the stray marks from the maps were cut; paragraphs split at page turns or by maps were rejoined, two footnotes that had run into body sentences were separated, and the missing chapter numerals were restored from the printed contents (all logged). 59,926 words, 99.51% of them known words or checked names by the automatic word check. The maps are not reproduced. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from Hilaire Belloc, The French Revolution (New York: Henry Holt and Company; London: Williams and Norgate, 1911)"
+        }
+      ]
+    },
+    {
+      "id": "cyprian-on-the-lords-prayer",
+      "title": "On the Lord's Prayer",
+      "author": "Cyprian of Carthage",
+      "category": "Church Fathers",
+      "tradition": "Catholic tradition",
+      "description": "Cyprian of Carthage's commentary on the Our Father, written in 252 and given here in T. Herbert Bindley's English translation with an introduction and an appendix of passages from Tertullian's treatise on prayer.",
+      "reviewStatus": "source-checked",
+      "date": "252",
+      "added": "2026-12-27",
+      "editions": [
+        {
+          "id": "ia-stcyprianonlords00cypruoft",
+          "label": "Bibliotheca Catholica edition (London: Society for Promoting Christian Knowledge, 1914)",
+          "source": "https://archive.org/details/stcyprianonlords00cypruoft",
+          "language": "English",
+          "contributors": [
+            {
+              "name": "T. Herbert Bindley",
+              "role": "translator"
+            }
+          ],
+          "checked": "2026-12-27",
+          "access": "full-text",
+          "rights": "Public domain in the USA. Outside the U.S., check local copyright rules.",
+          "rightsBasis": "pd-date",
+          "sourceTitle": "St. Cyprian on the Lord's Prayer",
+          "text": "data/texts/ia-stcyprianonlords00cypruoft.txt",
+          "sha256": "557ec86958de83ffbf3e8e59fa22f32ac439abc5588bec5770f4122385d7b42e",
+          "note": "Bibliotheca Catholica edition transcribed from the Internet Archive scan of T. Herbert Bindley's translation, St. Cyprian on the Lord's Prayer, with introduction (Early Church Classics; London: Society for Promoting Christian Knowledge; New York: Edwin S. Gorham). The title page prints 1914. Library stamps, the title pages, the printed index and the publisher's lists were cut; 24 footnotes that had run into body sentences were lifted out and the sentences joined, split notes were rejoined and set after their paragraphs, and some marks and digits were corrected against the page images (all logged). The Greek words in the introduction are left as the scan reads them and are garbled, and a few footnotes the scan lost are missing. Latin appears only in short quotations and notes. 16,180 words, 99.59% of them recognised by the automatic word check. Not a manual proofread.",
+          "editionCredit": "Bibliotheca Catholica edition, transcribed from T. Herbert Bindley, St. Cyprian on the Lord's Prayer (London: Society for Promoting Christian Knowledge; New York: Edwin S. Gorham, 1914)"
         }
       ]
     }

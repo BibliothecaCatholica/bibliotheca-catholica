@@ -542,7 +542,7 @@ def cite_attrs(w,e,d,x):
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(e.get('editionCredit') or e['label']).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
-VERSE_P=re.compile(r'<p id="reading-p-(\d+)">(\d{1,3}) ')
+VERSE_P=re.compile(r'<p id="reading-p-(\d+)">(\d{1,3}) ([^\s<]*)')
 def verse_run(html):
     """Calm reader (December 28, 2026): in a part whose paragraphs are almost all one numbered verse each, the leading number is
     wrapped in <span class="vn"> and the paragraph gets class reading-vs, so CSS runs the verses on as one paragraph. Display
@@ -551,7 +551,7 @@ def verse_run(html):
     plain=[m for m in ps if 'reading-chapter' not in m and 'reading-title' not in m and 'reading-heading' not in m]
     hit=VERSE_P.findall(html)
     if len(plain)<6 or len(hit)<len(plain)*0.8: return html
-    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vn">'+m.group(2)+'</span> ',html)
+    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vw"><span class="vn">'+m.group(2)+'</span> '+m.group(3)+'</span>',html)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -564,7 +564,9 @@ def part_pages(out,lib,by_html,author_ld):
             pd=d.get('partD')
             if pd:  # Part D chapter opener (Orthodoxy pilot): it replaces the page head and buttons above the text
                 numeral=bool(re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']))  # a frame story's label ("Opening frame story") is not a numeral
-                head_html=('<header class="ch-opener"><p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else '')+'<h1>'+E(x['title'])+'</h1>'
+                # a chapter with no title of its own ("Chapter 1") is said once: the heading, not label and numeral as well
+                said=numeral and x['title'].strip().lower()==(d['noun']+' '+x['num']).lower()
+                head_html=('<header class="ch-opener">'+('' if said else '<p class="ch-label">'+E(d['noun'] if numeral else x['num'])+'</p>'+('<p class="ch-num">'+E(x['num'])+'</p>' if numeral else ''))+'<h1>'+E(x['title'])+'</h1>'
                            +'<p class="ch-orn" aria-hidden="true">❦</p></header>')
             else:
                 head_html=(''+'<div class="page-head has-art plain-band"><div class="eyebrow">'+E(w['title'])+' · '+E(part_label(d,x))+'</div><h1>'+E(x['title'])+'</h1>'

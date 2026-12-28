@@ -101,6 +101,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-20897-r2 | A Short History of England | 97% | map | yes | yes | yes |
 | ia-spiritualaeneid00knoxuoft | A Spiritual Aeneid | 0% | map | yes | yes | yes |
 | ia-atreatiseonthetruedevotion-ne | A Treatise on the True Devotion to the Blessed Virgin | 0% | map | yes | yes | yes |
+| ia-daniel-cartesius-1692-ne | A Voyage to the World of Cartesius | 0% | map | yes | yes | yes |
 | pg-52057-r2 | Abandonment; or, Absolute Surrender to Divine Providence | 81% | map | yes | yes | yes |
 | ia-cathencyc-1907-advent | Advent (The Catholic Encyclopedia, 1907) | 0% | map | yes | yes | yes |
 | ia-fivebooksofsiren42iren | Against Heresies | 0% | map | yes | yes | yes |

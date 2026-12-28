@@ -22,6 +22,8 @@ class CrawlTests(unittest.TestCase):
             s=f.read_text();self.assertIn('<link rel="canonical" href="%s">'%u,s)
             if rel=='study/':  # maintained by hand, not an app page: no <base> (its #section links would leave the page)
                 self.assertIn("window.BC_BOOT='study'",s);self.assertNotIn('<base href="/">',s);self.assertIn('<meta name="robots" content="index,follow">',s)
+            elif rel=='shelf/':  # the full-screen 3D shelf is its own page, not an app page: no <base>, no BC_BOOT
+                self.assertIn('<meta name="robots" content="index,follow">',s);self.assertNotIn('<base href="/">',s)
             elif rel:self.assertIn('window.BC_BOOT="%s"'%rel.rstrip('/'),s);self.assertIn('<base href="/">',s)
         self.assertIn('Sitemap: https://bibliothecacatholica.com/sitemap.xml',(ROOT/'robots.txt').read_text())
     def test_share_image(self):

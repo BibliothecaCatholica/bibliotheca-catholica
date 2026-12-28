@@ -817,7 +817,14 @@ def reading_actions(w,PE,pd):
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
     names=[n for n,v in (('Listen',listen),('download',download),('print copies',buy)) if v]  # the heading names only what is offered, as in work() in scripts/library.js
     wh=oxford(names) if names else 'Ways to read'
-    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'</div>','<section class="more-ways ways-open"><h2>'+wh[0].upper()+wh[1:]+'</h2>'+rows+'</section>'
+    shelf=' <a class="btn ghost read-book" href="/shelf/?book='+E(w['id'])+'&amp;open" title="Open this book on the 3D shelf and read it as a book">Read as a book</a>' if w['id'] in shelf_ids() else ''
+    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+shelf+'</div>','<section class="more-ways ways-open"><h2>'+wh[0].upper()+wh[1:]+'</h2>'+rows+'</section>'
+_SHELF_IDS=[]
+def shelf_ids():
+    """Work ids that are on the 3D shelf (the books that have hosted text); the book page offers 'Read as a book' for these."""
+    if not _SHELF_IDS:
+        import build_shelf;_SHELF_IDS.append({b['id'] for b in build_shelf.books()})
+    return _SHELF_IDS[0]
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'
@@ -1440,7 +1447,8 @@ def main():
         study.write_text(re.sub(r'<footer class="footer">.*?</footer>',lambda m:footer,study.read_text(),flags=re.S))
         study.write_text(content_tokens(study.read_text()))  # the same content tokens as every other page
     # /study/ is built from tools/templates/study/index.html (not in `out`) and is a real, linked page: indexed and listed (housekeeping, 2026-11-20)
-    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else []))]  # noindex pages stay out
+    import build_shelf;build_shelf.main()  # /shelf/ and data/shelf-books.json, from data/library.json
+    urls=[SITE]+[SITE+r+'/' for r in sorted([r for r in out if not (len(out[r])>4 and out[r][4])]+(['study'] if study.exists() else [])+['shelf'])]  # noindex pages stay out
     write_sitemaps(ROOT,urls)
     (ROOT/'robots.txt').write_text(
         '# Bibliotheca Catholica\n'

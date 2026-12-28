@@ -122,7 +122,7 @@ class AffiliateLinkTests(unittest.TestCase):
 
     def test_affiliate_links_are_plain_and_sponsored(self):
         for name, html in self.pages.items():
-            for a in re.findall(r'<a [^>]*href="(?:https://bookshop\.org/a/|https://lddy\.no/|https://www\.magisterium\.com/)[^>]*>', main_of(html)):
+            for a in re.findall(r'<a [^>]*href="(?:https://bookshop\.org/a/|https://lddy\.no/|https://www\.magisterium\.com/(?!\"))[^>]*>', main_of(html)):  # not the bare magisterium.com label link beside the quote finder's search results (permission Dec 24, 2026; it is not a referral)
                 self.assertIn('rel="noopener sponsored"', a, name)
                 self.assertNotRegex(a, r'data-(support|ga|track|event)', name)
 

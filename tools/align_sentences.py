@@ -152,6 +152,38 @@ def align(ven, vla, len_en, len_la):
     return out[::-1]
 
 
+VERSE_NO = re.compile(r'^\d+(?:[:,]\d+)?\s+')
+
+
+def verse_file(edition):
+    """Scripture books are already paired verse to verse: each verse block is one sentence and each pair one sure link (no model needed)."""
+    import parallel_text as pt
+    meta = json.load(open(ROOT / 'data/parallel' / (edition + '.json')))
+    en_path, la_path = ROOT / 'data/texts' / (edition + '.txt'), ROOT / meta['latin']['path'].lstrip('/')
+    blk = {'en': pt.blocks(en_path.read_text()), 'la': pt.blocks(la_path.read_text())}
+    sp = {'en': {}, 'la': {}}
+    links = []
+    for gi, g in enumerate(meta['pairs']):
+        for side, idxs in (('en', g[0]), ('la', g[1])):
+            for b in idxs:
+                t = blk[side][b]
+                m = VERSE_NO.match(t)
+                a = m.end() if m else 0
+                if t[a:].strip():
+                    sp[side][b] = [[a, len(t)]]
+        en = [[b, 0] for b in g[0] if b in sp['en']]
+        la = [[b, 0] for b in g[1] if b in sp['la']]
+        if en and la:
+            # the two printings can number a verse differently (or the pairing can be off): show those pale
+            na, nb = (VERSE_NO.match(blk['en'][en[0][0]]), VERSE_NO.match(blk['la'][la[0][0]]))
+            same = bool(na and nb and na.group().strip() == nb.group().strip())
+            links.append({'g': gi, 'en': en, 'la': la, 'cos': 1.0, 'k': 'sure' if same else 'unsure'})
+    return {'v': 1, 'edition': edition, 'lexicon': 'vulgate',
+            'sha256': {'en': hashlib.sha256(en_path.read_bytes()).hexdigest(), 'la': meta['latin']['sha256']},
+            'method': {'verses': 'paired verse to verse by the hosted pairing'},
+            'sentences': {s: {str(b): v for b, v in sp[s].items()} for s in sp}, 'links': links}
+
+
 def check():
     """Fails if a sentence file no longer fits the hosted texts it was made from (build step)."""
     import parallel_text as pt
@@ -193,9 +225,17 @@ def main():
     ap.add_argument('--clauses', action='store_true', help='also cut at ; and : (finer, but it matched worse: the translator\'s clauses and ours rarely end together)')
     ap.add_argument('--out', default='')
     ap.add_argument('--check', action='store_true')
+    ap.add_argument('--verses', action='store_true', help='Scripture books: one verse is one sentence, the existing pairs are the links')
     a = ap.parse_args()
     if a.check:
         return check()
+    if a.verses:
+        out = verse_file(a.edition)
+        p = Path(a.out) if a.out else ROOT / 'data/parallel/sentences' / (a.edition + '.json')
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(out, separators=(',', ':'), ensure_ascii=False))
+        print(a.edition, 'verse links', len(out['links']), file=sys.stderr)
+        return
     import parallel_text as pt
     meta = json.load(open(ROOT / 'data/parallel' / (a.edition + '.json')))
     en = pt.blocks((ROOT / 'data/texts' / (a.edition + '.txt')).read_text())

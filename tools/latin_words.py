@@ -294,14 +294,50 @@ def lookup_all(words, dpath, ipath, counts=None):
     return forms
 
 
+def build_set(a):
+    import parallel_text as pt
+    from collections import Counter
+    src = "William Whitaker's WORDS (freely available for any use), github.com/mk270/whitakers-words"
+    counts = Counter()
+    for ed in a.set:
+        meta = json.load(open(ROOT / 'data/parallel' / (ed + '.json')))
+        txt = '\n\n'.join(pt.blocks((ROOT / meta['latin']['path'].lstrip('/')).read_text()))
+        counts.update(norm(w) for w in re.findall(r"[A-Za-zÆæŒœ]+", txt))
+    wd = Path(a.whitaker)
+    forms = lookup_all(sorted(counts), wd / 'DICTLINE.GEN', wd / 'INFLECTS.LAT', counts)
+    shards = defaultdict(dict)
+    for w, rs in forms.items():
+        shards[w[0]][w] = rs
+    base = Path(a.out) if a.out else ROOT / 'data/latin-words' / a.edition
+    base.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for letter, fs in sorted(shards.items()):
+        glosses, gi = [], {}
+        for w in fs:
+            for r in fs[w]:
+                r.pop()
+                if r[3] not in gi:
+                    gi[r[3]] = len(glosses)
+                    glosses.append(r[3])
+                r[3] = gi[r[3]]
+        t = json.dumps({'v': 1, 'set': a.edition, 'glosses': glosses, 'source': src, 'forms': fs}, separators=(',', ':'), ensure_ascii=False)
+        (base / (letter + '.json')).write_text(t)
+        total += len(t)
+    print('forms in the texts', len(counts), 'with a meaning', len(forms), '%.1f%%' % (100 * len(forms) / len(counts)),
+          'shards', len(shards), 'bytes', total, file=sys.stderr)
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument('edition')
+    ap.add_argument('edition', help='an edition id, or with --set the name of the shared list')
+    ap.add_argument('--set', nargs='+', metavar='EDITION', help='one shared list for several editions, written as data/latin-words/<name>/<first letter>.json so a phone fetches only the letter it needs')
     ap.add_argument('--whitaker', required=True, help='folder with DICTLINE.GEN, INFLECTS.LAT')
     ap.add_argument('--out', default='')
     a = ap.parse_args()
     import parallel_text as pt
+    if a.set:
+        return build_set(a)
     meta = json.load(open(ROOT / 'data/parallel' / (a.edition + '.json')))
     la = pt.blocks((ROOT / meta['latin']['path'].lstrip('/')).read_text())
     words = words_of('\n\n'.join(la))

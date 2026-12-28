@@ -173,7 +173,9 @@ function showPeek(art,nodes,label,soft){
 function closePop(){var p=document.getElementById('cm-pop');if(p)p.remove()}
 function showWord(word,x,y){
  var id=STATE.edition;
- getJSON('/data/latin-words/'+id+'.json').then(function(d){
+ // A shared list (the Bible books) is cut by first letter so a phone fetches one small piece; older books have their own file.
+ var lex=STATE.sent&&STATE.sent.lexicon,nw=norm(word);
+ getJSON(lex?'/data/latin-words/'+lex+'/'+nw.charAt(0)+'.json':'/data/latin-words/'+id+'.json').then(function(d){
   closePop();
   var pop=document.createElement('div');pop.id='cm-pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Meaning of '+word);
   var h=document.createElement('div');h.className='cm-pop-h';h.textContent=word;pop.appendChild(h);
@@ -259,7 +261,7 @@ function after(art,L,e){
    var sp=d.sentences.la[b],items=Object.keys(byBlock.l[b]).map(function(s){return {s:sp[s][0],e:sp[s][1],k:keyOf('l',b,s)}});
    if(wrapElement(el,L.text[b],items))done++;else bad++;
   });
-  STATE.sent={links:d.links,index:index};
+  STATE.sent={links:d.links,index:index,lexicon:d.lexicon||null};
   art.setAttribute('data-cm',done+'/'+(done+bad));
   art.classList.add('cm-ready');
   setupKeys(art);

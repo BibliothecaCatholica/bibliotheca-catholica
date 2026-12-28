@@ -47,9 +47,15 @@ sentences differently); those are shown as one unit, not guessed apart.
 
 ### Bernard and the Schroeder councils (Dec 28)
 
-- *On Loving God* (`ia-saintbernardlove00bernuoft-r2`): 197 links, 153 sure, 44 pale. The English is a free rendering, so links are right in substance but about 1 in 10 of the 40 sure links I read was off by a sentence at one edge (the Latin carries Scripture citations the English leaves out, and the reverse). Pale links: about half wrong. Usable, weaker than the other books.
+- *On Loving God* (`ia-saintbernardlove00bernuoft-r2`): 200 links, 159 sure, 41 pale. The English is a free rendering. The Latin's Scripture citations ("(Psal. CXV, 15)", a leading "XXI, 5) :") are now left out of the matching text (the shown text and offsets are unchanged). A fresh read of 40 sure links found none off by a sentence; before the change about 1 in 10 was. Pale links: about half wrong. Still the weakest of the books, so treat a sure link here as "the right passage, edges may be a sentence off".
 - Schroeder, *Disciplinary Decrees of the General Councils* (`ia-disciplinarycouncils`): 945 links, 907 sure, 38 pale. 50 sure links read: 48 right, 2 doubtful (a Latin citation opening one link). Pale: about 60% right.
 - Scripture abbreviations ("Psal.", "Matth.") no longer end a sentence; the Confessions, Cur Deus Homo and the Consolation were realigned with the same result (the counts did not change).
+
+## Bible books (73 `ebible-dra-*` editions, Dec 28)
+
+`python3 tools/align_sentences.py EDITION --verses` needs no model: a verse is one sentence and each existing verse pair is one link (35,793 links). A link is pale when the two printings number the verse differently (48 of them, in Ecclesiasticus, Judith, 1 Thessalonians and a few others; the ones read were correct pairs, shifted by one number). All 73 books wrap fully on their first pages in the browser. Verse numbers read across Genesis, Psalms, Ecclesiasticus, Romans and others matched the Latin in all but those 48.
+
+The meanings come from one shared list, cut by first letter: `python3 tools/latin_words.py vulgate --set $(editions) --whitaker DIR` writes `data/latin-words/vulgate/<letter>.json` (46,458 forms in the Vulgate, 88.5% get a meaning; the rest are mostly names). The sentence file's `lexicon` field names it. A phone fetches one letter on the first lookup: 6 to 86 KB gzipped (the whole list is 818 KB gzipped, 6.3 MB raw, never fetched at once). The Psalms sentence file is 42 KB gzipped.
 
 ## Keyboard and size
 

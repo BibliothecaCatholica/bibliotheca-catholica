@@ -152,7 +152,7 @@ These follow [DESIGN.md](DESIGN.md). The first group is built for Orthodoxy. The
 | pg-470-r2 | Heretics | 97% | map | yes | yes | yes |
 | ia-highpointsofmedi00wals-r2 | High Points of Medieval Culture | 0% | map | yes | yes | yes |
 | ia-howreformationha0000bell | How the Reformation Happened | 0% | map | yes | yes | yes |
-| ia-introductiontodefran-ocr2-r3 | Introduction to the Devout Life | 0% | map | yes | yes | yes |
+| ia-introductiontodefran-ocr2-r4 | Introduction to the Devout Life | 0% | map | yes | yes | yes |
 | pg-61758-r2 | Irish Impressions | 92% | map | yes | yes | yes |
 | ia-jameslaynezjesui00fich | James Laynez, Jesuit | 0% | map | yes | yes | yes |
 | ia-johnenglandameri00gran | John England, American Christopher | 0% | map | yes | yes | yes |

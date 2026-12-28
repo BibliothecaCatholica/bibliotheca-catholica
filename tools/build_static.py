@@ -817,7 +817,14 @@ def reading_actions(w,PE,pd):
     read='<a class="btn" href="/#/read/'+E(w['id'])+'/'+E(e['id'])+'">'+('Read' if pd else 'Read here')+'</a>'
     names=[n for n,v in (('Listen',listen),('download',download),('print copies',buy)) if v]  # the heading names only what is offered, as in work() in scripts/library.js
     wh=oxford(names) if names else 'Ways to read'
-    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+'</div>','<section class="more-ways ways-open"><h2>'+wh[0].upper()+wh[1:]+'</h2>'+rows+'</section>'
+    shelf=' <a class="btn ghost read-book" href="/shelf/?book='+E(w['id'])+'&amp;open" title="Open this book on the 3D shelf and read it as a book">Read as a book</a>' if w['id'] in shelf_ids() else ''
+    return '<div class="work-cta'+(' work-choices' if pd else '')+'">'+read+shelf+'</div>','<section class="more-ways ways-open"><h2>'+wh[0].upper()+wh[1:]+'</h2>'+rows+'</section>'
+_SHELF_IDS=[]
+def shelf_ids():
+    """Work ids that are on the 3D shelf (the books that have hosted text); the book page offers 'Read as a book' for these."""
+    if not _SHELF_IDS:
+        import build_shelf;_SHELF_IDS.append({b['id'] for b in build_shelf.books()})
+    return _SHELF_IDS[0]
 def summa_work_html(S):
     return ('<h2>By question and article</h2><p>'+a('/summa/','The whole Summa, one page per question and article')+': '+', '.join(a('/summa/'+P['slug']+'/',P['name']) for P in S['parts'][:-1])+', and '+a('/summa/'+S['parts'][-1]['slug']+'/',S['parts'][-1]['name'])+'.</p>')
 HOME_TEMPLATE=ROOT/'tools/templates/index.html'

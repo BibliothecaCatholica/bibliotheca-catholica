@@ -171,6 +171,7 @@ def main() -> None:
         colours_file()
     bk = books()
     (ROOT / 'data/shelf-books.json').write_text(json.dumps({'books': bk}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (ROOT / 'data/shelf-ids.json').write_text(json.dumps([b['id'] for b in bk], separators=(',', ':')), encoding='utf-8')  # the book pages read this to offer 'Read as a book'
     tpl = (ROOT / 'assets/shelf/shelf.html').read_text(encoding='utf-8')
     sub = lambda pat, rep, s: re.sub(pat, lambda m: rep, s, count=1, flags=re.S)
     s = sub(r'<title>.*?</title>', '<title>' + E(TITLE) + '</title>', tpl)

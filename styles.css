@@ -2963,14 +2963,14 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 /* calm reader type (December 28, 2026): 21px at 1.65 (reader preference reset once, bc:reader-calm), a column of about 66 characters */
 .reader-col .reading-text:not(.academic){max-width:31em}
 /* Scripture as running text (December 28, 2026): each verse follows the last in one paragraph, with a small oxblood number */
-.reading-text.has-verses p.reading-vs{display:inline;white-space:normal;padding:0;margin:0;text-indent:0}
-.reading-text.has-verses p.reading-vs::after{content:" "}
-.reading-text.has-verses .vn{font:600 .58em/1 var(--serif);font-variant-numeric:lining-nums;color:var(--rubric);vertical-align:.55em;margin-right:0;letter-spacing:.02em;cursor:pointer}
-.reading-text.has-verses p.reading-vs .pmark{opacity:0;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.reading-text.has-verses p.reading-vs .pmark:focus-visible{opacity:1;position:static;width:auto;height:auto;clip:auto}
-.reading-text.has-verses p.reading-chapter{margin-top:1.6em}
-.reading-text.has-verses p.reading-vs:first-letter{float:none}
-@media print{.reading-text.has-verses .vn{color:#000}}
+.reading-text p.reading-vs{display:inline;white-space:normal;padding:0;margin:0;text-indent:0}
+.reading-text p.reading-vs::after{content:" "}
+.reading-text .vn{font:600 .58em/1 var(--serif);font-variant-numeric:lining-nums;color:var(--rubric);vertical-align:.55em;margin-right:0;letter-spacing:.02em;cursor:pointer}
+.reading-text p.reading-vs .pmark{opacity:0;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.reading-text p.reading-vs .pmark:focus-visible{opacity:1;position:static;width:auto;height:auto;clip:auto}
+.reading-text:has(.reading-vs) p.reading-chapter{margin-top:1.6em}
+.reading-text p.reading-vs:first-letter{float:none}
+@media print{.reading-text .vn{color:#000}}
 /* Title page and chapter openers (December 28, 2026) */
 .reading-text p.tp{text-align:center;text-indent:0;margin:0 0 .45em;font-size:1.05em}
 .reading-text p.tp:last-of-type{margin-bottom:1.4em}
@@ -3010,3 +3010,15 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 .reading-text.academic>.la-line.has-dc::first-letter{float:none!important;font:inherit!important;color:inherit!important;padding:0!important;text-shadow:none!important}
 /* The selection left by a double-click on a word: our gold, not the browser's blue. */
 .reading-text.cm-ready ::selection{background:color-mix(in srgb,var(--gold2) 55%,transparent);color:inherit}
+
+/* Chapter pages get the reader's slim bar (December 28, 2026) */
+.ch-bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px 16px;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);padding:0 var(--pad);min-height:48px;box-sizing:border-box;background:var(--ox,#2a0a12);color:var(--on-ox,#f4e9d2);border-bottom:1px solid var(--gilt,#8a6a2a)}
+.ch-bar a{color:inherit;text-decoration:none}
+.ch-bar-back{font:400 30px/1 var(--display);opacity:.8;padding:0 6px 4px}
+.ch-bar-t{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 19px/1.2 var(--display)}.ch-bar-t i{opacity:.72;font-weight:500}
+.ch-bar-a{white-space:nowrap;font:500 12px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding:10px 8px;border-radius:4px}.ch-bar-a:hover{background:rgba(255,248,234,.12);color:var(--illum,#f4d58a)}
+@media(max-width:760px){.ch-bar{min-height:44px;padding:0 8px}.ch-bar-t{font-size:16px}.ch-bar-a[rel=prev]{display:none}}
+@media print{.ch-bar{display:none}}
+main:has(.ch-bar){padding-top:0!important}
+main:has(.ch-bar) .cite-hint{display:none}
+main:has(.ch-bar) .ch-main .reading-text{max-width:31em}

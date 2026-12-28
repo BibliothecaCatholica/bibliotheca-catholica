@@ -101,7 +101,9 @@ class PartD(unittest.TestCase):
             self.assertEqual(d['partD']['minutes'], round(d['partD']['words'] / 230))
             x = d['items'][0]
             m = main('work/%s/%s/%s/index.html' % (wid, d['kind'], x['slug']))
-            self.assertIn('<header class="ch-opener"><p class="ch-label">', m)
+            # a chapter with no title of its own ("Book I") is said once, by the heading (December 28, 2026)
+            self.assertIn('<header class="ch-opener">', m)
+            self.assertTrue('<header class="ch-opener"><p class="ch-label">' in m or '<header class="ch-opener"><h1>' in m)
             self.assertIn('<p>End of %s</p>' % BS.part_label(d, x).replace('&', '&amp;'), m)
             self.assertNotIn('<div class="page-head">', m[:m.index('<article')])
 

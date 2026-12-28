@@ -2959,6 +2959,15 @@ body.in-reader .rt-view-hint{display:none}
 body.in-reader .rt-view{display:inline-flex;gap:2px;padding:2px;border:1px solid var(--line);border-radius:999px;background:none}
 body.in-reader .rt-view-btn{font:500 12px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding:8px 16px;border:0;border-radius:999px;background:none;color:var(--muted);min-height:34px}
 body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:var(--on-rubric,#fff8ea)}
-@media(max-width:760px){body.in-reader .reader-banner .rb-chip{display:block;line-height:46px;padding-left:2px}}
+@media(max-width:760px){body.in-reader .reader-banner .rb-chip{display:block;line-height:46px;padding-left:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 /* calm reader type (December 28, 2026): 21px at 1.65 (reader preference reset once, bc:reader-calm), a column of about 66 characters */
 .reader-col .reading-text:not(.academic){max-width:31em}
+/* Scripture as running text (December 28, 2026): each verse follows the last in one paragraph, with a small oxblood number */
+.reading-text.has-verses p.reading-vs{display:inline;white-space:normal;padding:0;margin:0;text-indent:0}
+.reading-text.has-verses p.reading-vs::after{content:" "}
+.reading-text.has-verses .vn{font:600 .58em/1 var(--serif);font-variant-numeric:lining-nums;color:var(--rubric);vertical-align:.55em;margin-right:0;letter-spacing:.02em;cursor:pointer}
+.reading-text.has-verses p.reading-vs .pmark{opacity:0;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.reading-text.has-verses p.reading-vs .pmark:focus-visible{opacity:1;position:static;width:auto;height:auto;clip:auto}
+.reading-text.has-verses p.reading-chapter{margin-top:1.6em}
+.reading-text.has-verses p.reading-vs:first-letter{float:none}
+@media print{.reading-text.has-verses .vn{color:#000}}

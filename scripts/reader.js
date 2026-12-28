@@ -213,6 +213,8 @@ function enhance(ctx){
  var lb=main.querySelector('#reader-listen');  /* the Listen button sits in the page head, which is now the band above the shell, so look in main, not only in the column */if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
  calmBar(banner,w,e,rhd);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
+ // Scripture reads as running text: small verse numbers (display only, see verseNumbers)
+ verseNumbers(article);
  // Highlights
  paintAll();
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
@@ -242,6 +244,20 @@ function calmBar(banner,w,e,head){
  acts.appendChild(more);
  var tr=head&&head.querySelector('.tr-label');if(head&&!tr)head.className+=' reader-band-quiet';
  var back=document.createElement('a');back.className='rb-back';back.href='/work/'+w.id+'/';back.setAttribute('aria-label','About '+w.title+': edition details');back.title='Edition details';back.textContent='\u2039';banner.insertBefore(back,banner.firstChild);
+}
+// Verse numbers (December 28, 2026): in a text whose blocks are almost all one verse each ("2 And the earth was void..."), the
+// leading number is wrapped in <span class="vn"> and the block gets class reading-vs, which CSS runs on as one paragraph.
+// Every character stays where it is, so copying, highlights, search and citations are unchanged. Tapping a number opens
+// the paragraph's cite menu. The mirror for the static chapter pages is the same CSS on the same shape.
+function verseNumbers(article){
+ var ps=Array.prototype.filter.call(article.children,function(p){return p.tagName==='P'&&!/(^|\s)reading-(chapter|title|byline|heading|contents|note)(\s|$)/.test(p.className)});
+ if(ps.length<6)return false;
+ var re=/^(\d{1,3})(\s)/,hit=ps.filter(function(p){var t=p.firstChild;return t&&t.nodeType===3&&re.test(t.nodeValue)});
+ if(hit.length<ps.length*0.8)return false;
+ hit.forEach(function(p){var t=p.firstChild,m=t.nodeValue.match(re),sp=document.createElement('span');sp.className='vn';sp.textContent=m[1];t.nodeValue=m[2]+t.nodeValue.slice(m[0].length);p.insertBefore(sp,t);p.className=(p.className?p.className+' ':'')+'reading-vs'});
+ article.classList.add('has-verses');
+ article.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
+ return true;
 }
 function tocHTML(pr){
  var cur=R.page,hs=R.headings,base=R.base,size=R.size;

@@ -211,7 +211,7 @@ function enhance(ctx){
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
  var tools=col.querySelector('.reader-tools');if(tools){tools.setAttribute('aria-label','Display settings');banner.querySelector('.rb-aa-menu').appendChild(tools)}else{var aa=banner.querySelector('.rb-aa');aa.parentNode.removeChild(aa)}
  var lb=main.querySelector('#reader-listen');  /* the Listen button sits in the page head, which is now the band above the shell, so look in main, not only in the column */if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
- calmBar(banner,w,e,rhd);
+ calmBar(banner,w,e,rhd);main.insertBefore(banner,shell);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Scripture reads as running text: small verse numbers (display only, see verseNumbers)
  verseNumbers(article);titlePage(article);pilcrowTap(article);quietEnding(col,pr);

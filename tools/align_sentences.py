@@ -35,7 +35,10 @@ MOVES = [(1, 1), (1, 2), (2, 1), (2, 2), (1, 0), (0, 1), (1, 3), (3, 1)]
 MOVE_COST = {(1, 1): 0.0, (1, 2): 0.06, (2, 1): 0.06, (2, 2): 0.12, (1, 3): 0.14, (3, 1): 0.14, (1, 0): 0.0, (0, 1): 0.0}
 
 ABBR = {'st', 'mr', 'mrs', 'dr', 'cap', 'ps', 'lib', 'ep', 'vid', 'cf', 'ib', 'ibid', 'aug', 'hier', 'ambr', 'no', 'vol', 'p', 'pp',
-        'ver', 'vers', 'lat', 'gr', 'heb', 'sc', 'viz', 'etc', 'nn', 'tom', 'ed', 'seq', 'sq', 'eccl', 'ecclus', 'matt', 'rom', 'cor'}
+        'ver', 'vers', 'lat', 'gr', 'heb', 'sc', 'viz', 'etc', 'nn', 'tom', 'ed', 'seq', 'sq', 'eccl', 'ecclus', 'matt', 'rom', 'cor',
+        # Scripture books as cited in the Latin and English notes ("Psal. XXI, 5")
+        'psal', 'matth', 'marc', 'luc', 'joan', 'isai', 'apoc', 'ephes', 'eph', 'gal', 'hebr', 'jer', 'ezech', 'dan', 'deut', 'exod', 'num', 'lev', 'reg', 'par',
+        'sap', 'prov', 'cant', 'thren', 'act', 'philip', 'coloss', 'thess', 'tim', 'tit', 'jac', 'petr', 'jud', 'gen', 'job', 'os', 'amos', 'mich', 'zach', 'mal', 'apost'}
 
 
 def sentence_spans(text, clauses=False):

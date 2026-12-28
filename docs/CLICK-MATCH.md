@@ -45,6 +45,12 @@ sentences differently); those are shown as one unit, not guessed apart.
 - *Cur Deus Homo* (`ia-stanselmeproslog00anseuoft-r2`, the paired part of the Anselm edition): 1,088 links, 1,081 sure, 7 pale. 50 sure links read at both ends: 50 right (18 of them are the speaker labels "Boso." and "Anselm."). The 7 pale: 3 right, 4 wrong. The English edition still carries OCR hyphen splits ("com comparison", "un understood"); that is in the hosted text, not the matching.
 - *Consolation of Philosophy* (`pg-14328-r2`): 954 links, 829 sure, 125 pale. 50 sure links read: 50 right. 25 pale links read: 24 right, 1 partly right. Pale here is mostly the verse songs, where the English is a rhymed paraphrase and the similarity is lower though the match is right.
 
+### Bernard and the Schroeder councils (Dec 28)
+
+- *On Loving God* (`ia-saintbernardlove00bernuoft-r2`): 197 links, 153 sure, 44 pale. The English is a free rendering, so links are right in substance but about 1 in 10 of the 40 sure links I read was off by a sentence at one edge (the Latin carries Scripture citations the English leaves out, and the reverse). Pale links: about half wrong. Usable, weaker than the other books.
+- Schroeder, *Disciplinary Decrees of the General Councils* (`ia-disciplinarycouncils`): 945 links, 907 sure, 38 pale. 50 sure links read: 48 right, 2 doubtful (a Latin citation opening one link). Pale: about 60% right.
+- Scripture abbreviations ("Psal.", "Matth.") no longer end a sentence; the Confessions, Cur Deus Homo and the Consolation were realigned with the same result (the counts did not change).
+
 ## Keyboard and size
 
 One tab stop on the first sentence; arrows step through sentences and show each match; Enter or Space shows it again; Shift+W steps through the words of a Latin sentence and shows each meaning; Escape clears. Extra download when Academic opens: about 48 KB gzipped for the Confessions' sentence file plus 6 KB of script; the word list (about 380 KB gzipped for the Confessions) loads only on the first word lookup.

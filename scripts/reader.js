@@ -214,7 +214,7 @@ function enhance(ctx){
  calmBar(banner,w,e,rhd);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Scripture reads as running text: small verse numbers (display only, see verseNumbers)
- verseNumbers(article);
+ verseNumbers(article);titlePage(article);pilcrowTap(article);
  // Highlights
  paintAll();
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
@@ -258,6 +258,26 @@ function verseNumbers(article){
  article.classList.add('has-verses');
  article.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
  return true;
+}
+// Title page (December 28, 2026): the short lines at the head of a text (author, translator, date) before its first chapter or
+// paragraph are centred as a title page instead of staggered like paragraphs. A class only; the words and order are the file's.
+function titlePage(article){
+ var run=[],kids=article.children,i,stop=false;
+ for(i=0;i<kids.length&&i<10;i++){var p=kids[i];if(p.tagName!=='P')break;
+  if(/(^|\s)(reading-chapter|reading-prose|reading-verse|reading-para|reading-note|reading-quote)(\s|$)/.test(p.className)){stop=true;break}
+  if((p.textContent||'').length>=90)break;run.push(p)}
+ if(!stop||run.length<2)return false;
+ run.forEach(function(p){p.className=(p.className?p.className+' ':'')+'tp'});
+ return true;
+}
+// Paragraph marks on a touch screen wait until the paragraph is tapped (a hover is not there to ask for them).
+function pilcrowTap(article){
+ article.addEventListener('click',function(ev){
+  if(!matchMedia('(hover:none)').matches)return;
+  if(ev.target.closest('a,button,mark,.vn'))return;if(String(getSelection()).length)return;
+  var p=ev.target.closest('p');var on=article.querySelector('p.pm-on');if(on&&on!==p)on.classList.remove('pm-on');
+  if(p&&p.querySelector('.pmark'))p.classList.toggle('pm-on');
+ });
 }
 function tocHTML(pr){
  var cur=R.page,hs=R.headings,base=R.base,size=R.size;

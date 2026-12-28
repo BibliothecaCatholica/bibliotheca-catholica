@@ -2971,3 +2971,8 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 .reading-text.has-verses p.reading-chapter{margin-top:1.6em}
 .reading-text.has-verses p.reading-vs:first-letter{float:none}
 @media print{.reading-text.has-verses .vn{color:#000}}
+/* Title page and chapter openers (December 28, 2026) */
+.reading-text p.tp{text-align:center;text-indent:0;margin:0 0 .45em;font-size:1.05em}
+.reading-text p.tp:last-of-type{margin-bottom:1.4em}
+.reading-text p.reading-chapter{margin-top:2.4em}
+@media(hover:none){.reading-text p .pmark{display:none}.reading-text p.pm-on .pmark{display:inline-block}}

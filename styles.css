@@ -2982,3 +2982,12 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 .reader-pagination.quiet-end>span::before{content:"\2766";display:block;color:var(--gold);font-style:normal;font-size:20px;margin-bottom:8px}
 .reader-pagination.quiet-end>a[rel=next]{order:2;background:none;border:0;border-bottom:1px solid var(--gold);border-radius:0;padding:6px 2px;min-height:0;margin-top:8px;font:500 13px/1.2 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--rubric)}
 .reader-pagination.quiet-end>a[rel=prev]{order:3;background:none;border:0;padding:4px;min-height:0;font:italic 500 15px var(--display);color:var(--muted);margin-top:6px}
+/* Chapter pages get the reader's slim bar (December 28, 2026) */
+.ch-bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:6px 16px;width:100vw;max-width:none;margin:0 0 0 calc(50% - 50vw);padding:0 var(--pad);min-height:48px;box-sizing:border-box;background:var(--ox,#2a0a12);color:var(--on-ox,#f4e9d2);border-bottom:1px solid var(--gilt,#8a6a2a)}
+.ch-bar a{color:inherit;text-decoration:none}
+.ch-bar-back{font:400 30px/1 var(--display);opacity:.8;padding:0 6px 4px}
+.ch-bar-t{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 19px/1.2 var(--display)}.ch-bar-t i{opacity:.72;font-weight:500}
+.ch-bar-a{white-space:nowrap;font:500 12px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding:10px 8px;border-radius:4px}.ch-bar-a:hover{background:rgba(255,248,234,.12);color:var(--illum,#f4d58a)}
+@media(max-width:760px){.ch-bar{min-height:44px;padding:0 8px}.ch-bar-t{font-size:16px}.ch-bar-a[rel=prev]{display:none}}
+@media print{.ch-bar{display:none}}
+main:has(.ch-bar){padding-top:0!important}

@@ -566,7 +566,13 @@ def part_pages(out,lib,by_html,author_ld):
                 cont=('<a class="ch-next" rel="next" href="/'+part_path(wid,d,nxt)+'/"><span class="ch-next-k">Continue reading</span>'
                       '<span class="ch-next-t">Next: '+E(toc_label(nxt['num'],nxt['title']))+'</span>'+('<span class="ch-next-f">'+E(line)+'</span>' if line else '')+'</a>')
             canons=canon_anchors.canon_anchors(B,x['start'],x['end'])
-            body=(crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
+            # calm reader (December 28, 2026): the same slim oxblood bar the reading room has, above the text
+            bar=('<div class="ch-bar" role="navigation" aria-label="This '+E(d['noun'].lower() if d.get('noun') else 'section')+'">'+a('/work/'+wid+'/','\u2039').replace('<a ','<a class="ch-bar-back" aria-label="About '+E(w['title'])+'" ',1)
+                 +'<span class="ch-bar-t">'+E(w['title'])+' <i>\u00b7 '+E(part_label(d,x))+'</i></span>'
+                 +(a('/'+part_path(wid,d,prev)+'/','Previous').replace('<a ','<a class="ch-bar-a" rel="prev" ',1) if prev else '')
+                 +(a('/'+part_path(wid,d,nxt)+'/','Next').replace('<a ','<a class="ch-bar-a" rel="next" ',1) if nxt else '')
+                 +'<a class="ch-bar-a ch-bar-read" href="'+E(reader)+'">Reading room</a></div>')
+            body=(bar+crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
               +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'

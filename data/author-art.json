@@ -1,0 +1,33 @@
+{
+ "_note": "Author pages that open on a painting (December 24, 2026): author id -> file stem in assets/hero (WebP at each width in sizes), size of the largest file, alt text, the one-line credit shown under the band, the id of the entry on /credits/, and the crop (desktop and phone object-position). Only authors with an owner-approved painting and a confirmed credit are listed; every other author keeps the compact band.",
+ "augustine-of-hippo": {
+  "file": "work-confessions-champaigne",
+  "sizes": [
+   640,
+   1000,
+   1600
+  ],
+  "width": 1600,
+  "height": 2041,
+  "alt": "Painting: Saint Augustine in a bishop’s gold-embroidered cope looks up toward a ray of light, a pen in one hand and a flaming heart in the other, at his desk among books.",
+  "credit": "Philippe de Champaigne, Saint Augustine, about 1645 to 1650. Los Angeles County Museum of Art. Public domain, via Wikimedia Commons.",
+  "creditId": "art-work-confessions",
+  "crop": "50% 16%",
+  "cropMobile": "50% 14%"
+ },
+ "jerome": {
+  "file": "author-jerome-ribera",
+  "sizes": [
+   640,
+   1000,
+   1400
+  ],
+  "width": 1400,
+  "height": 1299,
+  "alt": "Painting: Saint Jerome, an old man with a white beard and a red cloak over his bare shoulder, holds a small cross and rests a hand on a skull, with books and an inkwell beside him.",
+  "credit": "Jusepe de Ribera, Saint Jerome, about 1638 to 1640. Cleveland Museum of Art (1961.219). CC0.",
+  "creditId": "art-author-jerome",
+  "crop": "50% 24%",
+  "cropMobile": "50% 20%"
+ }
+}

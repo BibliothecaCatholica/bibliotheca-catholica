@@ -166,7 +166,7 @@ def body():
         if rows:
             secs += ('<section class="sg-subject" id="sg-' + E(s['id']) + '"><h2>' + E(s['title']) + '</h2>'
                      '<ul class="sg-list">' + ''.join(_row_html(r) for r in rows) + '</ul></section>')
-    return ('<div class="page-head has-art sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
+    return ('<div class="page-head has-art plain-band sg-head"><div class="eyebrow">Church Documents · The Ecumenical Councils</div><h1>' + E(TITLE) + '</h1>'
             '<p class="lede">' + E(LEDE) + '</p><p class="sg-form">Trent\'s canons name an error and then condemn it.</p></div>'
             '<div class="sg-body"><nav class="sg-nav" aria-label="Subjects">' + nav + '</nav>' + secs +
             '<p class="small sg-note">Quoted words are the hosted text. Subjects are chosen by hand; a canon that is not listed may still touch the subject. '

@@ -1,0 +1,142 @@
+{
+ "id": "cc-pl24-1845-isaiah-prologue-en-r2",
+ "kind": "machine-translation",
+ "workId": "jerome-isaiah-prologue",
+ "title": "Prologue to the Commentary on Isaiah, English translation by Bibliotheca Catholica (2026)",
+ "source": "https://bibliothecacatholica.com/credits/#tr-cc-pl24-1845-isaiah-prologue-en-r2",
+ "language": "English",
+ "year": 2026,
+ "rightsBasis": "open-license",
+ "rights": "Open license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The translation is by Bibliotheca Catholica; the Latin original is in the public domain in the USA.",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+ "sha256": "c7ae8c1ea7a3b5619d72487132d5c5e9261b6d7c530af5555c8868dd76040b81",
+ "text": "data/texts/cc-pl24-1845-isaiah-prologue-en-r2.txt",
+ "checked": "2026-12-24",
+ "translation": {
+  "original": "cc-pl24-1845-isaiah-prologue",
+  "originalSha256": "b3376e7f0efab33ba56bac20d06b8493305de71df393dbb268d7d5de5d0dfd19",
+  "originalPrinting": "J. P. Migne, Patrologia Latina, volume 24 (Paris: Petit-Montrouge, 1845), columns 17-22",
+  "model": "Claude Fable 5.2 (claude-fable-5-2); second pass Claude Fable 5.2",
+  "drafted": "2026-12-20",
+  "method": "Drafted by the model from the hosted Latin text alone, one English block for each Latin block. No other English translation was consulted. Scripture citations, the column numbers set in the text (1-2, 3-4, 5-6), and the LXX numeral are kept as printed, including the citations Migne misprints (Matth. VII, 76; II Cor. I, 24; Isai. XXIV, 11, 12; II Cor. XI, 9). Greek words are left in Greek.",
+  "label": "Translation: Bibliotheca Catholica, machine-assisted draft, not human-reviewed. Check against the original.",
+  "credit": "Translated by Bibliotheca Catholica (machine-assisted, Claude Fable 5.2, with a second pass by a separate Fable 5.2 reader), from Migne, Patrologia Latina, volume 24 (Paris, 1845), columns 17-22",
+  "humanReview": null,
+  "blocks": 8,
+  "names": {
+   "Joan": "John",
+   "Judaeis": "Jews",
+   "Quaerite": "Seek",
+   "Isai": "Isa",
+   "Populo": "People",
+   "Regis": "King",
+   "Salvator": "Savior",
+   "Salomonem": "Solomon",
+   "Tyri": "Tyre",
+   "Tyrus": "Tyre",
+   "Aegyptus": "Egypt",
+   "Judaea": "Judea"
+  },
+  "checks": {
+   "tool": "tools/translation_checks.py",
+   "date": "2026-12-24",
+   "blockCount": "8 and 8",
+   "numerals": "every Arabic and Roman numeral of the Latin is in the English the same number of times",
+   "names": "12 Latin name forms are matched through the names map; the rest match by their first four letters",
+   "lengthRatios": [
+    0.91,
+    1.0,
+    0.94,
+    1.0,
+    1.19,
+    1.19,
+    1.13,
+    1.16
+   ],
+   "flags": [],
+   "note": "Run again on the corrected English with the names map (Salvator now maps to Savior, American spelling): no flags."
+  },
+  "backTranslation": {
+   "by": "the drafting model, in the same session (not an independent reader)",
+   "date": "2026-12-20",
+   "sample": [
+    {
+     "english": "ignorance of the Scriptures is ignorance of Christ",
+     "back": "ignorantia Scripturarum ignorantia Christi est",
+     "latin": "ignoratio Scripturarum, ignoratio Christi est",
+     "finding": "agrees"
+    },
+    {
+     "english": "Nor did air struck by a voice reach their ears; but God spoke in the mind of the Prophets",
+     "back": "Neque aer voce percussus ad aures eorum perveniebat; sed Deus in animo Prophetarum loquebatur",
+     "latin": "Nec aer voce pulsatus ad aures eorum perveniebat; sed Deus loquebatur in animo Prophetarum",
+     "finding": "agrees"
+    },
+    {
+     "english": "so that we seem to be reading not so much Commentaries as lists of chapter headings",
+     "back": "ut non tam Commentarios quam indices capitulorum legere videamur",
+     "latin": "ut non tam Commentarios quam indices capitulorum nos legere credamus",
+     "finding": "agrees in sense; credamus (we believe) is rendered \"seem\""
+    }
+   ]
+  },
+  "sampleRead": {
+   "by": "the drafting model, in the same session (not an independent reader)",
+   "date": "2026-12-20",
+   "scope": "all four paragraphs read against the Latin once after drafting",
+   "findings": [
+    "Corrected in the read: \"jaciat fundamentum\" was first drafted as an indicative (\"lays the foundation\") and now follows the Latin subjunctive (\"may lay the foundation\")."
+   ]
+  },
+  "uncertain": [
+   {
+    "latin": "fratruelis meus",
+    "english": "my kinsman",
+    "note": "Jerome follows the Greek of the Canticle; the Douay-Rheims, from the Vulgate, has \"my beloved\"."
+   },
+   {
+    "latin": "qui Regis litteras nosse se jactant",
+    "english": "who boast that they know the letters of the King",
+    "note": "Translated as Migne prints it; \"legis\" (of the Law) would be expected."
+   },
+   {
+    "latin": "desertum mare",
+    "english": "the desert of the sea",
+    "note": "Taken as the heading of Isaiah 21, the burden of the desert of the sea."
+   },
+   {
+    "latin": "resurgens ab inferis",
+    "english": "rising again from the dead",
+    "note": "Literally \"from those below\"."
+   },
+   {
+    "latin": "Qua possunt ratione reticere, cum in ditione sit spiritus qui loquitur per Prophetas, vel tacere vel dicere?",
+    "english": "By what reasoning can they keep silence, when it is in the power of the spirit who speaks through the Prophets either to be silent or to speak?",
+    "note": "The first draft added \"if not because it lies in their own power\", which the Latin does not have; spiritus is read as a genitive (the spirit's power), and the sense could be taken otherwise."
+   }
+  ],
+  "secondPass": {
+   "date": "2026-12-24",
+   "by": "Claude Fable 5.2 (a separate helper reading Latin and English together)",
+   "changed": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "log": "docs/research/jerome-isaiah-prologue-2026-12/corrections.md"
+  },
+  "clearedFlags": [
+   {
+    "block": 6,
+    "check": "names",
+    "detail": "not in translation: salvator"
+   }
+  ],
+  "clearedFlagsWhy": {
+   "names": "see the block; a script check against the Latin"
+  }
+ },
+ "originalScan": "https://archive.org/details/PatrologiaLatina"
+}

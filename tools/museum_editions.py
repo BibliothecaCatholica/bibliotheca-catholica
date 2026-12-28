@@ -87,8 +87,9 @@ def index_page(libw):
     for m in load():
         w = libw[m['workId']]
         rows.append('<li class="museum-card"><a href="/museum-editions/' + E(m['workId']) + '/">' + cover_html(m, w, 'mcover mc-small') + '<span class="mc-name">' + E(w['title']) + '</span><span class="mc-by">' + E(w['author']) + '</span></a></li>')
-    return ('<div class="page-head"><h1>Museum Editions</h1><p class="lede">A small, curated line: the same hosted texts, each with a cover from an open-access museum work.</p></div>'
-            '<ul class="museum-list">' + ''.join(rows) + '</ul>')
+    import site_copy
+    return (site_copy.with_art('museum-editions', '<div class="page-head"><div class="eyebrow">Museum Editions</div><h1>Museum Editions</h1><p class="lede">A small, curated line: the same hosted texts, each with a cover from an open-access museum work.</p></div>')
+            + '<ul class="museum-list">' + ''.join(rows) + '</ul>')
 
 
 def credit_items(libw):

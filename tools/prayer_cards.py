@@ -50,19 +50,26 @@ def validate(saints, libw):
             raise SystemExit('prayer_cards: %s unknown work %s' % (i, p['workId']))
 
 
+def _acc(a, esc=False):
+    n = a.get('accession')
+    if not n or n in ('-', 'no number given'):
+        return ''
+    return ' (' + (E(n) if esc else n) + ')'
+
+
 def credit_line(c):
     a = c['art']
     if a.get('noHolder'):
-        return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '')
+        return '<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else '') + ((' <a href="' + E(a['photoUrl']) + '" target="_blank" rel="noopener">Photo file page</a>.') if a.get('photoUrl') else '')
     return ('<cite>' + E(a['title']) + '</cite>. ' + E(a['artist']) + ', ' + E(a['date']) + ', ' + E(a['medium']) + '. '
-            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a> (' + E(a['accession']) + '). ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
+            + '<a href="' + E(a['url']) + '" target="_blank" rel="noopener">' + E(a['holder']) + '</a>' + _acc(a, True) + '. ' + E(a['license']) + '.' + ((' ' + E(a['note'])) if a.get('note') else ''))
 
 
 def plain_credit(c):
     a = c['art']
     if a.get('noHolder'):
         return '%s. %s, %s. %s.%s' % (a['title'], a['artist'], a['date'], a['license'], (' ' + a['note']) if a.get('note') else '')
-    return '%s. %s, %s. %s (%s). %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], a['accession'], a['license'], (' ' + a['note']) if a.get('note') else '')
+    return '%s. %s, %s. %s%s. %s.%s' % (a['title'], a['artist'], a['date'], a['holder'], _acc(a), a['license'], (' ' + a['note']) if a.get('note') else '')
 
 
 def prayer_html(c):
@@ -70,7 +77,12 @@ def prayer_html(c):
     if c['prayer'].get('paragraphs'):
         return '<div class="pc-text pc-paras">' + ''.join('<p>' + E(x) + '</p>' for x in L) + '</div>'
     if len(L) == 1:
-        return '<p class="pc-text">\u201c' + E(L[0]) + '\u201d</p>'
+        t = L[0]
+        end = c['prayer'].get('ending')
+        body = '<p class="pc-text"><span class="pc-drop">' + E(t[:1]) + '</span>' + E(t[1:]) + '</p>'
+        if end:
+            return '<div class="pc-pbox">' + body + '<p class="pc-ending">' + E(end) + '</p></div>'
+        return body
     return '<p class="pc-text pc-verse">' + ''.join('<span>' + E(x) + '</span>' for x in L) + '</p>'
 
 
@@ -79,10 +91,17 @@ def front(c, eager=False):
             + '" decoding="async"' + ('' if eager else ' loading="lazy"') + '><span class="pc-cap">' + E(c.get('caption') or 'SAINT ' + c['name'].upper()) + '</span></div>')
 
 
+CROSS = '<svg class="pc-cross" viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M6 0h2v6h6v2H8v14H6V8H0V6h6z" fill="#b08a2e"/></svg>'
+
+
 def back(c):
     p = c['prayer']
-    long = ' pc-long' if sum(len(x) for x in p['lines']) > 150 else ''
-    return ('<div class="pc-face pc-back' + long + '"><p class="pc-kind">' + E(p['kind']) + '</p>' + prayer_html(c)
+    n = sum(len(x) for x in p['lines'])
+    long = ' pc-long' if n > 430 else ' pc-mid2' if n > 300 else ' pc-mid' if n > 190 else ''
+    lead = ''
+    if p.get('lead'):
+        lead = '<p class="pc-lead">\u201c' + E(p['lead']['text']) + '\u201d <span>' + E(p['lead']['source']) + '</span></p>'
+    return ('<div class="pc-face pc-back' + long + '">' + lead + CROSS + '<p class="pc-kind">' + E(p['kind']) + '</p>' + prayer_html(c)
             + '<p class="pc-source">' + E(p['source']) + '</p><p class="pc-credit">' + E(plain_credit(c)) + '<br>Free to read at bibliothecacatholica.com</p></div>')
 
 
@@ -115,7 +134,7 @@ def tile(c, libw):
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 
-LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a></p>'
+LANDING_LINE = '<p class="home-today pc-landing"><span class="k">Pray</span> <a href="/prayer-cards/">Pray with the saints: free printable prayer cards</a> · <a href="/paintings-brought-to-light/">Paintings brought to light</a></p>'
 _SAINTS = {}
 
 
@@ -130,9 +149,10 @@ def set_saints(saints):
 
 
 def index_page(libw):
-    return ('<div class="page-head"><div class="eyebrow">Prayer cards</div><h1>Pray with the saints</h1>'
-            '<p class="lede">'+str(len(load()))+' keepsake cards, one for each saint shown here, with a museum painting on the front and a short prayer on the back. The words are copied exactly from a named printing, and most come from books we host. Free to print, as many as you like.</p></div>'
-            '<p class="pc-actions"><button type="button" class="btn ghost" data-print-card="all">Print all cards</button></p>'
+    import site_copy
+    return (site_copy.with_art('prayer-cards', '<div class="page-head"><div class="eyebrow">Prayer cards</div><h1>Pray with the saints</h1>'
+            '<p class="lede">'+str(len(load()))+' keepsake cards, one for each saint shown here, with a museum painting on the front and a short prayer on the back. The words are copied exactly from a named printing, and most come from books we host. Free to print, as many as you like.</p></div>')
+            + '<p class="pc-actions"><button type="button" class="btn ghost" data-print-card="all">Print all cards</button></p>'
             '<div class="pc-grid">' + ''.join(tile(c, libw) for c in load()) + '</div>'
             '<p class="pc-small">Use your browser\u2019s print command (or the buttons) and choose card or A6 size; the front and back print on separate sheets. Museum images are open-access works. The museums do not endorse this site. Credits are on each card and on the <a href="/credits/#images">credits page</a>.</p>')
 

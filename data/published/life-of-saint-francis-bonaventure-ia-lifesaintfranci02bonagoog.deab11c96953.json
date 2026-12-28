@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-lifesaintfranci02bonagoog",
+   "url": "https://bibliothecacatholica.com/downloads/epub/life-of-saint-francis-bonaventure-ia-lifesaintfranci02bonagoog.deab11c96953.epub"
+  },
+  "fringe": false,
+  "slug": "life-of-saint-francis-bonaventure-ia-lifesaintfranci02bonagoog.deab11c96953",
+  "title": "The Life of Saint Francis",
+  "author": "Bonaventure",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-lifesaintfranci02bonagoog (data/library.json)",
+  "readGate": "hosted",
+  "workId": "life-of-saint-francis-bonaventure",
+  "editionId": "ia-lifesaintfranci02bonagoog",
+  "hostedEditionId": "ia-lifesaintfranci02bonagoog",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/life-of-saint-francis-bonaventure-ia-lifesaintfranci02bonagoog.deab11c96953.epub",
+    "bytes": 398456,
+    "sha256": "deab11c96953f6f0f0827a9283b06a305d0461ee70c4781073cdce0673b7da89",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/life-of-saint-francis-bonaventure-ia-lifesaintfranci02bonagoog.deab11c96953.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/life-of-saint-francis-bonaventure-ia-lifesaintfranci02bonagoog.deab11c96953.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 398456,
+     "sha256": "deab11c96953f6f0f0827a9283b06a305d0461ee70c4781073cdce0673b7da89",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 629,
+  "batch": "batch-1"
+ },
+ "seq": 668
+}

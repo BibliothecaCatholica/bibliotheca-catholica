@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-jude",
+   "url": "https://bibliothecacatholica.com/downloads/epub/jude-douay-rheims-ebible-dra-jude.b6b0176e822f.epub"
+  },
+  "fringe": false,
+  "slug": "jude-douay-rheims-ebible-dra-jude.b6b0176e822f",
+  "title": "The Catholic Epistle of St. Jude (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-jude (data/library.json)",
+  "readGate": "hosted",
+  "workId": "jude-douay-rheims",
+  "editionId": "ebible-dra-jude",
+  "hostedEditionId": "ebible-dra-jude",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/jude-douay-rheims-ebible-dra-jude.b6b0176e822f.epub",
+    "bytes": 48643,
+    "sha256": "b6b0176e822f9284725138cec42327b71eb5f93611603bbe314d2a209b1fc05a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/jude-douay-rheims-ebible-dra-jude.b6b0176e822f.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/jude-douay-rheims-ebible-dra-jude.b6b0176e822f.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 48643,
+     "sha256": "b6b0176e822f9284725138cec42327b71eb5f93611603bbe314d2a209b1fc05a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 476,
+  "batch": "batch-1"
+ },
+ "seq": 515
+}

@@ -13,7 +13,7 @@ old edition is kept, retired, with `replacedBy`. The tool:
      listing (data/owner-cover-art.json, assets/cover-art/) to the new id.
 Then `python3 tools/covers.py --build` and `npm run build` regenerate structure, covers, layout, EPUB and text pages.
 """
-import argparse, hashlib, json, re, shutil, subprocess, sys
+import re, argparse, hashlib, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,7 +29,8 @@ def main():
     ap.add_argument('count', type=int)
     ap.add_argument('--date', default='2026-12-23')
     a = ap.parse_args()
-    old_id, new_id = a.edition, a.edition + '-r2'
+    old_id = a.edition
+    new_id = old_id[:-3] + '-r%d' % (int(old_id[-1]) + 1) if re.search(r'-r\d$', old_id) else old_id + '-r2'  # a second correction of an -r2 edition is -r3
     nw = '1 word was' if a.count == 1 else '%d words and marks were' % a.count
     lib = json.loads((ROOT / 'data/library.json').read_text())
     old = work = None
@@ -41,7 +42,7 @@ def main():
     text = Path(a.corrected).read_text(encoding='utf-8')
     assert START in text, old_id + ': no start marker'
     note = ('Corrected edition (%s): replaces %s. %s corrected against the page images of the same scan, '
-            'each read by two readers who agreed, and the earlier edition is kept as a retired edition so that earlier links and '
+            'each confirmed because a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed, and the earlier edition is kept as a retired edition so that earlier links and '
             'reader notes still open it. Not a manual proofread.\n\n' % (a.date, old_id, nw))
     text = text.replace(START, note + START, 1)
     data = text.encode('utf-8')
@@ -52,12 +53,12 @@ def main():
     rec['correctedFrom'] = {'edition': old_id, 'text': old['text'], 'sha256': old['sha256'],
                             'note': 'The earlier edition, kept unchanged as the retired edition.'}
     rec['pageCorrections'] = {'count': a.count, 'date': a.date,
-                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/%s.json.' % old_id}
+                              'method': 'Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and an AI reader, or two separate AI readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-24/%s.json.' % old_id}
     (ROOT / ('data/sources/%s.json' % new_id)).write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n')
     ne = {k: v for k, v in old.items() if k not in ('retired',)}
     label = re.sub(r' \(retired[^)]*\)$', '', old['label'])
     ne.update({'id': new_id, 'label': label + ', corrected', 'checked': a.date, 'text': 'data/texts/%s.txt' % new_id, 'sha256': sha,
-               'note': (old.get('note') or '').strip() + ' Corrected edition (%s): replaces %s; %s corrected against the page images of the same scan (read by two readers who agreed).' % (a.date, old_id, nw.replace(' were', '').replace(' was', ''))})
+               'note': (old.get('note') or '').strip() + ' Corrected edition (%s): replaces %s; %s corrected against the page images of the same scan (a Tesseract reading and an AI reading of the page image agreed, or two separate AI readings agreed).' % (a.date, old_id, nw.replace(' were', '').replace(' was', ''))})
     if old.get('editionCredit'):
         ne['editionCredit'] = old['editionCredit'] + ' and corrected'
     old['label'] += ' (retired; replaced by the corrected edition)'

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-12245-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/the-defendant-pg-12245-r2.e9e12289a13b.epub"
+  },
+  "fringe": false,
+  "slug": "the-defendant-pg-12245-r2.e9e12289a13b",
+  "title": "The Defendant",
+  "author": "G. K. Chesterton",
+  "year": 1901,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-12245-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "the-defendant",
+  "editionId": "pg-12245-r2",
+  "hostedEditionId": "pg-12245-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/the-defendant-pg-12245-r2.e9e12289a13b.epub",
+    "bytes": 207365,
+    "sha256": "e9e12289a13bedb285b47909e9d67b012b4ee266cab0bd8efc3c54491f5f1528",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/the-defendant-pg-12245-r2.e9e12289a13b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/the-defendant-pg-12245-r2.e9e12289a13b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 207365,
+     "sha256": "e9e12289a13bedb285b47909e9d67b012b4ee266cab0bd8efc3c54491f5f1528",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 576,
+  "batch": "batch-1"
+ },
+ "seq": 615
+}

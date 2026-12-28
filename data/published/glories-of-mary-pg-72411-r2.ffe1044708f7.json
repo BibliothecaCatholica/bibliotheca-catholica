@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-72411-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/glories-of-mary-pg-72411-r2.ffe1044708f7.epub"
+  },
+  "fringe": false,
+  "slug": "glories-of-mary-pg-72411-r2.ffe1044708f7",
+  "title": "The Glories of Mary",
+  "author": "Alphonsus Liguori",
+  "year": 1852,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-72411-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "glories-of-mary",
+  "editionId": "pg-72411-r2",
+  "hostedEditionId": "pg-72411-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/glories-of-mary-pg-72411-r2.ffe1044708f7.epub",
+    "bytes": 1357895,
+    "sha256": "ffe1044708f73056093f616dc273565b1958f1e938a0c25cb24095d108ce2b22",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/glories-of-mary-pg-72411-r2.ffe1044708f7.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/glories-of-mary-pg-72411-r2.ffe1044708f7.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1357895,
+     "sha256": "ffe1044708f73056093f616dc273565b1958f1e938a0c25cb24095d108ce2b22",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 761,
+  "batch": "batch-1"
+ },
+ "seq": 800
+}

@@ -58,11 +58,17 @@ def cue_score(w):
     return out
 
 
-def assign(words, radius=4, default="en"):
+def assign(words, radius=4, default="en", allowed=None):
     """A language code for each word of `words` (a list of strings): the language with the most stopword and spelling hits among
     the word and the `radius` words either side, if it has at least 3 hits and beats English; otherwise 'en', or `default` (the
     language the book's spec gives in `ocrHints`) when English has fewer than 3 hits too: a passage with no clear language is read as
-    the book's own language, not as English."""
+    the book's own language, not as English.
+    `allowed` (a list of language codes: the spec's `language`, see allowed_languages()) limits the answer to those languages: a
+    language outside it never wins, English is not a candidate unless it is listed, and a passage with no clear winner is read as
+    the first allowed language (or `default` if that is allowed)."""
+    if allowed:
+        allowed = [l for l in allowed if l in LANGS]
+        default = default if default in allowed else allowed[0]
     f = [fold(w) for w in words]
     hits = [{l: (1 if x in WORDSET[l] else 0) for l in LANGS} for x in f]
     for i, x in enumerate(f):
@@ -74,6 +80,14 @@ def assign(words, radius=4, default="en"):
         for j in range(max(0, i - radius), min(len(f), i + radius + 1)):
             for l in LANGS:
                 tot[l] += hits[j][l]
+        if allowed:
+            others = [l for l in allowed if l != 'en']
+            best = max(others, key=lambda l: tot[l]) if others else None
+            if best is not None and tot[best] >= 3 and ('en' not in allowed or tot[best] > tot['en']):
+                out.append(best)
+            else:
+                out.append('en' if 'en' in allowed and tot['en'] >= 3 else default)
+            continue
         best = max(LANGS[1:], key=lambda l: tot[l])
         # the word itself must be a stopword or carry a cue, or have a strong neighbourhood, so one French "le" does not paint a sentence
         out.append(best if tot[best] >= 3 and tot[best] > tot['en'] else ('en' if tot['en'] >= 3 else default))
@@ -94,3 +108,29 @@ def hint_language(e):
     h = ((e or {}).get('ocrHints') or {}).get('lang', '')
     h = HINT_CODES.get(h, h)
     return h if h in LANGS else 'en'
+
+
+TESSERACT_CODES = {'eng': 'en', 'lat': 'la', 'fra': 'fr', 'deu': 'de', 'ita': 'it', 'spa': 'es', 'por': 'pt'}
+
+
+def allowed_languages(e):
+    """(languages, source) an edition's words may be in, or (None, None) when the spec says nothing (the old, unrestricted guess).
+    Spec key `language`: a code of LANGS ("fr") or a list (["fr", "la"]); the first is the book's own language, read wherever no
+    language wins. When it is absent, an edition whose id ends in `-ne` (a non-English original) takes the languages of its
+    `secondOcr.langs` ("fra+lat" is ["fr", "la"]; English is dropped when another language is listed, as the original is not English)."""
+    spec = (e or {}).get('language')
+    if spec:
+        codes = [spec] if isinstance(spec, str) else list(spec)
+        codes = [HINT_CODES.get(c, c) for c in codes]
+        bad = [c for c in codes if c not in LANGS]
+        assert not bad, ('language: unknown code', bad, LANGS)
+        return list(dict.fromkeys(codes)), 'spec'
+    langs = (((e or {}).get('secondOcr') or {}).get('langs') or '')
+    if str(e.get('edition', '')).endswith('-ne') and langs:
+        codes = [TESSERACT_CODES[c] for c in langs.split('+') if c in TESSERACT_CODES]
+        codes = [c for c in dict.fromkeys(codes)]
+        if len(codes) > 1 and 'en' in codes:
+            codes.remove('en')
+        if codes:
+            return codes, 'secondOcr.langs'
+    return None, None

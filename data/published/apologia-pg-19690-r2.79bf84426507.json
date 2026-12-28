@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-19690-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/apologia-pg-19690-r2.79bf84426507.epub"
+  },
+  "fringe": false,
+  "slug": "apologia-pg-19690-r2.79bf84426507",
+  "title": "Apologia pro vita sua",
+  "author": "John Henry Newman",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-19690-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "apologia",
+  "editionId": "pg-19690-r2",
+  "hostedEditionId": "pg-19690-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/apologia-pg-19690-r2.79bf84426507.epub",
+    "bytes": 1090937,
+    "sha256": "79bf8442650783e4e2bc00ea125b9e06838927d9389ab9871b8e9d07c804170e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/apologia-pg-19690-r2.79bf84426507.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/apologia-pg-19690-r2.79bf84426507.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 1090937,
+     "sha256": "79bf8442650783e4e2bc00ea125b9e06838927d9389ab9871b8e9d07c804170e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 746,
+  "batch": "batch-1"
+ },
+ "seq": 785
+}

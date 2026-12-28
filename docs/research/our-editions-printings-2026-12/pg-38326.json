@@ -1,24 +1,56 @@
 {
  "edition": "pg-38326",
- "title": "Ecclesiastical History of the English People",
- "checked": "2026-12-13",
- "status": "not found",
- "note": "No candidate accepted.",
- "closest": [
-  {
-   "identifier": "bedesecclesiast00bede",
-   "agreement": 0.7856,
-   "year": 1912
-  },
+ "title": "Bede's Ecclesiastical History of England",
+ "checked": "2026-12-24",
+ "status": "accepted",
+ "agreement": 0.6696,
+ "sourceWords": 182042,
+ "wordCoverage": {
+  "sourceWordsFoundInScan": 0.9658,
+  "scanWordsFoundInSource": 0.9544,
+  "method": "multiset of lower-case words, order ignored"
+ },
+ "scans": [
   {
    "identifier": "bedesecclesiast00bedegoog",
-   "agreement": 0.7756,
-   "year": 1907
-  },
-  {
-   "identifier": "ecclesiasticalhrevbedeuoft",
-   "agreement": 0.773,
-   "year": 1907
+   "url": "https://archive.org/details/bedesecclesiast00bedegoog",
+   "ocrSha256": "49b63d72b220e3c56d903d9c4af1239bbb65dfdc2ef00950440f294645be1c91",
+   "ocrNote": "SHA-256 of archive.org's own OCR text as served inline by archive.org/stream/ (UTF-8), Dec 24 2026 cloud run"
   }
- ]
+ ],
+ "titlePageLeaf": 7,
+ "method": "Cloud run, 2026-12-24: ordered word alignment as in tools/import_plain_text.py (collate) of the hosted Gutenberg body against archive.org's own OCR of the scan, plus an order-free word count in both directions; title page read on the page image through the Internet Archive image service.",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 7 (1-based): Bede's Ecclesiastical History of England, a revised translation with introduction, life and notes by A. M. Sellar, London, George Bell and Sons, 1907; identical to the Gutenberg title page.",
+ "editionEvidence": {
+  "printing": "London: George Bell and Sons, 1907",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-24"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-24), on the coordinator's request, under rule 16",
+  "yearBasis": "title page on the page image, identical to the Gutenberg title page",
+  "note": "The ordered score (67%) is low because the scan runs the footnotes and the long introduction and notes in a different order from Gutenberg, not because the printing differs: 96.6% of Gutenberg's words are found in the scan and 95.4% of the scan's words in Gutenberg. Flagged as the weakest ordered score so far; the coordinator can ask for a positional check on the home PC."
+ },
+ "previously": {
+  "checked": "2026-12-13",
+  "status": "not found",
+  "note": "No candidate accepted.",
+  "closest": [
+   {
+    "identifier": "bedesecclesiast00bede",
+    "agreement": 0.7856,
+    "year": 1912
+   },
+   {
+    "identifier": "bedesecclesiast00bedegoog",
+    "agreement": 0.7756,
+    "year": 1907
+   },
+   {
+    "identifier": "ecclesiasticalhrevbedeuoft",
+    "agreement": 0.773,
+    "year": 1907
+   }
+  ]
+ }
 }

@@ -8,7 +8,16 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import parallel_text as pt  # noqa: E402
 
 
+def live(eid):
+    # a corrected edition (-r2, -r3) takes over its predecessor's pairing: follow it, so a test names the book, not the revision
+    for e in (eid, eid + '-r2', eid[:-3] + '-r3' if eid.endswith('-r2') else eid + '-r3'):
+        if (ROOT / 'data/parallel' / (e + '.json')).exists():
+            return e
+    return eid
+
+
 def load(eid):
+    eid = live(eid)
     align = json.loads((ROOT / 'data/parallel' / (eid + '.json')).read_text())
     en_raw = (ROOT / 'data/texts' / (eid + '.txt')).read_bytes()
     la_raw = (ROOT / align['latin']['path'].lstrip('/')).read_bytes()  # data/parallel/texts/<eid>-la.txt, or the hosted original of a translation of ours
@@ -77,7 +86,7 @@ class Wisdom(unittest.TestCase):
 
 class Ecclesiasticus(unittest.TestCase):
     def test_every_english_verse_paired_with_its_latin(self):
-        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus-r2')
         self.assertEqual(len(align['pairs']), 1591)
         self.assertNotIn('review', align)
         used = []
@@ -92,7 +101,7 @@ class Ecclesiasticus(unittest.TestCase):
         self.assertEqual(len(used), 1592)  # every Latin verse, once
 
     def test_chapter_29_versification_map(self):
-        align, _, _, en, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, en, la = load('ebible-dra-ecclesiasticus-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(29, 16)]
         self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['16', '17'])
@@ -103,7 +112,7 @@ class Ecclesiasticus(unittest.TestCase):
         self.assertIn('fœneratoris', la[got[(29, 34)][1][0]])
 
     def test_prologue_stands_unpaired_before_chapter_one(self):
-        align, _, _, _, la = load('ebible-dra-ecclesiasticus')
+        align, _, _, _, la = load('ebible-dra-ecclesiasticus-r2')
         paired = {i for _, l in align['pairs'] for i in l}
         pro = [i for i, b in enumerate(la) if b.startswith('Prologus')]
         self.assertEqual(len(pro), 1)
@@ -144,7 +153,7 @@ class Confessions(unittest.TestCase):
         left = self.align['latin']
         self.assertEqual(left['groupsShown'], len(self.align['pairs']))
         self.assertEqual(left['groupsForReview'], len(self.align['review']))
-        self.assertGreater(left['marginalSummaries'], 900)
+        self.assertGreaterEqual(left['marginalSummaries'], 278)
 
     def test_chapter_headings(self):
         heads = self.align['heads']
@@ -157,11 +166,18 @@ class Confessions(unittest.TestCase):
         self.assertEqual(heads[str(next(int(k) for k in heads))], 'I. Deum vult laudare ab ipso excitatus')
         self.assertIn('VIII. Evodii conversio', heads.values())
 
+    def test_latin_is_our_own_transcription(self):
+        rec = json.loads((ROOT / 'data/parallel/sources/bc-augustine-confessions-la.json').read_text())
+        self.assertEqual(rec['kind'], 'bibliotheca-catholica-transcription')
+        self.assertGreaterEqual(rec['readGate']['readRate'], 0.995)
+        self.assertEqual(self.align['latin']['record'], '/data/parallel/sources/bc-augustine-confessions-la.json')
+        self.assertIn('knownFaults', rec['transcription'])
+
     def test_a_known_pair(self):
         # Book I, section 1 (Magnus es, Domine) pairs with the English paragraph that begins "Great art Thou".
         for en_g, la_g in self.align['pairs']:
             if self.en[en_g[0]].startswith('Great art Thou, O Lord'):
-                self.assertTrue(self.la[la_g[0]].startswith('1. _Magnus es, Domine'))
+                self.assertTrue(self.la[la_g[0]].startswith('1. Magnus es, Domine'))
                 return
         self.fail('Book I opening not paired')
 
@@ -236,7 +252,7 @@ class DouayBooks(unittest.TestCase):
                 self.assertTrue(en[e[0]].startswith('%d ' % v), (slug, c, v))
 
     def test_leviticus_6_21_22_joined(self):
-        align, _, _, en, la = load('ebible-dra-leviticus')
+        align, _, _, en, la = load('ebible-dra-leviticus-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(6, 21)]
         self.assertEqual((len(e), len(l)), (2, 2))
@@ -252,21 +268,21 @@ class DouayBooks(unittest.TestCase):
 
     def test_italic_marks_do_not_run_words_together(self):
         for slug in ('lamentations', 'ecclesiasticus'):
-            la = open(ROOT / ('data/parallel/texts/ebible-dra-%s-la.txt' % slug), encoding='utf-8').read()
+            la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-' + slug)), encoding='utf-8').read()
             self.assertNotIn('PrologusEt', la)
             self.assertNotRegex(la, r'\n\d+ (Beth|Ghimel|Daleth)[A-Z]')
-        la = open(ROOT / 'data/parallel/texts/ebible-dra-lamentations-la.txt', encoding='utf-8').read()
+        la = open(ROOT / ('data/parallel/texts/%s-la.txt' % live('ebible-dra-lamentations')), encoding='utf-8').read()
         self.assertIn('\n2 Beth Plorans ploravit', la)
 
     def test_isaias_45_46_versification(self):
-        align, _, _, en, la = load('ebible-dra-isaias')
+        align, _, _, en, la = load('ebible-dra-isaias-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         self.assertEqual([len(x) for x in got[(45, 23)]], [2, 1])
         self.assertEqual([len(x) for x in got[(46, 11)]], [1, 2])
         self.assertTrue(la[got[(46, 12)][1][0]].startswith('13 '))
 
     def test_kings_1_24_14_15_joined(self):
-        align, _, _, en, la = load('ebible-dra-kings-1')
+        align, _, _, en, la = load('ebible-dra-kings-1-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         self.assertEqual([len(x) for x in got[(24, 14)]], [2, 2])
         self.assertNotIn((24, 15), got)
@@ -281,7 +297,7 @@ class DouayBooks(unittest.TestCase):
         import json
         # Genesis now passes on its own (99.57%, the names of the other hosted books being known words by then)
         for slug in ('numbers', 'josue', 'paralipomenon-1', 'esdras-1', 'nehemias'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             c = rec['readGateConfirmedNames']
             self.assertTrue(c['confirmedNames'] and c['confirmedOccurrences'] >= len(c['confirmedNames']), slug)
             self.assertLess(c['rateBeforeConfirmation'], 0.995, slug)
@@ -297,7 +313,7 @@ class DouayBooks(unittest.TestCase):
             self.assertEqual([len(x) for x in got[ref]], sizes, (slug, ref))
 
     def test_psalms_joined_verses(self):
-        align, _, _, en, la = load('ebible-dra-psalms-r2')
+        align, _, _, en, la = load('ebible-dra-psalms-r3')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         for ref, sizes in (((15, 10), [2, 1]), ((19, 9), [1, 2]), ((42, 4), [3, 2]), ((125, 6), [2, 1]), ((135, 26), [2, 1])):
             self.assertEqual([len(x) for x in got[ref]], sizes, ref)
@@ -305,12 +321,12 @@ class DouayBooks(unittest.TestCase):
     def test_second_scan_witness_for_books_under_the_gate_on_the_first(self):
         import json
         for slug in ('galatians', 'timothy-1', 'philemon', 'peter-2', 'john-2', 'ezechiel', 'psalms'):
-            rec = json.loads((ROOT / ('data/sources/ebible-dra-%s.json' % slug)).read_text())
+            rec = json.loads((ROOT / ('data/sources/%s.json' % live('ebible-dra-' + slug))).read_text())
             self.assertEqual(rec['iaWitness']['identifier'], 'holybibletransla00soui', slug)
             self.assertGreaterEqual(rec['collation']['agreement'], 0.95, slug)
 
     def test_judith_4_versification(self):
-        align, _, _, en, la = load('ebible-dra-judith')
+        align, _, _, en, la = load('ebible-dra-judith-r2')
         got = {tuple(r): (e, l) for (e, l), r in zip(align['pairs'], align['refs'])}
         e, l = got[(4, 5)]
         self.assertEqual([la[i].split(' ', 1)[0] for i in l], ['5', '6'])
@@ -329,7 +345,7 @@ class DouayBooks(unittest.TestCase):
         self.assertTrue(la[got[(7, 8)][1][0]].startswith('8 '))
 
     def test_job_1_1_has_no_footnote_text(self):
-        _, _, _, _, la = load('ebible-dra-job')
+        _, _, _, _, la = load('ebible-dra-job-r2')
         v1 = next(b for b in la if b.startswith('1 Vir erat'))
         self.assertEqual(v1, '1 Vir erat in terra Hus, nomine Job: et erat vir ille simplex, et rectus, ac timens Deum, et recedens a malo.')
 
@@ -337,7 +353,7 @@ class DouayBooks(unittest.TestCase):
 class BernardOnTheLoveOfGod(unittest.TestCase):
     """Our own Latin of De diligendo Deo: hosted below the read gate on the owner's waiver, so the waiver and the faults stay on record."""
     def setUp(self):
-        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft')
+        self.align, _, _, self.en, self.la = load('ia-saintbernardlove00bernuoft-r2')
         self.rec = json.loads((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.json').read_text())
         self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-bernard-de-diligendo-deo-la.txt.gz').read_bytes()).decode('utf-8')
 
@@ -437,7 +453,7 @@ class CurDeusHomo(unittest.TestCase):
 
 class OwnTranslation(unittest.TestCase):
     """A machine-assisted translation of ours beside its hosted original (docs/PROJECT-RULES.md, rule 13)."""
-    EID, OID = 'cc-pl24-1845-isaiah-prologue-en', 'cc-pl24-1845-isaiah-prologue'
+    EID, OID = 'cc-pl24-1845-isaiah-prologue-en-r2', 'cc-pl24-1845-isaiah-prologue'
 
     def setUp(self):
         import translation_checks
@@ -505,3 +521,95 @@ class ChapterPairing(unittest.TestCase):
         shown, review = pt.pair_chapters(en, la, el.get, ll.get)
         self.assertEqual(shown, [[[0], [10]], [[1], [11]], [[2], [12]]])
         self.assertEqual(review, [[[3], [13], 0.3]])
+
+
+class TranslationOriginalLanguage(unittest.TestCase):
+    """The original shown beside a translation carries its own language code (it sets hyphenation and letter shapes in the reader)."""
+
+    def test_codes(self):
+        want = {'ia-lavieintellectue00sert-ne-r3-en': 'fr', 'ia-viedesaintraymon0000cons-ne-en': 'fr',
+                'ia-lebienheureuxray00corm-ne-en': 'fr', 'ia-regoledellavitam00cheruoft-ne-en': 'it',
+                'cc-pl24-1845-isaiah-prologue-en': 'la'}
+        for eid, lang in want.items():
+            p = ROOT / 'data/parallel' / (eid + '.json')
+            if p.exists():
+                self.assertEqual(json.loads(p.read_text())['latin']['lang'], lang, eid)
+
+class SchroederCouncilsLatin(unittest.TestCase):
+    """Our own Latin of the canons of councils 8 to 14 (Schroeder 1937), beside the English canon by canon."""
+    def setUp(self):
+        self.align, _, _, self.en, self.la = load('ia-disciplinarycouncils')
+        self.rec = json.loads((ROOT / 'data/parallel/sources/bc-schroeder-canones-la.json').read_text())
+        self.src = gzip.decompress((ROOT / 'data/parallel/sources/bc-schroeder-canones-la.txt.gz').read_bytes()).decode('utf-8')
+
+    def test_pinned_original_matches_its_record_and_every_unknown_word_was_checked(self):
+        import latin_gate
+        self.assertEqual(self.rec['sha256'], hashlib.sha256(self.src.encode('utf-8')).hexdigest())
+        self.assertEqual(self.rec['rightsBasis'], 'pd-nonrenewal')
+        self.assertGreaterEqual(self.rec['readGate']['readRate'], self.rec['readGate']['gate'])
+        self.assertEqual(latin_gate.unjoined(self.src), [])
+        self.assertEqual(latin_gate.fragments(self.src, self.rec['verifiedForms']), {})
+        words = set(latin_gate.fold(w) for w in latin_gate.WORD.findall(pt.LEAF.sub(' ', self.src)))
+        self.assertTrue(set(latin_gate.fold(f) for f in self.rec['verifiedForms']) <= words)
+        self.assertIn('keptAsPrinted', self.rec['transcription']['pageCheck'])
+
+    def test_no_citation_to_the_corpus_iuris_and_no_footnote_text(self):
+        for bad in ('(C.', 'X, De ', 'VIo,', 'Textus latinus', 'Mansi', '\u00b2', '\u00b3'):
+            self.assertNotIn(bad, self.src)
+
+    def test_canon_counts_and_series(self):
+        la = pt.parse_canons(self.src, pt.EDITIONS['ia-disciplinarycouncils']['councils'])
+        want = [[27], [22], [30], [27], [70], [17, 9], [31], [20], [7], [15], [1, 7, 18, 11, 1, 9, 5, 22]]  # councils 8 to 18, as printed
+        self.assertEqual([[len(s[1]) for s in series] for _, series in la], want[:len(la)])
+        self.assertEqual(self.align['latin']['councils'], len(la))
+
+    def test_vienne_pairs_canon_by_canon_and_the_english_extras_stay_unpaired(self):
+        if self.align['latin']['councils'] < 8:
+            return
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        def beside(latin_start):
+            li = next(i for i, b in enumerate(self.la) if b.startswith(latin_start))
+            return ' '.join(self.en[i] for i in pairs[(li,)])
+        self.assertIn('Adhering firmly to the foundation', beside('1. Fidei catholicae fundamento'))
+        self.assertIn('Grave complaints have come to us', beside('19. Gravis ad nos praelatorum'))
+        # the English holds a second series of eighteen Clementine canons that Schroeder prints only in English
+        self.assertTrue(any(not g[1] and self.en[g[0][0]].startswith('Abbots and other religious') for g in self.align['review']))
+
+    def test_constance_and_basel_pair_by_the_number_the_english_prints(self):
+        if self.align['latin']['councils'] < 10:
+            return
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        def beside(latin_start):
+            li = next(i for i, b in enumerate(self.la) if b.startswith(latin_start))
+            return ' '.join(self.en[i] for i in pairs[(li,)])
+        self.assertIn('Wishing to remove what is derogatory', beside('1. Attendentes, quod a tempore'))
+        self.assertIn('Since, in regard to the unions', beside('2. Uniones et incorporationes'))
+        self.assertIn('Every cleric, whatever may be his status', beside('1. Quicumque clericus, cujuscumque status'))
+        self.assertIn('Whoever, having a colored title', beside('6. Quicumque non violentus'))
+
+    def test_lateran_v_keeps_its_bulls_and_pairs_only_what_the_english_has(self):
+        if self.align['latin']['councils'] < 11:
+            return
+        for head in ('Ex Bulla \u201cApostolici regiminis', 'Ex Bulla "Supernae dispositionis arbitrio', 'Ex Bulla \u201cSupernae majestatis praesidio'):
+            self.assertTrue(any(b.startswith(head) for b in self.la), head)
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        li = next(i for i, b in enumerate(self.la) if b.startswith('Cum itaque diebus nostris'))
+        self.assertIn('sower of cockle', ' '.join(self.en[i] for i in pairs[(li,)]))
+        # the two bulls the English prints and Schroeder's Latin does not stay English-only
+        for first in ('Inter sollicitudines', 'Dum intra mentis arcana'):
+            self.assertFalse(any(b.startswith('Ex Bulla') and first in b for b in self.la))
+
+    def test_known_canons_stand_beside_their_english(self):
+        pairs = {tuple(g[1]): g[0] for g in self.align['pairs']}
+        def beside(latin_start):
+            li = next(i for i, b in enumerate(self.la) if b.startswith(latin_start))
+            return ' '.join(self.en[i] for i in pairs[(li,)])
+        self.assertIn('We firmly believe and openly confess', beside('1. Firmiter credimus'))
+        self.assertIn('All the faithful of both sexes', beside('21. Omnis utriusque sexus'))
+        self.assertIn('Schroeder', self.align['latin']['label'])
+
+    def test_corrected_words_stay_corrected(self):
+        self.assertIn(' esset ', self.src)
+        self.assertNotIn(' esser ', self.src)
+        self.assertNotIn(' cosdem ', self.src)
+        self.assertIn('Omnia mihi licent', self.src)

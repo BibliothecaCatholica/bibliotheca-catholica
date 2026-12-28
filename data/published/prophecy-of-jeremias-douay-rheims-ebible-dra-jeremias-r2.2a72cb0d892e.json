@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-jeremias-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias-r2.2a72cb0d892e.epub"
+  },
+  "fringe": false,
+  "slug": "prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias-r2.2a72cb0d892e",
+  "title": "The Prophecy of Jeremias (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-jeremias-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "prophecy-of-jeremias-douay-rheims",
+  "editionId": "ebible-dra-jeremias-r2",
+  "hostedEditionId": "ebible-dra-jeremias-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias-r2.2a72cb0d892e.epub",
+    "bytes": 318103,
+    "sha256": "2a72cb0d892e21c3884eed27db8c687912544fcf885ea9e1156cd0e8efa3c778",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias-r2.2a72cb0d892e.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/prophecy-of-jeremias-douay-rheims-ebible-dra-jeremias-r2.2a72cb0d892e.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 318103,
+     "sha256": "2a72cb0d892e21c3884eed27db8c687912544fcf885ea9e1156cd0e8efa3c778",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 613,
+  "batch": "batch-1"
+ },
+ "seq": 652
+}

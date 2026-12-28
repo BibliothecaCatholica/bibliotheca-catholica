@@ -330,5 +330,202 @@
     "sha256": "51fd56eeadbc74e13ae03c712a76fe35d871ac8d93ecd7145b1289607e22c50f"
    }
   }
+ },
+ "magisterium": {
+  "title": "Saint Gregory the Great",
+  "artist": "Carlo Saraceni",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:Carlo%20Saraceni%20-%20St%20Gregory%20the%20Great%20-%20WGA20833.jpg",
+  "license": "Public domain (Wikimedia Commons file from the Web Gallery of Art)",
+  "processing": "Whole painting at the Commons file size (770 by 1080), no upscaling; the 640 file is a plain resize. No retouching, no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/magisterium-saraceni-640.webp",
+    "width": 640,
+    "height": 898,
+    "bytes": 61032,
+    "sha256": "9aec742cbd07f41fcc761f530cda0d1ffcc404a4a42611fcc3af8924fa022c29"
+   },
+   "770": {
+    "file": "assets/hero/magisterium-saraceni-770.webp",
+    "width": 770,
+    "height": 1080,
+    "bytes": 83818,
+    "sha256": "119869a7ade818b40d690bf3d77b191fa399815573423414dff242e995483738"
+   }
+  }
+ },
+ "summa": {
+  "title": "A monk praying, presumably Saint Thomas Aquinas",
+  "artist": "Circle of Peter Paul Rubens",
+  "date": "not confirmed",
+  "source": "https://commons.wikimedia.org/wiki/File:A%20monk%20praying%2C%20presumably%20Saint%20Thomas%20Aquinas%20%28by%20Circle%20of%20Peter%20Paul%20Rubens%29.jpg",
+  "license": "Public domain, via Wikimedia Commons",
+  "processing": "Resized from the 3219 by 4000 pixel file; no retouching and no colour change.",
+  "files": {
+   "640": {
+    "file": "assets/hero/summa-rubens-640.webp",
+    "width": 640,
+    "height": 795,
+    "bytes": 55190,
+    "sha256": "fde3969388585aba2b13b0d5264dc537b978d2abe68a75a94feabe8d210aa0d0"
+   },
+   "1000": {
+    "file": "assets/hero/summa-rubens-1000.webp",
+    "width": 1000,
+    "height": 1243,
+    "bytes": 169778,
+    "sha256": "42bdac748ae8029f1631dc755f00984eee58c35bbe17a8b71c93d1709930d833"
+   },
+   "1400": {
+    "file": "assets/hero/summa-rubens-1400.webp",
+    "width": 1400,
+    "height": 1740,
+    "bytes": 407466,
+    "sha256": "012de7997fd0556d9bb5a47ac643b4ca6c3eba6331c781a63dd81be89662811c"
+   }
+  }
+ },
+ "scripture": {
+  "title": "The Sermon on the Mount",
+  "artist": "Sebastiano Ricci (1659-1734)",
+  "date": "about 1725",
+  "museum": "Sold at Sotheby's (lot 175); present owner not confirmed",
+  "license": "Public domain (Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped to the painting (the white border of the auction photograph removed) and resized; no tone changes or retouching.",
+  "sourceFile": "Ricci_-_THE_SERMON_ON_THE_MOUNT,_lot.175.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/scripture-ricci-640.webp",
+    "width": 640,
+    "height": 449,
+    "bytes": 63896,
+    "sha256": "1ae7a25c715852eb4868f905799ae2f36acff0b1c2b7794b24f8506a805f5981"
+   },
+   "888": {
+    "file": "assets/hero/scripture-ricci-888.webp",
+    "width": 888,
+    "height": 623,
+    "bytes": 166014,
+    "sha256": "34426cb26d3666787b33622bc59984f1e23cb36f2c02fc040a4191c611d1b503"
+   }
+  }
+ },
+ "authors": {
+  "title": "Saint Ambrose",
+  "artist": "Francisco de Goya (1746-1828)",
+  "date": "about 1796 to 1799",
+  "museum": "Cleveland Museum of Art, 1969.23",
+  "license": "CC0 (Cleveland Museum of Art Open Access)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped to the bishop and his book from the 2006x3400 museum print file, then resized; true colour, no retouching.",
+  "sourceFile": "goya.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/authors-goya-640.webp",
+    "width": 640,
+    "height": 686,
+    "bytes": 29588,
+    "sha256": "a9cad36e9b46ad5769548ea8ee2473eb873a998a56ce57ad4aef29b1170e9ff5"
+   },
+   "1000": {
+    "file": "assets/hero/authors-goya-1000.webp",
+    "width": 1000,
+    "height": 1072,
+    "bytes": 80918,
+    "sha256": "82f64ee00c6d178a1b4381f8966d9aea713b8cf0800cd4723f62215f990a9a11"
+   },
+   "1400": {
+    "file": "assets/hero/authors-goya-1400.webp",
+    "width": 1400,
+    "height": 1500,
+    "bytes": 182788,
+    "sha256": "0792a16bd0cd2ab161df3539baa7b5a6835bf6aa87abdedc80145584b2263321"
+   }
+  }
+ },
+ "museumEditions": {
+  "title": "Moses Defending the Daughters of Jethro",
+  "artist": "Sebastiano Ricci (1659-1734)",
+  "date": "between 1708 and 1711",
+  "museum": "Private collection",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Whole 957x626 scan, resized for the phone file only; true colour. (The larger Commons file is a black-and-white photograph and was not used.)",
+  "sourceFile": "Sebastiano Ricci - Moses Defending the Daughters of Jethro - WGA19429.jpg",
+  "files": {
+   "640": {
+    "file": "assets/hero/museum-editions-ricci-640.webp",
+    "width": 640,
+    "height": 419,
+    "bytes": 53218,
+    "sha256": "89a9071be770a0b4ca196c2f4c6c0dffe1c8db025df906795ce6ea4b6f11965c"
+   },
+   "957": {
+    "file": "assets/hero/museum-editions-ricci-957.webp",
+    "width": 957,
+    "height": 626,
+    "bytes": 117680,
+    "sha256": "c74f029412fdb25e298ccee7e7cc3007cfeb39a7d6fb15c9dab692e5126aaf62"
+   }
+  }
+ },
+ "prayerCards": {
+  "title": "The Ecstasy of Saint Francis",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped below the arched top and the grey corners of the 610x1238 scan, trimmed at the sides to the painted area, kept at native resolution; true colour, no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Ecstasy of St Francis - WGA17423.jpg",
+  "files": {
+   "594": {
+    "file": "assets/hero/prayer-cards-piazzetta-594.webp",
+    "width": 594,
+    "height": 750,
+    "bytes": 39444,
+    "sha256": "013e041e53dd1932e2f41564c7a2ec5837c691c4536bcd5b6c3445923eb779de"
+   }
+  }
+ },
+ "saintsCalendar": {
+  "title": "The Guardian Angel with Saints Anthony of Padua and Gaetano Thiene",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Cropped below the arched top of the 601x1288 scan, with the angel's face in view; a few pixels of the scan's grey corner edge were filled from the painting beside them. True colour, otherwise no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Guardian Angel with Sts Anthony of Padua and Gaetano Thiene - WGA17425.jpg",
+  "files": {
+   "547": {
+    "file": "assets/hero/saints-calendar-piazzetta-547.webp",
+    "width": 547,
+    "height": 693,
+    "bytes": 57906,
+    "sha256": "70ceffb42ef5c326f29d3a13b7b8050601fab8488412a6a54975d0827a2a76c9"
+   }
+  }
+ },
+ "prayersOfTheSaints": {
+  "title": "The Virgin Appearing to Saint Philip Neri",
+  "artist": "Giovanni Battista Piazzetta (1682-1754)",
+  "date": "date not given by the source",
+  "museum": "location not given by the source",
+  "license": "Public domain (Web Gallery of Art scan, via Wikimedia Commons)",
+  "retrieved": "2026-12-24",
+  "processing": "Whole 650x1262 scan at native width; true colour, no retouching.",
+  "sourceFile": "Giovanni Battista Piazzetta - The Virgin Appearing to St Philip Neri - WGA17415.jpg",
+  "files": {
+   "650": {
+    "file": "assets/hero/prayers-of-the-saints-piazzetta-650.webp",
+    "width": 650,
+    "height": 1262,
+    "bytes": 58790,
+    "sha256": "821aace85eaf4ecf9a56513171a689ccc206990f25f4ba0580fd23b0b8d1867e"
+   }
+  }
  }
 }

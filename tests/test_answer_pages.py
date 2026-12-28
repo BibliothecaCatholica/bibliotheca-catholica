@@ -80,7 +80,7 @@ class AnswerPages(unittest.TestCase):
         data = json.loads((ROOT / 'data/guides.js').read_text().strip()[len('window.GUIDES='):-1])
         for p in PAGES:
             self.assertIn(p['slug'], G)
-            self.assertEqual(G[p['slug']]['html'], answer_pages.render(p))
+            self.assertEqual(G[p['slug']]['html'], guide_pages.guide_band(p['slug'], answer_pages.render(p)))
             self.assertEqual(G[p['slug']]['jsonld'][0]['@type'], 'Article')
             self.assertIn(p['slug'], data, 'run npm run build to regenerate data/guides.js')
             self.assertEqual(data[p['slug']]['html'], G[p['slug']]['html'])
@@ -133,7 +133,7 @@ class AnswerPages(unittest.TestCase):
             if not f.is_file():
                 self.skipTest('site not built')
             page = f.read_text()
-            self.assertIn(answer_pages.render(p), page)
+            self.assertIn(guide_pages.guide_band(p['slug'], answer_pages.render(p)), page)
             self.assertIn('https://bibliothecacatholica.com/guides/' + p['slug'] + '/', (ROOT / 'sitemap.xml').read_text())
             self.assertIn('/guides/' + p['slug'] + '/', (ROOT / 'llms-full.txt').read_text())
 

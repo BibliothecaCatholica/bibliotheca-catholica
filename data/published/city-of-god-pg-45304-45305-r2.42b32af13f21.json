@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-45304-45305-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/city-of-god-pg-45304-45305-r2.42b32af13f21.epub"
+  },
+  "fringe": false,
+  "slug": "city-of-god-pg-45304-45305-r2.42b32af13f21",
+  "title": "The City of God",
+  "author": "Augustine of Hippo",
+  "year": 1913,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-45304-45305-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "city-of-god",
+  "editionId": "pg-45304-45305-r2",
+  "hostedEditionId": "pg-45304-45305-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/city-of-god-pg-45304-45305-r2.42b32af13f21.epub",
+    "bytes": 3174875,
+    "sha256": "42b32af13f210894f0af9b3d94295a81b793a5070d4c7c939404b263e04113d5",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/city-of-god-pg-45304-45305-r2.42b32af13f21.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/city-of-god-pg-45304-45305-r2.42b32af13f21.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 3174875,
+     "sha256": "42b32af13f210894f0af9b3d94295a81b793a5070d4c7c939404b263e04113d5",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 770,
+  "batch": "batch-1"
+ },
+ "seq": 809
+}

@@ -8,7 +8,7 @@ JS = (ROOT / 'app.js').read_text(encoding='utf-8')
 
 class SearchNothingFound(unittest.TestCase):
     def test_zero_state_has_three_buttons_and_no_promo(self):
-        self.assertIn('class="page-head sr-none"', JS)
+        self.assertIn('class="page-head sr-none has-art plain-band"', JS)
         self.assertIn('Inside the texts</a><a class="btn ghost" href="#/authors">Browse authors', JS)
         self.assertIn("render(h+(R.length||citation?(SC.contextualCtas&&SC.contextualCtas.search_helper||''):'')", JS)
 

@@ -1,0 +1,29 @@
+{
+ "edition": "pg-9656",
+ "title": "Alarms and Discursions",
+ "checked": "2026-12-24",
+ "status": "accepted",
+ "agreement": 0.9857,
+ "sourceWords": 50823,
+ "scans": [
+  {
+   "identifier": "alarmsdiscursion0000gkch_j5d0",
+   "url": "https://archive.org/details/alarmsdiscursion0000gkch_j5d0",
+   "ocrSha256": "e4e4d0633b633b83d925981b887f244cfc9e66dfa913f823fe5bdeec9c4252f5",
+   "ocrNote": "SHA-256 of the OCR text as served inline by archive.org/stream/ (UTF-8), Dec 20 2026 cloud run"
+  }
+ ],
+ "titlePageLeaf": 7,
+ "method": "Cloud run: word alignment of the hosted Gutenberg body against archive.org's own OCR of the scan (Dec 20); title page then read on the page image through the Internet Archive image service (Dec 24).",
+ "titlePageReadBy": "Claude (cloud session) on the page image, IIIF canvas 7 (1-based); title page: Alarms and Discursions by G. K. Chesterton, fifth edition, Methuen and Co. Ltd., 36 Essex Street W.C., London; verso lists First Published (Fcap 8vo) November 3rd 1910 ... Fifth Edition (Fcap 8vo) 1927",
+ "editionEvidence": {
+  "printing": "London: Methuen and Co., fifth edition, 1927",
+  "rightsBasis": "pd-date",
+  "checked": "2026-12-24"
+ },
+ "decision": {
+  "decidedBy": "Claude (cloud session, 2026-12-24), on the coordinator's request, under rule 16",
+  "yearBasis": "title page or its verso on the page image",
+  "note": "Word agreement 95% or better and the printing confirmed on the page image, as PROJECT-RULES rule 16 asks."
+ }
+}

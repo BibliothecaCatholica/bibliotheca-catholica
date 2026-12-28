@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-john-2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/john-2-douay-rheims-ebible-dra-john-2.82afbecbf23b.epub"
+  },
+  "fringe": false,
+  "slug": "john-2-douay-rheims-ebible-dra-john-2.82afbecbf23b",
+  "title": "The Second Epistle of St. John (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-john-2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "john-2-douay-rheims",
+  "editionId": "ebible-dra-john-2",
+  "hostedEditionId": "ebible-dra-john-2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/john-2-douay-rheims-ebible-dra-john-2.82afbecbf23b.epub",
+    "bytes": 46191,
+    "sha256": "82afbecbf23b75e5d508e643736c342f9da7bfa7c3e5beadce1e09223a70cd12",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/john-2-douay-rheims-ebible-dra-john-2.82afbecbf23b.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/john-2-douay-rheims-ebible-dra-john-2.82afbecbf23b.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 46191,
+     "sha256": "82afbecbf23b75e5d508e643736c342f9da7bfa7c3e5beadce1e09223a70cd12",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 475,
+  "batch": "batch-1"
+ },
+ "seq": 514
+}

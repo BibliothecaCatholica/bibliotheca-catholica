@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pga-0900631",
+   "url": "https://bibliothecacatholica.com/downloads/epub/robert-louis-stevenson-1927-pga-0900631.c953cd3ddba1.epub"
+  },
+  "fringe": false,
+  "slug": "robert-louis-stevenson-1927-pga-0900631.c953cd3ddba1",
+  "title": "Robert Louis Stevenson",
+  "author": "G. K. Chesterton",
+  "year": 1927,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pga-0900631 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "robert-louis-stevenson-1927",
+  "editionId": "pga-0900631",
+  "hostedEditionId": "pga-0900631",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/robert-louis-stevenson-1927-pga-0900631.c953cd3ddba1.epub",
+    "bytes": 291877,
+    "sha256": "c953cd3ddba1b4bec5ba08269ead4364254e00bb538d39c7a8241c55a993e46e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/robert-louis-stevenson-1927-pga-0900631.c953cd3ddba1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/robert-louis-stevenson-1927-pga-0900631.c953cd3ddba1.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 291877,
+     "sha256": "c953cd3ddba1b4bec5ba08269ead4364254e00bb538d39c7a8241c55a993e46e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 601,
+  "batch": "batch-1"
+ },
+ "seq": 640
+}

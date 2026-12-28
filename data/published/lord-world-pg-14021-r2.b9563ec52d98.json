@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-14021-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/lord-world-pg-14021-r2.b9563ec52d98.epub"
+  },
+  "fringe": false,
+  "slug": "lord-world-pg-14021-r2.b9563ec52d98",
+  "title": "Lord of the World",
+  "author": "Robert Hugh Benson",
+  "year": 1908,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-14021-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "lord-world",
+  "editionId": "pg-14021-r2",
+  "hostedEditionId": "pg-14021-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/lord-world-pg-14021-r2.b9563ec52d98.epub",
+    "bytes": 805035,
+    "sha256": "b9563ec52d98a2af5e9db3c67522ccaf33ec886dde077b4bc3d6c254460fc99e",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/lord-world-pg-14021-r2.b9563ec52d98.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/lord-world-pg-14021-r2.b9563ec52d98.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 805035,
+     "sha256": "b9563ec52d98a2af5e9db3c67522ccaf33ec886dde077b4bc3d6c254460fc99e",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 716,
+  "batch": "batch-1"
+ },
+ "seq": 755
+}

@@ -41,9 +41,10 @@ class Facts(unittest.TestCase):
     def test_monica_joins_by_name_on_her_own_day(self):
         f=saints_profile.facts(json.loads((ROOT/'data/saints-days.json').read_text()),SAINTS,'monica')
         self.assertIsNotNone(f);self.assertTrue(f.get('died') or f.get('patron'))
-    def test_augustine_has_patronage_and_a_note(self):
+    def test_augustine_calendar_note_without_unsourced_patronage(self):
         f=saints_profile.facts(json.loads((ROOT/'data/saints-days.json').read_text()),SAINTS,'augustine-of-hippo')
-        self.assertIn('printers',f['patron']);self.assertIn('disagree',f)
+        self.assertNotIn('printers',f.get('patron',[]));  # calendar patronage with no named source is dropped (tools/saints_patron_check.py)
+        self.assertIn('disagree',f)
 class PaintedPage(unittest.TestCase):
     def setUp(self):
         self.art=json.loads((ROOT/'data/saints-art.json').read_text());self.start=json.loads((ROOT/'data/saints-start.json').read_text())

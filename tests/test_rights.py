@@ -81,7 +81,7 @@ class Pages(unittest.TestCase):
         P=js('data/rights-pages.js','RIGHTS_PAGES')
         # Phase A: the static copy writes hash links that have a static page as real paths (build_static.py unhash())
         unhash=lambda h:re.sub(r'href="/?#/([a-z0-9/-]+?)/?"',lambda m:'href="/'+m.group(1)+'/"' if (ROOT/m.group(1)/'index.html').exists() else m.group(0),h)
-        for k in ('rights','takedown'):self.assertIn(unhash(P[k]),(ROOT/k/'index.html').read_text())
+        for k in ('rights','takedown'):self.assertIn(unhash(P[k]),(ROOT/k/'index.html').read_text().replace(' has-art plain-band',''))  # the static page adds the plain band class (build_static PLAIN_BAND_ROUTES); the browser adds it in render()
     def test_badge_contrast_aa_light_and_dark(self):
         css=(ROOT/'styles.css').read_text()
         pairs=re.findall(r'(\[data-theme=dark\] )?\.rb-([a-z-]+)\{color:(#[0-9a-f]{6});background:(#[0-9a-f]{6})',css)

@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ebible-dra-luke-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/gospel-of-luke-douay-rheims-ebible-dra-luke-r2.b9a4ed6faf3c.epub"
+  },
+  "fringe": false,
+  "slug": "gospel-of-luke-douay-rheims-ebible-dra-luke-r2.b9a4ed6faf3c",
+  "title": "The Gospel According to St. Luke (Douay-Rheims)",
+  "author": "Douay-Rheims Bible",
+  "year": 1899,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ebible-dra-luke-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "gospel-of-luke-douay-rheims",
+  "editionId": "ebible-dra-luke-r2",
+  "hostedEditionId": "ebible-dra-luke-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/gospel-of-luke-douay-rheims-ebible-dra-luke-r2.b9a4ed6faf3c.epub",
+    "bytes": 206132,
+    "sha256": "b9a4ed6faf3c3ff6d3f155d934ef19fb6829fb3507fb18ddfe98b0752572119a",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/gospel-of-luke-douay-rheims-ebible-dra-luke-r2.b9a4ed6faf3c.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/gospel-of-luke-douay-rheims-ebible-dra-luke-r2.b9a4ed6faf3c.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 206132,
+     "sha256": "b9a4ed6faf3c3ff6d3f155d934ef19fb6829fb3507fb18ddfe98b0752572119a",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 575,
+  "batch": "batch-1"
+ },
+ "seq": 614
+}

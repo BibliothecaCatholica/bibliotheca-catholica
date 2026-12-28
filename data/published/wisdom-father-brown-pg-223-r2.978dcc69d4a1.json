@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-223-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/wisdom-father-brown-pg-223-r2.978dcc69d4a1.epub"
+  },
+  "fringe": false,
+  "slug": "wisdom-father-brown-pg-223-r2.978dcc69d4a1",
+  "title": "The Wisdom of Father Brown",
+  "author": "G. K. Chesterton",
+  "year": 1914,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-223-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "wisdom-father-brown",
+  "editionId": "pg-223-r2",
+  "hostedEditionId": "pg-223-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/wisdom-father-brown-pg-223-r2.978dcc69d4a1.epub",
+    "bytes": 665410,
+    "sha256": "978dcc69d4a138774203d3530e710653809a48acc9fe838ca3774e8033415817",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/wisdom-father-brown-pg-223-r2.978dcc69d4a1.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/wisdom-father-brown-pg-223-r2.978dcc69d4a1.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 665410,
+     "sha256": "978dcc69d4a138774203d3530e710653809a48acc9fe838ca3774e8033415817",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 701,
+  "batch": "batch-1"
+ },
+ "seq": 740
+}

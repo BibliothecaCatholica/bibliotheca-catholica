@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "pg-7165-r2",
+   "url": "https://bibliothecacatholica.com/downloads/epub/legends-of-saint-patrick-pg-7165-r2.6f19c860cef5.epub"
+  },
+  "fringe": false,
+  "slug": "legends-of-saint-patrick-pg-7165-r2.6f19c860cef5",
+  "title": "The Legends of Saint Patrick",
+  "author": "Aubrey de Vere",
+  "year": 1889,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition pg-7165-r2 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "legends-of-saint-patrick",
+  "editionId": "pg-7165-r2",
+  "hostedEditionId": "pg-7165-r2",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/legends-of-saint-patrick-pg-7165-r2.6f19c860cef5.epub",
+    "bytes": 480820,
+    "sha256": "6f19c860cef5086de1ef0b59412b9f8e9e09056e29bb7b0c778151f73d1f7614",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/legends-of-saint-patrick-pg-7165-r2.6f19c860cef5.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/legends-of-saint-patrick-pg-7165-r2.6f19c860cef5.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 480820,
+     "sha256": "6f19c860cef5086de1ef0b59412b9f8e9e09056e29bb7b0c778151f73d1f7614",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 662,
+  "batch": "batch-1"
+ },
+ "seq": 701
+}

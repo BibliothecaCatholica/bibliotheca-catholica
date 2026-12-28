@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-themirrorofperfection-nb-r3",
+   "url": "https://bibliothecacatholica.com/downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb-r3.156a28682823.epub"
+  },
+  "fringe": false,
+  "slug": "mirror-of-perfection-ia-themirrorofperfection-nb-r3.156a28682823",
+  "title": "The Mirror of Perfection",
+  "author": "Brother Leo of Assisi (ascribed)",
+  "year": 1902,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-themirrorofperfection-nb-r3 (data/library.json)",
+  "readGate": "hosted",
+  "workId": "mirror-of-perfection",
+  "editionId": "ia-themirrorofperfection-nb-r3",
+  "hostedEditionId": "ia-themirrorofperfection-nb-r3",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/mirror-of-perfection-ia-themirrorofperfection-nb-r3.156a28682823.epub",
+    "bytes": 471525,
+    "sha256": "156a286828233923b4f6ba8afd4b64f98b73f10aea63381ae23b0583505adf5d",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/mirror-of-perfection-ia-themirrorofperfection-nb-r3.156a28682823.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/mirror-of-perfection-ia-themirrorofperfection-nb-r3.156a28682823.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 471525,
+     "sha256": "156a286828233923b4f6ba8afd4b64f98b73f10aea63381ae23b0583505adf5d",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 661,
+  "batch": "batch-1"
+ },
+ "seq": 700
+}

@@ -132,7 +132,7 @@ def main():
     rt['saints']=[dict(x) for x in rt['saints']]
     import saints_lives
     LIVES=json.loads((ROOT/'data/saints-lives.json').read_text());REL=json.loads((ROOT/'data/saints-related.json').read_text())
-    ART=json.loads((ROOT/'data/saints-art.json').read_text());START=json.loads((ROOT/'data/saints-start.json').read_text())
+    ART=json.loads((ROOT/'data/saints-art.json').read_text());MORE={k:v for k,v in json.loads((ROOT/'data/saints-more-art.json').read_text()).items() if not k.startswith('_')};START=json.loads((ROOT/'data/saints-start.json').read_text())
     import saints_emblems,saints_bio
     BIO=json.loads((ROOT/'data/saints-bio.json').read_text())
     bad=saints_bio.check(saints={x['id'] for x in rt['saints']})
@@ -162,16 +162,21 @@ def main():
             x['pf']=pf
         if x['id'] in HOLD:
             pf=x.get('pf') or {}
-            for k,v in HOLD[x['id']].items():pf[k]=v
-            if any('date not known' in v for v in HOLD[x['id']].values()):pf['disagree']='No birth or death year is shown where none is known from a source we can cite.'
+            h=HOLD[x['id']]
+            for k,v in h.items():
+                if isinstance(v,str) and k in ('born','died'):pf[k]=v
+            unknown=any('date not known' in v for v in h.values() if isinstance(v,str))
+            if unknown:pf['disagree']='No birth or death year is shown where none is known from a source we can cite.'
+            elif h.get('disagree'):pf['disagree']=h['disagree']
             else:pf.pop('disagree',None)
             x['pf']=pf
-            if any('date not known' in v for v in HOLD[x['id']].values()):x['years_hidden']=True
+            if unknown or h.get('years_hidden'):x['years_hidden']=True
         w=saints_profile.words(x['id'])
         if w:x['words']={k:w[k] for k in('work','edition','block','quote','by')}
         if x['id'] in LIVES:x['life']={k:LIVES[x['id']][k] for k in('work','edition','block','text','printing','by','note') if k in LIVES[x['id']]}
         if WD.get(x['id']):x['wd']=WD[x['id']]
         if x['id'] in ART:x['art']=ART[x['id']]
+        if x['id'] in MORE:x['more']=MORE[x['id']]
         if x['id'] in START:x['start']=START[x['id']]
         if BIO.get(x['id'],{}).get('verified')=='checked':
             ce=(next((s for s in G_ if s['id']==x['id']),{}).get('catholic_encyclopedia') or {}).get('url','')

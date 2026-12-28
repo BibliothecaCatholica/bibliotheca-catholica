@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-lifeofsirthomasm00ropeuoft",
+   "url": "https://bibliothecacatholica.com/downloads/epub/roper-life-of-sir-thomas-more-ia-lifeofsirthomasm00ropeuoft.b1031be1dacc.epub"
+  },
+  "fringe": false,
+  "slug": "roper-life-of-sir-thomas-more-ia-lifeofsirthomasm00ropeuoft.b1031be1dacc",
+  "title": "The Life of Sir Thomas More",
+  "author": "William Roper",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-lifeofsirthomasm00ropeuoft (data/library.json)",
+  "readGate": "hosted",
+  "workId": "roper-life-of-sir-thomas-more",
+  "editionId": "ia-lifeofsirthomasm00ropeuoft",
+  "hostedEditionId": "ia-lifeofsirthomasm00ropeuoft",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/roper-life-of-sir-thomas-more-ia-lifeofsirthomasm00ropeuoft.b1031be1dacc.epub",
+    "bytes": 275580,
+    "sha256": "b1031be1daccfb0289953b7ced0647b5f974df29cb1f958ba6ca525fd629443b",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/roper-life-of-sir-thomas-more-ia-lifeofsirthomasm00ropeuoft.b1031be1dacc.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/roper-life-of-sir-thomas-more-ia-lifeofsirthomasm00ropeuoft.b1031be1dacc.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 275580,
+     "sha256": "b1031be1daccfb0289953b7ced0647b5f974df29cb1f958ba6ca525fd629443b",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 596,
+  "batch": "batch-1"
+ },
+ "seq": 635
+}

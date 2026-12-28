@@ -1,0 +1,45 @@
+{
+ "r2": {
+  "source": {
+   "kind": "epub",
+   "id": "ia-jesuitmartyrsofc0000devi",
+   "url": "https://bibliothecacatholica.com/downloads/epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.16470f2e28c8.epub"
+  },
+  "fringe": false,
+  "slug": "jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.16470f2e28c8",
+  "title": "The Jesuit Martyrs of Canada",
+  "author": "E. J. Devine, S.J.",
+  "year": null,
+  "rightsBasis": "pd-date",
+  "rightsEvidence": "the hosted edition ia-jesuitmartyrsofc0000devi (data/library.json)",
+  "readGate": "hosted",
+  "workId": "jesuit-martyrs-of-canada",
+  "editionId": "ia-jesuitmartyrsofc0000devi",
+  "hostedEditionId": "ia-jesuitmartyrsofc0000devi",
+  "files": [
+   {
+    "kind": "epub",
+    "key": "epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.16470f2e28c8.epub",
+    "bytes": 398412,
+    "sha256": "16470f2e28c891a862f91d284e5ad428a1efefc3e257d291ceecc45e5da3e161",
+    "sourceUrl": null,
+    "localPath": "downloads/epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.16470f2e28c8.epub",
+    "contentType": "application/epub+zip",
+    "cacheControl": "public, max-age=31536000, immutable",
+    "url": "https://files.bibliothecacatholica.com/epub/jesuit-martyrs-of-canada-ia-jesuitmartyrsofc0000devi.16470f2e28c8.epub",
+    "upload": {
+     "at": "2026-12-26",
+     "batch": "batch-1",
+     "bytes": 398412,
+     "sha256": "16470f2e28c891a862f91d284e5ad428a1efefc3e257d291ceecc45e5da3e161",
+     "verified": true
+    }
+   }
+  ],
+  "tier": 2,
+  "priorityReason": "already built from a hosted text; moves the file out of git",
+  "priority": 628,
+  "batch": "batch-1"
+ },
+ "seq": 667
+}

@@ -701,6 +701,10 @@ async function start() {
   if (q.has('open')) { await openReader(); if (q.get('page')) { for (let i = 0; i < +q.get('page'); i++) { await new Promise((r) => setTimeout(r, 0)); turn(1); } } }
   if (manual) { settle(); return; }
   let last = performance.now(), run = true; document.addEventListener('visibilitychange', () => { run = !document.hidden; last = performance.now(); if (run) requestAnimationFrame(loop); });
-  function loop(now) { if (!run) return; const dt = Math.min(.05, (now - last) / 1000); last = now; const s = performance.now(); update(dt); render(); stats.ms += performance.now() - s; stats.frames++; requestAnimationFrame(loop); }
+  // ?perf=1 shows a small readout of the frame rate and the graphics chip, for testing on real devices
+  let perfEl = null, perfN = 0, perfT = performance.now(), perfWorst = 0, perfLast = performance.now();
+  if (q.get('perf')) { perfEl = document.createElement('div'); perfEl.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:99;font:12px/1.35 ui-monospace,monospace;background:rgba(0,0,0,.7);color:#fff;padding:6px 8px;border-radius:4px;pointer-events:none;white-space:pre'; document.body.append(perfEl); }
+  function perfTick(now) { if (!perfEl) return; perfN++; perfWorst = Math.max(perfWorst, now - perfLast); perfLast = now; if (now - perfT >= 1000) { const g = renderer.getContext(); const ext = g.getExtension('WEBGL_debug_renderer_info'); perfEl.textContent = Math.round(perfN * 1000 / (now - perfT)) + ' fps, worst frame ' + Math.round(perfWorst) + ' ms, work ' + (stats.ms / Math.max(1, stats.frames)).toFixed(1) + ' ms/frame\n' + (ext ? g.getParameter(ext.UNMASKED_RENDERER_WEBGL) : 'graphics chip hidden') + '\n' + innerWidth + 'x' + innerHeight + ' @' + devicePixelRatio + ' mode ' + (OP.on ? 'opening' : mode); perfN = 0; perfWorst = 0; perfT = now; } }
+  function loop(now) { if (!run) return; const dt = Math.min(.05, (now - last) / 1000); last = now; const s = performance.now(); update(dt); render(); stats.ms += performance.now() - s; stats.frames++; perfTick(now); requestAnimationFrame(loop); }
   requestAnimationFrame(loop);
 }

@@ -120,17 +120,29 @@ def long_tile(c):
             + '<p class="pc-art">' + credit_line(c) + '</p></div></section>')
 
 
+_SEEN_TILES = set()
+_SEEN_NAMES = {}
+
+
 def tile(c, libw):
     if c['prayer'].get('paragraphs'):
         return long_tile(c)
     p = c['prayer']
     sid = c['saintId']
+    uid = sid
+    if sid in _SEEN_TILES:  # a saint with two cards: every id on the page stays unique
+        uid = c.get('id') or sid + '-2'
+    _SEEN_TILES.add(uid)
+    label = ' aria-labelledby="pc-' + E(uid) + '"'
+    if _SEEN_NAMES.get(c['name']):  # two cards for one name: each landmark needs its own name
+        label = ' aria-label="' + E(c['name']) + ', card ' + str(_SEEN_NAMES[c['name']] + 1) + '"'
+    _SEEN_NAMES[c['name']] = _SEEN_NAMES.get(c['name'], 0) + 1
     src = ''
     if p.get('workId') and p['workId'] in libw:
         src = ' <a href="/work/' + E(p['workId']) + '/">Read it here</a>.'
-    return ('<section class="pc-tile" id="' + E(sid) + '" aria-labelledby="pc-' + E(sid) + '"><h2 id="pc-' + E(sid) + '">' + E(c['name']) + '</h2>' + pair(c)
+    return ('<section class="pc-tile" id="' + E(uid) + '"' + label + '><h2 id="pc-' + E(uid) + '">' + E(c['name']) + '</h2>' + pair(c)
             + '<p class="pc-note">' + E(p.get('note', '')) + src + '</p>'
-            + '<p class="pc-links">' + (('<a href="/work/' + E(p['workId']) + '/">Read the Book of ' + E(c['name']) + '</a>') if c.get('noSaintPage') and p.get('workId') else '<a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a>') + ' \u00b7 <button type="button" class="btn ghost" data-print-card="' + E(sid) + '">Print this card</button></p>'
+            + '<p class="pc-links">' + (('<a href="/work/' + E(p['workId']) + '/">Read the Book of ' + E(c['name']) + '</a>') if c.get('noSaintPage') and p.get('workId') else '<a href="' + saint_href(sid) + '">All about ' + E(c['name']) + '</a>') + ' \u00b7 <button type="button" class="btn ghost" data-print-card="' + E(uid) + '">Print this card</button></p>'
             + '<p class="pc-art">' + credit_line(c) + '</p></section>')
 
 
@@ -150,6 +162,8 @@ def set_saints(saints):
 
 def index_page(libw):
     import site_copy
+    _SEEN_TILES.clear()
+    _SEEN_NAMES.clear()
     return (site_copy.with_art('prayer-cards', '<div class="page-head"><div class="eyebrow">Prayer cards</div><h1>Pray with the saints</h1>'
             '<p class="lede">'+str(len(load()))+' keepsake cards, one for each saint shown here, with a museum painting on the front and a short prayer on the back. The words are copied exactly from a named printing, and most come from books we host. Free to print, as many as you like.</p></div>')
             + '<p class="pc-actions"><button type="button" class="btn ghost" data-print-card="all">Print all cards</button></p>'

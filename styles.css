@@ -2333,7 +2333,7 @@ details.v2-fold{max-width:1080px;margin:0 auto;padding:0 24px 40px;font:15px/1.6
 .pc-verse span{display:block}
 .pc-lead{margin:0 4px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:4.3cqw;line-height:1.25;color:#3a3550}.pc-lead span{display:block;margin-top:2px;font-family:"EB Garamond",serif;font-style:normal;font-size:3.1cqw;letter-spacing:.05em;color:#7a5a14}
 .pc-source{margin:0 0 6px;padding-top:8px;border-top:1px solid #e4d8bd;font-family:"EB Garamond",serif;font-size:3.2cqw;line-height:1.32;color:#5a4d3e}
-.pc-credit{margin:0;font-family:"EB Garamond",serif;font-size:2.8cqw;line-height:1.3;color:#7a6e5e}
+.pc-credit{margin:0;font-family:"EB Garamond",serif;font-size:2.8cqw;line-height:1.3;color:#645a4b}
 .pc-note,.pc-art,.pc-small{font-size:.86rem;line-height:1.45;color:var(--muted,#5c4a3a)}
 .pc-links{margin:6px 0}
 .pc-block{margin:26px 0}.pc-block-row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:26px;align-items:start}
@@ -2705,7 +2705,7 @@ main:has(.page-art.painted) .crumbs [aria-current]{color:var(--on-ox-soft)}
 .rites-page .rc-radio:focus-visible~.rc-tabs .rc-tab{outline:2px solid var(--rubric);outline-offset:2px}
 .rites-page .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:20px}
 .rites-page .rc-card{border-top:2px solid var(--rubric);padding:14px 0 0}
-.rites-page .rc-card h3{margin:0 0 10px;font-size:20px}
+.rites-page .rc-card :is(h2,h3){margin:0 0 10px;font-size:20px}
 .rites-page .rc-card p{font:19px/1.65 var(--serif);margin:0 0 12px}
 .rites-page .rc-part{font:600 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
 .rites-page .rc-card .rites-cite{font:italic 14px/1.4 var(--serif)}
@@ -2891,3 +2891,21 @@ main .page-head.has-art .eyebrow .small{font-size:1em;letter-spacing:.06em}
 @media(min-width:901px){.fp-left,.fp-right{display:grid;grid-template-columns:minmax(0,640px) minmax(240px,1fr);gap:48px;align-items:center}.fp-right{grid-template-columns:minmax(240px,1fr) minmax(0,640px)}.fp-right img{grid-column:2;grid-row:1}.fp-right figcaption{grid-column:1;grid-row:1;text-align:right}.fp-left figcaption,.fp-right figcaption{margin-top:0}.fp-left img,.fp-right img{max-height:88vh;width:auto;max-width:100%;margin:0 auto}}
 @media(max-width:900px){.fp-list{gap:56px;margin-top:36px}.fp-row-pair{grid-template-columns:1fr;gap:56px}.fp-item img{max-height:none}}
 .fp-foot{max-width:720px;margin:56px auto 0;padding:0 var(--pad)}
+
+/* Links that sit beside text in a panel list are underlined, so colour alone never marks them (WCAG 1.4.1). */
+main .panel li>a:not(.btn){text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+
+/* The one photograph in the home row (Newman) gets a warm tint so it sits with the paintings; the paintings are left exactly as they are. */
+.people-gallery .arch:has(img[src*="newman"]){position:relative}
+.people-gallery .arch:has(img[src*="newman"]) img{filter:saturate(.92) contrast(1.04)}
+.people-gallery .arch:has(img[src*="newman"])::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:rgba(150,95,45,.16)}
+
+/* Your place is kept: the book page shows where a returning reader stopped (experience item 4). */
+.place-kept{max-width:34em;margin:24px 0 0;padding:16px 20px 18px;border:1px solid var(--hair,rgba(201,162,77,.55));border-left:3px solid var(--rubric);border-radius:6px;background:var(--panel,transparent)}
+.place-kept .pk-k{margin:0;font:600 13px/1.3 var(--serif);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.place-kept .pk-t{margin:6px 0 10px;font:500 22px/1.25 var(--display);color:var(--ink)}
+.place-kept .pk-bar{display:block;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.place-kept .pk-bar i{display:block;height:100%;background:var(--rubric)}
+.place-kept .pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:14px 0 0}
+.place-kept .pk-again{font:16px var(--serif);color:var(--ink2)}
+@media(max-width:600px){.place-kept{margin-top:20px}.place-kept .btn{width:100%;text-align:center}}

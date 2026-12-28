@@ -432,6 +432,19 @@ addEventListener('hashchange',function(){
  hideTool();if(document.body.classList.contains('toc-open'))closeToc(false);closeHelp();
  if(location.hash.indexOf('#/read/')!==0){document.body.classList.remove('in-reader','rbar-hidden','notes-open');if(UI.panel){UI.panel.hidden=true;UI.panelOpen=false}R=null}
 });
-W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;
+
+// ---------- Your place is kept (a book's own page) ----------
+// On /work/<id>/ and #/work/<id>, a reader with a saved place sees where they stopped and can continue there or begin again.
+function placeKept(){
+ var m=/^\/work\/([a-z0-9-]+)\/?$/.exec(location.pathname)||/^#\/work\/([a-z0-9-]+)/.exec(location.hash),old=document.querySelector('.place-kept'),head=document.querySelector('.work-head');
+ if(old)old.remove();if(!m||!head)return;
+ var wid=m[1],hit=(lsGet(RECENT_KEY,[])||[]).filter(function(x){return x&&x.w===wid&&x.p>0&&x.n>1})[0];if(!hit)return;
+ var pr=progress(hit.p,hit.n),base='#/read/'+esc(hit.w)+'/'+esc(hit.e)+'/';
+ head.insertAdjacentHTML('afterend','<section class="place-kept" aria-labelledby="pk-h"><p class="pk-k" id="pk-h">Your place is kept</p><p class="pk-t">Section '+pr.section+' of '+pr.total+'</p>'+
+  '<span class="pk-bar" role="progressbar" aria-label="Progress through this book" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pr.percent+'"><i style="width:'+pr.percent+'%"></i></span>'+
+  '<p class="pk-act"><a class="btn gold" href="'+base+(pr.section-1)+'">Continue at section '+pr.section+'</a><a class="pk-again" href="'+base+'0">Start again from the beginning</a></p></section>');
+}
+if(typeof document!=='undefined'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',placeKept);else placeKept()}
+W.BCReader.placeKept=placeKept;W.BCReader.enhance=enhance;W.BCReader.continueRow=continueRow;W.BCReader.openPanel=openPanel;
 })();
 /* Offline menu (December 22, 2026): this line gives the file a new address after an edge cache kept an old copy under the first one. */

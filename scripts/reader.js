@@ -214,7 +214,7 @@ function enhance(ctx){
  calmBar(banner,w,e,rhd);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Scripture reads as running text: small verse numbers (display only, see verseNumbers)
- verseNumbers(article);titlePage(article);pilcrowTap(article);
+ verseNumbers(article);titlePage(article);pilcrowTap(article);quietEnding(col,pr);
  // Highlights
  paintAll();
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
@@ -278,6 +278,15 @@ function pilcrowTap(article){
   var p=ev.target.closest('p');var on=article.querySelector('p.pm-on');if(on&&on!==p)on.classList.remove('pm-on');
   if(p&&p.querySelector('.pmark'))p.classList.toggle('pm-on');
  });
+}
+// A quiet ending (December 28, 2026): the section footer reads "End of section 1 of 16" with one Continue link; the links keep
+// their targets and the Previous and Next labels for assistive technology (aria-label).
+function quietEnding(col,pr){
+ var nav=col.querySelector('.reader-pagination');if(!nav)return;
+ var sp=nav.querySelector('span'),nx=nav.querySelector('a[rel="next"]');
+ if(sp)sp.textContent=(pr.section<pr.total?'End of section ':'End of the text, section ')+pr.section+' of '+pr.total;
+ if(nx)nx.innerHTML='Continue to section '+(pr.section+1)+' <span aria-hidden="true">\u2192</span>';
+ nav.classList.add('quiet-end');
 }
 function tocHTML(pr){
  var cur=R.page,hs=R.headings,base=R.base,size=R.size;

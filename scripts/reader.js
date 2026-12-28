@@ -5,7 +5,7 @@
 //   bc-notes:<workId>/<editionId>  {v:1,items:[highlight]}   highlights and notes
 //   bc-recent                      [{w,e,p,n,t,title,author}] Continue reading (newest first)
 //   bc-reading:<editionId>         section index (saved place; written by scripts/library.js)
-//   bc:reader-size, bc:reader-spacing, bc-listen:<workId>, hub-theme (existing preferences)
+//   bc:reader-size, bc:reader-spacing, bc:reader-calm, bc-listen:<workId>, hub-theme (existing preferences; reader-calm marks the Dec 28 2026 reset of size and spacing to 21px and 1.65)
 (function(){
 'use strict';
 var W=typeof window!=='undefined'?window:this;

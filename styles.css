@@ -2960,3 +2960,5 @@ body.in-reader .rt-view{display:inline-flex;gap:2px;padding:2px;border:1px solid
 body.in-reader .rt-view-btn{font:500 12px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;padding:8px 16px;border:0;border-radius:999px;background:none;color:var(--muted);min-height:34px}
 body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:var(--on-rubric,#fff8ea)}
 @media(max-width:760px){body.in-reader .reader-banner .rb-chip{display:block;line-height:46px;padding-left:2px}}
+/* calm reader type (December 28, 2026): 21px at 1.65 (reader preference reset once, bc:reader-calm), a column of about 66 characters */
+.reader-col .reading-text:not(.academic){max-width:31em}

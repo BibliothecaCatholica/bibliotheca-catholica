@@ -44,6 +44,14 @@ def work_line(m):
             + '</cite> (' + E(m['art']['holder'].split(',')[0]) + '). <a href="/museum-editions/' + E(m['workId']) + '/">See the museum cover</a>.</p>')
 
 
+def about_html(m):
+    """Two short paragraphs of reading text: what the painting shows, and a line or two quoted from the hosted book."""
+    if not (m.get('aboutArt') and m.get('aboutText')):
+        return ''
+    return ('<section class="museum-about" aria-labelledby="ma-h"><h2 id="ma-h">About this edition</h2>'
+            '<p>' + E(m['aboutArt']) + '</p><p>' + E(m['aboutText']) + '</p></section>')
+
+
 def edition_page(m, w):
     a = m['art']
     wid = m['workId']
@@ -70,7 +78,8 @@ def edition_page(m, w):
             + '<p>' + E(a.get('fit', '')) + '</p>'
             + '<p><a class="museum-go" href="/work/' + E(wid) + '/">Open the work page</a> \u00b7 <a href="/#/read/' + E(wid) + '/' + E(m['editionId']) + '">Read it here</a> \u00b7 <a href="#keepsake" class="museum-jump">Printable card</a></p>'
             '<p class="museum-small">Museum images are open-access works. The museum does not endorse this site. Credits are on the <a href="/credits/#museum-' + E(wid) + '">credits page</a>.</p></div></div>'
-            '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'
+            + about_html(m)
+            + '<section class="museum-band" aria-labelledby="mp-h"><h2 id="mp-h" class="sr-only">Plate</h2><figure class="museum-plate"><img src="/assets/museum/' + E(wid) + '-plate.webp" alt="' + E(a['alt']) + '" loading="lazy" decoding="async">'
             '<figcaption><cite>' + E(a['title']) + '</cite>, ' + E(a['artist']) + ', ' + E(a['date']) + '.<br>' + E(a.get('credit') or a['holder']) + ' (' + E(a['accession']) + '). ' + E(a['license'].split(' (')[0]) + '.' + corrected_note(a) + '</figcaption></figure></section>'
             '<section class="museum-title-sec" aria-labelledby="mt-h"><h2 id="mt-h" class="sr-only">Title page</h2><div class="museum-title-page"><p class="mt-kicker">Bibliotheca Catholica \u00b7 Museum edition</p>'
             '<p class="mt-title">' + E(main) + '</p>' + ('<p class="mt-sub">' + E(sub) + '</p>' if sub else '') + '<p class="mt-mark" aria-hidden="true">\u2720</p><p class="mt-author">' + E(w['author']) + '</p>'

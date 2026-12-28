@@ -53,3 +53,10 @@ test('the client shows each passage escaped, with its source, and only http link
   assert.ok(h.includes('href="https://example.org/a?x=1&amp;y=2"'));assert.ok(h.includes('rel="noopener"'));
   assert.strictEqual((h.match(/<li /g)||[]).length,2);
 });
+test('the status check says on only when a key is set, and calls nobody',async()=>{
+  const {handle}=await load(),calls=[],d={fetch:standIn({},200,calls),cache:null};
+  const q=new Request('https://bibliothecacatholica.com/api/magisterium-search?status=1');
+  assert.strictEqual((await handle(q,{},d)).status,503);
+  assert.strictEqual((await handle(q,{MAGISTERIUM_API_KEY:'k'},d)).status,200);
+  assert.strictEqual(calls.length,0);
+});

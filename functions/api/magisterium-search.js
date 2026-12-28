@@ -44,7 +44,9 @@ async function handle(request,env,deps){
   if(request.method!=='GET')return json(405,{error:'method'});
   var site=request.headers.get('Sec-Fetch-Site');
   if(site&&site!=='same-origin'&&site!=='none')return json(403,{error:'origin'});
-  var url=new URL(request.url),q=(url.searchParams.get('q')||'').replace(/\s+/g,' ').trim();
+  var url=new URL(request.url);
+  if(url.searchParams.get('status')==='1')return env&&env.MAGISTERIUM_API_KEY?json(200,{enabled:true}):json(503,{enabled:false});
+  var q=(url.searchParams.get('q')||'').replace(/\s+/g,' ').trim();
   if(q.length<MINQ||q.length>MAXQ)return json(400,{error:'query'});
   if(!env||!env.MAGISTERIUM_API_KEY)return json(503,{error:'not_configured'});
   var key=new Request(url.origin+'/api/magisterium-search?q='+encodeURIComponent(q.toLowerCase()),{method:'GET'});

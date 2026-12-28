@@ -2895,7 +2895,7 @@ main .page-head.has-art .eyebrow .small{font-size:1em;letter-spacing:.06em}
 /* Links that sit beside text in a panel list are underlined, so colour alone never marks them (WCAG 1.4.1). */
 main .panel li>a:not(.btn){text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
 
-/* One painted light for every face in the home row (experience item 9): a shared warm tint, an oxblood vignette and a candle-lit glow, so the engravings, photographs and paintings read as one set. */
-.people-gallery .arch{position:relative;background:var(--ox)}
-.people-gallery .arch img{filter:saturate(.92) contrast(1.04)}
-.people-gallery .arch::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(rgba(150,95,45,.16),rgba(150,95,45,.16)),radial-gradient(ellipse 70% 55% at 50% 38%,rgba(255,214,150,.10),rgba(255,214,150,0) 70%),linear-gradient(to bottom,rgba(42,10,18,0) 55%,rgba(42,10,18,.55) 100%),radial-gradient(ellipse at 50% 45%,rgba(42,10,18,0) 55%,rgba(42,10,18,.35) 100%)}
+/* The one photograph in the home row (Newman) gets a warm tint so it sits with the paintings; the paintings are left exactly as they are. */
+.people-gallery .arch:has(img[src*="newman"]){position:relative}
+.people-gallery .arch:has(img[src*="newman"]) img{filter:saturate(.92) contrast(1.04)}
+.people-gallery .arch:has(img[src*="newman"])::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:rgba(150,95,45,.16)}

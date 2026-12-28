@@ -132,6 +132,30 @@ function activate(art,li,side){
  var hidden=other.length&&other.some(function(n){var r=n.getBoundingClientRect();return r.top<64||r.bottom>innerHeight-76});
  if(hidden)showPeek(art,other,side==='e'?'Latin':'English',soft);
 }
+// Keyboard: one tab stop (the first sentence); arrows step through the sentences in reading order and show each match;
+// Enter or Space shows the match again; Shift+W steps through the words of a Latin sentence and shows each meaning; Escape clears.
+function sentenceNodes(art){
+ var seen={},out=[];
+ Array.prototype.forEach.call(art.querySelectorAll('span.cm'),function(n){var k=n.getAttribute('data-k');if(!seen[k]){seen[k]=1;out.push(n)}});
+ return out;
+}
+function setupKeys(art){
+ var list=sentenceNodes(art);STATE.list=list;
+ list.forEach(function(n,i){n.setAttribute('role','button');n.setAttribute('tabindex',i===0?'0':'-1');n.setAttribute('aria-label','Sentence, show its match')});
+ if(art.__cmKeys)return;art.__cmKeys=true;
+ art.addEventListener('keydown',function(ev){
+  var n=ev.target.closest&&ev.target.closest('span.cm');if(!n||ev.altKey||ev.ctrlKey||ev.metaKey)return;
+  var list=STATE.list||[],i=list.indexOf(n);if(i<0)return;
+  var go=null;
+  if(ev.key==='ArrowDown'||ev.key==='ArrowRight')go=i+1;else if(ev.key==='ArrowUp'||ev.key==='ArrowLeft')go=i-1;
+  if(go!==null){ev.preventDefault();if(list[go]){list[i].setAttribute('tabindex','-1');list[go].setAttribute('tabindex','0');list[go].focus();list[go].click()}return}
+  if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();n.click();return}
+  if((ev.key==='W'||ev.key==='w')&&ev.shiftKey&&n.closest('.la-line')){
+   ev.preventDefault();var ws=n.textContent.match(/[A-Za-zÀ-ÖØ-öø-ÿĀ-ſǽ]+/g)||[];if(!ws.length)return;
+   n.__w=((n.__w==null?-1:n.__w)+1)%ws.length;var r=n.getBoundingClientRect();showWord(ws[n.__w],r.left+r.width/2,r.top+r.height/2);
+  }
+ });
+}
 function closePeek(){var p=document.getElementById('cm-peek');if(p)p.remove()}
 function showPeek(art,nodes,label,soft){
  var p=document.createElement('div');p.id='cm-peek';p.setAttribute('role','region');p.setAttribute('aria-label','Matching sentence');
@@ -238,6 +262,7 @@ function after(art,L,e){
   STATE.sent={links:d.links,index:index};
   art.setAttribute('data-cm',done+'/'+(done+bad));
   art.classList.add('cm-ready');
+  setupKeys(art);
   if(!document.getElementById('cm-note')){
    var hint=document.getElementById('rt-view-hint');
    if(hint){var n=document.createElement('p');n.id='cm-note';n.className='small cm-note';n.setAttribute('role','status');n.setAttribute('aria-live','polite');hint.parentNode.appendChild(n)}

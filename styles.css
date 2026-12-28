@@ -3004,3 +3004,5 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 #cm-peek .cm-peek-h button{font:600 12px var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--rubric);background:none;border:0;padding:6px 8px;min-height:32px;cursor:pointer}
 #cm-peek .cm-peek-t{font:400 17px/1.5 var(--serif)}
 @media (prefers-reduced-motion:reduce){.reading-text.cm-ready .cm{transition:none}}
+
+.reading-text .cm:focus-visible{outline:2px solid var(--rubric);outline-offset:2px}

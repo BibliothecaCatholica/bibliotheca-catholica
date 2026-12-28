@@ -22,9 +22,11 @@ class Damage(unittest.TestCase):
     def test_the_current_gate_misses_them(self):
         V = T.vocabulary()
         # Scorer version 2 (December 11, 2026) counts a word with an accent as a whole word: an unverified "Cloriviére" is now unread
-        # (the first kind this proposal named). The other three kinds are still missed.
+        # (the first kind this proposal named). Since December 28, 2026 a mark between two letters is unread too (the second kind;
+        # 3,806 such tokens stood in 129 hosted editions). The other two kinds are still missed.
         self.assertEqual(T.repair('Cloriviére', V)[1], 'unknown')
-        for tok in ('1bid', 'IIX\\ovcuos', '*°'):
+        self.assertEqual(T.repair('IIX\\ovcuos', V)[1], 'unknown')
+        for tok in ('1bid', '*°'):
             self.assertNotEqual(T.repair(tok, V)[1], 'unknown', tok)  # why this proposal exists
 
 

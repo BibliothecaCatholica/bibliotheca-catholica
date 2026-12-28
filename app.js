@@ -526,7 +526,19 @@ var LIB_DESK_LOADING=false,LIB_DESK_WAIT=[];
 function libraryDeskLoad(cb){if(window.BCLibraryDesk){cb();return}LIB_DESK_WAIT.push(cb);if(LIB_DESK_LOADING)return;LIB_DESK_LOADING=true;var s=document.createElement('script');s.src='/assets/libraries/desk.js?v=20261109';s.onload=function(){LIB_DESK_WAIT.splice(0).forEach(function(f){f()})};s.onerror=function(){LIB_DESK_LOADING=false;LIB_DESK_WAIT=[]};document.head.appendChild(s)}
 /* Section-header engravings (PR #95, option A): tools/site_copy.py PAGE_ART, shipped in data/site-copy.js; with_art() is the static twin. */
 window.withPageArt=function(k,h){var A=window.SITE_COPY&&window.SITE_COPY.pageArt&&window.SITE_COPY.pageArt[k];return typeof A==='string'?String(h).replace('<div class="page-head">','<div class="page-head has-art'+(A?'':' plain-band')+'">'+A):h};
+/* A leaf for each prayer (December 28, 2026): #/prayers/<id> opens that prayer alone on a quiet page, in English, Latin, or side by side
+   (the choice is remembered in bc:prayer-lang), with the next prayer of its group below. The texts are the same PRAYERS data. */
+function prayerLeaf(id){if(!PR)return '';var g=null,i=-1;PR.groups.some(function(x){var k=x.items.findIndex(function(p){return p.id===id});if(k>=0){g=x;i=k;return true}return false});if(!g)return '';
+  var p=g.items[i],nx=g.items[i+1],pv=g.items[i-1],lang='en';try{lang=localStorage.getItem('bc:prayer-lang')||'en'}catch(e){}if(!p.la)lang='en';if(['en','la','both'].indexOf(lang)<0)lang='en';
+  var sw=p.la?'<div class="pl-lang" role="group" aria-label="Language">'+[['en','English'],['la','Latin'],['both','Side by side']].map(function(x){return '<button type="button" data-lang="'+x[0]+'" aria-pressed="'+(x[0]===lang)+'">'+x[1]+'</button>'}).join('')+'</div>':'';
+  return '<div class="pr-leaf" data-lang="'+lang+'"><nav class="pl-bar" aria-label="Prayer"><a class="pl-back" href="/prayers/" aria-label="All prayers">\u2039 Prayers</a></nav>'
+   +'<article class="pl-page"><p class="pl-k">'+esc(g.t)+'</p><h1>'+esc(p.t)+'</h1><p class="pl-orn" aria-hidden="true">\u2766</p>'+sw
+   +'<div class="pl-cols"><div class="pl-en">'+prayerText(p.en)+'</div>'+(p.la?'<div class="pl-la" lang="la">'+prayerText(p.la)+'</div>':'')+'</div>'+(p.note?'<p class="pr-note">'+esc(p.note)+'</p>':'')
+   +'<p class="pl-orn pl-end" aria-hidden="true">\u2766</p></article>'
+   +'<nav class="pl-next" aria-label="More prayers">'+(pv?'<a href="#/prayers/'+pv.id+'" rel="prev">\u2039 '+esc(pv.t)+'</a>':'<span></span>')+(nx?'<a href="#/prayers/'+nx.id+'" rel="next">'+esc(nx.t)+' \u203a</a>':'<a href="/prayers/">All prayers</a>')+'</nav></div>'}
+function prayerLeafWire(){var L=document.querySelector('.pr-leaf');if(!L)return;Array.prototype.forEach.call(L.querySelectorAll('.pl-lang button'),function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-lang');L.setAttribute('data-lang',v);Array.prototype.forEach.call(L.querySelectorAll('.pl-lang button'),function(x){x.setAttribute('aria-pressed',String(x===b))});try{localStorage.setItem('bc:prayer-lang',v)}catch(e){}})})}
 function section(k,focus){
+  if(k==='prayers'&&focus){var lf=prayerLeaf(focus);if(lf){render(lf,k);prayerLeafWire();return}}
   var s=SECTIONS[k];var R=D.resources.filter(function(r){return r.section===k});var FR=k==='resources'?R.filter(function(r){return r.category==='Friends of the library'}):[];if(FR.length)R=R.filter(function(r){return r.category!=='Friends of the library'});var cats=[];R.forEach(function(r){if(cats.indexOf(r.category)<0)cats.push(r.category)});
   var h=window.withPageArt(k,'<div class="page-head"><div class="eyebrow">'+esc(s.e)+'</div><h1>'+esc(s.t)+'</h1><p class="lede">'+esc(s.d)+'</p></div>');
   if(k==='magisterium')h+='<p class="councils-link"><a href="/councils/">The 21 Ecumenical Councils</a> <span class="small">From Nicaea to Vatican II, in order, with what each one settled.</span></p>';

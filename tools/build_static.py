@@ -542,6 +542,16 @@ def cite_attrs(w,e,d,x):
     part=(lead+', “'+x['title']+'”') if re.fullmatch(r'[0-9]+|[IVXLC]+',x['num']) and not x['title'].lower().startswith(lead.lower()) else x['title']
     attrs=[('work',w['id']),('edition-id',e['id']),('author',w['author']),('title',w['title']),('part',part),('edition',(e.get('editionCredit') or e['label']).rstrip('.')+', '+'v'+edition_versions.line(edition_versions.info(e['id']))[1:].rstrip('.'))]+([('translators','|'.join(tr))] if tr else [])
     return ''.join(' data-cite-'+k+'="'+E(v)+'"' for k,v in attrs)
+VERSE_P=re.compile(r'<p id="reading-p-(\d+)">(\d{1,3}) ')
+def verse_run(html):
+    """Calm reader (December 28, 2026): in a part whose paragraphs are almost all one numbered verse each, the leading number is
+    wrapped in <span class="vn"> and the paragraph gets class reading-vs, so CSS runs the verses on as one paragraph. Display
+    only: every character, id and order is kept (the same rule as verseNumbers() in scripts/reader.js)."""
+    ps=re.findall(r'<p [^>]*>',html)
+    plain=[m for m in ps if 'reading-chapter' not in m and 'reading-title' not in m and 'reading-heading' not in m]
+    hit=VERSE_P.findall(html)
+    if len(plain)<6 or len(hit)<len(plain)*0.8: return html
+    return VERSE_P.sub(lambda m:'<p id="reading-p-'+m.group(1)+'" class="reading-vs"><span class="vn">'+m.group(2)+'</span> ',html)
 def part_pages(out,lib,by_html,author_ld):
     TPD=json.loads((ROOT/'data/text-pages.json').read_text())['works'];libw={w['id']:w for w in lib['works']};TITLES_SEEN=set()
     for wid,d in TPD.items():
@@ -574,7 +584,7 @@ def part_pages(out,lib,by_html,author_ld):
                  +'<a class="ch-bar-a ch-bar-read" href="'+E(reader)+'">Reading room</a></div>')
             body=(bar+crumb_html(('The reading room','library/'),(w['title'],'work/'+wid+'/'),(x['title'],''))
               +'<div class="ch-layout">'+part_toc(wid,w,d,k)+'<div class="ch-main">'+head_html+council_intro.box(wid,d['items'],x,TPD,route)+canon_anchors.index_html(canons)
-              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1))+'</article>'
+              +'<article class="reading-text'+(' edition-designed' if pd else '')+'" aria-label="'+E(x['title'])+'"'+lang_attr(e)+cite_attrs(w,e,d,x)+'>'+verse_run(''.join(canon_anchors.mark(reading_block(e,B[i],i,True),canons[i][0]) if i in canons else reading_block(e,B[i],i,True) for i in range(x['start'],x['end']+1)))+'</article>'
               +(('<div class="ch-end"><p class="ch-orn" aria-hidden="true">'+('❦ ❦ ❦' if not nxt else '❦')+'</p><p>End of '+E(part_label(d,x))+'</p>'
                  +('' if nxt else '<p class="ch-fin">Finis</p>')+cont
                  +'<p class="ch-reader"><a href="'+E(reader)+'">Continue in the reading room</a></p></div>'

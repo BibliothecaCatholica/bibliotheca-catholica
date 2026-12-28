@@ -171,6 +171,7 @@ function decorate(article,ctx){
 /* Static chapter and story pages: the article carries the work, edition, and part as data attributes (tools/build_static.py). */
 function staticPage(){
  var art=document.querySelector('article.reading-text[data-cite-work]');if(!art)return;var d=art.dataset;
+ art.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
  var tr=d.citeTranslators?d.citeTranslators.split('|'):[];
  decorate(art,{info:function(n){return {author:d.citeAuthor,title:d.citeTitle,translators:tr,part:d.citePart,edition:d.citeEdition,url:SITE+location.pathname+'#reading-p-'+n}}});
 }

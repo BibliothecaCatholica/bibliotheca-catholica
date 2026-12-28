@@ -604,6 +604,21 @@ def summa_para(p,flag=None):
     pages=', '.join(str(n) for n in flag['pages'])
     return ('<p class="ocr-flag">'+h+' <span class="small ocr-note">[OCR uncertain: '+E(', '.join(w for w in flag['words'] if w!='article title') or 'heading')
             +'. '+a(flag['scan'],'Check the scan',True)+', image '+E(pages)+'.]</span></p>')
+# Well-known articles and the Summa answer guides, linked from /summa/ so the deep pages are reached by a short path.
+SUMMA_START=((('1','q2','a3'),),(('1','q13','a11'),),(('1','q3','a1'),),(('1','q75','a6'),),(('1-2','q1','a1'),),(('1-2','q2','a8'),),(('1-2','q5','a5'),),(('1-2','q18','a4'),),(('1-2','q49','a1'),),(('1-2','q52','a3'),),(('1-2','q71','a1'),),(('1-2','q91','a2'),),(('1-2','q94','a2'),),(('1-2','q109','a1'),),(('1-2','q114','a1'),),(('2-2','q1','a1'),),(('2-2','q64','a7'),),(('2-2','q40','a1'),),(('2-2','q78','a1'),),(('2-2','q110','a3'),),(('3','q1','a1'),),(('3','q75','a1'),))
+def summa_start_html(S):
+    from answers import summa as _sa
+    idx={P['slug']:P for P in S['parts']};li=[]
+    for ((ps,qs,as_),) in SUMMA_START:
+        P=idx.get(ps)
+        if not P:continue
+        q=next((q for q in P['questions'] if 'q'+str(q['n'])==qs),None)
+        x=next((x for x in q['articles'] if 'a'+str(x['n'])==as_),None) if q else None
+        if x:li.append('<li>'+a('/summa/'+ps+'/'+qs+'/'+as_+'/',x['title'])+' <span class="small">('+P['token']+', q. '+str(q['n'])+', a. '+str(x['n'])+')</span></li>')
+    gl=''.join('<li>'+a('/guides/'+g['slug']+'/',g['question'])+'</li>' for g in _sa.PAGES_LIST)
+    return ('<h2>Well-known articles</h2><ul class="text-parts">'+''.join(li)+'</ul>'
+            +'<h2>Questions answered in Aquinas’s own words</h2><ul class="text-parts">'+gl+'</ul>')
+
 def summa_pages(out,lib):
     S=json.loads((ROOT/'data/summa.json').read_text());w=next(x for x in lib['works'] if x['id']==S['work']);eds={e['id']:e for e in w['editions']}
     by=a('/author/thomas-aquinas/','Thomas Aquinas')
@@ -659,6 +674,7 @@ def summa_pages(out,lib):
           +'<h2>The four parts and the Supplement</h2>'+parts_ul
           +'<p class="small">Aquinas left the Third Part unfinished at question 90, where the Gutenberg files end. The '+a('/summa/supp/','Supplement')+', compiled from his earlier writings after his death, completes it here in '+str(len(SUPP['questions']))+' questions, transcribed from the 1917, 1921, and 1922 printings of the same translation.</p>'
           +'<p class="small">About this text: the English Dominican translation, first printed 1911 to 1925. A sample check on November 9, 2026, compared it with printings from before 1931 at the Internet Archive. The article text matched, and it has no 1947 introduction, synopsis, or index. Where a Gutenberg title says “From the Complete American Edition”, that only records which printing the file came from.</p>'
+          +summa_start_html(S)
           +'<p class="dl-row"><a class="btn" href="/work/'+w['id']+'/">Work page and editions</a> '+a('/editions/summa/','Edition guide')+'</p>'
           +study_partner.panel('summa')  # the landing page only, never question or article pages (rule 7)
           +pg_notice+edition_details(edline(S['parts'][0]),other,tr_notice)+'<p>'+a('/author/thomas-aquinas/','Thomas Aquinas')+' · '+a('/library/','The reading room')+'</p>')

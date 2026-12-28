@@ -1139,7 +1139,7 @@
     }
   ],
   "text": "data/texts/ia-gloriesdivinegra00scheuoft.txt",
-  "sha256": "31e6c89351c246ccb014cd998bd608e81eb52fb579cbd1d1f9a95198bbb21da2",
+  "sha256": "c6745d816357ef65f0e32f9aaa41d58a11a4c244ccdfd6b06b83831423b620cc",
   "checked": "2026-12-28",
   "readGate": {
     "gate": 0.995,
@@ -1293,6 +1293,13 @@
       "old": "¢. €., i. e.,",
       "new": "i. e.,",
       "reader": "Sonnet blind reader of the page image"
+    },
+    {
+      "leaf": "various",
+      "page": "various",
+      "old": " _ ",
+      "new": " ",
+      "reader": "Claude: 26 stray underscore marks (OCR of margin lines) removed"
     }
   ]
 }

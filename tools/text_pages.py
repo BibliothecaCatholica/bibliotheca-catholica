@@ -6741,7 +6741,7 @@ WORKS = {
    ('06-the-holy-island', 'VI', 'The Holy Island', 'VI, THE HOLY ISLAND', 'When I first saw one of the Papal', '\\ yp ~ WOLFGRAM LIBRARY Ciicaceauees]'),
   ]),
  # batch 21 (Dec 19 2026): second readings with restored headings
- 'introduction-to-the-devout-life': dict(edition='ia-introductiontodefran-ocr2-r3', kind='ch', noun='Chapter', nouns='Chapters',
+ 'introduction-to-the-devout-life': dict(edition='ia-introductiontodefran-ocr2-r4', kind='ch', noun='Chapter', nouns='Chapters',
   start_after='EMBRACE A DEVOUT LIFE.',
   end_before='END.',
   divisions=['DEVOTION.', 'CREATED.', 'THIRD MEDITATION.— ON THE BENEFITS OF GOD.', 'HEAVEN.', 'OF PENANCE.', 'RESOLUTION TO SERVE GOO, AND TO CONCLUDE THE ACTS', 'UNPROFITABLE AMUSEMENTS.', 'Part Second.', 'CONTAINING VARIOUS INSTRUCTIONS FOR ELEVATING THE', 'SOUL TO GOD BY PRAYER AND THE SACRAMENTS.', ':>XX<', 'PROPOSING THE SUBJECT OF THE MYSTERY CN WHICH', 'CONSCIENCE.', 'HEAR IT.', 'CONTAINS SEVERAL INSTRUCTIONS CONCERNING THE', 'PRACTICE OP VIRTUES', 'Part Third.', 'CONTAINS SEVERAL INSTRUCTIONS CONCERNING THE PRACTICE OF VIRTUES', 'VIRTUES.', '3X*JC', '3>«', 'RICHES.', '3>*<C', 'PERSONS.', '5<', 'OF PROHIBITED GAMES.', 'OCCASIONS.', '--oo^c', 'CONTAINING NECESSARY ADVICES AGAINST THE MOST OR-', 'DINARY TEMPTATIONS.', 'Part Fourth.', 'CONTAINING NECESSARY ADVICES AGAINST THE MOST OR- DINARY TEMPTATIONS.', 'art fifty.', 'CONTAINING- EXERCISES AND INSTRUCTIONS CALCULATED TO', 'RENOVATE THE SOUL AND CONFIRM HER IN DEVOTION.', '-»o>*Sc', 'OURSELVES.', 'NEIGHBOR.', 'BEARS US.'],

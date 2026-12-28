@@ -175,7 +175,7 @@ def compare_page(D):
         for c in cols:
             cell=C['cells'][m['id']][c['id']]
             ps=''.join('<p>'+('<b class="rc-part">'+E(x['label'])+'</b> ' if x.get('label') else '')+E(x['text'])+'</p>' for x in cell['parts'])
-            cards+='<article class="rc-card"><h3>'+E(c['label'])+'</h3>'+ps+'<p class="rites-cite">'+E(c['source'])+', p. '+E(cell['page'])+'</p></article>'
+            cards+='<article class="rc-card"><h2>'+E(c['label'])+'</h2>'+ps+'<p class="rites-cite">'+E(c['source'])+', p. '+E(cell['page'])+'</p></article>'
         panels+='<div class="rc-panel" data-panel="'+rid+'" id="rcp-'+m['id']+'"><div class="rc-grid">'+cards+'</div></div>'
     srcs_='<ul class="rites-sources">'+''.join('<li><b>'+E(c['label'])+'</b>: '+ext(c['url'],c['source'])+'</li>' for c in cols)+'</ul>'
     body=(dual((('Rites & Liturgy','/rites/'),('Compare the rites','/rites/compare/')),'rites-compare','Rites & Liturgy','The same Mass, rite by rite')+

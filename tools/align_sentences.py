@@ -41,6 +41,14 @@ ABBR = {'st', 'mr', 'mrs', 'dr', 'cap', 'ps', 'lib', 'ep', 'vid', 'cf', 'ib', 'i
         'sap', 'prov', 'cant', 'thren', 'act', 'philip', 'coloss', 'thess', 'tim', 'tit', 'jac', 'petr', 'jud', 'gen', 'job', 'os', 'amos', 'mich', 'zach', 'mal', 'apost'}
 
 
+def clean(t):
+    """What a sentence says, for matching: Scripture citations ("(Psal. XXI, 5)", a leading "XXI, 5) :") are not part of it."""
+    t = re.sub(r'\([^()]{0,70}\)', ' ', t)
+    t = re.sub(r'^[\s\dIVXLCDMivxlcdm,.:;\-]{0,24}\)\s*[:;.]?\s*', '', t)
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t or re.sub(r'\s+', ' ', t)
+
+
 def sentence_spans(text, clauses=False):
     """[(start, end)] character spans of the sentences of one block (end exclusive); the text itself is never changed."""
     start = 0
@@ -199,8 +207,8 @@ def main():
             sp_en[bi] = sentence_spans(en[bi], a.clauses)
         for bi in g[1]:
             sp_la[bi] = sentence_spans(la[bi], a.clauses)
-    texts_en = [en[b][s:e] for b in sp_en for s, e in sp_en[b]]
-    texts_la = [la[b][s:e] for b in sp_la for s, e in sp_la[b]]
+    texts_en = [clean(en[b][s:e]) for b in sp_en for s, e in sp_en[b]]
+    texts_la = [clean(la[b][s:e]) for b in sp_la for s, e in sp_la[b]]
     print('sentences', len(texts_en), len(texts_la), file=sys.stderr)
     if not a.models:
         sys.exit('--models DIR is needed (model_int8.onnx and tokenizer.json from Xenova/bge-m3)')

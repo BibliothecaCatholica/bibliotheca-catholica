@@ -240,7 +240,7 @@
   function v2Facts(s){var p=s.pf||{};
     var facts=[['Feast',(((s.feasts||{}).vatican_news||[])[0]||{}).date?fmtDate(s.feasts.vatican_news[0].date):((p.days||[])[0]?fmtDate(p.days[0]):'')],['Born',p.born],['Died',p.died],['Canonized',p.canonized],['Beatified',p.beatified],[s.doctor&&s.doctor.year?'Doctor':'Title',s.doctor?(s.doctor.year?s.doctor.year+', '+s.doctor.pope:'Doctor of the Church'):'']].filter(function(x){return x[1]});
     var wd=s.wd||{},yr=function(k){var y=s[k]&&s[k].year;return y==null||(y>=0&&y<2)?'':(y<0?(-y)+' BC':String(y))};  /* years 0 and 1 are placeholders in the guide, not dates */
-    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?(yr('born')?'at ':'')+wd.birth_place[0]:''].filter(Boolean).join(' ')]);
+    if(!p.born&&(yr('born')||wd.birth_place))facts.push(['Born',[yr('born'),wd.birth_place?(yr('born')?'at ':'')+wd.birth_place[0]+((s.historicity||{}).flag==='tradition'?' (by tradition)':''):''].filter(Boolean).join(' ')]);
     if(!p.died&&(yr('died')||wd.death_place))facts.push(['Died',[yr('died'),wd.death_place?(yr('died')?'at ':'')+wd.death_place[0]:''].filter(Boolean).join(' ')]);
     var bd=facts.filter(function(f){return f[0]==='Born'||f[0]==='Died'});
     if(bd.length===2&&bd[0][1]==='date not known'&&bd[1][1]==='date not known')facts=facts.filter(function(f){return f[0]!=='Born'&&f[0]!=='Died'}).concat([['Dates','not known']]);

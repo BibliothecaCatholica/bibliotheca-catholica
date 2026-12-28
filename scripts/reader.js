@@ -204,20 +204,21 @@ function enhance(ctx){
   '<div class="print-edition">'+esc(w.author)+'. Reading: '+esc(line)+'. Section '+pr.section+' of '+pr.total+'. bibliothecacatholica.com/'+esc(ctx.base)+'</div>';
  var head=col.querySelector('.page-head');col.insertBefore(banner,head?head.nextSibling:col.firstChild);
  banner.querySelector('.rb-chip').onclick=function(){var o=banner.classList.toggle('expanded');this.setAttribute('aria-expanded',o?'true':'false')};
- banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');if(d)d.open=false;act(b.getAttribute('data-act'),b)});
+ banner.addEventListener('click',function(ev){var b=ev.target.closest('[data-act]');if(!b)return;var d=b.closest('details');while(d){d.open=false;d=d.parentElement&&d.parentElement.closest('details')}act(b.getAttribute('data-act'),b)});
  Array.prototype.forEach.call(banner.querySelectorAll('details'),function(d){d.addEventListener('toggle',function(){if(!d.open)return;closeMenus(d);if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false)})});
  // Pagination a11y
  Array.prototype.forEach.call(col.querySelectorAll('.reader-pagination a'),function(a){a.setAttribute('aria-label',/Previous/.test(a.textContent)?'Previous section':'Next section');a.setAttribute('rel',/Previous/.test(a.textContent)?'prev':'next')});
  var find=col.querySelector('#reader-find');if(find){var fd=find.closest('details');if(fd)fd.id='reader-find-panel'}
  var tools=col.querySelector('.reader-tools');if(tools){tools.setAttribute('aria-label','Display settings');banner.querySelector('.rb-aa-menu').appendChild(tools)}else{var aa=banner.querySelector('.rb-aa');aa.parentNode.removeChild(aa)}
  var lb=main.querySelector('#reader-listen');  /* the Listen button sits in the page head, which is now the band above the shell, so look in main, not only in the column */if(lb)banner.querySelector('.rb-actions').insertBefore(lb,banner.querySelector('.rb-help'));
+ calmBar(banner,w,e,rhd);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Highlights
  paintAll();
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
  // Mobile bar, panel, sidebar
  ensureBar();refreshPanel();measure();
- var tc=lsGet('bc-toc-collapsed',false);
+ var tc=lsGet('bc-toc-collapsed',true);
  if(wide()){document.body.classList.toggle('toc-collapsed',!!tc);setExpanded('toc',!tc)}else{setExpanded('toc',false)}
  var rsc=side.querySelector('.rs-close');if(rsc)rsc.onclick=function(){closeToc(true)};
  side.addEventListener('click',function(ev){var a=ev.target.closest('a');if(a&&document.body.classList.contains('toc-open'))closeToc(false)});
@@ -226,6 +227,21 @@ function enhance(ctx){
  if(want){var m=article.querySelector('mark[data-id="'+want+'"]');if(m)setTimeout(function(){flash(m)},60)}
  else if(ctx.anchor!=null){var t=document.getElementById('reading-p-'+Number(ctx.anchor));if(t)setTimeout(function(){t.scrollIntoView({block:'start'})},30)}
  if(UI.panelOpen&&UI.panelFor===e.id)showPanel(false);else hidePanel(false);
+}
+// Calm reader (December 28, 2026): one slim bar holds the title, Contents, Aa, Find and Listen; Notes, Offline, Print, the
+// theme, the edition's page and the site menu live in one small menu. Display only: the same buttons and panels, moved.
+function calmBar(banner,w,e,head){
+ var acts=banner.querySelector('.rb-actions');if(!acts)return;
+ var more=document.createElement('details');more.className='rb-more';
+ var links='';Array.prototype.forEach.call(document.querySelectorAll('.topbar .mainnav a.nav-gl[href]'),function(a){var t=(a.textContent||'').trim();if(t)links+='<a href="'+esc(a.getAttribute('href'))+'">'+esc(t)+'</a>'});
+ more.innerHTML='<summary class="rb-btn rb-more-sum" aria-label="More: notes, offline, print, theme, site menu" title="More"><span aria-hidden="true">\u22EF</span></summary><div class="rb-menu rb-more-menu"><div class="rb-more-tools"></div><button type="button" data-act="theme">Light or dark</button><a class="rb-more-link" href="/work/'+esc(w.id)+'/">About this edition</a><button type="button" data-act="help">Keyboard shortcuts</button>'+(links?'<nav class="rb-more-site" aria-label="Site menu"><span class="rb-more-h">Site</span>'+links+'</nav>':'')+'</div>';
+ var tools=more.querySelector('.rb-more-tools');
+ var notes=acts.querySelector('[data-act="notes"]');if(notes)tools.appendChild(notes);
+ Array.prototype.forEach.call(acts.querySelectorAll('details.rb-print'),function(d){tools.appendChild(d)});
+ var help=acts.querySelector('.rb-help');if(help&&help.parentNode)help.parentNode.removeChild(help);
+ acts.appendChild(more);
+ var tr=head&&head.querySelector('.tr-label');if(head&&!tr)head.className+=' reader-band-quiet';
+ var back=document.createElement('a');back.className='rb-back';back.href='/work/'+w.id+'/';back.setAttribute('aria-label','About '+w.title+': edition details');back.title='Edition details';back.textContent='\u2039';banner.insertBefore(back,banner.firstChild);
 }
 function tocHTML(pr){
  var cur=R.page,hs=R.headings,base=R.base,size=R.size;
@@ -374,11 +390,12 @@ function openHelp(){
 function closeHelp(){if(!UI.help||UI.help.hidden)return false;UI.help.hidden=true;if(UI.helpOpener&&document.body.contains(UI.helpOpener))UI.helpOpener.focus();return true}
 // ---------- actions ----------
 function go(delta){var n=R.page+delta;if(n<0||n>=R.total)return;location.hash=R.base+'/'+n}
-function closeMenus(except){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(d!==except)d.open=false})}
+function closeMenus(except){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(d!==except&&!(except&&d.contains(except)))d.open=false})}
 function openFind(){closeMenus();if(UI.panel&&!UI.panel.hidden)hidePanel(false);if(!wide()&&document.body.classList.contains('toc-open'))closeToc(false);var d=document.getElementById('reader-find-panel'),i=document.getElementById('reader-term');if(d)d.open=true;setExpanded('find',true);if(i){i.focus();i.scrollIntoView({block:'center'})}}
 // close an open toolbar menu (Aa, Print) when the reader clicks elsewhere
 document.addEventListener('click',function(ev){Array.prototype.forEach.call(document.querySelectorAll('.reader-banner details[open]'),function(d){if(!d.contains(ev.target))d.open=false})});
 function act(a,opener){
+ if(a==='theme'){var tb=document.getElementById('themeBtn');if(tb)tb.click();return}
  if(!inReader())return;
  if(a==='prev')go(-1);else if(a==='next')go(1);
  else if(a==='find')openFind();
@@ -427,7 +444,7 @@ addEventListener('scroll',function(){
  document.body.classList.toggle('rbar-hidden',hide);UI.lastY=y;
 },{passive:true});
 function measure(){var t=document.querySelector('.topbar');if(t)document.documentElement.style.setProperty('--tb-h',t.offsetHeight+'px')}
-addEventListener('resize',function(){measure();if(wide()){if(document.body.classList.contains('toc-open')){document.body.classList.remove('toc-open');var s=document.getElementById('reader-side');if(s){s.removeAttribute('role');s.removeAttribute('aria-modal')}}var tc=lsGet('bc-toc-collapsed',false);document.body.classList.toggle('toc-collapsed',!!tc);setExpanded('toc',!tc)}});
+addEventListener('resize',function(){measure();if(wide()){if(document.body.classList.contains('toc-open')){document.body.classList.remove('toc-open');var s=document.getElementById('reader-side');if(s){s.removeAttribute('role');s.removeAttribute('aria-modal')}}var tc=lsGet('bc-toc-collapsed',true);document.body.classList.toggle('toc-collapsed',!!tc);setExpanded('toc',!tc)}});
 addEventListener('hashchange',function(){
  hideTool();if(document.body.classList.contains('toc-open'))closeToc(false);closeHelp();
  if(location.hash.indexOf('#/read/')!==0){document.body.classList.remove('in-reader','rbar-hidden','notes-open');if(UI.panel){UI.panel.hidden=true;UI.panelOpen=false}R=null}

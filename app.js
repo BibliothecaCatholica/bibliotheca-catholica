@@ -531,7 +531,7 @@ window.withPageArt=function(k,h){var A=window.SITE_COPY&&window.SITE_COPY.pageAr
 function prayerLeaf(id){if(!PR)return '';var g=null,i=-1;PR.groups.some(function(x){var k=x.items.findIndex(function(p){return p.id===id});if(k>=0){g=x;i=k;return true}return false});if(!g)return '';
   var p=g.items[i],nx=g.items[i+1],pv=g.items[i-1],lang='en';try{lang=localStorage.getItem('bc:prayer-lang')||'en'}catch(e){}if(!p.la)lang='en';if(['en','la','both'].indexOf(lang)<0)lang='en';
   var sw=p.la?'<div class="pl-lang" role="group" aria-label="Language">'+[['en','English'],['la','Latin'],['both','Side by side']].map(function(x){return '<button type="button" data-lang="'+x[0]+'" aria-pressed="'+(x[0]===lang)+'">'+x[1]+'</button>'}).join('')+'</div>':'';
-  return '<div class="pr-leaf" data-lang="'+lang+'"><nav class="pl-bar" aria-label="Prayer"><a class="pl-back" href="/prayers/" aria-label="All prayers">\u2039 Prayers</a><span class="pl-grp">'+esc(g.t)+'</span></nav>'
+  return '<div class="pr-leaf" data-lang="'+lang+'"><nav class="pl-bar" aria-label="Prayer"><a class="pl-back" href="/prayers/" aria-label="All prayers">\u2039 Prayers</a></nav>'
    +'<article class="pl-page"><p class="pl-k">'+esc(g.t)+'</p><h1>'+esc(p.t)+'</h1><p class="pl-orn" aria-hidden="true">\u2766</p>'+sw
    +'<div class="pl-cols"><div class="pl-en">'+prayerText(p.en)+'</div>'+(p.la?'<div class="pl-la" lang="la">'+prayerText(p.la)+'</div>':'')+'</div>'+(p.note?'<p class="pr-note">'+esc(p.note)+'</p>':'')
    +'<p class="pl-orn pl-end" aria-hidden="true">\u2766</p></article>'

@@ -2993,3 +2993,5 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 main:has(.ch-bar){padding-top:0!important}
 main:has(.ch-bar) .cite-hint{display:none}
 main:has(.ch-bar) .ch-main .reading-text{max-width:31em}
+.reading-text .vw{white-space:nowrap}
+main:has(.ch-bar) .crumbs{padding-top:16px}

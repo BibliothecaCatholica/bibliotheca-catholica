@@ -214,7 +214,7 @@ function enhance(ctx){
  calmBar(banner,w,e,rhd);main.insertBefore(banner,shell);
  article.setAttribute('aria-label','Reading text, section '+pr.section+' of '+pr.total);
  // Scripture reads as running text: small verse numbers (display only, see verseNumbers)
- verseNumbers(article);titlePage(article);pilcrowTap(article);quietEnding(col,pr);
+ verseNumbers(article);titlePage(article,pr);pilcrowTap(article);quietEnding(col,pr);
  // Highlights
  paintAll();
  article.addEventListener('click',function(ev){var m=ev.target.closest('mark.bc-hl');if(m&&!String(getSelection()).length)openPanel(m,m.getAttribute('data-id'))});
@@ -254,19 +254,23 @@ function verseNumbers(article){
  if(ps.length<6)return false;
  var re=/^(\d{1,3})(\s)/,hit=ps.filter(function(p){var t=p.firstChild;return t&&t.nodeType===3&&re.test(t.nodeValue)});
  if(hit.length<ps.length*0.8)return false;
- hit.forEach(function(p){var t=p.firstChild,m=t.nodeValue.match(re),sp=document.createElement('span');sp.className='vn';sp.textContent=m[1];t.nodeValue=m[2]+t.nodeValue.slice(m[0].length);p.insertBefore(sp,t);p.className=(p.className?p.className+' ':'')+'reading-vs'});
+ hit.forEach(function(p){var t=p.firstChild,m=t.nodeValue.match(re),sp=document.createElement('span'),rest=t.nodeValue.slice(m[0].length),w1=(rest.match(/^[^\s]+/)||[''])[0];
+  sp.className='vn';sp.textContent=m[1];
+  // the number and the first word of its verse never part at a line end: both sit in one no-wrap span
+  var vw=document.createElement('span');vw.className='vw';vw.appendChild(sp);vw.appendChild(document.createTextNode(m[2]+w1));t.nodeValue=rest.slice(w1.length);p.insertBefore(vw,t);p.className=(p.className?p.className+' ':'')+'reading-vs'});
  article.classList.add('has-verses');
  article.addEventListener('click',function(ev){var v=ev.target.closest&&ev.target.closest('.vn');if(!v)return;var b=v.parentNode.querySelector('.pmark');if(b)b.click()});
  return true;
 }
 // Title page (December 28, 2026): the short lines at the head of a text (author, translator, date) before its first chapter or
 // paragraph are centred as a title page instead of staggered like paragraphs. A class only; the words and order are the file's.
-function titlePage(article){
+function titlePage(article,pr){
+ if(pr&&pr.section!==1)return false;
  var run=[],kids=article.children,i,stop=false;
  for(i=0;i<kids.length&&i<10;i++){var p=kids[i];if(p.tagName!=='P')break;
-  if(/(^|\s)(reading-chapter|reading-prose|reading-verse|reading-para|reading-note|reading-quote)(\s|$)/.test(p.className)){stop=true;break}
+  if(/(^|\s)(reading-chapter|reading-prose|reading-verse|reading-vs|reading-para|reading-note|reading-quote)(\s|$)/.test(p.className)){stop=true;break}
   if((p.textContent||'').length>=90)break;run.push(p)}
- if(!stop||run.length<2)return false;
+ if(!stop||run.length<1)return false;
  run.forEach(function(p){p.className=(p.className?p.className+' ':'')+'tp'});
  return true;
 }

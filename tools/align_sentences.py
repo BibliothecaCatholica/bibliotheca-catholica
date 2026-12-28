@@ -117,7 +117,8 @@ class Embedder:
 def align(ven, vla, len_en, len_la):
     """Cheapest monotone alignment. ven, vla: unit embeddings; len_*: unit character lengths.
     Returns [(en_idx_list, la_idx_list, cosine)]."""
-    import numpy as np
+    ven = [list(map(float, v)) for v in ven]  # plain lists: the alignment itself needs no numpy
+    vla = [list(map(float, v)) for v in vla]
     n, m = len(ven), len(vla)
     INF = 1e18
     D = [[INF] * (m + 1) for _ in range(n + 1)]
@@ -132,9 +133,9 @@ def align(ven, vla, len_en, len_la):
                 if ni > n or nj > m:
                     continue
                 if a and b:
-                    e = ven[i:ni].mean(0)
-                    l = vla[j:nj].mean(0)
-                    cos = float(e @ l / (np.linalg.norm(e) * np.linalg.norm(l) + 1e-9))
+                    e = [sum(c) for c in zip(*ven[i:ni])]
+                    l = [sum(c) for c in zip(*vla[j:nj])]
+                    cos = sum(x * y for x, y in zip(e, l)) / (math.sqrt(sum(x * x for x in e)) * math.sqrt(sum(y * y for y in l)) + 1e-9)
                     le, ll = sum(len_en[i:ni]), sum(len_la[j:nj])
                     mis = math.log((ll + 5) / ((le + 5) * RATIO))
                     c = ((1 - cos) + LENPEN * min(mis * mis * 4, 2)) * max(a, b) + MOVE_COST[(a, b)]

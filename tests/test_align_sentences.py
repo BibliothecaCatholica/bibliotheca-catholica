@@ -36,16 +36,13 @@ class SentenceSpans(unittest.TestCase):
 
 class Alignment(unittest.TestCase):
     def test_monotone_alignment_pairs_units_in_order(self):
-        import numpy as np
-        e = np.eye(4, dtype='float32')
-        out = A.align(e[:3], e[:3], [40, 40, 40], [35, 35, 35])
+        e = [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0]]
+        out = A.align(e, e, [40, 40, 40], [35, 35, 35])
         self.assertEqual([(a, b) for a, b, _ in out], [([0], [0]), ([1], [1]), ([2], [2])])
 
     def test_two_units_that_translate_one_are_joined(self):
-        import numpy as np
-        en = np.array([[1, 0, 0], [0, 1, 0], [0, 0, 1]], dtype='float32')
-        la = np.array([[0.7, 0.7, 0], [0, 0, 1]], dtype='float32')
-        la /= np.linalg.norm(la, axis=1, keepdims=True)
+        en = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+        la = [[0.7071, 0.7071, 0], [0, 0, 1]]
         out = A.align(en, la, [30, 30, 60], [50, 52])
         self.assertEqual([(a, b) for a, b, _ in out], [([0, 1], [0]), ([2], [1])])
 

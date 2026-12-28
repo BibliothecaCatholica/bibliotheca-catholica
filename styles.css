@@ -3006,3 +3006,7 @@ body.in-reader .rt-view-btn[aria-pressed=true]{background:var(--rubric);color:va
 @media (prefers-reduced-motion:reduce){.reading-text.cm-ready .cm{transition:none}}
 
 .reading-text .cm:focus-visible{outline:2px solid var(--rubric);outline-offset:2px}
+/* Latin opening with its own drop capital: the browser must not make the next letter a second one ("M a gnus"). */
+.reading-text.academic>.la-line.has-dc::first-letter{float:none!important;font:inherit!important;color:inherit!important;padding:0!important;text-shadow:none!important}
+/* The selection left by a double-click on a word: our gold, not the browser's blue. */
+.reading-text.cm-ready ::selection{background:color-mix(in srgb,var(--gold2) 55%,transparent);color:inherit}

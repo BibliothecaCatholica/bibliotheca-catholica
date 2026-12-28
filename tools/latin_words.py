@@ -250,12 +250,13 @@ def words_of(text):
     return sorted(set(norm(w) for w in re.findall(r"[A-Za-zÆæŒœ]+", text)))
 
 
-def lookup_all(words, dpath, ipath):
+def lookup_all(words, dpath, ipath, counts=None):
+    """words: the forms to look up; counts: {form: times it occurs} (used to put the likelier dictionary word first)."""
     entries = load_dict(dpath)
     infls = load_infl(ipath)
     by_pos, by_ending, stem_index = build_index(entries, infls)
     heads = {}
-    forms = {}
+    raw = {}
     for w in words:
         res = analyse(w, entries, by_pos, by_ending, stem_index, heads)
         if w in SUM_FORMS:
@@ -272,15 +273,24 @@ def lookup_all(words, dpath, ipath):
         if tack:
             for r in res:
                 r[2] = (r[2] + tack).strip()
-        # keep it light: the best 4 analyses, at most two per headword
+        if res:
+            raw[w] = res
+    # Which dictionary word is likelier in this book: count the occurrences of forms that can only be that word.
+    pop = defaultdict(int)
+    for w, res in raw.items():
+        hp = {(r[0], r[1]) for r in res}
+        if len(hp) == 1:
+            pop[next(iter(hp))] += (counts or {}).get(w, 1)
+    forms = {}
+    for w, res in raw.items():
+        res = sorted(res, key=lambda r: (r[4] >= 0, r[4] + (4 if r[1] == "numeral" else 0), -pop[(r[0], r[1])]))  # the written-out forms of sum first, then Whitaker's frequency, then the word better attested in this book
         keep, per = [], defaultdict(int)
         for r in res:
             r[3] = short_gloss(r[3])
             if per[(r[0], r[3])] < 2 and len(keep) < 4:
                 per[(r[0], r[3])] += 1
                 keep.append(r)
-        if keep:
-            forms[w] = keep
+        forms[w] = keep
     return forms
 
 
@@ -295,8 +305,10 @@ def main():
     meta = json.load(open(ROOT / 'data/parallel' / (a.edition + '.json')))
     la = pt.blocks((ROOT / meta['latin']['path'].lstrip('/')).read_text())
     words = words_of('\n\n'.join(la))
+    from collections import Counter
+    counts = Counter(norm(w) for w in re.findall(r"[A-Za-zÆæŒœ]+", '\n\n'.join(la)))
     wd = Path(a.whitaker)
-    forms = lookup_all(words, wd / 'DICTLINE.GEN', wd / 'INFLECTS.LAT')
+    forms = lookup_all(words, wd / 'DICTLINE.GEN', wd / 'INFLECTS.LAT', counts)
     glosses, gi = [], {}
     for w in forms:
         for r in forms[w]:

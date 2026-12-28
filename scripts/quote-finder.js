@@ -109,7 +109,15 @@ function spanText(text,run){
  while((m=re.exec(text))){W(m[0]).forEach(function(){toks.push({s:m.index,e:m.index+m[0].length})})}
  return toks[run.at]&&toks[run.at+run.n-1]?text.slice(toks[run.at].s,toks[run.at+run.n-1].e):text;
 }
-var api={W:W,clean:clean,parse:parse,findRun:findRun,lcs:lcs,bestLcs:bestLcs,modern:modern,judge:judge,show:show,sentences:sentences,sameSaying:sameSaying,CLOSE_MIN:CLOSE_MIN};
+/* "Powered by Magisterium AI": passages from their Search API, via /api/magisterium-search (functions/api/magisterium-search.js).
+   Shown apart from our own results, in their own section, with the words exactly as returned. Never mixed with the books' matches. */
+function magHtml(res){
+ return res.map(function(r){
+  var src=r.source?(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.source)+'</a>':esc(r.source)):(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Open source</a>':'');
+  return '<li class="qf-mag-hit"><blockquote class="qf-passage">'+esc(r.text)+'</blockquote>'+(src?'<p class="qf-where">'+src+'</p>':'')+'</li>';
+ }).join('');
+}
+var api={W:W,magHtml:magHtml,clean:clean,parse:parse,findRun:findRun,lcs:lcs,bestLcs:bestLcs,modern:modern,judge:judge,show:show,sentences:sentences,sameSaying:sameSaying,CLOSE_MIN:CLOSE_MIN};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BCQuoteFinder=api;
 if(typeof document==='undefined')return;
@@ -185,7 +193,16 @@ function knownRow(item){
  li.innerHTML='<p class="qf-line"><span class="qf-tag qf-tag-exact">A saying we have checked</span></p><p>This line is one of the sayings credited to '+esc(item.name)+': \u201c'+esc(item.saying)+'\u201d <a href="/quotes/'+esc(item.id)+'/">See what the books show</a>.</p>';
  return li;
 }
-function setState(s,msg){$('qf-meta').textContent=msg||'';var a=$('qf-ask');if(a)a.hidden=!(s==='close'||s==='none'||s==='pieces');var sh=$('qf-share');if(sh)sh.hidden=!(s==='exact'||s==='close'||s==='pieces')}
+function mag(mine){
+ var box=$('qf-mag'),ul=$('qf-mag-out');if(!box||!ul||!mine.q)return;
+ fetch('/api/magisterium-search?q='+encodeURIComponent(mine.q.slice(0,500)),{headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw Error('x');return r.json()}).then(function(d){
+  if(CUR!==mine||!d||!d.results||!d.results.length)return;
+  ul.innerHTML=magHtml(d.results);box.hidden=false;
+ }).catch(function(){});
+}
+function setState(s,msg){$('qf-meta').textContent=msg||'';
+ var mb=$('qf-mag');if(mb&&(s==='busy'||s==='idle'||s==='exact')){mb.hidden=true;$('qf-mag-out').innerHTML=''}
+ if((s==='close'||s==='none'||s==='pieces')&&CUR)mag(CUR);var a=$('qf-ask');if(a)a.hidden=!(s==='close'||s==='none'||s==='pieces');var sh=$('qf-share');if(sh)sh.hidden=!(s==='exact'||s==='close'||s==='pieces')}
 /* Exact matches of one parsed line, or [] */
 function exactFor(man,P){
  if(P.words.length<4||!P.look.length)return Promise.resolve([]);

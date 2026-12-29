@@ -1,0 +1,1309 @@
+{
+  "id": "ia-willyburke00sadl",
+  "kind": "ocr-transcription",
+  "title": "Willy Burke; or, The Irish Orphan in America",
+  "author": "Mary Anne Sadlier",
+  "rights": "Public domain in the USA. First published 1850; the scanned printing is of 1850.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "willyburke00sadl",
+      "url": "https://archive.org/details/willyburke00sadl",
+      "year": 1850,
+      "publisher": "Boston, P. Donahoe",
+      "ocr": "willyburke00sadl_djvu.xml",
+      "ocrSha256": "bcd0fada3c01e3036ccfe548de01537cdd6b5472439259c097fd5d346ced7c03",
+      "leaves": [
+        2,
+        313
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 8468,
+          "tesseract": 495
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 221 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (495 of 8963 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 69844,
+  "unknownWords": 116,
+  "readRate": 0.9983,
+  "flaggedBlocks": 106,
+  "flagged": [
+    {
+      "block": 20,
+      "words": [
+        "bles-sin’"
+      ]
+    },
+    {
+      "block": 21,
+      "words": [
+        "Thrue"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Dogher-ty,"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "oif"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Ma-loney,”"
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "trauge"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "$haxtghran"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "thi'ouble"
+      ]
+    },
+    {
+      "block": 42,
+      "words": [
+        "childhren,",
+        "dy-in’",
+        "sowl"
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "al-le\\'iated",
+        "u-idow"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "wdrra!"
+      ]
+    },
+    {
+      "block": 49,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "lamin’,"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "lamin’"
+      ]
+    },
+    {
+      "block": 61,
+      "words": [
+        "superstition—in-dolent"
+      ]
+    },
+    {
+      "block": 62,
+      "words": [
+        "childhren"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "lamin’"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "postui-e."
+      ]
+    },
+    {
+      "block": 74,
+      "words": [
+        "it,w^as",
+        "lamin’.”"
+      ]
+    },
+    {
+      "block": 78,
+      "words": [
+        "eorrespond-ing"
+      ]
+    },
+    {
+      "block": 81,
+      "words": [
+        "lamin’"
+      ]
+    },
+    {
+      "block": 93,
+      "words": [
+        "WU-ly?"
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 105,
+      "words": [
+        "kno-ws",
+        "cornin’"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "addi-esscd"
+      ]
+    },
+    {
+      "block": 116,
+      "words": [
+        "lamin’"
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "wcU-meaning"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "o-wn"
+      ]
+    },
+    {
+      "block": 143,
+      "words": [
+        "ves-try-room."
+      ]
+    },
+    {
+      "block": 145,
+      "words": [
+        "yistherday"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "sowl"
+      ]
+    },
+    {
+      "block": 159,
+      "words": [
+        "w'ays,"
+      ]
+    },
+    {
+      "block": 166,
+      "words": [
+        "Avishin’"
+      ]
+    },
+    {
+      "block": 177,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 182,
+      "words": [
+        "ButPe*"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "cornin’,"
+      ]
+    },
+    {
+      "block": 190,
+      "words": [
+        "noAV."
+      ]
+    },
+    {
+      "block": 205,
+      "words": [
+        "countliry!"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "retuim."
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "deliroiis"
+      ]
+    },
+    {
+      "block": 225,
+      "words": [
+        "Watlcms,"
+      ]
+    },
+    {
+      "block": 232,
+      "words": [
+        "ent"
+      ]
+    },
+    {
+      "block": 234,
+      "words": [
+        "nowa-days"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "bi'ing"
+      ]
+    },
+    {
+      "block": 246,
+      "words": [
+        "thrated"
+      ]
+    },
+    {
+      "block": 268,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 275,
+      "words": [
+        "ex-tremc"
+      ]
+    },
+    {
+      "block": 278,
+      "words": [
+        "childhren"
+      ]
+    },
+    {
+      "block": 280,
+      "words": [
+        "blessiu’"
+      ]
+    },
+    {
+      "block": 293,
+      "words": [
+        "tin-derstanding."
+      ]
+    },
+    {
+      "block": 294,
+      "words": [
+        "w'hile"
+      ]
+    },
+    {
+      "block": 296,
+      "words": [
+        "Fizther-hert,"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "retm-ned"
+      ]
+    },
+    {
+      "block": 307,
+      "words": [
+        "“Soria"
+      ]
+    },
+    {
+      "block": 311,
+      "words": [
+        "mow”"
+      ]
+    },
+    {
+      "block": 319,
+      "words": [
+        "Gra-dy?”"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "O’Gra-dy",
+        "O’Gra-dy"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "repl}',"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "childhren",
+        "j*e,"
+      ]
+    },
+    {
+      "block": 336,
+      "words": [
+        "shai-ply",
+        "dee-vil,"
+      ]
+    },
+    {
+      "block": 362,
+      "words": [
+        "dero"
+      ]
+    },
+    {
+      "block": 373,
+      "words": [
+        "advan-take"
+      ]
+    },
+    {
+      "block": 374,
+      "words": [
+        "conta-gious—his"
+      ]
+    },
+    {
+      "block": 383,
+      "words": [
+        "yoti?"
+      ]
+    },
+    {
+      "block": 384,
+      "words": [
+        "mom-nin’"
+      ]
+    },
+    {
+      "block": 390,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "ima-gine—was"
+      ]
+    },
+    {
+      "block": 415,
+      "words": [
+        "threshhold,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Ilis"
+      ]
+    },
+    {
+      "block": 464,
+      "words": [
+        "AVilly,”"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "WTio"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "eter-ixity"
+      ]
+    },
+    {
+      "block": 495,
+      "words": [
+        "strenghten"
+      ]
+    },
+    {
+      "block": 522,
+      "words": [
+        "ha-ving"
+      ]
+    },
+    {
+      "block": 526,
+      "words": [
+        "con-fession,—why,",
+        "absurb!”"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "wdll"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "man—Fine-ear"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "fa-ther—ay,"
+      ]
+    },
+    {
+      "block": 573,
+      "words": [
+        "vexa-tons"
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "re-fiection,"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "wotdd"
+      ]
+    },
+    {
+      "block": 583,
+      "words": [
+        "hear-ng,"
+      ]
+    },
+    {
+      "block": 584,
+      "words": [
+        "Doher-ty;"
+      ]
+    },
+    {
+      "block": 588,
+      "words": [
+        "Bui-ke"
+      ]
+    },
+    {
+      "block": 592,
+      "words": [
+        "Uttle"
+      ]
+    },
+    {
+      "block": 648,
+      "words": [
+        "rail^gamst^popery."
+      ]
+    },
+    {
+      "block": 657,
+      "words": [
+        "youi*"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "someling"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "soiTy,"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "xjou"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "in-indeed,sir,"
+      ]
+    },
+    {
+      "block": 750,
+      "words": [
+        "farder,"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "to-geder"
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "cornin’"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Ilis"
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "Tal-bot—**but"
+      ]
+    },
+    {
+      "block": 824,
+      "words": [
+        "B\\irke,"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "someting"
+      ]
+    },
+    {
+      "block": 857,
+      "words": [
+        "Ilis"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "latch-key,and"
+      ]
+    },
+    {
+      "block": 920,
+      "words": [
+        "Eurke"
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "wellbeiniagined,"
+      ]
+    },
+    {
+      "block": 934,
+      "words": [
+        "AA-idoAv"
+      ]
+    },
+    {
+      "block": 948,
+      "words": [
+        "rli&o",
+        "Vt»’"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "oho^"
+      ]
+    },
+    {
+      "block": 955,
+      "words": [
+        "□ODEE^STSS?"
+      ]
+    }
+  ],
+  "corrections": 77,
+  "correctionList": [
+    {
+      "ocr": "flrst",
+      "reading": "first"
+    },
+    {
+      "ocr": "youug",
+      "reading": "young"
+    },
+    {
+      "ocr": "c^essing",
+      "reading": "cessing"
+    },
+    {
+      "ocr": "fam*ily",
+      "reading": "family"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "eall",
+      "reading": "call"
+    },
+    {
+      "ocr": "withont",
+      "reading": "without"
+    },
+    {
+      "ocr": "coimtry",
+      "reading": "country"
+    },
+    {
+      "ocr": "fortime",
+      "reading": "fortune"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "M^as",
+      "reading": "Mas"
+    },
+    {
+      "ocr": "wliile",
+      "reading": "while"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "st^e",
+      "reading": "ste"
+    },
+    {
+      "ocr": "w^ell",
+      "reading": "well"
+    },
+    {
+      "ocr": "veiy",
+      "reading": "very"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "tliis",
+      "reading": "this"
+    },
+    {
+      "ocr": "neek",
+      "reading": "neck"
+    },
+    {
+      "ocr": "glanee",
+      "reading": "glance"
+    },
+    {
+      "ocr": "W^atkins",
+      "reading": "Watkins"
+    },
+    {
+      "ocr": "reverenee",
+      "reading": "reverence"
+    },
+    {
+      "ocr": "Fitzherbcrt",
+      "reading": "Fitzherbert"
+    },
+    {
+      "ocr": "taisk",
+      "reading": "task"
+    },
+    {
+      "ocr": "notliing",
+      "reading": "nothing"
+    },
+    {
+      "ocr": "liint",
+      "reading": "hint"
+    },
+    {
+      "ocr": "Fitzherbcrt",
+      "reading": "Fitzherbert"
+    },
+    {
+      "ocr": "Fitzherbcrt",
+      "reading": "Fitzherbert"
+    },
+    {
+      "ocr": "candies",
+      "reading": "candles"
+    },
+    {
+      "ocr": "nioney",
+      "reading": "money"
+    },
+    {
+      "ocr": "siirprise",
+      "reading": "surprise"
+    },
+    {
+      "ocr": "biUs",
+      "reading": "bills"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "t^at",
+      "reading": "tat"
+    },
+    {
+      "ocr": "eheek",
+      "reading": "cheek"
+    },
+    {
+      "ocr": "reaUy",
+      "reading": "really"
+    },
+    {
+      "ocr": "weil",
+      "reading": "well"
+    },
+    {
+      "ocr": "accoimt",
+      "reading": "account"
+    },
+    {
+      "ocr": "dnty",
+      "reading": "duty"
+    },
+    {
+      "ocr": "tinie",
+      "reading": "time"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "scries",
+      "reading": "series"
+    },
+    {
+      "ocr": "Saimders",
+      "reading": "Saunders"
+    },
+    {
+      "ocr": "otliers",
+      "reading": "others"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "flne",
+      "reading": "fine"
+    },
+    {
+      "ocr": "reeeived",
+      "reading": "received"
+    },
+    {
+      "ocr": "Wliy",
+      "reading": "Why"
+    },
+    {
+      "ocr": "lrish",
+      "reading": "irish"
+    },
+    {
+      "ocr": "yoiir",
+      "reading": "your"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "hoiu",
+      "reading": "hour"
+    },
+    {
+      "ocr": "imtil",
+      "reading": "until"
+    },
+    {
+      "ocr": "baith",
+      "reading": "bath"
+    },
+    {
+      "ocr": "tmder",
+      "reading": "under"
+    },
+    {
+      "ocr": "scen",
+      "reading": "seen"
+    },
+    {
+      "ocr": "yoiir",
+      "reading": "your"
+    },
+    {
+      "ocr": "\"W^eimar",
+      "reading": "\"Weimar"
+    },
+    {
+      "ocr": "tmder",
+      "reading": "under"
+    },
+    {
+      "ocr": "beheve",
+      "reading": "believe"
+    },
+    {
+      "ocr": "Cathohc",
+      "reading": "Catholic"
+    },
+    {
+      "ocr": "eoncluded",
+      "reading": "concluded"
+    },
+    {
+      "ocr": "yoiu",
+      "reading": "your"
+    },
+    {
+      "ocr": "Wlien",
+      "reading": "When"
+    },
+    {
+      "ocr": "liim",
+      "reading": "him"
+    },
+    {
+      "ocr": "contusion",
+      "reading": "confusion"
+    },
+    {
+      "ocr": "mout",
+      "reading": "mont"
+    },
+    {
+      "ocr": "w^as",
+      "reading": "was"
+    },
+    {
+      "ocr": "tliink",
+      "reading": "think"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "W^hy,",
+      "reading": "Why,"
+    },
+    {
+      "ocr": "wbat",
+      "reading": "what"
+    },
+    {
+      "ocr": "wcel",
+      "reading": "weel"
+    },
+    {
+      "ocr": "churcli",
+      "reading": "church"
+    },
+    {
+      "ocr": "eonverted",
+      "reading": "converted"
+    },
+    {
+      "ocr": "aw*ful",
+      "reading": "awful"
+    }
+  ],
+  "text": "data/texts/ia-willyburke00sadl.txt",
+  "sha256": "9aea9e62ef66821d10e2a07a3ed574aac01d6d832df75b108a78d29eb24dd5dd",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Amerikey",
+    "Andy",
+    "Arrah",
+    "Biddy",
+    "Cooney",
+    "Dere",
+    "Dogherty",
+    "Gallagher",
+    "Georgey",
+    "Georgie",
+    "Grady",
+    "Husht",
+    "Jist",
+    "Kilbeggan",
+    "Larry",
+    "Maloney",
+    "Malony",
+    "Matkins",
+    "Moreton",
+    "Och",
+    "Ochone",
+    "Perth",
+    "Pether",
+    "Rapparees",
+    "Savannah",
+    "Staten",
+    "Weimer",
+    "Whisht",
+    "Williamsburg",
+    "Yis",
+    "aburyin",
+    "achorra",
+    "acushla",
+    "afeard",
+    "afther",
+    "agra",
+    "ahagur",
+    "ainself",
+    "alanna",
+    "anoder",
+    "aroon",
+    "askin",
+    "asthore",
+    "asthray",
+    "astore",
+    "avy",
+    "beggin",
+    "beginnin",
+    "bein",
+    "bekase",
+    "belongin",
+    "betther",
+    "beyant",
+    "biddin",
+    "blackenin",
+    "blessin",
+    "blinkin",
+    "boreen",
+    "botherin",
+    "bringin",
+    "buyin",
+    "callin",
+    "canna",
+    "changin",
+    "chidhre",
+    "chiels",
+    "childher",
+    "childhre",
+    "cleanin",
+    "consultin",
+    "cratures",
+    "crossin",
+    "cryin",
+    "cursin",
+    "curtesy",
+    "curtsied",
+    "dacently",
+    "darlin",
+    "darlins",
+    "daur",
+    "deevil",
+    "denyin",
+    "dependin",
+    "dere",
+    "dese",
+    "dey",
+    "dhry",
+    "doin",
+    "doins",
+    "dunna",
+    "dyin",
+    "earnin",
+    "edication",
+    "evenin",
+    "faintin",
+    "farear",
+    "flure",
+    "foible",
+    "forebearers",
+    "forgettin",
+    "frettin",
+    "gane",
+    "givin",
+    "gladder",
+    "gracelees",
+    "grievin",
+    "growin",
+    "hae",
+    "hammerin",
+    "hangin",
+    "hearthat",
+    "hoodwink",
+    "humbugged",
+    "jalonsies",
+    "jist",
+    "jumpin",
+    "keepin",
+    "laughin",
+    "lavin",
+    "leadin",
+    "leavin",
+    "lettin",
+    "likin",
+    "listenin",
+    "livin",
+    "lookin",
+    "loons",
+    "losin",
+    "lovin",
+    "lyin",
+    "machree",
+    "makin",
+    "mammy",
+    "merriest",
+    "minit",
+    "minnit",
+    "mooch",
+    "mornin",
+    "moulderin",
+    "nothin",
+    "nt",
+    "och",
+    "offerin",
+    "oked",
+    "ony",
+    "ordhers",
+    "ould",
+    "palthry",
+    "passin",
+    "plase",
+    "plash",
+    "pleasin",
+    "plungin",
+    "prayin",
+    "pressin",
+    "puir",
+    "purty",
+    "puttin",
+    "rainin",
+    "rale",
+    "repeatin",
+    "rint",
+    "risin",
+    "sayin",
+    "seein",
+    "sendin",
+    "shuttin",
+    "sittingdown",
+    "sleepin",
+    "sobbin",
+    "somethin",
+    "sorra",
+    "sowls",
+    "speakin",
+    "spoonsful",
+    "spose",
+    "standin",
+    "stayin",
+    "sweeties",
+    "tak",
+    "takin",
+    "tellin",
+    "temptin",
+    "thi",
+    "thinkin",
+    "thravel",
+    "threatenin",
+    "thried",
+    "throuble",
+    "throublin",
+    "throwin",
+    "thrue",
+    "thruth",
+    "thry",
+    "thryin",
+    "timptation",
+    "tittering",
+    "triflin",
+    "trottoir",
+    "troublin",
+    "trowsers",
+    "tryin",
+    "unfriended",
+    "vages",
+    "villian",
+    "vork",
+    "vorse",
+    "waitin",
+    "wantin",
+    "wheder",
+    "whisht",
+    "wi",
+    "widout",
+    "willin",
+    "winkin",
+    "wirra",
+    "writin",
+    "yees",
+    "yerself",
+    "yerselves",
+    "yondher"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 69844,
+    "unknown": 116,
+    "readRate": 0.9983,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 8468,
+      "tesseract": 495
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 107
+      },
+      "completeness": {
+        "ocr2Words": 68604,
+        "shortLeaves": [],
+        "leavesLostText": [
+          6,
+          9
+        ],
+        "leavesOutOfOrder": [
+          2
+        ],
+        "outputWords": 69844,
+        "ratio": 1.0181,
+        "leavesMissingRuns": [
+          6
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 69844,
+        "unread": 116,
+        "readRate": 0.9983
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 69853,
+        "unread": 116,
+        "readByList": 0,
+        "readRate": 0.9983
+      },
+      "fr": {
+        "name": "French",
+        "words": 2,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      2,
+      313
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 221,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D332: Boston, P. Donahoe, 1850 (catalog record, unchecked); read the title page before using the credit"
+}

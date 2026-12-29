@@ -1,0 +1,1325 @@
+{
+  "id": "ia-wondersoflourdes00seguuoft",
+  "kind": "ocr-transcription",
+  "title": "The wonders of Lourdes",
+  "author": "Louis Gaston de Ségur",
+  "rights": "Public domain in the USA. First published 1874; the scanned printing is of 1874.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "wondersoflourdes00seguuoft",
+      "url": "https://archive.org/details/wondersoflourdes00seguuoft",
+      "year": 1874,
+      "publisher": "New York ; Montreal : D. & J. Sadlier",
+      "ocr": "wondersoflourdes00seguuoft_djvu.xml",
+      "ocrSha256": "4d4458bab118c578edfa6df120278a255cd81ac136f5a38c37b65e9b64420cf7",
+      "leaves": [
+        0,
+        272
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 6656,
+          "tesseract": 362
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 100 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (362 of 7018 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 55351,
+  "unknownWords": 197,
+  "readRate": 0.9964,
+  "flaggedBlocks": 156,
+  "flagged": [
+    {
+      "block": 3,
+      "words": [
+        "Yol."
+      ]
+    },
+    {
+      "block": 4,
+      "words": [
+        "authos"
+      ]
+    },
+    {
+      "block": 8,
+      "words": [
+        "Cranslatett",
+        "tfje",
+        "jFrencfc"
+      ]
+    },
+    {
+      "block": 17,
+      "words": [
+        "Lassenre's"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "Beraadette."
+      ]
+    },
+    {
+      "block": 77,
+      "words": [
+        "Estournet's"
+      ]
+    },
+    {
+      "block": 90,
+      "words": [
+        "Li6ge,.."
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "EX-V0TO."
+      ]
+    },
+    {
+      "block": 100,
+      "words": [
+        "bor,"
+      ]
+    },
+    {
+      "block": 110,
+      "words": [
+        "lovea",
+        "luimbet"
+      ]
+    },
+    {
+      "block": 115,
+      "words": [
+        "rathei",
+        "swer."
+      ]
+    },
+    {
+      "block": 117,
+      "words": [
+        "Fourvieres,",
+        "Se*ez,"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "Bagneres",
+        "Bagneres"
+      ]
+    },
+    {
+      "block": 122,
+      "words": [
+        "Massa-bielle,",
+        "Baw-milL"
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "stroyed"
+      ]
+    },
+    {
+      "block": 139,
+      "words": [
+        "llTfl,"
+      ]
+    },
+    {
+      "block": 140,
+      "words": [
+        "llth,",
+        "Sou-birous",
+        "besideethe"
+      ]
+    },
+    {
+      "block": 148,
+      "words": [
+        "tc"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "littlo"
+      ]
+    },
+    {
+      "block": 154,
+      "words": [
+        "soughi"
+      ]
+    },
+    {
+      "block": 169,
+      "words": [
+        "notb-ing."
+      ]
+    },
+    {
+      "block": 172,
+      "words": [
+        "nhe"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "plicit",
+        "womcf"
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 194,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 197,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 201,
+      "words": [
+        "sercn-"
+      ]
+    },
+    {
+      "block": 204,
+      "words": [
+        "swered"
+      ]
+    },
+    {
+      "block": 209,
+      "words": [
+        "BO-ealled"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Pi-ocureur"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "Procurenr",
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 219,
+      "words": [
+        "reaj"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "difHcuty."
+      ]
+    },
+    {
+      "block": 230,
+      "words": [
+        "Berna"
+      ]
+    },
+    {
+      "block": 239,
+      "words": [
+        "he-ivd",
+        "beaut'"
+      ]
+    },
+    {
+      "block": 240,
+      "words": [
+        "Wris"
+      ]
+    },
+    {
+      "block": 242,
+      "words": [
+        "r»eauty."
+      ]
+    },
+    {
+      "block": 253,
+      "words": [
+        "Berna"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "beyoni"
+      ]
+    },
+    {
+      "block": 265,
+      "words": [
+        "cointcnamv,"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "otntei-i",
+        "lation,",
+        "tiu-"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "witl"
+      ]
+    },
+    {
+      "block": 285,
+      "words": [
+        "ligntly"
+      ]
+    },
+    {
+      "block": 286,
+      "words": [
+        "horsi-lf"
+      ]
+    },
+    {
+      "block": 292,
+      "words": [
+        "ridicu*"
+      ]
+    },
+    {
+      "block": 320,
+      "words": [
+        "beuealh"
+      ]
+    },
+    {
+      "block": 324,
+      "words": [
+        "workwo"
+      ]
+    },
+    {
+      "block": 325,
+      "words": [
+        "mi-raoulous"
+      ]
+    },
+    {
+      "block": 326,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 342,
+      "words": [
+        "d\"\\s-eases,"
+      ]
+    },
+    {
+      "block": 364,
+      "words": [
+        "Goix"
+      ]
+    },
+    {
+      "block": 371,
+      "words": [
+        "pla"
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "Berna-dette"
+      ]
+    },
+    {
+      "block": 379,
+      "words": [
+        "unimous"
+      ]
+    },
+    {
+      "block": 380,
+      "words": [
+        "hav-e"
+      ]
+    },
+    {
+      "block": 398,
+      "words": [
+        "putt"
+      ]
+    },
+    {
+      "block": 402,
+      "words": [
+        "gince"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "rown"
+      ]
+    },
+    {
+      "block": 410,
+      "words": [
+        "Massa-bielle;"
+      ]
+    },
+    {
+      "block": 422,
+      "words": [
+        "prefcctoral"
+      ]
+    },
+    {
+      "block": 431,
+      "words": [
+        "appar*",
+        "itiona,"
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "littte",
+        "Berrca-dette",
+        "transfigur"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "Annunci*"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Berna-dette’s"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "honcr"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "hei"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "gtrength."
+      ]
+    },
+    {
+      "block": 491,
+      "words": [
+        "Tn±nt,awfman"
+      ]
+    },
+    {
+      "block": 499,
+      "words": [
+        "emplary;"
+      ]
+    },
+    {
+      "block": 506,
+      "words": [
+        "Rernadette:"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "swered"
+      ]
+    },
+    {
+      "block": 517,
+      "words": [
+        "ourdes,"
+      ]
+    },
+    {
+      "block": 518,
+      "words": [
+        "sayfl"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "Massa-bielle"
+      ]
+    },
+    {
+      "block": 525,
+      "words": [
+        "wnich"
+      ]
+    },
+    {
+      "block": 533,
+      "words": [
+        "Authorof"
+      ]
+    },
+    {
+      "block": 540,
+      "words": [
+        "iddressed"
+      ]
+    },
+    {
+      "block": 544,
+      "words": [
+        "Tiie"
+      ]
+    },
+    {
+      "block": 550,
+      "words": [
+        "Loubajao",
+        "Ilautcs-Pyrenees,"
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "•oon"
+      ]
+    },
+    {
+      "block": 557,
+      "words": [
+        "fruitiulness"
+      ]
+    },
+    {
+      "block": 571,
+      "words": [
+        "oure<i,"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "Oli"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "cision"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "Massa-bielle."
+      ]
+    },
+    {
+      "block": 608,
+      "words": [
+        "Broea"
+      ]
+    },
+    {
+      "block": 614,
+      "words": [
+        "letare.”"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "yi-ar"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "Meile."
+      ]
+    },
+    {
+      "block": 624,
+      "words": [
+        "Broea"
+      ]
+    },
+    {
+      "block": 636,
+      "words": [
+        "til",
+        "Bagneres-de-Bigorre,",
+        "Bagne.^es-de-Luchon;"
+      ]
+    },
+    {
+      "block": 638,
+      "words": [
+        "Gc"
+      ]
+    },
+    {
+      "block": 642,
+      "words": [
+        "oon»",
+        "grejit"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "rnovf*",
+        "tnera",
+        "tii«"
+      ]
+    },
+    {
+      "block": 664,
+      "words": [
+        "an-gwered"
+      ]
+    },
+    {
+      "block": 666,
+      "words": [
+        "Arzncq,"
+      ]
+    },
+    {
+      "block": 692,
+      "words": [
+        "chuiflh."
+      ]
+    },
+    {
+      "block": 699,
+      "words": [
+        "g'ul—",
+        "tel"
+      ]
+    },
+    {
+      "block": 703,
+      "words": [
+        "Gop,"
+      ]
+    },
+    {
+      "block": 717,
+      "words": [
+        "ft*",
+        "Fn>,n-coise"
+      ]
+    },
+    {
+      "block": 723,
+      "words": [
+        "Paoheou,"
+      ]
+    },
+    {
+      "block": 728,
+      "words": [
+        "initating"
+      ]
+    },
+    {
+      "block": 730,
+      "words": [
+        "inspira-lion;"
+      ]
+    },
+    {
+      "block": 732,
+      "words": [
+        "ehah"
+      ]
+    },
+    {
+      "block": 739,
+      "words": [
+        "veryfortu-uate,\""
+      ]
+    },
+    {
+      "block": 741,
+      "words": [
+        "Bomething"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "tc",
+        "akes",
+        "hif",
+        "praye"
+      ]
+    },
+    {
+      "block": 763,
+      "words": [
+        "oread"
+      ]
+    },
+    {
+      "block": 775,
+      "words": [
+        "iiml"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "Lespouey-Laslades,"
+      ]
+    },
+    {
+      "block": 784,
+      "words": [
+        "giyen"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Jaflard;",
+        "Va-ence",
+        "d'Agen,"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "a«d"
+      ]
+    },
+    {
+      "block": 794,
+      "words": [
+        "leine's"
+      ]
+    },
+    {
+      "block": 796,
+      "words": [
+        "six-fteen"
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "eouragement"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "Txmr"
+      ]
+    },
+    {
+      "block": 801,
+      "words": [
+        "tlve"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "teachc.",
+        "impot",
+        "sible;"
+      ]
+    },
+    {
+      "block": 819,
+      "words": [
+        "vho",
+        "incoD-venience,"
+      ]
+    },
+    {
+      "block": 829,
+      "words": [
+        "malig*",
+        "nant"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "tinually"
+      ]
+    },
+    {
+      "block": 837,
+      "words": [
+        "wtfuld"
+      ]
+    },
+    {
+      "block": 843,
+      "words": [
+        "andi"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "cellent"
+      ]
+    },
+    {
+      "block": 864,
+      "words": [
+        "joVoUsly:"
+      ]
+    },
+    {
+      "block": 874,
+      "words": [
+        "\"Fra^ois"
+      ]
+    },
+    {
+      "block": 885,
+      "words": [
+        "Franyois"
+      ]
+    },
+    {
+      "block": 886,
+      "words": [
+        "Corx,"
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "(Franyois),",
+        "fluxcous"
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "Segur."
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "Voisin-Laverniere,"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "\"AtLAVAUii,"
+      ]
+    },
+    {
+      "block": 898,
+      "words": [
+        "sensibly-di-minishcd"
+      ]
+    },
+    {
+      "block": 903,
+      "words": [
+        "Voisix,"
+      ]
+    },
+    {
+      "block": 904,
+      "words": [
+        "Voisin-Laverniere,"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "Voisin-Laverniere,"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "couM"
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "Ilermalle,"
+      ]
+    },
+    {
+      "block": 936,
+      "words": [
+        "Trebona"
+      ]
+    },
+    {
+      "block": 937,
+      "words": [
+        "TliG"
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "trifliisg",
+        "licr"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Bagnercs"
+      ]
+    },
+    {
+      "block": 940,
+      "words": [
+        "Lourdcs,",
+        "Hiere."
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "jint"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "rSix"
+      ]
+    },
+    {
+      "block": 964,
+      "words": [
+        "erysipe-fas,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "Davrcux.",
+        "aft",
+        "IfttfttJt/,"
+      ]
+    },
+    {
+      "block": 984,
+      "words": [
+        "HA^QTJET."
+      ]
+    },
+    {
+      "block": 986,
+      "words": [
+        "Hanq"
+      ]
+    },
+    {
+      "block": 992,
+      "words": [
+        "chil-*",
+        "drer;"
+      ]
+    },
+    {
+      "block": 1002,
+      "words": [
+        "Berna-dette’s",
+        "cplendent."
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "ttie"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "havt"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "iimculty,"
+      ]
+    },
+    {
+      "block": 1033,
+      "words": [
+        "Lasserre's"
+      ]
+    }
+  ],
+  "corrections": 34,
+  "correctionList": [
+    {
+      "ocr": "b^en",
+      "reading": "ben"
+    },
+    {
+      "ocr": "viil",
+      "reading": "viii"
+    },
+    {
+      "ocr": "Uocks",
+      "reading": "Hocks"
+    },
+    {
+      "ocr": "th^re",
+      "reading": "thre"
+    },
+    {
+      "ocr": "tiut",
+      "reading": "tint"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "jo^ied,",
+      "reading": "joied,"
+    },
+    {
+      "ocr": "rosaiy",
+      "reading": "rosary"
+    },
+    {
+      "ocr": "paie",
+      "reading": "pale"
+    },
+    {
+      "ocr": "agaiu",
+      "reading": "again"
+    },
+    {
+      "ocr": "tiii",
+      "reading": "tui"
+    },
+    {
+      "ocr": "iust",
+      "reading": "lust"
+    },
+    {
+      "ocr": "tlieir",
+      "reading": "their"
+    },
+    {
+      "ocr": "ioves",
+      "reading": "loves"
+    },
+    {
+      "ocr": "onee",
+      "reading": "once"
+    },
+    {
+      "ocr": "hght",
+      "reading": "light"
+    },
+    {
+      "ocr": "qnestions",
+      "reading": "questions"
+    },
+    {
+      "ocr": "geutle",
+      "reading": "gentle"
+    },
+    {
+      "ocr": "faitli",
+      "reading": "faith"
+    },
+    {
+      "ocr": "celi",
+      "reading": "cell"
+    },
+    {
+      "ocr": "relie",
+      "reading": "relic"
+    },
+    {
+      "ocr": "wliole",
+      "reading": "whole"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "finisb",
+      "reading": "finish"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "elasping",
+      "reading": "clasping"
+    },
+    {
+      "ocr": "wbose",
+      "reading": "whose"
+    },
+    {
+      "ocr": "mucl",
+      "reading": "mud"
+    },
+    {
+      "ocr": "eveiy",
+      "reading": "every"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "lier",
+      "reading": "her"
+    },
+    {
+      "ocr": "eontinual",
+      "reading": "continual"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "beet",
+      "reading": "beef"
+    }
+  ],
+  "text": "data/texts/ia-wondersoflourdes00seguuoft.txt",
+  "sha256": "1a42cbcdeb170289ef068d79d67071027cd9720c9a348e204ac13054b16485cc",
+  "checked": "2026-12-28",
+  "verifiedWords": [
+    "Alain",
+    "Arzacq",
+    "Bareges",
+    "Bartres",
+    "Bernadette",
+    "Bernadette's",
+    "Bernet",
+    "Bigorre",
+    "Bigorres",
+    "Blaisette",
+    "Bonsecours",
+    "Bouhohorts",
+    "Bourriette",
+    "Buglose",
+    "Busquet",
+    "Carleton",
+    "Cauterets",
+    "Cheravoie",
+    "Coux",
+    "Crozat",
+    "Davreux",
+    "Deliverande",
+    "Dozous",
+    "Dussau",
+    "Estournet",
+    "Etoile",
+    "Filhol",
+    "Gilkinet",
+    "Gouze",
+    "Grenier",
+    "Hanquet",
+    "Jaffard",
+    "Julos",
+    "Lagor",
+    "Lambersart",
+    "Laserre",
+    "Laserre's",
+    "Lassabe",
+    "Lasserre",
+    "Lasserrehow",
+    "Latapie",
+    "Latapie-Chouat",
+    "Lavaur",
+    "Lavedan",
+    "Laviguerie",
+    "Lespouey",
+    "Macary",
+    "Maquens",
+    "Massabielle",
+    "Maumus",
+    "Michotte",
+    "Montcassin",
+    "Mornac",
+    "Orthez",
+    "Pailhes",
+    "Peyramale",
+    "Peyret",
+    "Procureur",
+    "Rizan",
+    "Rouland",
+    "Rousse",
+    "Salette",
+    "Seminarian",
+    "Soubirous",
+    "Soupenne",
+    "Tarbes",
+    "Termonia",
+    "Treille",
+    "Varicose",
+    "amaurosis",
+    "catalepsy",
+    "clairvoyant",
+    "cles",
+    "culties",
+    "dette",
+    "diffi",
+    "dogskin",
+    "gangrene",
+    "gendarmere",
+    "guerite",
+    "hemorrhoidal",
+    "ity",
+    "kilometres",
+    "lava",
+    "nadette",
+    "node",
+    "nusky",
+    "peddler",
+    "prefectorate",
+    "purulent",
+    "ralgia",
+    "rosebud",
+    "saphena",
+    "seminarian",
+    "tapie",
+    "teaspoonful",
+    "tery",
+    "tisane",
+    "toons",
+    "varicose"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 55351,
+    "unknown": 197,
+    "readRate": 0.9964,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 6656,
+      "tesseract": 362
+    },
+    "scripts": {
+      "latin": {
+        "words": 55351,
+        "unread": 197,
+        "readRate": 0.9964
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 55353,
+        "unread": 197,
+        "readByList": 0,
+        "readRate": 0.9964
+      },
+      "pt": {
+        "name": "Portuguese",
+        "words": 1,
+        "unread": 0,
+        "readByList": 0,
+        "readRate": 1.0
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      272
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 100,
+    "foreignWords": {},
+    "droppedBodyLines": 35,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D385: New York; Montreal: D. & J. Sadlier, 1874; confirm on the title page"
+}

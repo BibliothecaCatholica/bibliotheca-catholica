@@ -1,0 +1,190 @@
+{
+ "edition": "ia-willyburke00sadl",
+ "ia": "willyburke00sadl",
+ "readGate": {
+  "gate": 0.995,
+  "words": 69882,
+  "unknown": 111,
+  "readRate": 0.9984,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 8503,
+   "tesseract": 460
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 102
+   },
+   "completeness": {
+    "ocr2Words": 68604,
+    "shortLeaves": [],
+    "leavesLostText": [
+     6,
+     9
+    ],
+    "leavesOutOfOrder": [
+     2
+    ],
+    "outputWords": 69882,
+    "ratio": 1.0186,
+    "leavesMissingRuns": [
+     6
+    ]
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 69882,
+    "unread": 111,
+    "readRate": 0.9984
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 69882,
+    "unread": 111,
+    "readByList": 0,
+    "readRate": 0.9984
+   },
+   "fr": {
+    "name": "French",
+    "words": 2,
+    "unread": 0,
+    "readByList": 0,
+    "readRate": 1.0
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   313
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 221,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-25"
+ },
+ "unreadForms": {
+  "cornin": 8,
+  "lamin": 6,
+  "childhren": 4,
+  "Ilis": 3,
+  "sowl": 2,
+  "O’Gra-dy": 2,
+  "bles-sin": 1,
+  "Thrue": 1,
+  "Dogher-ty": 1,
+  "oif": 1,
+  "Ma-loney": 1,
+  "trauge": 1,
+  "haxtghran": 1,
+  "thi'ouble": 1,
+  "dy-in": 1,
+  "al-le\\'iated": 1,
+  "u-idow": 1,
+  "wdrra": 1,
+  "superstition—in-dolent": 1,
+  "postui-e": 1,
+  "eorrespond-ing": 1,
+  "WU-ly": 1,
+  "kno-ws": 1,
+  "addi-esscd": 1,
+  "wcU-meaning": 1,
+  "o-wn": 1,
+  "ves-try-room": 1,
+  "yistherday": 1,
+  "w'ays": 1,
+  "Avishin": 1,
+  "ButPe": 1,
+  "noAV": 1,
+  "countliry": 1,
+  "retuim": 1,
+  "deliroiis": 1,
+  "Watlcms": 1,
+  "ent": 1,
+  "nowa-days": 1,
+  "bi'ing": 1,
+  "thrated": 1,
+  "ex-tremc": 1,
+  "blessiu": 1,
+  "tin-derstanding": 1,
+  "w'hile": 1,
+  "Fizther-hert": 1,
+  "retm-ned": 1,
+  "Soria": 1,
+  "mow": 1,
+  "Gra-dy": 1,
+  "repl": 1,
+  "j*e": 1,
+  "shai-ply": 1,
+  "dee-vil": 1,
+  "dero": 1,
+  "advan-take": 1,
+  "conta-gious—his": 1,
+  "yoti": 1,
+  "mom-nin": 1,
+  "ima-gine—was": 1,
+  "threshhold": 1,
+  "AVilly": 1,
+  "WTio": 1,
+  "eter-ixity": 1,
+  "strenghten": 1,
+  "ha-ving": 1,
+  "con-fession,—why": 1,
+  "absurb": 1,
+  "wdll": 1,
+  "man—Fine-ear": 1,
+  "fa-ther—ay": 1,
+  "vexa-tons": 1,
+  "re-fiection": 1,
+  "wotdd": 1,
+  "hear-ng": 1,
+  "Doher-ty": 1,
+  "Bui-ke": 1,
+  "Uttle": 1,
+  "youi": 1,
+  "someling": 1,
+  "soiTy": 1,
+  "xjou": 1,
+  "in-indeed,sir": 1,
+  "farder": 1,
+  "to-geder": 1,
+  "Tal-bot—**but": 1,
+  "someting": 1,
+  "latch-key,and": 1,
+  "Eurke": 1,
+  "wellbeiniagined": 1,
+  "AA-idoAv": 1,
+  "Vt": 1,
+  "oho": 1
+ }
+}

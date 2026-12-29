@@ -1,0 +1,149 @@
+{
+ "edition": "ia-whenveilisrent0000kell",
+ "ia": "whenveilisrent0000kell",
+ "readGate": {
+  "gate": 0.995,
+  "words": 29468,
+  "unknown": 76,
+  "readRate": 0.9974,
+  "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+  "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat, image scale 1) chosen per line where it reads more words",
+  "lineChoices": {
+   "archive.org": 3671,
+   "tesseract": 14
+  },
+  "thirdOcr": {
+   "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+   "lineChoices": {
+    "unlimited-ocr": 8
+   },
+   "completeness": {
+    "ocr2Words": 29332,
+    "shortLeaves": [],
+    "leavesLostText": [
+     6,
+     7,
+     95
+    ],
+    "leavesOutOfOrder": [
+     164,
+     184,
+     202
+    ],
+    "outputWords": 29468,
+    "ratio": 1.0046,
+    "leavesMissingRuns": []
+   }
+  },
+  "scripts": {
+   "latin": {
+    "words": 29468,
+    "unread": 76,
+    "readRate": 0.9974
+   }
+  },
+  "scriptGate": "each",
+  "scorerVersion": 2,
+  "languages": {
+   "en": {
+    "name": "English",
+    "words": 29465,
+    "unread": 74,
+    "readByList": 0,
+    "readRate": 0.9975
+   },
+   "es": {
+    "name": "Spanish",
+    "words": 3,
+    "unread": 2,
+    "readByList": 0,
+    "readRate": 0.3333
+   }
+  },
+  "languageLists": [
+   "de-period.txt",
+   "es-period.txt",
+   "fr-period.txt",
+   "grc-lxx-swete.txt",
+   "grc-sblgnt.txt",
+   "heb-wlc.txt",
+   "it-period.txt",
+   "la-vulgate.txt",
+   "la-whitaker.txt",
+   "pt-period.txt",
+   "hunspell-fr",
+   "hunspell-de",
+   "hunspell-it",
+   "hunspell-es",
+   "hunspell-pt"
+  ],
+  "leavesScored": [
+   2,
+   207
+  ],
+  "scanStamps": {
+   "linesDropped": 0,
+   "cutFromLines": []
+  },
+  "omitted": [],
+  "handFixes": 0,
+  "verifiedWords": 0,
+  "foreignWords": {},
+  "droppedBodyLines": 0,
+  "droppedHeadings": 0,
+  "hyphenCheck": true,
+  "measured": "2026-12-24"
+ },
+ "unreadForms": {
+  "Moylan": 9,
+  "Louden": 7,
+  "Canyon": 4,
+  "insofar": 3,
+  "Tovar": 3,
+  "ee": 3,
+  "Inapproachable": 2,
+  "prong": 2,
+  "Kelley": 2,
+  "ati": 1,
+  "ey": 1,
+  "ew": 1,
+  "Tyee": 1,
+  "eecedaass": 1,
+  "tt": 1,
+  "Foc": 1,
+  "xm": 1,
+  "xvill": 1,
+  "classmates": 1,
+  "handclasp": 1,
+  "Winwood": 1,
+  "headlights": 1,
+  "Lil": 1,
+  "trilling": 1,
+  "palmettos": 1,
+  "gloat": 1,
+  "gloating": 1,
+  "Pe": 1,
+  "ie": 1,
+  "Wy": 1,
+  "ane": 1,
+  "oes": 1,
+  "tippet": 1,
+  "rooftree": 1,
+  "afte": 1,
+  "Sah": 1,
+  "yeaa": 1,
+  "ahs": 1,
+  "untouchable": 1,
+  "vagary": 1,
+  "iy": 1,
+  "Nia": 1,
+  "Paty": 1,
+  "Bh": 1,
+  "mX": 1,
+  "vw": 1,
+  "eee": 1,
+  "Wea": 1,
+  "pe": 1,
+  "smirch": 1
+ }
+}

@@ -1,0 +1,2 @@
+ia-willyburke00sadl 9aea9e62ef66 69844 words, read rate 99.83%, 77 repairs, 106 flagged
+WARNING ia-willyburke00sadl: the output has 69844 words, OCR-2 read 68604 (101.8%); leaves with much less text than OCR-2: none; leaves with 20 or more words of OCR-2's text missing from the output: [6]; leaves where OCR-2 read a run of words that the chosen lines do not have: [6, 9]. Check them against the scan (spec key keepOcr2Only keeps lines that only OCR-2 has).

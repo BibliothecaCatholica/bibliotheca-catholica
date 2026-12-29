@@ -1,0 +1,1256 @@
+{
+  "id": "ia-winnowing00bensuoft",
+  "kind": "ocr-transcription",
+  "title": "A Winnowing",
+  "author": "Robert Hugh Benson",
+  "rights": "Public domain in the USA. First published 1910; the scanned printing is of 1910.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "winnowing00bensuoft",
+      "url": "https://archive.org/details/winnowing00bensuoft",
+      "year": 1910,
+      "publisher": "London : Hutchinson",
+      "ocr": "winnowing00bensuoft_djvu.xml",
+      "ocrSha256": "ceb9d784d9c82d4d112ced51d54b1f9a8368363858742076ca8f729044ea0957",
+      "leaves": [
+        0,
+        339
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 9013,
+          "tesseract": 31
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (31 of 9044 lines). The scanner's \"Digitized by Google\" stamp was dropped on 0 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 70088,
+  "unknownWords": 220,
+  "readRate": 0.9969,
+  "flaggedBlocks": 185,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "echoless"
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "wallflowers,",
+        "Manningham"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "foot-mufflers"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "mouvements..."
+      ]
+    },
+    {
+      "block": 66,
+      "words": [
+        "Banting."
+      ]
+    },
+    {
+      "block": 86,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 88,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 121,
+      "words": [
+        "footling"
+      ]
+    },
+    {
+      "block": 126,
+      "words": [
+        "Banting."
+      ]
+    },
+    {
+      "block": 130,
+      "words": [
+        "catalepsy,"
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "ivoryipaper-knife."
+      ]
+    },
+    {
+      "block": 176,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 188,
+      "words": [
+        "Banting",
+        "Banting"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 196,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "Banting",
+        "Banting"
+      ]
+    },
+    {
+      "block": 200,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 211,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 237,
+      "words": [
+        "Banting."
+      ]
+    },
+    {
+      "block": 245,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 267,
+      "words": [
+        "footle?"
+      ]
+    },
+    {
+      "block": 315,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 361,
+      "words": [
+        "Banting."
+      ]
+    },
+    {
+      "block": 363,
+      "words": [
+        "Hadham",
+        "Hadham."
+      ]
+    },
+    {
+      "block": 368,
+      "words": [
+        "whity-brown"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "alpaca"
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "Farquharson?..."
+      ]
+    },
+    {
+      "block": 389,
+      "words": [
+        "Farquharson"
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "Farqu-harson",
+        "spiraea,"
+      ]
+    },
+    {
+      "block": 405,
+      "words": [
+        "Banting",
+        "semaphores.\""
+      ]
+    },
+    {
+      "block": 424,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 443,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 445,
+      "words": [
+        "slop-basin;"
+      ]
+    },
+    {
+      "block": 447,
+      "words": [
+        "Fakenham,",
+        "Barkway"
+      ]
+    },
+    {
+      "block": 471,
+      "words": [
+        "Fakenham,",
+        "Fakenham,"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 530,
+      "words": [
+        "orphanhood"
+      ]
+    },
+    {
+      "block": 531,
+      "words": [
+        "Fakenham",
+        "unverifiable"
+      ]
+    },
+    {
+      "block": 537,
+      "words": [
+        "quartet",
+        "echelon,"
+      ]
+    },
+    {
+      "block": 538,
+      "words": [
+        "Fakenham."
+      ]
+    },
+    {
+      "block": 539,
+      "words": [
+        "What'll"
+      ]
+    },
+    {
+      "block": 543,
+      "words": [
+        "subaqueous"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "coch-y-bonddhu"
+      ]
+    },
+    {
+      "block": 568,
+      "words": [
+        "coch-y-bonddhu,\"",
+        "tussock,"
+      ]
+    },
+    {
+      "block": 572,
+      "words": [
+        "Farlow,",
+        "double-brazed",
+        "greenheart",
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 581,
+      "words": [
+        "fleshings"
+      ]
+    },
+    {
+      "block": 596,
+      "words": [
+        "Fakenham?"
+      ]
+    },
+    {
+      "block": 602,
+      "words": [
+        "Fakenham,\""
+      ]
+    },
+    {
+      "block": 605,
+      "words": [
+        "Fakenham,\""
+      ]
+    },
+    {
+      "block": 611,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 626,
+      "words": [
+        "creasing",
+        "un-creasing"
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 639,
+      "words": [
+        "Fakenham?"
+      ]
+    },
+    {
+      "block": 655,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 656,
+      "words": [
+        "Fakenham",
+        "c~oet.",
+        "pic-tures—all",
+        "oresence"
+      ]
+    },
+    {
+      "block": 659,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 661,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 671,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 672,
+      "words": [
+        "celluloid"
+      ]
+    },
+    {
+      "block": 693,
+      "words": [
+        "blankest"
+      ]
+    },
+    {
+      "block": 695,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "Banting."
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 705,
+      "words": [
+        "Fakenham's"
+      ]
+    },
+    {
+      "block": 707,
+      "words": [
+        "Fakenham,"
+      ]
+    },
+    {
+      "block": 727,
+      "words": [
+        "Fakenham.\""
+      ]
+    },
+    {
+      "block": 733,
+      "words": [
+        "Fakenham."
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 758,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Jack'll"
+      ]
+    },
+    {
+      "block": 779,
+      "words": [
+        "mumbled"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "Cohen."
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 793,
+      "words": [
+        "Fakenham",
+        "Faken-ham"
+      ]
+    },
+    {
+      "block": 818,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 834,
+      "words": [
+        "Banting?"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 873,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 893,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 895,
+      "words": [
+        "radiator"
+      ]
+    },
+    {
+      "block": 896,
+      "words": [
+        "radiator"
+      ]
+    },
+    {
+      "block": 901,
+      "words": [
+        "disem-barkment"
+      ]
+    },
+    {
+      "block": 908,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 918,
+      "words": [
+        "backslider!"
+      ]
+    },
+    {
+      "block": 939,
+      "words": [
+        "Truman,"
+      ]
+    },
+    {
+      "block": 941,
+      "words": [
+        "Therese\""
+      ]
+    },
+    {
+      "block": 957,
+      "words": [
+        "radiator"
+      ]
+    },
+    {
+      "block": 968,
+      "words": [
+        "Banting",
+        "trestles,"
+      ]
+    },
+    {
+      "block": 972,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 1021,
+      "words": [
+        "capless,",
+        "downjhis"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "tempo-rarily,-possessed"
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "Fakenham's"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "oscillated"
+      ]
+    },
+    {
+      "block": 1147,
+      "words": [
+        "gradine"
+      ]
+    },
+    {
+      "block": 1162,
+      "words": [
+        "what'll"
+      ]
+    },
+    {
+      "block": 1182,
+      "words": [
+        "Fakenham,"
+      ]
+    },
+    {
+      "block": 1183,
+      "words": [
+        "i-npressions."
+      ]
+    },
+    {
+      "block": 1186,
+      "words": [
+        "correlate"
+      ]
+    },
+    {
+      "block": 1201,
+      "words": [
+        "Manningham,",
+        "laundress's"
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "approachableness."
+      ]
+    },
+    {
+      "block": 1206,
+      "words": [
+        "Truman",
+        "velveteen",
+        "dis-tance—personages",
+        "Parkinses.\""
+      ]
+    },
+    {
+      "block": 1208,
+      "words": [
+        "Parkinses",
+        "Truman,"
+      ]
+    },
+    {
+      "block": 1210,
+      "words": [
+        "Parkins"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "Truman"
+      ]
+    },
+    {
+      "block": 1217,
+      "words": [
+        "Truman"
+      ]
+    },
+    {
+      "block": 1218,
+      "words": [
+        "(Algy"
+      ]
+    },
+    {
+      "block": 1220,
+      "words": [
+        "Truman,"
+      ]
+    },
+    {
+      "block": 1239,
+      "words": [
+        "Truman",
+        "Truman's"
+      ]
+    },
+    {
+      "block": 1242,
+      "words": [
+        "Parkins"
+      ]
+    },
+    {
+      "block": 1246,
+      "words": [
+        "Algy"
+      ]
+    },
+    {
+      "block": 1258,
+      "words": [
+        "foosteps."
+      ]
+    },
+    {
+      "block": 1260,
+      "words": [
+        "straddle-legs,"
+      ]
+    },
+    {
+      "block": 1265,
+      "words": [
+        "Parkins?\""
+      ]
+    },
+    {
+      "block": 1287,
+      "words": [
+        "irresponsive."
+      ]
+    },
+    {
+      "block": 1303,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1325,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1331,
+      "words": [
+        "Linton"
+      ]
+    },
+    {
+      "block": 1333,
+      "words": [
+        "ringless"
+      ]
+    },
+    {
+      "block": 1335,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1344,
+      "words": [
+        "majolica"
+      ]
+    },
+    {
+      "block": 1350,
+      "words": [
+        "assimilable"
+      ]
+    },
+    {
+      "block": 1356,
+      "words": [
+        "Fakenham,"
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "creamy",
+        "inlay"
+      ]
+    },
+    {
+      "block": 1362,
+      "words": [
+        "bed-spead"
+      ]
+    },
+    {
+      "block": 1376,
+      "words": [
+        "Yessir.\""
+      ]
+    },
+    {
+      "block": 1381,
+      "words": [
+        "Manningham,",
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1387,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1393,
+      "words": [
+        "Fakenham",
+        "Fakenham,"
+      ]
+    },
+    {
+      "block": 1395,
+      "words": [
+        "Stainer's"
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1420,
+      "words": [
+        "utto^d",
+        "“ung"
+      ]
+    },
+    {
+      "block": 1421,
+      "words": [
+        "Fakenham's"
+      ]
+    },
+    {
+      "block": 1422,
+      "words": [
+        "nedge",
+        "oeiow"
+      ]
+    },
+    {
+      "block": 1461,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 1475,
+      "words": [
+        "Bu1:"
+      ]
+    },
+    {
+      "block": 1491,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 1501,
+      "words": [
+        "hypnotise"
+      ]
+    },
+    {
+      "block": 1542,
+      "words": [
+        "amost"
+      ]
+    },
+    {
+      "block": 1545,
+      "words": [
+        "Algy"
+      ]
+    },
+    {
+      "block": 1591,
+      "words": [
+        "footling"
+      ]
+    },
+    {
+      "block": 1593,
+      "words": [
+        "Packjof"
+      ]
+    },
+    {
+      "block": 1618,
+      "words": [
+        "Algy",
+        "Algy",
+        "Banting"
+      ]
+    },
+    {
+      "block": 1619,
+      "words": [
+        "Algy"
+      ]
+    },
+    {
+      "block": 1621,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 1639,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1641,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 1645,
+      "words": [
+        "Valerie,"
+      ]
+    },
+    {
+      "block": 1649,
+      "words": [
+        "Capetown?"
+      ]
+    },
+    {
+      "block": 1667,
+      "words": [
+        "Tel:",
+        "Algy"
+      ]
+    },
+    {
+      "block": 1671,
+      "words": [
+        "Algy"
+      ]
+    },
+    {
+      "block": 1683,
+      "words": [
+        "mar-riage—all"
+      ]
+    },
+    {
+      "block": 1688,
+      "words": [
+        "Thtrese,"
+      ]
+    },
+    {
+      "block": 1741,
+      "words": [
+        "Bant-ing"
+      ]
+    },
+    {
+      "block": 1756,
+      "words": [
+        "Banting"
+      ]
+    },
+    {
+      "block": 1764,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 1769,
+      "words": [
+        "dandling"
+      ]
+    },
+    {
+      "block": 1773,
+      "words": [
+        "spatter"
+      ]
+    },
+    {
+      "block": 1774,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 1775,
+      "words": [
+        "Fakenham's;"
+      ]
+    },
+    {
+      "block": 1780,
+      "words": [
+        "whinnied,"
+      ]
+    },
+    {
+      "block": 1783,
+      "words": [
+        "Perks,"
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "Perks"
+      ]
+    },
+    {
+      "block": 1786,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 1800,
+      "words": [
+        "thii>"
+      ]
+    },
+    {
+      "block": 1808,
+      "words": [
+        "Fakenham"
+      ]
+    },
+    {
+      "block": 1821,
+      "words": [
+        "Sundayish,\""
+      ]
+    },
+    {
+      "block": 1844,
+      "words": [
+        "spattering"
+      ]
+    },
+    {
+      "block": 1876,
+      "words": [
+        "Aberford."
+      ]
+    },
+    {
+      "block": 1877,
+      "words": [
+        "Aberford?"
+      ]
+    },
+    {
+      "block": 1883,
+      "words": [
+        "Manningham"
+      ]
+    },
+    {
+      "block": 1890,
+      "words": [
+        "Fakenhams"
+      ]
+    },
+    {
+      "block": 1893,
+      "words": [
+        "gradine."
+      ]
+    },
+    {
+      "block": 1896,
+      "words": [
+        "Banting,"
+      ]
+    },
+    {
+      "block": 1902,
+      "words": [
+        "censing"
+      ]
+    },
+    {
+      "block": 1938,
+      "words": [
+        "mumble."
+      ]
+    },
+    {
+      "block": 1940,
+      "words": [
+        "Banting's"
+      ]
+    },
+    {
+      "block": 1945,
+      "words": [
+        "mumbled"
+      ]
+    },
+    {
+      "block": 1961,
+      "words": [
+        "(mcab)"
+      ]
+    }
+  ],
+  "corrections": 2,
+  "correctionList": [
+    {
+      "ocr": "vvhom",
+      "reading": "whom"
+    },
+    {
+      "ocr": "deai",
+      "reading": "deal"
+    }
+  ],
+  "text": "data/texts/ia-winnowing00bensuoft.txt",
+  "sha256": "f391b754473ce7010db364fbf5b938712b6c1e7e0b08670a2a4e0384fc2c1ddb",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 70088,
+    "unknown": 220,
+    "readRate": 0.9969,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 9013,
+      "tesseract": 31
+    },
+    "scripts": {
+      "latin": {
+        "words": 70088,
+        "unread": 220,
+        "readRate": 0.9969
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 70088,
+        "unread": 220,
+        "readByList": 0,
+        "readRate": 0.9969
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      339
+    ],
+    "scanStamps": {
+      "linesDropped": 0,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-D151: London: Hutchinson, 1910 (catalog record, unchecked); read the title page before using the credit"
+}

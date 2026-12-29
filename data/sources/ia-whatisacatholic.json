@@ -1,0 +1,599 @@
+{
+  "id": "ia-whatisacatholic",
+  "kind": "ocr-transcription",
+  "title": "What is a Catholic?",
+  "author": "Xavier Sutton",
+  "rights": "Public domain in the USA. First published 1913; the scanned printing is of 1913.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "WhatIsACatholic",
+      "url": "https://archive.org/details/WhatIsACatholic",
+      "year": 1913,
+      "publisher": "Chicago, D.B. Hansen & Sons",
+      "ocr": "WhatIsACatholic_djvu.xml",
+      "ocrSha256": "b52fdcb499d92d96f394dbfade8c6855787e8e07b78e51ea1921a73bd9ce5f7d",
+      "leaves": [
+        0,
+        220
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.5.0",
+        "langs": "eng+lat",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 5613,
+          "tesseract": 105
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. A second OCR (tesseract 5.5.0, eng+lat) was run on the scan's page images and its reading taken for a line only where it read more words (105 of 5718 lines). The scanner's \"Digitized by Google\" stamp was dropped on 217 lines and cut from 0 lines that had other text (dropScanStamps).",
+  "words": 38824,
+  "unknownWords": 76,
+  "readRate": 0.998,
+  "flaggedBlocks": 54,
+  "flagged": [
+    {
+      "block": 2,
+      "words": [
+        "marginalia"
+      ]
+    },
+    {
+      "block": 3,
+      "words": [
+        "guidelines",
+        "digitize",
+        "automated"
+      ]
+    },
+    {
+      "block": 6,
+      "words": [
+        "automated",
+        "automated"
+      ]
+    },
+    {
+      "block": 7,
+      "words": [
+        "\"watermark\""
+      ]
+    },
+    {
+      "block": 9,
+      "words": [
+        "qooqle."
+      ]
+    },
+    {
+      "block": 11,
+      "words": [
+        "dUit.",
+        "tibumtft"
+      ]
+    },
+    {
+      "block": 13,
+      "words": [
+        "Hansen"
+      ]
+    },
+    {
+      "block": 15,
+      "words": [
+        "eral",
+        "feishop",
+        "JLTefnU^V",
+        "vJr^E^anr-",
+        "S^TErJ?"
+      ]
+    },
+    {
+      "block": 16,
+      "words": [
+        "Hn",
+        "Vhat",
+        "rOU",
+        "Corm,.",
+        "°oklyn",
+        "s°tle",
+        "vT",
+        "ny"
+      ],
+      "n": 11
+    },
+    {
+      "block": 19,
+      "words": [
+        "gS",
+        "der'goid'"
+      ]
+    },
+    {
+      "block": 25,
+      "words": [
+        "Celluloid"
+      ]
+    },
+    {
+      "block": 26,
+      "words": [
+        "ff^iL^Jt:.^^:.15",
+        "lft"
+      ]
+    },
+    {
+      "block": 43,
+      "words": [
+        "Chicagiensis."
+      ]
+    },
+    {
+      "block": 50,
+      "words": [
+        "evildisposed"
+      ]
+    },
+    {
+      "block": 59,
+      "words": [
+        "Hemmeon"
+      ]
+    },
+    {
+      "block": 67,
+      "words": [
+        "(Math,"
+      ]
+    },
+    {
+      "block": 87,
+      "words": [
+        "(Jno."
+      ]
+    },
+    {
+      "block": 118,
+      "words": [
+        "thpn"
+      ]
+    },
+    {
+      "block": 127,
+      "words": [
+        "pubic"
+      ]
+    },
+    {
+      "block": 151,
+      "words": [
+        "(Jno."
+      ]
+    },
+    {
+      "block": 153,
+      "words": [
+        "Bereans"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "(Jno."
+      ]
+    },
+    {
+      "block": 168,
+      "words": [
+        "convic-."
+      ]
+    },
+    {
+      "block": 191,
+      "words": [
+        "Barjona,"
+      ]
+    },
+    {
+      "block": 217,
+      "words": [
+        "irreformable,"
+      ]
+    },
+    {
+      "block": 263,
+      "words": [
+        "Fidum.)"
+      ]
+    },
+    {
+      "block": 282,
+      "words": [
+        "Heve"
+      ]
+    },
+    {
+      "block": 366,
+      "words": [
+        "Tryphone;",
+        "Marcio-nen,"
+      ]
+    },
+    {
+      "block": 369,
+      "words": [
+        "Coun."
+      ]
+    },
+    {
+      "block": 372,
+      "words": [
+        "Rempni-tius,"
+      ]
+    },
+    {
+      "block": 412,
+      "words": [
+        "(Coun."
+      ]
+    },
+    {
+      "block": 417,
+      "words": [
+        "cccxcii.)."
+      ]
+    },
+    {
+      "block": 439,
+      "words": [
+        "Nine-veh,"
+      ]
+    },
+    {
+      "block": 455,
+      "words": [
+        "(Coun."
+      ]
+    },
+    {
+      "block": 459,
+      "words": [
+        "thanksgiv-",
+        "(Enchirid,"
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "Monog.,"
+      ]
+    },
+    {
+      "block": 576,
+      "words": [
+        "suppli-cations:to"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "pray-ers.of"
+      ]
+    },
+    {
+      "block": 604,
+      "words": [
+        "Covel,"
+      ]
+    },
+    {
+      "block": 622,
+      "words": [
+        "(Coun."
+      ]
+    },
+    {
+      "block": 654,
+      "words": [
+        "trumperies,"
+      ]
+    },
+    {
+      "block": 660,
+      "words": [
+        "Sav-jour."
+      ]
+    },
+    {
+      "block": 757,
+      "words": [
+        "Sepulcher."
+      ]
+    },
+    {
+      "block": 780,
+      "words": [
+        "decries"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "Cocotine"
+      ]
+    },
+    {
+      "block": 799,
+      "words": [
+        "Octagon"
+      ]
+    },
+    {
+      "block": 813,
+      "words": [
+        "yapp,"
+      ]
+    },
+    {
+      "block": 815,
+      "words": [
+        "yapp,"
+      ]
+    },
+    {
+      "block": 817,
+      "words": [
+        "inches...Pi-ice"
+      ]
+    },
+    {
+      "block": 833,
+      "words": [
+        "-?reat"
+      ]
+    },
+    {
+      "block": 835,
+      "words": [
+        "Cormican,"
+      ]
+    },
+    {
+      "block": 836,
+      "words": [
+        "Kenzel,"
+      ]
+    },
+    {
+      "block": 839,
+      "words": [
+        "Amer."
+      ]
+    },
+    {
+      "block": 840,
+      "words": [
+        "Amer."
+      ]
+    }
+  ],
+  "corrections": 24,
+  "correctionList": [
+    {
+      "ocr": "Vlcar",
+      "reading": "Vicar"
+    },
+    {
+      "ocr": "goid",
+      "reading": "gold"
+    },
+    {
+      "ocr": "pr^y",
+      "reading": "pry"
+    },
+    {
+      "ocr": "le^d",
+      "reading": "led"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "re^ds",
+      "reading": "reds"
+    },
+    {
+      "ocr": "i^i",
+      "reading": "ii"
+    },
+    {
+      "ocr": "fhose",
+      "reading": "those"
+    },
+    {
+      "ocr": "wifh",
+      "reading": "with"
+    },
+    {
+      "ocr": "eacli",
+      "reading": "each"
+    },
+    {
+      "ocr": "hoiy",
+      "reading": "holy"
+    },
+    {
+      "ocr": "torm",
+      "reading": "form"
+    },
+    {
+      "ocr": "froni",
+      "reading": "from"
+    },
+    {
+      "ocr": "fhis",
+      "reading": "this"
+    },
+    {
+      "ocr": "biit",
+      "reading": "but"
+    },
+    {
+      "ocr": "cither",
+      "reading": "either"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ariy",
+      "reading": "any"
+    },
+    {
+      "ocr": "Anien",
+      "reading": "Amen"
+    },
+    {
+      "ocr": "Prot",
+      "reading": "Prof"
+    },
+    {
+      "ocr": "teniples",
+      "reading": "temples"
+    },
+    {
+      "ocr": "blcss",
+      "reading": "bless"
+    }
+  ],
+  "text": "data/texts/ia-whatisacatholic.txt",
+  "sha256": "eac17066440e3f8a7060dde59034688df771266b087b4a49646cbc4067f7bfc6",
+  "checked": "2026-12-28",
+  "readGate": {
+    "gate": 0.995,
+    "words": 38824,
+    "unknown": 76,
+    "readRate": 0.998,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.5.0 (eng+lat, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 5613,
+      "tesseract": 105
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 31
+      },
+      "completeness": {
+        "ocr2Words": 39674,
+        "shortLeaves": [
+          6,
+          135
+        ],
+        "leavesLostText": [
+          6,
+          7,
+          117,
+          119,
+          121,
+          130,
+          132,
+          134,
+          135,
+          148,
+          150,
+          152,
+          155,
+          156,
+          158,
+          160,
+          162,
+          184,
+          188,
+          198
+        ],
+        "leavesOutOfOrder": [],
+        "outputWords": 38824,
+        "ratio": 0.9786,
+        "leavesMissingRuns": [
+          117,
+          119,
+          121,
+          130,
+          132,
+          135,
+          148,
+          150,
+          152,
+          155,
+          156,
+          158,
+          160,
+          162,
+          184,
+          188
+        ]
+      }
+    },
+    "scripts": {
+      "latin": {
+        "words": 38824,
+        "unread": 76,
+        "readRate": 0.998
+      }
+    },
+    "scriptGate": "each",
+    "scorerVersion": 2,
+    "languages": {
+      "en": {
+        "name": "English",
+        "words": 38828,
+        "unread": 76,
+        "readByList": 0,
+        "readRate": 0.998
+      }
+    },
+    "languageLists": [
+      "de-period.txt",
+      "es-period.txt",
+      "fr-period.txt",
+      "grc-lxx-swete.txt",
+      "grc-sblgnt.txt",
+      "heb-wlc.txt",
+      "it-period.txt",
+      "la-vulgate.txt",
+      "la-whitaker.txt",
+      "pt-period.txt"
+    ],
+    "leavesScored": [
+      0,
+      220
+    ],
+    "scanStamps": {
+      "linesDropped": 217,
+      "cutFromLines": []
+    },
+    "omitted": [],
+    "handFixes": 0,
+    "verifiedWords": 0,
+    "foreignWords": {},
+    "droppedBodyLines": 0,
+    "droppedHeadings": 0,
+    "hyphenCheck": true,
+    "measured": "2026-12-28"
+  },
+  "note": "backlog bl-E192: Chicago, D.B. Hansen & Sons, 1913; confirm on the title page"
+}

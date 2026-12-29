@@ -40,7 +40,7 @@ test('upstream trouble gives a plain error and is never cached',async()=>{
   assert.strictEqual((await handle(req(LINE),env,{fetch:standIn({},500),cache})).status,502);
   assert.strictEqual((await handle(req(LINE),env,{fetch:standIn({},429),cache})).status,429);
   assert.strictEqual((await handle(req(LINE),env,{fetch:async()=>{throw new Error('down')},cache})).status,502);
-  assert.deepStrictEqual(Object.keys(cache.m),[]);
+  assert.deepStrictEqual(Object.keys(cache.m).filter(k=>!k.includes('/count/')),[]);
 });
 test('a link that is not http(s) is dropped',async()=>{
   const {normalize}=await load();
@@ -74,4 +74,26 @@ test('?shape=1 returns the response skeleton with no text in it',async()=>{
   const r=await handle(new Request('https://bibliothecacatholica.com/api/magisterium-search?q='+encodeURIComponent(LINE)+'&shape=1'),{MAGISTERIUM_API_KEY:'k'},{fetch:standIn({data:[{content:'secret words',meta:{title:'T'}}]}),cache:memCache()});
   const j=await r.json(),s=JSON.stringify(j);
   assert.strictEqual(r.status,200);assert.ok(!s.includes('secret words'));assert.ok(s.includes('string(12)'));assert.ok(s.includes('"data"'));
+});
+test('the daily cap counts real calls, not cached answers, and stops at the cap',async()=>{
+  const {handle}=await load(),calls=[],cache=memCache(),env={MAGISTERIUM_API_KEY:'k',MAGISTERIUM_DAILY_CAP:'2'};
+  const d={fetch:standIn({results:[{text:'a passage'}]},200,calls),cache};
+  const rq=n=>req('A distinct line number '+n+' for the cap');
+  assert.strictEqual((await handle(rq(1),env,d)).status,200);
+  assert.strictEqual((await handle(rq(1),env,d)).status,200);          // cached: not counted
+  assert.strictEqual((await handle(rq(2),env,d)).status,200);
+  assert.strictEqual((await handle(rq(3),env,d)).status,429);          // third real call is over the cap
+  const sh=await handle(new Request('https://bibliothecacatholica.com/api/magisterium-search?q='+encodeURIComponent('A distinct line number 4 for the cap')+'&shape=1'),env,d);
+  assert.strictEqual(sh.status,429);                                   // ?shape=1 counts against the same cap
+  assert.strictEqual(calls.length,2);
+});
+test('an empty answer is not cached, and ?shape=1 shows status and sent field names only',async()=>{
+  const {handle}=await load(),cache=memCache(),env={MAGISTERIUM_API_KEY:'secret-key'};
+  const r=await handle(req(LINE),env,{fetch:standIn({results:[]}),cache});
+  assert.deepStrictEqual((await r.json()).results,[]);
+  assert.deepStrictEqual(Object.keys(cache.m).filter(k=>!k.includes('/count/')),[]);
+  const s=await handle(new Request('https://bibliothecacatholica.com/api/magisterium-search?q='+encodeURIComponent(LINE)+'&shape=1'),env,{fetch:standIn({data:[{content:'hidden words'}]},200),cache});
+  const t=JSON.stringify(await s.json());
+  assert.ok(t.includes('"upstreamStatus":200'));assert.ok(t.includes('"bodyFields":["query","numResults"]'));
+  assert.ok(!t.includes('hidden words')&&!t.includes('secret-key')&&!/authorization/i.test(t));
 });

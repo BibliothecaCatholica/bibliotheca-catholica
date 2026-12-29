@@ -31,3 +31,8 @@ Free Preview tier: 100 requests a day. Pay as you go: Search $4.00 per 1,000 req
 3. Status check: `/api/magisterium-search?status=1` answers 200 `{"enabled":true}` with the key, 503 without it.
 If the section stays hidden on test 1, the function answered with an error or an unfamiliar shape: look at the response of `/api/magisterium-search?q=<the line>` in the browser's network tab and adjust `normalize()`.
 Docs could not be read from the build sandbox (magisterium.com returns 429 to it), so the field names in `normalize()` are unverified guesses until this test is run.
+
+## Diagnostics and cap (Dec 29, 2026)
+- `/api/magisterium-search?q=<line>&shape=1` returns the upstream status, the body field names we sent, and the response with every value removed (keys, types, lengths). No text, no headers, no key. It counts against the daily cap like a normal search. Remove it once `normalize()` is confirmed.
+- Daily cap: `MAGISTERIUM_DAILY_CAP` (default 80) per Cloudflare location, kept in the cache, so it is a best-effort guard, not a global limit. Add a Cloudflare rate-limiting rule on `/api/magisterium-search` as the real guard.
+- Empty answers are never cached.

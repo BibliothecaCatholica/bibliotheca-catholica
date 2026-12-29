@@ -44,6 +44,17 @@ function skeleton(v,d){
   if(typeof v==='string')return 'string('+v.length+')';
   return typeof v;
 }
+/* A best-effort daily cap on calls to Magisterium AI (default 80, under the free tier's 100). The count lives in the colo's cache,
+   so it is per Cloudflare location, not global: a Cloudflare rate-limiting rule is the real guard against a flood. Searches that
+   are answered from our own cache cost nothing and are not counted; ?shape=1 calls count like any search. */
+async function take(cache,origin,cap){
+  if(!cache)return true;
+  var day=new Date().toISOString().slice(0,10),k=new Request(origin+'/api/magisterium-search/count/'+day),n=0,hit=await cache.match(k);
+  if(hit){n=parseInt(await hit.text(),10)||0}
+  if(n>=cap)return false;
+  await cache.put(k,new Response(String(n+1),{headers:{'Cache-Control':'public, max-age=86400'}}));
+  return true;
+}
 function json(status,obj,cache){
   return new Response(JSON.stringify(obj),{status:status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':cache||'no-store','X-Content-Type-Options':'nosniff'}});
 }
@@ -60,18 +71,21 @@ async function handle(request,env,deps){
   if(!env||!env.MAGISTERIUM_API_KEY)return json(503,{error:'not_configured'});
   var key=new Request(url.origin+'/api/magisterium-search?q='+encodeURIComponent(q.toLowerCase()),{method:'GET'});
   var wantShape=url.searchParams.get('shape')==='1';
+  var cap=parseInt(env.MAGISTERIUM_DAILY_CAP,10)||80;
   if(cache&&!wantShape){var hit=await cache.match(key);if(hit)return hit}
   var max=Math.min(10,Math.max(1,parseInt(env.MAGISTERIUM_NUM_RESULTS,10)||MAXRESULTS)),base=(env.MAGISTERIUM_API_BASE||BASE).replace(/\/+$/,'');
-  var up;
+  if(!(await take(cache,url.origin,cap)))return json(429,{error:'busy'});
+  var sent={query:q,numResults:max},up;
   try{
     up=await fetchFn(base+'/search',{method:'POST',headers:{'Authorization':'Bearer '+env.MAGISTERIUM_API_KEY,'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({query:q,numResults:max}),signal:AbortSignal.timeout(TIMEOUT)});
+      body:JSON.stringify(sent),signal:AbortSignal.timeout(TIMEOUT)});
   }catch(e){return json(502,{error:'upstream'})}
   if(up.status===429)return json(429,{error:'busy'});
   if(!up.ok)return json(502,{error:'upstream'});
   var data;try{data=await up.json()}catch(e){return json(502,{error:'upstream'})}
-  if(url.searchParams.get('shape')==='1')return json(200,{upstreamStatus:up.status,shape:skeleton(data)});
-  var res=json(200,{provider:'Magisterium AI',results:results(data,max)},'public, max-age='+TTL);
+  if(url.searchParams.get('shape')==='1')return json(200,{upstreamStatus:up.status,sent:{method:'POST',path:'/search',bodyFields:Object.keys(sent)},shape:skeleton(data)});
+  var list=results(data,max),res=json(200,{provider:'Magisterium AI',results:list},list.length?'public, max-age='+TTL:'no-store');
+  if(!list.length)return res;  // an empty answer is never cached
   if(cache&&deps&&deps.waitUntil)deps.waitUntil(cache.put(key,res.clone()));else if(cache)await cache.put(key,res.clone());
   return res;
 }

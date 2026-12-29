@@ -20,8 +20,8 @@
     }
   ],
   "method": "Two readings of every page: Tesseract on the Internet Archive page images (positional; 32 blurred pages re-read from the full-size image) and the archive.org plain-text OCR, merged by word alignment; about 3,300 differences between two real words were settled by AI readers looking at whole-line crops of the page image (ledger in docs/research/scheeben-manual-1-2026-12-29/). Margin notes (short labels printed beside the text), running heads and page numbers were removed by their position on the page; the margin notes are kept in a separate list. Then tools/transcribe_scan.py: paragraphs from the scan, words rejoined across line breaks, unique known-word OCR repairs recorded. Title page read from the image; dotted leaders in the printed contents cleaned by rule. 1088 unread names, Latin and Greek forms were checked against the page images and are listed in verifiedWords; 277 garbled forms were corrected from the page image (pageCorrections).",
-  "words": 193630,
-  "unknownWords": 225,
+  "words": 193619,
+  "unknownWords": 242,
   "readRate": 0.9988,
   "flaggedBlocks": 128,
   "flagged": [
@@ -924,20 +924,20 @@
     }
   ],
   "text": "data/texts/ia-manualofcatholic01scheiala.txt",
-  "sha256": "faa116a19e4dfb42736cd3c473a2d2deed26c17531aa5f2cf3f35ca0f4e12d32",
+  "sha256": "15460846169c595de95a96db32bf879f13eed5955ef4778108461aa47e65b981",
   "checked": "2026-12-29",
   "readGate": {
     "gate": 0.995,
-    "words": 193630,
-    "unknown": 225,
+    "words": 193619,
+    "unknown": 242,
     "readRate": 0.9988,
     "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
     "engine": "Tesseract on archive.org page images, merged with archive.org plain-text OCR",
     "scripts": {
       "latin": {
-        "words": 193145,
-        "unread": 221,
-        "readRate": 0.9989
+        "words": 193134,
+        "unread": 238,
+        "readRate": 0.9988
       },
       "grc": {
         "words": 473,
